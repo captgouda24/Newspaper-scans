@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn85026034_18760825e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9869,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.827,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1876082501:0160"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10408,
+   "ocr_real_words": 0.756,
+   "ocr_clean": 0.879,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.679,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1876082501:0161"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9327,
+   "ocr_real_words": 0.801,
+   "ocr_clean": 0.877,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.717,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1876082501:0162"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8496,
+   "ocr_real_words": 0.848,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.819,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1876082501:0163"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026034_18760825_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.016,
+    0.481,
+    0.148,
+    0.794
+   ],
+   "ocr_hint": "Local Produce Market.\nFINDLAY, O., Aug. 24, 1876.\nEggs, 10 cents.\nButter, K14 cents.\nHides, green, 3&4 cents.\nHides, dry, 8 cents.\nCalf, green, 78 cents.\nCalf, ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00648,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
