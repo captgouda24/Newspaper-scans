@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn85049838_18920825e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9164,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.945,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_gardevoir_ver02:data:sn85049838:00340584399:1892082501:0578"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5297,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.934,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_gardevoir_ver02:data:sn85049838:00340584399:1892082501:0579"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6471,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_gardevoir_ver02:data:sn85049838:00340584399:1892082501:0580"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7795,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_gardevoir_ver02:data:sn85049838:00340584399:1892082501:0581"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85049838_18920825_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.373,
+    0.794,
+    0.498,
+    0.932
+   ],
+   "ocr_hint": "Closing quotations were:\nARTICLES. High. Low Auk Aug.\n! I .\nWheat\u20142\nAug \u2022 75'4 4 74!4!$ 74*,- .75',\nSept -751* .75',. .73', .75*?\nDec.,... <$', .TH', ,7tU$ 78'4",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85049838_18920825_e1_s03",
+    "box": [
+     0.476,
+     0.146,
+     0.717,
+     0.282
+    ],
+    "ocr_hint": "MONEY TO LOAN! est lowest prices.\nAIJIHIIION (MTV MUMS. route enroute at Chicago.\nFreeman & Armstrong. teiqfier Septeiqfier 27th, ISU2, the C. M. A St. I'.\nMark",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
