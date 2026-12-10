@@ -1,0 +1,89 @@
+{
+ "issue": "ML_sn84020107_18950122e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:sn84020107:00517014102:1895012201:0520"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:sn84020107:00517014102:1895012201:0521"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:sn84020107:00517014102:1895012201:0522"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:sn84020107:00517014102:1895012201:0523"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn84020107_18950122_e1_s01",
+    "box": [
+     0.42,
+     0.814,
+     0.563,
+     0.979
+    ],
+    "ocr_hint": "and the range of quotations for lamb* was *2.75\n(#4.50.\nReceipt a\u2014Cat tie, ll/XW head; calves, 400;\nhogs, 45,000; sheep, 11,000.\nSouth Omaha Live Stock.\nBooth O",
+    "distant_cities": [
+     "omaha"
+    ]
+   },
+   {
+    "page_seq": 4,
+    "page_id": "sn84020107_18950122_e1_s04",
+    "box": [
+     0.418,
+     0.578,
+     0.562,
+     0.699
+    ],
+    "ocr_hint": "Chicago, Jan. 22 \u2014Hogs 17,000.\nLeft over 15,000. Slow and steady.\nLight $3.20 to 4:15. Mixed $3.80 to 4.35.\nHeavy 4.10 to 4.40. Rough $3.85 to\n4.05.\nCattle 3,50",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0067,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
