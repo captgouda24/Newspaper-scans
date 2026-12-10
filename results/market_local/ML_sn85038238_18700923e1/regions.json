@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn85038238_18700923e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6642,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.901,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038238:00296028812:1870092301:0037"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5905,
+   "ocr_real_words": 0.836,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.088,
+   "ocr_q": 0.825,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038238:00296028812:1870092301:0038"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7362,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.88,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038238:00296028812:1870092301:0039"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4973,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.846,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038238:00296028812:1870092301:0040"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038238_18700923_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.627,
+    0.022,
+    0.762,
+    0.191
+   ],
+   "ocr_hint": "Wool , 5a4oc l\nHay (f tun) $7 00 to $3 00 1\nPotatoes .....70c to 80c\nOxions Tjj bushel) no\nBUTTER,. - 22c\nhOGS. .. 18c\nBacon ... 15c\nTallow, 8c\nLard 14c\nCheese,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

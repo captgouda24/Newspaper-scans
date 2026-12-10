@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn82016419_18700128e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12922,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.927,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472955:1870012801:0491"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11904,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.08,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472955:1870012801:0492"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9085,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472955:1870012801:0493"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6877,
+   "ocr_real_words": 0.835,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.822,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472955:1870012801:0494"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82016419_18700128_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.819,
+    0.582,
+    0.962,
+    0.759
+   ],
+   "ocr_hint": "COUNTRY PRODUCE.\nWe have also oil hand a large assortment of\nClothing. Slats, 2toM\nm\nw\nDry Goods and Clothing Line\nm\nso\nw\ntd\nFREDERICK'S OLD STAND.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
