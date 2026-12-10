@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn82016419_18740130e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11206,
+   "ocr_real_words": 0.855,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.844,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472979:1874013001:0107"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 10170,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.869,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472979:1874013001:0108"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10700,
+   "ocr_real_words": 0.844,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.826,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472979:1874013001:0109"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5425,
+   "ocr_real_words": 0.708,
+   "ocr_clean": 0.919,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.664,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472979:1874013001:0110"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82016419_18740130_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.671,
+    0.325,
+    0.779,
+    0.475
+   ],
+   "ocr_hint": "Wheat Firm; No 2 spring $1 !4 cash.\nNo 1 spring 1 23al 28; 1 24 for Feb, 1 87\nMarch; No S, 1 17 -\nCorn quiet: No 2, 68c caah, 38Vc Feb,\nMarch, new No 3, 63c.\nOa",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn82016419_18740130_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.679,
+    0.36,
+    0.874,
+    0.48
+   ],
+   "ocr_hint": "Corn, No. 2, in ear, per bushel, 60s 86 ly ati tuo ueai wits me.\nOats, a30 Step ia ano see the new store.\nBest fall, $4.00 No. S, $3.60. No. S $3.00.\nSpring whe",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
