@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn87076843_18790613e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2863,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.908,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1879061301:0908"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5042,
+   "ocr_real_words": 0.955,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.97,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1879061301:0909"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3286,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1879061301:0910"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3368,
+   "ocr_real_words": 0.956,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.969,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1879061301:0911"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18790613_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.017,
+    0.369,
+    0.16,
+    0.521
+   ],
+   "ocr_hint": "PERRYSBURG MARKETS.\nPERRYSBURG MARKETS. CORRECTED BY KINGSBURY & WILSON.\nPERRYSBURG O. June 13, 1879.\nWheat.. Ifl: Eggs 9c\nC .r V 100 1'ia ....45:: Klnur V blf ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18790613_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.724,
+    0.701,
+    0.856,
+    0.923
+   ],
+   "ocr_hint": "BUTTER Cuoioe , 15 a 17\nK(H)S 12V44 13\nPOHK Mnw 10 110 o 12 00\nPOTATOES , to a 1 to\nHONEI , ' 15 th 18\nHOIH 10 il 14\nBEEDti Timothy I r5 (ft 1 6)\nCINCINNATI.\nFl",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

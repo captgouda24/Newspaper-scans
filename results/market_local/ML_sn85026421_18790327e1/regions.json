@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85026421_18790327e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 1883,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.89,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1879032701:0405"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5151,
+   "ocr_real_words": 0.38,
+   "ocr_clean": 0.906,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.352,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1879032701:0406"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3872,
+   "ocr_real_words": 0.838,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.827,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1879032701:0407"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7014,
+   "ocr_real_words": 0.642,
+   "ocr_clean": 0.895,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.587,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1879032701:0408"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18790327_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.367,
+    0.207,
+    0.495,
+    0.318
+   ],
+   "ocr_hint": "oxqu, 2 cows,' 0 hogs, poultry. In 1878,1\nraised 8 acres wheat, (80 bushels), 2:\nacres corn, 2 acres oats, 1 ucres pota potatoes -\nrye, I acre timothy; Six acre",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18790327_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.368,
+    0.784,
+    0.496,
+    0.894
+   ],
+   "ocr_hint": "2 cows, 2 young cattle, and poultry In\n1878, he had 8 acres wheat (about, 8\nbushels to ucre), l acre conf (50 bushels\nears), 1 acre bur k wheat (12 bushels),\nac",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18790327_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.616,
+    0.747,
+    0.742,
+    0.847
+   ],
+   "ocr_hint": "aroh 22, were i horses 74, cattle 602,\nhogs 11.807, sheep 8,033. The following;\nwere tne principal salen of catties 7\nmixed, ay 045 lbs, at 13 40 per cwt ; 8\nst",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

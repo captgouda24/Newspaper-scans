@@ -1,0 +1,169 @@
+{
+ "issue": "ML_sn84027691_18771213e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13485,
+   "ocr_real_words": 0.841,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.827,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027691:0023728334A:1877121301:0566"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12173,
+   "ocr_real_words": 0.84,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.809,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027691:0023728334A:1877121301:0567"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 11866,
+   "ocr_real_words": 0.702,
+   "ocr_clean": 0.896,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.642,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027691:0023728334A:1877121301:0568"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11086,
+   "ocr_real_words": 0.709,
+   "ocr_clean": 0.911,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.66,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027691:0023728334A:1877121301:0569"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13109,
+   "ocr_real_words": 0.711,
+   "ocr_clean": 0.904,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.656,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027691:0023728334A:1877121301:0570"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12971,
+   "ocr_real_words": 0.832,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.81,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027691:0023728334A:1877121301:0571"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027691_18771213_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.55,
+    0.694,
+    0.726,
+    0.857
+   ],
+   "ocr_hint": "K. C. LIVE STOCK MARKET.\nCattle Hcsrelpts, SS6; shipments, 21S;\nmarkelsUaily;s.iltsnaHve shipjiers, Sl2u\n5 ij;stoekers and fetsiers, t-30jt3 1u; cows, -\"\"\"\"a 4\"",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027691_18771213_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.552,
+    0.21,
+    0.672,
+    0.444
+   ],
+   "ocr_hint": "Markets by Telegraph.\nNW YORM MONEY MARKET.\nGoLti )s-nnl at il in1., and closed at il fct.\nf'AKKVlMS 1LTI 2 toJier cent, at the\nclose; itstits made flat.\nsilvkk",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84027691_18771213_e1_s03",
+    "box": [
+     0.551,
+     0.401,
+     0.672,
+     0.655
+    ],
+    "ocr_hint": "CHICAGO PRhl UCE MARKET.\nFlour .steatiy.\ni heat No. i.sprinc, JK'9; No. 2, spring\nSI ,( ash ; No .!. si io)i.\nCorn I t\"4c, l-Ii or lie cumber.\nOats -!,-., cash\n",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

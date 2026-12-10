@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038115_18790408e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8138,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1879040801:0039"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8906,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.903,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1879040801:0040"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7693,
+   "ocr_real_words": 0.832,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.813,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1879040801:0042"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6714,
+   "ocr_real_words": 0.853,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.845,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1879040801:0043"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18790408_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.461,
+    0.704,
+    0.586,
+    0.858
+   ],
+   "ocr_hint": "COMMERCIAL .\nWooUsfitfJtlf'rmtiice llarket.\nCOBHKCtlB ST Bit SCBVXtCBBB JB\nFlour, per brrel . 755 00\nFlour, per hundred ...;..V 2 50\nWheat, per - busbel 75(5 80",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18790408_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.566,
+    0.036,
+    0.691,
+    0.251
+   ],
+   "ocr_hint": "Sheep 3a4o per pound. Hogs 2a2$c pei\npound gross.\n13; Corn40a42c;- Oata30a33c: Rye\n56a.\n13.1 14: C...n4344c; Oits31a32c;\nRy 57..59C . .\n90a92o; . Corn32a34c: Oa",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

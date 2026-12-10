@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn87076794_18771227e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 14747,
+   "ocr_real_words": 0.812,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.778,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1877122701:0366"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8464,
+   "ocr_real_words": 0.82,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.069,
+   "ocr_q": 0.793,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1877122701:0367"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11211,
+   "ocr_real_words": 0.862,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.854,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1877122701:0368"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7252,
+   "ocr_real_words": 0.843,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.834,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1877122701:0369"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18771227_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.313,
+    0.12,
+    0.424,
+    0.249
+   ],
+   "ocr_hint": "COMMERCIAL. TIFFIN MARKETS.\nCORRECTED WEEKLY BY BUSINESS MEN.\n0 11 A IN\nWheat-Old choice. 120\n' New ' .. lii\n\" No Z 11\nNo grade H.\nOath.. 'i:\nCoks Hhelled..\nEar",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18771227_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.575,
+    0.536,
+    0.682,
+    0.628
+   ],
+   "ocr_hint": "prices on Tuesday morning: Butter\n151S, eggs IS, lard 7S, tallow 6,\nbeans $1.251.50.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18771227_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.593,
+    0.629,
+    0.7,
+    0.815
+   ],
+   "ocr_hint": "Produce Commission Merchants\nNos. 52 amd 51 Central Row\nWest Washington Market, - - - K.\nEggs and Poultry a Specialty.\nREFERENCE :\nJ.L. JEWITT,\nCashr Irving Nat",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

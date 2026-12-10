@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn83040340_18780330e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4630,
+   "ocr_real_words": 0.689,
+   "ocr_clean": 0.932,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.656,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data:sn83040340:00237283144:1878033001:0435"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5462,
+   "ocr_real_words": 0.856,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.846,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data:sn83040340:00237283144:1878033001:0436"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6990,
+   "ocr_real_words": 0.847,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.826,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data:sn83040340:00237283144:1878033001:0437"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4772,
+   "ocr_real_words": 0.96,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.005,
+   "ocr_q": 0.974,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data:sn83040340:00237283144:1878033001:0438"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83040340_18780330_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.568,
+    0.544,
+    0.712,
+    0.693
+   ],
+   "ocr_hint": "Beans or, 3 30\nBeets . 2\"\nTurnips 1\nButter, 1st quality IS\nButter. 2d quality s 12.\nIrish potatoes .'\nE gs\nChickens, lire, per dozen 1 -\nHides, green li\nHides, ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83040340_18780330_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.677,
+    0.099,
+    0.87,
+    0.396
+   ],
+   "ocr_hint": "BEEVES Native Steers S8.T3 ttSlO.73\ntittl 40U V tl.aO\nHOGS Live 4.00 9 4.25\nCOTTON Mlddltar. a 107,\"\nFLOUR Good to Choice.... (.05 a S.S5\nWHEAT No.2 Chicago 1.2",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn92056106_18780925e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12949,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.943,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:00279528761:1878092501:0499"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 13182,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.864,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:00279528761:1878092501:0500"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10104,
+   "ocr_real_words": 0.863,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.844,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:00279528761:1878092501:0501"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11245,
+   "ocr_real_words": 0.825,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.789,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:00279528761:1878092501:0502"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn92056106_18780925_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.756,
+    0.526,
+    0.952,
+    0.643
+   ],
+   "ocr_hint": "Wheat\u2014higher No. 2 red 88'.^% I have used O., June tt, 1877. a.\ncash, 89\n3 do. 837,(384.\nCorn\u2014firm, 34?^\u00ae^ cash, 34% bid\n)ct.\nOats\u2014better, 197\u00a3 cash, 20is Oct. ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn92056106_18780925_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.756,
+    0.361,
+    0.952,
+    0.482
+   ],
+   "ocr_hint": "Wheat\u2014fairly active, 88 Sopt. 88%\nbid Oct., 89?4 Nov.\nCorn\u2014quiet, 35'^ Sept., 36'\u00a3 asked\nOct., 3034 asked Nov.\nOats\u2014quiet, lftbid Sept., 20'^ bid\nOct.\nBarley\u2014$1",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

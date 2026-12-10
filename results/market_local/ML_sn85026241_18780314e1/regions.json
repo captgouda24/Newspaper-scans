@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85026241_18780314e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8777,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.886,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775253:1878031401:0049"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9460,
+   "ocr_real_words": 0.821,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.8,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775253:1878031401:0050"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9271,
+   "ocr_real_words": 0.793,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.062,
+   "ocr_q": 0.776,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775253:1878031401:0051"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5747,
+   "ocr_real_words": 0.845,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.835,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775253:1878031401:0052"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026241_18780314_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.021,
+    0.405,
+    0.161,
+    0.585
+   ],
+   "ocr_hint": "Produce Commission Merchants,\nFor the sale of Butter. Eggs, Cheese, Lard,\nPoultry, aDd all kiDda of Country Produce.\nNO 201 LIBERTY STREET,\nCS\"Correpondence sol",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026241_18780314_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.374,
+    0.306,
+    0.513,
+    0.44
+   ],
+   "ocr_hint": "ST. CLAIRSVILLE MARKETS.\ncorrected weekly.\nFloor, per barrel . 00to 80\nWheat, per bushel .:. i io\n(k)rii do 50\nOat a do - 35\n(.'lover Seed, per baahel 15 25 to ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026241_18780314_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.587,
+    0.883,
+    0.73,
+    1
+   ],
+   "ocr_hint": "Produce Commission Merchants,\nGV-. K i.U nr Tl. X. rl V a\n. .\n... ..... mui. w a.-iv.ci, ku. V-U-TtC, XjarU.\nPoultry, and all kinds of Countrr Produce.\nI..\nNo 2",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

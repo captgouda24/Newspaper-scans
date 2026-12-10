@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn87076843_18710623e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5972,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.855,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1871062301:0274"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7422,
+   "ocr_real_words": 0.792,
+   "ocr_clean": 0.931,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.753,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1871062301:0275"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5855,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1871062301:0276"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 5116,
+   "ocr_real_words": 0.813,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.779,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1871062301:0277"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18710623_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.457,
+    0.247,
+    0.593,
+    0.441
+   ],
+   "ocr_hint": "CORRECTED WEEKLY BY GILBERT BEACH AND\nJAMES P. AVERILL.\nPERRYSBURG, June 22, 1871.\nWheatflhn.1 SOigl -18 Flour f) bl.S 00f7 SO\nCorn V 1(,0 lb lie Oats 8(5t)c\ndo",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn87076843_18710623_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.615,
+    0.076,
+    0.749,
+    0.443
+   ],
+   "ocr_hint": "BBBVBS-Cbotce $5.7.1 O 65.85\nGood 6.40 O 6. SO\nFnlr Grades 6.10 5.80\nMedium 6.50 6 00\n8 TOOK CATTLE Common... 8.4? 4. H\nBOOS Live 8. so 4 10\n8UKKP Live Good to ",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
