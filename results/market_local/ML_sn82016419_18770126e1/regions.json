@@ -1,0 +1,148 @@
+{
+ "issue": "ML_sn82016419_18770126e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10805,
+   "ocr_real_words": 0.86,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.855,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472980:1877012601:0049"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8828,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.898,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472980:1877012601:0050"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8622,
+   "ocr_real_words": 0.848,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.068,
+   "ocr_q": 0.839,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472980:1877012601:0051"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8119,
+   "ocr_real_words": 0.856,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.851,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472980:1877012601:0052"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82016419_18770126_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.542,
+    0.81,
+    0.659,
+    0.981
+   ],
+   "ocr_hint": "20 to 21 eta, flour gone up 83 et. per 100 lbs..\nand nogs are a little lower than last week.\nWe quote to-day as lollows : .\nWheat-No.2,81 15; No. 8, $1 10; No. ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18770126_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.869,
+    0.429,
+    0.988,
+    0.533
+   ],
+   "ocr_hint": "COUKTRY PRODUCE\nOl all hinds taken in exchange\nCommercial St. 2 Doors above",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn82016419_18770126_e1_s02",
+    "box": [
+     0.542,
+     0.609,
+     0.66,
+     0.773
+    ],
+    "ocr_hint": "Markets by Telegraph.\nNEW YORK MARKET.\nGold Ooened acd closed at 108 with sales\ncarrying rates, 4X(85fi per cent.\nBALTIMORE MARKET.\nCorn Mixed- western, auiet a",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00617,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

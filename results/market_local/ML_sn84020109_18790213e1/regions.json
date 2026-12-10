@@ -1,0 +1,127 @@
+{
+ "issue": "ML_sn84020109_18790213e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6221,
+   "ocr_real_words": 0.861,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.839,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237285190:1879021301:0560"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 6418,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237285190:1879021301:0561"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6088,
+   "ocr_real_words": 0.849,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.83,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237285190:1879021301:0562"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7829,
+   "ocr_real_words": 0.812,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.78,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237285190:1879021301:0563"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020109_18790213_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.493,
+    0.048,
+    0.627,
+    0.267
+   ],
+   "ocr_hint": "CORRECTED BY B. M. BAILEY, STOCK DEAXEB\nHogs , .... .. ..$3 003 23\nSteers, fair to cliolce-......... 3 504 00\nCows, fat....w...... ... 2 002 50 IN DRUGS, GROCER",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020109_18790213_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.144,
+    0.259,
+    0.276,
+    0.42
+   ],
+   "ocr_hint": "Country produce taken in exchange\nfor goods at ihe Grocery and Provi Provi-ion -\nion Provi-ion store of T. D. Jokes.\nBuy the Milburn Wagon, the\nbest for the lea",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00661,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

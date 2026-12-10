@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn85032573_18780110e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5449,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032573:00237281871:1878011001:0634"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7759,
+   "ocr_real_words": 0.972,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.989,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032573:00237281871:1878011001:0635"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 4957,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.005,
+   "ocr_q": 0.944,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032573:00237281871:1878011001:0636"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4101,
+   "ocr_real_words": 0.847,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.846,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032573:00237281871:1878011001:0637"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85032573_18780110_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.127,
+    0.578,
+    0.243,
+    0.67
+   ],
+   "ocr_hint": "Oats, Scars, 2,230 pounds; Barley, 1 car, 300\npounds; Sheep, 4 can; Bone, .4 cars; Hog,\n113 cars, 3,030 pound; Cattle, 103 cars, 3.920",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85032573_18780110_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.227,
+    0.385,
+    0.343,
+    0.481
+   ],
+   "ocr_hint": "Hogs, per car f 45 00\nCattle ' 33 00\nWheat, per cwt 23\nCorn \" 15\nOats \" 15",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85032573_18780110_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.228,
+    0.166,
+    0.344,
+    0.263
+   ],
+   "ocr_hint": "grain market, with very little, ir any fluctua fluctuations -\ntions fluctuations In values. No. 3 wheat is worta 73 to\nSOcts, No. 4, 05 to 70cts, rejected, 50 t",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00731,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
