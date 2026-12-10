@@ -1,0 +1,121 @@
+{
+ "issue": "ML_sn85038088_18750827e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10037,
+   "ocr_real_words": 0.949,
+   "ocr_clean": 0.997,
+   "ocr_digits": 0.004,
+   "ocr_q": 0.966,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1875082701:0399"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9429,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.061,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1875082701:0400"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5065,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.903,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1875082701:0401"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5682,
+   "ocr_real_words": 0.863,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.857,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1875082701:0402"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038088_18750827_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.549,
+    0.07,
+    0.667,
+    0.216
+   ],
+   "ocr_hint": "CORRECTED BY ASHBROOK CO.\nWlIKAT bush 1 40 to 1 SO\nCork K bush 60\nRyi bush\nOats Is bush 40\nTlMOTHT B1D 2 75\nFlax Skki 1.25\nCLOVJCB Hkkd .. S 00\nCincinnati, Augu",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038088_18750827_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.551,
+    0.247,
+    0.668,
+    0.378
+   ],
+   "ocr_hint": "ly generally good to fair, and prices up about Jc,\non good grades; best $6 757 25, medi medium -\num medium to good S6Yr6 50, common to fair $4\n755 75, Bulls, Co",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00463,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

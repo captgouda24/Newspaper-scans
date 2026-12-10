@@ -1,0 +1,138 @@
+{
+ "issue": "ML_sn85026421_18801125e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4746,
+   "ocr_real_words": 0.403,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.004,
+   "ocr_q": 0.402,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1880112501:0756"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 2749,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.944,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1880112501:0757"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3528,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.904,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1880112501:0758"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3216,
+   "ocr_real_words": 0.779,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.743,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1880112501:0759"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18801125_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.381,
+    0.461,
+    0.62,
+    0.666
+   ],
+   "ocr_hint": "Flour per bbl 6 00( 6 00\nWheat per bushel 75 (. 85\nPotatoes, Hi tfioO\nPork ikt lb 4 to 7c\nApplen, )rlel iht I h. . 5 t 8o\nlieans per buxli 1 2-\"to2 00\nOnions \" ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn85026421_18801125_e1_s02",
+    "box": [
+     0.274,
+     0.461,
+     0.493,
+     0.644
+    ],
+    "ocr_hint": "Hweet Potatoes 13 4 Ql 0 per bbl.;\nYeoatables Uilllrjr rates; Cahbsge, $3 73\nWood t3 0C5 (JO per cord 3\nDETROIT STOCK MARKETS.\nCattle Stackers 2.50 to S2.60: bu",
+    "distant_cities": [
+     "detroit"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00734,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
