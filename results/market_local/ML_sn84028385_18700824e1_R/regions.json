@@ -1,0 +1,119 @@
+{
+ "issue": "ML_sn84028385_18700824e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12199,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286947:1870082401:0028"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 12021,
+   "ocr_real_words": 0.844,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.067,
+   "ocr_q": 0.833,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286947:1870082401:0029"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8299,
+   "ocr_real_words": 0.791,
+   "ocr_clean": 0.933,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.754,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286947:1870082401:0030"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8575,
+   "ocr_real_words": 0.761,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.728,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286947:1870082401:0031"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028385_18700824_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.652,
+    0.64,
+    0.768,
+    0.783
+   ],
+   "ocr_hint": "last quotations.\nThe closing rate for cattle may V Zr Zr-lr -\nlr Zr-lr given as follows: extra l&rj to 1,5U)\nsteers, t7 50 (a, 7 75; good ta prime 1,100\nto 1,20",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028385_18700824_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.749,
+    0.125,
+    0.866,
+    0.265
+   ],
+   "ocr_hint": "Retail Price Current. Corrected Weekly!\nWheat, Whits $1081.75\ndo AmhT , I H)\ndo o. 1 Red ,\nao no. s uo l.ii\nRye. No.\nLs - do X. s-CZ DO\nCom, snelled, Ntx 1 1.00",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00379,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3,
+   4
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
