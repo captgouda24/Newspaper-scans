@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn83025167_18910108e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8761,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.926,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528426:1891010801:0442"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6288,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.876,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528426:1891010801:0443"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4722,
+   "ocr_real_words": 0.854,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.833,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528426:1891010801:0444"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7953,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.848,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528426:1891010801:0445"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83025167_18910108_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.065,
+    0.274,
+    0.195,
+    0.496
+   ],
+   "ocr_hint": "TO-DAYS QUOTATIONS.\ntffceat No. 2, 80c. Wheat No. 3,70,\nBarley, 45 tc 55\nOats, 35 to 37c.\nCorn, 35 to 40\nfiay, tame $5.00 Wild $3.50\nTime tny seed.l'ou\nFlax $. ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83025167_18910108_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.069,
+    0.66,
+    0.305,
+    0.783
+   ],
+   "ocr_hint": "Highest Prices Paid for Fine Table\nButter and Freshly laid Eggs.\nCome and examine our stock, learo\nour prices and try our goods.\nStr.d Us $2.50 LOMON TIMKS says",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00644,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
