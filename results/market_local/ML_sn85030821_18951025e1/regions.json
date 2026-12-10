@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn85030821_18951025e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3951,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:00212472888:1895102501:0212"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5026,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:00212472888:1895102501:0213"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4180,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.886,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:00212472888:1895102501:0214"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6504,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:00212472888:1895102501:0215"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85030821_18951025_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.258,
+    0.734,
+    0.336,
+    0.816
+   ],
+   "ocr_hint": "Produce Wanted.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85030821_18951025_e1_s03",
+    "box": [
+     0.498,
+     0.734,
+     0.657,
+     0.886
+    ],
+    "ocr_hint": "MARKETS BY TELEGRAPH.\nChicago Grain and Provision.\nChica .o. 2 U. y we her in tlis west\nsu.'itfcirel whtat T-ricMM today and D-cemb-r\ncIjsc! unchanged. May corn",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}

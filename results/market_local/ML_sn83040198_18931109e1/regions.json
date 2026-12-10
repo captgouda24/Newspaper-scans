@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn83040198_18931109e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6084,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.096,
+   "ocr_q": 0.924,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_finney_ver02:data:sn83040198:00212473480:1893110901:0630"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4565,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.889,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_finney_ver02:data:sn83040198:00212473480:1893110901:0631"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3643,
+   "ocr_real_words": 0.837,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.811,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_finney_ver02:data:sn83040198:00212473480:1893110901:0632"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4470,
+   "ocr_real_words": 0.765,
+   "ocr_clean": 0.931,
+   "ocr_digits": 0.065,
+   "ocr_q": 0.727,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_finney_ver02:data:sn83040198:00212473480:1893110901:0633"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83040198_18931109_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.058,
+    0.366,
+    0.187,
+    0.483
+   ],
+   "ocr_hint": "PRODUCE\nM. C. Beye,\nFourth Door West of First National Brink,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn83040198_18931109_e1_s04",
+    "box": [
+     0.316,
+     0.662,
+     0.456,
+     0.773
+    ],
+    "ocr_hint": "8t. Louis. Nov. 7. Receipts, wheat, S\",63G\nbu.: last year, 73,030 bu : corn. 104.3UJ bu. ; last\nyear, U4.715 bu.; oats. 38.500 ba: last year, 37, 37,-000 -\n000 ",
+    "distant_cities": [
+     "st louis"
+    ]
+   }
+  ]
+ }
+}
