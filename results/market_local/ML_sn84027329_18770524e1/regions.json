@@ -1,0 +1,144 @@
+{
+ "issue": "ML_sn84027329_18770524e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8711,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.922,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528888:1877052401:0500"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 9540,
+   "ocr_real_words": 0.949,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.956,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528888:1877052401:0501"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8283,
+   "ocr_real_words": 0.948,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.957,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528888:1877052401:0502"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6712,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528888:1877052401:0503"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6497,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528888:1877052401:0504"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 874,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.81,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528888:1877052401:0505"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027329_18770524_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.06,
+    0.634,
+    0.177,
+    0.795
+   ],
+   "ocr_hint": "PRODUCE DEALERS. <\nE. E. Tucker,\nGrain Live Stock and\nOskaloosa and New Sharon.\n. a bstractsT\nABSTRACTS\nOf Titles to Lands and Town Lots,\nMahaska county, furnis",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027329_18770524_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.738,
+    0.283,
+    0.851,
+    0.546
+   ],
+   "ocr_hint": "CORRECTED WEEKLY BY E. E. TUCKER.\nOskaloosa, May 23, 5, p. m.\nWHEAT\u2014SOa7S.\nWHEAT\u2014Milling SI,OO. choice $1,40\nOATS\u2014white 26\nOATS\u2014Mixed 23.\nCORN\u2014SO\nPOTATOES\u2014SI 50",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

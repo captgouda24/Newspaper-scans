@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn83040340_18771110e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5592,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.209,
+   "ocr_q": 0.886,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data:sn83040340:00237283144:1877111001:0343"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5127,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.006,
+   "ocr_q": 0.953,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data:sn83040340:00237283144:1877111001:0344"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3500,
+   "ocr_real_words": 0.803,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.771,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data:sn83040340:00237283144:1877111001:0345"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5504,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data:sn83040340:00237283144:1877111001:0346"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83040340_18771110_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.541,
+    0.804,
+    0.683,
+    0.924
+   ],
+   "ocr_hint": "Irish potatoes 40\nins. live, ner dozen. ISO\nBides, green s\nHides, dry flint 10\nWood, hickory, per cord.. 4 00\noaii, saginaw., 33S\nSalt, Saginaw id 110\nFlour, ft",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83040340_18771110_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.684,
+    0.316,
+    0.829,
+    0.629
+   ],
+   "ocr_hint": "BKKVES Native Steers JS.00 a SH.75\nSHEEP 3.50 5.25\nUOGS Live 5.35 5.C5\nOOTTON Middling - .... e\nFLOUK Good to Choice.... 5.80 a 6.00\nWHEAT-No.2 Chicago 1.29 a L",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

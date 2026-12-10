@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn87076794_18781128e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 15957,
+   "ocr_real_words": 0.782,
+   "ocr_clean": 0.914,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.73,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1878112801:0570"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 11431,
+   "ocr_real_words": 0.734,
+   "ocr_clean": 0.921,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.691,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1878112801:0571"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12175,
+   "ocr_real_words": 0.821,
+   "ocr_clean": 0.933,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.783,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1878112801:0572"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9851,
+   "ocr_real_words": 0.757,
+   "ocr_clean": 0.897,
+   "ocr_digits": 0.062,
+   "ocr_q": 0.693,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1878112801:0573"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18781128_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.395,
+    0.039,
+    0.518,
+    0.214
+   ],
+   "ocr_hint": "TIFFIN MARKETS.\nCORRECTED WEEKLY BY BUSINESS MEN.\nGrain and Seeds.\nWheat ('el choice\nOnu\nOn: Shell.-d\n3\n. 1\nEve\n(\"lover S-,!\nKlax S 1\nBariey ...I 0'\nProduce and",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18781128_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.405,
+    0.204,
+    0.518,
+    0.35
+   ],
+   "ocr_hint": "LIVE STOCK MARKETS.\nNew oi:k. Xov. :\". lieeves Tne receipts\nto-day were 4,000 head. The inaiwt-t was firm,\nmore active, and a shade hhzhcr ; piiorto prime\nsteer",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

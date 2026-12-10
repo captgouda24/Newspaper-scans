@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85026421_18790410e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3277,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.006,
+   "ocr_q": 0.95,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1879041001:0413"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4798,
+   "ocr_real_words": 0.384,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.366,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1879041001:0414"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2634,
+   "ocr_real_words": 0.309,
+   "ocr_clean": 0.871,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.275,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1879041001:0415"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6333,
+   "ocr_real_words": 0.673,
+   "ocr_clean": 0.902,
+   "ocr_digits": 0.063,
+   "ocr_q": 0.62,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1879041001:0416"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18790410_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.49,
+    0.423,
+    0.615,
+    0.523
+   ],
+   "ocr_hint": "Keens 2 yearlings, l cow, a hogs and\nw heal, i acre corn, acre buckwheat,\ni acre potatoes, J acre rutuUigas (30\nbushels) and 1 -acre beans. Sowed 3",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18790410_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.606,
+    0.817,
+    0.732,
+    0.936
+   ],
+   "ocr_hint": "cattle 1.271, hogs 12,919, sheep 8,218. The\nfollowing were the principal sales of\ncattle t 12 steers, av 1,865 lbs, at 4 60\nper cwt; S steers, ay 1,170 lbs, at ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18790410_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.28,
+    0.193,
+    0.407,
+    0.367
+   ],
+   "ocr_hint": "Wheat per bushel 70 80c\nPotatoes 14 oO to 0to\nPork per lb 6 to 8c\nApples, Dried per lb. ....... . 5 to Ce\nBeans per bush...... 1 60 to 2 00\nOnions 44 44 1 60 to",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

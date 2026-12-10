@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn84027186_18751022e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8315,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.865,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:00279528906:1875102201:0527"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7593,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:00279528906:1875102201:0528"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7262,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.91,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:00279528906:1875102201:0529"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6820,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:00279528906:1875102201:0530"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027186_18751022_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.851,
+    0.86,
+    0.972,
+    1
+   ],
+   "ocr_hint": "Country Produce.\nA wapiti always in atteudance t* Deliver\nOoo(U, Free of Charge.\nIndent ndence June 1866. Uktl\n\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014__\u2014\n,'H|i 3. Raaaler.\nCarriage and Wagon",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027186_18751022_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.092,
+    0.08,
+    0.351,
+    0.994
+   ],
+   "ocr_hint": "All Makes and Prices,\nVespeiB at 3:(*i 1 BRAN cwt\nNo\nI Bnildiug Paper 5@6 MORSE & BARNETT'S.\nWHEAT\u2014OLD T0@ .85\nWHEAT\u2014 70\u00ae .83\nCORN 85cta per 70lb$\nOATS .25 i JI",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
