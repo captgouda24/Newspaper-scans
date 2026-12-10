@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn85034457_18731009e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8122,
+   "ocr_real_words": 0.955,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.97,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774832:1873100901:0507"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4692,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774832:1873100901:0508"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8052,
+   "ocr_real_words": 0.841,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.816,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774832:1873100901:0509"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7977,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774832:1873100901:0510"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85034457_18731009_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.667,
+    0.628,
+    0.81,
+    0.808
+   ],
+   "ocr_hint": "Countiy Produce.\nKaton, Nov..2l,sl 2-tmoa\nP. COOK. ) J. D. M1I.I-EH.\nCooix miller,\nGRAIN DEALERS.\nEAST MAIN STREET,\nEaton, Preble County, O.\nBEXJ. Hl'BUAFI). - ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn85034457_18731009_e1_s04",
+    "box": [
+     0.427,
+     0.669,
+     0.576,
+     0.829
+    ],
+    "ocr_hint": "The Markets.\nNEW YORK\nBeeves Natives 9 J 12\nHogs Dressed 6J 71 I\nCottoh Middling Upland 18J\nFlohb Superfine Western 5 00 75\nWheat No. 2 Milwankoe 1 43 45\nCorn M",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
