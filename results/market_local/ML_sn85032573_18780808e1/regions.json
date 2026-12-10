@@ -1,0 +1,115 @@
+{
+ "issue": "ML_sn85032573_18780808e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4064,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.903,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032573:00237281871:1878080801:0755"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3435,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.917,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032573:00237281871:1878080801:0756"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5108,
+   "ocr_real_words": 0.838,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.81,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032573:00237281871:1878080801:0757"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4003,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.876,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032573:00237281871:1878080801:0758"
+  },
+  {
+   "page_seq": 5,
+   "ocr": false,
+   "note": "OCR unreadable: 'NoneType' object has no attribute 'group'",
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032573:00237281871:1878080801:0759"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85032573_18780808_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.216,
+    0,
+    0.332,
+    0.139
+   ],
+   "ocr_hint": "Citj Markets.\nVWo have devoted considerable epace this\nwejk to tho wheat market, giving tho opin opin-of -\nof opin-of Uw St. Louis and Chicago press on the out ",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [
+  5
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0036,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85032573_18780808e1",
+ "pages_checked": [
+  3,
+  5
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.22,
+    0.03,
+    0.32,
+    0.15
+   ],
+   "distant": false,
+   "heading": "City Markets.",
+   "market_place": null,
+   "date_text": null,
+   "source_text": null,
+   "note": "Right side of the lower lines is covered by an overlapping sheet.",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "No. 2",
+     "price_text": "60 to 61",
+     "per_text": null,
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "No. 3",
+     "price_text": "58",
+     "per_text": null,
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "No. 4",
+     "price_text": "55",
+     "per_text": null,
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "rejected",
+     "price_text": "45 to [50]",
+     "per_text": null,
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": null,
+     "price_text": "23 cents",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": "15 to ?",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hogs",
+     "grade_text": null,
+     "price_text": "$3?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Wichita",
+    "state": "KS",
+    "lat": 37.6860234,
+    "lon": -97.335571,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [
+   5
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "City Markets: the ends of the corn, oats and hogs lines are hidden by an overlapping sheet, so those prices may be incomplete. The wheat article below it (shipping cost, Kansas City price, Milwaukee corner) was not treated as a market report. Page 5 has only advertisements."
+}
