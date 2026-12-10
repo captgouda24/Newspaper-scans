@@ -1,0 +1,119 @@
+{
+ "issue": "ML_sn85038115_18790527e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8307,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1879052701:0071"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8609,
+   "ocr_real_words": 0.848,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.842,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1879052701:0072"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7925,
+   "ocr_real_words": 0.835,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.076,
+   "ocr_q": 0.822,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1879052701:0073"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7252,
+   "ocr_real_words": 0.849,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.843,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1879052701:0074"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18790527_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.492,
+    0.256,
+    0.617,
+    0.425
+   ],
+   "ocr_hint": "WooilKlieli! Produce tlarket.\nCOKBECrSD WEEKLY BT P SCBPM4CHER. JB.\nMonday;, May 26, 1879.\nFlour,, per barrel $4 7o5 00\nFlour, per hundred 2 50\nWheat, per bushe",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18790527_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.493,
+    0.528,
+    0.619,
+    0.698
+   ],
+   "ocr_hint": "t'ATTLE MARKETS.\nCommon 2 353 10; lights 153 40;\n60.\nSt. Louis May 23 Hogs In fair\ndemand and lower; ronyh heavy 3 10\n3 30; Yorkers and Biltiraoies 3 353\n45; fl",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00344,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

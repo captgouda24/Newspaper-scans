@@ -1,0 +1,123 @@
+{
+ "issue": "ML_sn85026034_18770330e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9919,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1877033001:0284"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8964,
+   "ocr_real_words": 0.836,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.824,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1877033001:0285"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9973,
+   "ocr_real_words": 0.863,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.856,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1877033001:0286"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8159,
+   "ocr_real_words": 0.81,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.081,
+   "ocr_q": 0.777,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1877033001:0287"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026034_18770330_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.027,
+    0.297,
+    0.15,
+    0.465
+   ],
+   "ocr_hint": "Local Produce Market.\nFINDLAY, O. March 30, 1877.\nChickens. 8 cents\nTurkey. 8 10 cents\nDucks, 7 cents\nK;rgs, 11 cents.\n. Butter. 18 cents. .\n: Hides, jrreen, 5(",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026034_18770330_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.027,
+    0.583,
+    0.15,
+    0.795
+   ],
+   "ocr_hint": "$5 25; common to fair $4 2.\"f.t4 65. Hogs\nReceipts to-day 715 head; 'orkirsf5 'orkirsf5-2 -\n2 'orkirsf5-2 k5 35; Philadelphia $5 906 10\nSliecp Receipts to-day 2",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00664,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
