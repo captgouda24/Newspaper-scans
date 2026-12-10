@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn84027329_18740108e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8985,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528876:1874010801:0342"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 11859,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.941,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528876:1874010801:0343"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6976,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528876:1874010801:0344"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6357,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.926,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528876:1874010801:0345"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027329_18740108_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.756,
+    0.142,
+    0.874,
+    0.29
+   ],
+   "ocr_hint": "OSKALOOSA PRODUCE MARKET^\nWednesday, Jan. 7, 5 o\u2019clock p. m\nWheat 80 00\nCorn 35 40\nPotatoes, new 90 100\nOats, 28 30\nHogs, 350 450\nButter, 18 20\nEggs, 18 20\nF10u",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84027329_18740108_e1_s03",
+    "box": [
+     0.141,
+     0.886,
+     0.256,
+     0.999
+    ],
+    "ocr_hint": "Oats\u2014Active and higher; No. 2,40 cash;\n41 February ; rejected 30.\nCHICAGO LIVE BTOCK.\nCattle\u2014Rf-ceip'g 0.500 ; fully fair steers\nsold hi 4 70&5.40; choice 5.C0(",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
