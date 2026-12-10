@@ -72,6 +72,43 @@ def available():
     return os.environ.get("MARKET_HAIKU_SCREEN", "1") != "0" and shutil.which(CLAUDE) is not None
 
 
+# ---- a screen broken by THIS machine (2026-12-10): no Pillow. Every page then fails with "No module named 'PIL'",
+# and before this guard the feeder went on: issues the OCR alone found empty were closed as EMPTY without the screen,
+# the others went to readers unscreened (one volunteer's machines: ~7,150 issues). A local import error is not a
+# passing failure like a timeout: it fails every page of every issue until someone installs the module.
+PILLOW_FIX = "pip install pillow"
+LOCAL_FAIL = re.compile(r"ModuleNotFoundError|ImportError|No module named|cannot import name", re.I)
+
+
+def pillow_problem():
+    """None if Pillow (PIL.Image, PIL.ImageDraw) imports here, else why not (one line)."""
+    try:
+        from PIL import Image, ImageDraw  # noqa: F401
+        return None
+    except Exception as e:      # ImportError, or a broken install (e.g. a missing shared library)
+        return f"{type(e).__name__}: {e}"[:300]
+
+
+def local_failure(reason):
+    """True if a screen failure reason is a local import error (a module missing or broken on this machine): it will
+    fail every page of every issue, so no issue may be finished on what the OCR alone says."""
+    return bool(reason) and bool(LOCAL_FAIL.search(reason))
+
+
+def broken_here():
+    """Why the screen cannot work on this machine although it would run (the claude CLI is here, the screen is on),
+    with the fix; None if it can (or does not run here at all)."""
+    if not available():
+        return None
+    why = pillow_problem()
+    if why is None:
+        return None
+    return (f"HAIKU SCREEN BROKEN HERE: Pillow (PIL) cannot be imported by {sys.executable} ({why}), so the Haiku page "
+            f"screen fails on every page. Fix: `{PILLOW_FIX}` (or `{os.path.basename(sys.executable)} -m pip install "
+            f"--user pillow`, or run `python3 scripts/doctor.py --who \"Your Name\"`, which installs it), then start "
+            f"again. No issue is claimed or closed until then.")
+
+
 def quarter_box(name, overlap=OVERLAP):
     r, c = QUARTERS[name]
     return [round(max(0.0, c * 0.5 - overlap), 3), round(max(0.0, r * 0.5 - overlap), 3),
@@ -403,7 +440,7 @@ def self_test(exe=None, timeout=180):
     try:
         from PIL import Image
     except ImportError as e:
-        return False, f"Pillow (PIL) is not installed ({e}): `python3 -m pip install pillow`"
+        return False, f"Pillow (PIL) is not installed ({type(e).__name__}: {e}): `{PILLOW_FIX}`"
     with tempfile.TemporaryDirectory(prefix="haiku_selftest_") as d:
         paths = [os.path.join(d, n) for n in ["overview.jpg"] + [f"q_{q}.jpg" for q in QUARTERS]]
         try:

@@ -646,6 +646,23 @@ def sprint_feeder_env():
     return e
 
 
+SCREEN_BROKEN_EXIT = 11      # this machine's Haiku page screen cannot work (no Pillow): not worth restarting
+
+
+def screen_broken_here():
+    """haiku_screen.broken_here(): the message (with the fix, `pip install pillow`) if the feeder's Haiku page screen
+    would run here but cannot (Pillow missing), else None. 2026-12-10: on one volunteer's machines every page failed
+    with "No module named 'PIL'" for a day; empty issues were closed on the OCR alone and the rest read unscreened."""
+    if os.environ.get("LANES_SKIP_SCREEN_CHECK") == "1":      # tests with a fake feeder
+        return None
+    try:
+        import haiku_screen
+    except Exception as e:
+        return (f"HAIKU SCREEN BROKEN HERE: scripts/markets/haiku_screen.py cannot be loaded ({type(e).__name__}: {e}). "
+                f"Fix: `pip install pillow` if the error names PIL, else run `python3 scripts/doctor.py --who ...`.")
+    return haiku_screen.broken_here()
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--who", required=True, help='your name, e.g. "Jane Doe" (Codex too: the queue records it with the model this run reads with, e.g. "Jane Doe (GPT-6.1 Terra, xhigh)")')
@@ -748,6 +765,18 @@ def main():
     g = q.model_gate(qwho(a), "market_local")
     if g:
         sys.exit(g)
+    bh = screen_broken_here()
+    if bh:
+        # never run on a broken screen: give back what an earlier run still holds, and say exactly what to do
+        st = feeder_state(qwho(a))
+        if st.get("ready") or st.get("handed") or st.get("unreleased"):
+            subprocess.run([PY, str(FEEDER), "release-left", "--who", qwho(a), "--why", "haiku screen broken on this "
+                            "machine (no Pillow)"], cwd=ROOT, stdin=subprocess.DEVNULL, capture_output=True,
+                           timeout=1200)
+        log(bh)
+        print("\n" + bh + "\nlanes.py stopped: nothing was claimed. After the fix, start the same command again.",
+              flush=True)
+        sys.exit(SCREEN_BROKEN_EXIT)
     if a.keep_cache:
         os.environ["MARKET_KEEP_CACHE"] = "1"           # the feeder (and disk_guard) it starts delete nothing
     # the budget counts from the first start of this run: a self-update restart (same command line) keeps it
@@ -1089,6 +1118,11 @@ def main():
                 continue
             log(f"the feeder stopped with an error (exit {feeder.returncode}): see work/lanes/feeder.log. Stopping.")
             shutdown()
+            bh = feeder_state(qwho(a)).get("screen_broken")
+            if bh:          # the feeder found this machine's screen broken mid-run (no Pillow): say so, do not restart
+                log(bh)
+                print("\n" + bh + "\nlanes.py stopped. After the fix, start the same command again.", flush=True)
+                sys.exit(SCREEN_BROKEN_EXIT)
             break
         if st.get("done") or feeder.poll() is not None:
             login_check()      # a lane's login failure ends the feeder too: not "no work open"

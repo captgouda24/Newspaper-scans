@@ -364,6 +364,7 @@ def engine_for(who, qm=None):
 
 # ---------------------------------------------------------------- run budgets (any mode; required with --no-meter)
 EXIT_NO_METER = 8      # the plan meter can't be read and no explicit budget was given (--no-meter --max-issues/--hours)
+EXIT_SCREEN_BROKEN = 9  # the Haiku screen can't work on this machine (no Pillow): lanes.py does not restart on 9
 
 
 def budget_from_args(s, a):
@@ -526,6 +527,7 @@ def cmd_run(a):
     if s.get("unreleased"):   # a release that failed when the last run stopped: still claimed by us, so read them
         s["ready"] = s.pop("unreleased") + s["ready"]
     s["done"] = False
+    s.pop("screen_broken", None)        # set again below if this machine's screen still cannot work
     s["limit"] = budget_from_args(s, a)
     s["no_meter"] = bool(getattr(a, "no_meter", False))
     s.pop("meter_missing_since", None)
@@ -580,6 +582,10 @@ def cmd_run(a):
            + f"; {s.get('pace_note')}")
     if disk_guard.keep_cache():
         log(d, disk_guard.keep_cache_warning())
+    bh = haiku_screen.broken_here()
+    if bh:
+        # no Pillow: claim nothing; issues held from an earlier run are released by the stop below, none is closed
+        screen_broken(d, bh)
     self_update.announce(lambda m: log(d, m))
     upd = {"start": self_update.START, "checked": time.time()}
 
@@ -1068,12 +1074,45 @@ def screen_health(d, hs):
         log(d, msg)
 
 
+BROKEN_RELEASE = "haiku screen broken on this machine (local import error): released"
+
+
+def local_screen_failure(hs):
+    """The reason, if the Haiku screen failed on any page of this issue because of THIS machine (an import error: no
+    Pillow), else None. Such an issue is never finished as empty nor handed to a reader: it is released, and the
+    feeder stops (2026-12-10: ~7,150 issues on one volunteer's machines went through with "No module named 'PIL'")."""
+    if not hs or not hs.get("failed"):
+        return None
+    why = hs.get("fail_reason") or ""
+    return why if haiku_screen.local_failure(why) else None
+
+
+def screen_broken(d, why):
+    """This machine's screen is broken (local import error): log it loudly, record it in the state (lanes.py reads
+    it) and stop the feeder (unread issues are released; nothing more is claimed)."""
+    msg = haiku_screen.broken_here() or (f"HAIKU SCREEN BROKEN HERE: the Haiku page screen fails on this machine "
+                                         f"({why}). Fix: `{haiku_screen.PILLOW_FIX}` (or install the missing module), "
+                                         f"then start again. No issue is claimed or closed until then.")
+    with locked(d):
+        s = load(d)
+        first = not s.get("screen_broken")
+        s["screen_broken"] = msg
+        save(d, s)
+    if first:
+        log(d, msg + " Stopping: claimed issues are released, none is closed as empty.")
+    (d / "STOP").write_text(now().isoformat(), encoding="utf-8")
+
+
 _STATUS_LOOP = []      # set by cmd_run: its status loop rebuilds the summaries, claims and releases need not
 
 
 def claim_tasks(who, d, chunk):
     """Claim `chunk` issues (one commit). Returns the claimed tasks, 0 (no market_local work open) or -1 (retry).
     Issues of batches already pre-located from bulk OCR or staged on Hugging Face are claimed first (claim --prefer)."""
+    bh = haiku_screen.broken_here()
+    if bh:      # claim nothing on a machine whose screen cannot work (no Pillow)
+        screen_broken(d, bh)
+        return -1
     pf = prefer_file(d)
     # timeout: a claim waits for the machine's queue lock (another fill round's claim, up to QUEUE_CLAIM_SECONDS) before
     # its own 420 s start; killing it at 600 s cut queued claims off mid-git (2026-12-08 report)
@@ -1173,7 +1212,8 @@ def pre_one(t):
 
 def after_one(d, notes, t, pr, zooms):
     """What becomes of a pre-located issue: ("ready", None, cost) once added to the ready list; ("empty", done-many
-    entry, cost) for an issue with nothing to read; ("release", why, cost) for one to give back. cost: its Haiku
+    entry, cost) for an issue with nothing to read; ("release", why, cost) for one to give back; ("broken", why, cost)
+    when this machine's screen cannot work (no Pillow: release it and stop). cost: its Haiku
     screen's USD."""
     tid, P, W = t["claimed"], t["params"]["params_file"], t["params"]["workdir"]
     if pr.returncode != 0:
@@ -1182,6 +1222,10 @@ def after_one(d, notes, t, pr, zooms):
     reg = json.load(open(os.path.join(W, "regions.json"), encoding="utf-8"))     # page_filter already applied in pre()
     scost = (reg.get("haiku_screen") or {}).get("cost_usd") or 0.0
     screen_health(d, reg.get("haiku_screen"))
+    lf = local_screen_failure(reg.get("haiku_screen"))
+    if lf:
+        # not an OCR-only empty verdict, not an unscreened reading: give it back for a machine whose screen works
+        return "broken", lf, scost
     if reg["regions"] or reg.get("pages_without_ocr"):
         if zooms is None:
             log(d, f"zoom pre-fetch failed for {tid}: its reader fetches its own zooms")
@@ -1289,6 +1333,10 @@ class Feed:
         elif kind == "release":
             with self.lock:
                 self.to_release.append(({"task_id": t["claimed"]}, x, time.time()))
+        elif kind == "broken":
+            with self.lock:
+                self.to_release.append(({"task_id": t["claimed"]}, BROKEN_RELEASE, time.time()))
+            screen_broken(self.d, x)
         with self.lock:
             self.scost += c
             self.recent.append((secs, kind == "ready"))
@@ -1366,6 +1414,7 @@ def fill(who, notes, d, pre_times, chunk=CLAIM_CHUNK):
     # several issues at once: the shared limiter (scripts/loc_rate.py) keeps the whole machine under loc.gov's limits
     t_batch = time.time()
     # each issue goes to "ready" the moment its own pre-locate ends
+    broken = []         # local screen failures (no Pillow): the feeder stops after this round
     ex = concurrent.futures.ThreadPoolExecutor(PRE_PARALLEL)
     for fut in concurrent.futures.as_completed([ex.submit(pre_one, t) for t in tasks]):
         try:
@@ -1377,9 +1426,14 @@ def fill(who, notes, d, pre_times, chunk=CLAIM_CHUNK):
         scost += c
         if kind == "empty":
             empties.append(x)
+        elif kind == "broken":
+            to_release.append(({"task_id": t["claimed"]}, BROKEN_RELEASE))
+            broken.append(x)
         elif kind == "release":
             to_release.append(({"task_id": t["claimed"]}, x))
     ex.shutdown()
+    if broken:
+        screen_broken(d, broken[0])
     # one release commit per reason for the whole round (each used to be a queue command, lock wait and push of its own)
     for why in dict.fromkeys(w for _, w in to_release):
         release_many(who, [it for it, w in to_release if w == why], why)
@@ -1534,6 +1588,10 @@ def cmd_solo(a):
     if g:
         print(g)
         sys.exit(9)
+    bh = haiku_screen.broken_here()
+    if bh:
+        print(bh)
+        sys.exit(EXIT_SCREEN_BROKEN)
     eng = engine_for(a.who, qm)
     d = sdir(a.who)
     s = load(d)
@@ -1578,6 +1636,10 @@ def cmd_solo(a):
     if why:
         solo_end(a, d, load(d), why)
         return
+    with locked(d):     # an earlier call's broken screen (fixed since: broken_here() passed above)
+        s = load(d)
+        if s.pop("screen_broken", None):
+            save(d, s)
     t_end = time.time() + a.max_seconds
     pre_times = []
     while True:
@@ -1601,6 +1663,11 @@ def cmd_solo(a):
         print("claiming and pre-locating issues (about 10 s each; empty ones are finished automatically)...", flush=True)
         left, _ = budget_left(s)
         got = fill(a.who, a.notes, d, pre_times, chunk=SOLO_CHUNK if left is None else max(1, min(SOLO_CHUNK, left)))
+        if load(d).get("screen_broken"):
+            # fill() released the issues it claimed; the STOP marker is only for `run`
+            (d / "STOP").unlink(missing_ok=True)
+            print(load(d)["screen_broken"])
+            sys.exit(EXIT_SCREEN_BROKEN)
         if got < 0:
             time.sleep(20)
             continue
@@ -1882,6 +1949,9 @@ def main():
         check_no_meter_args(ap, a)
     {"run": cmd_run, "next": cmd_next, "finish": cmd_finish, "stop": cmd_stop, "status": cmd_status, "solo": cmd_solo,
      "release-left": cmd_release_left}[a.cmd](a)
+    if a.cmd == "run" and (load(sdir(a.who)) or {}).get("screen_broken"):
+        print(load(sdir(a.who))["screen_broken"], flush=True)
+        sys.exit(EXIT_SCREEN_BROKEN)
     if a.cmd == "run" and UPDATE_TO:
         self_update.reexec(UPDATE_TO[0], lambda m: log(sdir(a.who), m))
 

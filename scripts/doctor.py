@@ -18,9 +18,11 @@ sign in again); whether your plan's usage meter can be read here (if not, it say
 with an explicit budget: --no-meter --max-issues N / --hours H; Codex runs unmetered and needs neither: they stop when
 Codex's own usage limit is hit); whether this is OpenAI Codex Cloud (there it
 recommends feeder.py solo: nested `codex exec` readers can't run in a cloud task); the --who naming rules; and
-whether the queue lets your model work on market_local.
+whether the queue lets your model work on market_local; Pillow (PIL), which the feeder's Haiku page screen needs
+wherever the `claude` command is installed (missing: the doctor installs it with `python3 -m pip install --user
+pillow`; if it can't, a blocker: `pip install pillow`).
 
-Options: --no-fix (don't run git pull), --skip-network (no outside web requests; for tests), --engine claude|codex|gemini
+Options: --no-fix (don't run git pull or install Pillow), --skip-network (no outside web requests; for tests), --engine claude|codex|gemini
 (which reader you will run, if the guess from your environment and --who is wrong).
 """
 import argparse, importlib.util, json, os, re, shutil, subprocess, sys, time
@@ -44,7 +46,8 @@ except Exception:
 FAILS, NOTES, WARNS = [], [], []
 # Blockers (FAILED, NOT READY) are only what really stops work: no Python 3.9, no git checkout or no fetch from GitHub,
 # no write access to the queue branch, no --who, a model the queue refuses, a reader CLI whose login is dead (a live
-# test call says "sign in again" / "invalid API key"). Everything else (no usage meter, a busy
+# test call says "sign in again" / "invalid API key"), no Pillow where the Haiku page screen runs (the doctor installs
+# it first; 2026-12-10). Everything else (no usage meter, a busy
 # queue branch, low disk, a slow or flaky network, an optional tool missing) is a warning: READY, with the warning.
 AGENT_RULE = ("Agents: start the run unless this prints NOT READY. Warnings are not reasons to stop. Retry transient "
               "git/network errors yourself; don't stop to ask the owner. Automatic deletion of regenerable caches "
@@ -152,6 +155,70 @@ def check_login_live(a, engine, exe):
 
 
 SCREEN_CACHE_TTL = 6 * 3600     # a passed Haiku-screen self-test is not repeated for this long
+PILLOW_FIX = "pip install pillow"
+
+
+def screen_would_run():
+    """The feeder runs the Haiku page screen wherever the claude CLI is installed and MARKET_HAIKU_SCREEN is not 0
+    (haiku_screen.available()), whatever reader the person runs."""
+    return os.environ.get("MARKET_HAIKU_SCREEN", "1") != "0" and shutil.which("claude") is not None
+
+
+def pillow_import_error(py=None):
+    """None if Pillow imports in this Python (or in `py`, checked in a fresh process: a module installed a moment ago
+    is not always importable in the running one), else the error line."""
+    code = "from PIL import Image, ImageDraw"
+    if py is None:
+        try:
+            exec(code, {})
+            return None
+        except Exception as e:
+            return f"{type(e).__name__}: {e}"
+    rc, out = run([py, "-c", code], timeout=60)
+    return None if rc == 0 else ((out.strip().splitlines() or ["import failed"])[-1])
+
+
+def install_pillow():
+    """`python -m pip install --user pillow` with this Python (plain `install` inside a virtual environment, where
+    --user is refused). Returns (ok, detail). Never forces past a system-managed Python (PEP 668): then the person
+    installs it their way."""
+    in_venv = sys.prefix != getattr(sys, "base_prefix", sys.prefix)
+    args = [sys.executable, "-m", "pip", "install", "--disable-pip-version-check", "--quiet",
+            *(() if in_venv else ("--user",)), "pillow"]
+    rc, out = run(args, timeout=600)
+    if rc == 0 and pillow_import_error(sys.executable) is None:
+        return True, " ".join(args[2:])
+    return False, ((out.strip().splitlines() or [f"pip exited {rc}"])[-1])[:300]
+
+
+def check_pillow(a):
+    """BLOCKER: Pillow (PIL) must import wherever the feeder runs the Haiku page screen. Without it every page fails
+    ("No module named 'PIL'") and before 2026-12-10 the feeder went on anyway: issues the OCR alone found empty were
+    closed as EMPTY without the screen (an estimated 23% of those hold a local report), the others were read unscreened
+    (~16,000 issues on one volunteer's machines, 2026-12-09/10). The doctor installs it itself
+    (`python3 -m pip install --user pillow`, like its `git pull`: a fix that is safe) unless --no-fix; if that fails,
+    the fix is `pip install pillow`. Returns True if Pillow is there (or the screen does not run here)."""
+    if not screen_would_run():
+        return True
+    err = pillow_import_error()
+    if err is None:
+        ok("Pillow (PIL) is installed (the Haiku page screen needs it)")
+        return True
+    if not a.no_fix and not a.skip_network:
+        print("        Pillow (PIL) is missing: installing it (`python -m pip install --user pillow`)...", flush=True)
+        good, detail = install_pillow()
+        if good:
+            ok(f"Pillow (PIL) was missing and is now installed (pip {detail})")
+            return True
+        why = f"{err}; installing it here failed: {detail}"
+    else:
+        why = err
+    fail(f"Pillow (PIL) is not installed for {sys.executable} ({why}). The Haiku page screen fails on every page "
+         "without it, and the feeder now refuses to claim issues.",
+         f"run `{PILLOW_FIX}` (or `{PY} -m pip install --user pillow`; on a system Python that refuses it, your "
+         "package manager's Pillow, e.g. `sudo apt install python3-pil`, or a virtual environment), then run this "
+         "doctor again.")
+    return False
 
 
 def check_haiku_screen(a):
@@ -192,6 +259,13 @@ def check_haiku_screen(a):
         return
     fix = "run `python3 scripts/markets/haiku_screen.py --self-test` after fixing it, and send its line to the owner."
     low = why.lower()
+    if re.search(r"modulenotfounderror|importerror|no module named|cannot import name", low):
+        # a module missing on THIS machine fails every page of every issue: a blocker, not a warning
+        fail(f"the Haiku page screen FAILED here with a local import error ({why}). Every page would fail; the "
+             "feeder refuses to claim issues until it is fixed.",
+             (f"run `{PILLOW_FIX}`" if "pil" in low else f"install the missing module (`{PY} -m pip install --user "
+              "<module>`)") + ", then run this doctor again.")
+        return
     if "pil" in low or "pillow" in low:
         fix = f"install Pillow: `{'py' if os.name == 'nt' else 'python3'} -m pip install pillow`, then " + fix
     elif load_reader_auth().is_auth_error(why):
@@ -776,7 +850,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--who", default="", help='your name; non-Claude models add the model, e.g. "Jane Roe (GPT-6.1 Terra, xhigh)"')
     ap.add_argument("--engine", choices=["claude", "codex", "gemini"], default=None)
-    ap.add_argument("--no-fix", action="store_true", help="only check; don't run git pull")
+    ap.add_argument("--no-fix", action="store_true", help="only check; don't run git pull or install Pillow")
     ap.add_argument("--skip-network", action="store_true", help="skip the web requests to loc.gov and huggingface.co")
     a = ap.parse_args()
     print(f"Newspaper-scans setup doctor ({ROOT})\n")
@@ -797,7 +871,7 @@ def main():
     check_network(a)
     engine = guess_engine(q, a)
     check_agent(q, a, engine)
-    if engine in ("claude", "codex") and not q.codex_cloud():
+    if check_pillow(a) and engine in ("claude", "codex") and not q.codex_cloud():
         check_haiku_screen(a)
     who_ok = check_who(q, a, engine, have_queue)
     check_meter(q, a, engine)
