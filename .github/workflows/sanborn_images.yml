@@ -1,0 +1,111 @@
+# Sanborn fire insurance map sheets (Library of Congress) staged as JPEGs on Hugging Face, on GitHub's runners (free for
+# public repositories). Runs scripts/sanborn/stage_images.py: claim order from data/sanborn/manifest/ (Kansas, Nebraska,
+# Iowa, Ohio, Michigan; market towns first), one tar shard per atlas under sanborn/images/<state>/ on the HF dataset.
+# See notes/sanborn_staging.md.
+#
+# Lower priority than loc_prep (newspaper prep), by construction:
+#  - ONE job at a time (concurrency group sanborn-images), never a matrix: one runner, one LoC client.
+#  - LoC budget: 15 jp2 requests a minute and at most 6 JSON requests a minute, so together with loc_prep's images job
+#    (120 a minute) the storage service stays under LoC's published 150 a minute even counted as one client.
+#  - Runner slots: every 5 minutes the job asks the GitHub API whether a loc_prep job is waiting for a runner; if so it
+#    stops after the current atlas and does not dispatch a successor (the hourly schedule restarts it later). It also
+#    stops while loc_prep's LoC block marker (block.json on loc-prep-claims) is set, and never writes that marker.
+# Keepalive: when the job ends with work left (and no yield, no LoC block, not cancelled, repository variable
+# SANBORN_CHAIN not 0), its last step dispatches the next run; GitHub's schedule (below) is only a backup.
+# Run by hand: Actions -> sanborn_images -> Run workflow. Stop: set SANBORN_CHAIN=0 or disable the workflow.
+# Needs the repository secret HF_TOKEN (the same Hugging Face write token loc_prep uses).
+name: sanborn_images
+
+on:
+  schedule:
+    - cron: "47 */2 * * *"
+  workflow_dispatch:
+    inputs:
+      states:
+        description: "States in claim order (space-separated, as in data/sanborn/manifest/)"
+        default: "Kansas Nebraska Iowa Ohio Michigan"
+      hours:
+        description: "Time budget in hours (at most 5.3)"
+        default: "5.3"
+      max_items:
+        description: "Stop after this many atlases (0 = no limit)"
+        default: "0"
+      per_min:
+        description: "jp2 requests a minute (default 15; keep loc_prep's 120 + this under 150)"
+        default: "15"
+
+permissions:
+  contents: read
+  actions: write
+
+concurrency:
+  group: sanborn-images
+  cancel-in-progress: false
+
+env:
+  HF_HUB_DISABLE_PROGRESS_BARS: "1"
+
+jobs:
+  stage:
+    name: stage sheets (one job)
+    if: vars.SANBORN_CHAIN != '0' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    env:
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}         # read by huggingface_hub; never printed
+      GH_TOKEN: ${{ github.token }}             # yield checks (actions read) and the next dispatch
+      STATES: ${{ inputs.states || 'Kansas Nebraska Iowa Ohio Michigan' }}
+      HOURS: ${{ inputs.hours || '5.3' }}
+      MAX_ITEMS: ${{ inputs.max_items || '0' }}
+      PER_MIN: ${{ inputs.per_min || '15' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+      - uses: ./.github/actions/loc-prep-setup
+      - name: Stage (one-shot, until the time budget)
+        id: stage
+        run: |
+          H=$(python -c "import sys; print(min(5.3, max(0.2, float(sys.argv[1] or 5.3))))" "$HOURS")
+          P=$(python -c "import sys; print(min(15.0, max(1.0, float(sys.argv[1] or 15))))" "$PER_MIN")
+          M=${MAX_ITEMS%%.*}; case "$M" in ''|*[!0-9]*) M=0;; esac
+          args=(--hours "$H" --per-min "$P" --states $STATES)
+          if [ "$M" -gt 0 ]; then args+=(--max-items "$M"); fi
+          set +e
+          python -I scripts/sanborn/stage_images.py "${args[@]}"
+          code=$?
+          set -e
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+          if [ "$code" != 0 ] && [ "$code" != 75 ]; then exit "$code"; fi
+      - name: Keep the log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: sanborn-log-${{ github.run_id }}
+          path: work/sanborn/stage/log.txt
+          if-no-files-found: ignore
+          retention-days: 14
+      - name: Dispatch the next run
+        if: ${{ success() && vars.SANBORN_CHAIN != '0' && inputs.max_items != '1' }}
+        env:
+          CODE: ${{ steps.stage.outputs.code }}
+          IN_STATES: ${{ inputs.states }}
+          IN_HOURS: ${{ inputs.hours }}
+          IN_PER_MIN: ${{ inputs.per_min }}
+        run: |
+          log=work/sanborn/stage/log.txt
+          if [ "$CODE" = 75 ] || grep -q "LOC BLOCKED" "$log"; then
+            echo "::notice::LoC refused us; not dispatching. The schedule restarts the chain later."; exit 0; fi
+          if grep -q "yield: \|LoC block marker" "$log"; then
+            echo "::notice::Yielded to loc_prep (or its LoC block marker); not dispatching. The schedule restarts later."; exit 0; fi
+          if grep -q "nothing left to do" "$log"; then echo "::notice::All staged; chain ends."; exit 0; fi
+          busy=$(gh run list -R "$GITHUB_REPOSITORY" --workflow sanborn_images.yml --limit 20 --json databaseId,status \
+                 --jq "[.[] | select(.status != \"completed\" and .databaseId != $GITHUB_RUN_ID)] | length")
+          if [ "$busy" -gt 0 ]; then echo "::notice::Another sanborn_images run is queued or running; it carries on."; exit 0; fi
+          args=()
+          for kv in "states=$IN_STATES" "hours=$IN_HOURS" "per_min=$IN_PER_MIN"; do
+            if [ -n "${kv#*=}" ]; then args+=(-f "$kv"); fi
+          done
+          gh workflow run sanborn_images.yml -R "$GITHUB_REPOSITORY" --ref main "${args[@]}"
+          echo "::notice::Dispatched the next sanborn_images run."

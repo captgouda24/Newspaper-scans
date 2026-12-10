@@ -22,8 +22,11 @@ def test_prune():
             (DG.TASKS / tid / "p1.jpg").write_bytes(b"x" * 1000)
             (DG.TASKS / tid / "alto" / "s1.xml").write_text("<a/>")
             (DG.TASKS / tid / "issue.tsv").write_text("P\t1\n")
+        (DG.TASKS / "ML_a_R").mkdir(parents=True)                # a second reading of ML_a, not submitted yet
+        (DG.TASKS / "ML_a_R" / "zoom1.jpg").write_bytes(b"x" * 1000)
         n, freed = DG.prune_task_caches(results=res)
         assert n == 1 and freed > 1000
+        assert (DG.TASKS / "ML_a_R" / "zoom1.jpg").exists()        # its first reading's results don't count for it
         assert not (DG.TASKS / "ML_a" / "p1.jpg").exists() and not (DG.TASKS / "ML_a" / "alto" / "s1.xml").exists()
         assert (DG.TASKS / "ML_a" / "issue.tsv").exists()          # its results stay
         assert (DG.TASKS / "ML_b" / "p1.jpg").exists()             # not submitted yet: untouched
