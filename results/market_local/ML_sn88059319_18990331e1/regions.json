@@ -1,0 +1,123 @@
+{
+ "issue": "ML_sn88059319_18990331e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4222,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.872,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622855:1899033101:0506"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6227,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.895,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622855:1899033101:0507"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7560,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622855:1899033101:0508"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 6992,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.885,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622855:1899033101:0509"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88059319_18990331_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.699,
+    0.357,
+    0.844,
+    0.457
+   ],
+   "ocr_hint": "Corn, oats and barley, each, $16\nper ton, wanted in exchange for\nwhite oats at $15 per ton\nmixed oats at $14 per ton",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88059319_18990331_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.703,
+    0.719,
+    0.852,
+    0.884
+   ],
+   "ocr_hint": "Wheat 60052\nBarley 30032\nOats 22424\nCorn 2sa\nTimothy Seed per bushel O .73\nFlax seed ai.io\nClover per cwt 4.00 05.00\nLive Hogs 8.00 3.35\nBeef on foot 2H \u00a93\nStee",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00485,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   4,
+   5,
+   6
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
