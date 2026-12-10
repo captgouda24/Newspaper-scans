@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn2006060001_18870113e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5648,
+   "ocr_real_words": 0.684,
+   "ocr_clean": 0.916,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.64,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data:sn2006060001:00296023309:1887011301:0060"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4522,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.884,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data:sn2006060001:00296023309:1887011301:0061"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5946,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.868,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data:sn2006060001:00296023309:1887011301:0062"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3094,
+   "ocr_real_words": 0.794,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.777,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data:sn2006060001:00296023309:1887011301:0063"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn2006060001_18870113_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.311,
+    0.796,
+    0.452,
+    0.94
+   ],
+   "ocr_hint": "market Quotations and must be inval\nuable to the farmer, producer, merchant\nand business man generally. Pago\neight is the Farmers' rage and gives a\nvast deal or",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn2006060001_18870113_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.164,
+    0.66,
+    0.305,
+    0.855
+   ],
+   "ocr_hint": "Corn per bu 87(\nOats per bu 81 fit 83\nClover Seed per keg 4 25 fit 4 70 Cheese, per lb 10 O 14\nDried A r pi.es, per bu 4 0j\nDressed Hoos, per cwt.... 4 CO 5 0.\n",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

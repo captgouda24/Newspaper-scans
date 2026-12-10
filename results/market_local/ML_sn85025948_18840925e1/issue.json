@@ -1,0 +1,142 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85025948_18840925e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.85,
+    0.19,
+    0.99,
+    0.28
+   ],
+   "distant": true,
+   "heading": "Chicago Markt.",
+   "market_place": "Chicago",
+   "date_text": "Montag, 22. Sept. 1884.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 275.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.85,
+    0.37,
+    0.99,
+    0.5
+   ],
+   "distant": false,
+   "heading": "Columbus Getreide-Markt.",
+   "market_place": "Columbus",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": "Wholesale-Preise.",
+     "commodity_text": "Weizen",
+     "grade_text": null,
+     "price_text": "[70—75]",
+     "per_text": "[per Bu.]",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Columbus",
+    "state": "OH",
+    "lat": 39.962762,
+    "lon": -82.996291,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.85,
+    0.5,
+    0.99,
+    0.67
+   ],
+   "distant": false,
+   "heading": "Columbus Grocery- und Produkten-Markt.",
+   "market_place": "Columbus",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": "Wholesale-Preise.",
+     "commodity_text": "Kaffee",
+     "grade_text": "[(Java)]",
+     "price_text": "[19—26]",
+     "per_text": "[per Pfd.]",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Columbus",
+    "state": "OH",
+    "lat": 39.962762,
+    "lon": -82.996291,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.74,
+    0.74,
+    0.87,
+    0.99
+   ],
+   "distant": true,
+   "heading": "Cincinnatier Marktbericht.",
+   "market_place": "Cincinnati",
+   "date_text": "20. September 1884.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Cincinnati",
+    "state": "OH",
+    "lat": 39.1034569,
+    "lon": -84.5152726,
+    "miles": 100.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 3 overview is too small to read most price rows; the right-hand columns need enlargement. The Columbus tables have many more rows than listed, and the Pittsburger Viehmarkt (about 0.85 0.15 0.99 0.19) has no price read reliably yet. The text at the top of the last column appears to continue the Cincinnati report."
+}

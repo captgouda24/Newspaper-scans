@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85049838_18860722e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 10310,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.88,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_gardevoir_ver02:data:sn85049838:00340584387:1886072201:0126"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6133,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_gardevoir_ver02:data:sn85049838:00340584387:1886072201:0127"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6325,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.898,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_gardevoir_ver02:data:sn85049838:00340584387:1886072201:0128"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11108,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.91,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_gardevoir_ver02:data:sn85049838:00340584387:1886072201:0129"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85049838_18860722_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.158,
+    0.669,
+    0.374,
+    0.923
+   ],
+   "ocr_hint": "at Methodist altars in lowa since October 1, and Timothy\u20142.o\u00df 8 2.10.\n10,000 aceesssions to the membership. In the Pork\u2014%.m%\ufb02\nUpper lowa conference alone, which",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85049838_18860722_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.255,
+    0.874,
+    0.361,
+    0.976
+   ],
+   "ocr_hint": "The Markets Today.\nRRRA IO B R",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

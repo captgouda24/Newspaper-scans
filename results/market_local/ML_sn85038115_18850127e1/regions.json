@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038115_18850127e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7258,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.87,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027388:1885012701:0138"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7825,
+   "ocr_real_words": 0.857,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.072,
+   "ocr_q": 0.85,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027388:1885012701:0139"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 6852,
+   "ocr_real_words": 0.794,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.779,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027388:1885012701:0140"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7272,
+   "ocr_real_words": 0.784,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.157,
+   "ocr_q": 0.759,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027388:1885012701:0141"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18850127_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.371,
+    0.649,
+    0.499,
+    0.843
+   ],
+   "ocr_hint": "Green Apples per tashel..., ..40 CO\nBeans, navy, per ib 2\nDried peaohes ; ...... .. 8 10\nDried apples ...... 3\nPotatoes per bnahel ..... ... 50\nOnions per bashe",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038115_18850127_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.372,
+    0.466,
+    0.5,
+    0.591
+   ],
+   "ocr_hint": "ROCER V MARKET,\nOOBaBCTBD WBSKIT BT T. SOHrv AnvB. IB & BRO\nFlonr. per bbl, oholoe $4 S0a4 75\n\" I . saca.....:....;....:;.65a6o\nWheat,' per bashal, new . .. 75a",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

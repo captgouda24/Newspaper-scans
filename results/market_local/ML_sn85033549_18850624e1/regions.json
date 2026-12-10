@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85033549_18850624e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5530,
+   "ocr_real_words": 0.845,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.838,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_flint_ver01:data:sn85033549:00296023978:1885062401:0937"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 6440,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.065,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_flint_ver01:data:sn85033549:00296023978:1885062401:0938"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5083,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.914,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_flint_ver01:data:sn85033549:00296023978:1885062401:0939"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7084,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.889,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_flint_ver01:data:sn85033549:00296023978:1885062401:0940"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85033549_18850624_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.482,
+    0.442,
+    0.613,
+    0.697
+   ],
+   "ocr_hint": "The following market quotations\narc copied from the Detroit Free\nrress of June 24th, 1885 :\nApples, f3.00 to fl.00 per barrel.\nRotter, 10 to 10 per pound.\nFlour",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85033549_18850624_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.596,
+    0.803,
+    0.724,
+    0.889
+   ],
+   "ocr_hint": "FARM PRODUCE.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn82015484_18830308e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 14138,
+   "ocr_real_words": 0.833,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.831,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_allen_ver02:data:sn82015484:00294555675:1883030801:0639"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11197,
+   "ocr_real_words": 0.702,
+   "ocr_clean": 0.899,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.645,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_allen_ver02:data:sn82015484:00294555675:1883030801:0640"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 14240,
+   "ocr_real_words": 0.712,
+   "ocr_clean": 0.931,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.677,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_allen_ver02:data:sn82015484:00294555675:1883030801:0641"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11866,
+   "ocr_real_words": 0.738,
+   "ocr_clean": 0.925,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.697,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_allen_ver02:data:sn82015484:00294555675:1883030801:0642"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82015484_18830308_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.162,
+    0.384,
+    0.288,
+    0.499
+   ],
+   "ocr_hint": "Sheep, ier bead. 1.25\nOoata io\nHog. r pound. 3 centa\nBeef cattle, per pound, 2J centa\nBye, per buKbel. tJO centa\nCorn, jo centu\nW inter wheat, er bubel 45 cents",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn82016419_18800409e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13637,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472992:1880040901:0277"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 10561,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472992:1880040901:0278"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9988,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472992:1880040901:0279"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11431,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.118,
+   "ocr_q": 0.885,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472992:1880040901:0280"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82016419_18800409_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.589,
+    0.542,
+    0.695,
+    0.682
+   ],
+   "ocr_hint": "Market Quotations,\nEMPORIA MARKETS.\nCorrected up to Noon each rav.\nARTICLES. BALE .\nGrain. pr bathel.\nWheat, No. S 1 OS\nWheat, No. us\nWheal, No. 4. S3\nWheat, rc",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18800409_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.593,
+    0.892,
+    0.69,
+    0.999
+   ],
+   "ocr_hint": "FOREIGN MARKETS,\nGovernment Bonds Weaker.\nKjulroad Bocul Weak and lower.\ntM becurttie Dull.\nMoney I a per cent.\nPrime Mercantile Paper S a per cent.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18800409_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.595,
+    0.8,
+    0.701,
+    0.887
+   ],
+   "ocr_hint": "COUNTRY PRODUCE",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
