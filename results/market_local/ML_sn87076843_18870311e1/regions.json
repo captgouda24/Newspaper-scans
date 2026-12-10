@@ -1,0 +1,70 @@
+{
+ "issue": "ML_sn87076843_18870311e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282735:1887031101:0189"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282735:1887031101:0190"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282735:1887031101:0191"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282735:1887031101:0192"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18870311_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.008,
+    0.846,
+    0.137,
+    0.93
+   ],
+   "ocr_hint": "PERRYSBURG MARKETS.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn87076843_18870311_e1_s04",
+    "box": [
+     0.532,
+     0.709,
+     0.634,
+     0.81
+    ],
+    "ocr_hint": "THE MARKETS.\nNew York, March 7.\nNo. 1 White tt a Ol'i",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
