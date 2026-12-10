@@ -1,0 +1,127 @@
+{
+ "issue": "ML_sn85038158_18700324e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7223,
+   "ocr_real_words": 0.844,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.837,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283636:1870032401:0111"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7150,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283636:1870032401:0112"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9001,
+   "ocr_real_words": 0.779,
+   "ocr_clean": 0.921,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.733,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283636:1870032401:0113"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6064,
+   "ocr_real_words": 0.827,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.803,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283636:1870032401:0114"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18700324_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.598,
+    0.784,
+    0.724,
+    0.961
+   ],
+   "ocr_hint": "Carefully Corrected from the City Dailiee of Tseeday,\nWheat White, winter, bu.n 1 S'KJ 1\nCorn, old... .. ................. 7i 7\nOata 42ii IS1\nBarley, fall 1 (vi",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038158_18700324_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.601,
+    0.613,
+    0.72,
+    0.726
+   ],
+   "ocr_hint": "' Sides... ... a 15\n\" Sbouldera , -. .a i\nlard ........... a 15\nUay,Um. ,.10 0tl,iI2 l\nHorKMuni Muluiiaan, gnl . a AO\nWood, cord 3 50a 4 lit)\nTalli.w.ll a 9\nWoo",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00694,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
