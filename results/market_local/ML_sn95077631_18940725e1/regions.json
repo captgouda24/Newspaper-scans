@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn95077631_18940725e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3964,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.062,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_flint_ver01:data:sn95077631:00296023991:1894072501:0855"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6017,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.898,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_flint_ver01:data:sn95077631:00296023991:1894072501:0856"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5900,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.881,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_flint_ver01:data:sn95077631:00296023991:1894072501:0857"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6823,
+   "ocr_real_words": 0.845,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.828,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_flint_ver01:data:sn95077631:00296023991:1894072501:0858"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95077631_18940725_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.051,
+    0.887,
+    0.17,
+    0.989
+   ],
+   "ocr_hint": "Farm Produce Hough t.\nJ. M. JOHNSTON,\nFEED STORE.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn95077631_18940725_e1_s02",
+    "box": [
+     0.825,
+     0.415,
+     0.951,
+     0.562
+    ],
+    "ocr_hint": "The following quotations aro copied\nfrom tho Detroit Free Press i\nApples, 10.40 to $0.45 per box.\nKuttor, 12c to 20c per pound.\nFovl, 6c to c per pound.\nTurkeys",
+    "distant_cities": [
+     "detroit"
+    ]
+   }
+  ]
+ }
+}
