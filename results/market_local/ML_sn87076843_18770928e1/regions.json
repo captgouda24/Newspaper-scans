@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn87076843_18770928e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": false,
+   "note": "OCR unreadable: 'NoneType' object has no attribute 'group'",
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1877092801:0566"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3873,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1877092801:0567"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 0,
+   "ocr_real_words": 0.0,
+   "ocr_clean": 0.0,
+   "ocr_digits": 0.0,
+   "ocr_q": 0.0,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1877092801:0568"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 2735,
+   "ocr_real_words": 0.759,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.73,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1877092801:0569"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18770928_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.015,
+    0.513,
+    0.155,
+    0.66
+   ],
+   "ocr_hint": "PERRYSBURG MARKETS.\nCORRECTED WEEKLY BY F. S. MILLER & CO.\nPERRYSBURG, September 28, 1877.\nW , ,,...$! 153(1 14-Plnr)bl --I 50(1\nCara Y 10 ba.4dlciMata ....(21o",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18770928_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.619,
+    0.48,
+    0.743,
+    0.582
+   ],
+   "ocr_hint": "CORN 4H a 4\nOATS 27 r 34\nRYB m 4\nBARLEY 70 75\nBUTTEK Western Reserve.. lit & 21\nCentral Ohio 1H & t0\nHOGS Common to Light.... 4 50 B 45",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [
+  1
+ ],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn87076843_18770928_e1_s04",
+    "box": [
+     0.62,
+     0.314,
+     0.749,
+     0.443
+    ],
+    "ocr_hint": "THE MARKETS.\nNEW YORK, Sept. 24, 1877.\nWLOTTR Bxtra Ohio n io t 75\nWaB AT Red Western.,.. 1 4 a 1 50\nNo. i Milwaukee 1 41 1 41\nCORN Western Mixed 59\nOATH Mixed ",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
