@@ -1,0 +1,119 @@
+{
+ "issue": "ML_sn85038115_18741222e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7328,
+   "ocr_real_words": 0.717,
+   "ocr_clean": 0.868,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.635,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602742A:1874122201:0220"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8932,
+   "ocr_real_words": 0.863,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.849,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602742A:1874122201:0221"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7546,
+   "ocr_real_words": 0.807,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.773,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602742A:1874122201:0222"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5399,
+   "ocr_real_words": 0.827,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.795,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602742A:1874122201:0223"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18741222_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.707,
+    0.033,
+    0.836,
+    0.183
+   ],
+   "ocr_hint": "WOODSFIELD PRODUCK MARKET\nCOBHBCTHB WBIKIT KETTCBPR & olll.\nt Mojidat. becemfeer 21. 1874. '\nWheat per budhel .....1 (10\nFtouf pef barrel... 7.00\nFlour per hund",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18741222_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.71,
+    0.265,
+    0.923,
+    0.496
+   ],
+   "ocr_hint": "sTondHfield Mock Market.\nDecflmbei 21. Cattle 2a4c per pound.\nSheep 34; per pound. Hog6 55c\nper pound. i\nDec. 13. Flour firm. Wheat 1 15al\n21 ; Corn 80a84 e ;Oa",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00335,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
