@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn84027398_18720222e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8280,
+   "ocr_real_words": 0.825,
+   "ocr_clean": 0.929,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.783,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn84027398:00279528438:1872022201:0033"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8035,
+   "ocr_real_words": 0.781,
+   "ocr_clean": 0.909,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.725,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn84027398:00279528438:1872022201:0034"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7056,
+   "ocr_real_words": 0.81,
+   "ocr_clean": 0.911,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.753,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn84027398:00279528438:1872022201:0035"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7747,
+   "ocr_real_words": 0.578,
+   "ocr_clean": 0.831,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.49,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn84027398:00279528438:1872022201:0036"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027398_18720222_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.051,
+    0.821,
+    0.162,
+    0.937
+   ],
+   "ocr_hint": "Meat Markets\nNEW MEAT MARKET.\niiolidlnit. north of the conrt H.,iinre\nii II HIUT,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

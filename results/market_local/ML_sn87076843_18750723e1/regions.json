@@ -1,0 +1,139 @@
+{
+ "issue": "ML_sn87076843_18750723e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 2762,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1875072301:0094"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2853,
+   "ocr_real_words": 0.838,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.817,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1875072301:0095"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2893,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.867,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1875072301:0096"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6094,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.871,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1875072301:0097"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18750723_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.012,
+    0.385,
+    0.155,
+    0.528
+   ],
+   "ocr_hint": "PERRYSBURG MARKETS.\nPERRYSBURG MARKETS. CORRECTED WEEKLY BY GILBERT BEACH AND\nJAMES P. AVERILL.\nPERRYSBURG, July 23, 1875.\nWheal I I0.I UjVlMur y,l)lt 2i(ft7 00",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn87076843_18750723_e1_s01",
+    "box": [
+     0.256,
+     0.431,
+     0.394,
+     0.815
+    ],
+    "ocr_hint": "THE MARKETS.\nNEW YORK.\nJULY 19, 1875.\nLm Stock. Beef Caltle $11.SO13.50. Hoes\nLive, $7.:,oa.;.MH. Sheen Live, 4.((l.00.\nVBiADSTtirrs. Floor Oood to choice, $ti.",
+    "distant_cities": [
+     "new york"
+    ]
+   },
+   {
+    "page_seq": 1,
+    "page_id": "sn87076843_18750723_e1_s01",
+    "box": [
+     0.257,
+     0.431,
+     0.392,
+     0.546
+    ],
+    "ocr_hint": "THE MARKETS.\nNEW YORK.\nJULY 19, 1875.\nLm Stock. Beef Caltle $11.SO13.50. Hoes\nLive, $7.:,oa.;.MH. Sheen Live, 4.((l.00.\nVBiADSTtirrs. Floor Oood to choice, $ti.",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

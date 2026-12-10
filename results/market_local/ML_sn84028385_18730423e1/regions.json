@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn84028385_18730423e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10763,
+   "ocr_real_words": 0.854,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.844,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286856:1873042301:0387"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10360,
+   "ocr_real_words": 0.839,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.826,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286856:1873042301:0388"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10960,
+   "ocr_real_words": 0.849,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.833,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286856:1873042301:0389"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7778,
+   "ocr_real_words": 0.789,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.756,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286856:1873042301:0390"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028385_18730423_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.766,
+    0.108,
+    0.885,
+    0.242
+   ],
+   "ocr_hint": "WARREN RETAIL MARKET.\nrionr white Wht.inf Eggs per dos 16\nBuckwheat flour .-pe Carbon Oil 40\nWhit -.. Unseed OU n\nBait ; Belled Oil rml.\nBatter perB28aar Corn M",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

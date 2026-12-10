@@ -1,0 +1,148 @@
+{
+ "issue": "ML_sn85038158_18720111e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6713,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283636:1872011101:0502"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7549,
+   "ocr_real_words": 0.857,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.832,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283636:1872011101:0503"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 9242,
+   "ocr_real_words": 0.855,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.075,
+   "ocr_q": 0.83,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283636:1872011101:0504"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 7698,
+   "ocr_real_words": 0.795,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.765,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283636:1872011101:0506"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18720111_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.746,
+    0.718,
+    0.864,
+    0.92
+   ],
+   "ocr_hint": "firm at quotations.\nWool has advanced aud is firm at\n55a5Sc for Ohio, Indiana and 111.\nfleece.\nWheat White, winter, bueli 1 5.1, 1 Go\nBed, winter,........ I 5U4",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038158_18720111_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.747,
+    0.428,
+    0.863,
+    0.605
+   ],
+   "ocr_hint": "Dealers are paying the following prices for the\nvaritrua ar tic lea named :\nWheat, Red, bushel...... 1 3\"i I 3i\nWhite. . 1 1\nCo m . 3lH 35\nOats . 27a 30\nBarley,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18720111_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.055,
+    0.102,
+    0.171,
+    0.281
+   ],
+   "ocr_hint": "and that the prices paid for\npoplar and walnut by lumber lumbermen, -\nmen, lumbermen, at this time, are high in\ncomparison with, prices paid\nfor similar trees t",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18720111_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.254,
+    0.023,
+    0.368,
+    0.16
+   ],
+   "ocr_hint": "CASH FOR PRODUCE.\nSTBEVER ft BBATTON, Produce Com Com-B.uron -\nB.uron Com-B.uron Mercnsntf, 7i Dure)? Btrwi, New\nYork. 1 he Ltcht price obtained lor nutter.\nChe",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18720111_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.532,
+    0.709,
+    0.66,
+    0.895
+   ],
+   "ocr_hint": "PRODUCE\n07 ALL KINDS WANTED.\nm\nDon't f oi get the place, or yon may lose a good\nbargain.\nSold at Reduced Prices.\nEVANS, KIBLEB & CO.\n1-Iuols.sters\nWill please g",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

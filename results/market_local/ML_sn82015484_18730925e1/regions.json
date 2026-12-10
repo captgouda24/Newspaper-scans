@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn82015484_18730925e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10536,
+   "ocr_real_words": 0.857,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.007,
+   "ocr_q": 0.861,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_allen_ver02:data:sn82015484:00294555651:1873092501:0031"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8808,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.876,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_allen_ver02:data:sn82015484:00294555651:1873092501:0032"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7864,
+   "ocr_real_words": 0.679,
+   "ocr_clean": 0.9,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.625,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_allen_ver02:data:sn82015484:00294555651:1873092501:0033"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7589,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_allen_ver02:data:sn82015484:00294555651:1873092501:0034"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82015484_18730925_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.826,
+    0.834,
+    0.974,
+    0.992
+   ],
+   "ocr_hint": "Grain and Live Stock,\n\"TSTTLZ. continue, aa heretofore, to pay the top of tho\nmarket. In Cash, for all kinds of Grain and Lire\nStock suitable for shipment. In U",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82015484_18730925_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.306,
+    0.188,
+    0.45,
+    0.298
+   ],
+   "ocr_hint": "Business on 'change rerr light aad the trading in grain\nis confined to settlement ef the outstanding contracts with\nlight purchasers.\nFVmr DuIL\nWheat Dun aad lo",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

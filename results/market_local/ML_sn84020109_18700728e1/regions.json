@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn84020109_18700728e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7679,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.846,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237280544:1870072801:0069"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8988,
+   "ocr_real_words": 0.847,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.816,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237280544:1870072801:0070"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8218,
+   "ocr_real_words": 0.775,
+   "ocr_clean": 0.904,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.716,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237280544:1870072801:0071"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5659,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237280544:1870072801:0072"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020109_18700728_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.486,
+    0.579,
+    0.619,
+    0.694
+   ],
+   "ocr_hint": "Corn, shelled 4X50 Cranberries, t1. qt. 15\nCorn, in the ear. 4WW3 Honey... 20\nSprinir Wheat 3055 . :sks 12(8ir,\nOuu: ...3J033llllttor 173)\nlt:ir!eyOuts. .......",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020109_18700728_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.856,
+    0.68,
+    0.943,
+    0.781
+   ],
+   "ocr_hint": "Every Produce Dealer,\nEvery Dairyman,\nEvery Parmor,\nEvery Uannfactnror,\nEVERX BODY!",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
