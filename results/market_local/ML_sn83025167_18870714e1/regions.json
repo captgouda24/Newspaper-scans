@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn83025167_18870714e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 9766,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.927,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528414:1887071401:0570"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6794,
+   "ocr_real_words": 0.846,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.819,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528414:1887071401:0571"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5159,
+   "ocr_real_words": 0.848,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.815,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528414:1887071401:0572"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6775,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.865,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528414:1887071401:0573"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83025167_18870714_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.149,
+    0.521,
+    0.276,
+    0.616
+   ],
+   "ocr_hint": "average condition, W5.0S spring wheat,'.2:\nI oats, SU.03 corn, 105.00 Irish potatoes,\n94.08 tobacco, S4.00 cotton, '.$2 timothy,\n|83.U5 apples 01.08 peaches, 94",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83025167_18870714_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.061,
+    0.242,
+    0.186,
+    0.471
+   ],
+   "ocr_hint": "CKESCO MARKET.\nTO-DAYS QUOTATtOXi.\nWheat, No. 2, GOe. Wheat No. 8,57.\nBailey, 45c to 40c\nOats, to 25c.\nCom, 35c.\nHay. tame, $ 7 00 Wild #5.00\nTimothy seed, $1.8",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn83025167_18870714_e1_s01",
+    "box": [
+     0.482,
+     0.699,
+     0.72,
+     1
+    ],
+    "ocr_hint": "tremely cordial and gratifying invitation] THE MARKETS.\nfrom tne citizens of St. Louis, tendered by a\nnumber of her representative men, to visit I\nthat city dur",
+    "distant_cities": [
+     "st louis"
+    ]
+   }
+  ]
+ }
+}
