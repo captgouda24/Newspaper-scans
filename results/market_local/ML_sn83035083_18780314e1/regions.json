@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn83035083_18780314e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7500,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.931,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027194:1878031401:0170"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7425,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027194:1878031401:0171"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8625,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.083,
+   "ocr_q": 0.855,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027194:1878031401:0172"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6779,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.885,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027194:1878031401:0173"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035083_18780314_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.691,
+    0.621,
+    0.817,
+    0.777
+   ],
+   "ocr_hint": "HISAPFLlRD QUOTATIONS.\nThe ear of charity is as deaf as an\nadder at work, on a long column of\nfigures.\nThe grinders should cease because\nthey are few, and hand-",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83035083_18780314_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.499,
+    0.57,
+    0.626,
+    0.754
+   ],
+   "ocr_hint": "TUE MARKETS\nFLOUR. Kin; liest, $7 40; O. K., 6 :\nDemand steady.\nWHEAT-Mo, t Red. f 1 15; Vo.l Whit t.ir\nCOKN -she'led brings 50c ; cr,2oo.\nOATS 30 ct-.\nKY K No.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
