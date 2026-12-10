@@ -1,0 +1,113 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84028490_18700914e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.35,
+    0.69,
+    0.45,
+    0.7
+   ],
+   "distant": false,
+   "heading": "Street Market.",
+   "market_place": null,
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "$1.05 to $1.15",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": null,
+     "price_text": "80c.",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Rye",
+     "grade_text": null,
+     "price_text": "75 to 80c.",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": "35 to 40c.",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Barley",
+     "grade_text": null,
+     "price_text": "$1.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Canton",
+    "state": "OH",
+    "lat": 40.797388,
+    "lon": -81.377036,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.35,
+    0.91,
+    0.45,
+    0.95
+   ],
+   "distant": true,
+   "heading": "New York Market.",
+   "market_place": "New York",
+   "date_text": "September 13.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 385.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": null
+}

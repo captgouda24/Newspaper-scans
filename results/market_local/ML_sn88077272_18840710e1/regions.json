@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn88077272_18840710e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9504,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.933,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1884071001:0435"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7150,
+   "ocr_real_words": 0.811,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.784,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1884071001:0436"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10457,
+   "ocr_real_words": 0.585,
+   "ocr_clean": 0.919,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.55,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1884071001:0437"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9427,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.92,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1884071001:0438"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18840710_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.502,
+    0.69,
+    0.627,
+    0.827
+   ],
+   "ocr_hint": "PRODUCE\ntaken in exchange for groceries. Give\nme a call, and try my prices and goods.\nEaton, Dec. 20, '83-ly\nPROF. or sum wetinesa ml 4o\nHARRIS' tlons, too free",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18840710_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.817,
+    0.879,
+    0.942,
+    0.984
+   ],
+   "ocr_hint": "PRODUCE\ntaken in exchange for Groceries. Give\nme a call.\nEaton, Jan. 3,1884.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn88077272_18840710_e1_s04",
+    "box": [
+     0.719,
+     0.704,
+     0.852,
+     0.986
+    ],
+    "ocr_hint": "THE MARKETS.\nCINCINNATI, July 7, 1884.\nHAY Timothy No.l 11 00 Gil 60\nHEMP Double dressed-\nBUTTER Fancy Dairy 13\nFHUfX ANU V rXiKTAKLKS\nNEW YORK.\nFLOUR State and",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ }
+}

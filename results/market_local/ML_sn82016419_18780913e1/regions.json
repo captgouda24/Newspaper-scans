@@ -1,0 +1,119 @@
+{
+ "issue": "ML_sn82016419_18780913e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11770,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.914,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472980:1878091301:0394"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9877,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.855,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472980:1878091301:0395"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 10448,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472980:1878091301:0396"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8762,
+   "ocr_real_words": 0.849,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.841,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472980:1878091301:0397"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82016419_18780913_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.034,
+    0.6,
+    0.152,
+    0.806
+   ],
+   "ocr_hint": "and yields 1,000 pound of sugar to the\nacre.\nJIomk Makkkts. Shippers are pay paying -\ning paying 10 to 18c. for corn, 13 to 18 for ats,\n40 to 50 for No. 3 barle",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18780913_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.54,
+    0.237,
+    0.657,
+    0.519
+   ],
+   "ocr_hint": "Country Produce!\nin exchange for goods. Next door north of\nlir. J. A. Moore's drug store.\nJ. G. TRAYLOR, Agekt.\nTHOMAS & JONES,\nStaple and Fancy\nGROCERIES\nFLOUR",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn82016419_18780913_e1_s02",
+    "box": [
+     0.531,
+     0.021,
+     0.645,
+     0.179
+    ],
+    "ocr_hint": "MARKETS BY TELEGRAPH.\nXew York Honey Market.\nner cent. Prime mi- rf- m , 1 1 1\nioia Opened and closed at 100, with\nKansas City Live Stock Market.\nKansas City. S",
+    "distant_cities": [
+     "kansas city",
+     "new york"
+    ]
+   }
+  ]
+ }
+}

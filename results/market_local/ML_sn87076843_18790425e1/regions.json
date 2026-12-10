@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn87076843_18790425e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3646,
+   "ocr_real_words": 0.959,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.975,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1879042501:0880"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3071,
+   "ocr_real_words": 0.957,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.966,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1879042501:0881"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 1340,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.073,
+   "ocr_q": 0.873,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1879042501:0882"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3070,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.927,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1879042501:0883"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18790425_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.498,
+    0.433,
+    0.628,
+    0.573
+   ],
+   "ocr_hint": "American markets. The House, however,\nrefused to pass the bill under the cry and\nsubsidy and Ihe pretense thai the bill was\nfor the benefit of John Roach, the e",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18790425_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.02,
+    0.317,
+    0.165,
+    0.493
+   ],
+   "ocr_hint": "PERRYSBURG MARKETS.\nCORRECTED BY KINGSBURY & WILSON.\nPERRYSBURG O. April 25, 1879.\nWk-at. In f.ppa r\nCorn V 100 Ilia Mo Kl.uir V bt J 5PftO \"0\n.l.i .li.'Me.l .J",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn87076843_18790425_e1_s04",
+    "box": [
+     0.72,
+     0.481,
+     0.857,
+     0.782
+    ],
+    "ocr_hint": "THE MARKETS.\nNEW YORK, April 19. 1879.\nFLOUR Extra Ohio 3 70 O sm\nWHEAT Red Winter, No. 3 1 12\nOORN-No. 8 42,a\nOATo Mixed Western 81 (3 81\nRYE-Wcstem 67 &\nPORK-",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
