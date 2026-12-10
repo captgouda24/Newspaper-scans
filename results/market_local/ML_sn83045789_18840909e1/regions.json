@@ -1,0 +1,125 @@
+{
+ "issue": "ML_sn83045789_18840909e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 4621,
+   "ocr_real_words": 0.801,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.774,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn83045789:00237281913:1884090901:0386"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9888,
+   "ocr_real_words": 0.819,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.793,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn83045789:00237281913:1884090901:0387"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3862,
+   "ocr_real_words": 0.801,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.774,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn83045789:00237281913:1884090901:0388"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2875,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn83045789:00237281913:1884090901:0389"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83045789_18840909_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.65,
+    0.072,
+    0.769,
+    0.339
+   ],
+   "ocr_hint": "Corn meal . 1 tv 1 M\nFlour, hifh patent 323\nFlour, patent.. .. 173\nFlonr, XXXX 1 to\nFlour XXX Si\nChop feed SOgl 00\nBran so\n3herts\nMilling wheat... 33$S7 WICHITA",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn83045789_18840909_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.653,
+    0.441,
+    0.768,
+    0.645
+   ],
+   "ocr_hint": "Coax Msrket lower, except for October and\nOats Better, but inactive, 2Cc cash and Sep.\nber; November; 2,'ic December; V9'i(39',c May\nReceipt Flonr.lo.OOi) barre",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00676,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
