@@ -1,0 +1,30 @@
+{
+ "task_id": "ML_sn85033781_19040715e1_R",
+ "type": "market_local",
+ "who": "Nicholas Decker",
+ "claimed_at": "2026-12-10T08:35:07.428548+00:00",
+ "done_at": "2026-12-10T08:42:35.851007+00:00",
+ "session": "14a9bb39-d9bd-5fa1-b9ba-07437dc25279",
+ "main_commit": "e42ef1d0df1a67eb61ae8b8d9dd0bbdb0a4884e9",
+ "code_changes": [
+  "scripts/doctor.py",
+  "scripts/lanes.py",
+  "scripts/loc_rate.py",
+  "scripts/markets/feeder.py",
+  "scripts/markets/haiku_screen.py",
+  "scripts/markets/prefetch_zooms.py",
+  "scripts/markets/prep_profile.py",
+  "scripts/markets/staged_images.py",
+  "scripts/queue.py",
+  "scripts/tests/onboarding_smoke.py",
+  "scripts/tests/test_fill_images.py",
+  "scripts/tests/test_pillow_guard.py",
+  "scripts/tests/test_prep_stream.py",
+  "scripts/tests/test_self_update.py",
+  "scripts/tests/test_staged_images.py"
+ ],
+ "items": 0,
+ "tokens": 0,
+ "notes": "0 regions after the Haiku screen (8 pages screened, all pages, $0.01384): nothing to read (feeder); lanes.py claude x6",
+ "limits": null
+}
