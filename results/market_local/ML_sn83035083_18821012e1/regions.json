@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn83035083_18821012e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9078,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027212:1882101201:0139"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 7462,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027212:1882101201:0140"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7395,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027212:1882101201:0142"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8274,
+   "ocr_real_words": 0.801,
+   "ocr_clean": 0.931,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.762,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027212:1882101201:0143"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035083_18821012_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.276,
+    0.797,
+    0.4,
+    0.906
+   ],
+   "ocr_hint": "wheat before 1859 was $1.55 per bushel,\nand before 1879 $1.25; of corn before\n1859, 81 cents per bushel, and 1879, 50\ncents ; of oats before 1859, 47 cents per\n",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83035083_18821012_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.602,
+    0.473,
+    0.729,
+    0.679
+   ],
+   "ocr_hint": "FLOUR New Trseoss, $1 10; Pastry. $1 50\nper sack; O. K.$li0.\nFEED Bran, 80o. per 100 lbs.; Middlings,\n$1,50; Chop. $1.T5; Corn Meal, $2 00; OH Meal.\nNew, Proces",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

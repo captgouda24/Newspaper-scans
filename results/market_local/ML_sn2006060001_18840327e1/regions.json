@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn2006060001_18840327e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4516,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.858,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data:sn2006060001:00202198077:1884032701:0404"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4845,
+   "ocr_real_words": 0.809,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.8,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data:sn2006060001:00202198077:1884032701:0405"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4624,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data:sn2006060001:00202198077:1884032701:0406"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3189,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.073,
+   "ocr_q": 0.898,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data:sn2006060001:00202198077:1884032701:0407"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn2006060001_18840327_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.564,
+    0.595,
+    0.705,
+    0.733
+   ],
+   "ocr_hint": "No 1 White Wheat $ 97\nNo white Wheat W\nNo 2 red Wheat 97\nParlev - 1 10 to 1\nNo 3 white Oats 34\nNo 1 mixed OalK 3.1\nPeas - - 75\nBeana - 1 85 to 8 00\nDressed Hogs",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn2006060001_18840327_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.441,
+    0.767,
+    0.579,
+    0.953
+   ],
+   "ocr_hint": "Wheat No. t, white '..$ 00 ( 1 00\nFlour ......... S 23 (A S M\nCorn 44 Potatoes..-. 50 55\nHoney lrt 18\nBeans, picked. 2 ?5 2 30\nBoar, unpicked......' 1 50 Ql 75\n",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

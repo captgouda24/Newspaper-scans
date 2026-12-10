@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn85030221_18821130e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 12535,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473005:1882113001:0521"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13966,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.889,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473005:1882113001:0522"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10745,
+   "ocr_real_words": 0.86,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.855,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473005:1882113001:0524"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 11069,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.874,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473005:1882113001:0525"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85030221_18821130_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.862,
+    0.745,
+    0.991,
+    0.949
+   ],
+   "ocr_hint": "Tbe hli-hett prices paid !orS,hool, Township.\niVV ana county feonds.\nDlBSCTOKS P. B.Plnmh I T\nHerttare, Lewis Lata, C. Hood, Daniel Hitler\nA.G. Edmistoa.nl. W. ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85030221_18821130_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.026,
+    0.517,
+    0.135,
+    0.672
+   ],
+   "ocr_hint": "duce produce exclusively. Euw.i;ls & Head,\nImportant to Faumkh. Go to\nheadquarters with your butter, eggs.\npoultry and grain to N. Amsbaugh at\nDunlap, Kansas, w",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85030221_18821130_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.214,
+    0.763,
+    0.374,
+    0.907
+   ],
+   "ocr_hint": "The following quotations are but\nsample of the many bar trains offered :\nHandsome dark wool dress goods, 15\nPartsina veilings, 14c per yard ; last\nExtra large a",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85030221_18821130_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.864,
+    0.205,
+    0.973,
+    0.344
+   ],
+   "ocr_hint": "COUNTRY PRODUCE\nOUR II OTTO i\nBEST GOODS AT BOTTOM PRICES\nAND WARRANTED TO\nEMPORIA. KANSAS.\nLi. C. WOOD,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
