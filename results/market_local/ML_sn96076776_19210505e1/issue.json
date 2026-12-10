@@ -1,0 +1,157 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn96076776_19210505e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.36,
+    0.186,
+    0.51,
+    0.557
+   ],
+   "distant": true,
+   "heading": "Grain",
+   "market_place": null,
+   "date_text": "April 22",
+   "source_text": null,
+   "note": "Weekly market review (Grain, Hay, Feed, Fruits and Vegetables, Live Stock and Meats) quoting mainly big exchanges",
+   "rows": [],
+   "place": {
+    "place": "Clio",
+    "state": "MI",
+    "lat": 43.1773602,
+    "lon": -83.7346174,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.36,
+    0.281,
+    0.51,
+    0.337
+   ],
+   "distant": false,
+   "heading": "Hay",
+   "market_place": "Atlanta",
+   "date_text": "April 22",
+   "source_text": null,
+   "note": "Atlanta prices taken from the Hay section of the wire review",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Hay",
+     "grade_text": "No. 1 timothy",
+     "price_text": "$30",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hay, alfalfa",
+     "grade_text": "No. 1",
+     "price_text": "$30",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Atlanta",
+    "state": "MI",
+    "lat": 45.0047306,
+    "lon": -84.1438927,
+    "miles": 127.9,
+    "tier": "regional",
+    "terminal": false,
+    "cls": "distant"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.36,
+    0.281,
+    0.51,
+    0.337
+   ],
+   "distant": false,
+   "heading": "Hay",
+   "market_place": "Memphis",
+   "date_text": "April 22",
+   "source_text": null,
+   "note": "Memphis prices taken from the Hay section of the wire review",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Hay",
+     "grade_text": "No. 1 timothy",
+     "price_text": "$27.50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hay, alfalfa",
+     "grade_text": "No. 1",
+     "price_text": "$28",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Memphis",
+    "state": "TN",
+    "lat": 35.1495343,
+    "lon": -90.0489801,
+    "miles": 649.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.36,
+    0.559,
+    0.51,
+    0.879
+   ],
+   "distant": true,
+   "heading": "DETROIT QUOTATIONS",
+   "market_place": "Detroit",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Detroit",
+    "state": "MI",
+    "lat": 42.331427,
+    "lon": -83.0457538,
+    "miles": 68.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The start of the wire review lies above image 1. Part of the Detroit report (Live Stock and Poultry) falls between images 2 and 3."
+}

@@ -1,0 +1,113 @@
+{
+ "issue": "ML_sn84027398_18701222e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5972,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.857,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_charizard_ver01:data:sn84027398:00279529418:1870122201:1035"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5016,
+   "ocr_real_words": 0.726,
+   "ocr_clean": 0.878,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.651,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_charizard_ver01:data:sn84027398:00279529418:1870122201:1036"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4921,
+   "ocr_real_words": 0.811,
+   "ocr_clean": 0.92,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.762,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_charizard_ver01:data:sn84027398:00279529418:1870122201:1037"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6404,
+   "ocr_real_words": 0.725,
+   "ocr_clean": 0.877,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.65,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_charizard_ver01:data:sn84027398:00279529418:1870122201:1038"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027398_18701222_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.551,
+    0.022,
+    0.705,
+    0.139
+   ],
+   "ocr_hint": "Wheat, tiew 90^85\nCorn, 38(s'40\nI Oats, new aud old, 3o(i 38\nliar ley, 70(s 78c\nRye, 60s65\nlV'tatoM, 60( i i\nHogs, $s'\u2022s \u2022s.*$ 1\nCattle Cows, $4a4.\"iO: Steers, ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00664,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

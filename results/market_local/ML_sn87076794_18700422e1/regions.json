@@ -1,0 +1,119 @@
+{
+ "issue": "ML_sn87076794_18700422e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13417,
+   "ocr_real_words": 0.78,
+   "ocr_clean": 0.923,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.736,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775113:1870042201:0780"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 10782,
+   "ocr_real_words": 0.802,
+   "ocr_clean": 0.922,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.755,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775113:1870042201:0781"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9949,
+   "ocr_real_words": 0.824,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.796,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775113:1870042201:0782"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7864,
+   "ocr_real_words": 0.657,
+   "ocr_clean": 0.897,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.602,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775113:1870042201:0783"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18700422_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.496,
+    0.398,
+    0.613,
+    0.687
+   ],
+   "ocr_hint": "Barley.. 1 40\nCloveu Seed, per bush 8 (m\nCorn 70 lo SO\nFlax skki.......... 1 7\noats . .... i\nRvk... -.. su\nTimothy seek ...'I mi to 3 IS\nWH KAT...U ..,,..... ..",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18700422_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.496,
+    0.583,
+    0.613,
+    0.802
+   ],
+   "ocr_hint": "Hye L .. 7.777717T.7.7.77.7....7'. ml\nBarley i - un\nM kldfingH. per ton..\nBran, per ton ..., r..'.777777r7!!7 u 00\nClover Kaed . HOIIfiiS ai\nTimothy Seed 4 lt4 ",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00405,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
