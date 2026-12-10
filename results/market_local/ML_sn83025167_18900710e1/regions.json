@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn83025167_18900710e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8691,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528426:1890071001:0331"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5778,
+   "ocr_real_words": 0.848,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.822,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528426:1890071001:0332"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6539,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.858,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528426:1890071001:0333"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8956,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.005,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528426:1890071001:0334"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83025167_18900710_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.052,
+    0.264,
+    0.253,
+    0.477
+   ],
+   "ocr_hint": "TO*DATS QUOTATIONS.\nWheat No. 2, 80c. Wheat No. 3,70,| Ringling Day.\nBarley, 30 to 00\nOats, 22c to 23c.\nCora, 27 to\nHay. tame $5.00 Wild 93\nTime thy seed. $1.00",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00648,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
