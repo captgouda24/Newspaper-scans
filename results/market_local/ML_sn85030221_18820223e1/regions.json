@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn85030221_18820223e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13461,
+   "ocr_real_words": 0.868,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.861,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473005:1882022301:0355"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12606,
+   "ocr_real_words": 0.833,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.808,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473005:1882022301:0356"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11636,
+   "ocr_real_words": 0.597,
+   "ocr_clean": 0.828,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.505,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473005:1882022301:0357"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10320,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473005:1882022301:0358"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85030221_18820223_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.764,
+    0.221,
+    0.946,
+    0.322
+   ],
+   "ocr_hint": "COUNTRY PRODUCE\nBEST GOODS AT BOTTOM PRICES E. BORTON,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

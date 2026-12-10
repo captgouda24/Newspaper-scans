@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038115_18800525e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8535,
+   "ocr_real_words": 0.853,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.84,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1880052501:0271"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7044,
+   "ocr_real_words": 0.857,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.844,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1880052501:0272"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6784,
+   "ocr_real_words": 0.838,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.822,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1880052501:0273"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6144,
+   "ocr_real_words": 0.736,
+   "ocr_clean": 0.926,
+   "ocr_digits": 0.087,
+   "ocr_q": 0.696,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1880052501:0274"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18800525_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.489,
+    0.149,
+    0.615,
+    0.315
+   ],
+   "ocr_hint": "Woodsfield Produce Market.\nFlour, per barrel Jo 50\nFlour, per hundred 2 75\nWheat, per bushel 951 0u\ntorn, ...5055\nCorn meal 40\nBarley, 14 60\nBeans, tt .1 251 75",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18800525_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.492,
+    0.381,
+    0.615,
+    0.548
+   ],
+   "ocr_hint": "Wheeling Live Stock market.\nHogs Market brisk, at 4i4ic ner\nCattle This market is good at pres present, -\nent, present, cattle scarce and in demand. We\ntle Catt",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

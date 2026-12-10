@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn83040340_18771124e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5735,
+   "ocr_real_words": 0.772,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.743,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data:sn83040340:00237283144:1877112401:0351"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7442,
+   "ocr_real_words": 0.803,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.768,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data:sn83040340:00237283144:1877112401:0352"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4576,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.948,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data:sn83040340:00237283144:1877112401:0353"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6221,
+   "ocr_real_words": 0.869,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data:sn83040340:00237283144:1877112401:0354"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83040340_18771124_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.684,
+    0.048,
+    0.827,
+    0.215
+   ],
+   "ocr_hint": "Tt cattle .........j 3M S 75\nWheat, best. 1 10\nWbeat.Mbest ISO\nOats , 15\nureen apples , 600 75\nBeans l RO0 3 00 Irian potatoes. ...... 40\nHides, green..i....\nHi",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83040340_18771124_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.044,
+    0.26,
+    0.191,
+    0.356
+   ],
+   "ocr_hint": "321. Hens' eggs hatch to-from\" 19 to 21\ndays;, turkeys', from. 26-to 29 days;\nducks', 28 days; guinea fowls?; from 25",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83040340_18771124_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.552,
+    0.327,
+    0.753,
+    0.65
+   ],
+   "ocr_hint": "BEEVES Xatlve Steers..... S7.50 MS10 75\nSITEEP. 4.00 a 5.00\nUOGS Live 4.SO a 5.00\nCOTTOX Middling A a UK\nKLOUK Good to Choice.... 5.S0 a 6.00\nWHEAT No. 2 Chicag",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

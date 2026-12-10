@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn84020109_18761130e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6481,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237285190:1876113001:0091"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7533,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237285190:1876113001:0092"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6163,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.842,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237285190:1876113001:0093"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7391,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237285190:1876113001:0094"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020109_18761130_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.832,
+    0.211,
+    0.963,
+    0.361
+   ],
+   "ocr_hint": "Eastern Markets with a full\nstocK of Dry-Goods, Notions,\nBoots, SSioes, Slardivarc, B3ats,\nCaps, and a choice stock of\nFurniture, which, he assures\nthe public t",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020109_18761130_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.143,
+    0.777,
+    0.271,
+    0.951
+   ],
+   "ocr_hint": "tail. retail. The Brownville street markets\non Wednesday were as follows:\nChoice fall wheat, S590c.\nSpring wheat, 73(?-S0.\nBarley, 2050c.\nRye, 30(33c.\nCorn, lG2",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020109_18761130_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.866,
+    0.266,
+    0.95,
+    0.353
+   ],
+   "ocr_hint": "PRODUCE",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020109_18761130_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.719,
+    0.594,
+    0.849,
+    0.686
+   ],
+   "ocr_hint": "PRODUCE",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

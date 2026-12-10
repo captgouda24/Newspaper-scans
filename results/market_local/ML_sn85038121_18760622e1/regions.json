@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn85038121_18760622e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5873,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn85038121:00280775368:1876062201:0244"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7790,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn85038121:00280775368:1876062201:0245"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5387,
+   "ocr_real_words": 0.819,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.794,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn85038121:00280775368:1876062201:0246"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4050,
+   "ocr_real_words": 0.869,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.868,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn85038121:00280775368:1876062201:0247"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038121_18760622_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.266,
+    0.449,
+    0.394,
+    0.678
+   ],
+   "ocr_hint": "Produce, Provisions and\nGALLIPOLIS, - - - - OHIO.\nJan. 13, 187G. ly\nA. B. Clark. A. B. Clark. J. C. Kerr.\nA. B. & A. R. CLARK & CO.,\n(Successors to A. B. CLARK ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038121_18760622_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.267,
+    0.279,
+    0.395,
+    0.389
+   ],
+   "ocr_hint": "COUNTRY PRODUCE ot all kinds\nwanted, for which the highest market\nprice will be paid.\nOYSTERS!",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038121_18760622_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.605,
+    0.04,
+    0.742,
+    0.197
+   ],
+   "ocr_hint": "Corrected weekly by D. S. FORD.\nFor the week ending june 21. 1876.\nB0YINO PRICKS FOR COUNTRY PRODUCE\nWheat, red, per bush., 1 100 00\nCorn. 3540\nRye 1 3000\nBarle",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038121_18760622_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.61,
+    0.227,
+    0.74,
+    0.367
+   ],
+   "ocr_hint": "Lard 1518\nFlour, good family br'd3, cwt 4 000 00\ndo do do bbl 8 000 00\nCorn-Meal 1? bnsh G0S0\ndo Sorghum 4050\nGolden Syrup S01 00\nLard Oil 1 251 40\nCoal Oil 20\n",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

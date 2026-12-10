@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn84027186_18750813e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 987,
+   "ocr_real_words": 0.861,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.824,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:00279528906:1875081301:0483"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7143,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:00279528906:1875081301:0484"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6975,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:00279528906:1875081301:0485"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4121,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.84,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:00279528906:1875081301:0486"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027186_18750813_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.637,
+    0.162,
+    0.756,
+    0.277
+   ],
+   "ocr_hint": "Country Produce.\nHoods, Kree of Charge.\nIndeuendence June 1HG0. 15-tf\nNew Grocery,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027186_18750813_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.132,
+    0.74,
+    0.253,
+    0.87
+   ],
+   "ocr_hint": "WOOL. LIVE STOCK. AND HIDES.\nWOOL\u2014Fleece. WHHIK (I\nUnwashed\nLIVE CATTLE .. 4.$o&r>.(jo\nLIVE HOiS .. &1T>@#.00\nHIDES\u2014(ireeu..\nFlint\nSalted 07@.(I8\nDeacon Skins 3",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
