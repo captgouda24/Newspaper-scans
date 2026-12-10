@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85032575_18840711e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5105,
+   "ocr_real_words": 0.785,
+   "ocr_clean": 0.923,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.74,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281901:1884071101:0123"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5324,
+   "ocr_real_words": 0.837,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.823,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281901:1884071101:0124"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 7,
+   "ocr_words": 2982,
+   "ocr_real_words": 0.738,
+   "ocr_clean": 0.886,
+   "ocr_digits": 0.081,
+   "ocr_q": 0.668,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281901:1884071101:0125"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7618,
+   "ocr_real_words": 0.773,
+   "ocr_clean": 0.906,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.716,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281901:1884071101:0126"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85032575_18840711_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.24,
+    0.013,
+    0.439,
+    0.248
+   ],
+   "ocr_hint": "ferers\" In tbe Ohio valley, have a surplus Produce.\nin tbe treasurer's bands amounting to Wholesale. lt.Ull.\nabout ?85 to which tbe society adds 10, Totatoes, p",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85032575_18840711_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.329,
+    0.232,
+    0.475,
+    0.444
+   ],
+   "ocr_hint": "\"Cattle Receipts, 14S1; market steady, na na-tire -\nlb, 8l.75.i5; stockera$3.50i3.25; cows ti.lifi 'v.\n3.75; grass seil Tjxas steers 3. 75(34.30; cows\n92.75&3.5",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85032575_18840711_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.71,
+    0.57,
+    0.828,
+    0.655
+   ],
+   "ocr_hint": "PRODUCE, CASH OR TRADE.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

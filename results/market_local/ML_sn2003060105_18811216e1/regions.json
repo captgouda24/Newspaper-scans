@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn2003060105_18811216e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8720,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.95,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_detroit_ver02:data:sn2003060105:00296023553:1881121601:0099"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5297,
+   "ocr_real_words": 0.869,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.067,
+   "ocr_q": 0.856,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_detroit_ver02:data:sn2003060105:00296023553:1881121601:0100"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4903,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.884,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_detroit_ver02:data:sn2003060105:00296023553:1881121601:0101"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7845,
+   "ocr_real_words": 0.853,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.847,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_detroit_ver02:data:sn2003060105:00296023553:1881121601:0103"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn2003060105_18811216_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.465,
+    0.786,
+    0.55,
+    0.87
+   ],
+   "ocr_hint": "THE MARKETS",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn2003060105_18811216_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.184,
+    0.279,
+    0.323,
+    0.391
+   ],
+   "ocr_hint": "$6.75 to $7.00 a hundred; beef, from $4\nto $0 by tho side; turkeys, 7 to 9 cts per\nlb.; chickens, I to 6 cts.; wheat, $1.24;\noats, 42 cts. ; corn in the ear 80 ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn83045789_18850429e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4163,
+   "ocr_real_words": 0.81,
+   "ocr_clean": 0.933,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.772,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn83045789:00237281925:1885042901:0455"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8854,
+   "ocr_real_words": 0.763,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.731,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn83045789:00237281925:1885042901:0456"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6935,
+   "ocr_real_words": 0.778,
+   "ocr_clean": 0.932,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.741,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn83045789:00237281925:1885042901:0457"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4115,
+   "ocr_real_words": 0.797,
+   "ocr_clean": 0.93,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.757,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn83045789:00237281925:1885042901:0458"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83045789_18850429_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.651,
+    0.098,
+    0.868,
+    0.255
+   ],
+   "ocr_hint": "WICHITA MARKETS.\nWichltm TJto Stock KaiksK.\nRsTove-l dallv bi-th Wichita Stack Tar! Co\nMlllln? wheat 90 J\nShipplcst wheat 75 j\nCore\nOaU\nMAHRETS BY TELEGRAPH. !\n",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83045789_18850429_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.028,
+    0.729,
+    0.146,
+    0.869
+   ],
+   "ocr_hint": "Markets. II L. Hill. dirt tf\nFOK II ENT Two desirable uroisbed moms\noutside e trance near' w private boardl c\nbouses- witldn two block, of the Goodiear\nbouse. S",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

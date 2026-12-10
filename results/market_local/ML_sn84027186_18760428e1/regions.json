@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn84027186_18760428e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9146,
+   "ocr_real_words": 0.946,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.951,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:00279528918:1876042801:0068"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7206,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:00279528918:1876042801:0069"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8153,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.078,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:00279528918:1876042801:0070"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9211,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:00279528918:1876042801:0071"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027186_18760428_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.022,
+    0.261,
+    0.244,
+    0.493
+   ],
+   "ocr_hint": "INDEPENDENCE MARKETS. Apr 13 14 15 16 17 18 Oct 17 18 24:25 2G^27j23j29j30\nWHEAT\u2014milling 80\u00ae .Hi 17 18'l9:20'2122 15,16\nWHEAT 55\u00ae .80 I 24 25 26 27 28 29, 22 23",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027186_18760428_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.128,
+    0.906,
+    0.194,
+    0.996
+   ],
+   "ocr_hint": "Country Produce.\ntioods, Free of Charge.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
