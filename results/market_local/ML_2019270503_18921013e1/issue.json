@@ -1,0 +1,166 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2019270503_18921013e1",
+ "pages_checked": [
+  1
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.0,
+    0.43,
+    0.13,
+    0.5
+   ],
+   "distant": true,
+   "heading": "Chicago, d. 10. Oktober.",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 560.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.0,
+    0.5,
+    0.13,
+    0.61
+   ],
+   "distant": true,
+   "heading": "Omaha, d. 10. Oktober.",
+   "market_place": "Omaha",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Omaha",
+    "state": "NE",
+    "lat": 41.2586096,
+    "lon": -95.937792,
+    "miles": 130.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.0,
+    0.4,
+    0.13,
+    0.66
+   ],
+   "distant": false,
+   "heading": "MARKEDS-TIDENDE.",
+   "market_place": "Dannebrog",
+   "date_text": "d. 12. Oktober.",
+   "source_text": null,
+   "note": "Left edge cut off in scan; commodity names mostly lost",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "?",
+     "grade_text": null,
+     "price_text": "@48 Cts.",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "?",
+     "grade_text": null,
+     "price_text": "@27 Cts.",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "?",
+     "grade_text": null,
+     "price_text": "@21 Cts.",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "?",
+     "grade_text": null,
+     "price_text": "@37.",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "?",
+     "grade_text": null,
+     "price_text": "40 Cts.",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "?",
+     "grade_text": null,
+     "price_text": "35@4.55.",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "?",
+     "grade_text": null,
+     "price_text": "?ts.",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Smør",
+     "grade_text": null,
+     "price_text": "15 Cts.",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Dannebrog",
+    "state": "NE",
+    "lat": 41.214337,
+    "lon": -98.45145,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The left edge of the MARKEDS-TIDENDE column is cut off in the scan itself (page edge), so the Dannebrog commodity names and the starts of some prices are missing. \"Handels-Tidende\" below is general trade commentary with no prices."
+}
