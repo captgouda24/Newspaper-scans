@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn84027670_18800909e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8537,
+   "ocr_real_words": 0.805,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.778,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027670:00237283387:1880090901:0661"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7401,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.884,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027670:00237283387:1880090901:0662"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6999,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.855,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027670:00237283387:1880090901:0663"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8328,
+   "ocr_real_words": 0.724,
+   "ocr_clean": 0.906,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.67,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027670:00237283387:1880090901:0664"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027670_18800909_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.471,
+    0.319,
+    0.597,
+    0.419
+   ],
+   "ocr_hint": "toes Potatoes are $4AU per bushel, cabbage 10\ncents per imund, chickens $i er doz dozen, -\nen, dozen, flour i (ier too pounds, butter 40\ncents per iound (and ve",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

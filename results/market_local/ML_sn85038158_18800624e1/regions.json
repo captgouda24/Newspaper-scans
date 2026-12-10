@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038158_18800624e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7165,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:0028077585A:1880062401:0236"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 8567,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.891,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:0028077585A:1880062401:0237"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10507,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:0028077585A:1880062401:0238"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8833,
+   "ocr_real_words": 0.852,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.836,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:0028077585A:1880062401:0239"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18800624_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.631,
+    0.096,
+    0.75,
+    0.29
+   ],
+   "ocr_hint": "Butter, a 10\nKi?8, dozen , ., 7a 8\nBacon naina, & 7'a S\n\" .Sirica a 7\nShoulders 4,Ma 5\nLard 7a 7\nHay, ton 10 OOalj Oo\nKorghuni Molasses, gal : Ida so\nWood, cord",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18800624_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.637,
+    0.377,
+    0.749,
+    0.603
+   ],
+   "ocr_hint": "Carefully corrected from Tuesday's City Dallies\nWheat, White, ba a 1 12\nWheat, Amber 1 sa 1 10\nWheat, Ited, bu 1 0N1 1 10\nCorn 42\nOats 3;n ;i\nBarley, fail ton 7",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

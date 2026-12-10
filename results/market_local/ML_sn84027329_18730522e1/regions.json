@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn84027329_18730522e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9746,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528876:1873052201:0196"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 12127,
+   "ocr_real_words": 0.942,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.949,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528876:1873052201:0197"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6128,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.946,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528876:1873052201:0198"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5033,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.891,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528876:1873052201:0199"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027329_18730522_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.74,
+    0.173,
+    0.853,
+    0.31
+   ],
+   "ocr_hint": "OSKALOOSA PRODUCE MARKET.\nWednesday, May 21, 5 o\u2019clock p. m.\nWheat, 75 110\nCorn, 20 25\nPotatoes, 15 18\nOats, \u2022 22 25\nHogs, 3,75 450\nButter, i 5 18\nEggs, 10\nFlou",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027329_18730522_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.744,
+    0.69,
+    0.858,
+    0.833
+   ],
+   "ocr_hint": "LIVE STOCK MARKETS.\nCattle\u2014 -The receipts since Saturday\nwere about 6,000 head, which, added to\nthe state stock left over in the pens from\nlast week, made the s",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85026421_18780314e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3711,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.949,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1878031401:0192"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 2555,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.952,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1878031401:0193"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3297,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.91,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1878031401:0194"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3485,
+   "ocr_real_words": 0.341,
+   "ocr_clean": 0.85,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.296,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1878031401:0195"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18780314_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.265,
+    0.455,
+    0.392,
+    0.582
+   ],
+   "ocr_hint": "1 acres; had over SIX) bushels of pota potatoes -\ntoes potatoes from four acres; and 12 bushels of\nlieans from two acres. During 1877 I\ncleared and fenced six a",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18780314_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.489,
+    0.579,
+    0.617,
+    0.783
+   ],
+   "ocr_hint": "Flour per bbl G 00, ft 7 00\nWheat per bushel 1 00 ($ 20\nPotatoes\" \" 40 to (sue\nPork per lb 8 Oc\nApples, Dried per lb 10c\nMeans per bush 1 75 to 2 40 Butter per ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18780314_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.613,
+    0.642,
+    0.821,
+    0.849
+   ],
+   "ocr_hint": "flint, 12016c; dry salted, ll13c;\ngreen kip, 78cr dry kip 13$ 16c;\n?;reen calf, 1011 ; cured calf 11\n2 1 sheep skins, 75 1 50.\nIIonet 14 to 16c.\nMatlk Suoau 912",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

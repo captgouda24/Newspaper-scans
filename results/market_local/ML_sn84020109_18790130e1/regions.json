@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn84020109_18790130e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6115,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.87,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237285190:1879013001:0552"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 7115,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.886,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237285190:1879013001:0553"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6276,
+   "ocr_real_words": 0.858,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.834,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237285190:1879013001:0554"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6821,
+   "ocr_real_words": 0.823,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.794,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237285190:1879013001:0555"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020109_18790130_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.382,
+    0.78,
+    0.629,
+    0.905
+   ],
+   "ocr_hint": "and J. C. MoBride, were appointed to corn aienl ,..50\nprepare the premluralist.\nThe editor of the Bed Cloud Ar Argus - Lime, nnslacked...S0 Timothy........ 45\ng",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020109_18790130_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.5,
+    0.462,
+    0.704,
+    0.732
+   ],
+   "ocr_hint": "STREET MARKET PRODUCE.\nCORnECTED WEEKLY BV jr. C. LETT. DEALER\nIX DUUGS, OUOCEllIES AND PUODUCE.\nCorn Meal, 13 100 S S01 00\ns u tier () ? Jd(ufiu\nEggs .., 15 20",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020109_18790130_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.146,
+    0.231,
+    0.278,
+    0.322
+   ],
+   "ocr_hint": "Country produce taken In exchange\nfor good at the Grocery and Provi-",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

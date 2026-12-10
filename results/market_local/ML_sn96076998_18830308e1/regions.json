@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn96076998_18830308e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3525,
+   "ocr_real_words": 0.337,
+   "ocr_clean": 0.847,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.291,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn96076998:00415669239:1883030801:0512"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4665,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.946,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn96076998:00415669239:1883030801:0513"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3865,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn96076998:00415669239:1883030801:0514"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3035,
+   "ocr_real_words": 0.767,
+   "ocr_clean": 0.929,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.727,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn96076998:00415669239:1883030801:0515"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn96076998_18830308_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.298,
+    0.653,
+    0.441,
+    0.927
+   ],
+   "ocr_hint": "earth produce than an ungrateful man.\nAnonius.\nPeeves .t 3 M\nI loos .', . 12) (t 7 .6 J\nFl fit Superfine . 3.0-1 ' 4.0.)\nWheat No. l White . 1.1C vi MS\nNo. 3 Bo",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

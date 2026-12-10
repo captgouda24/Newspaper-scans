@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038115_18811227e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7244,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.929,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1881122701:0042"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6635,
+   "ocr_real_words": 0.857,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.331,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1881122701:0043"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 5497,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.069,
+   "ocr_q": 0.869,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1881122701:0044"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6694,
+   "ocr_real_words": 0.829,
+   "ocr_clean": 0.931,
+   "ocr_digits": 0.123,
+   "ocr_q": 0.789,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1881122701:0045"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18811227_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.151,
+    0.702,
+    0.278,
+    0.916
+   ],
+   "ocr_hint": "market ; 35a40c per pair.\nButter Receipts falling r-ff; demand\nbetter. Fresh roll 28i30o; creamery\n40a43c ; common 12al4c\nF-atheis Live geese firm at 60a65c;\n50",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18811227_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.373,
+    0.572,
+    0.608,
+    0.864
+   ],
+   "ocr_hint": "COMMERCIAL.\nWoodsfield Iroduee ttnrket.\nGOBBECTED WEEKLY BT P. SCRTHtCEB. JB\nMonday, December 26, 1881.\nFlour, per barrel ....87 5n\nFlour per hundred 3 75\nWheat",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

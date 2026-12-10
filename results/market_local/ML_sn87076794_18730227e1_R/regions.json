@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn87076794_18730227e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12020,
+   "ocr_real_words": 0.815,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.786,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775125:1873022701:0584"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 13304,
+   "ocr_real_words": 0.815,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.784,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775125:1873022701:0585"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7413,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.862,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775125:1873022701:0586"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6050,
+   "ocr_real_words": 0.782,
+   "ocr_clean": 0.92,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.735,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775125:1873022701:0587"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18730227_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.492,
+    0.404,
+    0.605,
+    0.527
+   ],
+   "ocr_hint": "TIFFIN MARKETS.\nCOKRGCTr.O WKEKLT BY BITSIWES\nApplies, dried, por ft\nArrLKS, gieeu...\nBeeswax iio\nBUTTKR\nI'okn Meal, per 1 lb. -IS\nbOus, per doz\nriiBK-S, live i",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18730227_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.493,
+    0.721,
+    0.605,
+    0.845
+   ],
+   "ocr_hint": "TELEGRAPH MARKETS.\nWEDNESDAY, Feb. 26.\nToLKi.-i voox. Wheat, sliado higher ;\nAmb -r Mich.. i'V.'i- C rn qniet. high inixetl\nOats ftea.lv. No. 1 :. Mich. 1. Hos ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18730227_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.58,
+    0.065,
+    0.683,
+    0.152
+   ],
+   "ocr_hint": "Country Produce,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

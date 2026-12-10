@@ -1,0 +1,137 @@
+{
+ "issue": "ML_sn88077272_18810127e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5299,
+   "ocr_real_words": 0.788,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.775,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1881012701:0248"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5006,
+   "ocr_real_words": 0.641,
+   "ocr_clean": 0.91,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.596,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1881012701:0249"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 5575,
+   "ocr_real_words": 0.73,
+   "ocr_clean": 0.916,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.683,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1881012701:0250"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 10273,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1881012701:0251"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18810127_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.468,
+    0.053,
+    0.597,
+    0.289
+   ],
+   "ocr_hint": "PRODUCE.\nFlock.... $4 90$5 00\nWheat new per bu 90\nCorn perbu...' 35 37\nOats per- ha. 30\nFlax Seed per bu ...... '. 1 00 1 10\nHay Timothy per ton. ..10 14.\nPROVI",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18810127_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.602,
+    0.899,
+    0.702,
+    0.984
+   ],
+   "ocr_hint": "Coxmtiv Produce.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn88077272_18810127_e1_s04",
+    "box": [
+     0.497,
+     0.696,
+     0.632,
+     0.969
+    ],
+    "ocr_hint": "The Markets.\nCINCINNATI. Flour Family t4 70(3)4 90;\nchoice Minnesota, to 70. Grain Wheal Choice\nred, 11 06; No 2 do., fl 041 05. Corn-No.\nmixed shelled, 42c; No",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

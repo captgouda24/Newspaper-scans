@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn82016419_18800123e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 14011,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472992:1880012301:0232"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 13898,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472992:1880012301:0233"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 11549,
+   "ocr_real_words": 0.866,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.858,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472992:1880012301:0234"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10658,
+   "ocr_real_words": 0.837,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.823,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472992:1880012301:0235"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82016419_18800123_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.85,
+    0.157,
+    0.956,
+    0.245
+   ],
+   "ocr_hint": "COUNTRY PRODUCE",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18800123_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.482,
+    0.356,
+    0.59,
+    0.651
+   ],
+   "ocr_hint": "steer $4 10 a 5 45; but.dieis' cuiiLt ranged ut\n5 I a B ii; receipts. 1 J: shipiu nts. MM.\nsheep ciood iteuiund. $4 00 a 615: receipts.\n,000; shipments, none.\nW",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18800123_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.483,
+    0.007,
+    0.591,
+    0.139
+   ],
+   "ocr_hint": "Maeket Quotations.\nWheat, No. 1 0J\nWbeatvNo.S.. I oo\nWheat, N. 4. . 8U\nWheat, rejected ICulosO\nCorn, white..... as 85\nCorn, vellov i5to2S 35\nOats SO 85",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
