@@ -1,0 +1,133 @@
+{
+ "issue": "ML_sn2001061779_18850422e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4892,
+   "ocr_real_words": 0.585,
+   "ocr_clean": 0.918,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.549,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_ionia_ver01:data:sn2001061779:00296024338:1885042201:0026"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2095,
+   "ocr_real_words": 0.509,
+   "ocr_clean": 0.862,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.448,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_ionia_ver01:data:sn2001061779:00296024338:1885042201:0027"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3332,
+   "ocr_real_words": 0.551,
+   "ocr_clean": 0.887,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.499,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_ionia_ver01:data:sn2001061779:00296024338:1885042201:0028"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2465,
+   "ocr_real_words": 0.581,
+   "ocr_clean": 0.897,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.532,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_ionia_ver01:data:sn2001061779:00296024338:1885042201:0029"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn2001061779_18850422_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.44,
+    0.44,
+    1.0,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  1
+ ],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn2001061779_18850422_e1_s01",
+    "box": [
+     0.576,
+     0.461,
+     0.724,
+     0.603
+    ],
+    "ocr_hint": "Chicago Markets.\nOrnca or F. V.Tayiaih. Puwera'i Hi . k.\nghani'IImii- aarfltt, ktat. s\n( ttunola ft to K poiutt lower Ijin i - . n- j\nport that parliament In. v",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.00167,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
