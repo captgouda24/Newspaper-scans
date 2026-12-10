@@ -1,0 +1,131 @@
+{
+ "issue": "ML_sn85038115_18710530e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8126,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.869,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027431:1871053001:0027"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8433,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.867,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027431:1871053001:0028"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 7673,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.068,
+   "ocr_q": 0.795,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027431:1871053001:0029"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6507,
+   "ocr_real_words": 0.784,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.75,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027431:1871053001:0030"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18710530_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.385,
+    0.659,
+    0.516,
+    0.793
+   ],
+   "ocr_hint": "white wheat -family at 7 257 50; fancy\nat 8 50; suTperfioe-at 5 505-75.' ;\nGRAliV-s-Wheat active; white at 1 35\nI 40 foV choice No. 1; red at 1 25l\n30rRyeat 758",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18710530_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.385,
+    0.269,
+    0.515,
+    0.502
+   ],
+   "ocr_hint": "Wheat per budhei 1 20a 1 25\nFlonr per barrel 6,007,00\nFlour per hundred 3,0003,50\nCorn per bushel r. 80\nOats \" . . .... 40\nBeans \" s -Flax-seed\nBarley \" ... 1,0",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18710530_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.498,
+    0.063,
+    0.627,
+    0.186
+   ],
+   "ocr_hint": "GRAIN Wheat better, with sales of\ncanh atj 2CJal27i; closing at .1 26\nseller ifulynd AupsVctpsd at j 20\nCorn higher at 5Ia52c, closing at 52c.\nOats firm nt 49Aa",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.0038,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
