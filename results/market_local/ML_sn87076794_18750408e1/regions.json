@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn87076794_18750408e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12251,
+   "ocr_real_words": 0.86,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.851,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1875040801:0411"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7360,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.063,
+   "ocr_q": 0.863,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1875040801:0412"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9899,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.891,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1875040801:0413"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9890,
+   "ocr_real_words": 0.814,
+   "ocr_clean": 0.927,
+   "ocr_digits": 0.063,
+   "ocr_q": 0.77,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1875040801:0414"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18750408_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.299,
+    0.643,
+    0.412,
+    0.769
+   ],
+   "ocr_hint": "TIFFIN MARKETS.\nCORRECTED WEEKLY BY BUSINESS MEN.\nppt. IS dried, per B , 6(37\nA\napples, green . COyHC\nbeeswax . -is\nUUTTKR . 1031s\nCoax Mkal, per lb. , , 2\n&QGS",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18750408_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.206,
+    0.507,
+    0.304,
+    0.593
+   ],
+   "ocr_hint": "Country Produce,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn87076794_18750408_e1_s02",
+    "box": [
+     0.3,
+     0.795,
+     0.412,
+     1
+    ],
+    "ocr_hint": "TELEGRAPH MARKETS.\nCHICAGO, April 7, '75.\nWheat-Active and higher : 1 00 April\n04! i May ; 1 03?; Juno.l\n1\nOats-Q,uiet: 50'J.AprU; G3' May; C4\nJune.\nCorn Easier",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
