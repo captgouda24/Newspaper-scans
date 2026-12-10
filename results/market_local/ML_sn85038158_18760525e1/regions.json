@@ -1,0 +1,137 @@
+{
+ "issue": "ML_sn85038158_18760525e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8815,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.898,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283612:1876052501:0307"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11018,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.934,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283612:1876052501:0308"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 8,
+   "ocr_words": 13515,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283612:1876052501:0309"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 7440,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.917,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283612:1876052501:0310"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18760525_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.647,
+    0.145,
+    0.773,
+    0.338
+   ],
+   "ocr_hint": "extra, $4 251 65; superfine, $3 40$1 75, and low\ngrade, $2 70&3 25. Rye flour is quiet at (4 304 55.\nWheat Extra Michigan white, $1 48; prime to No 3, 6-K$i',7c",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038158_18760525_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.429,
+    0.643,
+    0.557,
+    0.954
+   ],
+   "ocr_hint": "Dealers are payttur the following prices for\nvarious articles named : , .\nWheat, Red, bushel,old 1 2Sa 1 40\nWheat, Red, new, a 1 00\nCorn, sua\nOats, 3Sa\nTimothy ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85038158_18760525_e1_s03",
+    "box": [
+     0.652,
+     0.272,
+     0.771,
+     0.602
+    ],
+    "ocr_hint": "choice white wheat Western extra, $o 80(47 75 ;\nextra Ohio, t5 057 00 ; extra St. Louis, to 30g)\ns w; Aiinnesota patent process, extra gooa to prime\nand choice ",
+    "distant_cities": [
+     "st louis"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
