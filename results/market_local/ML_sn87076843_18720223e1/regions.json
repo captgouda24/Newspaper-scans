@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn87076843_18720223e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5811,
+   "ocr_real_words": 0.782,
+   "ocr_clean": 0.916,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.732,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1872022301:0414"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2817,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.884,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1872022301:0415"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4470,
+   "ocr_real_words": 0.685,
+   "ocr_clean": 0.866,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.606,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1872022301:0416"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 6816,
+   "ocr_real_words": 0.957,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.971,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1872022301:0417"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18720223_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.4,
+    0.609,
+    0.533,
+    0.744
+   ],
+   "ocr_hint": "CORRECTED WEEKLY BY GILBERT BEACH AND\nJAMES P. AVERILL.\nPERRYSBURG Febuary 23, 1872.\nWheilJ on. i .'iil'i'.l l.i ! lour V bl .0 lli:,tf.T 51\nCoi n V 10 II lbs i",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18720223_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.702,
+    0.126,
+    0.834,
+    0.484
+   ],
+   "ocr_hint": "COTTON Middling .22'\nFLOI R Good to Choice B.!5 7. SO\nWIIRAT Spring No. 3 l.St l.f.7\nCORN Western Mixed, Nuw. .7\nOATS Western .ra4\nRYE Western .03 tf ,5\nBAULKY ",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

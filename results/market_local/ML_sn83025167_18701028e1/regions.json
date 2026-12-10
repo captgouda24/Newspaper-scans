@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn83025167_18701028e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5366,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.845,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_dragonite_ver01:data:sn83025167:00279529352:1870102801:0629"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4145,
+   "ocr_real_words": 0.855,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.827,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_dragonite_ver01:data:sn83025167:00279529352:1870102801:0630"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5264,
+   "ocr_real_words": 0.856,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.826,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_dragonite_ver01:data:sn83025167:00279529352:1870102801:0631"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5823,
+   "ocr_real_words": 0.789,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.757,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_dragonite_ver01:data:sn83025167:00279529352:1870102801:0632"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83025167_18701028_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.367,
+    0.541,
+    0.585,
+    0.88
+   ],
+   "ocr_hint": "Rednced Prices for CasL\nAnd we earnestly appeal to\n\"We mean BUSINESS and MUST\nCresco, October 13th, 18*1.\nWheat, NO. 1 90\nRejected P.vii. 00V\u00a30 00\nCorn 85(ajU 0",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

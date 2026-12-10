@@ -1,0 +1,116 @@
+{
+ "issue": "ML_sn87076843_18951019e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282784:1895101901:0713"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282784:1895101901:0714"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282784:1895101901:0715"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282784:1895101901:0716"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282784:1895101901:0717"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282784:1895101901:0718"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 3,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282784:1895101901:0719"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282784:1895101901:0720"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18951019_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.69,
+    0.449,
+    0.972,
+    0.541
+   ],
+   "ocr_hint": "Highest Market Prices Paid.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18951019_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.045,
+    0.824,
+    0.261,
+    0.931
+   ],
+   "ocr_hint": "Lard per 100 lbs , 0Q\nBalls 02to2!0\ntiteen 'Vic\nCows 02 to 02 we\nCalves (dressed) C to 6Un\nCalvcs(llvc) I!\nPork, per bbi He 00 thl8 vicinity.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18951019_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.625,
+    0.258,
+    0.782,
+    0.558
+   ],
+   "ocr_hint": "BUTTER Western creamery. Hi 66 23\nCHEESE-Lnrge\nEGGS Western\nWOOL Domestic llceco 10 24\nCATTLE Notlvo steers 3C5 5 30\nSHEEP Poor to prime 1 50 3 25\nHOGS\nFLOUR-Co",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

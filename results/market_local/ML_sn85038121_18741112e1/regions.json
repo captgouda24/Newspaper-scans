@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn85038121_18741112e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6066,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.904,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn85038121:00280775356:1874111201:0378"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 6427,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.914,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn85038121:00280775356:1874111201:0379"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5544,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.076,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn85038121:00280775356:1874111201:0380"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4151,
+   "ocr_real_words": 0.84,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.822,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn85038121:00280775356:1874111201:0381"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038121_18741112_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.269,
+    0.463,
+    0.397,
+    0.587
+   ],
+   "ocr_hint": "COUNTRY PRODUCE ot all kinds\nwanted, for which the highest market\nprice will be paid.\nD. S. FORD,\n. Wholesale and Retail",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038121_18741112_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.274,
+    0.178,
+    0.401,
+    0.265
+   ],
+   "ocr_hint": "Produce, Provisions,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038121_18741112_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.609,
+    0.194,
+    0.744,
+    0.525
+   ],
+   "ocr_hint": "Wheat, red. new, per bush., 1 000 00\n\" white, new, 1 10f0 00\nCorn, new, O0(00\nRye R5(ii7.\nBarley ' 05(7\nSugar Cane Seed, per bush, ii\nOats 35O4 0\nFlaxseed 1 20\n",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038121_18741112_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.72,
+    0.871,
+    0.904,
+    1
+   ],
+   "ocr_hint": "Countrr Produce taken in Lard,\nexchange for Goods. Bolofne\n\"Xpril 23,1874\nWheat Wanted.\n. in Cash for Wheat delivered at my\nmm. a.f. nwu. for\nOrt.15, 1874, Janu",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn84027186_18730314e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8704,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:00279528906:1873031401:0038"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8812,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.927,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:00279528906:1873031401:0039"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8739,
+   "ocr_real_words": 0.869,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.842,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:00279528906:1873031401:0040"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8345,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.866,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:00279528906:1873031401:0041"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027186_18730314_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.655,
+    0.523,
+    0.872,
+    0.693
+   ],
+   "ocr_hint": "FOR PRODUCE.\n1 aiu aNo A.-cnt tor the c--!ebrat\"n\nReaping and Mowing Machine.\nJ. W. JOHNSTON.\nnth, 1*74. ~'tr Ws sre pr-'purvd Tonieet the WANT*\n~~N\nE W CROCER ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

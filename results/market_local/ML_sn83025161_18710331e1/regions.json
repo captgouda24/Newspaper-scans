@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn83025161_18710331e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7040,
+   "ocr_real_words": 0.827,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.793,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_dragonite_ver01:data:sn83025161:00279529339:1871033101:0832"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7290,
+   "ocr_real_words": 0.754,
+   "ocr_clean": 0.888,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.684,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_dragonite_ver01:data:sn83025161:00279529339:1871033101:0833"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8252,
+   "ocr_real_words": 0.789,
+   "ocr_clean": 0.893,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.72,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_dragonite_ver01:data:sn83025161:00279529339:1871033101:0834"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4783,
+   "ocr_real_words": 0.737,
+   "ocr_clean": 0.889,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.669,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_dragonite_ver01:data:sn83025161:00279529339:1871033101:0835"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83025161_18710331_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.081,
+    0.444,
+    0.273,
+    0.597
+   ],
+   "ocr_hint": "horses, implements, etc., on the grain\nfarm ara constantly wearing out\nwhite cows when they become too old The Great Ciuretio\nfor the dairy can be s^ld for beef",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

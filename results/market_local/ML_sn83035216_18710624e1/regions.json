@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn83035216_18710624e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8183,
+   "ocr_real_words": 0.785,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.763,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_guildenstern_ver01:data:sn83035216:00280775186:1871062401:0538"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8174,
+   "ocr_real_words": 0.658,
+   "ocr_clean": 0.899,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.604,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_guildenstern_ver01:data:sn83035216:00280775186:1871062401:0539"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8625,
+   "ocr_real_words": 0.759,
+   "ocr_clean": 0.91,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.705,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_guildenstern_ver01:data:sn83035216:00280775186:1871062401:0540"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8872,
+   "ocr_real_words": 0.591,
+   "ocr_clean": 0.913,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.551,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_guildenstern_ver01:data:sn83035216:00280775186:1871062401:0541"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035216_18710624_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.545,
+    0.018,
+    0.697,
+    0.185
+   ],
+   "ocr_hint": "THE MARKETS.\nAshtabula Market\u2014June 22d. 1871.\nVH!-Kol, Wlill l 4.V 1 j\ni.u No. I Hed I av.i.1 1.1 i\n(.iKS Mu ll, d m I\nlo In llio i:r j\nI1\n111 iTt v-k,n\nI lo c.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,125 @@
+{
+ "issue": "ML_sn87076843_18730711e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4482,
+   "ocr_real_words": 0.931,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1873071101:0709"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6615,
+   "ocr_real_words": 0.821,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.81,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1873071101:0710"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5559,
+   "ocr_real_words": 0.966,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.983,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1873071101:0711"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3998,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.937,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1873071101:0712"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18730711_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.476,
+    0.337,
+    0.61,
+    0.467
+   ],
+   "ocr_hint": "CORRECTED WEEKLY BY GILBERT BEACH AND\nJAMES P. AVERILL.\nPERRYSBURG, July 11, 1873.\nYVteafflbn. 1 40 Flour V III.... V\nCorn Kill lbs .... 4a Oats 30,yia2c\ndo she",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn87076843_18730711_e1_s04",
+    "box": [
+     0.486,
+     0.644,
+     0.632,
+     0.805
+    ],
+    "ocr_hint": "THE MARKETS.\nNEW YORK, July. 3, 1873.\ncan mi. oo fttrj.Mi\ntlie G.M (it\nruns .4!S f4\ncan XI (el\nthe\nCHICAGO.\nthe Cows aud Heifer. , . 8.7ft it) 4.W4\nwi .M (& 4;i",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

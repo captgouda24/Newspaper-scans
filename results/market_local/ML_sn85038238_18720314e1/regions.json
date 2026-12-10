@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038238_18720314e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11068,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.945,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038238:00296028812:1872031401:0347"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6877,
+   "ocr_real_words": 0.852,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.844,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038238:00296028812:1872031401:0348"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8970,
+   "ocr_real_words": 0.834,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.065,
+   "ocr_q": 0.811,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038238:00296028812:1872031401:0349"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 12024,
+   "ocr_real_words": 0.861,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.849,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038238:00296028812:1872031401:0350"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038238_18720314_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.399,
+    0.375,
+    0.529,
+    0.467
+   ],
+   "ocr_hint": "Wheat .- .......$1 20\nCorn .... 40\nOats (new) 33",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038238_18720314_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.619,
+    0.646,
+    0.749,
+    0.967
+   ],
+   "ocr_hint": "CORN Western Mixed, new 69 .71\nOATS Western 5Sa .65\nRYE Western .S3\nBARLEY W:rm 5 .87\nPORK Mess.JN'cw 13.S5 H 13.50\nLARD 09\nWOOL Extra t 9 -\nPulled 74 dH .t8\nUn",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

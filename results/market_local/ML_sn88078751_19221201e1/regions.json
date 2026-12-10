@@ -1,0 +1,104 @@
+{
+ "issue": "ML_sn88078751_19221201e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn88078751:00237282620:1922120101:0180"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn88078751:00237282620:1922120101:0181"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn88078751:00237282620:1922120101:0182"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn88078751:00237282620:1922120101:0183"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn88078751:00237282620:1922120101:0184"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn88078751:00237282620:1922120101:0185"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn88078751:00237282620:1922120101:0186"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn88078751:00237282620:1922120101:0187"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88078751_19221201_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.588,
+    0.251,
+    0.996,
+    0.468
+   ],
+   "ocr_hint": "IIoss RecelptB 12,000; market low lower; -\ner; lower; heavies 8.508.C0; heavy yorkers,\nlight yorkers, pigs S.9O09.\nSheep and Lambs Receipts: u()0;\nmarket sceady",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn88078751_19221201_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.727,
+    0.535,
+    0.976,
+    0.63
+   ],
+   "ocr_hint": "SMUCKER'S APPLE BUTTER 8 oz. glass, per glass 9c\nTAYLOR'S CORN MEAL 5 lbs. for,., ; .13c\nLARROWE'S BUCKWHEAT FLOUR 100 per cent pure, 5 lbs. for 23c.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

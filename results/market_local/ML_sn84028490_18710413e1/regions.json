@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn84028490_18710413e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10966,
+   "ocr_real_words": 0.655,
+   "ocr_clean": 0.859,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.575,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_jaques_ver01:data:sn84028490:00280775010:1871041301:0059"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 12726,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_jaques_ver01:data:sn84028490:00280775010:1871041301:0060"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 11083,
+   "ocr_real_words": 0.722,
+   "ocr_clean": 0.913,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.673,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_jaques_ver01:data:sn84028490:00280775010:1871041301:0061"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10034,
+   "ocr_real_words": 0.7,
+   "ocr_clean": 0.916,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.655,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_jaques_ver01:data:sn84028490:00280775010:1871041301:0062"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028490_18710413_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.337,
+    0.272,
+    0.457,
+    0.371
+   ],
+   "ocr_hint": "Street Market.\nWhite Wheat $1 45(21 50. Red Wheat\n$135 to $142. Rye8090c. Barley 60\n70c. Shelled Corn 55c. Corn in ears",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028490_18710413_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.121,
+    0,
+    0.244,
+    0.192
+   ],
+   "ocr_hint": "MARKETS.\nCANTON. OHIO, April 13, 1871.\nFloor. sxtr.. 4 7\nWbnt, Whit.- 1 W\nCorn.. 6S06O\nRya... 75\nBarley......., 70\nPiu Seed Jtt\nHay fl ton . lVli uu\nPotatoes..-",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,137 @@
+{
+ "issue": "ML_sn87076794_18740730e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10165,
+   "ocr_real_words": 0.84,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.826,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1874073001:0259"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8654,
+   "ocr_real_words": 0.783,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.759,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1874073001:0260"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 12494,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.866,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1874073001:0261"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4307,
+   "ocr_real_words": 0.813,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.781,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1874073001:0262"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18740730_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.391,
+    0.046,
+    0.505,
+    0.184
+   ],
+   "ocr_hint": "TIFFIN MARKETS.\nCORRECTED WEEKLY BY BUSINESS MEN.\nAprus, r . 50\njf EAL, per lb.\nAperaoc .\ny TBBHS,llVe .. a to 3\nurn. Der barrel. . S Wu7 10\nBtCT\nBll, pertoa .1",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18740730_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.394,
+    0.265,
+    0.51,
+    0.419
+   ],
+   "ocr_hint": "MARKETS.\nWheat $1.00; corn SO cts.; Oats new.\n35cts.; old 40; wool So to 45 cts.;\nbatter 14 cts.; eggs 14 cts.; potatoes,\nnew 50 cts.; harvest apples 75 cts. MA",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn87076794_18740730_e1_s02",
+    "box": [
+     0.391,
+     0.223,
+     0.505,
+     0.464
+    ],
+    "ocr_hint": "TELEGRAPH MARKETS.\nTELEGRAPH MARKETS. TOLEDO, July 29, '74.\nWheat-Finn and higher; Amber .Mtoh\nan 126; Seller, September 117; Hew\n1 V ; No 1 Red 1 XI ; Nol Red,",
+    "distant_cities": [
+     "toledo"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

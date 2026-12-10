@@ -1,0 +1,152 @@
+{
+ "issue": "ML_sn84027329_18731009e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8408,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.934,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528876:1873100901:0286"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5636,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.917,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528876:1873100901:0287"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 12768,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.944,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528876:1873100901:0288"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 12716,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.948,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528876:1873100901:0289"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7304,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.891,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528876:1873100901:0290"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027329_18731009_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.556,
+    0.255,
+    0.767,
+    0.362
+   ],
+   "ocr_hint": "Cattle, 89 85 40 West Side Public Square.\nSheep, 62 28 00\nHogs 74 114 80\nPoultry, 14",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027329_18731009_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.852,
+    0,
+    0.966,
+    0.16
+   ],
+   "ocr_hint": "OSKALOOSA PRODUCE MARKED\nWednesday, Sept. 10, 5 o\u2019clock p. m\nWheat 75 90\nCorn, 25 30\nPotatoes, new 30 40\nOats 20\nHogs, 3,50 375 Wool\u2014Unwashed 25 to 28\nWool\u2014Tub ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027329_18731009_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.555,
+    0.253,
+    0.767,
+    0.361
+   ],
+   "ocr_hint": "Cattle, 89 85 40 West Side Public Square.\nSheep, 62 28 00\nHogs 74 114 80\nPoultry 14",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027329_18731009_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.852,
+    0,
+    0.966,
+    0.158
+   ],
+   "ocr_hint": "OSKALOOSA PRODUCE MARKED\nWkdnrsdat, Sept. 10, 5 o\u2019clock p. m\nWheat, 75 90\nCorn, 25 30\nPotatoes, new, 30 40\nCats 20\nHogs, 3,50 375 Wool\u2014Unwashed 25 to 28\nWool\u2014Tu",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
