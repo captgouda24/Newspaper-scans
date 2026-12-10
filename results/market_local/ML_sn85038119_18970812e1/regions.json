@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn85038119_18970812e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 5676,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.866,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn85038119:00237286406:1897081201:0457"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8899,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn85038119:00237286406:1897081201:0458"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8390,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.933,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn85038119:00237286406:1897081201:0459"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5615,
+   "ocr_real_words": 0.851,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.828,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn85038119:00237286406:1897081201:0460"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038119_18970812_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.172,
+    0.749,
+    0.3,
+    0.876
+   ],
+   "ocr_hint": "highest prices paid for stock\nof all kinds. 4Inlcn M. ,95,.tf.\nHOCKING VALLEY\nBRIDGE WORKS\n. LANCASTER, OHIO.\nBNJAMIN F. DU.YI, .... Proprietor.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038119_18970812_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.74,
+    0.544,
+    0.868,
+    0.73
+   ],
+   "ocr_hint": "surely not produce the required\namount of revenue, the Ledger re remarks -\nmarks remarks that 'it i3 not much better as a\nscheme of protection than as a reve re",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn85038119_18970812_e1_s02",
+    "box": [
+     0.143,
+     0.695,
+     0.27,
+     1
+    ],
+    "ocr_hint": "MARKET QUOTATIONS\nChicago Cattle, common to prime,\n$3.00 to .\".50; liogK, shipping grades,\n$3.00 to $L-'5; sheep, fair to choice, 2.U0\nto $1.'.!5; wheat. No. 2 ",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
