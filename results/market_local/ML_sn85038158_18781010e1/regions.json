@@ -1,0 +1,127 @@
+{
+ "issue": "ML_sn85038158_18781010e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11141,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283600:1878101001:0337"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9192,
+   "ocr_real_words": 0.824,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.079,
+   "ocr_q": 0.791,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283600:1878101001:0338"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 10044,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.062,
+   "ocr_q": 0.941,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283600:1878101001:0339"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11009,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283600:1878101001:0340"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18781010_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.838,
+    0.549,
+    0.962,
+    0.749
+   ],
+   "ocr_hint": "\" Shoulders a 6\nLard - - 7a 7j;\niiay, ton.. , 4 I'i'a 4 (i\nSorghum Molaseea, gal . t\"a 30\nWood, cord, 2 &a 3 00\nTallow, Ifc Ta\nWool, fleece, lt . 25a 30\n\" tub-w",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18781010_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.84,
+    0.708,
+    0.956,
+    0.837
+   ],
+   "ocr_hint": "RETAIL PRICES OF GROCERIES & PRODUCE\nUroceriesaml other articles rciauirum aiorea a\nthe following prices:\nSuftar, I. O. m Sa 9\n' R.'tiued, Cruf hed & Powdered. ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00639,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

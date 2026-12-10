@@ -1,0 +1,170 @@
+{
+ "issue": "ML_sn84027691_18781219e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12782,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.868,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027691:00237283351:1878121901:0178"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 13518,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.854,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027691:00237283351:1878121901:0179"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12625,
+   "ocr_real_words": 0.684,
+   "ocr_clean": 0.888,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.621,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027691:00237283351:1878121901:0180"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11855,
+   "ocr_real_words": 0.76,
+   "ocr_clean": 0.92,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.714,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027691:00237283351:1878121901:0181"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 13736,
+   "ocr_real_words": 0.837,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.815,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027691:00237283351:1878121901:0182"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9395,
+   "ocr_real_words": 0.847,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.832,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027691:00237283351:1878121901:0183"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027691_18781219_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.744,
+    0.18,
+    0.962,
+    0.473
+   ],
+   "ocr_hint": "HOME MARKETS.\nHas .Strong at Si CO.\nKK VN-s-j , ..r bl\nKYK-SSc.\nAIME: IViiC\" per barrel. Dealers pri prices. -\nces. prices. .U(iS U'bo1es.tU J.3'.6c; retail He.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn84027691_18781219_e1_s02",
+    "box": [
+     0.745,
+     0.705,
+     0.863,
+     0.836
+    ],
+    "ocr_hint": "CHICAGO PRODUCE MARKET\nKlocr Steady and unchanged; spring ex extra,!.. -\ntra,!.. extra,!.. UX1I.V1; w inter extra.tltbj-S oj.\nWheat Steady ami iu lair demand: N",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.0103,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
