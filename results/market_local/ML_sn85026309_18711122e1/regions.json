@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85026309_18711122e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6205,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.005,
+   "ocr_q": 0.951,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85026309:00280775927:1871112201:0260"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7147,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85026309:00280775927:1871112201:0261"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 7051,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.873,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85026309:00280775927:1871112201:0262"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2932,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.839,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85026309:00280775927:1871112201:0263"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026309_18711122_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.448,
+    0.201,
+    0.587,
+    0.476
+   ],
+   "ocr_hint": "Heans 1.0Ul,nu Rio Coffee 2V:W\nOnions I,!' Java .\" :\nButter ...183,20 Imperial Tea... I, VtKci. l.au\nBrooms 2 i0o4,lll Y. U. Tea l,(XXc.2,(lO\nBeeswax a Salt .4,",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85026309_18711122_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.449,
+    0.588,
+    0.583,
+    0.687
+   ],
+   "ocr_hint": "without being offered here. Prices to-day for beef\ncattle ranged as fol'owe: Best beeves at $5to5 75;\ngenerally rated first-quality at $4 50to5; medium or\ngood ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

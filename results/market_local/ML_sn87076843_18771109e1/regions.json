@@ -1,0 +1,137 @@
+{
+ "issue": "ML_sn87076843_18771109e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4559,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.947,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1877110901:0590"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3232,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.914,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1877110901:0591"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3628,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1877110901:0592"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5637,
+   "ocr_real_words": 0.969,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.986,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1877110901:0593"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18771109_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.003,
+    0.38,
+    0.141,
+    0.481
+   ],
+   "ocr_hint": "PERRYSBURG MARKETS.\nCORRECTED WEEKLY BY F. R. MILLER & CO.\nPERRYSBURG, November 9, 1877.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18771109_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.575,
+    0.843,
+    0.72,
+    0.986
+   ],
+   "ocr_hint": "PRODUCE. MT. YI KDWe wat\nt SU\nihu I' rn. In :e you and your neighbors\nhave, and m r. rnn. We will take luex\njhanire ami pvy Ihe lliirln-ai Markot\nces turanvllii",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn87076843_18771109_e1_s04",
+    "box": [
+     0.505,
+     0.715,
+     0.632,
+     0.847
+    ],
+    "ocr_hint": "THE MARKETS.\nTHE MARKETS. NEW YORK, Nov. 5, 1877.\nFIXJCTR Kitrs Ohio.,\nWU1CAT Red Wentern. 1 !tt\nNo. ii Milwaukee... 1 7\nCORN Western Mixed , . bi\nOATS Mied Wen",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
