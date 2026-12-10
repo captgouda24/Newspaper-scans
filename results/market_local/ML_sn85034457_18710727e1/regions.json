@@ -1,0 +1,142 @@
+{
+ "issue": "ML_sn85034457_18710727e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6997,
+   "ocr_real_words": 0.752,
+   "ocr_clean": 0.932,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.716,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774832:1871072701:0060"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 10015,
+   "ocr_real_words": 0.866,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.866,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774832:1871072701:0061"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9869,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.006,
+   "ocr_q": 0.948,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774832:1871072701:0062"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 6837,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.062,
+   "ocr_q": 0.927,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774832:1871072701:0063"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85034457_18710727_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.219,
+    0.728,
+    0.358,
+    0.884
+   ],
+   "ocr_hint": "Grain.\nBest half bushel While U'heatc 1 50\ndo Red do 1 00 50\n\" do White Corn 1 00 50\n\" Colored field Com 1 00 50\n\" specimen I'op Corn 50 25\nspecimen Sugar Corn ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85034457_18710727_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.455,
+    0.245,
+    0.594,
+    0.375
+   ],
+   "ocr_hint": "Best acre of Corn $3\ndo Wheat 2\n\" do Barley 5 2\ndo Flax 5 2\n\" da Oats 5 2\n\" do Timothy Seed 5 2\n\" half acre Irish Potatoes 5 2\nGreat Threshing Machine\nTest.\nA P",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85034457_18710727_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.582,
+    0.444,
+    0.693,
+    0.536
+   ],
+   "ocr_hint": "COUNTRY PRODUCE.\nUKO. K. LOCKV. OOU.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85034457_18710727_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.185,
+    0.382,
+    0.456,
+    0.66
+   ],
+   "ocr_hint": "The arrivals of live stock at these\nyards for the week compare with two\nweeKs preceding as ioiiows :\nCattle 1,130 9-25 1,550\nSheep 350 E6'J 670\nHogs LAW 1,S8J 2",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn85034457_18710727_e1_s04",
+    "box": [
+     0.184,
+     0.006,
+     0.328,
+     0.31
+    ],
+    "ocr_hint": "Cincinnati Markets.\nALCOHOL We Quote OS per cent.\nover proof $1 8G.\nASHES We quote pots CGc;\npearls 89c, sal soda, 23c; soda\nash, 3J3c, and caustic soda,67c.\npe",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ }
+}
