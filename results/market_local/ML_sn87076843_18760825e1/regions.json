@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn87076843_18760825e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2725,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.948,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1876082501:0334"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3784,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.265,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1876082501:0335"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2969,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1876082501:0336"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3411,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.946,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1876082501:0337"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18760825_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.006,
+    0.501,
+    0.149,
+    0.601
+   ],
+   "ocr_hint": "PERRYSBURG MARKETS.\nCORRECTED WEEKLY BY GILBERT BEACH.\nCORRECTED WEEKLY BY GILBERT BEACH. PERRYSBURG, August 25, 1876.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn87076843_18760825_e1_s04",
+    "box": [
+     0.854,
+     0.434,
+     1,
+     0.568
+    ],
+    "ocr_hint": "THE MARKETS.\nNEW YORK, Aug. 22, 1876.\nFLOUR Extra Ohm f 4 SO it t 7S\nW1IKAT No. 1 Spring 114 it 1 17\n- No. 9T Milwaukee.. 'T ua !M\nCORN Western Mixed b& tt 6rl\n",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
