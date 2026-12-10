@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn95073194_18841224e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7680,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.935,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539240:1884122401:0631"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2348,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.938,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539240:1884122401:0632"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 0,
+   "ocr_real_words": 0.0,
+   "ocr_clean": 0.0,
+   "ocr_digits": 0.0,
+   "ocr_q": 0.0,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539240:1884122401:0633"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6344,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.943,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539240:1884122401:0634"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_18841224_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.063,
+    0.746,
+    0.188,
+    0.858
+   ],
+   "ocr_hint": "potatoes, S00 bushels of onions, 45\nbushels of white beans, 1,000 bushels\nof oats, 300 bushels of rye, GOO bushels\nof beets, 100 bushels of carrots, two\nbarrels",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_18841224_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.84,
+    0.173,
+    0.966,
+    0.341
+   ],
+   "ocr_hint": "Wheat 45\nCorn in ear Id\nCorn shelled IS\nOats new, 14\nRye 25\nFlour 2 50(33 50\nButter, 15 la\nEggs. 2225\nPotatoes, 23330\nHams,\nShoulders, 310\nSides, 10314\nFat Hogs",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

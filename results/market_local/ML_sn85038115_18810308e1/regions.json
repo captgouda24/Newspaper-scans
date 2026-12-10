@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038115_18810308e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8038,
+   "ocr_real_words": 0.847,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.825,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1881030801:0427"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8688,
+   "ocr_real_words": 0.797,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.778,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1881030801:0429"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7388,
+   "ocr_real_words": 0.779,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.749,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1881030801:0430"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6270,
+   "ocr_real_words": 0.742,
+   "ocr_clean": 0.929,
+   "ocr_digits": 0.071,
+   "ocr_q": 0.704,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1881030801:0431"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18810308_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.494,
+    0.052,
+    0.622,
+    0.279
+   ],
+   "ocr_hint": "-? March 4. Flour 5 00a6 25 ; Wheat\n991 00 ; Corn 38c: Oats 30c; Bye 96c;\nBarley 1 08.\nCincinnati.\n, March i Flour 4'90a5 00; . Wheat\n:05; Corn 43c: Oats 36c;-'",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038115_18810308_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.272,
+    0.114,
+    0.398,
+    0.288
+   ],
+   "ocr_hint": "Flour New Orleans prime 6c, Rsn Rsn-goon -\ngoon Rsn-goon 6c\nGrsin We quote prims red winter.\nshipping snd milling new wheat 1 00\nCorn is quoted in jobbing lot? ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

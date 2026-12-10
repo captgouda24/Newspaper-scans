@@ -1,0 +1,76 @@
+{
+ "issue": "ML_sn87076843_18840229e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282747:1884022901:0716"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282747:1884022901:0717"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282747:1884022901:0718"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282747:1884022901:0719"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18840229_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.025,
+    0.832,
+    0.156,
+    0.966
+   ],
+   "ocr_hint": "PERRYSBURG MARKET.\nO0B0TDr J.L. KINOSBUir.\nWheat MfltOO Bim ; V. \" \" o\nCore W1M lbs.. 6Pc,Flour1)bbloOO7 00\ndoabelled..45 E)60o!Oats '\nDressed Beef.. .7B8o Kjo ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18840229_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.516,
+    0.714,
+    0.64,
+    0.868
+   ],
+   "ocr_hint": "11008 , 7 15 to 7 00\nSHEEP 5 75 7i\nFLOUn-CountryXX,Whitc3 25 to S 75\nWHEAT-No.8 0 1 03\nOOIIN K) to M\nOATS-No. 1 XI to W THE MARKETS.\nNo. I white 1 UO to 110",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
