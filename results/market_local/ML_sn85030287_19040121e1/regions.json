@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85030287_19040121e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3308,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.931,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_eisenhower_ver01:data:sn85030287:00212473406:1904012101:0118"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7995,
+   "ocr_real_words": 0.947,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.955,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_eisenhower_ver01:data:sn85030287:00212473406:1904012101:0119"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6107,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.949,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_eisenhower_ver01:data:sn85030287:00212473406:1904012101:0120"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4734,
+   "ocr_real_words": 0.865,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.143,
+   "ocr_q": 0.865,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_eisenhower_ver01:data:sn85030287:00212473406:1904012101:0121"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85030287_19040121_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.719,
+    0.01,
+    0.926,
+    0.154
+   ],
+   "ocr_hint": "MARKETS CORRECTED DAILY. ALL DONE OUT.\nNATIVE TBBUS.. 3 ) 4 To\nHO' S Choice to heavy 4 5. tik 4 VI\nWH5AT .-Jo. J hr - 14 A :s;\nCORN Xo ' White 4i\nOATS No. J Whi",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85030287_19040121_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.721,
+    0.653,
+    0.847,
+    0.778
+   ],
+   "ocr_hint": "Markets, Schools, Railways and all other\nconditions ftidlte Western Canada an envi enviable -\nWrite to Superintendent Immigration, Ottawa, Can\nada, for a descri",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "claude error (success): You've hit your 5-hour limit \u00b7 resets 5:10am (America/New_York) \u00b7 out of usage credits",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
