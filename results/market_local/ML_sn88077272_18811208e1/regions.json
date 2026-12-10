@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn88077272_18811208e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11278,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1881120801:0428"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7501,
+   "ocr_real_words": 0.845,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.826,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1881120801:0429"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8598,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.924,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1881120801:0430"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 7,
+   "ocr_words": 10793,
+   "ocr_real_words": 0.863,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.847,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1881120801:0431"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18811208_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.854,
+    0.766,
+    0.956,
+    0.888
+   ],
+   "ocr_hint": "PRODUCE :\nW.W.JEFFERSON\n1 ':'rii' '\"?r?A Ft\n' -T-fa tilt\n'':''. WHOLESALE",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18811208_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.504,
+    0.668,
+    0.743,
+    0.965
+   ],
+   "ocr_hint": "Stone coal 80 ; Buckwheat .... . ...53\nTJnslacked lime. Coarse salt ...60\nCorn in the ear. Barley ...48\nWheat Corn mesX. ........ ...48\nIrish potatoes... ....60",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn88077272_18811208_e1_s04",
+    "box": [
+     0.61,
+     0.549,
+     0.743,
+     0.676
+    ],
+    "ocr_hint": "THE MARKETS.\nCINCINNATI. COTTO-f Middling:. HMc\nE-,n..m -- AA- IK. f . 11 4Av9 A\n.-uvv-. I\"uv;, ,1 WVIJJH IV, ...... i. J , -w \"\nsuperfine, $S 15Q5 o. Bya flour",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ }
+}
