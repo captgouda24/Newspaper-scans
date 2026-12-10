@@ -1,0 +1,75 @@
+{
+ "issue": "ML_sn84029696_19000512e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029696:00212473157:1900051201:0278"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029696:00212473157:1900051201:0279"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029696:00212473157:1900051201:0280"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029696:00212473157:1900051201:0281"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84029696_19000512_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.427,
+    0.082,
+    0.674,
+    0.306
+   ],
+   "ocr_hint": "WHEAT No. J Tea. 72\nCORN No. 2- & 38X\nOATS No. 2 9 33\nBEEVES 3 75 9 & 65\nSTOCKERS it FEEDERS-... 3 75 & 5 00\nSOTJTHE&N STEERS 3 45 & 4 80 Wheat: Ju!y t'H 66 H\nC",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00656,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
