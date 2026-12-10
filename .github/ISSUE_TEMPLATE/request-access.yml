@@ -1,0 +1,41 @@
+name: Join the project (request write access)
+description: Give your GitHub username so the owner can add you as a collaborator. No need to message anyone.
+title: "Access request: "
+labels: ["access-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping! Collaborators read newspaper pages with their own Claude or Codex usage
+        (see [COLLABORATE.md](https://github.com/captgouda24/Newspaper-scans/blob/main/COLLABORATE.md)).
+        Claiming and pushing work needs write access to this repository. Fill this in and the owner will send you
+        an invitation; accept it at https://github.com/captgouda24/Newspaper-scans/invitations (or by email).
+        **This issue is public:** don't put an email address, phone number or anything private here.
+  - type: input
+    id: username
+    attributes:
+      label: GitHub username
+      description: The account that will push work (the one logged in on the machine that runs the readers).
+      placeholder: octocat
+    validations:
+      required: true
+  - type: input
+    id: who
+    attributes:
+      label: Name to use with --who
+      description: How your work is credited on the dashboard (a first name or handle is fine).
+    validations:
+      required: true
+  - type: checkboxes
+    id: readers
+    attributes:
+      label: What will you run?
+      options:
+        - label: Claude (Claude Code on my own computer or in the cloud)
+        - label: Codex (CLI or Codex Cloud)
+        - label: A GPU for the Dun Reference Books small-model readers
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else (optional)
+      description: E.g. how you heard about the project, or how much weekly usage you can give.

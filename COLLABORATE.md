@@ -35,7 +35,7 @@ you're away" below.
 This guide is for collaborators who give some of their weekly Claude usage to the project. Each person runs tasks in **their own** Claude Code session, on their own account. A shared queue makes sure two people never work on the same task.
 
 ## One-time setup (for the human)
-1. The repository is public, so anyone can read it. To claim and push work you need write access: send the project owner your GitHub username and ask to be added as a collaborator, then accept the invitation to `captgouda24/Newspaper-scans` (by email, or at github.com/captgouda24/Newspaper-scans/invitations).
+1. The repository is public, so anyone can read it. To claim and push work you need write access: fill in the [access request form](https://github.com/captgouda24/Newspaper-scans/issues/new?template=request-access.yml) (your GitHub username; no need to message the owner) and the owner will add you as a collaborator, then accept the invitation to `captgouda24/Newspaper-scans` (by email, or at github.com/captgouda24/Newspaper-scans/invitations).
 2. In Claude, connect GitHub (claude.ai Settings → Connectors) so your cloud sessions can push to the repo.
 3. Your computer or cloud environment needs network access to `www.loc.gov`, `tile.loc.gov`, `chroniclingamerica.loc.gov`, `huggingface.co`, `us.aws.cdn.hf.co` and `github.com`. If the doctor reports one blocked, add those hosts to your environment's allowed hosts (cloud) or try another network (some VPNs and office networks get a bot-check page from loc.gov).
 4. Run `python3 scripts/doctor.py --who "Your Name"` until it prints `READY`. Use the same `--who` every time; it is how your work is counted on the dashboard.
