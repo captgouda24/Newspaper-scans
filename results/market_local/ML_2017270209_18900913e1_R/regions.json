@@ -1,0 +1,111 @@
+{
+ "issue": "ML_2017270209_18900913e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8066,
+   "ocr_real_words": 0.952,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.968,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_jackinthepulpit_ver01:data:2017270209:00279527756:1890091301:0263"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7007,
+   "ocr_real_words": 0.956,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.973,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_jackinthepulpit_ver01:data:2017270209:00279527756:1890091301:0264"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6625,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.953,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_jackinthepulpit_ver01:data:2017270209:00279527756:1890091301:0266"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4634,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_jackinthepulpit_ver01:data:2017270209:00279527756:1890091301:0267"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "2017270209_18900913_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.03,
+    0.657,
+    0.172,
+    0.816
+   ],
+   "ocr_hint": "The quotations and questions offer\nconsiderable food for reflection. First,\nthere is no independent, nor no farmer\nor laborer, who impeaches the efforts\nor reco",
+   "distant_hint": false
+  },
+  {
+   "page_id": "2017270209_18900913_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.699,
+    0.03,
+    0.874,
+    0.224
+   ],
+   "ocr_hint": "LIVE STOCK\nCon\nCattle, Hogs, Sheep\nand Horses.\nCASH ADVANCES ON CONSIGN CONSIGNMENTS. -\nMENTS. CONSIGNMENTS. ROOM 34, Exchange Building, Un Union -\nion Union St",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00654,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
