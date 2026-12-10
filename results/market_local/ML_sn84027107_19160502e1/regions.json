@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn84027107_19160502e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3434,
+   "ocr_real_words": 0.783,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.792,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "de",
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_isbell_ver01:data:sn84027107:0041566865A:1916050201:0751"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3641,
+   "ocr_real_words": 0.829,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.825,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "de",
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_isbell_ver01:data:sn84027107:0041566865A:1916050201:0752"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4038,
+   "ocr_real_words": 0.767,
+   "ocr_clean": 0.897,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.724,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "de",
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_isbell_ver01:data:sn84027107:0041566865A:1916050201:0753"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3733,
+   "ocr_real_words": 0.82,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.822,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "de",
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_isbell_ver01:data:sn84027107:0041566865A:1916050201:0754"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2456,
+   "ocr_real_words": 0.724,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.716,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "de",
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_isbell_ver01:data:sn84027107:0041566865A:1916050201:0755"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2794,
+   "ocr_real_words": 0.701,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.693,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "de",
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_isbell_ver01:data:sn84027107:0041566865A:1916050201:0756"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "source": "bulk OCR",
+ "keyword_screen": {
+  "skipped": "foreign-language paper",
+  "ocr_regions": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": true
+ }
+}

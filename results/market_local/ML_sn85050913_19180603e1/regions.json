@@ -1,0 +1,169 @@
+{
+ "issue": "ML_sn85050913_19180603e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2307,
+   "ocr_real_words": 0.962,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.96,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_imogene_ver01:data:sn85050913:00295875641:1918060301:0641"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4848,
+   "ocr_real_words": 0.961,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.97,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_imogene_ver01:data:sn85050913:00295875641:1918060301:0642"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 4423,
+   "ocr_real_words": 0.957,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.964,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_imogene_ver01:data:sn85050913:00295875641:1918060301:0643"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4221,
+   "ocr_real_words": 0.962,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.973,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_imogene_ver01:data:sn85050913:00295875641:1918060301:0644"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3522,
+   "ocr_real_words": 0.942,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.934,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_imogene_ver01:data:sn85050913:00295875641:1918060301:0645"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4760,
+   "ocr_real_words": 0.951,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.96,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_imogene_ver01:data:sn85050913:00295875641:1918060301:0646"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85050913_19180603_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.69,
+    0.484,
+    0.832,
+    0.61
+   ],
+   "ocr_hint": "grain markets and tho marvelous ag aggregate -\ngregate aggregate crop promise.\nEggs 25\nOats 65\nCorn 75 to $1.25",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85050913_19180603_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.696,
+    0.33,
+    0.926,
+    0.462
+   ],
+   "ocr_hint": "Daily Markets. Water in Waves.\nJural shea oy Js. ff. Wagner Co.\nH. M. Sharpe, Manager.\nAFTERNOON GRAIN LETTER.\nChicago, June 3.\u2014The forecast of",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85050913_19180603_e1_s03",
+    "box": [
+     0.69,
+     0.632,
+     0.832,
+     0.839
+    ],
+    "ocr_hint": "Wheat 5 corn 173 oats 72.\nEstimated, Wheat 6 corn 338 oats\nCHICAGO LIVESTOCK MARKET.\nHogs 18,000.\nMarket mostly 20 to 25 higher.\nHeavy $16.40 to $16.60.\nLight $",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

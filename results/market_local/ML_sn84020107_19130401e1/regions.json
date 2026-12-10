@@ -1,0 +1,169 @@
+{
+ "issue": "ML_sn84020107_19130401e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3043,
+   "ocr_real_words": 0.939,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.941,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:0051701476A:1913040101:0324"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3328,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:0051701476A:1913040101:0325"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 4174,
+   "ocr_real_words": 0.952,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.96,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:0051701476A:1913040101:0326"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2832,
+   "ocr_real_words": 0.949,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.956,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:0051701476A:1913040101:0327"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2976,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:0051701476A:1913040101:0328"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2188,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.927,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:0051701476A:1913040101:0329"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19130401_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.031,
+    0.466,
+    0.202,
+    0.641
+   ],
+   "ocr_hint": "Quotations on cattle: Good to\nchoice beef steers $8.30 to 8.75; fair\nto good beef steers $8.10 to 8.30;\ncommon to fair beef steers $7.50 to\n8.10; good to choice",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19130401_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.656,
+    0.229,
+    0.939,
+    0.412
+   ],
+   "ocr_hint": "PRICES\nDwarf Essex Rape.10c per lb.\nEnglish Blue Grass.12c per lb.\nOrchard Grass.16c per lb.\nBromus Grass ......... .16c per lb.\nEarly Red Ohio Potatoes Minneso",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84020107_19130401_e1_s03",
+    "box": [
+     0.025,
+     0.526,
+     0.357,
+     0.982
+    ],
+    "ocr_hint": "The bulk of the hogs sold at $8.75 to\n8.80, with a top at $8.90.\nChicago, 111., March 31.\u2014Cattle\u2014\n, Keceipts 20,000; market was steady;\nbeeves $7.00 to 9.10; Te",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
