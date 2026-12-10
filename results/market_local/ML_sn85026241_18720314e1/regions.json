@@ -1,0 +1,123 @@
+{
+ "issue": "ML_sn85026241_18720314e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9549,
+   "ocr_real_words": 0.843,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.827,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775423:1872031401:0178"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9632,
+   "ocr_real_words": 0.736,
+   "ocr_clean": 0.925,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.696,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775423:1872031401:0179"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7376,
+   "ocr_real_words": 0.737,
+   "ocr_clean": 0.93,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.7,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775423:1872031401:0180"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8291,
+   "ocr_real_words": 0.725,
+   "ocr_clean": 0.917,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.679,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775423:1872031401:0181"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026241_18720314_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.263,
+    0.74,
+    0.384,
+    0.833
+   ],
+   "ocr_hint": "Highest prices paid in exchange.\nCall at the Old Stand West of the Bank,\n8t,ClalrsviUe,Ohlo. .\nJanas-Tl",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026241_18720314_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.476,
+    0.265,
+    0.722,
+    0.544
+   ],
+   "ocr_hint": "Pittsburgh Produce Market.\nFrom the Pittsburgh papers of Monday.\nAPPLES. Prime 60; (oodoebbL ,\nf\n!PlX)Ga-Eed winter. 7 6CKIT TS'. whlKu 775 MABOARET A. TRACY, w",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00719,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
