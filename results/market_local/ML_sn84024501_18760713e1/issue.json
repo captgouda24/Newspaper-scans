@@ -1,0 +1,80 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84024501_18760713e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.17,
+    0.17,
+    0.31,
+    0.24
+   ],
+   "distant": false,
+   "heading": "Decorah og Omegn.",
+   "market_place": "Decorah",
+   "date_text": "Den 12te Juli",
+   "source_text": null,
+   "note": "Short item in running Norwegian text",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Hvede",
+     "grade_text": "No. 1",
+     "price_text": "85 Cents",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Decorah",
+    "state": "IA",
+    "lat": 43.3032932,
+    "lon": -91.7883408,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.17,
+    0.17,
+    0.31,
+    0.22
+   ],
+   "distant": true,
+   "heading": "Decorah og Omegn.",
+   "market_place": "Milwaukee",
+   "date_text": "11te ds.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Milwaukee",
+    "state": "WI",
+    "lat": 43.0389025,
+    "lon": -87.9064736,
+    "miles": 196.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The paper is in Norwegian. The wheat prices come from one running-text item on page 4, which quotes Milwaukee ($1.09 for best No. 1) and Decorah. Store ads, including the lumber and clothing price ads on page 4, were skipped."
+}

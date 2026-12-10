@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn85038088_18771122e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9699,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.957,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028897:1877112201:0300"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6948,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028897:1877112201:0301"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8018,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028897:1877112201:0302"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9981,
+   "ocr_real_words": 0.85,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.838,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028897:1877112201:0303"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038088_18771122_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.135,
+    0.418,
+    0.371,
+    0.518
+   ],
+   "ocr_hint": "$102,250,000; grain and flour, $93,500,- Platte cases in printing offices were over\n000; meat, dead and alive, $50,000,000 ; turned.\nbutter, cheese, and eggs, a",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

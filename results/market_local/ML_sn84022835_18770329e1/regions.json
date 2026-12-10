@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn84022835_18770329e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6634,
+   "ocr_real_words": 0.808,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.778,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dunning_ver01:data:sn84022835:00237285001:1877032901:0503"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4258,
+   "ocr_real_words": 0.706,
+   "ocr_clean": 0.926,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.668,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dunning_ver01:data:sn84022835:00237285001:1877032901:0504"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4270,
+   "ocr_real_words": 0.704,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.674,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dunning_ver01:data:sn84022835:00237285001:1877032901:0505"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7260,
+   "ocr_real_words": 0.642,
+   "ocr_clean": 0.886,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.581,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dunning_ver01:data:sn84022835:00237285001:1877032901:0506"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84022835_18770329_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.493,
+    0.646,
+    0.622,
+    0.76
+   ],
+   "ocr_hint": "Barley \" \" 25\nEggs per dosea 05\nBatter per pound 15\nLard 10\nOnioas per bashel 75\nDried apples 10 tba for 1 00\nSalt Lake peeeboa 5f abs for 1 00",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84022835_18770329_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.31,
+    0.485,
+    0.442,
+    0.607
+   ],
+   "ocr_hint": "Wheat Red aa a 4v SIM\nvOlU 444t 4atar i'\nBarley.. ....... ,aaaaa m 90 M\nPorK....... M7\nLard........ i 10 75\nlOBST aaaaaaaaaaaaaaaaaaaaaaaKa\nheawaojl ') a\nlSraB4",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84022835_18770329_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.342,
+    0.364,
+    0.417,
+    0.451
+   ],
+   "ocr_hint": "THE MARKETS.\nBW TOBK.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

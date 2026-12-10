@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038088_18750730e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10100,
+   "ocr_real_words": 0.956,
+   "ocr_clean": 0.997,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.974,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1875073001:0385"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9659,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1875073001:0386"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7817,
+   "ocr_real_words": 0.868,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.864,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1875073001:0387"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5471,
+   "ocr_real_words": 0.789,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.768,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1875073001:0388"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038088_18750730_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.549,
+    0.686,
+    0.665,
+    0.882
+   ],
+   "ocr_hint": "CORRECTED WEEKLY BV HAMILTON A CO.\nButtebV per.......\nEogs\nPotatoes buah..\nunions ) bush 1\nLaud ii b ......\nHoos Rousd-\nHams 17\nshoulokss 12\nCORRECTED BT A8I1BB",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038088_18750730_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.255,
+    0.753,
+    0.374,
+    0.929
+   ],
+   "ocr_hint": "COUNTRY PRODUCE\n! taken in exchange, such as butter, eggs,\nrags, hard soap, corn, oats, potatoes, sc.\nSA TISFA CTION G UARANTEED.\nRemember 47 West Main street, ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

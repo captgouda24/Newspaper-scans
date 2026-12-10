@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn85026421_18770308e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3660,
+   "ocr_real_words": 0.332,
+   "ocr_clean": 0.877,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.297,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669203:1877030801:0818"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 2874,
+   "ocr_real_words": 0.395,
+   "ocr_clean": 0.894,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.36,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669203:1877030801:0819"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6681,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.95,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669203:1877030801:0820"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 0,
+   "ocr_real_words": 0.0,
+   "ocr_clean": 0.0,
+   "ocr_digits": 0.0,
+   "ocr_q": 0.0,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669203:1877030801:0821"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18770308_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.281,
+    0.548,
+    0.467,
+    0.76
+   ],
+   "ocr_hint": "Flour per bbl 6O0f(Vi fcUO\nWheat per bushel ' 1 10\nPotatoes \" 60c\nPork per lb 12\nApples Green per bush VOo J V\n\" Dried \" lb 10c\nBeans per bush 1 73 f7 a-slcn\non",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

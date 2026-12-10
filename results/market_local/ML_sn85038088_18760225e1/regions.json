@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038088_18760225e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9785,
+   "ocr_real_words": 0.944,
+   "ocr_clean": 0.997,
+   "ocr_digits": 0.004,
+   "ocr_q": 0.961,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1876022501:0507"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8652,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1876022501:0508"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6708,
+   "ocr_real_words": 0.813,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.782,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1876022501:0509"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7929,
+   "ocr_real_words": 0.834,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.086,
+   "ocr_q": 0.822,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1876022501:0510"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038088_18760225_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.566,
+    0.511,
+    0.681,
+    0.671
+   ],
+   "ocr_hint": "Wheat Tf bush old, 1 35\nCork f bosh .. 33 to 40\nRti V bush 60\nOats W bush 25 to\nTimothy 8ksd. ........... ......... 3 00\nFlax Satcn 1 2.1 PRODUCE.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038088_18760225_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.152,
+    0.379,
+    0.266,
+    0.545
+   ],
+   "ocr_hint": "Produce taken in\nAllen O. Binckley, whose death was\nannounced in the Press of last week,\nwas born in Somerset, Ohio, October 14,\n1823, and passed the early year",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

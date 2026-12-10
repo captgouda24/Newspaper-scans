@@ -1,0 +1,163 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84027107_19180816e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "reports": [
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.3,
+    0.79,
+    0.43,
+    0.95
+   ],
+   "distant": true,
+   "heading": "Die Märkte.",
+   "market_place": "Chicago",
+   "date_text": "15. Aug.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 152.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.3,
+    0.34,
+    0.43,
+    0.86
+   ],
+   "distant": false,
+   "heading": "Mangel an Gemüsen.",
+   "market_place": null,
+   "date_text": null,
+   "source_text": "Händler berichten",
+   "note": "Prices in running text of a news article",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Grüne Pfefferschoten",
+     "grade_text": null,
+     "price_text": "$1 bis $1.25",
+     "per_text": "pro Bushel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Kohl",
+     "grade_text": null,
+     "price_text": "$3",
+     "per_text": "pro 100 Pfund",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wassermelonen",
+     "grade_text": null,
+     "price_text": "$2.25",
+     "per_text": "pro 100 Pfund",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Weintrauben",
+     "grade_text": null,
+     "price_text": "12 bis 17 Cents",
+     "per_text": "pro Pfund",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Süßkorn",
+     "grade_text": null,
+     "price_text": "17 bis 40 Cents",
+     "per_text": "pro Dutzend",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Gurken",
+     "grade_text": null,
+     "price_text": "$1",
+     "per_text": "pro Bushel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Zuckermelonen",
+     "grade_text": null,
+     "price_text": "$1 bis $2",
+     "per_text": "pro 100 Pfund",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Tomaten",
+     "grade_text": "nur für Catsup",
+     "price_text": "75 Cents",
+     "per_text": "pro Bushel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "von den Kommissionshändlern bezahlt",
+     "commodity_text": "Tomaten",
+     "grade_text": "bessere, von auswärts",
+     "price_text": "$1.35",
+     "per_text": "pro Bushel",
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Pfirsiche",
+     "grade_text": "Californier Frucht",
+     "price_text": "bis zu $5.25",
+     "per_text": "per Bushel",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Davenport",
+    "state": "IA",
+    "lat": 41.523527,
+    "lon": -90.577036,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The vegetable article also quotes last year's prices for comparison; these were not entered as rows. The Chicago report on page 4 is a wire report, noted only."
+}

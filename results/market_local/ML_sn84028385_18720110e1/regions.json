@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn84028385_18720110e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11685,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286856:1872011001:0107"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10718,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.068,
+   "ocr_q": 0.895,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286856:1872011001:0108"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9763,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.874,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286856:1872011001:0109"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6763,
+   "ocr_real_words": 0.757,
+   "ocr_clean": 0.929,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.718,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286856:1872011001:0110"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028385_18720110_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.442,
+    0.212,
+    0.557,
+    0.363
+   ],
+   "ocr_hint": "4,000,000 pounds. The prices paid were\nfor double extra Ohio, 65 to 67 cents per\npound ; for extra and double extra New\nYork and Pennsylvania, 60 to Go cents,\ne",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028385_18720110_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.749,
+    0.0,
+    0.864,
+    0.136
+   ],
+   "ocr_hint": "Retail Price Current Corrected Weekly\nWheat, White $1,1031.60\nuu Amoer 1,\ndo No. 1 Red 1A\ndo o. t do .... 1,10\nKye, o. I.\nuo x.\nCorn, shelled. No. 1\ndo do du2 H",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028385_18720110_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.145,
+    0.187,
+    0.262,
+    0.384
+   ],
+   "ocr_hint": "COUNTRY PRODUCE.\nAT TI1K WARHEX JjJIY GOODS STOKE'.\nNov. 8. IS71.\nDunlap's Headquarters\nI-'OH C fi. MALTIIVH\nOLD AXr RELIABLE\nM & H Oysters.\nERE8H Oysters itcei",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

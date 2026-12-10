@@ -1,0 +1,148 @@
+{
+ "issue": "ML_sn92056106_18761122e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 12832,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:00279528761:1876112201:0106"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 14080,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:00279528761:1876112201:0107"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 10531,
+   "ocr_real_words": 0.791,
+   "ocr_clean": 0.899,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.726,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:00279528761:1876112201:0108"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8477,
+   "ocr_real_words": 0.768,
+   "ocr_clean": 0.89,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.698,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:00279528761:1876112201:0109"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn92056106_18761122_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.692,
+    0.457,
+    0.987,
+    0.572
+   ],
+   "ocr_hint": "bushels of corn, in 1S?.\", 1'2.2'\"-'.\"W I his majority' can he iargcly increased Bussian lloscese. Mo-cow and Brest,\nbushels: wheat, in 1S70, lii.Iill.Nk! upon ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn92056106_18761122_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.574,
+    0.865,
+    0.682,
+    0.949
+   ],
+   "ocr_hint": "moment, and only corrected by the",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn92056106_18761122_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.403,
+    0.296,
+    0.598,
+    0.391
+   ],
+   "ocr_hint": "Tlie quotations given below arc\nsuch as were prevalent in this eitv E. W. Rjck.\nyesterday, and may be relied on \u2014Oskaloosa llarabl.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn92056106_18761122_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.405,
+    0.499,
+    0.59,
+    0.761
+   ],
+   "ocr_hint": "Live Stock Market.\ndo. 4,1.do. :!, 1 10' (if V and No. 4,1. 4,1.do. -\n\u2022lower at 42l4\u00ae3, nub. and\nWheat\u2014steady at $1 10^ cash, 1. 1.11 - South Carolina's Vote.\no",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn92056106_18761122_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.412,
+    0,
+    0.511,
+    0.081
+   ],
+   "ocr_hint": "OTTUMWA MARKETS\nmni'lvci for all \"vN of grain",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

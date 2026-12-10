@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85026034_18740313e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11936,
+   "ocr_real_words": 0.788,
+   "ocr_clean": 0.932,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.75,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774984:1874031301:0309"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10162,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.867,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774984:1874031301:0310"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8232,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.854,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774984:1874031301:0311"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 10805,
+   "ocr_real_words": 0.844,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.81,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774984:1874031301:0312"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026034_18740313_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.644,
+    0.073,
+    0.758,
+    0.215
+   ],
+   "ocr_hint": "Live Stock Markets.\nEvttxuk March 10. Beef Cattle. Re Receipts -\nsupply for the week thus far 3,so head.\nI here was not siiuu ii-ut trade to establish\nprices..\n",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026034_18740313_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.057,
+    0.817,
+    0.172,
+    0.919
+   ],
+   "ocr_hint": "worth f00 per acre to be: Corn 80 bushels\nper acre, We.; 40 bushels per- aero, 31e. to\nSite; SO bushels per acre, 87c. to40. Wheat,\naverage oust, f 1 per bushel",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026034_18740313_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.592,
+    0.141,
+    0.661,
+    0.225
+   ],
+   "ocr_hint": "OF PRODUCE.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
