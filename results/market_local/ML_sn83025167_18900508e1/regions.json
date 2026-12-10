@@ -1,0 +1,125 @@
+{
+ "issue": "ML_sn83025167_18900508e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8549,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.924,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528426:1890050801:0293"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7121,
+   "ocr_real_words": 0.866,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.842,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528426:1890050801:0294"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5389,
+   "ocr_real_words": 0.837,
+   "ocr_clean": 0.929,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.794,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528426:1890050801:0295"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8545,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.007,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528426:1890050801:0296"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83025167_18900508_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.058,
+    0.427,
+    0.185,
+    0.637
+   ],
+   "ocr_hint": "Wheat, No. 2, 80c. Wheat N0.8,70.\nBarley, 30 to 00\nOats, 18c to l&c.\nGorn, 20 to\nHay. tame ?\".00 WIM 98\nTime tny seed, fl.00\nFlax 81.25\nClover, $2 T0 to $2.75\nH",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83025167_18900508_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.064,
+    0.769,
+    0.189,
+    0.919
+   ],
+   "ocr_hint": "Highest Prices Paid for Fine Table\nButter and Freshly laid Eggs.\nCome and examine our stock, learn\nour prices and try our goods.\nMEN WANTED ON SALARY\nTo ivll.ib",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00649,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   7
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
