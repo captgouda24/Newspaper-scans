@@ -1,0 +1,107 @@
+{
+ "issue": "ML_sn85026241_18721128e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8804,
+   "ocr_real_words": 0.846,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.826,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775423:1872112801:0330"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7141,
+   "ocr_real_words": 0.844,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.829,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775423:1872112801:0331"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8860,
+   "ocr_real_words": 0.801,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.777,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775423:1872112801:0332"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7666,
+   "ocr_real_words": 0.698,
+   "ocr_clean": 0.892,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.636,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775423:1872112801:0333"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026241_18721128_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.483,
+    0.135,
+    0.617,
+    0.394
+   ],
+   "ocr_hint": "PBIED FRUIT. Peaches7i8c; Apples 9ef ft.\nrnH Viwh 9na-24e Sk Hnr\nFLOUR Red winter. tS 258 75 bbl: Vhite\nNew W heat.$1.7; OaU lie; Corn. S69; Rye, .75;\nBartev.7.",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0036,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

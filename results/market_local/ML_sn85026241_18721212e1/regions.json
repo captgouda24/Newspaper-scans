@@ -1,0 +1,107 @@
+{
+ "issue": "ML_sn85026241_18721212e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8264,
+   "ocr_real_words": 0.772,
+   "ocr_clean": 0.913,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.72,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775423:1872121201:0338"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7596,
+   "ocr_real_words": 0.812,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.785,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775423:1872121201:0339"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9054,
+   "ocr_real_words": 0.743,
+   "ocr_clean": 0.922,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.7,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775423:1872121201:0340"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7535,
+   "ocr_real_words": 0.675,
+   "ocr_clean": 0.869,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.599,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775423:1872121201:0341"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026241_18721212_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.383,
+    0.464,
+    0.519,
+    0.63
+   ],
+   "ocr_hint": "St. Clairsville Retail Market.\nWhite wheat floor V bbl t9 CG&LO 00.\nWueat p-r trash. SI 60 .\nCorn ft bnsh.50 r -\nOats $ bushel ! 46 \"\nHay Ion ao 0025 00.- . -\nP",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00362,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
