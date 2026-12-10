@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn85033637_18780129e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2887,
+   "ocr_real_words": 0.299,
+   "ocr_clean": 0.852,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.26,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85033637:00415669197:1878012901:0124"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3033,
+   "ocr_real_words": 0.945,
+   "ocr_clean": 0.997,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.962,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85033637:00415669197:1878012901:0125"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3172,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.91,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85033637:00415669197:1878012901:0126"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3365,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.813,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85033637:00415669197:1878012901:0127"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85033637_18780129_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.656,
+    0.583,
+    0.762,
+    0.751
+   ],
+   "ocr_hint": "MARKETS.\nIllLE.SDAI.r. JI AIIKbITS.\n(\"orreceed f trry Afot'hiy AfltrtuKn.)\nTKieES PAID 05 THE STREET.\nw nite 1 11 v 1 15\nAmiier i in in\nM White No. IW (4 1 10\ni",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85033637_18780129_e1_s03",
+    "box": [
+     0.652,
+     0.894,
+     0.768,
+     0.991
+    ],
+    "ocr_hint": "New York Grain Market Wheat Re I 1 124\nSpring 1 Z Corn, new 44 vt 47e; old .VH\niVtrolt-Wheal, wblte l 21; atnUr 1 W.\nCorn, new 41c; old 47'. Oat 2.'. Rye M.",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
