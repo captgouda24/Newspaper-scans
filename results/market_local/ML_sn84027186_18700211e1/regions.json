@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn84027186_18700211e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9217,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.886,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:0027952889A:1870021101:0064"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8311,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.867,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:0027952889A:1870021101:0065"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8370,
+   "ocr_real_words": 0.805,
+   "ocr_clean": 0.926,
+   "ocr_digits": 0.082,
+   "ocr_q": 0.761,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:0027952889A:1870021101:0066"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4697,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.839,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:0027952889A:1870021101:0067"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027186_18700211_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.337,
+    0.591,
+    0.578,
+    0.801
+   ],
+   "ocr_hint": "nt hq aft 89 S south of & S It 11 300 Wheat,\nHenry Cornieh to Edward \\V Cornich, Corn, 40@f.je, \\Vooa, $6 00@7 00\npt nil sc 17 88 8 300 Oats, 30@:!\"'i:-l'loiur,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

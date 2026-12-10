@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038115_18710808e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7635,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027431:1871080801:0067"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8195,
+   "ocr_real_words": 0.943,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.949,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027431:1871080801:0068"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 7763,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.092,
+   "ocr_q": 0.869,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027431:1871080801:0069"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6642,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027431:1871080801:0070"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18710808_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.492,
+    0.281,
+    0.731,
+    0.473
+   ],
+   "ocr_hint": "corn brooms (half dozen) 50c\nfly brush, pea fowl feathers 50c\ncorn and potato basket 50c\nbest and most flour made from ino lbs of\nwheat 4 seed corn, one pedlc, ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18710808_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.494,
+    0.079,
+    0.612,
+    0.185
+   ],
+   "ocr_hint": "corn cnltivator 2\nwheat drill 3\nreaping machine 5\nhorse hay elevator 3\nmowing machine 5\ncorn shelter 3",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

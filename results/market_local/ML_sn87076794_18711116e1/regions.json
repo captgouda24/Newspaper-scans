@@ -1,0 +1,148 @@
+{
+ "issue": "ML_sn87076794_18711116e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13786,
+   "ocr_real_words": 0.849,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.84,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775125:1871111601:0288"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 11644,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.85,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775125:1871111601:0290"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 10133,
+   "ocr_real_words": 0.868,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.865,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775125:1871111601:0291"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7559,
+   "ocr_real_words": 0.802,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.776,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775125:1871111601:0292"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18711116_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.571,
+    0.61,
+    0.774,
+    0.91
+   ],
+   "ocr_hint": "FOREIGN MARKETS.\nI ui\nCrwrssATi Butter is-a\"i i t, 11.1-\nEkim -m. J-'eatbera tvvats. Annir. i.i.i\n2uu.it.1iju, Iiried ot7. irraln -Wheat : Red\" I Jan.\n. wai-, v",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn87076794_18711116_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.116,
+    0.231,
+    0.225,
+    0.337
+   ],
+   "ocr_hint": "$3 00, wheat 99 bushels,corn 45 bushels,\npotatoes, 50 bushels, 165- heads cab\nbage, 17 bushels turnips, 13 squashes,\n20 quarts sweet corn, 4 barrels corn\nmeal, ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18711116_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.12,
+    0.061,
+    0.23,
+    0.162
+   ],
+   "ocr_hint": "'M'. btfls. flour 241 ill\n4J1 . bills, corn 'raea.1 1J7 .'\n1 bbi. midlines 4 1 1\nVj . batter\niy!l. apple butter 27\n1 k-sr lard 6\nVH l'oi. Halt pork 18 O",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18711116_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.396,
+    0.544,
+    0.51,
+    0.696
+   ],
+   "ocr_hint": "Markets. Wheat, 1 25; Corn, 3545;\nOats, 30; Clover Seed, 6 00; Butter, 16;\nEggs, 20; Lard, 6.\nKANSAS.\nMELMORE NEWS.\nSome improvements iu buildings\nare being mad",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18711116_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.583,
+    0.454,
+    0.693,
+    0.609
+   ],
+   "ocr_hint": "Produce, Apples, Potatoes, Butter,\nEggs, Lard Ac.\nThe finest brands of Smoking and\nChewing Tobacco are kept by Shin Shin-nesa. -\nnesa. Shin-nesa. Removed. Bowma",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

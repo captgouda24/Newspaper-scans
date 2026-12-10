@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn84028490_18710511e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11779,
+   "ocr_real_words": 0.844,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.833,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_jaques_ver01:data:sn84028490:00280775010:1871051101:0075"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12976,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_jaques_ver01:data:sn84028490:00280775010:1871051101:0076"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 10239,
+   "ocr_real_words": 0.839,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.827,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_jaques_ver01:data:sn84028490:00280775010:1871051101:0077"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10093,
+   "ocr_real_words": 0.752,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.724,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_jaques_ver01:data:sn84028490:00280775010:1871051101:0078"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028490_18710511_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.136,
+    0.793,
+    0.266,
+    0.926
+   ],
+   "ocr_hint": "Country Produce.\nnibus Omnibus and\nCITE tT A CAI.I..\napr27 11 ' WALTER,- BECUEK A CO.\nI . , oxiCE Is hereby given that petitions\n.. nrcsented to tho comissioner",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028490_18710511_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.142,
+    0.16,
+    0.261,
+    0.322
+   ],
+   "ocr_hint": "Street Market.\nRed Wheat $1 40 to $1 43. White\n$1 45 to $1 48. Bye SO to 90. Barley\nbo to 7oc. Uats 13 to 48. Uorn in ears\n60 to 65c Corn shelled 55 to 58.\nHay ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

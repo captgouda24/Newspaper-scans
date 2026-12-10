@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn84028385_18711108e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12232,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.885,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286856:1871110801:0070"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9778,
+   "ocr_real_words": 0.828,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.812,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286856:1871110801:0071"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 10335,
+   "ocr_real_words": 0.823,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.801,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286856:1871110801:0072"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7629,
+   "ocr_real_words": 0.777,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.086,
+   "ocr_q": 0.745,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286856:1871110801:0073"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028385_18711108_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.451,
+    0.867,
+    0.568,
+    1
+   ],
+   "ocr_hint": "COUNTBY PRODUCE.\nTEE WARS? DMT GOODS STQSXi\nPEC-BflflTBEBACO.\nNov. 8. U7U\nPi\nPrinting plain, tn colors, or bronse,\nComDaclon. eric tl. Just I\n. . . , n. ,) rt. ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028385_18711108_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.651,
+    0.597,
+    0.965,
+    0.735
+   ],
+   "ocr_hint": "yesterday's prices, but the feeling was shsdeof this paint In any quantity. Wbav soldi large quantities of the Clevelas.\nstronger, in sympathy with fhe npper Ch",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028385_18711108_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.666,
+    0,
+    0.879,
+    0.151
+   ],
+   "ocr_hint": "THE MARKET BEPOBT.\nOmcgWaFTTiut nxsaavn Cirao!i cia.1\nBEAN8 2, DO per bnshei.\nFLOUR HUM to 88.00\nhay iinasiz\nOATH 10c\nCORN (oM) Ear85e; shelled 65o\nDRiELt APPLE",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

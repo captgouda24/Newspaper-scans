@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn85038229_18730124e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3782,
+   "ocr_real_words": 0.763,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.07,
+   "ocr_q": 0.743,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775800:1873012401:0442"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3094,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.933,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775800:1873012401:0443"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 5339,
+   "ocr_real_words": 0.957,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.006,
+   "ocr_q": 0.968,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775800:1873012401:0444"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2149,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775800:1873012401:0445"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038229_18730124_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.253,
+    0.607,
+    0.365,
+    0.75
+   ],
+   "ocr_hint": "rings which control local markets.\nshall hail it as an advance in the\nit if they would, and in some lo localities -\ncalities localities do, and thereby improve\n",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038229_18730124_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.534,
+    0.334,
+    0.669,
+    0.547
+   ],
+   "ocr_hint": "WHEAT $1 .6al.7 iX\nCORN 3337 He\nOATS 32s33c\n8AXT $2.052.JO\nCLOVER SED-$5.12X\nDRESSED HOGS $4.805.00\nCLEVELAND MARKETS.\nWheat $1 70al 75.\nCorn 13a45c\nOats 35a37c",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038229_18730124_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.552,
+    0.128,
+    0.675,
+    0.274
+   ],
+   "ocr_hint": "PRODUCE.\nCheese, 13e Potatoes 50r\nSutter 18a20c Onionsperbush 76\nBrora ,.25t I QreenApples $1.25\nLard, by the keg ...6c 1 LEiedApplesperlb....6e\n\" at retail....",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038229_18730124_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.134,
+    0.762,
+    0.251,
+    0.873
+   ],
+   "ocr_hint": "PRODUCE.\nGROCERY\nand",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

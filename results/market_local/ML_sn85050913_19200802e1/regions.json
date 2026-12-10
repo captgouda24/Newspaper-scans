@@ -1,0 +1,156 @@
+{
+ "issue": "ML_sn85050913_19200802e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3020,
+   "ocr_real_words": 0.931,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.931,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_imogene_ver01:data:sn85050913:00295875653:1920080201:0380"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2919,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_imogene_ver01:data:sn85050913:00295875653:1920080201:0381"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1808,
+   "ocr_real_words": 0.953,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.955,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_imogene_ver01:data:sn85050913:00295875653:1920080201:0382"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4881,
+   "ocr_real_words": 0.957,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.966,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_imogene_ver01:data:sn85050913:00295875653:1920080201:0383"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3168,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.904,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_imogene_ver01:data:sn85050913:00295875653:1920080201:0384"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3156,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_imogene_ver01:data:sn85050913:00295875653:1920080201:0385"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85050913_19200802_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.807,
+    0.856,
+    0.943,
+    0.971
+   ],
+   "ocr_hint": "Good markets, good roads, good soil.\nIf you are interested, write for par particulars. -\nticulars. particulars. N. W. Randall, Kelley\nBuilding, Eau Claire, Wis.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85050913_19200802_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.433,
+    0.517,
+    0.668,
+    0.67
+   ],
+   "ocr_hint": "LIVE STOCK RECEIPTS.\nIlogs ,'57.000. Over 1.000. Top $10.15.\nCattle 10,000.\nSheep 21,004!.\nShelled Corn *1.20\nEar corn 1.15\nBarley 1.00 Satisfactory\nEggs ,s\nBut",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85050913_19200802_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.433,
+    0.261,
+    0.668,
+    0.44
+   ],
+   "ocr_hint": "DAILY MARKETS\nFurnished by (lie E. W. Wagner com company, -\npany, company, Fort Dodge. II. M. Sharpe,\nmanager. I'hone 5700, Webster City\nexchange.\nTlie egg mark",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

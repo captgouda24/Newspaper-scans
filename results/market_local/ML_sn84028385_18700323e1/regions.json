@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn84028385_18700323e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12136,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286868:1870032301:0523"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11940,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286868:1870032301:0524"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9517,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.857,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286868:1870032301:0525"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7196,
+   "ocr_real_words": 0.814,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.779,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286868:1870032301:0526"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028385_18700323_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.629,
+    0.021,
+    0.738,
+    0.18
+   ],
+   "ocr_hint": "WHOLESALE MARKET.\nOmcx Wwri: Kksehvc cbsowtcxx.1\nBEANS White tX& to 8,00 par basheL\nKLol'R 8,0t) to 17.00\nhay siaafis.\nOATS 40948c.\nCORX-90C\nDRIED APPLES 9c\nBUT",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028385_18700323_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.634,
+    0.608,
+    0.751,
+    0.779
+   ],
+   "ocr_hint": "Highest Market Prices Paid !\nThe larest and best selected stock of\nDry Goods ailil Groceries\nAlways on hand and price, as low as\nAny Store in the County.\ni\nFarm",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
