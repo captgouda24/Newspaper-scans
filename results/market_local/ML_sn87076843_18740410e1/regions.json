@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn87076843_18740410e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 6002,
+   "ocr_real_words": 0.957,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.004,
+   "ocr_q": 0.971,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1874041001:0867"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4020,
+   "ocr_real_words": 0.945,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.955,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1874041001:0868"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4273,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.863,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1874041001:0869"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9330,
+   "ocr_real_words": 0.868,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.855,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1874041001:0870"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18740410_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.579,
+    0.761,
+    0.713,
+    0.912
+   ],
+   "ocr_hint": "Potatoes.. .-1 20\"$ I 30 Beans, Navy tl SO\nDried Apples.. Il),all2.' Itenns, Comiuoii. t SI)\nHoller- 23i.)Ue Lard - -8(tl0e\nKggs .... 12c Featlicis 7.'i,l--)0c ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn87076843_18740410_e1_s01",
+    "box": [
+     0.257,
+     0.432,
+     0.391,
+     0.815
+    ],
+    "ocr_hint": "THE MARKETS.\nNEW YORK.\nAPRIL 7, 1874.\nCotton. Middling upland, 163tQ17c\nLive Stock. Beef Cattle $10.COtai.M. Hogs-\nDressed, t7.257.62. Sheep-Live, $7.0Oy.9l\nBRZ",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}

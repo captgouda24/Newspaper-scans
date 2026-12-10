@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn87076843_18750528e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3807,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1875052801:0062"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2837,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1875052801:0063"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 4485,
+   "ocr_real_words": 0.944,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.953,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1875052801:0064"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3398,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.937,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1875052801:0065"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18750528_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.015,
+    0.393,
+    0.163,
+    0.546
+   ],
+   "ocr_hint": "CORRECTED WEEKLY BY GILBERT BEACH AND\nJAMES P. AVERILL.\nJAMES P. AVERILL. PERRYSBURG. May 28, 1875.\nWheat \" SI )02l li Flour)) bbl 0 40\nCorn k U tb fl45lOata S8",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn87076843_18750528_e1_s01",
+    "box": [
+     0.143,
+     0.385,
+     0.28,
+     0.733
+    ],
+    "ocr_hint": "THE MARKETS.\nMAY 25, 1875.\nNEW YORK.\nLiv Stock. hoof Cattle fit. 53 13.95. Hogs\nLive, S7.7;6$4i0. Sheep Live (unshorn),\n6Ja.l. 1\nBaiADSTurrs. Flour Good to choi",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}

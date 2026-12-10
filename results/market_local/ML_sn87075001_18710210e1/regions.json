@@ -1,0 +1,93 @@
+{
+ "issue": "ML_sn87075001_18710210e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9379,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.931,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn87075001:00237286923:1871021001:0086"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7734,
+   "ocr_real_words": 0.826,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.811,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn87075001:00237286923:1871021001:0087"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7047,
+   "ocr_real_words": 0.822,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.794,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn87075001:00237286923:1871021001:0088"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10068,
+   "ocr_real_words": 0.777,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.751,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn87075001:00237286923:1871021001:0089"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn87075001_18710210_e1_s04",
+    "box": [
+     0.38,
+     0.695,
+     0.509,
+     0.822
+    ],
+    "ocr_hint": "MARKETS.\nNEW YORK.\nBr XT Cattls Fair to Prima....... ,...U (Sit AO\nHooa Live .... w\nShexf Fair to Prune ato\nCottos Middling li\nFt TO Extra Western A 7 to\nWBkat ",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}

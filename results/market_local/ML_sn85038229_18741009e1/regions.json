@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn85038229_18741009e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3424,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775794:1874100901:0280"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4990,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.938,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775794:1874100901:0281"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4935,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.866,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775794:1874100901:0282"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2911,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775794:1874100901:0283"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038229_18741009_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.74,
+    0.327,
+    0.863,
+    0.473
+   ],
+   "ocr_hint": "THE FARMERS PRODUCE HALL\nwas more than replete with the most\nexceptionable specimens we ever\nsaw. i ruit and vegetables in general\npresented the finest appearan",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038229_18741009_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.031,
+    0.8,
+    0.153,
+    0.902
+   ],
+   "ocr_hint": "Wheat still remains at 93c; corn, 72s. and\noath 45c to 48 ; grain coming in only spar\ningly. Butter is still quoted at 25c, and eggs\n14c. Palts and hides fetch ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85038229_18741009_e1_s03",
+    "box": [
+     0.739,
+     0.795,
+     0.869,
+     0.936
+    ],
+    "ocr_hint": "MARKETS.\nGRAIN.\nNew York, Oct. 7, '74.\nWbxat Varying from 11.18 for old red to\n11.40 for new white.\nCobs Firm at 94 and tl 00.\nOats Sales at 6O0 to 66a.\nNew Yor",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
