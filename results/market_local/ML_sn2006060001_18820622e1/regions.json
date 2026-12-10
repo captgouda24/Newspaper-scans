@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn2006060001_18820622e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 4584,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.898,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data:sn2006060001:00202198077:1882062201:0032"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7047,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data:sn2006060001:00202198077:1882062201:0033"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5828,
+   "ocr_real_words": 0.819,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.799,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data:sn2006060001:00202198077:1882062201:0034"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2199,
+   "ocr_real_words": 0.865,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data:sn2006060001:00202198077:1882062201:0035"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn2006060001_18820622_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.043,
+    0.833,
+    0.208,
+    0.966
+   ],
+   "ocr_hint": "Wheat No 1 $120\nWheat No 2 1 17\nOata while ro\nOats mixed 4S.\nBarley 1 :o 1 75\nBeans 2 7 C' 3 00\nPotatoes 1 10 03 1 15\nButter Id\nEggs 1\nWool ?,) fi-,5.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn2006060001_18820622_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.045,
+    0.501,
+    0.207,
+    0.614
+   ],
+   "ocr_hint": "PRODUCE, The Highest Prices paid for all",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn83035083_18830614e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8588,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.898,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027212:1883061401:0284"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7753,
+   "ocr_real_words": 0.857,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.845,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027212:1883061401:0285"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6373,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.874,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027212:1883061401:0286"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9013,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.851,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027212:1883061401:0287"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035083_18830614_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.492,
+    0.296,
+    0.619,
+    0.404
+   ],
+   "ocr_hint": "$1,3J; Chop, $1.40; Cora Meal, $1 45 ; Uil Meal\nNow, Process. $1.45. Old. $4 30; Cotton Seed\nMeal. $1.\"5\nWHEAT $1 12 Sfi Jl 15.\nCORN shelled brings 78c; car6, 8",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

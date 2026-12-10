@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038158_18800429e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7378,
+   "ocr_real_words": 0.861,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.835,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:0028077585A:1880042901:0204"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 8834,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:0028077585A:1880042901:0205"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10449,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:0028077585A:1880042901:0206"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8255,
+   "ocr_real_words": 0.809,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.775,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:0028077585A:1880042901:0207"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18800429_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.638,
+    0.46,
+    0.758,
+    0.612
+   ],
+   "ocr_hint": "Dealers are paying the following prices for the\nvarious articles named :\nWhest, Red, bushel, 1 f'5a 1 10\nCora, 4ra 47\nOats,.m .loa b3\nTioiuliiy Seed, bushel 2 c",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18800429_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.643,
+    0.742,
+    0.756,
+    0.968
+   ],
+   "ocr_hint": "Carefully corrected from Tuesday's City lailies.\nPrime New Wheat, White, bu 1 lsa 1\n\" \" n hetti. Amber... 1 15a 1 10\nCorn J''a 43\nOats. :Ba :i7\nBarley, fall S'a",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,137 @@
+{
+ "issue": "ML_sn85030221_18831213e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 12416,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473017:1883121301:0043"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10904,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473017:1883121301:0044"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 12556,
+   "ocr_real_words": 0.84,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.827,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473017:1883121301:0045"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9813,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.926,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473017:1883121301:0046"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85030221_18831213_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.692,
+    0.707,
+    0.801,
+    0.832
+   ],
+   "ocr_hint": "EMPORIA MARKETS.\nKaroniA. Kan.. lle. 19\nPatent flour , 3.7S\nrancv 3.00&3.2S\nxxx n\nxjix l m\nCom wholesale, 38c retails. 85\nBran . \" - sue .. 6\nMixed teed WI\nCon-",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85030221_18831213_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.863,
+    0.451,
+    0.975,
+    0.628
+   ],
+   "ocr_hint": "COUNTRY PRODUCE\n. Olllt MOTTO j\nI5K.ST UOOIlS AT BOTTOM \"I'ltlCES\nAN1 WAUIiANTEIJ TO\nEMPORIA. KANSAS.\nLi. C. WOOD,\nSltfTH AVUSl'K,\nStape anil ancy Groceries ,\nG",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn85030221_18831213_e1_s02",
+    "box": [
+     0.475,
+     0.712,
+     0.585,
+     0.848
+    ],
+    "ocr_hint": "Kansas City, Dec. 5 The Livestock\nIndicator in its issue ot to morrow will\nnnblish reDorts lust received from about\neighty counties in Kansas, western Mis\nsouri",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn82015484_18780829e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10575,
+   "ocr_real_words": 0.6,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.463,
+   "ocr_q": 0.586,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_allen_ver02:data:sn82015484:00294555663:1878082901:0390"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8708,
+   "ocr_real_words": 0.851,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.833,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_allen_ver02:data:sn82015484:00294555663:1878082901:0391"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9744,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.889,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_allen_ver02:data:sn82015484:00294555663:1878082901:0392"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7471,
+   "ocr_real_words": 0.829,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.805,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_allen_ver02:data:sn82015484:00294555663:1878082901:0393"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82015484_18780829_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.819,
+    0.84,
+    0.964,
+    0.937
+   ],
+   "ocr_hint": "Cattle BtceipU, 2.000. Fslr to rood native grass steers\n3 4034; cows and txlferstt 7033 50; Texas steers S 80s)\n3 40: cosmos to saedlasa do U 23373; cows R as 8",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82015484_18780829_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.819,
+    0.152,
+    0.946,
+    0.237
+   ],
+   "ocr_hint": "Country Produce, in exchange for Goods.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

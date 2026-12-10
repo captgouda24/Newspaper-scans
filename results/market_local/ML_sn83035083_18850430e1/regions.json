@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn83035083_18850430e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7536,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027224:1885043001:0148"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8375,
+   "ocr_real_words": 0.733,
+   "ocr_clean": 0.916,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.686,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027224:1885043001:0149"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6053,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.796,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027224:1885043001:0150"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9130,
+   "ocr_real_words": 0.767,
+   "ocr_clean": 0.927,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.726,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027224:1885043001:0151"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035083_18850430_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.05,
+    0.538,
+    0.176,
+    0.736
+   ],
+   "ocr_hint": "THE MARKETS'\nFEED Bran. 6Uc. per 100 lbs.; UiddlibB\nU8; Uop,l.S0; Cora Haai, $1 U; oil Meal\n' T-' CUBX Hbelled brings SSc; ears, S5o.\nBaltLEI-None la market.\nHA",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

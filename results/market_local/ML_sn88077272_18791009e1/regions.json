@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn88077272_18791009e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7332,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.866,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027236:1879100901:0395"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9921,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.846,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027236:1879100901:0396"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4759,
+   "ocr_real_words": 0.652,
+   "ocr_clean": 0.93,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.619,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027236:1879100901:0397"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 8542,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027236:1879100901:0398"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18791009_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.485,
+    0.739,
+    0.627,
+    1
+   ],
+   "ocr_hint": "Western and btute, 78c. Barley common Western,\n69c. Corn; ungraded Wentern, 62454c.; No.\nwhite, - 53c Oats, . 8537c Lard, prime\nsteam, 6.00c. cotton, ,iiysiic n",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18791009_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.82,
+    0.813,
+    0.959,
+    0.957
+   ],
+   "ocr_hint": "LEADING MARKETS OF THE WORLD 1\nand\nBits j a hats lessgnlfd as the fllBUUI IBT\n. - i -t - ,-.ojim, , ,: - ?\n,.1;!OTKB!80,000\nBtaaSaa avaat tst-Vaaw Kew Dot! rue ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

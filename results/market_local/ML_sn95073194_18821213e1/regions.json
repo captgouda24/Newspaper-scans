@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn95073194_18821213e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2789,
+   "ocr_real_words": 0.868,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.863,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539240:1882121301:0200"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1221,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.926,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539240:1882121301:0201"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3666,
+   "ocr_real_words": 0.759,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.732,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539240:1882121301:0202"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6312,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.929,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539240:1882121301:0203"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_18821213_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.597,
+    0.386,
+    0.723,
+    0.475
+   ],
+   "ocr_hint": "only $85:5,175; the wheat crop $780,870;\nrye $:57807; oats $96u, 150; barley $ 188. 188.-GS3; -",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_18821213_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.705,
+    0.321,
+    0.832,
+    0.489
+   ],
+   "ocr_hint": "Our quotations of the markets are ob ob-tainedTuesdayafternooa,and -\nand reliable at the time.\nNew wheat tf\nCorn, 28\nOats new, \"... i(&24\nFlax, 35\nlive 35\nFlour",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

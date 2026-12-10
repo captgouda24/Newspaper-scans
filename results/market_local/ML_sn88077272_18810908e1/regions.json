@@ -1,0 +1,151 @@
+{
+ "issue": "ML_sn88077272_18810908e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10164,
+   "ocr_real_words": 0.699,
+   "ocr_clean": 0.911,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.65,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1881090801:0376"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6374,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.869,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1881090801:0377"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 6871,
+   "ocr_real_words": 0.791,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.062,
+   "ocr_q": 0.766,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1881090801:0378"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 9865,
+   "ocr_real_words": 0.79,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.76,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1881090801:0379"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18810908_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.833,
+    0.691,
+    0.933,
+    0.776
+   ],
+   "ocr_hint": "Coxmtiv Produce.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18810908_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.359,
+    0.292,
+    0.489,
+    0.529
+   ],
+   "ocr_hint": "PRODUCE.\nFlour $5 50(g$6 00\nWheat new per bu 1 25\nCorn per bu 60\nOats per bu 35\nFlaxseed per bu 1 00 1 10\nHay Timotby per ton... 10 14\nPROVISIONS.\nLard per B . ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn88077272_18810908_e1_s04",
+    "box": [
+     0.503,
+     0.535,
+     0.636,
+     0.687
+    ],
+    "ocr_hint": "THE MARKETS.\nCINCINNATI.- Flour Firm ; faner. $7 U\n7 70: extra. 16 20r6 50: antwrllne. IS 255 75. and\nlow sradas. 4 S0fa5 20: amine lamilT. (6 7637 28.\nBye flou",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   },
+   {
+    "page_seq": 4,
+    "page_id": "sn88077272_18810908_e1_s04",
+    "box": [
+     0.51,
+     0.79,
+     0.639,
+     0.99
+    ],
+    "ocr_hint": "CINCINNATI. Cattle-Prices steady and\nquoted as follows: Common, f 1 50(5,2 25; good\nchoice butcher grades, 13 754 50; good to choice\ncows, 83 50(34 00; heifers,",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

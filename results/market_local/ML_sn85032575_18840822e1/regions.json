@@ -1,0 +1,105 @@
+{
+ "issue": "ML_sn85032575_18840822e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5623,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281901:1884082201:0154"
+  },
+  {
+   "page_seq": 2,
+   "ocr": false,
+   "note": "OCR unreadable: 'NoneType' object has no attribute 'group'",
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281901:1884082201:0155"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 2926,
+   "ocr_real_words": 0.836,
+   "ocr_clean": 0.929,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.793,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281901:1884082201:0156"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3179,
+   "ocr_real_words": 0.85,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.828,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281901:1884082201:0157"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85032575_18840822_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.319,
+    0.447,
+    0.485,
+    0.808
+   ],
+   "ocr_hint": "Coex Market higher; tl.'J'tsMLVecasb ; 10,'ic .v.W.OLHOi.iitf-rresiuonl.\nSeptember ; 37JJC October ; 31c bid May. So. 2\nThe LlreStock Jndirator reisorta :\nCattl",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85032575_18840822_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.718,
+    0.561,
+    0.837,
+    0.646
+   ],
+   "ocr_hint": "PRODUCE, CASH OR TRADE.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [
+  2
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
