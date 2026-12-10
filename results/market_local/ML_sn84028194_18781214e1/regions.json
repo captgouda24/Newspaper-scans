@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn84028194_18781214e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11455,
+   "ocr_real_words": 0.819,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.786,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296029002:1878121401:0235"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 12852,
+   "ocr_real_words": 0.834,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.061,
+   "ocr_q": 0.811,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296029002:1878121401:0236"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10152,
+   "ocr_real_words": 0.815,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.797,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296029002:1878121401:0237"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11810,
+   "ocr_real_words": 0.773,
+   "ocr_clean": 0.927,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.732,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296029002:1878121401:0238"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028194_18781214_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.326,
+    0.425,
+    0.441,
+    0.645
+   ],
+   "ocr_hint": "XXX White Wheat. ... .. B 50\nttye ...... ...... i .......... .. ; 3 OU\nGraham Flour per bbl ... .. .. .. ' 5 60\nBuckwheat Flour...- s.. S 00 '\"' 6 60\nCorn Meal,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028194_18781214_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.331,
+    0.874,
+    0.442,
+    0.985
+   ],
+   "ocr_hint": "Chickens, live weight..... 6 -\ndressed 8 :'\ndressed 10 .-. 7 ; -\nTurkeys, live weight....... Hi . ,8\n- - - dressed\nGeese, each ........i 53 80\n-. dressed. ..v:.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
