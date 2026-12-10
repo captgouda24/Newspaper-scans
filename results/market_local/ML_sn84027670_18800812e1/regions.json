@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn84027670_18800812e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7010,
+   "ocr_real_words": 0.734,
+   "ocr_clean": 0.926,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.695,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027670:00237283387:1880081201:0645"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5715,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.869,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027670:00237283387:1880081201:0646"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8029,
+   "ocr_real_words": 0.757,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.724,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027670:00237283387:1880081201:0647"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12314,
+   "ocr_real_words": 0.419,
+   "ocr_clean": 0.851,
+   "ocr_digits": 0.294,
+   "ocr_q": 0.364,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027670:00237283387:1880081201:0648"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027670_18800812_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.392,
+    0.409,
+    0.52,
+    0.508
+   ],
+   "ocr_hint": "the following prices for grain : Wheat\nNo. L', (Wc; No.::, 02c; No. 4, rSe; rej.,\noOc; Corn, 20c; shelled corn, 20c;\nOats, a..; Rye, 40c.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

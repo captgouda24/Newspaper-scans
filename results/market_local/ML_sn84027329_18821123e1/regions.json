@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn84027329_18821123e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10501,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.924,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279529005:1882112301:0615"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10231,
+   "ocr_real_words": 0.95,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.957,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279529005:1882112301:0616"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 10510,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.929,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279529005:1882112301:0617"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8753,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279529005:1882112301:0618"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027329_18821123_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.47,
+    0.074,
+    0.65,
+    0.306
+   ],
+   "ocr_hint": "CORN\u2014But little offering, and prices firm:\nNew \u00aeSO\nOATS\u2014Are in fair demand, and but few of offering -\nfering offering :\nBest, clean white oats 25\u00ae30\nWHEAT\u2014But s",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027329_18821123_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.475,
+    0.53,
+    0.581,
+    0.624
+   ],
+   "ocr_hint": "Wheat 520,000.000 389,280,000 498,546,868\nCorn 1,080,000,000 1,104.916,000\nOats 480,000,000 416,491,000 417,885,380\nBarley 45,000,000 41,161,330 45,105,346\nRye ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

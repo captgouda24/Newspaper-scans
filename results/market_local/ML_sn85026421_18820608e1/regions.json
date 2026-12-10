@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85026421_18820608e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3917,
+   "ocr_real_words": 0.841,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.838,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669227:1882060801:0035"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 2662,
+   "ocr_real_words": 0.951,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.967,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669227:1882060801:0036"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3404,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669227:1882060801:0037"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2154,
+   "ocr_real_words": 0.946,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.96,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669227:1882060801:0038"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18820608_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.372,
+    0.762,
+    0.499,
+    0.959
+   ],
+   "ocr_hint": "White wheat, per bu 1 81 1 SIM\nFlour, per bbl e 25 B 60\nFlour, patent process 7 75 8 00\nBuckwheat flout, per 100 ft\nKye. per bo IN 800\nBarley, per 100 ft.. IN 2",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18820608_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.374,
+    0.637,
+    0.496,
+    0.73
+   ],
+   "ocr_hint": "White wheat, per bu $125 1 27\nRye. per bu. 75 so\nCorn, per bu 80 90\nOats, per bu.. new 68 60",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

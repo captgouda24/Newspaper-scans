@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn84027670_18820629e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6474,
+   "ocr_real_words": 0.838,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.806,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027670:00237283399:1882062901:0320"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6955,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027670:00237283399:1882062901:0321"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7170,
+   "ocr_real_words": 0.772,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.737,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027670:00237283399:1882062901:0322"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7861,
+   "ocr_real_words": 0.776,
+   "ocr_clean": 0.924,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.733,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027670:00237283399:1882062901:0323"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027670_18820629_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.185,
+    0.733,
+    0.327,
+    0.828
+   ],
+   "ocr_hint": "Country Produce, and pay\nthe highest market prices.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027670_18820629_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.052,
+    0.456,
+    0.181,
+    0.609
+   ],
+   "ocr_hint": "Wk produce annually in the United\nStates S'iii.uon.oiio pounds or sugar,\nwhile we wn-ume 2,200,000,000, or\nmore than eight limes the amount of\nour production. I",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027670_18820629_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.506,
+    0.184,
+    0.634,
+    0.276
+   ],
+   "ocr_hint": "North Jj,000.00 for wheat, $50,000, $50,000,-000 -\n000 $50,000,-000 for corn, $72,000,000 for meats, and\nabout $25,000,000 for hay. butter,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

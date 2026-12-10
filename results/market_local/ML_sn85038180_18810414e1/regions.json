@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85038180_18810414e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4503,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.006,
+   "ocr_q": 0.934,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:0029602904A:1881041401:0152"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4412,
+   "ocr_real_words": 0.948,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.958,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:0029602904A:1881041401:0153"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7743,
+   "ocr_real_words": 0.856,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.853,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:0029602904A:1881041401:0154"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4814,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:0029602904A:1881041401:0155"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038180_18810414_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.376,
+    0.282,
+    0.731,
+    0.437
+   ],
+   "ocr_hint": "Country Produce.\nsmall, as they have resolved on the one pric system,\nand smallest child can buy goods as cheap as the cheapest.\nOct.:28, 1880 6m.\n\"BEAUTIFUL SP",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038180_18810414_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.732,
+    0.703,
+    0.801,
+    0.803
+   ],
+   "ocr_hint": "COUNTRY PRODUCE.\nCOUNTRY PRODUCE.\nCOUNTRY PRODUCE.\nCOUNTRY PRODUCE.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038180_18810414_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.841,
+    0.891,
+    0.968,
+    1
+   ],
+   "ocr_hint": "Country Produce\nwithin a radius of ten miles for which we will pay\ntlu- Mkrhi'dt market Drier In rasb or irnmli. .\ncall.\nThe Miners' Supply Company.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

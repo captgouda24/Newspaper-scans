@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038115_18840708e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7672,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027388:1884070801:0013"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6809,
+   "ocr_real_words": 0.79,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.109,
+   "ocr_q": 0.775,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027388:1884070801:0014"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7526,
+   "ocr_real_words": 0.839,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.829,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027388:1884070801:0015"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6667,
+   "ocr_real_words": 0.787,
+   "ocr_clean": 0.912,
+   "ocr_digits": 0.137,
+   "ocr_q": 0.733,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027388:1884070801:0016"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18840708_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.489,
+    0.039,
+    0.615,
+    0.139
+   ],
+   "ocr_hint": "corn cultivator 5Uo\nwheat drill $1\nreaping miohine , 59o\nmowiug maehiue , ..$1\nhorse hay elevator 1",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18840708_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.714,
+    0.62,
+    0.949,
+    0.818
+   ],
+   "ocr_hint": "Uaoon Hog rouad.per lb .....10 olassos of '\nButter par lb ............... 8 r 10 fnsured at low, rates in good Companies.' Ap Applications -\nBkks per dosen 10 I",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

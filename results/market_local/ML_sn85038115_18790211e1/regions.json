@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038115_18790211e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8306,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027418:1879021101:0527"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9388,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.869,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027418:1879021101:0528"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8364,
+   "ocr_real_words": 0.846,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.067,
+   "ocr_q": 0.825,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027418:1879021101:0529"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6641,
+   "ocr_real_words": 0.811,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.797,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027418:1879021101:0530"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18790211_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.481,
+    0.713,
+    0.609,
+    0.877
+   ],
+   "ocr_hint": "Wooriftfield Produce tlarket.\nCOBBBCTTO WIKKLT BT P. SCBPK 4CBBB IB . '\nFlourj per barrel...... ;...4 755 00\nFloar, per bandred ....... 2 50\nWheat, per bushel 7",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18790211_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.589,
+    0.02,
+    0.824,
+    0.251
+   ],
+   "ocr_hint": "WonnsOeld Rlock Market. ' ' . : '' -- ! '.\nFtbrnary 10 Cattle 2J3 per pound;\nSheep 3a4c per pound. ' Hogs ZaZJe pei\npound gross. ,\nF .b 7-Flour 2 25a5 75. Wheat",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

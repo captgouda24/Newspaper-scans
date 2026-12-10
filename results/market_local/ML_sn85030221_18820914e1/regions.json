@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85030221_18820914e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 13431,
+   "ocr_real_words": 0.823,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.812,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473005:1882091401:0476"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8997,
+   "ocr_real_words": 0.866,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.864,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473005:1882091401:0477"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11217,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.819,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473005:1882091401:0478"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9940,
+   "ocr_real_words": 0.855,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.855,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473005:1882091401:0479"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85030221_18820914_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.841,
+    0.771,
+    1,
+    0.915
+   ],
+   "ocr_hint": "Tbe hisbett prices paid torScfaool.TownBhip.\nffRr7Tnww T n 11.1. w t. e ,\nHeHtaKe. Iwis Lnta,J. HoV,d,'lkaiel Bitter\nA.O. K.'mikton.af. w. VbithB, A . Roberts. ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85030221_18820914_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.386,
+    0.499,
+    0.494,
+    0.702
+   ],
+   "ocr_hint": "breeds and Americans, $4 aX&5 0\nWheat Firmer; winter, spring and regu\nlar. tKXe.\nCorn Strong- aad higher. 60c.\nOats Firmer, 81Xc. Quotations as given so tne Nsw",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85030221_18820914_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.84,
+    0.23,
+    0.948,
+    0.332
+   ],
+   "ocr_hint": "COUNTRY PRODUCE\nBEST GOODS AT BOTTOM PRICES",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
