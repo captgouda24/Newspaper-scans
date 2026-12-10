@@ -1,0 +1,139 @@
+{
+ "issue": "ML_sn85038238_18701229e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6909,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038238:00296028812:1870122901:0093"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8549,
+   "ocr_real_words": 0.841,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.82,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038238:00296028812:1870122901:0094"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 7705,
+   "ocr_real_words": 0.815,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.792,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038238:00296028812:1870122901:0095"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5047,
+   "ocr_real_words": 0.774,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.75,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038238:00296028812:1870122901:0096"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038238_18701229_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.252,
+    0.339,
+    0.382,
+    0.582
+   ],
+   "ocr_hint": "CORRECTED WEEKLY BY\nPtTRVIANCE BARTLET\nFi.otTR (Extra), 6 CO\nv ool 35al5o\nHay ( 13 tun) ...$7 00 to $8 00\nPotatoes 65c to 70c\nOnions bushel). 40\nDU1TKK, . 1820.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038238_18701229_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.253,
+    0.702,
+    0.382,
+    0.942
+   ],
+   "ocr_hint": "dressed Chickens 12al2.,rf; Turkeys\nI4al6c; Duck 12aHc-; Geese lOallc.\nLive Chickens lu.ulc; Turkeys 12a. 3c;\nOeese 80a90c each\".\nPotatoes Peach Blows held at 1",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038238_18701229_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.44,
+    0.44,
+    1.0,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  2
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2,
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.00703,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

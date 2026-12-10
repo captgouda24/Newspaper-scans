@@ -1,0 +1,76 @@
+{
+ "issue": "ML_sn85033637_18781029e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4609,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85033637:00415669197:1878102901:0275"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3671,
+   "ocr_real_words": 0.48,
+   "ocr_clean": 0.914,
+   "ocr_digits": 0.203,
+   "ocr_q": 0.448,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85033637:00415669197:1878102901:0276"
+  },
+  {
+   "page_seq": 3,
+   "ocr": false,
+   "note": "no OCR in the bulk file",
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85033637:00415669197:1878102901:0277"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85033637_18781029_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.639,
+    0.743,
+    0.755,
+    0.851
+   ],
+   "ocr_hint": "4 U s Java coffee 2 40 1 i\nV) It flour S 00 1 4o\n10 l! coftee tZAT 3 'M I 00\n2o IU pork 5 T5 1 JO\n.1 IU butter 1 'Si '.)\n3 lt soap . V4 -1\n1 trl molasses 1 23 f",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [
+  3
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00465,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

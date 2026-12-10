@@ -1,0 +1,121 @@
+{
+ "issue": "ML_sn85026309_18701116e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10009,
+   "ocr_real_words": 0.815,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.786,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85026309:00280775927:1870111601:0048"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8957,
+   "ocr_real_words": 0.823,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.802,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85026309:00280775927:1870111601:0049"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6012,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.852,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85026309:00280775927:1870111601:0050"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7531,
+   "ocr_real_words": 0.725,
+   "ocr_clean": 0.912,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.676,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85026309:00280775927:1870111601:0051"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026309_18701116_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.04,
+    0.698,
+    0.162,
+    0.825
+   ],
+   "ocr_hint": "GRAIN PRODUCE,\nmw Located at the crowd ng of the C C I C, A A\nG W Railways, and CSiC'RK.\nGRAIN STORED OR KMSFEEEED\nEITHER HO-AJX",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026309_18701116_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.676,
+    0.206,
+    0.802,
+    0.301
+   ],
+   "ocr_hint": "Timothy ' 4,tW Iliee -- Ml\nClover \" Coal Oil per \"al\nWood perCorrl . .4.00-n \".f-c'WhiskTCom . . . .:l,IVii3.56\nCoal ' bu UiMt Bonrbon 4.WKfM3.t\nSheep p:ha 2 j2",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.005,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn88077272_18790710e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8957,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.078,
+   "ocr_q": 0.905,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027236:1879071001:0338"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7069,
+   "ocr_real_words": 0.83,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.808,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027236:1879071001:0339"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9912,
+   "ocr_real_words": 0.836,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.809,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027236:1879071001:0340"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 8,
+   "ocr_words": 9058,
+   "ocr_real_words": 0.811,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.791,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027236:1879071001:0341"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18790710_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.813,
+    0.759,
+    0.941,
+    0.924
+   ],
+   "ocr_hint": "PRODUCE .\ntaken in exchange for Groceries. Give\nme a call. - ; '1,'2,\n- - W. VT. JEFFERSON -Eaton,\nSept. -28, 1876, , - f -\n. 3ST. W-E3LSI3:\nJ \"JO ISTS,Tt,XSlX,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn88077272_18790710_e1_s04",
+    "box": [
+     0.487,
+     0.636,
+     0.625,
+     0.775
+    ],
+    "ocr_hint": "grain, or browsing on the fruit trees\nthe orchard.\nCINCINNATI. Flour Winter family. 14 MA\nS 25; fsney, SSfOfS; patent, $6g 76; sunns,\nH 60O5 S6T extra, $4 40 76",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 3,
+  "regions_added": 0,
+  "cost_usd": 0.00657,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
