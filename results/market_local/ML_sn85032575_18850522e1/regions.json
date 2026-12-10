@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85032575_18850522e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9994,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281901:1885052201:0312"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4229,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.891,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281901:1885052201:0313"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6210,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.87,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281901:1885052201:0314"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 0,
+   "ocr_real_words": 0.0,
+   "ocr_clean": 0.0,
+   "ocr_digits": 0.0,
+   "ocr_q": 0.0,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281901:1885052201:0315"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85032575_18850522_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.415,
+    0.495,
+    0.639,
+    0.622
+   ],
+   "ocr_hint": "Oats-Xo. 2, cash, 35 bid, S3 asked. JohnFi-her Constable fees....\nRye No. 2, cash, cv, bid.\nKggs Market s'cady: lie.\nButter Plenty and slow.\nHay-Fancy smalt bal",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85032575_18850522_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.42,
+    0.816,
+    0.528,
+    0.939
+   ],
+   "ocr_hint": "\"hest-Hne weather and lower markets\nelsewhere depressed prices a fraction \"deles-\ning onotaiions wero auis \" ,\n\"o.. red. ca.n, 81 w.-,' ; June ?i10lf\niii' close",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

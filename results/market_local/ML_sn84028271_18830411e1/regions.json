@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn84028271_18830411e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8765,
+   "ocr_real_words": 0.85,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.836,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cousteau_ver02:data:sn84028271:00296027339:1883041101:0404"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8967,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cousteau_ver02:data:sn84028271:00296027339:1883041101:0405"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6676,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cousteau_ver02:data:sn84028271:00296027339:1883041101:0406"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9145,
+   "ocr_real_words": 0.861,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.854,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cousteau_ver02:data:sn84028271:00296027339:1883041101:0407"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028271_18830411_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.494,
+    0.646,
+    0.62,
+    0.781
+   ],
+   "ocr_hint": "Live stock: Condition Cows, 103; cattle,\nll8; horses, 103; sheep, 100; spring lambs,\n9P: stock hogs. 101; spring pigs, 93; num\nber of cows, 96; cattle, 93; hors",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028271_18830411_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.598,
+    0.728,
+    0.725,
+    0.982
+   ],
+   "ocr_hint": "will be ready lor market.\nShipments fob Week Ending April 10\nCheese. 798 boxes. 31,390 pounds.\nButter. 208 pkgs. 11,557 pounds.\nCOBJtBCTBD BT VaxCLBBF, FIBRES, ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

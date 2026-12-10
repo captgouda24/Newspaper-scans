@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn84029838_18850709e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3963,
+   "ocr_real_words": 0.798,
+   "ocr_clean": 0.92,
+   "ocr_digits": 0.086,
+   "ocr_q": 0.75,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_cessna_ver01:data:sn84029838:00237283090:1885070901:0597"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8106,
+   "ocr_real_words": 0.949,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.959,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_cessna_ver01:data:sn84029838:00237283090:1885070901:0598"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7690,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.938,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_cessna_ver01:data:sn84029838:00237283090:1885070901:0599"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4368,
+   "ocr_real_words": 0.868,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.831,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_cessna_ver01:data:sn84029838:00237283090:1885070901:0600"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84029838_18850709_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.742,
+    0.67,
+    0.8,
+    0.753
+   ],
+   "ocr_hint": "PRODUCE.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84029838_18850709_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.56,
+    0.709,
+    0.939,
+    0.997
+   ],
+   "ocr_hint": "CATTLE Shipping steers.... .13 25 &, 5 15\nHOGS Good to choice heavy 8 TO & 3 95\nWHEAT No. 8 red 7254 73K\nCORN No.2 36 37\nOATS No. 2 so a aofe\nRYE No. 2 48K 50\nF",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
