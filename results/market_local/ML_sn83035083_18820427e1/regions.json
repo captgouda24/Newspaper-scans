@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn83035083_18820427e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9294,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027212:1882042701:0040"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8737,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027212:1882042701:0041"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7142,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.904,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027212:1882042701:0042"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8512,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.074,
+   "ocr_q": 0.859,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027212:1882042701:0043"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035083_18820427_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.611,
+    0.276,
+    0.733,
+    0.515
+   ],
+   "ocr_hint": "VT OUH & FKKb, CORRECTED BY N. P. CATLIN.\nFLO UK Hew Process, fS 05; Pastry $190\nFKtiD Cran, $125 per 100 lbs.; Middlings,\nCOIIN Shelled brings $1 00; ears, 50e",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

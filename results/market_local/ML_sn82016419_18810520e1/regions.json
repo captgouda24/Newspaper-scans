@@ -1,0 +1,156 @@
+{
+ "issue": "ML_sn82016419_18810520e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12968,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.904,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212473005:1881052001:0177"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 11979,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212473005:1881052001:0178"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11873,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212473005:1881052001:0181"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9497,
+   "ocr_real_words": 0.84,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.829,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212473005:1881052001:0182"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9330,
+   "ocr_real_words": 0.86,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.851,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212473005:1881052001:0179"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6558,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212473005:1881052001:0180"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82016419_18810520_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.564,
+    0.384,
+    0.673,
+    0.599
+   ],
+   "ocr_hint": "market fairly active and better; Yorkers\n5 SO &5 70; mixed packing S 90.\nS80; choice to fancy SS 00&S 2); pigs $1 75\nCattle Receipts 1100: shipments 800\nmarket ",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn82016419_18810520_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.748,
+    0.637,
+    0.857,
+    0.725
+   ],
+   "ocr_hint": "COUNTRY PRODUCE",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18810520_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.86,
+    0.546,
+    0.969,
+    0.649
+   ],
+   "ocr_hint": "Beport voi-rcctcd by Greer A Way, live stock\nFat aoirs, per 100 Hi, wholesale-. 4 XiOM T5\nKat steers, . \" - , IM\nFat cows. - .. s IMni&S 60\nrat sheen. \" ..a 111",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

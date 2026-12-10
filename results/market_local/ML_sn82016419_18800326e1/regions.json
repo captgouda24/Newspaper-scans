@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn82016419_18800326e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 14101,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.895,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472992:1880032601:0269"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 12808,
+   "ocr_real_words": 0.844,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.828,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472992:1880032601:0270"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10617,
+   "ocr_real_words": 0.85,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.838,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472992:1880032601:0271"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10069,
+   "ocr_real_words": 0.85,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.845,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472992:1880032601:0272"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82016419_18800326_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.775,
+    0.689,
+    0.884,
+    0.919
+   ],
+   "ocr_hint": "Butter Dull; choice, !Uc a 22c'\n, \" T. Iris, siareh M.\nFlour shade firmer: no salts\nWheat No. 2 red. il t- 9 An hit.\nVa a Si ir.i\nCorn 3i ic\nOats 32c.\nKsw Jo.\nB",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18800326_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.779,
+    0.337,
+    0.885,
+    0.475
+   ],
+   "ocr_hint": "Market Quotations,\nEMlOKIA MARKETS.\nCorrected up to Noon each lav. . .\nAKTICI.KS. SILK. KETSII..\n(iraln, Mr baski!.\nW lifnt, N o. 2\nWheat. No. 3 iir,\nWliejtt, N",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18800326_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.861,
+    0.825,
+    0.969,
+    1
+   ],
+   "ocr_hint": "COUNTRY PRODUCE\nOCR MOTTO t\nBEST GOODS AT BOTTOM PRICES\nAND WARItANTED TO ,\n- PLEASE.\nEMPORIA, KANSAS.\nS. B. RIGGS, ,\nSUCCKSSOK TO &IGCS GLOVE It, V\nReal 'Estat",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

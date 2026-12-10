@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038158_18800408e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5278,
+   "ocr_real_words": 0.839,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.815,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:0028077585A:1880040801:0192"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 10425,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.068,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:0028077585A:1880040801:0193"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8389,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.941,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:0028077585A:1880040801:0194"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10628,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.862,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:0028077585A:1880040801:0195"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18800408_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.713,
+    0.395,
+    0.843,
+    0.663
+   ],
+   "ocr_hint": "Dealers are paying the following prices lor\nvarious articles named :\nWheat, Red, bushel,...., a l'ts\nCorn,. 45a 47\nOats,. :ima 05\nTimothy Seed, bushel... 2 5ud ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18800408_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.716,
+    0.368,
+    0.843,
+    0.504
+   ],
+   "ocr_hint": "Dealers are paying the following prices lor\nvarious articles named :\nWheat, Red, bushel,...., a l'ts\nCorn,. 45a 47\nOats,. :ima 05\nTimothy Seed, bushel... 2 5ud ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

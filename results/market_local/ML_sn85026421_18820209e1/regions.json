@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85026421_18820209e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3101,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.943,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1882020901:1015"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 3108,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.895,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1882020901:1016"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4103,
+   "ocr_real_words": 0.276,
+   "ocr_clean": 0.79,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.223,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1882020901:1017"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4815,
+   "ocr_real_words": 0.365,
+   "ocr_clean": 0.908,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.339,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1882020901:1018"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18820209_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.397,
+    0.628,
+    0.631,
+    0.832
+   ],
+   "ocr_hint": "Flour per bbl 7 00 fa 7 50\nWheat per bushel 1 .:; 1 10\nPotatoes, tj to 1 (JO j Our ComWncd Catalogue of\nFork por lb..... in r$ lie,\nDressed II ojrs 7 \"to 8c\nApp",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18820209_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.262,
+    0.479,
+    0.462,
+    0.855
+   ],
+   "ocr_hint": "PRICES FROM FARMERS' WAGONS.\nWhite wheat. Der bu S l 30 Ct 1 35\nRye. per bu... oo 95\nCorn, per bu C4 65\nOats, per bu., new 40 47\nApples, per bbl .... 3 60 3 75 ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
