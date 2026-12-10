@@ -1,0 +1,119 @@
+{
+ "issue": "ML_sn85038121_18741119e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6203,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn85038121:00280775356:1874111901:0382"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 6983,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.903,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn85038121:00280775356:1874111901:0383"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4989,
+   "ocr_real_words": 0.865,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.85,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn85038121:00280775356:1874111901:0384"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4466,
+   "ocr_real_words": 0.848,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.835,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn85038121:00280775356:1874111901:0385"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038121_18741119_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.503,
+    0.118,
+    0.632,
+    0.465
+   ],
+   "ocr_hint": "ces prices for the various articles named :\nWheat, red, new, per bush., 1 00ffi0 00\n\" white, new, 1 10ii0 00\nCorn, new, 6000\nRye , 6;o\nBarley t575\nSugar Cane Se",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038121_18741119_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.836,
+    0.555,
+    0.964,
+    0.737
+   ],
+   "ocr_hint": "Country Produce will betaken inex-\nehan;e for Goods iu Ixith my Stores, at\nasn prices.\nThird Street, between Grape ami Court,\nOct. 20, 1S71.\nC. W. BUM). W. 11. ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00345,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 4,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

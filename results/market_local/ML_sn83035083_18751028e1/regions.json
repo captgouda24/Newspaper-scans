@@ -1,0 +1,109 @@
+{
+ "issue": "ML_sn83035083_18751028e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7676,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.922,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027182:1875102801:0181"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7908,
+   "ocr_real_words": 0.838,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.821,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027182:1875102801:0182"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7357,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.93,
+   "ocr_digits": 0.073,
+   "ocr_q": 0.79,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027182:1875102801:0183"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5600,
+   "ocr_real_words": 0.798,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.776,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027182:1875102801:0184"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035083_18751028_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.617,
+    0.011,
+    0.827,
+    0.222
+   ],
+   "ocr_hint": "i POtJtaraf raatl 'snppli : In : the market\nChieXens dresed,boyer pai 10ai3 cents un undressed -\ndressed undressed 6c (9 7 ; Turkies. live 8 cents; dressed,\n.10",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00529,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

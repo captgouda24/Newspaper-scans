@@ -1,0 +1,113 @@
+{
+ "issue": "ML_sn84027398_18730313e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7978,
+   "ocr_real_words": 0.844,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.808,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn84027398:00279528438:1873031301:0252"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6975,
+   "ocr_real_words": 0.837,
+   "ocr_clean": 0.926,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.792,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn84027398:00279528438:1873031301:0253"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5917,
+   "ocr_real_words": 0.86,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.829,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn84027398:00279528438:1873031301:0254"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9605,
+   "ocr_real_words": 0.658,
+   "ocr_clean": 0.853,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.573,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn84027398:00279528438:1873031301:0255"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027398_18730313_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.487,
+    0.656,
+    0.617,
+    0.771
+   ],
+   "ocr_hint": "Potatoes SO 40\nApples i oo rs i\nOnions 6o i)\nBeans 1 50 (\"J 11 ihi\nWord, (washed) 50\nHides, green, 6@7",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00717,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

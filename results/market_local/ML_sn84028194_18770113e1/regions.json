@@ -1,0 +1,119 @@
+{
+ "issue": "ML_sn84028194_18770113e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12098,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.943,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296029002:1877011301:0045"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10010,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.874,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296029002:1877011301:0046"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 10214,
+   "ocr_real_words": 0.863,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.083,
+   "ocr_q": 0.852,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296029002:1877011301:0047"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13346,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296029002:1877011301:0048"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028194_18770113_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.349,
+    0.019,
+    0.654,
+    0.778
+   ],
+   "ocr_hint": "Wood's Improved Hair Restorative is Corn Meal, fi tou... 20 00 24 00\nunlike any other and has no equal. The Chop Feed ton .. 25 00 28 00\nImproved has new vegeta",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028194_18770113_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.445,
+    0.022,
+    0.657,
+    0.185
+   ],
+   "ocr_hint": "Wood's Improved Hair Restorative is Corn Meal, fi tou... 20 00 24 00\nunlike any other and has no equal. The Chop Feed ton .. 25 00 28 00\nImproved has new vegeta",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00374,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

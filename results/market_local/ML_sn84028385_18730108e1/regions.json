@@ -1,0 +1,131 @@
+{
+ "issue": "ML_sn84028385_18730108e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11760,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.927,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286856:1873010801:0322"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11425,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.093,
+   "ocr_q": 0.881,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286856:1873010801:0323"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 10412,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.839,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286856:1873010801:0324"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7879,
+   "ocr_real_words": 0.845,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.834,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286856:1873010801:0325"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028385_18730108_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.553,
+    0.397,
+    0.667,
+    0.496
+   ],
+   "ocr_hint": "prices irregular. We quote : Live chick chickens -\nens chickens jh8e; dressed S(vl0c; live tur turkeys -\nkeys turkeys 10 11c; dressed 12(3. 14c; live\nrlnks Oful",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028385_18730108_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.555,
+    0.093,
+    0.63,
+    0.187
+   ],
+   "ocr_hint": "FLAX SEED 1.70\nPOULTRY\n.Turkeys live 10c.\n\" dressed la1.'\nChickens live 7c. \" .",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028385_18730108_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.651,
+    0.035,
+    0.766,
+    0.163
+   ],
+   "ocr_hint": "Rotail Price Current. Corrected Weekly\nWarbe Ohio. Jan. 7 iM.\narnica.\nWheal, White -V ba t\nno Ainiwr.\ndo No, 1 Red\ndo No. 2 do\niRye. No. 1\nao z..\nCorn, shelled.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00333,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

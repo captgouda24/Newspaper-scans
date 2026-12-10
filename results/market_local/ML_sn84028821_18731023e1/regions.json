@@ -1,0 +1,134 @@
+{
+ "issue": "ML_sn84028821_18731023e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9497,
+   "ocr_real_words": 0.86,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.833,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775496:1873102301:0185"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7484,
+   "ocr_real_words": 0.843,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.83,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775496:1873102301:0186"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8884,
+   "ocr_real_words": 0.801,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.062,
+   "ocr_q": 0.781,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775496:1873102301:0187"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7069,
+   "ocr_real_words": 0.737,
+   "ocr_clean": 0.926,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.697,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775496:1873102301:0188"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028821_18731023_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.445,
+    0.218,
+    0.569,
+    0.366
+   ],
+   "ocr_hint": "Millersburg Market. October 22, 1873.\nFLOim, bbl. Retail, . S300\nWHEAT, White hush, . - - 1 25\nDIE, - - GTi\nIt.VKLEY. \" - . Haiuo\nOATS, ttbush. - -CLOVKK - - - ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84028821_18731023_e1_s03",
+    "box": [
+     0.443,
+     0.553,
+     0.659,
+     0.68
+    ],
+    "ocr_hint": "New York Market. years. lourtn or tue old style nigh\nNEW YORK, Oct. 21, 1873.\nFlocb Choice la7 65 JUSLlCSlfl Alleompanies. AWas ' ATION-\nCoeh ; uuaiac\nOats , 63",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0048,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

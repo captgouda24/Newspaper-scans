@@ -1,0 +1,125 @@
+{
+ "issue": "ML_sn84027329_18760210e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9569,
+   "ocr_real_words": 0.348,
+   "ocr_clean": 0.783,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.278,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528888:1876021001:0161"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 10900,
+   "ocr_real_words": 0.947,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.952,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528888:1876021001:0162"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9934,
+   "ocr_real_words": 0.946,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.062,
+   "ocr_q": 0.954,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528888:1876021001:0163"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6089,
+   "ocr_real_words": 0.946,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.956,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528888:1876021001:0164"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027329_18760210_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.545,
+    0.279,
+    0.729,
+    0.436
+   ],
+   "ocr_hint": "the old customers to call and see the new WHEAT\u2014New 50@75\nfirm and they will be well treated. POTATOES\u2014New 30.\nNEW STYLE SILK HATS. RYE\u20144S to 65.\nSpring styles,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027329_18760210_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.642,
+    0.47,
+    0.755,
+    0.661
+   ],
+   "ocr_hint": "February; 101 } March. Corn, 4c higher.\nOats unchanged, Pork active and higher\n20 70 March; 20 974 April. Lard, firmer,\n12 374 asked February, sold, 12 474 Marc",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00489,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   11
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

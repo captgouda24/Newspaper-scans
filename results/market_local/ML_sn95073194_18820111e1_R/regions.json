@@ -1,0 +1,137 @@
+{
+ "issue": "ML_sn95073194_18820111e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3667,
+   "ocr_real_words": 0.307,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.296,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539240:1882011101:0005"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3859,
+   "ocr_real_words": 0.338,
+   "ocr_clean": 0.884,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.305,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539240:1882011101:0006"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 2471,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.948,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539240:1882011101:0007"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2768,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.946,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539240:1882011101:0008"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_18820111_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.05,
+    0.633,
+    0.18,
+    0.816
+   ],
+   "ocr_hint": "duce produce Gilbert & SulJivau's Famous\nM. Erb was in town Saturday.\nHe is somewhat lame, one of his\nhorses having fallen on his lelt leg\nabout three weeks ago",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_18820111_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.507,
+    0.028,
+    0.637,
+    0.189
+   ],
+   "ocr_hint": "The Creamery will produce quite\na revolution in regard to cattle. Not\nonly will many more cows be milk milked -\ned milked than heretofore, but every one\nwill, i",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_18820111_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.851,
+    0.026,
+    0.982,
+    0.237
+   ],
+   "ocr_hint": "Our quotations of the markets are ob obtained -\ntained obtained Tuesday afternoon,and are correct\nand reliable at the time.\nWheat No 1 $108\nWheat No. 2, 95\nCorn",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00649,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   6,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
