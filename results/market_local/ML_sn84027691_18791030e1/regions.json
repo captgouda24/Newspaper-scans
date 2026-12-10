@@ -1,0 +1,144 @@
+{
+ "issue": "ML_sn84027691_18791030e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11806,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.907,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027691:00237283351:1879103001:0439"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 12134,
+   "ocr_real_words": 0.865,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.85,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027691:00237283351:1879103001:0440"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13276,
+   "ocr_real_words": 0.776,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.745,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027691:00237283351:1879103001:0441"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12005,
+   "ocr_real_words": 0.767,
+   "ocr_clean": 0.918,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.719,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027691:00237283351:1879103001:0442"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12399,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027691:00237283351:1879103001:0443"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13184,
+   "ocr_real_words": 0.679,
+   "ocr_clean": 0.915,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.635,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027691:00237283351:1879103001:0444"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027691_18791030_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.547,
+    0.575,
+    0.664,
+    0.675
+   ],
+   "ocr_hint": "fall of 1S73, there waa sown to wheat\n33.21S acres.\nIn the spring of 1879, S.S\" acres were\nsown to wheat, while 51,154 acres were\nplanted in corn; 1,243 in barl",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027691_18791030_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.85,
+    0.532,
+    0.968,
+    0.666
+   ],
+   "ocr_hint": "Markets by Telegraph.\n(ST. louin ritoDUUi: TiAttx&ar.\n'tt'TTEK Flrra; choice to fancy dairy ?2j!Z\nm diuiii ttrillc. country SJS&tlc.\nrH,-llelter; liji'a:\nfioUK-",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

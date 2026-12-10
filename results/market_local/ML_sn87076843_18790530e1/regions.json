@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn87076843_18790530e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3027,
+   "ocr_real_words": 0.845,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.828,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1879053001:0900"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7261,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.88,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1879053001:0901"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 2916,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.117,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1879053001:0902"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3410,
+   "ocr_real_words": 0.943,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.957,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1879053001:0903"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18790530_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.019,
+    0.357,
+    0.159,
+    0.519
+   ],
+   "ocr_hint": "PERRYSBURG MARKETS.\nCORRECTED BY KINGSBURY & WILSON.\nPERRYSBURG O. May 30, 1879.\nWheat. lof Etna 9f\nCor V 100 Iba ti Clour Y blfi 50(38 00\ndo ahilled-.-311') Oa",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18790530_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.372,
+    0.595,
+    0.503,
+    0.694
+   ],
+   "ocr_hint": "Tlie markets here will compare well with\nOhio mnrkets. Wheat sells st from $1.02\nto $1.04 per bushel, corn 38i. onts 20f?,31.\nbutter 1415, eggs 9J, potatoea 75S",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18790530_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.727,
+    0.688,
+    0.86,
+    0.853
+   ],
+   "ocr_hint": "CATTLE fl (10 10 (10\nH(K1H 8 61) 3 W\nCLEVELAND.\nFLOUR X White .... ... Q 96 21\nWHEAT No. 1 Hed. .... S 116\nCORN ...... 87 a 4n THE MARKETS.\nNEW YORK. May 27, 18",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

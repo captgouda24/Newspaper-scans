@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn82016419_18800130e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 14876,
+   "ocr_real_words": 0.779,
+   "ocr_clean": 0.926,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.737,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472992:1880013001:0236"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 14623,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.908,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472992:1880013001:0238"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 7,
+   "ocr_words": 12366,
+   "ocr_real_words": 0.85,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.838,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472992:1880013001:0239"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8331,
+   "ocr_real_words": 0.776,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.752,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472992:1880013001:0240"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82016419_18800130_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.661,
+    0.236,
+    0.883,
+    0.525
+   ],
+   "ocr_hint": "Market Quotations.\nWheat. No. a 1 OS It Vt ill bu seen that these books comprise\nWheat, No.S 1 H)\nWheat, N'.. 4,. .\nWheat, iriecied jtiUto)\nCorn, white 35\nCorn,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18800130_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.682,
+    0.589,
+    0.791,
+    0.859
+   ],
+   "ocr_hint": "Sheep If ecetpts, 100; shinmcnt, none; ns\ntives averaging 85 pounds, sold at 13 50.\nIldgi Steai y: litrbt shiuninir. ill 15 a 4 '\npacking, 14 32 a 4 45; butcher",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn82016419_18800130_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.402,
+    0.52,
+    0.51,
+    0.608
+   ],
+   "ocr_hint": "COUNTRY PRODUCE",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

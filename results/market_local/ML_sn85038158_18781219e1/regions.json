@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038158_18781219e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11097,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.857,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283600:1878121901:0379"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9633,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.865,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283600:1878121901:0381"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10327,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.905,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283600:1878121901:0382"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10625,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283600:1878121901:0383"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18781219_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.028,
+    0.189,
+    0.146,
+    0.302
+   ],
+   "ocr_hint": "Wood is worth $2.50\" per cord, and coal\nfrom 5 to lOcts. per bushel.\nCorn is worth 20 cts. wheat 82 els. pota potatoes -\ntoes potatoes 60 to GO cts. flour 2.70 ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18781219_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.852,
+    0.349,
+    0.981,
+    0.492
+   ],
+   "ocr_hint": "Hillsboro Prices Current.\naud Retail Wrocers and Frodnce ueaiers.\nFor the Week ending TUESDAY, Dec. 17, 1878.\nDealers areuavine Hie lollowlUK prices iu\nWheat, R",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

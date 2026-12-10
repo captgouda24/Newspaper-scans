@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn85038088_18800226e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10843,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.89,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028885:1880022601:0183"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6524,
+   "ocr_real_words": 0.801,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.782,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028885:1880022601:0184"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6666,
+   "ocr_real_words": 0.745,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.726,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028885:1880022601:0185"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 10597,
+   "ocr_real_words": 0.727,
+   "ocr_clean": 0.923,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.686,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028885:1880022601:0186"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038088_18800226_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.285,
+    0.688,
+    0.41,
+    0.896
+   ],
+   "ocr_hint": "C4.v(3iio per barrel. Grain. Wheat Choice red\nmild at 1 29, lor prime anil No. 2 rrmled at tl 28\nand for No. 2amhcrtl vl. Cora-Mixed shelled 39c\nlive. No. 2 is ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
