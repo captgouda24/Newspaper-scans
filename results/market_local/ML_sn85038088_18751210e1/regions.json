@@ -1,0 +1,133 @@
+{
+ "issue": "ML_sn85038088_18751210e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9906,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.007,
+   "ocr_q": 0.956,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1875121001:0462"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10153,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.884,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1875121001:0463"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5735,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.865,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1875121001:0464"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6816,
+   "ocr_real_words": 0.811,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.1,
+   "ocr_q": 0.794,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1875121001:0465"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038088_18751210_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.536,
+    0.691,
+    0.653,
+    0.832
+   ],
+   "ocr_hint": "CORRECTED BT A8HBRO0K A CO.\nWheat V bush 90 to 1 30\nNew....\nCoks v) buah 40\nRtb V bush 60\nOats n bunb..... ..25 to SO\nTimotht Hked... S 00\nFlax giro 1 2S\nCloveb",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038088_18751210_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.543,
+    0.382,
+    0.658,
+    0.484
+   ],
+   "ocr_hint": "Country Produce\nTaken In exchange for goods at the highest\nmarket value. Call at the Uallagher Kooms be before -\nfore before buying it will pay.\nSept. 10, 1875.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038088_18751210_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.245,
+    0.707,
+    0.359,
+    0.816
+   ],
+   "ocr_hint": "CVUXTRY PRODUCE\ntoken in exchange, such as butter, eggs,\nrags, hard soap, corn, oate potatoes, &c.\nSA TISFA CTIOX G VSRANTEED.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00501,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
