@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038088_18740508e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9732,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.937,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1874050801:0130"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9216,
+   "ocr_real_words": 0.854,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.843,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1874050801:0131"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8244,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.867,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1874050801:0132"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5107,
+   "ocr_real_words": 0.848,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.838,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1874050801:0133"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038088_18740508_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.342,
+    0.15,
+    0.457,
+    0.268
+   ],
+   "ocr_hint": "Wheat Tft buth -. 1 n\nCoax 9 hath 60\nBt W bash 60\nOats buxh . 36\nTimothy Seed S.00\nFlax 8ri...,. 1.25\nClXVK SEEK.-.- ..... .: m\nBuffalo, May 6. Receipts of Catt",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038088_18740508_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.15,
+    0.419,
+    0.249,
+    0.505
+   ],
+   "ocr_hint": "Country Produce.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

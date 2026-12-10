@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038158_18720229e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7999,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283636:1872022901:0531"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8914,
+   "ocr_real_words": 0.827,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.806,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283636:1872022901:0532"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7973,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283636:1872022901:0533"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7546,
+   "ocr_real_words": 0.82,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.801,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283636:1872022901:0534"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18720229_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.642,
+    0.476,
+    0.758,
+    0.683
+   ],
+   "ocr_hint": "Timothy Seed bul .2 90a S OO\nflax Seed I 40\nFlour, cart ft 3 75\nBuckwheat flourcwl 4 OO\nCorn Heal, binh............ ft 60\nPotatoes, SOa\nWhite Beaus -..-........",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18720229_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.645,
+    0.715,
+    0.755,
+    0.836
+   ],
+   "ocr_hint": "Golden Syrup ...... 75a 1 00\nLard Oil ft 1 10\nFeathers, lb .. a S\nWhite Beans, gal 30ft 40\nHominy, lb . ft 04\nSalt, Kanawha and Oiiio, bbl ft 2 SO\nBacon Hams, C",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

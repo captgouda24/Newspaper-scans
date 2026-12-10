@@ -1,0 +1,149 @@
+{
+ "issue": "ML_sn84028385_18721023e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11332,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286856:1872102301:0277"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 12016,
+   "ocr_real_words": 0.788,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.079,
+   "ocr_q": 0.774,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286856:1872102301:0278"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 9221,
+   "ocr_real_words": 0.841,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.822,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286856:1872102301:0279"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8393,
+   "ocr_real_words": 0.789,
+   "ocr_clean": 0.929,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.749,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286856:1872102301:0280"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028385_18721023_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.431,
+    0.372,
+    0.54,
+    0.497
+   ],
+   "ocr_hint": "CLASS 19 Grain and Flour.\nBeat bushel white winter wheat, 1st\nprem ueo tiewu, iNwLon i\n2d do Azel Delin. Newton..\ndo do bushel while gouid need corn.\nDrem Elija",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028385_18721023_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.647,
+    0.284,
+    0.761,
+    0.408
+   ],
+   "ocr_hint": "Prices are standing nominally at 60aC5c\nfor No 2 and 70a75o for No 1 State.\nnominal at 75ca1.00 for Western.\ncity rendered in kegs; a94c do in tier tierces. -\nH",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028385_18721023_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.653,
+    0.035,
+    0.863,
+    0.194
+   ],
+   "ocr_hint": "WOOL 60 55\nftsANs-umi per bnsheL.\nrLni'K su.;? to .0.25\nHAY-11219,15\nOATS ris 4)\nCR.N(old)-Ear35e: Shelled c.\nDRII-'I APPI.Kh. StoSa\nBUTTER Fresh Roll 18c\nTALLo",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84028385_18721023_e1_s03",
+    "box": [
+     0.643,
+     0.662,
+     0.767,
+     0.816
+    ],
+    "ocr_hint": "Live Stock Market.\nCHICAGO, Oct. 21.\nto-\nThe\nud \"or good corn fed. Prices are nrm\nfor\ning\nto-dry\nIIogs Receipts to-day 6.8S3 head. The\nmarket is quiet and weaa.",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

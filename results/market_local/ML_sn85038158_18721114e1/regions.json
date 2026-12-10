@@ -1,0 +1,137 @@
+{
+ "issue": "ML_sn85038158_18721114e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7551,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.926,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1872111401:0155"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8820,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1872111401:0156"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 7,
+   "ocr_words": 10628,
+   "ocr_real_words": 0.847,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.07,
+   "ocr_q": 0.83,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1872111401:0157"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6941,
+   "ocr_real_words": 0.84,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.829,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1872111401:0158"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18721114_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.62,
+    0.002,
+    0.769,
+    0.286
+   ],
+   "ocr_hint": "Butter .... 15a 18\nKxgs, dozen . ,. . a 20\n8icob Heme, lb . ....... 12a 15\n' Sides 9 lo\n\" Shoulders a\nt.rd . a 7\nHay, tou....WHH.M......... . .12 OlialS 00\n8rgh",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18721114_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.647,
+    0.317,
+    0.769,
+    0.461
+   ],
+   "ocr_hint": "Remarks. Wheat 6cm, but un\n2o. lower. Salt lower; Eggs higher.\nWheat White, winter, bu.b., .. 1 5' 1 16\nBed, wiutur, . 1 -UX4 I 55\nOats, !1. .. .1 '. . .Z. . 57",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85038158_18721114_e1_s03",
+    "box": [
+     0.647,
+     0.481,
+     0.769,
+     0.772
+    ],
+    "ocr_hint": "Grain and Produce Markets.\nNEW YORK, Nov. 11.\nFlour Stiri.Wost'n A Stale. 5 75a 6 13\nWheat Winter Red We8t'n...l 60a 1 62 J\nCorn Western mix'd .. 03a 0-5\nOats O",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
