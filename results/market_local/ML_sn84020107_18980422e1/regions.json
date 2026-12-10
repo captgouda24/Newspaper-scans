@@ -1,0 +1,70 @@
+{
+ "issue": "ML_sn84020107_18980422e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517014977:1898042201:0124"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517014977:1898042201:0125"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517014977:1898042201:0126"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517014977:1898042201:0127"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_18980422_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.697,
+    0.62,
+    0.838,
+    0.912
+   ],
+   "ocr_hint": "67c per barrel. Lard and ribs gained 27*c and\n80c each. Closing prices:\nWheat\u2014May, $1.12; July, 89c.\nCORN-May, 34c; July, 88@83*o.\nOATS-May, 27*@27*c; July, 24*",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn84020107_18980422_e1_s04",
+    "box": [
+     0.546,
+     0.836,
+     0.687,
+     0.95
+    ],
+    "ocr_hint": "May.. 11.30 11.30 10.90 10.95\nJuly.. 11.50 11.50 11.10 11.12\nCars received at Chicago\u2014Today\u2014Wheat,\n132; corn, 465; oats. 410.\nEstimate tomorrow\u2014Wheat, 103; corn",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
