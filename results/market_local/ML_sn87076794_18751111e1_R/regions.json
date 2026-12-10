@@ -1,0 +1,158 @@
+{
+ "issue": "ML_sn87076794_18751111e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13530,
+   "ocr_real_words": 0.794,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.069,
+   "ocr_q": 0.774,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1875111101:0531"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9084,
+   "ocr_real_words": 0.825,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.813,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1875111101:0532"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10149,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.874,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1875111101:0533"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10039,
+   "ocr_real_words": 0.865,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.857,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1875111101:0534"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18751111_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.287,
+    0.905,
+    0.409,
+    1
+   ],
+   "ocr_hint": "TIFFIN MARKETS.\nCORRECTED WEEKLY BY BUSINESS MEN.\nit,\nof",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18751111_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.384,
+    0.577,
+    0.496,
+    0.624
+   ],
+   "ocr_hint": "TIFFIN WOOL MARKET.\nVlIBCB WoOL,3of;JiLOOD.\nr! ... 1.1 ' .-a-\nCOMBOS 1 40\nfUB.best- . w45a50\nCOMBIHO. 4S50",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn87076794_18751111_e1_s02",
+    "box": [
+     0.382,
+     0.576,
+     0.498,
+     0.796
+    ],
+    "ocr_hint": "TELEGRAPH MARKETS.\nNEW YORK, Nov. 10, '75.\nVTrlE AT Quiet and steady Chicago, 127\ngust; Milwaukee, lit\ncurtn vuiet auu \"irung j ioj.u 4 .. ,\nOATS Qnlet; 45955. ",
+    "distant_cities": [
+     "chicago",
+     "new york"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 2,
+    "box": [
+     0.384,
+     0.577,
+     0.496,
+     0.624
+    ],
+    "ocr_hint": "TIFFIN WOOL MARKET.\nVlIBCB WoOL,3of;JiLOOD.\nr! ... 1.1 ' .-a-\nCOMBOS 1 40\nfUB.best- . w45a50\nCOMBIHO. 4S50"
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00342,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
