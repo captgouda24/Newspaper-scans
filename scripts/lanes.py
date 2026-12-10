@@ -63,6 +63,16 @@ remaining hours), between --min-lanes and --max-lanes (default: what the compute
 lanes when lanes keep failing; it waits out a full 5-hour window, a feeder crash or an empty queue instead of exiting,
 and with --every-week sleeps through a used-up week and goes on after the reset.
   python3 scripts/lanes.py --who "Jane Doe" --engine codex --auto --every-week --lanes 40
+
+The last hours before the weekly reset (--sprint, implies --auto): start at the most lanes memory allows (keeping
+room for a feeder with twice the Haiku page-screen calls and a third claim round, the feed being the usual limit),
+double the count every 10 minutes while the weekly meter is behind the pace that reaches --week-stop-at by the reset
+and the lanes are the limit, never fewer for pace; stops at --week-stop-at and the 5-hour limit as above. When the
+feed is the limit the log says how many sessions under the same --who the pace needs. --auto alone sprints this way
+by itself within 24 hours of the reset when the week is behind.
+  python3 scripts/lanes.py --who "Jane Doe" --engine claude --sprint
+Several machines or cloud sessions may run under the same --who at once: each keeps its own feeder state, claims and
+lock (one lanes.py per --who per checkout); --stop stops only the machine it runs on.
 """
 import argparse, datetime as dt, importlib, importlib.util, json, os, shutil, signal, subprocess, sys, time
 from pathlib import Path
@@ -518,7 +528,7 @@ def same_reset(r1, r2):
         return r1 == r2
 
 
-def week_pace(hist, week_stop_at, now=None):
+def week_pace(hist, week_stop_at, now=None, min_span=None):
     """(want, got) in weekly-meter percent an hour: want = what is left up to week_stop_at divided by the hours to the
     weekly reset (the pace that uses the whole allowance exactly by then); got = the burn rate measured over the
     readings in hist [(time, used_pct, resets_at)] of the last AUTO_SPAN seconds (None until they span AUTO_MIN_SPAN).
@@ -533,7 +543,7 @@ def week_pace(hist, week_stop_at, now=None):
         return None, None
     want = max(0.0, week_stop_at - u1) / hours
     span = [h for h in hist if now - h[0] <= AUTO_SPAN and same_reset(h[2], rs)]
-    if len(span) < 2 or span[-1][0] - span[0][0] < AUTO_MIN_SPAN:
+    if len(span) < 2 or span[-1][0] - span[0][0] < (AUTO_MIN_SPAN if min_span is None else min_span):
         return want, None
     return want, max(0.0, span[-1][1] - span[0][1]) / ((span[-1][0] - span[0][0]) / 3600)
 
@@ -548,6 +558,86 @@ def auto_lanes(cap, want, got, busy, lo, hi):
     if f > 1 and not busy:
         return cap
     return int(max(lo, min(hi, round(cap * f))))
+
+
+# ---------------------------------------------------------------- --sprint: the last hours before the weekly reset
+# Measured 2026-12-09/10 (COLLABORATE.md, "Last night before your reset"): a lane's model call takes about 0.3-0.5 min an issue; one machine's FEED
+# (claim, Haiku page screen, zooms) gives about 4-6 issues to read a minute, so most lanes wait for a ready issue.
+# The feeder's Haiku screen (12 `claude -p --model haiku` processes at once, ~10 s a page, ~7 pages an issue) was the
+# first limit; the Library of Congress image service (120 requests a minute, ~9 per issue) the next. A sprint runs the
+# feeder with more screen calls and a third claim round, and as many lanes as memory allows (lanes only start for
+# ready issues, so spare lanes cost nothing but a slot).
+SPRINT_EVERY = int(os.environ.get("LANES_SPRINT_EVERY", "600"))      # seconds between sprint lane-count steps
+SPRINT_MIN_SPAN = int(os.environ.get("LANES_SPRINT_MIN_SPAN", "1200"))  # meter span for the burn rate in a sprint
+SPRINT_AUTO_HOURS = float(os.environ.get("LANES_SPRINT_AUTO_HOURS", "24"))  # --auto sprints this close to the reset
+SPRINT_SCREEN_CALLS = int(os.environ.get("LANES_SPRINT_SCREEN_CALLS", "24"))   # the feeder's Haiku processes
+SPRINT_FILLERS = int(os.environ.get("LANES_SPRINT_FILLERS", "3"))    # the feeder's claim+pre-locate rounds at once
+SCREEN_MB = 160           # one `claude -p --model haiku` screen process (measured RSS ~145 MB)
+
+
+def sprint_max_lanes(total_mb=None, cpus=None, screen_calls=SPRINT_SCREEN_CALLS):
+    """machine_max_lanes less the memory of the feeder's Haiku screen processes in a sprint: a 16 GB, 4-core cloud
+    session gets about 36 lanes."""
+    if total_mb is None:
+        total_mb = memory_mb()[0]
+    cpus = cpus or os.cpu_count() or 4
+    by_mem = (total_mb - 3072 - screen_calls * SCREEN_MB) // LANE_MB if total_mb else 40
+    return int(max(4, min(400, by_mem, 25 * cpus)))
+
+
+def sprint_lanes(cap, want, got, busy, lo, hi):
+    """The new lane count in a sprint: x2 (up to hi) while the lanes are the limit (busy) and the weekly meter moves
+    slower than the pace that reaches the target by the reset (or its rate is not known yet); otherwise kept. It
+    never steps down for pace: in the last hours, usage not spent by the reset is lost, and reaching the weekly stop
+    early only ends the run early (errors still cut it, as in --auto)."""
+    if not busy or (want is not None and got is not None and got >= want):
+        return int(max(lo, min(hi, cap)))
+    return int(max(lo, min(hi, cap * 2)))
+
+
+def hours_to_reset(hist, now=None):
+    """Hours to the weekly reset from the newest meter reading in hist [(time, used_pct, resets_at)], or None."""
+    now = time.time() if now is None else now
+    try:
+        return (dt.datetime.fromisoformat(hist[-1][2]).timestamp() - now) / 3600
+    except Exception:
+        return None
+
+
+def sprinting(a, hist, want, got, now=None):
+    """True for --sprint; with --auto alone, true when the weekly reset is less than SPRINT_AUTO_HOURS away and the
+    meter moves slower than the pace that would reach --week-stop-at by then (a deadline-driven shortfall)."""
+    if getattr(a, "sprint", False):
+        return True
+    if not getattr(a, "auto", False) or want is None or got is None or got >= want:
+        return False
+    h = hours_to_reset(hist, now)
+    return h is not None and h <= SPRINT_AUTO_HOURS
+
+
+def sprint_advice(want, got, rate_h, lim=None):
+    """A log line for a sprint whose FEED (not the lane count) is the limit: how many sessions like this one (same
+    --who; each its own machine or cloud session) the weekly pace needs. rate_h: issues read an hour here."""
+    if want is None or got is None or got <= 0 or got >= want:
+        return None
+    k = -(-want // got)           # ceil
+    s = (f"the feed is the limit here ({rate_h:.0f} issues read an hour, weekly meter {got:.2f}%/h; "
+         f"{want:.2f}%/h reaches the target by the reset): about {int(k)} sessions like this one, under the same "
+         f"--who, would keep that pace")
+    five = (lim or {}).get("five_hour") or {}
+    if five.get("used_pct") is not None:
+        s += (f"; the 5-hour window ({five['used_pct']:g}% used) also caps it: a full window is about 12-15% of a "
+              "week on the plans measured, so a 12-hour sprint spends at most about 3 windows")
+    return s
+
+
+def sprint_feeder_env():
+    """The feeder's environment in a sprint: more Haiku screen processes and claim rounds (a setting the volunteer
+    gave in the environment wins)."""
+    e = dict(os.environ)
+    e.setdefault("MARKET_SCREEN_CALLS", str(SPRINT_SCREEN_CALLS))
+    e.setdefault("MARKET_FILLERS", str(SPRINT_FILLERS))
+    return e
 
 
 def main():
@@ -578,6 +668,12 @@ def main():
                     "min move it towards the pace that uses the weekly allowance (up to --week-stop-at) exactly by the "
                     "weekly reset, never above --max-lanes or what the feed keeps busy; fewer lanes on errors. Also "
                     "implies --wait-for-work 30 and keeps going after a feeder crash")
+    ap.add_argument("--sprint", action="store_true", help="the last hours before the weekly reset (implies --auto): "
+                    "start at the most lanes this computer's memory allows (with room for a bigger Haiku screen), "
+                    "double them every 10 min while the weekly meter is behind the pace that reaches --week-stop-at "
+                    "by the reset and the lanes (not the feed) are the limit, never fewer for pace; the feeder runs "
+                    "more page-screen calls and claim rounds. Still stops at --week-stop-at and at the 5-hour limit. "
+                    "The log says how many sessions (same --who) the pace needs when the feed is the limit")
     ap.add_argument("--max-lanes", type=int, default=None, help="--auto: never more lanes than this (default: what "
                     "this computer's memory and cores allow, see machine_max_lanes)")
     ap.add_argument("--min-lanes", type=int, default=4, help="--auto: never fewer lanes than this (default 4)")
@@ -600,6 +696,8 @@ def main():
     ap.add_argument("--keep-cache", action="store_true", help="never delete cached page images, OCR or lane logs "
                     "under work/ (same as MARKET_KEEP_CACHE=1); the disk then fills, so watch its free space")
     a = ap.parse_args()
+    if a.sprint:
+        a.auto = True
     if a.meter:
         os.environ["QUEUE_CODEX_METER"] = "1"           # inherited by the feeder and the readers
     # Codex is unmetered by default (queue.CODEX_UNMETERED): no meter reads, no percentage stops, no budget needed
@@ -656,8 +754,14 @@ def main():
     stop = until_dt(a.until)
     lanes = {}            # lane -> (Popen, start time)
     fd = {"p": None}      # the running feeder
-    hi = (a.max_lanes or machine_max_lanes()) if a.auto else a.lanes      # lane numbers 1..hi
-    au = {"cap": min(a.lanes, hi), "changed": time.time(), "peak": 0, "hist": [], "crashes": []}
+    if a.sprint:
+        # never over memory: the most lanes memory allows with the sprint's Haiku screen processes, or --max-lanes
+        # if lower
+        hi = min(a.max_lanes or 10 ** 6, sprint_max_lanes())
+    else:
+        hi = (a.max_lanes or machine_max_lanes()) if a.auto else a.lanes      # lane numbers 1..hi
+    au = {"cap": hi if a.sprint else min(a.lanes, hi), "changed": time.time(), "peak": 0, "hist": [], "crashes": [],
+          "reads": []}
 
     def set_width():
         """Tell the feeder how many lanes may run (it keeps 2x that many issues pre-located ahead)."""
@@ -677,8 +781,8 @@ def main():
             extra += ["--hours", f"{max(0.01, (a._t0 + a.hours * 3600 - time.time()) / 3600):.3f}"]
         fd["p"] = subprocess.Popen([PY, str(FEEDER), "run", "--who", qwho(a), "--budget",
                                     "fixed", "--fixed-width", str(au["cap"]), "--notes",
-                                    f"lanes.py {a.engine} x{au['cap']}" + (" auto" if a.auto else "")] + extra,
-                                   cwd=ROOT, stdin=subprocess.DEVNULL, stdout=open(LOGS / "feeder.log", "a", encoding="utf-8"),
+                                    f"lanes.py {a.engine} x{au['cap']}" + (" sprint" if a.sprint else " auto" if a.auto else "")] + extra,
+                                   cwd=ROOT, env=sprint_feeder_env() if a.sprint else None, stdin=subprocess.DEVNULL, stdout=open(LOGS / "feeder.log", "a", encoding="utf-8"),
                                    stderr=subprocess.STDOUT)
 
     def stop_feeder():
@@ -796,7 +900,10 @@ def main():
     self_update.announce(log)
     rc = reader_conf(a)
     log(f"lanes started: {a.engine}" + f" ({rc['structure']} reader)" + ", " +
-        (f"--auto from {au['cap']} lanes (between {a.min_lanes} and {hi})" if a.auto else f"{a.lanes} lanes") +
+        (f"--sprint from {au['cap']} lanes (the most this computer's memory allows; at least {a.min_lanes}), feeder "
+         f"with {sprint_feeder_env()['MARKET_SCREEN_CALLS']} screen calls and "
+         f"{sprint_feeder_env()['MARKET_FILLERS']} claim rounds" if a.sprint else
+         f"--auto from {au['cap']} lanes (between {a.min_lanes} and {hi})" if a.auto else f"{a.lanes} lanes") +
         f", for {qwho(a)}" + (f", until {stop:%H:%M}" if stop else "") +
         (f"; stops at {a.stop_at:g}% of each 5-hour window, " if a.stop_at is not None else "; ") +
         f"stops for good at {a.week_stop_at:g}% of the week"
@@ -935,17 +1042,30 @@ def main():
                 log(f"--auto: Codex unmetered: {au['cap']} lanes kept (up to {au['peak']} ran); the count changes "
                     "only on errors")
                 au.update(changed=time.time(), peak=0)
-            elif a.auto and time.time() - au["changed"] >= AUTO_EVERY:
+            elif a.auto:
                 want, got = week_pace(au["hist"], a.week_stop_at)
-                busy = au["peak"] >= 0.8 * au["cap"]
-                new = auto_lanes(au["cap"], want, got, busy, a.min_lanes, hi)
-                log(f"--auto: weekly {wk.get('used_pct', '?')}%, want {want if want is None else round(want, 2)}%/h, "
-                    f"got {got if got is None else round(got, 2)}%/h, up to {au['peak']} of {au['cap']} lanes ran"
-                    + (f": {new} lanes" if new != au["cap"] else ": lanes kept" +
-                       ("" if busy or got is None or want is None or got >= want else
-                        " (the feed of ready issues, not the lane count, is the limit)")))
-                au.update(cap=new, changed=time.time(), peak=0)
-                set_width()
+                sp = sprinting(a, au["hist"], want, got)
+                if sp:          # a sprint measures the burn rate over a shorter span and steps every 10 minutes
+                    want, got = week_pace(au["hist"], a.week_stop_at, min_span=SPRINT_MIN_SPAN)
+                if time.time() - au["changed"] >= (SPRINT_EVERY if sp else AUTO_EVERY):
+                    busy = au["peak"] >= 0.8 * au["cap"]
+                    new = (sprint_lanes if sp else auto_lanes)(au["cap"], want, got, busy, a.min_lanes, hi)
+                    tag = "--sprint" if a.sprint else "--auto (sprint: the reset is near and the week behind)" if sp else "--auto"
+                    rd = read_so_far()
+                    au["reads"] = [r for r in au["reads"] if time.time() - r[0] <= 3600] + [(time.time(), rd)]
+                    r0 = au["reads"][0]
+                    rate_h = (rd - r0[1]) / max((time.time() - r0[0]) / 3600, 1e-6) if len(au["reads"]) > 1 else 0.0
+                    log(f"{tag}: weekly {wk.get('used_pct', '?')}%, want {want if want is None else round(want, 2)}%/h, "
+                        f"got {got if got is None else round(got, 2)}%/h, up to {au['peak']} of {au['cap']} lanes ran"
+                        + (f", {rate_h:.0f} issues read an hour" if len(au["reads"]) > 1 else "")
+                        + (f": {new} lanes" if new != au["cap"] else ": lanes kept" +
+                           ("" if busy or got is None or want is None or got >= want else
+                            " (the feed of ready issues, not the lane count, is the limit)")))
+                    adv = sprint_advice(want, got, rate_h, lim) if sp and not busy else None
+                    if adv:
+                        log(f"{tag}: {adv}")
+                    au.update(cap=new, changed=time.time(), peak=0)
+                    set_width()
         if fd["p"] is None:
             start_feeder()
             time.sleep(20)        # let the feeder queue its first issues
