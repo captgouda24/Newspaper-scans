@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn87075213_18961029e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3757,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.908,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_charlie_ver01:data:sn87075213:00237283806:1896102901:1068"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3985,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_charlie_ver01:data:sn87075213:00237283806:1896102901:1069"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3418,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.922,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_charlie_ver01:data:sn87075213:00237283806:1896102901:1070"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 4187,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_charlie_ver01:data:sn87075213:00237283806:1896102901:1071"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87075213_18961029_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.354,
+    0.71,
+    0.511,
+    0.816
+   ],
+   "ocr_hint": "Sheep AND LAMUS-Sheep- Extras, ?3 003\n.15: gooJ to choice. $i35&!83; common to\nair, 51 73S-.'.25 Lambs. Extra. SI 10S4 23;\nood u choice, J3.5034 0J, common to f",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87075213_18961029_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.356,
+    0.836,
+    0.512,
+    0.981
+   ],
+   "ocr_hint": "OATS-Octobor. 17V4c; November, U?e; De De-ember, -\nWnEAT No. 2 red. cash, 78Ko: December.\nlc; May, 84c; No. 3 red, cash, 72c.\nCorn No trading.\nCattle Choice to ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn87075213_18961029_e1_s04",
+    "box": [
+     0.383,
+     0.593,
+     0.503,
+     0.689
+    ],
+    "ocr_hint": "THE MARKETS.\nCincinnati. Oct 23.",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ }
+}
