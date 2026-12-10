@@ -1,0 +1,131 @@
+{
+ "issue": "ML_sn85038115_18820131e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7312,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.924,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1882013101:0063"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7229,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.872,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1882013101:0064"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 5934,
+   "ocr_real_words": 0.851,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.075,
+   "ocr_q": 0.841,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1882013101:0065"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6717,
+   "ocr_real_words": 0.851,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.066,
+   "ocr_q": 0.844,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1882013101:0066"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18820131_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.263,
+    0.322,
+    0.391,
+    0.43
+   ],
+   "ocr_hint": "55s80c. Dressed tnrkevs, 15a16c pr\npound; chickens, 12al3 per poind;\nducks 13 il is per pounl; geese 9il0u\nperpound.\nVinegar D uhle strength wine vine vinegar, ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18820131_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.709,
+    0.685,
+    0.84,
+    0.987
+   ],
+   "ocr_hint": "Salt, per barrel.... 1 75\nSoap, country 5\nWood, per cord 3 00\nV onanflfld stork tlarkt i\nJan. 89. Cuttle 3a41e per pound\nShiep o:.4l- per pcund. Hogs 486 pe\npou",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18820131_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.711,
+    0.491,
+    0.839,
+    0.66
+   ],
+   "ocr_hint": "Woodsfield Produce Market .\n00BSBCT8D WIK1.T BT F. 6CHCU Ar S R JB\nHour, per barrel 17 0D\nFlour pei hundred 3 511\nWheat, per bushel 1 15(31 25\nCorn. 11 65a75\nCo",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00344,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

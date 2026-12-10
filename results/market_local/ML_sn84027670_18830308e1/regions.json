@@ -1,0 +1,123 @@
+{
+ "issue": "ML_sn84027670_18830308e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6620,
+   "ocr_real_words": 0.694,
+   "ocr_clean": 0.923,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.654,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027670:00237283399:1883030801:0470"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9121,
+   "ocr_real_words": 0.718,
+   "ocr_clean": 0.93,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.682,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027670:00237283399:1883030801:0471"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6277,
+   "ocr_real_words": 0.846,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.83,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027670:00237283399:1883030801:0472"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9063,
+   "ocr_real_words": 0.638,
+   "ocr_clean": 0.878,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.572,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027670:00237283399:1883030801:0473"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027670_18830308_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.152,
+    0.77,
+    0.276,
+    0.91
+   ],
+   "ocr_hint": "Milk cows, $10 to 440\nCattle. 2 to 3 years, $10 to $.\nCattle, 1 to 2 years, $-1 to $2U\nCattle. t moAand under 1 yt.$o to $10\nBeef steers 3 yrs. and over, (JO to",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027670_18830308_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.497,
+    0.098,
+    0.626,
+    0.22
+   ],
+   "ocr_hint": "WINTER WHEAT-No. 1, 84c.\nNo. 2, 7089.\nCORN 900 Q 35c.\nOAT8-33C.\nRYE-S5C.\nBtpsrttd Vj Butktt a Jnklst.\nHOaS-f&o0.00 per 100 lbs.\nBEEF CATTLE-13.60 per 100 lbs.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2,
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00523,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   5
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
