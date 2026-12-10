@@ -1,0 +1,156 @@
+{
+ "issue": "ML_sn84020107_19220501e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4608,
+   "ocr_real_words": 0.957,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.965,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_indigobunting_ver01:data:sn84020107:00517014709:1922050101:0612"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3426,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_indigobunting_ver01:data:sn84020107:00517014709:1922050101:0613"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4246,
+   "ocr_real_words": 0.952,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.954,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_indigobunting_ver01:data:sn84020107:00517014709:1922050101:0614"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3191,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.092,
+   "ocr_q": 0.874,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_indigobunting_ver01:data:sn84020107:00517014709:1922050101:0615"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2919,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.085,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_indigobunting_ver01:data:sn84020107:00517014709:1922050101:0616"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3892,
+   "ocr_real_words": 0.959,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.955,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_indigobunting_ver01:data:sn84020107:00517014709:1922050101:0617"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19220501_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.68,
+    0.181,
+    0.827,
+    0.575
+   ],
+   "ocr_hint": "Wheat .. *1-20\nYellow corn . 44c\nDucks . 6c\nStags . 14c\nSprings . 14c\nEggs .-.. 18c\nHens . 18c\nCream . 31c\nRoosters . 9c\nOeese ... 10c\nTurkeys .. 26c\nOld rooste",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84020107_19220501_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.037,
+    0.925,
+    0.181,
+    1
+   ],
+   "ocr_hint": "CLAUSSEN PRODUCE CO.\nWVWWWiWWWWWW",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19220501_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.429,
+    0.428,
+    0.573,
+    0.529
+   ],
+   "ocr_hint": "Prices paid. Maurice Hevelone. Phone\n1090. a28-ml\nFOR RENT",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
