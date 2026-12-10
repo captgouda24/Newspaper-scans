@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85026034_18720426e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11897,
+   "ocr_real_words": 0.786,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.759,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774972:1872042601:0539"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11460,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.869,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774972:1872042601:0540"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9652,
+   "ocr_real_words": 0.83,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.811,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774972:1872042601:0541"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8633,
+   "ocr_real_words": 0.813,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.796,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774972:1872042601:0542"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026034_18720426_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.122,
+    0.537,
+    0.236,
+    0.67
+   ],
+   "ocr_hint": "GENERAL PRODUCE MERCHANTS, Deal Dealers -\nDried FrultalBatawax. Pel la. Hides) and Conn\ntry Produce of all descriptions.\nWHOLESA I.E AN D RETAIL DEALEBSin\nsplen",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026034_18720426_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.559,
+    0.028,
+    0.67,
+    0.28
+   ],
+   "ocr_hint": "FINDLAY MARKETS.\nJEFFERSONIAN OFFICE\nThursday, April 26, 1872.\nToads doll\nObaix. Wheat belter at II JO; Oats 5032.\nBcTTiB-Dnll at 16ct for choice.\narms- uriea -",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85026034_18720426_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.869,
+    0.666,
+    0.98,
+    0.877
+   ],
+   "ocr_hint": "Produce of all kinds.\nI'aaB paid for tildes and ralta. .\nMay 13, 1B70-U.\nA. & J. Parker & Co.\nDoors, Sash, Blinds\nLath, Shingles,\nFlooring.\nFurnishing Lumber !:",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
