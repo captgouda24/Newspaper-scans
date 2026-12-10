@@ -1,0 +1,94 @@
+{
+ "issue": "ML_sn88078751_19110922e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn88078751:00237282644:1911092201:0425"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn88078751:00237282644:1911092201:0426"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn88078751:00237282644:1911092201:0427"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn88078751:00237282644:1911092201:0428"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn88078751:00237282644:1911092201:0429"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn88078751:00237282644:1911092201:0430"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn88078751:00237282644:1911092201:0431"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn88078751:00237282644:1911092201:0432"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88078751_19110922_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.714,
+    0.247,
+    0.919,
+    0.452
+   ],
+   "ocr_hint": "Corn and Oats Chop $1.65 per 100 lbs\nBran S1.35 per 00 lbs.\nMiddlings $1.40 per 100 lbs.\nRed Dog $1.60 per 100 lbs.\nChoice Oats 60c per bu.\nRye $1.00 per bu.\nSh",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn88078751_19110922_e1_s01",
+    "box": [
+     0.562,
+     0.622,
+     0.704,
+     0.974
+    ],
+    "ocr_hint": "CHICAGO Cattle: Beeves, $4 900 8 IS;\nTexas steers, $4 4006 25; western steers,\n$4 1007 00; Miockers nnd feeders, J3 000\n5 80: cons and heifers, $i 250G 30.\nCalv",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
