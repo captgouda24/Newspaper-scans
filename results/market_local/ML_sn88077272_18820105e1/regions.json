@@ -1,0 +1,139 @@
+{
+ "issue": "ML_sn88077272_18820105e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7606,
+   "ocr_real_words": 0.729,
+   "ocr_clean": 0.931,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.694,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1882010501:0446"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6885,
+   "ocr_real_words": 0.861,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.839,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1882010501:0447"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9335,
+   "ocr_real_words": 0.822,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.802,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1882010501:0448"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8147,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.876,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1882010501:0449"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18820105_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.068,
+    0.096,
+    0.19,
+    0.194
+   ],
+   "ocr_hint": "itoba Manitoba was: Wheat, 3,158,475 bushels ;\noats, 3,521,720 bushels ; barley, 690,000\nbuBhels. Average per acre:'' Wheat,\n28 bushels ; oats, 56 bushels; barl",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn88077272_18820105_e1_s04",
+    "box": [
+     0.5,
+     0.579,
+     0.626,
+     0.734
+    ],
+    "ocr_hint": "THE MARKETS.\nCINCINNATI. COTTOK Mlddllm\nFi nun i'ini. tfi 50 intxirfine. f 5 0001 i5 25.\nRr flout as fifcait so. Buckwheat flour. S8 IMk\n9 25 per hrl. and 4 25(",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   },
+   {
+    "page_seq": 4,
+    "page_id": "sn88077272_18820105_e1_s04",
+    "box": [
+     0.5,
+     0.824,
+     0.628,
+     0.964
+    ],
+    "ocr_hint": "LIVE STOCK.\nCINCINNATI. Cattlii Common, tl ISM 75;\nfair to medium, $3 00(34 00; good to choice butch butch-irs' -\nirs' butch-irs' grades, $4 255 00; good to cho",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,160 @@
+{
+ "issue": "ML_sn85038121_18750513e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5905,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn85038121:00280775356:1875051301:0485"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 5933,
+   "ocr_real_words": 0.854,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.832,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn85038121:00280775356:1875051301:0486"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5684,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn85038121:00280775356:1875051301:0487"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4555,
+   "ocr_real_words": 0.869,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.856,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn85038121:00280775356:1875051301:0488"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038121_18750513_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.258,
+    0.803,
+    0.386,
+    0.986
+   ],
+   "ocr_hint": "produce, such as butter, eggs, dried\nfruits, lard, tallow, beans, fcc, &c.\nStore Second street, between Cedar\nand Locust, sign of the Red Flag. 4\nDec. 10.1874. ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038121_18750513_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.258,
+    0.459,
+    0.387,
+    0.593
+   ],
+   "ocr_hint": "COUNTRY PRODUCE ol all kinds\nwanted, for which the highest market\nprice will be paid.\nD. S. FORD,\nWholesale and Retail\nGROCER,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038121_18750513_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.268,
+    0.657,
+    0.404,
+    0.877
+   ],
+   "ocr_hint": "BUYING PRICKS FOR COUNTRY PRODUCE\nDealers are paying the following pri\nces for the various articles named :\nWheat, red, per bush., 200 00\n\" white, 300 00\nCorn, ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038121_18750513_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.271,
+    0.86,
+    0.401,
+    0.965
+   ],
+   "ocr_hint": "Butter 25 to 30\nLard 15(3)18\nEggs f doz - 1500\nFlour, good family br'ds, cwt 3 754 00\ndo do do bbl 7 60(38 00\nCora-Meal bush 1 00",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038121_18750513_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.498,
+    0.792,
+    0.627,
+    0.939
+   ],
+   "ocr_hint": "Country Produce taken in\nexchange lor Goods.\nApril 23,1874\nDyes! DyesI\nLogwood,\nMadder,\nIndigo,\nCudbear,\nBlue Vitriol,-\n, Alum, Ac.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038121_18750513_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.842,
+    0.467,
+    0.97,
+    0.57
+   ],
+   "ocr_hint": "Produce, Provisions, Fancy Groceries,\nCotton, Hemp ami Gum Packing;",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

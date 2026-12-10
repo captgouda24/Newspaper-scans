@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038115_18750810e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8072,
+   "ocr_real_words": 0.838,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.803,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602742A:1875081001:0351"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8874,
+   "ocr_real_words": 0.844,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.813,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602742A:1875081001:0352"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7930,
+   "ocr_real_words": 0.755,
+   "ocr_clean": 0.91,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.702,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602742A:1875081001:0353"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5776,
+   "ocr_real_words": 0.833,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.808,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602742A:1875081001:0354"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18750810_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.712,
+    0.032,
+    0.882,
+    0.192
+   ],
+   "ocr_hint": "iWOQDJSFtELD PRODUCE M\nJ .0EWTBn VUHT BT KBTTBBFB ft tlOBVTS.\n- MQndat, August 9 1875.. .\nWheat per budhel 25\nFlour per barrel.., 8 00\nFlour per hHndred..:.;...",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18750810_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.724,
+    0.317,
+    0.909,
+    0.562
+   ],
+   "ocr_hint": "1 58al 70 Corn 87a88c' uats04ayc\nAnanst 6 Flour . 6 50a6 75 ; Wheat\nAuffuit 6 Flour 5 60a7O0 ; Wheat\n1 28al.35iCorn 60a72o;Oats,47a60c ;Rye\n85c; Barleyil-'17;a ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
