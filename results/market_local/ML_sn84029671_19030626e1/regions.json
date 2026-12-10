@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn84029671_19030626e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473339:1903062601:0026"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473339:1903062601:0027"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473339:1903062601:0028"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473339:1903062601:0029"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473339:1903062601:0030"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473339:1903062601:0031"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473339:1903062601:0032"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473339:1903062601:0033"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84029671_19030626_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.215,
+    0.102,
+    0.378,
+    0.285
+   ],
+   "ocr_hint": "The highest prices paid for butter\nand eggs at Misner & Myers.\nMrs. Herdler's mother and sister\nare up from Garfield visiting her. '\nReady-made white pine heade",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84029671_19030626_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.782,
+    0.691,
+    0.944,
+    1
+   ],
+   "ocr_hint": "MARKETS BY TELEGRAPH.\n' .\"'''\"' Live StoeW. \"\nKansas ltyB June 22. Cattle Beef\nsteere, J3.73fij4.95: western steers, $4.15;\nnative heifers. $3.0p&r-45Q; native ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 5,
+    "page_id": "sn84029671_19030626_e1_s05",
+    "box": [
+     0.215,
+     0.653,
+     0.377,
+     0.821
+    ],
+    "ocr_hint": "OR PRODUCE.\nWhile in Kansas City recently we\nlearned that the report that Harvey\nEckert had been compelled to have\nhis good leg amputated on account\nof necrosis",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ]
+ }
+}
