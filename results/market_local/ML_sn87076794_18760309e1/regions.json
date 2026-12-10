@@ -1,0 +1,138 @@
+{
+ "issue": "ML_sn87076794_18760309e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 14688,
+   "ocr_real_words": 0.832,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.813,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1876030901:0605"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9804,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1876030901:0606"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9098,
+   "ocr_real_words": 0.854,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.855,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1876030901:0607"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10103,
+   "ocr_real_words": 0.832,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.823,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1876030901:0608"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18760309_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.585,
+    0.063,
+    0.693,
+    0.108
+   ],
+   "ocr_hint": "TIFFIN WOOL MARKET.\nFlxxcs Wool, HtoH Blood. 40\n\" Blood 40r\n\" \" Com if ox 40\nTtm.be iS,a0\nCan arso. best. . .4350",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn87076794_18760309_e1_s02",
+    "box": [
+     0.583,
+     0.059,
+     0.695,
+     0.307
+    ],
+    "ocr_hint": "TELEGRAPH MARKETS.\nNEW YORK, March 7, '76.\nWheat Nominal : Bales-No 3 Cblcaoo\nIn store, 107 ; No 3 Chicago nominally, 1$\nUM ; Milwaukee, 123127.\nCorn Quiet and ",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 2,
+    "box": [
+     0.585,
+     0.063,
+     0.693,
+     0.108
+    ],
+    "ocr_hint": "TIFFIN WOOL MARKET.\nFlxxcs Wool, HtoH Blood. 40\n\" Blood 40r\n\" \" Com if ox 40\nTtm.be iS,a0\nCan arso. best. . .4350"
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
