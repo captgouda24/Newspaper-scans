@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn84027329_18770913e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10417,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.934,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528888:1877091301:0569"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 10794,
+   "ocr_real_words": 0.939,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.948,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528888:1877091301:0570"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8683,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.076,
+   "ocr_q": 0.927,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528888:1877091301:0571"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11284,
+   "ocr_real_words": 0.855,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.313,
+   "ocr_q": 0.842,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528888:1877091301:0572"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027329_18770913_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.148,
+    0.741,
+    0.261,
+    0.921
+   ],
+   "ocr_hint": "PRODUCE DEALERS^\nGrain, Seeds, Live\nStock, Hides\n\nNew Sharon, Searsboro, Bea Beacon -\ncon Beacon and Oskaloosa.\nE. E. TUCKER.\nW. C. Johnson. Geo. K. Collins.\nJo",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027329_18770913_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.741,
+    0.788,
+    0.854,
+    0.984
+   ],
+   "ocr_hint": "Oskaloosa Markets.\nOmen or Osealoosa Weekly Herald,\nWheat- milliojr per bu 85fcsc\n** shippers ** \u2666*\nOATS-WhitO - $\u2022 |g\n\u201c -Mixed s \u2022< ,\nCork\u2014 \u2022\u2022 s 3*\nHr*- \u201c \u2022* 3",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027329_18770913_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.066,
+    0.745,
+    0.167,
+    0.835
+   ],
+   "ocr_hint": "Country Produce",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
