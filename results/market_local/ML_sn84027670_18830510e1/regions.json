@@ -1,0 +1,110 @@
+{
+ "issue": "ML_sn84027670_18830510e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6510,
+   "ocr_real_words": 0.79,
+   "ocr_clean": 0.933,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.753,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027670:00237283399:1883051001:0506"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7986,
+   "ocr_real_words": 0.794,
+   "ocr_clean": 0.935,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.758,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027670:00237283399:1883051001:0507"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6885,
+   "ocr_real_words": 0.854,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.835,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027670:00237283399:1883051001:0508"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7608,
+   "ocr_real_words": 0.723,
+   "ocr_clean": 0.917,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.678,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027670:00237283399:1883051001:0509"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027670_18830510_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.505,
+    0.013,
+    0.634,
+    0.134
+   ],
+   "ocr_hint": "WINTER WHEAT-No. 1, Wc.\nNo. 2, 8085.\nCORN 30c 33c.\nOAT8-27C.\n, RYE 35c.\nBtportei bf Butlclt Jtskloi.\nHOG8-Ut6.50 per 100 lbs.\nBEEF CATTLE-t.0O per 100 lbs.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00516,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   5
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
