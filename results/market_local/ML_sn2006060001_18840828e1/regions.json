@@ -1,0 +1,133 @@
+{
+ "issue": "ML_sn2006060001_18840828e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3985,
+   "ocr_real_words": 0.865,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.854,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data:sn2006060001:00202198077:1884082801:0494"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3591,
+   "ocr_real_words": 0.823,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.812,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data:sn2006060001:00202198077:1884082801:0495"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5020,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data:sn2006060001:00202198077:1884082801:0496"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4980,
+   "ocr_real_words": 0.754,
+   "ocr_clean": 0.923,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.711,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data:sn2006060001:00202198077:1884082801:0497"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn2006060001_18840828_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.43,
+    0.831,
+    0.692,
+    0.951
+   ],
+   "ocr_hint": "GW. VVAAj, Acctiokkbr, Urockwsy PRICES PAID\n. Centre, Mich. Ileal Estate, Personal\nor any kind of sales promptly attended to.\nOrders left at this office will re",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn2006060001_18840828_e1_s03",
+    "box": [
+     0.69,
+     0.061,
+     0.832,
+     0.2
+    ],
+    "ocr_hint": "PRODUCE & COMMISSION DEALER,\n49 Michigan Grand are.,\nDETROIT, MICHIGAN\nOrders and Consignments solicited. Prompt returas.\nHEADQUARTERS\nCampaign Flags & Banners.",
+    "distant_cities": [
+     "detroit"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00371,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   4,
+   8
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
