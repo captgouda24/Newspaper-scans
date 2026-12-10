@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn84020109_18700414e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7116,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.873,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237280544:1870041401:0009"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8363,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.863,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237280544:1870041401:0010"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5496,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237280544:1870041401:0011"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8351,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.866,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237280544:1870041401:0012"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020109_18700414_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.371,
+    0.696,
+    0.504,
+    0.819
+   ],
+   "ocr_hint": "Corn. s\"ielled....4.ya,,-,0 Cranberries, \"j qt.l5\nCorn, In the ear....40(Jfc4ir Honey. .\nSpring Wheat 45a50 i Ekrs 10(3124\nOats 30 Butter .ax&l'i\nBarley Oats 33",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

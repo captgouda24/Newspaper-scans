@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn87076843_18710512e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8778,
+   "ocr_real_words": 0.808,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.791,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1871051201:0250"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5197,
+   "ocr_real_words": 0.708,
+   "ocr_clean": 0.919,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.664,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1871051201:0251"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7723,
+   "ocr_real_words": 0.585,
+   "ocr_clean": 0.897,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.536,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1871051201:0252"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 9577,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.868,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1871051201:0253"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18710512_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.277,
+    0.792,
+    0.412,
+    0.934
+   ],
+   "ocr_hint": "CORRECTED WEEKLY BY GILBERT BEACH AND\nJAMES P. AVERILL.\nPERRYSBURG, May 11, 1871.\nWhealflbu. 1 30(31 40 Flour V bl.7 2 5.a7 60\nCorn yi UO tbs ....liae Oils 4H5l",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18710512_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.568,
+    0.577,
+    0.705,
+    0.89
+   ],
+   "ocr_hint": "BEEF CATTLE Fair to Primo.iltt. 10 Q $14 10\nIlOtiS Live H.M et u K7\nDressed 7. 10 to 9.00\nbHKKP Wool f .lW 8.60\nSheared (.00 7.00\nCOTTON Middling ltH'& .1614\nKL",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

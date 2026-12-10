@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn87076843_18720913e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6864,
+   "ocr_real_words": 0.958,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.974,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1872091301:0533"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7771,
+   "ocr_real_words": 0.842,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.818,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1872091301:0534"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 1975,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.898,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1872091301:0535"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4714,
+   "ocr_real_words": 0.818,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.797,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1872091301:0536"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18720913_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.474,
+    0.328,
+    0.602,
+    0.461
+   ],
+   "ocr_hint": "CORRECTED WEEKLY BY GILBERT BEACH AND\nJAMES P. AVERILL.\nPERRYSBURG, Sep 12, 1872.\nWheatflbn. 1 20.1 3ill Flour V bl.... 8S CO\nCorn l 100 lbs .... 6Jc Oats 2i,2f",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18720913_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.603,
+    0.633,
+    0.736,
+    0.931
+   ],
+   "ocr_hint": "1'OKK-ilcM .. 13.50 13.75\n1.AK1) , .(\nUOOS live . 4.60 io, 600\nST. LOUIS.\nBBEK CATTLE Choice $5.00 8t.35\nHUGH Live.... 4.75 too\nFI,uUR-Full XX tU5 0.75\nWHEAT No",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

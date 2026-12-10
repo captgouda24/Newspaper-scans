@@ -1,0 +1,137 @@
+{
+ "issue": "ML_sn87076794_18731009e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10992,
+   "ocr_real_words": 0.826,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.813,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1873100901:0087"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9179,
+   "ocr_real_words": 0.845,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.818,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1873100901:0088"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9556,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.891,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1873100901:0089"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5611,
+   "ocr_real_words": 0.828,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.807,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1873100901:0090"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18731009_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.294,
+    0.749,
+    0.41,
+    0.876
+   ],
+   "ocr_hint": "TIFFIN MARKETS.\nCORRECTED WEEKLY BY BUSINESS MEN.\nApplks,\" dried, per t\nAfplRs, green\nBKC8WA.Z . , - tb\n3um 1S-D\nOoaa MsaIj, per Jb..\nEaas.ieraos\nPajtruKKS, liv",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18731009_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.504,
+    0.119,
+    0.615,
+    0.249
+   ],
+   "ocr_hint": "place, live stock, including horned\ncattle, horses, sheep, swine, fcc., to\nthe value of 1,o2j.UUU.UUU, were fed\nfrom it that year. Averaging the\nlives of these ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn87076794_18731009_e1_s02",
+    "box": [
+     0.39,
+     0,
+     0.503,
+     0.216
+    ],
+    "ocr_hint": "Telegraph Markets.\nTOLEDO, Oct. 8, 1874.\nWheat Doll, little doing: So. I ,-hitti\nWalh. fU ; Xo. 2 Red. tUK. i:orn rn\nlittle doing: hlgb-mlred, 37Jc;ellef,XoT.\nl",
+    "distant_cities": [
+     "toledo"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

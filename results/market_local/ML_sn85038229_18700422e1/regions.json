@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038229_18700422e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1616,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.062,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775812:1870042201:0377"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2361,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.066,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775812:1870042201:0378"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 0,
+   "ocr_real_words": 0.0,
+   "ocr_clean": 0.0,
+   "ocr_digits": 0.0,
+   "ocr_q": 0.0,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775812:1870042201:0379"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4319,
+   "ocr_real_words": 0.758,
+   "ocr_clean": 0.932,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.721,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775812:1870042201:0380"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038229_18700422_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.734,
+    0.044,
+    0.858,
+    0.174
+   ],
+   "ocr_hint": "GRAIN.\nWheat.. '. Buckwheat W-Su\nCorn --le ye fo.w,\nwa\nSEEDS and HAY.\nFlax seed per bu ...1.AOI Clover seed $7.40\nTimothy seed.. $S.0O4.00 Hay per ton 8.iX as 1",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038229_18700422_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.738,
+    0.251,
+    0.855,
+    0.428
+   ],
+   "ocr_hint": "Corn active. Xo 1 was 2e better at P5c.\nXo l.old was 1 l-2 better at 06 l-2c. Xo 2\nwas 5c better at 98c. Condemned was 3c bet better -\nter better at 7'V. Whice ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

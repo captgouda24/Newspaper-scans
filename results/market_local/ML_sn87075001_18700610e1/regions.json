@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn87075001_18700610e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10921,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn87075001:00237286935:1870061001:0827"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4885,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.864,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn87075001:00237286935:1870061001:0828"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 4435,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.91,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn87075001:00237286935:1870061001:0829"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 12443,
+   "ocr_real_words": 0.851,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.835,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn87075001:00237286935:1870061001:0830"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87075001_18700610_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.148,
+    0.432,
+    0.274,
+    0.596
+   ],
+   "ocr_hint": "Value of all live stock.\nProduce during tho year ending\nJune let, 1870.\nBushels of spring wheat.\nBushels of winter wheat.\nBushels of rye.\nBushels of corn.\nBushe",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87075001_18700610_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.7,
+    0.708,
+    0.912,
+    0.889
+   ],
+   "ocr_hint": "Country Produce PRODUCE\nCOMMISSION",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87075001_18700610_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.282,
+    0.87,
+    0.405,
+    0.986
+   ],
+   "ocr_hint": "wheat, 750 of barley and oats, 750 of seeds,\nbeans, peas, etc, and 750 of roots.\nHis live stock is valued as follows: Sheep,\n$35,000; horses, $15,000; bullocks,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

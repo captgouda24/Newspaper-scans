@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn87076794_18721010e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11404,
+   "ocr_real_words": 0.869,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.861,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775125:1872101001:0499"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9274,
+   "ocr_real_words": 0.853,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.102,
+   "ocr_q": 0.828,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775125:1872101001:0500"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5785,
+   "ocr_real_words": 0.728,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.695,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775125:1872101001:0501"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7471,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.917,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775125:1872101001:0502"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18721010_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.388,
+    0.147,
+    0.502,
+    0.278
+   ],
+   "ocr_hint": "CLASS\u20148 GRAIN AND SEEDS.\nJ. S. White, best white wheat.\nJames Staub, 2J be.4t\nM. Sexton, 3d best.\nHenry Downey, best red wheat.\nJames Staub, 2.1 best.\nSamuel Ko",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18721010_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.579,
+    0.284,
+    0.693,
+    0.411
+   ],
+   "ocr_hint": "TIFFIN MARKETS.\nCORRECTED WEEKLY BY BUSINESS MEN.\nAppi.es, dried, per ft\napples, green..\nBeeswax\nButter KM\nCorn Meal, per lb.\nEoes, per doi\nFe theks, live gei .",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18721010_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.579,
+    0.444,
+    0.693,
+    0.601
+   ],
+   "ocr_hint": "TELEGRAPH MARKETS.\nTriT.Enn Non. Wheat 1 to 2 beUer. No.\nWhite Michigan I 55to 157 amber 1 44 No\nRed 1 to1-, to 1 41 qnit high mixed 43 low\nmlxefl ti Oats dull ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18721010_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.582,
+    0.69,
+    0.792,
+    0.818
+   ],
+   "ocr_hint": "COUNTRY PRODUCE.\nMR. JAXEM II AAA, may still he foand at th Is Store, and will be Dimmed torn- all his\noiu\nrrienas, txKh r.ni(Uii ana aerman. ne apeaas ootn lan",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

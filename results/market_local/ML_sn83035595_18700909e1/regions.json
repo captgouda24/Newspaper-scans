@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn83035595_18700909e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11383,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.891,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_julian_ver02:data:sn83035595:00296026657:1870090901:0455"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11306,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_julian_ver02:data:sn83035595:00296026657:1870090901:0456"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8969,
+   "ocr_real_words": 0.842,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.828,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_julian_ver02:data:sn83035595:00296026657:1870090901:0457"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7926,
+   "ocr_real_words": 0.824,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.8,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_julian_ver02:data:sn83035595:00296026657:1870090901:0458"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035595_18700909_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.338,
+    0.367,
+    0.458,
+    0.534
+   ],
+   "ocr_hint": "Corrected weekly by DouAvnt A Potjvtn\nWholesale ana Retail (Jrocera and dealers tn\nFlour, best brands, bbl..... ..t7 00\n\" n,xtra ramus' wu\nBuckwheat Flour cwt.\n",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83035595_18700909_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.751,
+    0.43,
+    0.87,
+    0.614
+   ],
+   "ocr_hint": "COUNTRY PRODUCE\nRemember the Place :\n., COXREY & WELCH,\nWinter Street, 2 doors west of Hyatt's corner.\nS.:. CONBEY. K. K. WELCH,\nJa3. BETUARD. JAS. BALI3BUEY\nBE",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
