@@ -1,0 +1,191 @@
+{
+ "issue": "ML_sn88077573_19080309e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2912,
+   "ocr_real_words": 0.792,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.777,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5863,
+   "ocr_real_words": 0.847,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.852,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3911,
+   "ocr_real_words": 0.759,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.746,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4593,
+   "ocr_real_words": 0.844,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.83,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2953,
+   "ocr_real_words": 0.779,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.756,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4922,
+   "ocr_real_words": 0.796,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.779,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 7,
+   "ocr_words": 4242,
+   "ocr_real_words": 0.808,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.109,
+   "ocr_q": 0.787,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3253,
+   "ocr_real_words": 0.821,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.809,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077573_19080309_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.42,
+    0.71,
+    0.689,
+    0.986
+   ],
+   "ocr_hint": "ed esiimui.-ed for tomorrow 5,000; market 10\ncows and holfera 2.90 5; cannors\n1.90 & 2,75; Texans 4,10 5.\nHogs Receipts 43,000; estimated\nfor tomorrow 27.000: m",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077573_19080309_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.542,
+    0.179,
+    0.684,
+    0.298
+   ],
+   "ocr_hint": "market nctlve; prime wethers, 5 75\nC; good mixed, 5.50 ((p 5 70;\nfair, mixed 5 Of 5.10; culls nnd com common -\nmon common 2 fl 3.50; lambs 5 7 CO\nveal calves, 7",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077573_19080309_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.546,
+    0.546,
+    0.689,
+    0.772
+   ],
+   "ocr_hint": "Corrected Dally by Marlon Milling ft\nWheat, 91c per bu.\nCorn, 70u por cwt.\nOats 17c per bu,\nUyo 75c per bu.\nClovor Seed $9.50 per bu.\nTimothy $2.00 per bu.\nHuug",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "failed": [],
+  "local_pages": [
+   7
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00948,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
