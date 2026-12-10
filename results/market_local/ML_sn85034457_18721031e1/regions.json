@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn85034457_18721031e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7899,
+   "ocr_real_words": 0.814,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.784,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774832:1872103101:0309"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10496,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774832:1872103101:0310"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5180,
+   "ocr_real_words": 0.849,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.812,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774832:1872103101:0311"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 8802,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774832:1872103101:0312"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85034457_18721031_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.568,
+    0.236,
+    0.714,
+    0.325
+   ],
+   "ocr_hint": "CORRECTED WEEKLY BY THE GROCERY\nASSOCIATION.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85034457_18721031_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.817,
+    0.286,
+    0.959,
+    0.445
+   ],
+   "ocr_hint": "PRODUCE,\nil (ITERS St.\nInvite attention to tlicir tock of fai..\nILY OKOCERIES Hnd PRODUCE, of Which\nthey keeji a full and complete stock at\ntheir old tand on ' ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn85034457_18721031_e1_s04",
+    "box": [
+     0.687,
+     0.042,
+     0.835,
+     0.411
+    ],
+    "ocr_hint": "The Markets.\nNEW YORK.\nBeeves Prime 13 14\nHoos Dressed 6i40\"\nCotton -Middling Upland. . . . 19\nFlour Extra Western 7 00 7 80\nWheat No. 2 Spring 1 49 1 54\nCobn M",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn87076794_18780926e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 14781,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.795,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1878092601:0532"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9815,
+   "ocr_real_words": 0.839,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.816,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1878092601:0533"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10477,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.907,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1878092601:0534"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9394,
+   "ocr_real_words": 0.862,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.852,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1878092601:0535"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18780926_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.498,
+    0.034,
+    0.611,
+    0.161
+   ],
+   "ocr_hint": "COMMERCIAL. TIFFIN MARKETS.\nCORRECTED WEEKLY BY BUSINESS MAN.\nCHAIN\nW\":U-I.I e-Q c. s-.v\n' V\"\ne\nMo 2\nNo\n;-o f rade\nOats-\nCoRS led.-\n\" itr, . :ti\nCLOV k Sit o\n:J",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn87076794_18780926_e1_s02",
+    "box": [
+     0.499,
+     0.184,
+     0.611,
+     0.318
+    ],
+    "ocr_hint": "LIVE STOCK MARKETS.\nNew York, Hept 21. Beeves Receipts\nyesterday and to-day have been 5 .COO head\nmaking l:t,'0 bead for the week against 9, 9,-h'jO -\nh'jO 9,-h",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
