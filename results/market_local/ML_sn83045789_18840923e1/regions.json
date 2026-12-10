@@ -1,0 +1,99 @@
+{
+ "issue": "ML_sn83045789_18840923e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 582,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.122,
+   "ocr_q": 0.504,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn83045789:00237281913:1884092301:0430"
+  },
+  {
+   "page_seq": 2,
+   "ocr": false,
+   "note": "OCR unreadable: 'NoneType' object has no attribute 'group'",
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn83045789:00237281913:1884092301:0431"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6489,
+   "ocr_real_words": 0.792,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.766,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn83045789:00237281913:1884092301:0432"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9523,
+   "ocr_real_words": 0.758,
+   "ocr_clean": 0.931,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.721,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn83045789:00237281913:1884092301:0433"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83045789_18840923_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.653,
+    0.065,
+    0.772,
+    0.328
+   ],
+   "ocr_hint": "WICHITA MARKETS.\nShlpploff ttMrs U teas 10\nButchers' stMrs .. .. 3 00jM SO\nFat eo wa and heifers.... SMSJ4M\nFat shipping hoes, best... .... S3U5U\nStock ami feei",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [
+  2
+ ],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn83045789_18840923_e1_s01",
+    "box": [
+     0.651,
+     0.386,
+     0.769,
+     0.599
+    ],
+    "ocr_hint": "Kansas City Live Stock.\nKansas Citt, September 22 ,1884.\nThe Livi-Stotk Indicator reports :\nCattle Receipts, 3.7.VJ: market weak and\n1020c lower for grass Texan",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ]
+ }
+}
