@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn95073194_18830822e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3562,
+   "ocr_real_words": 0.931,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.941,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539240:1883082201:0346"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5190,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539240:1883082201:0347"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4689,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.944,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539240:1883082201:0348"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6283,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.901,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539240:1883082201:0349"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_18830822_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.818,
+    0.404,
+    0.947,
+    0.588
+   ],
+   "ocr_hint": "-Our quotation of the markets are ob ob-tainedTuesday -\nand reliable at the time.\nWheat TO\nCorn,. ... -5\nOats new, 1C\nEye SU\nFlour\nButter, ai2k ai2k-lieii - Sid",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

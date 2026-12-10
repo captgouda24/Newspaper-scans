@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85026421_18851008e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4388,
+   "ocr_real_words": 0.783,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.063,
+   "ocr_q": 0.754,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669227:1885100801:0710"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 2975,
+   "ocr_real_words": 0.944,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.956,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669227:1885100801:0711"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2987,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.922,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669227:1885100801:0712"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6595,
+   "ocr_real_words": 0.66,
+   "ocr_clean": 0.898,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.605,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669227:1885100801:0713"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18851008_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.376,
+    0.627,
+    0.505,
+    0.904
+   ],
+   "ocr_hint": "Wheat No. 1 white ...$ 9\nWheat No. 3 red 9\nFlour,roller process 4 7\nFlour, stone process 4 6\nCorn.... 4\nOats S\nBarley 1 S\nRye per 100 4 0\nBranVT. ;.U 6\nClover S",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18851008_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.856,
+    0.488,
+    0.988,
+    0.652
+   ],
+   "ocr_hint": "PRODUCE.\nStorekeepers and Dealers\nSend your Consignments of -\nButter, Eggs, Poultry,\nPotatoes, Fruit, Etc.; J\nEL B. QAWLET z OO..\nPCTKOIT. MIOTg.\nRefer to A. IV",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

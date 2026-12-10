@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85026034_18761229e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10229,
+   "ocr_real_words": 0.817,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.791,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1876122901:0232"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8820,
+   "ocr_real_words": 0.844,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.828,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1876122901:0233"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8208,
+   "ocr_real_words": 0.786,
+   "ocr_clean": 0.927,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.744,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1876122901:0234"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7339,
+   "ocr_real_words": 0.67,
+   "ocr_clean": 0.894,
+   "ocr_digits": 0.071,
+   "ocr_q": 0.611,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1876122901:0235"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026034_18761229_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.027,
+    0.711,
+    0.142,
+    0.852
+   ],
+   "ocr_hint": "Long.Bnort and Weak Sight Corrected by\ntbe aid of Freuch Trial 41.uea.\nUrnciUocu-t a. M. to 4 P. M.\nJjl SI Madiass kU. Tlffis, O.\nB. T. DAVIS- J. W. DAVIS. M. U",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026034_18761229_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.009,
+    0.351,
+    0.143,
+    0.51
+   ],
+   "ocr_hint": "Butter, 18&20 cents.\nRides, green, 66J cents.\nHides, dry, 8 cents.\nCalf, green, 10 cents.\nCalf, try, 910 cents.\nSheep Pelts, 25c75c\nTallow 7 cent.\nLard 89 cents",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,174 @@
+{
+ "issue": "ML_sn83045789_18850722e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 6544,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn83045789:00237281937:1885072201:0013"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3259,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn83045789:00237281937:1885072201:0014"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3926,
+   "ocr_real_words": 0.825,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.81,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn83045789:00237281937:1885072201:0015"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2747,
+   "ocr_real_words": 0.95,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.061,
+   "ocr_q": 0.953,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn83045789:00237281937:1885072201:0016"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83045789_18850722_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.137,
+    0.21,
+    0.253,
+    0.359
+   ],
+   "ocr_hint": "The Markets-aUtah Matters\nBase Ball, Races, Etc.\nCeneral Crant.\nMt. McGblqor. July 21. This morning,\nat 8 o'clock. Gen. Grant was nroued, but\nis as vet, dozing ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83045789_18850722_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.537,
+    0.532,
+    0.653,
+    0.77
+   ],
+   "ocr_hint": "Ksnui City Cram and Produce.\nWheat Receipts (,,937 bushels; shipments.\nW7 Ousnels. In slnie. 7i,oft busluls; mar\nki-t sua ty; So red ca.h.7e'lt bid tal.ed;\nAuKU",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83045789_18850722_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.538,
+    0.088,
+    0.654,
+    0.236
+   ],
+   "ocr_hint": "WICHITA MARKETS.\nWlchlU Lire Stock Market.\n.Revised dally by the Wlehlta Stock Yard Co.\nMilling wheat TO\nIhlppln wheat SO70\nMixed Corn 30\nWhite corn .\nOaU a\nHea",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83045789_18850722_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.539,
+    0.223,
+    0.651,
+    0.326
+   ],
+   "ocr_hint": "Produce.\nNew Potatoes 4\".V)\ninsa roiaioes, lUKilso\nKeTTS 101JX\nSutter. lJSttts\nCneesa..... ....... .............. ...... 9t\nruralpa 40\nOnions tl233t.So\nIpplcs, ",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn83045789_18850722_e1_s01",
+    "box": [
+     0.536,
+     0.195,
+     0.653,
+     0.416
+    ],
+    "ocr_hint": "MARKETS BY TELEGRAPH.\nNew York Market.\nMoney On call easier at 1 per cei.t: prime\nmerca tile paper at &\nrorein Exchange Lower; 1S3 for CO days\nand 4s for demand",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 1,
+    "box": [
+     0.539,
+     0.223,
+     0.651,
+     0.326
+    ],
+    "ocr_hint": "Produce.\nNew Potatoes 4\".V)\ninsa roiaioes, lUKilso\nKeTTS 101JX\nSutter. lJSttts\nCneesa..... ....... .............. ...... 9t\nruralpa 40\nOnions tl233t.So\nIpplcs, "
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
