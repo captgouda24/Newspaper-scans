@@ -1,0 +1,132 @@
+{
+ "issue": "ML_sn85029856_19160707e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2378,
+   "ocr_real_words": 0.967,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.982,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_eisenhower_ver01:data:sn85029856:00212473364:1916070701:0120"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2883,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.947,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_eisenhower_ver01:data:sn85029856:00212473364:1916070701:0121"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2725,
+   "ocr_real_words": 0.95,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.962,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_eisenhower_ver01:data:sn85029856:00212473364:1916070701:0122"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2484,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.926,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_eisenhower_ver01:data:sn85029856:00212473364:1916070701:0123"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3351,
+   "ocr_real_words": 0.952,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.965,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_eisenhower_ver01:data:sn85029856:00212473364:1916070701:0124"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3902,
+   "ocr_real_words": 0.953,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.96,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_eisenhower_ver01:data:sn85029856:00212473364:1916070701:0125"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85029856_19160707_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.646,
+    0.039,
+    0.913,
+    0.13
+   ],
+   "ocr_hint": "Liberal Produce Company",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
