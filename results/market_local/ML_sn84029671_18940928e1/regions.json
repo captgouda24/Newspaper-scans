@@ -1,0 +1,75 @@
+{
+ "issue": "ML_sn84029671_18940928e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473285:1894092801:0328"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473285:1894092801:0329"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473285:1894092801:0330"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473285:1894092801:0331"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84029671_18940928_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.183,
+    0.103,
+    0.325,
+    0.199
+   ],
+   "ocr_hint": "FOR PRODUCE",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84029671_18940928_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.685,
+    0.202,
+    0.825,
+    0.509
+   ],
+   "ocr_hint": "CATTLE Best beeves ...I 3 70 5 00\nHOGS Good to choice heavy.. 4 S -\nWHEAT No. 2 red\nCORN No. 2 mixed .... 4?H 4 H\nOATS No 2 mixod i H\nRYE No. 2. 5H4 & 90\nFLOUIt",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00637,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
