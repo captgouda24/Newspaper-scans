@@ -1,0 +1,138 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2018270203_18971126e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.8,
+    0.51,
+    0.96,
+    0.94
+   ],
+   "distant": true,
+   "heading": "LIVE STOCK AND PRODUCE MARKETS.",
+   "market_place": null,
+   "date_text": null,
+   "source_text": null,
+   "note": "Quotations from several cities, including Omaha, Chicago and Kansas City.",
+   "rows": [],
+   "place": {
+    "place": "Loup City",
+    "state": "NE",
+    "lat": 41.274608,
+    "lon": -98.974561,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.78,
+    0.59,
+    0.94,
+    0.65
+   ],
+   "distant": false,
+   "heading": "Loup City Market Report",
+   "market_place": "Loup City",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Hogs",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Butter and eggs",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Chickens",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Loup City",
+    "state": "NE",
+    "lat": 41.274608,
+    "lon": -98.974561,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "The local market table is too small in the supplied overview to read its prices reliably; additional rows may be present."
+}
