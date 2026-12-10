@@ -1,0 +1,123 @@
+{
+ "issue": "ML_sn85026241_18800129e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7791,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775253:1880012901:0454"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8681,
+   "ocr_real_words": 0.853,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.064,
+   "ocr_q": 0.842,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775253:1880012901:0455"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8134,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775253:1880012901:0456"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6799,
+   "ocr_real_words": 0.812,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.793,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775253:1880012901:0457"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026241_18800129_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.272,
+    0.39,
+    0.402,
+    0.54
+   ],
+   "ocr_hint": "Following are market quotations at\nwholesale, in Wheeling, on Tuesday, viz\nWbeafr-Weak at $1 25.\nOats Firm at 38a40c. . ,\n. .HayActive $18 00a20 00 per ton.\nSee",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026241_18800129_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.385,
+    0.867,
+    0.513,
+    0.987
+   ],
+   "ocr_hint": "loads yet unsold. Prices ranged as fol follows: -\nlows: follows: Best 5a5 25 ; fair to good $4a4 80 ;\ncommon .$3 10a3 .65; bulls, cows and\ntags $2a3 50.\n\" Hogs ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0071,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
