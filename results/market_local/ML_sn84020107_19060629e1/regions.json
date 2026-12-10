@@ -1,0 +1,82 @@
+{
+ "issue": "ML_sn84020107_19060629e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00542866354:1906062901:0016"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00542866354:1906062901:0017"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00542866354:1906062901:0018"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00542866354:1906062901:0019"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19060629_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.286,
+    0.676,
+    0.428,
+    0.985
+   ],
+   "ocr_hint": "5c lower. Closing prices:\n000: 6,000: best strong, other* slow; common to\nprime steers. $4.004216.10; cows,$3.00i\u00a74.50;\nheifers, $2.75tft5.25; bulls, $2.754$4.2",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84020107_19060629_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.056,
+    0.288,
+    0.2,
+    0.401
+   ],
+   "ocr_hint": "Mules. 1.501 14,604\nHorses.13,156 111,347\nCattle...80,606 144,260\nHogs. 29,644 38,672\nUp to 1904 no poultry was ever",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn84020107_19060629_e1_s04",
+    "box": [
+     0.705,
+     0.804,
+     0.813,
+     0.982
+    ],
+    "ocr_hint": "CHICAGO MARKETS\n.\u2018BAH T. MOMAHOB, Stock Markets",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
