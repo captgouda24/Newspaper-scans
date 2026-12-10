@@ -1,0 +1,121 @@
+{
+ "issue": "ML_sn88077272_18810407e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7582,
+   "ocr_real_words": 0.868,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.864,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1881040701:0288"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6169,
+   "ocr_real_words": 0.726,
+   "ocr_clean": 0.911,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.676,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1881040701:0289"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 5060,
+   "ocr_real_words": 0.759,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.751,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1881040701:0291"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10520,
+   "ocr_real_words": 0.834,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.816,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1881040701:0292"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18810407_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.48,
+    0,
+    0.611,
+    0.237
+   ],
+   "ocr_hint": "PRODUCE.\nFlock. ; '.''i V,'...:' .\".,',: .,.'lT4 90 kf.\nWheat new per bu;. j ''5-\nCorn per bo .. 85\" 87\nOAT-per-boAvi'.'':-. . ;'.-. V. ' ' u 3038\nFlax Seed per",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18810407_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.614,
+    0.876,
+    0.714,
+    0.977
+   ],
+   "ocr_hint": "PRODUCE\nVi W. JEFFERSOX",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00497,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
