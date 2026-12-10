@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85026034_18761208e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9703,
+   "ocr_real_words": 0.838,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.818,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1876120801:0220"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8826,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.933,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1876120801:0221"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 8054,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.87,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1876120801:0222"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7365,
+   "ocr_real_words": 0.754,
+   "ocr_clean": 0.91,
+   "ocr_digits": 0.063,
+   "ocr_q": 0.701,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1876120801:0223"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026034_18761208_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.028,
+    0.355,
+    0.149,
+    0.551
+   ],
+   "ocr_hint": "Local Produce Market. FINDLAY. O., Dec. 7, 1876.\nEggs, 1820ceBts.\nButter, 18&20 cents.\nHides, green, u6J cents.\nHides, dry, 8 cents.\nCalf, green, 8$ cents.\nCalf",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026034_18761208_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.225,
+    0.242,
+    0.339,
+    0.386
+   ],
+   "ocr_hint": "Corrected Weekly at \"Old White Cor-ner.\"\nBrown Sheering, 4c.\nBrown Sheetings, Cfc.\nComfort Calicoes, 5e.\nKentucky Jeans, 20c.\nSquare shawls, 25c.\nWaterproofs, 5",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026034_18761208_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.65,
+    0.437,
+    0.763,
+    0.561
+   ],
+   "ocr_hint": "COUNTRY PRODUCE.\nHaving unrivaled facilities for handling\nterest interest of country mercnants.liuckslers.anil\nFINDLAY, OHIO.\nDee 3 ir ber 3. ISft, tf.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

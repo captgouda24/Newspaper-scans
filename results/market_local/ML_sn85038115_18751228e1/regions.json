@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn85038115_18751228e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8815,
+   "ocr_real_words": 0.671,
+   "ocr_clean": 0.894,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.612,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602742A:1875122801:0432"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8883,
+   "ocr_real_words": 0.84,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.81,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602742A:1875122801:0433"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7414,
+   "ocr_real_words": 0.776,
+   "ocr_clean": 0.931,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.738,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602742A:1875122801:0434"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5557,
+   "ocr_real_words": 0.779,
+   "ocr_clean": 0.913,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.727,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602742A:1875122801:0435"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18751228_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.612,
+    0.625,
+    0.849,
+    0.779
+   ],
+   "ocr_hint": "' East Uberty Cattle Market. m\" south twenty degreeawest eighteen perches\n' East Libibjt, Pa.( Dec 23. , fifteen ' and a half 'perches\" and ilevea links\nCAtTLE ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

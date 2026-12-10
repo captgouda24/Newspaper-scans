@@ -1,0 +1,125 @@
+{
+ "issue": "ML_sn85038088_18770209e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8873,
+   "ocr_real_words": 0.948,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.005,
+   "ocr_q": 0.963,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028897:1877020901:0130"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8486,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.929,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028897:1877020901:0131"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7468,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.907,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028897:1877020901:0132"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 8,
+   "ocr_words": 11588,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028897:1877020901:0133"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038088_18770209_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.357,
+    0.039,
+    0.481,
+    0.31
+   ],
+   "ocr_hint": "Wheat bush 1 40 to 1 50\nCobm fi bush '.'.'.'..'Z'. 30 to 37\nBis bush 3-5\nOats bash 25\nTimothy 8bbd..... 1 90\nFlax Srxd. ...... . 1 i5\nCloves Seed 8 25\nFlour, pe",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn85038088_18770209_e1_s04",
+    "box": [
+     0.618,
+     0.527,
+     0.743,
+     0.954
+    ],
+    "ocr_hint": "CINCINNATI Flour Quotations range as fol follows -\nlows follows : Patent, S88 50 ; fancy, f 7 40(8 ; family,\n$6 85(37 10; spring, (6 40(37 25; extra, (406 63;\ns",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn87076843_18780329e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3249,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.885,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1878032901:0670"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1954,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1878032901:0671"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3118,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1878032901:0672"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3069,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.922,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1878032901:0673"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18780329_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.021,
+    0.351,
+    0.16,
+    0.499
+   ],
+   "ocr_hint": "PERRYSBURG MARKETS.\nPERRYSBURG MARKETS. CORRECTED WEEKLY BY F. R MILLER & CO.\nPERRYSBURG MARKETS. CORRECTED WEEKLY BY F. R MILLER & CO. PERRYSBURG, March 29, 18",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18780329_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.72,
+    0.367,
+    0.856,
+    0.64
+   ],
+   "ocr_hint": "CHEESE OS 12'i\nH(XIS live 4 01) 4 i'l\nCATTLE 8 25 11 00\nSHEEP 6 111 6 25\nCLEVELAND.\nFLOUR-XX White M 75 b 1 no\nWHEAT No. 1 lied 1 25 1 26\nCORN 45 45\nOATS-No. 1 ",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

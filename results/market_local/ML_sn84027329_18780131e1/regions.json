@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn84027329_18780131e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10865,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528992:1878013101:0014"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 12636,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528992:1878013101:0015"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11719,
+   "ocr_real_words": 0.931,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.937,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528992:1878013101:0016"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10485,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.944,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528992:1878013101:0017"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027329_18780131_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.405,
+    0.542,
+    0.512,
+    0.658
+   ],
+   "ocr_hint": "Cattle-Butcher\u2019s stock, best perewt 2 00a2 50\nHofm\u2014 *' \u2022\u2022\u2022\u2022\u2022\u2022\u2022\u2022 J 15@*l >W\nSheep - \u201c M 1 00\nHides\u2014Green Ps r \u00ae\n\u201c \u2014Dry \u201c ** 10aI2\nSheep Pelts\u2014 each 25 to 1 oo Pr",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027329_18780131_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.405,
+    0.671,
+    0.596,
+    0.821
+   ],
+   "ocr_hint": "Oats\u2014Steady, No. 2, gilt edge, 235 bid BALDAUF BROS.\ncash or January; 23f@23J February; 24@\n24* March; 265@27$ May.\nDressed Hogs.\u2014Quiet; 4 30(2)4 35 bid.\nPork\u2014A",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027329_18780131_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.493,
+    0.055,
+    0.689,
+    0.222
+   ],
+   "ocr_hint": "Produce Bought And Sold\nat the South Side Grocery\nH. HOWARD & SON.\nNew Hams and iresb\neggs cheap at the Cash\nGrocery.\nIf you want Apples, Potatoes, Tur Turnips,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

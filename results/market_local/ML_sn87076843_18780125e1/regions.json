@@ -1,0 +1,137 @@
+{
+ "issue": "ML_sn87076843_18780125e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3171,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.947,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1878012501:0634"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2352,
+   "ocr_real_words": 0.949,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.963,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1878012501:0635"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2910,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.948,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1878012501:0636"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 5668,
+   "ocr_real_words": 0.955,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.003,
+   "ocr_q": 0.965,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1878012501:0637"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18780125_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.277,
+    0.02,
+    0.41,
+    0.178
+   ],
+   "ocr_hint": "Markets, Character\nof Soil, Climate, &c.\nDonAr.aaow'a Rakcu, 10 mtle north-\nDear Journal t According to promise\nI aend my mile for your disposal.\nSan Antonio ms",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18780125_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.022,
+    0.376,
+    0.155,
+    0.526
+   ],
+   "ocr_hint": "PERRYSBURG MARKETS.\nCORRECTED WEEKLY BY F. R. MILLER & CO.\nCORRECTED WEEKLY BY F. R. MILLER & CO. PERRYSBURG, January 25. 1878.\nWhaat..---i I01 14 Etta. Uai7o\nC",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn87076843_18780125_e1_s04",
+    "box": [
+     0.745,
+     0.583,
+     0.878,
+     0.766
+    ],
+    "ocr_hint": "THE MARKETS. NEW YORK, Jan. 22, 1877.\nFLOOR Extra Ohio 6 io a i\nWHEAT No. 2 Red Winter. . 1\nCORN Western Mixed 6 y\nOATS Mixed Western S3 a\nRYE-Western 70 64 WHE",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

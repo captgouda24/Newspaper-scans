@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85038088_18740313e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10057,
+   "ocr_real_words": 0.946,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.004,
+   "ocr_q": 0.962,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1874031301:0097"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9137,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1874031301:0098"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8099,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.876,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1874031301:0099"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6605,
+   "ocr_real_words": 0.832,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.807,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1874031301:0101"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038088_18740313_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.438,
+    0.084,
+    0.557,
+    0.283
+   ],
+   "ocr_hint": "d'rtWwffyri Commercial.\nEast Liberty. March 10. Arrivals\nof Cattle 54 cars; best 6(S 6 je, medium\n5J(56c, common 4j5c. Arrivals of\nHogs 15 cars; best Philadelph",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038088_18740313_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.241,
+    0.393,
+    0.357,
+    0.576
+   ],
+   "ocr_hint": "Samuel Ream, 5 chickens, and cakes.\nLevi Combs, (5 chickens.\nMiss Kate Combs, 4 chickens.\nMrs. John Thomas, 4 chic-kens.\nLewis Combs, 1 bushel potatoes.\nGeorge ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038088_18740313_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.154,
+    0.424,
+    0.252,
+    0.51
+   ],
+   "ocr_hint": "Country Produce.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

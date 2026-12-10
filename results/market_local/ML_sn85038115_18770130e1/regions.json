@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038115_18770130e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8135,
+   "ocr_real_words": 0.801,
+   "ocr_clean": 0.924,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.756,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027418:1877013001:0094"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8863,
+   "ocr_real_words": 0.84,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.81,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027418:1877013001:0095"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8007,
+   "ocr_real_words": 0.813,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.782,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027418:1877013001:0096"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6489,
+   "ocr_real_words": 0.759,
+   "ocr_clean": 0.917,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.711,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027418:1877013001:0097"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18770130_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.602,
+    0.689,
+    0.729,
+    0.886
+   ],
+   "ocr_hint": "Wood per, oord................3,00\nj! -: ,,t ,Am . ; ( - , o\n55al-60r Corn 57ci \"- OaU -36a43cl\nHye 78c ;' it.. r.i ygn j\n-\"'4 n. i .t,-.I ChlcafcL tvw Unlj\nJan",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18770130_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.707,
+    0.056,
+    0.833,
+    0.29
+   ],
+   "ocr_hint": "Baltimore Live Stock Market.\nQfficr Maryland Stock Scales, 1\nBaltimore, Jan. 24, 1877. f\n, CATTLE The market for, cattle du\nring the past week has been fairly a",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn85038115_18780827e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8622,
+   "ocr_real_words": 0.774,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.743,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027418:1878082701:0430"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8848,
+   "ocr_real_words": 0.765,
+   "ocr_clean": 0.933,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.729,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027418:1878082701:0431"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 8494,
+   "ocr_real_words": 0.728,
+   "ocr_clean": 0.913,
+   "ocr_digits": 0.061,
+   "ocr_q": 0.679,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027418:1878082701:0432"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5053,
+   "ocr_real_words": 0.695,
+   "ocr_clean": 0.891,
+   "ocr_digits": 0.067,
+   "ocr_q": 0.633,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027418:1878082701:0433"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18780827_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.371,
+    0.774,
+    0.609,
+    0.964
+   ],
+   "ocr_hint": "lUE vi; N H E\" R R Aucust 23 Flour 3 30n8 50; Wheat\nKfep Bread, CakexChow Chiw E 92al 191 ; Corn 44a55c ; Oals 27a35f .\n1 1 Pickles. Wots, Candies,Tobacco,Ct\nN ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18780827_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.479,
+    0.698,
+    0.607,
+    0.802
+   ],
+   "ocr_hint": "Hides fereenl per pound....'.'.............5\nLard: ner lb - o\nOate. oer bushel .....20\nOnions pel bushel...... 50\nPotatoes...... . .4U",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18780827_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.585,
+    0.068,
+    0.776,
+    0.195
+   ],
+   "ocr_hint": "active; cows 2 90 14 00; roufrh steers\n3 00a4 00; western cattle steadily high.\nerat3 I0a4 70: Texan 2 80a3 50. v\n' Mew York Augnst 23 Beeves\nTne sales included",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18780827_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.585,
+    0.246,
+    0.713,
+    0.364
+   ],
+   "ocr_hint": "August 20 Live stock received at the\nWheeling Stock Yards during the last\ntwo weeks:\nCattle Arrivals 34 bead ; sold, cows\nand bulls 2a21c; medium steers and hei",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

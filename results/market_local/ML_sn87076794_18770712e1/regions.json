@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn87076794_18770712e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13594,
+   "ocr_real_words": 0.855,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.831,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1877071201:0262"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9504,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1877071201:0263"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12949,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.904,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1877071201:0264"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8357,
+   "ocr_real_words": 0.806,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.778,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1877071201:0265"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18770712_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.572,
+    0.539,
+    0.684,
+    0.669
+   ],
+   "ocr_hint": "TIFFIN MARKETS.\nCORRECTED WEEKLY BY BUSINESS MEN.\nGRAIN\nWheat Old choloa choloa-\" - -170\n\" choloa-\" New \" 170\n\" No 1 ldU\nM No S\nNo trade . 70\nUATS, i i - . 87\nC",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18770712_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.572,
+    0.697,
+    0.684,
+    0.932
+   ],
+   "ocr_hint": "TELEGRAPH MARKETS.\nCLEVELAND, July 11, 77.\nMarket dull and unchanged.\nWheat-Siec-ly 118i August ; lltJieash-\nCorn-Hteady : No Ms August ; M3? M3?-Oats -\nOats M3",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn92056106_18771010e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12100,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:00279528761:1877101001:0292"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 12468,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.91,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:00279528761:1877101001:0293"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 10276,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.082,
+   "ocr_q": 0.796,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:00279528761:1877101001:0294"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8987,
+   "ocr_real_words": 0.84,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.82,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:00279528761:1877101001:0295"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn92056106_18771010_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.851,
+    0.487,
+    0.958,
+    0.605
+   ],
+   "ocr_hint": "Wheat\u2014lower $1 12\u00a3 cash (1 tO*'\nCorn\u2014weak, shade lower 42\nOats\u2014easy 22'4c cash, and 23XQK\nItye\u201453c. Barley\u201450c.\nPork\u2014$14 70 cash, andl2 89@MPf\nLard\u2014steady at $8",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn92056106_18771010_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.851,
+    0.629,
+    0.958,
+    0.778
+   ],
+   "ocr_hint": "St. Laaia Market s.\n8*. LOOTS, Oct\nWheat\u2014unsettled No. 3 red $1\nCorn\u2014quiet at 42c cash, 42!\u00a3^c\nOats\u2014firmer 25# cash 2KUti\nRye\u201456c.\nPork\u2014dull at $14 50.\nLard\u2014qui",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn92056106_18771010_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.491,
+    0.05,
+    0.693,
+    0.197
+   ],
+   "ocr_hint": "Bushel Corn\u20141st,\nKirkville 2d, Wm. Pedrick Bcp. Maj Lleul. -Governor\nBushel Wheat\u20141st, Milton Giltncr Tilton Jamea(dem) 1SS\n2d, Samuel Wost.\nBushel Oats\u20141st, He",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn92056106_18771010_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.86,
+    0.858,
+    0.985,
+    1
+   ],
+   "ocr_hint": "The Highest Prices Paid foil*\nllhe above Article#. V\nil* v V-\nBr$tt^ W Ulffh St. Hnstnn: I*T anffjtt\nHanipnlilni Streat,Qulncy, 111.\nNEW MILL. V.v*\nJ. M. LAMME,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
