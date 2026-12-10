@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn85038229_18731010e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4050,
+   "ocr_real_words": 0.852,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.833,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775794:1873101001:0064"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 0,
+   "ocr_real_words": 0.0,
+   "ocr_clean": 0.0,
+   "ocr_digits": 0.0,
+   "ocr_q": 0.0,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775794:1873101001:0065"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 3286,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.936,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775794:1873101001:0066"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3910,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.873,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775794:1873101001:0067"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038229_18731010_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.451,
+    0.65,
+    0.573,
+    1
+   ],
+   "ocr_hint": "PRODUCE.\nhecae....... lsc l'ouiloes ftOfcion\nButler ,.lSt25c!oniin (l.oo ti.25\nKgs Issciltrven Apples\nI.hi d liv the k 7c Dried Apple IMT 11) 6\nrt-litil loci li",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn87076794_18700527e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9759,
+   "ocr_real_words": 0.692,
+   "ocr_clean": 0.9,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.636,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775113:1870052701:0800"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 10013,
+   "ocr_real_words": 0.802,
+   "ocr_clean": 0.927,
+   "ocr_digits": 0.071,
+   "ocr_q": 0.759,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775113:1870052701:0801"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9996,
+   "ocr_real_words": 0.837,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.823,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775113:1870052701:0802"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7030,
+   "ocr_real_words": 0.72,
+   "ocr_clean": 0.91,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.669,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775113:1870052701:0803"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18700527_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.488,
+    0.219,
+    0.603,
+    0.312
+   ],
+   "ocr_hint": "TIFFIN MARKETS.\nCORRECTED WEEKLY BY BUSINESS MEN.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18700527_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.491,
+    0.347,
+    0.602,
+    0.453
+   ],
+   "ocr_hint": "Timothy HKU.. .... 1 50 to 3 oil\nWhbat.-. I UI to 1 Ui\nWool. . l\nClxcntNATl. Butter 30, Theme 12a\nIt. t'jit 15. Keuthers 70n7.i. Urlod April e\n5n4(l4. tirefMi A",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18700527_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.399,
+    0.455,
+    0.51,
+    0.642
+   ],
+   "ocr_hint": "Country Produce !\nRemember the place.\nWW. WOLFF At HON\nBlank Book Manufacturers .\n! ; PLAIN AND FANCY\nBOOK BINDERS\nAnd Manufacturers of all kinds of\nRARER ROXES",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

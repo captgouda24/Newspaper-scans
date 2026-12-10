@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85026034_18741030e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10457,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774984:1874103001:0443"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8517,
+   "ocr_real_words": 0.782,
+   "ocr_clean": 0.911,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.728,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774984:1874103001:0444"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9114,
+   "ocr_real_words": 0.852,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.82,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774984:1874103001:0445"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6444,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.086,
+   "ocr_q": 0.87,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774984:1874103001:0446"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026034_18741030_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.368,
+    0.859,
+    0.481,
+    0.975
+   ],
+   "ocr_hint": "O. RR. Co., is now receivui-' grain, wlucli\nis adding ereatly to the business int rests\nof our town. They are at worK now\nbuilding stock yards, an 1 will &nm co",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026034_18741030_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.337,
+    0.025,
+    0.414,
+    0.186
+   ],
+   "ocr_hint": "Clover. ?3.25.\nCorn 50 cents.\nE's 2\" cent.\nOats 43 cent.-.\nTallow 6 cent-.\nFlax seed ?1. GO.\nButter 28 cents.\nCoal oil 20 cents.\nShoulders 7 cents.\nEar corn 4'J",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

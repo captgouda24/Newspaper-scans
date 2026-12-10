@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85038238_18730313e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11945,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.908,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038238:00296028812:1873031301:0560"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6743,
+   "ocr_real_words": 0.866,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.861,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038238:00296028812:1873031301:0561"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7167,
+   "ocr_real_words": 0.772,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.743,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038238:00296028812:1873031301:0562"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 11151,
+   "ocr_real_words": 0.848,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.832,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038238:00296028812:1873031301:0563"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038238_18730313_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.475,
+    0.2,
+    0.605,
+    0.437
+   ],
+   "ocr_hint": "-r country produce. Corrected weekly by\nHarper A Haret\nPotatoes, 60 60\nApplies 6o60\nButter, 18\nEst. K\nLard, 6\nTtboir oa\nHams country 10(313\n\" sugar oureA 14\nDri",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038238_18730313_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.611,
+    0.1,
+    0.778,
+    0.444
+   ],
+   "ocr_hint": "THE MARKETS.\nBKKF CATTLE v.M OS18 50\nHOGS Live. S.S0 O S 00\nSHEEP Live S.50 O 7.00\nCOTTON Middling oa .11\nFLOUR Good to Choice 1.60 O 8 00\nWHEAT No. t Spring.. ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038238_18730313_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.86,
+    0.425,
+    0.977,
+    0.525
+   ],
+   "ocr_hint": "GOOD MARKETS\nTHE KORTHESS PACIFIC B.AIt 1",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

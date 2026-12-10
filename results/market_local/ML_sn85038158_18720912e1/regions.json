@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038158_18720912e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7943,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1872091201:0118"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9589,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.864,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1872091201:0119"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 7367,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.073,
+   "ocr_q": 0.908,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1872091201:0120"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7233,
+   "ocr_real_words": 0.806,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.792,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1872091201:0121"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18720912_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.645,
+    0.767,
+    0.762,
+    0.968
+   ],
+   "ocr_hint": "Oarsfnlly Corrected from th.Olty Sallies of Toss-\nder more liberal offerings, but about bo\nhigher than last quotations; Flour is 25\na60c higher: Hotter So highe",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038158_18720912_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.646,
+    0.462,
+    0.761,
+    0.714
+   ],
+   "ocr_hint": "Bacon Bams, lb . . 10a 12\nLard.. a 8\nHay, ton... . 12 0013 00\nSerghom Molasses, gal- 30a 35\nWood, eord 3 00a 3 60\nTallow, lb a 8\n. Wool, fleece, lb , a 60\nChick",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038158_18731225e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8273,
+   "ocr_real_words": 0.939,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.949,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1873122501:0402"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8991,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.847,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1873122501:0403"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 10070,
+   "ocr_real_words": 0.848,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.064,
+   "ocr_q": 0.824,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1873122501:0404"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7910,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.867,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1873122501:0405"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18731225_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.749,
+    0.241,
+    0.871,
+    0.493
+   ],
+   "ocr_hint": "Timothy Seed, bushel. a 175\nKlax Seed . a 1 40\nFlo'ir, cwt.... '.. a 8 ao\nBuckwheat Flour, cwt. a 4 GO\nCom Meal, bushel a 45\nPuistues, \" sua 5\nSw-e-t Potatoes, ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18731225_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.749,
+    0.516,
+    0.871,
+    0.649
+   ],
+   "ocr_hint": "Cincinnati Prices Current.\nFor the Week ending, TUESDAY, Dec. 23, 1873.\nCarefully Corrected from the City Dailies of Tuesday,\nDec. 23.\nRur ARKS.--We qnote from ",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

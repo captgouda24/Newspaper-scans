@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn84028490_18740326e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10417,
+   "ocr_real_words": 0.809,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.786,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_jaques_ver01:data:sn84028490:00280775010:1874032601:0368"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12074,
+   "ocr_real_words": 0.817,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.805,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_jaques_ver01:data:sn84028490:00280775010:1874032601:0369"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 12232,
+   "ocr_real_words": 0.8,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.784,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_jaques_ver01:data:sn84028490:00280775010:1874032601:0370"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10507,
+   "ocr_real_words": 0.744,
+   "ocr_clean": 0.927,
+   "ocr_digits": 0.065,
+   "ocr_q": 0.705,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_jaques_ver01:data:sn84028490:00280775010:1874032601:0371"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028490_18740326_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.542,
+    0.739,
+    0.664,
+    0.863
+   ],
+   "ocr_hint": "CANTON WHOLESALE MARKET.\nOraln Buyers on the streets are offerlnr the\nluiioviDi priuee ; - -\nWheat fl 60.. - . , .\nOat e But little doing; 4ote.\nCorn Cora S5a70",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028490_18740326_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.648,
+    0.915,
+    0.764,
+    1
+   ],
+   "ocr_hint": "Canton Prices Paid for Wheat,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

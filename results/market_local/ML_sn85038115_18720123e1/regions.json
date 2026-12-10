@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85038115_18720123e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7588,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027431:1872012301:0164"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8586,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027431:1872012301:0165"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7368,
+   "ocr_real_words": 0.843,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.817,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027431:1872012301:0166"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5760,
+   "ocr_real_words": 0.751,
+   "ocr_clean": 0.914,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.701,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027431:1872012301:0167"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18720123_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.389,
+    0.389,
+    0.517,
+    0.6
+   ],
+   "ocr_hint": "WQODSFIKLDPROPUCK MARKET\nStckdat. January 20. 1872\nWheat per bushel ..1 30\nFlour per barrel.... 6.50(38.00\nFlourper hundred, 3.504 00\nCorn per bushel.... 5lt\nOa",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18720123_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.391,
+    0.845,
+    0.518,
+    0.954
+   ],
+   "ocr_hint": "Prices to-day for beef cattle ranf ed\nas follows: Best beeves, 8 75a6 77;\nthat generally rated first quality 85 25a\n0 l 5 ; medium or good fair qualitv, 83\n75a5",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18720123_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.165,
+    0.754,
+    0.275,
+    0.839
+   ],
+   "ocr_hint": "Produce and Commission",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
