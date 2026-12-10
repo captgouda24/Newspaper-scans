@@ -1,0 +1,210 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn82014635_18960729e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.69,
+    0.05,
+    0.82,
+    0.21
+   ],
+   "distant": true,
+   "heading": null,
+   "market_place": "St. Louis",
+   "date_text": null,
+   "source_text": null,
+   "note": "Continuation from the previous column; heading and town not visible, St. Louis inferred",
+   "rows": [],
+   "place": {
+    "place": "Saint Louis",
+    "state": "MO",
+    "lat": 38.6272733,
+    "lon": -90.1978889,
+    "miles": 393.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.69,
+    0.21,
+    0.82,
+    0.53
+   ],
+   "distant": true,
+   "heading": "CHICAGO MARKETS",
+   "market_place": "Chicago",
+   "date_text": "July 28",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 588.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.69,
+    0.54,
+    0.82,
+    0.67
+   ],
+   "distant": true,
+   "heading": "KANSAS CITY MARKETS",
+   "market_place": "Kansas City, Mo.",
+   "date_text": "July 28",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "MO",
+    "lat": 39.0997266,
+    "lon": -94.5785667,
+    "miles": 178.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.69,
+    0.67,
+    0.82,
+    0.79
+   ],
+   "distant": false,
+   "heading": "WICHITA MARKETS",
+   "market_place": "Wichita",
+   "date_text": "July 28",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": "HOGS. REPRESENTATIVE SALES.",
+     "commodity_text": "Hogs",
+     "grade_text": "No. 10, Ave. 151",
+     "price_text": "$2 60",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "HOGS. REPRESENTATIVE SALES.",
+     "commodity_text": "Hogs",
+     "grade_text": "No. 7, Ave. 180",
+     "price_text": "2 5[5]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "HOGS. REPRESENTATIVE SALES.",
+     "commodity_text": "Hogs",
+     "grade_text": "No. 18, Ave. 195",
+     "price_text": "2 5[5]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "HOGS. REPRESENTATIVE SALES.",
+     "commodity_text": "Hogs",
+     "grade_text": "No. 7, Ave. 287",
+     "price_text": "2 50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "HOGS. REPRESENTATIVE SALES.",
+     "commodity_text": "Hogs",
+     "grade_text": "No. 11, Ave. 204",
+     "price_text": "$2 5[5]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "HOGS. REPRESENTATIVE SALES.",
+     "commodity_text": "Hogs",
+     "grade_text": "No. 9, Ave. 192",
+     "price_text": "2 5[5]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "HOGS. REPRESENTATIVE SALES.",
+     "commodity_text": "Hogs",
+     "grade_text": "No. 6, Ave. 232",
+     "price_text": "2 5[5]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "CATTLE. REPRESENTATIVE SALES.",
+     "commodity_text": "native cow",
+     "grade_text": "No. 1, Ave. 870",
+     "price_text": "$1 50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "CATTLE. REPRESENTATIVE SALES.",
+     "commodity_text": "native cow",
+     "grade_text": "No. 1, Ave. 1[0]60",
+     "price_text": "2 10",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Stock Yard Notes.",
+     "commodity_text": "car hogs",
+     "grade_text": "best that packers would bid",
+     "price_text": "$2.50",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Wichita",
+    "state": "KS",
+    "lat": 37.6860234,
+    "lon": -97.335571,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The top-of-column report (rye, cattle, hogs, produce) has no visible heading; it is treated as a wire report from St. Louis."
+}
