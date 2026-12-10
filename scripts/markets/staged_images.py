@@ -36,7 +36,20 @@ _SHARD = {}             # shard -> {"man": manifest bytes length, "pages": [(fil
 _MEM = {}               # file -> JPEG bytes of the pages read last (at most MEM_PAGES)
 MEM_PAGES = int(os.environ.get("MARKET_STAGED_MEM_PAGES", "24"))
 # full-size pages decoded at once by this process (haiku_screen.native_page, prefetch_zooms._native): ~40 MB each
-DECODE = threading.Semaphore(int(os.environ.get("MARKET_NATIVE_DECODES", "6")))
+# (a colour page of 10,000 x 14,000 px is 420 MB as RGB: decoded straight to grayscale, gray(), it is 140 MB)
+DECODE = threading.Semaphore(int(os.environ.get("MARKET_NATIVE_DECODES", "4")))
+
+
+def gray(im):
+    """A full-size page as a grayscale image. A JPEG is decoded straight to its luma channel (draft "L", no scaling)
+    instead of to RGB and then converted: a third of the memory, the same pixels within rounding (the 2026-12-10
+    profiling feeder reached 11 GB RSS decoding several large colour pages at once, and was killed)."""
+    if im.mode != "L":
+        try:
+            im.draft("L", im.size)
+        except Exception:
+            pass
+    return im.convert("L")
 RANGE_TIMEOUT = float(os.environ.get("MARKET_STAGED_RANGE_TIMEOUT", "60"))
 
 

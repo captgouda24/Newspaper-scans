@@ -139,7 +139,7 @@ def _native(path):
         from PIL import Image
         Image.MAX_IMAGE_PIXELS = None
         with staged_images.DECODE, Image.open(path) as im:
-            im = im.convert("L")
+            im = staged_images.gray(im)
     except Exception:
         return None
     with _NAT_LOCK:

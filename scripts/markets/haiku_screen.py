@@ -198,7 +198,7 @@ def page_views(page, pages_dir, native=False):
         nat = native_page(page, pages_dir)
         if nat:
             with staged_images.DECODE, Image.open(nat) as im:
-                im = im.convert("L")
+                im = staged_images.gray(im)
                 cut_views(im.resize((WIDTH, round(im.height * WIDTH / im.width)), Image.LANCZOS), paths)
             return paths
     if st is not None:
