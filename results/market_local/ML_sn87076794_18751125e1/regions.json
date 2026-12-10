@@ -1,0 +1,143 @@
+{
+ "issue": "ML_sn87076794_18751125e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13480,
+   "ocr_real_words": 0.82,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.797,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1875112501:0539"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 8750,
+   "ocr_real_words": 0.858,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.844,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1875112501:0540"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10114,
+   "ocr_real_words": 0.86,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.849,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1875112501:0541"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10133,
+   "ocr_real_words": 0.828,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.811,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1875112501:0542"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18751125_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.484,
+    0.342,
+    0.597,
+    0.469
+   ],
+   "ocr_hint": "TIFFIN MARKETS.\nCORRECTED WEEKLY BY BUSINESS MEN.\nA f PL as, dried, per t , (OH\nA.FPLKH, green-\nKKSWAX\nboTTBa IG24\nCobh Meal, per lb.\nkgos, per uos .\nPica ruins",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18751125_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.506,
+    0.294,
+    0.591,
+    0.382
+   ],
+   "ocr_hint": "Farm Produce.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18751125_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.486,
+    0.521,
+    0.595,
+    0.566
+   ],
+   "ocr_hint": "TIFFIN WOOL MARKET.\nFLEEca Wool, to? Blood. .40\n. \" 34 Blood 40Q42\n\" Com Hon 40\nTVB.best , . . ,, 45a50\nCoBtNO, bet.-, -45350",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn87076794_18751125_e1_s02",
+    "box": [
+     0.484,
+     0.52,
+     0.597,
+     0.759
+    ],
+    "ocr_hint": "Milwaukee, KU to 142 ; winter. 120 to 143.\ncorn r inner : 70 to 77.\nOats Quiet: 4. to 5.1.\nUolrt H'i.\nWheat-Firm : No 1. 114 : No 2. 112 lo 16734 TELEGRAPH MARK",
+    "distant_cities": [
+     "milwaukee"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 2,
+    "box": [
+     0.486,
+     0.521,
+     0.595,
+     0.566
+    ],
+    "ocr_hint": "TIFFIN WOOL MARKET.\nFLEEca Wool, to? Blood. .40\n. \" 34 Blood 40Q42\n\" Com Hon 40\nTVB.best , . . ,, 45a50\nCoBtNO, bet.-, -45350"
+   }
+  ]
+ }
+}

@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn85026309_18711129e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6116,
+   "ocr_real_words": 0.948,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.005,
+   "ocr_q": 0.962,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85026309:00280775927:1871112901:0264"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6056,
+   "ocr_real_words": 0.809,
+   "ocr_clean": 0.926,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.765,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85026309:00280775927:1871112901:0265"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 6922,
+   "ocr_real_words": 0.827,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.796,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85026309:00280775927:1871112901:0266"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3579,
+   "ocr_real_words": 0.83,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.798,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85026309:00280775927:1871112901:0267"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026309_18711129_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.402,
+    0.767,
+    0.544,
+    0.975
+   ],
+   "ocr_hint": "URBANA RETAIL MARKETS.\nBarlev nominal. ..(n19.no Wiles 6Q.7\nOats. M; Shoulders c-t7\nCorn shelled 4b Lard 6&7\n' ear 4\" Hay 10,003.1,011\nRye t)uc2(Xi Sugar (ieOne",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026309_18711129_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.524,
+    0.189,
+    0.658,
+    0.306
+   ],
+   "ocr_hint": "of market, f 9 .V). Many cattle, left. Large nnmher\nof fat droves t'h io sendiug 2. noil for tbe 'week, and\nKentucsy i.wk rcxas only taw. :; ear\" Indiana,\ncwt. ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85026309_18711129_e1_s03",
+    "box": [
+     0.523,
+     0.026,
+     0.662,
+     0.161
+    ],
+    "ocr_hint": "THE MARKETS.\nCINCINNATI, Nov. 27th, 1871.\nweek previous\n(\nestablishing antdvanre' of SSc. per central, aud the\nevening ubont all were sold Price are now hisfUer",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ }
+}

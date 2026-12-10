@@ -1,0 +1,130 @@
+{
+ "issue": "ML_sn85034457_18720229e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7525,
+   "ocr_real_words": 0.948,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.964,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774832:1872022901:0166"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 5400,
+   "ocr_real_words": 0.829,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.798,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774832:1872022901:0167"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6050,
+   "ocr_real_words": 0.795,
+   "ocr_clean": 0.928,
+   "ocr_digits": 0.079,
+   "ocr_q": 0.754,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774832:1872022901:0169"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8055,
+   "ocr_real_words": 0.861,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.851,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn85034457:00280774832:1872022901:0170"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85034457_18720229_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.439,
+    0.715,
+    0.584,
+    0.843
+   ],
+   "ocr_hint": "EATON MARKET.\nREVISED WEEKLY BY GEORGE LOCKWOOD\nWHOLESALE AND RETAIL DEALER IN\nFAMILY GROCERIES AND FINE TEA'S\nFlour, per bbl - J 6 75 SC 75\ni oiaioes, per ijps",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85034457_18720229_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.564,
+    0.873,
+    0.712,
+    1
+   ],
+   "ocr_hint": "FIJIIK . Wl6i , 10 POTATOES S1.00\nEXTItT-: .Sti SI KSS PORKS.. IS iY\" 13 50\nFAMILY .i; 8.-i.7 00 HA MS ...iari'13 i-3\nWHEAT -SI 6!!(.7,1 05 S1IOVI.DERS. 7(3.7 1",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85034457_18720229_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.584,
+    0.235,
+    0.678,
+    0.319
+   ],
+   "ocr_hint": "COUNTRY PRODUCE.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn85034457_18720229_e1_s04",
+    "box": [
+     0.43,
+     0.388,
+     0.577,
+     0.71
+    ],
+    "ocr_hint": "The Markets.\nNEW YORK.\nHogs - f, 6\nCotton Middling .... .. 23 , 23 Vi\nFlout Extra Western... ,7 75 a STO\nWheat No. 2 Spring 1 57 0 158\nCorn Mixed Western . 72 a",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
