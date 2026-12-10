@@ -1,0 +1,115 @@
+{
+ "issue": "ML_sn84020109_18700714e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7606,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237280544:1870071401:0061"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8483,
+   "ocr_real_words": 0.829,
+   "ocr_clean": 0.93,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.788,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237280544:1870071401:0062"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8319,
+   "ocr_real_words": 0.732,
+   "ocr_clean": 0.902,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.675,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237280544:1870071401:0063"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5063,
+   "ocr_real_words": 0.8,
+   "ocr_clean": 0.925,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.756,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237280544:1870071401:0064"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020109_18700714_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.496,
+    0.525,
+    0.628,
+    0.664
+   ],
+   "ocr_hint": "COMMERCIAL\nBROWNVILLE.\nCorn, shelled 4X50j I Cranberrle, f, qt.M...iS\nCorn, In the ear......-KSU5 Honey..., , .10\nspring Huuai.wiwi r,KK5... llfePIJ\nOats..: 303",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00663,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

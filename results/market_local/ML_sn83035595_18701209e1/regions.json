@@ -1,0 +1,129 @@
+{
+ "issue": "ML_sn83035595_18701209e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10929,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.926,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_julian_ver02:data:sn83035595:00296026657:1870120901:0506"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11429,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.945,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_julian_ver02:data:sn83035595:00296026657:1870120901:0507"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 7,
+   "ocr_words": 8113,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.884,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_julian_ver02:data:sn83035595:00296026657:1870120901:0508"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8489,
+   "ocr_real_words": 0.853,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.835,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_julian_ver02:data:sn83035595:00296026657:1870120901:0509"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035595_18701209_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.166,
+    0.306,
+    0.238,
+    0.437
+   ],
+   "ocr_hint": "Wheat, $1,05.\nCorn, 40c.\nOats, 35c.\nBuckwheat, 70c.\nCorn Meal, 80c.\nFlour $5,752S6.75 $5,752S6.75-Clover -\nTimothy Seed, $4,50.\nButter, 25c.\nEggs, 30c.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83035595_18701209_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.463,
+    0.451,
+    0.682,
+    0.724
+   ],
+   "ocr_hint": "Country Produce.\nFlour, best brands, bbl ..J6 75\nixtra. r amity ovu\nBuckwheat Flour cwt\nCorn Meal B cwt W0\nHard-refined Sugar 9 16\nCoffee A Sugar 15\nExtra C Sug",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83035595_18701209_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.668,
+    0.811,
+    0.78,
+    0.896
+   ],
+   "ocr_hint": "Ugliest Prices Paid at",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00267,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

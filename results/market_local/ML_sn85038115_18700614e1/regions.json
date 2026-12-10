@@ -1,0 +1,132 @@
+{
+ "issue": "ML_sn85038115_18700614e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8630,
+   "ocr_real_words": 0.822,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.79,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027443:1870061401:0395"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9531,
+   "ocr_real_words": 0.843,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.826,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027443:1870061401:0396"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7479,
+   "ocr_real_words": 0.8,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.064,
+   "ocr_q": 0.763,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027443:1870061401:0397"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7970,
+   "ocr_real_words": 0.826,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.792,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027443:1870061401:0399"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18700614_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.494,
+    0.011,
+    0.677,
+    0.276
+   ],
+   "ocr_hint": "COMMERCIAL.\nWOODStftELD FR0DUCJ5 MA it RET\nCOBBBCTRn WBBKtT\nSaturday,-June 11, 1870.\nWheat por bushel,;! ....s;,..... 00al 13\nMOUf per barrel 6,006,50\nFlour per",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85038115_18700614_e1_s03",
+    "box": [
+     0.493,
+     0.382,
+     0.622,
+     0.486
+    ],
+    "ocr_hint": "GRAIN Wheat dull and drooping;\nred sold at 1 20a 1 25; Milwaukee at 1\n38, but buyers withdrew at the close.\nOats unchanged at 5Sa62c. . Rye dull at\n96a98c, the ",
+    "distant_cities": [
+     "milwaukee"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00341,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

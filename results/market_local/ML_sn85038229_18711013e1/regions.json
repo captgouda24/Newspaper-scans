@@ -1,0 +1,138 @@
+{
+ "issue": "ML_sn85038229_18711013e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1,
+   "ocr_real_words": 0.0,
+   "ocr_clean": 0.0,
+   "ocr_digits": 0.0,
+   "ocr_q": 0.0,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775800:1871101301:0169"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2905,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.952,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775800:1871101301:0170"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 5374,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.95,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775800:1871101301:0171"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3714,
+   "ocr_real_words": 0.719,
+   "ocr_clean": 0.906,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.665,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775800:1871101301:0172"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038229_18711013_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.533,
+    0.717,
+    0.66,
+    0.943
+   ],
+   "ocr_hint": "j. ne loiiowing were meciosing prices:\nWHEAT -$1.45)4al.52.\nCORN 59a59 If e.\n0TS 38c.\nRYE 67c.\nTITOTH Y $3.00.\nMESS PORK $12.50.\nSALT 2,00 a $2,05. LIVE STOCK M",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038229_18711013_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.536,
+    0.518,
+    0.658,
+    0.637
+   ],
+   "ocr_hint": "PRODUCE.\nCheese, 13c Potatoes new 50c\nnutter He Onionsper bush 75\nclggs 20c QreenApples $1.25\nLard, by the keg 8c DriedApplesperlb....6c\n\" at retail 12c Dried P",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038229_18711013_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.729,
+    0.916,
+    0.838,
+    1
+   ],
+   "ocr_hint": "Produce. D GARVIN & CO.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00689,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

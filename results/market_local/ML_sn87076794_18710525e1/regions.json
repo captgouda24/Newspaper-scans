@@ -1,0 +1,135 @@
+{
+ "issue": "ML_sn87076794_18710525e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11802,
+   "ocr_real_words": 0.857,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.845,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775125:1871052501:0180"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 11740,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.874,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775125:1871052501:0181"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8304,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.884,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775125:1871052501:0182"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7472,
+   "ocr_real_words": 0.786,
+   "ocr_clean": 0.93,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.747,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775125:1871052501:0183"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18710525_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.382,
+    0.874,
+    0.496,
+    1
+   ],
+   "ocr_hint": "FOREIGN MARKETS.\nEggs \"1\" AnnT, 19c. Cheese l.'l1 a\n,4. rted. 5s. Flour i\n7oa7 oo. w heat Red 1 4.ii Corn a I\nI 1ST. . i ru -\n\". ..r; '--'7 1U. PotslnM I 1\nJr. ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18710525_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.477,
+    0.144,
+    0.589,
+    0.364
+   ],
+   "ocr_hint": "CORRECTED WEEKLY BY BUSINESS MEN. CORRECTED BY S. B. SNEATH.\n(JR UN\nBarley\nClover KKEii.per busli 5\ncoax ia\nFlax Hied I 20.8 1\nOats -,la\nRye\nTimothy .Surd ..2 5",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18710525_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.0,
+    0.0,
+    0.56,
+    0.56
+   ],
+   "ocr_hint": "haiku screen: r1c1",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  3
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2,
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.0051,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

@@ -1,0 +1,123 @@
+{
+ "issue": "ML_sn85038238_18710112e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 10855,
+   "ocr_real_words": 0.952,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.965,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038238:00296028812:1871011201:0101"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8011,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038238:00296028812:1871011201:0102"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 7531,
+   "ocr_real_words": 0.81,
+   "ocr_clean": 0.93,
+   "ocr_digits": 0.071,
+   "ocr_q": 0.769,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038238:00296028812:1871011201:0103"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12547,
+   "ocr_real_words": 0.847,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.836,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038238:00296028812:1871011201:0104"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038238_18710112_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.363,
+    0.393,
+    0.49,
+    0.54
+   ],
+   "ocr_hint": "market is weak. Choice Western Re Reserve -\nEggs In fair demand ; fresh are heli.\nat 2Sc ; limed 2tie.\nPoultry There is a good stock cl\nfcringtind the demand li",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038238_18710112_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.363,
+    0.08,
+    0.492,
+    0.313
+   ],
+   "ocr_hint": "Wool. j&u4t\nHay (V tun) S7 00 to Si 00\nPotatoes U5t to )\nOnions ( j bushel) , 75c Lard 8c\nCheese, ....18 a 20c\nRags. 2!,\nBeans I o\nSalt (Tp .barrrel),. 1 CO\nCar",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 2,
+  "regions_added": 0,
+  "cost_usd": 0.00628,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

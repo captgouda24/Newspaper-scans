@@ -1,0 +1,126 @@
+{
+ "issue": "ML_sn85038229_18700513e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9231,
+   "ocr_real_words": 0.723,
+   "ocr_clean": 0.91,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.672,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775812:1870051301:0389"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3871,
+   "ocr_real_words": 0.808,
+   "ocr_clean": 0.916,
+   "ocr_digits": 0.063,
+   "ocr_q": 0.756,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775812:1870051301:0390"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 3920,
+   "ocr_real_words": 0.716,
+   "ocr_clean": 0.886,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.648,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775812:1870051301:0391"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5810,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.834,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775812:1870051301:0392"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038229_18700513_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.746,
+    0.036,
+    0.867,
+    0.164
+   ],
+   "ocr_hint": "GRAIN.\nWheat tl.ixJ Buckwheat to se\nOorn \"5c Eye L'ai,\nOats,...- 4j 1\nSEEDS and HAY.\nFlax seed per bo . . .11.40 I Clover seed $7.40 PRODUCE.\nflutter\nEinra ...1",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038229_18700513_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.746,
+    0.196,
+    0.867,
+    0.388
+   ],
+   "ocr_hint": "Chicken8per lb .... ..be Ducks per lb 6c\nTurkeys per lb .... . 8c I Geese porlb 6c\nIlrewteu ' mciieus.. I'lc. I lirested Hnclm per lb u\nTurkeys lie. \" Ueeso per",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00705,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
