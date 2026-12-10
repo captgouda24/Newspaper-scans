@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn87058308_18960409e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10250,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.926,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529066:1896040901:0628"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10708,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.898,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529066:1896040901:0629"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9273,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529066:1896040901:0630"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9325,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.91,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529066:1896040901:0631"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87058308_18960409_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.334,
+    0.728,
+    0.435,
+    0.872
+   ],
+   "ocr_hint": "PRODUCE\nButter .16c\nEggs 8c\nGRAIN.\nWheat 48<j\nCom 23c\nOats 15c\nBUTCHER\u2019S STUFFS,\nBeef - 2750300\nSheep $. 300\nVeal... 30003.60\nHogs 315 LOCAL MARKETS.\nPRODUCE\nBu",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn87058308_18960409_e1_s02",
+    "box": [
+     0.693,
+     0.71,
+     0.791,
+     0.862
+    ],
+    "ocr_hint": "Markets by Telegraph.\nChicago, Apr!' 8,1896.\nOpen. High. Low. Close. April 7\nCa5h.....65V 63*\nMay.... 66* 68 86* 66*\nJu1y.....87* 68* 66* 66*\nCash 20% $*\nMay 60",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
