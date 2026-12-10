@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85026421_18731113e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5781,
+   "ocr_real_words": 0.839,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.825,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669203:1873111301:0120"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7020,
+   "ocr_real_words": 0.734,
+   "ocr_clean": 0.933,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.7,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669203:1873111301:0121"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4019,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669203:1873111301:0122"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7601,
+   "ocr_real_words": 0.726,
+   "ocr_clean": 0.929,
+   "ocr_digits": 0.127,
+   "ocr_q": 0.689,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669203:1873111301:0123"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18731113_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.058,
+    0.642,
+    0.183,
+    0.821
+   ],
+   "ocr_hint": "Fall, although th prices paid for\nJabor will be red need\njiuui.net. favors theaccepttneo\non the part ot Prussia of the imita imitation -\ntion imitation of the U",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18731113_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.567,
+    0.561,
+    0.689,
+    0.784
+   ],
+   "ocr_hint": "Flour N 19\nWheat 1 75\nCorn 70\nBarley 8090\nRye 80\nOats 40\nPotatoes ... 65\nClover Seed 66 25\nTimothy Seed.... 4 50\nApples...-. .. . Green, 1 00; Dried, Go\nPork...",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

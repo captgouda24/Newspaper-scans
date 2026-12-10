@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038158_18720314e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8285,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1872031401:0011"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8128,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.881,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1872031401:0012"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 8422,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1872031401:0013"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8114,
+   "ocr_real_words": 0.729,
+   "ocr_clean": 0.926,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.69,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1872031401:0014"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18720314_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.641,
+    0.453,
+    0.758,
+    0.694
+   ],
+   "ocr_hint": "Clover Seed, lb.. 9 9V\nsapliug do 1L 11S\nTimothy Seed buh 2 60j i M\nFlax Seed... ... 1 40\nFlour, cwt.............. a 3 75\nBuckwheat Flour, cwt.. a 4 UO\nCorn Mea",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18720314_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.646,
+    0.802,
+    0.754,
+    0.931
+   ],
+   "ocr_hint": "ed. unchanged. Wheat White, winter, bueu... 1 c(3 1 80\noats' .r.........\"!.zzn... 4((. 4-2\nBarley, full ........... 6U-i 75\nHay, baled, tou 15 wir20 00\nOliver n",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

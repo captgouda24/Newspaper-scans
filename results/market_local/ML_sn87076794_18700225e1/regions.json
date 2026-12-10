@@ -1,0 +1,174 @@
+{
+ "issue": "ML_sn87076794_18700225e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12543,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.885,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775113:1870022501:0748"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 12851,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.848,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775113:1870022501:0749"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 11193,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.855,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775113:1870022501:0750"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6886,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.868,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775113:1870022501:0751"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18700225_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.49,
+    0.456,
+    0.601,
+    0.557
+   ],
+   "ocr_hint": "Wheat, -. f5\nRye,.....\nCorn, ..\nBarley, . 90 to 1 00\nOats,\nTimothy Hcctl,.. 3 OOfS 50",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18700225_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.581,
+    0.162,
+    0.695,
+    0.314
+   ],
+   "ocr_hint": "MARKETS.\nButter, 20 25e ; eggs, 20c; lard, 14\n(516c; Onions, per bushel, GOe; tallow,\n\"ffTJc; hides, dry, 14e, green, 77c;\nchickens, 12c; turkeys, 13c; geese,\np",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18700225_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.86,
+    0.784,
+    0.968,
+    0.937
+   ],
+   "ocr_hint": "Country Produce !\nIta inemls-r the place.\nNo. 2 National Block, Tiffin.\nA Farm for Sals or To te.\nI'll V. SulMTils-r offers hln Farm frwsala,\nI Mtualcal I miles",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18700225_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.585,
+    0.437,
+    0.695,
+    0.643
+   ],
+   "ocr_hint": "TIFFIN MARKETS.\nCORRECTED WEEKLY BY BUSINESS MEN.\nThe market has lieen dull, with few chans-\nes. Isolations are as follows :\nApples, green 10 to SO\nAfpi.ks, dri",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn87076794_18700225_e1_s02",
+    "box": [
+     0.583,
+     0.237,
+     0.697,
+     0.634
+    ],
+    "ocr_hint": "FOREIGN MARKETS.\nCincinnati. Butter 2.rS32. Eggs 120.\nFeathers 75. Apples $2 00,:5 SO per bid. Pried\nApples (i'i'tO'i. Flour $100.6 00. Wheat,\nwinter red Sit. 1",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 2,
+    "box": [
+     0.585,
+     0.437,
+     0.695,
+     0.643
+    ],
+    "ocr_hint": "TIFFIN MARKETS.\nCORRECTED WEEKLY BY BUSINESS MEN.\nThe market has lieen dull, with few chans-\nes. Isolations are as follows :\nApples, green 10 to SO\nAfpi.ks, dri"
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

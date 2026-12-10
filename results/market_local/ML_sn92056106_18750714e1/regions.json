@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn92056106_18750714e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9579,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:0027952875A:1875071401:0764"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10147,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.884,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:0027952875A:1875071401:0765"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9954,
+   "ocr_real_words": 0.805,
+   "ocr_clean": 0.915,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.752,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:0027952875A:1875071401:0766"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6910,
+   "ocr_real_words": 0.823,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.793,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:0027952875A:1875071401:0767"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn92056106_18750714_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.747,
+    0.599,
+    0.867,
+    0.727
+   ],
+   "ocr_hint": "Wheat\u2014Weak and lower at $107K\nOi ', cash and optious.\nWheat\u2014Weak and lower at C7^t\ncash, and (!8\"\\ Aug.\nOats-Weak, easy, and lower, 49^ic\ncash, and 40'., Aug.\nR",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn92056106_18750714_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.735,
+    0.58,
+    0.969,
+    0.798
+   ],
+   "ocr_hint": "Produce.\nHBHBY WlLl.IAHH. JlMSSA llBLHOMt\nWILLIAMS & BELMONT,\nSpits. FREIGHT, FABH AND\nSpring Wagonsi\nRoad-Scrapors, Mining-Tools FIXTURES, 40.\nGeneral Dlackami",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

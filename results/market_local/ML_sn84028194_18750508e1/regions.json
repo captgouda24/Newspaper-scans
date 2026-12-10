@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn84028194_18750508e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13323,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.947,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:0029602899A:1875050801:0185"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10061,
+   "ocr_real_words": 0.854,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.841,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:0029602899A:1875050801:0186"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 11357,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.061,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:0029602899A:1875050801:0187"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 14278,
+   "ocr_real_words": 0.952,
+   "ocr_clean": 0.998,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.97,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:0029602899A:1875050801:0188"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028194_18750508_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.649,
+    0.532,
+    0.756,
+    0.726
+   ],
+   "ocr_hint": "wheat market and taken a Scent jump.\npiace:\nXX Spring Wheat Flour 550\nXX Red Winter do ... 6 \"0\nXXX Amber do 6 50\nXXX Pastrv Flour do 7 00\nXXXX White Wheat 7 50",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028194_18750508_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.652,
+    0.839,
+    0.768,
+    0.943
+   ],
+   "ocr_hint": "Poultry Prices firm and active.\ncnicnens, live weight\nTurkeys..\nDucks .18 14\nDressed chickens 15 18\nturkeys 16 17\nducks ... 16 17\nLive geese . . .each 80 85",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

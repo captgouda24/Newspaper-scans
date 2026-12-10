@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn83035083_18750429e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7077,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027182:1875042901:0074"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6796,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027182:1875042901:0075"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6608,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.076,
+   "ocr_q": 0.85,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027182:1875042901:0076"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7103,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.87,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027182:1875042901:0077"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035083_18750429_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.51,
+    0.09,
+    0.637,
+    0.316
+   ],
+   "ocr_hint": "farmers chiefly care about.\n\"Boston\" Cokiiett, who killed\nJohn Wilkes Booth, is at present a\nhat-maker iu a Cleveland manufacto manufactory. -\nFLOUR Kan&es from",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

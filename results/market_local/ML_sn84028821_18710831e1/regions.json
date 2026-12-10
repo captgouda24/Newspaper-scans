@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn84028821_18710831e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9022,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775484:1871083101:0304"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6285,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.866,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775484:1871083101:0305"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6860,
+   "ocr_real_words": 0.838,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.811,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775484:1871083101:0306"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6232,
+   "ocr_real_words": 0.758,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.725,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775484:1871083101:0307"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028821_18710831_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.146,
+    0.446,
+    0.262,
+    0.558
+   ],
+   "ocr_hint": "Produce, Purs .0 Slice Pells.\nFcb.9.1S71.-23tf J. p. LARIMER.\nlrs. BATTEN\",",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028821_18710831_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.63,
+    0.848,
+    0.761,
+    0.962
+   ],
+   "ocr_hint": "Produce and Commission Merchants,\nFlour, Grain and Mill Stuffs,\nSALT, FISH,\n. WHITEJtWATEi:\nI.lMKXc.,\nAnd l'tirchaver of Sole",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028821_18710831_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.43,
+    0.78,
+    0.553,
+    0.89
+   ],
+   "ocr_hint": "Pittsburg Market.\nPITTSBURG, August 28, 1871.\nWHEAT While.... .. ?l,23al,30\nCOltX In ear. CSa'Oe\n)ATS . 40a50c\nItYE- 78a.S)\n11AULEY MjiUOe\nKI.OUI: White Wheat. ",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84028821_18710831_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.827,
+    0.847,
+    0.942,
+    0.995
+   ],
+   "ocr_hint": "COUNTRY PRODUCE.\nFeb. U. \"Sit f. C J. SCHULER.\nOIL Y0U11 HAENESS !\nTORE LASTING BENEFIT i iIoriv-M\nLVL iromoucapiMK'auonoi\nFRANK MILLER'S\nHAMS OIL BLACKING,\nTha",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

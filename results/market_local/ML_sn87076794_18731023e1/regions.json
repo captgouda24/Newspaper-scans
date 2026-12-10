@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn87076794_18731023e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11984,
+   "ocr_real_words": 0.848,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.839,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1873102301:0095"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7770,
+   "ocr_real_words": 0.852,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.833,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1873102301:0096"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10996,
+   "ocr_real_words": 0.846,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.826,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1873102301:0097"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5513,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.862,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1873102301:0098"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18731023_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.387,
+    0.085,
+    0.501,
+    0.213
+   ],
+   "ocr_hint": "TIFFIN MARKETS.\nCORRECTED WEEKLY BY BUSINESS MEN.\nAmes, dried, per a\nAFPLK8, C\"\"\nBinvru .\nettrrrxs\nCoBa Mml, per la.\nOOB,perao8 .\nPcaTHKBS, live geese.. 65 to 1",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18731023_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.387,
+    0.257,
+    0.498,
+    0.524
+   ],
+   "ocr_hint": "ears Colorado steers V. cwt, at 8).A9o; 6\nKansas steers 4cwt,at8c,todreasj lbs:\n4 ears of Ohio steers, 7 cwt, at ie, to dress 56\nlbs; Scars Kentucky steers, 6 c",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

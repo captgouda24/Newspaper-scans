@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038088_18731031e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10430,
+   "ocr_real_words": 0.954,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.003,
+   "ocr_q": 0.966,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1873103101:0019"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10113,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.797,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1873103101:0020"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 6718,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.061,
+   "ocr_q": 0.885,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1873103101:0021"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4873,
+   "ocr_real_words": 0.842,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.823,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028903:1873103101:0022"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038088_18731031_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.251,
+    0.192,
+    0.368,
+    0.487
+   ],
+   "ocr_hint": "CORRECTED BY ARSOI.D & HELSKR.\nOld Wheat ? hir.h tl 25\nNew Wheat bush 1 25\nCoax 1 hush new 35; old 45\nRyk p bush 50\nOats f bush 25\nTimothy Seed t3.no\nFlax Seed ",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038088_18731031_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.749,
+    0.691,
+    0.864,
+    0.897
+   ],
+   "ocr_hint": "Country Produce.\niar8tore near PuMic Square,\nWEST MAIS ST., SOMERSET, O.\nApril 17, 187. vlnl\nAS TO DRY GOODS\nA. R. YOST\nHas, 2crhajts, the Finest\nStock in this ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038115_18721008e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8165,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.85,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027431:1872100801:0314"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8074,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.905,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027431:1872100801:0315"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7595,
+   "ocr_real_words": 0.807,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.066,
+   "ocr_q": 0.778,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027431:1872100801:0316"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5626,
+   "ocr_real_words": 0.761,
+   "ocr_clean": 0.921,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.716,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027431:1872100801:0317"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18721008_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.497,
+    0.29,
+    0.627,
+    0.498
+   ],
+   "ocr_hint": "Coffee 28\nTimothy seed ;.: 5,00\nClover seed 6,60\nDried Apples. , 1,00\nDried Peaches . 3,00\nSalt. ..2,75\nHay, per too... 15,00\nWood per cord... ...3,00\nOnions pe",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18721008_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.5,
+    0.594,
+    0.628,
+    0.75
+   ],
+   "ocr_hint": "Alleghany Live Stock Market.\nThere are about 1,000 cattle in Alle\nulienv to-dav. The market was hard\nand one of tne worst of the season\nPrices were off 29a35c p",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

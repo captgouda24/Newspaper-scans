@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn84028194_18741031e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12625,
+   "ocr_real_words": 0.964,
+   "ocr_clean": 0.998,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.983,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:0029602899A:1874103101:0075"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10538,
+   "ocr_real_words": 0.869,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.866,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:0029602899A:1874103101:0076"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 10624,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:0029602899A:1874103101:0077"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 14190,
+   "ocr_real_words": 0.95,
+   "ocr_clean": 0.997,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.967,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:0029602899A:1874103101:0078"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028194_18741031_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.648,
+    0.413,
+    0.756,
+    0.579
+   ],
+   "ocr_hint": "Rye do . 6 00\nGraham Flour per bbl 8 00\nCorn Meal ...86.10 ton 1 90\nShorts .... . . . S2.00\"fiton 1 80\nChop Feed, ..36.00 r ton 1 90\nSalt, per bbl ... 4 00 Whit",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028194_18741031_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.652,
+    0.698,
+    0.758,
+    0.791
+   ],
+   "ocr_hint": "Sweet Potatoes per bbl '5 00\nPoultry Prices firm and active.\nOld Chickens, live weight 10\nSpring Chickens per. pd 13 a",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

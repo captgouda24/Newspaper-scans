@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85038180_18751111e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2341,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.881,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:00296029014:1875111101:0537"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2615,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.065,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:00296029014:1875111101:0538"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 3258,
+   "ocr_real_words": 0.803,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.775,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:00296029014:1875111101:0539"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4554,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:00296029014:1875111101:0540"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038180_18751111_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.492,
+    0,
+    0.622,
+    0.128
+   ],
+   "ocr_hint": "JACKSON MARKETS.\nCORRECTED WEEKLY BY RICE & FRENCH, MAIN\nSTREET, JACKSON. O..\nDealers are paying the following prices for the\narticles named:\nWheat, bu . 1 2nal",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038180_18751111_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.256,
+    0.325,
+    0.386,
+    0.718
+   ],
+   "ocr_hint": "FUst, Joseph Humphreys, lot fat hogs 2 00\n1 - '\nFirst, XI wood Dlckason, 6 mnscova ducks 1 CO\nFirst, Charlie Dickasbn, pair buff Cochin\nChina chickens. 1 00 Fir",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

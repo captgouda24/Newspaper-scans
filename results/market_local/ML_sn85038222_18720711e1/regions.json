@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85038222_18720711e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4041,
+   "ocr_real_words": 0.862,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.85,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_kent_ver02:data:sn85038222:00280774911:1872071101:0325"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4748,
+   "ocr_real_words": 0.834,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.82,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_kent_ver02:data:sn85038222:00280774911:1872071101:0326"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4067,
+   "ocr_real_words": 0.777,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.746,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_kent_ver02:data:sn85038222:00280774911:1872071101:0327"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6382,
+   "ocr_real_words": 0.785,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.758,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_kent_ver02:data:sn85038222:00280774911:1872071101:0328"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038222_18720711_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.163,
+    0.423,
+    0.304,
+    0.628
+   ],
+   "ocr_hint": "the highostoaab prices paid for rags,\nmchluvl.\n0I3AE PAOTOEI If 0,1, 12 th DIST.\nCIGARS! CIGARS!\nPoint St., Tour Doors South of Water,\nnare now on hand a largo ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038222_18720711_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.298,
+    0.761,
+    0.445,
+    0.948
+   ],
+   "ocr_hint": "McArthur Market.\nFlour, per sacic $2.50\nCorn 50\nOats 33\nWheat 1.73\nIlains. country .10\n\" sugar cured 14\nSmoked Sides , .S\nShoulders 7.8\nTickled Tork 7&\nHocking ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038222_18720711_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.3,
+    0.133,
+    0.443,
+    0.301
+   ],
+   "ocr_hint": "Country Produce, iu large or\n6mall quantities,\nI WILL ALSO PAY TIIE UlGUEST\nHOOP-POLES, STAVES,! AN\nIARK, LUMBER, R. R.\nCROSS TIES, &C.\nlmar WJI. B llOllUAN.\nFa",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
