@@ -1,0 +1,123 @@
+{
+ "issue": "ML_sn88059319_18990411e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8261,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.898,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622855:1899041101:0518"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5863,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622855:1899041101:0519"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5983,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.917,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622855:1899041101:0520"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5846,
+   "ocr_real_words": 0.944,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.948,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622855:1899041101:0521"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88059319_18990411_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.562,
+    0.103,
+    0.706,
+    0.248
+   ],
+   "ocr_hint": "markets are immense in quantity,\nthe prices paid being a strong induce inducement -\nment inducement for farmers to take their pro\ndcce there. In this butter mak",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88059319_18990411_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.564,
+    0.641,
+    0.838,
+    0.804
+   ],
+   "ocr_hint": "Wheat 60fflG7\nBarley\nOats 21 a \u00a33\nCorn\nTimothy Seed per bushel .75 See Here.\nFlax seed 01.08\nClover per owt 4.00 Q5.00\nLive nogs 3.00 3.40\nBeef on foot 2H \u00a9a\nSt",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00506,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   4,
+   5,
+   6
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
