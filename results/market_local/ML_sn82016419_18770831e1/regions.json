@@ -1,0 +1,123 @@
+{
+ "issue": "ML_sn82016419_18770831e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11472,
+   "ocr_real_words": 0.869,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472980:1877083101:0175"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 8374,
+   "ocr_real_words": 0.868,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472980:1877083101:0176"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7883,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.824,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472980:1877083101:0177"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11166,
+   "ocr_real_words": 0.737,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.263,
+   "ocr_q": 0.729,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472980:1877083101:0178"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82016419_18770831_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.43,
+    0.34,
+    0.549,
+    0.628
+   ],
+   "ocr_hint": "now IS cents per 100. or S26 per ear on grain.\nFork is beginning 10 ad ranee. We quote:\nSpring wheat-No. t. 0c; No.S.TOc; reject\ned, SO to 60c\nFall wheat No. S,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18770831_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.431,
+    0.715,
+    0.55,
+    0.844
+   ],
+   "ocr_hint": "buyers in paying very stiff prices.\nTne following are this week's , ; .-,\nExtra Nat. steers. 1400 to 1800. $4 753500\nPrime av. 1900 to 1S0O 4 60&4 15\nFair to ro",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 2,
+  "regions_added": 0,
+  "cost_usd": 0.00642,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
