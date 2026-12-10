@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn88077272_18870127e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5419,
+   "ocr_real_words": 0.535,
+   "ocr_clean": 0.905,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.494,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027261:1887012701:0458"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5496,
+   "ocr_real_words": 0.729,
+   "ocr_clean": 0.898,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.669,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027261:1887012701:0459"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 6575,
+   "ocr_real_words": 0.678,
+   "ocr_clean": 0.881,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.611,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027261:1887012701:0460"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 6470,
+   "ocr_real_words": 0.501,
+   "ocr_clean": 0.851,
+   "ocr_digits": 0.088,
+   "ocr_q": 0.436,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027261:1887012701:0461"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18870127_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.467,
+    0.511,
+    0.599,
+    0.699
+   ],
+   "ocr_hint": "EATON MARKETS.\nwheat, per boshel.. .....'... 75\nCorn, per bushel. 82\nOats, per bushel 25\nRye, per bushel . 45\nTimothy Seed, per bushel 3 00 Potatoes, per bushel",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18870127_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.734,
+    0.106,
+    0.962,
+    0.244
+   ],
+   "ocr_hint": "Produce Such a Record.\nThis wonderful suoeess of \"Warner's Sara Cure\" is due wholly to the real merit\nThousands of people owe their life and health to u Warner'",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn88077272_18870127_e1_s04",
+    "box": [
+     0.383,
+     0.712,
+     0.519,
+     0.991
+    ],
+    "ocr_hint": "THE MARKETS.\nCINCINATI, Jan. 24.\nLIVE STOCK Cattle Common! 13 8 50\nChoice Butchers....... s so (ft 4 as\nHOGS Common - 8 90 4 85\nGood Packers. 4 50 & 4 75\nSHEEP ",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ }
+}

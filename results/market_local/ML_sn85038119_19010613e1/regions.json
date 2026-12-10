@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn85038119_19010613e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4318,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.859,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn85038119:0023728642A:1901061301:0283"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8815,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn85038119:0023728642A:1901061301:0284"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7042,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn85038119:0023728642A:1901061301:0285"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4959,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.861,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn85038119:0023728642A:1901061301:0286"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038119_19010613_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.257,
+    0.17,
+    0.384,
+    0.318
+   ],
+   "ocr_hint": "European markets that she enjoyed\nunder Spanish rule, and we must not\nmake liberation another name for\nstarvation.\nThe fanatical protectionists here are\nalready",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn85038119_19010613_e1_s02",
+    "box": [
+     0.26,
+     0.696,
+     0.47,
+     1
+    ],
+    "ocr_hint": "MARKET REPORTS.\nChicago Cattle, common to prime,\n$3.00 to $0.00; hogs, shipping grades.\n?3.00 to $5.97; sheep, fair to c'aoice. 53.00\nto $4.60; wheat. No. 2 red",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}

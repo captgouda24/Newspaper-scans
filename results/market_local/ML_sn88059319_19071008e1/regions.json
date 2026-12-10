@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn88059319_19071008e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4025,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.946,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622892:1907100801:0016"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7864,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.862,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622892:1907100801:0017"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4566,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.938,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622892:1907100801:0018"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5089,
+   "ocr_real_words": 0.955,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.958,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622892:1907100801:0019"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88059319_19071008_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.85,
+    0.503,
+    0.986,
+    0.654
+   ],
+   "ocr_hint": "Shelled Corn 65\nTimothy seed per cwt 3.40@3.\nBarley 71 (Corrected twice a week.)\nWheat 70\nOats\nFlaxseed :..1.16@\nClover seed per cwt 9.00@12.\nLive hogs 5.00@5.\n",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn88059319_19071008_e1_s02",
+    "box": [
+     0.183,
+     0.851,
+     0.323,
+     0.952
+    ],
+    "ocr_hint": "It was decided to hold flax for $1.30\nat Minneapolis, oats for 70 cents, rye\nfor 41 cents, timothy seed for $5.50\na hundred and hay for $20 a ton.",
+    "distant_cities": [
+     "minneapolis"
+    ]
+   }
+  ]
+ }
+}
