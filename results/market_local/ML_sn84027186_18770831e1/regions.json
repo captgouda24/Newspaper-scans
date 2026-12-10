@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn84027186_18770831e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8141,
+   "ocr_real_words": 0.965,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.977,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:00279528918:1877083101:0352"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8146,
+   "ocr_real_words": 0.949,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.955,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:00279528918:1877083101:0353"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8853,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.945,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:00279528918:1877083101:0354"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8268,
+   "ocr_real_words": 0.942,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:00279528918:1877083101:0355"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027186_18770831_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.829,
+    0.576,
+    0.958,
+    0.696
+   ],
+   "ocr_hint": "Familiar Quotations, grown in the last\nedition to a stout volume, will give an\nidea of the great number of fragments\nof prose and verse that pass from mouth\nmou",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027186_18770831_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.384,
+    0.899,
+    0.513,
+    0.993
+   ],
+   "ocr_hint": "for flour 30 to I-fc) cents for butter 30\ncents for pork $1.50 a bushel for corn,\nand $2 for potatoes\u2014all in shining gold.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027186_18770831_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.033,
+    0.416,
+    0.163,
+    0.637
+   ],
+   "ocr_hint": "1X1) KI'I'.XDENCE MARKETS.\nWheat $ '78\u00ae R5\nCorn\u2014'70 fits 30\u00ae 35\nOats -32 Bis 15\u00ae 10\nBarley 'iWj. 35\nTimothy Seed, 1 00\nClover Seed, 11 50@\nFlax 1 00@1 10\nWOOL. ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

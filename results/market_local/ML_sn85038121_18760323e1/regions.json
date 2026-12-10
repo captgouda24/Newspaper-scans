@@ -1,0 +1,150 @@
+{
+ "issue": "ML_sn85038121_18760323e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5810,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn85038121:00280775368:1876032301:0188"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 6506,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.068,
+   "ocr_q": 0.886,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn85038121:00280775368:1876032301:0189"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7598,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn85038121:00280775368:1876032301:0190"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5263,
+   "ocr_real_words": 0.841,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.826,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn85038121:00280775368:1876032301:0191"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038121_18760323_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.267,
+    0.282,
+    0.402,
+    0.457
+   ],
+   "ocr_hint": "COUXTKY PRODUCE ot all kinds\nwanted, for which the highest market\nprice will be paid.\nWHOLESALE GROCERS.\nIIEKI(J, ALLE1I0(i & GO.,\nWholesale Grocers\nProduce. Pr",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038121_18760323_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.497,
+    0.13,
+    0.651,
+    0.566
+   ],
+   "ocr_hint": "Gallipolis Prices Current.\nCorrected weekly by D. S. FORD.\nFor the week ending March 22, 1876.\nBUYING PRICES FOR COUNTRY PRODUCE.\nWheat, red, per bush., 1 250 0",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn85038121_18760323_e1_s02",
+    "box": [
+     0.495,
+     0,
+     0.632,
+     0.396
+    ],
+    "ocr_hint": "Cincinnati Market.\nMarch 20. Wheat dull ; $1 00 to $1 20.\nCorn is firmly hedl at 50c. Oats in de BUYING PRICES FOR COUNTRY PRODUCE.\nWheat, red, per bush., 1 250",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 2,
+    "box": [
+     0.497,
+     0.13,
+     0.651,
+     0.566
+    ],
+    "ocr_hint": "Gallipolis Prices Current.\nCorrected weekly by D. S. FORD.\nFor the week ending March 22, 1876.\nBUYING PRICES FOR COUNTRY PRODUCE.\nWheat, red, per bush., 1 250 0"
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

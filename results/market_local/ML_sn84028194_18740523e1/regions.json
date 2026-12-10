@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn84028194_18740523e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11694,
+   "ocr_real_words": 0.953,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.966,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296028988:1874052301:0639"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9404,
+   "ocr_real_words": 0.83,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.809,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296028988:1874052301:0640"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9398,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296028988:1874052301:0641"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13341,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.956,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296028988:1874052301:0642"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028194_18740523_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.646,
+    0.065,
+    0.758,
+    0.22
+   ],
+   "ocr_hint": "Red Wheat 1 511\nRye - SO -\nCorn, sbellni) .Ml\nCorn, ear, . ,iWttas... 70 90\nOats, UO OS\nButter 20 2\nLard . 10 12','\nCheese . 14 10\nT.ll.iu. 7 10\nChickens, ih I\"",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84028194_18740523_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.649,
+    0.447,
+    0.761,
+    0.536
+   ],
+   "ocr_hint": "Chickens, live weight 10\nTurkeys 13 14\nDucks 14",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

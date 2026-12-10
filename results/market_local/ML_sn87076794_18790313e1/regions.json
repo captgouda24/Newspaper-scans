@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn87076794_18790313e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 15305,
+   "ocr_real_words": 0.742,
+   "ocr_clean": 0.895,
+   "ocr_digits": 0.069,
+   "ocr_q": 0.678,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1879031301:0634"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 11915,
+   "ocr_real_words": 0.806,
+   "ocr_clean": 0.925,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.761,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1879031301:0635"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9704,
+   "ocr_real_words": 0.826,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.798,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1879031301:0636"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11959,
+   "ocr_real_words": 0.755,
+   "ocr_clean": 0.923,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.712,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1879031301:0637"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18790313_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.566,
+    0.272,
+    0.676,
+    0.444
+   ],
+   "ocr_hint": "TIFFIN MARKETS.\nCORRECTED WEEKLY BY BUSINESS MEN.\nGrain and Seeds.\nWheat\n0:Us\nCorn shelled\nRye\nClover Seed .3 SO\nKlax Seed ... I U)\nBarley 1 US\nProduce and Prov",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18790313_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.575,
+    0.684,
+    0.686,
+    0.831
+   ],
+   "ocr_hint": "Markets. Wheat, St.ixi; corn, so\ncents; oats, 20 cents ; butter, 13 cents;\neggs, 12'i cents; iotiItry, B cents!\nWHEELER.\nATTICA NEWS.\nit lias been some months s",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18790313_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.667,
+    0.253,
+    0.776,
+    0.399
+   ],
+   "ocr_hint": "for wheat -StOl ; corn, 30 cents ; oats,\n20K22; eggs, 11 cents; butter, l2Jj room, two meat markets, two hotels,\nfive saloons, one machine shop, one\nilouring mP",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

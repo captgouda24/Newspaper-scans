@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn87076794_18771025e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 13521,
+   "ocr_real_words": 0.839,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.81,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1877102501:0328"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6898,
+   "ocr_real_words": 0.841,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.815,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1877102501:0329"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9322,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1877102501:0330"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8224,
+   "ocr_real_words": 0.83,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.806,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1877102501:0331"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18771025_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.04,
+    0.734,
+    0.148,
+    0.898
+   ],
+   "ocr_hint": "Produce Commission Merchants\nNo. 52 amd 51 Central Bow\nWctt Washington Marlct, - - - - Al Y.\nEggs and Poultiy a Specialty.\nEEFERENCE ;-\nj.Ljrwm,\nWsa. NBOTER, Ti",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18771025_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.227,
+    0.202,
+    0.341,
+    0.488
+   ],
+   "ocr_hint": "COMMERCIAL. TIFFIN MARKETS.\nCOMMERCIAL. TIFFIN MARKETS. CORRECTED WEEKLY BY BUSINESS MEN.\nURAIPC\ni beat Old choice- -120\n- New \" -127\n- No 1 l-.fi\nNO S 1(JU\nNo ",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

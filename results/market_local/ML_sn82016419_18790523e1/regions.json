@@ -1,0 +1,148 @@
+{
+ "issue": "ML_sn82016419_18790523e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 12551,
+   "ocr_real_words": 0.855,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.845,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472992:1879052301:0082"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 10090,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472992:1879052301:0083"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10823,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.889,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472992:1879052301:0084"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6399,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.863,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472992:1879052301:0085"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82016419_18790523_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.829,
+    0.726,
+    0.937,
+    0.834
+   ],
+   "ocr_hint": "COUNTRY PRODUCE\nof all kinds taken In exchange for good.\nCOMMERCIAL STREET, \"\ntwo doors above the Post Office, -",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18790523_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.547,
+    0.384,
+    0.662,
+    0.669
+   ],
+   "ocr_hint": "Flour $3 954.50.\nUrain Wheat. Ho. Jred winter. r- No\ns spriuar. Wtc; No. 8 spring-. 82c. Corn.\nS5e. Oats, STc Kye,61Jic. Barlev.6c\nrrovisious rora. FJ 65. Kiioa",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18790523_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.537,
+    0.745,
+    0.653,
+    0.843
+   ],
+   "ocr_hint": "Value of poultry and eg-s sold f 168\nButter made in family, pounds 18.823\nHorses of any age, March 1st. '79 417\nsiuies ig\nMilch cows 428\nOther cattle 1,787",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18790523_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.547,
+    0.054,
+    0.662,
+    0.272
+   ],
+   "ocr_hint": "Country Produce taken In Exchange for\nCommercial St., nearly Opposite P, 0.\nEMPORIA, KAS.\n8TCCE880B TO KIOQS a OLOVKR,\nReal Estate anil Insurance Agent.\nABSTRAC",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18790523_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.549,
+    0.432,
+    0.663,
+    0.52
+   ],
+   "ocr_hint": "COUNTRY PRODUCE",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

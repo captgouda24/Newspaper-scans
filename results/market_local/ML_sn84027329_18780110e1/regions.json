@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn84027329_18780110e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3960,
+   "ocr_real_words": 0.749,
+   "ocr_clean": 0.935,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.715,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528888:1878011001:0657"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 904,
+   "ocr_real_words": 0.682,
+   "ocr_clean": 0.919,
+   "ocr_digits": 0.106,
+   "ocr_q": 0.579,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528888:1878011001:0658"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 10358,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.873,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528888:1878011001:0659"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9728,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.871,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528888:1878011001:0660"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027329_18780110_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.553,
+    0.508,
+    0.678,
+    0.848
+   ],
+   "ocr_hint": "\\Y nEAT\u2014 milling per bit 90@1.00\n\u201c Shippers ** ** S.\u2019kqiOO\nOATS-White \u201c \u201c 18\n** Mixed \u201c \u201c 17\nCorn\u2014 \u201c \u201c 25\nRye\u2014 \u201c \u2022* 35\nBarley\u2014 \u201c \u201c 20@25\nTimothy Seed\u2014 \u201c \u201c 80aHW",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027329_18780110_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.555,
+    0.522,
+    0.664,
+    0.64
+   ],
+   "ocr_hint": "\\Y nEAT\u2014 milling per bit 90@1.00\n\u201c Shippers ** ** S.\u2019kqiOO\nOATS-White \u201c \u201c 18\n** Mixed \u201c \u201c 17\nCorn\u2014 \u201c \u201c 25\nRye\u2014 \u201c \u2022* 35\nBarley\u2014 \u201c \u201c 20@25\nTimothy Seed\u2014 \u201c \u201c 80aHW",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

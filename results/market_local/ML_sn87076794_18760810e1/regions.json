@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn87076794_18760810e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13990,
+   "ocr_real_words": 0.81,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.782,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1876081001:0051"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 12629,
+   "ocr_real_words": 0.842,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.832,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1876081001:0053"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10283,
+   "ocr_real_words": 0.843,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.825,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1876081001:0054"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8093,
+   "ocr_real_words": 0.828,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.809,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1876081001:0056"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18760810_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.657,
+    0.776,
+    0.765,
+    0.905
+   ],
+   "ocr_hint": "COMMERCIAL. TIFFIN MARKETS.\nCOMMERCIAL. TIFFIN MARKETS. CORRECTED WEEKLY BY BUSINESS MEN.\n1RAIN-\nV'b, t-'Hd Choice..\n-i-Ncw\n., - so- a.-\n. \". No\n-No grade ..\nOA",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18760810_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.745,
+    0,
+    0.866,
+    0.356
+   ],
+   "ocr_hint": "Sheep Receipt 8.200 head 7 total for the\nweek 22,800 band; against 21,700 for last week;\nnone selling.\nBurrAi.0, Aug. 8. cattle -Receipts, l.tll\nbead ; total fo",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

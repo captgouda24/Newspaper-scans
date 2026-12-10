@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn85038115_18780212e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7872,
+   "ocr_real_words": 0.852,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.844,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027418:1878021201:0317"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9746,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.866,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027418:1878021201:0318"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 7,
+   "ocr_words": 8417,
+   "ocr_real_words": 0.84,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.824,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027418:1878021201:0319"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5045,
+   "ocr_real_words": 0.761,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.731,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027418:1878021201:0320"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18780212_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.485,
+    0.682,
+    0.611,
+    0.795
+   ],
+   "ocr_hint": "WOODSFIELD PRODUCK MARKET\n0 OBBBCTRO WIEKLT r BBTTERBR & ROEFPLKR.\nf Monday, February 11, 1878\nWheat per bushel I 23\nFlour per barrel... 7 50\nFlour pel hundred ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18780212_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.487,
+    0.819,
+    0.613,
+    0.913
+   ],
+   "ocr_hint": "Hay, per ton I ..a...... 88\nHogs, fat, on foot.\nHides (green) per pound ..5",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18780212_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.589,
+    0.011,
+    0.834,
+    0.379
+   ],
+   "ocr_hint": "WonflxQeld Stock, market.\n: February 11 Rattle 2$a3$ per ijound ;\nSheep 4v per pound. liOgs 3e pei flENIG'S\npound. ;\nal 05; Corn 39a40c: Oat8 2324o;\nRye 51c; Ba",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18780212_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.386,
+    0.797,
+    0.512,
+    0.945
+   ],
+   "ocr_hint": "THE PRODUCE MARKET.\nWhile all the newt from the last lire to\nthe Disoovery of Stanley are to be found in\nthe Wbbklt Hbbald, due attention is given\nto\nat home an",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
