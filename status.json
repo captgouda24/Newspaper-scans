@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T06:06:24.587628+00:00",
+ "generated": "2026-12-10T06:12:35.070281+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -34,12 +34,12 @@
    "done": 30
   },
   "market_local": {
-   "ready": 202492,
+   "ready": 202373,
    "held": 0,
    "pilot": 0,
-   "claimed": 8635,
-   "stale": 45,
-   "done": 103188
+   "claimed": 8607,
+   "stale": 37,
+   "done": 103360
   },
   "market_tables": {
    "ready": 0,
@@ -66,7 +66,7 @@
   "printed_pages_per_image": 2
  },
  "local_markets": {
-  "expected_left": 209063,
+  "expected_left": 208918,
   "expected_note": "sample left plus every decade's rest: nothing is skipped, decades with an empty sample are read last; 655 of 713 fully sampled paper-decades print local markets",
   "est_share_printing_local": 0.919,
   "screen_total": 24513,
@@ -83,8 +83,8 @@
    "reads": 139,
    "reads_without_local": 80,
    "false_alarm_rate": 0.576,
-   "reads_any_decade": 16738,
-   "reads_any_decade_without_local": 2526,
+   "reads_any_decade": 16778,
+   "reads_any_decade_without_local": 2527,
    "false_alarm_rate_any_decade": 0.151,
    "warn_above": 0.35,
    "warning": "skip-screen false alarms 58% of 139 reads > 35%: raise MARKET_SKIP_SCREEN_MIN",
@@ -92,61 +92,61 @@
   },
   "issues_total": 300501,
   "issues_quarterly": 0,
-  "issues_done": 91438,
-  "issues_with_local": 33572,
-  "price_rows": 1069783,
+  "issues_done": 91583,
+  "issues_with_local": 33653,
+  "price_rows": 1072292,
   "papers_total": 2872,
   "papers_seen": 1256,
   "papers_with_local": 443
  },
  "activity": {
-  "generated": "2026-12-10T06:06:56.153717+00:00",
+  "generated": "2026-12-10T06:13:07.504401+00:00",
   "active_min": 30,
   "people": [
    {
-    "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-    "status": "working",
-    "open": 543,
-    "open_by_type": {
-     "market_local": 543
-    },
-    "oldest_claim": "2026-12-09T03:52:12.917644+00:00",
-    "last": "2026-12-10T06:05:42.872634+00:00",
-    "done_1h": 892,
-    "done_24h": 6547,
-    "done_7d": 8183,
-    "hours_7d": 15.45,
-    "per_hour_7d": 529.8
-   },
-   {
     "who": "@a_moral_animal",
     "status": "working",
-    "open": 326,
+    "open": 315,
     "open_by_type": {
-     "market_local": 326
+     "market_local": 315
     },
     "oldest_claim": "2026-12-08T06:57:43.682357+00:00",
-    "last": "2026-12-10T06:01:47.912492+00:00",
-    "done_1h": 106,
-    "done_24h": 2942,
-    "done_7d": 5063,
-    "hours_7d": 36.91,
-    "per_hour_7d": 137.2
+    "last": "2026-12-10T06:11:35.972531+00:00",
+    "done_1h": 115,
+    "done_24h": 2933,
+    "done_7d": 5074,
+    "hours_7d": 37.08,
+    "per_hour_7d": 136.9
    },
    {
     "who": "Digger Rockwell",
     "status": "working",
-    "open": 181,
+    "open": 194,
     "open_by_type": {
-     "market_local": 181
+     "market_local": 194
     },
     "oldest_claim": "2026-12-09T08:14:42.807191+00:00",
-    "last": "2026-12-10T06:00:39.432701+00:00",
-    "done_1h": 196,
-    "done_24h": 952,
-    "done_7d": 952,
-    "hours_7d": 10.16,
-    "per_hour_7d": 93.7
+    "last": "2026-12-10T06:11:21.467321+00:00",
+    "done_1h": 231,
+    "done_24h": 987,
+    "done_7d": 987,
+    "hours_7d": 10.34,
+    "per_hour_7d": 95.5
+   },
+   {
+    "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+    "status": "working",
+    "open": 513,
+    "open_by_type": {
+     "market_local": 513
+    },
+    "oldest_claim": "2026-12-09T03:52:12.917644+00:00",
+    "last": "2026-12-10T06:11:14.817346+00:00",
+    "done_1h": 924,
+    "done_24h": 6600,
+    "done_7d": 8309,
+    "hours_7d": 15.56,
+    "per_hour_7d": 533.9
    },
    {
     "who": "Addison LeClair",
@@ -157,7 +157,7 @@
     },
     "oldest_claim": "2026-12-08T08:46:41.577153+00:00",
     "last": "2026-12-10T05:54:45.800680+00:00",
-    "done_1h": 610,
+    "done_1h": 465,
     "done_24h": 23124,
     "done_7d": 48610,
     "hours_7d": 37.37,
@@ -187,7 +187,7 @@
     },
     "oldest_claim": "2026-12-08T08:54:07.909119+00:00",
     "last": "2026-12-10T05:22:27.655002+00:00",
-    "done_1h": 36,
+    "done_1h": 19,
     "done_24h": 5685,
     "done_7d": 11787,
     "hours_7d": 68.06,
@@ -211,9 +211,9 @@
    {
     "who": "Nicholas Decker",
     "status": "idle",
-    "open": 359,
+    "open": 358,
     "open_by_type": {
-     "market_local": 359
+     "market_local": 358
     },
     "oldest_claim": "2026-12-08T03:21:30.386356+00:00",
     "last": "2026-12-10T01:58:03.965540+00:00",
@@ -226,9 +226,9 @@
    {
     "who": "Ame",
     "status": "idle",
-    "open": 506,
+    "open": 499,
     "open_by_type": {
-     "market_local": 506
+     "market_local": 499
     },
     "oldest_claim": "2026-12-08T03:34:17.641173+00:00",
     "last": "2026-12-10T01:49:46.273186+00:00",
@@ -248,7 +248,7 @@
     "oldest_claim": "2026-12-08T05:19:01.268305+00:00",
     "last": "2026-12-09T11:44:00.147083+00:00",
     "done_1h": 0,
-    "done_24h": 444,
+    "done_24h": 377,
     "done_7d": 1123,
     "hours_7d": 11.71,
     "per_hour_7d": 95.9
@@ -263,7 +263,7 @@
     "oldest_claim": "2026-12-08T07:43:57.768113+00:00",
     "last": "2026-12-09T09:20:36.679566+00:00",
     "done_1h": 0,
-    "done_24h": 855,
+    "done_24h": 849,
     "done_7d": 2055,
     "hours_7d": 15.86,
     "per_hour_7d": 129.5
@@ -291,7 +291,7 @@
     "oldest_claim": "",
     "last": "2026-12-09T06:22:31.404713+00:00",
     "done_1h": 0,
-    "done_24h": 15,
+    "done_24h": 8,
     "done_7d": 847,
     "hours_7d": 17.79,
     "per_hour_7d": 47.6
@@ -785,22 +785,22 @@
     "tokens_per_task": 320288
    },
    "market_local": {
-    "done_1h": 1965,
-    "done_24h": 42575,
-    "done_7d": 103188,
-    "hours_7d": 399.57,
+    "done_1h": 1879,
+    "done_24h": 42574,
+    "done_7d": 103360,
+    "hours_7d": 400.03,
     "people_7d": 29,
-    "items_7d": 1242791,
-    "tokens_7d": 690092905,
+    "items_7d": 1245875,
+    "tokens_7d": 693823726,
     "week_pct": 289.0,
-    "week_pct_tasks": 24358,
-    "per_person_hour": 258.2,
-    "left": 209063,
+    "week_pct_tasks": 24484,
+    "per_person_hour": 258.4,
+    "left": 208918,
     "left_note": "sample left plus every decade's rest: nothing is skipped, decades with an empty sample are read last; 655 of 713 fully sampled paper-decades print local markets",
-    "person_hours_left": 810,
+    "person_hours_left": 809,
     "week_pct_per_task": 0.012,
-    "weekly_allowances_left": 24.8,
-    "tokens_per_task": 6688
+    "weekly_allowances_left": 24.7,
+    "tokens_per_task": 6713
    },
    "market_tables": {
     "done_1h": 0,
@@ -858,9 +858,9 @@
    }
   },
   "working_now": 4,
-  "done_1h": 1965,
-  "done_24h": 42575,
-  "hours_24h": 110.9
+  "done_1h": 1879,
+  "done_24h": 42574,
+  "hours_24h": 110.4
  },
  "people": [
   {
@@ -1001,7 +1001,7 @@
    "done": 1830,
    "items": 52497,
    "last": "2026-12-10T01:49:46.273186+00:00",
-   "open": 506,
+   "open": 499,
    "by_type": {
     "ads_page": {
      "tasks": 10,
@@ -1016,7 +1016,7 @@
      "items": 27986
     }
    },
-   "done_24h": 425,
+   "done_24h": 407,
    "done_7d": 1830,
    "first": "2026-12-05T21:42:58.801741+00:00",
    "limits": {
@@ -1241,7 +1241,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 34,
+    "issues_complete": 37,
     "market_reports": 69,
     "quotes": 763
    },
@@ -1490,7 +1490,7 @@
      "items": 21401
     }
    },
-   "done_24h": 855,
+   "done_24h": 849,
    "done_7d": 2055,
    "first": "2026-12-06T19:21:53.046870+00:00",
    "limits": {
@@ -1531,7 +1531,7 @@
      "items": 15959
     }
    },
-   "done_24h": 444,
+   "done_24h": 378,
    "done_7d": 1123,
    "first": "2026-12-08T04:08:30.819298+00:00",
    "limits": null
@@ -1594,7 +1594,7 @@
    "done": 947,
    "items": 16508,
    "last": "2026-12-10T01:58:03.965540+00:00",
-   "open": 359,
+   "open": 358,
    "by_type": {
     "market_local": {
      "tasks": 947,
@@ -1616,7 +1616,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 2,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1647,7 +1647,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 3,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1802,7 +1802,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 5,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1833,7 +1833,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 7,
+    "issues_complete": 6,
     "market_reports": 16,
     "quotes": 152
    },
@@ -1888,18 +1888,18 @@
    },
    "checked": "2026-12-10T00:32:49.328856+00:00",
    "calib": [],
-   "done": 5063,
-   "items": 82580,
-   "last": "2026-12-10T06:01:47.912492+00:00",
-   "open": 326,
+   "done": 5074,
+   "items": 82815,
+   "last": "2026-12-10T06:11:35.972531+00:00",
+   "open": 315,
    "by_type": {
     "market_local": {
-     "tasks": 5063,
-     "items": 82580
+     "tasks": 5074,
+     "items": 82815
     }
    },
-   "done_24h": 2942,
-   "done_7d": 5063,
+   "done_24h": 2933,
+   "done_7d": 5074,
    "first": "2026-12-08T06:16:22.194787+00:00",
    "limits": null
   },
@@ -1954,7 +1954,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 83,
+    "issues_complete": 82,
     "market_reports": 216,
     "quotes": 2409
    },
@@ -2009,18 +2009,18 @@
    },
    "checked": "2026-12-10T05:14:46.307338+00:00",
    "calib": [],
-   "done": 952,
-   "items": 15056,
-   "last": "2026-12-10T06:00:39.432701+00:00",
-   "open": 181,
+   "done": 987,
+   "items": 15841,
+   "last": "2026-12-10T06:11:21.467321+00:00",
+   "open": 194,
    "by_type": {
     "market_local": {
-     "tasks": 952,
-     "items": 15056
+     "tasks": 987,
+     "items": 15841
     }
    },
-   "done_24h": 952,
-   "done_7d": 952,
+   "done_24h": 987,
+   "done_7d": 987,
    "first": "2026-12-09T07:09:35.202080+00:00",
    "limits": null
   },
@@ -2412,21 +2412,21 @@
    },
    "checked": "",
    "calib": [],
-   "done": 8183,
-   "items": 152565,
-   "last": "2026-12-10T06:05:42.872634+00:00",
-   "open": 543,
+   "done": 8309,
+   "items": 154629,
+   "last": "2026-12-10T06:11:14.817346+00:00",
+   "open": 513,
    "by_type": {
     "market_local": {
-     "tasks": 8183,
-     "items": 152565
+     "tasks": 8309,
+     "items": 154629
     }
    },
-   "done_24h": 6547,
-   "done_7d": 8183,
+   "done_24h": 6635,
+   "done_7d": 8309,
    "first": "2026-12-09T03:00:23.126737+00:00",
    "limits": {
-    "at": "2026-12-10T06:03:50.719684+00:00",
+    "at": "2026-12-10T06:10:47.610886+00:00",
     "source": "codex",
     "seven_day": {
      "used_pct": 72.0,
@@ -2460,7 +2460,7 @@
      "items": 5396
     }
    },
-   "done_24h": 15,
+   "done_24h": 8,
    "done_7d": 847,
    "first": "2026-12-07T18:23:15.394841+00:00",
    "limits": {
@@ -3556,13 +3556,6 @@
    "who": "Nathan Nguyen",
    "claimed_at": "2026-12-09T20:07:39.740349+00:00",
    "stale": false
-  },
-  {
-   "task_id": "ML_2010270508_18990721e1",
-   "type": "market_local",
-   "who": "Nicholas Decker",
-   "claimed_at": "2026-12-08T05:58:08.426149+00:00",
-   "stale": true
   },
   {
    "task_id": "ML_2010270508_19000209e1",
@@ -4781,13 +4774,6 @@
    "who": "Ame",
    "claimed_at": "2026-12-08T07:51:01.410162+00:00",
    "stale": false
-  },
-  {
-   "task_id": "ML_2018270201_18970128e1",
-   "type": "market_local",
-   "who": "Ame",
-   "claimed_at": "2026-12-08T05:51:18.250234+00:00",
-   "stale": true
   },
   {
    "task_id": "ML_2018270201_18970218e1_R",
@@ -11662,13 +11648,6 @@
    "who": "@a_moral_animal",
    "claimed_at": "2026-12-08T07:18:23.646636+00:00",
    "stale": false
-  },
-  {
-   "task_id": "ML_sn84020107_18950417e1",
-   "type": "market_local",
-   "who": "Ame",
-   "claimed_at": "2026-12-08T05:51:18.246908+00:00",
-   "stale": true
   },
   {
    "task_id": "ML_sn84020107_18950508e1",
@@ -25342,13 +25321,6 @@
    "stale": true
   },
   {
-   "task_id": "ML_sn85033781_18980720e1",
-   "type": "market_local",
-   "who": "Ame",
-   "claimed_at": "2026-12-08T05:46:49.731077+00:00",
-   "stale": true
-  },
-  {
    "task_id": "ML_sn85033781_18990118e1",
    "type": "market_local",
    "who": "Ame",
@@ -28219,13 +28191,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn85038709_18990120e1",
-   "type": "market_local",
-   "who": "Ame",
-   "claimed_at": "2026-12-08T05:51:18.270558+00:00",
-   "stale": true
-  },
-  {
    "task_id": "ML_sn85038709_18990421e1",
    "type": "market_local",
    "who": "Nicholas Decker",
@@ -30975,13 +30940,6 @@
    "who": "Addison LeClair",
    "claimed_at": "2026-12-09T12:26:10.737270+00:00",
    "stale": false
-  },
-  {
-   "task_id": "ML_sn87057928_18970722e1",
-   "type": "market_local",
-   "who": "Ame",
-   "claimed_at": "2026-12-08T05:46:49.716695+00:00",
-   "stale": true
   },
   {
    "task_id": "ML_sn87057928_18990119e1",
@@ -34258,13 +34216,6 @@
    "who": "Lea",
    "claimed_at": "2026-12-08T10:55:46.452497+00:00",
    "stale": false
-  },
-  {
-   "task_id": "ML_sn87076843_18990121e1",
-   "type": "market_local",
-   "who": "Ame",
-   "claimed_at": "2026-12-08T05:51:18.275060+00:00",
-   "stale": true
   },
   {
    "task_id": "ML_sn87076843_18990415e1",
@@ -40159,13 +40110,6 @@
    "who": "Lea",
    "claimed_at": "2026-12-08T10:55:46.477899+00:00",
    "stale": false
-  },
-  {
-   "task_id": "ML_sn95073194_18980720e1_R",
-   "type": "market_local",
-   "who": "Ame",
-   "claimed_at": "2026-12-08T05:51:18.240045+00:00",
-   "stale": true
   },
   {
    "task_id": "ML_sn95073194_18990118e1",
@@ -61658,20 +61602,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn82014635_18950716e1_R",
-   "type": "market_local",
-   "who": "@a_moral_animal",
-   "claimed_at": "2026-12-10T05:44:50.061114+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn82014635_18980115e1",
-   "type": "market_local",
-   "who": "@a_moral_animal",
-   "claimed_at": "2026-12-10T05:45:34.787329+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn82015080_18820427e1_R",
    "type": "market_local",
    "who": "@a_moral_animal",
@@ -61791,13 +61721,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn84022835_18960717e1",
-   "type": "market_local",
-   "who": "@a_moral_animal",
-   "claimed_at": "2026-12-10T05:45:35.264779+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn84022835_18970716e1",
    "type": "market_local",
    "who": "@a_moral_animal",
@@ -61826,13 +61749,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn84028296_18860722e1",
-   "type": "market_local",
-   "who": "@a_moral_animal",
-   "claimed_at": "2026-12-10T05:45:35.540704+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn84028296_18870728e1",
    "type": "market_local",
    "who": "@a_moral_animal",
@@ -61858,13 +61774,6 @@
    "type": "market_local",
    "who": "@a_moral_animal",
    "claimed_at": "2026-12-10T05:45:37.396545+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn84029386_18960116e1",
-   "type": "market_local",
-   "who": "@a_moral_animal",
-   "claimed_at": "2026-12-10T05:45:35.676846+00:00",
    "stale": false
   },
   {
@@ -61924,13 +61833,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn85030821_18961113e1_R",
-   "type": "market_local",
-   "who": "@a_moral_animal",
-   "claimed_at": "2026-12-10T05:44:50.477325+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn85032018_18940124e1",
    "type": "market_local",
    "who": "@a_moral_animal",
@@ -61956,13 +61858,6 @@
    "type": "market_local",
    "who": "@a_moral_animal",
    "claimed_at": "2026-12-10T05:44:51.470739+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn85032801_18980120e1",
-   "type": "market_local",
-   "who": "@a_moral_animal",
-   "claimed_at": "2026-12-10T05:45:36.183993+00:00",
    "stale": false
   },
   {
@@ -62120,13 +62015,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn88059319_18960117e1",
-   "type": "market_local",
-   "who": "@a_moral_animal",
-   "claimed_at": "2026-12-10T05:44:51.862759+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn88077272_18780228e1_R",
    "type": "market_local",
    "who": "@a_moral_animal",
@@ -62162,27 +62050,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn95073194_18920323e1_R",
-   "type": "market_local",
-   "who": "@a_moral_animal",
-   "claimed_at": "2026-12-10T05:44:50.679773+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn95073194_18940131e1_R",
-   "type": "market_local",
-   "who": "@a_moral_animal",
-   "claimed_at": "2026-12-10T05:44:50.692649+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn95073194_18960115e1",
-   "type": "market_local",
-   "who": "@a_moral_animal",
-   "claimed_at": "2026-12-10T05:45:37.072592+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn96076641_18960716e1",
    "type": "market_local",
    "who": "@a_moral_animal",
@@ -62215,20 +62082,6 @@
    "type": "market_local",
    "who": "Digger Rockwell",
    "claimed_at": "2026-12-10T05:51:13.096945+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_2010270509_18870127e1",
-   "type": "market_local",
-   "who": "Digger Rockwell",
-   "claimed_at": "2026-12-10T05:51:15.945186+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn2006060001_18870922e1",
-   "type": "market_local",
-   "who": "Digger Rockwell",
-   "claimed_at": "2026-12-10T05:51:16.191727+00:00",
    "stale": false
   },
   {
@@ -62288,13 +62141,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn84022835_18790911e1_R",
-   "type": "market_local",
-   "who": "Digger Rockwell",
-   "claimed_at": "2026-12-10T05:51:14.690770+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn84022835_18970423e1",
    "type": "market_local",
    "who": "Digger Rockwell",
@@ -62309,52 +62155,10 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn84027101_18861116e1_R",
-   "type": "market_local",
-   "who": "Digger Rockwell",
-   "claimed_at": "2026-12-10T05:51:15.858427+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn84027101_18870628e1_R",
-   "type": "market_local",
-   "who": "Digger Rockwell",
-   "claimed_at": "2026-12-10T05:51:16.114105+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn84027670_18860923e1_R",
-   "type": "market_local",
-   "who": "Digger Rockwell",
-   "claimed_at": "2026-12-10T05:51:15.679012+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn84028272_18980420e1",
    "type": "market_local",
    "who": "Digger Rockwell",
    "claimed_at": "2026-12-10T05:51:14.036369+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn84029386_18980721e1",
-   "type": "market_local",
-   "who": "Digger Rockwell",
-   "claimed_at": "2026-12-10T05:51:14.098704+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn84029838_18850528e1_R",
-   "type": "market_local",
-   "who": "Digger Rockwell",
-   "claimed_at": "2026-12-10T05:51:15.261097+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn85025948_18860909e1",
-   "type": "market_local",
-   "who": "Digger Rockwell",
-   "claimed_at": "2026-12-10T05:51:15.601109+00:00",
    "stale": false
   },
   {
@@ -62376,13 +62180,6 @@
    "type": "market_local",
    "who": "Digger Rockwell",
    "claimed_at": "2026-12-10T05:51:15.000291+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn85030221_18830308e1",
-   "type": "market_local",
-   "who": "Digger Rockwell",
-   "claimed_at": "2026-12-10T05:51:15.098948+00:00",
    "stale": false
   },
   {
@@ -62442,157 +62239,10 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn87076843_18860709e1",
-   "type": "market_local",
-   "who": "Digger Rockwell",
-   "claimed_at": "2026-12-10T05:51:15.507863+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn87076843_18960118e1",
-   "type": "market_local",
-   "who": "Digger Rockwell",
-   "claimed_at": "2026-12-10T05:51:14.381058+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn88059319_18960327e1_R",
    "type": "market_local",
    "who": "Digger Rockwell",
    "claimed_at": "2026-12-10T05:51:13.035520+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn94056415_18980715e1",
-   "type": "market_local",
-   "who": "Digger Rockwell",
-   "claimed_at": "2026-12-10T05:51:14.457527+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn95073194_18810413e1",
-   "type": "market_local",
-   "who": "Digger Rockwell",
-   "claimed_at": "2026-12-10T05:51:14.760274+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn96077385_18870211e1",
-   "type": "market_local",
-   "who": "Digger Rockwell",
-   "claimed_at": "2026-12-10T05:51:16.026042+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn96077385_18940427e1",
-   "type": "market_local",
-   "who": "Digger Rockwell",
-   "claimed_at": "2026-12-10T05:51:14.521981+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn96077385_18950419e1",
-   "type": "market_local",
-   "who": "Digger Rockwell",
-   "claimed_at": "2026-12-10T05:51:14.604725+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_2010270509_18981208e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:00:32.422249+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn82014635_18920422e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:00:32.304062+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn82014635_18941122e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:00:32.359477+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn82014635_18971222e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T05:58:23.308409+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn82015080_19000214e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:00:32.464590+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn82016014_18960309e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:00:32.378711+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn82016014_18970622e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T05:58:23.288960+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn82016014_19020422e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:00:32.501322+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn84020107_18930329e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:00:32.315615+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn84024501_18940911e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:00:32.354900+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn84024501_18960327e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:00:32.383758+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn84027101_18890611e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:00:32.231741+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn84028296_18900424e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:00:32.270883+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn84028297_18960213e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:00:32.373143+00:00",
    "stale": false
   },
   {
@@ -62603,745 +62253,10 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn84029386_19020925e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:00:32.506692+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn84030031_18860722e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:00:32.211626+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn85030529_19000223e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:00:32.469401+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn85038119_18961112e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:00:32.399505+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn85038119_18981124e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:00:32.417279+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn86061214_19030430e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T05:58:23.342717+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn87057928_18970708e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:00:32.405260+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn87075213_18990122e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:00:32.427575+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn87076839_19020122e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:00:32.496673+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn88059319_18971224e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:00:32.410393+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn96076641_18990309e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:00:32.455212+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn96076641_18990727e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:00:32.460016+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn97070614_19010329e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:00:32.485461+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn97070614_19030109e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:00:32.515909+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_2010270509_18931109e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:03:42.028047+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_2010270509_19030326e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:03:42.158817+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_2017270200_18920609e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:05:42.525365+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_2017270200_18960709e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:05:42.708816+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_2017270209_18900426e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:03:41.978990+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_2017270209_18920324e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:05:42.504549+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_2018270201_18910122e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:03:41.990676+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_2019270503_18900514e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:03:41.983196+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_2019270503_18921215e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:03:42.012411+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_2019270503_18930817e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:03:42.019773+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn2006060001_18910123e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:05:42.320869+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn2006060001_18931013e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:05:42.589386+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn82014635_18960408e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:05:42.687380+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn82014635_19010129e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:03:42.142497+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn83016672_18920208e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:03:41.994478+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn83025167_18860422e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:05:42.178147+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn83025167_18880223e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:05:42.222603+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn83025167_18900327e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:05:42.262986+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn83025167_18910409e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:05:42.355367+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn83040198_18950110e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:05:42.629295+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn83040198_18980224e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:03:42.092241+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn83040340_18981209e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:05:42.789625+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn83040340_19010208e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:03:42.148101+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn83040592_18901011e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:05:42.295250+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn83040592_18910509e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:05:42.383405+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn83040592_18921008e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:03:41.998330+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn83040592_19001208e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:03:42.138801+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn83045789_18860629e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:05:42.183617+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn84020107_18931023e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:03:42.024013+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn84020107_18980222e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:03:42.086314+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn84020107_18981108e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:05:42.773669+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn84020107_19010923e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:03:42.155309+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn84024501_19010709e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:03:42.151842+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn84027101_18901014e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:05:42.307866+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn84027101_18940508e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:03:42.035684+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn84027101_19010924e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:05:42.819679+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn84028272_18890424e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:05:42.231408+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn84028272_18981123e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:05:42.783321+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn84028296_18910611e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:05:42.395828+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn84028490_18860930e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:03:41.953312+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn84028490_18911224e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:05:42.407589+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn84029386_18970408e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:03:42.065751+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn84038335_19020213e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:05:42.858325+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn85026241_18891212e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:03:41.975503+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn85029677_18921013e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:03:42.002824+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn85030221_18821012e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:05:42.121243+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn85030529_19000713e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:05:42.798353+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn85030821_18920610e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:05:42.560485+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn85030821_18940223e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:03:42.031888+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn85030821_18940629e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:03:42.040734+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn85030821_19020829e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:05:42.872634+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn85032801_19000712e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:03:42.124144+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn85033781_18880208e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:03:41.970302+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn85033781_18980727e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:03:42.096199+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn85038115_18850825e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:05:42.160793+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn85038119_18851112e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:05:42.169018+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn85038119_18920526e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:05:42.516320+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn85038119_18960130e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:05:42.679251+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn85038161_18871124e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:05:42.215670+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn85038161_18921208e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:03:42.007728+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn85038161_18941129e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:03:42.044723+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn85038161_18951031e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:03:42.048351+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn85038161_18960730e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:05:42.723615+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn85038161_18960827e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:03:42.060798+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn85038161_18970114e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:05:42.755291+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn85038161_18970812e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:03:42.069420+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn85038709_18940608e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:05:42.604827+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn85038709_18980128e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:03:42.082389+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn85038709_18990414e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:03:42.102025+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn85049838_18920310e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:05:42.491845+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn86061214_19010829e1",
    "type": "market_local",
    "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
    "claimed_at": "2026-12-10T06:05:42.807695+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn87057934_19000322e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:03:42.105453+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn87058308_18900710e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:05:42.283791+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn87058308_18980113e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:03:42.078519+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn87075048_18900726e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:03:41.987442+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn87075048_18941124e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:05:42.616579+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn87075048_18970831e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:03:42.073193+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn87076843_18870812e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:03:41.966319+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn87076872_18860729e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:05:42.192572+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn87076916_18861029e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:05:42.202609+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn88059319_18960626e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:03:42.057195+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn88059319_19001030e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:03:42.134426+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn88077272_18861230e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:03:41.962403+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn94056415_18920909e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:05:42.571631+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn95073194_18910429e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:05:42.374476+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn95073194_18970623e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:05:42.768403+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn95073194_19000425e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:03:42.110243+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn95073194_19000711e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:03:42.114569+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn95077631_18930510e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:03:42.015917+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn96076998_18950808e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:05:42.662012+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn96076998_18951114e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:03:42.053566+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn96077385_18930127e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:05:42.579968+00:00",
    "stale": false
   },
   {
@@ -63352,577 +62267,1410 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn97070614_19000928e1",
+   "task_id": "ML_2010270508_18990721e1",
    "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:03:42.129797+00:00",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-10T06:06:30.772959+00:00",
    "stale": false
   },
   {
-   "task_id": "ML_sn98066392_18900629e1",
+   "task_id": "ML_2010270509_18870310e1",
    "type": "market_local",
    "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:05:42.275826+00:00",
+   "claimed_at": "2026-12-10T06:08:25.170279+00:00",
    "stale": false
   },
   {
-   "task_id": "ML_sn98066406_19030828e1",
+   "task_id": "ML_2010270509_18880209e1",
    "type": "market_local",
    "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:03:42.162089+00:00",
+   "claimed_at": "2026-12-10T06:10:33.026869+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_2018270201_18970128e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-10T06:06:30.852525+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_2018270203_19000608e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:08:25.315411+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_2018270203_19020509e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:08:25.338223+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_2019270503_18901022e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:10:33.049249+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_2019270503_18920331e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:10:33.070440+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_2023271001_19011011e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:08:25.331579+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn2006060001_18910814e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:10:33.063277+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn82014635_19021122e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:10:33.164249+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn82015485_18870709e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:08:25.174613+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn82016014_18981029e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:10:33.117477+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn82016014_18990722e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:08:25.300703+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn82016014_19020322e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:08:25.335013+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn82016014_19031222e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:10:33.171196+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn83016672_18930729e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:08:25.240926+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn83025167_18910129e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:08:25.219713+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn83025167_18910430e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:10:33.055358+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn83035083_18900326e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:10:33.042708+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn83040198_18950523e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:08:25.259273+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn83040198_18981230e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:10:33.125509+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn83040340_18910612e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:10:33.059116+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn83040592_18911024e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:08:25.226538+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn83040592_18950323e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:08:25.252407+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn83040592_18951228e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:08:25.262945+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn84020107_18880104e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:08:25.180055+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn84020107_18890122e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:08:25.187854+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn84020107_18921123e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:08:25.234099+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn84020107_18950417e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-10T06:06:30.921614+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn84024501_18860623e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:10:33.001505+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn84024501_18860825e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-10T06:06:31.564331+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn84027101_18860914e1_R",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-10T06:06:31.634659+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn84027101_18880110e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:10:33.023211+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn84027101_18911208e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:10:33.067022+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn84027101_18941009e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:08:25.248135+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn84027101_19000612e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:08:25.318762+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn84027670_18820810e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:08:25.150574+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn84027670_18851029e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:10:32.997270+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn84027670_18880913e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-10T06:06:31.776834+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn84028140_18991031e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:08:25.308744+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn84028140_19010422e1_R",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-10T06:06:29.175079+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn84028296_18871013e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:10:33.019376+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn84028490_18960409e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:10:33.095835+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn84028490_19001211e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:08:25.324923+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn84029386_18900529e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:08:25.205787+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn84029386_18920211e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:08:25.229983+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn84029386_18960924e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:10:33.103161+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn84029386_18970128e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:08:25.277520+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn84029671_18991110e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:08:25.312108+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn84029671_19030508e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:10:33.167658+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn84029696_19020809e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:10:33.160142+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn84029838_18900912e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:10:33.046242+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn84029853_18910211e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:08:25.223350+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn84029853_18950412e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:08:25.255949+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn84029853_18981222e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:10:33.122282+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn84038095_18990110e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:08:25.296754+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn84038095_19010329e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:08:25.328272+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn84038306_19001010e1_R",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-10T06:06:29.421564+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn84038335_19011024e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:10:33.156070+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn85026241_18820608e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-10T06:06:31.273180+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn85026241_18890613e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:10:33.039178+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn85026241_18900529e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:08:25.210913+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn85029677_18850808e1_R",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-10T06:06:29.482560+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn85029677_18881012e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:10:33.034962+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn85030529_19000209e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:10:33.129576+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn85030687_18970729e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:10:33.106530+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn85030687_18991026e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:08:25.304703+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn85030821_18921014e1_R",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-10T06:06:29.599227+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn85030821_18940713e1_R",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-10T06:06:29.646738+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn85030821_19001123e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:08:25.321847+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn85032490_18870122e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:10:33.010955+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn85032490_18880629e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:10:33.030983+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn85032801_18981125e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:08:25.293500+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn85032801_19000426e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:10:33.137407+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn85033549_18850909e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:08:25.158339+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn85033781_18841009e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-10T06:06:31.427993+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn85033781_18950412e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:10:33.085645+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn85033781_18960214e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:08:25.268453+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn85033781_18980720e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-10T06:06:30.993483+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn85038119_18840911e1_R",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-10T06:06:29.836670+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn85038119_18960827e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:10:33.099297+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn85038153_19000323e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:10:33.132995+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn85038158_18840611e1_R",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-10T06:06:31.352031+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn85038158_18841112e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:10:32.990755+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn85038161_18930824e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:10:33.073788+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn85038709_18860423e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-10T06:06:31.492964+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn85038709_18861210e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:10:33.006203+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn85038709_18870909e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:10:33.014779+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn85038709_18990120e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-10T06:06:31.058409+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn85049554_19010629e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:10:33.145969+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn85049838_18871208e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-10T06:06:31.701403+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn85049838_18910326e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:10:33.052257+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn85049838_18920714e1_R",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-10T06:06:29.957943+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn86063815_19010912e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:10:33.152474+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn86063815_19020612e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:08:25.342183+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn87057928_18970722e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-10T06:06:31.121896+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn87057934_18980127e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:08:25.289385+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn87058235_19010213e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:10:33.141539+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn87075048_18900426e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:08:25.202408+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn87075048_18970827e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:08:25.285027+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn87075213_18980208e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:10:33.110165+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn87075213_18980521e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:10:33.113727+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn87076843_18910523e1_R",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-10T06:06:30.075294+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn87076843_18940714e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:10:33.081817+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn87076843_18960328e1_R",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-10T06:06:30.147363+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn87076843_18990121e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-10T06:06:31.196770+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn87076843_19010222e1_R",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-10T06:06:30.218148+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn88077272_18861118e1_R",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-10T06:06:30.270378+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn94055463_19010808e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:10:33.149221+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn95073194_18880509e1_R",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-10T06:06:30.398359+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn95073194_18940228e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:08:25.244131+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn95073194_18940425e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:10:33.078281+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn95073194_18950731e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:10:33.089087+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn95073194_18960729e1_R",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-10T06:06:30.535598+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn96076641_18950829e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:10:33.092456+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn96077385_18930310e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:08:25.237529+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn96077385_18970108e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:08:25.273062+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn97070614_18970326e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:08:25.281515+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn97070614_18970709e1_R",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-10T06:06:30.647678+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn97070614_19000223e1_R",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-10T06:06:30.717764+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn98066392_18880629e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:08:25.183891+00:00",
    "stale": false
   }
  ],
  "recent_done": [
   {
-   "task_id": "ML_sn82014635_18940629e1",
+   "task_id": "ML_sn84022835_18960717e1",
    "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T05:58:23.253096+00:00",
-   "done_at": "2026-12-10T06:04:08.740246+00:00",
-   "items": 70,
-   "tokens": 71463,
-   "usage": "",
-   "notes": "4 regions; reader 3 min; width 40; feeder; path=single gpt-6.1-terra + enlarged; usage in=36815 cache_read=29440 cache_write=0 out=5208 think=1696 calls=2; no screen; lanes.py codex x40 auto"
-  },
-  {
-   "task_id": "ML_sn84029386_18960827e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:00:32.395188+00:00",
-   "done_at": "2026-12-10T06:04:04.065714+00:00",
-   "items": 19,
-   "tokens": 21741,
-   "usage": "",
-   "notes": "3 regions; reader 1 min; width 40; feeder; path=single gpt-6.1-terra; usage in=5652 cache_read=14720 cache_write=0 out=1369 think=801 calls=1; no screen; lanes.py codex x40 auto"
-  },
-  {
-   "task_id": "ML_sn2006060001_18910731e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:00:32.283280+00:00",
-   "done_at": "2026-12-10T06:04:03.984721+00:00",
-   "items": 0,
-   "tokens": 46840,
-   "usage": "",
-   "notes": "2 regions; reader 1 min; width 40; feeder; path=single gpt-6.1-terra + enlarged; usage in=15192 cache_read=29440 cache_write=0 out=2208 think=983 calls=2; no screen; lanes.py codex x40 auto"
-  },
-  {
-   "task_id": "ML_sn85038161_18911022e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:00:32.288167+00:00",
-   "done_at": "2026-12-10T06:04:03.906541+00:00",
-   "items": 64,
-   "tokens": 23321,
-   "usage": "",
-   "notes": "3 regions; reader 1 min; width 40; feeder; path=single gpt-6.1-terra; usage in=6575 cache_read=14720 cache_write=0 out=2026 think=474 calls=1; no screen; lanes.py codex x40 auto"
-  },
-  {
-   "task_id": "ML_sn98066406_19010809e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:00:32.491546+00:00",
-   "done_at": "2026-12-10T06:04:03.832422+00:00",
-   "items": 29,
-   "tokens": 19008,
-   "usage": "",
-   "notes": "1 regions; reader 0 min; width 40; feeder; path=single gpt-6.1-terra; usage in=3343 cache_read=14720 cache_write=0 out=945 think=406 calls=1; no screen; lanes.py codex x40 auto"
-  },
-  {
-   "task_id": "ML_2010270508_19000309e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:00:32.473851+00:00",
-   "done_at": "2026-12-10T06:04:03.768082+00:00",
-   "items": 0,
-   "tokens": 20069,
-   "usage": "",
-   "notes": "1 regions; reader 0 min; width 40; feeder; path=single gpt-6.1-terra; usage in=4974 cache_read=14720 cache_write=0 out=375 think=242 calls=1; no screen; lanes.py codex x40 auto"
-  },
-  {
-   "task_id": "ML_sn94056415_18860325e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:00:32.205341+00:00",
-   "done_at": "2026-12-10T06:04:03.679035+00:00",
-   "items": 0,
-   "tokens": 22047,
-   "usage": "",
-   "notes": "1 regions; reader 2 min; width 40; feeder; path=single gpt-6.1-terra; usage in=3121 cache_read=14720 cache_write=0 out=4206 think=4048 calls=1; no screen; lanes.py codex x40 auto"
-  },
-  {
-   "task_id": "ML_sn84028296_18861118e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:00:32.221766+00:00",
-   "done_at": "2026-12-10T06:03:59.198170+00:00",
-   "items": 70,
-   "tokens": 26425,
-   "usage": "",
-   "notes": "3 regions; reader 1 min; width 40; feeder; path=single gpt-6.1-terra; usage in=9654 cache_read=14720 cache_write=0 out=2051 think=516 calls=1; no screen; lanes.py codex x40 auto"
-  },
-  {
-   "task_id": "ML_sn82014635_18950329e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T05:58:23.266484+00:00",
-   "done_at": "2026-12-10T06:03:59.138986+00:00",
-   "items": 27,
-   "tokens": 77126,
-   "usage": "",
-   "notes": "3 regions; reader 3 min; width 40; feeder; path=single gpt-6.1-terra + enlarged; usage in=27157 cache_read=44160 cache_write=0 out=5809 think=2810 calls=3; no screen; lanes.py codex x40 auto"
-  },
-  {
-   "task_id": "ML_sn95073194_18960729e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:00:32.388760+00:00",
-   "done_at": "2026-12-10T06:03:56.205558+00:00",
-   "items": 14,
-   "tokens": 22415,
-   "usage": "",
-   "notes": "2 regions; reader 0 min; width 40; feeder; path=single gpt-6.1-terra; usage in=6863 cache_read=14720 cache_write=0 out=832 think=496 calls=1; no screen; lanes.py codex x40 auto"
-  },
-  {
-   "task_id": "ML_sn98066406_18950712e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:00:32.368122+00:00",
-   "done_at": "2026-12-10T06:03:56.149733+00:00",
-   "items": 11,
-   "tokens": 21173,
-   "usage": "",
-   "notes": "1 regions; reader 1 min; width 40; feeder; path=single gpt-6.1-terra; usage in=5132 cache_read=14720 cache_write=0 out=1321 think=640 calls=1; no screen; lanes.py codex x40 auto"
-  },
-  {
-   "task_id": "ML_sn83040340_18820331e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:00:32.192469+00:00",
-   "done_at": "2026-12-10T06:03:56.099812+00:00",
-   "items": 26,
-   "tokens": 21673,
-   "usage": "",
-   "notes": "2 regions; reader 1 min; width 40; feeder; path=single gpt-6.1-terra; usage in=5266 cache_read=14720 cache_write=0 out=1687 think=982 calls=1; no screen; lanes.py codex x40 auto"
-  },
-  {
-   "task_id": "ML_sn82014635_18920223e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:00:32.298000+00:00",
-   "done_at": "2026-12-10T06:03:56.046156+00:00",
-   "items": 38,
-   "tokens": 21642,
-   "usage": "",
-   "notes": "1 regions; reader 1 min; width 40; feeder; path=single gpt-6.1-terra; usage in=5300 cache_read=14720 cache_write=0 out=1622 think=715 calls=1; no screen; lanes.py codex x40 auto"
-  },
-  {
-   "task_id": "ML_sn95073194_18950529e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:00:32.363996+00:00",
-   "done_at": "2026-12-10T06:03:55.996078+00:00",
-   "items": 0,
-   "tokens": 23040,
-   "usage": "",
-   "notes": "2 regions; reader 0 min; width 40; feeder; path=single gpt-6.1-terra; usage in=8218 cache_read=14720 cache_write=0 out=102 think=70 calls=1; no screen; lanes.py codex x40 auto"
-  },
-  {
-   "task_id": "ML_sn84028296_18890613e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:00:32.255388+00:00",
-   "done_at": "2026-12-10T06:03:55.943469+00:00",
-   "items": 67,
-   "tokens": 20359,
-   "usage": "",
-   "notes": "1 regions; reader 1 min; width 40; feeder; path=single gpt-6.1-terra; usage in=3085 cache_read=14720 cache_write=0 out=2554 think=1114 calls=1; no screen; lanes.py codex x40 auto"
-  },
-  {
-   "task_id": "ML_sn96076998_18920428e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:00:32.309088+00:00",
-   "done_at": "2026-12-10T06:03:55.888729+00:00",
-   "items": 6,
-   "tokens": 18808,
-   "usage": "",
-   "notes": "1 regions; reader 0 min; width 40; feeder; path=single gpt-6.1-terra; usage in=3237 cache_read=14720 cache_write=0 out=851 think=450 calls=1; no screen; lanes.py codex x40 auto"
-  },
-  {
-   "task_id": "ML_sn84029386_18950530e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T05:58:23.270936+00:00",
-   "done_at": "2026-12-10T06:03:55.829061+00:00",
-   "items": 18,
-   "tokens": 48451,
-   "usage": "",
-   "notes": "4 regions; reader 2 min; width 40; feeder; path=single gpt-6.1-terra + enlarged; usage in=14540 cache_read=29440 cache_write=0 out=4471 think=2428 calls=2; no screen; lanes.py codex x40 auto"
-  },
-  {
-   "task_id": "ML_sn85038119_18940830e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:00:32.322548+00:00",
-   "done_at": "2026-12-10T06:03:55.769077+00:00",
-   "items": 0,
-   "tokens": 20018,
-   "usage": "",
-   "notes": "1 regions; reader 0 min; width 40; feeder; path=single gpt-6.1-terra; usage in=5182 cache_read=14720 cache_write=0 out=116 think=85 calls=1; no screen; lanes.py codex x40 auto"
-  },
-  {
-   "task_id": "ML_sn85038153_19030811e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T05:58:23.346899+00:00",
-   "done_at": "2026-12-10T06:03:55.400122+00:00",
-   "items": 5,
-   "tokens": 25307,
-   "usage": "",
-   "notes": "3 regions; reader 0 min; width 40; feeder; path=single gpt-6.1-terra; usage in=9936 cache_read=14720 cache_write=0 out=651 think=470 calls=1; no screen; lanes.py codex x40 auto"
-  },
-  {
-   "task_id": "ML_sn84028272_18900226e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:00:32.265394+00:00",
-   "done_at": "2026-12-10T06:03:54.957813+00:00",
-   "items": 42,
-   "tokens": 19476,
-   "usage": "",
-   "notes": "1 regions; reader 1 min; width 40; feeder; path=single gpt-6.1-terra; usage in=3408 cache_read=14720 cache_write=0 out=1348 think=437 calls=1; no screen; lanes.py codex x40 auto"
-  },
-  {
-   "task_id": "ML_sn82016014_18971022e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T05:58:23.301400+00:00",
-   "done_at": "2026-12-10T06:03:54.885934+00:00",
-   "items": 85,
-   "tokens": 47867,
-   "usage": "",
-   "notes": "1 regions; reader 2 min; width 40; feeder; path=single gpt-6.1-terra + enlarged; usage in=13694 cache_read=29440 cache_write=0 out=4733 think=2127 calls=2; no screen; lanes.py codex x40 auto"
-  },
-  {
-   "task_id": "ML_sn85029677_18870312e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:00:32.227266+00:00",
-   "done_at": "2026-12-10T06:03:51.910770+00:00",
+   "who": "@a_moral_animal",
+   "claimed_at": "2026-12-10T05:45:35.264779+00:00",
+   "done_at": "2026-12-10T06:11:35.972531+00:00",
    "items": 15,
-   "tokens": 20565,
+   "tokens": 12151,
    "usage": "",
-   "notes": "1 regions; reader 1 min; width 40; feeder; path=single gpt-6.1-terra; usage in=5063 cache_read=14720 cache_write=0 out=782 think=491 calls=1; no screen; lanes.py codex x40 auto"
+   "notes": "1 regions; reader 0 min; width 16; feeder; path=single sonnet; usage in=9306 cache_read=2054 cache_write=0 out=791 think=474 calls=1 cost=$0.0267; screen 7 pages, 1 local, $0.0116; failed on 1 pages (page image not fetched (Hugging Face and loc.gov)); lanes.py claude x16"
   },
   {
-   "task_id": "ML_sn84029853_18920211e1",
+   "task_id": "ML_sn95073194_18980720e1_R",
    "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:00:32.293145+00:00",
-   "done_at": "2026-12-10T06:03:51.838782+00:00",
-   "items": 0,
-   "tokens": 18292,
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-10T06:06:30.592589+00:00",
+   "done_at": "2026-12-10T06:11:21.467321+00:00",
+   "items": 10,
+   "tokens": 25522,
    "usage": "",
-   "notes": "1 regions; reader 0 min; width 40; feeder; path=single gpt-6.1-terra; usage in=3289 cache_read=14720 cache_write=0 out=283 think=181 calls=1; no screen; lanes.py codex x40 auto"
+   "notes": "1 regions; reader 0 min; width 20; feeder; path=lean (check reading) opus; usage in=6 cache_read=18525 cache_write=6148 out=843 think=147 calls=4 cost=$0.0513; screen 4 pages (all), 1 local, $0.00664; lanes.py claude x20 auto"
   },
   {
-   "task_id": "ML_sn83040340_18851218e1",
+   "task_id": "ML_sn94056415_19021114e1_R",
    "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:00:32.198955+00:00",
-   "done_at": "2026-12-10T06:03:51.762851+00:00",
-   "items": 0,
-   "tokens": 20252,
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-10T06:06:30.328428+00:00",
+   "done_at": "2026-12-10T06:11:21.371324+00:00",
+   "items": 7,
+   "tokens": 26457,
    "usage": "",
-   "notes": "2 regions; reader 0 min; width 40; feeder; path=single gpt-6.1-terra; usage in=5023 cache_read=14720 cache_write=0 out=509 think=374 calls=1; no screen; lanes.py codex x40 auto"
+   "notes": "1 regions; reader 0 min; width 20; feeder; path=lean (check reading) opus; usage in=6 cache_read=19230 cache_write=6621 out=600 think=31 calls=4 cost=$0.0490; screen 8 pages (all), 1 local, $0.0138; lanes.py claude x20 auto"
   },
   {
-   "task_id": "ML_sn85032814_18860909e1",
+   "task_id": "ML_sn95073194_18900312e1_R",
    "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:00:32.216729+00:00",
-   "done_at": "2026-12-10T06:03:51.692796+00:00",
-   "items": 19,
-   "tokens": 19758,
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-10T06:06:30.471598+00:00",
+   "done_at": "2026-12-10T06:11:21.139742+00:00",
+   "items": 16,
+   "tokens": 29384,
    "usage": "",
-   "notes": "1 regions; reader 0 min; width 40; feeder; path=single gpt-6.1-terra; usage in=4359 cache_read=14720 cache_write=0 out=679 think=318 calls=1; no screen; lanes.py codex x40 auto"
+   "notes": "1 regions; reader 0 min; width 20; feeder; path=lean (check reading) opus; usage in=6 cache_read=20004 cache_write=8074 out=1300 think=409 calls=4 cost=$0.0704; screen 4 pages (all), 1 local, $0.00673; lanes.py claude x20 auto"
   },
   {
-   "task_id": "ML_sn96077385_18901128e1",
+   "task_id": "ML_sn87057928_19000329e1_R",
    "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:00:32.277419+00:00",
-   "done_at": "2026-12-10T06:03:51.558225+00:00",
-   "items": 13,
-   "tokens": 19546,
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-10T06:06:30.018369+00:00",
+   "done_at": "2026-12-10T06:11:21.015587+00:00",
+   "items": 7,
+   "tokens": 26010,
    "usage": "",
-   "notes": "1 regions; reader 0 min; width 40; feeder; path=single gpt-6.1-terra; usage in=4266 cache_read=14720 cache_write=0 out=560 think=321 calls=1; no screen; lanes.py codex x40 auto"
+   "notes": "1 regions; reader 0 min; width 20; feeder; path=lean (check reading) opus; usage in=6 cache_read=18955 cache_write=6398 out=651 think=74 calls=4 cost=$0.0488; screen 8 pages (all), 1 local, $0.01324; lanes.py claude x20 auto"
   },
   {
-   "task_id": "ML_2018270201_18891031e2",
+   "task_id": "ML_2017270200_18930309e1_R",
    "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T06:00:32.260172+00:00",
-   "done_at": "2026-12-10T06:03:51.423049+00:00",
-   "items": 0,
-   "tokens": 19311,
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-10T06:06:28.865440+00:00",
+   "done_at": "2026-12-10T06:11:20.928009+00:00",
+   "items": 45,
+   "tokens": 45763,
    "usage": "",
-   "notes": "0 regions; reader 0 min; width 40; feeder; path=single gpt-6.1-terra; usage in=4541 cache_read=14720 cache_write=0 out=50 think=39 calls=1; no screen; lanes.py codex x40 auto"
+   "notes": "1 regions; reader 1 min; width 20; feeder; path=lean (check reading) opus; usage in=6 cache_read=25971 cache_write=15915 out=3871 think=1091 calls=7 cost=$0.1622; screen 12 pages (all), 1 local, $0.02115; lanes.py claude x20 auto"
   },
   {
-   "task_id": "ML_2019270501_18981014e1",
+   "task_id": "ML_sn85032801_18930825e1_R",
    "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T05:58:23.319251+00:00",
-   "done_at": "2026-12-10T06:02:08.470185+00:00",
-   "items": 0,
-   "tokens": 0,
-   "usage": "",
-   "notes": "0 regions: nothing to read (feeder); lanes.py codex x40 auto"
-  },
-  {
-   "task_id": "ML_sn87075048_18961030e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T05:58:23.282271+00:00",
-   "done_at": "2026-12-10T06:02:08.392193+00:00",
-   "items": 0,
-   "tokens": 0,
-   "usage": "",
-   "notes": "0 regions: nothing to read (feeder); lanes.py codex x40 auto"
-  },
-  {
-   "task_id": "ML_sn84029386_18920414e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T05:58:23.228683+00:00",
-   "done_at": "2026-12-10T06:02:08.310645+00:00",
-   "items": 0,
-   "tokens": 0,
-   "usage": "",
-   "notes": "0 regions: nothing to read (feeder); lanes.py codex x40 auto"
-  },
-  {
-   "task_id": "ML_sn84027101_18910113e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T05:58:23.196254+00:00",
-   "done_at": "2026-12-10T06:02:08.183663+00:00",
-   "items": 0,
-   "tokens": 0,
-   "usage": "",
-   "notes": "0 regions: nothing to read (feeder); lanes.py codex x40 auto"
-  },
-  {
-   "task_id": "ML_sn83035083_18910225e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T05:58:23.207591+00:00",
-   "done_at": "2026-12-10T06:02:08.107457+00:00",
-   "items": 0,
-   "tokens": 0,
-   "usage": "",
-   "notes": "0 regions: nothing to read (feeder); lanes.py codex x40 auto"
-  },
-  {
-   "task_id": "ML_2019270503_18891009e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T05:58:23.177048+00:00",
-   "done_at": "2026-12-10T06:02:08.032810+00:00",
-   "items": 0,
-   "tokens": 0,
-   "usage": "",
-   "notes": "0 regions: nothing to read (feeder); lanes.py codex x40 auto"
-  },
-  {
-   "task_id": "ML_sn98066392_18890429e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T05:58:23.168408+00:00",
-   "done_at": "2026-12-10T06:02:07.945541+00:00",
-   "items": 0,
-   "tokens": 0,
-   "usage": "",
-   "notes": "0 regions: nothing to read (feeder); lanes.py codex x40 auto"
-  },
-  {
-   "task_id": "ML_sn97070614_19000223e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T05:58:23.329154+00:00",
-   "done_at": "2026-12-10T06:02:04.278077+00:00",
-   "items": 31,
-   "tokens": 24707,
-   "usage": "",
-   "notes": "2 regions; reader 1 min; width 40; feeder; path=single gpt-6.1-terra; usage in=8387 cache_read=14720 cache_write=0 out=1600 think=780 calls=1; no screen; lanes.py codex x40 auto"
-  },
-  {
-   "task_id": "ML_sn84028272_18980209e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T05:58:23.315785+00:00",
-   "done_at": "2026-12-10T06:02:04.177739+00:00",
-   "items": 46,
-   "tokens": 22905,
-   "usage": "",
-   "notes": "2 regions; reader 1 min; width 40; feeder; path=single gpt-6.1-terra; usage in=6107 cache_read=14720 cache_write=0 out=2078 think=950 calls=1; no screen; lanes.py codex x40 auto"
-  },
-  {
-   "task_id": "ML_sn97070614_18970709e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T05:58:23.297320+00:00",
-   "done_at": "2026-12-10T06:01:59.643321+00:00",
-   "items": 23,
-   "tokens": 27163,
-   "usage": "",
-   "notes": "2 regions; reader 1 min; width 40; feeder; path=single gpt-6.1-terra; usage in=11314 cache_read=14720 cache_write=0 out=1129 think=516 calls=1; no screen; lanes.py codex x40 auto"
-  },
-  {
-   "task_id": "ML_sn87057928_19011226e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T05:58:23.339214+00:00",
-   "done_at": "2026-12-10T06:01:59.567729+00:00",
-   "items": 6,
-   "tokens": 20894,
-   "usage": "",
-   "notes": "2 regions; reader 0 min; width 40; feeder; path=single gpt-6.1-terra; usage in=5797 cache_read=14720 cache_write=0 out=377 think=257 calls=1; no screen; lanes.py codex x40 auto"
-  },
-  {
-   "task_id": "ML_sn85038119_19010509e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T05:58:23.335609+00:00",
-   "done_at": "2026-12-10T06:01:56.762114+00:00",
-   "items": 6,
-   "tokens": 19172,
-   "usage": "",
-   "notes": "1 regions; reader 1 min; width 40; feeder; path=single gpt-6.1-terra; usage in=3347 cache_read=14720 cache_write=0 out=1105 think=745 calls=1; no screen; lanes.py codex x40 auto"
-  },
-  {
-   "task_id": "ML_sn87057934_18990518e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T05:58:23.322534+00:00",
-   "done_at": "2026-12-10T06:01:56.706396+00:00",
-   "items": 4,
-   "tokens": 21057,
-   "usage": "",
-   "notes": "2 regions; reader 0 min; width 40; feeder; path=single gpt-6.1-terra; usage in=8307 cache_read=12288 cache_write=0 out=462 think=240 calls=1; no screen; lanes.py codex x40 auto"
-  },
-  {
-   "task_id": "ML_sn85038161_19000208e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T05:58:23.325816+00:00",
-   "done_at": "2026-12-10T06:01:56.653723+00:00",
-   "items": 29,
-   "tokens": 18646,
-   "usage": "",
-   "notes": "1 regions; reader 1 min; width 40; feeder; path=single gpt-6.1-terra; usage in=4525 cache_read=12288 cache_write=0 out=1833 think=1124 calls=1; no screen; lanes.py codex x40 auto"
-  },
-  {
-   "task_id": "ML_sn88059319_18960228e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T05:58:23.274559+00:00",
-   "done_at": "2026-12-10T06:01:56.603369+00:00",
-   "items": 23,
-   "tokens": 24034,
-   "usage": "",
-   "notes": "2 regions; reader 1 min; width 40; feeder; path=single gpt-6.1-terra; usage in=7968 cache_read=14720 cache_write=0 out=1346 think=766 calls=1; no screen; lanes.py codex x40 auto"
-  },
-  {
-   "task_id": "ML_sn94056415_19010412e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T05:58:23.332462+00:00",
-   "done_at": "2026-12-10T06:01:56.551211+00:00",
-   "items": 8,
-   "tokens": 23167,
-   "usage": "",
-   "notes": "3 regions; reader 0 min; width 40; feeder; path=single gpt-6.1-terra; usage in=8060 cache_read=14720 cache_write=0 out=387 think=183 calls=1; no screen; lanes.py codex x40 auto"
-  },
-  {
-   "task_id": "ML_sn87057928_18971111e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T05:58:23.305138+00:00",
-   "done_at": "2026-12-10T06:01:56.502125+00:00",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-10T06:06:29.720094+00:00",
+   "done_at": "2026-12-10T06:11:20.844994+00:00",
    "items": 11,
-   "tokens": 23000,
+   "tokens": 25568,
    "usage": "",
-   "notes": "2 regions; reader 0 min; width 40; feeder; path=single gpt-6.1-terra; usage in=7376 cache_read=14720 cache_write=0 out=904 think=516 calls=1; no screen; lanes.py codex x40 auto"
+   "notes": "1 regions; reader 0 min; width 20; feeder; path=lean (check reading) opus; usage in=6 cache_read=18443 cache_write=6198 out=921 think=299 calls=4 cost=$0.0531; screen 7 pages, 1 local, $0.01383; lanes.py claude x20 auto"
   },
   {
-   "task_id": "ML_sn84028490_18960723e1",
+   "task_id": "ML_sn85032801_18961126e1_R",
    "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T05:58:23.278902+00:00",
-   "done_at": "2026-12-10T06:01:56.448253+00:00",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-10T06:06:29.773114+00:00",
+   "done_at": "2026-12-10T06:11:20.759864+00:00",
+   "items": 15,
+   "tokens": 25788,
+   "usage": "",
+   "notes": "1 regions; reader 0 min; width 20; feeder; path=lean (check reading) opus; usage in=6 cache_read=18443 cache_write=6292 out=1047 think=290 calls=4 cost=$0.0561; screen 7 pages, 1 local, $0.01313; lanes.py claude x20 auto"
+  },
+  {
+   "task_id": "ML_sn84027101_18870628e1_R",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-10T05:51:16.114105+00:00",
+   "done_at": "2026-12-10T06:11:20.674816+00:00",
    "items": 59,
-   "tokens": 21798,
+   "tokens": 70150,
    "usage": "",
-   "notes": "2 regions; reader 1 min; width 40; feeder; path=single gpt-6.1-terra; usage in=5073 cache_read=14720 cache_write=0 out=2005 think=735 calls=1; no screen; lanes.py codex x40 auto"
+   "notes": "1 regions; reader 2 min; width 20; feeder; path=rescue re-read: single sonnet + fix (lean); usage in=10066 cache_read=28925 cache_write=19618 out=11541 think=3705 calls=8 cost=$0.3076; screen 8 pages (all), 1 local, $0.01543; lanes.py claude x20 auto"
   },
   {
-   "task_id": "ML_sn82014635_18920830e1",
+   "task_id": "ML_sn84028296_18861118e1_R",
    "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T05:58:23.236049+00:00",
-   "done_at": "2026-12-10T06:01:56.388245+00:00",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-10T06:06:29.236392+00:00",
+   "done_at": "2026-12-10T06:11:20.602915+00:00",
+   "items": 70,
+   "tokens": 45554,
+   "usage": "",
+   "notes": "3 regions; reader 1 min; width 20; feeder; path=lean (check reading) opus; usage in=6 cache_read=25200 cache_write=15826 out=4522 think=2115 calls=7 cost=$0.1746; screen 8 pages (all), 1 local, $0.01468; lanes.py claude x20 auto"
+  },
+  {
+   "task_id": "ML_sn85038119_19010509e1_R",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-10T06:06:29.900589+00:00",
+   "done_at": "2026-12-10T06:11:20.506732+00:00",
+   "items": 6,
+   "tokens": 24643,
+   "usage": "",
+   "notes": "1 regions; reader 0 min; width 20; feeder; path=lean (check reading) opus; usage in=6 cache_read=17376 cache_write=5805 out=1456 think=596 calls=3 cost=$0.0616; screen 4 pages (all), 0 local, $0.00648; lanes.py claude x20 auto"
+  },
+  {
+   "task_id": "ML_sn84027101_18970727e1_R",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-10T06:06:29.107901+00:00",
+   "done_at": "2026-12-10T06:11:20.432279+00:00",
+   "items": 13,
+   "tokens": 61044,
+   "usage": "",
+   "notes": "1 regions; reader 0 min; width 20; feeder; path=lean (check reading) opus; usage in=8 cache_read=43339 cache_write=15161 out=2536 think=667 calls=8 cost=$0.1352; screen 8 pages (all), 1 local, $0.01332; lanes.py claude x20 auto"
+  },
+  {
+   "task_id": "ML_sn84029386_18960827e1_R",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-10T06:06:29.360728+00:00",
+   "done_at": "2026-12-10T06:11:20.343695+00:00",
+   "items": 19,
+   "tokens": 25208,
+   "usage": "",
+   "notes": "1 regions; reader 0 min; width 20; feeder; path=lean (check reading) opus; usage in=6 cache_read=18145 cache_write=6010 out=1047 think=216 calls=4 cost=$0.0546; screen 12 pages (all), 1 local, $0.02404; lanes.py claude x20 auto"
+  },
+  {
+   "task_id": "ML_sn84028296_18890509e1_R",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-10T06:06:29.298119+00:00",
+   "done_at": "2026-12-10T06:11:20.260857+00:00",
    "items": 65,
-   "tokens": 28432,
+   "tokens": 35026,
    "usage": "",
-   "notes": "3 regions; reader 1 min; width 40; feeder; path=single gpt-6.1-terra; usage in=11192 cache_read=14720 cache_write=0 out=2520 think=825 calls=1; no screen; lanes.py codex x40 auto"
+   "notes": "2 regions; reader 1 min; width 20; feeder; path=lean (check reading) opus; usage in=6 cache_read=19845 cache_write=10759 out=4416 think=2180 calls=5 cost=$0.1461; screen 8 pages (all), 1 local, $0.0149; lanes.py claude x20 auto"
   },
   {
-   "task_id": "ML_sn82016419_18801217e1",
+   "task_id": "ML_sn84027101_18861116e1_R",
    "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T05:58:23.150757+00:00",
-   "done_at": "2026-12-10T06:01:56.230461+00:00",
-   "items": 62,
-   "tokens": 43553,
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-10T05:51:15.858427+00:00",
+   "done_at": "2026-12-10T06:11:20.178886+00:00",
+   "items": 54,
+   "tokens": 93756,
    "usage": "",
-   "notes": "1 regions; reader 2 min; width 40; feeder; path=single gpt-6.1-terra + enlarged; usage in=11025 cache_read=29440 cache_write=0 out=3088 think=1283 calls=2; no screen; lanes.py codex x40 auto"
+   "notes": "2 regions; reader 2 min; width 20; feeder; path=rescue re-read: single sonnet + fix (lean); usage in=17514 cache_read=37524 cache_write=27232 out=11486 think=3409 calls=12 cost=$0.3622; screen 8 pages (all), 1 local, $0.01388; lanes.py claude x20 auto"
   },
   {
-   "task_id": "ML_sn84028296_18870922e1",
+   "task_id": "ML_sn85029677_18870312e1_R",
    "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T05:58:23.155420+00:00",
-   "done_at": "2026-12-10T06:01:56.009388+00:00",
-   "items": 69,
-   "tokens": 24771,
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-10T06:06:29.534538+00:00",
+   "done_at": "2026-12-10T06:11:20.080511+00:00",
+   "items": 15,
+   "tokens": 27816,
    "usage": "",
-   "notes": "2 regions; reader 1 min; width 40; feeder; path=single gpt-6.1-terra; usage in=6672 cache_read=14720 cache_write=0 out=3379 think=1308 calls=1; no screen; lanes.py codex x40 auto"
+   "notes": "1 regions; reader 0 min; width 20; feeder; path=lean (check reading) opus; usage in=6 cache_read=19450 cache_write=7306 out=1054 think=261 calls=4 cost=$0.0615; screen 4 pages (all), 1 local, $0.00706; lanes.py claude x20 auto"
   },
   {
-   "task_id": "ML_sn84029386_18900313e1",
+   "task_id": "ML_2010270509_18911210e1_R",
    "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T05:58:23.184716+00:00",
-   "done_at": "2026-12-10T06:01:55.952684+00:00",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-10T06:06:28.794786+00:00",
+   "done_at": "2026-12-10T06:11:19.974001+00:00",
+   "items": 11,
+   "tokens": 23819,
+   "usage": "",
+   "notes": "1 regions; reader 0 min; width 20; feeder; path=lean (check reading) opus; usage in=6 cache_read=17368 cache_write=5395 out=1050 think=453 calls=3 cost=$0.0515; screen 8 pages (all), 1 local, $0.0146; lanes.py claude x20 auto"
+  },
+  {
+   "task_id": "ML_sn82014635_18940517e1_R",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-10T06:06:28.918701+00:00",
+   "done_at": "2026-12-10T06:11:19.885410+00:00",
    "items": 22,
-   "tokens": 26589,
+   "tokens": 45274,
    "usage": "",
-   "notes": "4 regions; reader 1 min; width 40; feeder; path=single gpt-6.1-terra; usage in=10294 cache_read=14720 cache_write=0 out=1575 think=798 calls=1; no screen; lanes.py codex x40 auto"
+   "notes": "3 regions; reader 1 min; width 20; feeder; path=lean (check reading) opus; usage in=6 cache_read=26365 cache_write=15601 out=3302 think=1129 calls=7 cost=$0.1493; screen 5 pages, 1 local, $0.00875; lanes.py claude x20 auto"
   },
   {
-   "task_id": "ML_sn85038161_18940927e1",
+   "task_id": "ML_sn82014635_18970129e1_R",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-10T06:06:28.982047+00:00",
+   "done_at": "2026-12-10T06:11:19.765735+00:00",
+   "items": 14,
+   "tokens": 48100,
+   "usage": "",
+   "notes": "2 regions; reader 1 min; width 20; feeder; path=lean (check reading) opus; usage in=8 cache_read=34021 cache_write=11143 out=2928 think=1037 calls=6 cost=$0.1211; screen 5 pages, 1 local, $0.00877; lanes.py claude x20 auto"
+  },
+  {
+   "task_id": "ML_2010270508_18980114e1_R",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-10T06:06:28.718550+00:00",
+   "done_at": "2026-12-10T06:11:19.647934+00:00",
+   "items": 0,
+   "tokens": 22629,
+   "usage": "",
+   "notes": "1 regions; reader 0 min; width 20; feeder; path=lean (check reading) opus; usage in=6 cache_read=17098 cache_write=4824 out=701 think=142 calls=3 cost=$0.0416; screen 8 pages (all), 0 local, $0.01411; lanes.py claude x20 auto"
+  },
+  {
+   "task_id": "ML_sn85030221_18830308e1",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-10T05:51:15.098948+00:00",
+   "done_at": "2026-12-10T06:11:19.527674+00:00",
+   "items": 43,
+   "tokens": 15550,
+   "usage": "",
+   "notes": "1 regions; reader 0 min; width 20; feeder; path=single sonnet; usage in=10834 cache_read=2058 cache_write=0 out=2658 think=1245 calls=1 cost=$0.0485; screen 4 pages (all), 1 local, $0.00756; lanes.py claude x20 auto"
+  },
+  {
+   "task_id": "ML_sn83035083_18871208e1_R",
+   "type": "market_local",
+   "who": "Digger Rockwell",
+   "claimed_at": "2026-12-10T06:06:29.045704+00:00",
+   "done_at": "2026-12-10T06:11:19.390152+00:00",
+   "items": 14,
+   "tokens": 27886,
+   "usage": "",
+   "notes": "1 regions; reader 0 min; width 20; feeder; path=lean (check reading) opus; usage in=6 cache_read=19516 cache_write=7332 out=1032 think=192 calls=4 cost=$0.0612; screen 3 pages, 1 local, $0.00503; lanes.py claude x20 auto"
+  },
+  {
+   "task_id": "ML_sn85030821_19020829e1",
    "type": "market_local",
    "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
-   "claimed_at": "2026-12-10T05:58:23.262423+00:00",
-   "done_at": "2026-12-10T06:01:55.899354+00:00",
-   "items": 69,
-   "tokens": 21786,
+   "claimed_at": "2026-12-10T06:05:42.872634+00:00",
+   "done_at": "2026-12-10T06:11:14.817346+00:00",
+   "items": 0,
+   "tokens": 0,
    "usage": "",
-   "notes": "1 regions; reader 1 min; width 40; feeder; path=single gpt-6.1-terra; usage in=4719 cache_read=14720 cache_write=0 out=2347 think=706 calls=1; no screen; lanes.py codex x40 auto"
+   "notes": "0 regions: nothing to read (feeder); lanes.py codex x40 auto"
+  },
+  {
+   "task_id": "ML_sn84038335_19020213e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:05:42.858325+00:00",
+   "done_at": "2026-12-10T06:11:09.958356+00:00",
+   "items": 0,
+   "tokens": 0,
+   "usage": "",
+   "notes": "0 regions: nothing to read (feeder); lanes.py codex x40 auto"
+  },
+  {
+   "task_id": "ML_sn84027101_19010924e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:05:42.819679+00:00",
+   "done_at": "2026-12-10T06:11:09.874884+00:00",
+   "items": 0,
+   "tokens": 0,
+   "usage": "",
+   "notes": "0 regions: nothing to read (feeder); lanes.py codex x40 auto"
+  },
+  {
+   "task_id": "ML_sn83040340_18981209e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:05:42.789625+00:00",
+   "done_at": "2026-12-10T06:11:05.440719+00:00",
+   "items": 0,
+   "tokens": 0,
+   "usage": "",
+   "notes": "0 regions: nothing to read (feeder); lanes.py codex x40 auto"
+  },
+  {
+   "task_id": "ML_2017270200_18960709e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:05:42.708816+00:00",
+   "done_at": "2026-12-10T06:11:05.379821+00:00",
+   "items": 0,
+   "tokens": 0,
+   "usage": "",
+   "notes": "0 regions: nothing to read (feeder); lanes.py codex x40 auto"
+  },
+  {
+   "task_id": "ML_sn94056415_18920909e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:05:42.571631+00:00",
+   "done_at": "2026-12-10T06:11:05.314141+00:00",
+   "items": 0,
+   "tokens": 0,
+   "usage": "",
+   "notes": "0 regions: nothing to read (feeder); lanes.py codex x40 auto"
+  },
+  {
+   "task_id": "ML_sn85030821_18920610e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:05:42.560485+00:00",
+   "done_at": "2026-12-10T06:11:05.241519+00:00",
+   "items": 0,
+   "tokens": 0,
+   "usage": "",
+   "notes": "0 regions: nothing to read (feeder); lanes.py codex x40 auto"
+  },
+  {
+   "task_id": "ML_2017270200_18920609e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:05:42.525365+00:00",
+   "done_at": "2026-12-10T06:11:05.157089+00:00",
+   "items": 0,
+   "tokens": 0,
+   "usage": "",
+   "notes": "0 regions: nothing to read (feeder); lanes.py codex x40 auto"
+  },
+  {
+   "task_id": "ML_sn87058308_18900710e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:05:42.283791+00:00",
+   "done_at": "2026-12-10T06:11:05.077827+00:00",
+   "items": 0,
+   "tokens": 0,
+   "usage": "",
+   "notes": "0 regions: nothing to read (feeder); lanes.py codex x40 auto"
+  },
+  {
+   "task_id": "ML_sn84027101_18901014e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:05:42.307866+00:00",
+   "done_at": "2026-12-10T06:11:05.020508+00:00",
+   "items": 0,
+   "tokens": 0,
+   "usage": "",
+   "notes": "0 regions: nothing to read (feeder); lanes.py codex x40 auto"
+  },
+  {
+   "task_id": "ML_sn87076916_18861029e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:05:42.202609+00:00",
+   "done_at": "2026-12-10T06:11:04.958279+00:00",
+   "items": 0,
+   "tokens": 0,
+   "usage": "",
+   "notes": "0 regions: nothing to read (feeder); lanes.py codex x40 auto"
+  },
+  {
+   "task_id": "ML_sn87076872_18860729e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:05:42.192572+00:00",
+   "done_at": "2026-12-10T06:11:04.910959+00:00",
+   "items": 0,
+   "tokens": 0,
+   "usage": "",
+   "notes": "0 regions: nothing to read (feeder); lanes.py codex x40 auto"
+  },
+  {
+   "task_id": "ML_sn84028272_18890424e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:05:42.231408+00:00",
+   "done_at": "2026-12-10T06:11:04.862940+00:00",
+   "items": 0,
+   "tokens": 0,
+   "usage": "",
+   "notes": "0 regions: nothing to read (feeder); lanes.py codex x40 auto"
+  },
+  {
+   "task_id": "ML_sn83025167_18860422e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:05:42.178147+00:00",
+   "done_at": "2026-12-10T06:11:04.814967+00:00",
+   "items": 0,
+   "tokens": 0,
+   "usage": "",
+   "notes": "0 regions: nothing to read (feeder); lanes.py codex x40 auto"
+  },
+  {
+   "task_id": "ML_sn85033549_18891211e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:08:25.195637+00:00",
+   "done_at": "2026-12-10T06:11:04.750567+00:00",
+   "items": 0,
+   "tokens": 19615,
+   "usage": "",
+   "notes": "1 regions; reader 0 min; width 40; feeder; path=single gpt-6.1-terra; usage in=4653 cache_read=14720 cache_write=0 out=242 think=189 calls=1; no screen; lanes.py codex x40 auto"
+  },
+  {
+   "task_id": "ML_sn85049838_18860311e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:08:25.163772+00:00",
+   "done_at": "2026-12-10T06:11:04.697071+00:00",
+   "items": 13,
+   "tokens": 20025,
+   "usage": "",
+   "notes": "1 regions; reader 0 min; width 40; feeder; path=single gpt-6.1-terra; usage in=4846 cache_read=14720 cache_write=0 out=459 think=268 calls=1; no screen; lanes.py codex x40 auto"
+  },
+  {
+   "task_id": "ML_sn96077385_18890222e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:08:25.192219+00:00",
+   "done_at": "2026-12-10T06:11:04.552990+00:00",
+   "items": 6,
+   "tokens": 20371,
+   "usage": "",
+   "notes": "1 regions; reader 0 min; width 40; feeder; path=single gpt-6.1-terra; usage in=5301 cache_read=14720 cache_write=0 out=350 think=216 calls=1; no screen; lanes.py codex x40 auto"
+  },
+  {
+   "task_id": "ML_sn84029671_18901212e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:08:25.215410+00:00",
+   "done_at": "2026-12-10T06:11:04.421034+00:00",
+   "items": 0,
+   "tokens": 18832,
+   "usage": "",
+   "notes": "1 regions; reader 0 min; width 40; feeder; path=single gpt-6.1-terra; usage in=3683 cache_read=14720 cache_write=0 out=429 think=299 calls=1; no screen; lanes.py codex x40 auto"
+  },
+  {
+   "task_id": "ML_sn82014635_18960408e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:05:42.687380+00:00",
+   "done_at": "2026-12-10T06:11:04.360283+00:00",
+   "items": 16,
+   "tokens": 75009,
+   "usage": "",
+   "notes": "3 regions; reader 2 min; width 40; feeder; path=single gpt-6.1-terra + enlarged; usage in=26517 cache_read=44160 cache_write=0 out=4332 think=2281 calls=3; no screen; lanes.py codex x40 auto"
+  },
+  {
+   "task_id": "ML_sn84028490_18911224e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:05:42.407589+00:00",
+   "done_at": "2026-12-10T06:11:04.276464+00:00",
+   "items": 92,
+   "tokens": 22748,
+   "usage": "",
+   "notes": "2 regions; reader 1 min; width 40; feeder; path=single gpt-6.1-terra; usage in=4625 cache_read=14720 cache_write=0 out=3403 think=1148 calls=1; no screen; lanes.py codex x40 auto"
+  },
+  {
+   "task_id": "ML_sn85030529_19000713e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:05:42.798353+00:00",
+   "done_at": "2026-12-10T06:11:03.864501+00:00",
+   "items": 36,
+   "tokens": 41429,
+   "usage": "",
+   "notes": "1 regions; reader 1 min; width 40; feeder; path=single gpt-6.1-terra + enlarged; usage in=8460 cache_read=29440 cache_write=0 out=3529 think=1804 calls=2; no screen; lanes.py codex x40 auto"
+  },
+  {
+   "task_id": "ML_sn83025167_18880223e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:05:42.222603+00:00",
+   "done_at": "2026-12-10T06:11:03.635633+00:00",
+   "items": 35,
+   "tokens": 24985,
+   "usage": "",
+   "notes": "2 regions; reader 1 min; width 40; feeder; path=single gpt-6.1-terra; usage in=8877 cache_read=14720 cache_write=0 out=1388 think=814 calls=1; no screen; lanes.py codex x40 auto"
+  },
+  {
+   "task_id": "ML_sn84028272_18981123e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:05:42.783321+00:00",
+   "done_at": "2026-12-10T06:11:03.581144+00:00",
+   "items": 45,
+   "tokens": 22269,
+   "usage": "",
+   "notes": "2 regions; reader 1 min; width 40; feeder; path=single gpt-6.1-terra; usage in=5273 cache_read=14720 cache_write=0 out=2276 think=1165 calls=1; no screen; lanes.py codex x40 auto"
+  },
+  {
+   "task_id": "ML_sn85038161_18970114e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:05:42.755291+00:00",
+   "done_at": "2026-12-10T06:11:03.528783+00:00",
+   "items": 34,
+   "tokens": 40795,
+   "usage": "",
+   "notes": "1 regions; reader 1 min; width 40; feeder; path=single gpt-6.1-terra + enlarged; usage in=8649 cache_read=29440 cache_write=0 out=2706 think=1382 calls=2; no screen; lanes.py codex x40 auto"
+  },
+  {
+   "task_id": "ML_sn96076998_18950808e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:05:42.662012+00:00",
+   "done_at": "2026-12-10T06:11:03.474295+00:00",
+   "items": 6,
+   "tokens": 22416,
+   "usage": "",
+   "notes": "0 regions; reader 1 min; width 40; feeder; path=single gpt-6.1-terra; usage in=3592 cache_read=14720 cache_write=0 out=4104 think=3743 calls=1; no screen; lanes.py codex x40 auto"
+  },
+  {
+   "task_id": "ML_sn84028296_18910611e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:05:42.395828+00:00",
+   "done_at": "2026-12-10T06:11:03.406097+00:00",
+   "items": 62,
+   "tokens": 23056,
+   "usage": "",
+   "notes": "2 regions; reader 1 min; width 40; feeder; path=single gpt-6.1-terra; usage in=4906 cache_read=14720 cache_write=0 out=3430 think=1494 calls=1; no screen; lanes.py codex x40 auto"
+  },
+  {
+   "task_id": "ML_sn96077385_18930127e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:05:42.579968+00:00",
+   "done_at": "2026-12-10T06:11:03.317575+00:00",
+   "items": 15,
+   "tokens": 47543,
+   "usage": "",
+   "notes": "2 regions; reader 1 min; width 40; feeder; path=single gpt-6.1-terra + enlarged; usage in=15957 cache_read=29440 cache_write=0 out=2146 think=1255 calls=2; no screen; lanes.py codex x40 auto"
+  },
+  {
+   "task_id": "ML_sn82014635_19010129e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+   "claimed_at": "2026-12-10T06:03:42.142497+00:00",
+   "done_at": "2026-12-10T06:10:59.454524+00:00",
+   "items": 34,
+   "tokens": 75282,
+   "usage": "",
+   "notes": "2 regions; reader 3 min; width 40; feeder; path=single gpt-6.1-terra + enlarged; usage in=25318 cache_read=44160 cache_write=0 out=5804 think=3162 calls=3; no screen; lanes.py codex x40 auto"
   }
  ],
  "released": [
