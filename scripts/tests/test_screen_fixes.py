@@ -44,7 +44,7 @@ class FakeScreen:
     def __init__(self, verdicts, n=6):
         self.v, self.n, self.calls, self.seen = verdicts, n, [], {}
 
-    def __call__(self, P, W, pages=None, jobs=4):
+    def __call__(self, P, W, pages=None, jobs=4, native=()):
         self.calls.append(None if pages is None else sorted(pages))
         for k in (range(1, self.n + 1) if pages is None else pages):
             self.seen[k] = {"market_report": self.v.get(k, "none"), "local_quarters": ["r1c1"], "confidence": "high",
@@ -106,7 +106,7 @@ def test_foreign_failed_pages_stay_for_the_reader():
     fake = FakeScreen({})
     orig = fake.__call__
 
-    def failing(P, W, pages=None, jobs=4):
+    def failing(P, W, pages=None, jobs=4, native=()):
         r = orig(P, W, pages, jobs)
         r["pages"]["4"] = None           # fetch or call failed on p4
         return r

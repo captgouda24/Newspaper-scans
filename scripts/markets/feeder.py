@@ -870,23 +870,40 @@ def bulk_record(tid, batch):
     return (recs or {}).get(tid)
 
 
+_USUAL_LOCK = threading.Lock()
+
+
 def usual_pages(lccn):
-    """Pages on which this paper's local market reports have appeared (from finished issues), or None if not known yet."""
+    """Pages on which this paper's local market reports have appeared (from finished issues), or None if not known yet.
+    One thread rebuilds the table (every 600 s; a scan of every finished market_local issue, about a minute); the
+    others keep using the last one meanwhile, and wait for it only the first time. Before (2026-12-10 profiling), all
+    24 pre-locate workers ran the same scan at once whenever the table was due: preparation stopped for 6-7 minutes and
+    the feeder's memory climbed by gigabytes."""
     if time.time() - _USUAL["at"] > 600:
-        qm = queue_mod()
-        wt = qm.WT / "results" / "market_local"     # a QPath: in a sparse queue folder, read from git in one batch
-        seen = collections.defaultdict(list)
-        fs = [f for f in wt.glob("ML_*/issue.json") if not f.parent.name.endswith("_R")]   # _R: counted already
-        for f, txt in zip(fs, qm.QV.read_texts(fs, encoding="utf-8")):
+        if _USUAL_LOCK.acquire(blocking=not _USUAL.get("built")):
             try:
-                j = json.loads(txt)
-            except Exception:
-                continue
-            ps = {r["page_seq"] for r in j.get("reports") or [] if not r.get("distant") and r.get("rows")}
-            if ps:
-                seen[f.parent.name.split("_")[1]].append(ps)
-        _USUAL.update(at=time.time(), pages={l: set().union(*v) for l, v in seen.items() if len(v) >= USUAL_MIN})
+                if time.time() - _USUAL["at"] > 600:
+                    _usual_build()
+            finally:
+                _USUAL_LOCK.release()
     return _USUAL["pages"].get(lccn)
+
+
+def _usual_build():
+    qm = queue_mod()
+    wt = qm.WT / "results" / "market_local"     # a QPath: in a sparse queue folder, read from git in one batch
+    seen = collections.defaultdict(list)
+    fs = [f for f in wt.glob("ML_*/issue.json") if not f.parent.name.endswith("_R")]   # _R: counted already
+    for f, txt in zip(fs, qm.QV.read_texts(fs, encoding="utf-8")):
+        try:
+            j = json.loads(txt)
+        except Exception:
+            continue
+        ps = {r["page_seq"] for r in j.get("reports") or [] if not r.get("distant") and r.get("rows")}
+        if ps:
+            seen[f.parent.name.split("_")[1]].append(ps)
+    _USUAL.update(at=time.time(), built=True,
+                  pages={l: set().union(*v) for l, v in seen.items() if len(v) >= USUAL_MIN})
 
 
 # The page filter on its own (before the Haiku screen) is OFF since 2026-12-08: in the sampling check

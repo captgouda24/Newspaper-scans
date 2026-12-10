@@ -338,7 +338,7 @@ def screen_issue(P, W, pages=None, jobs=8, native=()):
         threading.current_thread().prep_tag = ptag      # the issue being prepared (profiling, loc_rate.stat)
         try:
             t0 = time.time()
-            paths = page_views(pg, pages_dir, native=pg["page_seq"] in native)
+            paths = page_views(pg, pages_dir, native=True) if pg["page_seq"] in native else page_views(pg, pages_dir)
             _stat("screen_image", s=round(time.time() - t0, 2), ok=bool(paths), page=pg["page_seq"])
             if not paths:
                 errors[pg["page_seq"]] = "page image not fetched (Hugging Face and loc.gov)"
