@@ -1,0 +1,21 @@
+{
+ "task_id": "ML_sn82014635_18940929e1_R",
+ "type": "market_local",
+ "who": "Nicholas Decker",
+ "claimed_at": "2026-12-10T07:49:05.988204+00:00",
+ "done_at": "2026-12-10T08:01:16.911834+00:00",
+ "session": "14a9bb39-d9bd-5fa1-b9ba-07437dc25279",
+ "main_commit": "7c723ef3793c91d840437b0dea2e74b45f84d6cb",
+ "code_changes": [
+  "scripts/loc_rate.py",
+  "scripts/markets/feeder.py",
+  "scripts/markets/haiku_screen.py",
+  "scripts/markets/prefetch_zooms.py",
+  "scripts/markets/prep_profile.py",
+  "scripts/markets/staged_images.py"
+ ],
+ "items": 25,
+ "tokens": 68159,
+ "notes": "3 regions; reader 1 min; width 6; feeder; path=lean (check reading) opus; usage in=10 cache_read=51222 cache_write=13881 out=3046 think=772 calls=9 cost=$0.1406; screen 5 pages, 1 local, $0.00974; lanes.py claude x6",
+ "limits": null
+}
