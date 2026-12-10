@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn82016419_18780809e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10771,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.859,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472980:1878080901:0374"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10516,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.905,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472980:1878080901:0375"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 10102,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472980:1878080901:0376"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11568,
+   "ocr_real_words": 0.749,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.334,
+   "ocr_q": 0.736,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472980:1878080901:0377"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82016419_18780809_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.739,
+    0.777,
+    0.857,
+    1
+   ],
+   "ocr_hint": "COUNTRY PRODUCE\nia exchanre for roods. Next door north of\n. a.- moore'S drug store.\nJ. a. TBAYLOE, Afirt.\nH. C. CROSS, PreMdMi.\nWt. MA KTIH UA lk, vies rrert.\nJ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18780809_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.444,
+    0.171,
+    0.561,
+    0.32
+   ],
+   "ocr_hint": "Emporia Markkts. Peaches $ 1.75;\napples 1.00; Tomatoes 00 cents; potatoes\n25 cents; green corn 5 cents per dozen;\nturnips 70 cents; watermelons 10 cents;\nchicke",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18780809_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.246,
+    0.7,
+    0.361,
+    0.805
+   ],
+   "ocr_hint": "COUNTRY PRODUCE\nOi all hinds taken in exchange\nCommercial St. 2 Doors above",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,125 @@
+{
+ "issue": "ML_sn87076843_18731024e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3608,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.938,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1873102401:0770"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3140,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1873102401:0771"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3919,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.949,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1873102401:0772"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3835,
+   "ocr_real_words": 0.827,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.815,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1873102401:0773"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18731024_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.497,
+    0.754,
+    0.619,
+    0.873
+   ],
+   "ocr_hint": "BEEF CATTLE Fair to Choice 8.00\nHOG8 Live a. 75 fa .M\nFLO I' It Fall XX 6.N1\nWHEAT No. Red Full l.i 8 & 1.H0\nCORN No. U 4H r\nOATS No. ,..t\nRYE till & .10\nUAKLEY",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn87076843_18731024_e1_s04",
+    "box": [
+     0.487,
+     0.589,
+     0.617,
+     0.684
+    ],
+    "ocr_hint": "THE MARKETS.\nNEW YORK, October 16, 1873.",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

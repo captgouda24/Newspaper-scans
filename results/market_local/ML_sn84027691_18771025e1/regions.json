@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn84027691_18771025e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12547,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027691:0023728334A:1877102501:0526"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11611,
+   "ocr_real_words": 0.84,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.815,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027691:0023728334A:1877102501:0527"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 12345,
+   "ocr_real_words": 0.778,
+   "ocr_clean": 0.927,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.737,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027691:0023728334A:1877102501:0528"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10190,
+   "ocr_real_words": 0.765,
+   "ocr_clean": 0.919,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.718,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027691:0023728334A:1877102501:0529"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027691_18771025_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.543,
+    0.793,
+    0.662,
+    0.945
+   ],
+   "ocr_hint": "K. C LIVE STOCK MARKET.\nCattle Receipts, 1,021; driven ouu fX\nShlplmrs dna;tiii;; feeders, u-ady sales;\nrentiers, fl Ukr-t u; stockers, K um.i -Si; win;\nter.d s",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

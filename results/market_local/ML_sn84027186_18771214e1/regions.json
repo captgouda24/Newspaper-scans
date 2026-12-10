@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn84027186_18771214e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7872,
+   "ocr_real_words": 0.955,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.967,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:00279528918:1877121401:0415"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7939,
+   "ocr_real_words": 0.947,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.956,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:00279528918:1877121401:0416"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8318,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.068,
+   "ocr_q": 0.936,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:00279528918:1877121401:0417"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7845,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:00279528918:1877121401:0418"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027186_18771214_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.028,
+    0.295,
+    0.256,
+    0.531
+   ],
+   "ocr_hint": "INDEPENDENCE MARKETS.\nWheat 86\u00ae' SO\nCorn -80 lbs. New 18\u00ae 20\nOats-32 lbs ......'..i.A *'\u2022*s& 18\nBarley, 2.\"i@ 35\nTimothy Seed, _w.t............ \u00ae1 00\nClover See",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027186_18771214_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.386,
+    0.026,
+    0.518,
+    0.17
+   ],
+   "ocr_hint": "European markets aro being made at\nOswego.\nLast week two million bushels of\nwheat were shipped from IJew York to\nEngland.\nThe Michigan Beekeepers' association\nh",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

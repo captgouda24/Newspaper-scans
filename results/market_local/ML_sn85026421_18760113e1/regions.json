@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85026421_18760113e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10165,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.914,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669203:1876011301:0572"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6509,
+   "ocr_real_words": 0.726,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.07,
+   "ocr_q": 0.697,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669203:1876011301:0573"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5843,
+   "ocr_real_words": 0.819,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.794,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669203:1876011301:0574"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 11332,
+   "ocr_real_words": 0.777,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.749,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669203:1876011301:0575"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18760113_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.383,
+    0.239,
+    0.509,
+    0.508
+   ],
+   "ocr_hint": "prices call at J. 11. Groff't.\nBkht brand of Prints 1 Octs at\nA Lauoe stock of Heady Made Cloth\ning at J. H. Orojp.\nFlour per bbl .....6 60 7 25\nWheat per bushe",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18760113_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.508,
+    0.45,
+    0.637,
+    0.958
+   ],
+   "ocr_hint": "Flour ... I M C4 S \"O\nWheat. ... 1 25 & I 39\nCorn....a.M.M..M. .i. 8 4 SS\nOats 4 &\nBarley .... 1 00\nBye .... 67 & 68\nPork Meat... ...19 AO (4 Barley 1 15 ( t 20",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

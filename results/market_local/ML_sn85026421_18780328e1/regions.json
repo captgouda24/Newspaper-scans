@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85026421_18780328e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 801,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.731,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1878032801:0200"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3698,
+   "ocr_real_words": 0.277,
+   "ocr_clean": 0.819,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.232,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1878032801:0201"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3185,
+   "ocr_real_words": 0.351,
+   "ocr_clean": 0.839,
+   "ocr_digits": 0.066,
+   "ocr_q": 0.301,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1878032801:0202"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6366,
+   "ocr_real_words": 0.763,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.731,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1878032801:0203"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18780328_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.617,
+    0.527,
+    0.852,
+    0.797
+   ],
+   "ocr_hint": "PETKOIT MARKETS.\nFlour Choice white, f 5 60(35 75\nMedium, 6 00 & 5 60\nLow grades. 8 60($4 25\nBuckwheat Flour, 8 253 60\nWheat Extra white, 1 28 1 291\nNo. 1 white",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18780328_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.27,
+    0.502,
+    0.397,
+    0.659
+   ],
+   "ocr_hint": "Shingles per M 1 25 to 2 25\nLumber \" 44 7 00\nCorn 44 bush.. 75c\nMeal 44 cwt 175\nChickens dressed 10c to 121c\nFresh Beef per cwt 7 00(800\nl'jggs per tioz 15c\nPla",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

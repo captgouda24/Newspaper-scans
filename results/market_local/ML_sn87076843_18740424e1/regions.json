@@ -1,0 +1,125 @@
+{
+ "issue": "ML_sn87076843_18740424e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4142,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.065,
+   "ocr_q": 0.91,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1874042401:0877"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3467,
+   "ocr_real_words": 0.949,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.959,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1874042401:0878"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6844,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1874042401:0879"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1407,
+   "ocr_real_words": 0.773,
+   "ocr_clean": 0.915,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.723,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1874042401:0880"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18740424_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.594,
+    0.785,
+    0.738,
+    0.912
+   ],
+   "ocr_hint": "CORRECTED WEEKLY BY GILBERT BEACH AND\nJAMES P. AVERILL.\nPERRYSBURG, April 24, 1874.\nWhest tuo.ai n Flour Vhbl\nIt\nCom V lAOIhs.t.Scjiflo Oat 4VriHc\nlo.\nPressed B",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn87076843_18740424_e1_s01",
+    "box": [
+     0.381,
+     0.477,
+     0.514,
+     0.865
+    ],
+    "ocr_hint": "THE MARKETS.\nNEW YORK.\nAPRIL 21, 1874.\nCottok. Middling upland, IT'taiVWc.\nLivs Stock. Beef Cattle $10. 00 IS. 45. nogs-\nDressed, 7.5O38.00. Sheep-Live, tt.WSMa",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

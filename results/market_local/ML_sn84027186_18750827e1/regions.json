@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn84027186_18750827e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8299,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.91,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:00279528906:1875082701:0491"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7969,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:00279528906:1875082701:0492"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7409,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.895,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:00279528906:1875082701:0493"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4818,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_electabuzz_ver01:data:sn84027186:00279528906:1875082701:0494"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027186_18750827_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.642,
+    0.833,
+    0.821,
+    0.983
+   ],
+   "ocr_hint": "Country Produce.\n(sods. Krec of Charge.\nIndcoendciico June 1S U\nA RARE CHANCE.\nIOKKKUadjoining\nHouse, the corporation, and contain containing -\ning containing t",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027186_18750827_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.032,
+    0.703,
+    0.362,
+    0.913
+   ],
+   "ocr_hint": "FLOUR cwt \u00ae2.80 BEACIIEK.\u2014Will sell three-pound cjius\n(iRAIIAM FLOUR cwt sli2.40\nSHOUTS cwt \u00a91.00\nKUAN V cwt @.60\nUKOl'ND FEED V cwt @1.10\nCORN MEAL W cwt @1.10",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027186_18750827_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.332,
+    0.092,
+    0.453,
+    0.214
+   ],
+   "ocr_hint": "wheat put out this season by the 103\nfarmers was '2,571 acres, amount de destroyed -\nstroyed destroyed *2,041. Amount of barley 875\ndestroyed 720. Amount of oat",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

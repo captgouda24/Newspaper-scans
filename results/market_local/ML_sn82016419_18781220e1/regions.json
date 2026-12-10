@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn82016419_18781220e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11032,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.944,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472980:1878122001:0450"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8312,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.924,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472980:1878122001:0451"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8417,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472980:1878122001:0452"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6661,
+   "ocr_real_words": 0.86,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.854,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472980:1878122001:0453"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82016419_18781220_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.545,
+    0.212,
+    0.963,
+    0.485
+   ],
+   "ocr_hint": "Kxtra native Steers $3.75 to $3 AO\nGood . - ' 8 40 to $3 65\nFeeders and stockers a 85 to 8 20\nOxen 2 60 to 8 00\nCows 25 00 to W 00\nCalves 6 00 to 10 00\nWintered",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn82016419_18781220_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.859,
+    0.701,
+    0.979,
+    0.997
+   ],
+   "ocr_hint": "COUNTRY PRODUCE\nOUR MOTTO i\nBEST GOODS AT BOTTOM PRICES\nAND WARRANTED TO\nEMPORIA, KANSAS.\nCHEAP GROCERIES\nCASH FIGURES .\nTHE GRANGE STORE\nTUE LVOX COtTSTT CO-OP",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18781220_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.734,
+    0.806,
+    0.853,
+    0.986
+   ],
+   "ocr_hint": "COUNTRY PRODUCE\nof all kinds taken In exchange for good:.\n. COMMERCIAL STREET,\ntwo doors above the Post Office,\nTTEO HERMAN,\nDealers \" in Meats of all Kindsl\nTh",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn92056106_18750310e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10378,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.869,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:0027952875A:1875031001:0692"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 12271,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.867,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:0027952875A:1875031001:0693"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8169,
+   "ocr_real_words": 0.836,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.807,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:0027952875A:1875031001:0694"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7495,
+   "ocr_real_words": 0.782,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.746,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:0027952875A:1875031001:0695"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn92056106_18750310_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.751,
+    0.685,
+    0.96,
+    0.979
+   ],
+   "ocr_hint": "Oats, per baahel 47@48 ARTICLE XII.\nHay HayTimothy, -\nTimothy, HayTimothy, per ton 14.00@15.00\nMixed Clover\u201410.00ftl2.00\nPrairie, per ton... 8.0099.00\nSeed\u2014\nTlm",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn92056106_18750310_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.751,
+    0.135,
+    0.976,
+    0.429
+   ],
+   "ocr_hint": "ive active and higher, the quotations being IK agreed ujon between thesaid\n86Js@88c cash, and 8S bid April.\nCom\u2014Corn rules firmer at 63}sc\ncash: 64%c April.\nOat",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

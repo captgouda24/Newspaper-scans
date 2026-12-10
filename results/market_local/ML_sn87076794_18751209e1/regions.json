@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn87076794_18751209e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 12614,
+   "ocr_real_words": 0.868,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.865,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1875120901:0547"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 11356,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.863,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1875120901:0548"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9470,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1875120901:0549"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10929,
+   "ocr_real_words": 0.826,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.802,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1875120901:0550"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18751209_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.136,
+    0.227,
+    0.221,
+    0.314
+   ],
+   "ocr_hint": "Farm Produce.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18751209_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.395,
+    0.311,
+    0.6,
+    0.44
+   ],
+   "ocr_hint": "TIFFIN MARKETS.\nCORRECTED WEEKLY BY RUSINESS MEN.\nArP-ss, dried, por , MS\nAepL-s, green o&iur\nBIKtttl\ntlOTTIIt\nCoss MUL, per lb.\nboos, per aos 25\nFk-thkbs, live",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18751209_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.395,
+    0.487,
+    0.509,
+    0.771
+   ],
+   "ocr_hint": "ket Market dull and weak ; 1 car leads ot fair Ohio\ncorn led, $7 507 56 per 100 lbs; no western\ndressed offered ; city dressed steady at to 25(3\nChica'Jo, Dec 6",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn87076794_18751209_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.582,
+    0.073,
+    0.693,
+    0.229
+   ],
+   "ocr_hint": "Markets.\nIX CLUBS OF THnrTT, O-E HOLLA K PHR\nONE COPY, ONE YEAR, K Of\nFive Copies (per annum) .1 7 5i\nTr.K Copies \" \" . 1.' uu\nTwetttt Copies \" \" i n\nThibty Cop",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

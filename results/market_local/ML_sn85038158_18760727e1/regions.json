@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn85038158_18760727e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6275,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283612:1876072701:0343"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11712,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.949,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283612:1876072701:0344"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 7,
+   "ocr_words": 14396,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283612:1876072701:0345"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 9624,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283612:1876072701:0346"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18760727_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.755,
+    0.09,
+    0.877,
+    0.395
+   ],
+   "ocr_hint": "4. Grain W heat Prime to cboice white is\nquotable at $l($l 10, and sales of cur load lots were\nmade at the eotire range, l'ri tue to choice red is\nheld at 95c (",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038158_18760727_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.755,
+    0.329,
+    0.877,
+    0.501
+   ],
+   "ocr_hint": "grades aud Minnesota patent process, t V138 2. Grain\nWheat, Ohio rrjecUd, 70c, white Michigan, (1 35.\nCorn, yellow Western, 59j(oc; mixed Western, 54\n(306c; hea",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18760727_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.433,
+    0.649,
+    0.554,
+    0.899
+   ],
+   "ocr_hint": "BUYING PKICKS FOR COUNTRY PRODUCE.\nDealers are payine the following oricea for the\nvarious articles nameu :\nWheat, Red, bushel , 80a 1 00\nCorn, a 60\nOata, 33a 4",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18760727_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.433,
+    0.822,
+    0.552,
+    0.947
+   ],
+   "ocr_hint": "RETAIL PRICES OF GROCERIES A PRODUCE.\nGroceries and other articles retail from stores at\nthe following prices;\nSugar, N. O. lb 10a 11\nRefined, Crushed at Powder",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn87076794_18780523e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 14241,
+   "ocr_real_words": 0.81,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.775,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1878052301:0455"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 11163,
+   "ocr_real_words": 0.822,
+   "ocr_clean": 0.931,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.782,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1878052301:0456"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10316,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.862,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1878052301:0457"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8267,
+   "ocr_real_words": 0.76,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.731,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1878052301:0458"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18780523_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.492,
+    0.367,
+    0.604,
+    0.495
+   ],
+   "ocr_hint": "TIFFIN MARKETS.\nCORRECTED WEEKLY BY BUSINESS MEN.\nfJltAlN fJltAlN-V -\nV fJltAlN-V heal Old choice.... J I\n\" New \" -110,11\n\" No 2 Uci\nNo .1 bxi\nNo grada -\nATR..\n",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18780523_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.492,
+    0.518,
+    0.603,
+    0.643
+   ],
+   "ocr_hint": "LIVESTOCK MARKETS.\nNew York, May 20. Beeves Keeelpta lor\nto-day 0,sii head, making 112,4\" head lor the\nwei k, against ll,:si ln-ad lor the last work ;\nprices dr",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
