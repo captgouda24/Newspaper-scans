@@ -1,0 +1,137 @@
+{
+ "issue": "ML_sn88077272_18810310e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9648,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.846,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1881031001:0272"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6083,
+   "ocr_real_words": 0.662,
+   "ocr_clean": 0.9,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.608,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1881031001:0273"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7499,
+   "ocr_real_words": 0.411,
+   "ocr_clean": 0.832,
+   "ocr_digits": 0.094,
+   "ocr_q": 0.349,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1881031001:0274"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 5009,
+   "ocr_real_words": 0.661,
+   "ocr_clean": 0.894,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.603,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1881031001:0275"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18810310_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.375,
+    0.272,
+    0.502,
+    0.493
+   ],
+   "ocr_hint": "PRODUCE.\nFixmjb. . .,$4. 90$5 00\nWheat new $er t)u.'. .. . . 95\nJinspei bo? . ...'. ... jj\nUp, sw,,' f 1 nnm 1 rn\nHay Timothy per ton..l6 14 \"\nPROVISIONS.\nLard ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18810310_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.491,
+    0.795,
+    0.62,
+    0.939
+   ],
+   "ocr_hint": "prices range irom fo 25 10 so 10.\nBALTIMORE. Flour Western extra. t4 269\n00; Western larolly, f5 25(36 00. Wheat-No.\nwintm-reri m anot. tl YPaiWX 18. Corn Weste",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn88077272_18810310_e1_s04",
+    "box": [
+     0.491,
+     0.617,
+     0.621,
+     0.982
+    ],
+    "ocr_hint": "THE MARKETS.\nCINCINNATI. Floux Family, S4 7Sa5 00;\nspring family, S3 00 40. Rye Hour, $5 105 30.\nBuckwheat dour, ft 2594 75 per nrl. and 12 09\nt SO per 100 lb G",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
