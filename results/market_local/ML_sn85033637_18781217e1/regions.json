@@ -1,0 +1,110 @@
+{
+ "issue": "ML_sn85033637_18781217e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3876,
+   "ocr_real_words": 0.329,
+   "ocr_clean": 0.776,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.261,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85033637:00415669197:1878121701:0305"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7009,
+   "ocr_real_words": 0.714,
+   "ocr_clean": 0.928,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.677,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85033637:00415669197:1878121701:0306"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 2359,
+   "ocr_real_words": 0.293,
+   "ocr_clean": 0.827,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.247,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85033637:00415669197:1878121701:0307"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13025,
+   "ocr_real_words": 0.551,
+   "ocr_clean": 0.852,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.48,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85033637:00415669197:1878121701:0308"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85033637_18781217_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.842,
+    0.248,
+    0.958,
+    0.49
+   ],
+   "ocr_hint": "BEEF, In quarter, V ft 41 8\ntai.IOW. v n. a 4 a\nOKSEN HIDES 8 a H\nCURED \" a\nDRY FLINT 4 IS\nVEAL C ALF, green 10\nDEACON HKINB M\n(iKEEN KIP S () S)e\nSHEEP PELTS 4",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00477,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
