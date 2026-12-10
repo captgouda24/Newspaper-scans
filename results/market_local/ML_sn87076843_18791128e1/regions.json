@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn87076843_18791128e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2874,
+   "ocr_real_words": 0.84,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.817,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1879112801:1000"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4056,
+   "ocr_real_words": 0.957,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.97,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1879112801:1001"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4131,
+   "ocr_real_words": 0.947,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.96,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1879112801:1002"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1939,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1879112801:1003"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18791128_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.256,
+    0.756,
+    0.385,
+    0.868
+   ],
+   "ocr_hint": "OTai; lf)7.-OTai; number of bunhels wheat rained, 328.t37;\nnumber of bunlndn corn, 043.2Ht; number of\nbunheltt oata and barley. 18U.054: number of\nhunhula veget",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18791128_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.001,
+    0.276,
+    0.154,
+    0.377
+   ],
+   "ocr_hint": "PERRYSBURG MARKETS.\nPERRYSBURG MARKETS. CORRECTED BY KINGSBURY & WILSON.\nPERRYSBURG O. November 28, 1879.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18791128_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.254,
+    0.413,
+    0.384,
+    0.527
+   ],
+   "ocr_hint": "four-year-old colt, from 4 to 7 milch cows,\n8 young cattle, 8 spring calves, 1 bnll, 12\nnogs, breeding sows, chickens and tur turkeys, -\nkeys, turkeys, 1 lumber",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,149 @@
+{
+ "issue": "ML_sn87076794_18740709e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12741,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.863,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1874070901:0247"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9493,
+   "ocr_real_words": 0.843,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.821,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1874070901:0248"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 12305,
+   "ocr_real_words": 0.85,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.837,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1874070901:0249"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7683,
+   "ocr_real_words": 0.845,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.829,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1874070901:0250"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18740709_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.392,
+    0.547,
+    0.509,
+    0.672
+   ],
+   "ocr_hint": "TIFFIN MARKETS.\nCORRECTED WEEKLY BY BUSINESS MEN.\nArr Las, dried, per S\nAPPLKS, yr-m\nBmffAi\nrfUTTKRltl.. luH\nConn Mul, per lb.\nEjuHfperaos . . 12\nft ruiKS, live",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18740709_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.403,
+    0.865,
+    0.518,
+    1
+   ],
+   "ocr_hint": "MARKETS.\nOats, 3o to 40a; Potatoes, $1.00; Hams,\n10 to 14e ; Shoulders, 9 to 12c; Lard, MARKETS.\nOats, 3o to 40a; Potatoes, $1.00; Hams,\n10 to 14e ; Shoulders, ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18740709_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.304,
+    0.515,
+    0.418,
+    0.654
+   ],
+   "ocr_hint": "be corrected by collapse and shrinkage.\nCommerce and finance move in such\ncycles, as by a sort of inevitable so social -\ncial social law; and when the cycle has",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn87076794_18740709_e1_s02",
+    "box": [
+     0.39,
+     0.72,
+     0.595,
+     1
+    ],
+    "ocr_hint": "TELEGRAPH MARKETS.\nTOLEDO, July 8. '74.\nWheat Dull, little doing: Extra White.\nJuicmgan 1 8 , No S. Red 1 20.\nCorn Shade higher : High mixed SI cash\n(\"Sept.; Lo",
+    "distant_cities": [
+     "toledo"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

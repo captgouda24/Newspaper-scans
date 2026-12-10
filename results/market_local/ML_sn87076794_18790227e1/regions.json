@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn87076794_18790227e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 15623,
+   "ocr_real_words": 0.735,
+   "ocr_clean": 0.895,
+   "ocr_digits": 0.07,
+   "ocr_q": 0.672,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1879022701:0626"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 12411,
+   "ocr_real_words": 0.839,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.802,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1879022701:0627"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8948,
+   "ocr_real_words": 0.847,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.829,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1879022701:0628"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11104,
+   "ocr_real_words": 0.809,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.78,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1879022701:0629"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18790227_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.582,
+    0.586,
+    0.691,
+    0.715
+   ],
+   "ocr_hint": "TIFFIN MARKETS.\nCORRECTED WEEKLY BY BUSINESS MEN.\nWlic\nIt\nNew\n-No. I.\nNo. 2. Nlf5i\nOats . ... .1)\nsh'.-iieu!!\nI'oru\nKars\nRve. .\n( fov.-r See .3 UU&3 !\nKlax Sce.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18790227_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.582,
+    0.75,
+    0.691,
+    0.894
+   ],
+   "ocr_hint": "LIVE STOCK MARKETS.\nNkw Yohk, Feb. L Beeves. Receipts\nVil : demand moderate, sale slow, and prion\nloner, with clearance doubtful. A sluitle\neartua.1 premium ste",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18790227_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.583,
+    0.748,
+    0.697,
+    0.9
+   ],
+   "ocr_hint": "Markets: Wheat, 04 cents; Corn,\n30 cents; Oats, 2o cents; Butter, 14 Markets: Wheat, 04 cents; Corn,\n30 cents; Oats, 2o cents; Butter, 14\ncents; Eggs, cents; Po",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

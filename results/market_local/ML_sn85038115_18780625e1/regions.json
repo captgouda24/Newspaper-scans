@@ -1,0 +1,148 @@
+{
+ "issue": "ML_sn85038115_18780625e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8700,
+   "ocr_real_words": 0.808,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.776,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027418:1878062501:0394"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8684,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.876,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027418:1878062501:0395"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 7693,
+   "ocr_real_words": 0.853,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.08,
+   "ocr_q": 0.821,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027418:1878062501:0396"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6198,
+   "ocr_real_words": 0.733,
+   "ocr_clean": 0.886,
+   "ocr_digits": 0.071,
+   "ocr_q": 0.664,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027418:1878062501:0397"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18780625_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.377,
+    0.138,
+    0.502,
+    0.245
+   ],
+   "ocr_hint": "Horses, 5,712 $221,491\nCattle, ,16 614 '204,531\nMules, - 380 15,037\nSheep, 23,125 - 49.014\nHogs, 16,676 27,021\nDogs, 3.398 w ' 171,274",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18780625_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.489,
+    0.466,
+    0.615,
+    0.574
+   ],
+   "ocr_hint": "Hogs, - 415 - ' 91,514\nSheep, : -493 1,114\nCattle, 144 2,989\nHorses, 69 3,835\nTotal, 1.121 99,452",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18780625_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.601,
+    0.684,
+    0.837,
+    0.831
+   ],
+   "ocr_hint": "WOODSFIELD PRODUCE MARKET\na3BlBCl WMBIT ST . BCHOlUCHIl. JR.\n' Monday, June 24, 1878. '\nFlour per barrel... 6 25\nF\"lour pel hundred...............;.... ..3,25\nW",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18780625_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.703,
+    0.147,
+    0.832,
+    0.443
+   ],
+   "ocr_hint": "June 24 Cattle 5Ja3 per jtound;\nSheep 3i4j per pound.- Hogs 3c pe?\nJun21 Flour 3 00a7 00:\". TTbeat 1\n07al 18;.. Corn 43al7c; Oats 3la33c:\nRye 58c. - ....,,. s.\n",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038115_18780625_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.709,
+    0.492,
+    0.835,
+    0.63
+   ],
+   "ocr_hint": "Quotations 25c. ' '\nMilch uow8 we quote at Z5Wi45 00\na . . . . 1. . : - . . ; . .\nper ueac, as k qoaiuy. - - - - - -\nHogs The demands has been fair,\nwith nearly",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

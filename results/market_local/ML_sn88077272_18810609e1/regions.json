@@ -1,0 +1,130 @@
+{
+ "issue": "ML_sn88077272_18810609e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": false,
+   "note": "OCR unreadable: 'NoneType' object has no attribute 'group'",
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1881060901:0324"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5455,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.876,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1881060901:0325"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7329,
+   "ocr_real_words": 0.826,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.81,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1881060901:0326"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 6849,
+   "ocr_real_words": 0.707,
+   "ocr_clean": 0.926,
+   "ocr_digits": 0.099,
+   "ocr_q": 0.669,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1881060901:0327"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18810609_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.612,
+    0.625,
+    0.736,
+    0.805
+   ],
+   "ocr_hint": "PRODUCE\ntaken in exchange for Groceries. Give\nme a call.\nEaton , Sept. 28, 1876.\nIRON & HARDWARE\nSTOR IS.\nCommercial Block, 3d door, Mala\nEATOIT, OHIO.\nEIDS0N &",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18810609_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.368,
+    0.007,
+    0.496,
+    0.205
+   ],
+   "ocr_hint": "PRODUCE.\nFlock M S0$5 25\nWheat new per bu... . 1 00\nCom per bu 40\nOats per bu 35\nFlax Seed per bu . . 1 00 1 10\nHat Timothy per ton... 10 14\nPROVISIONS.\nLard pe",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [
+  1
+ ],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn88077272_18810609_e1_s04",
+    "box": [
+     0.494,
+     0.642,
+     0.629,
+     0.907
+    ],
+    "ocr_hint": "THE MARKETS.\nCINCINNATI Floub Fancy, fS 40 00;\nspring tamlly, S5 4038 29; family, 5 1003 m.\nBye flour, S6 1006 80. Grain Wheat Ne. 2 red,\nf 1 14: No. 2 atutier.",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

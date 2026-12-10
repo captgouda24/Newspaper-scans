@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn83035595_18700311e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11970,
+   "ocr_real_words": 0.813,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.783,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_julian_ver02:data:sn83035595:00296026657:1870031101:0358"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9704,
+   "ocr_real_words": 0.869,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.853,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_julian_ver02:data:sn83035595:00296026657:1870031101:0359"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 9533,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.844,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_julian_ver02:data:sn83035595:00296026657:1870031101:0360"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10365,
+   "ocr_real_words": 0.771,
+   "ocr_clean": 0.935,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.737,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_julian_ver02:data:sn83035595:00296026657:1870031101:0361"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035595_18700311_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.534,
+    0.87,
+    0.652,
+    1
+   ],
+   "ocr_hint": "Produce, &c,\nHO. ftl I1SDHIKT ITHBIT,\nEast Bide between Winter and William ttretlm\nTHm csitan mt ths peapls t Oelsu.\nware Is respectfully solicited. All gooirs\n",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83035595_18700311_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.547,
+    0.637,
+    0.665,
+    0.726
+   ],
+   "ocr_hint": "Cattle - 5,613\nSheep . 17,700\nHogs 12,330",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83035595_18700311_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.547,
+    0.319,
+    0.668,
+    0.573
+   ],
+   "ocr_hint": "Country Produce.\nFlonr, best brands, bbl Sfi 00\n' Extra Family 5 00\nBuckwheat Flour i cwt .6 50\nCorn Meal i cwt 175\nHard-refined Sugar $ 18 Beans Navy i bu ... ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

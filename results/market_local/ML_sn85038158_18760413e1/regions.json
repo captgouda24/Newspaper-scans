@@ -1,0 +1,137 @@
+{
+ "issue": "ML_sn85038158_18760413e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7033,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283612:1876041301:0282"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11557,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283612:1876041301:0283"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 13344,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283612:1876041301:0284"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 10505,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.869,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283612:1876041301:0285"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18760413_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.543,
+    0.669,
+    0.667,
+    0.936
+   ],
+   "ocr_hint": "Dealers are payinz the following prices for the\nvarious articles named :\nWheat, Red, bnshcl.oid, a 1 25\nWheat, Red, new . 1 00a 1 H\nCorn, .a 55\nOats, 3-Ta 4o\nTi",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18760413_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.545,
+    0.627,
+    0.667,
+    0.779
+   ],
+   "ocr_hint": "Dealers are payinz the following prices for the\nvarious articles named :\nWheat, Red, bnshcl.oid, a 1 25\nWheat, Red, new . 1 00a 1 H\nCorn, .a 55\nOats, 3-Ta 4o\nTi",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85038158_18760413_e1_s03",
+    "box": [
+     0.644,
+     0.329,
+     0.768,
+     0.84
+    ],
+    "ocr_hint": "PHILADELPHIA WOOL MARKET.\ndouble extra and above, 4547e.; extra, 45gi7c;\nmedium, 80y64c.; coarse, 45gi49c; New York, Mich Michigan, -\nmedium, 4'J&54c ; coarse, ",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
