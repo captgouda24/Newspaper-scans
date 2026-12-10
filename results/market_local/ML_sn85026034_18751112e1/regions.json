@@ -1,0 +1,121 @@
+{
+ "issue": "ML_sn85026034_18751112e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10047,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.881,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774984:1875111201:0659"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7871,
+   "ocr_real_words": 0.863,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.833,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774984:1875111201:0660"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 8819,
+   "ocr_real_words": 0.817,
+   "ocr_clean": 0.93,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.777,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774984:1875111201:0661"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6853,
+   "ocr_real_words": 0.82,
+   "ocr_clean": 0.93,
+   "ocr_digits": 0.077,
+   "ocr_q": 0.779,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774984:1875111201:0662"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026034_18751112_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.434,
+    0.681,
+    0.553,
+    0.984
+   ],
+   "ocr_hint": "Local Produce Market.\nFINDLAY, Ohio Nov. 11, 1875.\nTurkeys S eenis\ni'-'ek ,\n1 '! I.t 11- lj ( rills.\n,::.-iilsi!..V.i t '-r ih.z-u.\n1 ,-et si. J\", re Ills\n1'aej",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85026034_18751112_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.533,
+    0.009,
+    0.655,
+    0.132
+   ],
+   "ocr_hint": "To-day's Grain Market.\nFINDLAY. O., Nov. 11, 1875.\nWheat, oid.gl V), new, ;5c.(Sl 10\nCorn, shclicd.old, .VJc.\nOats, white, old 80c,\nats, mixed, 25c\nFlax seed, 1",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0056,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

@@ -1,0 +1,175 @@
+{
+ "issue": "ML_sn84028490_18900508e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8188,
+   "ocr_real_words": 0.541,
+   "ocr_clean": 0.906,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.501,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_jaques_ver01:data:sn84028490:00280774881:1890050801:0745"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9197,
+   "ocr_real_words": 0.394,
+   "ocr_clean": 0.878,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.353,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_jaques_ver01:data:sn84028490:00280774881:1890050801:0746"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7562,
+   "ocr_real_words": 0.43,
+   "ocr_clean": 0.892,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.392,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_jaques_ver01:data:sn84028490:00280774881:1890050801:0747"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6835,
+   "ocr_real_words": 0.738,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.713,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_jaques_ver01:data:sn84028490:00280774881:1890050801:0748"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7673,
+   "ocr_real_words": 0.72,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.706,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_jaques_ver01:data:sn84028490:00280774881:1890050801:0749"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6444,
+   "ocr_real_words": 0.601,
+   "ocr_clean": 0.891,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.547,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_jaques_ver01:data:sn84028490:00280774881:1890050801:0750"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5962,
+   "ocr_real_words": 0.526,
+   "ocr_clean": 0.904,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.485,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_jaques_ver01:data:sn84028490:00280774881:1890050801:0751"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4392,
+   "ocr_real_words": 0.605,
+   "ocr_clean": 0.892,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.551,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_jaques_ver01:data:sn84028490:00280774881:1890050801:0752"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 8,
+    "page_id": "sn84028490_18900508_e1_s08",
+    "box": [
+     0.411,
+     0.371,
+     0.55,
+     0.519
+    ],
+    "ocr_hint": "THE MARKETS.\nNew York Money Market.\nNEW YORK, May 6.\nUletiey el- I a I. 4 r felit.l blglicl rale,\nt I I ,111.1 lllKK-l. 4.\nA, n.iin'. -I lc i.ii', with a\"Meil h",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.01376,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

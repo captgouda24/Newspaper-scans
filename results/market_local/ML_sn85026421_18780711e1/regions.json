@@ -1,0 +1,150 @@
+{
+ "issue": "ML_sn85026421_18780711e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3733,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1878071101:0254"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 1933,
+   "ocr_real_words": 0.963,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.977,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1878071101:0255"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4686,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.12,
+   "ocr_q": 0.901,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1878071101:0256"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2519,
+   "ocr_real_words": 0.846,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.836,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1878071101:0257"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18780711_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.257,
+    0.226,
+    0.385,
+    0.386
+   ],
+   "ocr_hint": "show of grain and vegetables, next\n.The Manistee Timet of last week,\nsays: \"A man named Hans Gilbertson,\nwho worked In Louis Sands' mill, went\nIn bathing on the",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18780711_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.591,
+    0.298,
+    0.719,
+    0.496
+   ],
+   "ocr_hint": "Wheat ier bushel... 1 00(1 1\nDeans kt bush 1 75 to 2 40\nKye \" 60 to 00c\nMover \"\nShingles per M 1 -25 to 2 25\n(Jlilckens dressed. . . . 10c to 12Jc\nButter per lb",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn85026421_18780711_e1_s02",
+    "box": [
+     0.615,
+     0.72,
+     0.726,
+     0.83
+    ],
+    "ocr_hint": "DETROIT MARKETS.\n, Low grades. . 3 60(43 75\n' 1 OO&l OS\n1 051(41 05",
+    "distant_cities": [
+     "detroit"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00637,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
