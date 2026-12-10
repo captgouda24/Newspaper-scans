@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn84028194_18761230e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12298,
+   "ocr_real_words": 0.946,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.959,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296029002:1876123001:0036"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9943,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.886,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296029002:1876123001:0037"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9768,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.079,
+   "ocr_q": 0.863,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296029002:1876123001:0038"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13105,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.927,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296029002:1876123001:0039"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028194_18761230_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.554,
+    0.244,
+    0.669,
+    0.417
+   ],
+   "ocr_hint": "XXX White Wheat 9 U0\nltye 6 00\nGraham Flour per bbl 8 00\nBuckwheat Flour 9 00\nCorn Meal, t ton 25 90 28 00\nShorts S ton 20 00 24 00\nChop Feed 5jft ton .. 25 00 ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028194_18761230_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.56,
+    0.597,
+    0.662,
+    0.692
+   ],
+   "ocr_hint": "Chickens, live weight . 5\nDucks, live weight 7\nTurkeys, live weight . . . 10",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

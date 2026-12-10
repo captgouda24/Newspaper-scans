@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn92056106_18750609e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10147,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:0027952875A:1875060901:0744"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 10727,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.89,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:0027952875A:1875060901:0745"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6977,
+   "ocr_real_words": 0.841,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.815,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:0027952875A:1875060901:0746"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5784,
+   "ocr_real_words": 0.755,
+   "ocr_clean": 0.925,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.713,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_jigglypuff_ver01:data:sn92056106:0027952875A:1875060901:0747"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn92056106_18750609_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.761,
+    0.529,
+    0.982,
+    0.685
+   ],
+   "ocr_hint": "quotations.\nOats\u2014Oats remain nominal at Glu\n@C1,J4 cash.\nBarley\u2014Barley rules firm and high\ner at |1 20 cash 101 bid September. aa defendants, for the sum of ele",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn92056106_18750609_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.864,
+    0.179,
+    0.977,
+    0.285
+   ],
+   "ocr_hint": "Ottuiwa Produce Market.\nWheat- W\nWinter, per bushel\nSpring, ......",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn92056106_18750609_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.456,
+    0.901,
+    0.573,
+    0.992
+   ],
+   "ocr_hint": "Produce. Feb 17-dim wtt",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

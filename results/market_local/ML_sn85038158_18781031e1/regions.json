@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn85038158_18781031e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9779,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.861,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283600:1878103101:0349"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6825,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.068,
+   "ocr_q": 0.869,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283600:1878103101:0350"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 10242,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283600:1878103101:0351"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9804,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283600:1878103101:0352"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18781031_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.853,
+    0.328,
+    0.984,
+    0.486
+   ],
+   "ocr_hint": "Hillsboro Prices Current.\nCorr ct.-d Weekly by Scott A Roads, Wholesale\nuid Retail Grocers aod Produce Dealer.\nF rbe WeekeudinnTuEsDAT, Oct. so, IsTS.\nBCHNO PRI",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

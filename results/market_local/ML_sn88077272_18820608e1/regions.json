@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn88077272_18820608e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8941,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.903,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1882060801:0533"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7523,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.85,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1882060801:0534"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7014,
+   "ocr_real_words": 0.862,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.84,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1882060801:0535"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9485,
+   "ocr_real_words": 0.8,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.769,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1882060801:0536"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18820608_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.734,
+    0.839,
+    0.837,
+    0.964
+   ],
+   "ocr_hint": "PRODUCE\n' W. W. JEFFERSON.\nM. Ij. HOLT, : : .vj-\nTARY NOTARY PUBLIC Office, 2d gtory",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18820608_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.608,
+    0.674,
+    0.736,
+    0.804
+   ],
+   "ocr_hint": "red, (1 SO; No. S, 1 20 on track; choice, 1 33. Corn\nfro. z vniie erao; no. z yenow, lit; I a, X mixea,\n76?4c. Oats No. 2 mixed 58c; No. 2 white,\nJkiVjC. Kye No",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18820608_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.615,
+    0.855,
+    0.736,
+    0.974
+   ],
+   "ocr_hint": "to choice cows and heifers, V5 00A6 00. Hogs\nselected butchers' and heavy shippers. $3 008 50;\nfair to good packers, (7 608 00 ; stock hogs, $5 50\n(37 50. Shbrp",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

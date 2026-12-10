@@ -1,0 +1,156 @@
+{
+ "issue": "ML_sn82016419_18810422e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10755,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212473005:1881042201:0154"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 12133,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.89,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212473005:1881042201:0155"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11735,
+   "ocr_real_words": 0.844,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.839,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212473005:1881042201:0158"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11765,
+   "ocr_real_words": 0.817,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.172,
+   "ocr_q": 0.801,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212473005:1881042201:0159"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9091,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.898,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212473005:1881042201:0156"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7452,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212473005:1881042201:0157"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82016419_18810422_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.491,
+    0.582,
+    0.691,
+    0.979
+   ],
+   "ocr_hint": "Turkeys, dressed, \" 08&10\nPotatoes, per bushel 1(0,1 23\nSweet potatoes, per lb OS\nBeans, per pound 6\nButter, per lb X0&95\nEggs, per doaen 10\nMilk, per quart..; ",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn82016419_18810422_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.582,
+    0.444,
+    0.692,
+    0.625
+   ],
+   "ocr_hint": "wniuiesey, aeaier in grain.\nCorn, good, wholesale ' 40\nCorn. \" retail 45\nOats, wholesale 4S\nOats, retail 60\nBran retail 70\nFLOUB, PKODUCE, 4c.\nReport corrected ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18810422_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.399,
+    0.778,
+    0.508,
+    0.881
+   ],
+   "ocr_hint": "COUNTRY PRODUCE\nBEST GOODS AT BOTTOM PRICES",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

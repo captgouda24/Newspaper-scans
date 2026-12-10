@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn88078580_18770309e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9551,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.068,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_guildenstern_ver01:data:sn88078580:00280775204:1877030901:0189"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8156,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.005,
+   "ocr_q": 0.931,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_guildenstern_ver01:data:sn88078580:00280775204:1877030901:0190"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11015,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.934,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_guildenstern_ver01:data:sn88078580:00280775204:1877030901:0191"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7900,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.872,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_guildenstern_ver01:data:sn88078580:00280775204:1877030901:0192"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88078580_18770309_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.695,
+    0.607,
+    0.829,
+    0.732
+   ],
+   "ocr_hint": "Ashtabula Market.\nASHTABULA, March 8th, 1877.\nao no. l, Kea, 1.65\nCorn, shelled, 50\nOats, 32\nCorn Meat., 23.00\nChopped Feed, Corn 4 Oats, 24.01)\nBran, per ton, ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88078580_18770309_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.514,
+    0.569,
+    0.632,
+    0.679
+   ],
+   "ocr_hint": "Milk, cows. 86.0 6 0 8.0\nMutton 44.0 12.5 40.0\nOats :.. 1S.6 17.0 66.4\nPeas 14.0 23.4 80.0\nPotatoes 75. 1.4 22.5\nPork 38.5 10 0 50.0\nRice 13 5 6.5 795\nTurnips 9",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

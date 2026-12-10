@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn87076843_18800723e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5537,
+   "ocr_real_words": 0.965,
+   "ocr_clean": 0.997,
+   "ocr_digits": 0.004,
+   "ocr_q": 0.983,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1880072301:1110"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4287,
+   "ocr_real_words": 0.954,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.959,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1880072301:1111"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 0,
+   "ocr_real_words": 0.0,
+   "ocr_clean": 0.0,
+   "ocr_digits": 0.0,
+   "ocr_q": 0.0,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1880072301:1112"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 2791,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.908,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1880072301:1113"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18800723_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.699,
+    0.282,
+    0.83,
+    0.421
+   ],
+   "ocr_hint": "PERRYSBURG MARKETS. CORRECTED BY KINGSBURY & WILSON AND A. G.\nWILLIAMS & BRO.\nPERRYSBURG, O., July 23 1880.\nWheel new 05c Eggs 9e.\nCorn 7 100 lbs 50o Flour f)bl",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18800723_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.486,
+    0.702,
+    0.619,
+    0.863
+   ],
+   "ocr_hint": "CATTLE ... 8 50 10 25\nH(k;s 4 M fa 5 10\nFLOUR X White 1... a t 00\nXX Hed, No. 1 6 50\nSpring- X, Hed t 60 4ft 6 50\nWHEAT No. 1 Hed 44 1 04\nNo. \" 44 1 oa\nCORN 41 ",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

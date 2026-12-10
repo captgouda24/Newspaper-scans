@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85038180_18820323e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9243,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:0029602904A:1882032301:0363"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4749,
+   "ocr_real_words": 0.967,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.973,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:0029602904A:1882032301:0364"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3228,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:0029602904A:1882032301:0365"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3190,
+   "ocr_real_words": 0.749,
+   "ocr_clean": 0.927,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.709,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:0029602904A:1882032301:0366"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038180_18820323_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.612,
+    0.024,
+    0.738,
+    0.183
+   ],
+   "ocr_hint": "good prices paid for the same.\nFrom an old Ohio Boy.\nA $20.00 Biblical Reward.\nThe publishers of Tlittkdye'g Monthly\noffer ten valuable rewards in their\nMonthly",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038180_18820323_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.821,
+    0.458,
+    0.947,
+    0.594
+   ],
+   "ocr_hint": "JACKSON MARKETS.\nC O H U K C T K 1 we: kkly.\nApplet, green, bush $1 00 1 H\nApples, dried, b t\nButter, lb 36\nKacon, hams, ft, i$\nBacon, shoulders, lb 1JH\nBur \"it",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038180_18820323_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.389,
+    0.26,
+    0.457,
+    0.36
+   ],
+   "ocr_hint": "COUNTRY PRODUCE.\nCOUNTRY PRODUCE.\nCOUNTRY PHOI.UCE.\nCOUNTRY PRODUCE.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn85032575_18850227e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5317,
+   "ocr_real_words": 0.866,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.85,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281901:1885022701:0263"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 11,
+   "ocr_words": 0,
+   "ocr_real_words": 0.0,
+   "ocr_clean": 0.0,
+   "ocr_digits": 0.0,
+   "ocr_q": 0.0,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281901:1885022701:0264"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2842,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281901:1885022701:0265"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6671,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.933,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281901:1885022701:0266"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85032575_18850227_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.124,
+    0.041,
+    0.231,
+    0.153
+   ],
+   "ocr_hint": "never known, I will give the prices of\na few commodities that were on sale\nthere at that time and jut prior: seed\ncorn $1.85 per bushel, oats $1.00 early\nrose p",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85032575_18850227_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.837,
+    0.749,
+    0.945,
+    0.933
+   ],
+   "ocr_hint": "Lard Market fair demand, ruled a abarfa\nea-ler;eash and February, $a.97fi$g.jt); March\nS 7X 1\". closing $!i: .May, $7.U2K\n7.07, closing at $7.u37.u7.\nBulk Mea's",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85032575_18850227_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.84,
+    0.36,
+    0.999,
+    0.71
+   ],
+   "ocr_hint": "medium, 97.137 59; tow grade. $1.50.\nCornmeat Green, 75S0; kiln dried, so.\nBran Balk, 42; sacked, 45.\nProvisions Unchanged.\nCheese Full cream, 13; flats, 111; Y",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85032575_18850227_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.841,
+    0.027,
+    0.984,
+    0.332
+   ],
+   "ocr_hint": "3ii to II bands, 4 to 7 yean old. .. ... 2A3HU\n14 to 15 bands, 4 to 7 years old..... ... ltOailS\n15 to 1(1 bands. 4 to 7 years old ... i30i;o\nSblpulntr steers. ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

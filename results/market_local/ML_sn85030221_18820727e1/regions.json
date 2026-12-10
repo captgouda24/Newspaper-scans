@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85030221_18820727e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12652,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473005:1882072701:0447"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 11918,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473005:1882072701:0448"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 13847,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473005:1882072701:0449"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9967,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.873,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473005:1882072701:0450"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85030221_18820727_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.593,
+    0.575,
+    0.795,
+    0.731
+   ],
+   "ocr_hint": "year ; corn ninety per cent, or 66,500,000\nDusneis as against V4,uuu,uuu ousuels in\n1880, aod 105,000,000 in 1881. Barley ,90\nper cent; oats, per cent; timothy\n",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85030221_18820727_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.051,
+    0.61,
+    0.154,
+    0.718
+   ],
+   "ocr_hint": "The highest market prices paid Tor\nNo..llake salt $2.00 per. barrel at\nHoos We have a number of sow",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85030221_18820727_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.871,
+    0.22,
+    0.981,
+    0.433
+   ],
+   "ocr_hint": "COUNTRY PRODUCE\nBEST GOODS AT BOTTOM 1'KIOES\nAND WARRANTED TO\nEMPORIA. KANSAS.\nL. C. WOOD,\nStaple and Fancy Groceries,'\nII itiet market price iail for cboirc bu",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
