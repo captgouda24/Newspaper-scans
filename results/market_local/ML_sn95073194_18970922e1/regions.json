@@ -1,0 +1,113 @@
+{
+ "issue": "ML_sn95073194_18970922e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3861,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.944,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539288:1897092201:0502"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2656,
+   "ocr_real_words": 0.943,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.949,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539288:1897092201:0503"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8651,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.938,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539288:1897092201:0504"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2835,
+   "ocr_real_words": 0.944,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.005,
+   "ocr_q": 0.952,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539288:1897092201:0505"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_18970922_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.053,
+    0.596,
+    0.178,
+    0.763
+   ],
+   "ocr_hint": "Markets iorr-te.l every Tuesday af-\nternoon.\nGo to Strauss for the bet photos.\nD. F. Davis, lawyer, office in Barber\nblock. tf\nDr. N'Hi'.inann, dentist, Thirtee",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00626,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   6,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
