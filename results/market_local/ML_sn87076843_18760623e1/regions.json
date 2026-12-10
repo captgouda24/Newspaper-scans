@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn87076843_18760623e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3459,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.869,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1876062301:0296"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3050,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1876062301:0297"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3158,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.944,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1876062301:0298"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3171,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1876062301:0299"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18760623_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.019,
+    0.439,
+    0.154,
+    0.597
+   ],
+   "ocr_hint": "PERRYSBURG MARKETS. CORRECTED WEEKLY BY GILBERT BEACH.\nPERRYSBURG, June 16, 1876.\nWheat 0i!3t !0 Floor V bl ffl M,97\nCorn IT 100 i-Ani3VOiits\n4u shell\"!, ... 4i",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18760623_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.392,
+    0.294,
+    0.52,
+    0.416
+   ],
+   "ocr_hint": "There arc in 1,000 pounds of wheat, 23;\nof oats, 22 ; of peas, 42; of potatoes, 15;\nand of red clover hay, 21 pounds of nitro\ngen, respectively. In 1,000 pounds",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn87076843_18760623_e1_s01",
+    "box": [
+     0.821,
+     0.746,
+     0.978,
+     0.862
+    ],
+    "ocr_hint": "THE MARKETS.\nNEW YORK.\nin (9 00 ft $10 50\nUVB BTOCK-Catlle\nFI.OUR-Oood to Choice a. SO\nWHEAT No. Chicago f 1.17\ntbe 1.15 .57 .SO\nCORN Western Mixed\nOATS Western",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
