@@ -1,0 +1,131 @@
+{
+ "issue": "ML_sn85038115_18810125e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7288,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1881012501:0400"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7947,
+   "ocr_real_words": 0.849,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.836,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1881012501:0401"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 6287,
+   "ocr_real_words": 0.834,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.07,
+   "ocr_q": 0.811,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1881012501:0402"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7010,
+   "ocr_real_words": 0.814,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.072,
+   "ocr_q": 0.784,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1881012501:0403"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18810125_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.262,
+    0.785,
+    0.389,
+    0.959
+   ],
+   "ocr_hint": "50. rye fl n- 85 50.\nGrain W q i He prim? . red winter,\nshipping and milling n-w wheat 81 00\nCorn is qooted in jobbing lots at 40i45c,\nold 50j; oats at 35 j and",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18810125_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.594,
+    0.119,
+    0.72,
+    0.285
+   ],
+   "ocr_hint": "Wooilsfivlil Produce rlarket.\ndOBRScTSD Weekly St v. -chc.c-b. ia\nFlour, per barrel ..85 005 50\nFlour per hundred 2 75\nWheat, per bushel 90\nCorn. ......3510\nCor",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18810125_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.595,
+    0.309,
+    0.721,
+    0.578
+   ],
+   "ocr_hint": "Salt, per barrel 1 55\nSoap, country\nWood, per cord.... 3 00\nW onnaCeld Mock ifTarket.\nJan. 24. Cattle . 2a3o per pound,\nSheep 3a4u per pound. Hogs 3ti4c per\npou",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00338,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
