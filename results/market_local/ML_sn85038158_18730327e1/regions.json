@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn85038158_18730327e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8670,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1873032701:0239"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8545,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.844,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1873032701:0240"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 7,
+   "ocr_words": 9864,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.871,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1873032701:0241"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11006,
+   "ocr_real_words": 0.838,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.827,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1873032701:0242"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18730327_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.841,
+    0.86,
+    0.961,
+    0.967
+   ],
+   "ocr_hint": "from 62 to 60 pounds; of oats, from\n33 to-2 pounds; of corn in the ear,\nafer the 1st of January, 68 pounds;\nof potatoes, from 60 to 58 poundsjand,\nof dried appl",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18730327_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.641,
+    0.515,
+    0.757,
+    0.85
+   ],
+   "ocr_hint": "Dealers are narlnir the folio wine prices for the\nvarious article named :\nWheat, Red, bushel 1 60a 1 65\n\" White \" , a 115\nCorn, S5a 8?\nOats, 35a SO\nBarley, Fail",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038158_18730327_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.641,
+    0.421,
+    0.758,
+    0.587
+   ],
+   "ocr_hint": "Dealers are narlnir the folio wine prices for the\nvarious article named :\nWheat, Red, bushel 1 60a 1 65\n\" White \" , a 115\nCorn, S5a 8?\nOats, 35a SO\nBarley, Fail",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18730327_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.646,
+    0.893,
+    0.755,
+    0.984
+   ],
+   "ocr_hint": "Cotton, lb 164 11\nPoultry, Dressed\nTurkeys, lb W 9 1\nChickens, doz 3 50 a 4 15",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

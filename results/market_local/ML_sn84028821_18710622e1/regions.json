@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn84028821_18710622e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8834,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.884,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775484:1871062201:0262"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6599,
+   "ocr_real_words": 0.861,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.846,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775484:1871062201:0263"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 7406,
+   "ocr_real_words": 0.838,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.814,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775484:1871062201:0264"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6122,
+   "ocr_real_words": 0.785,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.753,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn84028821:00280775484:1871062201:0265"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028821_18710622_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.133,
+    0.34,
+    0.347,
+    0.481
+   ],
+   "ocr_hint": "Produce, Fiir.t (' Sheep Pelts.\nFeh.& 1ST1.-S5tf J. p. LARIMER.\nF. W.G ASCII l' Produce and Comuilsslou Merchants\nFlour, Grain and Mill Stuffs,\nSALT, FISH,\nWllI",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028821_18710622_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.842,
+    0.851,
+    0.947,
+    0.94
+   ],
+   "ocr_hint": "COUNTRY PRODUCE.\nV!.ll.3tC C- J.SCIIULEIL",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028821_18710622_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.536,
+    0.002,
+    0.656,
+    0.133
+   ],
+   "ocr_hint": "CORRECTED BY\nH. & B. HERZER.\nGeneral Produce and Commission Merchants.\nJUNE 22, 1871.\nFLOUE. f bbL. Retail, -WHEAT, - , - $G 00\nXn. 1 1 bnsh, i 1 Sal 23\nWHEAT, ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028821_18710622_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.536,
+    0.235,
+    0.656,
+    0.505
+   ],
+   "ocr_hint": "SMOKEK MEATS Hams . !3e\nDUESSEI) HOGS EAtra nice 8.73IS9.00\nllUTTEU Choice roll 23e(Jic2G\nCHEEsE Prime. 12M.13C\nEGGS Fresh ... v 14cal0e\nPOTATOES Retail 1,10\nFr",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

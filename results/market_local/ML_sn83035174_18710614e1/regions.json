@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn83035174_18710614e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7940,
+   "ocr_real_words": 0.838,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.824,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn83035174:00296027327:1871061401:0089"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6392,
+   "ocr_real_words": 0.832,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.813,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn83035174:00296027327:1871061401:0090"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6100,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.812,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn83035174:00296027327:1871061401:0091"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6523,
+   "ocr_real_words": 0.842,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.832,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn83035174:00296027327:1871061401:0092"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035174_18710614_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.18,
+    0.121,
+    0.393,
+    0.292
+   ],
+   "ocr_hint": "MEAT MARKETS. gtlttt Hodw.\nButchers, and dealers in fresh Eecf, Pork,\nposite opposite First National Bank, Main Street,\nAshland, Ohio..\nButcher and dealer in Fr",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83035174_18710614_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.533,
+    0.172,
+    0.588,
+    0.256
+   ],
+   "ocr_hint": "PRODUCE.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83035174_18710614_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.826,
+    0.175,
+    0.954,
+    0.391
+   ],
+   "ocr_hint": "Potatoes 1 bushel 50 to 75\nOnions busbcl. . 50 to 75\nGreen Apples Jbu.. ....... 5Q o 75,\nCLEVELAND MABO.\nFlour, w:lv,( per brl. 49,00, -A in.-,\nbcr, 7,75 Red 7,",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

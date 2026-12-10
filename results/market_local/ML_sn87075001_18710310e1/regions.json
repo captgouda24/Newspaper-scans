@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn87075001_18710310e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10639,
+   "ocr_real_words": 0.839,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.824,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn87075001:00237286923:1871031001:0103"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7687,
+   "ocr_real_words": 0.701,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.674,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn87075001:00237286923:1871031001:0105"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8033,
+   "ocr_real_words": 0.852,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.843,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn87075001:00237286923:1871031001:0106"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11061,
+   "ocr_real_words": 0.693,
+   "ocr_clean": 0.918,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.65,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn87075001:00237286923:1871031001:0107"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn87075001_18710310_e1_s04",
+    "box": [
+     0.393,
+     0.678,
+     0.524,
+     0.819
+    ],
+    "ocr_hint": "MARKETS.\nMARKETS. NEW YORK.\nHooeLiye\nHHF.KP Fair to Prists tal t m\nrtrmw Middlina;\ntw aa.xtra ta eaaern.. w a ya\nWhkat No. I pnna.... I az HIM\nConicWeatern Mixe",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

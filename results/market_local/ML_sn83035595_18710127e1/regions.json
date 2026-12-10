@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn83035595_18710127e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11544,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.947,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_julian_ver02:data:sn83035595:00296026657:1871012701:0536"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9674,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.884,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_julian_ver02:data:sn83035595:00296026657:1871012701:0537"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 9672,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_julian_ver02:data:sn83035595:00296026657:1871012701:0538"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8896,
+   "ocr_real_words": 0.839,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.818,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_julian_ver02:data:sn83035595:00296026657:1871012701:0539"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035595_18710127_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.054,
+    0.025,
+    0.239,
+    0.162
+   ],
+   "ocr_hint": "BEIAWAItE GAZETTE. Wheat, $i.ior,i5.\nPubli.b.d Weekly, at Deltwut, Ohio Oats, 35c.\nat 300 pr yrer, in ad-ranee. For Buckwheat, 70c.\nAdvertisings Kates, see 4tn ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83035595_18710127_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.657,
+    0.127,
+    0.863,
+    0.356
+   ],
+   "ocr_hint": "Country Produce.\nFlour, best brands, bbl .W 50\n\" Extra Family 6 00\nBuckwheat Flour cwt\nCorn Meal owt. 160 .5 i eg\nHard-refined Sugar.. .. I 16\nCoffee A Sugar. .",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83035595_18710127_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.341,
+    0.076,
+    0.457,
+    0.264
+   ],
+   "ocr_hint": "Produce, &. c,\nHO. SASD1SKY STREET,\nEast Side between Winter and William streets\nmnE rBilais sftss neonle of Dela-\n1 ware is respectfully solicited. All Roo!s\nd",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83035595_18710127_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.342,
+    0.31,
+    0.459,
+    0.488
+   ],
+   "ocr_hint": "GOfSTBT PRODUCE\nRkmembkk the Place :\nCOXREY & WELCH,\nWinter Street, 2 door tresf of EyatCs corner.\n8. 0. CONMY. K. R. WELCH.\nIVETF GROCERY\nJOSEPH WELTER\nANNOUNC",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

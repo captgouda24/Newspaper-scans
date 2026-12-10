@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn84028385_18711129e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11742,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286856:1871112901:0082"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8469,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.945,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286856:1871112901:0083"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9410,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.858,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286856:1871112901:0084"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7673,
+   "ocr_real_words": 0.818,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.797,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286856:1871112901:0085"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028385_18711129_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.636,
+    0.002,
+    0.856,
+    0.222
+   ],
+   "ocr_hint": "CORN (old) Ear 33c ; Shelled Ce.\nDRIED Ai-PLES-5 to 7c\nBUTTER Fresh Roll 18 to 20c\nTALLOW 7 too\nCHEESE Factory 12c\nEGOS 20c\nLARD Country rendered, 10 & 11c\nPOKK",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028385_18711129_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.153,
+    0.174,
+    0.271,
+    0.375
+   ],
+   "ocr_hint": "COUNTRY PRODUCE.\nAT THE WARREX DRY GOODS STORE\nNov. 8, lSTL\nDunlap's Headquarters\nFOR C 8. MALTBT8\nOLD AXP RELIABLE\nM. &H. Oysters.\nERESH Oj-sters received dail",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

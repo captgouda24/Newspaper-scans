@@ -1,0 +1,149 @@
+{
+ "issue": "ML_sn87076794_18740108e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11698,
+   "ocr_real_words": 0.843,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.83,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1874010801:0140"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 11428,
+   "ocr_real_words": 0.836,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.067,
+   "ocr_q": 0.81,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1874010801:0141"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10076,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.062,
+   "ocr_q": 0.87,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1874010801:0142"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6298,
+   "ocr_real_words": 0.843,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.821,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1874010801:0143"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18740108_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.852,
+    0.639,
+    0.961,
+    0.774
+   ],
+   "ocr_hint": "PRODUCE TRADE\nWm. Nmoyer & Bra. .'.\nHave withdrawn froto the Oral Trad, and\ngiven up the Warehooae, and will now un unvote -\nvote unvote Ihrir entire time, unde",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18740108_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.492,
+    0.029,
+    0.608,
+    0.159
+   ],
+   "ocr_hint": "MARKETS.\nTTteat, $1.25; timothy seed, $2,75;\nclover seed, $5 00; corn, 50 ct-; oats,\n23 cts; butter 24 cU; eugs 23 ct; iard\n5 ct-; dried apples 6 cts; poultry 5",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18740108_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.587,
+    0.327,
+    0.697,
+    0.449
+   ],
+   "ocr_hint": "TIFFIN MARKETS.\nCORRECTED WEEKLY BY BUSINESS MEN.\nApplea, dried, per A\nAl ijfo\n.pples, gTeen\ntie a\nKBSWaX\nCons Meal, per lb. ..IV\nBiooa, per uos ,\nh a TUT Dial ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn87076794_18740108_e1_s02",
+    "box": [
+     0.587,
+     0.472,
+     0.697,
+     0.608
+    ],
+    "ocr_hint": "LIVE STOCK MARKETS.\nNEW YORK, Jan. 5.\nBeeves-receipU bead, making\n,23 O head for tho wee., against\n5,914 bead for the same lime lost week. The\nquality was fair ",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
