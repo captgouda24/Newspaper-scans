@@ -1,0 +1,137 @@
+{
+ "issue": "ML_sn83040340_18781012e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5949,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.89,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data:sn83040340:00237283144:1878101201:0557"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7829,
+   "ocr_real_words": 0.855,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.85,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data:sn83040340:00237283144:1878101201:0558"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7361,
+   "ocr_real_words": 0.785,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.759,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data:sn83040340:00237283144:1878101201:0559"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3421,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data:sn83040340:00237283144:1878101201:0560"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83040340_18781012_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.692,
+    0.055,
+    0.836,
+    0.162
+   ],
+   "ocr_hint": "Corn 30\nOata 30\nGreen apples BO\nBeans, green per bu 40\nBeets 25\nTurnips S3\nButter, 1st quality.. 12\nButter, 2d quality.. 10",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83040340_18781012_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.55,
+    0.11,
+    0.732,
+    0.39
+   ],
+   "ocr_hint": "BEEVES-Native Steers S7.50 J10J50\nTexan and Cherokee. 3.20 a 7.00\nSHEEP Common to Choice. 3J0 a 5 50\nHOGS Livo 3.75 a 1.00\nCOTTON-MIddlintr a 10,V\nFLOUR-Good to",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn83040340_18781012_e1_s04",
+    "box": [
+     0.29,
+     0.754,
+     0.433,
+     0.951
+    ],
+    "ocr_hint": "Kansas City Markets.\nBeeves Native Steers, sales at J2.00SJ4.15;\nHogs Sales at J2.733.90.\nWheat No.2,73Xa72Vc: No. 3. 'oaa-Oiic.\nCorn No. 2 mixed, 23,T,.21c; re",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "ModuleNotFoundError: No module named 'PIL'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
