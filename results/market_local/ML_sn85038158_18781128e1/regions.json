@@ -1,0 +1,127 @@
+{
+ "issue": "ML_sn85038158_18781128e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12170,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.885,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283600:1878112801:0365"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11488,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.862,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283600:1878112801:0366"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 10018,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.903,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283600:1878112801:0367"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9626,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.922,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283600:1878112801:0368"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18781128_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.851,
+    0.333,
+    0.983,
+    0.474
+   ],
+   "ocr_hint": "Hillsboro Prices Current.\nCorrcrtre Wi ekiet-y SioTT & Eo-irs, Wiiclesa e\nail Grocer? sr.U Froduce Dealers.\nand Kei\nFor the Week cndil.Z TrrscAT. Nov. 2-5, t'TS",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18781128_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.856,
+    0.603,
+    0.983,
+    0.703
+   ],
+   "ocr_hint": "Hillsboro Prices Current. Cincinnati Wholesale Prices.\nFor the week ending Monday, Nov. 13, 1875.\nV::\nV. !",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00647,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

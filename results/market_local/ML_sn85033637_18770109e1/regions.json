@@ -1,0 +1,120 @@
+{
+ "issue": "ML_sn85033637_18770109e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12226,
+   "ocr_real_words": 0.709,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.687,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85033637:00415668168:1877010901:0925"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11232,
+   "ocr_real_words": 0.723,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.698,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85033637:00415668168:1877010901:0926"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3552,
+   "ocr_real_words": 0.364,
+   "ocr_clean": 0.824,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.307,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85033637:00415668168:1877010901:0927"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5222,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85033637:00415668168:1877010901:0928"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85033637_18770109_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.653,
+    0.447,
+    0.77,
+    0.592
+   ],
+   "ocr_hint": "MARKETS.\nCi.rrotL.-d every Monday by E. A. Nobjus\nrwvn. white i neat SS BOA T 00\nr U.M Ii. VTI wiirai W4 S M\nWIIRAT, txtra wnita.... 1 l-i 1\nWHEAT. No. 1 White.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85033637_18770109_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.855,
+    0.563,
+    0.972,
+    0.775
+   ],
+   "ocr_hint": "GRAIN AND PRODUCE,\nAS CHEAP FOR CASH,\nAs any other llouso In Town.\nI buy and sail for Caab only\nCORN, OATS,\nFLOUR, FEED,\nGRASS-SEED, SALT,\nFORK, and FR0YI8I0XS,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00323,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3,
+   4,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

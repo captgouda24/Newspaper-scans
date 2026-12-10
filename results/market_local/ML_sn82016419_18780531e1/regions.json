@@ -1,0 +1,135 @@
+{
+ "issue": "ML_sn82016419_18780531e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9339,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472980:1878053101:0332"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10909,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472980:1878053101:0333"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9491,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472980:1878053101:0334"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6238,
+   "ocr_real_words": 0.79,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.77,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472980:1878053101:0335"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82016419_18780531_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.039,
+    0.491,
+    0.155,
+    0.614
+   ],
+   "ocr_hint": "Corn, 22o and weak; oats, 22c; live\nhogs, 2Jc; fall wheat, no. 3, $1; spring\nwheat, 75c at retail; Dr. Armor's\nflour, from $ 3.25 to $1.80 per 100 lbs; corn\nmea",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18780531_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.437,
+    0.411,
+    0.652,
+    0.503
+   ],
+   "ocr_hint": "Cattle \" 8.3M0 83.H19 White Goods\nMules \" 88 1,629\nSheep 837 1,045\nHogs \" 1,378 8,754",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18780531_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.421,
+    0.524,
+    0.621,
+    0.724
+   ],
+   "ocr_hint": "COUNTRY PRODUCE\nOi all hinds taken in exchange\nCommercial St. 2 Doors above HAIR, PLASTER,\nWeaver -5c Sill\nWholesale Liquor Dealers,\nCor Com. street and 4th Ave",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00711,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

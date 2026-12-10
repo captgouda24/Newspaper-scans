@@ -1,0 +1,121 @@
+{
+ "issue": "ML_sn83035083_18790424e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7328,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.937,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027194:1879042401:0405"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8149,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.929,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027194:1879042401:0406"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7755,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027194:1879042401:0407"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7791,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.08,
+   "ocr_q": 0.89,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027194:1879042401:0408"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035083_18790424_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.61,
+    0.492,
+    0.737,
+    0.689
+   ],
+   "ocr_hint": "THK MARKETS\nAtlantic Hills Flour and Fked.\nFLOUR New Process. $1 75 per tack;\nFEED Bran, 75c per 100 lbs. ; Middlings,! 00\nChop, (1 ; Corn Meal, SI 00 ; Oil Mea",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83035083_18790424_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.831,
+    0.565,
+    0.956,
+    0.737
+   ],
+   "ocr_hint": "Country Produce!\nIn exchange for goods.\nJ. H. FURRY,\nAug. 6. 1S78. B20\nMapleHoney and\nMaple Sugar,\nFrom Rock Maple Trees.\nThe season for this most delicious tab",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00475,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
