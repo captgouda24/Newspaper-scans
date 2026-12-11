@@ -1,0 +1,107 @@
+{
+ "issue": "ML_sn85025007_18850423e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5170,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.884,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_hilfiger_ver01:data:sn85025007:00415663912:1885042301:0372"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6292,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_hilfiger_ver01:data:sn85025007:00415663912:1885042301:0373"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4960,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.859,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_hilfiger_ver01:data:sn85025007:00415663912:1885042301:0374"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5190,
+   "ocr_real_words": 0.865,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.08,
+   "ocr_q": 0.839,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_hilfiger_ver01:data:sn85025007:00415663912:1885042301:0375"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85025007_18850423_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.329,
+    0.407,
+    0.662,
+    0.528
+   ],
+   "ocr_hint": "SH2. Whiskey quiet at $1 20al 21. Other ar articles - 1?OR CLEKK OF THE MARKET- I hereby re\nticles articles unchanged. : spcctfully announce myself a candidate ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00425,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
