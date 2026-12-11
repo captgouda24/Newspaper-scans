@@ -1,0 +1,15 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn83021327_18730424e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: no flagged regions, and pages 1 and 2 have no OCR. No page images were in the work dir (pages/index.json says s01 fetch_failed; the screen folders are empty, and the haiku screen also failed to fetch them). The rule 4 overview fetch (fetch_page_tiles.py --overview-only) was blocked by the permission settings, so no page was viewed. Empty reports do not mean there is no market report. Re-run once the images can be fetched."
+}
