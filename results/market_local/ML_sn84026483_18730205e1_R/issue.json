@@ -1,0 +1,204 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84026483_18730205e1_R",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.054,
+    0.105,
+    0.171,
+    0.158
+   ],
+   "distant": false,
+   "heading": "THE MARKETS.",
+   "market_place": "Wilmington",
+   "date_text": "Feb. 4, 1873.",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": null,
+     "price_text": "13¾@20 cents",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Naval Stores",
+     "commodity_text": "Turpentine",
+     "grade_text": "Hard",
+     "price_text": "3.25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Naval Stores",
+     "commodity_text": "Turpentine",
+     "grade_text": "Yellow",
+     "price_text": "5.25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Naval Stores",
+     "commodity_text": "Spirits",
+     "grade_text": null,
+     "price_text": "62 cents",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Naval Stores",
+     "commodity_text": "Rosin",
+     "grade_text": null,
+     "price_text": "3.10@4.75",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Naval Stores",
+     "commodity_text": "TAR",
+     "grade_text": null,
+     "price_text": "2.80",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Wilmington",
+    "state": "NC",
+    "lat": 34.2257256,
+    "lon": -77.9447102,
+    "miles": 66.2,
+    "tier": "regional",
+    "terminal": false,
+    "cls": "distant"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.054,
+    0.105,
+    0.171,
+    0.158
+   ],
+   "distant": false,
+   "heading": "THE MARKETS.",
+   "market_place": "Fay'ville",
+   "date_text": "Feb. 4, 1873.",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": null,
+     "price_text": "14@17½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Fay'ville",
+    "state": null,
+    "lat": null,
+    "lon": null,
+    "miles": null,
+    "tier": "unknown",
+    "terminal": false,
+    "cls": "unknown"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.054,
+    0.105,
+    0.171,
+    0.158
+   ],
+   "distant": false,
+   "heading": "THE MARKETS.",
+   "market_place": "Lumberton",
+   "date_text": "Feb. 4, 1873.",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": null,
+     "price_text": "14@17½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Naval Stores",
+     "commodity_text": "Turpentine",
+     "grade_text": "Hard",
+     "price_text": "2.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Naval Stores",
+     "commodity_text": "Turpentine",
+     "grade_text": "Yellow",
+     "price_text": "4.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Fodder",
+     "grade_text": null,
+     "price_text": "$1.40",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": null,
+     "price_text": "$1.10a$1.15",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Lumberton",
+    "state": "NC",
+    "lat": 34.617837,
+    "lon": -79.004529,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "One \"THE MARKETS\" item gives prices for three towns, so it is split into one report per town with the same bbox. Corn names no town and is placed with Lumberton, following the Fodder line. Rosin and TAR are placed with Wilmington, following \"Spirits in Wil.\""
+}
