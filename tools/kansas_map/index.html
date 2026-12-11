@@ -312,6 +312,12 @@ function figs(){
 load().then(d=>{D=d;$("#load").remove();drawMap();figs();
   const best=D.towns.map((t,i)=>[t.q,i]).sort((a,b)=>b[0]-a[0])[0][1];
   $("#yr").addEventListener("input",e=>setYear(e.target.value));
+  document.addEventListener("keydown",e=>{
+    if(e.altKey||e.ctrlKey||e.metaKey)return;
+    const t=e.target;if(t===$("#yr")||(t&&(t.isContentEditable||/^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName)&&t.type!=="checkbox")))return;
+    const d=e.key==="ArrowRight"?1:e.key==="ArrowLeft"?-1:0;if(!d)return;
+    e.preventDefault();const y=Math.min(D.y1,Math.max(D.y0,year+d));if(y!==year)setYear(y);
+  });
   $("#play").addEventListener("click",play);
   for(const [id,v] of [["#sz-iss","iss"],["#sz-q","q"]])$(id).addEventListener("click",()=>{sizeBy=v;$("#sz-iss").setAttribute("aria-pressed",v==="iss");$("#sz-q").setAttribute("aria-pressed",v==="q");drawPins()});
   for(const [id,c] of [["#tg-rail","norail"],["#tg-stop","nostop"]])$(id).addEventListener("click",e=>{const on=e.currentTarget.getAttribute("aria-pressed")!=="true";e.currentTarget.setAttribute("aria-pressed",on);$("#map").classList.toggle(c,!on)});
