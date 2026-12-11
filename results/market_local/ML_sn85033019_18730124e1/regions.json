@@ -1,0 +1,101 @@
+{
+ "issue": "ML_sn85033019_18730124e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8640,
+   "ocr_real_words": 0.961,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.975,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_flobberworm_ver01:data:sn85033019:00414215531:1873012401:0426"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5800,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_flobberworm_ver01:data:sn85033019:00414215531:1873012401:0427"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5615,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.884,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_flobberworm_ver01:data:sn85033019:00414215531:1873012401:0428"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8736,
+   "ocr_real_words": 0.944,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.951,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_flobberworm_ver01:data:sn85033019:00414215531:1873012401:0429"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85033019_18730124_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.548,
+    0.346,
+    0.687,
+    0.457
+   ],
+   "ocr_hint": "Gra-a\u2014Wheat, No. 1 spring, $ bu @1 16\nWheat, No. 2 spring \u00a91 10\nCorn, New ...\u00a9 25\nOats (q) 20\nKye ...!(% 55\nBariev 65 (and CO\nHides\u2014Green @ BJ4\nCalf Skins @ 10\n",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.0782,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
