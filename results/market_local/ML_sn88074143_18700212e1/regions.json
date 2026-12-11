@@ -1,0 +1,129 @@
+{
+ "issue": "ML_sn88074143_18700212e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3636,
+   "ocr_real_words": 0.765,
+   "ocr_clean": 0.922,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.72,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iune:batch_iune_juliet_ver01:data:sn88074143:00280761461:1870021201:1344"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3853,
+   "ocr_real_words": 0.581,
+   "ocr_clean": 0.874,
+   "ocr_digits": 0.081,
+   "ocr_q": 0.518,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iune:batch_iune_juliet_ver01:data:sn88074143:00280761461:1870021201:1345"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4738,
+   "ocr_real_words": 0.692,
+   "ocr_clean": 0.909,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.643,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iune:batch_iune_juliet_ver01:data:sn88074143:00280761461:1870021201:1346"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4018,
+   "ocr_real_words": 0.585,
+   "ocr_clean": 0.886,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.53,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iune:batch_iune_juliet_ver01:data:sn88074143:00280761461:1870021201:1347"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88074143_18700212_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.735,
+    0.294,
+    0.919,
+    0.565
+   ],
+   "ocr_hint": "PRODUCE AND COkhllMIOjr' ' ' \"\n3VI JD\nno. to Vtoojjttte.\nBpecUI attention tire a lo \"--'jfiiMnifa\nen\ngAM'L WILSON,\nboat stores, groceries'' aiu) p10\nXIO. Olxlo ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88074143_18700212_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.0,
+    0.0,
+    0.56,
+    0.56
+   ],
+   "ocr_hint": "haiku screen: r1c1",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  },
+  {
+   "page_id": "sn88074143_18700212_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.0,
+    0.44,
+    0.56,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c1",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  2
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 2,
+  "cost_usd": 0.00691,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
