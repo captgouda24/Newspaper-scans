@@ -1,0 +1,135 @@
+{
+ "issue": "ML_sn84024738_18741230e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9104,
+   "ocr_real_words": 0.85,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.821,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_lauren_ver02:data:sn84024738:00271742071:1874123001:0627"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7543,
+   "ocr_real_words": 0.856,
+   "ocr_clean": 0.935,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.817,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_lauren_ver02:data:sn84024738:00271742071:1874123001:0628"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8961,
+   "ocr_real_words": 0.84,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.807,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_lauren_ver02:data:sn84024738:00271742071:1874123001:0629"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9039,
+   "ocr_real_words": 0.839,
+   "ocr_clean": 0.93,
+   "ocr_digits": 0.069,
+   "ocr_q": 0.797,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_lauren_ver02:data:sn84024738:00271742071:1874123001:0630"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84024738_18741230_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.548,
+    0.708,
+    0.84,
+    0.837
+   ],
+   "ocr_hint": "steady at lU?tf$10#c. ; soft irregular at 93C^I0? 93C^I0?Molaise*? -\nMolaise*? 93C^I0?Molaise*? New Orleans lc. lower at 58@66Kc ? OLD DOMINION STEAMSHIP\nthe la",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84024738_18741230_e1_s03",
+    "box": [
+     0.588,
+     0.865,
+     0.707,
+     0.954
+    ],
+    "ocr_hint": "CHICAGO MARKETS. >*f",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00514,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
