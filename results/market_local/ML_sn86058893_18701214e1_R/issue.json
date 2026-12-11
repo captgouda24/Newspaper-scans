@@ -1,0 +1,60 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn86058893_18701214e1_R",
+ "pages_checked": [
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.16,
+    0.8,
+    0.27,
+    0.88
+   ],
+   "distant": false,
+   "heading": "COTTON RECEIPTS.",
+   "market_place": null,
+   "date_text": null,
+   "source_text": null,
+   "note": "Local cotton price item in running text",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": null,
+     "price_text": "13 to 13½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "middlings",
+     "price_text": "13@13¼",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Evansville",
+    "state": "IN",
+    "lat": 37.975708,
+    "lon": -87.569907,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Only price item is the \"Cotton Receipts\" local paragraph (page 4, col 2); it also mentions \"New York dull at 15¼ for middlings\" (distant, not transcribed as a row). Rest of the page is local news, river news, steamboat ads and store ads."
+}
