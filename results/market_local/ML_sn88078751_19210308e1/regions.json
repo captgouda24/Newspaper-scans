@@ -1,0 +1,197 @@
+{
+ "issue": "ML_sn88078751_19210308e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3006,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.889,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn88078751:00237282619:1921030801:0015"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3343,
+   "ocr_real_words": 0.713,
+   "ocr_clean": 0.917,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.668,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn88078751:00237282619:1921030801:0016"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3704,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn88078751:00237282619:1921030801:0017"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3914,
+   "ocr_real_words": 0.844,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.841,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn88078751:00237282619:1921030801:0018"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4078,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.869,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn88078751:00237282619:1921030801:0019"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 9,
+   "ocr_words": 3422,
+   "ocr_real_words": 0.804,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.086,
+   "ocr_q": 0.777,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_echo_ver01:data:sn88078751:00237282619:1921030801:0020"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88078751_19210308_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.299,
+    0.546,
+    0.444,
+    0.744
+   ],
+   "ocr_hint": "orod produce.'dellv-orod at his warohous?:\nFresh Eggs 2Col\nNo. I Countiy Butter 45c\nNo. 2 Country Butter . lc\nHeavy Hens 20c\nLight Hons 2Go\nHeavy Spring Chicken",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88078751_19210308_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.299,
+    0.31,
+    0.438,
+    0.37
+   ],
+   "ocr_hint": "Pittsburgh Livestock\nHogs Receipts: 7,00\"b; market\nsteady; heavies 10.50 10.75; heavy\nyorkeis, light jorkers and pigs 11'.75\n11.85.\nSheep and lambs Receipts: 1,",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 6,
+    "page_id": "sn88078751_19210308_e1_s06",
+    "box": [
+     0.295,
+     0.112,
+     0.44,
+     0.474
+    ],
+    "ocr_hint": "Chicago Livestock\nHogs Receipts: C1.100; market 15c\nlower; bulk vof, sales 9.C510.75;\nheavy weight 10.80; pigs J 5c lower.\nCattle Itecolpts: 21,000; market\nslow",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 6,
+    "box": [
+     0.299,
+     0.31,
+     0.438,
+     0.37
+    ],
+    "ocr_hint": "Pittsburgh Livestock\nHogs Receipts: 7,00\"b; market\nsteady; heavies 10.50 10.75; heavy\nyorkeis, light jorkers and pigs 11'.75\n11.85.\nSheep and lambs Receipts: 1,"
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   6
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00987,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
