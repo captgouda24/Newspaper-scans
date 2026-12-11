@@ -1,0 +1,142 @@
+{
+ "issue": "ML_sn83021433_18750628e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8498,
+   "ocr_real_words": 0.825,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.801,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:rp:batch_rp_kobold_ver01:data:sn83021433:00529045165:1875062801:0610"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8855,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.864,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:rp:batch_rp_kobold_ver01:data:sn83021433:00529045165:1875062801:0611"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5446,
+   "ocr_real_words": 0.725,
+   "ocr_clean": 0.902,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.668,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:rp:batch_rp_kobold_ver01:data:sn83021433:00529045165:1875062801:0612"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7447,
+   "ocr_real_words": 0.848,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.826,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:rp:batch_rp_kobold_ver01:data:sn83021433:00529045165:1875062801:0613"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83021433_18750628_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.44,
+    0.0,
+    1.0,
+    0.56
+   ],
+   "ocr_hint": "haiku screen: r1c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  },
+  {
+   "page_id": "sn83021433_18750628_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.0,
+    0.44,
+    0.56,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c1",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  3
+ ],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn83021433_18750628_e1_s03",
+    "box": [
+     0.02,
+     0.467,
+     0.163,
+     0.616
+    ],
+    "ocr_hint": "Gold Quotations in New York.\nOpened .*ll7 *4\n10:30117*4\n11 .-00 117 N\nUJOII7*4\n12:00 117*4\n!2J>I 117*4\n1:00117*4\n1.10 * 117*4'\n2:00..117*4\n2 JO 117*3\ndosedll7*4",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 2,
+  "cost_usd": 0.00669,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
