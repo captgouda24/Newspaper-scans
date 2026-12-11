@@ -1,0 +1,122 @@
+{
+ "issue": "ML_sn85038292_18700421e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6812,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.948,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mdu:batch_mdu_douglass_ver01:data:sn85038292:00415623719:1870042101:0077"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8312,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.926,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mdu:batch_mdu_douglass_ver01:data:sn85038292:00415623719:1870042101:0078"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8241,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.898,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mdu:batch_mdu_douglass_ver01:data:sn85038292:00415623719:1870042101:0079"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5652,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mdu:batch_mdu_douglass_ver01:data:sn85038292:00415623719:1870042101:0080"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038292_18700421_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.271,
+    0.136,
+    0.404,
+    0.369
+   ],
+   "ocr_hint": "City Mills Super 6 26a55 75\nCity Mills Standard Extra 0 00u$6 (15\nWeverton Family 00 Uoasoo 00\nAshland Family. 00 00a.$00 00\nKyo Flour .\u2019 4 7656 00\nCorn Meal\u2014Ci",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038292_18700421_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.272,
+    0.051,
+    0.404,
+    0.176
+   ],
+   "ocr_hint": "Red Wheat 1 20i$i 25\nWhite \u201c 1 26a? 1 36\nData 60a 61\nCorn |l(Ja93\nRye yr.ui>6\nPotatoes a0,i46\nCorn Meal 0 00u$l 76\nClover Seed H lH)u*B 00\nTimothy Seed 4 50a$4 ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00492,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
