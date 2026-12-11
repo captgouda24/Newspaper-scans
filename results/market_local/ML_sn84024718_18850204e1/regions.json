@@ -1,0 +1,131 @@
+{
+ "issue": "ML_sn84024718_18850204e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8440,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_lure_ver01:data:sn84024718:00280762349:1885020401:0030"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9377,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_lure_ver01:data:sn84024718:00280762349:1885020401:0031"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 8,
+   "ocr_words": 10136,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.89,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_lure_ver01:data:sn84024718:00280762349:1885020401:0032"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7905,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.831,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_lure_ver01:data:sn84024718:00280762349:1885020401:0033"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84024718_18850204_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.703,
+    0.454,
+    0.83,
+    0.589
+   ],
+   "ocr_hint": "HAY-Timothy, s (0n... _ $-.50(^13.50\nMixed , 810.00C-12.00\nClover, \u25a0$ ton \u201e.\u201e $B.oo_>lo.'lo\nPlaster\u2014Ground, ts.ton $7.60\nbarrel jl 00\nMill *'es_\u2014-a ton S2o.oo(&",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84024718_18850204_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.703,
+    0.612,
+    0.94,
+    0.995
+   ],
+   "ocr_hint": "WHiSKEY _ \u201e...$1.50@3 00\nBrandy\u2014Apple _....\u201e J8.00@5.00\nPorter and Ale, 1$ dos _ .12.25\nRichmond iir-in Markel, Feb. a.\nWheat.\u2014White. 734 bushels. Mixed, 120\nbu",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84024718_18850204_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.704,
+    0.231,
+    0.83,
+    0.402
+   ],
+   "ocr_hint": ", Yellow \u2014 \u201e.._ $55c\nCorn Mea1..._....,\u201e\u201e...._ 65c\nEggs , a ...._ 22c\nFlour\u2014Pa tent...... ... 55.50_i5.75 Turkeys a ,13e\nChicken 5....:...:....: ~ \u25a0..-**\nFRuiTs",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 2,
+  "regions_added": 0,
+  "cost_usd": 0.0034,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
