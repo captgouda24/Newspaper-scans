@@ -1,0 +1,113 @@
+{
+ "issue": "ML_sn86091092_18870226e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2761,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.898,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:idhi:batch_idhi_iguacu_ver01:data:sn86091092:00414211537:1887022601:0861"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2861,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:idhi:batch_idhi_iguacu_ver01:data:sn86091092:00414211537:1887022601:0862"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3212,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.931,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:idhi:batch_idhi_iguacu_ver01:data:sn86091092:00414211537:1887022601:0863"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3027,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.889,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:idhi:batch_idhi_iguacu_ver01:data:sn86091092:00414211537:1887022601:0864"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn86091092_18870226_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.384,
+    0.811,
+    0.484,
+    0.903
+   ],
+   "ocr_hint": "LOCAL MARKETS.\nCORRKCTKD WEEKLY.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn86091092_18870226_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.289,
+    0.072,
+    0.478,
+    0.16
+   ],
+   "ocr_hint": "Produce Such a Record.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00674,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
