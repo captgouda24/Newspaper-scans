@@ -1,0 +1,3254 @@
+{
+ "snapshot_commit": "0dc8ca2e5b31d26e22540d08444f30c25bdd801a",
+ "seed": 20261211,
+ "n_auto_finished": 318,
+ "n_read": 526,
+ "auto_finished_share": 0.3768,
+ "quota": {
+  "1870s": 13,
+  "1880s": 18,
+  "1890s": 9
+ },
+ "n_sample": 40,
+ "n_read_ok": 40,
+ "n_papers": 40,
+ "pages": 192,
+ "tile_px_by_issue": {
+  "1700": 2,
+  "1500": 21,
+  "1300": 17
+ },
+ "overview_px": 900,
+ "models": {
+  "claude-opus-5-5": 40
+ },
+ "cost_usd": 14.49,
+ "miss_local_report": {
+  "k": 15,
+  "n": 40,
+  "rate": 0.375,
+  "ci95_exact": [
+   0.2273,
+   0.542
+  ],
+  "ci95_wilson": [
+   0.2422,
+   0.5297
+  ]
+ },
+ "miss_local_report_or_item": {
+  "k": 17,
+  "n": 40,
+  "rate": 0.425,
+  "ci95_exact": [
+   0.2704,
+   0.5911
+  ],
+  "ci95_wilson": [
+   0.2851,
+   0.5781
+  ]
+ },
+ "miss_home_report": {
+  "k": 14,
+  "n": 40,
+  "rate": 0.35,
+  "ci95_exact": [
+   0.2063,
+   0.5168
+  ],
+  "ci95_wilson": [
+   0.2213,
+   0.5049
+  ]
+ },
+ "miss_local_report_english_papers": {
+  "k": 9,
+  "n": 31,
+  "rate": 0.2903,
+  "ci95_exact": [
+   0.1422,
+   0.4804
+  ],
+  "ci95_wilson": [
+   0.161,
+   0.4659
+  ]
+ },
+ "miss_local_report_no_ocr_region": {
+  "k": 11,
+  "n": 35,
+  "rate": 0.3143,
+  "ci95_exact": [
+   0.1685,
+   0.4929
+  ],
+  "ci95_wilson": [
+   0.1855,
+   0.4798
+  ]
+ },
+ "miss_local_report_regions_dropped_by_page_filter": {
+  "k": 4,
+  "n": 5,
+  "rate": 0.8,
+  "ci95_exact": [
+   0.2836,
+   0.9949
+  ],
+  "ci95_wilson": [
+   0.3755,
+   0.9638
+  ]
+ },
+ "replay_regions_now": 5,
+ "issues": [
+  {
+   "issue": "ML_sn86079037_18700112e1",
+   "lccn": "sn86079037",
+   "paper": "Democratic Enquirer (M'arthur, Vinton County, Ohio) 1867-1873",
+   "place": "mcarthur",
+   "state": "Ohio",
+   "date": "1870-01-12",
+   "decade": "1870s",
+   "pages": 4,
+   "read_ok": true,
+   "cost_usd": 0.3656624,
+   "tile_px": 1700,
+   "screen_regions_at_finish": 0,
+   "replay_regions": 0,
+   "replay_no_ocr": [],
+   "reports": [
+    {
+     "page_seq": 3,
+     "heading": "Butter 25 cents at Bray's.",
+     "market_place": null,
+     "bbox": [
+      0.05,
+      0.535,
+      0.17,
+      0.552
+     ],
+     "distant": false,
+     "home": true,
+     "n_rows_est": 1,
+     "rows": [
+      {
+       "commodity_text": "Butter",
+       "price_text": "25 cents"
+      }
+     ],
+     "page_id": "sn86079037_18700112_e1_s03",
+     "ocr": {
+      "n_lines": 5,
+      "mean_wc": 0.739,
+      "text": "iid Hon. A. Soale, mcniLcr of tlio\nSlonso, from this couniy, for numer\noils jm1lif doenmonts.\nEutter25 cents at Bray's.\nI"
+     },
+     "check": {
+      "local_real": false,
+      "kind": "store_notice",
+      "home": true,
+      "verdict": "not a report: one-line store reading notice 'Butter 25 cents at Bray's.' among ads for medicines and perfumery"
+     }
+    },
+    {
+     "page_seq": 3,
+     "heading": "Eggs 30 cents at Brays.",
+     "market_place": null,
+     "bbox": [
+      0.05,
+      0.73,
+      0.17,
+      0.747
+     ],
+     "distant": false,
+     "home": true,
+     "n_rows_est": 1,
+     "rows": [
+      {
+       "commodity_text": "Eggs",
+       "price_text": "30 cents"
+      }
+     ],
+     "page_id": "sn86079037_18700112_e1_s03",
+     "ocr": {
+      "n_lines": 5,
+      "mean_wc": 0.739,
+      "text": "the doKired effect. Tor eale by\nDruggists, Grocers, autl dealers gen\nerally. ' -19-lt\nciples, nnd never fail of producing\nEggs 30 ceats at Brays."
+     },
+     "check": {
+      "local_real": false,
+      "kind": "store_notice",
+      "home": true,
+      "verdict": "not a report: store notice 'Eggs 30 cents at Brays.'"
+     }
+    }
+   ]
+  },
+  {
+   "issue": "ML_sn84038485_18731211e1",
+   "lccn": "sn84038485",
+   "paper": "The Toledo Chronicle (Toledo, Tama County, Iowa) 1873-1924",
+   "place": "toledo",
+   "state": "Iowa",
+   "date": "1873-12-11",
+   "decade": "1870s",
+   "pages": 4,
+   "read_ok": true,
+   "cost_usd": 0.36064440000000003,
+   "tile_px": 1700,
+   "screen_regions_at_finish": 0,
+   "replay_regions": 0,
+   "replay_no_ocr": [],
+   "reports": []
+  },
+  {
+   "issue": "ML_sn84024501_18790528e1",
+   "lccn": "sn84024501",
+   "paper": "Decorah-Posten (Decorah, Iowa) 1874-1903",
+   "place": "decorah",
+   "state": "Iowa",
+   "date": "1879-05-28",
+   "decade": "1870s",
+   "pages": 4,
+   "read_ok": true,
+   "cost_usd": 0.2963874,
+   "tile_px": 1500,
+   "screen_regions_at_finish": 0,
+   "replay_regions": 0,
+   "replay_no_ocr": [],
+   "reports": []
+  },
+  {
+   "issue": "ML_sn85025947_18700825e1",
+   "lccn": "sn85025947",
+   "paper": "Der Westbote (Columbus, Ohio) 1843-1871",
+   "place": "columbus",
+   "state": "Ohio",
+   "date": "1870-08-25",
+   "decade": "1870s",
+   "pages": 4,
+   "read_ok": true,
+   "cost_usd": 0.3513972000000001,
+   "tile_px": 1500,
+   "screen_regions_at_finish": 0,
+   "replay_regions": 0,
+   "replay_no_ocr": [],
+   "reports": [
+    {
+     "page_seq": 3,
+     "heading": "Columbus Marktbericht. Columbus, 23. Aug. 1870.",
+     "market_place": "Columbus",
+     "bbox": [
+      0.8,
+      0.115,
+      0.98,
+      0.158
+     ],
+     "distant": false,
+     "home": true,
+     "n_rows_est": 17,
+     "rows": [
+      {
+       "commodity_text": "Mehl",
+       "price_text": "$7.25—7.75"
+      },
+      {
+       "commodity_text": "Weizen",
+       "price_text": "$1 15—1 20"
+      },
+      {
+       "commodity_text": "Korn",
+       "price_text": "70—75"
+      },
+      {
+       "commodity_text": "Kartoffeln",
+       "price_text": "$1 40"
+      },
+      {
+       "commodity_text": "Butter",
+       "price_text": "30—[5]5"
+      }
+     ],
+     "page_id": "sn85025947_18700825_e1_s03",
+     "ocr": {
+      "n_lines": 29,
+      "mean_wc": 0.789,
+      "text": "tili?\nSktdl... •7.85—7.75\nWelzs $1 15—130\nÄorit 70—75\nRoagè$ $1.00 ff\nHafer 35—40\nWlisky 11.50-3,00\nSo$$trgerste...\nBeste Suttergerste\nrtn-SUiiisti (Rriit) los^-ne\n$ld 1I6H-11S\nâol$sb$s Marktbericht.\nPferd zugelaufen.\n1868.^...4j,'.. liox-ll\nttelitaBiiS, 33. $us.ie*k\nKartoffel.......\n6ftr\nNutte? .i.\n©c^Klnnt......\nSal, per goß...\nSchs$tt\nHes\ni e s\n18-20 IJ\n30—5S\n1\n35-28\n*0—18 „.\ntzis—ir"
+     },
+     "check": {
+      "local_real": true,
+      "kind": "report",
+      "home": true,
+      "verdict": "confirmed: 'Columbus Marktbericht. Columbus, 23. Aug. 1870.' 17 rows (Mehl, Weizen, Korn, Roggen, Hafer, Kartoffeln, Eier, Butter, Heu); German Fraktur",
+      "why_missed": "German-language paper: the screen's staple words and heading pattern are English ('Marktbericht', Weizen, Hafer); in OCR order the centred heading falls in another column bucket from its rows"
+     }
+    },
+    {
+     "page_seq": 3,
+     "heading": "Cincinnatier Marktbericht. Cincinnati, den 22. Aug. 1870.",
+     "market_place": "Cincinnati",
+     "bbox": [
+      0.66,
+      0.555,
+      0.8,
+      0.965
+     ],
+     "distant": true,
+     "home": false,
+     "n_rows_est": 60,
+     "rows": [],
+     "page_id": "sn85025947_18700825_e1_s03",
+     "ocr": null,
+     "check": null
+    }
+   ]
+  },
+  {
+   "issue": "ML_sn83025167_18781227e1",
+   "lccn": "sn83025167",
+   "paper": "The Iowa Plain Dealer (New Oregon, Howard County, Iowa) 1867-1895",
+   "place": "cresco;new oregon",
+   "state": "Iowa",
+   "date": "1878-12-27",
+   "decade": "1870s",
+   "pages": 4,
+   "read_ok": true,
+   "cost_usd": 0.38695840000000004,
+   "tile_px": 1500,
+   "screen_regions_at_finish": 0,
+   "replay_regions": 0,
+   "replay_no_ocr": [],
+   "reports": [
+    {
+     "page_seq": 4,
+     "heading": "THE MARKETS. NEW YORK.",
+     "market_place": "New York",
+     "bbox": [
+      0.49,
+      0.7,
+      0.605,
+      0.745
+     ],
+     "distant": true,
+     "home": false,
+     "n_rows_est": 11,
+     "rows": [],
+     "page_id": "sn83025167_18781227_e1_s04",
+     "ocr": null,
+     "check": null
+    },
+    {
+     "page_seq": 4,
+     "heading": "CHICAGO.",
+     "market_place": "Chicago",
+     "bbox": [
+      0.49,
+      0.745,
+      0.605,
+      0.81
+     ],
+     "distant": true,
+     "home": false,
+     "n_rows_est": 15,
+     "rows": [],
+     "page_id": "sn83025167_18781227_e1_s04",
+     "ocr": null,
+     "check": null
+    },
+    {
+     "page_seq": 4,
+     "heading": "MILWAUKEE.",
+     "market_place": "Milwaukee",
+     "bbox": [
+      0.49,
+      0.81,
+      0.605,
+      0.835
+     ],
+     "distant": true,
+     "home": false,
+     "n_rows_est": 6,
+     "rows": [],
+     "page_id": "sn83025167_18781227_e1_s04",
+     "ocr": null,
+     "check": null
+    },
+    {
+     "page_seq": 4,
+     "heading": "ST. LOUIS.",
+     "market_place": "St. Louis",
+     "bbox": [
+      0.49,
+      0.835,
+      0.605,
+      0.86
+     ],
+     "distant": true,
+     "home": false,
+     "n_rows_est": 6,
+     "rows": [],
+     "page_id": "sn83025167_18781227_e1_s04",
+     "ocr": null,
+     "check": null
+    },
+    {
+     "page_seq": 4,
+     "heading": "CINCINNATI.",
+     "market_place": "Cincinnati",
+     "bbox": [
+      0.49,
+      0.86,
+      0.605,
+      0.88
+     ],
+     "distant": true,
+     "home": false,
+     "n_rows_est": 6,
+     "rows": [],
+     "page_id": "sn83025167_18781227_e1_s04",
+     "ocr": null,
+     "check": null
+    },
+    {
+     "page_seq": 4,
+     "heading": "TOLEDO.",
+     "market_place": "Toledo",
+     "bbox": [
+      0.49,
+      0.88,
+      0.605,
+      0.895
+     ],
+     "distant": true,
+     "home": false,
+     "n_rows_est": 4,
+     "rows": [],
+     "page_id": "sn83025167_18781227_e1_s04",
+     "ocr": null,
+     "check": null
+    },
+    {
+     "page_seq": 4,
+     "heading": "DETROIT.",
+     "market_place": "Detroit",
+     "bbox": [
+      0.49,
+      0.895,
+      0.605,
+      0.92
+     ],
+     "distant": true,
+     "home": false,
+     "n_rows_est": 7,
+     "rows": [],
+     "page_id": "sn83025167_18781227_e1_s04",
+     "ocr": null,
+     "check": null
+    },
+    {
+     "page_seq": 4,
+     "heading": "EAST LIBERTY, PA.",
+     "market_place": "East Liberty, PA",
+     "bbox": [
+      0.49,
+      0.915,
+      0.605,
+      0.94
+     ],
+     "distant": false,
+     "home": false,
+     "n_rows_est": 5,
+     "rows": [
+      {
+       "commodity_text": "Cattle—Best",
+       "price_text": "4 [0]0 @ 4 [8]5"
+      },
+      {
+       "commodity_text": "Cattle—Fair",
+       "price_text": "3 [5]0 @ 3 [8]0"
+      },
+      {
+       "commodity_text": "Cattle—Common",
+       "price_text": "3 [2]5 @ 3 [4]5"
+      },
+      {
+       "commodity_text": "Hogs",
+       "price_text": "[2] [2]5 @ [2] [6]5"
+      },
+      {
+       "commodity_text": "Sheep",
+       "price_text": "[2] 75 @ 4 [0]0"
+      }
+     ],
+     "page_id": "sn83025167_18781227_e1_s04",
+     "ocr": {
+      "n_lines": 13,
+      "mean_wc": 0.767,
+      "text": "., us 11, Mlii il\nthe coming i ttsHl.KV i|$rmiial)....\nl'aa Mmm\nCAffT IJHKMTV, N,\nc*ms\nItawl. 4 \"0\nKMr J®\nlloo$.,\naanxp.\nI, OLATHAMT,\n0sunly •urvsysH\n58\nTO"
+     },
+     "check": {
+      "local_real": false,
+      "kind": "wire",
+      "home": false,
+      "verdict": "not local: 'East Liberty, Pa.' is the Pittsburgh stock-yards wire report, last block of a 'THE MARKETS' wire table (New York, Chicago, Milwaukee, St. Louis, Cincinnati, Toledo, Detroit)"
+     }
+    }
+   ]
+  },
+  {
+   "issue": "ML_sn84027691_18720530e1",
+   "lccn": "sn84027691",
+   "paper": "The Leavenworth Weekly Times (Leavenworth, Kan.) 1870-1880",
+   "place": "leavenworth",
+   "state": "Kansas",
+   "date": "1872-05-30",
+   "decade": "1870s",
+   "pages": 4,
+   "read_ok": true,
+   "cost_usd": 0.32962060000000004,
+   "tile_px": 1500,
+   "screen_regions_at_finish": 0,
+   "replay_regions": 0,
+   "replay_no_ocr": [],
+   "reports": [
+    {
+     "page_seq": 1,
+     "heading": "NEW YORK MARKET.",
+     "market_place": "New York",
+     "bbox": [
+      0.745,
+      0.475,
+      0.83,
+      0.535
+     ],
+     "distant": true,
+     "home": false,
+     "n_rows_est": 18,
+     "rows": [],
+     "page_id": "sn84027691_18720530_e1_s01",
+     "ocr": null,
+     "check": null
+    },
+    {
+     "page_seq": 1,
+     "heading": "CHICAGO MARKET.",
+     "market_place": "Chicago",
+     "bbox": [
+      0.745,
+      0.53,
+      0.83,
+      0.595
+     ],
+     "distant": true,
+     "home": false,
+     "n_rows_est": 14,
+     "rows": [],
+     "page_id": "sn84027691_18720530_e1_s01",
+     "ocr": null,
+     "check": null
+    },
+    {
+     "page_seq": 1,
+     "heading": "ST. LOUIS MARKET.",
+     "market_place": "St. Louis",
+     "bbox": [
+      0.745,
+      0.6,
+      0.83,
+      0.69
+     ],
+     "distant": true,
+     "home": false,
+     "n_rows_est": 18,
+     "rows": [],
+     "page_id": "sn84027691_18720530_e1_s01",
+     "ocr": null,
+     "check": null
+    }
+   ]
+  },
+  {
+   "issue": "ML_sn85033549_18790528e1",
+   "lccn": "sn85033549",
+   "paper": "Alpena Weekly Argus (Alpena, Mich.) 1871-1893",
+   "place": "alpena",
+   "state": "Michigan",
+   "date": "1879-05-28",
+   "decade": "1870s",
+   "pages": 4,
+   "read_ok": true,
+   "cost_usd": 0.307205,
+   "tile_px": 1500,
+   "screen_regions_at_finish": 0,
+   "replay_regions": 0,
+   "replay_no_ocr": [],
+   "reports": [
+    {
+     "page_seq": 3,
+     "heading": "DETROIT MARKETS. CORRECTED WEEKLY. Detroit, May 24, 1879.",
+     "market_place": "Detroit",
+     "bbox": [
+      0.555,
+      0.665,
+      0.685,
+      0.79
+     ],
+     "distant": true,
+     "home": false,
+     "n_rows_est": 23,
+     "rows": [],
+     "page_id": "sn85033549_18790528_e1_s03",
+     "ocr": null,
+     "check": null
+    }
+   ]
+  },
+  {
+   "issue": "ML_sn83035216_18711230e1",
+   "lccn": "sn83035216",
+   "paper": "Ashtabula Weekly Telegraph (Ashtabula, Ohio) 1853-1873",
+   "place": "ashtabula",
+   "state": "Ohio",
+   "date": "1871-12-30",
+   "decade": "1870s",
+   "pages": 4,
+   "read_ok": true,
+   "cost_usd": 0.3677784,
+   "tile_px": 1500,
+   "screen_regions_at_finish": 0,
+   "replay_regions": 0,
+   "replay_no_ocr": [],
+   "reports": [
+    {
+     "page_seq": 3,
+     "heading": "COMMERCIAL. Ashtabula Market—Dec. 29th, 1871. Dealers pay the following Prices.",
+     "market_place": "Ashtabula",
+     "bbox": [
+      0.7,
+      0.66,
+      0.83,
+      0.75
+     ],
+     "distant": false,
+     "home": true,
+     "n_rows_est": 13,
+     "rows": [
+      {
+       "commodity_text": "Wheat—No 1, White",
+       "price_text": "$1 40@1 50"
+      },
+      {
+       "commodity_text": "Wheat—No. 1 Red",
+       "price_text": "1 45"
+      },
+      {
+       "commodity_text": "Corn—Shelled",
+       "price_text": "58"
+      },
+      {
+       "commodity_text": "Corn—In the ear",
+       "price_text": "35"
+      },
+      {
+       "commodity_text": "Oats",
+       "price_text": "40"
+      }
+     ],
+     "page_id": "sn83035216_18711230_e1_s03",
+     "ocr": {
+      "n_lines": 21,
+      "mean_wc": 0.97,
+      "text": "X. J.\nWboU-ealc Agcnta.\nCOMMERCIAL.\nAshtabula Market—Dec. 29th, 1871.\nDealers pay the following I'rU-ra.\nWliEiT-Xol, White l iff(.l SO\nuoXo. 1 lied I 45\nt'oux Shelled 5S\ndo In the car 33\nOats . 40\nnt'TTEn l to a\nt'HKESC 10 to I\nDniKii Apples f\nLard 10\nKens 33\nPotatoes AC\nFlouu Selmkh Puko\nCons Meal per ton 00\nChopped Feeii Corn and oats SM 00\nFOR SALE.\nCINCINNATI, O."
+     },
+     "check": {
+      "local_real": true,
+      "kind": "report",
+      "home": true,
+      "verdict": "confirmed: 'COMMERCIAL. Ashtabula Market - Dec. 29th, 1871. Dealers pay the following prices.' 14 rows (wheat $1 40@1 50, corn 58, oats 40, butter 20 to 21...)",
+      "why_missed": "singular heading 'Ashtabula Market' (the heading-only pattern needs 'markets') and garbled commodity words (WliEiT, t'oux), so no commodity+price row block; OCR word confidence 0.97"
+     }
+    }
+   ]
+  },
+  {
+   "issue": "ML_sn85038180_18791127e1",
+   "lccn": "sn85038180",
+   "paper": "The Jackson Standard (Jackson C.H., Ohio) 1847-1888",
+   "place": "jackson;jackson court house",
+   "state": "Ohio",
+   "date": "1879-11-27",
+   "decade": "1870s",
+   "pages": 4,
+   "read_ok": true,
+   "cost_usd": 0.36972479999999996,
+   "tile_px": 1500,
+   "screen_regions_at_finish": 0,
+   "replay_regions": 0,
+   "replay_no_ocr": [],
+   "reports": [
+    {
+     "page_seq": 3,
+     "heading": "JACKSON MARKETS.",
+     "market_place": "Jackson",
+     "bbox": [
+      0.39,
+      0.512,
+      0.505,
+      0.627
+     ],
+     "distant": false,
+     "home": true,
+     "n_rows_est": 34,
+     "rows": [
+      {
+       "commodity_text": "Wheat",
+       "price_text": "90 @ 1 05"
+      },
+      {
+       "commodity_text": "Corn",
+       "price_text": "40"
+      },
+      {
+       "commodity_text": "Oats",
+       "price_text": "25"
+      },
+      {
+       "commodity_text": "Potatoes",
+       "price_text": "40@00"
+      },
+      {
+       "commodity_text": "Butter",
+       "price_text": "15 @"
+      }
+     ],
+     "page_id": "sn85038180_18791127_e1_s03",
+     "ocr": {
+      "n_lines": 39,
+      "mean_wc": 1.0,
+      "text": "my pocket-book out of town for a\nchange of air it's so thin.\"\nWheat 90 1 05\nCorn 40\nOats 25\nPotatoes 4000\nApples, dried 75\nCoal 7\nButter 15\nBacon hams 8 10\nLard 10\nWool 20 30\nChickens, doz., spring 1 50 1 75\nEggs 20\nSugar, N. 0 8 10\nCoffee, Rio 15 25\nTea, Imp 50 90\nCandles, common 15 00\nRice 10\nFish\nCorn Meal 00\nFlour 25tb sack, 85 90\nFree\nSalt, bbl 1 00\nMolasses, gall 10 60\nCarbon Oil 25\nVinegar 35\nJ ACKSOIM MARKETS\"\n\" green 75\n\" shoulders G\n\" sides 8 7\nrefined 10 W\n\" Java 30\n\" Y.TI 50 90\n\" Black 35 50\nstar 20 00\n\" 50tb \" \" 1 701 SO\n\" Sorghum 40\nCHEW Jackson's Best SWEET NAVY TO"
+     },
+     "check": {
+      "local_real": true,
+      "kind": "report",
+      "home": true,
+      "verdict": "confirmed: 'JACKSON MARKETS.' 34 rows (wheat 90 @ 1 05, corn 40, oats 25, potatoes, butter 15, lard, wool, eggs, sugar, coffee, tea...); clean OCR",
+      "why_missed": "clean OCR (confidence 1.0): the block was found (17 commodity, 15 price lines) but market_like() rejected it: heading 'J ACKSOIM MARKETS' is not in the allowed form, and sugar + coffee count as 2 retail words"
+     }
+    }
+   ]
+  },
+  {
+   "issue": "ML_sn84027398_18700113e1",
+   "lccn": "sn84027398",
+   "paper": "The Tipton Advertiser (Tipton, Cedar Co., Iowa) 1856-1962",
+   "place": "tipton",
+   "state": "Iowa",
+   "date": "1870-01-13",
+   "decade": "1870s",
+   "pages": 2,
+   "read_ok": true,
+   "cost_usd": 0.1688526,
+   "tile_px": 1500,
+   "screen_regions_at_finish": 0,
+   "replay_regions": 0,
+   "replay_no_ocr": [],
+   "reports": []
+  },
+  {
+   "issue": "ML_sn84028193_18710826e1",
+   "lccn": "sn84028193",
+   "paper": "Painesville Journal (Painesville, Ohio) 1871-1872",
+   "place": "painesville",
+   "state": "Ohio",
+   "date": "1871-08-26",
+   "decade": "1870s",
+   "pages": 4,
+   "read_ok": true,
+   "cost_usd": 0.3783334,
+   "tile_px": 1500,
+   "screen_regions_at_finish": 0,
+   "replay_regions": 0,
+   "replay_no_ocr": [],
+   "reports": [
+    {
+     "page_seq": 3,
+     "heading": "COMMERCIAL. PAINESVILLE MARKET. Journal Office, Aug. 26--6 P. M.",
+     "market_place": "Painesville",
+     "bbox": [
+      0.69,
+      0.43,
+      0.885,
+      0.625
+     ],
+     "distant": false,
+     "home": true,
+     "n_rows_est": 38,
+     "rows": [
+      {
+       "commodity_text": "XX Spring Wheat Flour",
+       "price_text": "$6 50"
+      },
+      {
+       "commodity_text": "White Wheat, new",
+       "price_text": "1 30@1 35"
+      },
+      {
+       "commodity_text": "Red Wheat",
+       "price_text": "1 15@1 25"
+      },
+      {
+       "commodity_text": "Butter",
+       "price_text": "20"
+      },
+      {
+       "commodity_text": "Hay",
+       "price_text": "12 00"
+      }
+     ],
+     "page_id": "sn84028193_18710826_e1_s03",
+     "ocr": {
+      "n_lines": 200,
+      "mean_wc": 1.0,
+      "text": "and even in sight of us on Wednesday\nevening. The atmosphere, however, was\nchanged and the night cool with fresh\nThe railroad .men have struck, on the\nfarm of Mr. Murray, about two miles north\nof this village, a stratum, from two to\nthree feet thick, of a black substance, in\nregard to the nature of which there seems\nto be a variety of opinions. Some call it\nblack clay, ' some peat, and some fancy\nthat possibly there may be inexhaustible\nquantities of stone coal in the neighbor\nhood of Chardon Hill. Without attempt\ning to settle the question we await further\nWe learn that, a day or two since, while\na hunting party were out in the woods\nnear Burton village, one ' of the party, in\nattempting to shoot a woodcock on the\nwing, accidentally discharged his gun in\nthe direction of a comrade, a young man\nby the name of Carlton, causing the prob\nThe members of Battery C, 1st Ohio\nLight Artillery, will hold their annual re\nmembers of the Battery that can are re\nquested to be present. Members of the\n105th, and all other soldiers., are invited.\nOn Monday Mr, G. B. Custin, the \"unfor\ntunate man,\" fell from a building in Aus\nthe larger bone of his left arm between\nthe wrist and elbow. Dr. L. R. Webster\nadjusted the fracture and Mr. C. will have\nto let the tools rest for a season. Ibid.\nRev. W. H. Delano, -of this town, is a\nworker. He is always busy at some use-\nful employment, and has the present sea\nson, besides cultivating a large vegetable\ngarden, raised about an acre of as fine corn\nas "
+     },
+     "check": {
+      "local_real": true,
+      "kind": "report",
+      "home": true,
+      "verdict": "confirmed: 'COMMERCIAL. PAINESVILLE MARKET. Journal Office, Aug. 26' about 38 rows (flour, wheat 1 30@1 35, rye, corn, oats, butter 20, eggs...)",
+      "why_missed": "clean OCR (confidence 1.0), but locate.lines() merged each row of the market column with the prose column to its left ('regard to the nature of which there seems PAINESVILLE MARKET.'), so no line looks like a market row"
+     }
+    }
+   ]
+  },
+  {
+   "issue": "ML_sn88077697_18720201e1",
+   "lccn": "sn88077697",
+   "paper": "Wochenblatt Des Westboten (Columbus, Ohio) 1871-1872",
+   "place": "columbus",
+   "state": "Ohio",
+   "date": "1872-02-01",
+   "decade": "1870s",
+   "pages": 4,
+   "read_ok": true,
+   "cost_usd": 0.37764460000000005,
+   "tile_px": 1500,
+   "screen_regions_at_finish": 0,
+   "replay_regions": 0,
+   "replay_no_ocr": [],
+   "reports": [
+    {
+     "page_seq": 3,
+     "heading": "Cincinnatier Marktbericht",
+     "market_place": "Cincinnati",
+     "bbox": [
+      0.7,
+      0.77,
+      0.82,
+      0.99
+     ],
+     "distant": true,
+     "home": false,
+     "n_rows_est": 60,
+     "rows": [],
+     "page_id": "sn88077697_18720201_e1_s03",
+     "ocr": null,
+     "check": null
+    },
+    {
+     "page_seq": 3,
+     "heading": "Cincinnatier Marktbericht (continued: Groceries, Molasses, Oel, Whiskey, Wolle, Tabak, Eisen, Leder, Butter, Eier...)",
+     "market_place": "Cincinnati",
+     "bbox": [
+      0.82,
+      0.04,
+      0.98,
+      0.27
+     ],
+     "distant": true,
+     "home": false,
+     "n_rows_est": 40,
+     "rows": [],
+     "page_id": "sn88077697_18720201_e1_s03",
+     "ocr": null,
+     "check": null
+    },
+    {
+     "page_seq": 3,
+     "heading": "Pittsburger Viehmarkt.",
+     "market_place": "Pittsburg",
+     "bbox": [
+      0.83,
+      0.275,
+      0.98,
+      0.315
+     ],
+     "distant": false,
+     "home": false,
+     "n_rows_est": 9,
+     "rows": [
+      {
+       "commodity_text": "Vieh, ausgezeichnetes (Höchster Preis)",
+       "price_text": "7¼—7½"
+      },
+      {
+       "commodity_text": "Vieh, gut",
+       "price_text": "6½—7"
+      },
+      {
+       "commodity_text": "Vieh, mittelgut bis gut",
+       "price_text": "5½—6"
+      },
+      {
+       "commodity_text": "Vieh, ordinäres",
+       "price_text": "4½—5 Cts. per Pfd"
+      },
+      {
+       "commodity_text": "frischmelkige Kühe",
+       "price_text": "$30—65"
+      }
+     ],
+     "page_id": "sn88077697_18720201_e1_s03",
+     "ocr": {
+      "n_lines": 10,
+      "mean_wc": 0.725,
+      "text": "•8 n ti 11. Hühner, S3.U0—4.U0, fuMtputzte verDzh.\nEnten $3 00—4 00 per Dützens. TarkeyS 13—14 Cents fèr\nPfd. fur geprhte. Gänse $4 00—6 ov.\nEtwa 900 Stück Rindvieh auf dem Markt. Höchster Preis\nfür auSgk,eichncteS Vieh llA—IX flut $ ''/—7 mittelgut\ndt$ gut ordinäres 4^—5 Cts. per Pfd frtichmel\nlifit itii&e $30—65, ie nach Qualität. Schafe 6 -6£\nfür gute, 7-7K CtS für extra gute. Schweine 6% sI#$\nPittSbvrger Biehmarkt.\n29. Zanaar."
+     },
+     "check": {
+      "local_real": false,
+      "kind": "wire",
+      "home": false,
+      "verdict": "not local: 'Pittsburger Viehmarkt' is the Pittsburgh cattle-market wire report, after a Cincinnati wire report"
+     }
+    }
+   ]
+  },
+  {
+   "issue": "ML_sn84029838_18791129e1",
+   "lccn": "sn84029838",
+   "paper": "Dodge City Times (Dodge City, Kan.) 1876-1892",
+   "place": "dodge city",
+   "state": "Kansas",
+   "date": "1879-11-29",
+   "decade": "1870s",
+   "pages": 8,
+   "read_ok": true,
+   "cost_usd": 0.5330282000000001,
+   "tile_px": 1500,
+   "screen_regions_at_finish": 0,
+   "replay_regions": 0,
+   "replay_no_ocr": [],
+   "reports": []
+  },
+  {
+   "issue": "ML_sn82015080_18851225e1",
+   "lccn": "sn82015080",
+   "paper": "Barbour County Index (Medicine Lodge, Kan.) 1880-Current",
+   "place": "medicine lodge",
+   "state": "Kansas",
+   "date": "1885-12-25",
+   "decade": "1880s",
+   "pages": 4,
+   "read_ok": true,
+   "cost_usd": 0.3647924,
+   "tile_px": 1500,
+   "screen_regions_at_finish": 0,
+   "replay_regions": 0,
+   "replay_no_ocr": [],
+   "reports": [
+    {
+     "page_seq": 3,
+     "heading": "LOCAL NEWS (items: Corn commands...; Oats, per bushel...)",
+     "market_place": null,
+     "bbox": [
+      0.03,
+      0.18,
+      0.15,
+      0.215
+     ],
+     "distant": false,
+     "home": true,
+     "n_rows_est": 3,
+     "rows": [
+      {
+       "commodity_text": "Corn",
+       "price_text": "30c per bu."
+      },
+      {
+       "commodity_text": "Oats, per bushel",
+       "price_text": "27c"
+      },
+      {
+       "commodity_text": "flour, per 100 lbs",
+       "price_text": "$3 @ $3.50"
+      }
+     ],
+     "page_id": "sn82015080_18851225_e1_s03",
+     "ocr": {
+      "n_lines": 9,
+      "mean_wc": 1.0,
+      "text": "The \"ad\" was set in nonpanel, and\nbeaded, \"Sheriff's Sale.\"\nC. C. Harris was here this week.\nCorn commands .TOc jer bu. here.\nXew Years cards at the Ixvr.x.\nFor good cheap goods goto Rartels. 30\nMrs. K. T. Nixon is visiting at Win\nfield.\nOats, per bushel 27c; flour, per too fts"
+     },
+     "check": {
+      "local_real": true,
+      "kind": "item",
+      "home": true,
+      "verdict": "local-news items: 'Corn commands 30c per bu. here.' and 'Oats, per bushel 27c; flour, per 100 lbs $3 @ $3.50.'"
+     }
+    },
+    {
+     "page_seq": 3,
+     "heading": "LOCAL NEWS (item: Beef and pork are plentiful...)",
+     "market_place": null,
+     "bbox": [
+      0.03,
+      0.35,
+      0.15,
+      0.37
+     ],
+     "distant": false,
+     "home": true,
+     "n_rows_est": 1,
+     "rows": [
+      {
+       "commodity_text": "Beef and pork",
+       "price_text": "7 to 9c per lb."
+      }
+     ],
+     "page_id": "sn82015080_18851225_e1_s03",
+     "ocr": {
+      "n_lines": 6,
+      "mean_wc": 1.0,
+      "text": "& Rouse's office. Inquire there. 30\nW. T. House will be deputy under\nRegi.ster Hall, for a while at least.\nReef and pork are plentiful at present\nand sell at a lower figure 7 to 9c per lb.\nSchool closed for the term yesterday."
+     },
+     "check": {
+      "local_real": true,
+      "kind": "item",
+      "home": true,
+      "verdict": "local-news item: beef and pork 7 to 9c per lb"
+     }
+    },
+    {
+     "page_seq": 3,
+     "heading": "Currie & Schmidt, this city, will give 30 cents a bushel for good corn",
+     "market_place": null,
+     "bbox": [
+      0.15,
+      0.545,
+      0.26,
+      0.56
+     ],
+     "distant": false,
+     "home": true,
+     "n_rows_est": 1,
+     "rows": [
+      {
+       "commodity_text": "good corn",
+       "price_text": "30 cents a bushel"
+      }
+     ],
+     "page_id": "sn82015080_18851225_e1_s03",
+     "ocr": {
+      "n_lines": 6,
+      "mean_wc": 1.0,
+      "text": "Vaccinate.\nDr. Meincke has a supply of fresh\nbovine virus and is prepared to vacci\nnate all w ho desire it. 20\nCurrie & Schmidt, this city, will give\n30 cents a bushel for good corn. 2!)"
+     },
+     "check": {
+      "local_real": true,
+      "kind": "item",
+      "home": true,
+      "verdict": "dealer notice: 'Currie & Schmidt, this city, will give 30 cents a bushel for good corn.'"
+     }
+    },
+    {
+     "page_seq": 3,
+     "heading": "You can get 30 cents for your corn from Currie & Schmidt",
+     "market_place": "Medicine Lodge",
+     "bbox": [
+      0.15,
+      0.695,
+      0.26,
+      0.72
+     ],
+     "distant": false,
+     "home": true,
+     "n_rows_est": 1,
+     "rows": [
+      {
+       "commodity_text": "corn",
+       "price_text": "30 cents"
+      }
+     ],
+     "page_id": "sn82015080_18851225_e1_s03",
+     "ocr": {
+      "n_lines": 8,
+      "mean_wc": 1.0,
+      "text": "caught many \"suckers,\" as he always\ndoes. Who are our salaried officials\nthat such frauds are allowed to ply\ntheir \"skin\" games with impunity.\nYou can get 30 cents for your corn\nfrom Currie & Schmidt, in Medicine\nLodge. 29\nSave money by getting your heating"
+     },
+     "check": {
+      "local_real": true,
+      "kind": "item",
+      "home": true,
+      "verdict": "dealer notice repeated: 30 cents for corn from Currie & Schmidt"
+     }
+    },
+    {
+     "page_seq": 4,
+     "heading": "PRICE-LIST. Published weekly by Ramsey & Shelden, General Merchants, Medicine Lodge, Kansas",
+     "market_place": "Medicine Lodge, Kansas",
+     "bbox": [
+      0.06,
+      0.065,
+      0.165,
+      0.415
+     ],
+     "distant": false,
+     "home": true,
+     "n_rows_est": 60,
+     "rows": [
+      {
+       "commodity_text": "Good butter",
+       "price_text": ".20 to .25"
+      },
+      {
+       "commodity_text": "Smoked bacon",
+       "price_text": ".08½"
+      },
+      {
+       "commodity_text": "Dry salt bacon",
+       "price_text": ".08"
+      },
+      {
+       "commodity_text": "Sugar cured ham",
+       "price_text": ".12½"
+      },
+      {
+       "commodity_text": "Bulk lard, per lb",
+       "price_text": ".08½"
+      }
+     ],
+     "page_id": "sn82015080_18851225_e1_s04",
+     "ocr": {
+      "n_lines": 75,
+      "mean_wc": 0.725,
+      "text": "Ramsey & Sheldon,\nGeneral Merchants,\nMEIJICIXE LOIH.K. - - KANSAS.\nCALIFORNIA HiriTK Lt'SK'H r.l' AXIr: .\nApricot. lh. cans ? .,\"\nApple I?;itter, per f h\nl'lum Uutter, t lb 10\nMince Meat, j.er f lo\nJellies ami l'leservrs, jx r bucket. I.mi\nKtfi plumbs, 3 lit. earn\nireii i;nr f ! 11 ml :t lb. cafi 'St\nIVarln's, .\"' IS. cans iTi\nMtlscatclle- giiiix,: 11. cans\nhome oiiows canxkh .(.o:.\nSt r.i,i berries,- 1 1 ran ... .:\nI'.-tspbfrrit'. - ran Ii'l\nI'I.k kl-rrn - lb rans :.\n(Jonst lici ru s. J lU. can lj;\nlircen com. - lb. cans j-ji\nTom itocs, .'( lb. cans ji\nA'lf butler. ;s tan I ,'\nDUV koiw. Err.\nMen's d'ub!'-snli'd boot i..,o\nIllSlVV lMI.)tH IXI\n\" 1 1 1 ! j I M M l H\nIhnivv InM.ts 2:zr, v '1 .V\n' buckled sln.es .\",\n\" rubU-r Immiim . (.o\nAn tic slmen, Si\nlloys boot .-,, j..-,\nWomen'it i. r-t ir .ln .i\nralf flnes i.'i\n\" l'cbb'c lioat shoes l.Mj\nORO T.UIK.S AM PKoVI-loNs.\n(Irod btith r -ji to .'j,\n(ioo rnp. r gal .7)\nSmoked bu i'M ihJ\nJJry fall bacon o\nSuir r cured liam Y'i\nJiiilk lanl. per ll iJ\nIII i l. pill!-, prr I'r IN\nJlakinu' powiN i . :: li. ail i0\nI', tkin pm.!it. aic :S\nAibiickle's ndlee. 7 lbs I.iio\nhdMoith cnflic 7 lbs 1 no\nX.XX mfTcc. 7 lb. rati- .l\nI Jl ii collee, 7. ;tiid ! lb 1(0\n(xh tea :ji\n(irainilatrd Mi'.'ar. P.M lbs I.oo\nI Atui \" '\" Mi',ir. I t lbs i.oo\nIIapor.ili-d i e 07\nI'l nnes uS\n(iatnliMf. per j; il j.\nCoal oil. per ir i\n'iirnint. per IN oM\nIbMll, per lU 0\"i\nClimax tobarro .'t\nIlur--liOf li.b.iccn r,\nStar fnl.arco i\nIbir Mump ii\nJ T\" Ic.Ip.mti. J-,\n(ollt "
+     },
+     "check": {
+      "local_real": false,
+      "kind": "store_ad",
+      "home": true,
+      "verdict": "not a report: 'PRICE-LIST. Published weekly by Ramsey & Shelden, General Merchants' is a store's selling list (canned fruit, boots, groceries, tobacco)"
+     }
+    }
+   ]
+  },
+  {
+   "issue": "ML_2019270503_18870831e1",
+   "lccn": "2019270503",
+   "paper": "Stjernen (St. Paul, Howard County, Nebraska) 1885-1896",
+   "place": "dannebrog;saint paul",
+   "state": "Nebraska",
+   "date": "1887-08-31",
+   "decade": "1880s",
+   "pages": 4,
+   "read_ok": true,
+   "cost_usd": 0.3701496,
+   "tile_px": 1500,
+   "screen_regions_at_finish": 0,
+   "replay_regions": 0,
+   "replay_no_ocr": [],
+   "reports": [
+    {
+     "page_seq": 1,
+     "heading": "Chicago Markedet.",
+     "market_place": "Chicago",
+     "bbox": [
+      0.01,
+      0.19,
+      0.17,
+      0.255
+     ],
+     "distant": true,
+     "home": false,
+     "n_rows_est": 8,
+     "rows": [],
+     "page_id": "2019270503_18870831_e1_s01",
+     "ocr": null,
+     "check": null
+    },
+    {
+     "page_seq": 1,
+     "heading": "St. Paul Markedet.",
+     "market_place": "St. Paul",
+     "bbox": [
+      0.01,
+      0.26,
+      0.17,
+      0.36
+     ],
+     "distant": false,
+     "home": true,
+     "n_rows_est": 14,
+     "rows": [
+      {
+       "commodity_text": "Hvede (ny)",
+       "price_text": "44 @ 48"
+      },
+      {
+       "commodity_text": "Hvede (gl.)",
+       "price_text": "60 @ 65"
+      },
+      {
+       "commodity_text": "Corn",
+       "price_text": "21 @ 22"
+      },
+      {
+       "commodity_text": "Havre",
+       "price_text": "15 @ 16"
+      },
+      {
+       "commodity_text": "Rug",
+       "price_text": "23 @ 28"
+      }
+     ],
+     "page_id": "2019270503_18870831_e1_s01",
+     "ocr": {
+      "n_lines": 16,
+      "mean_wc": 0.717,
+      "text": "......................... 11\nSt. Paul Marter-eh\nSmst inn) ......... H (s sh's·s1$t,,i;$.s$ cis\n$Im ..................... 21 m 22\nJanu- .......................... II ss 16\nsli.ss1—x ....................... .. LJZ s N\nTM .............. ...:.s-s--.)\nmongZum$....... S:-.. sstmstm\ns:1VIVL1I(1’(J. . . .. .. . . $ .. .. .. . .-s.s0 s., ,.)·I\nIzu-unk- Donsss ...... UT\n’.’J!lllls-Xi\"’ss$.......... ssLIU ss LIPTY IHHH\nHuindc .Ic.1ll\"nncr. .. . . .. . .. .... . .. $i;\nkann-M ....................... km\nL:t1.s1qsxsdl..$. ss-.II\n........ H\ngede."
+     },
+     "check": {
+      "local_real": true,
+      "kind": "report",
+      "home": true,
+      "verdict": "confirmed: 'St. Paul Markedet.' 14 rows (Hvede 44@48, Corn 21@22, Havre 15@16, Rug, Byg, Svin, Kvaeg, Smor, Aeg); Danish-Norwegian Fraktur",
+      "why_missed": "Danish-Norwegian Fraktur, OCR garbled (confidence 0.72: 'St. Paul Marter-eh', '$Im ... 21 m 22')"
+     }
+    }
+   ]
+  },
+  {
+   "issue": "ML_sn84028271_18860512e1",
+   "lccn": "sn84028271",
+   "paper": "The Wellington Enterprise (Wellington, Ohio) 1867-188?",
+   "place": "wellington",
+   "state": "Ohio",
+   "date": "1886-05-12",
+   "decade": "1880s",
+   "pages": 8,
+   "read_ok": true,
+   "cost_usd": 0.5361538,
+   "tile_px": 1500,
+   "screen_regions_at_finish": 1,
+   "replay_regions": 1,
+   "replay_no_ocr": [],
+   "reports": [
+    {
+     "page_seq": 1,
+     "heading": "THE MARKETS (Cheese; General Produce, Corrected by Baldwin, Laundon & Co.; Grain, Flour and Feed, Corrected by Wellington Milling Co)",
+     "market_place": null,
+     "bbox": [
+      0.465,
+      0.255,
+      0.607,
+      0.512
+     ],
+     "distant": false,
+     "home": true,
+     "n_rows_est": 31,
+     "rows": [
+      {
+       "commodity_text": "Spring Cheese",
+       "price_text": "9"
+      },
+      {
+       "commodity_text": "Butter, dairy, per lb",
+       "price_text": "$0.00 @ 0.13"
+      },
+      {
+       "commodity_text": "Butter, creamery, per lb",
+       "price_text": "0.22 0.25"
+      },
+      {
+       "commodity_text": "Eggs, per doz",
+       "price_text": ".... 0.10"
+      },
+      {
+       "commodity_text": "Flour, per sack (49 lbs)",
+       "price_text": "$1.30 @ 1.55"
+      }
+     ],
+     "page_id": "sn84028271_18860512_e1_s01",
+     "ocr": {
+      "n_lines": 60,
+      "mean_wc": 0.927,
+      "text": ": t ' .' ,.. . ..\n' Tfif MARKETS,\n. The qunlWirouion cheese remain ' Ann\nat 9 con's.' The cheese manufactured thit\nspring are W\"h:i excellent quality, a little\nabove the average, but not quite enough\nreceived yet (o supply the market.\nBnirjfENTs fob Week Endino Mat 11.\nCheese, 2351. pkgs., weighing 84,209 lbs\nButter, 4)14 \" \" . 23,920 \"\n''. Cbeese.\nSpring ChecM, . 9\n,., General Produce.\nCOERICTID BT BALDWIN. LADMPOH t'O.\nButter, dairy, per lb.... $0.00 0.13\nButter, creamery, per lb 0.23 0.25\nChickcns.dressiil.perlb. 0.08\nEggs, per doz 0.10\nBeef, por cwt COO 7.00\nHnm, smokod.ptr tt... 0.10 0.11\nPotatoes, her bush 0.S0 0.(10\nApples, green, per bush. 0.40\nApples, dried, per lb.... 0.02\n. Tallow, per lb 0.04\nHides, per lb 0.00\nWool per lb 0.13\nBuckwheat flour per cwt\nMaple Sngar 0.03\nMaple Syrup (packages\nto weigh 11 Itis standard. . 0.73 ....\nGrain. Flour and Feed.\nCOBBICTXD BT WlLLlNOTOM MlLLlBO CO\nFlour, per sack (49 a.s)..l. 80 1.55\nUraham nour.pcr cwt. . H.ou\nCorn meal, per cwt..... 1.00\nChop, per cwt 1.00\nMiddlings, per cwt 0.81)\nSliorta, per cwt 1.00\nBran, per cwt 0.75\nOil Meal, per cwt 1.75\nTimothy Seed, per bush. 2.00\nCorn, shelled, per bush. 0.45\nCorn, in ear, per bush. . 0.45\nWheat,, 0.85\nOats, lier bush... , O.U0\nAlio\nf\n0.50\n0.30\n3.00\n0.08\n2.00\n!0\n1.10\n0.85\ni! 50\n0.48\n0.48\n0.88\n0.35"
+     },
+     "check": {
+      "local_real": true,
+      "kind": "report",
+      "home": true,
+      "verdict": "confirmed: 'THE MARKETS' with cheese, 'General Produce, corrected by Baldwin, Laundon & Co.', 'Grain, Flour and Feed, corrected by Wellington Milling Co.' about 31 rows",
+      "why_missed": "the OCR screen found it (1 region) but the feeder's usual-pages filter dropped it (report on page 1)"
+     }
+    }
+   ]
+  },
+  {
+   "issue": "ML_sn84030038_18880511e1",
+   "lccn": "sn84030038",
+   "paper": "The Nicodemus Cyclone (Nicodemus, Graham County, Kan.) 1887-1888",
+   "place": "nicodemus",
+   "state": "Kansas",
+   "date": "1888-05-11",
+   "decade": "1880s",
+   "pages": 4,
+   "read_ok": true,
+   "cost_usd": 0.2860766,
+   "tile_px": 1500,
+   "screen_regions_at_finish": 0,
+   "replay_regions": 0,
+   "replay_no_ocr": [],
+   "reports": []
+  },
+  {
+   "issue": "ML_sn84020109_18820831e1",
+   "lccn": "sn84020109",
+   "paper": "Nebraska Advertiser (Brownville, Nemaha County, N.T. [Neb.]) 1856-1882",
+   "place": "auburn;brownville;calvert",
+   "state": "Nebraska",
+   "date": "1882-08-31",
+   "decade": "1880s",
+   "pages": 8,
+   "read_ok": true,
+   "cost_usd": 0.7039692,
+   "tile_px": 1500,
+   "screen_regions_at_finish": 0,
+   "replay_regions": 0,
+   "replay_no_ocr": [],
+   "reports": [
+    {
+     "page_seq": 8,
+     "heading": "MARKET REPORTS. SOUTH AUBURN MARKET.",
+     "market_place": "South Auburn",
+     "bbox": [
+      0.75,
+      0.32,
+      0.89,
+      0.41
+     ],
+     "distant": false,
+     "home": true,
+     "n_rows_est": 14,
+     "rows": [
+      {
+       "commodity_text": "Sugar Coffee 9 lbs",
+       "price_text": "$1 00"
+      },
+      {
+       "commodity_text": "Flour, Glen Rock, per 100 lbs",
+       "price_text": "3 75"
+      },
+      {
+       "commodity_text": "Potatoes per bu",
+       "price_text": "25"
+      },
+      {
+       "commodity_text": "Onions per bushel",
+       "price_text": "50@75"
+      },
+      {
+       "commodity_text": "Eggs per dozen",
+       "price_text": "12½"
+      }
+     ],
+     "page_id": "sn84020109_18820831_e1_s08",
+     "ocr": {
+      "n_lines": 21,
+      "mean_wc": 0.943,
+      "text": "011 tho ISth of eueh month.\nSiirRlcuI opertitlmiH will bo performed by\nDr. D. C. Wilson, of Muryvllle.\nMARKET REPORTS.\nsoi'th Aunrax makkkt\nRtiirnr CoUVo 11 Ibn $1 00\nHnKir\"C\"l toll) lbx 1 00\nFlour, Glen Hock, pur 100 lbs M Tf,\n\" Allen' ' \" 3 ,io\n\" Noinulm Mill \" \" ) 60\n\" HomowootlN a jo\nPotfttoi'8 per liu ar,\nApples, Oreon 50\nDried 12 lbs 1 00\nOnlonn per btiHhol 00(S.T.ri\nHult per burrol , 2 00\nCabbiiKO per head Uflf,\nHkkh per dozen 'jic\nUuiter 12,\nWheat No 2 70gc0\nGRAIN MAHKKT."
+     },
+     "check": {
+      "local_real": true,
+      "kind": "report",
+      "home": false,
+      "verdict": "confirmed (nearby town): 'MARKET REPORTS. SOUTH AUBURN MARKET.' groceries, flour, potatoes, eggs, butter; South Auburn is in the same county (Nemaha), about 20 miles from Brownville",
+      "why_missed": "singular headings and garbled OCR: 'MARKET REPORTS.', 'soi'th Aunrax makkkt', prices '70gc0', 'Corn 1000'"
+     }
+    },
+    {
+     "page_seq": 8,
+     "heading": "GRAIN MARKET.",
+     "market_place": "South Auburn",
+     "bbox": [
+      0.75,
+      0.405,
+      0.89,
+      0.44
+     ],
+     "distant": false,
+     "home": true,
+     "n_rows_est": 6,
+     "rows": [
+      {
+       "commodity_text": "Wheat No. 2",
+       "price_text": "70@[8]0"
+      },
+      {
+       "commodity_text": "Wheat Spring",
+       "price_text": "60@65"
+      },
+      {
+       "commodity_text": "Wheat Fall",
+       "price_text": "65@75"
+      },
+      {
+       "commodity_text": "Corn",
+       "price_text": "40@50"
+      },
+      {
+       "commodity_text": "Oats",
+       "price_text": "20@23"
+      }
+     ],
+     "page_id": "sn84020109_18820831_e1_s08",
+     "ocr": {
+      "n_lines": 11,
+      "mean_wc": 0.943,
+      "text": "CabbiiKO per head Uflf,\nHkkh per dozen 'jic\nUuiter 12,\nWheat No 2 70gc0\n\" Spring (Mlffi'lTi\nFull (iVfcT.-,\nCorn 1000\nOut 2()2S\nHurley WtfSu\nGRAIN MAHKKT.\nSTOCK MAKKET."
+     },
+     "check": {
+      "local_real": true,
+      "kind": "report",
+      "home": false,
+      "verdict": "confirmed: 'GRAIN MARKET.' under the South Auburn report (wheat No. 2 70, spring 60, corn 40, oats 20, barley 45)",
+      "why_missed": "as above (same block)"
+     }
+    },
+    {
+     "page_seq": 8,
+     "heading": "STOCK MARKET.",
+     "market_place": "South Auburn",
+     "bbox": [
+      0.75,
+      0.438,
+      0.89,
+      0.46
+     ],
+     "distant": false,
+     "home": true,
+     "n_rows_est": 2,
+     "rows": [
+      {
+       "commodity_text": "Cattle",
+       "price_text": "$2 00@5 00"
+      },
+      {
+       "commodity_text": "Hogs",
+       "price_text": "7 00@7 50"
+      }
+     ],
+     "page_id": "sn84020109_18820831_e1_s08",
+     "ocr": {
+      "n_lines": 7,
+      "mean_wc": 0.943,
+      "text": "Corn 1000\nOut 2()2S\nHurley WtfSu\nOuttlo S2 00?t5 00\nHort, , 7 00(7 So\nSTOCK MAKKET.\nAVI-IE 1ST"
+     },
+     "check": {
+      "local_real": true,
+      "kind": "report",
+      "home": false,
+      "verdict": "confirmed: 'STOCK MARKET.' under the South Auburn report (cattle, hogs)",
+      "why_missed": "as above (same block)"
+     }
+    }
+   ]
+  },
+  {
+   "issue": "ML_sn87075147_18810923e1",
+   "lccn": "sn87075147",
+   "paper": "The Jackson Daily Standard (Jackson [Ohio]) 1873-188?",
+   "place": "jackson",
+   "state": "Ohio",
+   "date": "1881-09-23",
+   "decade": "1880s",
+   "pages": 4,
+   "read_ok": true,
+   "cost_usd": 0.30594499999999997,
+   "tile_px": 1500,
+   "screen_regions_at_finish": 0,
+   "replay_regions": 0,
+   "replay_no_ocr": [],
+   "reports": []
+  },
+  {
+   "issue": "ML_sn85026421_18810526e1",
+   "lccn": "sn85026421",
+   "paper": "The Lake County Star (Chase, Mich.) 1873-Current",
+   "place": "baldwin",
+   "state": "Michigan",
+   "date": "1881-05-26",
+   "decade": "1880s",
+   "pages": 4,
+   "read_ok": true,
+   "cost_usd": 0.3040494,
+   "tile_px": 1500,
+   "screen_regions_at_finish": 2,
+   "replay_regions": 2,
+   "replay_no_ocr": [],
+   "reports": [
+    {
+     "page_seq": 1,
+     "heading": "Market. (Corrected weekly.) Baldwin, Mich., May 26, 1881.",
+     "market_place": "Baldwin, Mich.",
+     "bbox": [
+      0.4,
+      0.63,
+      0.51,
+      0.795
+     ],
+     "distant": false,
+     "home": true,
+     "n_rows_est": 37,
+     "rows": [
+      {
+       "commodity_text": "Flour per bbl",
+       "price_text": "5 00 @ 6 00"
+      },
+      {
+       "commodity_text": "Wheat per bushel",
+       "price_text": "75 @ 85"
+      },
+      {
+       "commodity_text": "Potatoes",
+       "price_text": "40 to 60"
+      },
+      {
+       "commodity_text": "Pork per lb",
+       "price_text": "10@12"
+      },
+      {
+       "commodity_text": "Dressed Hogs",
+       "price_text": "7 to 8c"
+      }
+     ],
+     "page_id": "sn85026421_18810526_e1_s01",
+     "ocr": {
+      "n_lines": 44,
+      "mean_wc": 0.753,
+      "text": "Prico per bottle, SI; sample iiottles, 15\ncents. Sold by W. A. Bumam, Bald\nwin, Mich.\nBaldwin, Mich.. May 2d, 1881.\nFlourper bbl. ........... 5 00 600\nWheat per bushel 75 85\nPotatoes, 40 to CO\nPork per lb....... 10(3,12\nDressed Hogs... , 7 to 8o\nApples. Dried rer lb . fi to 7e\nBeans tier bush 50 to 2 o0\nOnions \"\nTurnips \"\niiyo \"\nTimothy\nUover ,\"\nBuckwheat\nShingles per M 1 60 to 2 00\njbumbcr \" common.... 0 00 to 8 00\nCorn \" bush CO to\nMeal \". cwt 1 25 tol 60\nJhlckcns dressed 8c to 10c\nresh Beef per cwt .0 00 7 00\n.ggspcrdoz 15 to 16\n'luster per ton on cur....... 4 60\nButter per lb..... 20to25\nCheese \" 15c\nWood \" cord stove length 75(1 00\n1 ced per cwt lzotol 50\nBrick per M... 10 0C\name \" tjbl ...l 60 to l\nOats 11 uush 35 40o\nHay ton 20 00to2200\nSalt \" bbl.... 1 5\nOut meal per lb 5o\nMarket.\n(CorracUd.wMklj.)\nStrayed,\n160 to 200\n25 to SOc\nM to 75c\n2 50 to 3 25\n5 00 to 5 50\n00 to 75"
+     },
+     "check": {
+      "local_real": true,
+      "kind": "report",
+      "home": true,
+      "verdict": "confirmed: 'Market. (Corrected weekly.) Baldwin, Mich., May 26, 1881.' 33 rows (flour 5 00@6 00, wheat 75@85, potatoes, pork, hogs...); Baldwin is the county seat, a few miles from Chase",
+      "why_missed": "the OCR screen found it (2 regions) but the feeder's usual-pages filter dropped them (report on page 1)"
+     }
+    },
+    {
+     "page_seq": 2,
+     "heading": "DETROIT MARKETS.",
+     "market_place": "Detroit",
+     "bbox": [
+      0.645,
+      0.045,
+      0.86,
+      0.235
+     ],
+     "distant": true,
+     "home": false,
+     "n_rows_est": 40,
+     "rows": [],
+     "page_id": "sn85026421_18810526_e1_s02",
+     "ocr": null,
+     "check": null
+    },
+    {
+     "page_seq": 2,
+     "heading": "ENGLISH GRAIN MARKET.",
+     "market_place": "London",
+     "bbox": [
+      0.645,
+      0.235,
+      0.86,
+      0.29
+     ],
+     "distant": true,
+     "home": false,
+     "n_rows_est": 3,
+     "rows": [],
+     "page_id": "sn85026421_18810526_e1_s02",
+     "ocr": null,
+     "check": null
+    },
+    {
+     "page_seq": 2,
+     "heading": "DETROIT STOCK MARKET.",
+     "market_place": "Detroit",
+     "bbox": [
+      0.3,
+      0.882,
+      0.42,
+      0.925
+     ],
+     "distant": true,
+     "home": false,
+     "n_rows_est": 4,
+     "rows": [],
+     "page_id": "sn85026421_18810526_e1_s02",
+     "ocr": null,
+     "check": null
+    }
+   ]
+  },
+  {
+   "issue": "ML_sn85038121_18801125e1",
+   "lccn": "sn85038121",
+   "paper": "Gallipolis Journal (Gallipolis, Ohio) 1837-1919",
+   "place": "gallipolis",
+   "state": "Ohio",
+   "date": "1880-11-25",
+   "decade": "1880s",
+   "pages": 4,
+   "read_ok": true,
+   "cost_usd": 0.3154148,
+   "tile_px": 1500,
+   "screen_regions_at_finish": 3,
+   "replay_regions": 3,
+   "replay_no_ocr": [],
+   "reports": [
+    {
+     "page_seq": 3,
+     "heading": "Cincinnati Market.",
+     "market_place": "Cincinnati",
+     "bbox": [
+      0.27,
+      0.755,
+      0.385,
+      0.79
+     ],
+     "distant": true,
+     "home": false,
+     "n_rows_est": 7,
+     "rows": [],
+     "page_id": "sn85038121_18801125_e1_s03",
+     "ocr": null,
+     "check": null
+    }
+   ]
+  },
+  {
+   "issue": "ML_sn98066392_18861227e1",
+   "lccn": "sn98066392",
+   "paper": "Telegram-Herald (Grand Rapids, Mich.) 18??-1892",
+   "place": "grand rapids",
+   "state": "Michigan",
+   "date": "1886-12-27",
+   "decade": "1880s",
+   "pages": 4,
+   "read_ok": true,
+   "cost_usd": 0.30545560000000005,
+   "tile_px": 1500,
+   "screen_regions_at_finish": 0,
+   "replay_regions": 0,
+   "replay_no_ocr": [],
+   "reports": []
+  },
+  {
+   "issue": "ML_sn85029677_18820927e1",
+   "lccn": "sn85029677",
+   "paper": "Phillipsburg Herald (Phillipsburg, Kan.) 1882-1905",
+   "place": "phillipsburg",
+   "state": "Kansas",
+   "date": "1882-09-27",
+   "decade": "1880s",
+   "pages": 4,
+   "read_ok": true,
+   "cost_usd": 0.2979028,
+   "tile_px": 1500,
+   "screen_regions_at_finish": 0,
+   "replay_regions": 0,
+   "replay_no_ocr": [],
+   "reports": []
+  },
+  {
+   "issue": "ML_sn96076817_18880801e1",
+   "lccn": "sn96076817",
+   "paper": "The Diamond Drill (Crystal Falls, Iron County, Mich.) 1887-1996",
+   "place": "crystal falls",
+   "state": "Michigan",
+   "date": "1888-08-01",
+   "decade": "1880s",
+   "pages": 4,
+   "read_ok": true,
+   "cost_usd": 0.2532694,
+   "tile_px": 1300,
+   "screen_regions_at_finish": 0,
+   "replay_regions": 0,
+   "replay_no_ocr": [],
+   "reports": []
+  },
+  {
+   "issue": "ML_sn84030031_18860826e1",
+   "lccn": "sn84030031",
+   "paper": "Western Cyclone (Nicodemus, Kan.) 1886-1887",
+   "place": "nicodemus",
+   "state": "Kansas",
+   "date": "1886-08-26",
+   "decade": "1880s",
+   "pages": 4,
+   "read_ok": true,
+   "cost_usd": 0.24670380000000003,
+   "tile_px": 1300,
+   "screen_regions_at_finish": 0,
+   "replay_regions": 0,
+   "replay_no_ocr": [],
+   "reports": [
+    {
+     "page_seq": 3,
+     "heading": "Old corn is selling for 22 cents in Logan.",
+     "market_place": "Logan",
+     "bbox": [
+      0.19,
+      0.045,
+      0.34,
+      0.08
+     ],
+     "distant": false,
+     "home": false,
+     "n_rows_est": 1,
+     "rows": [
+      {
+       "commodity_text": "Old corn",
+       "price_text": "22 cents"
+      }
+     ],
+     "page_id": "sn84030031_18860826_e1_s03",
+     "ocr": {
+      "n_lines": 7,
+      "mean_wc": 0.988,
+      "text": "Subsecribe fo the CycLoxE.\nOld corn is selling for 22 cents in\nLogan.\nThe County Normal will close\nSaturday.\n and putting up hay is\ngoing on at a busy rate, S"
+     },
+     "check": {
+      "local_real": true,
+      "kind": "item",
+      "home": false,
+      "verdict": "local-news item: 'Old corn is selling for 22 cents in Logan.' (Logan, Phillips County, about 30 miles from Nicodemus)"
+     }
+    }
+   ]
+  },
+  {
+   "issue": "ML_sn95073194_18800520e1",
+   "lccn": "sn95073194",
+   "paper": "The Columbus Journal (Columbus, Neb.) 1874-1911",
+   "place": "columbus",
+   "state": "Nebraska",
+   "date": "1880-05-20",
+   "decade": "1880s",
+   "pages": 4,
+   "read_ok": true,
+   "cost_usd": 0.24677680000000002,
+   "tile_px": 1300,
+   "screen_regions_at_finish": 0,
+   "replay_regions": 0,
+   "replay_no_ocr": [],
+   "reports": []
+  },
+  {
+   "issue": "ML_sn85038158_18860331e1",
+   "lccn": "sn85038158",
+   "paper": "The Highland Weekly News (Hillsborough [Hillsboro], Highland County, Ohio) 1853-1886",
+   "place": "hillsborough;hillsboro",
+   "state": "Ohio",
+   "date": "1886-03-31",
+   "decade": "1880s",
+   "pages": 8,
+   "read_ok": true,
+   "cost_usd": 0.6696862,
+   "tile_px": 1300,
+   "screen_regions_at_finish": 2,
+   "replay_regions": 2,
+   "replay_no_ocr": [],
+   "reports": [
+    {
+     "page_seq": 8,
+     "heading": "Hillsboro Prices Current. Corrected Weekly by H. Roads & Co., Wholesale and Retail Grocers and Produce Dealers. Buying Prices for Country Produce. Hillsboro, Monday, Mar. 29, 1886.",
+     "market_place": "Hillsboro",
+     "bbox": [
+      0.07,
+      0.72,
+      0.2,
+      0.995
+     ],
+     "distant": false,
+     "home": true,
+     "n_rows_est": 45,
+     "rows": [
+      {
+       "commodity_text": "Wheat, bushel",
+       "price_text": "85a 90"
+      },
+      {
+       "commodity_text": "New Corn",
+       "price_text": "a 30"
+      },
+      {
+       "commodity_text": "Oats",
+       "price_text": "25a"
+      },
+      {
+       "commodity_text": "Flour, cwt",
+       "price_text": "2 50a 2 87"
+      },
+      {
+       "commodity_text": "Butter",
+       "price_text": "8a 12½"
+      }
+     ],
+     "page_id": "sn85038158_18860331_e1_s08",
+     "ocr": {
+      "n_lines": 58,
+      "mean_wc": 0.873,
+      "text": ".innuirioiieiii of the Cari-ytown ExtenaioD\n1-r- e 1 nrnpiUe. No. 07. rncLl -ot\nHillsboro Prices Current\nJorrected Weekly by 11. IioiDS A Co., Whole\ntJcviNG ri;icr:s For. country produce\nIlillsljuro, Monday, Mar. 2!), 1SSC.\nDealers are paying the rnllowing prlcea for\n. .1 .1 Val ium irtejh-s named :\nV neat, bu-hel S5a 90\nS-.vCorn a 30\nOals 25\ni-'eiiir. cwi 2 una 2 87\nL' irn Meal, bashel 4Ua 45\nr \"tdto.-H zr,a so\nS ,'.-t I'.itaiucs. biiKhul 70tt 1 Ob\nW hile P.ealll. bamel 1 Oba 1 25\nUru-d Apples. Ill a 2\n\" I'. a. h. s\nlireen Apples 4oa (10\nbutter 8a 1\nl.\",'S. lio.ell : ba\nli i.'on llama, lb 8a it\n\" Si lex lit 6;i\n\" Hnoil.del a a i\nI, iid 6'-..a 7\nII. iy, ton a OualO 00\n.IKTAII. I'K.'i KS nr IIKOCKI'.IKH AND KUOHUCI.\nli r.irerii s and o'.her artielea retail from gtorti\nat ' he f, eloii iiig priceii :\nuar. N. O. lb C'4' 7\n' \":'r ea\nt.i. (- .igai 7a 7-\nA HuKr 7 ,a '8\n( .l auioat. .1 s io;.ir na 8'\nCut Loaf and i'.ovured Sugar H'.a y\nC 'He--, hi\" Ma 14\nlea, Imperial, i . II. and (i . V 40a 80\n\" l'laeli E,ia 80\nClie.se, fa. -lory l'l\" a 16\nt ioiir, ifood family brands, cut ... . 2 75a 3 00\n\" \" bid 5 5ua 6 no\n.MoUshc4, N. O a r,o\n\" -oigl.uui a 40\n( loideu S nip 40a 45\n\".: U ,a uo\nHalt, h auaw ha and Ohio, bbl a 1 10\nM lehlgan Salt a 1 25\n11 ariiH, ( ity s.r-ar cured 12a I'i td\nPe-.ves, fwt. 1,'riiHg 2 5'ut 3 25\nPeeves, hhipping 4 Oua 4 75\nhlieeji and l.ainbii, per cwt 3 fill 3 .,C\nJlotfH, cut. ;rosH 3 f.ua 3 76\nrit.M k Moga i!n.i 3 8ij 4 (Hi\nllikh Com, iii ( alvea . , 30 nna 40 00\nJ"
+     },
+     "check": {
+      "local_real": true,
+      "kind": "report",
+      "home": true,
+      "verdict": "confirmed: 'Hillsboro Prices Current. Corrected weekly by H. Roads & Co.' buying prices for country produce, retail grocery prices and live stock, about 50 rows",
+      "why_missed": "the OCR screen found it (region on page 8) but the feeder's usual-pages filter dropped it"
+     }
+    },
+    {
+     "page_seq": 7,
+     "heading": "THE MARKETS. Cincinnati, March 27.",
+     "market_place": "Cincinnati",
+     "bbox": [
+      0.58,
+      0.36,
+      0.665,
+      0.445
+     ],
+     "distant": true,
+     "home": false,
+     "n_rows_est": 19,
+     "rows": [],
+     "page_id": "sn85038158_18860331_e1_s07",
+     "ocr": null,
+     "check": null
+    },
+    {
+     "page_seq": 7,
+     "heading": "NEW YORK.",
+     "market_place": "New York",
+     "bbox": [
+      0.58,
+      0.445,
+      0.665,
+      0.477
+     ],
+     "distant": true,
+     "home": false,
+     "n_rows_est": 7,
+     "rows": [],
+     "page_id": "sn85038158_18860331_e1_s07",
+     "ocr": null,
+     "check": null
+    },
+    {
+     "page_seq": 7,
+     "heading": "CHICAGO.",
+     "market_place": "Chicago",
+     "bbox": [
+      0.58,
+      0.477,
+      0.665,
+      0.51
+     ],
+     "distant": true,
+     "home": false,
+     "n_rows_est": 8,
+     "rows": [],
+     "page_id": "sn85038158_18860331_e1_s07",
+     "ocr": null,
+     "check": null
+    },
+    {
+     "page_seq": 7,
+     "heading": "BALTIMORE.",
+     "market_place": "Baltimore",
+     "bbox": [
+      0.58,
+      0.51,
+      0.665,
+      0.545
+     ],
+     "distant": true,
+     "home": false,
+     "n_rows_est": 8,
+     "rows": [],
+     "page_id": "sn85038158_18860331_e1_s07",
+     "ocr": null,
+     "check": null
+    },
+    {
+     "page_seq": 7,
+     "heading": "INDIANAPOLIS.",
+     "market_place": "Indianapolis",
+     "bbox": [
+      0.58,
+      0.543,
+      0.67,
+      0.561
+     ],
+     "distant": false,
+     "home": false,
+     "n_rows_est": 3,
+     "rows": [
+      {
+       "commodity_text": "Wheat—No. 2 red",
+       "price_text": "$ @ 85"
+      },
+      {
+       "commodity_text": "Corn—mixed",
+       "price_text": "@ 34½"
+      },
+      {
+       "commodity_text": "Oats—mixed",
+       "price_text": "@ 30½"
+      }
+     ],
+     "page_id": "sn85038158_18860331_e1_s07",
+     "ocr": {
+      "n_lines": 10,
+      "mean_wc": 0.673,
+      "text": "bnrd Ho Hie-.l 7 ' ., 7 5\nCATTLE Er -t ctuiility\nHi l,S\nINDIANAPOLIS.\nV heat-No. r- red - I\n(iorn mixed '\" M'i\ni hits mixed \"' :''\nLOUISVILLE.\nFlour A No. ... ' 4\nti ii"
+     },
+     "check": {
+      "local_real": false,
+      "kind": "wire",
+      "home": false,
+      "verdict": "not local: Indianapolis wire report"
+     }
+    },
+    {
+     "page_seq": 7,
+     "heading": "LOUISVILLE.",
+     "market_place": "Louisville",
+     "bbox": [
+      0.58,
+      0.559,
+      0.67,
+      0.587
+     ],
+     "distant": false,
+     "home": false,
+     "n_rows_est": 6,
+     "rows": [
+      {
+       "commodity_text": "Flour—A No. 1",
+       "price_text": "$[4] 00 @ 4 50"
+      },
+      {
+       "commodity_text": "Grain—Wheat—No. 2 red",
+       "price_text": "@ 90"
+      },
+      {
+       "commodity_text": "Corn—mixed",
+       "price_text": "@ 37"
+      },
+      {
+       "commodity_text": "Oats—mixed",
+       "price_text": "@ 32½"
+      },
+      {
+       "commodity_text": "Pork—mess",
+       "price_text": "10 75 @11 00"
+      }
+     ],
+     "page_id": "sn85038158_18860331_e1_s07",
+     "ocr": {
+      "n_lines": 10,
+      "mean_wc": 0.673,
+      "text": "V heat-No. r- red - I\n(iorn mixed '\" M'i\ni hits mixed \"' :''\nLOUISVILLE.\nFlour A No. ... ' 4\n1 1. A 1 N - When- -No. rn 1 (- MJ\nCorn mixed .-. '\" ;f\"\n1 aif -uoxec '' : ,; :\npniiK nic-ss Ih 7\". f-, 11 u\nLAUiJ - nil aiu iv(' H"
+     },
+     "check": {
+      "local_real": false,
+      "kind": "wire",
+      "home": false,
+      "verdict": "not local: Louisville wire report"
+     }
+    },
+    {
+     "page_seq": 3,
+     "heading": "GREENFIELD. March 27th, 1886. (correspondence item)",
+     "market_place": "Greenfield",
+     "bbox": [
+      0.68,
+      0.265,
+      0.84,
+      0.29
+     ],
+     "distant": false,
+     "home": false,
+     "n_rows_est": 1,
+     "rows": [
+      {
+       "commodity_text": "corn",
+       "price_text": "thirty cents per bushel"
+      }
+     ],
+     "page_id": "sn85038158_18860331_e1_s03",
+     "ocr": {
+      "n_lines": 12,
+      "mean_wc": 0.863,
+      "text": "for Mur-dial of (ireentield, and has not with\ndrawn from the rHv as reported by one or two\nuf thu either candidates.\nJohn Ke'.iey, the in ws ag'-nt. if ynu have\nnoticed, has bc-i 11 lor a tew days Htrpping\naiiotit six iie'lits liight r than usual. A ne w\nhoy baby id his lioue put the new hfo in him.\nMr. Mitch Line s lms become a very pleasant\nman tunee ho rngng' '1 in the butcher business.\nHo has an S10 smile for evr-rv one, but espec\nially fir tho- who look like they wanted to\njunt rftceivei"
+     },
+     "check": {
+      "local_real": true,
+      "kind": "item",
+      "home": false,
+      "verdict": "correspondence item from Greenfield (same county): corn thirty cents per bushel"
+     }
+    }
+   ]
+  },
+  {
+   "issue": "ML_sn87076872_18851231e1",
+   "lccn": "sn87076872",
+   "paper": "Stern Des Westlichen Ohio = Star of Western Ohio (New Bremen, O. [Ohio]) 1874-1923",
+   "place": "new bremen;minster",
+   "state": "Ohio",
+   "date": "1885-12-31",
+   "decade": "1880s",
+   "pages": 4,
+   "read_ok": true,
+   "cost_usd": 0.32085379999999997,
+   "tile_px": 1300,
+   "screen_regions_at_finish": 0,
+   "replay_regions": 0,
+   "replay_no_ocr": [],
+   "reports": [
+    {
+     "page_seq": 4,
+     "heading": "Marktbericht. December 30. 1885",
+     "market_place": null,
+     "bbox": [
+      0.24,
+      0.115,
+      0.345,
+      0.212
+     ],
+     "distant": false,
+     "home": true,
+     "n_rows_est": 18,
+     "rows": [
+      {
+       "commodity_text": "Choice Kaffee per Pfd",
+       "price_text": "12½—20"
+      },
+      {
+       "commodity_text": "Zucker",
+       "price_text": "7—10"
+      },
+      {
+       "commodity_text": "Butter",
+       "price_text": "10"
+      },
+      {
+       "commodity_text": "Weizen No. 2",
+       "price_text": "87"
+      },
+      {
+       "commodity_text": "Korn",
+       "price_text": "25@35"
+      }
+     ],
+     "page_id": "sn87076872_18851231_e1_s04",
+     "ocr": {
+      "n_lines": 25,
+      "mean_wc": 0.76,
+      "text": "; essen H. Wiegman Adam\nLuellemann Jreb Walten Lonise\ns December 30. 1885\nchotreikasseepersfd ............. lex-Do\nZucker , ............. 7—10\nButter , ............ . 10\nSämats , ............. 06\nsier per Dup ................... 15\nReisen Meblperdrl....·........ 5.00\nNo sen Mehl , , ............ 4.25\nKleee per Ton ............ . ...... 14·00\nMiddlmgsperloond ............ 70—80\nStett-Minuten per Bufb ........... LZZ\nKorn s s . .. esccgsz\nIhner Ro. l · . . . $ 50\nKartosselu . . . . ........ 85 Este\nAnforan s .............. 85.00(-DZ.25\nSchweine........... .............. ezi\nWJS chalenber g, PJIL\nMarktbericht.\nizeuRp.2, $ ...... ..... 87\nafer . , · ........... 25\nechte-essen , s so\nCänkimmtt Martin-Ue\nDecember so. 1885."
+     },
+     "check": {
+      "local_real": true,
+      "kind": "report",
+      "home": true,
+      "verdict": "confirmed: 'Marktbericht. December 30. 1885' (New Bremen) 20 rows (Kaffee, Zucker, Butter, Schmalz, Eier, Weizen-Mehl, Weizen No. 2 87, Hafer 25, Korn 25@35, Kartoffeln, Schweine 4 1/4); German Fraktur",
+      "why_missed": "German-language paper ('Marktbericht', German commodity names); OCR fair (confidence 0.76)"
+     }
+    },
+    {
+     "page_seq": 4,
+     "heading": "Cincinnati Marktpreise. December 30. 1885.",
+     "market_place": "Cincinnati",
+     "bbox": [
+      0.24,
+      0.212,
+      0.345,
+      0.282
+     ],
+     "distant": true,
+     "home": false,
+     "n_rows_est": 13,
+     "rows": [],
+     "page_id": "sn87076872_18851231_e1_s04",
+     "ocr": null,
+     "check": null
+    },
+    {
+     "page_seq": 4,
+     "heading": "Minster Marktbericht. December 30. 1885.",
+     "market_place": "Minster",
+     "bbox": [
+      0.24,
+      0.695,
+      0.345,
+      0.825
+     ],
+     "distant": false,
+     "home": true,
+     "n_rows_est": 19,
+     "rows": [
+      {
+       "commodity_text": "Choice Kaffee per Pfund",
+       "price_text": ".15@.18"
+      },
+      {
+       "commodity_text": "Butter",
+       "price_text": ".10@.12"
+      },
+      {
+       "commodity_text": "Eier per Dutzend",
+       "price_text": ".21"
+      },
+      {
+       "commodity_text": "Weizen No.2 per Bush",
+       "price_text": ".90"
+      },
+      {
+       "commodity_text": "Gerste",
+       "price_text": "60@.70"
+      }
+     ],
+     "page_id": "sn87076872_18851231_e1_s04",
+     "ocr": {
+      "n_lines": 30,
+      "mean_wc": 0.809,
+      "text": "Pitdroff Mach\nCboiee KasseeperPfund ............ USE-. 18\nZnck er , ............ 07E.10\nButter s $ ............ WEJZ\nSchmalz , ........... .07\nGier per Du end ................. .21\nWeizen-Weh per Bel. Patent ...... b.60\nRoggensMehl,, s ............. Mo\nKleie per Tonne ................. 10.00\nMiddlings per Tonne-. . .\nsetzeane per Weib-$\nshafee $ , ............ .\nGerfte , , ............ 600.70\nDuchweizen s ,, ............ .60\nKorn s ,, ............ -25\nRoggen s , ............ .50\nKartoffeln $ s ...........\nKleeiaanien ,. , ......... RIGHT 45\npault der Stadt Atlanta, Ga., welcher\njeht etwa 2500 Fuß tief ist, bat begon\nnen, ftetig zu fließen, und liefert täglich\n200,000 Gallonen Wasser. Seit Wochen\nstand das Wasser 14 Fuß von der Ober\nfläche entfernt, und man stand schon im\nN. J. K o ch. P. M.\nMinstcr Macttbrricht.\nDecember so· lssb.\n$ Bakeks ...... 4.80\ns s Z s $ s\nD e r artefische Brunnen im Mittel"
+     },
+     "check": {
+      "local_real": true,
+      "kind": "report",
+      "home": false,
+      "verdict": "confirmed (nearby town): 'Minster Marktbericht. December 30. 1885.' 18 rows; Minster is about 5 miles from New Bremen",
+      "why_missed": "as above"
+     }
+    }
+   ]
+  },
+  {
+   "issue": "ML_sn87058308_18851231e1",
+   "lccn": "sn87058308",
+   "paper": "The Oskaloosa Herald (Oskaloosa, Mahaska County, Iowa) 1885-1919",
+   "place": "oskaloosa",
+   "state": "Iowa",
+   "date": "1885-12-31",
+   "decade": "1880s",
+   "pages": 4,
+   "read_ok": true,
+   "cost_usd": 0.2713414,
+   "tile_px": 1300,
+   "screen_regions_at_finish": 0,
+   "replay_regions": 0,
+   "replay_no_ocr": [],
+   "reports": []
+  },
+  {
+   "issue": "ML_sn84028490_18860527e1",
+   "lccn": "sn84028490",
+   "paper": "The Stark County Democrat (Canton, Ohio) 1833-1912",
+   "place": "canton",
+   "state": "Ohio",
+   "date": "1886-05-27",
+   "decade": "1880s",
+   "pages": 8,
+   "read_ok": true,
+   "cost_usd": 0.5143920000000001,
+   "tile_px": 1300,
+   "screen_regions_at_finish": 1,
+   "replay_regions": 1,
+   "replay_no_ocr": [],
+   "reports": [
+    {
+     "page_seq": 4,
+     "heading": "THE MARKETS. East Liberty.",
+     "market_place": "East Liberty",
+     "bbox": [
+      0.49,
+      0.635,
+      0.66,
+      0.677
+     ],
+     "distant": false,
+     "home": false,
+     "n_rows_est": 3,
+     "rows": [
+      {
+       "commodity_text": "Hogs, Philadelphias",
+       "price_text": "$4.[4]0@4.45"
+      },
+      {
+       "commodity_text": "Hogs, Yorkers",
+       "price_text": "$4.20@4.30"
+      }
+     ],
+     "page_id": "sn84028490_18860527_e1_s04",
+     "ocr": {
+      "n_lines": 11,
+      "mean_wc": 0.795,
+      "text": "THE MARKETS.\nEast Liberty.\nOnltln: riwlpia, rSW lini.l; hiIiiiiimiN. 005 head;\nlliilild'l null I i iIiiimk! nil IIiumikIi i'miihIkhiiiimii,\nHui n-iM,l,HK) iii'inl; liiiuii,iu, 4,io Ik.mI;\ninnrkil Mi ni I'IiIImiIi'IiIiIiu., mnil l i; YurkorH,\nl'JI)l.l ;nlHhn,,i ennilpM, U Hi,, ml; nlil)iniilH,\nU mm Ih'riI, iniukui niuw u,iil nioi'S a lmil uil\ndam -iility.\nChicago.\nOA'tTI.B-Chnl .. ili;ilii j, II.IOOA.SSt"
+     },
+     "check": {
+      "local_real": false,
+      "kind": "wire",
+      "home": false,
+      "verdict": "not local: East Liberty (Pittsburgh) stock-yards wire report"
+     }
+    },
+    {
+     "page_seq": 4,
+     "heading": "Chicago.",
+     "market_place": "Chicago",
+     "bbox": [
+      0.49,
+      0.675,
+      0.66,
+      0.706
+     ],
+     "distant": true,
+     "home": false,
+     "n_rows_est": 9,
+     "rows": [],
+     "page_id": "sn84028490_18860527_e1_s04",
+     "ocr": null,
+     "check": null
+    },
+    {
+     "page_seq": 4,
+     "heading": "Toledo.",
+     "market_place": "Toledo",
+     "bbox": [
+      0.49,
+      0.705,
+      0.66,
+      0.737
+     ],
+     "distant": true,
+     "home": false,
+     "n_rows_est": 10,
+     "rows": [],
+     "page_id": "sn84028490_18860527_e1_s04",
+     "ocr": null,
+     "check": null
+    },
+    {
+     "page_seq": 4,
+     "heading": "New Orleans.",
+     "market_place": "New Orleans",
+     "bbox": [
+      0.49,
+      0.735,
+      0.66,
+      0.762
+     ],
+     "distant": true,
+     "home": false,
+     "n_rows_est": 7,
+     "rows": [],
+     "page_id": "sn84028490_18860527_e1_s04",
+     "ocr": null,
+     "check": null
+    },
+    {
+     "page_seq": 4,
+     "heading": "Indianapolis.",
+     "market_place": "Indianapolis",
+     "bbox": [
+      0.49,
+      0.76,
+      0.66,
+      0.787
+     ],
+     "distant": false,
+     "home": false,
+     "n_rows_est": 7,
+     "rows": [
+      {
+       "commodity_text": "Wheat, No. 2 red",
+       "price_text": "80c bid"
+      },
+      {
+       "commodity_text": "Corn, No. 2 mixed",
+       "price_text": "34c bid"
+      },
+      {
+       "commodity_text": "Oats, mixed",
+       "price_text": "28⅜c bid"
+      },
+      {
+       "commodity_text": "Cattle, common to choice grades",
+       "price_text": "$3.50@5.60"
+      },
+      {
+       "commodity_text": "Hogs, common to best grades",
+       "price_text": "$3.70@4.25"
+      }
+     ],
+     "page_id": "sn84028490_18860527_e1_s04",
+     "ocr": {
+      "n_lines": 12,
+      "mean_wc": 0.795,
+      "text": "eyi; wiiiu uiki-iiiimi, ii4.\nSlOLABrtliH.-rrliim, eitntrlfuiU, 10(4\nKM.\nUOTTON-MIiIJIIiik upluiiilM. HTiJo.\nIndianapolis.\nC'im-E u.lr, No, V iiiIm-iI, Ule. Iikl,\nUATH-IV11M 1 inl .a l, Vm,-,N''. I1I1I.\n('A iTi.l., a tmilyi uoiniiiuu to ulmk'ti fr(ti\nIIMKIt.i.lO\nlluil.l Antlvo tunl hlglinr; common to bout\ngrmlra IS immt\nrillKKI'-Hininly i common to guuj armli IU,llB"
+     },
+     "check": {
+      "local_real": false,
+      "kind": "wire",
+      "home": false,
+      "verdict": "not local: Indianapolis wire report"
+     }
+    },
+    {
+     "page_seq": 4,
+     "heading": "Liverpool.",
+     "market_place": "Liverpool",
+     "bbox": [
+      0.49,
+      0.785,
+      0.66,
+      0.838
+     ],
+     "distant": true,
+     "home": false,
+     "n_rows_est": 8,
+     "rows": [],
+     "page_id": "sn84028490_18860527_e1_s04",
+     "ocr": null,
+     "check": null
+    },
+    {
+     "page_seq": 4,
+     "heading": "CANTON RETAIL MARKET.",
+     "market_place": "Canton, Ohio",
+     "bbox": [
+      0.49,
+      0.835,
+      0.66,
+      0.98
+     ],
+     "distant": false,
+     "home": true,
+     "n_rows_est": 39,
+     "rows": [
+      {
+       "commodity_text": "Apple Butter, per gal",
+       "price_text": "50"
+      },
+      {
+       "commodity_text": "Butter, per lb",
+       "price_text": "12"
+      },
+      {
+       "commodity_text": "Lard, per lb",
+       "price_text": "10"
+      },
+      {
+       "commodity_text": "Cheese, per lb",
+       "price_text": "12½ to 18"
+      },
+      {
+       "commodity_text": "Eggs, per doz",
+       "price_text": "10"
+      }
+     ],
+     "page_id": "sn84028490_18860527_e1_s04",
+     "ocr": {
+      "n_lines": 34,
+      "mean_wc": 0.795,
+      "text": "WtlKAT-No. Swlntvr, ?, Hl; irln(, Tt,\n.ttlHN-Mixit, 4 Sil: May ma Juno 4a IU.li\nluiv. 4a ttk\nCANTON RETAIL MARKET.\nDEMOCRAT OFFICE.\nCANTON, OHIO, May 27.\nArtiia Itnttor, (l,..,eo Arm. f dm ..10\nHim , Wtti iu ihiinx, V Di.. ,.,,iuu,\nlrd, m 10 HH\"I,VI MtutKI\nObMM, n....lU In 1H MolaHM,lfal...tlOlo7S\ntWitMr,VhMd,,.BIo10 tiranliorrl- Bio 10\nImumim, tl tin 40 lUlnlna, 10 tnUO\nTronu.oaa... 10 ITiinm,Vn Blow)\nAniil-, Vbu ,.00 Snup IttwiK. V t 10\nBmwti, tf B nrainitalKd, Vtti S\na uotraa, v Di. . ,', a iMWM-i-4, v a u\nFlour, .ll.BO Onrn Mml, V Mok SO\nBiinNohMt, l Di A iat Mw4, V Di... B\nHrahain, V aunk BO lintiiliur, V Ib 4\nrrwh Pork, V m..eti ItlVt Stimimnr. f Di H\nitMrmrak, W Di,, 10 In 14 III tkliuit llaotill, tT,.,,l(l\n1 1 wt lunula, V Di.B tn UU Vnal, V rh H tn 14\nUrlMllMMl. yffi,.lAtoiM UmI bulling, irti..e la W\nllnnli n, frnth, porlb... o\nl'lk , ino\nWiiltoand Trout.,..,.... ,, loo\nSnliniiii, tKuroan ...lOfiUOO\nMauktiikl, \" ., l. .' ....100\nwrraa, land u\nTMXTAIIM AND PliniTi.\nWHAM.\nrixiua and mmiu\nfawn AND OUKKD MNATS.\nllt"
+     },
+     "check": {
+      "local_real": true,
+      "kind": "report",
+      "home": true,
+      "verdict": "confirmed: 'CANTON RETAIL MARKET. Democrat Office, Canton, Ohio, May 27.' about 45 retail prices (butter 12, eggs 10, potatoes 40, flour $1.35 a sack, meats, fish); a market report of retail prices, not a store ad",
+      "why_missed": "singular heading 'CANTON RETAIL MARKET.' and grocery words (coffee, sugar, syrups) fail market_like(); the one region the screen did find on the page was the East Liberty wire table above it, and the page filter dropped that too"
+     }
+    }
+   ]
+  },
+  {
+   "issue": "ML_2017270200_18850820e1",
+   "lccn": "2017270200",
+   "paper": "Nebraska Staats-Anzeiger (Lincoln, Nebraska) 1880-1901",
+   "place": "lincoln",
+   "state": "Nebraska",
+   "date": "1885-08-20",
+   "decade": "1880s",
+   "pages": 8,
+   "read_ok": true,
+   "cost_usd": 0.5400328,
+   "tile_px": 1300,
+   "screen_regions_at_finish": 0,
+   "replay_regions": 0,
+   "replay_no_ocr": [],
+   "reports": [
+    {
+     "page_seq": 4,
+     "heading": "Lincoln Marktbericht.",
+     "market_place": "Lincoln",
+     "bbox": [
+      0.61,
+      0.08,
+      0.73,
+      0.175
+     ],
+     "distant": false,
+     "home": true,
+     "n_rows_est": 26,
+     "rows": [
+      {
+       "commodity_text": "Weizen, No. 2",
+       "price_text": "60 @ 67"
+      },
+      {
+       "commodity_text": "Hafer",
+       "price_text": "22 @ 25"
+      },
+      {
+       "commodity_text": "Roggen",
+       "price_text": "35 @ 40"
+      },
+      {
+       "commodity_text": "Korn",
+       "price_text": "28 @ 30"
+      },
+      {
+       "commodity_text": "Heu",
+       "price_text": "$3 00 @ 3 50"
+      }
+     ],
+     "page_id": "2017270200_18850820_e1_s04",
+     "ocr": {
+      "n_lines": 41,
+      "mean_wc": 0.802,
+      "text": "Lincoln MarMbericht.\nelen, o. . .\nHa!\nKoaae\nt'rtil. ffriibtabrtmfUFn\nMrkl. ltuinteiipctjcn\nIfteie, per tonne\nminien\nii'(fmifn\nmtofiiif ,\nWiiitiDifb ,\".'. ......\nffirr \".\"\nutlfr\nanoffpiit, neue\nluirliflii\nViitc, m'rfenr\ngl'laljrne\nBeat \"'\n2ai\nSchmalz\nßyicagoer Warkt-Wericht.\n. . . SU S ÄS\n,.tH N S S 60 I\n... 0\n... iß t t\n... ;oo (d\n. . 10 fcb\n..\".\" ton su\n. . 3 I flfc 3 S\n.. 2 ÖS 1X1\n.,.3 60 t& 4 5\n... M & i W\n... d W40\nS M) irt\n& 4v\n\" KS IS!\n' s\n5 )7Vi\n10 (t2\n4 w\n.... sS"
+     },
+     "check": {
+      "local_real": true,
+      "kind": "report",
+      "home": true,
+      "verdict": "confirmed: 'Lincoln Marktbericht.' about 27 rows (Weizen No. 2 60@67, Hafer 22@25, Roggen, Korn 28@30, Heu, Schweine, Butter, Eier...); German Fraktur",
+      "why_missed": "German Fraktur, OCR garbled: heading 'Lincoln MarMbericht.', rows unreadable ('elen, o. . .', 'Koaae')"
+     }
+    },
+    {
+     "page_seq": 4,
+     "heading": "Chicagoer Markt-Bericht.",
+     "market_place": "Chicago",
+     "bbox": [
+      0.61,
+      0.18,
+      0.73,
+      0.215
+     ],
+     "distant": true,
+     "home": false,
+     "n_rows_est": 6,
+     "rows": [],
+     "page_id": "2017270200_18850820_e1_s04",
+     "ocr": null,
+     "check": null
+    }
+   ]
+  },
+  {
+   "issue": "ML_sn85029302_18910530e1",
+   "lccn": "sn85029302",
+   "paper": "The Leavenworth Advocate (Leavenworth, Kan.) 1889-1891",
+   "place": "leavenworth",
+   "state": "Kansas",
+   "date": "1891-05-30",
+   "decade": "1890s",
+   "pages": 4,
+   "read_ok": true,
+   "cost_usd": 0.22713020000000003,
+   "tile_px": 1300,
+   "screen_regions_at_finish": 0,
+   "replay_regions": 0,
+   "replay_no_ocr": [],
+   "reports": []
+  },
+  {
+   "issue": "ML_sn85031378_18920527e1",
+   "lccn": "sn85031378",
+   "paper": "Afro-American Advocate (Coffeyville, Kan.) 1891-1893",
+   "place": "coffeyville",
+   "state": "Kansas",
+   "date": "1892-05-27",
+   "decade": "1890s",
+   "pages": 4,
+   "read_ok": true,
+   "cost_usd": 0.24303580000000002,
+   "tile_px": 1300,
+   "screen_regions_at_finish": 0,
+   "replay_regions": 0,
+   "replay_no_ocr": [],
+   "reports": []
+  },
+  {
+   "issue": "ML_2019270500_18930414e1",
+   "lccn": "2019270500",
+   "paper": "Grand Island Anzeiger (Grand Island, Nebraska) 1889-1893",
+   "place": "grand island",
+   "state": "Nebraska",
+   "date": "1893-04-14",
+   "decade": "1890s",
+   "pages": 10,
+   "read_ok": true,
+   "cost_usd": 0.5801204,
+   "tile_px": 1300,
+   "screen_regions_at_finish": 0,
+   "replay_regions": 0,
+   "replay_no_ocr": [],
+   "reports": [
+    {
+     "page_seq": 4,
+     "heading": "Markt-Bericht. Regelmäßig in jeder Nummer corrigirt. Grand Island.",
+     "market_place": "Grand Island",
+     "bbox": [
+      0.79,
+      0.245,
+      0.97,
+      0.36
+     ],
+     "distant": false,
+     "home": true,
+     "n_rows_est": 17,
+     "rows": [
+      {
+       "commodity_text": "Weizen per Bu",
+       "price_text": "$0.40—$0.50"
+      },
+      {
+       "commodity_text": "Hafer",
+       "price_text": "0.22"
+      },
+      {
+       "commodity_text": "Corn geschält",
+       "price_text": "0.24"
+      },
+      {
+       "commodity_text": "Roggen",
+       "price_text": "0.35"
+      },
+      {
+       "commodity_text": "Gerste",
+       "price_text": "0.30—0.40"
+      }
+     ],
+     "page_id": "2019270500_18930414_e1_s04",
+     "ocr": {
+      "n_lines": 20,
+      "mean_wc": 0.734,
+      "text": "Weise-L per Vu ............ DO. EIN-M\nE Das-k$ $ ................... o. 22\n; Gom. ,, ges-hält ............ 0 24\nNoggen $ .................. 0 85\nJudex-ertheilt Gebäude, Grund Island.\nMarkt-Gericht.\nMsiiis is ielee III-set W.\nGrund Island.\nGerfte s ............. 0 M. 40\nBucht-Decken $ ................... 0.40\nKartoffeln $ ................... Um\nButter ..perPfd .................. 0.20\nSchinkea $ ................... 0.17i\nSp III-. . . . .s ............... 0 Hi\nMel-.- pet Tsd .................... 0. 10\nZähnen ............... 2. fes-s 50\nweine .pko 100 Pfd ....... 5 7H.15\nS lochtvieh $ $ ...... 2. 00—-s. 50\nKälber-, fette, pro Pfd ................. s\nc h I e s s o."
+     },
+     "check": {
+      "local_real": true,
+      "kind": "report",
+      "home": true,
+      "verdict": "confirmed: 'Markt-Bericht. Regelmaessig in jeder Nummer corrigirt. Grand Island.' 17 rows (Weizen $0.40-$0.50, Hafer 0.22, Corn 0.24, Roggen, Gerste, Kartoffeln, Butter, Eier, Schweine...); German Fraktur",
+      "why_missed": "German Fraktur: heading OCR'd 'Markt-Gericht.', commodity words garbled ('Weise-L', 'Noggen'); confidence 0.73"
+     }
+    },
+    {
+     "page_seq": 4,
+     "heading": "Chicago.",
+     "market_place": "Chicago",
+     "bbox": [
+      0.79,
+      0.355,
+      0.97,
+      0.445
+     ],
+     "distant": true,
+     "home": false,
+     "n_rows_est": 16,
+     "rows": [],
+     "page_id": "2019270500_18930414_e1_s04",
+     "ocr": null,
+     "check": null
+    },
+    {
+     "page_seq": 4,
+     "heading": "Süd-Omaha.",
+     "market_place": "Süd-Omaha",
+     "bbox": [
+      0.79,
+      0.445,
+      0.97,
+      0.497
+     ],
+     "distant": true,
+     "home": false,
+     "n_rows_est": 7,
+     "rows": [],
+     "page_id": "2019270500_18930414_e1_s04",
+     "ocr": null,
+     "check": null
+    }
+   ]
+  },
+  {
+   "issue": "ML_sn85026241_18921229e1",
+   "lccn": "sn85026241",
+   "paper": "Belmont Chronicle (St. Clairsville, Ohio) 1855-1973",
+   "place": "saint clairsville",
+   "state": "Ohio",
+   "date": "1892-12-29",
+   "decade": "1890s",
+   "pages": 4,
+   "read_ok": true,
+   "cost_usd": 0.2723662,
+   "tile_px": 1300,
+   "screen_regions_at_finish": 0,
+   "replay_regions": 0,
+   "replay_no_ocr": [],
+   "reports": []
+  },
+  {
+   "issue": "ML_sn85067105_18921230e1",
+   "lccn": "sn85067105",
+   "paper": "The Kansas State Ledger (Topeka, Kan.) 1892-1894",
+   "place": "topeka",
+   "state": "Kansas",
+   "date": "1892-12-30",
+   "decade": "1890s",
+   "pages": 4,
+   "read_ok": true,
+   "cost_usd": 0.2501798,
+   "tile_px": 1300,
+   "screen_regions_at_finish": 0,
+   "replay_regions": 0,
+   "replay_no_ocr": [],
+   "reports": []
+  },
+  {
+   "issue": "ML_sn83035083_18930816e1",
+   "lccn": "sn83035083",
+   "paper": "The Democratic Press (Ravenna, O. [Ohio]) 1868-1901",
+   "place": "ravenna",
+   "state": "Ohio",
+   "date": "1893-08-16",
+   "decade": "1890s",
+   "pages": 4,
+   "read_ok": true,
+   "cost_usd": 0.2618606,
+   "tile_px": 1300,
+   "screen_regions_at_finish": 0,
+   "replay_regions": 0,
+   "replay_no_ocr": [],
+   "reports": []
+  },
+  {
+   "issue": "ML_2018270203_18920617e1",
+   "lccn": "2018270203",
+   "paper": "The Loup City Northwestern (Loup City, Neb.) 189?-1917",
+   "place": "loup city",
+   "state": "Nebraska",
+   "date": "1892-06-17",
+   "decade": "1890s",
+   "pages": 4,
+   "read_ok": true,
+   "cost_usd": 0.30763440000000003,
+   "tile_px": 1300,
+   "screen_regions_at_finish": 0,
+   "replay_regions": 0,
+   "replay_no_ocr": [],
+   "reports": [
+    {
+     "page_seq": 4,
+     "heading": "LOUP CITY MARKETS. Corrected Weekly.",
+     "market_place": "Loup City",
+     "bbox": [
+      0.06,
+      0.05,
+      0.21,
+      0.135
+     ],
+     "distant": false,
+     "home": true,
+     "n_rows_est": 12,
+     "rows": [
+      {
+       "commodity_text": "Wheat",
+       "price_text": "[.]50 @ .55"
+      },
+      {
+       "commodity_text": "Oats",
+       "price_text": ".20 @ .22"
+      },
+      {
+       "commodity_text": "Corn",
+       "price_text": ".28 @ .30"
+      },
+      {
+       "commodity_text": "Rye",
+       "price_text": "@ .54"
+      },
+      {
+       "commodity_text": "Hogs",
+       "price_text": "$4.00 @ $4.10"
+      }
+     ],
+     "page_id": "2018270203_18920617_e1_s04",
+     "ocr": {
+      "n_lines": 17,
+      "mean_wc": 0.538,
+      "text": "LAiVr CITY NiiXCffl.\nWboal.<**\nOhU .. .*>s$\nS£.,\nB*s .,....•***$.•■** *\nBarley. •$$\nPotatoes... jo\nBean*.....••• *.s 1A0\nOolona. .*.....,. AO\nButter....••...,.1#\nKgg*. .1\nHog*.$4 J00 <M #4.10\nLtoqal Dgws.\nOomsodW*stly/\nroelf.\nsoodltlon.\ntil I It/.\""
+     },
+     "check": {
+      "local_real": true,
+      "kind": "report",
+      "home": true,
+      "verdict": "confirmed: 'LOUP CITY MARKETS. Corrected Weekly.' 11 rows (wheat 50@.55, oats .20@.22, corn .28@.30, rye, barley, potatoes, beans, onions, butter .15, eggs, hogs $4.00@$4.10); faint, broken type",
+      "why_missed": "very poor OCR (confidence 0.54): heading 'LAiVr CITY NiiXCffl.', prices '.*>s$', '•$$'"
+     }
+    },
+    {
+     "page_seq": 2,
+     "heading": "LIVE STOCK AND PRODUCE MARKETS. Quotations from New York, Chicago, St. Louis, Omaha and Elsewhere. OMAHA.",
+     "market_place": "Omaha",
+     "bbox": [
+      0.83,
+      0.745,
+      0.97,
+      0.848
+     ],
+     "distant": true,
+     "home": false,
+     "n_rows_est": 22,
+     "rows": [],
+     "page_id": "2018270203_18920617_e1_s02",
+     "ocr": null,
+     "check": null
+    },
+    {
+     "page_seq": 2,
+     "heading": "NEW YORK.",
+     "market_place": "New York",
+     "bbox": [
+      0.83,
+      0.848,
+      0.97,
+      0.876
+     ],
+     "distant": true,
+     "home": false,
+     "n_rows_est": 5,
+     "rows": [],
+     "page_id": "2018270203_18920617_e1_s02",
+     "ocr": null,
+     "check": null
+    },
+    {
+     "page_seq": 2,
+     "heading": "CHICAGO.",
+     "market_place": "Chicago",
+     "bbox": [
+      0.83,
+      0.876,
+      0.97,
+      0.906
+     ],
+     "distant": true,
+     "home": false,
+     "n_rows_est": 8,
+     "rows": [],
+     "page_id": "2018270203_18920617_e1_s02",
+     "ocr": null,
+     "check": null
+    },
+    {
+     "page_seq": 2,
+     "heading": "ST. LOUIS.",
+     "market_place": "St. Louis",
+     "bbox": [
+      0.83,
+      0.906,
+      0.97,
+      0.93
+     ],
+     "distant": true,
+     "home": false,
+     "n_rows_est": 5,
+     "rows": [],
+     "page_id": "2018270203_18920617_e1_s02",
+     "ocr": null,
+     "check": null
+    },
+    {
+     "page_seq": 2,
+     "heading": "KANSAS CITY.",
+     "market_place": "Kansas City",
+     "bbox": [
+      0.83,
+      0.93,
+      0.97,
+      0.96
+     ],
+     "distant": true,
+     "home": false,
+     "n_rows_est": 6,
+     "rows": [],
+     "page_id": "2018270203_18920617_e1_s02",
+     "ocr": null,
+     "check": null
+    }
+   ]
+  },
+  {
+   "issue": "ML_sn85025948_18921229e1",
+   "lccn": "sn85025948",
+   "paper": "Der Westbote (Columbus, Ohio) 1872-1918",
+   "place": "columbus",
+   "state": "Ohio",
+   "date": "1892-12-29",
+   "decade": "1890s",
+   "pages": 4,
+   "read_ok": true,
+   "cost_usd": 0.41721819999999993,
+   "tile_px": 1300,
+   "screen_regions_at_finish": 0,
+   "replay_regions": 0,
+   "replay_no_ocr": [],
+   "reports": [
+    {
+     "page_seq": 3,
+     "heading": "Columbus Marktbericht. Columbus, O., 27. Dez. 1892. Berichtet für den \"Westboten\" von M. Theado u. Co., 234 und 238 S. Vierte Straße. Mehl. / Grocerie. / Kaffee. / Zucker.",
+     "market_place": "Columbus, O.",
+     "bbox": [
+      0.84,
+      0.15,
+      0.97,
+      0.51
+     ],
+     "distant": false,
+     "home": true,
+     "n_rows_est": 95,
+     "rows": [
+      {
+       "commodity_text": "Weizenmehl, per Sack",
+       "price_text": "$1.00-1.[2]5"
+      },
+      {
+       "commodity_text": "Weizenmehl, per Brl",
+       "price_text": "$4.00-5.00"
+      },
+      {
+       "commodity_text": "Butter, per Pfd",
+       "price_text": "2[5]-30"
+      },
+      {
+       "commodity_text": "Eier, per Dutzend",
+       "price_text": "30"
+      },
+      {
+       "commodity_text": "Kartoffeln, per Bushel",
+       "price_text": "70"
+      }
+     ],
+     "page_id": "sn85025948_18921229_e1_s03",
+     "ocr": {
+      "n_lines": 165,
+      "mean_wc": 0.807,
+      "text": "Cox,\nJacob\nHeer, ]r.,\nII W. George\ns,\n2\nwegen\nClark County:\nhat,\nvon\n$17.26\n-Sburi\nbtt\n0% 4s,\na e.—gotr btt 6h$is 84.00—4.6s.\no e o ben 27.Dec. 18M.\n74 74%.\ne i e\nseellffee o n SRo. 1 48-43%4t$.psröuftet\no i\n6 sf e 84—s6 4ti. sor Bush,\n\"0 I$sn 51^—H 6t8. per flu'htt,\nMleesam-s 8$.86- 8$Op-r iöidgtl.\nEol$md$s Marktbericht.\nGolumduS, 0., 27. Dez. 1898.\nBerichtet für den „Westboten\" von M.\nTheado u. Co., 234 und 238 S. Vierte Straße.\ne\naktjenatebl, per stut tL0$ s,*6\n$eii-mnedl. sr srl ioo-6 eo\nckoggenmehl, per 6od IM.\nSuiywetienztehl. per Pfunb....^^. 6\nfca'frnrebl, per Pfunb\nfflelv.btnntuiehl, arr Pfund\nS o e e i e\n$PM Ms Kanns\nÄpfel per lülatone Nan$s. ...... -M\nÄyiei.6utter ytt +ifO it\nÄpntoscn per Pfund -M\nBohnen, pet Qrt 10\nBobnen, Lima, per Pfb 1\nSutter, pe: Mb 86-Sb\n4elem, v*t Bunsch,.,s,^ 16-#\nSibfr, ps 9al. 8e\n4ibei-, per srl *öM\nMer, btt Dvtzrnb,.. mm. 80\nChocolate per Stück -10\n4?ovolate per 'jifo -66\nterb'itii, pst Clu&vt, ..mm. mm.. 10\nSrbfeii, fleioalteni ,psr Pfund 7\nIssig, pe: $öl .80-86\nGerät, per ißfutto e\ngebern, ver 'tifunb—MMMs fiO-6$\nFeigen per Psv 10-8s\nieriti.per Plu'td 8-u\nßofrr, pee StM 8$\nHärnnge, Holländischs, per Reg l.CO\nHirse, per Psunb 10\nHonig, flüssig, per Pfunb mm. 80\nvom$, Waben, per Pfund 18\njLäfe, New Kork 4ream s... 8s\nÄbie. Seffent Jtejeros -16\ntiäse, Schweizer -Itt\nitkidneir. „........ -16\nÄartorfei''., per P$cl...^M, 10\nÄnct^rfeln, per Bu!hsl.....\nKirschen per Jtaime\ny e K o s\nNociiithen\ngewaschene\nSitifm, per lliunu\n'iHiuce-^lsisch per"
+     },
+     "check": {
+      "local_real": true,
+      "kind": "report",
+      "home": true,
+      "verdict": "confirmed: 'Columbus Marktbericht. Columbus, O., 27. Dez. 1892.' long dealer lists (Mehl, Grocerie, Kaffee, Zucker), about 95 rows; German Fraktur",
+      "why_missed": "German-language paper, OCR garbled (confidence 0.81: 'seellffee o n SRo. 1 48-43%4t$')"
+     }
+    },
+    {
+     "page_seq": 3,
+     "heading": "Fleisch. Berichtet für den \"Westboten\" von W. A. Weinreich, Ecke State und Viertestr. Rindfleisch. / Rindvieh. / Geflügel. / Früchte.",
+     "market_place": null,
+     "bbox": [
+      0.84,
+      0.51,
+      0.97,
+      0.69
+     ],
+     "distant": false,
+     "home": true,
+     "n_rows_est": 45,
+     "rows": [
+      {
+       "commodity_text": "Common bis fair, per Pfund",
+       "price_text": "3½-4½"
+      },
+      {
+       "commodity_text": "Gute Kühe",
+       "price_text": "3½-3"
+      },
+      {
+       "commodity_text": "Schweine, gute",
+       "price_text": "[5].50-6.25"
+      },
+      {
+       "commodity_text": "Schafe",
+       "price_text": "3.25 4.5[0]"
+      },
+      {
+       "commodity_text": "Hühner, per Stück",
+       "price_text": "25-35"
+      }
+     ],
+     "page_id": "sn85025948_18921229_e1_s03",
+     "ocr": {
+      "n_lines": 67,
+      "mean_wc": 0.844,
+      "text": "lie 88-87\nhoikevalrt!\n8X--6\nj$'.4e-\niw 8s 8v-2 75. a!^t\niSrounei, B..\n•jJlapte, per,Pfmtb........M.M.....M.\ne i s\nBerichtet für den „Westboten\" von 88.$.\nWeinreich, Ecke State und Vier teste.\ni n e i s\nThriSkeak, per Pfund\nPorterhousestea!, psr Pfund.......\nSounbtiea!, -ItH\nSirloin, 16-18\nZeit ber lotn, mm. 16-18\nRochflci'ch, 5- 7\niRiv.bliunytn 86-6s\n9fttr.b?w iist, geräucherte 6o—6s\nStv.Mlebrr\nGetrocknete$ Rindfleisch „...18%-18\nSurft, 10-18)4\n4orrifb Beef 8-tj\nSch-Titmef.eifch frische$ 10—184\ngeräucherte$.. „...10-16\ngepökelte$ 18X\nBreakfast Beam, per Pfunb 18^-16\nSchultern, 8\nDchmlen, gerüucherter, per Pfund 18^ 16\nRöschen, per Pfunb 10\nSchweinettiße. per Dutzsnd 88\nlichaffleifch, cer 4$fune 8-10\nLammfleisch\nsaldfleisch.... 10-W\n*atb$Ubei~M 18\ni n v i e\nSomoton M$ fair, per Pfund .„..„....8*-4t\nsute Rühe sMM $H 1\nBullen. MM. M....MM........MM 1S\nKälber „...SVs\nSchweine, gute. .(60-6.26\nSchafe .....8.86 4.66\nÉ5Wntr 6-6X\ne e\nflütaer, per Stück\nsühnet, geschlachtete,\nper Pfunb\n@än1e,\nIrutfeüyitet, per Pfunb 186-l$\nHählis\nflftttcht e.\n$ev'-:, ver Peâ 16-80\nTrauben, per Vwnd i6 80\nCtmtgen per Dutzend 10-60\nBat-anen, 85-88\nW o e\nBerichtet für den „Westboten\" von bee Fir\nma 5. L. Stort, üöu Lüd Hochftbaße.\nKwe und XX {1-18\n18\nt-ie\n18-86\n6\n.„.M.,.10-18\nW-8$\n80-4*\njg âg"
+     },
+     "check": {
+      "local_real": true,
+      "kind": "report",
+      "home": true,
+      "verdict": "confirmed: 'Fleisch' section of the same Columbus report (meat, cattle, poultry, fruit)",
+      "why_missed": "as above"
+     }
+    },
+    {
+     "page_seq": 3,
+     "heading": "Wolle. Berichtet für den \"Westboten\" von der Firma C. L. Clark, 280 Süd Hochstraße.",
+     "market_place": null,
+     "bbox": [
+      0.84,
+      0.69,
+      0.97,
+      0.71
+     ],
+     "distant": false,
+     "home": true,
+     "n_rows_est": 4,
+     "rows": [
+      {
+       "commodity_text": "Fine X und XX",
+       "price_text": "[2]3-25"
+      },
+      {
+       "commodity_text": "Medium",
+       "price_text": "[2]6-28"
+      },
+      {
+       "commodity_text": "Ungewaschen X und XX",
+       "price_text": "17-18"
+      },
+      {
+       "commodity_text": "Medium",
+       "price_text": "20-[2]2"
+      }
+     ],
+     "page_id": "sn85025948_18921229_e1_s03",
+     "ocr": {
+      "n_lines": 12,
+      "mean_wc": 0.816,
+      "text": "iw 8s 8v-2 75. a!^t\no qewöhuvchs\nBerichtet für den „Westboten\" von bee Fir\nma 5. L. Stort, üöu Lüd Hochftbaße.\nKwe und XX {1-18\nUr.ijeKtfchen unb XX,.., ..........17-1s\nÄebitins 80-86\ne e t.\nBerichtet für den „Westboten\" von bet\nD. McAlister, 140 Ost Richstraße.\nnna\njg âg"
+     },
+     "check": {
+      "local_real": true,
+      "kind": "report",
+      "home": true,
+      "verdict": "confirmed: 'Wolle' section of the same Columbus report",
+      "why_missed": "as above"
+     }
+    },
+    {
+     "page_seq": 3,
+     "heading": "Getreide. Berichtet für den \"Westboten\" von der Firma D. McAllister, 140 Ost Richstraße.",
+     "market_place": null,
+     "bbox": [
+      0.84,
+      0.71,
+      0.97,
+      0.75
+     ],
+     "distant": false,
+     "home": true,
+     "n_rows_est": 9,
+     "rows": [
+      {
+       "commodity_text": "Weizen, per Bushel",
+       "price_text": "65-68"
+      },
+      {
+       "commodity_text": "Welschkorn (neues)",
+       "price_text": "35-[4]5"
+      }
+     ],
+     "page_id": "sn85025948_18921229_e1_s03",
+     "ocr": {
+      "n_lines": 20,
+      "mean_wc": 0.709,
+      "text": "o qewöhuvchs\nUr.ijeKtfchen unb XX,.., ..........17-1s\nÄebitins 80-86\ne e t.\nBerichtet für den „Westboten\" von bet\nD. McAlister, 140 Ost Richstraße.\nnna\nSeiten, set Ätlhel\nW,??chiors (neue$) s...\nZiBut'Sv Heu, per Tonne........\ntt'M$'s$et per Bushel\n-attefltefen per Bushel.....\n66-68\n8$—4$\n-36 4ft\n-66 78\n-816-18\n84-6\n86-$\n...88.86 8.80"
+     },
+     "check": {
+      "local_real": true,
+      "kind": "report",
+      "home": true,
+      "verdict": "confirmed: 'Getreide' section of the same Columbus report (Weizen 65-68, Welschkorn 35-45...)",
+      "why_missed": "as above"
+     }
+    },
+    {
+     "page_seq": 3,
+     "heading": "Cincinnati Marktbericht. Cincinnati, 27. Dezember 1892.",
+     "market_place": "Cincinnati",
+     "bbox": [
+      0.75,
+      0.37,
+      0.85,
+      0.83
+     ],
+     "distant": true,
+     "home": false,
+     "n_rows_est": 60,
+     "rows": [],
+     "page_id": "sn85025948_18921229_e1_s03",
+     "ocr": null,
+     "check": null
+    },
+    {
+     "page_seq": 3,
+     "heading": "Auswärtige Märkte. Baltimore, den 27. Dez. 1892.",
+     "market_place": "Baltimore",
+     "bbox": [
+      0.75,
+      0.83,
+      0.85,
+      0.87
+     ],
+     "distant": true,
+     "home": false,
+     "n_rows_est": 8,
+     "rows": [],
+     "page_id": "sn85025948_18921229_e1_s03",
+     "ocr": null,
+     "check": null
+    },
+    {
+     "page_seq": 3,
+     "heading": "Buffalo Viehmarkt. Buffalo, N.Y. 27. Dec.",
+     "market_place": "Buffalo, N.Y.",
+     "bbox": [
+      0.75,
+      0.87,
+      0.85,
+      0.91
+     ],
+     "distant": true,
+     "home": false,
+     "n_rows_est": 5,
+     "rows": [],
+     "page_id": "sn85025948_18921229_e1_s03",
+     "ocr": null,
+     "check": null
+    },
+    {
+     "page_seq": 3,
+     "heading": "Chicago, den 27. Dec. 1892.",
+     "market_place": "Chicago",
+     "bbox": [
+      0.75,
+      0.91,
+      0.97,
+      0.98
+     ],
+     "distant": true,
+     "home": false,
+     "n_rows_est": 15,
+     "rows": [],
+     "page_id": "sn85025948_18921229_e1_s03",
+     "ocr": null,
+     "check": null
+    },
+    {
+     "page_seq": 3,
+     "heading": "St. Louis, den 27. Dec. 1892",
+     "market_place": "St. Louis",
+     "bbox": [
+      0.84,
+      0.07,
+      0.97,
+      0.12
+     ],
+     "distant": true,
+     "home": false,
+     "n_rows_est": 10,
+     "rows": [],
+     "page_id": "sn85025948_18921229_e1_s03",
+     "ocr": null,
+     "check": null
+    },
+    {
+     "page_seq": 3,
+     "heading": "Toledo, den 27. Dec. 1892.",
+     "market_place": "Toledo",
+     "bbox": [
+      0.84,
+      0.12,
+      0.97,
+      0.15
+     ],
+     "distant": true,
+     "home": false,
+     "n_rows_est": 5,
+     "rows": [],
+     "page_id": "sn85025948_18921229_e1_s03",
+     "ocr": null,
+     "check": null
+    }
+   ]
+  },
+  {
+   "issue": "ML_sn84027101_18900507e1",
+   "lccn": "sn84027101",
+   "paper": "Luxemburger Gazette (Dubuque, Iowa) 1871-1918",
+   "place": "dubuque",
+   "state": "Iowa",
+   "date": "1890-05-07",
+   "decade": "1890s",
+   "pages": 8,
+   "read_ok": true,
+   "cost_usd": 0.4796754,
+   "tile_px": 1300,
+   "screen_regions_at_finish": 0,
+   "replay_regions": 0,
+   "replay_no_ocr": [],
+   "reports": [
+    {
+     "page_seq": 5,
+     "heading": "Flaxweiler.",
+     "market_place": "Flaxweiler",
+     "bbox": [
+      0.64,
+      0.535,
+      0.93,
+      0.595
+     ],
+     "distant": false,
+     "home": false,
+     "n_rows_est": 1,
+     "rows": [
+      {
+       "commodity_text": "Die Korde Scheitholz (Holzschlag auf dem Widdeberg)",
+       "price_text": "durchschnittlich zu 25—30 Frs."
+      }
+     ],
+     "page_id": "sn84027101_18900507_e1_s05",
+     "ocr": {
+      "n_lines": 25,
+      "mean_wc": 0.654,
+      "text": "schlag auf dem Diddeberg Hat wieder ein\nschones Resultat erzielt. Die Korde\nLcheithol; wurde durchschnittlich zu 25\n30 FrS. zugeschlagen. Diele auswartige\nLiebhaber waren zugegen.\nrathsfitzung vom 12. April kam daS neue\nKellnerinnenreglement zur Derhandlung\nund wurde dasselbe mit allen Stimmen gr\ngen eine und eine Enthaltung angenommen.\nwirthen, Eigenthllmern von Cafes,, Esta\nFlarwe ile r. Der dieSjahrige Holz\nLuremburg. In der Gemeinde\nArt. 1 bestimmt, dah eS allen Schank\ngen auf spateren Pfaden zu kennen. Nur\ndas Eine traaen sie mit Leid und Bedauern,\ndah ,hre Kapelle allzu einfach undbeschrankt\nist.\nDie Wiege der Maristen stand in Frank\nreich. Hfiben in Europa und druben in\nOzeanien haben sie bereits in den wenigen\nJahrzehnten ihreS Bestehens deS Guten\nViel gestiftet. Differt soll der Derbin\ndungSstrich zwischen den franzvfischen und\nden zukfinftigen deutschen Mansten bilden.\nCioilstand der Stadt Arlon."
+     },
+     "check": {
+      "local_real": false,
+      "kind": "foreign_item",
+      "home": false,
+      "verdict": "not local: Luxembourg village news (Flaxweiler wood auction, 25-30 francs a cord)"
+     }
+    }
+   ]
+  }
+ ],
+ "implied_local_report_issues_lost_share_of_all_screened": 0.1413,
+ "implied_local_report_issues_lost_share_of_all_screened_ci95": [
+  0.0856,
+  0.2042
+ ],
+ "implied_share_of_local_report_issues_lost": 0.2773,
+ "implied_share_of_local_report_issues_lost_ci95": [
+  0.1887,
+  0.3568
+ ],
+ "rule_replay": {
+  "production": {
+   "misses_caught": [
+    "ML_sn84028271_18860512e1",
+    "ML_sn85026421_18810526e1",
+    "ML_sn85038158_18860331e1"
+   ],
+   "n_caught": 3,
+   "issues_flagged": 5,
+   "regions_flagged": 10,
+   "issues_flagged_without_local": 1
+  },
+  "head_anywhere": {
+   "misses_caught": [
+    "ML_sn85038180_18791127e1",
+    "ML_sn84028271_18860512e1",
+    "ML_sn85026421_18810526e1",
+    "ML_sn85038158_18860331e1"
+   ],
+   "n_caught": 4,
+   "issues_flagged": 10,
+   "regions_flagged": 20,
+   "issues_flagged_without_local": 2
+  },
+  "many_staples_5": {
+   "misses_caught": [
+    "ML_sn85038180_18791127e1",
+    "ML_sn84028271_18860512e1",
+    "ML_sn85026421_18810526e1",
+    "ML_sn85038158_18860331e1"
+   ],
+   "n_caught": 4,
+   "issues_flagged": 6,
+   "regions_flagged": 11,
+   "issues_flagged_without_local": 1
+  },
+  "foreign_staples": {
+   "misses_caught": [
+    "ML_sn84028271_18860512e1",
+    "ML_sn85026421_18810526e1",
+    "ML_sn85038158_18860331e1"
+   ],
+   "n_caught": 3,
+   "issues_flagged": 5,
+   "regions_flagged": 10,
+   "issues_flagged_without_local": 1
+  },
+  "heading_rule": {
+   "misses_caught": [
+    "ML_sn83035216_18711230e1",
+    "ML_sn85038180_18791127e1",
+    "ML_sn84028271_18860512e1",
+    "ML_sn84020109_18820831e1",
+    "ML_sn85026421_18810526e1",
+    "ML_sn85038158_18860331e1",
+    "ML_sn87076872_18851231e1",
+    "ML_sn84028490_18860527e1"
+   ],
+   "n_caught": 8,
+   "issues_flagged": 11,
+   "regions_flagged": 18,
+   "issues_flagged_without_local": 2
+  }
+ }
+}
