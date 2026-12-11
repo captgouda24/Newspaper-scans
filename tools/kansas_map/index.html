@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kansas newspapers: local prices by town and year</title>
+<meta name="claude:search" content="An interactive map of Kansas with one pin per newspaper town, coloured by what Chronicling America holds and what has been read for local market prices in the chosen year. A year slider with a play button steps from 1870 to 1922; clicking a town opens its papers' year-by-year coverage and small line charts of local commodity prices such as wheat, corn, hogs, butter and eggs, with a statewide median for comparison. Also a historical price atlas or newspaper coverage map.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#12161b);--ink:light-dark(#1d1b16,#ece8de);--mute:light-dark(#5f5a50,#a7a294);
+--gold:#e0a526;--land:light-dark(#f3efe4,#1d242c);--line:light-dark(#ffffff,#12161b);--rule:light-dark(#e4ded0,#2a323b);
+--held:light-dark(#b8b09e,#6b6558);--read:light-dark(#3f5f7f,#86a9cc);--price:light-dark(#c8371d,#ff6a45);--panel:light-dark(#faf8f3,#181d23)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Barlow,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed","Arial Narrow",sans-serif;line-height:1.05;margin:0}
+.band{padding-block:clamp(20px,3vw,40px);padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px))}
+header{background:var(--gold);color:#1d1b16}
+header .in,main,footer .in{max-width:1240px;margin:0 auto}
+h1{font-size:clamp(32px,4.2vw,48px);font-weight:700}
+#lede{max-width:70ch;margin:8px 0 0;font-size:17px}
+.figs{display:flex;flex-wrap:wrap;gap:8px 32px;margin-top:16px}
+.figs div{font-size:14px}.figs b{display:block;font:700 34px/1 "Barlow Condensed",sans-serif}
+@media(min-width:901px){main>section{position:sticky;top:0;align-self:start}}
+main{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:28px;padding-top:24px;padding-bottom:24px}
+@media(max-width:900px){main{grid-template-columns:minmax(0,1fr)}}
+#map{width:100%;height:auto;display:block;touch-action:manipulation}
+#map .co{fill:var(--land);stroke:var(--line);stroke-width:1.4}
+#map .st{fill:none;stroke:var(--mute);stroke-width:1.5}
+#map .pin{cursor:pointer;stroke:var(--bg);stroke-width:1.5}
+#map .pin.none{fill:none;stroke:var(--held);stroke-width:1.2}
+#map .pin.held{fill:var(--held)}
+#map .pin.read{fill:var(--read)}
+#map .pin.price{fill:var(--price)}
+#map .pin.empty{stroke:var(--read);stroke-dasharray:3 2;stroke-width:1.6}
+#map .sel{fill:none;stroke:var(--ink);stroke-width:2.2;pointer-events:none}
+#map .lab{font:600 15px Barlow,sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--bg);stroke-width:4px;pointer-events:none}
+#map .pin:focus-visible{outline:none;stroke:var(--ink);stroke-width:3}
+.ctl{display:flex;align-items:center;gap:14px;margin-top:10px;flex-wrap:wrap}
+#year{font:700 52px/1 "Barlow Condensed",sans-serif;min-width:2.3em}
+#play{width:48px;height:48px;border-radius:50%;border:0;background:var(--ink);color:var(--bg);font-size:18px;cursor:pointer}
+#play:focus-visible,#yr:focus-visible,button:focus-visible,label:focus-within{outline:3px solid var(--price);outline-offset:2px}
+#yr{flex:1 1 220px;accent-color:var(--price);height:44px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--mute);margin-top:6px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+.sizeby{display:flex;gap:6px;align-items:center;font-size:14px;color:var(--mute)}
+.sizeby button{font:inherit;color:var(--ink);background:none;border:1px solid var(--rule);border-radius:20px;padding:0 14px;min-height:36px;cursor:pointer}
+.sizeby button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+#sum{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:14px;border-top:2px solid var(--ink);padding-top:10px}
+#sum div{font-size:14px;color:var(--mute)}#sum b{display:block;font:700 30px/1.05 "Barlow Condensed",sans-serif;color:var(--ink)}
+@media(max-width:520px){#sum{grid-template-columns:repeat(2,minmax(0,1fr))}}
+aside{background:var(--panel);border-top:6px solid var(--gold);padding:18px 18px 22px}
+aside h2{font-size:38px}
+.sub{color:var(--mute);font-size:15px;margin:2px 0 12px}
+.ppr{margin:14px 0 4px;font-size:15px}
+.ppr b{font-weight:600}
+.ppr small{color:var(--mute);font-size:13px}
+.strip{display:grid;grid-template-columns:repeat(53,minmax(0,1fr));gap:1px;height:34px;align-items:end;cursor:pointer}
+.strip span{position:relative;height:100%;display:block}
+.strip span i{position:absolute;left:0;right:0;bottom:0;display:block}
+.strip .h{background:var(--held)}.strip .r{background:var(--read)}.strip .l{background:var(--price)}
+.strip .cur{outline:2px solid var(--ink);outline-offset:0}
+.decs{display:grid;grid-template-columns:repeat(53,minmax(0,1fr));font-size:13px;color:var(--mute);line-height:1.3}
+.decs span{grid-column:span 10;border-left:1px solid var(--rule);padding-left:3px;white-space:nowrap;overflow:hidden}
+.decs span.n{color:var(--read);font-weight:600}
+.decs span.o{color:var(--price);font-weight:600}
+h3{font-size:24px;margin-top:22px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 6px}
+.chips label{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--rule);border-radius:20px;padding:0 12px 0 8px;min-height:36px;font-size:14px;cursor:pointer;background:var(--bg)}
+.chips input{width:16px;height:16px;accent-color:var(--price);margin:0}
+.chips label:has(input:checked){border-color:var(--price)}
+.more{font:inherit;font-size:14px;border:0;background:none;color:var(--read);text-decoration:underline;cursor:pointer;min-height:36px;padding:0 6px}
+.chips small{color:var(--mute)}
+.opt{font-size:14px;color:var(--mute);display:flex;gap:6px;align-items:center;min-height:36px}
+.opt input{width:16px;height:16px;accent-color:var(--read)}
+.mini{margin-top:12px}
+.mini .hd{display:flex;justify-content:space-between;gap:8px;font-size:14px}
+.mini .hd b{font-weight:600}.mini .hd span{color:var(--mute);font-variant-numeric:tabular-nums}
+.mini svg{width:100%;height:110px;display:block;overflow:visible}
+.mini .ax{stroke:var(--rule)}.mini text{font:13px Barlow,sans-serif;fill:var(--mute)}
+.mini .ln{fill:none;stroke:var(--price);stroke-width:1.8}
+.mini .dot{fill:var(--price)}
+.mini .km{fill:none;stroke:var(--read);stroke-width:1.2;stroke-dasharray:4 3;opacity:.85}
+.mini .yr{stroke:var(--ink);stroke-width:1.2}
+.empty{color:var(--mute);font-size:15px}
+footer{border-top:1px solid var(--rule);font-size:15px;color:var(--mute)}
+footer p{max-width:75ch;margin:0 0 8px}
+#load{color:#1d1b16;font-size:15px;margin-top:10px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="band"><div class="in">
+<h1>Kansas newspapers: local prices by town and year</h1>
+<p id="lede">Every Kansas paper Chronicling America holds for 1870–1922, pinned to its town. Move the year to see which papers exist, which we have read, and where a local market report turned up; pick a town for its price history.</p>
+<div class="figs" id="figs"></div>
+<div id="load">Loading data…</div>
+</div></header>
+<main class="band">
+<section>
+<svg id="map" role="img" aria-label="Map of Kansas counties with newspaper towns"></svg>
+<div class="ctl">
+<button id="play" aria-label="Play years">▶</button>
+<span id="year">1885</span>
+<input id="yr" type="range" min="1870" max="1922" step="1" value="1885" aria-label="Year">
+</div>
+<div class="legend">
+<span><i style="border:1.5px solid var(--held)"></i>No issues in Chronicling America</span>
+<span><i style="background:var(--held)"></i>Held, not yet read</span>
+<span><i style="background:var(--read)"></i>Read, no local market report</span>
+<span><i style="background:var(--price)"></i>Local prices found</span>
+<span><i style="background:var(--held);border:1.5px dashed var(--read)"></i>Decade sampled, no local market found</span>
+</div>
+<div class="ctl sizeby">Pin size:
+<button id="sz-iss" aria-pressed="true">issues held</button>
+<button id="sz-q" aria-pressed="false">price quotes</button>
+</div>
+<div id="sum"></div>
+</section>
+<aside id="panel" aria-live="polite"></aside>
+</main>
+<footer class="band"><div class="in" id="foot">
+<p>Sources: papers and issues held from the Chronicling America title list and issue counts (1870–1922); issues read and local reports from the project's market_local queue; prices transcribed from those reports. County lines are the Census Bureau's 2017 cartographic boundaries (us-atlas), so they show today's counties, not those of the year shown.</p>
+</div></footer>
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fmt=n=>n.toLocaleString("en-US");
+const MON=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+const UNIT={bu:"bushel",lb:"lb",cwt:"100 lb",doz:"dozen",ton:"ton",bbl:"barrel",each:"each",head:"head",sack:"sack",gal:"gallon",cord:"cord",pk:"peck",qt:"quart",box:"box",bunch:"bunch",pair:"pair",yd:"yard",M:"1,000 board feet",pack:"package"};
+const DEF=["wheat","corn","hogs_live","butter","eggs"];
+let D,year=1885,town=null,sizeBy="iss",timer=null,picked=null,showKm=true,allChips=false;
+const svgNS="http://www.w3.org/2000/svg";
+
+async function load(){
+  const res=await fetch("data.json");const rd=res.body.getReader();let got=0,parts=[];
+  for(;;){const {done,value}=await rd.read();if(done)break;parts.push(value);got+=value.length;$("#load").textContent=`Loading data… ${(got/1e6).toFixed(1)} MB`;}
+  const b=new Uint8Array(got);let o=0;for(const p of parts){b.set(p,o);o+=p.length}
+  return JSON.parse(new TextDecoder().decode(b));
+}
+
+function townYear(t,y){
+  const i=y-D.y0;let a=[0,0,0,0],empty=true,any=false;
+  for(const pi of D.towns[t].p){const v=D.papers[pi].y[i];if(v){for(let k=0;k<4;k++)a[k]+=v[k]}
+    const e=D.papers[pi].e[Math.floor((y-1870)/10)];if(v&&v[0]){any=true;if(e!=="n")empty=false}}
+  let s=a[2]||a[3]?"price":a[1]?"read":a[0]?"held":"none";
+  return {a,s,empty:s==="held"&&any&&empty};
+}
+
+function drawMap(){
+  const m=$("#map");m.setAttribute("viewBox",`0 0 ${D.w} ${D.h}`);
+  m.innerHTML=D.counties.map(c=>`<path class="co" d="${c[1]}"><title>${esc(c[0])} County</title></path>`).join("")+
+   `<path class="st" d="${D.state}"/><g id="pins"></g><g id="sel"></g>`;
+  m.addEventListener("click",e=>{const p=e.target.closest(".pin");if(p)pick(+p.dataset.t)});
+  m.addEventListener("keydown",e=>{const p=e.target.closest(".pin");if(p&&(e.key==="Enter"||e.key===" ")){e.preventDefault();pick(+p.dataset.t)}});
+}
+
+function drawPins(){
+  const ord=D.towns.map((t,i)=>i).filter(i=>D.towns[i].p.length);
+  const info=ord.map(i=>({i,...townYear(i,year)}));
+  info.sort((a,b)=>(b.s==="none")-(a.s==="none")||(sizeBy==="iss"?b.a[0]-a.a[0]:b.a[3]-a.a[3]));
+  const r=x=>x.s==="none"?3:sizeBy==="iss"?4+Math.sqrt(x.a[0])*1.1:(x.a[3]?5+Math.sqrt(x.a[3])*0.9:4);
+  $("#pins").innerHTML=info.map(x=>{const t=D.towns[x.i];
+    const tip=`${t.n}, ${year}: ${x.a[0]} issues held, ${x.a[1]} read, ${x.a[2]} with a local report, ${x.a[3]} price quotes`;
+    return `<circle class="pin ${x.s}${x.empty?" empty":""}" data-t="${x.i}" cx="${t.x}" cy="${t.y}" r="${r(x).toFixed(1)}" tabindex="0" role="button" aria-label="${esc(tip)}"><title>${esc(tip)}</title></circle>`}).join("");
+  const s=$("#sel");
+  if(town==null){s.innerHTML="";return}
+  const t=D.towns[town],x=info.find(v=>v.i===town);const rr=(x?r(x):4)+4;
+  const lx=t.x>D.w*0.8?t.x-rr-4:t.x+rr+4;
+  s.innerHTML=`<circle class="sel" cx="${t.x}" cy="${t.y}" r="${rr}"/><text class="lab" x="${lx}" y="${t.y+5}" text-anchor="${t.x>D.w*0.8?"end":"start"}">${esc(t.n)}</text>`;
+}
+
+function drawSum(){
+  const i=year-D.y0;let ph=0,ih=0,pr=0,ir=0,pl=0,il=0,q=0,th=new Set(),tl=new Set();
+  D.papers.forEach(p=>{const v=p.y[i];if(!v)return;if(v[0]){ph++;ih+=v[0];th.add(p.town)}if(v[1]){pr++;ir+=v[1]}if(v[2]||v[3]){pl++;il+=v[2];tl.add(p.town)}q+=v[3]});
+  $("#sum").innerHTML=[[`${ph}`,`papers held in ${year} (${fmt(ih)} issues, ${th.size} towns)`],[`${pr}`,`papers read (${fmt(ir)} issues)`],
+   [`${pl}`,`papers with local prices (${tl.size} towns, ${fmt(il)} issues)`],[fmt(q),"local price quotes"]]
+   .map(a=>`<div><b>${a[0]}</b>${a[1]}</div>`).join("");
+}
+
+function setYear(y){year=+y;$("#yr").value=year;$("#year").textContent=year;drawPins();drawSum();if(town!=null){markStrips();drawCharts()}}
+
+function pick(t){town=t;picked=null;allChips=false;drawPins();drawPanel()}
+
+function drawPanel(){
+  const t=D.towns[town],P=$("#panel");
+  let tot=[0,0,0,0];t.p.forEach(pi=>D.papers[pi].y.forEach(v=>{if(v)for(let k=0;k<4;k++)tot[k]+=v[k]}));
+  const papers=t.p.map(pi=>{const p=D.papers[pi];const mx=Math.max(1,...p.y.map(v=>v?v[0]:0));
+    const cells=p.y.map((v,i)=>{const y=D.y0+i;if(!v)return `<span data-y="${y}" title="${y}: no issues held"></span>`;
+      const h=v[0]/mx*100,r=Math.min(v[1],v[0]||v[1])/mx*100,l=Math.min(v[2],v[0]||v[2])/mx*100;
+      return `<span data-y="${y}" title="${y}: ${v[0]} issues held, ${v[1]} read, ${v[2]} with a local report, ${v[3]} quotes"><i class="h" style="height:${Math.max(h,v[0]?6:0)}%"></i><i class="r" style="height:${v[1]?Math.max(r,6):0}%"></i><i class="l" style="height:${v[2]?Math.max(l,6):0}%"></i></span>`}).join("");
+    const decs=[0,1,2,3,4,5].map(d=>{const e=p.e[d],lab=1870+d*10;const span=d===5?3:10;
+      return `<span class="${e==="n"?"n":e==="o"?"o":""}" style="grid-column:span ${span}" title="${lab}s: ${e==="o"?"local market found":e==="n"?"issues read, no local market found":"not read yet"}">${d===5?"’20":lab+"s"}${e==="n"?" ✗":e==="o"?" ✓":""}</span>`}).join("");
+    return `<div class="ppr"><b>${esc(p.t)}</b> <small>${esc(p.yr)} · ${esc(p.l)}</small></div><div class="strip">${cells}</div><div class="decs">${decs}</div>`}).join("");
+  P.innerHTML=`<h2>${esc(t.n)}</h2><div class="sub">${esc(t.co||"Unknown")} County · ${t.p.length} paper${t.p.length>1?"s":""} · ${fmt(tot[0])} issues held, ${fmt(tot[1])} read, ${fmt(tot[2])} with a local report, ${fmt(t.q)} usable home-town quotes</div>
+   <div class="sub" style="font-size:14px">Bars per year, 1870–1922: grey issues held, blue issues read, red issues with a local market report. Click a bar to jump to that year.</div>
+   ${papers}<h3>Local price history</h3><div id="chk"></div><div id="charts"></div>`;
+  P.querySelectorAll(".strip").forEach(s=>s.addEventListener("click",e=>{const c=e.target.closest("[data-y]");if(c)setYear(c.dataset.y)}));
+  markStrips();drawChecks();drawCharts();
+}
+
+function markStrips(){document.querySelectorAll(".strip span").forEach(s=>s.classList.toggle("cur",+s.dataset.y===year))}
+
+function townKeys(){const ts=D.ts[town]||{};return Object.keys(ts).map(Number).sort((a,b)=>a-b)}
+
+function drawChecks(){
+  const ks=townKeys().sort((a,b)=>(D.ts[town][b].length)-(D.ts[town][a].length)),c=$("#chk");
+  if(!ks.length){c.innerHTML=`<p class="empty">No usable home-town price quotes for this town yet.</p>`;return}
+  if(!picked){picked=new Set(ks.filter(k=>DEF.includes(D.comm[k].k.split("|")[0])&&!D.comm[k].k.endsWith("store")));if(!picked.size)picked=new Set(ks.slice(0,3))}
+  const shown=allChips?ks:ks.filter((k,i)=>i<14||picked.has(k));
+  c.innerHTML=`<div class="chips">${shown.map(k=>{const n=D.ts[town][k].length/2;return `<label><input type="checkbox" id="c-${k}" value="${k}" ${picked.has(k)?"checked":""}>${esc(D.comm[k].n)} <small>${esc(D.comm[k].u)} · ${n} mo</small></label>`}).join("")}${ks.length>shown.length?`<button class="more" id="more">all ${ks.length} commodities</button>`:""}</div>
+   <label class="opt"><input type="checkbox" id="km" ${showKm?"checked":""}>Show Kansas median (dashed blue: median of all towns' monthly prices)</label>`;
+  c.querySelectorAll(".chips input").forEach(i=>i.addEventListener("change",()=>{i.checked?picked.add(+i.value):picked.delete(+i.value);drawCharts()}));
+  $("#km").addEventListener("change",e=>{showKm=e.target.checked;drawCharts()});
+  const mb=$("#more");if(mb)mb.addEventListener("click",()=>{allChips=true;drawChecks()});
+}
+
+function money(v){return v>=10?"$"+v.toFixed(1):v>=1?"$"+v.toFixed(2):(v*100).toFixed(v<0.1?1:0)+"¢"}
+
+function drawCharts(){
+  const box=$("#charts");if(!box)return;
+  const ks=townKeys().filter(k=>picked&&picked.has(k));
+  if(!ks.length){box.innerHTML=townKeys().length?`<p class="empty">Tick a commodity above to chart it.</p>`:"";return}
+  box.innerHTML=ks.map(k=>`<div class="mini" data-k="${k}"><div class="hd"><b>${esc(D.comm[k].n)}, per ${esc(UNIT[D.comm[k].u]||D.comm[k].u)}</b><span></span></div><svg></svg></div>`).join("");
+  box.querySelectorAll(".mini").forEach(drawMini);
+}
+
+function drawMini(el){
+  const k=+el.dataset.k,svg=el.querySelector("svg"),W=svg.clientWidth||320,H=110,L=40,R=8,T=8,B=20;
+  const s=D.ts[town][k],km=D.km[k]||[];
+  const pts=[];for(let i=0;i<s.length;i+=2)pts.push([s[i],s[i+1]]);
+  const kp=[];for(let i=0;i<km.length;i+=2)kp.push([km[i],km[i+1]]);
+  const vals=pts.map(p=>p[1]).concat(showKm?kp.map(p=>p[1]):[]).sort((a,b)=>a-b);
+  let lo=vals[Math.floor(vals.length*0.01)],hi=vals[Math.ceil(vals.length*0.99)-1];if(hi<=lo){hi=lo*1.2+0.01;lo=lo*0.8}
+  lo=Math.max(0,lo-(hi-lo)*0.08);hi=hi+(hi-lo)*0.08;
+  const n=(D.y1-D.y0+1)*12,x=m=>L+(m+0.5)/n*(W-L-R),y=v=>T+(1-(Math.min(Math.max(v,lo),hi)-lo)/(hi-lo))*(H-T-B);
+  const path=a=>{let d="",prev=-99;for(const [m,v] of a){d+=(m-prev>18?"M":"L")+x(m).toFixed(1)+","+y(v).toFixed(1);prev=m}return d};
+  const ticks=[1870,1880,1890,1900,1910,1920].map(t=>`<line class="ax" x1="${x((t-D.y0)*12)}" x2="${x((t-D.y0)*12)}" y1="${T}" y2="${H-B}"/><text x="${x((t-D.y0)*12)}" y="${H-4}" text-anchor="middle">${t}</text>`).join("");
+  const yt=[lo,(lo+hi)/2,hi].map(v=>`<text x="${L-5}" y="${y(v)+4}" text-anchor="end">${money(v)}</text>`).join("");
+  const dots=pts.length<80?pts.map(p=>`<circle class="dot" cx="${x(p[0]).toFixed(1)}" cy="${y(p[1]).toFixed(1)}" r="2"/>`).join(""):"";
+  const ym=(year-D.y0)*12;
+  svg.setAttribute("viewBox",`0 0 ${W} ${H}`);
+  svg.innerHTML=ticks+yt+(showKm?`<path class="km" d="${path(kp)}"/>`:"")+`<path class="ln" d="${path(pts)}"/>`+dots+
+    `<rect x="${x(ym)-0.5}" y="${T}" width="${Math.max(2,x(ym+12)-x(ym))}" height="${H-T-B}" fill="var(--gold)" opacity=".35"/><line class="yr" x1="${x(ym)}" x2="${x(ym)}" y1="${T}" y2="${H-B}"/>`;
+  const hd=el.querySelector(".hd span");
+  const inYr=pts.filter(p=>p[0]>=ym&&p[0]<ym+12).map(p=>p[1]).sort((a,b)=>a-b);
+  const kYr=kp.filter(p=>p[0]>=ym&&p[0]<ym+12).map(p=>p[1]).sort((a,b)=>a-b);
+  const med=a=>a.length?money(a[Math.floor(a.length/2)]):"–";
+  const base=`${year}: ${med(inYr)} here${showKm?`, ${med(kYr)} Kansas`:""}`;hd.textContent=base;
+  svg.onpointermove=e=>{const bx=svg.getBoundingClientRect(),mx=(e.clientX-bx.left)/bx.width*W;let best=null,bd=1e9;
+    for(const p of pts){const d=Math.abs(x(p[0])-mx);if(d<bd){bd=d;best=p}}
+    if(best&&bd<24)hd.textContent=`${MON[best[0]%12]} ${D.y0+Math.floor(best[0]/12)}: ${money(best[1])}`};
+  svg.onpointerleave=()=>{hd.textContent=base};
+}
+
+function play(){
+  if(timer){clearInterval(timer);timer=null;$("#play").textContent="▶";$("#play").setAttribute("aria-label","Play years");return}
+  if(year>=D.y1)setYear(D.y0);
+  $("#play").textContent="❚❚";$("#play").setAttribute("aria-label","Pause");
+  timer=setInterval(()=>{if(year>=D.y1){play();return}setYear(year+1)},matchMedia("(prefers-reduced-motion: reduce)").matches?1400:650);
+}
+
+function figs(){
+  const st=D.stats,papers=D.papers.filter(p=>p.y.some(v=>v&&v[0]));const towns=new Set(papers.map(p=>p.town));
+  let ih=0,ir=0,il=0;D.papers.forEach(p=>p.y.forEach(v=>{if(v){ih+=v[0];ir+=v[1];il+=v[2]}}));
+  const tq=D.towns.filter(t=>t.q).length;
+  $("#figs").innerHTML=[[papers.length,`papers in ${towns.size} towns`],[fmt(ih),"issues held"],[fmt(ir),"issues read"],[fmt(il),"with a local market report"],[fmt(st.kept),`usable local quotes, ${tq} towns`]]
+   .map(a=>`<div><b>${a[0]}</b>${a[1]}</div>`).join("");
+  $("#foot").insertAdjacentHTML("beforeend",`<p>Prices: home-town rows of each issue's first reading (or the rescue re-read that replaced it), ${fmt(st.home_priced)} priced rows, read from the queue on ${esc(D.built)}. Dropped from the charts: ${fmt(st.drop_flag)} with guessed or illegible digits or 8× off a typical price, ${fmt(st.drop_low_repair)} with only a low-confidence or inferred repair (factor-of-10, unit or digit), ${fmt(st.drop_out_of_band)} that the analysis panel (built 2026-12-09) found out of range with no repair, and ${fmt(st.drop_outlier)} more than 2.5× from the Kansas median for that commodity, unit and year (${fmt(st.drop_outlier_not_in_panel)} of them read after the panel was built). ${fmt(st.repaired_used)} high- or medium-confidence repairs are used as repaired. Store (retail) prices are kept apart from prices paid to farmers. Each point is a town's monthly median.</p>
+  <p>“Read” counts issues the queue has finished, including a few whose screen found nothing to read. A decade marked ✗ under a paper had issues read and no local market report in any of them.</p>`);
+}
+
+load().then(d=>{D=d;$("#load").remove();drawMap();figs();
+  const best=D.towns.map((t,i)=>[t.q,i]).sort((a,b)=>b[0]-a[0])[0][1];
+  $("#yr").addEventListener("input",e=>setYear(e.target.value));
+  $("#play").addEventListener("click",play);
+  for(const [id,v] of [["#sz-iss","iss"],["#sz-q","q"]])$(id).addEventListener("click",()=>{sizeBy=v;$("#sz-iss").setAttribute("aria-pressed",v==="iss");$("#sz-q").setAttribute("aria-pressed",v==="q");drawPins()});
+  const ro=new ResizeObserver(()=>{if(town!=null)drawCharts()});ro.observe($("#panel"));
+  pick(best);setYear(year);
+}).catch(e=>{$("#load").textContent="Could not load the data: "+e.message});
+}
+</script>
+</body>
+</html>
