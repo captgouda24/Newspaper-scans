@@ -870,7 +870,10 @@ class QPath(os.PathLike):
     def write_text(self, data, encoding=None, errors=None, newline=None):
         if self._v.sparse():
             self._p.parent.mkdir(parents=True, exist_ok=True)
-        return self._p.write_text(data, encoding=encoding, errors=errors, newline=newline)
+        # as Path.write_text, through open(): Path.write_text takes newline= only from Python 3.10, and the project
+        # supports 3.9 (2026-12-10: `queue.py check` crashed on it)
+        with self._p.open("w", encoding=encoding, errors=errors, newline=newline) as fh:
+            return fh.write(data)
 
     def write_bytes(self, data):
         if self._v.sparse():

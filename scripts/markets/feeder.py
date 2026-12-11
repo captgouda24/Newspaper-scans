@@ -533,9 +533,11 @@ def cmd_run(a):
     s.pop("meter_missing_since", None)
     if getattr(a, "keep_cache", False):
         os.environ["MARKET_KEEP_CACHE"] = "1"       # disk_guard.housekeeping() then deletes nothing
-    global STOP_AT_PCT, MAX_WIDTH, WEEK_STOP_PCT
+    global STOP_AT_PCT, MAX_WIDTH, WEEK_STOP_PCT, NO_REREADS, SKIP_RELEASED_NOTE
     STOP_AT_PCT = a.stop_at
     WEEK_STOP_PCT = a.week_stop_at
+    NO_REREADS = bool(getattr(a, "no_rereads", False))      # `run --no-rereads`: every claim takes first readings only
+    SKIP_RELEASED_NOTE = getattr(a, "skip_released_note", None) or None
     MAX_WIDTH = min(MAX_WIDTH, a.max_width)
     if a.fixed_width:
         s.update({"fixed": True, "width": a.fixed_width, "pace_note": f"fixed width {a.fixed_width} (scripts/lanes.py)"})
@@ -1068,6 +1070,8 @@ def prefer_file(d):
 
 SCREEN_ALARM = int(os.environ.get("MARKET_SCREEN_ALARM", "3"))     # issues in a row with every screen call failed
 _SCREEN_RUN = {"fails": 0, "said": 0.0}
+NO_REREADS = False        # set by cmd_run from `run --no-rereads` (lanes.py --engine api): claims take no <id>_R
+SKIP_RELEASED_NOTE = None  # set by cmd_run from `run --skip-released-note PREFIX`: claims skip issues released with it
 
 
 def screen_health(d, hs):
@@ -1135,7 +1139,8 @@ def claim_tasks(who, d, chunk):
     # its own 420 s start; killing it at 600 s cut queued claims off mid-git (2026-12-08 report)
     # while this machine's Haiku screen keeps failing, take no second readings: many are re-reads of issues called empty
     # on the OCR alone (queue.py reopened_hits), and here they would get the same OCR-only verdict again
-    nrr = ("--no-rereads",) if _SCREEN_RUN["fails"] >= SCREEN_ALARM else ()
+    nrr = ("--no-rereads",) if NO_REREADS or _SCREEN_RUN["fails"] >= SCREEN_ALARM else ()
+    nrr += ("--skip-released-note", SKIP_RELEASED_NOTE) if SKIP_RELEASED_NOTE else ()
     t_claim = time.time()
     # --no-status: a background run refreshes the summaries itself every minute (status_job in cmd_run), so a claim
     # does not rebuild them on its way (a rebuild reads every task, claim and done file: about 30 s on a busy queue)
@@ -1715,12 +1720,28 @@ def place_and_repair(f, tid):
         pass
 
 
+RELEASED_MARK = "RELEASED BY READER"      # `finish ID --release WHY` prints this (single_reader.api_release greps it)
+
+
 def cmd_finish(a):
     d = sdir(a.who)
     s = load(d)
     it = s["handed"].get(a.id)
     if not it:
         sys.exit(f"{a.id} was not handed out by this feeder")
+    if getattr(a, "release", None):
+        # the reader gives the issue back unread, with its reason as the release note (the API lane: an issue that
+        # needs the Opus agent reader, or a rate-limited lane); nothing is submitted
+        left = release_many(a.who, [it], a.release)
+        with locked(d):
+            s = load(d)
+            s["handed"].pop(a.id, None)
+            if left:        # the queue branch was busy: it stays ours and is handed out again later
+                s["ready"].extend({k: v for k, v in x.items() if k not in ("at", "tok0")} for x in left)
+            save(d, s)
+        print(f"{RELEASED_MARK} {a.id}: {a.release}" + ("" if not left else
+              " (the release failed, the queue branch was busy: it goes back to this feeder's ready list)"))
+        return
     P, W = it["params_file"], it["workdir"]
     tsv = compact_tsv.pending(W)       # the reader wrote the compact issue.tsv (newer than issue.json): convert it
     fix = "send the worker back with the validator's message, then run finish again"
@@ -1962,6 +1983,11 @@ def main():
         if n == "run":
             p.add_argument("--keep-cache", action="store_true", help="never delete cached page images, OCR or lane "
                            "logs under work/ (same as MARKET_KEEP_CACHE=1); watch the free disk space yourself")
+            p.add_argument("--no-rereads", action="store_true", help="claim first readings only, no <id>_R (passed to "
+                           "`queue.py claim --no-rereads`; lanes.py --engine api: its readers cannot do check readings)")
+            p.add_argument("--skip-released-note", default=None, metavar="PREFIX", help="never claim an issue whose "
+                           "last release note starts with PREFIX (passed to `queue.py claim`; lanes.py --engine api: "
+                           "\"api lane:\", the issues its own readers gave back for a Claude Code lane)")
         if n == "next":
             p.add_argument("--wait", type=int, default=0, help="if nothing is ready, wait up to this many seconds for it")
             p.add_argument("--one", action="store_true", help="hand out at most one issue (one reader process per call)")
@@ -1973,6 +1999,9 @@ def main():
             p.add_argument("id")
             p.add_argument("--tokens", type=int, default=0)
             p.add_argument("--notes", default="")
+            p.add_argument("--release", default=None, metavar="WHY", help="give the issue back unread with this "
+                           "release note (nothing is submitted; prints RELEASED BY READER): the API lane's issues that "
+                           "need the Opus agent reader, or a rate-limited lane")
             p.add_argument("--next", action="store_true", help="after submitting, hand out the next issue at once "
                            "(as `next --one --wait`, the wait capped so the whole command takes at most MARKET_WAIT_CAP s): one "
                            "command per issue for a lane")

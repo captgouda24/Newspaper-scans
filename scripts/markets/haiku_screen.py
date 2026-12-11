@@ -19,12 +19,19 @@ reason goes into haiku_screen.json ("errors") and regions.json ("haiku_screen.fa
 issue's finish notes (2026-12-09: the screen had failed on every page on some volunteers' machines for a day, unseen).
 
 Used by scripts/markets/feeder.py (pre-locate threads): screen_issue() then merge().
+
+MARKET_SCREEN_API=1 (set by scripts/lanes.py --engine api for its feeder, or by hand): the same five images and the
+same system prompt go through the Anthropic Python SDK (the Claude Platform API, paid from the organization's API
+credits, notes/api_lane.md) instead of `claude -p`: one plain call (no thinking, effort or cache marker), the cost from
+api_models.PRICES, one line per page in the spend ledger (kind "screen"). available() then needs the `anthropic`
+package instead of the claude CLI.
 """
 import base64, concurrent.futures, importlib.util, json, os, re, shutil, subprocess, sys, threading, time
 from pathlib import Path
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import staged_images  # noqa: E402  page images staged on Hugging Face (bulk_images.py), used before LoC
 import distant_filter as _DF  # noqa: E402  its STRONG_CUE (local-market words) protects regions from a "distant" page verdict
+import api_models as am  # noqa: E402  the API path's model ids, prices, client and ledger (imports no SDK itself)
 
 ROOT = Path(__file__).resolve().parents[2]
 WIDTH = 2300            # page width the quarters are cut from (as tested)
@@ -67,9 +74,20 @@ def _fetcher():
         return _fpt
 
 
+def api_mode():
+    """True when the screen calls the Claude Platform API (MARKET_SCREEN_API=1) instead of the claude CLI"""
+    return (os.environ.get("MARKET_SCREEN_API") or "").strip().lower() in ("1", "true", "yes", "on")
+
+
 def available():
-    """True if the screen can run here: on unless MARKET_HAIKU_SCREEN=0, and the claude CLI is installed."""
-    return os.environ.get("MARKET_HAIKU_SCREEN", "1") != "0" and shutil.which(CLAUDE) is not None
+    """True if the screen can run here: on unless MARKET_HAIKU_SCREEN=0, and the claude CLI is installed (API mode:
+    the anthropic package)."""
+    if os.environ.get("MARKET_HAIKU_SCREEN", "1") == "0":
+        return False
+    return am.sdk_available() if api_mode() else shutil.which(CLAUDE) is not None
+
+
+SDK_FIX = "python3 -m pip install --user anthropic"
 
 
 # ---- a screen broken by THIS machine (2026-12-10): no Pillow. Every page then fails with "No module named 'PIL'",
@@ -96,8 +114,14 @@ def local_failure(reason):
 
 
 def broken_here():
-    """Why the screen cannot work on this machine although it would run (the claude CLI is here, the screen is on),
-    with the fix; None if it can (or does not run here at all)."""
+    """Why the screen cannot work on this machine although it would run (the claude CLI, or in API mode the anthropic
+    package, is here and the screen is on), with the fix; None if it can (or does not run here at all). API mode
+    without the anthropic package is broken too (the fix is `pip install --user anthropic`, not Pillow)."""
+    if api_mode() and os.environ.get("MARKET_HAIKU_SCREEN", "1") != "0" and not am.sdk_available():
+        return (f"HAIKU SCREEN BROKEN HERE: MARKET_SCREEN_API=1 (the page screen through the Claude Platform API), but "
+                f"the anthropic package cannot be imported by {sys.executable}, so the screen fails on every page. Fix: "
+                f"`{SDK_FIX}` (or `{os.path.basename(sys.executable)} -m pip install --user anthropic`), then start "
+                "again. No issue is claimed or closed until then.")
     if not available():
         return None
     why = pillow_problem()
@@ -234,6 +258,8 @@ def classify(paths, page, timeout=240, exe=None):
                                                     "data": base64.b64encode(open(p, "rb").read()).decode()}})
     content.append({"type": "text", "text": QUESTION.format(paper=page.get("paper", ""), date=page.get("pub_date", ""),
                                                             seq=page["page_seq"])})
+    if api_mode():
+        return _classify_api(content, page, timeout)
     msg = json.dumps({"type": "user", "message": {"role": "user", "content": content}}) + "\n"
     # the full path of the CLI: on Windows `claude` is often a claude.cmd shim, which CreateProcess does not find by
     # its bare name
@@ -269,12 +295,8 @@ def classify(paths, page, timeout=240, exe=None):
                      (f": {r.stdout.strip()[-200:]}" if r.stdout.strip() else "")))
     if res.get("is_error"):
         return _fail(f"claude error ({res.get('subtype') or 'is_error'}): {str(res.get('result') or '')[:200]}")
-    m = re.search(r"\{.*\}", res.get("result") or "", re.S)
-    try:
-        v = json.loads(m.group(0)) if m else None
-    except ValueError:
-        v = None
-    if not isinstance(v, dict) or v.get("market_report") not in ("none", "local", "distant", "both"):
+    v = _verdict(res.get("result") or "")
+    if not v:
         return _fail(f"reply not understood: {str(res.get('result') or '')[:120]!r}")
     u = res.get("usage") or {}
     return {"market_report": v["market_report"],
@@ -282,6 +304,67 @@ def classify(paths, page, timeout=240, exe=None):
             "confidence": v.get("confidence"), "cost_usd": round(res.get("total_cost_usd") or 0.0, 5),
             "tokens": sum(u.get(k) or 0 for k in ("input_tokens", "cache_creation_input_tokens",
                                                   "cache_read_input_tokens", "output_tokens"))}
+
+
+def _verdict(text):
+    """the parsed verdict dict of a reply, or None"""
+    m = re.search(r"\{.*\}", text or "", re.S)
+    try:
+        v = json.loads(m.group(0)) if m else None
+    except ValueError:
+        v = None
+    return v if isinstance(v, dict) and v.get("market_report") in ("none", "local", "distant", "both") else None
+
+
+_API = {}
+_API_LOCK = threading.Lock()
+
+
+def _api_client(timeout):
+    with _API_LOCK:
+        if "c" not in _API:
+            _API["c"] = am.make_client(timeout=timeout, max_retries=1)
+        return _API["c"]
+
+
+def _classify_api(content, page, timeout=240):
+    """the screen call through the Claude Platform API: the same content and SYSTEM, Haiku (MARKET_SCREEN_MODEL, an
+    alias or a model id), max_tokens 256, no thinking, effort or cache marker (a one-off call). The same dict as the
+    CLI path, cost_usd from api_models.PRICES; every failure reason reaches _fail(). The ledger line carries the
+    feeder's --who (MARKET_SCREEN_WHO, set by lanes.py), so a run's spend total includes its screen."""
+    try:
+        import anthropic
+    except ImportError as e:
+        # (the reason matches feeder's LOCAL_FAIL, so the feeder stops; broken_here() names the fix: the SDK, not Pillow)
+        return _fail(f"the anthropic package is not installed ({type(e).__name__}: {e}): {SDK_FIX}")
+    mid = am.model_id(MODEL)
+    t_q = time.time()
+    with CALLS:
+        t_c = time.time()
+        try:
+            resp = _api_client(timeout).messages.create(model=mid, max_tokens=256, system=SYSTEM,
+                                                         messages=[{"role": "user", "content": content}])
+        except anthropic.APIStatusError as e:
+            return _fail(f"api error {e.status_code} ({type(e).__name__}): {str(e.message)[:200]}")
+        except anthropic.APIConnectionError as e:
+            return _fail(f"api {type(e).__name__}: {str(getattr(e, 'message', e))[:200]}")
+        except Exception as e:
+            return _fail(f"api call failed: {type(e).__name__}: {e}"[:300])
+        finally:
+            _stat("haiku", queued=round(t_c - t_q, 2), call=round(time.time() - t_c, 2), page=page.get("page_seq"))
+    use = am.usage_split(getattr(resp, "usage", None))
+    cost = am.cost_usd(mid, use, warn=lambda m: None)
+    am.record_spend(os.environ.get("MARKET_SCREEN_WHO") or "screen", page.get("task_id"), mid, use, cost, 1, kind="screen")
+    if getattr(resp, "stop_reason", None) == "refusal":
+        return _fail("api refusal: the model declined to look at the page")
+    text = "".join(getattr(b, "text", "") or "" for b in (getattr(resp, "content", None) or [])
+                   if getattr(b, "type", None) == "text")
+    v = _verdict(text)
+    if not v:
+        return _fail(f"reply not understood: {text[:120]!r}")
+    return {"market_report": v["market_report"],
+            "local_quarters": [q for q in (v.get("local_quarters") or []) if q in QUARTERS],
+            "confidence": v.get("confidence"), "cost_usd": round(cost, 5), "tokens": am.billed_tokens(use)}
 
 
 def _stat(kind, **kw):
@@ -344,7 +427,7 @@ def screen_issue(P, W, pages=None, jobs=8, native=()):
                 errors[pg["page_seq"]] = "page image not fetched (Hugging Face and loc.gov)"
                 return pg["page_seq"], None
             _LAST.reason = None
-            v = classify(paths, pg)
+            v = classify(paths, dict(pg, task_id=prm.get("task_id")))     # (task_id: the API path's spend ledger)
             if not v:
                 errors[pg["page_seq"]] = last_failure() or "no verdict"
             return pg["page_seq"], v
@@ -356,7 +439,7 @@ def screen_issue(P, W, pages=None, jobs=8, native=()):
         got = dict(ex.map(one, todo))
     got.update({int(s): v for s, v in (old.get("pages") or {}).items() if v or int(s) not in got})
     errors = {s: e for s, e in errors.items() if not got.get(s)}
-    out = {"model": MODEL, "pages": {str(s): v for s, v in sorted(got.items())},
+    out = {"model": am.model_id(MODEL) + " (api)" if api_mode() else MODEL, "pages": {str(s): v for s, v in sorted(got.items())},
            "errors": {str(s): e for s, e in sorted(errors.items())},
            "cost_usd": round(sum((v or {}).get("cost_usd", 0) for v in got.values()), 5),
            "tokens": sum((v or {}).get("tokens", 0) for v in got.values()),

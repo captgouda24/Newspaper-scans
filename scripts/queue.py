@@ -2526,9 +2526,11 @@ def model_gate(who, ttype=None):
     if not ttype and cleared:
         return None
     t = ttype or "market_local"
+    # (no backslash inside the f-string expression: Python 3.9-3.11 reject it, and the module would not even load)
+    calibrate = PY + ' scripts/queue.py calibrate --who "' + who + '" --type ' + t
     return (f"MODEL TEST NEEDED: {mod} is not cleared for {t} (models_tested.md: "
             f"{(row + ' = ' + status) if status else 'no row yet'}). Do not claim tasks. Run the accuracy test first:\n"
-            f"  {TEST_CMD.get(t, PY + ' scripts/queue.py calibrate --who \"' + who + '\" --type ' + t)}\n"
+            f"  {TEST_CMD.get(t, calibrate)}\n"
             f"Then put the scores in your row of models_tested.md on queue-state (status `tested, awaiting owner`) and "
             f"stop. Full steps: AGENTS.md.")
 
@@ -2624,6 +2626,27 @@ def no_rereads(a):
     return non_claude(a.who) or bool(getattr(a, "no_rereads", False))
 
 
+def released_note_skips(a):
+    """The task ids `claim --skip-released-note PREFIX` leaves to others: those whose LAST release row in
+    released/log.csv (time, tid, who, notes; append-only, the latest row per tid wins) has a note starting with PREFIX.
+    Read once per claim. A reader that cannot do an issue releases it with such a note (lanes.py --engine api: "api
+    lane: ..."), so its own feeder does not claim it again and pay for it again; other lanes still see it."""
+    prefix = getattr(a, "skip_released_note", None)
+    if not prefix:
+        return set()
+    rel = WT / "released" / "log.csv"
+    if not rel.exists():
+        return set()
+    last = {}
+    try:
+        for row in csv.reader(open(rel, encoding="utf-8", errors="replace", newline="")):
+            if len(row) >= 2:
+                last[row[1]] = row[3] if len(row) > 3 else ""
+    except (OSError, csv.Error):
+        return set()
+    return {tid for tid, note in last.items() if (note or "").startswith(prefix)}
+
+
 def _claim_pool(a, n, wide):
     """Every candidate a batch claim may pick from, sorted: open tasks, then each source's first `wide` candidates."""
     tasks = [t for t in load_tasks() if (not a.type or t["type"] == a.type)]
@@ -2633,6 +2656,9 @@ def _claim_pool(a, n, wide):
     open_ = [t for t in open_ if t["task_id"] not in blocked]
     if no_rereads(a):
         open_ = [t for t in open_ if not t["task_id"].endswith("_R")]
+    skip = released_note_skips(a)
+    if skip:
+        open_ = [t for t in open_ if t["task_id"] not in skip]
     open_ = [t for t in open_ if not _own_first_reading(t["task_id"], a.who)]
     taken = {p.stem for d in ("claims", "done") for p in (WT / d).glob("*.json")} | {t["task_id"] for t in tasks}
     done_ids = {p.stem for p in (WT / "done").glob("*.json")}
@@ -2771,6 +2797,9 @@ def claim_one(a, quiet_empty=False):
             open_ = [t for t in open_ if t["task_id"] not in sb]
             if no_rereads(a):
                 open_ = [t for t in open_ if not t["task_id"].endswith("_R")]
+            skip = released_note_skips(a)
+            if skip:
+                open_ = [t for t in open_ if t["task_id"] not in skip]
         open_ = [t for t in open_ if not _own_first_reading(t["task_id"], a.who)]
         cands = []  # (name, src, cand) from task sources, in source order
         if not a.pilot:
@@ -3160,6 +3189,10 @@ if __name__ == "__main__":
                                 "running feeder refreshes them itself every minute (`status`), off its claims' path")
             q.add_argument("--no-rereads", action="store_true",
                            help="claim no second readings (<id>_R): the feeder asks for this while its Haiku screen fails")
+            q.add_argument("--skip-released-note", default=None, metavar="PREFIX",
+                           help="never claim a task whose last release note (released/log.csv) starts with PREFIX: a "
+                                "feeder whose readers gave such issues back for another kind of lane (lanes.py "
+                                "--engine api: \"api lane:\")")
             q.add_argument("--unattended", action="store_true",
                            help="scheduled run: resume your own unfinished claim first; stop (exit 6) if another session of yours is active")
         if name == "done":
