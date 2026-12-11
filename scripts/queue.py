@@ -486,6 +486,8 @@ def ensure_worktree():
         if Path(os.fspath(WT)).exists():
             shutil.rmtree(WT)
         _clone_queue()
+    if _clear_interrupted_git():      # before `git config` below: a stale config.lock would fail it
+        _take_clean_mark()            # and sync() then resets the folder fully, as after any interrupted git
     if sh("git", "remote", "get-url", "origin", check=False).stdout.strip() != REPO_URL:
         sh("git", "remote", "set-url", "origin", REPO_URL)
     sh("git", "config", "user.name", os.environ.get("GIT_AUTHOR_NAME", "newspaper-queue"))
@@ -523,6 +525,32 @@ def _union_merge_logs():
         pass
 
 
+GIT_LOCK_STALE_SECONDS = 120
+GIT_LOCK_FILES = ("index.lock", "shallow.lock", "HEAD.lock", "ORIG_HEAD.lock", "FETCH_HEAD.lock", "config.lock",
+                  "packed-refs.lock")
+
+
+def _clear_stale_git_locks(g):
+    """Remove git lock files under the queue folder's .git (`g`) that no live git process can own: all of them while
+    this process holds the queue lock, else only those older than GIT_LOCK_STALE_SECONDS. True if any was removed."""
+    locks = [g / n for n in GIT_LOCK_FILES]
+    try:
+        locks += [Path(dp) / f for dp, _, fs in os.walk(os.fspath(g / "refs")) for f in fs if f.endswith(".lock")]
+    except OSError:
+        pass
+    found = False
+    now = time.time()
+    for lk in locks:
+        try:
+            if os.path.isfile(lk) and (HAVE_LOCK[0] or now - os.stat(lk).st_mtime > GIT_LOCK_STALE_SECONDS):
+                os.unlink(lk)
+                print(f"note: removed a stale git lock left by an interrupted git command: {lk}", file=sys.stderr)
+                found = True
+        except OSError:
+            pass
+    return found
+
+
 def _clear_interrupted_git():
     """A queue command killed mid-push (a reader stopped by lanes.py, Ctrl-C) can leave the worktree in the middle of
     a rebase or merge, with summary files unmerged; every later command would then fail. Abort it: the worktree is
@@ -530,15 +558,13 @@ def _clear_interrupted_git():
     g = WT / ".git"
     found = False
     il = g / "index.lock"
-    # a command killed mid-git (feeder's 600 s timeout, lanes.py stopping a reader) leaves index.lock behind and every
-    # later git command fails. Holding the queue lock, no other queue command can be using it; without the lock,
-    # only a lock older than 2 minutes is taken as stale.
-    try:
-        if il.exists() and (HAVE_LOCK[0] or time.time() - il.stat().st_mtime > 120):
-            il.unlink()
-            found = True
-    except OSError:
-        pass
+    # a command killed mid-git (feeder's 600 s timeout, lanes.py stopping a reader, a cloud container replaced while
+    # the session idled) leaves a lock file behind and every later git command of that kind fails ("Another git
+    # process seems to be running"). Holding the queue lock, no other queue command can be using it; without the
+    # lock, only a lock older than 2 minutes is taken as stale. shallow.lock (a killed `fetch --depth`) stopped a
+    # volunteer's overnight run twice on 2026-12-10/11; the others are what a killed fetch, commit or rebase leaves.
+    if _clear_stale_git_locks(g):
+        found = True
     # a command killed while writing the index (or a moment of full disk) can leave it empty or cut short: every git
     # command then fails with "index file smaller than expected" (a run stalled an hour on this, 2026-12-08). The
     # index holds nothing the next reset --hard does not rebuild, so drop it.
