@@ -24,10 +24,15 @@ The Claude Platform API (--engine api, notes/api_lane.md): the same Sonnet singl
 through the Anthropic Python SDK and paid from the Console organization's API credits (the Ultra plan's monthly
 credits cover the API, not Claude Code). No plan meter exists, so it runs unmetered and needs a budget: --max-usd X
 (the spend ledger work/lanes/api_spend.jsonl since this run started; checked every 5 minutes), --max-issues, --hours or
---until; --month-cap (default 200) stops it when the month's ledger total reaches the credit. First readings only
-(the feeder claims with --no-rereads: check readings need the Opus agent reader, which only Claude Code has); an
-issue the single shot cannot finish is released for a Claude Code lane. The feeder's Haiku page screen goes through
-the API too (MARKET_SCREEN_API=1). Start with 8 lanes and raise while the lane logs show no 429 waits.
+--until; --month-cap (default 200) stops it when the month's ledger total reaches the credit. Both read THIS
+CHECKOUT's ledger only: a wiped cloud session starts at 0 and two machines do not share it (--max-usd counts this
+run's --who; --month-cap every line of the file); the authoritative balance is platform.claude.com/spending/billing.
+First readings only (the feeder claims with --no-rereads: check readings need the Opus agent reader, which only
+Claude Code has); an issue the single shot cannot finish is released for a Claude Code lane with an "api lane:" note,
+and the feeder claims with --skip-released-note "api lane:" so it never pays for the same issue twice. The feeder's
+Haiku page screen goes through the API too (MARKET_SCREEN_API=1). A lane that gives up on the organization's rate
+limit (429) releases its issue and exits; lanes.py then pauses new lanes (15, 30, 60 min) and lowers the count under
+--auto. Start with 8 lanes and raise while the lane logs show no throttling.
   python3 scripts/lanes.py --who "Jane Doe" --engine api --auto --lanes 8 --max-usd 190
 
 From the repository root, on your own computer, with the tool installed and logged in. It:
@@ -205,6 +210,11 @@ def reader_conf(a):
             notes.append("the API engine has no agent lane (no Claude Code there): the central 'lean' structure runs as "
                          f"the single shot with its model and effort ({c.get('model')}, {c.get('effort')})")
         c["structure"] = "single"
+        fixed = getattr(a, "_api_fixed", None)
+        if fixed:
+            # the model and effort in the queue's --who label (a.qwho, set at start): every lane of this run reads
+            # with them, so the queue's records stay true (a central change restarts lanes.py: self_update)
+            c["model"], c["effort"] = fixed
     if a.engine == "codex":
         c["structure"] = "agent" if c.get("structure") in ("agent", "lean") else "single"
         fixed = getattr(a, "_codex_fixed", None)
@@ -330,20 +340,21 @@ def api_label(who, model, effort):
     """the queue's --who for an API run: "Jane Doe (Claude Sonnet 5 API, medium)". It names the model actually run (the
     CLI alias resolved, api_models.ALIASES) and contains "Claude", so scripts/queue.py non_claude() stays False and the
     issues count as Claude readings (CLAUDE_WORDS)."""
-    import re
-    name = re.sub(r"\s*\(.*$", "", who or "").strip() or "anon"
+    name = queue_mod_cached().person_in_who(who)
     return f"{name} ({am.display_name(am.model_id(model))} API, {effort})"
 
 
-def api_preflight():
-    """--engine api: None if the Claude API answers with these credentials (one free models.list call), else why not,
-    with the fix. LANES_SKIP_API_CHECK=1 skips it (tests with a fake reader)."""
+def api_preflight(who=None):
+    """--engine api: None if the Claude API answers with these credentials (one free models.list call) and the spend
+    ledger can be written (a {"kind": "start"} line for this run, not counted), else why not, with the fix.
+    LANES_SKIP_API_CHECK=1 skips the API call (tests with a fake reader); the ledger is checked anyway."""
+    why = am.ledger_start(who)
+    if why:
+        return why
     if os.environ.get("LANES_SKIP_API_CHECK") == "1":
         return None
-    try:
-        import anthropic  # noqa: F401
-    except ImportError as e:
-        return (f"the anthropic Python package is not installed ({e}): run `{os.path.basename(PY)} -m pip install "
+    if not am.sdk_available():
+        return (f"the anthropic Python package is not installed: run `{os.path.basename(PY)} -m pip install "
                 "--user anthropic`, then start again")
     try:
         am.make_client(timeout=60, max_retries=1).models.list(limit=1)
@@ -832,10 +843,17 @@ def main():
     os.environ.setdefault("LANES_RESTART_CMD", reader_auth.restart_command())
     cmd0 = a.cmd or a.engine
     if a.engine == "api":
-        # the feeder's Haiku page screen goes through the API too (haiku_screen.py MARKET_SCREEN_API), and the SDK's
-        # credentials must answer before anything is claimed
+        # the model and effort are fixed at the start (as Codex's _codex_fixed): the queue label names them, and a
+        # central settings change mid-run must not make a later lane read with another model than the label says (the
+        # self-update restart picks new settings up, with a new label)
+        c0 = reader_conf(a)
+        a._api_fixed = (c0["model"], c0["effort"])
+        a.qwho = api_label(a.who, c0["model"], c0["effort"])
+        # the feeder's Haiku page screen goes through the API too (haiku_screen.py MARKET_SCREEN_API), its ledger lines
+        # under this run's --who; the SDK's credentials and the ledger must answer before anything is claimed
         os.environ["MARKET_SCREEN_API"] = "1"
-        why = api_preflight()
+        os.environ["MARKET_SCREEN_WHO"] = a.qwho
+        why = api_preflight(a.qwho)
         if why:
             sys.exit(f"API NOT READY: {why}")
     elif not shutil.which(cmd0) and not Path(cmd0).exists():
@@ -854,8 +872,6 @@ def main():
         if a.qwho != a.who:
             log(f"Codex: issues are recorded in the queue as {a.qwho!r} (the model and setting this run reads with)")
     if a.engine == "api":
-        c0 = reader_conf(a)
-        a.qwho = api_label(a.who, c0["model"], c0["effort"])
         log(f"API: issues are recorded in the queue as {a.qwho!r} (the model this run reads with, through the Claude "
             f"Platform API); credentials: {am.credential_hint()}")
     g = q.model_gate(qwho(a), "market_local")
@@ -911,7 +927,9 @@ def main():
         if a.hours is not None:
             extra += ["--hours", f"{max(0.01, (a._t0 + a.hours * 3600 - time.time()) / 3600):.3f}"]
         if a.engine == "api":
-            extra.append("--no-rereads")   # check readings need the Opus agent reader: first readings only here
+            # check readings need the Opus agent reader: first readings only here; and never claim again (and pay
+            # again for) an issue this engine's readers gave back for a Claude Code lane (single_reader.api_release)
+            extra += ["--no-rereads", "--skip-released-note", am.RELEASE_PREFIX]
         fd["p"] = subprocess.Popen([PY, str(FEEDER), "run", "--who", qwho(a), "--budget",
                                     "fixed", "--fixed-width", str(au["cap"]), "--notes",
                                     f"lanes.py {a.engine} x{au['cap']}" + (" sprint" if a.sprint else " auto" if a.auto else "")] + extra,
@@ -1070,9 +1088,12 @@ def main():
     limit_pauses = 0      # unmetered: usage-limit pauses in a row (each waits longer, up to an hour)
     pause_until = 0.0
     last_meter = 0.0
-    # --engine api: the spend ledger, read incrementally with the meters; a.spend is what budget_state checks
-    ledger = am.Ledger(a._t0) if a.engine == "api" else None
+    rate_hits = []        # api: the rate-limit message of a lane that gave up on 429s (however long it ran)
+    # --engine api: the spend ledger, read incrementally with the meters; `spend` is what budget_state checks (the run's
+    # total counts this run's --who only; the month's total the whole file of this checkout)
+    ledger = am.Ledger(a._t0, who=qwho(a)) if a.engine == "api" else None
     spend = {"run": 0.0, "month": 0.0} if ledger else None
+    last_spend_log = 0.0
     while True:
         login_check()
         if stop and dt.datetime.now() >= stop:
@@ -1104,9 +1125,10 @@ def main():
             if ledger:
                 ledger.update()
                 spend.update(run=ledger.run_total(), month=ledger.month_total())
-                if int(time.time()) % 1800 < METER_EVERY:
+                if time.time() - last_spend_log >= 1800:
+                    last_spend_log = time.time()
                     log(f"API spend: ${spend['run']:.2f} this run" + (f" of --max-usd {a.max_usd:g}" if a.max_usd else "")
-                        + f", ${spend['month']:.2f} this month of --month-cap {a.month_cap:g}")
+                        + f", ${spend['month']:.2f} this month of --month-cap {a.month_cap:g} (this checkout's ledger)")
             if not a._metered:
                 pass              # Codex unmetered: no reading, so no grace stop and no percentage stop
             elif meter_known(lim):
@@ -1170,10 +1192,9 @@ def main():
                     wait = min(3600, 900 * 2 ** limit_pauses)
                     limit_pauses += 1
                     pause_until = time.time() + wait
-                    log(("API RATE LIMIT hit" if a.engine == "api" else "CODEX USAGE LIMIT reached")
-                        + f" ({limit_msg[:200]}): the readers released their issues; no new "
+                    log(f"CODEX USAGE LIMIT reached ({limit_msg[:200]}): the readers released their issues; no new "
                         f"lanes until {dt.datetime.fromtimestamp(pause_until):%H:%M}, then lanes.py tries again "
-                        "(Ctrl-C or --stop to end the run)" + ("; fewer --lanes avoid it" if a.engine == "api" else ""))
+                        "(Ctrl-C or --stop to end the run)")
                 elif five.get("used_pct") is not None and five["used_pct"] >= 98 and five.get("resets_at"):
                     # the plan's short (5-hour) window is full: lanes fail at once until it resets; wait for that
                     try:
@@ -1263,7 +1284,13 @@ def main():
             if p.poll() is not None:
                 took = time.time() - t0
                 del lanes[lane]
-                if took < 90:
+                # an API lane that gave up on the rate limit (its log says "API RATE LIMIT: rate limited (429) ...",
+                # reader_auth.LIMIT_RE) exits after its waits, long after 90 s: it is found by its log, not its time
+                limited = (reader_auth.log_limit_error(p.log_path)
+                           if a.engine == "api" and getattr(p, "log_path", None) else None)
+                if limited:
+                    rate_hits.append(limited)
+                elif took < 90:
                     quick.append(time.time())
                     if getattr(p, "log_path", None):
                         quick_logs.append((time.time(), p.log_path))
@@ -1271,6 +1298,21 @@ def main():
                     limit_pauses = 0      # a lane worked normally: the usage limit (if any) has passed
         quick = [t for t in quick if time.time() - t < 300]
         quick_logs = [x for x in quick_logs if time.time() - x[0] < 300]
+        if rate_hits:
+            msg, rate_hits = rate_hits[-1], []
+            if time.time() >= pause_until:
+                # the organization's rate limit: the lane released its issue (nothing failed); as for Codex's usage
+                # limit, wait and try again, longer each time it is hit again (15, 30, 60 min), with fewer lanes
+                wait = min(3600, 900 * 2 ** limit_pauses)
+                limit_pauses += 1
+                pause_until = time.time() + wait
+                log(f"API RATE LIMIT hit ({msg[:200]}): the lane released its issue; no new lanes until "
+                    f"{dt.datetime.fromtimestamp(pause_until):%H:%M}, then lanes.py tries again (fewer --lanes avoid "
+                    "it; Ctrl-C or --stop to end the run)")
+                if a.auto and au["cap"] > a.min_lanes:
+                    au.update(cap=max(a.min_lanes, int(au["cap"] * 0.7)), changed=time.time(), peak=0)
+                    set_width()
+                    log(f"--auto: {au['cap']} lanes after the rate limit")
         if time.time() >= pause_until and not st.get("done") and not st.get("stopping"):
             # start only as many lanes as the feed keeps busy: a lane with nothing to read stops (WAIT) instead of
             # polling, and every poll re-sends the lane's whole context. Lanes alive but not holding an issue
