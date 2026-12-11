@@ -1,0 +1,110 @@
+{
+ "issue": "ML_sn84024738_18820401e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8447,
+   "ocr_real_words": 0.869,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.868,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_journey_ver03:data:sn84024738:00206531046:1882040101:0325"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7722,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_journey_ver03:data:sn84024738:00206531046:1882040101:0326"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9125,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.062,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_journey_ver03:data:sn84024738:00206531046:1882040101:0327"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9746,
+   "ocr_real_words": 0.865,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.862,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_journey_ver03:data:sn84024738:00206531046:1882040101:0328"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84024738_18820401_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.817,
+    0.581,
+    0.967,
+    0.758
+   ],
+   "ocr_hint": "700. May. Outs Eixher at OH14e. Pork fem\n$17.50 Pid. Bull-meats firm and unehanged |\nonly job trade, Bacon firm; shoulders, $7.96;\nrib, $10.50; clear, $7.90. La",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00545,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
