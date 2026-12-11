@@ -1,0 +1,60 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn00065154_18950222e1",
+ "pages_checked": [
+  1
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.07,
+    0.27,
+    0.2,
+    0.29
+   ],
+   "distant": false,
+   "heading": "Wheat",
+   "market_place": "Milbank",
+   "date_text": "Thursday",
+   "source_text": null,
+   "note": "Local item in Home Happenings",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "No. 1 Northern",
+     "price_text": "[4]4c",
+     "per_text": "per bu",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "No. 2",
+     "price_text": "42c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Milbank",
+    "state": "SD",
+    "lat": 45.218964,
+    "lon": -96.635076,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "First price digit cut off at the left edge of the image, so the No. 1 Northern price is a guess (\"c;\" is all that shows); Wheat item is in Home Happenings column."
+}
