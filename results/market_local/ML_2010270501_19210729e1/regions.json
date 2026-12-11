@@ -1,0 +1,175 @@
+{
+ "issue": "ML_2010270501_19210729e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4987,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_ford_ver02:data:2010270501:00211102688:1921072901:0630"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3195,
+   "ocr_real_words": 0.939,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.949,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_ford_ver02:data:2010270501:00211102688:1921072901:0631"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2393,
+   "ocr_real_words": 0.948,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.957,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_ford_ver02:data:2010270501:00211102688:1921072901:0632"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3205,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.937,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_ford_ver02:data:2010270501:00211102688:1921072901:0633"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2633,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.943,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_ford_ver02:data:2010270501:00211102688:1921072901:0634"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2885,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.895,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_ford_ver02:data:2010270501:00211102688:1921072901:0635"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3518,
+   "ocr_real_words": 0.833,
+   "ocr_clean": 0.912,
+   "ocr_digits": 0.082,
+   "ocr_q": 0.776,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_ford_ver02:data:2010270501:00211102688:1921072901:0636"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1737,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_ford_ver02:data:2010270501:00211102688:1921072901:0637"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 7,
+    "page_id": "2010270501_19210729_e1_s07",
+    "box": [
+     0.769,
+     0,
+     0.93,
+     0.103
+    ],
+    "ocr_hint": "THE LIVESTOCK MARKET\nOMAHA, July 27. CATTLE Re Re-ceipts -\nceipts Re-ceipts ,f rattle today were eitimate.",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 3,
+  "regions_added": 0,
+  "cost_usd": 0.01289,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
