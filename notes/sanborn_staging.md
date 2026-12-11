@@ -97,40 +97,63 @@ sheet's IIIF service (recorded per sheet). Crops used for the check: not committ
 ## Staging
 
 `scripts/sanborn/stage_images.py`, run by `.github/workflows/sanborn_images.yml` (paused by the owner on 2026-12-10;
-**resumed on 2026-12-11 at the owner's request**, writing to `captgouda24/sanborn-maps`; pace unchanged at 15 jp2
-requests a minute, so loc_prep 120 + ilin_images 15 + Sanborn 15 = LoC's 150);
+**resumed on 2026-12-11 at the owner's request**, writing to `captgouda24/sanborn-maps`; since 2026-12-11 the pace
+follows the budget modes below: 120 jp2 requests a minute while the newspaper prep is stopped, else 15);
 pattern of `bulk_images.py` / `loc_prep.yml`: one tar per atlas, `images/<state>/<item>.tar` on `captgouda24/sanborn-maps`
 holding `<item>/<sheet:04d>.jpg` and `<item>/index.jsonl` (item, sheet, file, width, height, bytes, src_width,
 src_height, src_bytes, jp2_url, iiif_service, id_source, state, county, city, date, title, note), and in the same commit
 the state's offset index `index/staged/<state>.parquet` (those fields plus tar, offset, size, sha256, read back from
 the finished tar). Per-file uploads would be 440,000 files; one tar per atlas is 35,000 (largest folder: New York,
 2,522). Shards are committed together every 15 minutes. Resumable and idempotent: shards on HF are skipped and never
-overwritten (checked again before each commit); nothing partial is uploaded; a failing atlas gets a `.failed.json`
+overwritten (checked again before each commit; at most every 15 minutes, or at 4 GB of pending tars, which at 120 a
+minute still leaves the 15-minute clock in charge, so a faster run does not grow the HF history faster per commit); nothing partial is uploaded; a failing atlas gets a `.failed.json`
 count and is given up after 3. Staged on 2026-12-11: 134 Kansas atlases, 1,928 sheets, 2.7 GB.
 
-### Sharing capacity with the newspaper prep (loc_prep)
+### LoC budget: two modes (owner's decision, 2026-12-11)
 
-- **LoC requests.** loc_prep's images job takes up to 120 storage requests a minute (`loc_rate.py`) from one runner.
-  Sanborn takes **15 jp2 requests a minute** and at most 6 JSON requests a minute (item records), from one runner. Even
-  if LoC counted both runners as one client, storage stays at 135 of the published 150 a minute and the JSON API far
-  under 20. loc_prep's settings are unchanged. Never more than one Sanborn job (concurrency group `sanborn-images`, no
-  matrix), honest User-Agent, no other IPs or sessions.
-- **Runner slots.** A public repository gets about 20 concurrent jobs; loc_prep uses up to 17 (16 pre-locate + 1
-  images) plus its keepalive, scrape_portals up to 4. Sanborn uses one. Every 5 minutes it asks the GitHub API whether
-  a loc_prep job is queued for a runner; if so it stops after the current atlas and does not dispatch its successor
-  (its schedule, every 2 hours, starts it again later), so loc_prep never waits more than one atlas for that slot.
+LoC publishes 150 storage requests a minute. The owner is stopping the newspaper prep (loc_prep, whose images job
+takes up to 120 a minute) and moved that budget to Sanborn:
+
+| mode | when | Sanborn jp2 / min | total with the others |
+|---|---|---|---|
+| **high** | repository variable `LOC_PREP_CHAIN` = `0` **and** no loc_prep run queued or in progress (GitHub API) | **120** | 120 + ilin_images 15 = 135 |
+| **low** | otherwise, and whenever this cannot be checked (API error, not on Actions) | 15 | loc_prep 120 + ilin 15 + 15 = 150 |
+
+- `stage_images.py` (`budget_limit`, `effective_rate`, `Budget`) decides at start and re-checks on a background thread
+  every minute in high mode, every 5 minutes in low mode. A loc_prep run that starts or queues, or the variable no
+  longer being `0`, drops the pace to 15 at once (requests already waiting for a slot take a new, slower one). The
+  variable is read through the API every 5 minutes where the job's token may read it, otherwise its value at job
+  start (vars are fixed then); a restarted loc_prep is caught by the run check either way.
+- The workflow input `per_min` (default 120, at most 120) can only lower the rate: rate = min(input, mode limit).
+- Item records (JSON API): at most 6 a minute in both modes (fetched one atlas ahead, so they overlap downloads).
+- One job on one runner (concurrency group `sanborn-images`, no matrix), honest User-Agent, never other IPs, runners
+  or sessions. `scripts/loc_rate.py` also caps storage at 120 a minute on the machine.
+- ilin_images (15 a minute) runs alongside in both modes; the old "Yield to IL/IN staging" gate is gone.
+- **Runner slots.** Every 5 minutes the job asks the GitHub API whether a loc_prep job is queued for a runner; if so it
+  stops after the current atlas and does not dispatch its successor (its schedule, every 2 hours, starts it later).
 - **Blocks.** It backs off while loc_prep's `block.json` (branch `loc-prep-claims`) is set and never writes that
   marker. A second 429/CAPTCHA within an hour stops it (exit 75) without dispatching a successor.
 
 ### Speed
 
-15 sheets a minute = **900 sheets an hour** (download paced; conversion takes about 3 s of CPU a sheet). Five states:
-66,554 sheets, about 74 hours of running, about **3-4 days** with yields and gaps between runs. National: 440,152
-sheets, about 20 days more at this pace.
+Conversion decodes the JPEG 2000 at half resolution directly (OpenJPEG reduce=1 via Pillow's
+`Jpeg2KImageFile.reduce`): the decoder stops at the 50% wavelet level instead of decoding the full 6450 px sheet and
+resizing. Output size is unchanged (`target_size`: round(w/2); OpenJPEG gives ceil(w/2), so odd widths get a one-pixel
+resize). Measured on a 6450x7650 lossy jp2 (5.9 MB, made from a staged Abilene 1884 sheet, 2026-12-11): **3.8 s -> 1.5
+s of CPU a sheet (2.6x)**; same mean brightness, mean absolute difference 1.9 grey levels from the old path, labels
+identical by eye (the reduced decode is if anything slightly crisper). 4 processes: 61 -> 151 sheets a minute. On a
+4-vCPU runner the pool (one process per CPU, 2 x CPUs + 4 download threads) should keep up with 120 a minute; real LoC
+masters may decode at a different speed (the run log prints sheets/min and the budget mode per atlas).
+
+- Low mode: 15 sheets a minute = 900 an hour.
+- High mode: up to 120 a minute = 7,200 an hour, but **small atlases are limited by the item-record pace** (6 atlases
+  a minute): Kansas, Nebraska and Iowa average about 7 sheets an atlas, so about 40-45 sheets a minute there; Ohio
+  (18 sheets an atlas) and Michigan (12) get closer to the image budget. Five states (66,554 sheets) would take about
+  1-2 days of high-mode running instead of 3-4 days.
 
 ### Run, watch, stop
 
-- Run: Actions -> sanborn_images -> Run workflow (inputs: states, hours, max_items, per_min, which can only be lowered).
+- Run: Actions -> sanborn_images -> Run workflow (inputs: states, hours, max_items, per_min: a cap, at most 120, which can only lower the mode's rate).
 - Watch: the job log, artifact `sanborn-log-<run id>`, and `sanborn images:` commits on `captgouda24/sanborn-maps`.
 - Stop: repository variable `SANBORN_CHAIN=0` (stops dispatching and scheduled runs) or disable the workflow.
 - Locally: `python3 -I scripts/sanborn/stage_images.py --dry-run` (plan), `--status FILE` (work left),
