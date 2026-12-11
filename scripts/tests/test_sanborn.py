@@ -17,6 +17,9 @@ loc.gov item records of two), fake HF, fake LoC, fake GitHub API.
    item gets a .failed.json count and is given up after 3; a stop mid-item uploads nothing partial; only paths under
    images/ and index/staged/ of captgouda24/sanborn-maps are ever written.
 6. Sharing with loc_prep: yields when a loc_prep job waits for a runner, not for its keepalive job; reads block.json.
+7. LoC budget modes: 120 jp2 requests a minute only with LOC_PREP_CHAIN '0' and no loc_prep run queued or running,
+   else 15 (also when unknown); --per-min only lowers; Budget re-checks and drops the pace at once; Pace.set_rate.
+8. Reduced-resolution jp2 decode: same output size as the full decode + resize (odd sizes too), nearly the same pixels.
 """
 import base64, csv, gzip, io, json, os, sys, tarfile, tempfile, time
 from pathlib import Path
@@ -354,6 +357,110 @@ def test_yield_and_block():
     blk = {"content": base64.b64encode(json.dumps({"until": until}).encode()).decode()}
     assert 500 < S.loc_block_left("o/r", "tok", api=lambda p, t: blk) <= 600
     assert S.loc_block_left("o/r", "tok", api=lambda p, t: {}) == 0
+
+
+def test_budget_modes():
+    S = SI
+    assert S.budget_limit("0", False) == ("high", 120.0)
+    for chain, active in [("0", True), ("0", None), ("1", False), ("", False), (None, False), ("false", False),
+                          ("00", False)]:
+        assert S.budget_limit(chain, active) == ("low", 15.0), (chain, active)
+    assert S.budget_limit(" 0 ", False)[0] == "high"
+    assert S.effective_rate(120, "0", False) == ("high", 120.0)
+    assert S.effective_rate(500, "0", False) == ("high", 120.0)        # never above the mode's limit
+    assert S.effective_rate(40, "0", False) == ("high", 40.0)          # an input can lower it
+    assert S.effective_rate(120, "0", True) == ("low", 15.0)
+    assert S.effective_rate(10, "1", None) == ("low", 10.0)
+    assert S.effective_rate(None, "0", False) == ("high", 120.0)
+    runs = {"workflow_runs": [{"status": "completed"}, {"status": "completed"}]}
+    api = lambda path, tok: runs if "/runs?" in path else {}
+    assert S.loc_prep_active("o/r", "t", api=api) is False
+    for st in ("queued", "in_progress", "waiting", "requested", "pending"):
+        runs["workflow_runs"].append({"status": st})
+        assert S.loc_prep_active("o/r", "t", api=api) is True
+        runs["workflow_runs"].pop()
+    assert S.loc_prep_active("o/r", "t", api=lambda p, t: {}) is None               # unexpected answer: unknown
+
+    def boom(p, t):
+        raise RuntimeError("HTTP 500")
+    assert S.loc_prep_active("o/r", "t", api=boom) is None
+    assert S.chain_var_now("0", "o/r", "t", api=lambda p, t: {"name": "LOC_PREP_CHAIN", "value": "1"}) == "1"
+    assert S.chain_var_now("0", "o/r", "t", api=boom) == "0"                         # token may not read vars
+    assert S.chain_var_now("0", "o/r", "t", api=lambda p, t: {}) == "0"
+
+
+def test_budget_switch():
+    S = SI
+    env = {k: os.environ.get(k) for k in ("GITHUB_REPOSITORY", "GH_TOKEN")}
+    os.environ.update(GITHUB_REPOSITORY="o/r", GH_TOKEN="tok")
+    try:
+        state = {"runs": [{"status": "completed"}], "var": "0"}
+
+        def api(path, tok):
+            if path.startswith("repos/o/r/actions/workflows/loc_prep.yml/runs"):
+                return {"workflow_runs": state["runs"]}
+            if path == "repos/o/r/actions/variables/LOC_PREP_CHAIN":
+                return {"value": state["var"]}
+            return {}
+        pace = S.Pace(15)
+        b = S.Budget(pace, 120, "0", api=api, var_every=0)
+        assert b.decide() == ("high", 120.0) and abs(pace.per_min - 120) < 1e-9
+        state["runs"].append({"status": "queued"})                 # loc_prep queued: low at once
+        assert b.decide() == ("low", 15.0) and abs(pace.per_min - 15) < 1e-9
+        state["runs"].pop()
+        assert b.decide()[0] == "high"
+        state["var"] = "1"                                         # owner re-enables the chain
+        assert b.decide() == ("low", 15.0)
+        assert S.Budget(S.Pace(15), 120, "1", api=api, var_every=1e9).decide()[0] == "low"     # job-start value
+        state["var"] = "0"
+        assert S.Budget(S.Pace(15), 60, "0", api=api).decide() == ("high", 60.0)
+        os.environ.pop("GH_TOKEN")
+        assert S.Budget(S.Pace(15), 120, "0").decide() == ("low", 15.0)   # cannot check: low
+    finally:
+        for k, v in env.items():
+            if v is None:
+                os.environ.pop(k, None)
+            else:
+                os.environ[k] = v
+    # Pace: a lower rate applies to requests already waiting; a higher one shortens the gap
+    p = S.Pace(6000)
+    for _ in range(3):
+        p.wait()
+    p.set_rate(60)                                          # 1 a second from the last granted request
+    t = time.time()
+    p.wait()
+    assert 0.8 < time.time() - t < 1.5, time.time() - t
+    p.set_rate(6000)
+    t = time.time()
+    p.wait(); p.wait()
+    assert time.time() - t < 1.2
+
+
+def test_reduce_decode():
+    from PIL import Image, ImageChops, ImageStat
+    assert [SI.reduce_level(s) for s in (1, 0.75, 0.5, 0.3, 0.25, 0.2, 0.01, 0)] == [0, 0, 1, 1, 2, 2, 5, 0]
+    assert SI.target_size(6450, 7650, 0.5) == (3225, 3825) and SI.target_size(6451, 7653, 0.5) == (3226, 3826)
+    with tempfile.TemporaryDirectory() as t:
+        for (w, h) in [(6450 // 10, 7650 // 10), (645, 767), (647, 765), (101, 77), (3, 3)]:
+            src = Image.radial_gradient("L").resize((w, h)).convert("RGB")
+            src.paste((20, 20, 20), (w // 4, h // 4, w // 2, h // 2))            # an edge, like ink on paper
+            b = io.BytesIO()
+            src.save(b, "JPEG2000", irreversible=True, num_resolutions=min(6, 1 + max(1, min(w, h).bit_length() - 2)))
+            jp2 = b.getvalue()
+            outs = []
+            for red in (True, False):
+                o = Path(t) / f"{w}x{h}_{red}.jpg"
+                res = SI.convert(jp2, o, 0.5, 85, reduce=red)
+                assert res == (*SI.target_size(w, h, 0.5), w, h), (w, h, red, res)
+                im = Image.open(o)
+                assert im.size == SI.target_size(w, h, 0.5) and im.mode == "RGB"
+                outs.append(im.convert("L"))
+            if min(w, h) >= 32:
+                diff = ImageStat.Stat(ImageChops.difference(*outs)).mean[0]
+                assert diff < 4, ((w, h), diff)                      # visually the same picture
+        jpg = Path(t) / "plain.jpg"                                  # not a jp2: the plain path, no reduce
+        Image.new("RGB", (64, 80), (1, 2, 3)).save(jpg)
+        assert SI.convert(jpg.read_bytes(), Path(t) / "o.jpg", 0.5, 85) == (32, 40, 64, 80)
 
 
 if __name__ == "__main__":

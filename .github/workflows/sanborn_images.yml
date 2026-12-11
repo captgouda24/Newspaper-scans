@@ -4,17 +4,21 @@
 # captgouda24/sanborn-maps, with the sheet-level offset index index/staged/<state>.parquet updated in the same commit.
 # See notes/sanborn_staging.md.
 #
-# Lower priority than loc_prep (newspaper prep), by construction:
-#  - ONE job at a time (concurrency group sanborn-images), never a matrix: one runner, one LoC client.
-#  - LoC budget: 15 jp2 requests a minute and at most 6 JSON requests a minute, so together with loc_prep's images job
-#    (120 a minute) the storage service stays under LoC's published 150 a minute even counted as one client.
+# LoC budget (owner's decision, 2026-12-11; LoC publishes 150 storage requests a minute):
+#  - ONE job at a time (concurrency group sanborn-images), never a matrix: one runner, one LoC client, honest
+#    User-Agent; never spread over other runners, IPs or sessions.
+#  - High mode, 120 jp2 requests a minute: only while the newspaper prep is stopped, i.e. repository variable
+#    LOC_PREP_CHAIN is 0 AND no loc_prep run is queued or in progress (GitHub API). With ilin_images (15) = 135.
+#  - Low mode, 15 a minute otherwise (loc_prep 120 + ilin_images 15 + Sanborn 15 = 150), and whenever it cannot check.
+#  - The script re-checks every minute in high mode (every 5 in low mode) and drops to 15 at once when a loc_prep run
+#    starts or queues or the variable stops being 0. JSON item records: at most 6 a minute in both modes.
+#  - ilin_images (Illinois / Indiana newspaper pages, 15 a minute) runs alongside in both modes; no gate for it.
 #  - Runner slots: every 5 minutes the job asks the GitHub API whether a loc_prep job is waiting for a runner; if so it
-#    stops after the current atlas and does not dispatch a successor (the hourly schedule restarts it later). It also
-#    stops while loc_prep's LoC block marker (block.json on loc-prep-claims) is set, and never writes that marker.
+#    stops after the current atlas and does not dispatch a successor. It also stops while loc_prep's LoC block marker
+#    (block.json on loc-prep-claims) is set, and never writes that marker; a second 429/CAPTCHA within an hour ends
+#    the run (exit 75) without a successor.
 # Keepalive: when the job ends with work left (and no yield, no LoC block, not cancelled, repository variable
 # SANBORN_CHAIN not 0), its last step dispatches the next run; GitHub's schedule (below) is only a backup.
-# Paused while an ilin_images run (Illinois / Indiana newspaper pages, notes/ilin_prep.md) is queued or running: that
-# job takes this job's LoC slot; runs started meanwhile skip, and the schedule resumes Sanborn afterwards.
 # Run by hand: Actions -> sanborn_images -> Run workflow. Stop: set SANBORN_CHAIN=0 or disable the workflow.
 # Needs the repository secret HF_TOKEN (the same Hugging Face write token loc_prep uses; it must be able to write to
 # captgouda24/sanborn-maps).
@@ -35,8 +39,8 @@ on:
         description: "Stop after this many atlases (0 = no limit)"
         default: "0"
       per_min:
-        description: "jp2 requests a minute (default 15; keep loc_prep's 120 + this under 150)"
-        default: "15"
+        description: "Cap on jp2 requests a minute (at most 120; the rate is min(this, 120 while loc_prep is stopped, else 15))"
+        default: "120"
 
 permissions:
   contents: read
@@ -57,36 +61,25 @@ jobs:
     timeout-minutes: 340
     env:
       HF_TOKEN: ${{ secrets.HF_TOKEN }}         # read by huggingface_hub; never printed
-      GH_TOKEN: ${{ github.token }}             # yield checks (actions read) and the next dispatch
+      GH_TOKEN: ${{ github.token }}             # budget and yield checks (actions read), the next dispatch
       STATES: ${{ inputs.states || 'Kansas Nebraska Iowa Ohio Michigan' }}
       HOURS: ${{ inputs.hours || '5.3' }}
       MAX_ITEMS: ${{ inputs.max_items || '0' }}
-      PER_MIN: ${{ inputs.per_min || '15' }}
+      PER_MIN: ${{ inputs.per_min || '120' }}
+      LOC_PREP_CHAIN: ${{ vars.LOC_PREP_CHAIN }}  # budget mode: high only when '0' and no loc_prep run is active
     steps:
-      # Paused while Illinois / Indiana newspaper pages are staged (ilin_images.yml uses this job's LoC slot of 15 a
-      # minute; notes/ilin_prep.md): skip the run, dispatch nothing; the schedule tries again later.
-      - name: Yield to IL/IN staging
-        id: gate
-        run: |
-          n=$(gh run list -R "$GITHUB_REPOSITORY" --workflow ilin_images.yml --limit 20 --json status \
-              --jq '[.[] | select(.status != "completed")] | length' || echo 0)
-          if [ "$n" -gt 0 ]; then echo "skip=1" >> "$GITHUB_OUTPUT"; echo "::notice::ilin_images is running; Sanborn staging paused (not staging, not dispatching)."; fi
-      - if: steps.gate.outputs.skip != '1'
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
         with:
           ref: main
           fetch-depth: 1
-      - if: steps.gate.outputs.skip != '1'
-        uses: ./.github/actions/loc-prep-setup
+      - uses: ./.github/actions/loc-prep-setup
       - name: pyarrow (the staged offset index is parquet)
-        if: steps.gate.outputs.skip != '1'
         run: python -m pip install --quiet pyarrow
       - name: Stage (one-shot, until the time budget)
-        if: steps.gate.outputs.skip != '1'
         id: stage
         run: |
           H=$(python -c "import sys; print(min(5.3, max(0.2, float(sys.argv[1] or 5.3))))" "$HOURS")
-          P=$(python -c "import sys; print(min(15.0, max(1.0, float(sys.argv[1] or 15))))" "$PER_MIN")
+          P=$(python -c "import sys; print(min(120.0, max(1.0, float(sys.argv[1] or 120))))" "$PER_MIN")
           M=${MAX_ITEMS%%.*}; case "$M" in ''|*[!0-9]*) M=0;; esac
           args=(--hours "$H" --per-min "$P" --states $STATES)
           if [ "$M" -gt 0 ]; then args+=(--max-items "$M"); fi
@@ -97,7 +90,7 @@ jobs:
           echo "code=$code" >> "$GITHUB_OUTPUT"
           if [ "$code" != 0 ] && [ "$code" != 75 ]; then exit "$code"; fi
       - name: Keep the log
-        if: always() && steps.gate.outputs.skip != '1'
+        if: always()
         uses: actions/upload-artifact@v4
         with:
           name: sanborn-log-${{ github.run_id }}
@@ -105,7 +98,7 @@ jobs:
           if-no-files-found: ignore
           retention-days: 14
       - name: Dispatch the next run
-        if: ${{ success() && steps.gate.outputs.skip != '1' && vars.SANBORN_CHAIN != '0' && inputs.max_items != '1' }}
+        if: ${{ success() && vars.SANBORN_CHAIN != '0' && inputs.max_items != '1' }}
         env:
           CODE: ${{ steps.stage.outputs.code }}
           IN_STATES: ${{ inputs.states }}

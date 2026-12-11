@@ -31,14 +31,24 @@ that fails (more than 5% of its sheets) leaves images/<state>/<item>.failed.json
 given up. A run that stops (time budget, signal, LoC block, yield) first finishes or drops the item in progress, then
 uploads the finished shards; nothing partial is uploaded, so the next run simply redoes that item.
 
-Pace and sharing with the newspaper prep (loc_prep.yml, which stages newspaper pages at up to 120 storage requests a
-minute from its single images job): this script takes --per-min 15 jp2 requests a minute (and at most 6 JSON requests a
-minute), so even counted as one client together with loc_prep the storage service stays at 135 of LoC's published 150 a
-minute and the JSON API well under 20; every request also goes through scripts/loc_rate.py (machine-wide pacing when it
-runs beside other LoC fetchers). On GitHub Actions it also yields (--yield-to loc_prep.yml): every few minutes it asks
-the GitHub API whether a loc_prep job is waiting for a runner, and if so it stops after the current item, so it never
-holds a runner loc_prep needs; and it backs off while loc_prep's LoC block marker (block.json on loc-prep-claims) is set.
+Pace and sharing with the newspaper prep (owner's budget, 2026-12-11; LoC publishes 150 storage requests a minute):
+ - high mode, 120 jp2 requests a minute: only while loc_prep is stopped, i.e. the repository variable LOC_PREP_CHAIN
+   is '0' (env LOC_PREP_CHAIN, set by the workflow from vars) AND the GitHub API shows no loc_prep run queued or in
+   progress. With ilin_images (15 a minute) that is 135 of 150.
+ - low mode, 15 a minute: otherwise, and whenever that cannot be checked (not on GitHub Actions, API error). With
+   loc_prep's images job (up to 120) and ilin_images (15) that is 150.
+ The mode is re-checked every minute in high mode (the variable through the API every 5 minutes where the job's token
+ may read it, else its value at job start) and every 5 minutes in low mode; a loc_prep run that starts or queues drops
+ the pace to 15 at once (requests already waiting for a slot take a new, slower one). --per-min can only lower the rate.
+ Item records (JSON API): at most 6 a minute in both modes, fetched one item ahead. Every request also goes through
+ scripts/loc_rate.py (machine-wide pacing: storage at most 120 a minute). One job on one runner, never more.
+On GitHub Actions it also yields (--yield-to loc_prep.yml): every 5 minutes it asks the GitHub API whether a loc_prep
+job is waiting for a runner, and if so it stops after the current item, so it never holds a runner loc_prep needs; and
+it backs off while loc_prep's LoC block marker (block.json on loc-prep-claims) is set.
 A 429 / CAPTCHA from LoC: machine-wide pause; a second within the hour stops the run (exit 75).
+Speed: conversion decodes the jp2 at half resolution directly (convert(), reduce), about 1.5 s of CPU a sheet instead
+of 3.8 s, in a process pool with one process per CPU (4 on a GitHub runner: about 150 sheets a minute), so the pace,
+not the CPU, is the limit. Small atlases are limited by the item-record pace instead (6 atlases a minute).
 
 Needs: Python 3.9+, requests, Pillow with OpenJPEG, huggingface_hub, a Hugging Face write token (HF_TOKEN).
 """
@@ -234,18 +244,40 @@ def sheets_for(it, record):
 
 # ---------------------------------------------------------------- LoC requests
 class Pace:
-    """At most n requests a minute from this process (on top of loc_rate's machine-wide pacing)."""
+    """At most n requests a minute from this process (on top of loc_rate's machine-wide pacing). set_rate changes n at
+    once: a lower rate also applies to requests already waiting for a slot (they take a new one), and the next
+    request comes no sooner than one new gap after the last one granted."""
 
     def __init__(self, per_min):
         self.gap, self.next, self.lock = 60.0 / per_min, 0.0, threading.Lock()
+        self.gen, self.last = 0, 0.0
+
+    @property
+    def per_min(self):
+        return 60.0 / self.gap
+
+    def set_rate(self, per_min):
+        with self.lock:
+            gap = 60.0 / per_min
+            if gap == self.gap:
+                return
+            if gap > self.gap:                       # slower: slots handed out at the old rate are void
+                self.gen += 1
+                self.next = self.last + gap
+            self.gap = gap
 
     def wait(self):
-        with self.lock:
-            now = time.time()
-            slot = max(now, self.next)
-            self.next = slot + self.gap
-        if slot > now:
-            time.sleep(slot - now)
+        while True:
+            with self.lock:
+                gen, now = self.gen, time.time()
+                slot = max(now, self.next)
+                self.next = slot + self.gap
+            if slot > now:
+                time.sleep(slot - now)
+            with self.lock:
+                if gen == self.gen:
+                    self.last = max(self.last, slot)
+                    return
 
 
 _tls = threading.local()
@@ -338,23 +370,69 @@ class Records:
         return None
 
 
+class Prefetch:
+    """Item records fetched one item ahead on a background thread, so the JSON API's pace (at most 6 a minute) runs
+    alongside the previous atlas's downloads instead of adding to them. Same request count and pace as Records."""
+
+    def __init__(self, records):
+        self.records, self.ex, self.fut = records, ThreadPoolExecutor(1), {}
+
+    def ahead(self, item):
+        if item not in self.fut:
+            self.fut[item] = self.ex.submit(self.records.fetch, item)
+
+    def fetch(self, item):
+        self.ahead(item)
+        return self.fut.pop(item).result()
+
+    def close(self):
+        self.ex.shutdown(wait=False, cancel_futures=True)
+
+
 # ---------------------------------------------------------------- convert
 def _quiet():
     signal.signal(signal.SIGINT, signal.SIG_IGN)
     signal.signal(signal.SIGTERM, signal.SIG_IGN)
 
 
-def convert(jp2, out, scale, quality):
-    """jp2 bytes -> JPEG file at scale; returns (width, height, src_width, src_height)."""
+def target_size(sw, sh, scale):
+    """Stored size of a sw x sh sheet at scale (6450 x 7650 at 0.5 -> 3225 x 3825)."""
+    return max(1, round(sw * scale)), max(1, round(sh * scale))
+
+
+def reduce_level(scale, most=5):
+    """The JPEG 2000 resolution level to decode at: the largest r with 2**-r >= scale (0.5 -> 1, 0.3 -> 1, 0.25 -> 2,
+    1 -> 0), so the decoder never gives fewer pixels than the target and the rest is a small resize (or none)."""
+    r = 0
+    while r < most and scale > 0 and 2.0 ** -(r + 1) >= scale - 1e-9:
+        r += 1
+    return r
+
+
+def convert(jp2, out, scale, quality, reduce=True):
+    """jp2 bytes -> JPEG file at scale; returns (width, height, src_width, src_height).
+    With reduce (default) OpenJPEG decodes the 2**-r resolution level of the wavelet pyramid directly (Pillow's
+    Jpeg2KImageFile.reduce) instead of the full 6450 px sheet: at scale 0.5 that is the stored size itself (ceil(w/2),
+    a one-pixel resize only where round() and ceil() differ on odd sizes), at about a third of the CPU time
+    (notes/sanborn_staging.md). If the codestream cannot be decoded that way it falls back to the full decode."""
     from PIL import Image
     Image.MAX_IMAGE_PIXELS = None
     im = Image.open(io.BytesIO(jp2))
-    im.load()
+    sw, sh = im.size                     # full size, before any reduced decode
+    w, h = target_size(sw, sh, scale)
+    r = reduce_level(scale) if reduce and im.format == "JPEG2000" else 0
+    if r:
+        try:
+            im.reduce = r
+            im.load()
+        except Exception:
+            im = Image.open(io.BytesIO(jp2))
+            im.load()
+    else:
+        im.load()
     if im.mode not in ("L", "RGB"):
         im = im.convert("L" if im.mode in ("1", "I;16", "I", "F", "LA") else "RGB")
-    sw, sh = im.size
-    w, h = max(1, round(sw * scale)), max(1, round(sh * scale))
-    if (w, h) != (sw, sh):
+    if (w, h) != im.size:
         im = im.resize((w, h), Image.LANCZOS)
     tmp = Path(str(out) + ".tmp")
     im.save(tmp, "JPEG", quality=quality, optimize=True)
@@ -567,6 +645,105 @@ def loc_block_left(repo=None, token=None, api=None):
         return 0
 
 
+# LoC storage budget (owner's decision, 2026-12-11): LoC publishes 150 storage requests a minute. loc_prep's images job
+# takes up to 120, ilin_images 15. While loc_prep runs Sanborn keeps 15 (120 + 15 + 15 = 150); once the owner has
+# stopped loc_prep (repository variable LOC_PREP_CHAIN = 0 and no loc_prep run queued or running) Sanborn may take
+# loc_prep's 120 (120 + ilin 15 = 135). Anything uncertain (API error, not on GitHub Actions) is low.
+LOW_PER_MIN, HIGH_PER_MIN = 15.0, 120.0
+
+
+def budget_limit(chain_var, prep_active):
+    """("high", 120) only when LOC_PREP_CHAIN is '0' and loc_prep is known to have no run queued or running
+    (prep_active is False, not None = unknown); else ("low", 15)."""
+    if str(chain_var if chain_var is not None else "").strip() == "0" and prep_active is False:
+        return "high", HIGH_PER_MIN
+    return "low", LOW_PER_MIN
+
+
+def effective_rate(requested, chain_var, prep_active):
+    """(mode, jp2 requests a minute): the mode's limit, lowered by --per-min / the workflow input, never raised."""
+    mode, lim = budget_limit(chain_var, prep_active)
+    return mode, max(1.0, min(float(requested or lim), lim))
+
+
+def loc_prep_active(repo=None, token=None, workflow="loc_prep.yml", api=None):
+    """True when any loc_prep run is queued, waiting or in progress; False when none is; None when unknown (no
+    GitHub credentials, API error)."""
+    repo, token = repo or os.environ.get("GITHUB_REPOSITORY"), token or os.environ.get("GH_TOKEN")
+    if not repo or not token:
+        return None
+    api = api or _gh_api
+    try:
+        d = api(f"repos/{repo}/actions/workflows/{workflow}/runs?per_page=30", token)
+        if not isinstance(d, dict) or "workflow_runs" not in d:
+            return None
+        return any(r.get("status") != "completed" for r in d["workflow_runs"])
+    except Exception as e:
+        log(f"cannot check loc_prep runs ({str(e)[:120]}); treating as running")
+        return None
+
+
+def chain_var_now(start, repo=None, token=None, api=None, name="LOC_PREP_CHAIN"):
+    """The repository variable's current value through the API where the job's token may read it; otherwise the value
+    the job started with (vars are fixed at job start; a loc_prep restart is caught by loc_prep_active anyway)."""
+    repo, token = repo or os.environ.get("GITHUB_REPOSITORY"), token or os.environ.get("GH_TOKEN")
+    if not repo or not token:
+        return start
+    api = api or _gh_api
+    try:
+        d = api(f"repos/{repo}/actions/variables/{name}", token)
+        if isinstance(d, dict) and "value" in d:
+            return d["value"]
+    except Exception:
+        pass
+    return start
+
+
+class Budget:
+    """Keeps the pace at the budget: decides the mode at start and re-checks on a background thread, every minute
+    in high mode (so a loc_prep run that starts or queues drops Sanborn to 15 a minute within about a minute, before
+    its images job is past setup) and every 5 minutes in low mode."""
+
+    def __init__(self, pace, requested, chain_start, workflow="loc_prep.yml", api=None, every_high=60, every_low=300,
+                 var_every=300):
+        self.pace, self.requested, self.chain, self.workflow, self.api = pace, requested, chain_start, workflow, api
+        self.every_high, self.every_low, self.var_every = every_high, every_low, var_every
+        self.chain_start, self.mode, self.var_at = chain_start, None, 0.0
+        self.done = threading.Event()
+        self.thread = None
+
+    def decide(self):
+        if time.time() - self.var_at >= self.var_every:
+            self.var_at = time.time()
+            self.chain = chain_var_now(self.chain_start, api=self.api)
+        active = loc_prep_active(workflow=self.workflow, api=self.api) if self.chain == "0" else None
+        mode, rate = effective_rate(self.requested, self.chain, active)
+        if mode != self.mode or rate != self.pace.per_min:
+            log(f"budget: {mode} mode, {rate:g} jp2 requests a minute (LOC_PREP_CHAIN={self.chain!r}, loc_prep "
+                f"{'running or queued' if active else 'stopped' if active is False else 'unknown/not checked'})")
+        self.mode = mode
+        self.pace.set_rate(rate)
+        return mode, rate
+
+    def start(self):
+        self.decide()
+
+        def loop():
+            while not self.done.wait(self.every_high if self.mode == "high" else self.every_low):
+                try:
+                    self.decide()
+                except Exception as e:                # never leave the pace high on an error
+                    self.pace.set_rate(min(self.requested or LOW_PER_MIN, LOW_PER_MIN))
+                    self.mode = "low"
+                    log(f"budget check failed ({e}); low mode")
+        self.thread = threading.Thread(target=loop, daemon=True)
+        self.thread.start()
+        return self
+
+    def stop(self):
+        self.done.set()
+
+
 def _gh_api(path, token):
     import requests
     r = requests.get("https://api.github.com/" + path, timeout=30,
@@ -584,21 +761,30 @@ def main(argv=None):
     ap.add_argument("--hours", type=float, help="stop before this many hours (finished shards are uploaded)")
     ap.add_argument("--reserve-min", type=float, default=15, help="minutes kept for the last item and upload")
     ap.add_argument("--max-items", type=int, help="stop after this many items")
-    ap.add_argument("--per-min", type=float, default=15, help="jp2 requests a minute (default 15; see the docstring)")
+    ap.add_argument("--per-min", type=float, default=HIGH_PER_MIN,
+                    help="cap on jp2 requests a minute (default 120); the rate is min(this, the budget mode's limit: "
+                         "120 only while loc_prep is stopped, else 15; see the docstring)")
     ap.add_argument("--json-per-min", type=float, default=6, help="item-record requests a minute (default 6)")
-    ap.add_argument("--workers", type=int, default=3, help="concurrent downloads (the pace is set by --per-min)")
-    ap.add_argument("--convert-procs", type=int, default=2)
+    ap.add_argument("--workers", type=int, help="concurrent downloads (default 2 x CPUs + 4; the pace sets the rate)")
+    ap.add_argument("--convert-procs", type=int, help="conversion processes (default: one per CPU)")
     ap.add_argument("--scale", type=float, default=0.5)
     ap.add_argument("--quality", type=int, default=85)
     ap.add_argument("--commit-min", type=float, default=15, help="commit pending shards at least this often")
-    ap.add_argument("--pending-gb", type=float, default=1.5, help="commit when pending tars exceed this")
+    ap.add_argument("--pending-gb", type=float, default=4.0,
+                    help="commit when pending tars exceed this (4 GB: at 120 a minute the 15-minute clock still rules, "
+                         "so a faster run does not commit more often)")
     ap.add_argument("--yield-to", default="loc_prep.yml", help="GitHub workflow to give runners to ('' = never yield)")
+    ap.add_argument("--prep-workflow", default="loc_prep.yml",
+                    help="the newspaper prep workflow whose runs decide the budget mode")
     ap.add_argument("--status", help="read-only: write {\"items_left\", \"sheets_left\", ...} as JSON to FILE")
     ap.add_argument("--dry-run", action="store_true", help="plan and print the next items; no downloads")
     ap.add_argument("--manifests", default=str(MANIFESTS))
     ap.add_argument("--no-item-records", action="store_true",
                     help="do not ask www.loc.gov for item records (where it refuses this machine); derived ids only")
     a = ap.parse_args(argv)
+    cpus = os.cpu_count() or 2
+    a.convert_procs = a.convert_procs or cpus
+    a.workers = a.workers or 2 * cpus + 4
     WORK.mkdir(parents=True, exist_ok=True)
     items = load_items(a.states, a.manifests)
     on_hf = hf_files()
@@ -627,12 +813,16 @@ def main(argv=None):
     signal.signal(signal.SIGINT, on_signal)
     t0 = time.time()
     deadline = t0 + a.hours * 3600 - a.reserve_min * 60 if a.hours else float("inf")
-    pace, records, up = Pace(a.per_min), Records(a.json_per_min), Uploader(a)
+    pace, records, up = Pace(LOW_PER_MIN), Records(a.json_per_min), Uploader(a)
     records.off = a.no_item_records
+    budget = Budget(pace, a.per_min, os.environ.get("LOC_PREP_CHAIN"), workflow=a.prep_workflow).start()
+    ahead = Prefetch(records)
+    log(f"{a.convert_procs} conversion processes, {a.workers} download threads")
     n_items = n_sheets = 0
     last_check, why = 0.0, "no work left"
+    sec_sheet = 0.0                                             # measured seconds a sheet (download + convert)
     with ProcessPoolExecutor(a.convert_procs, initializer=_quiet) as conv:
-        for it in todo:
+        for i, it in enumerate(todo):
             if time.time() - last_check > 300:
                 last_check = time.time()
                 if a.yield_to and loc_prep_waiting(workflow=a.yield_to):
@@ -642,7 +832,7 @@ def main(argv=None):
                 if left:
                     why = f"loc_prep's LoC block marker is set for {left / 60:.0f} more minutes"
                     break
-            need = len(it["sheets"]) * 60 / a.per_min + 120       # time this item should take, seconds
+            need = len(it["sheets"]) * max(60 / pace.per_min, sec_sheet) + 120     # time this item should take, s
             if STOP.is_set() or time.time() + need > deadline:
                 why = "stopped" if STOP.is_set() else "time budget"
                 break
@@ -650,8 +840,10 @@ def main(argv=None):
                 why = "--max-items"
                 break
             ts = time.time()
+            if i + 1 < len(todo) and not (a.max_items and n_items + 1 >= a.max_items):
+                ahead.ahead(todo[i + 1]["item"])                  # its record comes while this item downloads
             try:
-                status, tp, idx, n = stage_item(it, records, pace, conv, a)
+                status, tp, idx, n = stage_item(it, ahead, pace, conv, a)
             except Exception as e:
                 log(f"{it['item']}: error {type(e).__name__}: {e}")
                 status, tp, idx, n = "failed", None, None, 0
@@ -659,9 +851,11 @@ def main(argv=None):
                 up.add(it, tp, idx)
                 n_items += 1
                 n_sheets += n
+                sec_sheet = (time.time() - ts) / max(n, 1)
                 log(f"{it['state']} / {it['city']} {it['date']} {it['item']}: {n} sheets in {time.time() - ts:.0f} s "
                     f"({tp.stat().st_size / max(n, 1) / 1e6:.2f} MB a sheet); run total {n_sheets} sheets, "
-                    f"{3600 * n_sheets / max(time.time() - t0, 1):.0f}/h")
+                    f"{3600 * n_sheets / max(time.time() - t0, 1):.0f}/h, {60 * n_sheets / max(time.time() - t0, 1):.1f}"
+                    f"/min; budget {budget.mode} {pace.per_min:g}/min")
             elif status == "rights":
                 commit([("add", shard_paths(it["state"], it["item"])[3],
                          json.dumps({"item": it["item"], "rights": idx.decode(), "unix": int(time.time())}).encode())],
@@ -679,6 +873,8 @@ def main(argv=None):
                 break
             if up.due():
                 up.flush()
+    budget.stop()
+    ahead.close()
     up.flush()
     el = time.time() - t0
     log(f"end ({why}): {n_items} items, {n_sheets} sheets in {el / 3600:.2f} h ({3600 * n_sheets / max(el, 1):.0f} "
