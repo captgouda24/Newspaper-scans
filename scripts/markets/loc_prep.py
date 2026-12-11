@@ -24,7 +24,9 @@ least LOC_PREP_FILL_MIN (10) such issues. A shard is never rewritten, so fill is
 staged (readers fetch those from LoC). Image steps go in claim order: each shard (rank 0, fill 4, fill 5 of a batch)
 sorts by the median queue position of its open issues (index order, non-commercial papers last, deprioritised decades
 after everything), which puts the focus states' monthly issues first, then twice-a-month fill, then the other weeks,
-then the other states (rank-0 shards of batches with no open rank-0 issue last). Pre-locating keeps the most-open-tasks-first order (bulk_regions cover every issue of a batch,
+then the other states (rank-0 shards of batches with no open rank-0 issue last). With the national fill
+(scope_order.py --fill-others) the other states' twice-a-month fill shards come after all of that (they are at the end
+of the queue); their weekly (layer 5) issues are not staged (LOC_PREP_NATIONAL_FILL, default "4"). Pre-locating keeps the most-open-tasks-first order (bulk_regions cover every issue of a batch,
 fill included).
 Modes (--mode, or LOC_PREP_MODE): both (default: the cloud chain), prelocate (step 1-2 only: the GitHub Actions
 matrix, many jobs at once; pre-locating is mostly CPU), images (step 3 only, for batches already pre-located on HF:
@@ -309,6 +311,11 @@ def hf_files():
 QWT = Path(os.environ.get("LOC_PREP_QUEUE_WT", str(ROOT.parent / "ns-prep-queue")))   # read-only queue-state checkout
 FILL_MIN = int(os.environ.get("LOC_PREP_FILL_MIN", "10"))   # open fill issues a batch needs for a .fill4/.fill5 shard
 FILL_GROUPS = ("4", "5")        # index layers of the weekly fill (scope_order.py --weekly) -> shards <batch>.fill4/.fill5
+# National fill (scope_order.py --fill-others: every other state's weekly fill, at the end of the queue): only these
+# layers are staged for the other states (default "4", twice a month; their weekly layer 5 is read from LoC directly).
+# Their shards sort after every monthly-sample shard with open issues anyway (median queue position), so staging them
+# never delays the monthly sample, and it runs at the images job's usual LoC pace.
+NATIONAL_FILL_STAGE = tuple(x for x in os.environ.get("LOC_PREP_NATIONAL_FILL", "4").split(",") if x)
 LATER_POS = 10 ** 9             # queue position offset of deprioritised rows (screen_state "later": after all open work)
 
 
@@ -365,6 +372,7 @@ def open_plan(q, wt):
     eras = q.era_status(src)
     taken = {p.stem for d in ("claims", "done") for p in (wt / d).glob("*.json")}
     n_open, rows, pos, fill = {}, {}, {}, {}
+    nat = q.national_fill_lccns() if hasattr(q, "national_fill_lccns") else set()
     for i, r in enumerate(q.defer_noncommercial(q._source_rows(src))):     # the queue's order (source_candidates)
         tid = q._source_tid(r, 1, src)
         b = r["batch"]
@@ -379,7 +387,7 @@ def open_plan(q, wt):
         pos.setdefault((b, "*"), []).append(p)
         if r.get("month_rank") == "0" or r.get("screen") == "1":
             pos.setdefault((b, "0"), []).append(p)
-        elif r.get("layer") in FILL_GROUPS:
+        elif r.get("layer") in FILL_GROUPS and (r["lccn"] not in nat or r["layer"] in NATIONAL_FILL_STAGE):
             pos.setdefault((b, r["layer"]), []).append(p)
             fill.setdefault((b, r["layer"]), []).append(tid)
     order = sorted(n_open, key=lambda b: -n_open[b])

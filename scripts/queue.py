@@ -923,14 +923,41 @@ def noncommercial_lccns():
 
 
 def defer_noncommercial(rows):
-    """The rows in their order, except those of non-commercial papers, which come after all the others."""
+    """The rows in their order, except those of non-commercial papers, which come after all the others; and the other
+    states' weekly fill (national fill, scope_order.py --fill-others; at the end of the index) after those, so the
+    non-commercial papers' monthly sample is not delayed by it: every layer-4 row (commercial papers first), then every
+    layer-5 row."""
     nc, later = noncommercial_lccns(), []
+    nat = national_fill_lccns()
+    tail = {"4": ([], []), "5": ([], [])}
     for r in rows:
-        if r.get("lccn") in nc:
+        if nat and r.get("layer") in WEEK_FILL_LAYERS and r.get("lccn") in nat:
+            tail[r["layer"]][r.get("lccn") in nc].append(r)
+        elif r.get("lccn") in nc:
             later.append(r)
         else:
             yield r
     yield from later
+    for L in WEEK_FILL_LAYERS:
+        yield from tail[L][0]
+        yield from tail[L][1]
+
+
+_NAT = {}
+
+
+def national_fill_lccns():
+    """Papers outside the focus states, when the index carries their weekly fill (markets_local.json focus.fill_others,
+    scope_order.py --fill-others); else an empty set."""
+    if "l" not in _NAT:
+        src = next((s for _, s in load_sources() if s.get("type") == "market_local"), {}) or {}
+        f = src.get("focus") or {}
+        out = set()
+        if f.get("fill_others") and src.get("titles"):
+            foc = set(f.get("states") or [])
+            out = {k for k, v in (read_json(WT / src["titles"]) or {}).items() if (v or {}).get("state", "") not in foc}
+        _NAT["l"] = out
+    return _NAT["l"]
 
 
 # ---- Prepared issues skip the screen; nothing is ever skipped on sample evidence (owner, 2026-12-08) ----
@@ -1829,6 +1856,7 @@ def focus_progress(src, done_ids, eras):
     blank = lambda: {"total": 0, "done": 0, "left_open": 0, "left_pending": 0, "left_empty": 0}
     by_state = {s: {"papers": set(), **{p: blank() for p in FOCUS_PARTS}} for s in foc}
     others = blank()
+    nat = {}           # every other state: the same three parts (national fill, scope_order.py --fill-others)
     era_kind = {}
 
     def kind(e):
@@ -1855,25 +1883,35 @@ def focus_progress(src, done_ids, eras):
                 part = "monthly"
             else:
                 continue                # fall-backs (read only if the month's issue had no local report), layer 9
-            st = state_of.get(f[LC], "") if lay else ""
-            b = by_state[st][part] if st in by_state else others if part == "monthly" else None
-            if b is None:
-                continue
+            st = state_of.get(f[LC], "")
             if st in by_state:
-                by_state[st]["papers"].add(f[LC])
-            b["total"] += 1
-            if f"{pfx}{f[LC]}_{f[DE][:8]}e{int(f[ED])}" in done_ids:
-                b["done"] += 1
+                g = by_state[st]
             else:
-                b["left_" + kind(f[ER].removeprefix("m:"))] += 1
-    tot = {"papers": 0, **{p: blank() for p in FOCUS_PARTS}}
-    for s in foc:
-        by_state[s]["papers"] = len(by_state[s]["papers"])
-        tot["papers"] += by_state[s]["papers"]
-        for p in FOCUS_PARTS:
-            for k, v in by_state[s][p].items():
-                tot[p][k] += v
-    return {"states": foc, "by_state": by_state, "total": tot, "others": others,
+                g = nat.get(st)
+                if g is None:
+                    g = nat[st] = {"papers": set(), **{p: blank() for p in FOCUS_PARTS}}
+            g["papers"].add(f[LC])
+            bs = [g[part]] + ([others] if part == "monthly" and st not in by_state else [])
+            k = "done" if f"{pfx}{f[LC]}_{f[DE][:8]}e{int(f[ED])}" in done_ids else "left_" + kind(f[ER].removeprefix("m:"))
+            for b in bs:
+                b["total"] += 1
+                b[k] += 1
+    def total(bs):
+        tot = {"papers": 0, **{p: blank() for p in FOCUS_PARTS}}
+        for g in bs.values():
+            g["papers"] = len(g["papers"])
+            tot["papers"] += g["papers"]
+            for p in FOCUS_PARTS:
+                for k, v in g[p].items():
+                    tot[p][k] += v
+        return tot
+    tot = total(by_state)
+    national = {"by_state": dict(sorted(nat.items())), "total": total(nat), "fill_others": bool((src.get("focus") or {}).get("fill_others")),
+                "note": "every other state, in this order: the monthly sample (screen samples and month_rank 0), then "
+                        "all their twice-monthly fill (layer 4), then all their weekly fill (layer 5), each by date "
+                        "across states; fill read only in open paper-decades (scope_order.py --fill-others). An index "
+                        "without --fill-others has no fill here (twice_monthly and weekly total 0)"}
+    return {"states": foc, "by_state": by_state, "total": tot, "others": others, "national": national,
             "parts": {"monthly": "one issue per paper per month (screen samples and month_rank 0; index layers 0-3)",
                       "twice_monthly": "weekly fill, the issue nearest the 1st of each paper-month (index layer 4)",
                       "weekly": "weekly fill, every other week (index layer 5)"},

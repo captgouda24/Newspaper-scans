@@ -23,11 +23,19 @@ which moves from its month's layer to the fill layer. queue.py reads a fill issu
 paper-decade is open (a local market report seen), at its place in the order: after the focus states' monthly layers,
 before every other state.
 
+National fill (--fill-others, with --weekly; owner, 2026-12-11: "I endorse just doing thicker panels for the states we
+already have"): the same weekly-fill issues are drawn for every OTHER state and put at the very end of the order, after
+every other state's issues (their monthly sample keeps its place and order): first all other states' layer-4
+(twice-a-month) issues, then all their layer-5 (weekly) issues, each in date order across states (no state ahead of
+another). queue.py reads them, like the focus states' fill, only in open paper-decades; deprioritised issues of empty
+decades still come after all of this (queue.py LATER_PRIORITY). The other states' layers 0-3 stay unlabelled: only
+their fill rows get a layer (4 or 5).
+
 A month's fall-back issues (month_rank 1, 2) sit right after its month_rank-0 issue, in the same layer; the queue reads
 them only when the earlier ones had no local report. Within a layer issues go in date order. Issues of other states
 keep their previous relative order, after the focus state's. Adds a column `layer` (empty outside the focus).
 
-  python3 scripts/markets/scope_order.py --states Ohio [--weekly] [--wt ~/.newspaper-queue]      (idempotent)
+  python3 scripts/markets/scope_order.py --states Ohio [--weekly [--fill-others]] [--wt ~/.newspaper-queue]   (idempotent)
 
 Run month_sample.py first (it sets month_rank); run this again after rebuilding the index or the monthly sample.
 """
@@ -97,9 +105,13 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--states", required=True, help='focus state(s), comma-separated, e.g. "Ohio"')
     ap.add_argument("--weekly", action="store_true", help="also add the weekly-fill layers 4 and 5")
+    ap.add_argument("--fill-others", action="store_true",
+                    help="with --weekly: also the weekly-fill layers 4 and 5 of every other state, after all their issues")
     ap.add_argument("--wt", default=os.environ.get("QUEUE_WORKTREE", str(Path.home() / ".newspaper-queue")))
     a = ap.parse_args()
     wt = Path(a.wt)
+    if a.fill_others and not a.weekly:
+        raise SystemExit("--fill-others needs --weekly (the focus states' fill comes first)")
     focus = [s.strip() for s in a.states.split(",") if s.strip()]
     src_f = wt / "tasks/sources/markets_local.json"
     src = json.loads(src_f.read_text())
@@ -126,9 +138,13 @@ def main():
         return (lay[i], grp, r["lccn"], r.get("month_rank") or "9", r["dateed"])
     order = sorted(focus_idx, key=key)
     fset = set(focus_idx)
-    order += [i for i in range(len(rows)) if i not in fset]
+    others = [i for i in range(len(rows)) if i not in fset]
+    ofill = week_fill(rows, others) if a.fill_others else {}
+    order += [i for i in others if i not in ofill]
+    for L in (4, 5):        # every other state's fill, after all their issues: twice a month, then weekly, by date
+        order += sorted((i for i, x in ofill.items() if x == L), key=lambda i: (rows[i]["dateed"], rows[i]["lccn"]))
     for i, r in enumerate(rows):
-        r["layer"] = str(lay[i]) if i in lay else ""
+        r["layer"] = str(lay[i]) if i in lay else str(ofill[i]) if i in ofill else ""
     cols = [h for h in hdr if h != "layer"] + ["layer"]
     tmp = idx.with_suffix(".tmp.gz")
     with gzip.open(tmp, "wt") as fh:
@@ -144,14 +160,21 @@ def main():
                                    "5": "weekly fill, the other weeks (open decades only)"} if a.weekly else {}),
                                "9": "not read"},
                     "weekly": a.weekly,
+                    "fill_others": a.fill_others,
+                    **({"others_n_by_layer": {str(L): sum(1 for x in ofill.values() if x == L) for L in (4, 5)}}
+                       if a.fill_others else {}),
                     "n_by_layer": {str(k): n[k] for k in sorted(n)}}
     src["description"] = src["description"].split(" Order: ")[0] + (
         f" Order: {', '.join(focus)} first, scope before thickness (screen samples, then one issue per paper-year, "
         "quarterly, monthly" + (", then weekly in open paper-decades: twice a month, then every week" if a.weekly else "")
-        + "; scripts/markets/scope_order.py), then everything else as before.")
+        + "; scripts/markets/scope_order.py), then everything else as before"
+        + (", then every other state's weekly fill in open paper-decades: twice a month, then every week." if a.fill_others
+           else "."))
     src_f.write_text(json.dumps(src, indent=1) + "\n")
     print(f"{len(focus_idx):,} {'/'.join(focus)} issues moved to the front; by layer {dict(sorted(n.items()))}; "
-          f"{len(rows) - len(focus_idx):,} others keep their order")
+          f"{len(rows) - len(focus_idx):,} others keep their order"
+          + (f", {len(ofill):,} of them weekly fill moved to the end ({sum(1 for x in ofill.values() if x == 4):,} "
+             f"twice-monthly, {sum(1 for x in ofill.values() if x == 5):,} weekly)" if a.fill_others else ""))
 
 
 if __name__ == "__main__":

@@ -182,13 +182,28 @@ function focusPanel(d) {
   const rate = (((d.activity || {}).types || {}).market_local || {}).done_24h || 0;
   const days = rate ? left / rate : null, empt = T.weekly.left_empty + T.twice_monthly.left_empty;
   el.hidden = false;
-  el.innerHTML = `<div class="k">Top priority: local market prices (the prices paid in town), 1870&ndash;1922. The plan: ${esc(st)} first, read thick: one issue per paper per month, then twice a month, then every week, all before any other state. Then one issue per paper per month in every other state.</div>
+  el.innerHTML = `<div class="k">Top priority: local market prices (the prices paid in town), 1870&ndash;1922. The plan: ${esc(st)} first, read thick: one issue per paper per month, then twice a month, then every week, all before any other state. Then one issue per paper per month in every other state${F.national ? ", then twice a month and weekly there too (below)" : ""}.</div>
     <div class="v">The ${F.states.length} focus states: ${n(left)} issues left to make them weekly${days != null ? `, about ${days < 1 ? (days * 24).toFixed(0) + " hours" : days.toFixed(1) + " days"} at the last 24 hours&rsquo; pace (${n(rate)} issues a day)` : ""}</div>
     <div class="k">Plus up to ${n(und)} in paper-decades not yet decided (${rate ? ((left + und) / rate).toFixed(1) + " days if every one of them prints local markets" : "read if they turn out to print local markets"}).</div>
     <div class="scroll" style="margin-top:10px"><table class="stack"><thead><tr><th>State</th>${P.map(([, l]) => `<th>${l}</th>`).join("")}</tr></thead>
     <tbody>${F.states.map(s => F.by_state[s] ? row(s, F.by_state[s]) : "").join("")}${row("All " + F.states.length, T, "tot")}</tbody></table></div>
     <div class="k" style="margin-top:8px">Each cell: issues read of the issues the queue will read for that layer. <b>Monthly</b>: one issue per paper per month, plus each paper-decade&rsquo;s first-pass sample. <b>Twice a month</b>: a second issue each month, about two weeks from the first. <b>Weekly</b>: an issue in every other week. Twice-monthly and weekly issues are read only in paper-decades whose sample found a local market report; <b>Undecided</b>: issues of decades whose sample, or the extra runs read after an empty sample, are still being read; they are read (twice-monthly and weekly) only if the decade turns out to print local markets.
-    Not counted: ${n(T.monthly.left_empty)} monthly issues in decades whose sample found no local market (read last, after every other state) and ${n(empt)} twice-monthly and weekly issues in those decades (never read).</div>`;
+    Not counted: ${n(T.monthly.left_empty)} monthly issues in decades whose sample found no local market (read last, after every other state) and ${n(empt)} twice-monthly and weekly issues in those decades (never read).</div>` + nationalPanel(F.national, P, row, n, rate);
+}
+// the rest of the plan (status.json local_markets.focus.national, queue.py focus_progress): every other state's monthly
+// sample, then all their twice-monthly fill, then all their weekly fill (open paper-decades only)
+function nationalPanel(N, P, row, n, rate) {
+  if (!N || !N.by_state || !N.total) return "";
+  const T = N.total, ss = Object.keys(N.by_state).sort((a, b) => (N.by_state[b].monthly.total - N.by_state[a].monthly.total));
+  const left = k => T[k].left_open, d = x => rate ? (x / rate < 1 ? (24 * x / rate).toFixed(0) + " hours" : (x / rate).toFixed(1) + " days") : "";
+  const phase = (l, k) => `<li>${l}: ${n(left(k))} issues left${rate ? `, about ${d(left(k))}` : ""}${T[k].left_pending ? ` (plus up to ${n(T[k].left_pending)} undecided)` : ""}</li>`;
+  return `<div class="k" style="margin-top:22px">Then <b>every other state</b> (${ss.length}), in this order, each step for all of them before the next, by date with no state ahead of another:</div>
+    <ol class="k" style="margin:4px 0 6px 18px;padding:0">${phase("one issue per paper per month", "monthly")}${phase("twice a month", "twice_monthly")}${phase("every week", "weekly")}</ol>
+    <div class="scroll"><table class="stack"><thead><tr><th>State</th>${P.map(([, l]) => `<th>${l}</th>`).join("")}</tr></thead>
+    <tbody>${row("All " + ss.length + " other states", T, "tot")}</tbody></table></div>
+    <details style="margin-top:6px"><summary class="k">Each other state</summary><div class="scroll"><table class="stack"><thead><tr><th>State</th>${P.map(([, l]) => `<th>${l}</th>`).join("")}</tr></thead>
+    <tbody>${ss.map(s => row(s, N.by_state[s])).join("")}</tbody></table></div></details>
+    <div class="k" style="margin-top:6px">Same cells as above. Days are at the last 24 hours&rsquo; pace and add up in order (first the monthly sample, then twice a month, then weekly). Not counted: ${n(T.monthly.left_empty)} monthly issues in decades whose sample found no local market (read last of all) and ${n(T.weekly.left_empty + T.twice_monthly.left_empty)} twice-monthly and weekly issues in those decades (never read).</div>`;
 }
 function goal(d) {
   const el = document.getElementById("goal");
