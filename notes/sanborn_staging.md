@@ -125,7 +125,10 @@ takes up to 120 a minute) and moved that budget to Sanborn:
   variable is read through the API every 5 minutes where the job's token may read it, otherwise its value at job
   start (vars are fixed then); a restarted loc_prep is caught by the run check either way.
 - The workflow input `per_min` (default 120, at most 120) can only lower the rate: rate = min(input, mode limit).
-- Item records (JSON API): at most 6 a minute in both modes (fetched one atlas ahead, so they overlap downloads).
+- Item records (www.loc.gov JSON API, published limit 20 a minute): **15 a minute in high mode** (owner's approval,
+  2026-12-11; never more), 6 in low mode. They switch together with the image pace (a drop to low applies at once,
+  also to requests waiting for a slot); `--json-per-min` can only lower it. Fetched one atlas ahead, so they overlap
+  downloads. The 429/CAPTCHA back-off is unchanged.
 - One job on one runner (concurrency group `sanborn-images`, no matrix), honest User-Agent, never other IPs, runners
   or sessions. `scripts/loc_rate.py` also caps storage at 120 a minute on the machine.
 - ilin_images (15 a minute) runs alongside in both modes; the old "Yield to IL/IN staging" gate is gone.
@@ -146,10 +149,20 @@ identical by eye (the reduced decode is if anything slightly crisper). 4 process
 masters may decode at a different speed (the run log prints sheets/min and the budget mode per atlas).
 
 - Low mode: 15 sheets a minute = 900 an hour.
-- High mode: up to 120 a minute = 7,200 an hour, but **small atlases are limited by the item-record pace** (6 atlases
-  a minute): Kansas, Nebraska and Iowa average about 7 sheets an atlas, so about 40-45 sheets a minute there; Ohio
-  (18 sheets an atlas) and Michigan (12) get closer to the image budget. Five states (66,554 sheets) would take about
-  1-2 days of high-mode running instead of 3-4 days.
+- High mode: up to 120 a minute = 7,200 an hour. Each atlas needs one item record, so at 15 records a minute the
+  ceiling is min(120, 15 x sheets an atlas). Upper bounds (per-atlas overhead and real decode speed will take some
+  off; the run log prints the achieved sheets/min):
+
+  | state | sheets an atlas | high mode, sheets/min (ceiling) | limited by | low mode |
+  |---|---|---|---|---|
+  | Kansas | 7.2 | ~108 | item records | 15 |
+  | Nebraska | 6.3 | ~94 | item records | 15 |
+  | Iowa | 7.5 | ~113 | item records | 15 |
+  | Ohio | 17.6 | 120 | image budget | 15 |
+  | Michigan | 12.1 | 120 | image budget | 15 |
+
+  Five states (66,554 sheets) would take roughly 10-14 hours of high-mode running (about a day with gaps between
+  runs), instead of 3-4 days at 15 a minute.
 
 ### Run, watch, stop
 

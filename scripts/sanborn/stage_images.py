@@ -40,7 +40,8 @@ Pace and sharing with the newspaper prep (owner's budget, 2026-12-11; LoC publis
  The mode is re-checked every minute in high mode (the variable through the API every 5 minutes where the job's token
  may read it, else its value at job start) and every 5 minutes in low mode; a loc_prep run that starts or queues drops
  the pace to 15 at once (requests already waiting for a slot take a new, slower one). --per-min can only lower the rate.
- Item records (JSON API): at most 6 a minute in both modes, fetched one item ahead. Every request also goes through
+ Item records (JSON API, published limit 20): 15 a minute in high mode, 6 in low mode, switched together with the
+ image pace (--json-per-min can only lower it), fetched one item ahead. Every request also goes through
  scripts/loc_rate.py (machine-wide pacing: storage at most 120 a minute). One job on one runner, never more.
 On GitHub Actions it also yields (--yield-to loc_prep.yml): every 5 minutes it asks the GitHub API whether a loc_prep
 job is waiting for a runner, and if so it stops after the current item, so it never holds a runner loc_prep needs; and
@@ -48,7 +49,7 @@ it backs off while loc_prep's LoC block marker (block.json on loc-prep-claims) i
 A 429 / CAPTCHA from LoC: machine-wide pause; a second within the hour stops the run (exit 75).
 Speed: conversion decodes the jp2 at half resolution directly (convert(), reduce), about 1.5 s of CPU a sheet instead
 of 3.8 s, in a process pool with one process per CPU (4 on a GitHub runner: about 150 sheets a minute), so the pace,
-not the CPU, is the limit. Small atlases are limited by the item-record pace instead (6 atlases a minute).
+not the CPU, is the limit. Small atlases are limited by the item-record pace instead (15 atlases a minute in high mode).
 
 Needs: Python 3.9+, requests, Pillow with OpenJPEG, huggingface_hub, a Hugging Face write token (HF_TOKEN).
 """
@@ -650,6 +651,9 @@ def loc_block_left(repo=None, token=None, api=None):
 # stopped loc_prep (repository variable LOC_PREP_CHAIN = 0 and no loc_prep run queued or running) Sanborn may take
 # loc_prep's 120 (120 + ilin 15 = 135). Anything uncertain (API error, not on GitHub Actions) is low.
 LOW_PER_MIN, HIGH_PER_MIN = 15.0, 120.0
+# item records (www.loc.gov JSON API, published limit 20 a minute): 6 a minute in low mode, 15 in high mode (owner's
+# approval, 2026-12-11), never more than 15; they switch together with the image pace
+LOW_JSON_PER_MIN, HIGH_JSON_PER_MIN = 6.0, 15.0
 
 
 def budget_limit(chain_var, prep_active):
@@ -658,6 +662,12 @@ def budget_limit(chain_var, prep_active):
     if str(chain_var if chain_var is not None else "").strip() == "0" and prep_active is False:
         return "high", HIGH_PER_MIN
     return "low", LOW_PER_MIN
+
+
+def json_rate(requested, mode):
+    """Item-record requests a minute in a mode: 15 in high, 6 in low, lowered (never raised) by --json-per-min."""
+    lim = HIGH_JSON_PER_MIN if mode == "high" else LOW_JSON_PER_MIN
+    return max(0.5, min(float(requested or lim), lim))
 
 
 def effective_rate(requested, chain_var, prep_active):
@@ -705,7 +715,8 @@ class Budget:
     its images job is past setup) and every 5 minutes in low mode."""
 
     def __init__(self, pace, requested, chain_start, workflow="loc_prep.yml", api=None, every_high=60, every_low=300,
-                 var_every=300):
+                 var_every=300, json_pace=None, json_requested=None):
+        self.json_pace, self.json_requested = json_pace, json_requested
         self.pace, self.requested, self.chain, self.workflow, self.api = pace, requested, chain_start, workflow, api
         self.every_high, self.every_low, self.var_every = every_high, every_low, var_every
         self.chain_start, self.mode, self.var_at = chain_start, None, 0.0
@@ -718,11 +729,17 @@ class Budget:
             self.chain = chain_var_now(self.chain_start, api=self.api)
         active = loc_prep_active(workflow=self.workflow, api=self.api) if self.chain == "0" else None
         mode, rate = effective_rate(self.requested, self.chain, active)
+        jr = json_rate(self.json_requested, mode)
         if mode != self.mode or rate != self.pace.per_min:
-            log(f"budget: {mode} mode, {rate:g} jp2 requests a minute (LOC_PREP_CHAIN={self.chain!r}, loc_prep "
+            log(f"budget: {mode} mode, {rate:g} jp2 and {jr:g} item-record requests a minute "
+                f"(LOC_PREP_CHAIN={self.chain!r}, loc_prep "
                 f"{'running or queued' if active else 'stopped' if active is False else 'unknown/not checked'})")
         self.mode = mode
+        if mode == "low" and self.json_pace:
+            self.json_pace.set_rate(jr)               # drop both at once (JSON first: it is the tighter limit)
         self.pace.set_rate(rate)
+        if self.json_pace:
+            self.json_pace.set_rate(jr)
         return mode, rate
 
     def start(self):
@@ -733,6 +750,8 @@ class Budget:
                 try:
                     self.decide()
                 except Exception as e:                # never leave the pace high on an error
+                    if self.json_pace:
+                        self.json_pace.set_rate(json_rate(self.json_requested, "low"))
                     self.pace.set_rate(min(self.requested or LOW_PER_MIN, LOW_PER_MIN))
                     self.mode = "low"
                     log(f"budget check failed ({e}); low mode")
@@ -764,7 +783,8 @@ def main(argv=None):
     ap.add_argument("--per-min", type=float, default=HIGH_PER_MIN,
                     help="cap on jp2 requests a minute (default 120); the rate is min(this, the budget mode's limit: "
                          "120 only while loc_prep is stopped, else 15; see the docstring)")
-    ap.add_argument("--json-per-min", type=float, default=6, help="item-record requests a minute (default 6)")
+    ap.add_argument("--json-per-min", type=float,
+                    help="cap on item-record requests a minute; the rate is min(this, 15 in high mode / 6 in low mode)")
     ap.add_argument("--workers", type=int, help="concurrent downloads (default 2 x CPUs + 4; the pace sets the rate)")
     ap.add_argument("--convert-procs", type=int, help="conversion processes (default: one per CPU)")
     ap.add_argument("--scale", type=float, default=0.5)
@@ -813,9 +833,10 @@ def main(argv=None):
     signal.signal(signal.SIGINT, on_signal)
     t0 = time.time()
     deadline = t0 + a.hours * 3600 - a.reserve_min * 60 if a.hours else float("inf")
-    pace, records, up = Pace(LOW_PER_MIN), Records(a.json_per_min), Uploader(a)
+    pace, records, up = Pace(LOW_PER_MIN), Records(LOW_JSON_PER_MIN), Uploader(a)
     records.off = a.no_item_records
-    budget = Budget(pace, a.per_min, os.environ.get("LOC_PREP_CHAIN"), workflow=a.prep_workflow).start()
+    budget = Budget(pace, a.per_min, os.environ.get("LOC_PREP_CHAIN"), workflow=a.prep_workflow,
+                    json_pace=records.pace, json_requested=a.json_per_min).start()
     ahead = Prefetch(records)
     log(f"{a.convert_procs} conversion processes, {a.workers} download threads")
     n_items = n_sheets = 0
