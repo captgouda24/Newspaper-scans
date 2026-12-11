@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn85040310_18890502e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3905,
+   "ocr_real_words": 0.97,
+   "ocr_clean": 0.997,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.988,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_engledinger_ver02:data:sn85040310:00514152111:1889050201:0431"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5073,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_engledinger_ver02:data:sn85040310:00514152111:1889050201:0432"
+  },
+  {
+   "page_seq": 3,
+   "ocr": false,
+   "note": "no OCR in the bulk file"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2309,
+   "ocr_real_words": 0.974,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.987,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_engledinger_ver02:data:sn85040310:00514152111:1889050201:0433"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3259,
+   "ocr_real_words": 0.949,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.957,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_engledinger_ver02:data:sn85040310:00514152111:1889050201:0434"
+  },
+  {
+   "page_seq": 6,
+   "ocr": false,
+   "note": "no OCR in the bulk file"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85040310_18890502_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.191,
+    0.708,
+    0.354,
+    0.876
+   ],
+   "ocr_hint": "Butter, medium 20-22\nChoice Dairy 18-20\nEggs, per doz 10-11\nCheese, per lb 712\nApples 60-75\nPotatoes, per bushel 25\nBeans, per bushel 160-1 75\nOnions 70\nWheat..",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [
+  3,
+  6
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   4,
+   5
+  ],
+  "failed": [
+   3,
+   6
+  ],
+  "local_pages": [
+   5
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00683,
+  "audit": true,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
