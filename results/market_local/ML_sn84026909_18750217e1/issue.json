@@ -1,0 +1,894 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84026909_18750217e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.34,
+    0.5,
+    0.45,
+    0.53
+   ],
+   "distant": false,
+   "heading": "Commercial.",
+   "market_place": "Newberry",
+   "date_text": "February 16",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "strict qualities",
+     "price_text": "14 cents",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Newberry",
+    "state": "SC",
+    "lat": 34.278686,
+    "lon": -81.610092,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.34,
+    0.525,
+    0.45,
+    0.535
+   ],
+   "distant": true,
+   "heading": "Commercial.",
+   "market_place": "New York",
+   "date_text": "February 15",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 609.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.34,
+    0.532,
+    0.45,
+    0.54
+   ],
+   "distant": true,
+   "heading": "Commercial.",
+   "market_place": "Baltimore",
+   "date_text": "February 15",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Baltimore",
+    "state": "MD",
+    "lat": 39.2903848,
+    "lon": -76.6121893,
+    "miles": 443.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.34,
+    0.539,
+    0.45,
+    0.547
+   ],
+   "distant": false,
+   "heading": "Commercial.",
+   "market_place": "Charleston",
+   "date_text": "February 15",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "middling",
+     "price_text": "15a15[¼]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Charleston",
+    "state": "SC",
+    "lat": 32.7765656,
+    "lon": -79.9309216,
+    "miles": 141.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.34,
+    0.546,
+    0.45,
+    0.557
+   ],
+   "distant": true,
+   "heading": "Commercial.",
+   "market_place": "Liverpool",
+   "date_text": "February 15",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Liverpool",
+    "state": null,
+    "lat": null,
+    "lon": null,
+    "miles": null,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.34,
+    0.56,
+    0.45,
+    0.832
+   ],
+   "distant": false,
+   "heading": "Newberry Prices Current.",
+   "market_place": "Newberry",
+   "date_text": null,
+   "source_text": "Corrected Weekly, By Mayes & Martin.",
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "APPLES",
+     "grade_text": "Green",
+     "price_text": "a 2 00",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "APPLES",
+     "grade_text": "Dry",
+     "price_text": "1 50 a1 75",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "BAGGING",
+     "grade_text": "Gunny",
+     "price_text": "— a 14",
+     "per_text": "per yard",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "ROPE",
+     "grade_text": "Manilla",
+     "price_text": "20 a 25",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "BACON",
+     "grade_text": "Hams",
+     "price_text": "16 a 18",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "BACON",
+     "grade_text": "Shoulders",
+     "price_text": "9[½]a 11",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "BACON",
+     "grade_text": "Sides",
+     "price_text": "14 a 15",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "BLUE STONE",
+     "grade_text": null,
+     "price_text": "a 15",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "BEEF",
+     "grade_text": null,
+     "price_text": "8 a 12[½]",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "BUTTER",
+     "grade_text": "Country",
+     "price_text": "25 a 3[0]",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "CHEESE",
+     "grade_text": "E. D.",
+     "price_text": "18 a 20",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "CHICKENS",
+     "grade_text": null,
+     "price_text": "15 a 3[0]",
+     "per_text": "per head",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "CALICO",
+     "grade_text": null,
+     "price_text": "10 a 12[½]",
+     "per_text": "per yard",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "COPPERAS",
+     "grade_text": null,
+     "price_text": "8 a 1[0]",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "CORN",
+     "grade_text": null,
+     "price_text": "1 10 a1 25",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "CORN MEAL",
+     "grade_text": "bolted",
+     "price_text": "a1 35",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "CANDLES",
+     "grade_text": "Adamantine",
+     "price_text": "18 a 20",
+     "per_text": "per sett",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "COFFEE",
+     "grade_text": "Rio",
+     "price_text": "25 a 28",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "COFFEE",
+     "grade_text": "Laguyra",
+     "price_text": "a 32",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "COFFEE",
+     "grade_text": "Java",
+     "price_text": "30 a 35",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "COTTON YARN",
+     "grade_text": null,
+     "price_text": "a1 55",
+     "per_text": "per bunch",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "DOMESTICS",
+     "grade_text": "4-4",
+     "price_text": "12 a 14",
+     "per_text": "per yard",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "DOMESTICS",
+     "grade_text": "7-8",
+     "price_text": "10 a 12",
+     "per_text": "per yard",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "DOMESTICS",
+     "grade_text": "3-4",
+     "price_text": "9 a 10",
+     "per_text": "per yard",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "EGGS",
+     "grade_text": null,
+     "price_text": "— a 20",
+     "per_text": "per dozen",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "FLOUR",
+     "grade_text": null,
+     "price_text": "7 00 a9 00",
+     "per_text": "per bbl",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "GUNPOWDER",
+     "grade_text": null,
+     "price_text": "— a 40",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "IRON TIES",
+     "grade_text": null,
+     "price_text": "— a 8",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "IRON",
+     "grade_text": "American refined",
+     "price_text": "6½ a 7",
+     "per_text": "per pound",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "IRON",
+     "grade_text": "Swedes",
+     "price_text": "9 a 10",
+     "per_text": "per pound",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "IRON",
+     "grade_text": "Band",
+     "price_text": "a 8",
+     "per_text": "per pound",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "IRON",
+     "grade_text": "Hoop",
+     "price_text": "a 12",
+     "per_text": "per pound",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "IRON",
+     "grade_text": "Plow Steel",
+     "price_text": "a 12",
+     "per_text": "per pound",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "IRON",
+     "grade_text": "Potware",
+     "price_text": "1[0] a 12",
+     "per_text": "per pound",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "LARD",
+     "grade_text": null,
+     "price_text": "a 18",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "LUMBER",
+     "grade_text": "Wide Boards",
+     "price_text": "12 00 a20 00",
+     "per_text": "per M ft",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "LUMBER",
+     "grade_text": "Scantling",
+     "price_text": "1[0] 00 a20 0[0]",
+     "per_text": "per M ft",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "LUMBER",
+     "grade_text": "Flooring",
+     "price_text": "15 00 a20 0[0]",
+     "per_text": "per M ft",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "MOLASSES",
+     "grade_text": "Cuba",
+     "price_text": "4[0] a 50",
+     "per_text": "per gal",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "MOLASSES",
+     "grade_text": "West India",
+     "price_text": "50 a 75",
+     "per_text": "per gal",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "MOLASSES",
+     "grade_text": "New Orleans",
+     "price_text": "9[0] a1 00",
+     "per_text": "per gal",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "MACKEREL",
+     "grade_text": null,
+     "price_text": "6 00 a8 00",
+     "per_text": "per half barrel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "MACKEREL",
+     "grade_text": null,
+     "price_text": "2 00 a3 00",
+     "per_text": "per Kit",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "MADDER",
+     "grade_text": null,
+     "price_text": "— a 40",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "NAILS",
+     "grade_text": null,
+     "price_text": "6 00 a7 00",
+     "per_text": "per keg",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "OATS",
+     "grade_text": null,
+     "price_text": "a1 00",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "ONIONS",
+     "grade_text": null,
+     "price_text": "— a3 00",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "OIL",
+     "grade_text": "Kerosene",
+     "price_text": "— a 45",
+     "per_text": "per gal",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "OIL",
+     "grade_text": "Linseed, boiled",
+     "price_text": "a1 35",
+     "per_text": "per gal",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "OIL",
+     "grade_text": "Linseed, raw",
+     "price_text": "a1 40",
+     "per_text": "per gal",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "OIL",
+     "grade_text": "Tanner's, Straits",
+     "price_text": "a1 25",
+     "per_text": "per gal",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "PEAS",
+     "grade_text": null,
+     "price_text": "a1 00",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "POTATOS",
+     "grade_text": "Irish",
+     "price_text": "— a2 00",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "POTATOS",
+     "grade_text": "Sweet",
+     "price_text": "— a 75",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "PAINTS",
+     "grade_text": "White Lead",
+     "price_text": "12 a 14",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "PAINTS",
+     "grade_text": "Chemical",
+     "price_text": "— a2 75",
+     "per_text": "per gal",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "RICE",
+     "grade_text": null,
+     "price_text": "a 10",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "SALT",
+     "grade_text": null,
+     "price_text": "— a1 90",
+     "per_text": "per sack",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "SHINGLES",
+     "grade_text": null,
+     "price_text": "5 00 a6 00",
+     "per_text": "per 1000",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "SUGAR",
+     "grade_text": "Pulverized",
+     "price_text": "a 14",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "SUGAR",
+     "grade_text": "Crushed",
+     "price_text": "a 14",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "SUGAR",
+     "grade_text": "A",
+     "price_text": "a 13",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "SUGAR",
+     "grade_text": "C. Extra",
+     "price_text": "a 13",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "SUGAR",
+     "grade_text": "Brown",
+     "price_text": "a 12½",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "SPECIE",
+     "grade_text": "Gold",
+     "price_text": "a 10",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "SPECIE",
+     "grade_text": "Silver",
+     "price_text": "a [1]0",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "SPIRITS",
+     "grade_text": "Corn Whiskey",
+     "price_text": "2 00 a3 00",
+     "per_text": "per gal",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "SPIRITS",
+     "grade_text": "French Brandy",
+     "price_text": "— a14 0[0]",
+     "per_text": "per gal",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "SPIRITS",
+     "grade_text": "Rye Whiskey",
+     "price_text": "3 50 a6 00",
+     "per_text": "per gal",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "SPIRITS",
+     "grade_text": "Holland Gin",
+     "price_text": "— a8 00",
+     "per_text": "per gal",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "SPIRITS",
+     "grade_text": "Oil Turpentine",
+     "price_text": "a1 00",
+     "per_text": "per gal",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "TEA",
+     "grade_text": "Hyson",
+     "price_text": "1 50 a2 50",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "TEA",
+     "grade_text": "Imperial",
+     "price_text": "1 75 a2 5[0]",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "TEA",
+     "grade_text": "Black",
+     "price_text": "1 00 a1 75",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "TALLOW",
+     "grade_text": null,
+     "price_text": "10 a 12",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "VINEGAR",
+     "grade_text": "Cider",
+     "price_text": "a 50",
+     "per_text": "per gal",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "VARNISHES",
+     "grade_text": "Coach body",
+     "price_text": "4 00 a4 5[0]",
+     "per_text": "per gal",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "VARNISHES",
+     "grade_text": "Copal",
+     "price_text": "a3 00",
+     "per_text": "per gal",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Newberry",
+    "state": "SC",
+    "lat": 34.278686,
+    "lon": -81.610092,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Wheat line is printed \"— a —\" with no price and is omitted. Store advertisements with prices (guano, phosphate) were not treated as market reports."
+}
