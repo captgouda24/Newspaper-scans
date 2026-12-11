@@ -26,7 +26,15 @@ AUTH_RE = re.compile(
     r"|please run /login|run `?(?:codex|claude) (?:auth )?login|invalid api key|not logged in|you are not logged in"
     r"|token data is not available|oauth token (?:has expired|expired|revoked|is invalid)|authentication_error"
     r"|failed to authenticate|invalid (?:bearer|authentication|access) token|(?:status|http|error)[^\n]{0,15}\b401\b"
-    r"|\b401 unauthori[sz]ed|unauthori[sz]ed: (?:missing|invalid)", re.I)
+    r"|\b401 unauthori[sz]ed|unauthori[sz]ed: (?:missing|invalid)"
+    # the Anthropic SDK (the api engine): AuthenticationError's text is "Error code: 401 - {... 'type':
+    # 'authentication_error' ...}" (matched above); PermissionDeniedError's is 403 with 'permission_error'
+    r"|permission_error", re.I)
+# the API's answer when the Console organization's credits are used up (a 400 invalid_request_error): not a login
+# failure, but every call fails the same way until credits arrive, so lanes stop as on one
+CREDITS_RE = re.compile(r"credit balance is too low", re.I)
+CREDITS_FIX = ("API credits exhausted in the Console organization: wait for the next monthly credit or buy credits at "
+               "platform.claude.com/spending/billing")
 # passing trouble: a usage limit, a timeout, the network. The probe calls these a WARNING (setup stays READY).
 TRANSIENT_RE = re.compile(
     r"usage limit|rate.?limit|\b429\b|too many requests|overloaded|\b5\d\d\b|timed? ?out|timeout|connection (?:reset|"
@@ -38,17 +46,25 @@ def is_auth_error(text):
     return bool(text) and bool(AUTH_RE.search(str(text)))
 
 
+def is_credits_error(text):
+    """True for the API's "credit balance is too low" (the Console organization has no API credits left)"""
+    return bool(text) and bool(CREDITS_RE.search(str(text)))
+
+
 def login_fix(engine):
-    """the command(s) that sign the reader CLI in again"""
+    """the command(s) that sign the reader CLI in again (api: the Anthropic CLI's profile, or a key)"""
     if engine == "codex":
         return ("`codex logout && codex login` (on a computer without a browser: "
                 "`codex logout && codex login --device-auth`)")
+    if engine == "api":
+        return ("`ant auth login` (the Anthropic CLI; or set MARKET_API_KEY to a key of the Console organization that "
+                "holds the credits)")
     return ("`claude /login` (or `claude auth login`; on a computer without a browser: `claude setup-token`, then set "
             "CLAUDE_CODE_OAUTH_TOKEN as it says)")
 
 
 def short_fix(engine):
-    return "`codex logout && codex login`" if engine == "codex" else "`claude /login`"
+    return {"codex": "`codex logout && codex login`", "api": "`ant auth login`"}.get(engine, "`claude /login`")
 
 
 def restart_command(argv=None):
@@ -63,9 +79,15 @@ def restart_command(argv=None):
     return subprocess.list2cmdline(parts) if os.name == "nt" else shlex.join(parts)
 
 
-def expired_line(engine, restart):
+def expired_line(engine, restart, error=None):
+    """the one line printed when the lanes stop on a dead login; with the error text of exhausted API credits (the api
+    engine), the credits line instead (there is nothing to sign into again)"""
+    if is_credits_error(error):
+        return f"{CREDITS_FIX}; then start again with: {restart}"
     return (f"LOGIN EXPIRED: run {short_fix(engine)}"
             + (" (headless: `codex logout && codex login --device-auth`)" if engine == "codex" else "")
+            + (" (or set MARKET_API_KEY to a key of the Console organization that holds the credits)" if engine == "api"
+               else "")
             + f", then start again with: {restart}")
 
 
@@ -79,8 +101,8 @@ def mark_expired(engine, error):
     try:
         f.parent.mkdir(parents=True, exist_ok=True)
         tmp = f.with_suffix(".tmp%d" % os.getpid())
-        tmp.write_text(json.dumps({"engine": engine, "error": str(error or "")[:300], "at": time.time()}),
-                       encoding="utf-8")
+        tmp.write_text(json.dumps({"engine": engine, "error": str(error or "")[:300], "at": time.time(),
+                                   "kind": "credits" if is_credits_error(error) else "login"}), encoding="utf-8")
         os.replace(tmp, f)
     except OSError:
         pass

@@ -533,9 +533,10 @@ def cmd_run(a):
     s.pop("meter_missing_since", None)
     if getattr(a, "keep_cache", False):
         os.environ["MARKET_KEEP_CACHE"] = "1"       # disk_guard.housekeeping() then deletes nothing
-    global STOP_AT_PCT, MAX_WIDTH, WEEK_STOP_PCT
+    global STOP_AT_PCT, MAX_WIDTH, WEEK_STOP_PCT, NO_REREADS
     STOP_AT_PCT = a.stop_at
     WEEK_STOP_PCT = a.week_stop_at
+    NO_REREADS = bool(getattr(a, "no_rereads", False))      # `run --no-rereads`: every claim takes first readings only
     MAX_WIDTH = min(MAX_WIDTH, a.max_width)
     if a.fixed_width:
         s.update({"fixed": True, "width": a.fixed_width, "pace_note": f"fixed width {a.fixed_width} (scripts/lanes.py)"})
@@ -1068,6 +1069,7 @@ def prefer_file(d):
 
 SCREEN_ALARM = int(os.environ.get("MARKET_SCREEN_ALARM", "3"))     # issues in a row with every screen call failed
 _SCREEN_RUN = {"fails": 0, "said": 0.0}
+NO_REREADS = False        # set by cmd_run from `run --no-rereads` (lanes.py --engine api): claims take no <id>_R
 
 
 def screen_health(d, hs):
@@ -1135,7 +1137,7 @@ def claim_tasks(who, d, chunk):
     # its own 420 s start; killing it at 600 s cut queued claims off mid-git (2026-12-08 report)
     # while this machine's Haiku screen keeps failing, take no second readings: many are re-reads of issues called empty
     # on the OCR alone (queue.py reopened_hits), and here they would get the same OCR-only verdict again
-    nrr = ("--no-rereads",) if _SCREEN_RUN["fails"] >= SCREEN_ALARM else ()
+    nrr = ("--no-rereads",) if NO_REREADS or _SCREEN_RUN["fails"] >= SCREEN_ALARM else ()
     t_claim = time.time()
     # --no-status: a background run refreshes the summaries itself every minute (status_job in cmd_run), so a claim
     # does not rebuild them on its way (a rebuild reads every task, claim and done file: about 30 s on a busy queue)
@@ -1715,6 +1717,9 @@ def place_and_repair(f, tid):
         pass
 
 
+NO_READING_WHY = "no reading: the reader produced nothing (model calls failed?)"      # finish's default release note
+
+
 def cmd_finish(a):
     d = sdir(a.who)
     s = load(d)
@@ -1733,8 +1738,9 @@ def cmd_finish(a):
             sys.exit(f"FIX NEEDED: {fix}")
     if compact_tsv.no_reading(W):
         # nobody read it (every model call failed, or the reader wrote nothing): never submit the untouched
-        # placeholder as a read, empty issue; give the issue back so it is read later
-        left = release_many(a.who, [it], "no reading: the reader produced nothing (model calls failed?)")
+        # placeholder as a read, empty issue; give the issue back so it is read later (--why: the reader's own reason,
+        # e.g. the API lane giving a check reading to a Claude Code lane)
+        left = release_many(a.who, [it], getattr(a, "why", None) or NO_READING_WHY)
         with locked(d):
             s = load(d)
             s["handed"].pop(a.id, None)
@@ -1962,6 +1968,8 @@ def main():
         if n == "run":
             p.add_argument("--keep-cache", action="store_true", help="never delete cached page images, OCR or lane "
                            "logs under work/ (same as MARKET_KEEP_CACHE=1); watch the free disk space yourself")
+            p.add_argument("--no-rereads", action="store_true", help="claim first readings only, no <id>_R (passed to "
+                           "`queue.py claim --no-rereads`; lanes.py --engine api: its readers cannot do check readings)")
         if n == "next":
             p.add_argument("--wait", type=int, default=0, help="if nothing is ready, wait up to this many seconds for it")
             p.add_argument("--one", action="store_true", help="hand out at most one issue (one reader process per call)")
@@ -1973,6 +1981,8 @@ def main():
             p.add_argument("id")
             p.add_argument("--tokens", type=int, default=0)
             p.add_argument("--notes", default="")
+            p.add_argument("--why", default=None, help="the release note when nothing was read (NO READING); default: "
+                           f"{NO_READING_WHY!r}")
             p.add_argument("--next", action="store_true", help="after submitting, hand out the next issue at once "
                            "(as `next --one --wait`, the wait capped so the whole command takes at most MARKET_WAIT_CAP s): one "
                            "command per issue for a lane")
