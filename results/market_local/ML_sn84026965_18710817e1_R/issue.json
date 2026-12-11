@@ -1,0 +1,113 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84026965_18710817e1_R",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.03,
+    0.335,
+    0.18,
+    0.36
+   ],
+   "distant": false,
+   "heading": "THE MARKETS.",
+   "market_place": null,
+   "date_text": "Anderson, August 16, 1871.",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "middlings",
+     "price_text": "15½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Anderson",
+    "state": "SC",
+    "lat": 34.49987,
+    "lon": -82.651189,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.03,
+    0.358,
+    0.18,
+    0.367
+   ],
+   "distant": false,
+   "heading": "THE MARKETS.",
+   "market_place": "Charleston",
+   "date_text": "August 14.",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "middlings",
+     "price_text": "17",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Charleston",
+    "state": "SC",
+    "lat": 32.7765656,
+    "lon": -79.9309216,
+    "miles": 196.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.03,
+    0.366,
+    0.18,
+    0.495
+   ],
+   "distant": true,
+   "heading": "THE MARKETS.",
+   "market_place": "New York",
+   "date_text": "August 14.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 638.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The Anderson report's dateline names the paper's own town, Anderson, so I left market_place empty. The New York part is two items, the August 14 cotton quote and the August 13 cotton-movement paragraph; I noted them together as one wire report."
+}
