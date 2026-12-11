@@ -1,0 +1,156 @@
+{
+ "issue": "ML_sn85050913_19180930e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1783,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.917,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_imogene_ver01:data:sn85050913:00295875641:1918093001:0745"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4071,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.091,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_imogene_ver01:data:sn85050913:00295875641:1918093001:0746"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 4456,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.927,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_imogene_ver01:data:sn85050913:00295875641:1918093001:0747"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3726,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.798,
+   "ocr_digits": 0.216,
+   "ocr_q": 0.725,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_imogene_ver01:data:sn85050913:00295875641:1918093001:0748"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4396,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.903,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_imogene_ver01:data:sn85050913:00295875641:1918093001:0749"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2686,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.914,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_imogene_ver01:data:sn85050913:00295875641:1918093001:0750"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85050913_19180930_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.566,
+    0.873,
+    0.711,
+    0.992
+   ],
+   "ocr_hint": "Butter 44\nEggs 10\n$ats (V'Sc\nBarley 90 to $1.03\nWheat $2.00\nCorn 75 to $1.23",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85050913_19180930_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.571,
+    0.65,
+    0.712,
+    0.801
+   ],
+   "ocr_hint": "CHICAGO LIVESTOCK MARKET.\nHogs .\"0,000. Market 10c lower. Top\nSheep 87.000. Market steady.\nHogs left over 1,(!08.\nLocal markets on oats 08c. CHICAGO LIVESTOCK M",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85050913_19180930_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.171,
+    0.055,
+    0.315,
+    0.225
+   ],
+   "ocr_hint": "pen. Imppen. These, however, were corrected\nby the committee. Also there were, as\nusual, some individuals who have thus\nfar rAised to take their quotas, despite",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "claude error (success): You've hit your 5-hour limit \u00b7 resets 4:50am (America/Los_Angeles)",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
