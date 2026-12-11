@@ -1,0 +1,107 @@
+{
+ "issue": "ML_sn83009571_18700708e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9655,
+   "ocr_real_words": 0.823,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.803,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_allagash_ver02:data:sn83009571:00279523921:1870070801:0323"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10358,
+   "ocr_real_words": 0.797,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.769,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_allagash_ver02:data:sn83009571:00279523921:1870070801:0324"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9201,
+   "ocr_real_words": 0.711,
+   "ocr_clean": 0.912,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.662,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_allagash_ver02:data:sn83009571:00279523921:1870070801:0325"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8395,
+   "ocr_real_words": 0.583,
+   "ocr_clean": 0.86,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.513,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_allagash_ver02:data:sn83009571:00279523921:1870070801:0326"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83009571_18700708_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.717,
+    0.145,
+    0.847,
+    0.255
+   ],
+   "ocr_hint": "Milch Cows and Cairo* from $36, $J0, 175, |M.\nYearlings 114 \u2022 |J9| two yean old$JMs$W|\nthree yean old $40 tt $JU.\nPrtooe oT Sheep and Lam ho\u2014In lota $3 AO, H 00",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0034,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
