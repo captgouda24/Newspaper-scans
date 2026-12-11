@@ -1,6 +1,6 @@
 """Tests of the API reader engine (scripts/markets/single_reader.py --engine api, scripts/lanes.py --engine api,
 scripts/markets/haiku_screen.py MARKET_SCREEN_API=1; notes/api_lane.md) with a FAKE `anthropic` module: no network, no
-credits spent, a few seconds (plus about half a minute for one live lanes.py run with a fake feeder and reader).
+credits spent, a few seconds (plus about a minute for one live lanes.py run with a fake feeder and reader).
 
   python3 scripts/tests/test_api_single.py      # or: python3 -m pytest scripts/tests/test_api_single.py
 
@@ -8,18 +8,23 @@ The fake client records every messages.create() call and answers from a plan (re
 tests check: the request shape (the alias mapped to the model id, system prompt, max_tokens, adaptive thinking and
 effort for Sonnet and neither for Haiku, the cache marker on the rules block, images as base64 blocks), the cost
 arithmetic against api_models.PRICES, the retry on an invalid reply and the MORE re-read, refusal and max_tokens, the
-error chain (401/403 -> auth stop, "credit balance is too low" -> credits stop, 429 -> wait and retry, 5xx and
-connection errors -> one more try), the spend ledger and `spend`, one_issue's release path for a check reading / no
-zooms / a reply still invalid / FIX NEEDED (with a fake feeder) and the lane stopping when the calls themselves fail,
-reader_auth's api texts, lanes.py's lane_cmd / qwho / budget_state / preflight / argument checks, a live lanes.py run
-stopping at --max-usd, and the Haiku page screen through the API.
+error chain (401/403 -> auth stop, "credit balance is too low" -> credits stop, also when met in the MORE re-read or
+the retry; 429 -> wait, then give up as rate limited; 5xx -> one more request without SDK retries; connection errors
+-> no extra try), the spend ledger ("t", who, "start" lines, the run's --who scope) and `spend`, one_issue's release
+path (`feeder.py finish ID --release WHY`) for a check reading / no zooms / a reply still invalid / FIX NEEDED / a
+rate-limited lane (which stops), the lane stopping when the calls themselves fail, the queue's `claim
+--skip-released-note` and the feeder's `finish --release`, reader_auth's api texts, lanes.py's lane_cmd / api_label /
+pinned model / budget_state / preflight / argument checks, a live lanes.py run pausing on a rate-limited lane and
+stopping at --max-usd, and the Haiku page screen through the API (with the missing-SDK message).
 """
-import argparse, base64, importlib.util, json, os, shutil, subprocess, sys, tempfile, time, types
+import argparse, atexit, base64, importlib.util, io, json, os, shutil, subprocess, sys, tempfile, time, types
+from contextlib import redirect_stdout
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 PY = sys.executable
 LOGS = tempfile.mkdtemp(prefix="api_single_logs_")
+atexit.register(shutil.rmtree, LOGS, True)   # (also under pytest, which never reaches the __main__ block)
 os.environ["LANES_LOG_DIR"] = LOGS         # the ledger, the login marker and lane logs: never the checkout's work/lanes
 os.environ.pop("MARKET_API_KEY", None)
 sys.path.insert(0, str(ROOT / "scripts" / "markets"))
@@ -56,7 +61,7 @@ PermissionDeniedError = _status("PermissionDeniedError", 403)
 RateLimitError = _status("RateLimitError", 429)
 InternalServerError = _status("InternalServerError", 500)
 
-PLAN, CALLS, MADE = [], [], []          # planned answers (responses or exceptions), recorded kwargs, client kwargs
+PLAN, CALLS, MADE, OPTS = [], [], [], []   # planned answers, recorded create kwargs, client kwargs, with_options kwargs
 MODELS = {"fail": None}
 
 
@@ -81,6 +86,10 @@ class Anthropic:
     def __init__(self, **kw):
         MADE.append(kw)
         self.messages, self.models = _Messages(), _Models()
+
+    def with_options(self, **kw):
+        OPTS.append(kw)
+        return self
 
 
 fake = types.ModuleType("anthropic")
@@ -110,6 +119,7 @@ CREDITS_MSG = ("Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_r
                "credits.'}}")
 AUTH_MSG = "Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}}"
 PERM_MSG = "Error code: 403 - {'type': 'error', 'error': {'type': 'permission_error', 'message': 'no access to model'}}"
+WHO = "Tester (Claude Sonnet 5 API, medium)"
 
 
 def resp(text, stop="end_turn", usage=None, category=None, think=None):
@@ -125,6 +135,7 @@ def resp(text, stop="end_turn", usage=None, category=None, think=None):
 def plan(*items):
     PLAN[:] = list(items)
     CALLS.clear()
+    OPTS.clear()
 
 
 def _load(name, rel):
@@ -139,10 +150,31 @@ def ledger_lines():
     return [json.loads(l) for l in f.read_text().splitlines()] if f.exists() else []
 
 
+def quiet_sleep():
+    """patch time.sleep (the 429 waits) to record instead of sleeping; returns (sleeps, restore)"""
+    sleeps, real = [], sr.time.sleep
+    sr.time.sleep = lambda s: sleeps.append(s)
+    return sleeps, (lambda: setattr(sr.time, "sleep", real))
+
+
+def fake_fetch_box():
+    """patch prefetch_zooms.fetch_box (the MORE re-read's enlarged zoom); returns (fetched boxes, restore)"""
+    old, fetched = pz.fetch_box, []
+
+    def fetch(page, page_id, box, P, pages):
+        fetched.append(box)
+        os.makedirs(pages, exist_ok=True)
+        p = os.path.join(pages, f"big{len(fetched)}.jpg")
+        open(p, "wb").write(b"\xff\xd8\xff\x09")
+        return p
+    pz.fetch_box = fetch
+    return fetched, (lambda: setattr(pz, "fetch_box", old))
+
+
 class Kit:
     """a temp issue: params, regions, the placeholder out/issue.json, two zoom images, zooms.json"""
 
-    def __init__(self, zooms=True):
+    def __init__(self):
         self.d = tempfile.mkdtemp(prefix="api_single_")
         t = Path(self.d)
         self.P = t / "params.json"
@@ -185,7 +217,7 @@ def test_request_shape_and_record():
     k = Kit()
     try:
         r = read(k, resp(GOOD))
-        assert r["ok"] and not r["retried"] and r["answered"], r
+        assert r["ok"] and not r["retried"] and r["answered"] and not r["rate_limited"], r
         (kw,) = CALLS
         assert kw["model"] == "claude-sonnet-5" and kw["max_tokens"] == 16000 and kw["system"] == sr.SYS, kw.keys()
         assert kw["thinking"] == {"type": "adaptive"} and kw["output_config"] == {"effort": "medium"}, kw
@@ -209,8 +241,9 @@ def test_request_shape_and_record():
         t = k.tsv().read_text()
         assert t.startswith("P\t2\nR\t2") and "Wheat\t\t1 10" in t
         assert compact_tsv.to_json(k.d)["reports"][0]["rows"][0]["price_text"] == "1 10"    # what finish converts
-        # the client: made once per process, no api key of its own, the SDK's retries and the lane's timeout
-        assert len(MADE) == 1 and MADE[0] == {"api_key": None, "max_retries": 2, "timeout": 900}, MADE
+        # the client: made once per process, no api key of its own, ONE SDK retry, a 600 s request timeout
+        assert len(MADE) == 1 and MADE[0] == {"api_key": None, "max_retries": 1, "timeout": 600}, MADE
+        assert not OPTS                                     # a plain call: no with_options
     finally:
         k.close()
     # Haiku: neither thinking nor effort; a full model id passes through; thinking tokens when reported
@@ -236,7 +269,7 @@ def test_request_shape_and_record():
     assert sr.api_request([], "sonnet", "xhigh")["output_config"] == {"effort": "xhigh"}
 
 
-def test_prices_and_names():
+def test_prices_names_and_usage_split():
     for mid, (pi, pw, pr, po) in am.PRICES.items():
         use = {"in": 1_000_000, "cache_write": 1_000_000, "cache_read": 1_000_000, "out": 1_000_000}
         assert abs(am.cost_usd(mid, use) - (pi + pw + pr + po)) < 1e-6, mid
@@ -251,8 +284,19 @@ def test_prices_and_names():
     assert am.display_name("sonnet") == "Claude Sonnet 5" and am.display_name("claude-haiku-4-5-20251001") == "Claude Haiku 4.5"
     assert am.display_name("claude-foo-9").startswith("Claude Foo 9")
     assert am.no_thinking("haiku") and not am.no_thinking("claude-haiku-5-5") and not am.no_thinking("sonnet")
-    assert am.usage_split(None) == dict.fromkeys(am.USAGE_KEYS, 0) and am.usage_split(U)["cache_write"] == 2000
-    assert am.billed_tokens(am.usage_split(U)) == 53500
+    assert am.billed_tokens(am.usage_split(U)) == 53500 and am.RELEASE_PREFIX == "api lane:"
+    # usage_split reads the SDK's usage object and the CLI's usage dict alike; single_reader.usage_of is the latter
+    cli = {"input_tokens": 3476, "cache_read_input_tokens": 2247, "cache_creation_input_tokens": 0, "output_tokens": 1091,
+           "output_tokens_details": {"thinking_tokens": 300}}
+    want = {"in": 3476, "cache_read": 2247, "cache_write": 0, "out": 1091, "think": 300}
+    assert am.usage_split(cli) == want and sr.usage_of(cli) == want
+    assert sr.usage_of(None) == dict.fromkeys(am.USAGE_KEYS, 0) == sr.usage_of({}) == am.usage_split(None)
+    assert sr.usage_of({"input_tokens": 5, "output_tokens_details": {}}) == {"in": 5, "cache_read": 0, "cache_write": 0,
+                                                                            "out": 0, "think": 0}
+    obj = types.SimpleNamespace(input_tokens=1, cache_creation_input_tokens=None, cache_read_input_tokens=2, output_tokens=3,
+                                output_tokens_details=types.SimpleNamespace(thinking_tokens=2))
+    assert am.usage_split(obj) == {"in": 1, "cache_read": 2, "cache_write": 0, "out": 3, "think": 2}
+    assert am.sdk_available()                                   # (the fake module)
 
 
 # ---------------------------------------------------------------- retry, MORE, refusal, max_tokens
@@ -272,15 +316,7 @@ def test_retry_on_invalid_reply():
 
 def test_more_enlarges_and_rereads():
     k = Kit()
-    old, fetched = pz.fetch_box, []
-
-    def fake_fetch(page, page_id, box, P, pages):
-        fetched.append(box)
-        os.makedirs(pages, exist_ok=True)
-        p = os.path.join(pages, f"big{len(fetched)}.jpg")
-        open(p, "wb").write(b"\xff\xd8\xff\x09")
-        return p
-    pz.fetch_box = fake_fetch
+    fetched, restore = fake_fetch_box()
     try:
         r = read(k, resp(GOOD + "MORE\t1\tbottom\n"), resp(GOOD))
         assert r["ok"] and r["enlarged"] == 1 and r["more_rounds"] == 1 and len(CALLS) == 2, r
@@ -289,7 +325,7 @@ def test_more_enlarges_and_rereads():
         assert imgs[0]["source"]["data"] == base64.b64encode(b"\xff\xd8\xff\x09").decode()
         assert json.loads((Path(k.d) / "zooms.json").read_text())[0].get("enlarged")
     finally:
-        pz.fetch_box = old
+        restore()
         k.close()
 
 
@@ -308,11 +344,27 @@ def test_refusal_and_max_tokens():
         k.close()
 
 
+def test_auth_met_in_more_reread_or_retry():
+    """a 401/403 or the credits 400 after a MORE re-read or in the retry is still an auth stop (not an invalid reply)"""
+    k = Kit()
+    fetched, restore = fake_fetch_box()
+    try:
+        r = read(k, resp(GOOD + "MORE\t1\tbottom\n"), BadRequestError(CREDITS_MSG))
+        assert r["auth"] and r["credits"] and not r["ok"] and r["call_failed"], r
+        assert r["errors"][0].startswith(ra.CREDITS_FIX) and r["enlarged"] == 1 and r["calls"] == 2, r
+        assert r["cost"] == SONNET_COST and r["tokens"] == 53500 and not r["retried"]     # the paid first call counted
+        assert r["usage"]["in"] == 1000 and not k.tsv().exists()
+        r = read(k, resp(BAD), AuthenticationError(AUTH_MSG))
+        assert r["auth"] and not r["credits"] and r["retried"] and r["errors"][0].startswith("authentication_error"), r
+        assert r["calls"] == 2 and r["cost"] == SONNET_COST
+    finally:
+        restore()
+        k.close()
+
+
 # ---------------------------------------------------------------- the error chain
 def test_error_chain():
-    sleeps = []
-    real_sleep = sr.time.sleep
-    sr.time.sleep = lambda s: sleeps.append(s)
+    sleeps, restore = quiet_sleep()
     c = [{"type": "text", "text": "x"}]
     try:
         plan(AuthenticationError(AUTH_MSG))
@@ -329,32 +381,42 @@ def test_error_chain():
         plan(BadRequestError("Error code: 400 - {'error': {'message': 'max_tokens too large'}}"))
         r = sr.api_call(c, "sonnet", "medium")
         assert not r["auth"] and not r["ok"] and r["error"].startswith("API error 400") and r["calls"] == 1, r
-        # 429: wait the retry-after header (capped, default 30) and try again, up to 4 times
+        # 429: wait the retry-after header (capped at 120, default 20) and try again, up to 4 times, then give up as
+        # rate limited; the give-up text matches reader_auth.LIMIT_RE, the wait lines do not
         plan(RateLimitError("429", headers={"retry-after": "2"}), resp(GOOD))
-        r = sr.api_call(c, "sonnet", "medium", tid="T")
-        assert r["ok"] and r["calls"] == 2 and sleeps == [2.0], (r, sleeps)
+        logged, real_log = [], sr.log
+        sr.log = logged.append
+        try:
+            r = sr.api_call(c, "sonnet", "medium", tid="T")
+            assert r["ok"] and r["calls"] == 2 and sleeps == [2.0] and not OPTS, (r, sleeps)
+            assert len(logged) == 1 and "throttled" in logged[0] and not ra.LIMIT_RE.search(logged[0]), logged
+            sleeps.clear()
+            plan(RateLimitError("429", headers={"retry-after": "900"}), RateLimitError("429"), RateLimitError("429"),
+                 RateLimitError("429"), RateLimitError("429"))
+            r = sr.api_call(c, "sonnet", "medium")
+            assert not r["ok"] and r["rate_limited"] and r["error"].startswith("rate limited (429) after 4 waits"), r
+            assert r["calls"] == 5 and sleeps == [120.0, 20.0, 20.0, 20.0] and ra.LIMIT_RE.search(r["error"]), sleeps
+            assert all(not ra.LIMIT_RE.search(l) for l in logged), logged
+        finally:
+            sr.log = real_log
         sleeps.clear()
-        plan(RateLimitError("429", headers={"retry-after": "900"}), RateLimitError("429"), RateLimitError("429"),
-             RateLimitError("429"), RateLimitError("429"))
-        r = sr.api_call(c, "sonnet", "medium")
-        assert not r["ok"] and r["error"].startswith("rate limited (429) after 4 waits") and r["calls"] == 5, r
-        assert sleeps == [120.0, 30.0, 30.0, 30.0], sleeps
-        sleeps.clear()
-        # 5xx and connection errors: one more try, as the CLI path
+        # 5xx: one more request, without the SDK's own retries on top (at most 3 requests of API_TIMEOUT in all)
         plan(InternalServerError("500"), resp(GOOD))
         r = sr.api_call(c, "sonnet", "medium")
-        assert r["ok"] and r["calls"] == 2, r
+        assert r["ok"] and r["calls"] == 2 and OPTS == [{"max_retries": 0}], (r, OPTS)
         plan(InternalServerError("500"), InternalServerError("500"))
         r = sr.api_call(c, "sonnet", "medium")
         assert not r["ok"] and not r["answered"] and r["error"] == "API error 500: 500" and r["calls"] == 2, r
-        plan(APIConnectionError("Connection error."), resp(GOOD))
-        assert sr.api_call(c, "sonnet", "medium")["ok"]
-        plan(APITimeoutError("Request timed out"), APITimeoutError("Request timed out"))
+        # a connection error or timeout: the SDK already retried once; no extra try here
+        plan(APIConnectionError("Connection error."))
         r = sr.api_call(c, "sonnet", "medium")
-        assert not r["ok"] and r["error"].startswith("APITimeoutError") and r["calls"] == 2 and not sleeps, r
+        assert not r["ok"] and r["calls"] == 1 and r["error"].startswith("APIConnectionError") and not OPTS, r
+        plan(APITimeoutError("Request timed out"))
+        r = sr.api_call(c, "sonnet", "medium")
+        assert not r["ok"] and r["error"].startswith("APITimeoutError") and r["calls"] == 1 and not sleeps, r
         assert not PLAN
     finally:
-        sr.time.sleep = real_sleep
+        restore()
 
 
 # ---------------------------------------------------------------- the spend ledger
@@ -362,48 +424,81 @@ def test_ledger_and_spend():
     f = Path(am.ledger_path())
     assert f == Path(LOGS) / "api_spend.jsonl"
     f.unlink(missing_ok=True)
-    sr.API_WHO["who"] = "Jane (Claude Sonnet 5 API, medium)"
-    plan(resp(GOOD), resp(GOOD, usage=dict(U, output_tokens=1500)))
-    sr.api_call([{"type": "text", "text": "x"}], "sonnet", "medium", tid="A")
-    sr.api_call([{"type": "text", "text": "x"}], "sonnet", "medium", tid="B")
-    plan(InternalServerError("500"), resp(GOOD))
-    sr.api_call([{"type": "text", "text": "x"}], "haiku", "medium", tid="B")
-    lines = ledger_lines()
-    assert len(lines) == 3 and set(lines[0]) == {"ts", "who", "tid", "model", "usage", "cost", "calls", "kind"}, lines
-    assert lines[0]["who"] == "Jane (Claude Sonnet 5 API, medium)" and lines[0]["tid"] == "A"
-    assert lines[0]["model"] == "claude-sonnet-5" and lines[0]["cost"] == SONNET_COST and lines[0]["calls"] == 1
-    assert lines[0]["usage"] == {"in": 1000, "cache_read": 50000, "cache_write": 2000, "out": 500, "think": 0}
-    assert lines[2]["model"] == "claude-haiku-4-5-20251001" and lines[2]["calls"] == 2 and lines[2]["kind"] == "read"
-    assert abs(float(time.time()) - am.line_time(lines[0])) < 60
-    s = am.spend_summary(0)
-    assert s["calls"] == 4 and s["issues"] == 2 and s["lines"] == 3, s
-    assert abs(s["usd"] - (2 * SONNET_COST + 0.01 + HAIKU_COST)) < 1e-6, s     # 1000 more output tokens: $0.01
-    assert s["read_usd"] == s["usd"] and s["screen_usd"] == 0
-    line = am.spend_line("2026-01-01")
-    head = f"API spend since 2026-01-01: ${s['usd']:.2f} in 4 calls on 2 issues"
-    assert line.startswith(head) and "reading $" in line and "page screen $0.00" in line, line
-    assert am.spend_line().startswith("API spend since " + time.strftime("%Y-%m-01")), am.spend_line()
-    out = subprocess.run([PY, str(ROOT / "scripts/markets/single_reader.py"), "spend", "--since", "2026-01-01"],
-                         capture_output=True, text=True, env=dict(os.environ, LANES_LOG_DIR=LOGS), timeout=60)
-    assert out.returncode == 0 and out.stdout.startswith(head), out
-    # the incremental reader: new lines only, a half-written line waits
-    t0 = am.line_time(lines[1])
-    L = am.Ledger(t0).update()
-    assert L.pos == f.stat().st_size and L.total(0) == s["usd"] and L.month_total() == s["usd"], (L.pos, L.rows)
-    assert L.run_total() == round(s["usd"] - SONNET_COST, 6) or L.run_total() == s["usd"]   # from line 1 on (same second)
-    with open(f, "a") as fh:
-        fh.write(json.dumps({"ts": "2026-12-10T10:00:00", "cost": 1.5, "tid": "C", "calls": 1, "kind": "screen"}) + "\n")
-        fh.write('{"ts": "2026-12-10T10:00:01", "cost": 9')       # being written
-    pos = L.pos
-    L.update()
-    assert L.pos == pos + len(json.dumps({"ts": "2026-12-10T10:00:00", "cost": 1.5, "tid": "C", "calls": 1, "kind": "screen"})) + 1
-    assert abs(L.total(0) - (s["usd"] + 1.5)) < 1e-6
-    with open(f, "a") as fh:
-        fh.write("}\n")
-    L.update()
-    assert abs(L.total(0) - (s["usd"] + 10.5)) < 1e-6 and L.pos == f.stat().st_size
-    assert am.spend_summary(0)["screen_usd"] == 1.5
-    f.unlink()
+    sr.API_WHO["who"] = WHO
+    try:
+        plan(resp(GOOD), resp(GOOD, usage=dict(U, output_tokens=1500)))
+        sr.api_call([{"type": "text", "text": "x"}], "sonnet", "medium", tid="A")
+        sr.api_call([{"type": "text", "text": "x"}], "sonnet", "medium", tid="B")
+        plan(InternalServerError("500"), resp(GOOD))
+        sr.api_call([{"type": "text", "text": "x"}], "haiku", "medium", tid="B")
+        lines = ledger_lines()
+        assert len(lines) == 3 and set(lines[0]) == {"ts", "t", "who", "tid", "model", "usage", "cost", "calls", "kind"}, lines
+        assert lines[0]["who"] == WHO and lines[0]["tid"] == "A"
+        assert lines[0]["model"] == "claude-sonnet-5" and lines[0]["cost"] == SONNET_COST and lines[0]["calls"] == 1
+        assert lines[0]["usage"] == {"in": 1000, "cache_read": 50000, "cache_write": 2000, "out": 500, "think": 0}
+        assert lines[2]["model"] == "claude-haiku-4-5-20251001" and lines[2]["calls"] == 2 and lines[2]["kind"] == "read"
+        assert abs(time.time() - lines[0]["t"]) < 60 and am.line_time(lines[0]) == lines[0]["t"]
+        assert am.line_time({"ts": "2026-12-10T10:00:00"}) == time.mktime((2026, 12, 10, 10, 0, 0, 0, 0, -1))  # old lines
+        assert am.line_time({"t": "bad", "ts": "nope"}) is None and am.line_time({}) is None
+        s = am.spend_summary(0)
+        assert s["calls"] == 4 and s["issues"] == 2 and s["lines"] == 3, s
+        assert abs(s["usd"] - (2 * SONNET_COST + 0.01 + HAIKU_COST)) < 1e-6, s     # 1000 more output tokens: $0.01
+        assert s["read_usd"] == s["usd"] and s["screen_usd"] == 0
+        line = am.spend_line("2026-01-01")
+        head = f"API spend since 2026-01-01: ${s['usd']:.2f} in 4 calls on 2 issues"
+        assert line.startswith(head) and "reading $" in line and "page screen $0.00" in line and "this checkout" in line, line
+        assert am.spend_line().startswith("API spend since " + time.strftime("%Y-%m-01")), am.spend_line()
+        out = subprocess.run([PY, str(ROOT / "scripts/markets/single_reader.py"), "spend", "--since", "2026-01-01"],
+                             capture_output=True, text=True, env=dict(os.environ, LANES_LOG_DIR=LOGS), timeout=60)
+        assert out.returncode == 0 and out.stdout.startswith(head), out
+        # the incremental reader: new lines only; a half-written line waits; "start" lines are not counted
+        t0 = lines[1]["t"]
+        L = am.Ledger(t0).update()
+        assert L.pos == f.stat().st_size and L.total(0) == s["usd"] and L.month_total() == s["usd"], (L.pos, L.rows)
+        # from line 1 on (line 0 too when both were written within the same millisecond)
+        since1 = {round(s["usd"] - SONNET_COST, 6), round(s["usd"], 6)}
+        assert L.run_total() in since1, L.run_total()
+        assert am.ledger_start(WHO) is None and len(ledger_lines()) == 4 and ledger_lines()[-1]["kind"] == "start"
+        L.update()
+        assert L.total(0) == s["usd"] and len(L.rows) == 3                     # the start line is ignored
+        with open(f, "a") as fh:
+            fh.write(json.dumps({"ts": "2026-12-10T10:00:00", "t": 1.0, "cost": 1.5, "tid": "C", "calls": 1,
+                                 "kind": "screen", "who": "Other (Claude Sonnet 5 API, medium)"}) + "\n")
+            fh.write('{"ts": "2026-12-10T10:00:01", "t": ' + str(t0 + 1) + ', "cost": 9')       # being written
+        pos = L.pos
+        L.update()
+        assert L.pos == pos + f.stat().st_size - pos - len('{"ts": "2026-12-10T10:00:01", "t": ' + str(t0 + 1) + ', "cost": 9')
+        assert abs(L.total(0) - (s["usd"] + 1.5)) < 1e-6
+        with open(f, "a") as fh:
+            fh.write(', "who": "' + WHO + '"}\n')
+        L.update()
+        assert abs(L.total(0) - (s["usd"] + 10.5)) < 1e-6 and L.pos == f.stat().st_size
+        assert am.spend_summary(0)["screen_usd"] == 1.5
+        # the run total counts this run's --who only (two runs on one machine); the month total every line
+        mine = am.Ledger(t0, who=WHO).update()
+        assert any(abs(mine.run_total() - (x + 9)) < 1e-6 for x in since1), mine.run_total()   # not the other run's 1.5
+        # the month total takes every line of the file whatever its who (the 1.5 line is dated 1970 by its "t": out)
+        assert abs(mine.month_total() - (s["usd"] + 9)) < 1e-6, mine.month_total()
+        assert abs(am.Ledger(0, who="Other (Claude Sonnet 5 API, medium)").update().run_total() - 1.5) < 1e-6
+        assert am.Ledger(t0, who="Nobody").update().run_total() == 0.0
+        # a ledger that cannot be written: one warning on stderr, the call's record still returned; ledger_start says why
+        os.environ["LANES_LOG_DIR"] = str(f)          # a file where a directory is needed
+        am._LEDGER_WARNED.clear()
+        err = io.StringIO()
+        try:
+            with __import__("contextlib").redirect_stderr(err):
+                l1 = am.record_spend(WHO, "X", "sonnet", {"in": 1}, 0.5, 1)
+                l2 = am.record_spend(WHO, "X", "sonnet", {"in": 1}, 0.5, 1)
+            assert l1["cost"] == 0.5 and l2["cost"] == 0.5 and err.getvalue().count("WARNING") == 1, err.getvalue()
+            assert "cannot be written" in err.getvalue() and "0.5000" in err.getvalue()
+            why = am.ledger_start(WHO)
+            assert why and "cannot be written" in why, why
+        finally:
+            os.environ["LANES_LOG_DIR"] = LOGS
+            am._LEDGER_WARNED.clear()
+        f.unlink()
+    finally:
+        sr.API_WHO["who"] = None
 
 
 # ---------------------------------------------------------------- one_issue with a fake feeder
@@ -421,11 +516,15 @@ if argv[0] == "next":
         print("WAIT: nothing ready yet")
 elif argv[0] == "finish":
     w = os.environ["FAKE_W"]
-    why = argv[argv.index("--why") + 1] if "--why" in argv else None
+    if "--release" in argv:                      # finish ID --release WHY: given back unread, nothing submitted
+        why = argv[argv.index("--release") + 1]
+        open(log, "a").write("release " + why + "\n")
+        print("RELEASED BY READER %s: %s" % (argv[1], why))
+        sys.exit(0)
     if compact_tsv.pending(w):
         compact_tsv.to_json(w)                   # as the real finish: the reply becomes out/issue.json
     if compact_tsv.no_reading(w):
-        open(log, "a").write("why " + (why or "DEFAULT") + "\n")
+        open(log, "a").write("no-reading\n")
         print("NO READING %s: no issue.tsv was written and out/issue.json is untouched, so nothing was submitted; "
               "the issue is released (open for others again)." % argv[1])
         sys.exit(4)
@@ -440,73 +539,110 @@ elif argv[0] == "release-left":
     open(log, "a").write("release-left " + argv[argv.index("--why") + 1] + "\n")
     print("RELEASED 1 unread issues; they are open for others again.")
 '''
+LANE_ENV = ("FAKE_FLOG", "FAKE_TIDS", "FAKE_W", "MARKETS", "FAKE_FIX", "MARKET_FEED_DIR")
 
 
 def _lane(k, tids, *plan_items, zooms=True, fix=False, issues=5):
+    """run sr.lane() against the fake feeder; returns (the feeder's log lines, the lane's log lines, the args)"""
     t = Path(k.d)
-    who = "Tester (Claude Sonnet 5 API, medium)"
     fd = t / "feed" / "tester-claude-sonnet-5-api-medium"
     fd.mkdir(parents=True, exist_ok=True)
     handed = {tid: {"task_id": tid, "params_file": str(k.P), "workdir": k.d, "zooms": k.zooms if zooms else []} for tid in tids}
     (fd / "state.json").write_text(json.dumps({"handed": handed}))
     (t / "fake_feeder.py").write_text(FAKE_FEEDER)
     (t / "flog").unlink(missing_ok=True)
+    saved = {v: os.environ.get(v) for v in LANE_ENV}
     os.environ.update(FAKE_FLOG=str(t / "flog"), FAKE_TIDS=json.dumps(tids), FAKE_W=k.d, MARKET_FEED_DIR=str(t / "feed"),
                       MARKETS=str(ROOT / "scripts" / "markets"), FAKE_FIX="1" if fix else "0")
     plan(*plan_items)
-    old = sr.FEEDER
+    old, logged, real_log = sr.FEEDER, [], sr.log
     sr.FEEDER = t / "fake_feeder.py"
-    a = argparse.Namespace(who=who, issues=issues, model="sonnet", lean_model=None, effort="medium", cmd=None,
+    sr.log = lambda m: (logged.append(m), real_log(m))
+    a = argparse.Namespace(who=WHO, issues=issues, model="sonnet", lean_model=None, effort="medium", cmd=None,
                            engine="api", codex_args=None)
     try:
         sr.lane(a)
     finally:
-        sr.FEEDER = old
-        os.environ.pop("MARKET_FEED_DIR")
-    return (t / "flog").read_text().splitlines(), a
+        sr.FEEDER, sr.log = old, real_log
+        sr.API_WHO["who"] = None
+        for v, val in saved.items():
+            if val is None:
+                os.environ.pop(v, None)
+            else:
+                os.environ[v] = val
+    return (t / "flog").read_text().splitlines(), logged, a
 
 
 def test_release_paths_and_lane_goes_on():
     k = Kit()
+    rel = lambda why: f"release {sr.API_RELEASE_WHY} ({why})"     # noqa: E731
     try:
         P = json.loads(k.P.read_text())
         # a check reading: released for a Claude Code lane without a model call; the lane goes on to the next issue
         k.P.write_text(json.dumps({**P, "reread": "check"}))
-        fl, a = _lane(k, [TID + "_R", TID], resp(GOOD))
-        assert fl == ["feeder next --who", "feeder finish " + TID + "_R", f"why {sr.API_RELEASE_WHY} (check reading)",
-                      "feeder next --who", "feeder finish " + TID, "tokens 53500 reports 1", "feeder next --who"], fl
-        assert len(CALLS) == 1 and a.issues == 5
+        fl, lg, a = _lane(k, [TID + "_R", TID], resp(GOOD))
+        assert fl == ["feeder next --who", "feeder finish " + TID + "_R", rel("check reading"), "feeder next --who",
+                      "feeder finish " + TID, "tokens 53500 reports 1", "feeder next --who"], fl
+        assert len(CALLS) == 1 and a.issues == 5 and f"{TID}_R: released for a Claude Code lane (check reading)" in lg
+        assert sr.API_RELEASE_WHY.startswith(am.RELEASE_PREFIX) and sr.API_RATE_WHY.startswith(am.RELEASE_PREFIX)
         k.P.write_text(json.dumps(P))
         # a rescue re-read stays on the single shot
         k.P.write_text(json.dumps({**P, "reread": "rescue"}))
         k.placeholder()
-        fl, a = _lane(k, [TID + "_R"], resp(GOOD))
+        fl, lg, a = _lane(k, [TID + "_R"], resp(GOOD))
         assert fl[1:3] == ["feeder finish " + TID + "_R", "tokens 53500 reports 1"], fl
         k.P.write_text(json.dumps(P))
         # no pre-fetched zooms
         k.placeholder()
-        fl, a = _lane(k, [TID], zooms=False)
-        assert fl[1:3] == ["feeder finish " + TID, f"why {sr.API_RELEASE_WHY} (no images pre-fetched)"] and not CALLS, fl
+        fl, lg, a = _lane(k, [TID], zooms=False)
+        assert fl[1:3] == ["feeder finish " + TID, rel("no images pre-fetched")] and not CALLS, fl
         # a reply still invalid after the retry: released, and the next issue is read
         k.placeholder()
-        fl, a = _lane(k, [TID, TID], resp(BAD), resp(BAD), resp(GOOD))
-        assert fl[1:3] == ["feeder finish " + TID, f"why {sr.API_RELEASE_WHY} (reply still invalid after the retry)"], fl
+        fl, lg, a = _lane(k, [TID, TID], resp(BAD), resp(BAD), resp(GOOD))
+        assert fl[1:3] == ["feeder finish " + TID, rel("reply still invalid after the retry")], fl
         assert fl[4:6] == ["feeder finish " + TID, "tokens 53500 reports 1"] and len(CALLS) == 3 and a.issues == 5, fl
-        assert not k.tsv().exists() or k.issue()["reports"]
+        assert any("released for a Claude Code lane (reply still invalid after the retry) $0.0440" in l for l in lg), lg
         # a refusal: released with its reason
         k.placeholder()
-        fl, a = _lane(k, [TID], resp("", stop="refusal", category="bio"))
-        assert fl[2] == f"why {sr.API_RELEASE_WHY} (refusal (bio))", fl
-        # FIX NEEDED from finish: the converted reply is undone (placeholder back, no issue.tsv) and the issue released
+        fl, lg, a = _lane(k, [TID], resp("", stop="refusal", category="bio"))
+        assert fl[2] == rel("refusal (bio)"), fl
+        # FIX NEEDED from finish: the issue is released as it stands (the feeder's files are left alone)
         k.placeholder()
-        fl, a = _lane(k, [TID], resp(GOOD), fix=True)
-        assert fl[1:4] == ["feeder finish " + TID, "feeder finish " + TID, f"why {sr.API_RELEASE_WHY} (FIX NEEDED from finish)"], fl
-        assert not k.tsv().exists() and k.issue()["reports"] == [] and k.issue()["schema"] == compact_tsv.SCHEMA
-        # the model calls themselves failed: finish prints NO READING with the default note and the lane stops
+        fl, lg, a = _lane(k, [TID], resp(GOOD), fix=True)
+        assert fl[1:4] == ["feeder finish " + TID, "feeder finish " + TID, rel("FIX NEEDED from finish")], fl
+        assert k.tsv().exists() and k.issue()["reports"]
+        # the model calls themselves failed: finish prints NO READING (the default note) and the lane stops
         k.placeholder()
-        fl, a = _lane(k, [TID, TID], InternalServerError("500"), InternalServerError("500"))
-        assert fl == ["feeder next --who", "feeder finish " + TID, "why DEFAULT"] and a.issues == 0, fl
+        k.tsv().unlink()
+        fl, lg, a = _lane(k, [TID, TID], InternalServerError("500"), InternalServerError("500"))
+        assert fl == ["feeder next --who", "feeder finish " + TID, "no-reading"] and a.issues == 0, fl
     finally:
+        k.close()
+
+
+def test_rate_limited_lane_releases_and_stops():
+    """giving up on 429s: the lane logs an API RATE LIMIT line (reader_auth.LIMIT_RE), releases the issue with the
+    "api lane: rate limited" note and stops; lanes.py pauses on that line"""
+    k = Kit()
+    sleeps, restore = quiet_sleep()
+    try:
+        fl, lg, a = _lane(k, [TID, TID], *[RateLimitError("429", headers={"retry-after": "1"})] * 5)
+        assert fl == ["feeder next --who", "feeder finish " + TID, "release " + sr.API_RATE_WHY] and a.issues == 0, fl
+        assert sleeps == [1.0] * 4 and len(CALLS) == 5
+        hit = [l for l in lg if "API RATE LIMIT:" in l]
+        assert len(hit) == 1 and ra.LIMIT_RE.search(hit[0]) and "this lane stops" in hit[0], lg
+        assert all(not ra.LIMIT_RE.search(l) for l in lg if "throttled" in l), lg
+        logf = Path(k.d) / "lane.log"
+        logf.write_text("\n".join(lg) + "\n")
+        assert ra.log_limit_error(logf) and "rate limited (429) after 4 waits" in ra.log_limit_error(logf)
+        # a lane that was throttled once and then read on is not a rate-limited lane
+        k.placeholder()
+        fl, lg, a = _lane(k, [TID], RateLimitError("429", headers={"retry-after": "1"}), resp(GOOD))
+        assert fl[1:3] == ["feeder finish " + TID, "tokens 53500 reports 1"] and a.issues == 5, fl
+        logf.write_text("\n".join(lg) + "\n")
+        assert ra.log_limit_error(logf) is None, lg
+    finally:
+        restore()
         k.close()
 
 
@@ -515,14 +651,14 @@ def test_auth_and_credits_stop_the_lane():
     marker = Path(ra.marker_file())
     try:
         marker.unlink(missing_ok=True)
-        fl, a = _lane(k, [TID, TID], AuthenticationError(AUTH_MSG))
+        fl, lg, a = _lane(k, [TID, TID], AuthenticationError(AUTH_MSG))
         assert fl == ["feeder next --who", "feeder release-left --who", "release-left api login expired"], fl
         assert a.issues == 0 and len(CALLS) == 1          # no retry, no second issue
         m = json.loads(marker.read_text())
         assert m["engine"] == "api" and m["kind"] == "login" and "authentication_error" in m["error"], m
         assert ra.expired_since(time.time() - 60) and ra.log_auth_error(ROOT / "README.md") is None
         marker.unlink()
-        fl, a = _lane(k, [TID, TID], BadRequestError(CREDITS_MSG))
+        fl, lg, a = _lane(k, [TID, TID], BadRequestError(CREDITS_MSG))
         assert fl == ["feeder next --who", "feeder release-left --who", "release-left api credits exhausted"], fl
         assert a.issues == 0 and len(CALLS) == 1
         m = json.loads(marker.read_text())
@@ -546,6 +682,83 @@ def test_reader_auth_api_texts():
     assert not ra.is_auth_error("Error code: 500 - overloaded") and not ra.is_auth_error("permission to read the page")
 
 
+# ---------------------------------------------------------------- the queue and the feeder: skipping and releasing
+def test_queue_skip_released_note():
+    Q = _load("queue_api_skip", "scripts/queue.py")
+    tmp = Path(tempfile.mkdtemp(prefix="api_skip_"))
+    old = Q.WT
+    try:
+        Q.WT = tmp
+        ns = lambda p: argparse.Namespace(skip_released_note=p)       # noqa: E731
+        assert Q.released_note_skips(ns("api lane:")) == set()         # no log yet
+        (tmp / "released").mkdir()
+        rows = [["2026-12-10T10:00:00", "T1", "Jane (Claude Sonnet 5 API, medium)", "api lane: needs the Opus agent reader (check reading)"],
+                ["2026-12-10T10:01:00", "T2", "Jane (Claude Sonnet 5 API, medium)", "api lane: rate limited"],
+                ["2026-12-10T10:02:00", "T2", "Someone", "no reading: the reader produced nothing (model calls failed?)"],
+                ["2026-12-10T10:03:00", "T3", "Someone", "other reason"],
+                ["2026-12-10T10:04:00", "T4", "Someone"],
+                ["2026-12-10T10:05:00", "T5", "Jane", "API lane: upper case does not count"],
+                ["2026-12-10T10:06:00", "T6", "Jane", "x"], ["2026-12-10T10:07:00", "T6", "Jane", "api lane: later"]]
+        import csv
+        with open(tmp / "released" / "log.csv", "w", newline="") as fh:
+            csv.writer(fh).writerows(rows)
+        assert Q.released_note_skips(ns("api lane:")) == {"T1", "T6"}             # the LAST row per tid wins
+        assert Q.released_note_skips(ns("no reading")) == {"T2"} and Q.released_note_skips(ns(None)) == set()
+        assert Q.released_note_skips(argparse.Namespace()) == set()
+        # claim --skip-released-note is a flag of the CLI
+        r = subprocess.run([PY, str(ROOT / "scripts/queue.py"), "claim", "--help"], capture_output=True, text=True, timeout=60)
+        assert "--skip-released-note PREFIX" in r.stdout, r.stdout[-500:]
+    finally:
+        Q.WT = old
+        shutil.rmtree(tmp, ignore_errors=True)
+
+
+def test_feeder_finish_release():
+    F = _load("feeder_api_rel", "scripts/markets/feeder.py")
+    tmp = Path(tempfile.mkdtemp(prefix="api_finish_"))
+    saved = os.environ.get("MARKET_FEED_DIR")
+    os.environ["MARKET_FEED_DIR"] = str(tmp)
+    rel = []
+    old = F.release_many
+    try:
+        who = "Jane (Claude Sonnet 5 API, medium)"
+        d = F.sdir(who)
+        d.mkdir(parents=True, exist_ok=True)
+        it = {"task_id": "T1", "params_file": "p", "workdir": "w", "at": "2026-12-10T10:00:00", "tok0": 5, "regions": 1}
+        F.save(d, {"who": who, "handed": {"T1": it, "T2": dict(it, task_id="T2")}, "ready": [], "finished": []})
+        F.release_many = lambda w, items, notes: rel.append((w, [i["task_id"] for i in items], notes)) or []
+        base = dict(who=who, id="T1", tokens=0, notes="", next=False, brief=False, tsv=False)
+        ns = lambda **kw: argparse.Namespace(**{**base, **kw})      # noqa: E731
+        out = io.StringIO()
+        with redirect_stdout(out):
+            F.cmd_finish(ns(release="api lane: needs the Opus agent reader (check reading)"))
+        assert out.getvalue().strip() == "RELEASED BY READER T1: api lane: needs the Opus agent reader (check reading)", out.getvalue()
+        assert rel == [(who, ["T1"], "api lane: needs the Opus agent reader (check reading)")], rel
+        s = F.load(d)
+        assert "T1" not in s["handed"] and "T2" in s["handed"] and s["ready"] == [], s
+        # the queue branch was busy: the issue goes back to this feeder's ready list (as the NO READING branch does)
+        F.release_many = lambda w, items, notes: list(items)
+        out = io.StringIO()
+        with redirect_stdout(out):
+            F.cmd_finish(ns(id="T2", release="api lane: rate limited"))
+        assert out.getvalue().startswith("RELEASED BY READER T2: api lane: rate limited (the release failed"), out.getvalue()
+        s = F.load(d)
+        assert not s["handed"] and [x["task_id"] for x in s["ready"]] == ["T2"] and "at" not in s["ready"][0], s
+        assert F.RELEASED_MARK == sr.RELEASED_MARK
+        # finish --release and run --no-rereads / --skip-released-note are flags of the CLI
+        for sub, flag in (("finish", "--release WHY"), ("run", "--skip-released-note PREFIX"), ("run", "--no-rereads")):
+            r = subprocess.run([PY, str(ROOT / "scripts/markets/feeder.py"), sub, "--help"], capture_output=True,
+                               text=True, timeout=60)
+            assert flag in r.stdout, (sub, flag, r.stdout[-400:])
+    finally:
+        F.release_many = old
+        if saved is None:
+            os.environ.pop("MARKET_FEED_DIR", None)
+        else:
+            os.environ["MARKET_FEED_DIR"] = saved
+        shutil.rmtree(tmp, ignore_errors=True)
+
+
 # ---------------------------------------------------------------- lanes.py: the api engine (unit level)
 def _lanes():
     return _load("lanes_api", "scripts/lanes.py")
@@ -563,20 +776,24 @@ def test_lanes_api_units():
     a = _args()
     c0 = L.reader_conf(a)
     assert (c0["structure"], c0["model"], c0["effort"]) == ("single", "sonnet", "medium"), c0   # the claude settings
+    a._api_fixed = (c0["model"], c0["effort"])
     a.qwho = L.api_label(a.who, c0["model"], c0["effort"])
     assert a.qwho == "Jane (Claude Sonnet 5 API, medium)" and L.qwho(a) == a.qwho
     assert L.api_label("Jane (GPT-6.1 Terra, xhigh)", "sonnet", "medium") == "Jane (Claude Sonnet 5 API, medium)"
-    assert L.api_label("Jane", "claude-opus-5", "high") == "Jane (Claude Opus 5 API, high)"
+    assert L.api_label("Jane Doe", "claude-opus-5", "high") == "Jane Doe (Claude Opus 5 API, high)"
     cmd = L.lane_cmd(a, 1)
     assert cmd == [L.PY, str(ROOT / "scripts" / "markets" / "single_reader.py"), "lane", "--engine", "api", "--who",
                    a.qwho, "--issues", "6", "--model", "sonnet", "--effort", "medium"], cmd
     assert L.lane_env(a) is None and L.read_meters("api", None) == {}
     q = _load("queue_api", "scripts/queue.py")
     assert not q.non_claude(a.qwho) and q.model_gate(a.qwho, "market_local") is None
-    # a central "lean" structure runs as the single shot, with a notice
-    su = _load("self_update_api", "scripts/self_update.py")
-    old = su.reader_settings
+    old = L.self_update.reader_settings
     try:
+        # a central change mid-run: the lanes keep the model and effort the queue label names (pinned at start)
+        L.self_update.reader_settings = lambda e: {"structure": "single", "model": "opus", "effort": "high"} if e == "claude" else {}
+        cmd = L.lane_cmd(a, 2)
+        assert cmd[cmd.index("--model") + 1] == "sonnet" and cmd[cmd.index("--effort") + 1] == "medium", cmd
+        # a central "lean" structure runs as the single shot, with a notice (a fresh start: nothing pinned yet)
         L.self_update.reader_settings = lambda e: {"structure": "lean", "model": "opus", "effort": "medium"} if e == "claude" else {}
         b = _args()
         c1 = L.reader_conf(b)
@@ -590,21 +807,31 @@ def test_lanes_api_units():
     assert L.budget_state(a, 0, spend={"run": 5.0, "month": 100.0}) == "USD budget reached ($5.00 of --max-usd 5 spent since the start)"
     assert L.budget_state(a, 0, spend={"run": 1.0, "month": 200.0}) == "monthly cap reached ($200.00 of --month-cap 200 spent this month)"
     assert L.budget_state(a, 0, spend=None) is None and L.budget_state(_args(max_issues=3), 3) == "issue budget reached (3 of --max-issues 3 read)"
-    # the preflight: one free models.list call; the login fix on a refusal; skipped for tests
+    # the preflight: the ledger must take a "start" line, then one free models.list call; the login fix on a refusal
+    f = Path(am.ledger_path())
+    f.unlink(missing_ok=True)
     MODELS["fail"] = AuthenticationError(AUTH_MSG)
     try:
-        why = L.api_preflight()
+        why = L.api_preflight("Jane (Claude Sonnet 5 API, medium)")
         assert why and "did not accept the credentials" in why and "`ant auth login`" in why and "SDK default" in why, why
+        lines = ledger_lines()
+        assert len(lines) == 1 and lines[0]["kind"] == "start" and lines[0]["who"] == "Jane (Claude Sonnet 5 API, medium)"
+        assert lines[0]["cost"] == 0 and am.Ledger(0).update().total(0) == 0.0 and not am.Ledger(0).update().rows
         MODELS["fail"] = BadRequestError(CREDITS_MSG)
-        assert L.api_preflight().startswith(ra.CREDITS_FIX)
+        assert L.api_preflight("J").startswith(ra.CREDITS_FIX)
         MODELS["fail"] = None
-        assert L.api_preflight() is None
+        assert L.api_preflight("J") is None
         MODELS["fail"] = AuthenticationError(AUTH_MSG)
         os.environ["LANES_SKIP_API_CHECK"] = "1"
-        assert L.api_preflight() is None
+        assert L.api_preflight("J") is None and len(ledger_lines()) == 4
+        os.environ["LANES_LOG_DIR"] = str(f)              # the ledger cannot be written: API NOT READY, even when skipped
+        why = L.api_preflight("J")
+        assert why and "spend ledger" in why and "cannot be written" in why, why
     finally:
         MODELS["fail"] = None
         os.environ.pop("LANES_SKIP_API_CHECK", None)
+        os.environ["LANES_LOG_DIR"] = LOGS
+        f.unlink(missing_ok=True)
     # argument checks (argparse, before any lock or network)
     env = dict(os.environ, LANES_LOG_DIR=LOGS)
     r = subprocess.run([PY, str(ROOT / "scripts/lanes.py"), "--who", "Jane", "--engine", "api"], capture_output=True,
@@ -621,11 +848,19 @@ def test_lanes_api_units():
 FAKE_API_READER = r'''#!/usr/bin/env python3
 import json, os, sys, time, datetime as dt
 from pathlib import Path
-open(os.environ["EVENTS"], "a").write("lane-start " + " ".join(sys.argv[1:]) + "\n")
+argv = sys.argv[1:]
+who = argv[argv.index("--who") + 1]
+open(os.environ["EVENTS"], "a").write("lane-start " + " ".join(argv) + "\n")
 f = Path(os.environ["LANES_LOG_DIR"]) / "api_spend.jsonl"
-with open(f, "a") as fh:          # one read issue of $1.25
-    fh.write(json.dumps({"ts": dt.datetime.now().isoformat(timespec="seconds"), "who": "x", "tid": "T", "model": "claude-sonnet-5",
-                         "usage": {}, "cost": 1.25, "calls": 1, "kind": "read"}) + "\n")
+with open(f, "a") as fh:          # one read issue of $1.25 under this run's --who, and one of another run's
+    for w, c in ((who, 1.25), ("Other (Claude Sonnet 5 API, medium)", 7.0)):
+        fh.write(json.dumps({"ts": dt.datetime.now().isoformat(timespec="seconds"), "t": time.time(), "who": w, "tid": "T",
+                             "model": "claude-sonnet-5", "usage": {}, "cost": c, "calls": 1, "kind": "read"}) + "\n")
+if os.environ.get("FAKE_RATE") == "1":
+    time.sleep(3)
+    print("12:00:00 T: API RATE LIMIT: rate limited (429) after 4 waits: 429; releasing the issue, this lane stops", flush=True)
+    open(os.environ["EVENTS"], "a").write("lane-exit\n")
+    sys.exit(0)
 d = Path(os.environ["MARKET_FEED_DIR"])
 for _ in range(600):
     time.sleep(1)
@@ -638,9 +873,10 @@ open(os.environ["EVENTS"], "a").write("lane-exit\n")
 '''
 
 
-def test_lanes_api_live_stops_at_max_usd():
-    """lanes.py --engine api with a fake feeder and reader: the queue label, --no-rereads to the feeder, the ledger read
-    every meter check, a gentle stop at --max-usd (exit 0)"""
+def test_lanes_api_live_rate_limit_pause_and_max_usd():
+    """lanes.py --engine api with a fake feeder and reader: the queue label, --no-rereads and --skip-released-note to
+    the feeder, a rate-limited lane (found by its log, however long it ran) pausing new lanes and lowering the --auto
+    count, the ledger read every meter check for THIS run's --who only, a gentle stop at --max-usd (exit 0)"""
     caps = _load("test_lanes_caps_api", "scripts/tests/test_lanes_caps.py")
     tmp = Path(tempfile.mkdtemp(prefix="api_lanes_live_"))
     try:
@@ -652,16 +888,15 @@ def test_lanes_api_live_stops_at_max_usd():
         reader.write_text(FAKE_API_READER)
         reader.chmod(0o755)
         env.update(LANES_FEEDER=str(tmp / "env_feeder.py"), LANES_SINGLE_READER=str(reader), LANES_SKIP_API_CHECK="1",
-                   LANES_SKIP_SCREEN_CHECK="1", LANES_METER_EVERY="5")
+                   LANES_SKIP_SCREEN_CHECK="1", LANES_METER_EVERY="5", FAKE_RATE="1")
         env.pop("LANES_METER_FILE", None)
         who = "Api Live Test"
         out = open(tmp / "run.log", "w")
-        p = subprocess.Popen([PY, str(ROOT / "scripts/lanes.py"), "--who", who, "--engine", "api", "--lanes", "2",
-                              "--max-usd", "2"], cwd=ROOT, env=env, stdout=out, stderr=subprocess.STDOUT,
+        p = subprocess.Popen([PY, str(ROOT / "scripts/lanes.py"), "--who", who, "--engine", "api", "--auto", "--lanes", "4",
+                              "--min-lanes", "2", "--max-usd", "2"], cwd=ROOT, env=env, stdout=out, stderr=subprocess.STDOUT,
                              stdin=subprocess.DEVNULL)
         try:
-            caps.wait_for(lambda: caps.events(tmp).count("lane-exit") >= 2 or p.poll() is not None, 150, "two lanes ran")
-            caps.wait_for(lambda: p.poll() is not None, 120, "lanes.py stops at --max-usd")
+            caps.wait_for(lambda: p.poll() is not None, 240, "lanes.py stops at --max-usd")
         finally:
             if p.poll() is None:
                 p.terminate()
@@ -669,24 +904,34 @@ def test_lanes_api_live_stops_at_max_usd():
         log = (tmp / "run.log").read_text()
         ev = (tmp / "events.txt").read_text().splitlines()
         assert p.returncode == 0, log
-        assert "USD budget reached ($2.50 of --max-usd 2 spent since the start)" in log, log
-        assert "recorded in the queue as 'Api Live Test (Claude Sonnet 5 API, medium)'" in log and "runs unmetered" in log, log
-        assert any(l.startswith("feeder-argv run ") and "--no-rereads" in l and "Api Live Test (Claude Sonnet 5 API, medium)" in l
-                   for l in ev), ev
+        assert "API RATE LIMIT hit (" in log and "no new lanes until" in log, log
+        assert "--auto: 2 lanes after the rate limit" in log, log
+        n = [l for l in log.splitlines() if "USD budget reached ($" in l]
+        assert n and "of --max-usd 2 spent since the start)" in n[0], log
+        usd = float(n[0].split("USD budget reached ($")[1].split(" ")[0])
         starts = [l for l in ev if l.startswith("lane-start")]
-        assert len(starts) == 2 and all("--engine api" in l and "--model sonnet --effort medium" in l for l in starts), starts
+        assert abs(usd - 1.25 * len(starts)) < 1e-6 and 1 <= len(starts) <= 4, (usd, starts)   # this run's lines only
+        assert "recorded in the queue as 'Api Live Test (Claude Sonnet 5 API, medium)'" in log and "runs unmetered" in log, log
+        assert any(l.startswith("feeder-argv run ") and "--no-rereads --skip-released-note api lane:" in l
+                   and "Api Live Test (Claude Sonnet 5 API, medium)" in l for l in ev), ev
+        assert all("--engine api" in l and "--model sonnet --effort medium" in l for l in starts), starts
         assert "feeder-release-left" in ev or "feeder-released" in ev, ev
         assert "queue cleanup: done" in log, log
+        led = [json.loads(l) for l in (tmp / "lanes" / "api_spend.jsonl").read_text().splitlines()]
+        assert led[0]["kind"] == "start" and led[0]["who"] == "Api Live Test (Claude Sonnet 5 API, medium)", led[0]
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
 
 
 # ---------------------------------------------------------------- the Haiku page screen through the API
 def test_haiku_screen_api_path():
+    saved = {k: os.environ.get(k) for k in ("MARKET_SCREEN_API", "MARKET_SCREEN_WHO")}
     os.environ["MARKET_SCREEN_API"] = "1"
+    os.environ["MARKET_SCREEN_WHO"] = WHO
     d = tempfile.mkdtemp(prefix="api_screen_")
+    old_which = hs.shutil.which
     try:
-        assert hs.api_mode() and hs.available()
+        assert hs.api_mode() and hs.available() and hs.broken_here() is None
         paths = []
         for n in ["overview.jpg"] + [f"q_{q}.jpg" for q in hs.QUARTERS]:
             p = os.path.join(d, n)
@@ -705,9 +950,11 @@ def test_haiku_screen_api_path():
         assert len([b for b in c if b["type"] == "image"]) == 5 and not any("cache_control" in b for b in c)
         assert c[0] == {"type": "text", "text": "whole page"} and "page 3" in c[-1]["text"]
         assert c[1]["source"]["data"] == base64.b64encode(open(paths[0], "rb").read()).decode()
+        assert MADE[-1] == {"api_key": None, "max_retries": 1, "timeout": 240}, MADE[-1]
         lines = ledger_lines()
-        assert len(lines) == 1 and lines[0]["kind"] == "screen" and lines[0]["tid"] == "T9" and lines[0]["who"] == "screen"
+        assert len(lines) == 1 and lines[0]["kind"] == "screen" and lines[0]["tid"] == "T9" and lines[0]["who"] == WHO
         assert am.spend_summary(0)["screen_usd"] == round(HAIKU_COST, 4)
+        assert am.Ledger(0, who=WHO).update().run_total() == round(HAIKU_COST, 6)      # the run's total includes its screen
         # failures reach last_failure()
         plan(InternalServerError("Error code: 500 - overloaded"))
         assert hs.classify(paths, page) is None and hs.last_failure().startswith("api error 500 (InternalServerError)")
@@ -730,23 +977,47 @@ def test_haiku_screen_api_path():
         finally:
             hs.page_views = old
         try:
-            from PIL import Image  # noqa: F401
+            import PIL.Image  # noqa: F401
             plan(resp('{"market_report": "local", "local_quarters": ["r1c1"], "confidence": "medium"}'))
             ok, why = hs.self_test()
             assert ok and why == f"local (medium), ${round(HAIKU_COST, 5)}", (ok, why)
         except ImportError:
             pass
-        # without the SDK the screen is not available in API mode; the CLI mode is unchanged
+        # the CLI path parses the verdict the same way
+        assert hs._verdict('x {"market_report": "both", "local_quarters": ["r1c1"]} y') == {"market_report": "both", "local_quarters": ["r1c1"]}
+        assert hs._verdict('{"market_report": "maybe"}') is None and hs._verdict("no json") is None and hs._verdict("{bad") is None
+        # without the SDK the screen is broken in API mode, and the stop names the SDK fix (not Pillow)
+        F = _load("feeder_api_screen", "scripts/markets/feeder.py")
         sys.modules["anthropic"] = None
         try:
-            assert not hs.sdk_available() and not hs.available()
+            assert not am.sdk_available() and not hs.available()
+            bh = hs.broken_here()
+            assert bh and bh.startswith("HAIKU SCREEN BROKEN HERE") and hs.SDK_FIX in bh and "pillow" not in bh.lower(), bh
+            hs._LAST.reason = None
+            assert hs._classify_api([], page) is None
+            why = hs.last_failure()
+            # (ModuleNotFoundError or ImportError, by Python version: either matches the feeder's LOCAL_FAIL)
+            assert ("anthropic package is not installed (ImportError:" in why
+                    or "anthropic package is not installed (ModuleNotFoundError:" in why) and hs.SDK_FIX in why, why
+            assert F.local_screen_failure({"failed": [1], "fail_reason": why}) == why       # the feeder stops on it
+            assert hs.SDK_FIX in F.haiku_screen.broken_here()                             # ... naming the SDK fix
         finally:
             sys.modules["anthropic"] = fake
+        # the CLI mode is unchanged: available() asks for the claude command (whatever this machine has)
         os.environ["MARKET_SCREEN_API"] = "0"
-        assert not hs.api_mode() and hs.available() == (shutil.which(hs.CLAUDE) is not None)
+        assert not hs.api_mode()
+        hs.shutil.which = lambda x: "/usr/bin/claude"
+        assert hs.available()
+        hs.shutil.which = lambda x: None
+        assert not hs.available() and hs.broken_here() is None
         Path(am.ledger_path()).unlink(missing_ok=True)
     finally:
-        os.environ.pop("MARKET_SCREEN_API", None)
+        hs.shutil.which = old_which
+        for k, v in saved.items():
+            if v is None:
+                os.environ.pop(k, None)
+            else:
+                os.environ[k] = v
         shutil.rmtree(d, ignore_errors=True)
 
 
@@ -762,5 +1033,4 @@ if __name__ == "__main__":
                 import traceback
                 traceback.print_exc()
                 print("FAIL", n, repr(e))
-    shutil.rmtree(LOGS, ignore_errors=True)
     sys.exit(1 if fails else 0)
