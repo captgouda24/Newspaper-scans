@@ -184,6 +184,18 @@ GitHub: https://github.com/captgouda24/Newspaper-scans (public since 2026-12-05)
   In the panel a rescue re-read replaces its issue's first reading (`commodities.superseding_rereads`).
 - **Size:** 60 KB together; our own lists (task ids). **Location:** this repository, `main`.
 
+## market_local auto-finish requeue list (2026-12-11)
+- **What:** `data/markets/rescreen/requeue_autofinish.txt`: market_local issues the old feeder finished unread on
+  2026-12-06/07 ("0 regions: nothing to read", before the Haiku page screen). This is the Part 2 population of
+  `output/cost_tests/ocr_screen_v2.md` (queue-state 0dc8ca2e: 318 issues; an Opus audit found a local report in 15 of
+  40). 288 are listed for a rescue re-read (`<id>_R`, params `"reread": "rescue"`) through the current feeder (Haiku page
+  screen, distant filter). The other 30 are `# skip second_done`: they already have a finished second reading, and there
+  is no task id for a third.
+- **Made by:** `scripts/markets/autofinish_requeue.py list` (snapshot 0dc8ca2e against queue-state 6bcece2c92); queued
+  by `autofinish_requeue.py queue` (idempotent; crop_requeue.plan / make_rescue). The rescue kind is stamped in each
+  `_R` task's params, so queue.py, single_reader.py and commodities.py need not read this list.
+- **Size:** 9 KB; our own list (task ids). **Location:** this repository, `main`.
+
 ## market_local closed-decade Haiku re-screen (2026-12-08)
 - **What:** `data/markets/rescreen/`: the empty first readings of paper-decades whose sample was read with no local market report (era_status "closed" or "extend" on queue-state commit f9e60009, 241 decades, 1,083 issues not yet Haiku-screened on every page), re-screened with the Haiku page screen (`scripts/markets/haiku_screen.py`) on every page by `scripts/markets/rescreen_closed.py`. Foreign-language papers first, non-commercial last; a decade stops at its first local page.
   - `rescreen_issues.jsonl`: one line per issue: `issue`, `era`, `n_pages`, `screened`, `failed`, `local_pages`, `verdicts` per page (`market_report`, `local_quarters`, `confidence`, `cost_usd`, `tokens`), `cost_usd`, `seconds`, `model`, `at`. (An issue may appear twice if a run was restarted after failed pages; the last line counts.)

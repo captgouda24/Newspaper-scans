@@ -223,3 +223,28 @@ Each rule was run on the 40 issues' ALTO, with `locate.candidates()` as in produ
 - Caveats:
   - Opus read each issue once. Its own misses are not measured, so the true miss rate can only be higher.
   - The interval is wide (n = 40).
+
+### Follow-up: the auto-finished issues requeued (2026-12-11)
+- `scripts/markets/autofinish_requeue.py list` rebuilt the 318 from snapshot 0dc8ca2e with the same rule. It then
+  checked each one against the live queue (queue-state 6bcece2c92). Results are in
+  `data/markets/rescreen/requeue_autofinish.txt`:
+  - 288 are still finished unread with no second reading. They are queued as rescue re-reads (`<id>_R`, `"reread":
+    "rescue"`, the crop requeue's mechanism) through the current feeder: Haiku page screen, distant filter, then the
+    single-shot reader. A re-read with local rows replaces the first reading in the panel. The first reading's done
+    record is kept.
+  - 30 already have a finished second reading, so they are not requeued (there is no task id for a third reading).
+    - 9 of those were read properly.
+    - 21 second readings were themselves finished unread on the OCR alone (2026-12-07), or had no screen verdict.
+      Two of them are audit misses with a local report: Painesville 1871-08-26 and Loup City 1892-06-17. Reaching
+      these would take a new mechanism for a third reading.
+- German and Danish papers: the feeder already skips the keyword screen for any paper whose LoC record lists a
+  non-English language. Haiku screens every page, and its verdict alone decides.
+  - 59 of the 288 are such papers: German 44, Norwegian 10, Danish 5. 5 of the 6 German and Danish misses are among
+    them; the sixth, Staats-Anzeiger 1885-08-20, already has a proper second reading (26 items).
+  - Check: Haiku was run (`haiku_screen.py --pages`, $0.011) on the report page of each of the 6 German and Danish
+    misses (Westbote 1870 and 1892, Staats-Anzeiger, Stern, Stjernen, Grand Island Anzeiger). It called all 6 "both"
+    (local and distant) with high confidence. So the screen would not close these issues unread, and they get no
+    special path.
+  - The check covers only these 6 known-positive pages. How often Haiku misses on foreign-language papers in general
+    is still unmeasured.
+- The heading rule was not applied.
