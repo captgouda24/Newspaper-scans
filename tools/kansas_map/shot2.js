@@ -1,0 +1,13 @@
+const { chromium } = require('playwright');const http=require('http'),fs=require('fs'),path=require('path');
+const dir='/tmp/claude-0/s/436876487249/scratchpad/ksmap/site';
+const srv=http.createServer((q,r)=>{const f=path.join(dir,q.url==='/'?'index.html':q.url);fs.readFile(f,(e,b)=>{if(e){r.statusCode=404;r.end();return}r.setHeader('Content-Type',f.endsWith('.html')?'text/html':'application/json');r.end(b)})}).listen(8767);
+(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1300,height:1000}});const errs=[];p.on('pageerror',e=>errs.push(String(e)));
+await p.route(/fonts\.(googleapis|gstatic)/,r=>r.abort());await p.goto('http://localhost:8767/');await p.waitForSelector('#pins circle');
+const set=async y=>p.$eval('#yr',(e,y)=>{e.value=y;e.dispatchEvent(new Event('input'))},y);
+await set(1885);await p.waitForTimeout(200);await (await p.$('main section')).screenshot({path:'shots/rail1885.png'});
+await set(1888);await set(1889);await p.waitForTimeout(700);await (await p.$('main section')).screenshot({path:'shots/rail1889_mid.png'});
+await p.waitForTimeout(1500);
+const n=await p.evaluate(()=>[document.querySelectorAll('#rail path').length,document.querySelectorAll('#stops circle').length,document.querySelectorAll('#rail .new').length]);
+await p.click('#pins circle.price');await p.waitForTimeout(300);await (await p.$('#charts')).screenshot({path:'shots/rail_chart.png'});
+await p.click('#tg-stop');const vis=await p.$eval('#stops',e=>getComputedStyle(e).display);
+console.log(n,vis,errs);await b.close();srv.close()})();
