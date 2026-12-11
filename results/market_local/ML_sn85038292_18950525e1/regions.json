@@ -1,0 +1,110 @@
+{
+ "issue": "ML_sn85038292_18950525e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8106,
+   "ocr_real_words": 0.783,
+   "ocr_clean": 0.924,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.739,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mdu:batch_mdu_douglass_ver01:data:sn85038292:00415623951:1895052501:0095"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8379,
+   "ocr_real_words": 0.806,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.775,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mdu:batch_mdu_douglass_ver01:data:sn85038292:00415623951:1895052501:0096"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9930,
+   "ocr_real_words": 0.801,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.766,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mdu:batch_mdu_douglass_ver01:data:sn85038292:00415623951:1895052501:0097"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8561,
+   "ocr_real_words": 0.829,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.103,
+   "ocr_q": 0.799,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mdu:batch_mdu_douglass_ver01:data:sn85038292:00415623951:1895052501:0098"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038292_18950525_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.596,
+    0.642,
+    0.723,
+    0.98
+   ],
+   "ocr_hint": "Bran 18.00 pt'r ton\nMiddling- 20.00 |-r ton\n! Timothv Ha\\ *8 lo 9 pi-r ton\nClover Hrv. *7 10 9 jier ton\nMixed Hav *7 to 7 per ton\nRye Straw $.700 to 7.00 per to",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00519,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
