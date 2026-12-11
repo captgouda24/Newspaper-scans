@@ -1,0 +1,128 @@
+{
+ "issue": "ML_sn84020107_19210208e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4332,
+   "ocr_real_words": 0.96,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.969,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014679:1921020801:0518"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3889,
+   "ocr_real_words": 0.959,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.966,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014679:1921020801:0519"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2951,
+   "ocr_real_words": 0.944,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.951,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014679:1921020801:0520"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3035,
+   "ocr_real_words": 0.943,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.109,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014679:1921020801:0521"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19210208_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.157,
+    0.76,
+    0.301,
+    1
+   ],
+   "ocr_hint": "Wheat . $1A6\nCorn . 40c\nEggs . 25c\nCream . 33c\nSprings . 21(\nStags . 16c\nHens . 22<\nDucks . 16<\nGeese . 12<\nOld rooster .....'.12c\nTurkeys _ 30c\nCentral Co-Oper",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19210208_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.284,
+    0.179,
+    0.428,
+    0.292
+   ],
+   "ocr_hint": "5,000; market slow, steady; steers.\n$6@8.75; cows & heifers, $2.75\u00ae\n7; stockers & feeders, $5@8; calves\n$8 @ 10.50.\nto 25c lower; bulk, $S.35iff9.15;",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00636,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
