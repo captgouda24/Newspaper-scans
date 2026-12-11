@@ -1,0 +1,117 @@
+{
+ "issue": "ML_sn99063956_18990926e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3236,
+   "ocr_real_words": 0.769,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.74,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:oru:batch_oru_estlund_ver01:data:sn99063956:00280760390:1899092601:0066"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5360,
+   "ocr_real_words": 0.639,
+   "ocr_clean": 0.902,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.589,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:oru:batch_oru_estlund_ver01:data:sn99063956:00280760390:1899092601:0067"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5226,
+   "ocr_real_words": 0.652,
+   "ocr_clean": 0.899,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.599,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:oru:batch_oru_estlund_ver01:data:sn99063956:00280760390:1899092601:0068"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3980,
+   "ocr_real_words": 0.692,
+   "ocr_clean": 0.905,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.64,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:oru:batch_oru_estlund_ver01:data:sn99063956:00280760390:1899092601:0069"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn99063956_18990926_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.507,
+    0.461,
+    0.73,
+    0.705
+   ],
+   "ocr_hint": "Wool Vttlley. PJ6JIU0: Kastern Or Oregon, -\negon, Oregon, 8(3 Mohair, '.'7 & :!0.\nMillstuff Ilran, $17; shorts, $18,\nPoultry Chickens, mixed, f l.(H) to 1.50 fr",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn99063956_18990926_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.0,
+    0.44,
+    0.56,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c1",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  3
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3,
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.00785,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

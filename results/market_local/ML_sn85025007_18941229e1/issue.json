@@ -1,0 +1,105 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85025007_18941229e1",
+ "pages_checked": [
+  2,
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.7,
+    0.84,
+    0.83,
+    0.91
+   ],
+   "distant": false,
+   "heading": "Alexandria Market, December 29.",
+   "market_place": "Alexandria",
+   "date_text": "December 29",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "54, 56, 57 and 58",
+     "per_text": "as to quality of the samples offered",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": null,
+     "price_text": "45 to 46",
+     "per_text": "in bulk",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Rye",
+     "grade_text": null,
+     "price_text": "50 to 54",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": "37 to 39",
+     "per_text": "in car lots, latter for choice",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Alexandria",
+    "state": "DC",
+    "lat": 33.4599402562,
+    "lon": -82.2464088333,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.7,
+    0.912,
+    0.83,
+    0.982
+   ],
+   "distant": true,
+   "heading": "BALTIMORE, Dec. 29.",
+   "market_place": "Baltimore",
+   "date_text": "Dec. 29",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Baltimore",
+    "state": "MD",
+    "lat": 39.2903848,
+    "lon": -76.6121893,
+    "miles": 510.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 3 \"The Market this morning\" is a local item with no prices; skipped. Images 2-10 contain no market reports."
+}
