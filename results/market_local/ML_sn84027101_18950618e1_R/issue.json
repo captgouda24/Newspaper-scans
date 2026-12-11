@@ -1,0 +1,185 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84027101_18950618e1_R",
+ "pages_checked": [
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.7,
+    0.77,
+    0.81,
+    0.935
+   ],
+   "distant": false,
+   "heading": "Marktbericht. Preise für den Großverkauf.",
+   "market_place": "Dubuque",
+   "date_text": "Dubuque, den 15. Juni 1895",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": "Getreide und Mehl, Preise für den Großverkauf",
+     "commodity_text": "Welschkorn",
+     "grade_text": null,
+     "price_text": "$.48-.50",
+     "per_text": "per Bushel",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Getreide und Mehl, Preise für den Großverkauf",
+     "commodity_text": "Hafer",
+     "grade_text": null,
+     "price_text": ".27-.31",
+     "per_text": null,
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Getreide und Mehl, Preise für den Großverkauf",
+     "commodity_text": "Mehl",
+     "grade_text": "Straight",
+     "price_text": "4.00-4.50",
+     "per_text": null,
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Getreide und Mehl, Preise für den Großverkauf",
+     "commodity_text": "Mehl",
+     "grade_text": "Patent",
+     "price_text": "4.00-5.00",
+     "per_text": null,
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Getreide und Mehl, Preise für den Großverkauf",
+     "commodity_text": "Kleie",
+     "grade_text": null,
+     "price_text": "-14.00",
+     "per_text": "per Tonne",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Farmprodukte, Preise für den Großverkauf",
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": ".16-.18",
+     "per_text": "per Pfund",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Farmprodukte, Preise für den Großverkauf",
+     "commodity_text": "Eier",
+     "grade_text": null,
+     "price_text": ".10-.11",
+     "per_text": "per Dutzend",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Farmprodukte, Preise für den Großverkauf",
+     "commodity_text": "Heu",
+     "grade_text": "Prairie, baled",
+     "price_text": "10.00-11.00",
+     "per_text": "per Tonne",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Farmprodukte, Preise für den Großverkauf",
+     "commodity_text": "Heu",
+     "grade_text": "Timothy",
+     "price_text": "11.00-12.00",
+     "per_text": null,
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Fleisch, Vieh, etc., Preise für den Großverkauf",
+     "commodity_text": "Schweine",
+     "grade_text": "auf dem Fuß",
+     "price_text": "4.00-4.15",
+     "per_text": null,
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Fleisch, Vieh, etc., Preise für den Großverkauf",
+     "commodity_text": "Geschlachtete Schweine",
+     "grade_text": null,
+     "price_text": "5.0[0]-5.50",
+     "per_text": null,
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Fleisch, Vieh, etc., Preise für den Großverkauf",
+     "commodity_text": "Rindfleisch",
+     "grade_text": null,
+     "price_text": ".4-.5",
+     "per_text": "per Pfund",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Fleisch, Vieh, etc., Preise für den Großverkauf",
+     "commodity_text": "Talg",
+     "grade_text": null,
+     "price_text": "4½-4[½]",
+     "per_text": null,
+     "side": "selling",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Dubuque",
+    "state": "IA",
+    "lat": 42.505512,
+    "lon": -90.667314,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.7,
+    0.935,
+    0.81,
+    0.96
+   ],
+   "distant": true,
+   "heading": "Chicago, 8. Juni 1895.",
+   "market_place": "Chicago",
+   "date_text": "8. Juni 1895",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 161.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Commodity names in report 1 are cut at the left edge of the zoom and were completed from context (Welschkorn, Hafer, Kleie, Schweine, Rindfleisch, Talg); extra zoom could not be fetched (python not found). Mineral line \"Blei, in St. Louis -3.10\" omitted (not farm produce)."
+}
