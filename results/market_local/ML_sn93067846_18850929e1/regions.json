@@ -1,0 +1,137 @@
+{
+ "issue": "ML_sn93067846_18850929e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8149,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:scu:batch_scu_danastjames_ver01:data:sn93067846:00294551347:1885092901:0178"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6721,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.884,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:scu:batch_scu_danastjames_ver01:data:sn93067846:00294551347:1885092901:0179"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6642,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:scu:batch_scu_danastjames_ver01:data:sn93067846:00294551347:1885092901:0180"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7527,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:scu:batch_scu_danastjames_ver01:data:sn93067846:00294551347:1885092901:0181"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6096,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.866,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:scu:batch_scu_danastjames_ver01:data:sn93067846:00294551347:1885092901:0182"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn93067846_18850929_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.502,
+    0.361,
+    0.755,
+    0.581
+   ],
+   "ocr_hint": "THE MARKETS.\nSUMTER. S. C., Sept. 29, 18S5.\nC{JTT?N>^About 700 bales have been sold NEW MARKETS, RAGLANS, RUSSIAN\nSHORT WRAPS, WALKING JACKETS\nLATEST NOVELTIES ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn93067846_18850929_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.493,
+    0.363,
+    0.629,
+    0.467
+   ],
+   "ocr_hint": "THE MARKETS.\nSUMTER. S. C., Sept. 29, 1885.\nduring the week ending the 29th. The mar?",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   5
+  ],
+  "failed": [],
+  "local_pages": [
+   2,
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0058,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   5
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
