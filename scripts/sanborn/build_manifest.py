@@ -22,6 +22,12 @@ Output: data/sanborn/manifest/manifest_<state slug>.csv.gz, one row per sheet, c
   has them), s3_jpg, s3_bytes, s3_md5, lat, lon, market_issues (market_local issues of newspapers published in the town,
   data/sanborn/market_towns.csv), order (claim order, see order_key).
 Plus data/sanborn/manifest/SUMMARY.csv: per state items, towns, sheets, first and last year.
+
+The repository keeps the five focus states; all 59 states and regions live on the Hugging Face dataset
+captgouda24/sanborn-maps under manifest/ (manifest_<state>.csv.gz, SUMMARY.csv, and manifest/sheets.parquet, every
+state in one table with typed columns). --upload sends the states built in this run there and rebuilds sheets.parquet
+(states not built in this run are read from HF):
+  python3 -I scripts/sanborn/build_manifest.py --states Kansas --upload
 """
 import argparse, collections, csv, gzip, io, json, os, re, subprocess, sys, time
 from pathlib import Path
@@ -35,6 +41,9 @@ UA = "newspaper-scans-research (Sanborn manifest; github.com/captgouda24/Newspap
 COLS = ["state", "county", "city", "place_subjects", "date", "year", "title", "item_id", "item_url", "sheet",
         "n_sheets", "iiif_service", "jp2_url", "id_source", "width", "height", "s3_jpg", "s3_bytes", "s3_md5", "lat",
         "lon", "market_issues", "order"]
+HF_REPO = "captgouda24/sanborn-maps"
+INT_COLS = {"year", "sheet", "n_sheets", "width", "height", "s3_bytes", "market_issues", "order"}
+FLOAT_COLS = {"lat", "lon"}
 IIIF = "https://tile.loc.gov/image-services/iiif/"
 STORAGE = "https://tile.loc.gov/storage-services/service/"
 
@@ -211,11 +220,47 @@ def summarize(state, rows):
             "first_year": min(yrs) if yrs else "", "last_year": max(yrs) if yrs else ""}
 
 
+def sheets_parquet(paths):
+    """Parquet bytes of all manifests (paths of manifest_<state>.csv.gz) in one table, rows in file order, typed:
+    INT_COLS int64, FLOAT_COLS float64 (empty -> null), the rest strings."""
+    import pyarrow as pa, pyarrow.csv as pc, pyarrow.parquet as pq
+    types = {c: pa.int64() if c in INT_COLS else pa.float64() if c in FLOAT_COLS else pa.string() for c in COLS}
+    tables = [pc.read_csv(p, convert_options=pc.ConvertOptions(column_types=types, strings_can_be_null=False,
+                                                               null_values=[""], include_columns=COLS))
+              for p in sorted(paths)]
+    t = pa.concat_tables(tables)
+    b = io.BytesIO()
+    pq.write_table(t, b, compression="zstd", row_group_size=100_000)
+    return b.getvalue()
+
+
+def upload(states):
+    """Send manifest_<state>.csv.gz of the given states and SUMMARY.csv to HF_REPO manifest/, with sheets.parquet
+    rebuilt from every state listed in SUMMARY.csv (local file if present, else the copy on HF). One commit."""
+    import tempfile
+    from huggingface_hub import HfApi, CommitOperationAdd, hf_hub_download
+    api = HfApi()
+    summ = [r["state"] for r in csv.DictReader(open(OUT / "SUMMARY.csv"))]
+    paths, tmp = [], Path(tempfile.mkdtemp(prefix="sanborn_manifest_"))
+    for st in summ:
+        p = OUT / f"manifest_{slug(st)}.csv.gz"
+        if not p.exists():
+            p = Path(hf_hub_download(HF_REPO, f"manifest/{p.name}", repo_type="dataset", local_dir=str(tmp)))
+        paths.append(p)
+    ops = [CommitOperationAdd(f"manifest/manifest_{slug(st)}.csv.gz", str(OUT / f"manifest_{slug(st)}.csv.gz"))
+           for st in states]
+    ops += [CommitOperationAdd("manifest/SUMMARY.csv", str(OUT / "SUMMARY.csv")),
+            CommitOperationAdd("manifest/sheets.parquet", sheets_parquet(paths))]
+    api.create_commit(HF_REPO, ops, commit_message=f"manifest: {len(states)} states rebuilt", repo_type="dataset")
+    print(f"uploaded {len(states)} manifests, SUMMARY.csv and sheets.parquet ({len(paths)} states) to {HF_REPO}")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--states", nargs="*", help="only these (S3 folder names); default: focus states, then all")
     ap.add_argument("--market-towns", action="store_true", help="rebuild data/sanborn/market_towns.csv first")
     ap.add_argument("--index", help="market_local index (.tsv.gz) for --market-towns; default branch queue-state")
+    ap.add_argument("--upload", action="store_true", help=f"send the manifests built to HF {HF_REPO} manifest/")
     a = ap.parse_args()
     if a.market_towns or not MARKET.exists():
         build_market_towns(a.index)
@@ -238,6 +283,8 @@ def main():
             w.writeheader()
             for s in sorted(summ, key=lambda s: (s not in FOCUS, FOCUS.index(s) if s in FOCUS else 0, s)):
                 w.writerow(summ[s])
+    if a.upload:
+        upload(states)
 
 
 if __name__ == "__main__":

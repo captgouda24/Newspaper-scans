@@ -78,6 +78,10 @@ dataset card (`README.md` in the dataset) as well as in `data/MANIFEST.md`. Publ
 best-effort, usually up to about 5 TB for useful datasets ([storage limits](https://huggingface.co/docs/hub/storage-limits));
 private storage is only 100 GB. Never upload secrets or material whose terms forbid redistribution: ask the owner.
 
+**Sanborn fire insurance maps have their own public dataset, `captgouda24/sanborn-maps`** (manifest, sheet images,
+offset index, and later georeferencing / footprints / labels; moved there 2026-12-11). Don't put Sanborn data in
+`newspaper-ads-data`; see `notes/sanborn_staging.md`.
+
 ```bash
 pip install -q huggingface_hub
 ```

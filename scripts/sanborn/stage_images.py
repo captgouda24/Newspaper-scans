@@ -18,12 +18,16 @@ Per item (one atlas edition):
  2. each sheet's JPEG 2000 master from tile.loc.gov/storage-services, converted to a JPEG at --scale (0.5 of full linear
     size: ~3225x3825 px, ~1.5 MB) and --quality 85. Small labels ("Gro", "D", "1/2", wall heights) stay legible at 0.5;
     LoC's own quarter-size bulk JPEGs blur them (notes/sanborn_staging.md).
- 3. sanborn/images/<state slug>/<item>.tar on the HF dataset captgouda24/newspaper-ads-data, holding
-    <item>/<sheet:04d>.jpg and <item>/index.jsonl, plus the same index next to it as <item>.index.jsonl (the staged
-    index: one JSON line per sheet, fields INDEX_KEYS). Several shards go up in one commit (every --commit-min minutes
-    or --pending-gb of pending tars), never more than that on local disk.
+ 3. images/<state slug>/<item>.tar on the HF dataset captgouda24/sanborn-maps, holding <item>/<sheet:04d>.jpg and
+    <item>/index.jsonl (one JSON line per sheet, fields INDEX_KEYS). The same commit rewrites the state's sheet-level
+    offset index index/staged/<state slug>.parquet (STAGED_COLS: the index.jsonl fields plus the tar's path, the byte
+    offset of each JPEG's data inside the tar, its sha256), so a reader fetches one sheet with one HTTP Range request
+    against https://huggingface.co/datasets/captgouda24/sanborn-maps/resolve/main/<tar>. The parquet is read from HF,
+    merged (rows of the items being added replace any older ones) and written back; one job at a time writes it.
+    Several shards go up in one commit (every --commit-min minutes or --pending-gb of pending tars), never more than
+    that on local disk.
 Idempotent: a shard already on HF is skipped and never overwritten (checked again right before each commit). An item
-that fails (more than 5% of its sheets) leaves sanborn/images/<state>/<item>.failed.json with a count; after 3 it is
+that fails (more than 5% of its sheets) leaves images/<state>/<item>.failed.json with a count; after 3 it is
 given up. A run that stops (time budget, signal, LoC block, yield) first finishes or drops the item in progress, then
 uploads the finished shards; nothing partial is uploaded, so the next run simply redoes that item.
 
@@ -47,8 +51,10 @@ sys.path.append(str(HERE.parent))           # loc_rate (appended: scripts/queue.
 import loc_rate  # noqa: E402
 
 ROOT = HERE.parents[1]
-REPO = "captgouda24/newspaper-ads-data"
-PREFIX = "sanborn/images/"
+REPO = "captgouda24/sanborn-maps"
+PREFIX = "images/"                          # images/<state slug>/<item>.tar (+ .failed.json / .rights.json markers)
+INDEX_PREFIX = "index/staged/"              # index/staged/<state slug>.parquet: sheet-level offset index
+RESOLVE = f"https://huggingface.co/datasets/{REPO}/resolve/main/"
 MANIFESTS = ROOT / "data" / "sanborn" / "manifest"
 FOCUS = ["Kansas", "Nebraska", "Iowa", "Ohio", "Michigan"]
 WORK = Path(os.environ.get("SANBORN_WORK", str(ROOT / "work" / "sanborn" / "stage")))
@@ -56,6 +62,9 @@ UA = "newspaper-scans-research (Sanborn map sheets, paced to LoC limits; github.
 ITEM_JSON = "https://www.loc.gov/item/{}/?fo=json&at=item,resources"
 INDEX_KEYS = ["item", "sheet", "file", "width", "height", "bytes", "src_width", "src_height", "src_bytes", "jp2_url",
               "iiif_service", "id_source", "state", "county", "city", "date", "title", "note"]
+# the staged offset index: INDEX_KEYS plus where the sheet's JPEG bytes sit in its tar (offset = first data byte,
+# size = bytes) and the JPEG's sha256; one row per sheet in index.jsonl (failed sheets: tar/offset/size/sha256 empty)
+STAGED_COLS = ["tar", "offset", "size", "sha256"] + INDEX_KEYS
 MAX_FAILS = 3
 STOP = threading.Event()
 BLOCKED = threading.Event()
@@ -76,9 +85,70 @@ def slug(state):
 
 
 def shard_paths(state, item):
-    """(tar, index, failed marker, rights marker) paths in the HF dataset."""
+    """(tar, the state's staged offset index, failed marker, rights marker) paths in the HF dataset."""
     b = f"{PREFIX}{slug(state)}/{item}"
-    return b + ".tar", b + ".index.jsonl", b + ".failed.json", b + ".rights.json"
+    return b + ".tar", f"{INDEX_PREFIX}{slug(state)}.parquet", b + ".failed.json", b + ".rights.json"
+
+
+# ---------------------------------------------------------------- tar offsets and the staged index
+def tar_members(tar):
+    """{member name: (offset of its first data byte in the tar, size)} for the regular files of a tar (path or file
+    object). Bytes offset .. offset+size-1 of the tar are exactly the member's content (ustar/pax/gnu alike: tarfile's
+    offset_data is after any extended headers)."""
+    with tarfile.open(fileobj=tar if hasattr(tar, "read") else None, name=None if hasattr(tar, "read") else tar,
+                      mode="r:") as t:
+        return {m.name: (m.offset_data, m.size) for m in t.getmembers() if m.isfile()}
+
+
+def staged_rows(tar, tar_in_repo):
+    """Staged-index rows (dicts, STAGED_COLS) of one shard: its <item>/index.jsonl lines plus each JPEG's tar path,
+    data offset, size and sha256, all read from the tar itself (the one place the truth is)."""
+    import hashlib
+    rows = []
+    with open(tar, "rb") as f:
+        mem = tar_members(f)
+        idx = next(n for n in mem if n.endswith("/index.jsonl"))
+        f.seek(mem[idx][0])
+        lines = [json.loads(l) for l in f.read(mem[idx][1]).decode().splitlines() if l.strip()]
+        for l in lines:
+            r = {k: l.get(k) for k in INDEX_KEYS}
+            fn = l.get("file")
+            if fn and fn in mem:
+                off, size = mem[fn]
+                f.seek(off)
+                r.update(tar=tar_in_repo, offset=off, size=size, sha256=hashlib.sha256(f.read(size)).hexdigest())
+            else:
+                r.update(tar=None, offset=None, size=None, sha256=None)
+            rows.append({k: r.get(k) for k in STAGED_COLS})
+    return rows
+
+
+_INT = {"offset", "size", "sheet", "width", "height", "bytes", "src_width", "src_height", "src_bytes"}
+
+
+def rows_to_parquet(rows):
+    """Parquet bytes of staged-index rows, sorted by (item, sheet), fixed schema (ints nullable)."""
+    import pyarrow as pa, pyarrow.parquet as pq
+    rows = sorted(rows, key=lambda r: (str(r["item"]), int(r["sheet"] or 0)))
+    schema = pa.schema([(c, pa.int64() if c in _INT else pa.string()) for c in STAGED_COLS])
+    cols = {c: [(int(r[c]) if c in _INT and r.get(c) not in (None, "") else
+                 (None if r.get(c) in (None, "") and c in _INT else (None if r.get(c) is None else str(r[c]))))
+                for r in rows] for c in STAGED_COLS}
+    b = io.BytesIO()
+    pq.write_table(pa.table(cols, schema=schema), b, compression="zstd")
+    return b.getvalue()
+
+
+def parquet_rows(data):
+    """Rows (dicts) of a staged-index parquet (bytes or path)."""
+    import pyarrow.parquet as pq
+    return pq.read_table(io.BytesIO(data) if isinstance(data, bytes) else data).to_pylist()
+
+
+def merge_index(old_rows, new_rows):
+    """old rows with those of any item in new_rows replaced by new_rows (append-safe, idempotent)."""
+    items = {r["item"] for r in new_rows}
+    return [r for r in old_rows if r["item"] not in items] + list(new_rows)
 
 
 def sheet_file(item, sheet):
@@ -355,7 +425,7 @@ def stage_item(it, records, pace, conv, a):
                   for s in sorted(lines)).encode()
     (d / it["item"] / "index.jsonl").write_bytes(idx)
     tp = WORK / f"{it['item']}.tar"
-    with tarfile.open(tp, "w") as t:
+    with tarfile.open(tp, "w", format=tarfile.PAX_FORMAT) as t:
         t.add(d / it["item"] / "index.jsonl", arcname=f"{it['item']}/index.jsonl")
         for l in sorted(ok, key=lambda l: l["sheet"]):
             t.add(d / l["file"], arcname=l["file"])
@@ -382,7 +452,19 @@ def retry(fn, what, tries=6):
 
 def hf_files():
     return {f for f in retry(lambda: hf().list_repo_files(REPO, repo_type="dataset"), "listing HF")
-            if f.startswith(PREFIX)}
+            if f.startswith((PREFIX, INDEX_PREFIX))}
+
+
+def read_index(path, on_hf):
+    """Rows of the staged index parquet at path in the HF dataset ([] when it is not there yet)."""
+    if path not in on_hf:
+        return []
+    from huggingface_hub import hf_hub_download
+    p = retry(lambda: hf_hub_download(REPO, path, repo_type="dataset", local_dir=str(WORK / "dl"),
+                                      force_download=True), f"reading {path}")
+    rows = parquet_rows(Path(p).read_bytes())
+    Path(p).unlink(missing_ok=True)
+    return rows
 
 
 def read_fails(on_hf):
@@ -400,10 +482,11 @@ def read_fails(on_hf):
 
 
 def commit(ops, msg):
-    """ops: [("add", path_in_repo, local path or bytes)]; only ever under sanborn/images/."""
+    """ops: [("add", path_in_repo, local path or bytes)]; only ever under images/ or index/staged/ of REPO."""
     from huggingface_hub import CommitOperationAdd
+    assert REPO == "captgouda24/sanborn-maps", REPO
     for o in ops:
-        assert (o[0] == "add" and o[1].startswith(PREFIX) and ".." not in o[1].split("/")
+        assert (o[0] == "add" and o[1].startswith((PREFIX, INDEX_PREFIX)) and ".." not in o[1].split("/")
                 and "census_manufactures" not in o[1]), o
     built = [CommitOperationAdd(path_in_repo=o[1], path_or_fileobj=o[2]) for o in ops]
     retry(lambda: hf().create_commit(REPO, built, commit_message=msg, repo_type="dataset"), f"commit '{msg}'")
@@ -417,7 +500,7 @@ class Uploader:
 
     def add(self, it, tp, idx):
         tar, ix = shard_paths(it["state"], it["item"])[:2]
-        self.pending.append((it, tar, ix, tp, idx))
+        self.pending.append((it, tar, ix, tp, staged_rows(tp, tar)))
 
     def due(self):
         size = sum(Path(p[3]).stat().st_size for p in self.pending)
@@ -427,13 +510,16 @@ class Uploader:
         if not self.pending:
             return 0
         now = hf_files()
-        ops, done = [], []
-        for it, tar, ix, tp, idx in self.pending:
+        ops, done, new = [], [], {}
+        for it, tar, ix, tp, rows in self.pending:
             if tar in now:
                 log(f"{it['item']}: already on HF (staged elsewhere meanwhile); not overwriting")
             else:
-                ops += [("add", tar, str(tp)), ("add", ix, idx)]
+                ops.append(("add", tar, str(tp)))
+                new.setdefault(ix, []).extend(rows)
                 done.append(it["item"])
+        for ix, rows in sorted(new.items()):       # the offset index goes up in the same commit as its tars
+            ops.append(("add", ix, rows_to_parquet(merge_index(read_index(ix, now), rows))))
         if ops and not self.dry:
             commit(ops, f"sanborn images: {len(done)} atlases ({done[0]}{' ...' if len(done) > 1 else ''})")
         for p in self.pending:

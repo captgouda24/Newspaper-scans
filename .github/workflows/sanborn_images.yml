@@ -1,6 +1,7 @@
 # Sanborn fire insurance map sheets (Library of Congress) staged as JPEGs on Hugging Face, on GitHub's runners (free for
 # public repositories). Runs scripts/sanborn/stage_images.py: claim order from data/sanborn/manifest/ (Kansas, Nebraska,
-# Iowa, Ohio, Michigan; market towns first), one tar shard per atlas under sanborn/images/<state>/ on the HF dataset.
+# Iowa, Ohio, Michigan; market towns first), one tar shard per atlas under images/<state>/ on the HF dataset
+# captgouda24/sanborn-maps, with the sheet-level offset index index/staged/<state>.parquet updated in the same commit.
 # See notes/sanborn_staging.md.
 #
 # Lower priority than loc_prep (newspaper prep), by construction:
@@ -15,7 +16,8 @@
 # Paused while an ilin_images run (Illinois / Indiana newspaper pages, notes/ilin_prep.md) is queued or running: that
 # job takes this job's LoC slot; runs started meanwhile skip, and the schedule resumes Sanborn afterwards.
 # Run by hand: Actions -> sanborn_images -> Run workflow. Stop: set SANBORN_CHAIN=0 or disable the workflow.
-# Needs the repository secret HF_TOKEN (the same Hugging Face write token loc_prep uses).
+# Needs the repository secret HF_TOKEN (the same Hugging Face write token loc_prep uses; it must be able to write to
+# captgouda24/sanborn-maps).
 name: sanborn_images
 
 on:
@@ -50,9 +52,7 @@ env:
 jobs:
   stage:
     name: stage sheets (one job)
-    # Paused by the owner 2026-12-10 (Illinois/Indiana staging first). To resume: restore the condition below.
-    # if: vars.SANBORN_CHAIN != '0' || github.event_name == 'workflow_dispatch'
-    if: false
+    if: vars.SANBORN_CHAIN != '0' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     timeout-minutes: 340
     env:
@@ -78,6 +78,9 @@ jobs:
           fetch-depth: 1
       - if: steps.gate.outputs.skip != '1'
         uses: ./.github/actions/loc-prep-setup
+      - name: pyarrow (the staged offset index is parquet)
+        if: steps.gate.outputs.skip != '1'
+        run: python -m pip install --quiet pyarrow
       - name: Stage (one-shot, until the time budget)
         if: steps.gate.outputs.skip != '1'
         id: stage

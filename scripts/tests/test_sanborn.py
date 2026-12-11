@@ -8,12 +8,15 @@ loc.gov item records of two), fake HF, fake LoC, fake GitHub API.
    plus the position, also for an atlas whose numbering starts at 0000), market towns joined, claim order.
 2. stage_images.parse_item_json on saved item records: exact jp2, IIIF service and size per sheet; for a regular atlas
    they equal the derived ids.
-3. Shard naming: sanborn/images/<state slug>/<item>.tar, .index.jsonl, .failed.json; <item>/<sheet:04d>.jpg inside.
-4. Staging run against fakes: shards in claim order with a staged index; resume (a second run stages nothing, a third
+3. Shard naming on the HF dataset captgouda24/sanborn-maps: images/<state slug>/<item>.tar, .failed.json,
+   .rights.json; index/staged/<state slug>.parquet; <item>/<sheet:04d>.jpg inside the tar.
+4. Tar offsets: tar_members / staged_rows give each member's data offset and size (also behind pax headers for long
+   names), so bytes offset..offset+size-1 of the tar are the JPEG; merge_index replaces an item's rows.
+5. Staging run against fakes: shards in claim order with the staged offset index (parquet) in the same commit; resume (a second run stages nothing, a third
    after one shard is removed stages only that one); never overwrites a shard that appeared on HF meanwhile; a failing
    item gets a .failed.json count and is given up after 3; a stop mid-item uploads nothing partial; only paths under
-   sanborn/images/ are ever written.
-5. Sharing with loc_prep: yields when a loc_prep job waits for a runner, not for its keepalive job; reads block.json.
+   images/ and index/staged/ of captgouda24/sanborn-maps are ever written.
+6. Sharing with loc_prep: yields when a loc_prep job waits for a runner, not for its keepalive job; reads block.json.
 """
 import base64, csv, gzip, io, json, os, sys, tarfile, tempfile, time
 from pathlib import Path
@@ -67,6 +70,9 @@ def test_manifest_write_read():
         assert p.read_bytes() == BM.write_state("Kansas", s3_rows()).read_bytes()    # same input, same bytes
         s = BM.summarize("Kansas", s3_rows())
         assert (s["items"], s["sheets"], s["first_year"], s["last_year"]) == (4, 140, 1883, 1913)
+        pt = SI.parquet_rows(BM.sheets_parquet([p]))              # manifest/sheets.parquet: same rows, typed
+        assert len(pt) == 140 and pt[0]["state"] == "Kansas" and isinstance(pt[0]["sheet"], int)
+        assert [r["order"] for r in pt] == list(range(140)) and pt[0]["width"] is None
 
 
 def test_item_json():
@@ -84,12 +90,59 @@ def test_item_json():
 
 
 def test_shard_names():
+    assert SI.REPO == "captgouda24/sanborn-maps"
     assert SI.shard_paths("Kansas", "sanborn02881_004") == (
-        "sanborn/images/kansas/sanborn02881_004.tar", "sanborn/images/kansas/sanborn02881_004.index.jsonl",
-        "sanborn/images/kansas/sanborn02881_004.failed.json", "sanborn/images/kansas/sanborn02881_004.rights.json")
-    assert SI.shard_paths("District of Columbia", "x")[0] == "sanborn/images/district_of_columbia/x.tar"
+        "images/kansas/sanborn02881_004.tar", "index/staged/kansas.parquet",
+        "images/kansas/sanborn02881_004.failed.json", "images/kansas/sanborn02881_004.rights.json")
+    assert SI.shard_paths("District of Columbia", "x")[0] == "images/district_of_columbia/x.tar"
     assert SI.sheet_file("sanborn02881_004", 3) == "sanborn02881_004/0003.jpg"
     assert BM.slug("Baja California") == "baja_california"
+
+
+def test_tar_offsets():
+    """Offsets from tar_members / staged_rows point at the members' exact bytes, also after pax extended headers (long
+    member names) and for the GNU format; the rows round-trip through parquet; merge_index replaces an item's rows."""
+    import hashlib
+    with tempfile.TemporaryDirectory() as t:
+        item = "sanborn99999_001"
+        payload = {f"{item}/{k:04d}.jpg": os.urandom(1000 + 517 * k) for k in (1, 2, 3)}
+        long = f"{item}/" + "x" * 150 + ".jpg"            # over 100 characters: needs a pax / GNU long-name header
+        payload[long] = b"long name member"
+        lines = [{"item": item, "sheet": k, "file": f"{item}/{k:04d}.jpg", "width": 10, "height": 12} for k in (1, 2, 3)]
+        lines.append({"item": item, "sheet": 4, "file": None, "note": "download failed"})
+        idx = "".join(json.dumps(l) + "\n" for l in lines).encode()
+        for fmt in (tarfile.PAX_FORMAT, tarfile.GNU_FORMAT):
+            tp = Path(t) / f"{item}.tar"
+            with tarfile.open(tp, "w", format=fmt) as tf:
+                for name, data in [(f"{item}/index.jsonl", idx)] + list(payload.items()):
+                    ti = tarfile.TarInfo(name)
+                    ti.size = len(data)
+                    tf.addfile(ti, io.BytesIO(data))
+            raw = tp.read_bytes()
+            mem = SI.tar_members(str(tp))
+            assert set(mem) == {f"{item}/index.jsonl"} | set(payload)
+            for name, data in payload.items():
+                off, size = mem[name]
+                assert size == len(data) and raw[off:off + size] == data and off % 512 == 0
+            with open(tp, "rb") as f:
+                assert SI.tar_members(f) == mem                # file object works too
+            rows = SI.staged_rows(tp, "images/x/" + tp.name)
+            assert [r["sheet"] for r in rows] == [1, 2, 3, 4] and set(rows[0]) == set(SI.STAGED_COLS)
+            for r in rows[:3]:
+                b = raw[r["offset"]:r["offset"] + r["size"]]
+                assert b == payload[r["file"]] and hashlib.sha256(b).hexdigest() == r["sha256"]
+                assert r["tar"] == "images/x/" + tp.name
+            assert rows[3]["tar"] is None and rows[3]["offset"] is None and rows[3]["note"] == "download failed"
+            back = SI.parquet_rows(SI.rows_to_parquet(rows))
+            assert [(r["item"], r["sheet"], r["offset"], r["size"], r["sha256"]) for r in back] == \
+                [(r["item"], r["sheet"], r["offset"], r["size"], r["sha256"]) for r in rows]
+    old = [{"item": "a", "sheet": 1}, {"item": "b", "sheet": 1}, {"item": "b", "sheet": 2}]
+    assert SI.merge_index(old, [{"item": "b", "sheet": 1}]) == [{"item": "a", "sheet": 1}, {"item": "b", "sheet": 1}]
+    assert SI.merge_index([], old) == old
+
+
+def staged_index(hf, state="kansas"):
+    return SI.parquet_rows(hf[f"index/staged/{state}.parquet"])
 
 
 # ---------------------------------------------------------------- staging against fakes
@@ -115,10 +168,11 @@ class Fakes:
         SI.hf_files = lambda: set(self.hf)
         SI.read_fails = lambda on: {json.loads(self.hf[f])["item"]: json.loads(self.hf[f])["fails"]
                                     for f in on if f.endswith(".failed.json")}
+        SI.read_index = lambda path, on: SI.parquet_rows(self.hf[path]) if path in on else []
 
         def commit(ops, msg):
             for o in ops:
-                assert o[0] == "add" and o[1].startswith("sanborn/images/"), o
+                assert o[0] == "add" and o[1].startswith(("images/", "index/staged/")), o
                 self.hf[o[1]] = o[2] if isinstance(o[2], bytes) else Path(o[2]).read_bytes()
             self.commits.append(msg)
         SI.commit = commit
@@ -152,22 +206,33 @@ def test_stage_resume_idempotent():
         f.install()
         assert f.run() == 0
         tars = sorted(p for p in f.hf if p.endswith(".tar"))
-        assert tars == ["sanborn/images/kansas/sanborn02881_001.tar", "sanborn/images/kansas/sanborn02881_004.tar",
-                        "sanborn/images/kansas/sanborn03094_001.tar"]
-        tf = tarfile.open(fileobj=io.BytesIO(f.hf["sanborn/images/kansas/sanborn02881_004.tar"]))
+        assert tars == ["images/kansas/sanborn02881_001.tar", "images/kansas/sanborn02881_004.tar",
+                        "images/kansas/sanborn03094_001.tar"]
+        assert sorted(f.hf) == tars + ["index/staged/kansas.parquet"]      # no sidecar index files
+        raw = f.hf["images/kansas/sanborn02881_004.tar"]
+        tf = tarfile.open(fileobj=io.BytesIO(raw))
         names = tf.getnames()
         assert names[0] == "sanborn02881_004/index.jsonl" and names[1:] == [f"sanborn02881_004/{k:04d}.jpg"
                                                                           for k in range(1, 10)]
-        idx = [json.loads(l) for l in f.hf["sanborn/images/kansas/sanborn02881_004.index.jsonl"].decode().splitlines()]
-        assert idx == [json.loads(l) for l in tf.extractfile(names[0]).read().decode().splitlines()]
-        assert [x["sheet"] for x in idx] == list(range(1, 10)) and set(idx[0]) == set(SI.INDEX_KEYS)
+        allrows = staged_index(f.hf)
+        assert len(allrows) == 26 and len({r["item"] for r in allrows}) == 3
+        idx = [r for r in allrows if r["item"] == "sanborn02881_004"]
+        assert [{k: r[k] for k in SI.INDEX_KEYS} for r in idx] == \
+            [json.loads(l) for l in tf.extractfile(names[0]).read().decode().splitlines()]
+        assert [x["sheet"] for x in idx] == list(range(1, 10)) and set(idx[0]) == set(SI.STAGED_COLS)
+        for r in idx:                                               # a Range request on the tar gives the JPEG
+            assert r["tar"] == "images/kansas/sanborn02881_004.tar"
+            assert raw[r["offset"]:r["offset"] + r["size"]] == tf.extractfile(r["file"]).read()
         assert (idx[0]["width"], idx[0]["height"], idx[0]["src_width"]) == (32, 40, 64)    # scale 0.5
         assert idx[0]["id_source"] == "derived" and idx[0]["city"] == "Abilene"
         assert not list((Path(t) / "work").glob("*.tar"))          # local tars removed after upload
         n = f.gets
         assert f.run() == 0 and f.gets == n                         # second run: nothing to do
-        del f.hf["sanborn/images/kansas/sanborn02881_004.tar"]
+        del f.hf["images/kansas/sanborn02881_004.tar"]
         assert f.run() == 0 and f.gets == n + 9                     # only the missing shard is redone
+        again = staged_index(f.hf)                                  # its rows replaced, not duplicated
+        assert len(again) == 26 and sorted((r["item"], r["sheet"]) for r in again) == \
+            sorted((r["item"], r["sheet"]) for r in allrows)
 
 
 def test_no_overwrite():
@@ -187,7 +252,7 @@ def test_no_overwrite():
         finally:
             SI.stage_item = orig
         assert all(v == b"theirs" for k, v in f.hf.items() if k.endswith(".tar"))
-        assert not any(k.endswith(".index.jsonl") for k in f.hf)
+        assert not any(k.startswith("index/") for k in f.hf)
 
 
 def test_failures_and_stop():
@@ -198,8 +263,8 @@ def test_failures_and_stop():
         f.fail_urls = {"02881_1905-0003", "02881_1905-0004"}       # 2 of 9 sheets: over 5%, item fails
         for k in range(1, 4):
             assert f.run() == 0
-            assert json.loads(f.hf["sanborn/images/kansas/sanborn02881_004.failed.json"])["fails"] == k
-            assert "sanborn/images/kansas/sanborn02881_004.tar" not in f.hf
+            assert json.loads(f.hf["images/kansas/sanborn02881_004.failed.json"])["fails"] == k
+            assert "images/kansas/sanborn02881_004.tar" not in f.hf
         n = f.gets
         assert f.run() == 0 and f.gets == n                         # given up after 3
         # a stop in the middle of an atlas uploads nothing partial; the next run redoes that atlas
@@ -208,9 +273,10 @@ def test_failures_and_stop():
         f2.stop_after = 6                                          # during the first atlas (4 sheets) ... second
         assert f2.run() == 0
         done = {k for k in f2.hf if k.endswith(".tar")}
-        assert done == {"sanborn/images/kansas/sanborn02881_001.tar"}
+        assert done == {"images/kansas/sanborn02881_001.tar"}
+        assert {r["item"] for r in staged_index(f2.hf)} == {"sanborn02881_001"}
         f2.stop_after = None
-        assert f2.run() == 0 and "sanborn/images/kansas/sanborn03094_001.tar" in f2.hf
+        assert f2.run() == 0 and "images/kansas/sanborn03094_001.tar" in f2.hf
 
 
 def test_rights_gate():
@@ -229,19 +295,19 @@ def test_rights_gate():
         f = Fakes(t)
         f.install()
         assert f.run() == 0                       # no item record: the 1884 edition is staged, the 1950 one deferred
-        assert "sanborn/images/kansas/sanborn02881_001.tar" in f.hf
+        assert "images/kansas/sanborn02881_001.tar" in f.hf
         assert not any("sanborn02881_004" in k for k in f.hf)
         rec = {"sheets": SI.parse_item_json(d), "rights_ok": False, "rights": "Rights status not evaluated."}
         SI.Records.fetch = lambda self_, item: rec
         assert f.run() == 0                       # record without a public-domain statement: marker, never staged
-        assert json.loads(f.hf["sanborn/images/kansas/sanborn02881_004.rights.json"])["item"] == "sanborn02881_004"
-        assert "sanborn/images/kansas/sanborn02881_004.tar" not in f.hf
+        assert json.loads(f.hf["images/kansas/sanborn02881_004.rights.json"])["item"] == "sanborn02881_004"
+        assert "images/kansas/sanborn02881_004.tar" not in f.hf
         n = f.gets
         rec["rights_ok"] = True
         assert f.run() == 0 and f.gets == n       # the marker keeps it out of later runs
-        f.hf.pop("sanborn/images/kansas/sanborn02881_004.rights.json")
+        f.hf.pop("images/kansas/sanborn02881_004.rights.json")
         assert f.run() == 0                       # with a public-domain record and exact ids it is staged
-        idx = [json.loads(l) for l in f.hf["sanborn/images/kansas/sanborn02881_004.index.jsonl"].decode().splitlines()]
+        idx = [r for r in staged_index(f.hf) if r["item"] == "sanborn02881_004"]
         assert len(idx) == 9 and idx[0]["id_source"] == "item_json" and idx[0]["jp2_url"].endswith("02881_1905-0001.jp2")
 
 
@@ -251,21 +317,21 @@ def test_commit_paths_guarded():
 
     class Api:
         def create_commit(self, *a, **k):
-            calls.append(k)
+            calls.append((a, k))
     SI.hf = lambda: Api()
     import importlib
     real = importlib.reload(SI)                     # undo the fakes of earlier tests
     real.WORK = Path(tempfile.mkdtemp(prefix="sanborn_test_"))
     real.hf = lambda: Api()
     for bad in ("census_manufactures/cmfdata/all_data.zip", "market_local/page_images/x.tar",
-                "sanborn/images/../census_manufactures/x"):
+                "images/../census_manufactures/x", "sanborn/images/kansas/a.tar", "manifest/SUMMARY.csv"):
         try:
             real.commit([("add", bad, b"x")], "m")
         except AssertionError:
             continue
         raise AssertionError(f"commit allowed {bad}")
-    real.commit([("add", "sanborn/images/kansas/a.tar", b"x")], "m")
-    assert len(calls) == 1
+    real.commit([("add", "images/kansas/a.tar", b"x"), ("add", "index/staged/kansas.parquet", b"x")], "m")
+    assert len(calls) == 1 and calls[0][0][0] == "captgouda24/sanborn-maps"
 
 
 def test_yield_and_block():

@@ -1,6 +1,23 @@
 # Sanborn maps: manifest and image staging (2026-12-10)
 
-Preparation for reading Library of Congress Sanborn fire insurance maps. The extraction schema and gold set come later;
+Preparation for reading Library of Congress Sanborn fire insurance maps.
+
+**Where the data lives (since 2026-12-11): the public HF dataset
+[`captgouda24/sanborn-maps`](https://huggingface.co/datasets/captgouda24/sanborn-maps)**, moved there from
+`captgouda24/newspaper-ads-data` (`sanborn/`, now removed; every file checked by size and sha256 before removal).
+Layout and dataset card source: `data/sanborn/hf_dataset_card.md` (READMEs of the reserved output folders:
+`data/sanborn/hf_folders/`); the move: `scripts/sanborn/migrate_to_sanborn_maps.py`.
+
+| path in sanborn-maps | what |
+|---|---|
+| `manifest/manifest_<state>.csv.gz`, `SUMMARY.csv`, `sheets.parquet` | sheet manifest, 59 states (sheets.parquet: all in one typed table) |
+| `images/<state>/<item>.tar` | one tar per atlas, `<item>/index.jsonl` + `<item>/<sheet:04d>.jpg`; markers `.failed.json`, `.rights.json` |
+| `index/staged/<state>.parquet` | sheet-level offset index: per staged sheet the tar path, byte `offset` and `size` of the JPEG inside it, sha256, plus the index.jsonl fields; one HTTP Range request on `resolve/main/<tar>` fetches a sheet |
+| `georef/`, `footprints/`, `labels/`, `gold/` | reserved for outputs (planned schemas in their READMEs) |
+
+The old per-atlas sidecars `<item>.index.jsonl` are folded into `index/staged/` (each tar still carries its
+`index.jsonl`). The offset index is rewritten per state in the same commit as the tars it describes (read from HF,
+rows of the new atlases replace any older ones, written back); only one staging job runs at a time. The extraction schema and gold set come later;
 this note covers the sheet manifest and the image staging. Earlier work (sources, prior research, the Avoca pilot) is
 on branch `claude/sanborn` (`notes/sanborn_plan.md` there).
 
@@ -44,7 +61,8 @@ n_sheets, iiif_service, jp2_url, id_source, width, height, s3_jpg, s3_bytes, s3_
   1930 or earlier first, then towns with market_local newspapers (most issues first), then the rest; editions oldest
   first within a town.
 - Where: the five focus states in the repo (`data/sanborn/manifest/manifest_<state>.csv.gz`, 2.8 MB) and all 59
-  states and regions on HF (`sanborn/manifest/`, 19 MB); `data/sanborn/manifest/SUMMARY.csv` per state.
+  states and regions on HF `captgouda24/sanborn-maps` (`manifest/`, 19 MB, plus `manifest/sheets.parquet`, 15.5 MB;
+  `build_manifest.py --upload` refreshes them); `data/sanborn/manifest/SUMMARY.csv` per state.
 
 | | atlases | towns | sheets | sheets 1870-1925 | years |
 |---|---|---|---|---|---|
@@ -78,13 +96,17 @@ sheet's IIIF service (recorded per sheet). Crops used for the check: not committ
 
 ## Staging
 
-`scripts/sanborn/stage_images.py`, run by `.github/workflows/sanborn_images.yml`; pattern of `bulk_images.py` /
-`loc_prep.yml`: one tar per atlas, `sanborn/images/<state>/<item>.tar` holding `<item>/<sheet:04d>.jpg` and
-`<item>/index.jsonl`, plus the staged index next to it (`<item>.index.jsonl`: item, sheet, file, width, height,
-bytes, src_width, src_height, src_bytes, jp2_url, iiif_service, id_source, state, county, city, date, title, note).
-Per-file uploads would be 440,000 files; one tar per atlas is 35,000. Shards are committed together every 15 minutes.
-Resumable and idempotent: shards on HF are skipped and never overwritten (checked again before each commit); nothing
-partial is uploaded; a failing atlas gets a `.failed.json` count and is given up after 3.
+`scripts/sanborn/stage_images.py`, run by `.github/workflows/sanborn_images.yml` (paused by the owner on 2026-12-10;
+**resumed on 2026-12-11 at the owner's request**, writing to `captgouda24/sanborn-maps`; pace unchanged at 15 jp2
+requests a minute, so loc_prep 120 + ilin_images 15 + Sanborn 15 = LoC's 150);
+pattern of `bulk_images.py` / `loc_prep.yml`: one tar per atlas, `images/<state>/<item>.tar` on `captgouda24/sanborn-maps`
+holding `<item>/<sheet:04d>.jpg` and `<item>/index.jsonl` (item, sheet, file, width, height, bytes, src_width,
+src_height, src_bytes, jp2_url, iiif_service, id_source, state, county, city, date, title, note), and in the same commit
+the state's offset index `index/staged/<state>.parquet` (those fields plus tar, offset, size, sha256, read back from
+the finished tar). Per-file uploads would be 440,000 files; one tar per atlas is 35,000 (largest folder: New York,
+2,522). Shards are committed together every 15 minutes. Resumable and idempotent: shards on HF are skipped and never
+overwritten (checked again before each commit); nothing partial is uploaded; a failing atlas gets a `.failed.json`
+count and is given up after 3. Staged on 2026-12-11: 134 Kansas atlases, 1,928 sheets, 2.7 GB.
 
 ### Sharing capacity with the newspaper prep (loc_prep)
 
@@ -109,7 +131,7 @@ sheets, about 20 days more at this pace.
 ### Run, watch, stop
 
 - Run: Actions -> sanborn_images -> Run workflow (inputs: states, hours, max_items, per_min, which can only be lowered).
-- Watch: the job log, artifact `sanborn-log-<run id>`, and `sanborn images:` commits on the HF dataset.
+- Watch: the job log, artifact `sanborn-log-<run id>`, and `sanborn images:` commits on `captgouda24/sanborn-maps`.
 - Stop: repository variable `SANBORN_CHAIN=0` (stops dispatching and scheduled runs) or disable the workflow.
 - Locally: `python3 -I scripts/sanborn/stage_images.py --dry-run` (plan), `--status FILE` (work left),
   `--no-item-records` where www.loc.gov refuses the machine.
