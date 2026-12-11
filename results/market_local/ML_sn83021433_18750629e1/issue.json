@@ -1,0 +1,129 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn83021433_18750629e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.16,
+    0.475,
+    0.29,
+    0.494
+   ],
+   "distant": false,
+   "heading": "Providence Cotton Market.",
+   "market_place": null,
+   "date_text": "Monday, June 28.",
+   "source_text": "Reported for the Morning Star.",
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "Middling uplands",
+     "price_text": "15¼@15¾ cents",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Providence",
+    "state": "RI",
+    "lat": 41.824461,
+    "lon": -71.412747,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.16,
+    0.555,
+    0.29,
+    0.629
+   ],
+   "distant": true,
+   "heading": "New York Cotton Markets.",
+   "market_place": "New York",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 155.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.16,
+    0.803,
+    0.29,
+    0.866
+   ],
+   "distant": true,
+   "heading": "DOMESTIC MARKETS.",
+   "market_place": "New York",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 155.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.16,
+    0.87,
+    0.29,
+    0.943
+   ],
+   "distant": true,
+   "heading": "FOREIGN MARKETS.",
+   "market_place": "Liverpool",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Liverpool",
+    "state": null,
+    "lat": null,
+    "lon": null,
+    "miles": null,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Skipped the Providence Print Cloths Market (64x64 quoted at 5@5⅛ cents; manufactured cloth, not farm produce). Skipped the New York gold quotations and stock market (financial). The Foreign Markets report also includes London and Antwerp items."
+}
