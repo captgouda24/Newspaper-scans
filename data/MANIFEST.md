@@ -245,3 +245,14 @@ GitHub: https://github.com/captgouda24/Newspaper-scans (public since 2026-12-05)
 Page images staged by `.github/workflows/ilin_images.yml` go to the HF dataset under `market_local/page_images/<batch>.tar`,
 `<batch>.fill4.tar`, `<batch>.fill5.tar` (+ `.manifest.jsonl`), the same format and licence (public-domain LoC scans) as
 the other page_images shards above.
+
+## PLSS geometry and land-patent geolocation (branch `claude/land-patents`, 2026-12-11; notes/geo_land_patents.md)
+
+All on the HF dataset (public). Sources are US federal (public domain). Full SHA-256 in each folder's `SHA256SUMS`.
+
+| HF path | Size | SHA-256 (prefix) | Source / how produced | Date |
+|---|---|---|---|---|
+| `geo/plss/plss_townships_{KS,NE,IA,OH,MI}.parquet` | 12.6 MB (1.3/1.1/4.3/2.4/3.6) | `d0c73180e349` KS, `6c848a1961fa` NE, `7ccdbe262094` IA, `8ecdac59009e` OH, `7334e97a82d1` MI | BLM CadNSDI PLSS Township layer (https://gis.blm.gov/arcgis/rest/services/Cadastral/BLM_Natl_PLSS_CadNSDI/MapServer/1), 2,360/2,243/1,514/1,006/1,915 townships, WKB polygons EPSG:4326 + centroids; `scripts/geo/plss_fetch.py --layers twp` | 2026-12-11 |
+| `geo/plss/plss_sections_{KS,NE,IA,OH,MI}.parquet` | 72 MB (9.7/9.0/28.2/8.7/16.6) | `f529816403dd` KS, `5712218c56b4` NE, `af911f5f7076` IA, `87d2eb38392e` OH, `c671985034c6` MI | CadNSDI PLSS Section layer (…/MapServer/2), 82,466/78,136/56,734/29,140/59,975 first divisions; `plss_fetch.py --layers sec` | 2026-12-11 |
+| `geo/plss/section_centroids_5states.csv.gz` | 5.6 MB | `8347a73f6502` | 306,451 rows: state, meridian, twp, rng, division type/no -> lat, lon, true acres; `scripts/geo/plss_locate.py DIR build-lookups OUT` | 2026-12-11 |
+| `geo/mcd/tiger2020_cousub_{KS,NE,IA,OH,MI}.parquet` | 30.7 MB | `92a52019d306` KS, `5a7157fef53c` NE, `fc3713e6cb9a` IA, `1de647148b63` OH, `1199526bd258` MI | Census TIGER/Line 2020 county subdivisions (https://www2.census.gov/geo/tiger/TIGER2020/COUSUB/), 1,531/1,193/1,662/1,606/1,579 MCDs, modern boundaries; `scripts/geo/tiger_cousub.py` | 2026-12-11 |
