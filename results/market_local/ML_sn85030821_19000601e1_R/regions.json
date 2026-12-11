@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn85030821_19000601e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5361,
+   "ocr_real_words": 0.948,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.957,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:0021247289A:1900060101:0548"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4436,
+   "ocr_real_words": 0.945,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.949,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:0021247289A:1900060101:0549"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4562,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.934,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:0021247289A:1900060101:0550"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 5367,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030821:0021247289A:1900060101:0551"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn85030821_19000601_e1_s04",
+    "box": [
+     0.67,
+     0.172,
+     0.819,
+     0.456
+    ],
+    "ocr_hint": "Kansas City. May 29. Cattle Market\nactive and generally steady; shipping and\njiovtv,- native cows 12 r4.40:\n; native feeders. JL25T4.S3; native stocker?,\nJt-OOS",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.05374,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
