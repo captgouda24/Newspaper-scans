@@ -1,0 +1,67 @@
+# Nightly rebuild of the canonical market_local dataset (docs/DATASET.md): scripts/dataset/build.py on a fresh sparse
+# clone of queue-state with main's parser, then upload to the Hugging Face dataset captgouda24/newspaper-ads-data under
+# market_local/dataset/v<date>/ and market_local/dataset/latest/ (only those paths are written; nothing is deleted).
+# Reads the queue branch only; never pushes to GitHub. Needs the repository secret HF_TOKEN (the same Hugging Face
+# write token loc_prep, sanborn_images and ilin_images use).
+# Run by hand: Actions -> dataset_nightly -> Run workflow (upload off = build and check only).
+name: dataset_nightly
+
+on:
+  schedule:
+    - cron: "23 7 * * *"          # 07:23 UTC (night in the US)
+  workflow_dispatch:
+    inputs:
+      upload:
+        description: "Upload to Hugging Face"
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: dataset-nightly
+  cancel-in-progress: false
+
+env:
+  HF_HUB_DISABLE_PROGRESS_BARS: "1"
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    env:
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}        # read by huggingface_hub; never printed
+      UPLOAD: ${{ (github.event_name != 'workflow_dispatch' || inputs.upload) && '--upload' || '' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Python packages
+        run: python -m pip install --quiet pandas numpy pyarrow huggingface_hub pytest
+      - name: Tests
+        run: python -m pytest -q scripts/tests/test_dataset.py
+      - name: Sparse clone of queue-state
+        run: |
+          git clone --quiet --depth 1 --branch queue-state --single-branch --sparse \
+            "https://github.com/${{ github.repository }}" "$RUNNER_TEMP/queue"
+          git -C "$RUNNER_TEMP/queue" sparse-checkout set --cone tasks/sources collaborators calibration released wip \
+            checks model_tests
+          git -C "$RUNNER_TEMP/queue" log --oneline -1
+      - name: Build (and upload)
+        run: |
+          if [ -n "$UPLOAD" ] && [ -z "$HF_TOKEN" ]; then echo "::error::HF_TOKEN secret missing"; exit 1; fi
+          python scripts/dataset/build.py --queue "$RUNNER_TEMP/queue" --out "$RUNNER_TEMP/dataset" $UPLOAD
+      - name: Summary
+        if: always()
+        run: |
+          if [ -f "$RUNNER_TEMP/dataset/validation.json" ]; then
+            { echo '### market_local dataset'; echo '```json';
+              python -c "import json; v=json.load(open('$RUNNER_TEMP/dataset/validation.json')); print(json.dumps({k: v.get(k) for k in ('version','status_json','this_build','vs_panel_2026_12_09')}, indent=1))";
+              echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          fi

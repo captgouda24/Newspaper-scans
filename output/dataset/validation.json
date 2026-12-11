@@ -1,0 +1,111 @@
+{
+ "version": "2026-12-11+main.8d1fed89fa+queue.fff0e9397e",
+ "status_json": {
+  "issues_done": 133829,
+  "issues_with_local": 52722,
+  "price_rows": 1685201,
+  "papers_seen": 2155,
+  "papers_with_local": 913
+ },
+ "status_json_generated": "2026-12-11T22:32:09.579193+00:00",
+ "this_build": {
+  "issues_read_first": 133914,
+  "issues_with_local_first_reading": 52739,
+  "local_rows_first_reading": 1686226,
+  "issues_with_local_in_use": 56377,
+  "quotes_in_prices_table": 1786036,
+  "quotes_with_product_and_price": 1588847,
+  "papers_read": 2164,
+  "papers_with_local": 939,
+  "rows_by_reading_flattened": {
+   "first": 1786036,
+   "check": 154166,
+   "superseded": 45557
+  }
+ },
+ "notes": "status.json counts first readings (task ids without _R) at its own generation time: issues_done = read issues, issues_with_local = issues whose first reading has a local report with rows, price_rows = their local rows. The dataset uses each issue's reading in use (a rescue re-read replaces an empty or failed first reading), so issues_with_local_in_use >= the first-reading count.",
+ "vs_panel_2026_12_09": {
+  "panel_rows": 366717,
+  "panel_issues": 13311,
+  "panel_analysis_default": 159253,
+  "new_rows": 1786036,
+  "new_issues_with_rows": 56377,
+  "new_analysis_default": 742585,
+  "issues_in_both": 13311,
+  "issues_only_new": 43066,
+  "issues_only_panel": 0,
+  "rows_in_issues_only_new": 1419318,
+  "rows_in_issues_only_panel": 0,
+  "issues_in_both_same_row_count": 13310,
+  "issues_in_both_more_rows_now": 1,
+  "issues_in_both_fewer_rows_now": 0,
+  "net_row_change_in_common_issues": 1,
+  "why_panel_issues_dropped": {},
+  "dropped_issue_examples": [],
+  "matched_rows": 366717,
+  "matched_same_text": 366696,
+  "matched_same_text_same_usd": 366694,
+  "matched_same_text_product_changed": 0
+ },
+ "coverage_notes": {
+  "index_rows_not_in_all_ca": 0,
+  "all_ca_duplicate_issue_rows": 0,
+  "market_index_duplicate_issue_rows": 0,
+  "read_issues_not_in_index": 0,
+  "read_issues_not_in_index_examples": []
+ },
+ "flags": {
+  "flag_guessed_digit": 61327,
+  "flag_illegible": 13960,
+  "flag_missing_print": 4503,
+  "flag_out_of_band": 181050,
+  "flag_repaired_factor10": 7009,
+  "flag_repaired_unit": 23786,
+  "flag_repaired_other": 1563,
+  "flag_flour_sack_suspect": 9362,
+  "flag_spike": 11898,
+  "flag_digit_swap_suspect": 721,
+  "flag_stale_reprint": 88481,
+  "flag_check_disagrees": 5159
+ },
+ "place_tier": {
+  "home": 1496579,
+  "terminal": 130574,
+  "nearby": 119090,
+  "regional": 32395,
+  "unknown": 7398
+ },
+ "price_side": {
+  "buy": 856568,
+  "unknown": 497185,
+  "sell": 432283
+ },
+ "reader_model_quotes": {
+  "Claude Sonnet": 949316,
+  "GPT-6.1 Terra, xhigh": 384166,
+  "Claude (model not recorded)": 298892,
+  "GPT-6.1 Sol, medium": 115999,
+  "unknown": 20650,
+  "Claude Opus": 11373,
+  "Gemini 4 Neon, medium": 5396,
+  "GPT-6.2 Astra ultra": 244
+ },
+ "reader_model_issues": {
+  "none (screen: no market region)": 36127,
+  "Claude Sonnet": 35783,
+  "GPT-6.1 Terra, xhigh": 25003,
+  "Claude (model not recorded)": 21734,
+  "GPT-6.1 Sol, medium": 12359,
+  "unknown": 1429,
+  "Gemini 4 Neon, medium": 847,
+  "Claude Opus": 628,
+  "GPT-6.2 Astra ultra": 4
+ },
+ "decade_screen_state_issues": {
+  "pending": 1112901,
+  "open": 573951,
+  "extend": 341721,
+  "closed": 17413,
+  "deprioritised": 376
+ }
+}

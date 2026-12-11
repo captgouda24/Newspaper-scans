@@ -245,3 +245,10 @@ GitHub: https://github.com/captgouda24/Newspaper-scans (public since 2026-12-05)
 Page images staged by `.github/workflows/ilin_images.yml` go to the HF dataset under `market_local/page_images/<batch>.tar`,
 `<batch>.fill4.tar`, `<batch>.fill5.tar` (+ `.manifest.jsonl`), the same format and licence (public-domain LoC scans) as
 the other page_images shards above.
+
+## Canonical market_local dataset (2026-12-11; docs/DATASET.md)
+| File | Size | SHA-256 (prefix) | Source / how produced | Location |
+|---|---|---|---|---|
+| `data/ref/chicago_benchmarks.csv` | 348K | `7301103558437bf9` | Copy of `data/rail_price_regs/chicago_benchmarks.csv` from claude/rail-price-regs `313b4755` (NBER Macrohistory ch. 4 monthly wholesale prices via FRED, public): the reference prices `scripts/markets/price_repair.py` and the dataset build use | main |
+| `market_local/dataset/v<YYYY-MM-DD>/` and `market_local/dataset/latest/`: `prices`, `coverage`, `papers` (`.parquet` zstd + `.csv.gz`), `summary_state_decade.csv`, `validation.json`, `dataset_info.json`, `README.md` | ~150 MB a version | `dataset_info.json` (version = date + main sha + queue-state sha) | Built by `scripts/dataset/build.py` from queue-state results/market_local (raw readings), done markers and the two issue indexes, with main's parser (`commodities.py`, `price_side.py`, `price_repair.py`); rebuilt nightly by `.github/workflows/dataset_nightly.yml`. Our output; underlying newspapers public domain (LoC) | HF `captgouda24/newspaper-ads-data` |
+| `output/dataset/validation.json`, `output/dataset/summary_state_decade.csv`, `output/dataset/dataset_info.json` | <100K | n/a | The first build's checks (counts vs status.json and the 2026-12-09 analysis panel) and state x decade summary | main |
