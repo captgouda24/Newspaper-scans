@@ -1,0 +1,67 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn86053688_18710301e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.54,
+    0.09,
+    0.667,
+    0.61
+   ],
+   "distant": true,
+   "heading": "PRICE CURRENT, WHOLESALE PRICES, CAREFULLY CORRECTED WEEKLY",
+   "market_place": "New Orleans",
+   "date_text": null,
+   "source_text": "From the N.O. Price Current",
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New Orleans",
+    "state": "LA",
+    "lat": 29.9546482,
+    "lon": -90.075072,
+    "miles": 104.3,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.54,
+    0.61,
+    0.667,
+    0.655
+   ],
+   "distant": true,
+   "heading": "CATTLE MARKET",
+   "market_place": "New Orleans",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New Orleans",
+    "state": "LA",
+    "lat": 29.9546482,
+    "lon": -90.075072,
+    "miles": 104.3,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Both reports are New Orleans (distant, noted only). The top of the price current runs above the supplied image tops, so the upper bbox edge is approximate."
+}

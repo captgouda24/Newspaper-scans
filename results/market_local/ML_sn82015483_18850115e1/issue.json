@@ -1,0 +1,41 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn82015483_18850115e1",
+ "pages_checked": [
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.44,
+    0.47,
+    0.545,
+    0.58
+   ],
+   "distant": true,
+   "heading": "Chicago quotations (Wheat, Corn, Oats, Pork, Lard; receipts; visible supply of grain)",
+   "market_place": "Chicago",
+   "date_text": "Jan. 12, 13, 14",
+   "source_text": "Reported over private wires, Rowe & Co., New York Produce Exchange",
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 761.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The Local Stock Quotations (Bunnell & Scranton) and the banker ads are stocks and bonds, not market prices, so they are skipped."
+}
