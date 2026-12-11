@@ -1,0 +1,146 @@
+{
+ "issue": "ML_sn85050913_19210912e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3276,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_imogene_ver01:data:sn85050913:00295875653:1921091201:0754"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5766,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_imogene_ver01:data:sn85050913:00295875653:1921091201:0755"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4965,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.948,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_imogene_ver01:data:sn85050913:00295875653:1921091201:0756"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3201,
+   "ocr_real_words": 0.828,
+   "ocr_clean": 0.912,
+   "ocr_digits": 0.166,
+   "ocr_q": 0.772,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_imogene_ver01:data:sn85050913:00295875653:1921091201:0757"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3787,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.089,
+   "ocr_q": 0.861,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_imogene_ver01:data:sn85050913:00295875653:1921091201:0758"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3732,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.929,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_imogene_ver01:data:sn85050913:00295875653:1921091201:0759"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85050913_19210912_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.422,
+    0.737,
+    0.564,
+    1
+   ],
+   "ocr_hint": "oats -23\nWheat l-*\nBarley .35\nI?utt$r -28\nEggs .- -2S DAILY MARKETS\n4 LIVE STOCK RECEIPTS.\n33.000 hogs. $0.25.\n21.(100 cattle.\n29.WX) sheep.\n2.7IMJ liogs over.\n",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   3,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   6
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00837,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

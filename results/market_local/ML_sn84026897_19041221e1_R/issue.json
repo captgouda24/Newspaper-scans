@@ -1,0 +1,204 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84026897_19041221e1_R",
+ "pages_checked": [
+  5
+ ],
+ "reports": [
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.51,
+    0.41,
+    0.63,
+    0.48
+   ],
+   "distant": false,
+   "heading": "Geneal Cotton Market.",
+   "market_place": null,
+   "date_text": null,
+   "source_text": null,
+   "note": "Middling column; one line per town with market tone",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "Galveston, quiet (middling)",
+     "price_text": "7 11-16",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "New Orleans, easy (middling)",
+     "price_text": "7 1-2",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "Mobile, quiet (middling)",
+     "price_text": "7 3-8",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "Savannah, quiet (middling)",
+     "price_text": "7 5-8",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "Charleston, quiet (middling)",
+     "price_text": "7 5-8",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "Wilmington, quiet (middling)",
+     "price_text": "7 1-2",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "Baltimore, nominal (middling)",
+     "price_text": "7 7-8",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "New York, quiet (middling)",
+     "price_text": "7.95",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "Boston, quiet (middling)",
+     "price_text": "8.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "Philadelphia, quiet (middling)",
+     "price_text": "8.20",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Edgefield",
+    "state": "SC",
+    "lat": 33.7897333,
+    "lon": -81.9297554,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.51,
+    0.473,
+    0.63,
+    0.512
+   ],
+   "distant": false,
+   "heading": "Charlotte Cotton Market.",
+   "market_place": "Charlotte",
+   "date_text": null,
+   "source_text": "These figures represent prices paid to wagons",
+   "note": null,
+   "rows": [
+    {
+     "section": "Prices paid to wagons",
+     "commodity_text": "Cotton",
+     "grade_text": "Good middling",
+     "price_text": "7-1-2",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": "Prices paid to wagons",
+     "commodity_text": "Cotton",
+     "grade_text": "Strict middling",
+     "price_text": "7 1-2",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": "Prices paid to wagons",
+     "commodity_text": "Cotton",
+     "grade_text": "Middling",
+     "price_text": "7-3-8",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": "Prices paid to wagons",
+     "commodity_text": "Cotton",
+     "grade_text": "Tinges",
+     "price_text": "7 to 7 3-8",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": "Prices paid to wagons",
+     "commodity_text": "Cotton",
+     "grade_text": "Stains",
+     "price_text": "6 1-2 to 7",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Charlotte",
+    "state": "NC",
+    "lat": 35.2270869,
+    "lon": -80.8431268,
+    "miles": 117.0,
+    "tier": "regional",
+    "terminal": false,
+    "cls": "distant"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "General Cotton Market is a single column of towns, so market_place is left empty and each town is given in the grade field."
+}
