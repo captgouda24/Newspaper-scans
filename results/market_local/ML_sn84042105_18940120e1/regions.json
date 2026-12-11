@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn84042105_18940120e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6321,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ncu:batch_ncu_earnhardt_ver01:data:sn84042105:0033289173A:1894012001:0401"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7037,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ncu:batch_ncu_earnhardt_ver01:data:sn84042105:0033289173A:1894012001:0402"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5926,
+   "ocr_real_words": 0.849,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.083,
+   "ocr_q": 0.831,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ncu:batch_ncu_earnhardt_ver01:data:sn84042105:0033289173A:1894012001:0403"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 5103,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.07,
+   "ocr_q": 0.88,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ncu:batch_ncu_earnhardt_ver01:data:sn84042105:0033289173A:1894012001:0404"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84042105_18940120_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.503,
+    0.727,
+    0.631,
+    0.953
+   ],
+   "ocr_hint": "up quotations of leading futures w*w\nWheat\u2014No. 2 January i 9*, 59j,\nMay 64L 041: July6s|,65 s '\nCorn\u2014No. 2 January 34|, 34}. May\n38, 38; July 3ft, 3d |.\nOats\u2014No",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "claude error (success): You've hit your 5-hour limit \u00b7 resets 2:50pm (America/Los_Angeles)",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
