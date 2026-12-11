@@ -198,3 +198,44 @@ message naming `pip install --user anthropic`, not Pillow).
 --no-rereads`, `run --skip-released-note`), `scripts/queue.py` (`claim --skip-released-note`),
 `scripts/markets/haiku_screen.py` (`MARKET_SCREEN_API`, `MARKET_SCREEN_WHO`), `scripts/lanes.py` (`--engine api`,
 `--max-usd`, `--month-cap`), `scripts/tests/test_api_single.py`.
+
+## Measured 2026-12-10: the API engine against the plan path, on the 13-issue kit
+
+Setup: the owner's Console organization (Ultra API credits), Claude Sonnet 5 at medium, the 13 calibration issues of
+`scripts/models/market_local_test.py prepare --compact --tsv` (one pre-fetch, the same zooms for every run), the
+production reader `single_reader.read_single` from a frozen export of this branch, two runs per engine (`claude -p` on
+the owner's plan for the CLI runs). Total API spend for all of it: $1.00 in 38 calls (the ledger).
+
+| run | valid | cost | per issue | output tokens (13 issues) |
+|---|---|---|---|---|
+| API run 1 | 12/13 (one reply still invalid after the retry: rows with two extra TABs; `fix_row` realigns one) | $0.388 | $0.030 | 20.6k |
+| API run 2 | 13/13 | $0.329 | $0.025 | 17.9k |
+| plan CLI run 1 | 13/13 | $0.485 (CLI-reported) | $0.037 | 31.4k |
+| plan CLI run 2 | 13/13 | $0.528 (CLI-reported) | $0.041 | 34.5k |
+
+Agreement between readings, price rows keyed by commodity and price (place and grade wording ignored, as the canonical
+scoring forgives label splits), as a share of the larger reading: **CLI run 1 vs CLI run 2: 71%; API run 1 vs API run
+2: 72%; API vs CLI (the four pairs): 65%, 68%, 75%, 79%.** Strict keys (place, commodity|grade, price): 46%, 53% and
+42-66%. Between-engine agreement equals within-engine agreement: **the API engine reads like the plan path, and the
+spread is the single shot's own run-to-run sampling** (on one issue, identical requests produced 977 to 5,987 output
+tokens). The CLI path spends about 1.7x the output tokens (more thinking at the same effort) without agreeing better.
+Both engines write rows with one extra TAB now and then (129 of 330 rows in CLI run 2), all realigned by
+`compact_tsv.fix_row`; two extra TABs happened once in 52 readings and that reply was invalid: the owner may want
+`fix_row` to realign two empty extra fields as well (not changed here).
+
+The CLI's real request, captured with a local logging endpoint (`ANTHROPIC_BASE_URL`), differs from this engine's:
+it adds the system blocks "x-anthropic-billing-header: cc_version=...; cc_entrypoint=sdk-cli;" and "You are a Claude
+agent, built on Anthropic's Claude Agent SDK.", a `<system-reminder>` user block (user email), a trailing
+`role: system` message (environment, model, date), `max_tokens` 64000, `stream`, `context_management`
+clear_thinking, and the betas claude-code-20250219, interleaved-thinking-2025-05-14, thinking-token-count-2026-05-13,
+context-management-2025-06-27, prompt-caching-scope-2026-01-05, mid-conversation-system-2026-04-07,
+advisor-tool-2026-03-01, effort-2025-11-24, extended-cache-ttl-2025-04-11. Replayed through the SDK one element at a
+time: **`claude-code-20250219` and the "You are a Claude agent ..." system block are refused with "Your credit balance
+is too low"** (such requests are billed as Claude Code / Agent SDK usage, which the plan's API credits do not cover,
+and the organization holds no purchased credits); every other element passes and shows no systematic effect. So the
+engine keeps its plain request: `system` = SYS, the one user message, adaptive thinking, `output_config.effort`,
+`max_tokens` 16000, no betas.
+
+A reader-sized request is refused while the organization's balance is below the request's possible cost (about
+$0.16 at 16k output tokens for Sonnet 5), although tiny requests still pass: with the plan credits not yet linked, the
+13-issue run spent the organization's few cents of trial credit and then every reader call failed that way.
