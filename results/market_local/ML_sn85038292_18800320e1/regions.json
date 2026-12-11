@@ -1,0 +1,110 @@
+{
+ "issue": "ML_sn85038292_18800320e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8743,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mdu:batch_mdu_douglass_ver01:data:sn85038292:00415623811:1880032001:0061"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10769,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mdu:batch_mdu_douglass_ver01:data:sn85038292:00415623811:1880032001:0062"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 10402,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mdu:batch_mdu_douglass_ver01:data:sn85038292:00415623811:1880032001:0063"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7858,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mdu:batch_mdu_douglass_ver01:data:sn85038292:00415623811:1880032001:0064"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038292_18800320_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.365,
+    0.694,
+    0.5,
+    0.965
+   ],
+   "ocr_hint": "' \u2019 Hoar\u2014Extra $5,00(j (1.00\n1 Wheat\u2014Red I.UfeO.OO\n' \u201c While 1.83A0.00\n[ Oats 45$ 40\n1 Corn .. SO\u00ae Ml\n\u2019 Corn in the ear per liarrel 2.00\u00ae 0.00\nJ Rye - .. no\u00ae. t",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 2,
+  "regions_added": 0,
+  "cost_usd": 0.00517,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
