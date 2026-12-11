@@ -1,6 +1,6 @@
 {
  "type": "market_local",
- "description": "Local market prices: every issue of every paper in Chronicling America, 1870-1922, except papers in market cities whose prices published series already cover (data/market_cities.csv on main: 301 papers, 307,590 issues left out). Kansas, Nebraska, Iowa, Ohio and Michigan first, then all other states. Paper-decade screen: sample first, rest only where the sample finds a local market. Monthly sample: one issue per paper per month (scripts/markets/month_sample.py). Order: Kansas, Nebraska, Iowa, Ohio, Michigan first, scope before thickness (screen samples, then one issue per paper-year, quarterly, monthly, then weekly in open paper-decades: twice a month, then every week; scripts/markets/scope_order.py), then everything else as before.",
+ "description": "Local market prices: every issue of every paper in Chronicling America, 1870-1922, except papers in market cities whose prices published series already cover (data/market_cities.csv on main: 301 papers, 307,590 issues left out). Kansas, Nebraska, Iowa, Ohio and Michigan first, then all other states. Paper-decade screen: sample first, rest only where the sample finds a local market. Monthly sample: one issue per paper per month (scripts/markets/month_sample.py). Order: Kansas first, every issue (layers 0-6, whatever the screen); Then the other focus states; within each, scope before thickness (screen samples, then one issue per paper-year, quarterly, monthly, then weekly: twice a month, then every week; open paper-decades first, then every undecided and closed decade too; scripts/markets/scope_order.py), then everything else as before.",
  "index": "tasks/sources/index_markets_local.tsv.gz",
  "titles": "tasks/sources/titles/ca_titles.json",
  "id_prefix": "ML",
@@ -10,16 +10,16 @@
  "status": "ready",
  "replicate_every": 20,
  "instructions_version": "v1",
- "n_tasks": 300501,
- "n_issues": 2046362,
- "n_pages": 14129185,
+ "n_tasks": 302211,
+ "n_issues": 2052899,
+ "n_pages": 14173150,
  "n_quarterly": 0,
- "n_papers": 2872,
+ "n_papers": 2887,
  "screen": true,
- "n_screen": 24513,
+ "n_screen": 24631,
  "screen_rule": "per paper-decade: sample = one run (weekly: 4 consecutive issues; daily: every issue of 8 consecutive days; scripts/markets/screen_runs.py) read first; rest read only if a read issue has a local market report; an empty sample reads one more run in another season (two if it printed distant markets) before the decade is skipped",
  "screen_index": "tasks/sources/index_markets_local.screen.tsv.gz",
- "n_eras": 5720,
+ "n_eras": 5751,
  "first_group": {
   "states": [
    "Iowa",
@@ -33,12 +33,13 @@
   "screen": 2246
  },
  "excluded": {
-  "papers": 301,
-  "issues": 307590,
-  "list": "data/market_cities.csv (main), exclude=1"
+  "papers": 286,
+  "issues": 301053,
+  "list": "data/market_cities.csv (main), exclude=1",
+  "rule": "excluded_lccns (scripts/markets/build_local_index.py): (state, city) of the paper's own place"
  },
- "n_issues_all": 2046362,
- "n_paper_months": 286738,
+ "n_issues_all": 2052899,
+ "n_paper_months": 288382,
  "sampling": "one issue per paper per month (month_rank 0: the screen sample issue of that month, else the first issue on or after the 15th); up to 2 fall-back issues of the month are read only if the earlier ones had no local market report; all other issues are never read",
  "focus": {
   "states": [
@@ -54,19 +55,111 @@
    "1": "one issue per paper-year (Oct, else Apr, Jul, Jan)",
    "2": "quarterly (Jan/Apr/Jul/Oct)",
    "3": "monthly",
-   "4": "weekly fill, twice a month (open decades only)",
-   "5": "weekly fill, the other weeks (open decades only)",
+   "4": "weekly fill, twice a month",
+   "5": "weekly fill, the other weeks",
+   "6": "every other issue of weekly paper-decades, and the daily ones' cadence probe (Kansas only)",
+   "7": "the other days of daily paper-decades, read only if their probe shows daily price changes (Kansas only)",
    "9": "not read"
   },
   "weekly": true,
+  "every_issue": [
+   "Kansas"
+  ],
+  "every_issue_rule": "every digitized issue of these states' weekly (and semi-/tri-weekly) paper-decades is read (layers 0-6), whatever the decade screen, before the other focus states; a daily paper-decade reads one issue a week (layers 0-5) plus a probe of 6 consecutive issues (layer 6), and its other days (layer 7) only once the probe shows its local prices change from day to day (queue.py cadence_status) (owner, 2026-12-11)",
+  "probes": {
+   "sn82016014:1910": [
+    "1915070101",
+    "1915070201",
+    "1915070301",
+    "1915070501",
+    "1915070601",
+    "1915070701"
+   ],
+   "sn83045705:1880": [
+    "1884060101",
+    "1884060301",
+    "1884060401",
+    "1884060501",
+    "1884060601",
+    "1884060701"
+   ],
+   "sn83045789:1880": [
+    "1885070701",
+    "1885070801",
+    "1885070901",
+    "1885071001",
+    "1885071101",
+    "1885071201"
+   ],
+   "sn82016014:1900": [
+    "1905070101",
+    "1905070301",
+    "1905070401",
+    "1905070501",
+    "1905070601",
+    "1905070701"
+   ],
+   "sn85032490:1880": [
+    "1887070101",
+    "1887070201",
+    "1887070301",
+    "1887070501",
+    "1887070601",
+    "1887070701"
+   ],
+   "sn85032490:1890": [
+    "1890010101",
+    "1890010201",
+    "1890010301",
+    "1890010401",
+    "1890010501",
+    "1890010701"
+   ],
+   "sn82014635:1890": [
+    "1895070201",
+    "1895070301",
+    "1895070401",
+    "1895070501",
+    "1895070601",
+    "1895070701"
+   ],
+   "sn82016014:1890": [
+    "1895070101",
+    "1895070201",
+    "1895070301",
+    "1895070401",
+    "1895070501",
+    "1895070601"
+   ],
+   "sn82014635:1900": [
+    "1903070101",
+    "1903070201",
+    "1903070301",
+    "1903070401",
+    "1903070501",
+    "1903070701"
+   ],
+   "sn82016014:1920": [
+    "1922070101",
+    "1922070301",
+    "1922070401",
+    "1922070501",
+    "1922070601",
+    "1922070701"
+   ]
+  },
+  "read_all": true,
+  "read_all_rule": "every layer 0-5 row of the focus states is read whatever its paper-decade's screen state: open decades first, then undecided and closed ones, all before every other state (queue.py screen_state 'focus')",
   "n_by_layer": {
-   "0": 2246,
-   "1": 3352,
-   "2": 9103,
-   "3": 23020,
-   "4": 30674,
-   "5": 69046,
-   "9": 41809
+   "0": 2290,
+   "1": 3422,
+   "2": 9282,
+   "3": 23520,
+   "4": 31290,
+   "5": 70002,
+   "6": 149,
+   "7": 11596,
+   "9": 30225
   }
  }
 }
