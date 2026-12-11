@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn84022770_18841219e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9433,
+   "ocr_real_words": 0.844,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.831,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wa:batch_wa_juno_ver02:data:sn84022770:00200291104:1884121901:0276"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6134,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.85,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wa:batch_wa_juno_ver02:data:sn84022770:00200291104:1884121901:0277"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5959,
+   "ocr_real_words": 0.785,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.752,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wa:batch_wa_juno_ver02:data:sn84022770:00200291104:1884121901:0278"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 8447,
+   "ocr_real_words": 0.813,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.782,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wa:batch_wa_juno_ver02:data:sn84022770:00200291104:1884121901:0279"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84022770_18841219_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.29,
+    0.271,
+    0.502,
+    0.708
+   ],
+   "ocr_hint": "We quote bacon. 13\u00ae14c; hams._ 164 c;\nFLOUR-Fancy extra. If bbl. $4.20;\nGREEN FRUITS \u2014Apples, Iff bu. 60\u00ae\npeaches, iff bx, $1.50; plums, 75c: figs. Iff ft;\n9c; ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84022770_18841219_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.29,
+    0.642,
+    0.419,
+    0.943
+   ],
+   "ocr_hint": "account. Market steady and firm.\nWe quote: San Francisco extra, best, at\n$4.25@4.80: medium, $3.50@4.00; shipping\nsuperfine, $2.508,3.60.\nRECEIPTS\u2014Wheat. 70.038",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84022770_18841219_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.29,
+    0.09,
+    0.418,
+    0.241
+   ],
+   "ocr_hint": "weights, 7c; kips and calf, Bc. sheep pelts,\n'ust shorn, 10c, two months wool, 20c,\nlambskins, 10\u00ae20c, tallow, Oc; burlaps, 40\nin. Bc, 45 in., BJc, 00 in., 10c;",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00512,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
