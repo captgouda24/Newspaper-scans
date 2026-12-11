@@ -365,7 +365,7 @@ def open_plan(q, wt):
     eras = q.era_status(src)
     taken = {p.stem for d in ("claims", "done") for p in (wt / d).glob("*.json")}
     n_open, rows, pos, fill = {}, {}, {}, {}
-    for i, r in enumerate(q.defer_noncommercial(q._source_rows(src))):     # the queue's order (source_candidates)
+    for i, r in enumerate(q.defer_noncommercial(q._source_rows(src), eras, src)):   # the queue's order (source_candidates)
         tid = q._source_tid(r, 1, src)
         b = r["batch"]
         rows.setdefault(b, {})[tid] = r
