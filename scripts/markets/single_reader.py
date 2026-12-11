@@ -230,11 +230,9 @@ USAGE_KEYS = ("in", "cache_read", "cache_write", "out", "think")
 
 
 def usage_of(u):
-    """the usage split of one result event: input (uncached), cache read, cache write, output (thinking included), thinking"""
-    u = u or {}
-    return {"in": u.get("input_tokens") or 0, "cache_read": u.get("cache_read_input_tokens") or 0,
-            "cache_write": u.get("cache_creation_input_tokens") or 0, "out": u.get("output_tokens") or 0,
-            "think": (u.get("output_tokens_details") or {}).get("thinking_tokens") or 0}
+    """the usage split of one result event: input (uncached), cache read, cache write, output (thinking included), thinking
+    (api_models.usage_split reads the CLI's usage dict and the SDK's usage object alike)"""
+    return am.usage_split(u)
 
 
 def add_usage(*rs):
@@ -370,14 +368,15 @@ def codex_call(prompt, images, model=CODEX_MODEL, effort=CODEX_EFFORT, cmd="code
 # ---------------------------------------------------------------- the API engine (notes/api_lane.md)
 API_MAX_TOKENS = 16000        # the reply is a few hundred lines at most; 16k keeps a non-streaming call under the timeout
 API_RATE_WAITS = 4            # 429s after the SDK's own retries: sleep the retry-after header this many times, then fail
-API_RATE_CAP, API_RATE_DEFAULT = 120, 30
+API_RATE_CAP, API_RATE_DEFAULT = 120, 20   # (default 20 s: without a retry-after header a lane gives up within ~1.5 min)
+API_TIMEOUT = 600             # one request; the SDK retries a hung connection once (max_retries=1): at most 2 x this
 _CLIENT = {}                  # one client per lane process, made on the first call
 API_WHO = {"who": None}       # the lane's --who, for the spend ledger (set by lane())
 
 
-def api_client(timeout=900):
+def api_client(timeout=API_TIMEOUT):
     if "c" not in _CLIENT:
-        _CLIENT["c"] = am.make_client(timeout=timeout)
+        _CLIENT["c"] = am.make_client(timeout=timeout, max_retries=1)
     return _CLIENT["c"]
 
 
@@ -402,26 +401,32 @@ def _retry_after(e):
         return float(API_RATE_DEFAULT)
 
 
-def _api_fail(error, calls, why0, auth=False, credits=False):
+def _api_fail(error, calls, why0, auth=False, credits=False, rate_limited=False):
     return dict(text="", ok=False, cost=0.0, tokens=0, error=error, auth=auth, credits=credits,
-                usage=dict.fromkeys(USAGE_KEYS, 0), calls=calls, why0=why0, answered=False)
+                usage=dict.fromkeys(USAGE_KEYS, 0), calls=calls, why0=why0, answered=False, rate_limited=rate_limited)
 
 
-def api_call(c, model=MODEL, effort=EFFORT, timeout=900, tid=None):
+def api_call(c, model=MODEL, effort=EFFORT, timeout=API_TIMEOUT, tid=None):
     """one Messages API call with the content as one user message; the same record as single_call(): text, ok, cost
     (USD from api_models.PRICES), tokens (the billed categories summed), error, auth (a dead credential, or exhausted
-    credits: every further call fails the same way), usage, calls (requests made), why0, answered (a response came).
+    credits: every further call fails the same way), usage, calls (requests made), why0, answered (a response came),
+    rate_limited (gave up on 429s: one_issue releases the issue and stops the lane; lanes.py pauses new lanes).
     Errors, most specific first: 401/403 -> auth; the 400 "credit balance is too low" -> auth (credits); 429 (after the
-    SDK's own retries) -> sleep retry-after and try again, up to API_RATE_WAITS times; 5xx, a connection error or a
-    timeout -> one more try, as the CLI path does; another 4xx -> a failed call. A refusal or a reply cut off at
-    max_tokens is a failed call that was answered (one_issue releases the issue for a Claude Code lane)."""
+    SDK's own retry) -> sleep retry-after and try again, up to API_RATE_WAITS times; 5xx -> one more request (the SDK
+    already retried once; this one without SDK retries, so a call makes at most 3 requests of API_TIMEOUT each); a
+    connection error or timeout -> a failed call (the SDK already retried it once); another 4xx -> a failed call. A
+    refusal or a reply cut off at max_tokens is a failed call that was answered (one_issue releases the issue for a
+    Claude Code lane)."""
     import anthropic
     kw = api_request(c, model, effort)
     mid, calls, waits, resp = kw["model"], 0, 0, None
     while resp is None:
         calls += 1
         try:
-            resp = api_client(timeout).messages.create(**kw)
+            client = api_client(timeout)
+            if calls > 1 and waits == 0:          # our one more try after a 5xx: no SDK retries on top of it
+                client = client.with_options(max_retries=0)
+            resp = client.messages.create(**kw)
         except (anthropic.AuthenticationError, anthropic.PermissionDeniedError) as e:
             kind = "authentication_error" if e.status_code == 401 else "permission_error"
             return _api_fail(f"{kind} ({e.status_code}): {str(e.message)[:300]}", calls, "the API refused the "
@@ -434,10 +439,14 @@ def api_call(c, model=MODEL, effort=EFFORT, timeout=900, tid=None):
             return _api_fail(f"API error {e.status_code}: {msg[:300]}", calls, "the API rejected the request")
         except anthropic.RateLimitError as e:
             if waits >= API_RATE_WAITS:
-                return _api_fail(f"rate limited (429) after {waits} waits: {str(e.message)[:200]}", calls, "rate limited")
+                # (this text matches reader_auth.LIMIT_RE: lanes.py finds it in the lane's log and pauses new lanes)
+                return _api_fail(f"rate limited (429) after {waits} waits: {str(e.message)[:200]}", calls, "rate limited",
+                                 rate_limited=True)
             waits += 1
             w = _retry_after(e)
-            log(f"{tid or '-'}: API rate limit (429): waiting {w:.0f} s ({waits} of {API_RATE_WAITS}; more lanes than "
+            # (worded so that it does NOT match reader_auth.LIMIT_RE: a lane that waited once and then read on is not a
+            # rate-limited lane; only giving up is)
+            log(f"{tid or '-'}: API throttled this call: waiting {w:.0f} s ({waits} of {API_RATE_WAITS}; more lanes than "
                 "the organization's tier allows: lower --lanes)")
             time.sleep(w)
         except anthropic.APIStatusError as e:
@@ -446,10 +455,7 @@ def api_call(c, model=MODEL, effort=EFFORT, timeout=900, tid=None):
                 continue
             return _api_fail(f"API error {e.status_code}: {str(e.message)[:300]}", calls,
                              f"the API answered {e.status_code}")
-        except anthropic.APIConnectionError as e:       # APITimeoutError included
-            if calls < 2:
-                log(f"{tid or '-'}: {type(e).__name__}: trying once more")
-                continue
+        except anthropic.APIConnectionError as e:       # APITimeoutError included; the SDK already retried once
             return _api_fail(f"{type(e).__name__}: {str(getattr(e, 'message', e))[:300]}", calls,
                              "the API could not be reached")
     use = am.usage_split(getattr(resp, "usage", None))
@@ -557,11 +563,16 @@ def read_single(tid, P, W, zooms, model=MODEL, effort=EFFORT, cmd="claude", engi
     shown)."""
     r = ask(tid, P, zooms, model, effort, cmd, engine)
     calls = [r]
-    if r.get("auth"):          # the CLI's login is dead: no MORE re-read, no retry
-        return dict(cost=r["cost"], tokens=r["tokens"], retried=False, first_errors=[r.get("error")], enlarged=0,
+
+    def auth_rec(r, cost, tokens, enlarged=0, retried=False):
+        # the CLI's login is dead (or, on the API, the credential or the credits): no MORE re-read, no retry; the
+        # same record whether the first call, a MORE re-read or the retry said so
+        return dict(cost=cost, tokens=tokens, retried=retried, first_errors=[r.get("error")], enlarged=enlarged,
                     zooms=zooms, ok=False, errors=[r.get("error") or "login failed"], text="", call_failed=True,
-                    auth=True, credits=bool(r.get("credits")), usage=add_usage(r), calls=r.get("calls") or 0,
-                    why0=r.get("why0"))
+                    auth=True, credits=bool(r.get("credits")), usage=add_usage(*calls),
+                    calls=sum(c.get("calls") or 0 for c in calls), why0=r.get("why0"))
+    if r.get("auth"):
+        return auth_rec(r, r["cost"], r["tokens"])
     enlarged = rounds = 0
     while rounds < MORE_ROUNDS:
         want = more_requests(r["text"], tid, zooms) if r["ok"] and W else {}
@@ -573,6 +584,8 @@ def read_single(tid, P, W, zooms, model=MODEL, effort=EFFORT, cmd="claude", engi
         r = ask(tid, P, zooms, model, effort, cmd, engine)
         calls.append(r)
         r = {**r, "cost": r["cost"] + cost, "tokens": r["tokens"] + tokens}
+    if r.get("auth"):          # a MORE re-read met the dead login
+        return auth_rec(r, r["cost"], r["tokens"], enlarged)
     errs = check(r["text"], tid, P, zooms)[0] if r["ok"] else [r.get("error") or "no reply"]
     rec = dict(cost=r["cost"], tokens=r["tokens"], retried=False, first_errors=errs, enlarged=enlarged, zooms=zooms,
                more_rounds=rounds)
@@ -581,12 +594,14 @@ def read_single(tid, P, W, zooms, model=MODEL, effort=EFFORT, cmd="claude", engi
                 "Your earlier reply:\n----\n" + (r["text"] or "").strip() + "\n----\n" +
                 RETRY.format(errs="\n".join("- " + e for e in errs[:20])))
         calls.append(r)
+        if r.get("auth"):      # the retry met the dead login
+            return auth_rec(r, rec["cost"] + r["cost"], rec["tokens"] + r["tokens"], enlarged, retried=True)
         errs = check(r["text"], tid, P, zooms)[0] if r["ok"] else [r.get("error") or "no reply"]
-        rec["auth"] = bool(r.get("auth"))
+        rec["auth"] = False
         rec.update(retried=True, cost=rec["cost"] + r["cost"], tokens=rec["tokens"] + r["tokens"])
     rec.update(ok=not errs, errors=errs, text=r["text"], call_failed=not r["ok"], usage=add_usage(*calls),
                calls=sum(c.get("calls") or 0 for c in calls), why0=next((c.get("why0") for c in calls if c.get("why0")), None),
-               answered=bool(r.get("answered")), credits=bool(r.get("credits")))
+               answered=bool(r.get("answered")), credits=bool(r.get("credits")), rate_limited=bool(r.get("rate_limited")))
     if not errs and W:
         tmp = os.path.join(W, compact_tsv.TSV_NAME + ".tmp")
         open(tmp, "w", encoding="utf-8").write(to_tsv(check(r["text"], tid, P, zooms)[1]))
@@ -783,32 +798,22 @@ def reread_kind(tid, params_file=None):
     return "rescue" if base in rescue_ids() else "check"
 
 
-API_RELEASE_WHY = "api lane: needs the Opus agent reader"
+API_RELEASE_WHY = am.RELEASE_PREFIX + " needs the Opus agent reader"      # "api lane: needs the Opus agent reader"
+API_RATE_WHY = am.RELEASE_PREFIX + " rate limited"
+RELEASED_MARK = "RELEASED BY READER"        # what `feeder.py finish ID --release WHY` prints
 
 
-def api_release(a, it, reason, recs, tok):
+def api_release(a, it, reason, recs, note=None):
     """The API engine has no lean (agent) reader: an issue that would need it (a check reading, no pre-fetched zooms, a
-    reply still invalid after the retry, a refusal, FIX NEEDED) is given back for a Claude Code lane. Leave no
-    issue.tsv and the untouched placeholder out/issue.json in W, so `feeder.py finish` finds no reading, prints NO
-    READING and releases the issue with a true note (--why); the lane goes on with its next issue."""
-    tid, W = it["task_id"], it["workdir"]
-    try:
-        os.remove(os.path.join(W, compact_tsv.TSV_NAME))
-    except OSError:
-        pass
-    j = os.path.join(W, "out", "issue.json")
-    try:        # a FIX NEEDED finish already converted the invalid reply into out/issue.json: back to the placeholder
-        d = json.load(open(j, encoding="utf-8"))
-        if d.get("reports") or d.get("pages_checked") or d.get("notes"):
-            d.update(reports=[], pages_checked=[], notes=None)
-            json.dump(d, open(j, "w", encoding="utf-8"))
-    except (OSError, ValueError, AttributeError):
-        pass
-    rc, out = feeder("finish", tid, "--who", a.who, "--tokens", str(tok), "--notes", issue_notes("api: released", recs, tok),
-                     "--why", f"{API_RELEASE_WHY} ({reason})")
-    if "NO READING" in out:
-        log(f"{tid}: released for a Claude Code lane ({reason})" + (f" ${sum(r.get('cost') or 0 for r in recs if r):.4f}"
-                                                                    if recs else ""))
+    reply still invalid after the retry, a refusal, FIX NEEDED), or one its rate-limited lane gives up on, is given
+    back with `feeder.py finish ID --release WHY`: the feeder releases it with that note (the "api lane:" prefix keeps
+    this engine's feeder from claiming it again, lanes.py --skip-released-note; Claude Code lanes still see it)."""
+    tid = it["task_id"]
+    why = note or f"{API_RELEASE_WHY} ({reason})"
+    rc, out = feeder("finish", tid, "--who", a.who, "--release", why)
+    cost = sum(r.get("cost") or 0 for r in recs if r)
+    if RELEASED_MARK in out:
+        log(f"{tid}: released for a Claude Code lane ({reason})" + (f" ${cost:.4f}" if recs else ""))
     else:
         log(f"{tid}: release for a Claude Code lane ({reason}) did not go as expected: "
             + (out.strip().splitlines() or ["?"])[-1])
@@ -825,12 +830,20 @@ def one_issue(a, it):
     tok, how = 0, "lean (check reading)" if kind == "check" else "lean (no images pre-fetched)"
     recs = []
     if lean and api:
-        return api_release(a, it, "check reading" if kind == "check" else "no images pre-fetched", recs, tok)
+        return api_release(a, it, "check reading" if kind == "check" else "no images pre-fetched", recs)
     if not lean:
         r = read_single(tid, P, W, it["zooms"], a.model, a.effort, a.cmd, engine)
         recs.append(r)
         if r.get("auth"):
             return login_failed(a, engine, tid, (r.get("errors") or [None])[0])
+        if api and r.get("rate_limited"):
+            # the organization's rate limit, after the waits: give the issue back, stop this lane; lanes.py sees this
+            # line in the log (reader_auth.LIMIT_RE) and pauses new lanes for a while
+            log(f"{tid}: API RATE LIMIT: {(r.get('errors') or ['?'])[0][:200]}; releasing the issue, this lane stops "
+                "(fewer --lanes avoid it)")
+            api_release(a, it, "rate limited", recs, note=API_RATE_WHY)
+            a.issues = 0
+            return
         tok = r["tokens"]
         how = (("rescue re-read: " if kind == "rescue" else "") + f"single {a.model}"
                + (" + retry" if r["retried"] else "") + (f" + enlarged" if r["enlarged"] else ""))
@@ -844,7 +857,7 @@ def one_issue(a, it):
             else:
                 why = ("reply still invalid after the retry" if not r.get("call_failed") else
                        (r.get("errors") or ["?"])[0][:80])
-                return api_release(a, it, why, recs, tok)
+                return api_release(a, it, why, recs)
         elif not r["ok"]:
             log(f"{tid}: single-shot reply invalid after the retry ({'; '.join(r['errors'][:3])}): "
                 f"{lean_model} lean reads it")
@@ -864,7 +877,7 @@ def one_issue(a, it):
         tok += r["tokens"]
     rc, out = feeder("finish", tid, "--who", a.who, "--tokens", str(tok), "--notes", issue_notes(how, recs, tok))
     if "FIX NEEDED" in out and api:
-        return api_release(a, it, "FIX NEEDED from finish", recs, tok)
+        return api_release(a, it, "FIX NEEDED from finish", recs)
     if "FIX NEEDED" in out:
         try:
             os.remove(os.path.join(W, compact_tsv.TSV_NAME))     # the lean reader writes its own file
