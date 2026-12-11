@@ -1,0 +1,119 @@
+{
+ "issue": "ML_sn84024718_18921102e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8003,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.935,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_kelso_ver01:data:sn84024718:00280762258:1892110201:0182"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9433,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.945,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_kelso_ver01:data:sn84024718:00280762258:1892110201:0183"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 9321,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.938,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_kelso_ver01:data:sn84024718:00280762258:1892110201:0184"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7135,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_kelso_ver01:data:sn84024718:00280762258:1892110201:0185"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84024718_18921102_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.602,
+    0.306,
+    0.736,
+    0.564
+   ],
+   "ocr_hint": "(The Quotations are wholesale, not retail.] ,\nApples green 50a60c\nBacon\u2014country cured.\nHams 13c '\nShoulders lOc '\nSides 10c -\nBeeswax 20(225 ,\nButter ]8c !\nCorn",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84024718_18921102_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.603,
+    0.598,
+    0.734,
+    0.768
+   ],
+   "ocr_hint": "Hay\u2014Timothy, V ton $13 00<212,V\nMixed $10 00(2ll.S\nClover, V ton $8 00@10 00\nPlaster\u2014ground, * ton $7 CO\nLime -V barrel $1 00t0125\nMill Feed\u2014V ton $16(218 00\nBr",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00332,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
