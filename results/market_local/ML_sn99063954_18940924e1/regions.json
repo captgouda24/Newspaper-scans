@@ -1,0 +1,101 @@
+{
+ "issue": "ML_sn99063954_18940924e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3478,
+   "ocr_real_words": 0.821,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.798,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:oru:batch_oru_desalvo_ver01:data:sn99063954:00280760341:1894092401:0251"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 3963,
+   "ocr_real_words": 0.771,
+   "ocr_clean": 0.928,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.731,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:oru:batch_oru_desalvo_ver01:data:sn99063954:00280760341:1894092401:0252"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4132,
+   "ocr_real_words": 0.75,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.719,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:oru:batch_oru_desalvo_ver01:data:sn99063954:00280760341:1894092401:0253"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4555,
+   "ocr_real_words": 0.706,
+   "ocr_clean": 0.9,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.649,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:oru:batch_oru_desalvo_ver01:data:sn99063954:00280760341:1894092401:0254"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn99063954_18940924_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.451,
+    0.166,
+    0.607,
+    0.462
+   ],
+   "ocr_hint": "Butter Bt dairy, 1518; taacj\ncreamery, sc\nCheese 10 to 15 eta.\nfarm smoked meats Bacon H;\nbams, 12; shoulders. 9.\nPotatoes New, 23c\nOnions 3 cents\nApples 30c bu",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00723,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
