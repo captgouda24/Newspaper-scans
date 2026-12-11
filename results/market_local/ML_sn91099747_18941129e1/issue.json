@@ -1,0 +1,96 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn91099747_18941129e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.43,
+    0.29,
+    0.53,
+    0.32
+   ],
+   "distant": false,
+   "heading": "ABASTO PUBLICO",
+   "market_place": "Puerto Rico",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Carne de res",
+     "grade_text": null,
+     "price_text": "[3]2½ centavos",
+     "per_text": "kilo",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Carne de cerdo",
+     "grade_text": null,
+     "price_text": "40 centavos",
+     "per_text": "kilo",
+     "side": "selling",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Puerto Rico",
+    "state": null,
+    "lat": null,
+    "lon": null,
+    "miles": null,
+    "tier": "unknown",
+    "terminal": false,
+    "cls": "unknown"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.59,
+    0.42,
+    0.75,
+    0.447
+   ],
+   "distant": false,
+   "heading": "Los precios por café en Ponce",
+   "market_place": "Ponce",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Café",
+     "grade_text": null,
+     "price_text": "$29½ hasta $31¼",
+     "per_text": "extremo de clases",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Ponce",
+    "state": null,
+    "lat": null,
+    "lon": null,
+    "miles": null,
+    "tier": "unknown",
+    "terminal": false,
+    "cls": "unknown"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Cambios (exchange rates) on page 3 skipped as not produce prices. Beef price first digit uncertain; the \"per\" unit for beef and pork is cut off at the left edge (\"kilo\" likely)."
+}
