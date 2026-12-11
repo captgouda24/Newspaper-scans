@@ -11,7 +11,8 @@
 #    LOC_PREP_CHAIN is 0 AND no loc_prep run is queued or in progress (GitHub API). With ilin_images (15) = 135.
 #  - Low mode, 15 a minute otherwise (loc_prep 120 + ilin_images 15 + Sanborn 15 = 150), and whenever it cannot check.
 #  - The script re-checks every minute in high mode (every 5 in low mode) and drops to 15 at once when a loc_prep run
-#    starts or queues or the variable stops being 0. JSON item records: at most 6 a minute in both modes.
+#    starts or queues or the variable stops being 0. JSON item records (www.loc.gov, limit 20): 15 a minute in high
+#    mode, 6 in low mode, switched together with the image pace.
 #  - ilin_images (Illinois / Indiana newspaper pages, 15 a minute) runs alongside in both modes; no gate for it.
 #  - Runner slots: every 5 minutes the job asks the GitHub API whether a loc_prep job is waiting for a runner; if so it
 #    stops after the current atlas and does not dispatch a successor. It also stops while loc_prep's LoC block marker

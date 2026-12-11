@@ -18,7 +18,8 @@ loc.gov item records of two), fake HF, fake LoC, fake GitHub API.
    images/ and index/staged/ of captgouda24/sanborn-maps are ever written.
 6. Sharing with loc_prep: yields when a loc_prep job waits for a runner, not for its keepalive job; reads block.json.
 7. LoC budget modes: 120 jp2 requests a minute only with LOC_PREP_CHAIN '0' and no loc_prep run queued or running,
-   else 15 (also when unknown); --per-min only lowers; Budget re-checks and drops the pace at once; Pace.set_rate.
+   else 15 (also when unknown); --per-min only lowers; Budget re-checks and drops the pace at once; Pace.set_rate;
+   item records 15 a minute in high mode, 6 in low, switched with the image pace, --json-per-min only lowers.
 8. Reduced-resolution jp2 decode: same output size as the full decode + resize (odd sizes too), nearly the same pixels.
 """
 import base64, csv, gzip, io, json, os, sys, tarfile, tempfile, time
@@ -461,6 +462,47 @@ def test_reduce_decode():
         jpg = Path(t) / "plain.jpg"                                  # not a jp2: the plain path, no reduce
         Image.new("RGB", (64, 80), (1, 2, 3)).save(jpg)
         assert SI.convert(jpg.read_bytes(), Path(t) / "o.jpg", 0.5, 85) == (32, 40, 64, 80)
+
+
+def test_json_pace_follows_mode():
+    S = SI
+    assert S.json_rate(None, "high") == 15.0 and S.json_rate(None, "low") == 6.0
+    assert S.json_rate(60000, "high") == 15.0 and S.json_rate(100, "low") == 6.0     # never raised
+    assert S.json_rate(4, "high") == 4.0 and S.json_rate(4, "low") == 4.0            # lowered
+    env = {k: os.environ.get(k) for k in ("GITHUB_REPOSITORY", "GH_TOKEN")}
+    os.environ.update(GITHUB_REPOSITORY="o/r", GH_TOKEN="tok")
+    try:
+        runs = [{"status": "completed"}]
+        api = lambda path, tok: {"workflow_runs": runs} if "/runs?" in path else {}
+        pace, jp = S.Pace(15), S.Pace(6)
+        b = S.Budget(pace, 120, "0", api=api, json_pace=jp)
+        b.decide()
+        assert abs(pace.per_min - 120) < 1e-9 and abs(jp.per_min - 15) < 1e-9
+        runs.append({"status": "in_progress"})
+        b.decide()
+        assert abs(pace.per_min - 15) < 1e-9 and abs(jp.per_min - 6) < 1e-9
+        b2 = S.Budget(S.Pace(15), 120, "0", api=lambda p, t: {"workflow_runs": [{"status": "completed"}]},
+                      json_pace=S.Pace(6), json_requested=10)
+        b2.decide()
+        assert abs(b2.json_pace.per_min - 10) < 1e-9
+    finally:
+        for k, v in env.items():
+            if v is None:
+                os.environ.pop(k, None)
+            else:
+                os.environ[k] = v
+    # a request already waiting for a slot at the high JSON pace takes a new one when the mode drops
+    import threading
+    jp = S.Pace(15)
+    jp.wait()                                           # one granted now; the next slot is 4 s away
+    done = []
+    th = threading.Thread(target=lambda: (jp.wait(), done.append(time.time())))
+    t0 = time.time()
+    th.start()
+    time.sleep(0.2)
+    jp.set_rate(6)                                      # low mode: 10 s from the last granted request
+    th.join(15)
+    assert done and done[0] - t0 > 9, done[0] - t0 if done else None
 
 
 if __name__ == "__main__":
