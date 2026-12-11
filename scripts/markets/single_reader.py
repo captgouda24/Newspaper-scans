@@ -626,7 +626,8 @@ def rescue_ids():
     if "s" not in _RESCUE:
         ids = set()
         # the first field of each line; requeue_crop*.txt: single-shot readings made with the old crops
-        for f in ("requeue_failed_screen.txt", "requeue_crop.txt", "requeue_crop_edge.txt"):
+        for f in ("requeue_failed_screen.txt", "requeue_crop.txt", "requeue_crop_edge.txt",
+                  "requeue_kansas_unscreened.txt"):      # also queue.py REQUEUE_UNSCREENED
             try:
                 ids |= {l.split()[0] for l in (RESCREEN / f).read_text(encoding="utf-8").splitlines()
                         if l.strip() and not l.lstrip().startswith("#")}

@@ -19,7 +19,8 @@ collaborators, calibration, released, wip, checks, model_tests and the root file
 
 Claims are made safe by git itself: each claim adds a new file at a fixed path and is pushed.
 If two people claim the same task at once, the second push conflicts on that path and the script
-moves on to a different task. A claim with no done record after STALE_HOURS can be taken again.
+moves on to a different task. A claim with no done record can be taken again STALE_HOURS after its last heartbeat,
+or STALE_UNWORKED_HOURS after it was claimed if it was never heartbeated.
 
 Usage (from the repo root on main):
   python3 scripts/queue.py check  --who "Jane Doe"
@@ -57,7 +58,11 @@ def _repo_url():
 
 REPO_URL = _repo_url()
 BRANCH = "queue-state"
-STALE_HOURS = 48
+STALE_HOURS = 48            # a claim whose heartbeat (checkpoint, resume, `heartbeat`) is older than this can be taken again
+STALE_UNWORKED_HOURS = 12   # ... and a claim never heartbeated, this long after it was claimed (owner, 2026-12-11: feeder
+# claims of a machine that lost its state sat blocked for 48 h; feeders now heartbeat what they prepare and read)
+CLAIM_CAP_DEFAULT = 200     # open market_local claims one person may hold (claim --lanes N: max(CLAIM_CAP_MIN, 4 N))
+CLAIM_CAP_MIN = 50
 ROOT = Path(__file__).resolve().parent.parent
 def _writable(d):
     try:
@@ -883,6 +888,9 @@ def haiku_all_pages(type_, tid):
 REQUEUE_FAILED_SCREEN = RESCREEN / "requeue_failed_screen.txt"   # scripts/markets/failed_screen_requeue.py
 # single-shot readings made with the old, too-small crops (notes/crop_headnote_fix.md; scripts/markets/crop_requeue.py)
 REQUEUE_CROP = ("requeue_crop.txt", "requeue_crop_edge.txt")      # in RESCREEN
+# empty first readings of an every-issue state whose Haiku screen did not cover every page (owner 2026-12-11, Kansas;
+# scripts/markets/unscreened_requeue.py): read again, every page screened
+REQUEUE_UNSCREENED = ("requeue_kansas_unscreened.txt",)            # in RESCREEN
 
 
 def list_ids(path):
@@ -903,7 +911,7 @@ def reopened_hits():
     rs = rescreen_data()          # fills _RS first (it loads only while _RS is empty)
     if "requeue" not in _RS:
         ids = list_ids(REQUEUE_FAILED_SCREEN)
-        for f in REQUEUE_CROP:
+        for f in REQUEUE_CROP + REQUEUE_UNSCREENED:
             ids |= list_ids(RESCREEN / f)
         _RS["requeue"] = ids
     return {t for v in rs["reopen"].values() for t in v.get("issues") or []} | _RS["requeue"]
@@ -922,12 +930,22 @@ def noncommercial_lccns():
     return _NC["l"]
 
 
-def defer_noncommercial(rows):
-    """The rows in their order, except those of non-commercial papers, which come after all the others."""
+def defer_noncommercial(rows, eras=None, src=None):
+    """The rows in their order, except those of non-commercial papers, which come after all the others. With the
+    source's era states (eras, src; source_candidates), only the rows of a non-commercial paper's decade that is not
+    open and that are not its next extension run (extension_ids) are deferred: an open decade reads in place, and an
+    "extend" decade can read its next run and resolve (2026-12-11: deferring those runs behind ~2M rows kept such
+    decades at "extend" for good). The read-all focus states (focus.read_all) defer nothing."""
     nc, later = noncommercial_lccns(), []
+    ra = read_all_states(src) if src is not None else frozenset()
     for r in rows:
-        if r.get("lccn") in nc:
-            later.append(r)
+        if r.get("lccn") in nc and not (ra and state_of_lccn(src, r.get("lccn", "")) in ra):
+            e = (r.get("era") or "").removeprefix("m:")
+            if eras is not None and (eras.get(e) == "open" or (
+                    eras.get(e) == "extend" and _source_tid(r, 1, src) in extension_ids(src, e))):
+                yield r
+            else:
+                later.append(r)
         else:
             yield r
     yield from later
@@ -1007,7 +1025,8 @@ def _has_distant(type_, tid):
 
 def era_status(src):
     """For a source with "screen": true (market_local): each paper-era's sample issues are read first.
-    Returns {era: "open" | "closed" | "extend" | "pending"}: open as soon as one read issue has a local market report;
+    Returns {era: "open" | "closed" | "extend" | "pending"}: open as soon as one read issue (a first reading or a second
+    reading <id>_R) has a local market report;
     pending while sample issues are unread; once the sample is read without one, "extend" until its next EXTRA_RUNS runs
     (EXTRA_RUNS_DISTANT if any read issue printed distant markets) are read without one, then closed. An extended era
     lets those runs' issues through (extension_ids). "closed" no longer skips anything: a closed era's issues are
@@ -1044,6 +1063,21 @@ def era_status(src):
                 st[e] = "open"
             else:
                 rest.append((e, stem))
+    # second readings (<id>_R: re-screen rescues, checks, replicates) with a local market report open their era too
+    # (audit 2026-12-11: 178 _R reads in closed focus decades had found local rows in 4 decades that stayed closed)
+    r_stems = [f.stem for f in (WT / "done").glob(pfx + "*_R.json")]
+    r_era = {}
+    for stem in r_stems:
+        parts = stem.split("_")
+        if len(parts) >= 4 and parts[2][:4].isdigit():
+            e = f"{parts[1]}:{int(parts[2][:4]) // 10 * 10}"
+            if st.get(e) != "open":
+                r_era[stem] = e
+    if r_era:
+        r_facts = issue_facts(src["type"], list(r_era))
+        for stem, e in r_era.items():
+            if r_facts.get(stem, (False,))[0]:
+                st[e] = "open"
     # the issues of eras still not open: Haiku-screened on every page? printed distant markets? (one pass too)
     rest = [(e, t) for e, t in rest if st.get(e) != "open"]
     hk = haiku_many(src["type"], [t for _, t in rest])
@@ -1136,11 +1170,14 @@ def _month_plan(src):
         import array
         era_days = collections.defaultdict(lambda: array.array("q"))   # era -> dateed of every issue
         fill = set()                                                   # weekly-fill issues (WEEK_FILL_LAYERS)
+        layer7 = set()                                                 # daily decades' other days (every_issue)
         for r in _source_rows(src):
             era = r["era"].removeprefix("m:")
             era_days[era].append(int(r["dateed"]))
             if r.get("layer") in WEEK_FILL_LAYERS:
                 fill.add(_source_tid(r, 1, src))
+            elif r.get("layer") == "7":
+                layer7.add(_source_tid(r, 1, src))
             rk = r.get("month_rank")
             if rk is None:
                 continue
@@ -1154,7 +1191,7 @@ def _month_plan(src):
                 if rk == "0" and r.get("screen") != "1":
                     era_rest[era].append(t)
         _PLAN[k] = {"tid": tid, "month": {key: [v[i] for i in sorted(v)] for key, v in month.items()},
-                    "era_rest": era_rest, "era_sample": era_sample, "fill": fill,
+                    "era_rest": era_rest, "era_sample": era_sample, "fill": fill, "layer7": layer7,
                     "era_days": {e: array.array("q", sorted(v)) for e, v in era_days.items()}}
     return _PLAN[k]
 
@@ -1196,20 +1233,146 @@ def _done_with_prefix(pfx):
 # that the monthly sample leaves unread in index layers 4 (twice a month) and 5 (every other week), after the focus
 # states' monthly layers and before every other state. Such an issue is read only once its paper-decade is open.
 WEEK_FILL_LAYERS = ("4", "5")
+# Read all (owner, 2026-12-11: "okay, so we're just going to read all of them"; scope_order.py --read-all sets
+# focus.read_all): in the focus states every in-scope paper-week (index layers 1-5; layer 0 samples are read anyway) is
+# read whatever its paper-decade's screen says. A row of a decade that is not open gets screen_state "focus": held
+# back until the focus states' open work (rows of open decades) is used up, then offered before every other state
+# (source_candidates). Fall-backs (month_rank 1/2 in layers 1-3) are still read only when due (_fallback_due).
+READ_ALL_LAYERS = ("1", "2", "3", "4", "5")
+
+
+def read_all_states(src):
+    """The focus states whose every in-scope paper-week is read, whatever the decade screen says (focus.read_all)."""
+    f = (src or {}).get("focus") or {}
+    return frozenset(f.get("states") or ()) if f.get("read_all") else frozenset()
+
+
+def every_issue_states(src):
+    """Focus states whose EVERY issue is read, in index order, whatever the screen (focus.every_issue; scope_order.py
+    --every-issue; owner 2026-12-11: Kansas)."""
+    f = (src or {}).get("focus") or {}
+    return frozenset(f.get("every_issue") or ()) if f.get("read_all") else frozenset()
+
+
+# ---- update cadence of a daily paper-decade (every-issue states; owner 2026-12-11) ----
+SCHEDULE_RE = re.compile(r"\b(corrected|revised|reported|changed)\s+(daily|weekly|semi-weekly|every\s+\w+|each\s+\w+)"
+                         r"|\b(daily|weekly)\s+(market|price|quotation)s?\b", re.I)
+
+
+def _price_sig(rep):
+    """{(commodity, grade, side): price text} of one local report's legible rows, normalised."""
+    norm = lambda x: re.sub(r"\s+", " ", str(x or "")).strip().lower()
+    return {(norm(r.get("commodity_text")), norm(r.get("grade_text")), norm(r.get("side"))): norm(r.get("price_text"))
+            for r in rep.get("rows") or [] if r.get("legible", True) and r.get("price_text")}
+
+
+def decide_cadence(readings):
+    """The update cadence of a daily paper-decade from its probe (consecutive issues, in date order). readings: one
+    entry per probe issue: None if not read yet, else its issue.json dict. Returns (cadence, printed schedule):
+      "pending"  a probe issue is not read yet;
+      "daily"    some local price differs between two consecutive issues that both print it, or a heading says daily;
+      "weekly"   at least two consecutive issues print local prices and every price they share is the same (the
+                 report is reprinted between updates), or a heading says weekly / every <day> and none changed;
+      "unknown"  too few probe issues print local prices to tell.
+    printed schedule: the first heading/note phrase like "corrected weekly", "corrected every Friday", or ""."""
+    if any(r is None for r in readings):
+        return "pending", ""
+    sigs, sched = [], ""
+    for d in readings:
+        reps = [r for r in ((d or {}).get("reports") or []) if not r.get("distant")]
+        sig = {}
+        for r in reps:
+            sig.update(_price_sig(r))
+            if not sched:
+                for t in (r.get("heading"), r.get("note"), r.get("date_text"), r.get("source_text")):
+                    m = SCHEDULE_RE.search(str(t or ""))
+                    if m:
+                        sched = m.group(0).lower()
+                        break
+        sigs.append(sig)
+    compared = changed = 0
+    for a, b in zip(sigs, sigs[1:]):
+        common = set(a) & set(b)
+        if common:
+            compared += 1
+            changed += any(a[k] != b[k] for k in common)
+    if changed or "daily" in sched:
+        return "daily", sched
+    if compared or "weekly" in sched or "every" in sched or "each" in sched:
+        return ("weekly", sched) if compared or sched else ("unknown", sched)
+    return "unknown", sched
+
+
+_CADENCE = {}
+
+
+def cadence_status(src):
+    """{era: (cadence, printed schedule)} for the daily paper-decades of the every-issue states, from their probe
+    readings (focus.probes; decide_cadence). Once per process."""
+    if "c" in _CADENCE:
+        return _CADENCE["c"]
+    probes = ((src or {}).get("focus") or {}).get("probes") or {}
+    pfx = (src or {}).get("id_prefix", "ML")
+    ids = {e: [f"{pfx}_{e.split(':')[0]}_{de[:8]}e{int(de[8:])}" for de in ds] for e, ds in probes.items()}
+    done = [t for ts in ids.values() for t in ts if (WT / "done" / f"{t}.json").exists()]
+    texts = {}
+    paths = [WT / "results" / src["type"] / t / "issue.json" for t in done] if done else []
+    for i, txt in QV.iter_texts(paths):
+        try:
+            texts[done[i]] = json.loads(txt) if txt else {}
+        except ValueError:
+            texts[done[i]] = {}
+    out = {e: decide_cadence([texts.get(t) for t in ts]) for e, ts in ids.items()}
+    _CADENCE["c"] = out
+    return out
+
+
+def every_issue_state(src, r, tid):
+    """screen_state for a row of an every-issue state: None (read in index order) or "gate". Layer 7 (a daily
+    paper-decade's other days) waits for a "daily" cadence; a daily decade's month fall-back (layers 1-3, month_rank
+    1/2) keeps the fall-back rule."""
+    e0 = (r.get("era") or "").removeprefix("m:")
+    lay = r.get("layer")
+    if lay == "7":
+        return None if cadence_status(src).get(e0, ("",))[0] == "daily" else "gate"
+    if lay in ("1", "2", "3") and r.get("month_rank") in ("1", "2") and \
+            e0 in (((src or {}).get("focus") or {}).get("probes") or {}):
+        return None if cadence_status(src).get(e0, ("",))[0] == "daily" or _fallback_due(src, tid) else "gate"
+    return None
+
+
+def state_of_lccn(src, lccn):
+    if not _TITLES and (src or {}).get("titles"):
+        _TITLES.update(read_json(WT / src["titles"]) or {})
+    return (_TITLES.get(lccn) or {}).get("state", "")
+
+
+def read_all_row(src, r):
+    """True for an in-scope row (layers 1-5) of a read-all focus state."""
+    ra = read_all_states(src)
+    return bool(ra) and r.get("layer") in READ_ALL_LAYERS and state_of_lccn(src, r.get("lccn", "")) in ra
 
 
 def screen_state(r, eras, tid, src=None):
     """What the paper-decade screen does with this row now: None (read in the source's order), "later"
-    (deprioritised: the decade's sample and extra runs showed no local market; read after all open work) or "gate"
+    (deprioritised: the decade's sample and extra runs showed no local market; read after all open work), "focus"
+    (an in-scope row of a read-all focus state in a decade that is not open: read after the focus states' open work,
+    before every other state; READ_ALL_LAYERS) or "gate"
     (held back: a non-sample issue of a decade still being sampled, or outside the monthly sample, other than a due
     fall-back). A prepared issue (prepared_ok) is never held or deprioritised by its decade's state."""
     if r.get("screen") != "0":
         return None
+    if src is not None and every_issue_states(src) and \
+            state_of_lccn(src, r.get("lccn", "")) in every_issue_states(src):
+        return every_issue_state(src, r, tid)    # every issue of this state (focus.every_issue; dailies: cadence)
     era = r.get("era") or ""
     if src is not None and eras.get(era.removeprefix("m:")) == "extend" and tid in extension_ids(src, era.removeprefix("m:")):
         return None                   # a closing era's next run (in the monthly sample or not): read before skipping it
     if r.get("layer") in WEEK_FILL_LAYERS and eras.get(era.removeprefix("m:")) == "open":
         return None                   # weekly fill of a focus state (scope_order.py --weekly) in an open decade
+    ra = src is not None and read_all_row(src, r)
+    if ra and r.get("layer") in WEEK_FILL_LAYERS:
+        return "focus"                # read all: weekly fill of a focus state in a decade not (yet) open
     if era.startswith("m:"):          # not the month's issue (monthly sample: scope, not the screen)
         if r.get("month_rank") not in ("1", "2") or not (src and _fallback_due(src, tid)):
             return "gate"
@@ -1220,6 +1383,8 @@ def screen_state(r, eras, tid, src=None):
     if src is not None and prepared_ok(src, tid):
         _SKIP_SCREEN[tid] = bulk_scores().get(tid.removesuffix("_R"))
         return None                   # pre-located with a good local region: past the screen
+    if ra:
+        return "focus"                # read all: a focus state's monthly issue in an undecided or closed decade
     if st == "closed" or era in _STUCK:
         return None if screen_audit(tid) else "later"
     return "gate"
@@ -1256,6 +1421,17 @@ def screen_split(tids):
             plan = _month_plan(src)
             if base in plan.get("fill", ()) and eras.get(era) == "open":
                 continue                # weekly fill in an open decade (WEEK_FILL_LAYERS)
+            if state_of_lccn(src, parts[1]) in every_issue_states(src):
+                lay7 = plan.get("layer7", ())
+                if base in lay7 or (base in plan["tid"] and plan["tid"][base][1]):
+                    ev = {"era": era, "lccn": parts[1], "layer": "7" if base in lay7 else "1",
+                          "month_rank": "" if base in lay7 else str(plan["tid"][base][1])}
+                    if every_issue_state(src, ev, base) == "gate":
+                        out.add(t)
+                continue                # every issue of this state (focus.every_issue)
+            ra = read_all_states(src) and state_of_lccn(src, parts[1]) in read_all_states(src)
+            if ra and base in plan.get("fill", ()):
+                continue                # read all: weekly fill of a focus state, whatever its decade (READ_ALL_LAYERS)
             if plan["tid"]:
                 if base not in plan["tid"]:
                     if not (eras.get(era) == "extend" and base in extension_ids(src, era)):
@@ -1263,10 +1439,12 @@ def screen_split(tids):
                     continue
                 rk = plan["tid"][base][1]
                 row = {"screen": "0", "era": era if rk == 0 else "m:" + era, "month_rank": str(rk)}
+                if ra:
+                    row.update(lccn=parts[1], layer="1")   # a monthly-layer row of a read-all focus state
             st = screen_state(row, eras, base, src)
             if st == "gate":
                 out.add(t)
-            elif st == "later":
+            elif st == "later":     # ("focus": read now, like any open task)
                 later.add(t)
     return out, later
 
@@ -1312,14 +1490,22 @@ def source_candidates(src, taken, done_ids, k, checks=frozenset(), allow_r=True,
     reading for accuracy checks) is offered for every Nth finished task, and for every issue in checks/ (read by a
     non-Claude model and picked for checking) to Claude sessions only (allow_r). rows: only these index rows
     (default: the whole index). Rows the screen deprioritises (screen_state "later") come after every other row;
-    their task ids are added to _LATER."""
+    their task ids are added to _LATER. Rows of a read-all focus state in a decade that is not open (screen_state
+    "focus") wait until the walk leaves the focus states' rows (the first row of another state), then come first."""
     out, n, every = [], int(src.get("pages_per_task", 2)), int(src.get("replicate_every", 0))
+    ra = read_all_states(src)
+    focus_wait = []           # screen_state "focus" rows, offered once the focus states' rows are passed
     eras = era_status(src) if src.get("screen") else None
     rows = _source_rows(src) if rows is None else rows
     if src.get("type") == "market_local":
-        rows = defer_noncommercial(rows)     # non-commercial papers last (noncommercial_lccns)
+        rows = defer_noncommercial(rows, eras, src)     # non-commercial papers' undecided/closed decades last
     later = []
     for r in rows:
+        if focus_wait and state_of_lccn(src, r.get("lccn", "")) not in ra:
+            for fr in focus_wait:   # past the focus states: their undecided and closed decades' rows first
+                if _row_cands(src, fr, taken, done_ids, checks, allow_r, who, n, every, out, k):
+                    return out
+            focus_wait = None       # (flushed: later "focus" rows, e.g. non-commercial papers, are read in place)
         if eras is not None:
             st = screen_state(r, eras, _source_tid(r, 1, src), src)
             if st == "gate":
@@ -1327,7 +1513,13 @@ def source_candidates(src, taken, done_ids, k, checks=frozenset(), allow_r=True,
             if st == "later":
                 later.append(r)     # the decade's sample and runs were empty: read after all open work
                 continue
+            if st == "focus" and focus_wait is not None:
+                focus_wait.append(r)
+                continue
         if _row_cands(src, r, taken, done_ids, checks, allow_r, who, n, every, out, k):
+            return out
+    for fr in focus_wait or ():
+        if _row_cands(src, fr, taken, done_ids, checks, allow_r, who, n, every, out, k):
             return out
     for r in later:
         m = len(out)
@@ -1432,9 +1624,53 @@ def task_state(t):
         return "done"
     c = read_json(WT / "claims" / f"{tid}.json")
     if c:
-        age = (now() - dt.datetime.fromisoformat(c.get("heartbeat") or c["claimed_at"])).total_seconds() / 3600
-        return "claimed" if age < STALE_HOURS else "stale"
+        return claim_state(c)
     return t["status"]  # ready | held
+
+
+def claim_state(c):
+    """"claimed" or "stale" for a claim record: stale STALE_HOURS after its last heartbeat, or, if it was never
+    heartbeated, STALE_UNWORKED_HOURS after it was claimed."""
+    hb = c.get("heartbeat")
+    age = (now() - dt.datetime.fromisoformat(hb or c["claimed_at"])).total_seconds() / 3600
+    return "claimed" if age < (STALE_HOURS if hb else STALE_UNWORKED_HOURS) else "stale"
+
+
+def claim_cap(a):
+    """The most open market_local claims one person may hold (claim --lanes N: max(CLAIM_CAP_MIN, 4 N), else
+    CLAIM_CAP_DEFAULT; QUEUE_CLAIM_CAP overrides). Owner, 2026-12-11: one person held 7,000+ open claims."""
+    if os.environ.get("QUEUE_CLAIM_CAP"):
+        return int(os.environ["QUEUE_CLAIM_CAP"])
+    lanes = getattr(a, "lanes", None)
+    return max(CLAIM_CAP_MIN, 4 * int(lanes)) if lanes else CLAIM_CAP_DEFAULT
+
+
+def capped_batch(a, n):
+    """claim: n cut to what the person's open-claim cap (claim_cap) leaves, for market_local; 0 (with a CLAIM CAP line
+    and an empty task list printed) when the cap is reached."""
+    if a.type != "market_local" or getattr(a, "pilot", False):
+        return n
+    cap, held = claim_cap(a), open_claims_of(a.who)
+    if held >= cap:
+        print(f"CLAIM CAP: {a.who} already holds {held} open market_local claims (cap {cap}); finish or release some "
+              f"first (claims never worked on expire after {STALE_UNWORKED_HOURS} hours)")
+        print(json.dumps({"tasks": [], "n": 0, "cap": cap, "held": held}))
+        return 0
+    return min(n, cap - held)
+
+
+def open_claims_of(who, type_="market_local"):
+    """How many open (not finished, not stale) claims of this type this person holds."""
+    ps = [p for p in (WT / "claims").glob("*.json") if not (WT / "done" / p.name).exists()] \
+        if (WT / "claims").is_dir() else []
+    n = 0
+    for c in read_jsons(ps):
+        if isinstance(c, dict) and c.get("type") == type_ and slug(c.get("who", "")) == slug(who):
+            try:
+                n += claim_state(c) == "claimed"
+            except (KeyError, ValueError):
+                pass
+    return n
 
 
 def _age_h(ts):
@@ -1809,6 +2045,7 @@ def dun_progress(tasks, states):
 
 
 FOCUS_PARTS = ("monthly", "twice_monthly", "weekly")     # status.json local_markets.focus (the dashboard's focus panel)
+EXTRA_PARTS = ("other_issues", "daily_rest")             # every-issue states only: index layers 6 and 7
 
 
 def focus_progress(src, done_ids, eras):
@@ -1827,7 +2064,7 @@ def focus_progress(src, done_ids, eras):
     state_of = {k: (v or {}).get("state", "") for k, v in _TITLES.items()}
     pfx = src.get("id_prefix", "AP") + "_"
     blank = lambda: {"total": 0, "done": 0, "left_open": 0, "left_pending": 0, "left_empty": 0}
-    by_state = {s: {"papers": set(), **{p: blank() for p in FOCUS_PARTS}} for s in foc}
+    by_state = {s: {"papers": set(), **{p: blank() for p in FOCUS_PARTS + EXTRA_PARTS}} for s in foc}
     others = blank()
     era_kind = {}
 
@@ -1851,6 +2088,10 @@ def focus_progress(src, done_ids, eras):
                 part = "twice_monthly"
             elif lay == "5":
                 part = "weekly"
+            elif lay == "6":
+                part = "other_issues"     # every issue of a focus.every_issue state (Kansas): the rest
+            elif lay == "7":
+                part = "daily_rest"       # a daily paper-decade's other days: read only if its cadence is daily
             elif scope:
                 part = "monthly"
             else:
@@ -1866,18 +2107,35 @@ def focus_progress(src, done_ids, eras):
                 b["done"] += 1
             else:
                 b["left_" + kind(f[ER].removeprefix("m:"))] += 1
-    tot = {"papers": 0, **{p: blank() for p in FOCUS_PARTS}}
+    tot = {"papers": 0, **{p: blank() for p in FOCUS_PARTS + EXTRA_PARTS}}
     for s in foc:
         by_state[s]["papers"] = len(by_state[s]["papers"])
         tot["papers"] += by_state[s]["papers"]
-        for p in FOCUS_PARTS:
+        for p in FOCUS_PARTS + EXTRA_PARTS:
             for k, v in by_state[s][p].items():
                 tot[p][k] += v
-    return {"states": foc, "by_state": by_state, "total": tot, "others": others,
+    for b in list(by_state.values()) + [tot]:      # all in-scope paper-weeks: monthly + twice-monthly + weekly
+        b["all_weeks"] = {k: sum(b[p][k] for p in FOCUS_PARTS) for k in blank()}
+    read_all = bool(read_all_states(src))
+    return {"states": foc, "by_state": by_state, "total": tot, "others": others, "read_all": read_all,
+            "every_issue": sorted(every_issue_states(src)),
+            "cadence": ({e: {"cadence": c, "printed": p} for e, (c, p) in sorted(cadence_status(src).items())}
+                        if every_issue_states(src) else {}),
             "parts": {"monthly": "one issue per paper per month (screen samples and month_rank 0; index layers 0-3)",
                       "twice_monthly": "weekly fill, the issue nearest the 1st of each paper-month (index layer 4)",
-                      "weekly": "weekly fill, every other week (index layer 5)"},
-            "note": "the queue reads the focus states' monthly sample, then twice-monthly, then weekly fill, all before "
+                      "weekly": "weekly fill, every other week (index layer 5)",
+                      "all_weeks": "every in-scope paper-week: the three above together (one issue per paper per ISO "
+                                   "week, 1870-1922)",
+                      "other_issues": "every issue outside the three above (index layer 6), read only in the "
+                                      "every_issue states (Kansas): every issue of a weekly paper-decade, and "
+                                      "a daily one's 6-issue cadence probe",
+                      "daily_rest": "the other days of the every_issue states' daily paper-decades (index layer 7): "
+                                    "read only once the probe shows local prices changing from day to day (cadence: "
+                                    "daily); counted here, not in the plan otherwise"},
+            "note": ("read_all (owner 2026-12-11, scope_order.py --read-all): every in-scope paper-week of the focus "
+                     "states is read whatever its decade's screen says: open decades first (left_open), then undecided "
+                     "(left_pending) and closed (left_empty) ones, all before every other state. " if read_all else "") +
+                    "the queue reads the focus states' monthly sample, then twice-monthly, then weekly fill, all before "
                     "the other states' monthly sample. left_open: in paper-decades that print local markets (read "
                     "now); left_pending: decades not yet decided, their sample or the extra runs after an "
                     "empty sample still being read (fill read only if they open); left_empty: decades whose sample found no local market (monthly read last, after every other "
@@ -2572,6 +2830,9 @@ def cmd_claim(a):
         print(g)
         sys.exit(9)
     n = max(1, int(getattr(a, "batch", 1) or 1))
+    n = capped_batch(a, n)
+    if not n:
+        return
     CLAIM_DEADLINE[0] = time.time() + CLAIM_SECONDS
     got = []
     if getattr(a, "unattended", False) and not a.pilot:
@@ -2954,6 +3215,33 @@ def cmd_done_many(a):
         sys.exit(2)
 
 
+def cmd_heartbeat(a):
+    """Refresh the heartbeat of some of your claims in one commit (feeder.py: the issues it is preparing, holds ready
+    or is reading), so they are not taken again STALE_UNWORKED_HOURS after the claim. Prints LOST <id> for an id that
+    is no longer your open claim (finished, released, or re-claimed by someone else after it went stale)."""
+    ensure_worktree()
+    for attempt in range(4):
+        beat, lost = [], []
+        for tid in a.id:
+            f = WT / "claims" / f"{tid}.json"
+            c = read_json(f)
+            if not c or slug(c.get("who", "")) != slug(a.who) or (WT / "done" / f"{tid}.json").exists():
+                lost.append(tid)
+                continue
+            c["heartbeat"] = now().isoformat()
+            f.write_text(json.dumps(c, indent=1))
+            beat.append(tid)
+        for t in lost:
+            print(f"LOST {t}")
+        if not beat:
+            return
+        if push_change(["claims"], f"queue: {a.who} heartbeats {len(beat)} claims"):
+            print(f"HEARTBEAT {len(beat)}")
+            return
+        ensure_worktree()
+    sys.exit("Heartbeat push failed; retry later.")
+
+
 def cmd_release(a):
     """Release one or more of your claims in one commit. An id that is no longer claimed by you (finished, or already
     released) is skipped with a note, so a release can always be retried safely."""
@@ -3135,7 +3423,7 @@ if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sp = p.add_subparsers(dest="cmd", required=True)
     for name in ("check", "claim", "done", "release", "status", "calibrate", "calibrate-score", "checkpoint", "done-many",
-                 "sync", "sparse"):
+                 "sync", "sparse", "heartbeat"):
         q = sp.add_parser(name)
         if name not in ("status", "sync", "sparse"):
             q.add_argument("--who", required=True)
@@ -3160,6 +3448,8 @@ if __name__ == "__main__":
                                 "running feeder refreshes them itself every minute (`status`), off its claims' path")
             q.add_argument("--no-rereads", action="store_true",
                            help="claim no second readings (<id>_R): the feeder asks for this while its Haiku screen fails")
+            q.add_argument("--lanes", type=int, default=None,
+                           help="the caller's lane count: caps this person's open market_local claims at max(50, 4 x lanes)")
             q.add_argument("--unattended", action="store_true",
                            help="scheduled run: resume your own unfinished claim first; stop (exit 6) if another session of yours is active")
         if name == "done":
@@ -3169,6 +3459,8 @@ if __name__ == "__main__":
             q.add_argument("--id", required=True, nargs="+", help="one or more task ids (released in one commit)")
             q.add_argument("--notes", default="")
             q.add_argument("--no-status", action="store_true", help="do not rebuild the status summaries (as claim)")
+        if name == "heartbeat":
+            q.add_argument("--id", required=True, nargs="+", help="your claimed task ids (one commit)")
         if name == "checkpoint":
             q.add_argument("--id", required=True)
             q.add_argument("--results", required=True)
@@ -3187,7 +3479,7 @@ if __name__ == "__main__":
     try:
         {"check": cmd_check, "claim": cmd_claim, "done": cmd_done, "done-many": cmd_done_many, "release": cmd_release,
          "status": cmd_status, "calibrate": cmd_calibrate, "calibrate-score": cmd_calibrate_score,
-         "checkpoint": cmd_checkpoint, "sync": cmd_sync, "sparse": cmd_sparse}[a.cmd](a)
+         "checkpoint": cmd_checkpoint, "sync": cmd_sync, "sparse": cmd_sparse, "heartbeat": cmd_heartbeat}[a.cmd](a)
     except QueueCloneError as e:
         print(f"FAILED  {e}", file=sys.stderr)
         sys.exit(11)

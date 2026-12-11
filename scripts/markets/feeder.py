@@ -71,7 +71,8 @@ SOLO_CHUNK = 12         # issues claimed at a time in solo mode (12 pre-locate a
 # empties separately. Machines finish 1-13 issues a minute, so 48 / 150 s makes every machine push its finishes at
 # most every 2.5 minutes (the fastest: ~33 a commit; a 2-a-minute machine: ~5). Waiting readings are kept in the
 # feeder's state.json (a restart submits them first; stop, drain and self-update submit them before exiting) and a
-# claim lasts STALE_HOURS (48 h), so the wait costs nothing but 2.5 minutes of dashboard lag.
+# claim lasts STALE_HOURS (48 h; 12 h if never heartbeated: heartbeat_round), so the wait costs nothing but 2.5 minutes
+# of dashboard lag.
 SUBMIT_BATCH = int(os.environ.get("MARKET_SUBMIT_BATCH", "48"))      # submit at once when this many are waiting
 SUBMIT_EVERY = float(os.environ.get("MARKET_SUBMIT_EVERY", "150"))   # else when the oldest has waited this long (s)
 # A lane waits at most this long for its next issue: readers run with the 5-minute prompt cache, and a wait past it
@@ -309,6 +310,76 @@ def _feeder_alive(s):
     # this change (main is pulled into a running checkout by every claim) would leave them unsubmitted.
     return bool(s and s.get("pid") and s.get("submits_pid") == s["pid"] and not s.get("solo") and not s.get("done")
                 and not s.get("idle_stop") and pid_alive(s["pid"]))
+
+
+# Heartbeats (owner, 2026-12-11): a claim never heartbeated is taken again queue.STALE_UNWORKED_HOURS (12 h) after it
+# was claimed, so the feeder heartbeats the claims it holds (preparing, ready, being read, read but not yet submitted)
+# in one commit per round: every claim at the feeder's start (it may be an old state's), an issue handed to a reader
+# whose claim or last heartbeat is over HB_READ old, anything else over HB_REFRESH old. A claim is fresh when it is
+# made (prep starts at once), so a normal issue, read within the hour, never needs one. An id the queue reports LOST
+# (not this person's open claim any more: re-claimed after it went stale) is taken out of `ready` and not read.
+HB_EVERY = 600       # seconds between heartbeat rounds
+HB_READ = 3600       # an issue handed to a reader is heartbeated if its claim/heartbeat is older than this
+HB_REFRESH = 2 * 3600
+
+
+def held_ids(s):
+    """Task ids of the claims this feeder state holds: preparing, ready, handed out, finished but not submitted."""
+    ids = [x["claimed"] for x in s.get("preparing", [])] + [x["task_id"] for x in s.get("ready", [])] + \
+        list(s.get("handed", {})) + [x["task_id"] for x in s.get("unreleased", [])] + \
+        [e["id"] for e in s.get("submit_pending", []) + s.get("empties_pending", [])]
+    return list(dict.fromkeys(ids))
+
+
+def hb_due(s, t=None):
+    """The held claims that need a heartbeat now (rules above). s["hb"]: {task id: time of its claim or last beat}."""
+    t = time.time() if t is None else t
+    hb = s.get("hb") or {}
+    handed = s.get("handed", {})
+    return [x for x in held_ids(s) if x not in hb or t - hb[x] > (HB_READ if x in handed else HB_REFRESH)]
+
+
+def heartbeat_round(who, d):
+    """One heartbeat commit for the claims due (hb_due). Returns (beaten, lost)."""
+    with locked(d):
+        s = load(d) or {}
+        due = hb_due(s)
+    if not due:
+        return 0, []
+    r = q("heartbeat", "--who", who, "--id", *due, timeout=300)
+    lost = re.findall(r"^LOST (\S+)$", r.stdout or "", re.M)
+    ok = r.returncode == 0
+    with locked(d):
+        s = load(d) or {}
+        hb = s.get("hb") or {}
+        held = set(held_ids(s))
+        if ok:
+            t = time.time()
+            for x in due:
+                if x not in lost:
+                    hb[x] = t
+        s["hb"] = {k: v for k, v in hb.items() if k in held and k not in lost}
+        if lost:
+            gone = set(lost)
+            s["ready"] = [x for x in s.get("ready", []) if x["task_id"] not in gone]
+            s["preparing"] = [x for x in s.get("preparing", []) if x["claimed"] not in gone]
+        save(d, s)
+    if lost:
+        log(d, f"{len(lost)} claims are no longer ours (taken again after going stale): not read here")
+    if not ok:
+        log(d, f"heartbeat of {len(due)} claims failed; retrying next round: {(r.stdout + r.stderr).strip()[-200:]}")
+    return (len(due) - len(lost) if ok else 0), lost
+
+
+def note_claimed(d, tasks):
+    """A claim is fresh when made: record its time so no heartbeat is sent for it before HB_REFRESH."""
+    with locked(d):
+        s = load(d) or {}
+        hb = s.setdefault("hb", {})
+        t = time.time()
+        for x in tasks:
+            hb[x["claimed"]] = t
+        save(d, s)
 
 
 def release_many(who, items, notes, tries=6):
@@ -609,6 +680,12 @@ def cmd_run(a):
         log(d, f"preparing {len(left)} issues claimed by the last run")
         feed.add(left)
     status_ex, status_job, last_status = concurrent.futures.ThreadPoolExecutor(1), None, 0.0
+    hb_ex, hb_job, last_hb = concurrent.futures.ThreadPoolExecutor(1), None, 0.0
+    try:            # claims an earlier run (or a state from before heartbeats) holds: heartbeat them all now
+        heartbeat_round(a.who, d)
+    except Exception as e:
+        log(d, f"heartbeat at start failed: {e!r}")
+    last_hb = time.time()
     disk_ex, disk_job, last_disk, low_disk = concurrent.futures.ThreadPoolExecutor(1), None, 0.0, False
     while True:
         s = load(d)
@@ -631,6 +708,8 @@ def cmd_run(a):
             # keeps the dashboard's status.json (docs/index.html) fresh now that done/done-many don't rebuild it:
             # `status` returns at once without the queue lock while the copy is younger than 5 minutes
             status_job, last_status = status_ex.submit(q, "status", timeout=300), time.time()
+        if time.time() - last_hb >= HB_EVERY and (hb_job is None or hb_job.done()):
+            hb_job, last_hb = hb_ex.submit(heartbeat_round, a.who, d), time.time()
         if time.time() - last_disk >= DISK_EVERY and (disk_job is None or disk_job.done()):
             # images and OCR of issues the queue has accepted are deleted, old lane logs too (scripts/disk_guard.py):
             # before this a 32-lane run filled the disk in a few hours and its readers stalled
@@ -1140,8 +1219,10 @@ def claim_tasks(who, d, chunk):
     # --no-status: a background run refreshes the summaries itself every minute (status_job in cmd_run), so a claim
     # does not rebuild them on its way (a rebuild reads every task, claim and done file: about 30 s on a busy queue)
     nst = ("--no-status",) if _STATUS_LOOP else ()
+    st = load(d) or {}
+    lanes = lanes_width(d) or st.get("width")          # the queue caps open claims at max(50, 4 x lanes)
     r = q("claim", "--who", who, "--type", "market_local", "--batch", str(chunk), *(("--prefer", str(pf)) if pf else ()),
-          *nrr, *nst, timeout=CLAIM_TIMEOUT)
+          *nrr, *nst, *(("--lanes", str(lanes)) if lanes else ()), timeout=CLAIM_TIMEOUT)
     stat("claim", s=round(time.time() - t_claim, 1), asked=chunk, rc=r.returncode,
          got=len(re.findall(r'"claimed":', r.stdout or "")))
     for line in (r.stderr or "").splitlines():
@@ -1159,8 +1240,12 @@ def claim_tasks(who, d, chunk):
             sys.exit(9)
         if "NO WORK OPEN" in r.stdout:
             return 0
+        if "CLAIM CAP" in r.stdout:
+            log(d, next(l for l in r.stdout.splitlines() if "CLAIM CAP" in l).strip())
+            return -1
         log(d, f"claim got nothing (push contention or a network error?), retrying: {(r.stdout + r.stderr).strip()[-200:]}")
         return -1
+    note_claimed(d, tasks)
     return tasks
 
 
@@ -1638,6 +1723,11 @@ def cmd_solo(a):
         s["stop_at"] = a.stop_at
     save(d, s)
     (d / "STOP").unlink(missing_ok=True)
+    try:                                  # keep held claims from going stale (a commit only when one is due)
+        heartbeat_round(a.who, d)
+    except Exception as e:
+        log(d, f"heartbeat failed: {e!r}")
+    s = load(d)
     if s["handed"]:                       # the last issue handed out was never finished: give it again
         it = next(iter(s["handed"].values()))
         print("RESUME: this issue was handed out but not finished.\n" +

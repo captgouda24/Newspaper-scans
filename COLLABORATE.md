@@ -67,7 +67,7 @@ The old all-markets type (`market_tables`) is held.
    `--tokens` is the sum of the token counts your subagents reported when they finished (each subagent's result shows one). It is how the project measures cost per task.
    This pushes the results to the `queue-state` branch.
 6. When every task of the batch is done, go back to step 3. Keep going until there is no work, the human says stop, or usage is running low.
-7. If you have to stop partway through a task, run `python3 scripts/queue.py release --who "<name>" --id <task_id> --notes "<why>"` so someone else can pick it up. Never leave a task claimed and abandoned. A claim older than 48 hours is reopened automatically, but releasing is faster.
+7. If you have to stop partway through a task, run `python3 scripts/queue.py release --who "<name>" --id <task_id> --notes "<why>"` so someone else can pick it up. Never leave a task claimed and abandoned. A claim is reopened automatically 12 hours after it was made if it was never worked on (no checkpoint or heartbeat), or 48 hours after its last checkpoint, but releasing is faster.
 
 ## Keep it running while you're away (overnight, weekends)
 **Fastest: many readers at once, on your own computer.** From the repository folder, in a terminal:
@@ -168,7 +168,7 @@ Push only to the queue-state branch through scripts/queue.py; never push to main
 
 **Notes.** Runs push to the `queue-state` branch only because the prompt and the queue script tell them to. If your runs report that a push to `queue-state` was refused, tell the project owner. If you'd rather work in a terminal on your own computer, an interactive `claude` session left open waits for the limit to reset and then carries on by itself (the "auto-continue at usage limit" setting, on by default for subscriptions). It stops if the terminal is closed or a permission prompt comes up, so use a permission mode that doesn't ask.
 
-**For Claude on Dun or ads tasks (every session, scheduled or not):** run `queue.py checkpoint` after each finished page or batch. It saves your partial output to the queue branch and refreshes your claim. If the session is cut off, the next run resumes from that point instead of starting the task over. A claim with no checkpoint or finish for 48 hours reopens for others. For unattended Dun or ads runs the owner asked for, claim with `queue.py claim --who "YOUR NAME" --unattended --batch 5 --daily-limit N`: it resumes your unfinished tasks first, prints `BUSY` if another run of yours is active and `DAILY LIMIT REACHED` at N tasks a day; stop on either.
+**For Claude on Dun or ads tasks (every session, scheduled or not):** run `queue.py checkpoint` after each finished page or batch. It saves your partial output to the queue branch and refreshes your claim. If the session is cut off, the next run resumes from that point instead of starting the task over. A claim with no checkpoint for 12 hours after it was made, or 48 hours after its last checkpoint, reopens for others. For unattended Dun or ads runs the owner asked for, claim with `queue.py claim --who "YOUR NAME" --unattended --batch 5 --daily-limit N`: it resumes your unfinished tasks first, prints `BUSY` if another run of yours is active and `DAILY LIMIT REACHED` at N tasks a day; stop on either.
 
 ## Which model
 Use only frontier models, from any provider: the most capable model available. No small, fast or cheap variants ("mini", "flash", "lite", "nano", Haiku). If the session can see which model it is running, put it in the `--notes` of each task.

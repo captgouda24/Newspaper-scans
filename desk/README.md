@@ -44,7 +44,7 @@ volunteer's agent ──HTTP──> desk/server.py ──(one service identity)�
 * **Leases.** `/next` gives a lease (default 15 min, `LEASE_SECONDS`). `/beat` extends it; `/submit` and `/zoom`
   also count as a beat. An expired lease's issue goes back to the front of the pool. A late submit or beat on an
   expired lease is still accepted if nobody has taken the issue since; otherwise `LEASE EXPIRED`. `/release` puts
-  the issue back at once. Pool issues older than `POOL_MAX_HOURS` (36; `queue.py` treats claims as stale after 48 h)
+  the issue back at once. Pool issues older than `POOL_MAX_HOURS` (10; `queue.py` treats a claim never heartbeated as stale after 12 h)
   are released to the queue; at start-up the desk releases any of its claims it has no record of.
 * **Recording is asynchronous.** `/submit` answers as soon as the result validates; a background thread records it
   (hand-over commit + `done`), retrying on push failures. Pending records are in `DESK_DATA/desk_state.json` and
@@ -79,7 +79,7 @@ volunteer's agent ──HTTP──> desk/server.py ──(one service identity)�
 | `DESK_DATA` | `~/.newspaper-desk` | desk state, queue worktree, work dirs (`QUEUE_WORKTREE`, `QUEUE_TASKS_DIR`, `MARKET_FEED_DIR` default under it) |
 | `DESK_WHO` | `desk (service)` | the desk's own queue name (claims, empty issues) |
 | `DESK_BATCH` / `DESK_LOW_WATER` | 6 / 3 | claim this many when fewer than LOW_WATER issues are ready |
-| `LEASE_SECONDS`, `POOL_MAX_HOURS` | 900, 36 | |
+| `LEASE_SECONDS`, `POOL_MAX_HOURS` | 900, 10 | |
 | `DESK_MAX_LEASES_WHO` / `_IP` | 4 / 8 | open issues per volunteer name / per address |
 | `DESK_NEXT_PER_HOUR`, `DESK_SUBMIT_PER_HOUR` | 120, 300 | per name (and 2x per address) / per address |
 | `DESK_MAX_BODY`, `DESK_MAX_ATTEMPTS`, `DESK_MAX_ZOOMS`, `DESK_NEXT_WAIT` | 200000, 6, 3, 50 | |
@@ -106,7 +106,7 @@ for a trial.
 3. Check `https://<user>-<space>.hf.space/join` and `/status`; do one issue yourself with the one-line join.
 
 Free Spaces sleep after 48 h without visitors and lose their disk on restart: the desk then releases its claims
-(start-up orphan release; otherwise queue.py's 48 h staleness frees them) and any accepted-but-unrecorded results
+(start-up orphan release; otherwise queue.py's 12 h staleness of unworked claims frees them) and any accepted-but-unrecorded results
 in its outbox are lost (rare: recording takes seconds). Persistent storage (paid) or any small VM avoids that; the
 same image runs on Fly.io, Render, Cloud Run or a home machine (`docker run -p 7860:7860 -e GITHUB_TOKEN=...`).
 Space logs are visible only to people with write access to the Space; the desk never logs the token.
