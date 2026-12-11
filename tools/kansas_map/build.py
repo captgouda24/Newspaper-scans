@@ -40,6 +40,11 @@ for tid, f in facts.items():
 
 # ---- rows
 r = pd.read_csv(S + "/data/ks_rows.csv.gz", dtype={"lccn": str}, low_memory=False)
+# home-tier issues: an issue whose first reading has at least one row from a report placed in the paper's own town
+hrow = r[(r.reading == "first") & (r.place_tier == "home")]
+home = collections.defaultdict(set)
+for l, iss in hrow[["lccn", "issue"]].drop_duplicates().itertuples(index=False):
+    home[(l, int(iss.split("_")[2][:4]))].add(iss)
 r = r[(r.reading == "first") & (r.place_tier == "home") & r["product"].notna() & r.usd.notna()].copy()
 r["year"] = r.date.str[:4].astype(int)
 r = r[r.year.between(Y0, Y1)]
@@ -100,17 +105,23 @@ for i, tw in enumerate(towns):
 hy = h.groupby(["lccn", "year"]).n_issues.sum().to_dict()
 # decade era status: o = local market found, n = issues read and none found, "" = not read
 papers = []
+OLD_ON, NEW_ON, SCAT, FLIP = [0], [0], [0], [0]
 for _, row in t.sort_values("title").iterrows():
     l = row.lccn
     yrs = []
     for y in range(Y0, Y1 + 1):
-        a = [int(hy.get((l, y), 0)), len(read.get((l, y), ())), len(local.get((l, y), ())), int(quotes.get((l, y), 0))]
+        rd, hm, lo = len(read.get((l, y), ())), len(home.get((l, y), ())), len(local.get((l, y), ()))
+        strong = hm >= 1 and (hm >= 2 or (rd and hm / rd >= 0.10))
+        st_ = 2 if strong else (1 if (lo or hm) else 0)
+        OLD_ON[0] += bool(lo or quotes.get((l, y))); NEW_ON[0] += strong; SCAT[0] += st_ == 1
+        if (lo or quotes.get((l, y))) and not strong: FLIP[0] += 1
+        a = [int(hy.get((l, y), 0)), rd, hm, int(quotes.get((l, y), 0)), st_]
         yrs.append(a if any(a) else 0)
     era = {}
     for dec in range(1870, 1930, 10):
         rd = sum(len(read.get((l, y), ())) for y in range(dec, dec + 10))
-        lc = sum(len(local.get((l, y), ())) for y in range(dec, dec + 10))
-        era[dec] = "o" if lc else ("n" if rd else "")
+        ss = [yrs[y - Y0][4] if yrs[y - Y0] else 0 for y in range(dec, min(dec + 10, Y1 + 1))]
+        era[dec] = "o" if 2 in ss else "s" if 1 in ss else ("n" if rd else "")
     m = re.match(r"(.*?)\s*\(([^)]*)\)\s*(\d{4}-\d{4})?", row.title)
     papers.append({"l": l, "t": m.group(1) if m else row.title, "pl": m.group(2) if m else "", "yr": (m.group(3) or "") if m else "",
                    "town": paper_town[l], "y": yrs, "e": "".join(era[d] or "-" for d in range(1870, 1930, 10))})
@@ -118,6 +129,8 @@ for i, pp in enumerate(papers):
     towns[pp["town"]]["p"].append(i)
 for tw in towns:
     del tw["lat"], tw["lon"]
+st_flip = {"on_before": OLD_ON[0], "on_after": NEW_ON[0], "scattered": SCAT[0], "flipped_off": FLIP[0]}
+print("paper-years", st_flip)
 towns_used = [tw for tw in towns if tw["p"]]
 
 # ---- series: monthly median per town x key
@@ -146,7 +159,7 @@ tq = r.groupby("town").size().to_dict()
 for i, tw in enumerate(towns):
     tw["q"] = int(tq.get(i, 0))
 D = {"y0": Y0, "y1": Y1, "w": geo["w"], "h": geo["h"], "counties": [[c["n"], c["d"]] for c in geo["counties"]], "state": geo["state"],
-     "towns": towns, "papers": papers, "comm": comm, "ts": TS, "km": KM, "stats": st, "built": BUILT}
+     "towns": towns, "papers": papers, "comm": comm, "ts": TS, "km": KM, "stats": {**st, **st_flip}, "built": BUILT}
 json.dump(D, open(S + "/site/data.json", "w"), separators=(",", ":"), allow_nan=False)
 print(json.dumps(st), "home quotes", n_home)
 print("papers", len(papers), "with holdings 1870-1922", sum(1 for pp in papers if any(a and a[0] for a in pp["y"])), "towns", len(towns))

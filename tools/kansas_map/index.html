@@ -12,7 +12,7 @@
 :root{color-scheme:light dark;
 --bg:light-dark(#ffffff,#12161b);--ink:light-dark(#1d1b16,#ece8de);--mute:light-dark(#5f5a50,#a7a294);
 --gold:#e0a526;--land:light-dark(#f3efe4,#1d242c);--line:light-dark(#ffffff,#12161b);--rule:light-dark(#e4ded0,#2a323b);
---held:light-dark(#b8b09e,#6b6558);--read:light-dark(#3f5f7f,#86a9cc);--price:light-dark(#c8371d,#ff6a45);--panel:light-dark(#faf8f3,#181d23);--miss:light-dark(#efd9a3,#5b4b26)}
+--held:light-dark(#b8b09e,#6b6558);--read:light-dark(#3f5f7f,#86a9cc);--price:light-dark(#c8371d,#ff6a45);--panel:light-dark(#faf8f3,#181d23);--miss:light-dark(#efd9a3,#5b4b26);--scat:light-dark(#e8a796,#8a4a3c)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0}
@@ -36,6 +36,7 @@ main{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:28px;
 #map .pin.held{fill:var(--held)}
 #map .pin.read{fill:var(--read)}
 #map .pin.price{fill:var(--price)}
+#map .pin.scat{fill:var(--scat)}
 #map .pin.nonca{fill:none;stroke:var(--mute);stroke-width:1.8}
 #map .pin.none{opacity:.6}
 #map .halo{fill:none;stroke:var(--held);stroke-width:1.6;pointer-events:none}
@@ -75,11 +76,12 @@ aside h2{font-size:38px}
 .strip span{position:relative;height:100%;display:block}
 .strip span i{position:absolute;left:0;right:0;bottom:0;display:block}
 .strip .m{background:var(--miss)}
-.strip .h{background:var(--held)}.strip .r{background:var(--read)}.strip .l{background:var(--price)}
+.strip .h{background:var(--held)}.strip .r{background:var(--read)}.strip .l{background:var(--price)}.strip .l.s{background:var(--scat)}
 .strip .cur{outline:2px solid var(--ink);outline-offset:0}
 .decs{display:grid;grid-template-columns:repeat(53,minmax(0,1fr));font-size:13px;color:var(--mute);line-height:1.3}
 .decs span{grid-column:span 10;border-left:1px solid var(--rule);padding-left:3px;white-space:nowrap;overflow:hidden}
 .decs span.n{color:var(--read);font-weight:600}
+.decs span.s{color:var(--scat);font-weight:600}
 .decs span.o{color:var(--price);font-weight:600}
 h3{font-size:24px;margin-top:22px}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 6px}
@@ -133,6 +135,7 @@ footer p{max-width:75ch;margin:0 0 8px}
 <span><i style="background:var(--held)"></i>Held, not yet read</span>
 <span><i style="background:var(--read)"></i>Read, no local market report</span>
 <span><i style="background:var(--price)"></i>Local prices found</span>
+<span><i style="background:var(--scat)"></i>Scattered mentions only</span>
 <span><i style="background:var(--held);border:1.5px dashed var(--read)"></i>Decade sampled, no local market found</span>
 <span><i style="border-radius:0;height:3px;background:var(--ink)"></i>Railroad in operation</span>
 <span><i style="border-radius:0;height:3px;background:var(--price)"></i>Line first on the map this year</span>
@@ -179,9 +182,10 @@ function ncPub(k,y){const r=D.nc[k][3];for(let j=0;j<r.length;j+=2)if(y>=r[j]&&y
 function ncYears(k){const r=D.nc[k][3];return r.map((v,j)=>j%2?"":v===r[j+1]?`${v}`:`${v}–${r[j+1]}`).filter(Boolean).join(", ")}
 function townYear(t,y){
   const i=y-D.y0;let a=[0,0,0,0],empty=true,any=false;
-  for(const pi of D.towns[t].p){const v=D.papers[pi].y[i];if(v){for(let k=0;k<4;k++)a[k]+=v[k]}
+  let best=0;
+  for(const pi of D.towns[t].p){const v=D.papers[pi].y[i];if(v){for(let k=0;k<4;k++)a[k]+=v[k];best=Math.max(best,v[4]||0)}
     const e=D.papers[pi].e[Math.floor((y-1870)/10)];if(v&&v[0]){any=true;if(e!=="n")empty=false}}
-  let s=a[2]||a[3]?"price":a[1]?"read":a[0]?"held":"none";
+  let s=best===2?"price":best===1?"scat":a[1]?"read":a[0]?"held":"none";
   const n=(D.towns[t].nc||[]).filter(k=>ncPub(k,y)).length;
   if(s==="none"&&n)s="nonca";
   return {a,s,n,empty:s==="held"&&any&&empty};
@@ -203,7 +207,7 @@ function drawPins(){
   const r=x=>x.s==="none"?2.5:x.s==="nonca"?2.5+Math.sqrt(x.n)*1.6:sizeBy==="iss"?4+Math.sqrt(x.a[0])*1.1:(x.a[3]?5+Math.sqrt(x.a[3])*0.9:4);
   $("#pins").innerHTML=info.map(x=>{const t=D.towns[x.i];
     const nt=x.n?`; ${x.n} paper${x.n>1?"s":""} published but not in Chronicling America`:"";
-    const tip=x.s==="nonca"?`${t.n}${t.approx?" (county, approximate)":""}, ${year}: ${x.n} paper${x.n>1?"s":""} published, none in Chronicling America`:`${t.n}, ${year}: ${x.a[0]} issues held, ${x.a[1]} read, ${x.a[2]} with a local report, ${x.a[3]} price quotes${nt}`;
+    const tip=x.s==="nonca"?`${t.n}${t.approx?" (county, approximate)":""}, ${year}: ${x.n} paper${x.n>1?"s":""} published, none in Chronicling America`:`${t.n}, ${year}: ${x.a[0]} issues held, ${x.a[1]} read, ${x.a[2]} with a home-town report, ${x.a[3]} price quotes${nt}`;
     const halo=x.n&&x.s!=="nonca"?`<circle class="halo" cx="${t.x}" cy="${t.y}" r="${(r(x)+2.6).toFixed(1)}"/>`:"";
     return halo+`<circle class="pin ${x.s}${x.empty?" empty":""}" data-t="${x.i}" cx="${t.x}" cy="${t.y}" r="${r(x).toFixed(1)}" tabindex="0" role="button" aria-label="${esc(tip)}"><title>${esc(tip)}</title></circle>`}).join("");
   const s=$("#sel");
@@ -225,12 +229,12 @@ function drawRail(){
 }
 
 function drawSum(){
-  const i=year-D.y0;let ph=0,ih=0,pr=0,ir=0,pl=0,il=0,q=0,th=new Set(),tl=new Set();
-  D.papers.forEach(p=>{const v=p.y[i];if(!v)return;if(v[0]){ph++;ih+=v[0];th.add(p.town)}if(v[1]){pr++;ir+=v[1]}if(v[2]||v[3]){pl++;il+=v[2];tl.add(p.town)}q+=v[3]});
+  const i=year-D.y0;let sc=0,ph=0,ih=0,pr=0,ir=0,pl=0,il=0,q=0,th=new Set(),tl=new Set();
+  D.papers.forEach(p=>{const v=p.y[i];if(!v)return;if(v[0]){ph++;ih+=v[0];th.add(p.town)}if(v[1]){pr++;ir+=v[1]}if(v[4]===2){pl++;il+=v[2];tl.add(p.town)}else if(v[4]===1)sc++;q+=v[3]});
   let nn=0;D.nc.forEach((p,k)=>{if(ncPub(k,year))nn++});
   let cp=0;D.papers.forEach(p=>{const v=p.y[i];if((v&&v[0])||(p.pub&&p.pub.includes(year)))cp++});
   $("#sum").innerHTML=[[fmt(cp+nn),`papers publishing in ${year} (${fmt(nn)} not in Chronicling America)`],[`${ph}`,`held in Chronicling America (${fmt(ih)} issues, ${th.size} towns)`],[`${pr}`,`read by us (${fmt(ir)} issues)`],
-   [`${pl}`,`with local prices (${tl.size} towns, ${fmt(il)} issues)`],[fmt(q),"local price quotes"]]
+   [`${pl}`,`with local prices (${tl.size} towns, ${fmt(il)} home-town issues; ${sc} more with scattered mentions)`],[fmt(q),"local price quotes"]]
    .map(a=>`<div><b>${a[0]}</b>${a[1]}</div>`).join("");
 }
 
@@ -244,13 +248,13 @@ function drawPanel(){
   const papers=t.p.map(pi=>{const p=D.papers[pi];const mx=Math.max(1,...p.y.map(v=>v?v[0]:0));
     const ms=new Set(p.m||[]);const cells=p.y.map((v,i)=>{const y=D.y0+i;if(!v)return ms.has(y)?`<span data-y="${y}" title="${y}: published (this paper or its lineage), not in Chronicling America"><i class="m" style="height:100%"></i></span>`:`<span data-y="${y}" title="${y}: no issues held"></span>`;
       const h=v[0]/mx*100,r=Math.min(v[1],v[0]||v[1])/mx*100,l=Math.min(v[2],v[0]||v[2])/mx*100;
-      return `<span data-y="${y}" title="${y}: ${v[0]} issues held, ${v[1]} read, ${v[2]} with a local report, ${v[3]} quotes"><i class="h" style="height:${Math.max(h,v[0]?6:0)}%"></i><i class="r" style="height:${v[1]?Math.max(r,6):0}%"></i><i class="l" style="height:${v[2]?Math.max(l,6):0}%"></i></span>`}).join("");
+      return `<span data-y="${y}" title="${y}: ${v[0]} issues held, ${v[1]} read, ${v[2]} with a home-town market report, ${v[3]} quotes${v[4]===2?"":v[4]===1?" (scattered mentions only)":""}"><i class="h" style="height:${Math.max(h,v[0]?6:0)}%"></i><i class="r" style="height:${v[1]?Math.max(r,6):0}%"></i><i class="l${v[4]===2?"":" s"}" style="height:${v[2]||v[4]?Math.max(l,6):0}%"></i></span>`}).join("");
     const decs=[0,1,2,3,4,5].map(d=>{const e=p.e[d],lab=1870+d*10;const span=d===5?3:10;
-      return `<span class="${e==="n"?"n":e==="o"?"o":""}" style="grid-column:span ${span}" title="${lab}s: ${e==="o"?"local market found":e==="n"?"issues read, no local market found":"not read yet"}">${d===5?"’20":lab+"s"}${e==="n"?" ✗":e==="o"?" ✓":""}</span>`}).join("");
+      return `<span class="${e==="n"?"n":e==="o"?"o":e==="s"?"s":""}" style="grid-column:span ${span}" title="${lab}s: ${e==="o"?"local market found":e==="s"?"scattered mentions only":e==="n"?"issues read, no local market found":"not read yet"}">${d===5?"’20":lab+"s"}${e==="n"?" ✗":e==="o"?" ✓":e==="s"?" ~":""}</span>`}).join("");
     return `<div class="ppr"><b>${esc(p.t)}</b> <small>${esc(p.yr)} · ${esc(p.l)}</small></div><div class="strip">${cells}</div><div class="decs">${decs}</div>`}).join("");
   P.innerHTML=`<h2>${esc(t.n)}</h2>${t.p.length?`<div class="sub">\${esc(t.co||"Unknown")} County\${t.approx?" (placed at the county centre: town not found in GNIS)":""} · \${t.p.length} paper\${t.p.length===1?"":"s"} in Chronicling America\${ncs.length?\`, \${ncs.length} more not in it\`:""} · \${fmt(tot[0])} issues held, \${fmt(tot[1])} read, \${fmt(tot[2])} with a local report, \${fmt(t.q)} usable home-town quotes</div>
    `:`<div class="sub">${esc(t.co||"Unknown")} County${t.approx?" (placed at the county centre: town not found in GNIS)":""} · no paper in Chronicling America · ${ncs.length} in the newspaper directory</div>`}<div class="sub">${t.rr?`Railroad: first line within 2 km is on Atack's ${t.rr[1]} map${t.rr[1]-t.rr[0]>1?`, so it opened between ${t.rr[0]+1} and ${t.rr[1]}`:` (${t.rr[1]})`}${t.p.length?"; shaded gold on the charts":""}.`:"Railroad: no line within 2 km on Atack's maps through 1911."}</div>
-   ${t.p.length?`<div class="sub" style="font-size:14px">Bars per year, 1870–1922: grey issues held, blue issues read, red issues with a local market report, pale gold years published but missing from Chronicling America. Click a bar to jump to that year.</div>`:""}
+   ${t.p.length?`<div class="sub" style="font-size:14px">Bars per year, 1870–1922: grey issues held, blue issues read, red issues with a home-town market report (light red: scattered mentions only), pale gold years published but missing from Chronicling America. Click a bar to jump to that year.</div>`:""}
    ${papers}<div id="ncl">${ncList(ncs)}</div>${t.p.length?`<h3>Local price history</h3><div id="chk"></div><div id="charts"></div>`:""}`;
   P.querySelectorAll(".strip").forEach(s=>s.addEventListener("click",e=>{const c=e.target.closest("[data-y]");if(c)setYear(c.dataset.y)}));
   markStrips();if($("#chk")){drawChecks();drawCharts()}
@@ -329,11 +333,12 @@ function figs(){
   const st=D.stats,papers=D.papers.filter(p=>p.y.some(v=>v&&v[0]));const towns=new Set(papers.map(p=>p.town));
   let ih=0,ir=0,il=0;D.papers.forEach(p=>p.y.forEach(v=>{if(v){ih+=v[0];ir+=v[1];il+=v[2]}}));
   const tq=D.towns.filter(t=>t.q).length;
-  $("#figs").innerHTML=[[papers.length,`papers in ${towns.size} towns`],[fmt(ih),"issues held"],[fmt(ir),"issues read"],[fmt(il),"with a local market report"],[fmt(st.kept),`usable local quotes, ${tq} towns`],[fmt(D.nc.length),`more papers not in Chronicling America, ${fmt(D.ncstats.new_towns)} more towns`]]
+  $("#figs").innerHTML=[[papers.length,`papers in ${towns.size} towns`],[fmt(ih),"issues held"],[fmt(ir),"issues read"],[fmt(il),"with a home-town market report"],[fmt(st.kept),`usable local quotes, ${tq} towns`],[fmt(D.nc.length),`more papers not in Chronicling America, ${fmt(D.ncstats.new_towns)} more towns`]]
    .map(a=>`<div><b>${a[0]}</b>${a[1]}</div>`).join("");
   $("#foot").insertAdjacentHTML("beforeend",`<p>Prices: home-town rows of each issue's first reading (or the rescue re-read that replaced it), ${fmt(st.home_priced)} priced rows, read from the queue on ${esc(D.built)}. Dropped from the charts: ${fmt(st.drop_flag)} with guessed or illegible digits or 8× off a typical price, ${fmt(st.drop_low_repair)} with only a low-confidence or inferred repair (factor-of-10, unit or digit), ${fmt(st.drop_out_of_band)} that the analysis panel (built 2026-12-09) found out of range with no repair, and ${fmt(st.drop_outlier)} more than 2.5× from the Kansas median for that commodity, unit and year (${fmt(st.drop_outlier_not_in_panel)} of them read after the panel was built). ${fmt(st.repaired_used)} high- or medium-confidence repairs are used as repaired. Store (retail) prices are kept apart from prices paid to farmers. Each point is a town's monthly median.</p>
   <p>Papers not in Chronicling America: ${fmt(D.nc.length)} Kansas titles that the Library of Congress US Newspaper Directory lists as publishing in some year 1870–1922 (${D.ncstats.online} online-edition records left out). Directory years are approximate, taken from each title's first and last dates; “u” or “?” in a date marks an uncertain year. Places: matched to a paper town above by name, else to a USGS GNIS place in the same county, else placed at the county centre (${fmt(D.ncstats.approx_towns)} towns, marked approximate). The Kansas Historical Society says nearly all Kansas papers it filmed are on Newspapers.com; “KSHS film” means the directory lists a KSHS film holding for that title. Pale gold years in a paper's strip are years its lineage (the paper and its linked predecessors and successors) was published but Chronicling America holds none of them.</p>
-  <p>“Read” counts issues the queue has finished, including a few whose screen found nothing to read. A decade marked ✗ under a paper had issues read and no local market report in any of them.</p>`);
+  <p>“Local prices found” means at least one home-town market report (a report placed in the paper's own town) in at least 2 issues read that year, or in at least 10% of them. Weaker years, with one home-town issue among many or only reports from other places (correspondents' notes, ready-print wire boxes, news items), show as “scattered mentions”. ${fmt(st.on_before)} Kansas paper-years were “on” under the earlier rule (any non-distant report); ${fmt(st.on_after)} meet this one and ${fmt(st.scattered)} are scattered.</p>
+  <p>“Read” counts issues the queue has finished, including a few whose screen found nothing to read. A decade marked ✗ under a paper had issues read and no local market report in any of them; ~ means scattered mentions only.</p>`);
 }
 
 load().then(d=>{D=d;$("#load").remove();drawMap();figs();
