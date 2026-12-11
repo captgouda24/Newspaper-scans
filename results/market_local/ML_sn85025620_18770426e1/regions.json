@@ -1,0 +1,121 @@
+{
+ "issue": "ML_sn85025620_18770426e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7533,
+   "ocr_real_words": 0.954,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.007,
+   "ocr_q": 0.959,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mnhi:batch_mnhi_golf_ver01:data:sn85025620:00212479317:1877042601:0035"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6343,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mnhi:batch_mnhi_golf_ver01:data:sn85025620:00212479317:1877042601:0036"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6898,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.907,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mnhi:batch_mnhi_golf_ver01:data:sn85025620:00212479317:1877042601:0037"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7483,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.871,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mnhi:batch_mnhi_golf_ver01:data:sn85025620:00212479317:1877042601:0038"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85025620_18770426_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.327,
+    0.861,
+    0.539,
+    0.959
+   ],
+   "ocr_hint": "Farm Produce Taken In\nExchange for Goods. ADDRESS.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85025620_18770426_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.576,
+    0.046,
+    0.686,
+    0.171
+   ],
+   "ocr_hint": "WORTHING TON MARKETS.\nWHEAT, 1.25@1.30.\nFLOUR ftbbl. 6 00 #9 00.\nCORN shelled $ bushel. 55@60c\nSEED CORN, $1.00@2 00.\nOATS ft bushel, 40@45c.\nEGGS doz., 12J\u00a3c.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0053,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
