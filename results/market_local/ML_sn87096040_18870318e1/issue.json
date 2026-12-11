@@ -1,0 +1,60 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn87096040_18870318e1",
+ "pages_checked": [
+  1
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.54,
+    0.654,
+    0.66,
+    0.672
+   ],
+   "distant": false,
+   "heading": "Winchester correspondence (hay item)",
+   "market_place": "Winchester",
+   "date_text": "Prime hay is quoted at $10 per ton on our market",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Hay",
+     "grade_text": "prime",
+     "price_text": "10",
+     "per_text": "per ton",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hay",
+     "grade_text": "inferior grades",
+     "price_text": "2.50@5.00",
+     "per_text": "per ton",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Winchester",
+    "state": "IN",
+    "lat": 40.1719892,
+    "lon": -84.9813549,
+    "miles": 132.9,
+    "tier": "regional",
+    "terminal": false,
+    "cls": "distant"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The \"What Will It Cost\" article on page 1 gives seed wheat, ordinary wheat and oats prices, but it is a cost-of-settling article and not a market report, so it was skipped."
+}
