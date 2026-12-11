@@ -1,0 +1,119 @@
+{
+ "issue": "ML_sn89060060_18731219e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5522,
+   "ocr_real_words": 0.966,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.979,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mdu:batch_mdu_elsberg_ver02:data:sn89060060:00415624347:1873121901:0360"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7319,
+   "ocr_real_words": 0.968,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.983,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mdu:batch_mdu_elsberg_ver02:data:sn89060060:00415624347:1873121901:0361"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 5847,
+   "ocr_real_words": 0.946,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.076,
+   "ocr_q": 0.948,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mdu:batch_mdu_elsberg_ver02:data:sn89060060:00415624347:1873121901:0362"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6195,
+   "ocr_real_words": 0.944,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.953,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mdu:batch_mdu_elsberg_ver02:data:sn89060060:00415624347:1873121901:0363"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn89060060_18731219_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.017,
+    0.333,
+    0.187,
+    0.55
+   ],
+   "ocr_hint": "Extreme range of prices 3J \u00a9 64\nMost of the sales were from 4| \u00a9 4|\nSheep.\u2014We quote:\nCommon to fair : 4j \u00a9 5|\nStock Sheep 2 \u00a93|\nLambs 0 \u00a9 0\nALEXANDRIA, Va., Dec",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn89060060_18731219_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.042,
+    0.058,
+    0.186,
+    0.223
+   ],
+   "ocr_hint": "WHEAT\u2014White, choice $1 80 \u00a9 1 87\nRYE\u2014Fair to prime 88 \u00a9 90\nCORN \u2014Southern white 65 \u00a9 75\nOATS\u2014Southern 50 \u00a9 55\nFLOUR\u2014City Mills Super.... 500 \u00a9 575 THE MARKETS.\n",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00355,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
