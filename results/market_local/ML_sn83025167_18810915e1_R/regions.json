@@ -1,0 +1,113 @@
+{
+ "issue": "ML_sn83025167_18810915e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9640,
+   "ocr_real_words": 0.817,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.801,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528402:1881091501:0162"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5957,
+   "ocr_real_words": 0.711,
+   "ocr_clean": 0.859,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.624,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528402:1881091501:0163"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6206,
+   "ocr_real_words": 0.659,
+   "ocr_clean": 0.819,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.551,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528402:1881091501:0164"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9212,
+   "ocr_real_words": 0.793,
+   "ocr_clean": 0.932,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.755,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528402:1881091501:0165"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83025167_18810915_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.496,
+    0.224,
+    0.723,
+    0.475
+   ],
+   "ocr_hint": "FLOUR -Finny Win* Winter Ei.. 6 75 7 OH\nNo. 3 Spring 1 lti 17\nCORN\u2014No. 2 f.2 i4 1 63 OF CRE8CO.\nOATS\u2014No. 2 37 (4 3i$\nItvr.\u2014No. 2 1 02 1 I 3\nllAHi.KY\u2014No. 2 1 05\n",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.06588,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   7
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
