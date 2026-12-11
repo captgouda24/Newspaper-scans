@@ -1,0 +1,105 @@
+{
+ "issue": "ML_sn84020594_18731115e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7677,
+   "ocr_real_words": 0.81,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.786,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:deu:batch_deu_jinx_ver01:data:sn84020594:00271742526:1873111501:1123"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4239,
+   "ocr_real_words": 0.627,
+   "ocr_clean": 0.877,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.561,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:deu:batch_deu_jinx_ver01:data:sn84020594:00271742526:1873111501:1124"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5116,
+   "ocr_real_words": 0.784,
+   "ocr_clean": 0.922,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.739,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:deu:batch_deu_jinx_ver01:data:sn84020594:00271742526:1873111501:1125"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6015,
+   "ocr_real_words": 0.571,
+   "ocr_clean": 0.862,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.503,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:deu:batch_deu_jinx_ver01:data:sn84020594:00271742526:1873111501:1126"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020594_18731115_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.412,
+    0.671,
+    0.56,
+    0.844
+   ],
+   "ocr_hint": "PHILADELPHIA MARKETS.\nCotton advancing, with sales\nFlour firmer ; Supors. *4 9 ; extras,*; r<ob\nWheat quiet; red, *1.45^156; White. *1 (a I\nhigher; yel'ow, 64^,",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0019,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

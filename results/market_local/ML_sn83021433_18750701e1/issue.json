@@ -1,0 +1,103 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn83021433_18750701e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.04,
+    0.65,
+    0.16,
+    0.66
+   ],
+   "distant": false,
+   "heading": "Providence Cotton Market.",
+   "market_place": "Providence",
+   "date_text": "Wednesday, June 30.",
+   "source_text": "Reported for the MORNING STAR.",
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "Middling uplands",
+     "price_text": "15¼@15½ cents",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Providence",
+    "state": "RI",
+    "lat": 41.824461,
+    "lon": -71.412747,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.04,
+    0.73,
+    0.16,
+    0.84
+   ],
+   "distant": true,
+   "heading": "New York Cotton Markets.",
+   "market_place": "New York",
+   "date_text": "June 30",
+   "source_text": "From the Franklin Telegraph Company, office at 7 Weybosset street.",
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 155.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.04,
+    0.84,
+    0.17,
+    0.96
+   ],
+   "distant": true,
+   "heading": "FOREIGN MARKETS.",
+   "market_place": "London",
+   "date_text": "June 30",
+   "source_text": null,
+   "note": "London and Liverpool",
+   "rows": [],
+   "place": {
+    "place": "London",
+    "state": null,
+    "lat": null,
+    "lon": null,
+    "miles": null,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Skipped \"Providence Print Cloths Market\" (64x64 print cloths quoted at 5@5⅛ cents; manufactured cloth, not farm produce) and \"Gold Quotations in New York\"."
+}
