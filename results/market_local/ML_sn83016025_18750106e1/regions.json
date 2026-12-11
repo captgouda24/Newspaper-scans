@@ -1,0 +1,109 @@
+{
+ "issue": "ML_sn83016025_18750106e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8216,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.907,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_farmington_ver01:data:sn83016025:00279525383:1875010601:0099"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 12165,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.065,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_farmington_ver01:data:sn83016025:00279525383:1875010601:0100"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8259,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_farmington_ver01:data:sn83016025:00279525383:1875010601:0101"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12891,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_farmington_ver01:data:sn83016025:00279525383:1875010601:0102"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83016025_18750106_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.493,
+    0.285,
+    0.623,
+    0.768
+   ],
+   "ocr_hint": "1 27 @ 1 28 for Red Winter; 1 29 @ 1 30 for Amber\nWhite Winter; 1 28 @ 1 35 for fair to extra with a\nlimited inquiry .and closed with sales of No 2 Milwau Milwa",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00503,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
