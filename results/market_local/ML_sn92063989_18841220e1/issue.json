@@ -1,0 +1,86 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn92063989_18841220e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.035,
+    0.084,
+    0.139,
+    0.103
+   ],
+   "distant": false,
+   "heading": "Gossip.",
+   "market_place": null,
+   "date_text": null,
+   "source_text": null,
+   "note": "Two short news items on local retail meat prices",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Venison steak",
+     "grade_text": null,
+     "price_text": "20 cents",
+     "per_text": "a pound",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Sausages",
+     "grade_text": null,
+     "price_text": "11 cents",
+     "per_text": "a pound",
+     "side": "selling",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Narragansett Pier",
+    "state": "RI",
+    "lat": 41.430894,
+    "lon": -71.455843,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.035,
+    0.925,
+    0.245,
+    0.96
+   ],
+   "distant": true,
+   "heading": "In New York bear meat is 28cts.",
+   "market_place": "New York",
+   "date_text": null,
+   "source_text": null,
+   "note": "Game prices news item; starts at foot of col 1, continues at top of col 2 (0.14 0.04 0.245 0.068)",
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 141.8,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Gossip items are short price mentions in running text (written out in words: \"twenty cents\", \"eleven cents\"). Fancy-poultry show prices left out. Rest of page 3 is ads and articles."
+}
