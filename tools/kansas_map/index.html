@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kansas newspapers: local prices by town and year</title>
-<meta name="claude:search" content="An interactive map of Kansas with one pin per newspaper town, coloured by what Chronicling America holds and what has been read for local market prices in the chosen year. A year slider with a play button steps from 1870 to 1922; clicking a town opens its papers' year-by-year coverage and small line charts of local commodity prices such as wheat, corn, hogs, butter and eggs, with a statewide median for comparison. Railroad lines draw into place by the year they appear on historical maps, with inferred stops. Also a historical price atlas or newspaper coverage map.">
+<meta name="claude:search" content="An interactive map of Kansas with one pin per newspaper town, coloured by what Chronicling America holds and what has been read for local market prices in the chosen year. A year slider with a play button steps from 1870 to 1922; clicking a town opens its papers' year-by-year coverage and small line charts of local commodity prices such as wheat, corn, hogs, butter and eggs, with a statewide median for comparison. Grey rings mark papers known from the newspaper directory but not digitized in Chronicling America. Railroad lines draw into place by the year they appear on historical maps, with inferred stops. Also a historical price atlas or newspaper coverage map.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
@@ -12,7 +12,7 @@
 :root{color-scheme:light dark;
 --bg:light-dark(#ffffff,#12161b);--ink:light-dark(#1d1b16,#ece8de);--mute:light-dark(#5f5a50,#a7a294);
 --gold:#e0a526;--land:light-dark(#f3efe4,#1d242c);--line:light-dark(#ffffff,#12161b);--rule:light-dark(#e4ded0,#2a323b);
---held:light-dark(#b8b09e,#6b6558);--read:light-dark(#3f5f7f,#86a9cc);--price:light-dark(#c8371d,#ff6a45);--panel:light-dark(#faf8f3,#181d23)}
+--held:light-dark(#b8b09e,#6b6558);--read:light-dark(#3f5f7f,#86a9cc);--price:light-dark(#c8371d,#ff6a45);--panel:light-dark(#faf8f3,#181d23);--miss:light-dark(#efd9a3,#5b4b26)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0}
@@ -31,11 +31,15 @@ main{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:28px;
 #map{width:100%;height:auto;display:block;touch-action:manipulation}
 #map .co{fill:var(--land);stroke:var(--line);stroke-width:1.4}
 #map .st{fill:none;stroke:var(--mute);stroke-width:1.5}
-#map .pin{cursor:pointer;stroke:var(--bg);stroke-width:1.5}
+#map .pin{cursor:pointer;pointer-events:visible;stroke:var(--bg);stroke-width:1.5}
 #map .pin.none{fill:none;stroke:var(--held);stroke-width:1.2}
 #map .pin.held{fill:var(--held)}
 #map .pin.read{fill:var(--read)}
 #map .pin.price{fill:var(--price)}
+#map .pin.nonca{fill:none;stroke:var(--mute);stroke-width:1.8}
+#map .pin.none{opacity:.6}
+#map .halo{fill:none;stroke:var(--held);stroke-width:1.6;pointer-events:none}
+#map.nonc .nonca,#map.nonc .halo{display:none}
 #map .pin.empty{stroke:var(--read);stroke-dasharray:3 2;stroke-width:1.6}
 #map .rl{fill:none;stroke:light-dark(#2b2620,#d9d2c3);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
 #map .rl.pend{stroke-width:1.3;stroke-dasharray:4 4;opacity:.45}
@@ -58,7 +62,7 @@ main{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:28px;
 .sizeby{display:flex;gap:6px;align-items:center;font-size:14px;color:var(--mute)}
 .sizeby button{font:inherit;color:var(--ink);background:none;border:1px solid var(--rule);border-radius:20px;padding:0 14px;min-height:36px;cursor:pointer}
 .sizeby button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-#sum{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:14px;border-top:2px solid var(--ink);padding-top:10px}
+#sum{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:14px;border-top:2px solid var(--ink);padding-top:10px}
 #sum div{font-size:14px;color:var(--mute)}#sum b{display:block;font:700 30px/1.05 "Barlow Condensed",sans-serif;color:var(--ink)}
 @media(max-width:520px){#sum{grid-template-columns:repeat(2,minmax(0,1fr))}}
 aside{background:var(--panel);border-top:6px solid var(--gold);padding:18px 18px 22px}
@@ -70,6 +74,7 @@ aside h2{font-size:38px}
 .strip{display:grid;grid-template-columns:repeat(53,minmax(0,1fr));gap:1px;height:34px;align-items:end;cursor:pointer}
 .strip span{position:relative;height:100%;display:block}
 .strip span i{position:absolute;left:0;right:0;bottom:0;display:block}
+.strip .m{background:var(--miss)}
 .strip .h{background:var(--held)}.strip .r{background:var(--read)}.strip .l{background:var(--price)}
 .strip .cur{outline:2px solid var(--ink);outline-offset:0}
 .decs{display:grid;grid-template-columns:repeat(53,minmax(0,1fr));font-size:13px;color:var(--mute);line-height:1.3}
@@ -96,6 +101,10 @@ h3{font-size:24px;margin-top:22px}
 .mini .rr{fill:var(--gold);opacity:.18}.mini .rrl{stroke:var(--gold);stroke-width:1.6}
 .mini .yr{stroke:var(--ink);stroke-width:1.2}
 .empty{color:var(--mute);font-size:15px}
+.nc{margin:16px 0 0;padding:0;list-style:none;font-size:15px}
+.nc li{padding:6px 0;border-top:1px solid var(--rule)}
+.nc small{color:var(--mute);font-size:13px}
+details summary{cursor:pointer;color:var(--read);min-height:36px;display:flex;align-items:center;font-size:15px}
 footer{border-top:1px solid var(--rule);font-size:15px;color:var(--mute)}
 footer p{max-width:75ch;margin:0 0 8px}
 #load{color:#1d1b16;font-size:15px;margin-top:10px}
@@ -119,7 +128,8 @@ footer p{max-width:75ch;margin:0 0 8px}
 <input id="yr" type="range" min="1870" max="1922" step="1" value="1885" aria-label="Year">
 </div>
 <div class="legend">
-<span><i style="border:1.5px solid var(--held)"></i>No issues in Chronicling America</span>
+<span><i style="border:1.5px solid var(--held);opacity:.6;width:8px;height:8px"></i>No issues in Chronicling America</span>
+<span><i style="border:2px solid var(--held)"></i>Published, not in Chronicling America (grey ring round a coloured pin: both)</span>
 <span><i style="background:var(--held)"></i>Held, not yet read</span>
 <span><i style="background:var(--read)"></i>Read, no local market report</span>
 <span><i style="background:var(--price)"></i>Local prices found</span>
@@ -136,6 +146,7 @@ footer p{max-width:75ch;margin:0 0 8px}
 <div class="ctl sizeby">Show:
 <button id="tg-rail" aria-pressed="true">railroads</button>
 <button id="tg-stop" aria-pressed="true">stops</button>
+<button id="tg-nc" aria-pressed="true">papers not in Chronicling America</button>
 </div>
 <p id="rnote">Railroads from Jeremy Atack's railroad GIS (1826–1911). Atack dates each line by the benchmark map on which it first appears (1868, 1872, 1877, 1881, 1889, 1893, 1898, 1903, 1911), so a line appears in its map year and shows dashed in the years between the maps. After 1911 the 1911 network is held. Stops are inferred: populated places (USGS GNIS) within 2 km of a dated line, from that line's year.</p>
 <div id="sum"></div>
@@ -164,12 +175,16 @@ async function load(){
   return JSON.parse(new TextDecoder().decode(b));
 }
 
+function ncPub(k,y){const r=D.nc[k][3];for(let j=0;j<r.length;j+=2)if(y>=r[j]&&y<=r[j+1])return true;return false}
+function ncYears(k){const r=D.nc[k][3];return r.map((v,j)=>j%2?"":v===r[j+1]?`${v}`:`${v}–${r[j+1]}`).filter(Boolean).join(", ")}
 function townYear(t,y){
   const i=y-D.y0;let a=[0,0,0,0],empty=true,any=false;
   for(const pi of D.towns[t].p){const v=D.papers[pi].y[i];if(v){for(let k=0;k<4;k++)a[k]+=v[k]}
     const e=D.papers[pi].e[Math.floor((y-1870)/10)];if(v&&v[0]){any=true;if(e!=="n")empty=false}}
   let s=a[2]||a[3]?"price":a[1]?"read":a[0]?"held":"none";
-  return {a,s,empty:s==="held"&&any&&empty};
+  const n=(D.towns[t].nc||[]).filter(k=>ncPub(k,y)).length;
+  if(s==="none"&&n)s="nonca";
+  return {a,s,n,empty:s==="held"&&any&&empty};
 }
 
 function drawMap(){
@@ -182,12 +197,15 @@ function drawMap(){
 
 function drawPins(){
   const ord=D.towns.map((t,i)=>i).filter(i=>D.towns[i].p.length);
-  const info=ord.map(i=>({i,...townYear(i,year)}));
-  info.sort((a,b)=>(b.s==="none")-(a.s==="none")||(sizeBy==="iss"?b.a[0]-a.a[0]:b.a[3]-a.a[3]));
-  const r=x=>x.s==="none"?3:sizeBy==="iss"?4+Math.sqrt(x.a[0])*1.1:(x.a[3]?5+Math.sqrt(x.a[3])*0.9:4);
+  const info=D.towns.map((t,i)=>({i,...townYear(i,year)})).filter(x=>x.s!=="none"||D.towns[x.i].p.length);
+  const rk=s=>s==="none"?0:s==="nonca"?1:2;
+  info.sort((a,b)=>rk(a.s)-rk(b.s)||(sizeBy==="iss"?b.a[0]-a.a[0]:b.a[3]-a.a[3]));
+  const r=x=>x.s==="none"?2.5:x.s==="nonca"?2.5+Math.sqrt(x.n)*1.6:sizeBy==="iss"?4+Math.sqrt(x.a[0])*1.1:(x.a[3]?5+Math.sqrt(x.a[3])*0.9:4);
   $("#pins").innerHTML=info.map(x=>{const t=D.towns[x.i];
-    const tip=`${t.n}, ${year}: ${x.a[0]} issues held, ${x.a[1]} read, ${x.a[2]} with a local report, ${x.a[3]} price quotes`;
-    return `<circle class="pin ${x.s}${x.empty?" empty":""}" data-t="${x.i}" cx="${t.x}" cy="${t.y}" r="${r(x).toFixed(1)}" tabindex="0" role="button" aria-label="${esc(tip)}"><title>${esc(tip)}</title></circle>`}).join("");
+    const nt=x.n?`; ${x.n} paper${x.n>1?"s":""} published but not in Chronicling America`:"";
+    const tip=x.s==="nonca"?`${t.n}${t.approx?" (county, approximate)":""}, ${year}: ${x.n} paper${x.n>1?"s":""} published, none in Chronicling America`:`${t.n}, ${year}: ${x.a[0]} issues held, ${x.a[1]} read, ${x.a[2]} with a local report, ${x.a[3]} price quotes${nt}`;
+    const halo=x.n&&x.s!=="nonca"?`<circle class="halo" cx="${t.x}" cy="${t.y}" r="${(r(x)+2.6).toFixed(1)}"/>`:"";
+    return halo+`<circle class="pin ${x.s}${x.empty?" empty":""}" data-t="${x.i}" cx="${t.x}" cy="${t.y}" r="${r(x).toFixed(1)}" tabindex="0" role="button" aria-label="${esc(tip)}"><title>${esc(tip)}</title></circle>`}).join("");
   const s=$("#sel");
   if(town==null){s.innerHTML="";return}
   const t=D.towns[town],x=info.find(v=>v.i===town);const rr=(x?r(x):4)+4;
@@ -209,32 +227,40 @@ function drawRail(){
 function drawSum(){
   const i=year-D.y0;let ph=0,ih=0,pr=0,ir=0,pl=0,il=0,q=0,th=new Set(),tl=new Set();
   D.papers.forEach(p=>{const v=p.y[i];if(!v)return;if(v[0]){ph++;ih+=v[0];th.add(p.town)}if(v[1]){pr++;ir+=v[1]}if(v[2]||v[3]){pl++;il+=v[2];tl.add(p.town)}q+=v[3]});
-  $("#sum").innerHTML=[[`${ph}`,`papers held in ${year} (${fmt(ih)} issues, ${th.size} towns)`],[`${pr}`,`papers read (${fmt(ir)} issues)`],
-   [`${pl}`,`papers with local prices (${tl.size} towns, ${fmt(il)} issues)`],[fmt(q),"local price quotes"]]
+  let nn=0;D.nc.forEach((p,k)=>{if(ncPub(k,year))nn++});
+  let cp=0;D.papers.forEach(p=>{const v=p.y[i];if((v&&v[0])||(p.pub&&p.pub.includes(year)))cp++});
+  $("#sum").innerHTML=[[fmt(cp+nn),`papers publishing in ${year} (${fmt(nn)} not in Chronicling America)`],[`${ph}`,`held in Chronicling America (${fmt(ih)} issues, ${th.size} towns)`],[`${pr}`,`read by us (${fmt(ir)} issues)`],
+   [`${pl}`,`with local prices (${tl.size} towns, ${fmt(il)} issues)`],[fmt(q),"local price quotes"]]
    .map(a=>`<div><b>${a[0]}</b>${a[1]}</div>`).join("");
 }
 
-function setYear(y){year=+y;$("#yr").value=year;$("#year").textContent=year;drawRail();drawPins();drawSum();if(town!=null){markStrips();drawCharts()}}
+function setYear(y){year=+y;$("#yr").value=year;$("#year").textContent=year;drawRail();drawPins();drawSum();if(town!=null){const nl=$("#ncl");if(nl)nl.innerHTML=ncList((D.towns[town].nc||[]).slice().sort((a,b)=>D.nc[a][3][0]-D.nc[b][3][0]));markStrips();drawCharts()}}
 
 function pick(t){town=t;picked=null;allChips=false;drawPins();drawPanel()}
 
 function drawPanel(){
-  const t=D.towns[town],P=$("#panel");
+  const t=D.towns[town],P=$("#panel");const ncs=(t.nc||[]).slice().sort((a,b)=>D.nc[a][3][0]-D.nc[b][3][0]);
   let tot=[0,0,0,0];t.p.forEach(pi=>D.papers[pi].y.forEach(v=>{if(v)for(let k=0;k<4;k++)tot[k]+=v[k]}));
   const papers=t.p.map(pi=>{const p=D.papers[pi];const mx=Math.max(1,...p.y.map(v=>v?v[0]:0));
-    const cells=p.y.map((v,i)=>{const y=D.y0+i;if(!v)return `<span data-y="${y}" title="${y}: no issues held"></span>`;
+    const ms=new Set(p.m||[]);const cells=p.y.map((v,i)=>{const y=D.y0+i;if(!v)return ms.has(y)?`<span data-y="${y}" title="${y}: published (this paper or its lineage), not in Chronicling America"><i class="m" style="height:100%"></i></span>`:`<span data-y="${y}" title="${y}: no issues held"></span>`;
       const h=v[0]/mx*100,r=Math.min(v[1],v[0]||v[1])/mx*100,l=Math.min(v[2],v[0]||v[2])/mx*100;
       return `<span data-y="${y}" title="${y}: ${v[0]} issues held, ${v[1]} read, ${v[2]} with a local report, ${v[3]} quotes"><i class="h" style="height:${Math.max(h,v[0]?6:0)}%"></i><i class="r" style="height:${v[1]?Math.max(r,6):0}%"></i><i class="l" style="height:${v[2]?Math.max(l,6):0}%"></i></span>`}).join("");
     const decs=[0,1,2,3,4,5].map(d=>{const e=p.e[d],lab=1870+d*10;const span=d===5?3:10;
       return `<span class="${e==="n"?"n":e==="o"?"o":""}" style="grid-column:span ${span}" title="${lab}s: ${e==="o"?"local market found":e==="n"?"issues read, no local market found":"not read yet"}">${d===5?"’20":lab+"s"}${e==="n"?" ✗":e==="o"?" ✓":""}</span>`}).join("");
     return `<div class="ppr"><b>${esc(p.t)}</b> <small>${esc(p.yr)} · ${esc(p.l)}</small></div><div class="strip">${cells}</div><div class="decs">${decs}</div>`}).join("");
-  P.innerHTML=`<h2>${esc(t.n)}</h2><div class="sub">${esc(t.co||"Unknown")} County · ${t.p.length} paper${t.p.length>1?"s":""} · ${fmt(tot[0])} issues held, ${fmt(tot[1])} read, ${fmt(tot[2])} with a local report, ${fmt(t.q)} usable home-town quotes</div>
-   <div class="sub">${t.rr?`Railroad: first line within 2 km is on Atack's ${t.rr[1]} map${t.rr[1]-t.rr[0]>1?`, so it opened between ${t.rr[0]+1} and ${t.rr[1]}`:` (${t.rr[1]})`}; shaded gold on the charts.`:"Railroad: no line within 2 km on Atack's maps through 1911."}</div>
-   <div class="sub" style="font-size:14px">Bars per year, 1870–1922: grey issues held, blue issues read, red issues with a local market report. Click a bar to jump to that year.</div>
-   ${papers}<h3>Local price history</h3><div id="chk"></div><div id="charts"></div>`;
+  P.innerHTML=`<h2>${esc(t.n)}</h2>${t.p.length?`<div class="sub">\${esc(t.co||"Unknown")} County\${t.approx?" (placed at the county centre: town not found in GNIS)":""} · \${t.p.length} paper\${t.p.length===1?"":"s"} in Chronicling America\${ncs.length?\`, \${ncs.length} more not in it\`:""} · \${fmt(tot[0])} issues held, \${fmt(tot[1])} read, \${fmt(tot[2])} with a local report, \${fmt(t.q)} usable home-town quotes</div>
+   `:`<div class="sub">${esc(t.co||"Unknown")} County${t.approx?" (placed at the county centre: town not found in GNIS)":""} · no paper in Chronicling America · ${ncs.length} in the newspaper directory</div>`}<div class="sub">${t.rr?`Railroad: first line within 2 km is on Atack's ${t.rr[1]} map${t.rr[1]-t.rr[0]>1?`, so it opened between ${t.rr[0]+1} and ${t.rr[1]}`:` (${t.rr[1]})`}${t.p.length?"; shaded gold on the charts":""}.`:"Railroad: no line within 2 km on Atack's maps through 1911."}</div>
+   ${t.p.length?`<div class="sub" style="font-size:14px">Bars per year, 1870–1922: grey issues held, blue issues read, red issues with a local market report, pale gold years published but missing from Chronicling America. Click a bar to jump to that year.</div>`:""}
+   ${papers}<div id="ncl">${ncList(ncs)}</div>${t.p.length?`<h3>Local price history</h3><div id="chk"></div><div id="charts"></div>`:""}`;
   P.querySelectorAll(".strip").forEach(s=>s.addEventListener("click",e=>{const c=e.target.closest("[data-y]");if(c)setYear(c.dataset.y)}));
-  markStrips();drawChecks();drawCharts();
+  markStrips();if($("#chk")){drawChecks();drawCharts()}
 }
+
+function ncItem(k){const p=D.nc[k],u=p[5];const src=p[6]?"Newspapers.com (KSHS film)":"probably Newspapers.com (KSHS)";
+  return `<li${ncPub(k,year)?' style="font-weight:600"':""}>${esc(p[0])} <small>${esc(p[1])} · published ${esc(ncYears(k))}${u?` (directory dates ${esc(p[4])}, ${u===3?"both ends":u===1?"start":"end"} uncertain)`:""} · ${src}</small></li>`}
+function ncList(ks){if(!ks.length)return "";
+  const now=ks.filter(k=>ncPub(k,year)),rest=ks.filter(k=>!ncPub(k,year));
+  return `<h3>Not in Chronicling America</h3><div class="sub" style="font-size:14px">${ks.length} title${ks.length>1?"s":""} in the LoC US Newspaper Directory; ${now.length} publishing in ${year} (bold).</div><ul class="nc">${now.map(ncItem).join("")}</ul>${rest.length?`<details><summary>${rest.length} other years’ titles</summary><ul class="nc">${rest.map(ncItem).join("")}</ul></details>`:""}`}
 
 function markStrips(){document.querySelectorAll(".strip span").forEach(s=>s.classList.toggle("cur",+s.dataset.y===year))}
 
@@ -303,9 +329,10 @@ function figs(){
   const st=D.stats,papers=D.papers.filter(p=>p.y.some(v=>v&&v[0]));const towns=new Set(papers.map(p=>p.town));
   let ih=0,ir=0,il=0;D.papers.forEach(p=>p.y.forEach(v=>{if(v){ih+=v[0];ir+=v[1];il+=v[2]}}));
   const tq=D.towns.filter(t=>t.q).length;
-  $("#figs").innerHTML=[[papers.length,`papers in ${towns.size} towns`],[fmt(ih),"issues held"],[fmt(ir),"issues read"],[fmt(il),"with a local market report"],[fmt(st.kept),`usable local quotes, ${tq} towns`]]
+  $("#figs").innerHTML=[[papers.length,`papers in ${towns.size} towns`],[fmt(ih),"issues held"],[fmt(ir),"issues read"],[fmt(il),"with a local market report"],[fmt(st.kept),`usable local quotes, ${tq} towns`],[fmt(D.nc.length),`more papers not in Chronicling America, ${fmt(D.ncstats.new_towns)} more towns`]]
    .map(a=>`<div><b>${a[0]}</b>${a[1]}</div>`).join("");
   $("#foot").insertAdjacentHTML("beforeend",`<p>Prices: home-town rows of each issue's first reading (or the rescue re-read that replaced it), ${fmt(st.home_priced)} priced rows, read from the queue on ${esc(D.built)}. Dropped from the charts: ${fmt(st.drop_flag)} with guessed or illegible digits or 8× off a typical price, ${fmt(st.drop_low_repair)} with only a low-confidence or inferred repair (factor-of-10, unit or digit), ${fmt(st.drop_out_of_band)} that the analysis panel (built 2026-12-09) found out of range with no repair, and ${fmt(st.drop_outlier)} more than 2.5× from the Kansas median for that commodity, unit and year (${fmt(st.drop_outlier_not_in_panel)} of them read after the panel was built). ${fmt(st.repaired_used)} high- or medium-confidence repairs are used as repaired. Store (retail) prices are kept apart from prices paid to farmers. Each point is a town's monthly median.</p>
+  <p>Papers not in Chronicling America: ${fmt(D.nc.length)} Kansas titles that the Library of Congress US Newspaper Directory lists as publishing in some year 1870–1922 (${D.ncstats.online} online-edition records left out). Directory years are approximate, taken from each title's first and last dates; “u” or “?” in a date marks an uncertain year. Places: matched to a paper town above by name, else to a USGS GNIS place in the same county, else placed at the county centre (${fmt(D.ncstats.approx_towns)} towns, marked approximate). The Kansas Historical Society says nearly all Kansas papers it filmed are on Newspapers.com; “KSHS film” means the directory lists a KSHS film holding for that title. Pale gold years in a paper's strip are years its lineage (the paper and its linked predecessors and successors) was published but Chronicling America holds none of them.</p>
   <p>“Read” counts issues the queue has finished, including a few whose screen found nothing to read. A decade marked ✗ under a paper had issues read and no local market report in any of them.</p>`);
 }
 
@@ -321,6 +348,7 @@ load().then(d=>{D=d;$("#load").remove();drawMap();figs();
   $("#play").addEventListener("click",play);
   for(const [id,v] of [["#sz-iss","iss"],["#sz-q","q"]])$(id).addEventListener("click",()=>{sizeBy=v;$("#sz-iss").setAttribute("aria-pressed",v==="iss");$("#sz-q").setAttribute("aria-pressed",v==="q");drawPins()});
   for(const [id,c] of [["#tg-rail","norail"],["#tg-stop","nostop"]])$(id).addEventListener("click",e=>{const on=e.currentTarget.getAttribute("aria-pressed")!=="true";e.currentTarget.setAttribute("aria-pressed",on);$("#map").classList.toggle(c,!on)});
+  $("#tg-nc").addEventListener("click",e=>{const on=e.currentTarget.getAttribute("aria-pressed")!=="true";e.currentTarget.setAttribute("aria-pressed",on);$("#map").classList.toggle("nonc",!on)});
   const ro=new ResizeObserver(()=>{if(town!=null)drawCharts()});ro.observe($("#panel"));
   pick(best);setYear(year);
 }).catch(e=>{$("#load").textContent="Could not load the data: "+e.message});

@@ -1,0 +1,12 @@
+const { chromium } = require('playwright');const http=require('http'),fs=require('fs'),path=require('path');
+const dir='/tmp/claude-0/s/436876487249/scratchpad/ksmap/site';
+const srv=http.createServer((q,r)=>{const f=path.join(dir,q.url==='/'?'index.html':q.url);fs.readFile(f,(e,b)=>{if(e){r.statusCode=404;r.end();return}r.setHeader('Content-Type',f.endsWith('.html')?'text/html':'application/json');r.end(b)})}).listen(8768);
+(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1300,height:1100}});const errs=[];p.on('pageerror',e=>errs.push(String(e)));
+await p.route(/fonts\.(googleapis|gstatic)/,r=>r.abort());await p.goto('http://localhost:8768/');await p.waitForSelector('#pins circle');
+await p.$eval('#yr',e=>{e.value=1890;e.dispatchEvent(new Event('input'))});await p.waitForTimeout(300);
+await (await p.$('main section')).screenshot({path:'shots/nc1890.png'});
+await (await p.$('#panel')).screenshot({path:'shots/nc_topeka.png'});
+const c=await p.$$('#pins circle.nonca');console.log(await p.evaluate(()=>{const e=[...document.querySelectorAll('#pins circle.nonca')].pop();const b=e.getBoundingClientRect();return [e.outerHTML.slice(0,200),b.width,document.elementFromPoint(b.x+b.width/2,b.y+b.height/2).outerHTML.slice(0,120)]}));await c[c.length-1].click();await p.waitForTimeout(200);
+await (await p.$('#panel')).screenshot({path:'shots/nc_town.png'});
+await p.click('#tg-nc');const n=await p.evaluate(()=>[...document.querySelectorAll('#pins .nonca')].filter(e=>getComputedStyle(e).display!=='none').length);
+console.log('nonca pins',c.length,'visible after toggle',n,errs);await b.close();srv.close()})();
