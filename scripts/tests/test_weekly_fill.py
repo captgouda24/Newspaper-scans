@@ -168,7 +168,7 @@ def test_focus_status():
         f = lm["focus"]; oh = f["by_state"]["Ohio"]
         assert oh["twice_monthly"]["done"] == 1 and oh["weekly"]["done"] == 1
         assert oh["weekly"]["left_open"] == n5 - 1 and oh["weekly"]["left_pending"] == 0
-        assert oh["monthly"]["done"] == 1 and f["total"] == {"papers": 1, **{k: oh[k] for k in q.FOCUS_PARTS}, "all_weeks": oh["all_weeks"], "other_issues": oh["other_issues"]}
+        assert oh["monthly"]["done"] == 1 and f["total"] == oh and oh["papers"] == 1
         assert f["others"]["done"] == 0 and f["others"]["left_pending"] == n_ia
         assert lm["issues_done_in_scope"] == 1 and lm["issues_done"] == 3      # the two fill reads are outside n_tasks
         # an index without the focus layers (scope_order.py never run): no focus block, nothing else breaks
