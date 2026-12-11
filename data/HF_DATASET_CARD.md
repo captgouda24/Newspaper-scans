@@ -33,6 +33,8 @@ Each folder keeps the licence of its source. If you reuse a file, follow its sou
 | `census_manufactures/` | Historical Census of Manufactures microdata, 1850–1880, and a sample with documentation | Hornbeck, Hsu, Humlum and Rotemberg, [cmfdata.org](https://cmfdata.org/) | Made public by its authors; redistributed here from their public release. Cite Hornbeck, Hsu, Humlum and Rotemberg. **Permanent: these files are never to be deleted from this dataset.** |
 | `dun/rating_reader/` | Line crops of Dun Reference Book scans (rating column) with the project's transcribed rating codes, for training a rating reader | Library of Congress scans; labels by this project | Scans public domain (LoC); labels: see note below |
 | `git_backups/` | `git bundle` backups of the public GitHub repository | This project | Same as the repository |
+| `geo/plss/` | Public Land Survey System townships, sections (polygons + centroids) and quarter-quarter / government-lot centroids for KS, NE, IA, OH, MI, with flat lookups (meridian, township, range, section, aliquot -> lat/lon); README in the folder | BLM Cadastral National Spatial Data Infrastructure (CadNSDI), [gis.blm.gov](https://gis.blm.gov/arcgis/rest/services/Cadastral/BLM_Natl_PLSS_CadNSDI/MapServer) | Public domain (US federal) |
+| `geo/mcd/` | County subdivisions (civil townships, cities, villages) for KS, NE, IA, OH, MI, 2020 boundaries, as a modern reference | US Census Bureau TIGER/Line 2020 | Public domain (US federal) |
 
 The licence for the project's own transcriptions (ads, market reports, credit ratings) has not been chosen yet.
 The underlying newspaper and Dun scans are public domain (Library of Congress).

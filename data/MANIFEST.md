@@ -249,10 +249,15 @@ the other page_images shards above.
 ## PLSS geometry and land-patent geolocation (branch `claude/land-patents`, 2026-12-11; notes/geo_land_patents.md)
 
 All on the HF dataset (public). Sources are US federal (public domain). Full SHA-256 in each folder's `SHA256SUMS`.
+GLO land patents were **not** fetched: BLM's bulk downloads now require a login (see notes). The HF root `README.md`
+card was not updated (add-only upload); `data/HF_DATASET_CARD.md` on this branch has the two `geo/` rows to sync.
 
 | HF path | Size | SHA-256 (prefix) | Source / how produced | Date |
 |---|---|---|---|---|
 | `geo/plss/plss_townships_{KS,NE,IA,OH,MI}.parquet` | 12.6 MB (1.3/1.1/4.3/2.4/3.6) | `d0c73180e349` KS, `6c848a1961fa` NE, `7ccdbe262094` IA, `8ecdac59009e` OH, `7334e97a82d1` MI | BLM CadNSDI PLSS Township layer (https://gis.blm.gov/arcgis/rest/services/Cadastral/BLM_Natl_PLSS_CadNSDI/MapServer/1), 2,360/2,243/1,514/1,006/1,915 townships, WKB polygons EPSG:4326 + centroids; `scripts/geo/plss_fetch.py --layers twp` | 2026-12-11 |
 | `geo/plss/plss_sections_{KS,NE,IA,OH,MI}.parquet` | 72 MB (9.7/9.0/28.2/8.7/16.6) | `f529816403dd` KS, `5712218c56b4` NE, `af911f5f7076` IA, `87d2eb38392e` OH, `c671985034c6` MI | CadNSDI PLSS Section layer (…/MapServer/2), 82,466/78,136/56,734/29,140/59,975 first divisions; `plss_fetch.py --layers sec` | 2026-12-11 |
-| `geo/plss/section_centroids_5states.csv.gz` | 5.6 MB | `8347a73f6502` | 306,451 rows: state, meridian, twp, rng, division type/no -> lat, lon, true acres; `scripts/geo/plss_locate.py DIR build-lookups OUT` | 2026-12-11 |
+| `geo/plss/section_centroids_5states.csv.gz` | 5.6 MB | `c899258146c8` | 306,451 rows: state, meridian, twp, rng, division type/no -> lat, lon, true acres; `scripts/geo/plss_locate.py DIR build-lookups OUT` | 2026-12-11 |
+| `geo/plss/plss_qq_{KS,NE,IA,OH,MI}.parquet` | 70 MB (4.0/3.5/29.0/3.0/30.5) | `d0a77ea4aa71` KS, `52a650dda9ba` NE, `9cf01f8fc75c` IA, `007fbc98c9d4` OH, `2b3caf085812` MI | CadNSDI PLSS Intersected layer (…/MapServer/3): 98,883/114,839/890,550/73,217/920,351 second-division pieces (aliquot quarter-quarters, government lots), centroids + acres, no polygons; `plss_fetch.py --layers qq` | 2026-12-11 |
+| `geo/plss/qq_centroids_5states.csv.gz` | 49 MB | `7cd958ecab97` | 2,097,840 rows, flat lookup of the above; `plss_locate.py DIR build-lookups OUT` | 2026-12-11 |
+| `geo/plss/README.md`, `geo/mcd/README.md`, `SHA256SUMS` | small | in folder | Folder descriptions, row counts, caveats, validation (`scripts/geo/plss_validate.py`) | 2026-12-11 |
 | `geo/mcd/tiger2020_cousub_{KS,NE,IA,OH,MI}.parquet` | 30.7 MB | `92a52019d306` KS, `5a7157fef53c` NE, `fc3713e6cb9a` IA, `1de647148b63` OH, `1199526bd258` MI | Census TIGER/Line 2020 county subdivisions (https://www2.census.gov/geo/tiger/TIGER2020/COUSUB/), 1,531/1,193/1,662/1,606/1,579 MCDs, modern boundaries; `scripts/geo/tiger_cousub.py` | 2026-12-11 |

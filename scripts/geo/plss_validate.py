@@ -78,6 +78,21 @@ def main(d, mcd):
             if h / land < 0.5:
                 low.append((c, h / land))
         print(f"   {st}: {100*hit/tot:.1f}% of land covered; low counties (FIPS:share) " + " ".join(f"{c}:{x:.2f}" for c, x in low))
+    print("6. aliquots: share of 2,000 random sections per state resolved below section level, and NENE/SWSW orientation")
+    import random
+    random.seed(1)
+    for st in STATES:
+        keys = random.sample([k for k in L.sec if k[0].startswith(st)], 2000)
+        c = collections.Counter(); n = ok = 0
+        for pid, sec in keys:
+            args = (pid[:2], pid[2:4], int(pid[4:7]), pid[8], int(pid[9:12]), pid[13], sec)
+            kw = dict(tfrac=pid[7], rfrac=pid[12], dup=pid[14])
+            a = L.locate(*args, "NENE", **kw); b = L.locate(*args, "SWSW", **kw); s0 = L.sec[(pid, sec)]
+            c[a[2]] += 1
+            if a[2] == b[2] == "aliquot":
+                n += 1; ok += a[0] > s0[0] > b[0] and a[1] > s0[1] > b[1]
+        print(f"   {st}: NENE -> {dict(c)}; NENE north-east and SWSW south-west of the section centroid in {ok}/{n}")
+
 
 if __name__ == "__main__":
     main(sys.argv[1], sys.argv[2])

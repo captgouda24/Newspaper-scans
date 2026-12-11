@@ -33,11 +33,17 @@ def main():
     names.append("SHA256SUMS")
     api = HfApi(token="dummy")
     existing = set(api.list_repo_files(REPO, repo_type="dataset"))
+    sums = dict(l.split()[::-1] for l in open(os.path.join(a.local, "SHA256SUMS")))
+    have = [f"{prefix}/{n}" for n in names if f"{prefix}/{n}" in existing and n not in a.replace]
+    remote = {i.path: (i.lfs.sha256 if getattr(i, "lfs", None) else None)
+              for i in (api.get_paths_info(REPO, have, repo_type="dataset", expand=True) if have else [])}
     ops = []
     for n in names:
         dest = f"{prefix}/{n}"
         if dest in existing and n not in a.replace:
-            sys.exit(f"refusing to overwrite existing {dest}")
+            if remote.get(dest) == sums[n]:
+                continue  # identical file already there: skip
+            sys.exit(f"refusing to overwrite existing {dest} (different content)")
         ops.append(CommitOperationAdd(path_in_repo=dest, path_or_fileobj=os.path.join(a.local, n)))
     c = api.create_commit(REPO, repo_type="dataset", operations=ops,
                           commit_message=a.message or f"Add {prefix}/ ({len(ops)} files)")

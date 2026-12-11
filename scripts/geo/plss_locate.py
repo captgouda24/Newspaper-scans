@@ -113,8 +113,8 @@ class Locator:
                     elif suf.startswith("A") and re.fullmatch(r"(NE|NW|SE|SW){1,2}", suf[1:]):
                         self.qq.setdefault((k, suf[1:]), []).append((r["lat"], r["lon"], w))
 
-    def locate(self, st, mer, twp, tdir, rng, rdir, sec=None, aliquot="", lots=(), tfrac="0", rfrac="0"):
-        pid = plssid(st, mer, twp, tdir, rng, rdir, tfrac, rfrac)
+    def locate(self, st, mer, twp, tdir, rng, rdir, sec=None, aliquot="", lots=(), tfrac="0", rfrac="0", dup="0"):
+        pid = plssid(st, mer, twp, tdir, rng, rdir, tfrac, rfrac, dup)
         if sec is None or (pid, int(sec)) not in self.sec:
             if pid in self.twp:
                 return (*self.twp[pid], "township", 0)
