@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn85030221_18880816e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11171,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.901,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473029:1888081601:0342"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9049,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473029:1888081601:0343"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11443,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.937,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473029:1888081601:0344"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8855,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn85030221:00212473029:1888081601:0345"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn85030221_18880816_e1_s01",
+    "box": [
+     0.861,
+     0.745,
+     0.98,
+     0.884
+    ],
+    "ocr_hint": "LIVE STOCK AND PRODUCE.\nAt KnMosja C'iiy.\nKansas City, Mo., An?. 16. 1W .\nWhkat Stronger; No. 2 red cash. Tuve bid.\nTl'e asked.\nCork Btrowrer; No. 2, cash, 3Uo ",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00601,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
