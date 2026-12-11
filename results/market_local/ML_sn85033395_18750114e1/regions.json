@@ -1,0 +1,129 @@
+{
+ "issue": "ML_sn85033395_18750114e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6029,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.103,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:tu:batch_tu_homer_ver01:data:sn85033395:00212470387:1875011401:0403"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6128,
+   "ocr_real_words": 0.825,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.794,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:tu:batch_tu_homer_ver01:data:sn85033395:00212470387:1875011401:0404"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 5467,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:tu:batch_tu_homer_ver01:data:sn85033395:00212470387:1875011401:0405"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5598,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.848,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:tu:batch_tu_homer_ver01:data:sn85033395:00212470387:1875011401:0406"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85033395_18750114_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.276,
+    0.349,
+    0.404,
+    0.535
+   ],
+   "ocr_hint": "Foreijni Produce Markets.\nNashville, firm, Hi13\nLiverpool, quiet,\nNew York, firm, 15\nLouisville, steady, 14\nCincinnati, quiet,\nSt. Louis, steadv, 1.051.09\nXashv",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85033395_18750114_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.611,
+    0.665,
+    0.739,
+    0.816
+   ],
+   "ocr_hint": "FAYETTEVILLE PRICES CURRENT.\nFoyetlecille, January 14 1875.$\nA8TICLH.8. rKOM TO\nApples, dried, f lb ,3 3\nBacon, Shoulders, f) tt . . . ' U I\nHums ..1 10 I\nB.dea",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85033395_18750114_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.612,
+    0.865,
+    0.74,
+    0.986
+   ],
+   "ocr_hint": "Wheat white. 1.30fi$ 1.40; red. l.&ifiU.-O\n..Barley, 1.20(91.30. .Oats, 7880. .Flour .Flour-fancy. -\nfancy. .Flour-fancy. $7.CO$7.75; familv. f ;.uOG.75: ex ext",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0018,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
