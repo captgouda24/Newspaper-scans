@@ -1,0 +1,125 @@
+{
+ "issue": "ML_sn86092518_18790606e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 8817,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.913,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.822,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wvu:batch_wvu_nova_ver02:data:sn86092518:00383341590:1879060601:0543"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5158,
+   "ocr_real_words": 0.835,
+   "ocr_clean": 0.919,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.784,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wvu:batch_wvu_nova_ver02:data:sn86092518:00383341590:1879060601:0544"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10872,
+   "ocr_real_words": 0.809,
+   "ocr_clean": 0.906,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.748,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wvu:batch_wvu_nova_ver02:data:sn86092518:00383341590:1879060601:0545"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8618,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.916,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.778,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wvu:batch_wvu_nova_ver02:data:sn86092518:00383341590:1879060601:0546"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn86092518_18790606_e1_s01",
+    "box": [
+     0.717,
+     0.305,
+     0.965,
+     0.582
+    ],
+    "ocr_hint": "New York, June 5.\u2014Cotton I Mill\nat 13(<i$l.'>)('. Flour\u2014Steady Imt in very\nmoderate demand; rcceipst 12,000 bar barrels; -\nrels; barrels; su peril lie western a",
+    "distant_cities": [
+     "new york"
+    ]
+   },
+   {
+    "page_seq": 4,
+    "page_id": "sn86092518_18790606_e1_s04",
+    "box": [
+     0.737,
+     0.261,
+     0.876,
+     0.378
+    ],
+    "ocr_hint": "Cincinnati, June 5.\u2014Cotton\u2014Dull at\n! l.k\\ Flour\u2014Quiet and unchanged.\nWheat - In good ilemanil and strong;\ni red $1 IRH$ 1 10. Corn\u2014Steady at .'W(.i\n,'isje. Oats",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 2,
+  "regions_added": 0,
+  "cost_usd": 0.00684,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
