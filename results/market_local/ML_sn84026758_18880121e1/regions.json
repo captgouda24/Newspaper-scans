@@ -1,0 +1,126 @@
+{
+ "issue": "ML_sn84026758_18880121e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8941,
+   "ocr_real_words": 0.866,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.853,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mdu:batch_mdu_denton_ver02:data:sn84026758:00279522527:1888012101:0011"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6161,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.871,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mdu:batch_mdu_denton_ver02:data:sn84026758:00279522527:1888012101:0012"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6926,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mdu:batch_mdu_denton_ver02:data:sn84026758:00279522527:1888012101:0013"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7002,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.886,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mdu:batch_mdu_denton_ver02:data:sn84026758:00279522527:1888012101:0014"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6189,
+   "ocr_real_words": 0.803,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.769,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mdu:batch_mdu_denton_ver02:data:sn84026758:00279522527:1888012101:0015"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84026758_18880121_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.372,
+    0.847,
+    0.497,
+    0.975
+   ],
+   "ocr_hint": "Corrected weekly tty HIUHAHIKMN, SMITH,\nMtKIItK * 111.\nCorn - pur tuishel PV\nKctrs. per dttaen. Xtr\nlluttrr. per pound. S3e\nTurkeys, pur pound,-..-..* Mr\nWhile ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   4,
+   5
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00497,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   4,
+   5,
+   7,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
