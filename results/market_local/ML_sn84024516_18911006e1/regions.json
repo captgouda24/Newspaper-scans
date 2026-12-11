@@ -1,0 +1,150 @@
+{
+ "issue": "ML_sn84024516_18911006e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6283,
+   "ocr_real_words": 0.944,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.954,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ncu:batch_ncu_earnhardt_ver01:data:sn84024516:00332891704:1891100601:0203"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8021,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.106,
+   "ocr_q": 0.936,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ncu:batch_ncu_earnhardt_ver01:data:sn84024516:00332891704:1891100601:0204"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5934,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ncu:batch_ncu_earnhardt_ver01:data:sn84024516:00332891704:1891100601:0205"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 5660,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.071,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ncu:batch_ncu_earnhardt_ver01:data:sn84024516:00332891704:1891100601:0206"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84024516_18911006_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.373,
+    0.868,
+    0.508,
+    1
+   ],
+   "ocr_hint": "and closing quotations of leading fu- j\nturns were :\nWheat\u2014October 95], 95], 95; Decern- j\nher 98], 98], 97}: Muv slo4], 1.04],\n1.04\u2019.\nCorn October 5!, 51, 52];",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84024516_18911006_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.492,
+    0.012,
+    0.627,
+    0.171
+   ],
+   "ocr_hint": "Lard\u2014October $6.77}, 6.77}. i 6.75:\n; January \u00a7(>.os. 6.95, 6.95.\nShort ribs\u2014October $7.15, 7.15. 7.10:\nJanuary $6.55, 6.57A, 6,55. '\nChicago, Oct. s.\u2014('ash ({n",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84024516_18911006_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.494,
+    0.477,
+    0.627,
+    0.668
+   ],
+   "ocr_hint": "hand-picked 4: farmers 2}a3}, Beef\nsteady and quiet. But meats quiet.\nMiddles firm. Lard quiet and steady.\nFreights firm and and in fair demand:\ncotton 15-64: g",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn84024516_18911006_e1_s04",
+    "box": [
+     0.495,
+     0.236,
+     0.627,
+     0.386
+    ],
+    "ocr_hint": "New York Produce Market.\nNew 5 ork, Oct. s.\u2014Southern flour\ndull; common to faiy extra $.3.fina1.35;\ngood to choice do. $4.40u5.35. Wheat\ndull and lower; No. 2 r",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00653,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
