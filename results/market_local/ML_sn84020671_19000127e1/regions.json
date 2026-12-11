@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn84020671_19000127e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5635,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_bigstone_ver02:data:sn84020671:00220720457:1900012701:0001"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5004,
+   "ocr_real_words": 0.958,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.971,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_bigstone_ver02:data:sn84020671:00220720457:1900012701:0002"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4166,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.944,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_bigstone_ver02:data:sn84020671:00220720457:1900012701:0003"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5021,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_bigstone_ver02:data:sn84020671:00220720457:1900012701:0004"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn84020671_19000127_e1_s01",
+    "box": [
+     0.801,
+     0.674,
+     0.958,
+     0.923
+    ],
+    "ocr_hint": "St. Louis Flour Patents, $3. 404*3.55;\nother grades, $2.7503.15. Wheat\u2014No. 2 red,\n70c. Corn \u2014No. 2 mixed, 32032%C.\nOat? \u2014No. 2, 24%c. Hay\u2014Prairie, $6.50\n08.50; ",
+    "distant_cities": [
+     "st louis"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0071,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
