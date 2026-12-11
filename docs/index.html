@@ -134,7 +134,7 @@ async function loadTarget() {
 function dunBar(u) {
   if (!u || !u.images_total) return "";
   const pct = 100 * u.images_done / u.images_total, k = u.printed_pages_per_image || 2;
-  return `<div class="k" style="margin-top:16px">Dun Reference Books in the queue (one edition a year, ${u.editions} editions, 1900&ndash;1924)</div>
+  return `<div class="k" style="margin-top:16px">Dun Reference Books in the queue (one edition a year, ${u.editions} editions, 1900&ndash;1924)${u.offered === false ? " &middot; no longer offered to volunteers: a collaborator reads them with local OCR models on GPUs" : ""}</div>
     <div class="v">${(u.images_done * k).toLocaleString()} of ${(u.images_total * k).toLocaleString()} printed pages transcribed</div>
     <div class="bar"><i style="width:${Math.min(pct, 100).toFixed(3)}%"></i></div>
     <div class="k">${u.images_done.toLocaleString()} of ${u.images_total.toLocaleString()} scan images (each is a two-page spread) &middot; ${pct.toFixed(2)}%. Pages done twice for accuracy checks count once.</div>`;
@@ -454,7 +454,7 @@ var render = function (d) {
     const total = (c.ready||0) + (c.held||0) + (c.pilot||0) + (c.claimed||0) + (c.stale||0) + (c.done||0);
     const pct = total ? (100 * (c.done||0) / total) : 0;
     return `<div class="stat"><div class="k">${esc(label(t))}</div><div class="v">${(c.done||0).toLocaleString()} / ${total.toLocaleString()}</div>
-      <div class="k">done &middot; ${(c.ready||0).toLocaleString()} open &middot; ${(c.claimed||0)} in progress</div>
+      <div class="k">done &middot; ${(d.not_offered || {})[t] ? "not offered: read outside the main queue" : (c.ready||0).toLocaleString() + " open"} &middot; ${(c.claimed||0)} in progress</div>
       <div class="bar"><i style="width:${pct.toFixed(2)}%"></i></div></div>`; }).join("");
 
   wstats(d);

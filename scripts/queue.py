@@ -2183,7 +2183,7 @@ def write_status(force=False, max_age=None):
          "## Tasks", "", "| Task type | Open | Held | Pilot (owner only) | In progress | Stale claims | Done |",
          "|---|---:|---:|---:|---:|---:|---:|"]
     for k, d in sorted(by_type.items()):
-        L.append(f"| {k} | {d['ready']} | {d['held']} | {d['pilot']} | {d['claimed']} | {d['stale']} | {d['done']} |")
+        L.append(f"| {k}{'' if offered(k) else ' (not offered: read outside this queue)'} | {d['ready']} | {d['held']} | {d['pilot']} | {d['claimed']} | {d['stale']} | {d['done']} |")
     L += ["", "## People", "", "Usage limits are each account's plan limits (5-hour and weekly, percent used), read automatically when "
           "a task finishes. A blank 5-h or weekly cell means Claude did not report that window at that moment; all blank means no "
           "task finished since this column was added (2026-12-06).", "",
@@ -2218,7 +2218,8 @@ def write_status(force=False, max_age=None):
     rel = WT / "released" / "log.csv"
     rel_rows = [r for r in csv.reader(open(rel)) if len(r) >= 3][-10:] if rel.exists() else []
     units = person_units(done, tasks)
-    J = {"generated": now().isoformat(), "by_type": by_type, "issues": issues_done(done), "dun": dun_progress(tasks, states),
+    J = {"generated": now().isoformat(), "by_type": by_type, "issues": issues_done(done), "dun": {**dun_progress(tasks, states), "offered": offered("dun_refbook_pages")},
+         "not_offered": dict(NOT_OFFERED),
          "local_markets": (lm := local_market_progress(done)),
          "activity": activity(done, claims, states, by_type, lm),
          "people": [dict(who=w, units=units.get(w, {}), **{k: v for k, v in q.items()}) for w, q in people.items()],
@@ -2236,7 +2237,8 @@ def write_status(force=False, max_age=None):
     (WT / "status.json").write_text(json.dumps(J, indent=1))
     # names-free summary for public pages (volunteers' names stay out of it)
     P = {"generated": J["generated"], "issues": J["issues"], "dun": J["dun"], "local_markets": J["local_markets"],
-         "by_type": {k: {"open": v.get("ready", 0), "in_progress": v.get("claimed", 0), "done": v.get("done", 0)}
+         "by_type": {k: {"open": v.get("ready", 0), "in_progress": v.get("claimed", 0), "done": v.get("done", 0),
+                         **({} if offered(k) else {"offered": False})}
                      for k, v in by_type.items()},
          "tasks_done_24h": sum(1 for d in done if d.get("done_at") and _age_h(d["done_at"]) <= 24),
          "people_active_24h": len({slug(d.get("who", "")) for d in done if d.get("done_at") and _age_h(d["done_at"]) <= 24})}
@@ -2383,7 +2385,8 @@ def resume_own(a, n):
     # them, read by that machine's lanes): one person may run feeders on several machines or cloud sessions under the
     # same --who, so an unattended Dun/ads run must neither resume them (a second reading of an issue another of their
     # machines is reading) nor wait BUSY for them
-    mine = [(c, t) for c, t in own_open_claims(a.who) if t.get("type") != "market_local"]
+    # nor a type the queue no longer hands out (NOT_OFFERED): the claim stays, but is not handed back
+    mine = [(c, t) for c, t in own_open_claims(a.who) if t.get("type") != "market_local" and offered(t.get("type"))]
     for c, t in mine:
         m = _hb_minutes(c)
         if m < BUSY_MINUTES:
@@ -2554,6 +2557,11 @@ def archive_gate():
 
 
 def cmd_claim(a):
+    if getattr(a, "type", None) and not offered(a.type):
+        print(f"NOT OFFERED: {a.type} tasks are no longer handed out by this queue: {NOT_OFFERED[a.type]}. "
+              "Nothing was claimed. Local market prices are the work now: python3 scripts/doctor.py --who \"<your name>\" "
+              "prints the command to start with.")
+        sys.exit(3)
     ensure_worktree()
     update_main()
     archive_gate()
@@ -2610,6 +2618,19 @@ def claim_late():
     return time.time() > CLAIM_DEADLINE[0]
 
 
+# Task types the main queue no longer hands out. Owner, 2026-12-11: "since we're doing the Dun books [with] GPUs and
+# OCR, we're not gonna need to transcribe them with the main work flow" (a collaborator reads the Dun Reference Books
+# with small local models on GPUs). Every claim skips these types (untyped claims, --type, --unattended resumes);
+# their tasks, claims, checkpoints and done records stay as they are, and an existing claim can still be finished.
+NOT_OFFERED = {"dun_refbook_pages": "the Dun Reference Books are read outside the main queue (a collaborator's local "
+                                    "OCR models on GPUs; owner, 2026-12-11)"}
+
+
+def offered(ttype):
+    """False for a task type the main queue no longer hands out (NOT_OFFERED)."""
+    return ttype not in NOT_OFFERED
+
+
 LATER_PRIORITY = 1000   # deprioritised tasks (screen_state "later") sort after every open task of every priority
 
 
@@ -2626,7 +2647,7 @@ def no_rereads(a):
 
 def _claim_pool(a, n, wide):
     """Every candidate a batch claim may pick from, sorted: open tasks, then each source's first `wide` candidates."""
-    tasks = [t for t in load_tasks() if (not a.type or t["type"] == a.type)]
+    tasks = [t for t in load_tasks() if (not a.type or t["type"] == a.type) and offered(t["type"])]
     open_ = [t for t in tasks if t["status"] == "ready" and task_state(t) in ("ready", "stale")
              and calibrated(a.who, t["type"])]
     blocked, later = screen_split([t["task_id"] for t in open_])
@@ -2639,7 +2660,8 @@ def _claim_pool(a, n, wide):
     nc, chk = no_rereads(a), check_ids()
     cands, pref = [], prefer_batches(a)
     for name, src in load_sources():
-        if src.get("status", "ready") == "ready" and (not a.type or src["type"] == a.type) and calibrated(a.who, src["type"]):
+        if src.get("status", "ready") == "ready" and (not a.type or src["type"] == a.type) and offered(src["type"]) \
+                and calibrated(a.who, src["type"]):
             pc = source_candidates(src, taken, done_ids, wide, chk, not nc, a.who,
                                    rows=_prefer_rows(src, pref, prefer_first(a))) if pref else []
             seen = {c[0] for c in pc}
@@ -2762,7 +2784,7 @@ def claim_one(a, quiet_empty=False):
             return None
         if attempt:
             time.sleep(random.uniform(0.5, 2.0))    # machines that collided keep colliding if they retry in step
-        tasks = [t for t in load_tasks() if (not a.type or t["type"] == a.type)]
+        tasks = [t for t in load_tasks() if (not a.type or t["type"] == a.type) and offered(t["type"])]
         want = ("pilot",) if a.pilot else ("ready",)
         open_ = [t for t in tasks if t["status"] in want and task_state(t) in (t["status"], "stale")]
         sl = set()
@@ -2779,7 +2801,7 @@ def claim_one(a, quiet_empty=False):
             nc, chk = no_rereads(a), check_ids()
             for name, src in load_sources():
                 if src.get("status", "ready") == "ready" and (not a.type or src["type"] == a.type) \
-                        and calibrated(a.who, src["type"]):
+                        and offered(src["type"]) and calibrated(a.who, src["type"]):
                     cands += [(name, src, c) for c in source_candidates(src, taken, done_ids, 20, chk, not nc, a.who)]
         if not a.pilot:
             blocked = sorted({t["type"] for t in open_ if not calibrated(a.who, t["type"])})
