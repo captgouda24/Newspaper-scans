@@ -1,0 +1,125 @@
+{
+ "issue": "ML_sn86092518_18790602e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9046,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.844,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wvu:batch_wvu_nova_ver02:data:sn86092518:00383341590:1879060201:0527"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4897,
+   "ocr_real_words": 0.853,
+   "ocr_clean": 0.931,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.811,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wvu:batch_wvu_nova_ver02:data:sn86092518:00383341590:1879060201:0528"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10772,
+   "ocr_real_words": 0.825,
+   "ocr_clean": 0.918,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.774,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wvu:batch_wvu_nova_ver02:data:sn86092518:00383341590:1879060201:0529"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 8794,
+   "ocr_real_words": 0.866,
+   "ocr_clean": 0.921,
+   "ocr_digits": 0.063,
+   "ocr_q": 0.815,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wvu:batch_wvu_nova_ver02:data:sn86092518:00383341590:1879060201:0530"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn86092518_18790602_e1_s04",
+    "box": [
+     0.624,
+     0.88,
+     0.887,
+     1
+    ],
+    "ocr_hint": "Toledo, May 30.\u2014Wheat\u2014 Steady;\nNo.white Waba$li ?1 0$\">; No. 1 white\nMichigan $1 s*$; extra white Michigan\n$1 0$J; amlx?r Michigan sjH$t $1 OH#;\nseller June hel",
+    "distant_cities": [
+     "toledo"
+    ]
+   },
+   {
+    "page_seq": 4,
+    "page_id": "sn86092518_18790602_e1_s04",
+    "box": [
+     0.745,
+     0.575,
+     0.966,
+     0.793
+    ],
+    "ocr_hint": "Ciiicaoo, May 31. -*\u2022 Flour \u2014 Steady\nand linn. Wheat\u2014Steady and in fair\ndemand and firmer; No. 2 Chicago i\nspring $1 014 cash; $1 01} (teller June; |\n98|6$98fc ",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00661,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
