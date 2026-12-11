@@ -1,0 +1,159 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85050913_19211010e1",
+ "pages_checked": [
+  3,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.31,
+    0.8,
+    0.44,
+    0.94
+   ],
+   "distant": true,
+   "heading": "DAILY MARKETS. RANGE IN PRICES.",
+   "market_place": null,
+   "date_text": null,
+   "source_text": null,
+   "note": "No city printed; grain futures (open/high/low/close) and live stock receipts, evidently a big-exchange wire report",
+   "rows": [],
+   "place": {
+    "place": "Webster City",
+    "state": "IA",
+    "lat": 42.4694197,
+    "lon": -93.8158563,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.31,
+    0.94,
+    0.44,
+    0.99
+   ],
+   "distant": false,
+   "heading": "LOCAL MARKET.",
+   "market_place": null,
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": null,
+     "price_text": "$.27",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": ".18",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "1.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Barley",
+     "grade_text": null,
+     "price_text": ".30",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": ".28 to .30",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Eggs",
+     "grade_text": null,
+     "price_text": ".33 to .34",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Webster City",
+    "state": "IA",
+    "lat": 42.4694197,
+    "lon": -93.8158563,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.7,
+    0.08,
+    0.96,
+    0.51
+   ],
+   "distant": false,
+   "heading": "Bring in Much Corn.",
+   "market_place": "Stratford",
+   "date_text": null,
+   "source_text": "Stratford Courier",
+   "note": "Item runs from the foot of one column to the top of the next",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "corn",
+     "grade_text": null,
+     "price_text": "from 31c up",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Stratford",
+    "state": "IA",
+    "lat": 42.2713655,
+    "lon": -93.9271721,
+    "miles": 14.8,
+    "tier": "nearby",
+    "terminal": false,
+    "cls": "local"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The Daily Markets block on page 3 has no city printed; it is treated as a wire report. The \"10,000 steel fence posts\" notice on page 4 is an advertisement and was skipped."
+}
