@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T21:05:51.460498+00:00",
+ "generated": "2026-12-11T21:11:33.696177+00:00",
  "issues": {
   "issues": 135,
   "pages": 586,
@@ -16,17 +16,17 @@
   "printed_pages_per_image": 2
  },
  "local_markets": {
-  "expected_left": 167722,
-  "expected_note": "sample left plus every decade's rest: nothing is skipped, decades with an empty sample are read last; 1096 of 1200 fully sampled paper-decades print local markets",
-  "est_share_printing_local": 0.913,
+  "expected_left": 167658,
+  "expected_note": "sample left plus every decade's rest: nothing is skipped, decades with an empty sample are read last; 1109 of 1213 fully sampled paper-decades print local markets",
+  "est_share_printing_local": 0.914,
   "screen_total": 24513,
-  "screen_done": 13219,
+  "screen_done": 13275,
   "eras_total": 5720,
-  "eras_open": 1374,
+  "eras_open": 1377,
   "eras_closed": 104,
-  "eras_deprioritised": 335,
+  "eras_deprioritised": 336,
   "issues_skipped": 0,
-  "issues_deprioritised": 2889,
+  "issues_deprioritised": 2858,
   "focus": {
    "states": [
     "Kansas",
@@ -64,24 +64,24 @@
      "papers": 56,
      "monthly": {
       "total": 6365,
-      "done": 5188,
-      "left_open": 109,
+      "done": 5189,
+      "left_open": 138,
       "left_pending": 438,
-      "left_empty": 630
+      "left_empty": 600
      },
      "twice_monthly": {
       "total": 6123,
-      "done": 4814,
-      "left_open": 221,
+      "done": 4816,
+      "left_open": 254,
       "left_pending": 378,
-      "left_empty": 710
+      "left_empty": 675
      },
      "weekly": {
       "total": 13669,
-      "done": 10559,
-      "left_open": 708,
+      "done": 10560,
+      "left_open": 789,
       "left_pending": 811,
-      "left_empty": 1591
+      "left_empty": 1509
      }
     },
     "Iowa": {
@@ -95,8 +95,8 @@
      },
      "twice_monthly": {
       "total": 6028,
-      "done": 5163,
-      "left_open": 164,
+      "done": 5166,
+      "left_open": 161,
       "left_pending": 354,
       "left_empty": 347
      },
@@ -161,31 +161,31 @@
     "papers": 269,
     "monthly": {
      "total": 31313,
-     "done": 26849,
-     "left_open": 271,
+     "done": 26850,
+     "left_open": 300,
      "left_pending": 1762,
-     "left_empty": 2431
+     "left_empty": 2401
     },
     "twice_monthly": {
      "total": 30674,
-     "done": 25350,
-     "left_open": 726,
+     "done": 25355,
+     "left_open": 756,
      "left_pending": 1845,
-     "left_empty": 2753
+     "left_empty": 2718
     },
     "weekly": {
      "total": 69046,
-     "done": 55260,
-     "left_open": 3859,
+     "done": 55261,
+     "left_open": 3940,
      "left_pending": 3692,
-     "left_empty": 6235
+     "left_empty": 6153
     }
    },
    "others": {
     "total": 269188,
-    "done": 17974,
-    "left_open": 50503,
-    "left_pending": 200427,
+    "done": 18031,
+    "left_open": 50543,
+    "left_pending": 200330,
     "left_empty": 284
    },
    "parts": {
@@ -195,28 +195,28 @@
    },
    "note": "the queue reads the focus states' monthly sample, then twice-monthly, then weekly fill, all before the other states' monthly sample. left_open: in paper-decades that print local markets (read now); left_pending: decades not yet decided, their sample or the extra runs after an empty sample still being read (fill read only if they open); left_empty: decades whose sample found no local market (monthly read last, after every other state; fill never read). done counts first readings (not _R re-reads) of these exact issues"
   },
-  "issues_done_in_scope": 44823,
+  "issues_done_in_scope": 44881,
   "skip_screen": {
    "min_score": 0.55,
    "issues_prepared_good": 179773,
-   "reads": 262,
+   "reads": 263,
    "reads_without_local": 136,
-   "false_alarm_rate": 0.519,
-   "reads_any_decade": 24972,
-   "reads_any_decade_without_local": 3202,
+   "false_alarm_rate": 0.517,
+   "reads_any_decade": 24980,
+   "reads_any_decade_without_local": 3204,
    "false_alarm_rate_any_decade": 0.128,
    "warn_above": 0.35,
-   "warning": "skip-screen false alarms 52% of 262 reads > 35%: raise MARKET_SKIP_SCREEN_MIN",
+   "warning": "skip-screen false alarms 52% of 263 reads > 35%: raise MARKET_SKIP_SCREEN_MIN",
    "note": "reads: issues claimable only through their bulk score (task row skip_screen); without local = no local price rows. any_decade: every read issue scoring >= min_score, whatever its decade"
   },
   "issues_total": 300501,
   "issues_quarterly": 0,
-  "issues_done": 132779,
-  "issues_with_local": 52492,
-  "price_rows": 1674732,
+  "issues_done": 132843,
+  "issues_with_local": 52509,
+  "price_rows": 1675452,
   "papers_total": 2872,
-  "papers_seen": 2068,
-  "papers_with_local": 874
+  "papers_seen": 2073,
+  "papers_with_local": 875
  },
  "by_type": {
   "ads_transcribe": {
@@ -240,9 +240,9 @@
    "done": 30
   },
   "market_local": {
-   "open": 162842,
-   "in_progress": 6359,
-   "done": 156758
+   "open": 162814,
+   "in_progress": 6272,
+   "done": 156903
   },
   "market_tables": {
    "open": 0,
@@ -250,6 +250,6 @@
    "done": 119
   }
  },
- "tasks_done_24h": 23082,
+ "tasks_done_24h": 23034,
  "people_active_24h": 14
 }
