@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn82014248_18741219e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4140,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.849,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_dyerbrook_ver01:data:sn82014248:00332895916:1874121901:0292"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5894,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.851,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_dyerbrook_ver01:data:sn82014248:00332895916:1874121901:0293"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9698,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.858,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_dyerbrook_ver01:data:sn82014248:00332895916:1874121901:0294"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6119,
+   "ocr_real_words": 0.837,
+   "ocr_clean": 0.931,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.796,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_dyerbrook_ver01:data:sn82014248:00332895916:1874121901:0295"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn82014248_18741219_e1_s03",
+    "box": [
+     0.684,
+     0.864,
+     0.83,
+     0.976
+    ],
+    "ocr_hint": "Freight - Corn to Buffalo, 4 l*4a; wheat do 41*\na -.\nUoifipt - 12.000 Hour; 77,' 00 wheat; .10,'MO corn ;\n.0 000 sials>; 700 rye; 12$GOo barlev.\nsldi'im nt -.-,",
+    "distant_cities": [
+     "buffalo"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00638,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
