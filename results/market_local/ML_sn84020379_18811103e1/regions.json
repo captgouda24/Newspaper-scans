@@ -1,0 +1,117 @@
+{
+ "issue": "ML_sn84020379_18811103e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11368,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.941,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nhd:batch_nhd_hale_ver01:data:sn84020379:00542868648:1881110301:0173"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11689,
+   "ocr_real_words": 0.954,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.964,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nhd:batch_nhd_hale_ver01:data:sn84020379:00542868648:1881110301:0174"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 11935,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.077,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nhd:batch_nhd_hale_ver01:data:sn84020379:00542868648:1881110301:0175"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 11551,
+   "ocr_real_words": 0.942,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.937,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nhd:batch_nhd_hale_ver01:data:sn84020379:00542868648:1881110301:0176"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020379_18811103_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.655,
+    0.684,
+    0.777,
+    0.959
+   ],
+   "ocr_hint": "PRODUCE AND PROVISIONS.\nBeef, side, \u00a51..6 @9 (Cider,# bbl..s @2.00\nBeef, \u00a5 bb1.514.00@16.00 | Vinegar. .......4.00@5.00\nPork, ex. \u00a2c1r24.00@24.50 | Chickens, \u00a5 ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020379_18811103_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.675,
+    0.287,
+    0.777,
+    0.393
+   ],
+   "ocr_hint": "Barron & Mosely, flour, 325\nStratton, Merrill & Co., flour and\nmeal, 535 00\nWm. Welch, labor to Oct. 1, 18 42\nNorthern railroad, freight, 109 24\nDearborn Glines",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00171,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
