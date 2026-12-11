@@ -1,0 +1,119 @@
+{
+ "issue": "ML_sn84024718_18850121e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8323,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_lure_ver01:data:sn84024718:00280762349:1885012101:0022"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8547,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.929,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_lure_ver01:data:sn84024718:00280762349:1885012101:0023"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 6221,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_lure_ver01:data:sn84024718:00280762349:1885012101:0024"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4694,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_lure_ver01:data:sn84024718:00280762349:1885012101:0025"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84024718_18850121_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.594,
+    0.501,
+    0.724,
+    0.864
+   ],
+   "ocr_hint": "[ The quotations ure wholesale, not retail,]\nApples\u2014green _ .... . .......75c\nBacon\u2014country cured.\nHams,- ~ 10\u00a912 c\nShoulders ~,, \u201e..,., 7c\nSides \u201e..,..., ~, , ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84024718_18850121_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.822,
+    0.806,
+    0.963,
+    0.951
+   ],
+   "ocr_hint": "NEW MARKETS, AND RAGLANS.\n-\u2014\u25a0 i. .. m% \u25a0_> $ ....\nLadles', Gents', and Children's\nSILK, COTTON, AND LISLE HOSIERY.\nNOVELTIE3 IN _____[",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0029,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
