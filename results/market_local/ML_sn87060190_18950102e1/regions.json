@@ -1,0 +1,109 @@
+{
+ "issue": "ML_sn87060190_18950102e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4504,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:kyu:batch_kyu_aluminum_ver01:data:sn87060190:00211103917:1895010201:0014"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2800,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:kyu:batch_kyu_aluminum_ver01:data:sn87060190:00211103917:1895010201:0015"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2878,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.947,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:kyu:batch_kyu_aluminum_ver01:data:sn87060190:00211103917:1895010201:0016"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3346,
+   "ocr_real_words": 0.837,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.068,
+   "ocr_q": 0.821,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:kyu:batch_kyu_aluminum_ver01:data:sn87060190:00211103917:1895010201:0017"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87060190_18950102_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.247,
+    0.808,
+    0.427,
+    0.933
+   ],
+   "ocr_hint": "TKAS-TA to 601 00\nCOALOIL Headlight.ljl gallon 10\nBACON Breakfast, If) ID. 12\nBEANB-fl gallon 80 040\nBUTTER-V to iO 025\nCHICKKN&-ach 25 gfiO\nEGGS-W dozen $20\nFL",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.04648,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
