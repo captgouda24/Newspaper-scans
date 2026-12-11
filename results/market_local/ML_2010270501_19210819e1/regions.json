@@ -1,0 +1,175 @@
+{
+ "issue": "ML_2010270501_19210819e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4937,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_ford_ver02:data:2010270501:00211102688:1921081901:0682"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2659,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.861,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_ford_ver02:data:2010270501:00211102688:1921081901:0683"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2750,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_ford_ver02:data:2010270501:00211102688:1921081901:0684"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2126,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.92,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_ford_ver02:data:2010270501:00211102688:1921081901:0685"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2902,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.866,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_ford_ver02:data:2010270501:00211102688:1921081901:0686"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2534,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.871,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_ford_ver02:data:2010270501:00211102688:1921081901:0687"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3163,
+   "ocr_real_words": 0.83,
+   "ocr_clean": 0.924,
+   "ocr_digits": 0.089,
+   "ocr_q": 0.784,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_ford_ver02:data:2010270501:00211102688:1921081901:0688"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1543,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_ford_ver02:data:2010270501:00211102688:1921081901:0689"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 7,
+    "page_id": "2010270501_19210819_e1_s07",
+    "box": [
+     0.062,
+     0.741,
+     0.226,
+     0.972
+    ],
+    "ocr_hint": "OMAHA GRAIN MARKET\nOMAHA. N-b., Ai:\" 17. There\nvas a luodita'elv lilor: 1 run of wheat\ntoday, vsith 159 c-irs, against 191 car:;\na week ago and 154 c&rs last ye",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 2,
+  "regions_added": 0,
+  "cost_usd": 0.013,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
