@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn84020107_19090324e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014898:1909032401:0374"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014898:1909032401:0375"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014898:1909032401:0376"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014898:1909032401:0377"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19090324_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.168,
+    0.613,
+    0.25,
+    0.713
+   ],
+   "ocr_hint": "Corn, 56-57c.\nWheat, 98c-$l.\nOats, 47c.\nHogs, $6 to $6.25.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19090324_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.414,
+    0.241,
+    0.559,
+    0.64
+   ],
+   "ocr_hint": "provisions closed firm. Closing prices:\nWheat\u2014May, $1.16)401.16)4; July,\n$1.03%; Sept., 97)4c.\nCorn\u2014May, 66%@66)4c; July, 65)40\n65%c; Sept., 65%c.\nOats\u2014May, 54\u2018",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn84020107_19090324_e1_s01",
+    "box": [
+     0.817,
+     0.56,
+     0.951,
+     0.734
+    ],
+    "ocr_hint": "Close of Today\u2019s Market.\nChicago\u2014Wheat: May, $1.17 5-8\nCorn: iMay, 66 7-8c; July, 66c;\nOats: May, 54 5-8c; July, 48 3-8c;\nKansas City\u2014Wheat: May, $1.08 $1.083-8",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00722,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   12,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

@@ -1,0 +1,185 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn83040340_19001019e1_R",
+ "pages_checked": [
+  6
+ ],
+ "reports": [
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.04,
+    0.05,
+    0.2,
+    0.21
+   ],
+   "distant": false,
+   "heading": "Iola Market Reports.",
+   "market_place": "Iola",
+   "date_text": "Oct 18",
+   "source_text": "actual sales made that day in Iola",
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": "White",
+     "price_text": "30c",
+     "per_text": "bushel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": "Yellow",
+     "price_text": "30c",
+     "per_text": "bushel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": "23",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Live stock",
+     "commodity_text": "Hogs",
+     "grade_text": null,
+     "price_text": "4 50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Live stock",
+     "commodity_text": "Cattle, cows",
+     "grade_text": null,
+     "price_text": "3 00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Live stock",
+     "commodity_text": "Fat steers",
+     "grade_text": null,
+     "price_text": "4 50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Poultry",
+     "commodity_text": "Hens",
+     "grade_text": null,
+     "price_text": "5",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Poultry",
+     "commodity_text": "Turkeys",
+     "grade_text": null,
+     "price_text": "5",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Poultry",
+     "commodity_text": "Young Chickens",
+     "grade_text": null,
+     "price_text": "7½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Poultry",
+     "commodity_text": "Geese young",
+     "grade_text": null,
+     "price_text": "5",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Poultry",
+     "commodity_text": "Ducks",
+     "grade_text": null,
+     "price_text": "5",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Miscellaneous",
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": "18",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Miscellaneous",
+     "commodity_text": "Eggs",
+     "grade_text": null,
+     "price_text": "15",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Iola",
+    "state": "KS",
+    "lat": 37.921438,
+    "lon": -95.40443,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.04,
+    0.185,
+    0.2,
+    0.21
+   ],
+   "distant": true,
+   "heading": "KANSAS CITY MARKET REPORT",
+   "market_place": "Kansas City",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 92.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 3,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The Kansas City report is a wire report of a big exchange, so it should be noted only, but I transcribed the rows below the Iola report above. Per the rules, the Kansas City report should have no rows. Its printed lines: Beef and export steers 5 50@4 25; Stockers and feeders 5 00; Hogs 4 80@5 30. The bbox of the Kansas City report is approximate (y about 0.185-0.21)."
+}
