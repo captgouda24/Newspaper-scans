@@ -1,0 +1,124 @@
+{
+ "issue": "ML_adv30591_18850401e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7166,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.914,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36356170"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12034,
+   "ocr_real_words": 0.765,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.748,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36356171"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9180,
+   "ocr_real_words": 0.776,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.751,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36356172"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7374,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.901,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36356173"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv30591_18850401_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.851,
+    0.888,
+    1,
+    1
+   ],
+   "ocr_hint": "PRODUCE EXCHANGED.\nMr. B. F. Wilson well \"known\nthroughout Antelope county, is our\nauthorized agent, and is now out\nsoliciting subscriptions. Those wish\u00ad\ning to",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "neligh.advantage-preservation.com",
+  "title_id": "adv30591",
+  "source_title_id": "30591",
+  "source_title": "Neligh Republican",
+  "town": "Neligh",
+  "state": "Nebraska",
+  "source_issue": "Padv_neligh_30591_188504_18850401",
+  "source_shard": "20261209-194652_00037",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36356172"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00205,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

@@ -1,0 +1,123 @@
+{
+ "issue": "ML_adv31974_18890903e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4549,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.874,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://scotiapublic.advantage-preservation.com/viewer/GetPdfFile?47666161"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 10697,
+   "ocr_real_words": 0.857,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.855,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://scotiapublic.advantage-preservation.com/viewer/GetPdfFile?47666162"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8260,
+   "ocr_real_words": 0.723,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.709,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://scotiapublic.advantage-preservation.com/viewer/GetPdfFile?47666163"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6874,
+   "ocr_real_words": 0.858,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.842,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://scotiapublic.advantage-preservation.com/viewer/GetPdfFile?47666164"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv31974_18890903_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.835,
+    0.784,
+    0.986,
+    0.957
+   ],
+   "ocr_hint": "POTATOES 25 <a <JQ\nAPPLES\u2014 . p e r h b l ; : . 2 00. OQ 60\nCATTLE\u2014Prime steers $3 80 0 4 l.'$\nCows .'..\"I 75 fft2 25\nHOGS\u2014Fair t o h e a v y . . . . ' . . , . 3",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "scotiapublic.advantage-preservation.com",
+  "title_id": "adv31974",
+  "source_title_id": "31974",
+  "source_title": "Scotia Herald",
+  "town": "Scotia",
+  "state": "Nebraska",
+  "source_issue": "Padv_scotiapublic_31974_188909_18890903",
+  "source_shard": "20261211-063328_00101",
+  "pages": [
+   2
+  ],
+  "page_urls": {
+   "2": "https://scotiapublic.advantage-preservation.com/viewer/GetPdfFile?47666162"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00176,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
