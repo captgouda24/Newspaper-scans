@@ -1,0 +1,107 @@
+{
+ "issue": "ML_sn85038115_18790311e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8155,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.874,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1879031101:0022"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8142,
+   "ocr_real_words": 0.863,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.85,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1879031101:0023"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 7733,
+   "ocr_real_words": 0.863,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.851,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1879031101:0024"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6662,
+   "ocr_real_words": 0.824,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.812,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1879031101:0025"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18790311_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.6,
+    0.02,
+    0.728,
+    0.455
+   ],
+   "ocr_hint": "COMMERCIAL.\nCOBBBCTED WEEKLY BT P. BCHPMACB8B. JB.\nFlour, per barrel ...84 7j5 00\nFlour, pei hundred 2 50\nWheat, per bushel 75&0\nCorn,\nCorn meal 48\nBarley, 65\nB",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00345,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
