@@ -5,7 +5,9 @@ Hugging Face. The owner confirmed (2026-12-09) these sites may be scraped; robot
   python3 -I scripts/portal/adv_scrape.py sample                 # -> data/portal/adv/sample.tsv.gz (claim order)
   python3 -I scripts/portal/adv_scrape.py fetch [--hours H] [--shard-size 100]
 
-All hosts are treated as one server: one request at a time, PACE seconds apart, project User-Agent; stop on 403/429.
+All hosts are one server (all 29 resolve to 20.9.56.175, IIS): one request at a time, project User-Agent, adaptive pace
+(>= 1 s between requests, idle >= the server's answer time after each, back-off on slow answers, 5xx and 429 with
+Retry-After honored); stop on 403 or on 429/503 that persists over 4 tries.
 
 How the platform serves pages (tested 2026-12-09):
   browse a month:  /search?t=<pubID>&i=t&bdd=<decade>&by=<year>&bm=<month>&bcn=<result page>   (10 page hits a page,
@@ -41,7 +43,9 @@ REPO = U.REPO
 NEB = ROOT / "output" / "analysis_panel" / "nebraska"
 D = ROOT / "data" / "portal" / "adv"
 W = ROOT / "work" / "portal" / "adv"
-U.PACE = 3.0
+U.PACE = 3.0        # fixed pace (--min-pace 0); the default is adaptive pacing from MIN_PACE (unt_scrape.AdaptivePace)
+MIN_PACE = 1.0      # at most 1 request/s to the one server behind all 29 hosts (owner's limit, 2026-12-12)
+SLOW = 3.0          # an answer slower than this (s) raises the pace (answers were 0.4-1.1 s, 2026-12-12)
 GAP = 0.2       # max gap (x line height) between fragments of one letter-spaced word
 
 
@@ -352,7 +356,16 @@ def weekly_plan(units, done, results):
     return [("A", u) for u in A] + [("B", u) for u in B] + [("W", u) for u in Wl] + [("C", u) for u in C], st
 
 
-def ship(n_shards):
+_upload = [None]     # the shard upload running in the background (one at a time)
+
+
+def ship(n_shards, final=False):
+    """Pack the pending units into shard n_shards and upload it in one HF commit in a background thread, so fetching
+    goes on meanwhile (a 100-unit shard took ~1 min to upload, ~2.5% of a job with the server idle). The previous
+    upload is waited for first; final=True also waits for this one. The PDFs go into the tar at once and are deleted."""
+    import threading
+    if _upload[0] is not None:
+        _upload[0].join(); _upload[0] = None
     pend = W / "units.jsonl"
     if not pend.exists() or pend.stat().st_size == 0:
         return n_shards
@@ -370,27 +383,36 @@ def ship(n_shards):
     ocr = gzip.compress("".join(json.dumps(o, ensure_ascii=False) + "\n" for r in full for o in r["ocr"]).encode())
     reg = gzip.compress("".join(json.dumps(r["regions"]) + "\n" for r in full).encode())
     ids = "".join(r["unit"] + ("\tempty" if r.get("empty") else "\t" + r["issue"]) + "\n" for r in recs).encode()
+    for r in full:
+        for p in r["manifest"]["pages"]:
+            (W / "pdf" / p["file"]).unlink(missing_ok=True)
+    held = W / f"{shard}.units.jsonl"          # kept until the upload succeeds
+    pend.rename(held)
     pre = "portal/adv/"
     ops = [CommitOperationAdd(pre + f"pages/{shard}.tar", str(tp)),
            CommitOperationAdd(pre + f"pages/{shard}.manifest.jsonl", man),
            CommitOperationAdd(pre + f"ocr/{shard}.jsonl.gz", ocr),
            CommitOperationAdd(pre + f"regions/{shard}.jsonl.gz", reg),
            CommitOperationAdd(pre + f"done/{shard}.txt", ids)]
-    for k in range(5):
-        try:
-            HfApi().create_commit(REPO, repo_type="dataset", operations=ops,
-                                  commit_message=f"portal/adv: shard {shard} ({len(full)} issues, {len(recs)} units)")
-            break
-        except Exception as e:
-            log(f"upload of {shard} failed ({e}); retry"); time.sleep(60 * 2 ** k)
-    else:
-        log(f"upload of {shard} failed 5 times; keeping local files"); return n_shards
-    nb = tp.stat().st_size
-    for r in full:
-        for p in r["manifest"]["pages"]:
-            (W / "pdf" / p["file"]).unlink(missing_ok=True)
-    tp.unlink(); pend.unlink()
-    log(f"shipped {shard}: {len(recs)} units, {len(full)} issues, {nb / 1e6:.0f} MB")
+
+    def up():
+        for k in range(5):
+            try:
+                HfApi().create_commit(REPO, repo_type="dataset", operations=ops,
+                                      commit_message=f"portal/adv: shard {shard} ({len(full)} issues, {len(recs)} units)")
+                break
+            except Exception as e:
+                log(f"upload of {shard} failed ({e}); retry"); time.sleep(60 * 2 ** k)
+        else:
+            log(f"upload of {shard} failed 5 times; keeping {tp.name} and {held.name}"); return
+        nb = tp.stat().st_size
+        tp.unlink(); held.unlink()
+        log(f"shipped {shard}: {len(recs)} units, {len(full)} issues, {nb / 1e6:.0f} MB")
+    th = threading.Thread(target=up)
+    th.start()
+    _upload[0] = th
+    if final:
+        th.join(); _upload[0] = None
     return n_shards + 1
 
 
@@ -410,8 +432,14 @@ def hf_done():
     return done, n
 
 
-def fetch(hours, shard_size, max_units, weekly_on=True):
+def fetch(hours, shard_size, max_units, weekly_on=True, min_pace=MIN_PACE):
     import prelocate  # noqa
+    if min_pace > 0:
+        U.ADAPT = U.AdaptivePace(min_pace=max(1.0, min_pace), slow=SLOW)
+        log(f"pacing: adaptive, >= {U.ADAPT.min:.1f} s between requests (all 29 hosts are one server, "
+            f"20.9.56.175), idle >= the server's answer time after each answer, back-off on slow/5xx/429")
+    else:
+        log(f"pacing: fixed {U.PACE:.1f} s")
     W.mkdir(parents=True, exist_ok=True)
     t_end = time.time() + hours * 3600 if hours else None
     done, n_shards = hf_done()
@@ -450,7 +478,7 @@ def fetch(hours, shard_size, max_units, weekly_on=True):
             else:
                 recs = [fetch_unit(u, prelocate)]
         except U.Blocked as e:
-            log(f"STOPPED: {e}"); ship(n_shards); sys.exit(75)
+            log(f"STOPPED: {e}"); ship(n_shards, final=True); sys.exit(75)
         rec = recs[0]
         full = [r for r in recs if not r.get("empty")]
         stats[tier + "_req"] += U._nreq[0] - n0; stats[tier + "_iss"] += len(full); stats[tier + "_units"] += 1
@@ -466,12 +494,16 @@ def fetch(hours, shard_size, max_units, weekly_on=True):
                 done[r2["unit"]] = "empty" if r2.get("empty") else r2["issue"]
         n += 1
         if n % 50 == 0:
+            if U.ADAPT:
+                log("server: " + U.ADAPT.report())
             log("requests per issue so far: " + ", ".join(
                 f"{t} {stats[t + '_req'] / stats[t + '_iss']:.2f} ({stats[t + '_iss']} issues, {stats[t + '_units']} units)"
                 for t in "ABWCM" if stats[t + "_iss"]))
         if sum(1 for _ in open(pend)) >= shard_size:
             n_shards = ship(n_shards)
-    ship(n_shards)
+    ship(n_shards, final=True)
+    if U.ADAPT:
+        log("server: " + U.ADAPT.report())
     log(f"fetch: stopped after {n} units this run; requests per issue: " + ", ".join(
         f"{t} {stats[t + '_req'] / stats[t + '_iss']:.2f} ({stats[t + '_iss']} issues, {stats[t + '_units']} units)"
         for t in "ABWCM" if stats[t + "_iss"]))
@@ -484,9 +516,11 @@ def main():
     ap.add_argument("--shard-size", type=int, default=100)
     ap.add_argument("--max-units", type=int, default=0)
     ap.add_argument("--no-weekly", action="store_true", help="monthly sample only, in claim order")
+    ap.add_argument("--min-pace", type=float, default=MIN_PACE,
+                    help="adaptive pacing floor in s (>= 1.0); 0 = the old fixed 3 s pace")
     a = ap.parse_args()
     {"inventory": inventory, "sample": sample}.get(a.cmd, lambda: fetch(a.hours, a.shard_size, a.max_units,
-                                                                         not a.no_weekly))()
+                                                                         not a.no_weekly, a.min_pace))()
 
 
 if __name__ == "__main__":

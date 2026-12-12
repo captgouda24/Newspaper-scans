@@ -29,7 +29,7 @@ fetch: per issue, every page's word OCR (IIIF annotation list /m1/<n>/annotation
     portal/<site>/done/<shard>.txt         (issue ids in the shard: the resume list, read back from HF at start)
 Issue ids: P<site>_<ark id>_<YYYYMMDD>, e.g. Ptx_metapth18873_18961003.
 """
-import argparse, collections, csv, gzip, html, io, json, os, re, subprocess, sys, tarfile, time
+import argparse, collections, csv, gzip, html, io, json, os, re, subprocess, sys, tarfile, tempfile, time
 from pathlib import Path
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -65,28 +65,111 @@ def log(site, msg):
         f.write(line + "\n")
 
 
-def get(url, tries=4, max_time=300):
-    for k in range(tries):
-        dt = PACE - (time.time() - _last[0])
+# Adaptive pacing (opt-in; tx/ok keep the fixed robots.txt pace above). Set ADAPT = AdaptivePace(...) to use it.
+# Rules, for one client per server: (1) start-to-start interval >= pace, and pace >= min_pace (adv/unl: 1.0 s, i.e.
+# at most 1 request/s); (2) after every answer we stay idle at least as long as the server took (rest=1.0), so we
+# occupy the server at most half the time; (3) a slow answer (> slow s) or a 5xx/429 multiplies the pace (x1.5 / x2,
+# capped at max_pace); every fast 200 lets it decay 3% back toward min_pace; (4) Retry-After (seconds or HTTP date) is
+# honored (up to 15 min); 429 or 503 answered on every try -> Blocked (the job stops; the workflow waits 55 min).
+class AdaptivePace:
+    def __init__(self, min_pace=1.0, max_pace=30.0, rest=1.0, slow=5.0):
+        self.min, self.max, self.rest, self.slow = min_pace, max_pace, rest, slow
+        self.pace = min_pace
+        self.next_ok = 0.0
+        self.stats = collections.Counter()
+        self.rt = []                    # response times since the last report
+        self.errs = 0                   # consecutive 429/5xx/no-answer
+
+    def wait(self):
+        dt = max(_last[0] + self.pace, self.next_ok) - time.time()
         if dt > 0:
             time.sleep(dt)
+
+    def done(self, t, code, retry_after=None):
+        self.stats["req"] += 1
+        self.rt.append(t)
+        self.next_ok = time.time() + self.rest * t
+        if code == b"200" or code == b"404":
+            if t > self.slow:
+                self.pace = min(self.max, self.pace * 1.5); self.stats["slow"] += 1
+            else:
+                self.pace = max(self.min, self.pace * 0.97)
+        elif code in (b"429", b"503") or code[:1] == b"5" or code == b"000":
+            self.pace = min(self.max, self.pace * 2); self.stats["err_" + code.decode(errors="replace")] += 1
+            self.errs += 1
+            if retry_after is not None:
+                self.next_ok = max(self.next_ok, time.time() + min(900.0, retry_after))
+                self.stats["retry_after"] += 1
+            elif code in (b"429", b"503"):
+                self.next_ok = max(self.next_ok, time.time() + 30 * 2 ** min(self.errs - 1, 4))
+            return
+        self.errs = 0
+
+    def report(self):
+        rt = sorted(self.rt) or [0.0]
+        s = (f"pace {self.pace:.2f} s; answers n={len(self.rt)} mean {sum(rt) / len(rt):.2f} s median "
+             f"{rt[len(rt) // 2]:.2f} s p95 {rt[int(len(rt) * 0.95)]:.2f} s; totals {dict(self.stats)}")
+        self.rt = []
+        return s
+
+
+ADAPT = None
+
+
+def _retry_after(hdr_file):
+    try:
+        v = None
+        for line in open(hdr_file, errors="replace"):
+            if line.lower().startswith("retry-after:"):
+                v = line.split(":", 1)[1].strip()
+        if not v:
+            return None
+        if v.isdigit():
+            return float(v)
+        import email.utils
+        return max(0.0, email.utils.parsedate_to_datetime(v).timestamp() - time.time())
+    except Exception:
+        return None
+
+
+def get(url, tries=4, max_time=300):
+    ad = ADAPT
+    hdr = None
+    for k in range(tries):
+        if ad:
+            ad.wait()
+        else:
+            dt = PACE - (time.time() - _last[0])
+            if dt > 0:
+                time.sleep(dt)
         _last[0] = time.time()
         _nreq[0] += 1
-        r = subprocess.run(["curl", "-sL", "--max-time", str(max_time), "-A", UA, "-w", "\n%{http_code}", url],
-                           capture_output=True)
+        cmd = ["curl", "-sL", "--max-time", str(max_time), "-A", UA, "-w", "\n%{http_code}", url]
+        if ad:
+            hdr = os.path.join(tempfile.gettempdir(), f"portal_hdr{os.getpid()}")
+            cmd[1:1] = ["-D", hdr]
+        r = subprocess.run(cmd, capture_output=True)
         body, _, code = r.stdout.rpartition(b"\n")
         _code[0] = code.decode(errors="replace")
+        if ad:
+            ra = _retry_after(hdr) if code in (b"429", b"503") else None
+            ad.done(time.time() - _last[0], code, ra)
         if r.returncode == 0 and code == b"200" and body:
             head = body[:5000].lower()
             html_page = head.lstrip()[:14] in (b"<!doctype html", ) or head.lstrip()[:5] == b"<html"
             if b"captcha" in head or (html_page and any(c in head for c in CHALLENGE)):
                 raise Blocked(f"challenge page at {url}")
             return body
-        if code in (b"403", b"429"):
+        if code == b"403" or (code == b"429" and not ad):
             raise Blocked(f"HTTP {code.decode()} at {url}")
         if code == b"404":
             return None
-        time.sleep(15 * 2 ** k)
+        if ad and code in (b"429", b"503") and k == tries - 1:
+            raise Blocked(f"HTTP {code.decode()} on {tries} tries at {url} (backed off to {ad.pace:.1f} s)")
+        if not ad:
+            time.sleep(15 * 2 ** k)
+        elif code not in (b"429", b"503"):
+            time.sleep(15 * 2 ** k)     # network error / other 5xx: as before, on top of the pace increase
     return None
 
 
