@@ -1,0 +1,107 @@
+{
+ "issue": "ML_sn84020107_19080926e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014886:1908092601:0362"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014886:1908092601:0363"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014886:1908092601:0364"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014886:1908092601:0365"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014886:1908092601:0366"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014886:1908092601:0367"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19080926_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.302,
+    0.264,
+    0.445,
+    0.44
+   ],
+   "ocr_hint": "CATTLE\u2014Receipts 3,000, includ including -\ning including 300 southerns. Market steady.\nNative steers, $4.50@7.40; southern\nsteers, $3.15 @4.00; southern cows,\n$2",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19080926_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.304,
+    0.584,
+    0.442,
+    0.677
+   ],
+   "ocr_hint": "Local Markets.\nWheat. 88\nWhite corn. 68\nYellow corn. 88\nMixed corn.. .. 66\nWhite oats. 44\nMixed oats. 48\nGAS tiXFLODES IN VAULT\nleakage Over Night ignites on\nOp",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 5,
+    "page_id": "sn84020107_19080926_e1_s05",
+    "box": [
+     0.302,
+     0.466,
+     0.444,
+     0.669
+    ],
+    "ocr_hint": "Jan.I 16.77 16.90\nMay| 16.75 16.85 16.72 16.85\nKansas City Cash Market.\n2 hard wheat 96% @1.00%\n3 hard wheat . ... 94 @ 97\n4 hard wheat . .92@95%\n2 mixed corn .",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 5,
+    "box": [
+     0.304,
+     0.584,
+     0.442,
+     0.677
+    ],
+    "ocr_hint": "Local Markets.\nWheat. 88\nWhite corn. 68\nYellow corn. 88\nMixed corn.. .. 66\nWhite oats. 44\nMixed oats. 48\nGAS tiXFLODES IN VAULT\nleakage Over Night ignites on\nOp"
+   }
+  ]
+ }
+}
