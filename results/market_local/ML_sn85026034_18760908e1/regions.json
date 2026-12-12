@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn85026034_18760908e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12505,
+   "ocr_real_words": 0.814,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.782,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1876090801:0168"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11551,
+   "ocr_real_words": 0.787,
+   "ocr_clean": 0.914,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.735,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1876090801:0169"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9009,
+   "ocr_real_words": 0.728,
+   "ocr_clean": 0.885,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.658,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1876090801:0170"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8963,
+   "ocr_real_words": 0.819,
+   "ocr_clean": 0.935,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.783,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774996:1876090801:0171"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026034_18760908_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.018,
+    0.365,
+    0.131,
+    0.582
+   ],
+   "ocr_hint": "Hurry 2c to 5c less.\nTo-day's Drain Market.\nFINDLAY, Ohio. Sept. 7, 1876.\nWheat, New No.l. $1 00.\nCorn, shcllel,4lc\nOats, while, 2-k Local Produce Market.\nFINDL",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00612,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
