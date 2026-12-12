@@ -1,0 +1,78 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85032573_18770510e1_R",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.05,
+    0.32,
+    0.15,
+    0.34
+   ],
+   "distant": false,
+   "heading": null,
+   "market_place": "Wichita",
+   "date_text": "yesterday",
+   "source_text": null,
+   "note": "City and County News item: Corn yesterday was ruling in the Wichita market at 38c per bushel...",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": null,
+     "price_text": "38c",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "No. 2",
+     "price_text": "$1.75",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hogs",
+     "grade_text": null,
+     "price_text": "$4.00",
+     "per_text": "per hundred",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Potatoes",
+     "grade_text": null,
+     "price_text": "$2.00",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Wichita",
+    "state": "KS",
+    "lat": 37.6860234,
+    "lon": -97.335571,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Removed a one-line local item, page 3 bbox [0.345, 0.541, 0.447, 0.549]: 'Hay selling at ten dollars per ton.' The price is spelled out in words, not figures, and the validator rejected that report. Only the upper-left part of page 3 (x 0-0.57, y 0-0.66) was imaged. Barley-for-sale ad (Griffenstein) has no price and was skipped."
+}
