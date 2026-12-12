@@ -1,0 +1,70 @@
+{
+ "issue": "ML_sn84020107_19080201e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014874:1908020101:0162"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014874:1908020101:0163"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014874:1908020101:0164"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014874:1908020101:0165"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19080201_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.553,
+    0.175,
+    0.7,
+    0.58
+   ],
+   "ocr_hint": "CATTLE\u2014Receipts, 2,000, in including -\ncluding including 450 southerns. Market\nsteady. Native steers, $4.25@>5.25;\nsouthern steers, $4.00@4.80; south southern -",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn84020107_19080201_e1_s02",
+    "box": [
+     0.584,
+     0,
+     0.692,
+     0.083
+    ],
+    "ocr_hint": "GRAIN MARKETS.\nChicago, Jan. 31.",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}

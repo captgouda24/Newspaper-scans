@@ -1,0 +1,82 @@
+{
+ "issue": "ML_sn84020107_19121016e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014758:1912101601:0766"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014758:1912101601:0767"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 6,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014758:1912101601:0768"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014758:1912101601:0769"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014758:1912101601:0770"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014758:1912101601:0771"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19121016_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.492,
+    0.382,
+    0.969,
+    0.862
+   ],
+   "ocr_hint": "i Quotations on native cattle: Good\n|to choice beef steers $8.25 to 10.00:\npair to good beef steers $7.25 to\n;N.25; common to fair beef steers\n|$6.00 to 7.25; g",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84020107_19121016_e1_s03",
+    "box": [
+     0.492,
+     0.844,
+     0.664,
+     0.997
+    ],
+    "ocr_hint": "j Kansas City, Oct. 15.\u2014Cattle\u2014Ro 15.\u2014Cattle\u2014Rolf -\nlf 15.\u2014Cattle\u2014Rolf eipts 20,000, including 500 south southerns; -\nerns; southerns; market steady and strong;",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ]
+ }
+}
