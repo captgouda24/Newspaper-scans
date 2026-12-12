@@ -1,0 +1,132 @@
+{
+ "issue": "ML_sn84020107_19081203e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014886:1908120301:0608"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014886:1908120301:0609"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014886:1908120301:0610"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014886:1908120301:0611"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19081203_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.3,
+    0.792,
+    0.438,
+    0.86
+   ],
+   "ocr_hint": "Local Markets.\nWheat. 91\nYellow corn.. .62\nWhite corn .. ...... . .52\nMixed com. 52\nMixed oats. 42\nWhite oats. 44\nMrs. McRaney's Experience.",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84020107_19081203_e1_s03",
+    "box": [
+     0.297,
+     0.414,
+     0.44,
+     0.61
+    ],
+    "ocr_hint": "Kansas City Live Stock Market.\nCattle \u2014 Receipts, 11,000, includ including -\ning including 200 southerns. Market steady.\nNative steers, $4.50 at 7.50; south sou",
+    "distant_cities": [
+     "kansas city"
+    ]
+   },
+   {
+    "page_seq": 3,
+    "page_id": "sn84020107_19081203_e1_s03",
+    "box": [
+     0.298,
+     0.671,
+     0.44,
+     0.878
+    ],
+    "ocr_hint": "Kan ms City Oaab Market.\nNo. 2 hard wheat .. 1.02 at 1.05 %\nNo. 3 hard wheat_9r at 1.03 %\nNo. 4 hard wtheat . ... 97 at 1.02\nNo. 2 mixed corn.60%\nNo. 3 mixed co",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.3,
+     0.792,
+     0.438,
+     0.86
+    ],
+    "ocr_hint": "Local Markets.\nWheat. 91\nYellow corn.. .62\nWhite corn .. ...... . .52\nMixed com. 52\nMixed oats. 42\nWhite oats. 44\nMrs. McRaney's Experience."
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00691,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

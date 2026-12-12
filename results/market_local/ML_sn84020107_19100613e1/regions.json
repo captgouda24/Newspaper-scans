@@ -1,0 +1,132 @@
+{
+ "issue": "ML_sn84020107_19100613e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014928:1910061301:0082"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014928:1910061301:0083"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014928:1910061301:0084"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014928:1910061301:0085"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014928:1910061301:0086"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014928:1910061301:0087"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19100613_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.553,
+    0.453,
+    0.823,
+    0.508
+   ],
+   "ocr_hint": "LOCAL GRAIN MARKET.\nJuly 85% I 84%\nSept 82% | 83\nWheat. 86c\nCorn I\nWhite corn.54c corn.54cYellow -\nJuly 55% | 55 %\nYellow corn.54cYellow corn .52c\nSept 54% | 54",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 5,
+    "page_id": "sn84020107_19100613_e1_s05",
+    "box": [
+     0.552,
+     0.32,
+     0.825,
+     0.608
+    ],
+    "ocr_hint": "Wheat 12; corn 181; cats 121. Es Estimate\u2014 -\ntimate\u2014 Estimate\u2014 Wheat 5; corn 332; oafs\n210.\nHogs \u2014 Chicago 38,000; Kansas\nCity 9,000; Omaha 5,180. Market\n10 to ",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 5,
+    "box": [
+     0.553,
+     0.453,
+     0.823,
+     0.508
+    ],
+    "ocr_hint": "LOCAL GRAIN MARKET.\nJuly 85% I 84%\nSept 82% | 83\nWheat. 86c\nCorn I\nWhite corn.54c corn.54cYellow -\nJuly 55% | 55 %\nYellow corn.54cYellow corn .52c\nSept 54% | 54"
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   5
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00996,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
