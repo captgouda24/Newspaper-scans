@@ -1,0 +1,82 @@
+{
+ "issue": "ML_sn84020107_19130125e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014758:1913012501:1293"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014758:1913012501:1294"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 6,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014758:1913012501:1295"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014758:1913012501:1296"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014758:1913012501:1297"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014758:1913012501:1298"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19130125_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.65,
+    0.479,
+    0.98,
+    0.995
+   ],
+   "ocr_hint": "Quotations on cattle: Beef steers,\ngood to choice $7.SO to D.uo:\nbeef steers, fair to good $fi.00 to\nit.00; steers, common to fair $G.0$\nto fi.90; good to choic",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84020107_19130125_e1_s03",
+    "box": [
+     0.65,
+     0.778,
+     0.82,
+     0.948
+    ],
+    "ocr_hint": "Chicago Live Stock.\nChicago, ill., ,lan. 24.\u2014Cattle \u2014\nReceipts 1.500; market slow, weak;\nbeeves $0.00 :.i 9.05; Texas steeis\nS I 70 to western steer< $1.50\nto 7",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
