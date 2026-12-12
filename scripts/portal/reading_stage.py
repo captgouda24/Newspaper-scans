@@ -79,6 +79,19 @@ def strong(r):
     return len({m.group(1).lower() for m in COM.finditer(h)}) >= 2 and len(re.findall(r"\d", h)) >= 4
 
 
+_UNL = {}
+
+
+def unl_title(lccn):
+    """(title, town, county, state) of a UNL title: data/portal/unl_titles.tsv (from the UNL sample on
+    claude/nebraska-sources; the pilot's image manifests carry no title or town)."""
+    if not _UNL:
+        with open(ROOT / "data" / "portal" / "unl_titles.tsv", encoding="utf-8") as fh:
+            for r in csv.DictReader(fh, delimiter="\t"):
+                _UNL[r["lccn"]] = (r["title"], r["town"], r["county"], r["state"])
+    return _UNL.get(lccn, ("", "", "", "Nebraska"))
+
+
 def title_id(site, man):
     return f"adv{man['pub_id']}" if site == "adv" else f"unl{man['lccn']}"
 
@@ -127,10 +140,13 @@ def convert(site, man, rec, shard, src_files):
         if p.get("iiif_base"):
             q["src_iiif"] = p["iiif_base"]
         rp.append(q)
-    src_title = man.get("title") or man.get("serial") or ""
+    src_title, town, state = man.get("title") or man.get("serial") or "", man.get("town", ""), man.get("state", "")
+    if site == "unl":
+        ut = unl_title(man["lccn"])
+        src_title, town, state = src_title or ut[0], town or ut[1], state or ut[3]
     portal = {"site": site, "host": man.get("host") or SITES[site][5], "title_id": tid,
               "source_title_id": str(man.get("pub_id") or man.get("lccn") or ""), "source_title": src_title,
-              "town": man.get("town", ""), "state": man.get("state", "") or "Nebraska", "source_issue": man["issue"],
+              "town": town, "state": state or "Nebraska", "source_issue": man["issue"],
               "source_shard": shard, "pages": kept,
               "page_urls": {str(p["page_seq"]): p.get("src_url", "") for p in man["pages"]}}
     brec = {"issue": new_iss, "pages": rp, "regions": regs,
@@ -210,8 +226,9 @@ def pack(tar_path, lines, page_dir):
     """bulk_images.pack's layout: manifest.jsonl first, then the pages in manifest order (staged_images reads a page
     with one range request from the offsets this implies)."""
     man = "".join(json.dumps(m) + "\n" for m in lines).encode()
-    with tarfile.open(tar_path, "w", format=tarfile.USTAR_FORMAT) as t:
-        ti = tarfile.TarInfo("manifest.jsonl"); ti.size = len(man); t.addfile(ti, io.BytesIO(man))
+    (page_dir / "manifest.jsonl").write_bytes(man)
+    with tarfile.open(tar_path, "w") as t:      # exactly as bulk_images.pack (member headers staged_images expects)
+        t.add(page_dir / "manifest.jsonl", arcname="manifest.jsonl")
         for m in lines:
             for p in m["pages"]:
                 t.add(page_dir / p["file"], arcname=p["file"])

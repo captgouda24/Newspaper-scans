@@ -273,7 +273,9 @@ def test_stage_convert():
     assert titles["adv32482"]["city"] == "Osceola"
     u = {**man, "issue": "ML_sn84022825_18650607e1", "lccn": "sn84022825", "pub_id": None,
          "pages": [{**man["pages"][0], "file": "sn84022825_18650607_e1_s04.jpg"}]}
-    assert RS.convert("unl", u, rec, "sn84022825", None)[0]["issue"] == "ML_unlsn84022825_18771003e1"
+    ul, ub, _ = RS.convert("unl", {k: v for k, v in u.items() if k not in ("title", "town")}, rec, "sn84022825", None)
+    assert ul["issue"] == "ML_unlsn84022825_18771003e1"
+    assert ub["portal"]["town"] == "Plattsmouth" and ub["portal"]["source_title"] == "Nebraska herald"   # unl_titles.tsv
 
 
 if __name__ == "__main__":
