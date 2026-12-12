@@ -1,0 +1,185 @@
+{
+ "issue": "ML_adv30015_19040407e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3530,
+   "ocr_real_words": 0.943,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.953,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://saintpaulne.advantage-preservation.com/viewer/GetPdfFile?30813073"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5277,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.914,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://saintpaulne.advantage-preservation.com/viewer/GetPdfFile?30813074"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4118,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.002,
+   "ocr_q": 0.927,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://saintpaulne.advantage-preservation.com/viewer/GetPdfFile?30813075"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4361,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.931,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://saintpaulne.advantage-preservation.com/viewer/GetPdfFile?30813076"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4333,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://saintpaulne.advantage-preservation.com/viewer/GetPdfFile?30813077"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10550,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.003,
+   "ocr_q": 0.885,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://saintpaulne.advantage-preservation.com/viewer/GetPdfFile?30813078"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4927,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.862,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://saintpaulne.advantage-preservation.com/viewer/GetPdfFile?30813079"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4741,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.881,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://saintpaulne.advantage-preservation.com/viewer/GetPdfFile?30813080"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv30015_19040407_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.811,
+    0.839,
+    0.998,
+    1
+   ],
+   "ocr_hint": "St. Paul prices for products of the farm\nr today are as follows:\nEggs 14 cents per dozen.\nButter 12 to 18cents per pound.\nRoosters 6 cents per pound.\nPotatoes 8",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "saintpaulne.advantage-preservation.com",
+  "title_id": "adv30015",
+  "source_title_id": "30015",
+  "source_title": "St. Paul Republican",
+  "town": "St. Paul",
+  "state": "Nebraska",
+  "source_issue": "Padv_saintpaulne_30015_190404_19040407",
+  "source_shard": "20261210-045718_00059",
+  "pages": [
+   1
+  ],
+  "page_urls": {
+   "1": "https://saintpaulne.advantage-preservation.com/viewer/GetPdfFile?30813073"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00164,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   4,
+   5,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

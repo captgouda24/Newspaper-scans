@@ -1,0 +1,128 @@
+{
+ "issue": "ML_unlsn84022825_18670605e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5611,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2Fsn84022825%2F00000000005%2F1867060501%2F0437.jp2"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7060,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.846,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2Fsn84022825%2F00000000005%2F1867060501%2F0438.jp2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4861,
+   "ocr_real_words": 0.809,
+   "ocr_clean": 0.907,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.749,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2Fsn84022825%2F00000000005%2F1867060501%2F0439.jp2"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3556,
+   "ocr_real_words": 0.78,
+   "ocr_clean": 0.919,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.732,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2Fsn84022825%2F00000000005%2F1867060501%2F0440.jp2"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "unlsn84022825_18670605_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.685,
+    0.755,
+    0.829,
+    0.906
+   ],
+   "ocr_hint": "Corrected by Simpson, Mickelwait & Co\nWheat Dull and drooping; no demand, buyers\nare not buyiuz at our quoted prices.\nCorn Has declined and very littla is chang",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "unl",
+  "host": "nebnewspapers.unl.edu",
+  "title_id": "unlsn84022825",
+  "source_title_id": "sn84022825",
+  "source_title": "Nebraska herald",
+  "town": "Plattsmouth",
+  "state": "Nebraska",
+  "source_issue": "ML_sn84022825_18670605e1",
+  "source_shard": "sn84022825",
+  "pages": [
+   2,
+   3
+  ],
+  "page_urls": {
+   "2": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2Fsn84022825%2F00000000005%2F1867060501%2F0438.jp2/full/pct:75/0/default.jpg",
+   "3": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2Fsn84022825%2F00000000005%2F1867060501%2F0439.jp2/full/pct:75/0/default.jpg"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.0032,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

@@ -1,0 +1,118 @@
+{
+ "issue": "ML_adv32486_18860304e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 54,
+   "ocr_real_words": 0.963,
+   "ocr_clean": 1.0,
+   "ocr_digits": 0.0,
+   "ocr_q": 0.053,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54175347"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4452,
+   "ocr_real_words": 0.858,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.844,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54175348"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3945,
+   "ocr_real_words": 0.804,
+   "ocr_clean": 0.929,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.763,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54175349"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7731,
+   "ocr_real_words": 0.763,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.742,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54175350"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv32486_18860304_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.005,
+    0.089,
+    0.38,
+    0.195
+   ],
+   "ocr_hint": "Corn, ear 17 at the lowest, honest living prices\nCorn sheikd, 17\nOnt*. 18 \u2014There is an interesting \u2018\u2018small talk'1\nWheat, 50 jm t now about the boundary lines be",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "polkcountyne.advantage-preservation.com",
+  "title_id": "adv32486",
+  "source_title_id": "32486",
+  "source_title": "Headlight",
+  "town": "Stromsburg",
+  "state": "Nebraska",
+  "source_issue": "Padv_polkcountyne_32486_188603_18860304",
+  "source_shard": "20261211-045347_00098",
+  "pages": [
+   1,
+   2
+  ],
+  "page_urls": {
+   "1": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54175347",
+   "2": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54175348"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00349,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

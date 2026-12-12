@@ -1,0 +1,83 @@
+{
+ "issue": "ML_adv34578_19040805e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4973,
+   "ocr_real_words": 0.774,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.087,
+   "ocr_q": 0.779,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://humphreylibraryne.advantage-preservation.com/viewer/GetPdfFile?73146249"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6333,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://humphreylibraryne.advantage-preservation.com/viewer/GetPdfFile?73146250"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv34578_19040805_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.011,
+    0.719,
+    0.544,
+    0.896
+   ],
+   "ocr_hint": "est kind sent by loving friends and effect hero, and our market Is 30 to see tho latest in varitlcs and tho finest Gus Prang witnoss stnlo vs\nber\u2019 covered tbe c",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "humphreylibraryne.advantage-preservation.com",
+  "title_id": "adv34578",
+  "source_title_id": "34578",
+  "source_title": "Humphrey Democrat",
+  "town": "Humphrey",
+  "state": "Nebraska",
+  "source_issue": "Padv_humphreylibraryne_34578_190408_19040805",
+  "source_shard": "20261212-025223_00131",
+  "pages": [
+   1
+  ],
+  "page_urls": {
+   "1": "https://humphreylibraryne.advantage-preservation.com/viewer/GetPdfFile?73146249"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00164,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
