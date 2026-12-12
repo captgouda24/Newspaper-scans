@@ -1,0 +1,158 @@
+{
+ "issue": "ML_sn84020107_19100426e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014916:1910042601:0526"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014916:1910042601:0527"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014916:1910042601:0528"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014916:1910042601:0529"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 7,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014916:1910042601:0530"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014916:1910042601:0531"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19100426_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.577,
+    0.079,
+    0.724,
+    0.248
+   ],
+   "ocr_hint": "Produce Taken In Trade. \u2022\nButter token In trade.ISe\nEggs taken in. trade.18c\nNotice of Application for liquor\nNotice is hereby given that Frank\nHobbs' filed wit",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19100426_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.282,
+    0.577,
+    0.728,
+    0.981
+   ],
+   "ocr_hint": "dull and the market was lower.\nHeavy grades were much neglected.\nStockers and, feeders were com comparatively,light,, -\nparatively,light,, comparatively,light,,",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84020107_19100426_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.415,
+    0.392,
+    0.556,
+    0.512
+   ],
+   "ocr_hint": "ST. JOSEPH LIVESTOCK.\nSouth St. Joseph, April 25.\u2014Cat 25.\u2014Cattle\u2014Receipts -\ntle\u2014Receipts 25.\u2014Cattle\u2014Receipts 2,000. Market active,\nsteady; natives $6.50 to 8.25",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 5,
+    "page_id": "sn84020107_19100426_e1_s05",
+    "box": [
+     0.413,
+     0.033,
+     0.56,
+     0.54
+    ],
+    "ocr_hint": "OMAHA LIVESTOCK.\nSouth Omaha, April 26.\u2014Cattle\u2014\nReceipts. 4J500. Market slow to\nshade lower. Native steers, 6.00 .T>\n8.00; cows and heifers, 3.75 to 6.76;\nweste",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 5,
+    "box": [
+     0.415,
+     0.392,
+     0.556,
+     0.512
+    ],
+    "ocr_hint": "ST. JOSEPH LIVESTOCK.\nSouth St. Joseph, April 25.\u2014Cat 25.\u2014Cattle\u2014Receipts -\ntle\u2014Receipts 25.\u2014Cattle\u2014Receipts 2,000. Market active,\nsteady; natives $6.50 to 8.25"
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   4,
+   5
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0117,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   12,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
