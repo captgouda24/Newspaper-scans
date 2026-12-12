@@ -1,0 +1,161 @@
+{
+ "issue": "ML_sn84020107_19160428e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2955,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.929,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014801:1916042801:0708"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4047,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.907,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014801:1916042801:0709"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 4362,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014801:1916042801:0710"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3022,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014801:1916042801:0711"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3187,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.863,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014801:1916042801:0712"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1874,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.073,
+   "ocr_q": 0.917,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014801:1916042801:0713"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19160428_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.194,
+    0.276,
+    0.359,
+    0.393
+   ],
+   "ocr_hint": "\u2014Receipts 500; market wt>\\. to\n_weak;- steers $7.75 to 9.5$;\u2018 cows\nand heifers $4.25 to 8.00; Keekers\nand feeders $7.80 to 8.70,\u00ae calves\n$9.00 to 11.00. \\\nHogs\u2014",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19160428_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.195,
+    0.619,
+    0.359,
+    0.861
+   ],
+   "ocr_hint": "\u2022Wheat .. \u2022 \u2022 S*. 0 l\nYellow corn .... */. . .tv \u2022 \u2022 i |65c\nWhite corn ,5.. . W \u2022 .f r \u2022 \u2022 ft *\u20224 c\nMixed corn.. . .fc\" \u2022 . .64c\nOats .. . .i\u2018-i .\u25a0. - \u2022 \u2022'. \u00ae t",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.01075,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   12,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
