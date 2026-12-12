@@ -1,0 +1,109 @@
+{
+ "issue": "ML_sn83035083_18740212e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7750,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027170:1874021201:0151"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7326,
+   "ocr_real_words": 0.843,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.827,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027170:1874021201:0152"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6704,
+   "ocr_real_words": 0.856,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.836,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027170:1874021201:0153"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6382,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.884,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027170:1874021201:0154"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035083_18740212_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.616,
+    0.2,
+    0.742,
+    0.428
+   ],
+   "ocr_hint": "THE MARKETS-\nFLOXra Bangee n-am $8 00, tor XS Bed,\nto $9 00 tor XXX White. Demand steady.\nWHEAT No. 1, $1 60; No. , $1 40\nCORN Sbelled brings 70c ; in ear 35c.\n",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00502,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
