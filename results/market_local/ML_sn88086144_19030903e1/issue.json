@@ -1,0 +1,41 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn88086144_19030903e1",
+ "pages_checked": [
+  11
+ ],
+ "reports": [
+  {
+   "page_seq": 11,
+   "bbox": [
+    0.53,
+    0.09,
+    0.95,
+    0.97
+   ],
+   "distant": true,
+   "heading": "SPECIAL MARKET LETTER",
+   "market_place": "So. Omaha, Neb.",
+   "date_text": null,
+   "source_text": "From Nye & Buchanan Co., Live Stock Commission Merchants, So. Omaha, Neb.",
+   "note": "South Omaha stock yards letter; starts at bottom of column 2 (x~0.53-0.72, y~0.83-0.97) and continues at top of column 3 (x~0.71-0.95, y~0.09-0.20); bbox spans both parts",
+   "rows": [],
+   "place": {
+    "place": "South Omaha",
+    "state": "NE",
+    "lat": 41.2105544,
+    "lon": -95.9625144,
+    "miles": 47.3,
+    "tier": "nearby",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Only market item is the Nye & Buchanan South Omaha live stock letter (cattle, sheep, hogs), treated as an Omaha stock-yard wire report: noted, no rows. Fetched extra zoom3 of the preceding column to find its heading."
+}
