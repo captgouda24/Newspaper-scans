@@ -1,0 +1,131 @@
+{
+ "issue": "ML_sn84020107_19130919e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3232,
+   "ocr_real_words": 0.967,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.979,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:0051701476A:1913091901:1156"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3619,
+   "ocr_real_words": 0.949,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.954,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:0051701476A:1913091901:1157"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3073,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.937,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:0051701476A:1913091901:1158"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3401,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.102,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:0051701476A:1913091901:1159"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19130919_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.644,
+    0.589,
+    0.814,
+    0.745
+   ],
+   "ocr_hint": "Wheat.76\nWhite oats.42\nMixed oats.42\nSprings, per pound.12%e\nHens, per pound.11 %c\nDucks, per pound.13c\nGeese, per pound.10c\nTurkeys, per ^pound. ,.2fe\nButter, ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19130919_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.644,
+    0.265,
+    0.814,
+    0.426
+   ],
+   "ocr_hint": "tle\u2014Receipts 19.\u2014-Cattle\u2014Receipts 800; steers $8.75 to\n9.50; cows and heifers $4.25 to\n9.00; calves $5.50 to 9.25.\nlower; bulk $S.0u to 8.50; heavy\n$7.90 to 8.3",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00718,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   12,
+   19,
+   20
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
