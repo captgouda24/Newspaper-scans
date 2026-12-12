@@ -1,0 +1,96 @@
+{
+ "issue": "ML_sn85038238_18711026e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": false,
+   "note": "no OCR in the bulk file",
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038238:00296028812:1871102601:0269"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7941,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.905,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038238:00296028812:1871102601:0267"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 9020,
+   "ocr_real_words": 0.8,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.063,
+   "ocr_q": 0.777,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038238:00296028812:1871102601:0268"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038238_18711026_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.366,
+    0.602,
+    0.494,
+    0.722
+   ],
+   "ocr_hint": "do. at 51; !.)(s7 4U; white wheat extra at\n$7 407 Co; common to good Ohio ex\ntras at $(857 4); common to choice\nextra St. Louis at S7 157 25. Rye flour\nand corn",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038238_18711026_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.386,
+    0.365,
+    0.466,
+    0.447
+   ],
+   "ocr_hint": "CORRECTED WEEKLY BY",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [
+  1
+ ],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85038238_18711026_e1_s03",
+    "box": [
+     0.369,
+     0.759,
+     0.497,
+     0.912
+    ],
+    "ocr_hint": "heavy nnd prices lower; Chicago sold at\nSI 33. Corn Market dull and prices\nlower; offered at 05c. Oats lower; sales\nat 43c. Rye dull and prices lower.\nBarley Pr",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
