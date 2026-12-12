@@ -1,0 +1,89 @@
+{
+ "issue": "ML_sn84020107_19010419e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 3,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517015027:1901041901:0580"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517015027:1901041901:0581"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517015027:1901041901:0582"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517015027:1901041901:0583"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19010419_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.549,
+    0.55,
+    0.692,
+    0.687
+   ],
+   "ocr_hint": "Chicago Grain and Provision!.\nChicago, Ai$ril 18.\u2014Today's grain trade\nwas largely local and price fluctuations\nwere not large. Besides export' support,\nwheat de",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn84020107_19010419_e1_s02",
+    "box": [
+     0.425,
+     0.731,
+     0.567,
+     0.828
+    ],
+    "ocr_hint": "31: corn. 113: oats. 170.\nGraded-Wheat. 0: corn, 31: oats 10\nHogs\u2014Chicago 13.000: Kansas City 11,030:\nSouth Omaha, 1500\nCattle\u2014Ohlcavo 10,000; Kansas City, 4.00",
+    "distant_cities": [
+     "chicago",
+     "kansas city"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00741,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
