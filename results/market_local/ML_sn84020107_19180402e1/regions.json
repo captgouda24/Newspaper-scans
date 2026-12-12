@@ -1,0 +1,200 @@
+{
+ "issue": "ML_sn84020107_19180402e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2576,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014837:1918040201:0312"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2977,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014837:1918040201:0313"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3153,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.929,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014837:1918040201:0314"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4032,
+   "ocr_real_words": 0.954,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.965,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014837:1918040201:0315"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2959,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.922,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014837:1918040201:0316"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3767,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014837:1918040201:0317"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19180402_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.501,
+    0.599,
+    0.669,
+    0.711
+   ],
+   "ocr_hint": "l ima beans, per lb.18\nPinto beans, per lb.1214\nRulk rice, per lb.10 1214c\nPotatoes, per lb. 1-Vr234c\nbuckwheat flour, per lb.10",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19180402_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.816,
+    0.551,
+    0.981,
+    0.76
+   ],
+   "ocr_hint": "Local drain Market\nFurnished by Black Bros. \"\nNo. 1 wheat _ $2.05\nNo. 3 white com ..$1.55\nNo. 3 yellow corn . $1.40\nOats . ..74\nCash Poultry and Product, ,\nFurn",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84020107_19180402_e1_s03",
+    "box": [
+     0.814,
+     0.42,
+     0.984,
+     0.711
+    ],
+    "ocr_hint": "MARKETS ?\nSouths Omaha, April 2.\u2014Cattle\u2014\nReceipts 10,(KM); market strong to\n10c higher; steers $10@1.4.10: cows\nA. heifers $7(5)11; stockers & feeders\n$<>.51Ka ",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.816,
+     0.551,
+     0.981,
+     0.76
+    ],
+    "ocr_hint": "Local drain Market\nFurnished by Black Bros. \"\nNo. 1 wheat _ $2.05\nNo. 3 white com ..$1.55\nNo. 3 yellow corn . $1.40\nOats . ..74\nCash Poultry and Product, ,\nFurn"
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   3,
+   6
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.01263,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   12,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
