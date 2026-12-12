@@ -1,0 +1,70 @@
+{
+ "issue": "ML_sn84020107_19000607e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517015015:1900060701:0152"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517015015:1900060701:0153"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517015015:1900060701:0154"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517015015:1900060701:0155"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19000607_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.54,
+    0.609,
+    0.685,
+    0.922
+   ],
+   "ocr_hint": "shade to 12H913o improved. Closing prices:\nWhmaT\u2014Julv. 68938Hc 68938HcCorn\u2014July, -\nCorn\u2014July, 68938HcCorn\u2014July, 38%c.\nOats\u2014July, 21H<\u00ae21Hc 21H<\u00ae21HcPonx-Jnly.ll",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn84020107_19000607_e1_s02",
+    "box": [
+     0.708,
+     0.768,
+     0.85,
+     0.881
+    ],
+    "ocr_hint": "July__ 11.50 ii.ou ji.wi 11 80\nSept. 11.50 [11.80 11.50 11.80\nOars received at Chicago\u2014Today\u2014Wheat.\n56: corn, 321: oats, 122.\nEstimate tomorrow\u2014Wheat, 67; corn,",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
