@@ -1,0 +1,133 @@
+{
+ "issue": "ML_sn84020107_19030326e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866287:1903032601:0412"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866287:1903032601:0413"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866287:1903032601:0414"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866287:1903032601:0415"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19030326_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.3,
+    0.832,
+    0.461,
+    0.962
+   ],
+   "ocr_hint": "SL Joseph Live Stock.\nSt. Joseph, March 25.\u2014Cattle\u2014Receipts,\n2,414; mostly 10c lower: natives, $3.85\u00ae\n6.25; cows and heifers, $2.2504.50; Stockers\nand feeders, ",
+   "distant_hint": false,
+   "source": "local_override"
+  },
+  {
+   "page_id": "sn84020107_19030326_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.44,
+    0.44,
+    1.0,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  4
+ ],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84020107_19030326_e1_s03",
+    "box": [
+     0.298,
+     0.484,
+     0.441,
+     0.975
+    ],
+    "ocr_hint": "Chicago, March 25.\u2014Trading In the grain\npita was on a small scale today and after\nan easier opening, all gralna closed higher.\nMay wheat being %c higher, May co",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.3,
+     0.832,
+     0.461,
+     0.962
+    ],
+    "ocr_hint": "SL Joseph Live Stock.\nSt. Joseph, March 25.\u2014Cattle\u2014Receipts,\n2,414; mostly 10c lower: natives, $3.85\u00ae\n6.25; cows and heifers, $2.2504.50; Stockers\nand feeders, "
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.0069,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

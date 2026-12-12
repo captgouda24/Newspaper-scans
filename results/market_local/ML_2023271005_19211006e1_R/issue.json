@@ -1,0 +1,96 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2023271005_19211006e1_R",
+ "pages_checked": [
+  4,
+  6
+ ],
+ "reports": [
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.05,
+    0.804,
+    0.2,
+    0.96
+   ],
+   "distant": true,
+   "heading": "HOGS / Potatoes weekly review",
+   "market_place": "Omaha",
+   "date_text": null,
+   "source_text": null,
+   "note": "Weekly livestock and potato review in running text, no prices visible; place inferred from the \"Omaha market\" mention",
+   "rows": [],
+   "place": {
+    "place": "Omaha",
+    "state": "NE",
+    "lat": 41.2586096,
+    "lon": -95.937792,
+    "miles": 338.8,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.055,
+    0.668,
+    0.198,
+    0.776
+   ],
+   "distant": false,
+   "heading": "Prices to growers at Nebraska shipping points",
+   "market_place": "Nebraska shipping points",
+   "date_text": "last two weeks",
+   "source_text": "The Potato Outlook article",
+   "note": null,
+   "rows": [
+    {
+     "section": "Irrigated District",
+     "commodity_text": "Potatoes",
+     "grade_text": "No. 1 Triumphs, sacked and loaded in cars",
+     "price_text": "mostly around $1.50",
+     "per_text": "per 100 pounds",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Dry-land districts",
+     "commodity_text": "Potatoes",
+     "grade_text": "No. 2 bulk Early Ohios, wagon load lots",
+     "price_text": "75 to 85 cents",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Dry-land districts",
+     "commodity_text": "Potatoes",
+     "grade_text": "No. 1s",
+     "price_text": "90 cents to $1.10",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Nebraska shipping points",
+    "state": null,
+    "lat": null,
+    "lon": null,
+    "miles": null,
+    "tier": "unknown",
+    "terminal": false,
+    "cls": "unknown"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 3,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 6 \"Fifteen Years Ago\" potato price of 30c is a historical item, skipped. The page 4 report is cut off at the bottom edge after \"On the Omaha market Nebraska potatoes\"."
+}
