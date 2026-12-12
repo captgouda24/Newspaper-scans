@@ -1,0 +1,147 @@
+{
+ "issue": "ML_sn84020107_19181204e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2644,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.937,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014849:1918120401:0156"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2304,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.895,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014849:1918120401:0157"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3234,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.914,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014849:1918120401:0158"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3166,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.89,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014849:1918120401:0159"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19181204_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.641,
+    0.642,
+    0.814,
+    0.766
+   ],
+   "ocr_hint": "No. 1 eggs.58c\nNo. 2 eggs.50c\nCream ... 09c\nnei.s.ioisoo.1 pun suaypnp Suudg\nDucks . 17c j\nGeese ._... 17c",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19181204_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.801,
+    0.067,
+    0.985,
+    0.173
+   ],
+   "ocr_hint": "Oats _.__ 66c\nCorn, yellow...$1.40\nCorn, No. 3 white ._...$1,40^\nNo. 1 wheat _s_t\u00a30T",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19181204_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.44,
+    0.44,
+    1.0,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  1
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   1,
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.00636,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   12,
+   19,
+   20
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

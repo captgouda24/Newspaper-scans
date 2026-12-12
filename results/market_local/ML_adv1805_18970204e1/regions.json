@@ -1,0 +1,187 @@
+{
+ "issue": "ML_adv1805_18970204e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3946,
+   "ocr_real_words": 0.76,
+   "ocr_clean": 0.895,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.695,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://ponca.advantage-preservation.com/viewer/GetPdfFile?5874156"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7582,
+   "ocr_real_words": 0.524,
+   "ocr_clean": 0.842,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.45,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://ponca.advantage-preservation.com/viewer/GetPdfFile?5874157"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8906,
+   "ocr_real_words": 0.513,
+   "ocr_clean": 0.883,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.463,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://ponca.advantage-preservation.com/viewer/GetPdfFile?5874158"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2757,
+   "ocr_real_words": 0.691,
+   "ocr_clean": 0.891,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.629,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://ponca.advantage-preservation.com/viewer/GetPdfFile?5874159"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4595,
+   "ocr_real_words": 0.744,
+   "ocr_clean": 0.919,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.698,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://ponca.advantage-preservation.com/viewer/GetPdfFile?5874160"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9927,
+   "ocr_real_words": 0.546,
+   "ocr_clean": 0.885,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.494,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://ponca.advantage-preservation.com/viewer/GetPdfFile?5874161"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7317,
+   "ocr_real_words": 0.654,
+   "ocr_clean": 0.935,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.625,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://ponca.advantage-preservation.com/viewer/GetPdfFile?5874162"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5133,
+   "ocr_real_words": 0.724,
+   "ocr_clean": 0.888,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.657,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://ponca.advantage-preservation.com/viewer/GetPdfFile?5874163"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv1805_18970204_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.012,
+    0.017,
+    0.34,
+    0.16
+   ],
+   "ocr_hint": "Eggs $t>tl butter- 6CME VERY. RESPECTABLE\nEggs, fresh \u2022 12\nButter, fancy dairy 1I>\nButter, oholce . . * -. . . . - 11\nilutter, No 2, prints and rolls . 0$ On* n",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "ponca.advantage-preservation.com",
+  "title_id": "adv1805",
+  "source_title_id": "1805",
+  "source_title": "Northern Nebraska Journal",
+  "town": "Ponca",
+  "state": "Nebraska",
+  "source_issue": "Padv_ponca_1805_189702_18970204",
+  "source_shard": "20261211-143949_00115",
+  "pages": [
+   8
+  ],
+  "page_urls": {
+   "8": "https://ponca.advantage-preservation.com/viewer/GetPdfFile?5874163"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   8
+  ],
+  "failed": [],
+  "local_pages": [
+   8
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0017,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4,
+   5,
+   7,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

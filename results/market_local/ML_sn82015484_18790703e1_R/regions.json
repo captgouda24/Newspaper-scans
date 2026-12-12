@@ -1,0 +1,108 @@
+{
+ "issue": "ML_sn82015484_18790703e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10123,
+   "ocr_real_words": 0.865,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.863,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_allen_ver02:data:sn82015484:00294555663:1879070301:0569"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6298,
+   "ocr_real_words": 0.818,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.79,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_allen_ver02:data:sn82015484:00294555663:1879070301:0570"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9172,
+   "ocr_real_words": 0.851,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.831,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_allen_ver02:data:sn82015484:00294555663:1879070301:0571"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7652,
+   "ocr_real_words": 0.751,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.718,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_allen_ver02:data:sn82015484:00294555663:1879070301:0572"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82015484_18790703_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.177,
+    0.365,
+    0.319,
+    0.547
+   ],
+   "ocr_hint": "No. acres flax, 73\nNo. acres hemp. 5\nSo. acres tobacco, 5\nNo. acres broom-corn, 9C\nNo. ncres millet and Ilnugariau, 479\nNo. acres timothy meadow, 2,433\nNo. acre",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00328,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   5
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
