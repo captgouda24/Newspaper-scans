@@ -1,0 +1,92 @@
+{
+ "issue": "ML_sn84020107_19070119e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014850:1907011901:0060"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014850:1907011901:0061"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014850:1907011901:0062"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014850:1907011901:0063"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19070119_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.555,
+    0.374,
+    0.702,
+    0.649
+   ],
+   "ocr_hint": "No. 2 hard wheat... 72-75\nNo. 3 - \u201c .66-72*\nFo. 4 \u201c \u201c .. 61-70\nNo. 2 yellow corn.40*\nNo. 2 white corn...40*\nNo 3 \u201c \u201c 46\nNo. 4 \u201c \u201c 39*\nNo. 2 mixed corn.40-*\nNo. ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19070119_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.555,
+    0.615,
+    0.702,
+    0.925
+   ],
+   "ocr_hint": "12%c. Closing prices:\nWheat\u2014May. 76%@76%c; July, 76%.\nCorn\u2014May, 44%@45c; July, 44%c.\nOats\u2014May, 37%c; Juipr, 34%@35c.\nPork\u2014May, $16.47%; July, *16.60.\nLard\u2014Jan.,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00699,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
