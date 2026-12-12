@@ -302,6 +302,92 @@ def classify(paths, page, timeout=240, exe=None):
                                                   "cache_read_input_tokens", "output_tokens"))}
 
 
+# ---- PROTOTYPE (branch claude/multipage-screen, not on main): several pages in ONE Haiku call. Each call is a
+# `claude -p` process (~150 MB, ~0.5 CPU-s, a few seconds of start-up); screening k pages a call cuts processes and
+# start-ups by k. Same five views a page and the same question, one JSON line per page in the reply.
+# MARKET_SCREEN_PAGES_PER_CALL (default 1: the production one-page call) sets k in screen_issue().
+PAGES_PER_CALL = int(os.environ.get("MARKET_SCREEN_PAGES_PER_CALL", "1"))
+QUESTION_MANY = """Above: {n} pages of one newspaper issue ({paper}, {date}); for each page, the whole page, then its four
+quarters (slightly overlapping), each block headed by its PAGE number.
+
+A MARKET REPORT is a list of prices of farm and staple goods: grain, flour, live stock, butter, eggs, poultry, potatoes,
+hides, wool, hay, wood, etc. It usually looks like a narrow block of short lines each ending in a figure, often under a
+heading such as "Markets", "Local Markets", "Home Markets", "<Town> Markets", "Prices Paid", "Produce", "Corrected
+weekly by ...", or a paragraph of telegraphed quotations. It can be small. It is LOCAL if the prices are for the
+paper's own town or nearby towns (or the heading names no city and it is not obviously telegraphed); DISTANT if it is
+a big-city market (Chicago, New York, St. Louis, Kansas City, Omaha, Toledo, Cincinnati, Detroit, Liverpool...).
+Retail store advertisements with prices are NOT market reports. Judge each page on its own images.
+
+Reply with exactly {n} JSON lines, one per page in the order shown, and nothing else:
+{{"page": <PAGE number>, "market_report": "none|local|distant|both", "local_quarters": ["r1c1", ...], "confidence": "high|medium|low"}}
+local_quarters: the quarters (r1c1 top-left, r1c2 top-right, r2c1 bottom-left, r2c2 bottom-right) the LOCAL report
+is in; [] if there is none."""
+
+
+def classify_many(paths_by_page, pages, timeout=300, exe=None):
+    """One Haiku call on several pages' five views each. paths_by_page: [5 paths] per page, in the order of pages.
+    Returns {page_seq: verdict or None} (verdict as classify(); cost and tokens split evenly over the pages)."""
+    _LAST.reason = None
+    labels = ["whole page", "top-left quarter (r1c1)", "top-right quarter (r1c2)", "bottom-left quarter (r2c1)",
+              "bottom-right quarter (r2c2)"]
+    content = []
+    for pg, paths in zip(pages, paths_by_page):
+        content.append({"type": "text", "text": f"PAGE {pg['page_seq']}"})
+        for lab, p in zip(labels, paths):
+            content.append({"type": "text", "text": f"page {pg['page_seq']}, {lab}"})
+            content.append({"type": "image", "source": {"type": "base64", "media_type": "image/jpeg",
+                                                        "data": base64.b64encode(open(p, "rb").read()).decode()}})
+    content.append({"type": "text", "text": QUESTION_MANY.format(n=len(pages), paper=pages[0].get("paper", ""),
+                                                                 date=pages[0].get("pub_date", ""))})
+    msg = json.dumps({"type": "user", "message": {"role": "user", "content": content}}) + "\n"
+    exe = exe or shutil.which(CLAUDE) or CLAUDE
+    cmd = [exe, "-p", "--input-format", "stream-json", "--output-format", "stream-json", "--verbose",
+           "--system-prompt", SYSTEM, "--tools", "", "--setting-sources", "", "--strict-mcp-config",
+           "--disable-slash-commands", "--no-session-persistence", "--model", MODEL]
+    env = dict(os.environ, DISABLE_PROMPT_CACHING="1")
+    env.pop("FORCE_PROMPT_CACHING_5M", None)
+    out = {pg["page_seq"]: None for pg in pages}
+    with CALLS:
+        try:
+            r = subprocess.run(cmd, input=msg, capture_output=True, text=True, encoding="utf-8", errors="replace",
+                               timeout=timeout, env=env, cwd=_neutral())
+        except subprocess.TimeoutExpired:
+            _fail(f"timeout: no answer in {timeout} s"); return out
+        except OSError as e:
+            _fail(f"cannot run {exe}: {e}"); return out
+    res = None
+    for line in r.stdout.splitlines():
+        try:
+            x = json.loads(line)
+        except ValueError:
+            continue
+        if isinstance(x, dict) and x.get("type") == "result":
+            res = x
+    if not res or res.get("is_error"):
+        _fail(f"claude error: {str((res or {}).get('result') or r.stderr[-200:])[:200]}"); return out
+    u = res.get("usage") or {}
+    tok = sum(u.get(k) or 0 for k in ("input_tokens", "cache_creation_input_tokens", "cache_read_input_tokens",
+                                      "output_tokens"))
+    cost = res.get("total_cost_usd") or 0.0
+    for m in re.finditer(r"\{[^{}]*\}", res.get("result") or ""):
+        try:
+            v = json.loads(m.group(0))
+        except ValueError:
+            continue
+        try:
+            seq = int(v.get("page"))
+        except (TypeError, ValueError):
+            continue
+        if seq in out and v.get("market_report") in ("none", "local", "distant", "both"):
+            out[seq] = {"market_report": v["market_report"],
+                        "local_quarters": [q for q in (v.get("local_quarters") or []) if q in QUARTERS],
+                        "confidence": v.get("confidence"), "cost_usd": round(cost / len(pages), 5),
+                        "tokens": tok // len(pages)}
+    if any(v is None for v in out.values()):
+        _fail(f"reply missing pages: {str(res.get('result') or '')[:160]!r}")
+    return out
+
+
 def _stat(kind, **kw):
     """preparation profiling (off unless LOC_RATE_STATS is set): through loc_rate.stat, loaded with the fetcher"""
     try:
@@ -370,8 +456,35 @@ def screen_issue(P, W, pages=None, jobs=8, native=()):
             errors[pg["page_seq"]] = f"{type(e).__name__}: {e}"[:300]
             return pg["page_seq"], None
 
-    with concurrent.futures.ThreadPoolExecutor(max(1, jobs)) as ex:
-        got = dict(ex.map(one, todo))
+    def group(pgs):
+        """PROTOTYPE: k pages a call (PAGES_PER_CALL); a page whose image could not be fetched fails alone"""
+        threading.current_thread().prep_tag = ptag
+        have, paths_l = [], []
+        for pg in pgs:
+            try:
+                paths = page_views(pg, pages_dir, native=True) if pg["page_seq"] in native else page_views(pg, pages_dir)
+            except Exception as e:
+                errors[pg["page_seq"]] = f"{type(e).__name__}: {e}"[:300]
+                continue
+            if not paths:
+                errors[pg["page_seq"]] = "page image not fetched (Hugging Face and loc.gov)"
+                continue
+            have.append(pg); paths_l.append(paths)
+        res = {pg["page_seq"]: None for pg in pgs}
+        if have:
+            res.update(classify_many(paths_l, have))
+            for pg in have:
+                if not res[pg["page_seq"]]:
+                    errors[pg["page_seq"]] = last_failure() or "no verdict"
+        return list(res.items())
+
+    if PAGES_PER_CALL > 1:
+        groups = [todo[i:i + PAGES_PER_CALL] for i in range(0, len(todo), PAGES_PER_CALL)]
+        with concurrent.futures.ThreadPoolExecutor(max(1, jobs)) as ex:
+            got = dict(kv for g in ex.map(group, groups) for kv in g)
+    else:
+        with concurrent.futures.ThreadPoolExecutor(max(1, jobs)) as ex:
+            got = dict(ex.map(one, todo))
     got.update({int(s): v for s, v in (old.get("pages") or {}).items() if v or int(s) not in got})
     errors = {s: e for s, e in errors.items() if not got.get(s)}
     out = {"model": MODEL, "pages": {str(s): v for s, v in sorted(got.items())},
