@@ -1,0 +1,130 @@
+{
+ "issue": "ML_adv32482_19001206e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3629,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54116969"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7398,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54116970"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5613,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.081,
+   "ocr_q": 0.864,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54116971"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4936,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54116972"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv32482_19001206_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.275,
+    0.205,
+    0.566,
+    0.32
+   ],
+   "ocr_hint": "Wheat. No, 2........................ali 49# of the Thanksgiving festivities with\nCorn ................................................2f$J- Mrs. Smith\u2019s father ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "polkcountyne.advantage-preservation.com",
+  "title_id": "adv32482",
+  "source_title_id": "32482",
+  "source_title": "Osceola Record",
+  "town": "Osceola",
+  "state": "Nebraska",
+  "source_issue": "Padv_polkcountyne_32482_190012_19001206",
+  "source_shard": "20261211-201636_00122",
+  "pages": [
+   1,
+   3
+  ],
+  "page_urls": {
+   "1": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54116969",
+   "3": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54116971"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00371,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   3,
+   4,
+   5,
+   8,
+   9
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
