@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn84020107_19030710e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866299:1903071001:0166"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866299:1903071001:0167"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866299:1903071001:0168"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866299:1903071001:0169"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19030710_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.805,
+    0.091,
+    0.948,
+    0.339
+   ],
+   "ocr_hint": "day paying for grain delivered\nat our Beatrice elevator* Br\nsure and see us before selling\nWheat* 1901 crop.\u2022...... .62\nWhite Corn\u2014......... .42\nYellow Corn... ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19030710_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.296,
+    0.846,
+    0.44,
+    0.986
+   ],
+   "ocr_hint": "Local Grain Markets.\nThe market quotations for this loealttj at\nIp. m. today are:\nWheat WheatOld.... -\nOld.... WheatOld.... _ \u2022\nMol. eg\n\u201c *. M-M\n4. Sl-Sl\nHeject",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn84020107_19030710_e1_s04",
+    "box": [
+     0.296,
+     0.62,
+     0.441,
+     0.757
+    ],
+    "ocr_hint": "Sept 8.57 8.47 8.57 8.67i\n8.52\nChicago Car Lots.\nWheat. 17\nOats. 118\nCattle. 9,200\nCorn. 352\nHogs.21,000\nEstimated Car Loads Tomorrow.\nWheat. 15\nCorn... 285\nOat",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2,
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00726,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
