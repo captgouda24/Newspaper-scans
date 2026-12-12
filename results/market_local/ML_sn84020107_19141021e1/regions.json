@@ -1,0 +1,201 @@
+{
+ "issue": "ML_sn84020107_19141021e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2920,
+   "ocr_real_words": 0.963,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.973,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014783:1914102101:0400"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2294,
+   "ocr_real_words": 0.95,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.956,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014783:1914102101:0401"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 3223,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014783:1914102101:0402"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3583,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014783:1914102101:0403"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3093,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.889,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014783:1914102101:0404"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4620,
+   "ocr_real_words": 0.954,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.006,
+   "ocr_q": 0.966,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014783:1914102101:0405"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19141021_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.502,
+    0.784,
+    0.671,
+    0.99
+   ],
+   "ocr_hint": "Cub Poultry and Produce,\nFurnished by the Beatrice Poultry\nand Cold Storage Co.\nFprings, per pound.9%c\nOld roosters.6c\nHens, per pound.9%c\nDucks per pound .7c\nG",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19141021_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.504,
+    0.739,
+    0.669,
+    0.962
+   ],
+   "ocr_hint": "Furnished hy lilnc k Bros.\nWheat. 9 Sc\ntiool Grain Minn\nFurnished by the Pease Oral* and\nSeed Co\nWhite corn.00c\nYellow corn. 60c\nMixed corn.60c\nWhite oats. 40c\n",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84020107_19141021_e1_s03",
+    "box": [
+     0.504,
+     0.4,
+     0.673,
+     0.531
+    ],
+    "ocr_hint": "South Omaha, Oct. 21.\u2014Cattle\u2014\nReceipts 6,000; market weak to 10c\nlower; steers $9.00 to 10,50; cows\nand heifers $5.55 to 6.75; Stockers\nand feeders $6.85 to 8.2",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.504,
+     0.739,
+     0.669,
+     0.962
+    ],
+    "ocr_hint": "Furnished hy lilnc k Bros.\nWheat. 9 Sc\ntiool Grain Minn\nFurnished by the Pease Oral* and\nSeed Co\nWhite corn.00c\nYellow corn. 60c\nMixed corn.60c\nWhite oats. 40c\n"
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.01104,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   12,
+   19,
+   20
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
