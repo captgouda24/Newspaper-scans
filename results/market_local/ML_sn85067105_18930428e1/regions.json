@@ -1,0 +1,99 @@
+{
+ "issue": "ML_sn85067105_18930428e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2636,
+   "ocr_real_words": 0.957,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.97,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_hodges_ver01:data:sn85067105:00211664010:1893042801:0161"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2519,
+   "ocr_real_words": 0.949,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.961,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_hodges_ver01:data:sn85067105:00211664010:1893042801:0162"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3281,
+   "ocr_real_words": 0.959,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.971,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_hodges_ver01:data:sn85067105:00211664010:1893042801:0163"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2495,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.95,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_hodges_ver01:data:sn85067105:00211664010:1893042801:0164"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85067105_18930428_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.366,
+    0.37,
+    0.529,
+    0.475
+   ],
+   "ocr_hint": "3 Scotch Oats 25\n3 Quaker Oats 25\n9 lbs. buckwheat flour 25\nCorn meal, per 100 lbs 85",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00704,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

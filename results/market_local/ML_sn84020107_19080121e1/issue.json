@@ -1,0 +1,200 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84020107_19080121e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.45,
+    0.03,
+    0.585,
+    0.222
+   ],
+   "distant": true,
+   "heading": "Grain Market.",
+   "market_place": "Chicago",
+   "date_text": "Chicago, Jan. 20.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 486.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.45,
+    0.232,
+    0.585,
+    0.342
+   ],
+   "distant": true,
+   "heading": "Kansas City Live Stock.",
+   "market_place": "Kansas City",
+   "date_text": "Kansas City, Jan. 20.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 138.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.45,
+    0.347,
+    0.585,
+    0.459
+   ],
+   "distant": true,
+   "heading": "Grain and Live Stock Markets. Chicago Cash Market.",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": "This market is furnished by the Midland Grain and Stock Co., 102 North Sixth street, Frank T. McMahon, manager.",
+   "note": "Open/High/Low/Close futures table",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 486.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.45,
+    0.464,
+    0.585,
+    0.515
+   ],
+   "distant": true,
+   "heading": "Kansas City Cash Market.",
+   "market_place": "Kansas City",
+   "date_text": null,
+   "source_text": "Midland Grain and Stock Co.",
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 138.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.45,
+    0.518,
+    0.585,
+    0.555
+   ],
+   "distant": false,
+   "heading": "Local Markets.",
+   "market_place": "",
+   "date_text": null,
+   "source_text": "This market is furnished by the Midland Grain and Stock Co., 102 North Sixth street, Frank T. McMahon, manager.",
+   "note": "Under the umbrella heading 'Grain and Live Stock Markets.'",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": ".89",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": "White",
+     "price_text": ".49",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": "Yellow",
+     "price_text": ".49",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": "Mixed",
+     "price_text": ".49",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": "White",
+     "price_text": ".45",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": "Mixed",
+     "price_text": ".44",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Beatrice",
+    "state": "NE",
+    "lat": 40.267947,
+    "lon": -96.746795,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Fetched zoom4 (top of column) to get the Chicago Grain Market heading."
+}
