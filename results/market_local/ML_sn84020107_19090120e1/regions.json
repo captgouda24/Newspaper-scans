@@ -1,0 +1,130 @@
+{
+ "issue": "ML_sn84020107_19090120e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014898:1909012001:0154"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014898:1909012001:0155"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014898:1909012001:0156"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014898:1909012001:0157"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19090120_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.276,
+    0.75,
+    0.422,
+    0.944
+   ],
+   "ocr_hint": "Pork 1\nJan 17.35\nMay | 17.05| 17.27) 17.02j 17.27\nJulyj 17.171 17.35| 17.17| 17.36\nNo. 2 bard wheat.. .. 1.02 to 1.07\nNo. 3 'hard whieat ... 94 to 1.06%\nNo. 4 h",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19090120_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.278,
+    0.614,
+    0.419,
+    0.704
+   ],
+   "ocr_hint": "Local Markets.\nWheat. #2\nMixed corn.61\nYellow corn.61\nWhite corn. 62\nMixed oata ..\\.44\nWhite oats .).\u2022\u2022\u2022\u2022 .46\n- V\n[This market ta furnished by the\nChristie Grai",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84020107_19090120_e1_s03",
+    "box": [
+     0.276,
+     0.471,
+     0.422,
+     0.706
+    ],
+    "ocr_hint": "ansas City Live Stock Market.\nCattle \u2014 Receipts, 12,000, includ including -\ning including 300 southerns. Market steady.\nNative steers, 84.76 to 6.75; south sout",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.278,
+     0.614,
+     0.419,
+     0.704
+    ],
+    "ocr_hint": "Local Markets.\nWheat. #2\nMixed corn.61\nYellow corn.61\nWhite corn. 62\nMixed oata ..\\.44\nWhite oats .).\u2022\u2022\u2022\u2022 .46\n- V\n[This market ta furnished by the\nChristie Grai"
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00747,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
