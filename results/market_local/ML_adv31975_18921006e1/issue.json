@@ -1,0 +1,81 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_adv31975_18921006e1",
+ "pages_checked": [
+  1,
+  1,
+  1,
+  1
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.445,
+    0.155,
+    0.575,
+    0.168
+   ],
+   "distant": false,
+   "heading": null,
+   "market_place": "",
+   "date_text": null,
+   "source_text": null,
+   "note": "Short price item in LOCAL NEWS column",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Hogs",
+     "grade_text": null,
+     "price_text": "$4.05",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "5[0]c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": null,
+     "price_text": "2[6]c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": "22c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Greeley",
+    "state": "NE",
+    "lat": 41.5486236,
+    "lon": -98.5311848,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Wheat price digit could read 59c or 50c; read as 5[0]c."
+}
