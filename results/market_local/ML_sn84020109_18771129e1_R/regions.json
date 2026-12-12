@@ -1,0 +1,115 @@
+{
+ "issue": "ML_sn84020109_18771129e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6661,
+   "ocr_real_words": 0.842,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.82,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237285190:1877112901:0304"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7094,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.914,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237285190:1877112901:0305"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7210,
+   "ocr_real_words": 0.783,
+   "ocr_clean": 0.923,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.738,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237285190:1877112901:0306"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7278,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.884,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237285190:1877112901:0307"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020109_18771129_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.144,
+    0.037,
+    0.276,
+    0.198
+   ],
+   "ocr_hint": "Produce wanted by Stevenson &,\nCroes.\nI Parlor Sets St. Joe prices &t\nHannaford's.\nPresbyterian Sociable Tbanks-\nprpninrr t the resideneeof H.\ne- - --- -- - oi\n",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00684,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

@@ -1,0 +1,131 @@
+{
+ "issue": "ML_sn84020107_19011011e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 3,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866251:1901101101:0528"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866251:1901101101:0529"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866251:1901101101:0530"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866251:1901101101:0531"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19011011_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.832,
+    0.844,
+    0.972,
+    0.938
+   ],
+   "ocr_hint": "Beatrice, Oct. 8.\u2014The market quotations\nir this locality at 5 p. in. today are:\nfheat.:....| 58\norn. .54",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19011011_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.317,
+    0.912,
+    0.456,
+    0.982
+   ],
+   "ocr_hint": "St. Joseph Live Stock.\nSt. Joseph. Oct. 10.\u2014Cattle\u2014Receipts, 1, 1,700; -\n700; 1,700; streng to 10c higher; Texans weaker;\nnatives. $2.8(106.40; Texans and weste",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn84020107_19011011_e1_s01",
+    "box": [
+     0.315,
+     0.547,
+     0.46,
+     1
+    ],
+    "ocr_hint": "CHICAGO GRAIN AND PROVISIONS.\nFeatures of the Day\u2019s Trading and\nWheat\u2014Dec.. tiU'/4e; May, 72%c.\nCoru\u2014Dee., 50%c; flay, 57 v4e.\nOats\u2014Dee., 35%c.\nPork\u2014Oct., $13.7",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 1,
+    "box": [
+     0.317,
+     0.912,
+     0.456,
+     0.982
+    ],
+    "ocr_hint": "St. Joseph Live Stock.\nSt. Joseph. Oct. 10.\u2014Cattle\u2014Receipts, 1, 1,700; -\n700; 1,700; streng to 10c higher; Texans weaker;\nnatives. $2.8(106.40; Texans and weste"
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00697,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   12,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
