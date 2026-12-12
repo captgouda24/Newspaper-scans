@@ -1,0 +1,143 @@
+{
+ "issue": "ML_sn84020107_19150811e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2685,
+   "ocr_real_words": 0.947,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.95,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014795:1915081101:0571"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2912,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.076,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014795:1915081101:0572"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3321,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014795:1915081101:0573"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 2970,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.134,
+   "ocr_q": 0.901,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014795:1915081101:0574"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19150811_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.197,
+    0.631,
+    0.303,
+    0.723
+   ],
+   "ocr_hint": "MARKETS",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19150811_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.319,
+    0.265,
+    0.488,
+    0.475
+   ],
+   "ocr_hint": "Wheat..,.*1.22\nNew wheat ... .... 31.12\nCorn .. ..... .. 70c\nOats ..44c Hens, pe>r pound .... 10c\nSprings. 13c\nOld roosters .. .. .5c\nDucks per pound \u2022%**.'. 8e",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19150811_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.793,
+    0.759,
+    0.948,
+    0.858
+   ],
+   "ocr_hint": "Highest prices for produce.\n613 Court Phone 393",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00632,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   12,
+   19,
+   20
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
