@@ -1,0 +1,119 @@
+{
+ "issue": "ML_sn85038115_18800907e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6996,
+   "ocr_real_words": 0.865,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.086,
+   "ocr_q": 0.854,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1880090701:0324"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6688,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.901,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1880090701:0325"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6521,
+   "ocr_real_words": 0.853,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.09,
+   "ocr_q": 0.844,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1880090701:0326"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5731,
+   "ocr_real_words": 0.814,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.1,
+   "ocr_q": 0.788,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1880090701:0327"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18800907_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.369,
+    0.397,
+    0.494,
+    0.537
+   ],
+   "ocr_hint": "Woodsfieltl Produce Tlrket.\nFlour, per barrel..... ........15 00\nFlour, per hundred 2 75\nWheat, per bushel (new) 7080\nBeans,\nOats,\nPotatoes,\nButter.per ponnd 10",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18800907_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.37,
+    0.595,
+    0.606,
+    0.743
+   ],
+   "ocr_hint": "WontQeld Stock Market.\nA QQ aPoffrlA 9ii9a nan nAnaisY\npound gross.\nCATTLE MARKETS, W Copper and SJkret Iron V7are,\nBaltimore. Ausr. 30. Cattle-\nMilk Uows 820a3",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00422,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 2,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
