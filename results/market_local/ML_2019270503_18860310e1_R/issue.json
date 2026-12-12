@@ -1,0 +1,203 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2019270503_18860310e1_R",
+ "pages_checked": [
+  1
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.0,
+    0.21,
+    0.16,
+    0.29
+   ],
+   "distant": true,
+   "heading": "Chicago Markedet",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 560.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.0,
+    0.29,
+    0.16,
+    0.41
+   ],
+   "distant": false,
+   "heading": "St. Paul Markedet.",
+   "market_place": "St. Paul",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "[Hv]ede",
+     "grade_text": null,
+     "price_text": "58",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "[K]orn",
+     "grade_text": null,
+     "price_text": "16",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "[H]avre",
+     "grade_text": null,
+     "price_text": "18",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "[R]ug",
+     "grade_text": null,
+     "price_text": "25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "[?]ng",
+     "grade_text": null,
+     "price_text": "30",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "[?]ör",
+     "grade_text": null,
+     "price_text": "60@75",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "[?]llst",
+     "grade_text": null,
+     "price_text": "30",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "[Sl]ende Svin",
+     "grade_text": null,
+     "price_text": "$3.00@3.25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "[Sl]edt Kvæg",
+     "grade_text": "per hundred",
+     "price_text": "3.25@3.75",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "[?]vende",
+     "grade_text": null,
+     "price_text": "05",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "[?]vende",
+     "grade_text": null,
+     "price_text": "07",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "[K]artofler",
+     "grade_text": null,
+     "price_text": "30@40",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "[S]mør godt",
+     "grade_text": null,
+     "price_text": "10",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "[?]g",
+     "grade_text": null,
+     "price_text": "10",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "[?]bl",
+     "grade_text": null,
+     "price_text": "07",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Dannebrog",
+    "state": "NE",
+    "lat": 41.214337,
+    "lon": -98.45145,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Left edge of the page cuts off the first letters of the commodity names, so those are partial. The Danish heading \"Følgende Markeds-Beretninger ... ere paa idelige\" is a note that the reports are weekly."
+}
