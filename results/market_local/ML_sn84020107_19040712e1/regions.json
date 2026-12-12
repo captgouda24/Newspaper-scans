@@ -1,0 +1,162 @@
+{
+ "issue": "ML_sn84020107_19040712e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5442,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.947,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_europeanstarling_ver01:data:sn84020107:00542866317:1904071201:0155"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 5353,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.914,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_europeanstarling_ver01:data:sn84020107:00542866317:1904071201:0156"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4242,
+   "ocr_real_words": 0.947,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.952,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_europeanstarling_ver01:data:sn84020107:00542866317:1904071201:0157"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4406,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.935,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_europeanstarling_ver01:data:sn84020107:00542866317:1904071201:0158"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19040712_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.44,
+    0.44,
+    1.0,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  4
+ ],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn84020107_19040712_e1_s02",
+    "box": [
+     0.55,
+     0.428,
+     0.691,
+     0.894
+    ],
+    "ocr_hint": "CHICAGO GRAIN AND PROVISIONS\nFeatures of the Day's Trading and\nChicago Cash Price\u2014Mo. 8 spring wheat,\n86083c; No. 8 bard wheat, 97c; No. 8 hard\nwheat, 85Q04c; N",
+    "distant_cities": [
+     "chicago"
+    ]
+   },
+   {
+    "page_seq": 4,
+    "page_id": "sn84020107_19040712_e1_s04",
+    "box": [
+     0.555,
+     0.423,
+     0.701,
+     0.675
+    ],
+    "ocr_hint": "Chicago\u2014Hogs. 10,000, 0attlo,.aj)00. Es\ntlmated tomorrow bogs, 20,000\nKansas Oitt\u2014 Hogs, 2000 Cattle, urt\nSouth OMaua\u2014Hogs, 4,500, Cattle, 1,600\nShippers bought",
+    "distant_cities": [
+     "chicago",
+     "kansas city"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.00724,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   12,
+   19,
+   20
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
