@@ -1,0 +1,129 @@
+{
+ "issue": "ML_sn84020107_19050310e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4342,
+   "ocr_real_words": 0.931,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_europeanstarling_ver01:data:sn84020107:00542866329:1905031001:0345"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4727,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.947,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_europeanstarling_ver01:data:sn84020107:00542866329:1905031001:0346"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3390,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.064,
+   "ocr_q": 0.931,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_europeanstarling_ver01:data:sn84020107:00542866329:1905031001:0347"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2718,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.079,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_europeanstarling_ver01:data:sn84020107:00542866329:1905031001:0348"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19050310_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.315,
+    0.722,
+    0.457,
+    0.917
+   ],
+   "ocr_hint": "This dally market report 1s furnished by\nF. T. McMahan, commission merchant, 510\nEllastreet, correspondent If. H. Pierson, Lin Lincoln, -\ncoln, Lincoln, Neb.\nWh",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19050310_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.295,
+    0.571,
+    0.44,
+    0.936
+   ],
+   "ocr_hint": "ing Closing prices:\nWheat-May, $1.13%; July, 94%c; Sept.,\n87 Vic.\nCorn\u2014May, 48%c; July, 48%c;\\0ept., 48%.\nOats\u2014May, 31%c; July, 3t%c; Sept., 29%.\nPork-May, $12.",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84020107_19050310_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.44,
+    0.0,
+    1.0,
+    0.56
+   ],
+   "ocr_hint": "haiku screen: r1c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  4
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   1,
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.00781,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
