@@ -1,0 +1,92 @@
+{
+ "issue": "ML_sn84020107_19060609e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00542866342:1906060901:0588"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00542866342:1906060901:0589"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00542866342:1906060901:0590"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00542866342:1906060901:0591"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19060609_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.3,
+    0.552,
+    0.445,
+    0.912
+   ],
+   "ocr_hint": "atroug close in the local wheat market.\nThe last quotation on July showed that\noption up %<s. Corn gained %\u00ae4o. Oats\nwere up like. Provisions were oo lower\nto T",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84020107_19060609_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.555,
+    0.621,
+    0.698,
+    0.853
+   ],
+   "ocr_hint": "Grain and Stock Oo., 102 North Sixth street.\nNo.3bard wheat.<\u2022\u2014.. ..79-8014\nNo.3 \u201c - . .^.76-73\nNo. 4 \u201c M .78-78\nNo. 2 yellow corn.49\nNo. 2 white corn . .4914\u20141",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00724,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
