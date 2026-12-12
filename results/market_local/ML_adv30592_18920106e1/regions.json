@@ -1,0 +1,126 @@
+{
+ "issue": "ML_adv30592_18920106e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 6738,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36277185"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5109,
+   "ocr_real_words": 0.85,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.83,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36277186"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5410,
+   "ocr_real_words": 0.821,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.799,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36277187"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7162,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.852,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36277188"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv30592_18920106_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.005,
+    0.332,
+    0.579,
+    0.448
+   ],
+   "ocr_hint": "and Heifers, f 1.50 @ $1.73; Wheat. 65\n<g ; Oats, 2 1 ; Corn, 20; Rye, lor a homestead.\n65; Buckwheat , 50 ; Hay, $3 : Ed. Warner passed his vacation in the con",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "neligh.advantage-preservation.com",
+  "title_id": "adv30592",
+  "source_title_id": "30592",
+  "source_title": "Antelope Tribune",
+  "town": "Neligh",
+  "state": "Nebraska",
+  "source_issue": "Padv_neligh_30592_189201_18920106",
+  "source_shard": "20261209-212118_00041",
+  "pages": [
+   1,
+   3
+  ],
+  "page_urls": {
+   "1": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36277185",
+   "3": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36277187"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00351,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
