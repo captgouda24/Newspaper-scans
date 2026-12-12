@@ -37,6 +37,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
 WORDLIST_DIR = os.path.join(ROOT, "data", "ref", "wordlists")
 TITLES_CSV = os.path.join(ROOT, "data", "raw", "ca_titles.csv")
+PORTAL_TITLES_CSV = os.path.join(ROOT, "data", "portal", "reading_titles.csv")   # scripts/portal/reading_stage.py
 
 # Chronicling America language names (ca_titles.csv `language`) -> word lists. Danish and Norwegian (Dano-Norwegian
 # before 1907) are checked against both lists, Slovak also against Czech. Languages with no list (e.g. Yiddish,
@@ -104,10 +105,13 @@ def lang_codes(langs):
 @functools.lru_cache(maxsize=None)
 def _titles():
     import csv
-    try:
-        return {r["lccn"]: r.get("language") or "" for r in csv.DictReader(open(TITLES_CSV, encoding="utf-8"))}
-    except OSError:
-        return {}
+    out = {}
+    for f in (TITLES_CSV, PORTAL_TITLES_CSV):   # + the portal papers in the reading queue (title ids like "adv32482")
+        try:
+            out.update({r["lccn"]: r.get("language") or "" for r in csv.DictReader(open(f, encoding="utf-8"))})
+        except OSError:
+            pass
+    return out
 
 
 def title_language(lccn):

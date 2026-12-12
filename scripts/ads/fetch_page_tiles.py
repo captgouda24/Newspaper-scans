@@ -398,6 +398,15 @@ def main():
             sys.exit("zoom box must be page fractions with x0 < x1, y0 < y1")
         pdir = os.path.join(out, pid)
         os.makedirs(pdir, exist_ok=True)
+        pg = page_by_id(P, pid)
+        if pg.get("portal"):        # a portal page (not on loc.gov): cut from its image staged on Hugging Face
+            sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "markets"))
+            import prefetch_zooms
+            zp = prefetch_zooms._staged(pg, box, out)
+            if zp:
+                prefetch_zooms._shrink(zp)
+            print(f"{zp}  (scale staged)" if zp else "FAILED")
+            return
         meta_path = os.path.join(pdir, "tiles.json")
         svc_path = os.path.join(pdir, "service.json")     # this page's IIIF service and size, from its first zoom
         if os.path.exists(meta_path) or os.path.exists(svc_path):
