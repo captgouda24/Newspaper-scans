@@ -1,0 +1,82 @@
+{
+ "issue": "ML_sn84020107_19000904e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517015015:1900090401:0444"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517015015:1900090401:0445"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517015015:1900090401:0446"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517015015:1900090401:0447"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19000904_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.428,
+    0.57,
+    0.694,
+    0.878
+   ],
+   "ocr_hint": "on live stock values alone. Here are\nthe figures:.\nHorses.$500,140,180 $603,969,412\nMules.$103,204,457 $111,117,092\nMilch cows. .$363,955,545 $514,812,100\nOther",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19000904_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.428,
+    0.234,
+    0.57,
+    0.384
+   ],
+   "ocr_hint": "ond second the prices prerailing now under\nRepublican rule:\nWheat .. 44c 62e\nCorn. 12c 28c\nRye . 20c 36c\nOats . 8c 17c\nHogs .$2.50 $4.50\nLabor .$1.00 $1.75\nHors",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn84020107_19000904_e1_s01",
+    "box": [
+     0.552,
+     0.675,
+     0.693,
+     0.989
+    ],
+    "ocr_hint": "LIVE STOCK MARKETS.\nLiberal Receipts of Both Cattle and Hogs.\nChicago. Sep. 8.\u2014 (battle\u2014Receipts. 24,000;\nsteady to 10c lower: Texans, strong; butcher\nstock, st",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
