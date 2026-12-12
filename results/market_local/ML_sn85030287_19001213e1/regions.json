@@ -1,0 +1,121 @@
+{
+ "issue": "ML_sn85030287_19001213e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3056,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.955,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_eisenhower_ver01:data:sn85030287:0021247339A:1900121301:0200"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6038,
+   "ocr_real_words": 0.958,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.973,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_eisenhower_ver01:data:sn85030287:0021247339A:1900121301:0201"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4891,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_eisenhower_ver01:data:sn85030287:0021247339A:1900121301:0202"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4188,
+   "ocr_real_words": 0.939,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.951,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_eisenhower_ver01:data:sn85030287:0021247339A:1900121301:0203"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85030287_19001213_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.302,
+    0.005,
+    0.442,
+    0.122
+   ],
+   "ocr_hint": "COMPLETE MARKET REPORTS\nCATTLE H vy. 4 40 5 SO\nHOQS Choioe to heavy 4 85 4 87\nWHEAT No. J hard 65 9 66\nCORN No. 1 Mixed S3 34\nHAT Choioe timothy 10 00 10 50\nOho",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85030287_19001213_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.302,
+    0.151,
+    0.444,
+    0.267
+   ],
+   "ocr_hint": "Corn: May .36 35 H\nH0GS 4 25 & 4 TO\nZSWJ1 STEERS (5 40 A 6 10\nCOWS AND HEIFERS 2 60 & 4 50\nSTHERa FEEDERS..... 2 25 4 25\nTEXAS FED BEEVES 4 00 $ 4 85",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00509,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
