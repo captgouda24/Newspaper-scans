@@ -1,0 +1,90 @@
+{
+ "issue": "ML_sn86079080_19150424e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1876,
+   "ocr_real_words": 0.75,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.723,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:lu:batch_lu_franklin_ver02:data:sn86079080:00202190224:1915042401:0377"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1951,
+   "ocr_real_words": 0.792,
+   "ocr_clean": 0.932,
+   "ocr_digits": 0.065,
+   "ocr_q": 0.754,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:lu:batch_lu_franklin_ver02:data:sn86079080:00202190224:1915042401:0378"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3418,
+   "ocr_real_words": 0.766,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.743,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:lu:batch_lu_franklin_ver02:data:sn86079080:00202190224:1915042401:0379"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2028,
+   "ocr_real_words": 0.633,
+   "ocr_clean": 0.927,
+   "ocr_digits": 0.077,
+   "ocr_q": 0.6,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:lu:batch_lu_franklin_ver02:data:sn86079080:00202190224:1915042401:0380"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "keyword_screen": {
+  "skipped": "foreign-language paper",
+  "ocr_regions": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00706,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": true
+ }
+}
