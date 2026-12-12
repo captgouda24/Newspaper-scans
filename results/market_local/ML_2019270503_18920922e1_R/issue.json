@@ -1,0 +1,166 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2019270503_18920922e1_R",
+ "pages_checked": [
+  1
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.0,
+    0.418,
+    0.15,
+    0.497
+   ],
+   "distant": true,
+   "heading": "MARKEDS-TIDENDE. Chicago, d. 19. September.",
+   "market_place": "Chicago",
+   "date_text": "d. 19. September",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 560.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.0,
+    0.497,
+    0.15,
+    0.583
+   ],
+   "distant": true,
+   "heading": "Omaha, d. 19. September.",
+   "market_place": "Omaha",
+   "date_text": "d. 19. September",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Omaha",
+    "state": "NE",
+    "lat": 41.2586096,
+    "lon": -95.937792,
+    "miles": 130.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.0,
+    0.583,
+    0.15,
+    0.648
+   ],
+   "distant": false,
+   "heading": "Dannebrog, d. 21. September.",
+   "market_place": "Dannebrog",
+   "date_text": "d. 21. September",
+   "source_text": null,
+   "note": "Left edge of column lost in the binding gutter: commodity names and some leading digits are not on the scan.",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "?",
+     "grade_text": null,
+     "price_text": "[3]8@45",
+     "per_text": "Cts.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "?",
+     "grade_text": null,
+     "price_text": "[2]5@28",
+     "per_text": "Cts.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "?",
+     "grade_text": null,
+     "price_text": "[2]0@21",
+     "per_text": "Cts.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "?",
+     "grade_text": null,
+     "price_text": "?0@37",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "?",
+     "grade_text": null,
+     "price_text": "?@40",
+     "per_text": "Cts.",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "?",
+     "grade_text": null,
+     "price_text": "[$]4.00@4.5[0]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "?",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": "Cts.",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Smør",
+     "grade_text": null,
+     "price_text": "15",
+     "per_text": "Cts.",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Dannebrog",
+    "state": "NE",
+    "lat": 41.214337,
+    "lon": -98.45145,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Danish-language paper. Markeds-Tidende column on page 1 is cut by the binding gutter at the left edge; Dannebrog commodity names lost (commodity_text '?'). Chicago and Omaha sections noted as distant wire reports. Handels-Tidende below is commentary, not prices."
+}
