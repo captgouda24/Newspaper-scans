@@ -1,0 +1,11 @@
+#!/bin/sh
+# Cap or uncap the upload of image layers to the bucket (nd/tools/r2-images/sync.py), also while it is running.
+#   nd/tools/upcap on [kB/s]   cap it (default 250 kB/s, about 2 Mbit/s)
+#   nd/tools/upcap off         no cap
+#   nd/tools/upcap             say what is set
+f=$HOME/.nd-vast/up_kbps
+case "${1:-status}" in
+  on)  echo "${2:-250}" > "$f"; echo "upload capped at ${2:-250} kB/s" ;;
+  off) echo 0 > "$f"; echo "upload not capped" ;;
+  *)   v=$(cat "$f" 2>/dev/null || echo 0); [ "${v:-0}" = 0 ] && echo "upload not capped" || echo "upload capped at $v kB/s" ;;
+esac

@@ -1,0 +1,12 @@
+{
+  // A tiny Worker in front of the R2 bucket that holds the worker image's layers. Rented cards are sent here by the
+  // private registry (which keeps the login and the manifests) and download each layer straight from Cloudflare.
+  "name": "nd-images",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-10",
+  "workers_dev": true,
+  "r2_buckets": [{ "binding": "BUCKET", "bucket_name": "nd-images" }],
+  "observability": { "enabled": true, "traces": { "enabled": true } }
+  // Secrets (wrangler secret put): READ_KEY, the first path segment of every download address; UPLOAD_KEY, required
+  // in the x-upload-key header to write.
+}

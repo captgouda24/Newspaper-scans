@@ -1,0 +1,30 @@
+Loading weights:   0%|          | 0/510 [00:00<?, ?it/s]Loading weights: 100%|██████████| 510/510 [00:00<00:00, 11238.17it/s]
+Fetching 21 files:   0%|          | 0/21 [00:00<?, ?it/s]Fetching 21 files: 100%|██████████| 21/21 [00:00<00:00, 2499.23it/s]
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 1953.45it/s]
+/root/.nd-worker/venv/lib/python3.12/site-packages/transformers/modeling_utils.py:3206: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+examples 360 steps 1080 eos <|endoftext|>
+[transformers] `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+step 50/1080 loss 0.0539 lr 1.00e-05 0.50s/it eta 9min
+step 100/1080 loss 0.0596 lr 9.91e-06 0.49s/it eta 8min
+step 150/1080 loss 0.0411 lr 9.71e-06 0.49s/it eta 8min
+step 200/1080 loss 0.0369 lr 9.41e-06 0.48s/it eta 7min
+step 250/1080 loss 0.0274 lr 9.01e-06 0.48s/it eta 7min
+step 300/1080 loss 0.0578 lr 8.51e-06 0.48s/it eta 6min
+step 350/1080 loss 0.0388 lr 7.94e-06 0.48s/it eta 6min
+step 400/1080 loss 0.0385 lr 7.30e-06 0.48s/it eta 5min
+step 450/1080 loss 0.0477 lr 6.61e-06 0.48s/it eta 5min
+step 500/1080 loss 0.0334 lr 5.88e-06 0.48s/it eta 5min
+step 550/1080 loss 0.0303 lr 5.14e-06 0.48s/it eta 4min
+step 600/1080 loss 0.0373 lr 4.38e-06 0.48s/it eta 4min
+step 650/1080 loss 0.0324 lr 3.65e-06 0.48s/it eta 3min
+step 700/1080 loss 0.0271 lr 2.94e-06 0.48s/it eta 3min
+step 750/1080 loss 0.0325 lr 2.28e-06 0.48s/it eta 3min
+step 800/1080 loss 0.0312 lr 1.68e-06 0.48s/it eta 2min
+step 850/1080 loss 0.0336 lr 1.16e-06 0.48s/it eta 2min
+step 900/1080 loss 0.0253 lr 7.23e-07 0.48s/it eta 1min
+step 950/1080 loss 0.0237 lr 3.83e-07 0.48s/it eta 1min
+step 1000/1080 loss 0.0358 lr 1.48e-07 0.48s/it eta 1min
+step 1050/1080 loss 0.0371 lr 2.17e-08 0.48s/it eta 0min
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:01<00:00,  1.30s/it]Writing model shards: 100%|██████████| 1/1 [00:01<00:00,  1.30s/it]
+saved /root/out/ft_glm_dun_1920

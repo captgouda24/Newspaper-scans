@@ -1,0 +1,6669 @@
+{
+ "d001": {
+  "kept": 1,
+  "diff": [
+   "trade",
+   "cap"
+  ],
+  "where": [
+   "jan1905v147p1",
+   324,
+   "L",
+   5,
+   1
+  ],
+  "opus_blind": {
+   "name": "Harris & Lunsford",
+   "trade": "G. S. & Liq",
+   "cap": "M",
+   "cred": "",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "M is capital rating, not trade",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": true
+ },
+ "d002": {
+  "kept": 1,
+  "diff": [
+   "trade",
+   "cap"
+  ],
+  "where": [
+   "jan1905v147p1",
+   528,
+   "R",
+   2,
+   2
+  ],
+  "opus_blind": {
+   "name": "Harper J. P",
+   "trade": "Builder & Contractor.",
+   "cap": "M",
+   "cred": "",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "M is cap rating, not part of trade",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": true
+ },
+ "d003": {
+  "kept": 1,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p1",
+   98,
+   "L",
+   4,
+   2
+  ],
+  "opus_blind": {
+   "name": "Seerie & Sweeney",
+   "trade": "Cigars",
+   "cap": "H",
+   "cred": "3½",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "print reads Seerie",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": false
+ },
+ "d004": {
+  "kept": 2,
+  "diff": [
+   "name",
+   "trade",
+   "cap",
+   "cred"
+  ],
+  "where": [
+   "jan1910v167p1",
+   181,
+   "L",
+   5,
+   1
+  ],
+  "opus_blind": {
+   "name": "American Ballast Co",
+   "trade": "Contrs, &c",
+   "cap": "",
+   "cred": "2",
+   "confidence": "low",
+   "note": "faded print; trade letters unclear; faint smudge in capital slot, unreadable"
+  },
+  "opus_blind_match": "neither",
+  "opus_choice": "neither",
+  "opus_choice_why": "print: trade 'Contrs, &c', cap blank, cred 2; r1 trade in name, r2 cap L is the left symbol",
+  "opus_choice_conf": "medium",
+  "kept_before_rules": 2,
+  "rule": true
+ },
+ "d005": {
+  "kept": 1,
+  "diff": [
+   "cap"
+  ],
+  "where": [
+   "jan1910v167p1",
+   181,
+   "R",
+   4,
+   3
+  ],
+  "opus_blind": {
+   "name": "Argile & Kirby",
+   "trade": "Hay, Grain & Feed",
+   "cap": "D",
+   "cred": "2",
+   "confidence": "medium",
+   "note": "print heavily smudged; cap D and credit 2 faint"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "cap letter looks like broken D, not P",
+  "opus_choice_conf": "medium",
+  "kept_before_rules": 1,
+  "rule": true
+ },
+ "d006": {
+  "kept": 2,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p1",
+   276,
+   "L",
+   2,
+   3
+  ],
+  "opus_blind": {
+   "name": "Stipp W. E",
+   "trade": "Printing",
+   "cap": "J",
+   "cred": "3½",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "print reads Stipp",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d007": {
+  "kept": 2,
+  "diff": [
+   "name",
+   "trade"
+  ],
+  "where": [
+   "jan1910v167p1",
+   181,
+   "L",
+   4,
+   2
+  ],
+  "opus_blind": {
+   "name": "Allrich W. P.",
+   "trade": "Meat Market",
+   "cap": "H",
+   "cred": "3½",
+   "confidence": "medium",
+   "note": "initials W. P. smudged by show-through"
+  },
+  "opus_blind_match": "neither",
+  "opus_choice": "neither",
+  "opus_choice_why": "print 'Allrich W. P.' Meat Market; r1 name Wm B wrong, r2 trade wrong",
+  "opus_choice_conf": "medium",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d008": {
+  "kept": 1,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p2",
+   92,
+   "R",
+   3,
+   1
+  ],
+  "opus_blind": {
+   "name": "Vuolo Gioaichino",
+   "trade": "Saloon.",
+   "cap": "",
+   "cred": "",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "print reads Gioaichino",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": false
+ },
+ "d009": {
+  "kept": 2,
+  "diff": [
+   "name",
+   "trade"
+  ],
+  "where": [
+   "jan1910v167p1",
+   181,
+   "L",
+   3,
+   2
+  ],
+  "opus_blind": {
+   "name": "Alberene Stone Co",
+   "trade": "Tubs & Sinks",
+   "cap": "D+",
+   "cred": "1½",
+   "confidence": "medium",
+   "note": "name smudged; 'Alberene' read under zoom"
+  },
+  "opus_blind_match": "neither",
+  "opus_choice": "neither",
+  "opus_choice_why": "print Alberene (r1 wrong) and Tubs (r2 Tube wrong)",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d010": {
+  "kept": 2,
+  "diff": [
+   "trade",
+   "cap",
+   "cred"
+  ],
+  "where": [
+   "jan1905v147p1",
+   528,
+   "L",
+   1,
+   2
+  ],
+  "opus_blind": {
+   "name": "McAfee J. R",
+   "trade": "Blacksmith",
+   "cap": "M",
+   "cred": "4",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "Blacksmith M 4; r1 shifts M into trade",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": true
+ },
+ "d011": {
+  "kept": 2,
+  "diff": [
+   "trade",
+   "cap",
+   "cred"
+  ],
+  "where": [
+   "jan1905v147p1",
+   324,
+   "L",
+   4,
+   1
+  ],
+  "opus_blind": {
+   "name": "Carpenter D. S",
+   "trade": "Ag'l Implts",
+   "cap": "K",
+   "cred": "3½",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "K cap, 3½ cred in own fields",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": true
+ },
+ "d012": {
+  "kept": 2,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p1",
+   601,
+   "R",
+   3,
+   2
+  ],
+  "opus_blind": {
+   "name": "Schumate E. J.",
+   "trade": "Blacksmith",
+   "cap": "",
+   "cred": "",
+   "confidence": "medium",
+   "note": "print worn; Schumate as printed"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "print Schumate, damaged c, no i",
+  "opus_choice_conf": "medium",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d013": {
+  "kept": 2,
+  "diff": [
+   "name",
+   "trade"
+  ],
+  "where": [
+   "jan1905v147p1",
+   323,
+   "L",
+   2,
+   2
+  ],
+  "opus_blind": {
+   "name": "Irvin & Green",
+   "trade": "H'ware, Implts., &c",
+   "cap": "G",
+   "cred": "3",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "print reads Irvin",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d014": {
+  "kept": 1,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p1",
+   199,
+   "L",
+   4,
+   3
+  ],
+  "opus_blind": {
+   "name": "Mersot Joseph",
+   "trade": "Cigars, Confc., &c",
+   "cap": "",
+   "cred": "4",
+   "confidence": "medium",
+   "note": "5th letter of surname could be c or o; broken mark between f and c in Confc."
+  },
+  "opus_blind_match": "neither",
+  "opus_choice": "1",
+  "opus_choice_why": "zoom shows closed o: Mersot",
+  "opus_choice_conf": "medium",
+  "kept_before_rules": 1,
+  "rule": false
+ },
+ "d015": {
+  "kept": 2,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p1",
+   275,
+   "L",
+   3,
+   2
+  ],
+  "opus_blind": {
+   "name": "Remley D. A",
+   "trade": "G. S",
+   "cap": "",
+   "cred": "4",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "print reads Remley",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d016": {
+  "kept": 2,
+  "diff": [
+   "trade",
+   "cap"
+  ],
+  "where": [
+   "jan1905v147p2",
+   386,
+   "R",
+   3,
+   1
+  ],
+  "opus_blind": {
+   "name": "Gregory W. B",
+   "trade": "Restaurant",
+   "cap": "M",
+   "cred": "",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "M is the capital rating, not part of trade",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": true
+ },
+ "d017": {
+  "kept": 1,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p1",
+   566,
+   "L",
+   4,
+   1
+  ],
+  "opus_blind": {
+   "name": "Whitnall & Son",
+   "trade": "Ag'l Impl'ts",
+   "cap": "G",
+   "cred": "3",
+   "confidence": "medium",
+   "note": "h of Whitnall broken; mark between l and ts in Impl'ts"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "h damaged but 'tnall' clear; Whitnall",
+  "opus_choice_conf": "medium",
+  "kept_before_rules": 1,
+  "rule": false
+ },
+ "d018": {
+  "kept": 1,
+  "diff": [
+   "trade",
+   "cap",
+   "cred"
+  ],
+  "where": [
+   "jan1905v147p1",
+   324,
+   "L",
+   4,
+   3
+  ],
+  "opus_blind": {
+   "name": "Crabtree Coal Mining Co.",
+   "trade": "Coal Mines.",
+   "cap": "C",
+   "cred": "1½",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "C 1½ are ratings; 2 shifts them",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": true
+ },
+ "d019": {
+  "kept": 1,
+  "diff": [
+   "name",
+   "trade"
+  ],
+  "where": [
+   "jan1905v147p1",
+   210,
+   "L",
+   1,
+   1
+  ],
+  "opus_blind": {
+   "name": "Allraum L",
+   "trade": "B. & S., Cigars & Tob.",
+   "cap": "K",
+   "cred": "3½",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "print Allraum, not Alltraum",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": false
+ },
+ "d020": {
+  "kept": 2,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p1",
+   275,
+   "L",
+   5,
+   3
+  ],
+  "opus_blind": {
+   "name": "Ernsberger & Nellans",
+   "trade": "Coal",
+   "cap": "L",
+   "cred": "3½",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "print Ernsberger",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d021": {
+  "kept": 2,
+  "diff": [
+   "name",
+   "trade"
+  ],
+  "where": [
+   "jan1905v147p1",
+   41,
+   "R",
+   5,
+   2
+  ],
+  "opus_blind": {
+   "name": "Fargey J. J",
+   "trade": "Gro",
+   "cap": "M",
+   "cred": "",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "reading 1 duplicates M in trade",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": true
+ },
+ "d022": {
+  "kept": 2,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p1",
+   275,
+   "R",
+   3,
+   3
+  ],
+  "opus_blind": {
+   "name": "Lavman A. M",
+   "trade": "H'ware & Gro",
+   "cap": "H",
+   "cred": "3½",
+   "confidence": "medium",
+   "note": "print shows Lavman; may be Layman with faint descender"
+  },
+  "opus_blind_match": "neither",
+  "opus_choice": "neither",
+  "opus_choice_why": "print reads Lavman, not Layman or Larman",
+  "opus_choice_conf": "medium",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d023": {
+  "kept": 1,
+  "diff": [
+   "name",
+   "trade"
+  ],
+  "where": [
+   "jan1905v147p2",
+   93,
+   "R",
+   5,
+   2
+  ],
+  "opus_blind": {
+   "name": "Wheeler & Coggswell",
+   "trade": "Stat'y, Photographers' Supplies, &c",
+   "cap": "",
+   "cred": "3",
+   "confidence": "high",
+   "note": "entry wraps; no capital letter printed, credit 3 on continuation line"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "print reads Coggswell",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": false
+ },
+ "d024": {
+  "kept": 2,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p1",
+   601,
+   "R",
+   5,
+   2
+  ],
+  "opus_blind": {
+   "name": "Farabee W. A",
+   "trade": "Furniture, &c",
+   "cap": "H",
+   "cred": "3½",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "print Farabee, not Parabee",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d025": {
+  "kept": 2,
+  "diff": [
+   "name",
+   "trade"
+  ],
+  "where": [
+   "jan1910v167p1",
+   98,
+   "R",
+   5,
+   3
+  ],
+  "opus_blind": {
+   "name": "Zigmond Frame & Picture Co",
+   "trade": "W. & R",
+   "cap": "G",
+   "cred": "3½",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "W. & R is the trade, not part of name",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": true
+ },
+ "d026": {
+  "kept": 2,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1905v147p2",
+   93,
+   "L",
+   4,
+   1
+  ],
+  "opus_blind": {
+   "name": "Rushville Banking Co. (not inc.)",
+   "trade": "",
+   "cap": "D+",
+   "cred": "1½",
+   "confidence": "medium",
+   "note": "ratings faint"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "2",
+  "opus_choice_why": "print has turned letter: Rnshville",
+  "opus_choice_conf": "medium",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d027": {
+  "kept": 2,
+  "diff": [
+   "trade",
+   "cap",
+   "cred"
+  ],
+  "where": [
+   "jan1905v147p2",
+   358,
+   "R",
+   5,
+   1
+  ],
+  "opus_blind": {
+   "name": "Rich F. L.",
+   "trade": "Staves & G. S.",
+   "cap": "J",
+   "cred": "4",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "J is cap, 4 is cred; r1 shifted",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": true
+ },
+ "d028": {
+  "kept": 1,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p1",
+   276,
+   "R",
+   5,
+   2
+  ],
+  "opus_blind": {
+   "name": "Galliher & Prutzman",
+   "trade": "Drugs",
+   "cap": "G",
+   "cred": "4",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "print reads Galliher",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": false
+ },
+ "d029": {
+  "kept": 2,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1905v147p2",
+   378,
+   "L",
+   1,
+   3
+  ],
+  "opus_blind": {
+   "name": "Brannon R. & Co",
+   "trade": "G. S.",
+   "cap": "",
+   "cred": "",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "print Brannon",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d030": {
+  "kept": 1,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p1",
+   565,
+   "R",
+   2,
+   2
+  ],
+  "opus_blind": {
+   "name": "Rickard & Kertz",
+   "trade": "G. S",
+   "cap": "J",
+   "cred": "3½",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "print Rickard",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": false
+ },
+ "d031": {
+  "kept": 1,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p1",
+   97,
+   "L",
+   1,
+   3
+  ],
+  "opus_blind": {
+   "name": "Grinblott A",
+   "trade": "Tailor",
+   "cap": "M",
+   "cred": "3½",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "print reads Grinblott",
+  "opus_choice_conf": "medium",
+  "kept_before_rules": 1,
+  "rule": false
+ },
+ "d032": {
+  "kept": 1,
+  "diff": [
+   "trade",
+   "cap",
+   "cred"
+  ],
+  "where": [
+   "jan1910v167p1",
+   602,
+   "L",
+   1,
+   3
+  ],
+  "opus_blind": {
+   "name": "Rogers W. B. Printing Co.",
+   "trade": "Pub'rs & Printers",
+   "cap": "F",
+   "cred": "2½",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "continuation Printers F 2½",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": true
+ },
+ "d033": {
+  "kept": 1,
+  "diff": [
+   "trade",
+   "cap",
+   "cred"
+  ],
+  "where": [
+   "jan1905v147p2",
+   378,
+   "L",
+   1,
+   3
+  ],
+  "opus_blind": {
+   "name": "Andrews Kit",
+   "trade": "Blacksmith",
+   "cap": "M",
+   "cred": "4",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "M and 4 in own fields",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": true
+ },
+ "d034": {
+  "kept": 2,
+  "diff": [
+   "cred"
+  ],
+  "where": [
+   "jan1910v167p1",
+   276,
+   "R",
+   2,
+   1
+  ],
+  "opus_blind": {
+   "name": "Fulsmore Manufacturing Co., The",
+   "trade": "",
+   "cap": "F",
+   "cred": "",
+   "confidence": "low",
+   "note": "credit printed but only a faint fragment visible, unreadable"
+  },
+  "opus_blind_match": "neither",
+  "opus_choice": "cant",
+  "opus_choice_why": "credit digit almost entirely missing; 3 vs 3½ undecidable",
+  "opus_choice_conf": "low",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d035": {
+  "kept": 1,
+  "diff": [
+   "trade",
+   "cap",
+   "cred"
+  ],
+  "where": [
+   "jan1905v147p2",
+   358,
+   "L",
+   1,
+   3
+  ],
+  "opus_blind": {
+   "name": "Ellis & Pitts",
+   "trade": "G. S",
+   "cap": "J",
+   "cred": "3½",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "J is cap, 3½ cred; 2 shifts fields",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": true
+ },
+ "d036": {
+  "kept": 2,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1905v147p1",
+   203,
+   "L",
+   3,
+   1
+  ],
+  "opus_blind": {
+   "name": "Jonson Paint Works, C. & C. A. Jonson, Prop'rs",
+   "trade": "Mfrs",
+   "cap": "F",
+   "cred": "3",
+   "confidence": "high",
+   "note": "entry wraps; ratings on continuation"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "first word Jonson, o slightly broken",
+  "opus_choice_conf": "medium",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d037": {
+  "kept": 1,
+  "diff": [
+   "trade",
+   "cap"
+  ],
+  "where": [
+   "jan1905v147p1",
+   41,
+   "R",
+   5,
+   3
+  ],
+  "opus_blind": {
+   "name": "Wood C. C.",
+   "trade": "G. S.",
+   "cap": "M",
+   "cred": "",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "M is cap rating, not trade",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": true
+ },
+ "d038": {
+  "kept": 2,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p1",
+   549,
+   "L",
+   1,
+   1
+  ],
+  "opus_blind": {
+   "name": "Reese, Robinson & Allen",
+   "trade": "G. S., &c",
+   "cap": "E",
+   "cred": "2½",
+   "confidence": "medium",
+   "note": "heavy smudged type: the initial R of Reese and Robinson looks like B in print"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "heavy bold R in Reese and Robinson",
+  "opus_choice_conf": "medium",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d039": {
+  "kept": 2,
+  "diff": [
+   "trade",
+   "cap"
+  ],
+  "where": [
+   "jan1905v147p1",
+   324,
+   "L",
+   4,
+   1
+  ],
+  "opus_blind": {
+   "name": "Callihan I. J",
+   "trade": "G. S.",
+   "cap": "M",
+   "cred": "",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "M is capital rating after G. S.",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": true
+ },
+ "d040": {
+  "kept": 1,
+  "diff": [
+   "name",
+   "trade"
+  ],
+  "where": [
+   "jan1905v147p1",
+   324,
+   "R",
+   5,
+   3
+  ],
+  "opus_blind": {
+   "name": "Northcutt H. B",
+   "trade": "Prod",
+   "cap": "L",
+   "cred": "4",
+   "confidence": "medium",
+   "note": "faint print"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "zoom shows Northcutt with c",
+  "opus_choice_conf": "medium",
+  "kept_before_rules": 1,
+  "rule": false
+ },
+ "d041": {
+  "kept": 2,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p1",
+   463,
+   "R",
+   2,
+   1
+  ],
+  "opus_blind": {
+   "name": "Tilles Max",
+   "trade": "Gro",
+   "cap": "K",
+   "cred": "3½",
+   "confidence": "medium",
+   "note": "the 'll' in Tilles is broken in print"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "print reads Tilles",
+  "opus_choice_conf": "medium",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d042": {
+  "kept": 2,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1905v147p2",
+   94,
+   "R",
+   4,
+   2
+  ],
+  "opus_blind": {
+   "name": "Reicherter Charles",
+   "trade": "Meat.",
+   "cap": "",
+   "cred": "3",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "print Reicherter",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d043": {
+  "kept": 1,
+  "diff": [
+   "trade",
+   "cap",
+   "cred"
+  ],
+  "where": [
+   "jan1905v147p1",
+   41,
+   "R",
+   5,
+   3
+  ],
+  "opus_blind": {
+   "name": "Northwang W",
+   "trade": "G. S",
+   "cap": "L",
+   "cred": "4",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "L and 4 in own fields",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": true
+ },
+ "d044": {
+  "kept": 1,
+  "diff": [
+   "trade",
+   "cap",
+   "cred"
+  ],
+  "where": [
+   "jan1910v167p1",
+   601,
+   "L",
+   4,
+   3
+  ],
+  "opus_blind": {
+   "name": "Gantz Frank A",
+   "trade": "Lumber & Vehicles",
+   "cap": "G",
+   "cred": "3",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "continuation line 'Vehicles G 3'",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": true
+ },
+ "d045": {
+  "kept": 2,
+  "diff": [
+   "trade",
+   "cap",
+   "cred"
+  ],
+  "where": [
+   "jan1905v147p2",
+   24,
+   "R",
+   4,
+   3
+  ],
+  "opus_blind": {
+   "name": "Close George",
+   "trade": "Bakery",
+   "cap": "M",
+   "cred": "4",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "M cap, 4 cred; 1 shifts fields",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": true
+ },
+ "d046": {
+  "kept": 1,
+  "diff": [
+   "trade",
+   "cap",
+   "cred"
+  ],
+  "where": [
+   "jan1905v147p1",
+   324,
+   "L",
+   4,
+   3
+  ],
+  "opus_blind": {
+   "name": "Goff E. A",
+   "trade": "Gro",
+   "cap": "M",
+   "cred": "4",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "Gro. M 4, ratings in own fields",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": true
+ },
+ "d047": {
+  "kept": 1,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p1",
+   98,
+   "L",
+   5,
+   2
+  ],
+  "opus_blind": {
+   "name": "“South Denver Tribune” (not inc.)",
+   "trade": "",
+   "cap": "",
+   "cred": "",
+   "confidence": "medium",
+   "note": "c of inc. not printed (reads 'not in .'); no trade or ratings printed"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "cant",
+  "opus_choice_why": "c of 'inc.' missing in print, blank gap",
+  "opus_choice_conf": "low",
+  "kept_before_rules": 1,
+  "rule": false
+ },
+ "d048": {
+  "kept": 1,
+  "diff": [
+   "name",
+   "trade"
+  ],
+  "where": [
+   "jan1910v167p1",
+   601,
+   "L",
+   3,
+   1
+  ],
+  "opus_blind": {
+   "name": "Rogers & Baldwin Hardware Co.,",
+   "trade": "Whol. & Ret",
+   "cap": "B",
+   "cred": "1",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "Whol. & Ret is trade, not name",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": true
+ },
+ "d049": {
+  "kept": 1,
+  "diff": [
+   "trade",
+   "cap",
+   "cred"
+  ],
+  "where": [
+   "jan1905v147p1",
+   324,
+   "R",
+   2,
+   3
+  ],
+  "opus_blind": {
+   "name": "Huff A. & Son",
+   "trade": "G. S.",
+   "cap": "M",
+   "cred": "4",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "G. S. M 4: M cap, 4 cred",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": true
+ },
+ "d050": {
+  "kept": 2,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1905v147p2",
+   358,
+   "R",
+   1,
+   3
+  ],
+  "opus_blind": {
+   "name": "Baucom Miss Amnie, Agt",
+   "trade": "Mill'y",
+   "cap": "",
+   "cred": "",
+   "confidence": "medium",
+   "note": "first name printed 'Amnie' (likely Annie)"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "print Amnie",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d051": {
+  "kept": 1,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p1",
+   97,
+   "R",
+   4,
+   1
+  ],
+  "opus_blind": {
+   "name": "Mishy Miss A",
+   "trade": "Notions, &c",
+   "cap": "L",
+   "cred": "3½",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "print reads Mishy",
+  "opus_choice_conf": "medium",
+  "kept_before_rules": 1,
+  "rule": false
+ },
+ "d052": {
+  "kept": 1,
+  "diff": [
+   "trade",
+   "cap",
+   "cred"
+  ],
+  "where": [
+   "jan1905v147p1",
+   528,
+   "R",
+   5,
+   1
+  ],
+  "opus_blind": {
+   "name": "Bailey Adam",
+   "trade": "Gro.",
+   "cap": "L",
+   "cred": "4",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "Gro. L 4, ratings in own fields",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": true
+ },
+ "d053": {
+  "kept": 2,
+  "diff": [
+   "trade",
+   "cap",
+   "cred"
+  ],
+  "where": [
+   "jan1905v147p1",
+   324,
+   "L",
+   5,
+   1
+  ],
+  "opus_blind": {
+   "name": "Conroy E",
+   "trade": "G. S",
+   "cap": "G",
+   "cred": "3",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "G and 3 in own fields",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": true
+ },
+ "d055": {
+  "kept": 2,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p1",
+   566,
+   "R",
+   4,
+   1
+  ],
+  "opus_blind": {
+   "name": "Schlueter B. D",
+   "trade": "Shoemkr",
+   "cap": "",
+   "cred": "",
+   "confidence": "medium",
+   "note": "faint, broken type; the third-from-last letters could read 'Schlneter'"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "faint print fits Schlueter, not Schbumer",
+  "opus_choice_conf": "medium",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d056": {
+  "kept": 2,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1905v147p1",
+   528,
+   "R",
+   2,
+   1
+  ],
+  "opus_blind": {
+   "name": "Hainey T. C. & Co",
+   "trade": "Drugs",
+   "cap": "",
+   "cred": "3",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "print reads Hainey",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d057": {
+  "kept": 2,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p1",
+   275,
+   "R",
+   5,
+   2
+  ],
+  "opus_blind": {
+   "name": "Millville Telephone Co., The",
+   "trade": "",
+   "cap": "J",
+   "cred": "3",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "print reads Millville",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d058": {
+  "kept": 1,
+  "diff": [
+   "trade",
+   "cap",
+   "cred"
+  ],
+  "where": [
+   "jan1910v167p1",
+   145,
+   "L",
+   1,
+   2
+  ],
+  "opus_blind": {
+   "name": "Keasbey & Mattison Co",
+   "trade": "Mfrs Chemicals",
+   "cap": "AA",
+   "cred": "A1",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "continuation Chemicals AA A1",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": true
+ },
+ "d059": {
+  "kept": 1,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1905v147p2",
+   377,
+   "L",
+   1,
+   3
+  ],
+  "opus_blind": {
+   "name": "Alberti Louis",
+   "trade": "Meat.",
+   "cap": "",
+   "cred": "4",
+   "confidence": "medium",
+   "note": "final 'i' of Alberti faint"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "Alberti with damaged final i",
+  "opus_choice_conf": "medium",
+  "kept_before_rules": 1,
+  "rule": false
+ },
+ "d060": {
+  "kept": 1,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p1",
+   98,
+   "L",
+   3,
+   3
+  ],
+  "opus_blind": {
+   "name": "Schaetzel Mrs. B",
+   "trade": "Whol. & Ret Cigars & Tobacco",
+   "cap": "G",
+   "cred": "3",
+   "confidence": "medium",
+   "note": "name may be printed with ae ligature (Schætzel); entry wraps"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "zoom shows Schaetzel, no m",
+  "opus_choice_conf": "medium",
+  "kept_before_rules": 1,
+  "rule": false
+ },
+ "d061": {
+  "kept": 1,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p1",
+   566,
+   "R",
+   2,
+   1
+  ],
+  "opus_blind": {
+   "name": "Combs Mrs. Y. C",
+   "trade": "Millinery",
+   "cap": "M",
+   "cred": "",
+   "confidence": "medium",
+   "note": "initial could be V rather than Y"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "2",
+  "opus_choice_why": "zoom shows V, no stem",
+  "opus_choice_conf": "medium",
+  "kept_before_rules": 1,
+  "rule": false
+ },
+ "d062": {
+  "kept": 2,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p1",
+   601,
+   "R",
+   2,
+   1
+  ],
+  "opus_blind": {
+   "name": "Langley Mrs. W. B",
+   "trade": "G. S",
+   "cap": "H",
+   "cred": "3½",
+   "confidence": "medium",
+   "note": "worn print"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "print Langley",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d063": {
+  "kept": 1,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1905v147p1",
+   203,
+   "L",
+   2,
+   2
+  ],
+  "opus_blind": {
+   "name": "Gullbrandson Miss A",
+   "trade": "Jewelry",
+   "cap": "L",
+   "cred": "3½",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "print reads Gullbrandson",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": false
+ },
+ "d064": {
+  "kept": 2,
+  "diff": [
+   "trade",
+   "cap"
+  ],
+  "where": [
+   "jan1905v147p1",
+   41,
+   "R",
+   3,
+   1
+  ],
+  "opus_blind": {
+   "name": "Goodloe & Rollins",
+   "trade": "Gro.",
+   "cap": "M",
+   "cred": "",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "M is the capital rating, not trade",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": true
+ },
+ "d065": {
+  "kept": 1,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p1",
+   550,
+   "R",
+   3,
+   2
+  ],
+  "opus_blind": {
+   "name": "Lnsk R. J. (near)",
+   "trade": "G. S",
+   "cap": "L",
+   "cred": "4",
+   "confidence": "medium",
+   "note": "surname printed as 'Lnsk' (probably Lusk misprint or broken u)"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "print clearly reads Lnsk",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": false
+ },
+ "d066": {
+  "kept": 2,
+  "diff": [
+   "trade",
+   "cap",
+   "cred"
+  ],
+  "where": [
+   "jan1905v147p2",
+   386,
+   "R",
+   3,
+   1
+  ],
+  "opus_blind": {
+   "name": "Rinewalt & Higgins",
+   "trade": "Gro",
+   "cap": "M",
+   "cred": "4",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "Gro. M 4, ratings in own fields",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": true
+ },
+ "d067": {
+  "kept": 1,
+  "diff": [
+   "trade",
+   "cap",
+   "cred"
+  ],
+  "where": [
+   "jan1910v167p1",
+   181,
+   "L",
+   4,
+   2
+  ],
+  "opus_blind": {
+   "name": "Alma Manufacturing Co.",
+   "trade": "Gasoline Engines",
+   "cap": "C",
+   "cred": "1½",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "Gasoline Engines C 1½",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": false
+ },
+ "d068": {
+  "kept": 1,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1905v147p2",
+   386,
+   "L",
+   1,
+   3
+  ],
+  "opus_blind": {
+   "name": "Albright & Singletary",
+   "trade": "Gro.",
+   "cap": "L",
+   "cred": "4",
+   "confidence": "medium",
+   "note": "the t in Singletary is broken/missing in print (reads 'Single ary')"
+  },
+  "opus_blind_match": "neither",
+  "opus_choice": "cant",
+  "opus_choice_why": "broken letter gap Single?ary, too narrow for M",
+  "opus_choice_conf": "low",
+  "kept_before_rules": 1,
+  "rule": false
+ },
+ "d069": {
+  "kept": 2,
+  "diff": [
+   "cap",
+   "cred"
+  ],
+  "where": [
+   "jan1905v147p2",
+   386,
+   "R",
+   2,
+   2
+  ],
+  "opus_blind": {
+   "name": "Randol R. A",
+   "trade": "G. S. & Gin.",
+   "cap": "",
+   "cred": "4",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "4 sits in credit column",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": true
+ },
+ "d070": {
+  "kept": 1,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p2",
+   81,
+   "L",
+   3,
+   1
+  ],
+  "opus_blind": {
+   "name": "Silsby Geo. S",
+   "trade": "Gro",
+   "cap": "J",
+   "cred": "3½",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "print Silsby",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": false
+ },
+ "d071": {
+  "kept": 2,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p1",
+   316,
+   "R",
+   4,
+   1
+  ],
+  "opus_blind": {
+   "name": "Soisit Bros",
+   "trade": "Planing Mill",
+   "cap": "H",
+   "cred": "4",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "print reads Soisit",
+  "opus_choice_conf": "medium",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d072": {
+  "kept": 1,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p1",
+   62,
+   "R",
+   5,
+   3
+  ],
+  "opus_blind": {
+   "name": "Stevens Mrs. M. A",
+   "trade": "Saloon",
+   "cap": "H",
+   "cred": "3½",
+   "confidence": "medium",
+   "note": "t of Stevens faint"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "Stevens, t faint; ends -ens not -ers",
+  "opus_choice_conf": "medium",
+  "kept_before_rules": 1,
+  "rule": false
+ },
+ "d073": {
+  "kept": 2,
+  "diff": [
+   "trade",
+   "cap",
+   "cred"
+  ],
+  "where": [
+   "jan1910v167p2",
+   81,
+   "L",
+   2,
+   2
+  ],
+  "opus_blind": {
+   "name": "Hust Theo",
+   "trade": "Blacksmith",
+   "cap": "M",
+   "cred": "4",
+   "confidence": "medium",
+   "note": "second letter of surname is broken; reads as u or n (Hust/Hnst)"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "M and 4 in own fields",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": true
+ },
+ "d074": {
+  "kept": 1,
+  "diff": [
+   "trade",
+   "cap",
+   "cred"
+  ],
+  "where": [
+   "jan1905v147p1",
+   324,
+   "R",
+   4,
+   1
+  ],
+  "opus_blind": {
+   "name": "Rogers C. R",
+   "trade": "G. S.",
+   "cap": "M",
+   "cred": "4",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "G. S. / M / 4",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": true
+ },
+ "d075": {
+  "kept": 1,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p1",
+   45,
+   "L",
+   4,
+   2
+  ],
+  "opus_blind": {
+   "name": "Kohlruss J",
+   "trade": "Mer. Tailor",
+   "cap": "L",
+   "cred": "4",
+   "confidence": "medium",
+   "note": "the 'hl' in the surname is broken type"
+  },
+  "opus_blind_match": "neither",
+  "opus_choice": "1",
+  "opus_choice_why": "broken h, Kohruss; not l",
+  "opus_choice_conf": "medium",
+  "kept_before_rules": 1,
+  "rule": false
+ },
+ "d076": {
+  "kept": 2,
+  "diff": [
+   "trade",
+   "cap",
+   "cred"
+  ],
+  "where": [
+   "jan1905v147p1",
+   324,
+   "L",
+   3,
+   3
+  ],
+  "opus_blind": {
+   "name": "Howard Sam I",
+   "trade": "Flour Mill",
+   "cap": "K",
+   "cred": "3½",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "Flour Mill. K 3½, ratings in own fields",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": true
+ },
+ "d077": {
+  "kept": 2,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p1",
+   98,
+   "L",
+   4,
+   3
+  ],
+  "opus_blind": {
+   "name": "Sheuerman Cyrus",
+   "trade": "Saloon & Liq",
+   "cap": "G",
+   "cred": "3½",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "print reads Sheuerman",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d078": {
+  "kept": 1,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1905v147p2",
+   307,
+   "L",
+   5,
+   3
+  ],
+  "opus_blind": {
+   "name": "Ohmit Wm. S",
+   "trade": "Mfr. Cigars.",
+   "cap": "L",
+   "cred": "4",
+   "confidence": "medium",
+   "note": "faint print; capital looks like I/L, read L"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "ascender of h visible: Ohmit",
+  "opus_choice_conf": "medium",
+  "kept_before_rules": 1,
+  "rule": false
+ },
+ "d079": {
+  "kept": 2,
+  "diff": [
+   "name",
+   "cap"
+  ],
+  "where": [
+   "jan1910v167p1",
+   98,
+   "R",
+   1,
+   1
+  ],
+  "opus_blind": {
+   "name": "Studebaker Bros Manufacturing Co",
+   "trade": "",
+   "cap": "AaA",
+   "cred": "1",
+   "confidence": "medium",
+   "note": "ratings printed as 'AaA1' run together, smudged; split as AaA / 1. Continuation '(Branch of South Bend, Ind.)'"
+  },
+  "opus_blind_match": "neither",
+  "opus_choice": "2",
+  "opus_choice_why": "AAA1 = AA A1; Bros without stop",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d080": {
+  "kept": 2,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p1",
+   199,
+   "R",
+   4,
+   2
+  ],
+  "opus_blind": {
+   "name": "Minko Chas., jr",
+   "trade": "Saloon",
+   "cap": "M",
+   "cred": "",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "print Minko (Minke is next line)",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d081": {
+  "kept": 2,
+  "diff": [
+   "name",
+   "trade"
+  ],
+  "where": [
+   "jan1905v147p1",
+   210,
+   "L",
+   4,
+   1
+  ],
+  "opus_blind": {
+   "name": "Pottorf Chas. H",
+   "trade": "Harness",
+   "cap": "J",
+   "cred": "3½",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "print reads Pottorf",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d082": {
+  "kept": 2,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p1",
+   181,
+   "L",
+   5,
+   2
+  ],
+  "opus_blind": {
+   "name": "American Electric Telephone Co",
+   "trade": "",
+   "cap": "",
+   "cred": "2",
+   "confidence": "medium",
+   "note": "continuation: (Also Keystone Electric Telephone Co. (Branch) Pittsburg, Pa.); show-through on page"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "no (not inc.) printed on line",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d083": {
+  "kept": 2,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p1",
+   181,
+   "L",
+   1,
+   2
+  ],
+  "opus_blind": {
+   "name": "Abernethy C. P. Co. (not inc.)",
+   "trade": "Mer Tailors",
+   "cap": "",
+   "cred": "",
+   "confidence": "medium",
+   "note": "entry wraps; no ratings printed; bleed-through from reverse page"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "print reads Abernethy",
+  "opus_choice_conf": "medium",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d084": {
+  "kept": 1,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p1",
+   282,
+   "L",
+   1,
+   1
+  ],
+  "opus_blind": {
+   "name": "Enyeart & Yocum",
+   "trade": "Blacksmiths",
+   "cap": "M",
+   "cred": "4",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "print Yocum",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": false
+ },
+ "d085": {
+  "kept": 2,
+  "diff": [
+   "trade",
+   "cap"
+  ],
+  "where": [
+   "jan1905v147p2",
+   378,
+   "R",
+   5,
+   2
+  ],
+  "opus_blind": {
+   "name": "Sanders H. S",
+   "trade": "Drugs",
+   "cap": "M",
+   "cred": "",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "M is cap rating, not in trade",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": true
+ },
+ "d087": {
+  "kept": 2,
+  "diff": [
+   "trade",
+   "cap"
+  ],
+  "where": [
+   "jan1905v147p1",
+   324,
+   "R",
+   3,
+   1
+  ],
+  "opus_blind": {
+   "name": "Wheeler A. B.",
+   "trade": "Buggies, &c.",
+   "cap": "M",
+   "cred": "",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "M is cap rating",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": true
+ },
+ "d088": {
+  "kept": 1,
+  "diff": [
+   "cap",
+   "cred"
+  ],
+  "where": [
+   "jan1910v167p2",
+   81,
+   "R",
+   3,
+   2
+  ],
+  "opus_blind": {
+   "name": "Moore T. M",
+   "trade": "Saloon.",
+   "cap": "",
+   "cred": "4",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "4 in credit column, no capital letter",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": true
+ },
+ "d089": {
+  "kept": 2,
+  "diff": [
+   "cap",
+   "cred"
+  ],
+  "where": [
+   "jan1905v147p2",
+   358,
+   "R",
+   2,
+   1
+  ],
+  "opus_blind": {
+   "name": "Barker Lumber & Manufacturing Co.",
+   "trade": "",
+   "cap": "",
+   "cred": "4",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "4 sits in credit column",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": true
+ },
+ "d090": {
+  "kept": 2,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p2",
+   81,
+   "R",
+   5,
+   2
+  ],
+  "opus_blind": {
+   "name": "Nicholas Geo",
+   "trade": "Confec., &c.",
+   "cap": "",
+   "cred": "",
+   "confidence": "medium",
+   "note": "'Nicholas' partly broken in print"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "broken l but present: Nicholas",
+  "opus_choice_conf": "medium",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d091": {
+  "kept": 1,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p1",
+   565,
+   "R",
+   1,
+   3
+  ],
+  "opus_blind": {
+   "name": "Blanche Mercantile Co. (not inc.)",
+   "trade": "G. S",
+   "cap": "J",
+   "cred": "3½",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "Blanche, matches town heading",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": false
+ },
+ "d092": {
+  "kept": 1,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1905v147p1",
+   323,
+   "R",
+   4,
+   1
+  ],
+  "opus_blind": {
+   "name": "Sandefur T. A",
+   "trade": "Flour Mill & Elec.",
+   "cap": "F",
+   "cred": "3",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "print Sandefur",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": false
+ },
+ "d093": {
+  "kept": 2,
+  "diff": [
+   "trade",
+   "cap",
+   "cred"
+  ],
+  "where": [
+   "jan1910v167p2",
+   91,
+   "L",
+   3,
+   1
+  ],
+  "opus_blind": {
+   "name": "Beal & Co",
+   "trade": "Gro",
+   "cap": "J",
+   "cred": "3½",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "J and 3½ in own fields",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": true
+ },
+ "d094": {
+  "kept": 1,
+  "diff": [
+   "trade",
+   "cap"
+  ],
+  "where": [
+   "jan1905v147p1",
+   324,
+   "L",
+   5,
+   1
+  ],
+  "opus_blind": {
+   "name": "Joseph M",
+   "trade": "G. S.",
+   "cap": "M",
+   "cred": "",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "M is capital rating",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": true
+ },
+ "d095": {
+  "kept": 2,
+  "diff": [
+   "name",
+   "trade"
+  ],
+  "where": [
+   "jan1905v147p2",
+   279,
+   "R",
+   5,
+   1
+  ],
+  "opus_blind": {
+   "name": "Noon Edward & Son (Nicetown)",
+   "trade": "Mfrs. Hosiery, &c",
+   "cap": "F",
+   "cred": "3",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "print reads Nicetown",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d096": {
+  "kept": 2,
+  "diff": [
+   "trade",
+   "cap",
+   "cred"
+  ],
+  "where": [
+   "jan1905v147p1",
+   324,
+   "L",
+   5,
+   1
+  ],
+  "opus_blind": {
+   "name": "Campbell E. P",
+   "trade": "Livery",
+   "cap": "G",
+   "cred": "3",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "Livery. G 3, ratings in own fields",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": true
+ },
+ "d097": {
+  "kept": 2,
+  "diff": [
+   "name",
+   "trade",
+   "cap",
+   "cred"
+  ],
+  "where": [
+   "jan1905v147p2",
+   377,
+   "R",
+   4,
+   2
+  ],
+  "opus_blind": {
+   "name": "Southern Cotton Press & Manufacturing Co. (Inc)",
+   "trade": "",
+   "cap": "C+",
+   "cred": "1½",
+   "confidence": "high",
+   "note": "name hyphenated across lines: Manufactur-ing"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "neither",
+  "opus_choice_why": "r1 fields shifted; r2 adds period: print '(Inc)'",
+  "opus_choice_conf": "medium",
+  "kept_before_rules": 2,
+  "rule": true
+ },
+ "d098": {
+  "kept": 1,
+  "diff": [
+   "trade",
+   "cap",
+   "cred"
+  ],
+  "where": [
+   "jan1905v147p1",
+   202,
+   "R",
+   2,
+   2
+  ],
+  "opus_blind": {
+   "name": "Leach S. E. A. & Son",
+   "trade": "G. S., Implts., &c.",
+   "cap": "H",
+   "cred": "3½",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "continuation Implts., &c. H 3½",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": true
+ },
+ "d099": {
+  "kept": 1,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1905v147p1",
+   78,
+   "L",
+   4,
+   1
+  ],
+  "opus_blind": {
+   "name": "Lukarelly L",
+   "trade": "Blacksmith.",
+   "cap": "M",
+   "cred": "",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "print Lukarelly",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": false
+ },
+ "d100": {
+  "kept": 2,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1905v147p1",
+   527,
+   "L",
+   2,
+   2
+  ],
+  "opus_blind": {
+   "name": "Rolf Eenry",
+   "trade": "Wagons",
+   "cap": "M",
+   "cred": "4",
+   "confidence": "high",
+   "note": "printed 'Eenry' (misprint for Henry)"
+  },
+  "opus_blind_match": "neither",
+  "opus_choice": "1",
+  "opus_choice_why": "print reads Eenry",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d101": {
+  "kept": 2,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1905v147p1",
+   42,
+   "L",
+   4,
+   3
+  ],
+  "opus_blind": {
+   "name": "Ottenheimer L. & N",
+   "trade": "Saloon",
+   "cap": "M",
+   "cred": "",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "print reads Ottenheimer",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d102": {
+  "kept": 2,
+  "diff": [
+   "trade",
+   "cap"
+  ],
+  "where": [
+   "jan1905v147p1",
+   324,
+   "L",
+   1,
+   3
+  ],
+  "opus_blind": {
+   "name": "Slone & Harrison",
+   "trade": "G. S.",
+   "cap": "M",
+   "cred": "",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "M is cap rating",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": true
+ },
+ "d103": {
+  "kept": 2,
+  "diff": [
+   "trade",
+   "cap"
+  ],
+  "where": [
+   "jan1905v147p1",
+   42,
+   "R",
+   2,
+   2
+  ],
+  "opus_blind": {
+   "name": "Forte S. & Co",
+   "trade": "Fruits & Confec",
+   "cap": "M",
+   "cred": "",
+   "confidence": "high",
+   "note": "continuation line reads '(See Lake Village.)'"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "M is capital rating",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": true
+ },
+ "d104": {
+  "kept": 2,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1905v147p2",
+   94,
+   "L",
+   1,
+   2
+  ],
+  "opus_blind": {
+   "name": "Lefier A",
+   "trade": "Gro.",
+   "cap": "K",
+   "cred": "3½",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "2",
+  "opus_choice_why": "fl ligature, second stem reaches ascender height: Lefler",
+  "opus_choice_conf": "medium",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d105": {
+  "kept": 1,
+  "diff": [
+   "name",
+   "trade",
+   "cap",
+   "cred"
+  ],
+  "where": [
+   "jan1905v147p1",
+   324,
+   "R",
+   1,
+   3
+  ],
+  "opus_blind": {
+   "name": "Shaw Jas. R. & Co",
+   "trade": "Grain & Coal",
+   "cap": "H",
+   "cred": "3½",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "Jas.; H cap and 3½ cred in place",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": true
+ },
+ "d106": {
+  "kept": 2,
+  "diff": [
+   "trade",
+   "cap",
+   "cred"
+  ],
+  "where": [
+   "jan1905v147p1",
+   210,
+   "L",
+   2,
+   1
+  ],
+  "opus_blind": {
+   "name": "Dugger & Bangert",
+   "trade": "Grain",
+   "cap": "G",
+   "cred": "3",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "Grain. G 3, ratings in own fields",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": true
+ },
+ "d107": {
+  "kept": 2,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1905v147p2",
+   307,
+   "R",
+   3,
+   2
+  ],
+  "opus_blind": {
+   "name": "Miiler Daniel L.",
+   "trade": "Drugs.",
+   "cap": "G",
+   "cred": "3",
+   "confidence": "high",
+   "note": "printed 'Miiler' (misprint of Miller)"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "print misprint 'Miiler'",
+  "opus_choice_conf": "medium",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d108": {
+  "kept": 2,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p1",
+   145,
+   "L",
+   5,
+   1
+  ],
+  "opus_blind": {
+   "name": "Phœnix Planing Mill (Inc.)",
+   "trade": "",
+   "cap": "C",
+   "cred": "2",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "print has oe ligature Phœnix",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d109": {
+  "kept": 2,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p1",
+   464,
+   "R",
+   4,
+   1
+  ],
+  "opus_blind": {
+   "name": "Farcier S. C",
+   "trade": "Prov",
+   "cap": "M",
+   "cred": "4",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "print reads Farcier",
+  "opus_choice_conf": "medium",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d110": {
+  "kept": 1,
+  "diff": [
+   "trade",
+   "cap",
+   "cred"
+  ],
+  "where": [
+   "jan1905v147p2",
+   386,
+   "R",
+   3,
+   1
+  ],
+  "opus_blind": {
+   "name": "Davis & Davidson",
+   "trade": "Drugs",
+   "cap": "F",
+   "cred": "3",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "neither",
+  "opus_choice_why": "trade is Drugs.(d) F 3; r1 drops (d), r2 shifts fields",
+  "opus_choice_conf": "medium",
+  "kept_before_rules": 1,
+  "rule": true
+ },
+ "d111": {
+  "kept": 1,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p1",
+   276,
+   "R",
+   2,
+   1
+  ],
+  "opus_blind": {
+   "name": "Bassett Issac",
+   "trade": "Well Driller",
+   "cap": "L",
+   "cred": "4",
+   "confidence": "medium",
+   "note": "second l of Well faint; 'Issac' as printed"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "print reads Issac",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": false
+ },
+ "d112": {
+  "kept": 1,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p1",
+   275,
+   "L",
+   2,
+   3
+  ],
+  "opus_blind": {
+   "name": "Whitenick John",
+   "trade": "Gro",
+   "cap": "M",
+   "cred": "",
+   "confidence": "medium",
+   "note": "faint print in name"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "print Whitenick",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": false
+ },
+ "d113": {
+  "kept": 1,
+  "diff": [
+   "name",
+   "trade",
+   "cap",
+   "cred"
+  ],
+  "where": [
+   "jan1905v147p2",
+   24,
+   "R",
+   4,
+   3
+  ],
+  "opus_blind": {
+   "name": "Beekman, Cleary & Van Lew",
+   "trade": "H'ware",
+   "cap": "E",
+   "cred": "2",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "H'ware is trade, E 2 ratings",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": true
+ },
+ "d114": {
+  "kept": 1,
+  "diff": [
+   "trade",
+   "cap",
+   "cred"
+  ],
+  "where": [
+   "jan1905v147p1",
+   528,
+   "L",
+   2,
+   1
+  ],
+  "opus_blind": {
+   "name": "Megown S. & Son",
+   "trade": "Milling.",
+   "cap": "H",
+   "cred": "3½",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "H cap, 3½ cred",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": true
+ },
+ "d115": {
+  "kept": 1,
+  "diff": [
+   "trade",
+   "cap",
+   "cred"
+  ],
+  "where": [
+   "jan1905v147p2",
+   307,
+   "L",
+   3,
+   1
+  ],
+  "opus_blind": {
+   "name": "Warriors Mark Ore & Sand Co., Ltd",
+   "trade": "",
+   "cap": "J",
+   "cred": "3½",
+   "confidence": "high",
+   "note": "continuation line reads '(Branch of Altoona.)'"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "J cap 3½ cred; 2 shifts fields",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": true
+ },
+ "d116": {
+  "kept": 1,
+  "diff": [
+   "trade",
+   "cap"
+  ],
+  "where": [
+   "jan1905v147p2",
+   385,
+   "L",
+   3,
+   2
+  ],
+  "opus_blind": {
+   "name": "De Leharto Jos",
+   "trade": "Gro",
+   "cap": "K",
+   "cred": "4",
+   "confidence": "medium",
+   "note": "line cut off at bottom of image; 'h' vs 'b' in Leharto uncertain"
+  },
+  "opus_blind_match": "neither",
+  "opus_choice": "1",
+  "opus_choice_why": "Gro. K 4; reading 2 shifts K into trade",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": true
+ },
+ "d117": {
+  "kept": 2,
+  "diff": [
+   "trade",
+   "cap",
+   "cred"
+  ],
+  "where": [
+   "jan1905v147p2",
+   378,
+   "R",
+   4,
+   2
+  ],
+  "opus_blind": {
+   "name": "Daggett F. A",
+   "trade": "G. S.",
+   "cap": "L",
+   "cred": "4",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "L cap, 4 cred",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": true
+ },
+ "d118": {
+  "kept": 2,
+  "diff": [
+   "trade",
+   "cap",
+   "cred"
+  ],
+  "where": [
+   "jan1905v147p1",
+   201,
+   "R",
+   4,
+   1
+  ],
+  "opus_blind": {
+   "name": "Heidbreder Fred",
+   "trade": "Saloon.",
+   "cap": "L",
+   "cred": "4",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "L 4 are ratings",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": true
+ },
+ "d119": {
+  "kept": 1,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1905v147p2",
+   377,
+   "L",
+   4,
+   2
+  ],
+  "opus_blind": {
+   "name": "Garmony J. H",
+   "trade": "Gro.",
+   "cap": "",
+   "cred": "",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "print Garmony",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": false
+ },
+ "d120": {
+  "kept": 1,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p1",
+   146,
+   "R",
+   2,
+   2
+  ],
+  "opus_blind": {
+   "name": "Harrell C. L.",
+   "trade": "(near) Beer",
+   "cap": "",
+   "cred": "",
+   "confidence": "medium",
+   "note": "'(near)' printed after the name before the dots; read as part of trade 'near beer'"
+  },
+  "opus_blind_match": "neither",
+  "opus_choice": "1",
+  "opus_choice_why": "print (near), no 'not'",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": false
+ },
+ "d121": {
+  "kept": 2,
+  "diff": [
+   "trade",
+   "cap",
+   "cred"
+  ],
+  "where": [
+   "jan1905v147p2",
+   385,
+   "R",
+   3,
+   3
+  ],
+  "opus_blind": {
+   "name": "Haley Houston",
+   "trade": "G. S",
+   "cap": "L",
+   "cred": "4",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "L cap, 4 cred in own fields",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": true
+ },
+ "d122": {
+  "kept": 1,
+  "diff": [
+   "name",
+   "trade",
+   "cap",
+   "cred"
+  ],
+  "where": [
+   "jan1905v147p2",
+   93,
+   "R",
+   3,
+   2
+  ],
+  "opus_blind": {
+   "name": "De La Vergne Alex",
+   "trade": "Gro. & Meats.",
+   "cap": "M",
+   "cred": "4",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "M 4 in rating columns",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": true
+ },
+ "d123": {
+  "kept": 2,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1905v147p2",
+   280,
+   "R",
+   1,
+   1
+  ],
+  "opus_blind": {
+   "name": "Perfection Jar Closure Co",
+   "trade": "",
+   "cap": "F",
+   "cred": "2½",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "print reads Jar",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d124": {
+  "kept": 1,
+  "diff": [
+   "cred"
+  ],
+  "where": [
+   "jan1910v167p1",
+   601,
+   "L",
+   5,
+   1
+  ],
+  "opus_blind": {
+   "name": "Waters-Pierce Oil Co.",
+   "trade": "(See St.Louis.)",
+   "cap": "",
+   "cred": "",
+   "confidence": "high",
+   "note": "cross-reference instead of trade"
+  },
+  "opus_blind_match": "neither",
+  "opus_choice": "neither",
+  "opus_choice_why": "'(See St. Louis.)' printed; r1 omits it, r2 puts it in cred field",
+  "opus_choice_conf": "low",
+  "kept_before_rules": 1,
+  "rule": true
+ },
+ "d125": {
+  "kept": 1,
+  "diff": [
+   "trade",
+   "cred"
+  ],
+  "where": [
+   "jan1905v147p1",
+   78,
+   "R",
+   5,
+   3
+  ],
+  "opus_blind": {
+   "name": "Moore Whip Co. (not inc.)",
+   "trade": "Mfrs. Blacksnake Whips",
+   "cap": "",
+   "cred": "3",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "trade continues Blacksnake Whips, cred 3",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": true
+ },
+ "d126": {
+  "kept": 2,
+  "diff": [
+   "trade",
+   "cap",
+   "cred"
+  ],
+  "where": [
+   "jan1910v167p2",
+   81,
+   "L",
+   5,
+   1
+  ],
+  "opus_blind": {
+   "name": "Hanson C. D",
+   "trade": "Wagonmkr",
+   "cap": "H",
+   "cred": "3",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "Wagonmkr. H 3, ratings in own fields",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": true
+ },
+ "d127": {
+  "kept": 2,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p1",
+   601,
+   "L",
+   3,
+   1
+  ],
+  "opus_blind": {
+   "name": "Seamon Coal, Lime & Cement Co.(not inc.)",
+   "trade": "",
+   "cap": "H",
+   "cred": "3½",
+   "confidence": "medium",
+   "note": "Seamon partly blurred; credit half faint"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "wide m glyph, Seamon",
+  "opus_choice_conf": "medium",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d128": {
+  "kept": 2,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p1",
+   62,
+   "R",
+   5,
+   1
+  ],
+  "opus_blind": {
+   "name": "Guderian L. S. (Mrs. Chas.)",
+   "trade": "G. S",
+   "cap": "M",
+   "cred": "4",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "print reads Guderian",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d129": {
+  "kept": 1,
+  "diff": [
+   "trade",
+   "cap",
+   "cred"
+  ],
+  "where": [
+   "jan1905v147p2",
+   93,
+   "R",
+   3,
+   2
+  ],
+  "opus_blind": {
+   "name": "Butts Wm. A",
+   "trade": "Coal & Cigars.",
+   "cap": "L",
+   "cred": "3½",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "L cap, 3½ cred",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": true
+ },
+ "d130": {
+  "kept": 2,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p1",
+   98,
+   "L",
+   5,
+   3
+  ],
+  "opus_blind": {
+   "name": "Stanley & Oldenettell",
+   "trade": "Plumbers",
+   "cap": "H",
+   "cred": "3½",
+   "confidence": "medium",
+   "note": "surname blurred"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "print Oldenettell",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d131": {
+  "kept": 2,
+  "diff": [
+   "trade",
+   "cap",
+   "cred"
+  ],
+  "where": [
+   "jan1910v167p1",
+   276,
+   "L",
+   5,
+   2
+  ],
+  "opus_blind": {
+   "name": "Williamson Robert J",
+   "trade": "Buggies, Harness, &c",
+   "cap": "G",
+   "cred": "3",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "continuation line has Harness, &c G 3",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": true
+ },
+ "d132": {
+  "kept": 2,
+  "diff": [
+   "name",
+   "cred"
+  ],
+  "where": [
+   "jan1905v147p1",
+   203,
+   "R",
+   3,
+   2
+  ],
+  "opus_blind": {
+   "name": "Moore W. H",
+   "trade": "Feed Mill.",
+   "cap": "",
+   "cred": "",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "no credit rating printed",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d133": {
+  "kept": 2,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1905v147p2",
+   308,
+   "L",
+   1,
+   3
+  ],
+  "opus_blind": {
+   "name": "Rees Evan P",
+   "trade": "Mfr. Cigars",
+   "cap": "M",
+   "cred": "4",
+   "confidence": "medium",
+   "note": "surname faintly printed"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "faint but reads Rees",
+  "opus_choice_conf": "medium",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d134": {
+  "kept": 2,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p1",
+   316,
+   "R",
+   1,
+   1
+  ],
+  "opus_blind": {
+   "name": "Mahnke Mrs. Katharina",
+   "trade": "Hotel",
+   "cap": "M",
+   "cred": "",
+   "confidence": "medium",
+   "note": "h in Mahnke broken"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "1",
+  "opus_choice_why": "print shows separate l and dotless i stems: Malinke",
+  "opus_choice_conf": "low",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d135": {
+  "kept": 2,
+  "diff": [
+   "name",
+   "trade",
+   "cap",
+   "cred"
+  ],
+  "where": [
+   "jan1905v147p1",
+   42,
+   "R",
+   4,
+   2
+  ],
+  "opus_blind": {
+   "name": "Harrell J. W",
+   "trade": "G. S",
+   "cap": "F",
+   "cred": "3",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "F cap 3 cred; 1 shifts fields",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": true
+ },
+ "d136": {
+  "kept": 1,
+  "diff": [
+   "trade",
+   "cap"
+  ],
+  "where": [
+   "jan1905v147p2",
+   385,
+   "L",
+   3,
+   2
+  ],
+  "opus_blind": {
+   "name": "Borne C. G",
+   "trade": "Tailor",
+   "cap": "M",
+   "cred": "",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "Tailor. M, M is capital rating",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": true
+ },
+ "d137": {
+  "kept": 2,
+  "diff": [
+   "trade",
+   "cap",
+   "cred"
+  ],
+  "where": [
+   "jan1910v167p2",
+   82,
+   "L",
+   2,
+   2
+  ],
+  "opus_blind": {
+   "name": "Thurston & Son",
+   "trade": "Lumber & Planing Mill.",
+   "cap": "G",
+   "cred": "3",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "continuation Planing Mill G 3",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": true
+ },
+ "d138": {
+  "kept": 2,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p1",
+   275,
+   "R",
+   3,
+   2
+  ],
+  "opus_blind": {
+   "name": "Staiger Hardware Co. (not inc.)",
+   "trade": "",
+   "cap": "E",
+   "cred": "3½",
+   "confidence": "medium",
+   "note": "capital letter faint, E (possibly B)"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "print reads Staiger",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d139": {
+  "kept": 2,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p2",
+   92,
+   "R",
+   2,
+   1
+  ],
+  "opus_blind": {
+   "name": "Kaufter Mary A. (Mrs. Geo.)",
+   "trade": "Cigars.",
+   "cap": "M",
+   "cred": "4",
+   "confidence": "medium",
+   "note": "'Kaufter' vs 'Kauffer' unclear"
+  },
+  "opus_blind_match": "neither",
+  "opus_choice": "2",
+  "opus_choice_why": "fl ligature: Kaufler",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d140": {
+  "kept": 2,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p1",
+   565,
+   "L",
+   2,
+   1
+  ],
+  "opus_blind": {
+   "name": "Kansteiner W. H",
+   "trade": "G. S",
+   "cap": "",
+   "cred": "3",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "print Kansteiner",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d141": {
+  "kept": 2,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p1",
+   45,
+   "L",
+   1,
+   3
+  ],
+  "opus_blind": {
+   "name": "Bivins C. W",
+   "trade": "Gro., &c",
+   "cap": "M",
+   "cred": "4",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "print reads Bivins",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d142": {
+  "kept": 2,
+  "diff": [
+   "name",
+   "trade"
+  ],
+  "where": [
+   "jan1910v167p1",
+   182,
+   "L",
+   2,
+   1
+  ],
+  "opus_blind": {
+   "name": "Austin F. C. Drainage Excavator Co.",
+   "trade": "Mfrs",
+   "cap": "E",
+   "cred": "3",
+   "confidence": "high",
+   "note": "followed by (Also Amboy.)"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "Mfrs is trade on continuation",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": true
+ },
+ "d143": {
+  "kept": 1,
+  "diff": [
+   "name",
+   "trade",
+   "cap",
+   "cred"
+  ],
+  "where": [
+   "jan1905v147p2",
+   378,
+   "L",
+   1,
+   3
+  ],
+  "opus_blind": {
+   "name": "Henderson E",
+   "trade": "G. S",
+   "cap": "L",
+   "cred": "4",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "L and 4 in own fields",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": true
+ },
+ "d144": {
+  "kept": 1,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p1",
+   199,
+   "L",
+   3,
+   1
+  ],
+  "opus_blind": {
+   "name": "Mehrings Henry",
+   "trade": "Gro",
+   "cap": "M",
+   "cred": "4",
+   "confidence": "medium",
+   "note": "h in Mehrings broken, looks like b"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "h with arch visible: Mehrings",
+  "opus_choice_conf": "medium",
+  "kept_before_rules": 1,
+  "rule": false
+ },
+ "d145": {
+  "kept": 2,
+  "diff": [
+   "trade",
+   "cap",
+   "cred"
+  ],
+  "where": [
+   "jan1905v147p2",
+   307,
+   "R",
+   5,
+   3
+  ],
+  "opus_blind": {
+   "name": "Grim Willoughby",
+   "trade": "Saw & Flour Mills",
+   "cap": "G",
+   "cred": "3",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "G cap 3 cred; 1 shifts fields",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": true
+ },
+ "d146": {
+  "kept": 2,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p1",
+   566,
+   "R",
+   4,
+   3
+  ],
+  "opus_blind": {
+   "name": "Iuchs B. B",
+   "trade": "Meat",
+   "cap": "M",
+   "cred": "4",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "first letter is serif capital I: Iuchs",
+  "opus_choice_conf": "medium",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d147": {
+  "kept": 2,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1905v147p2",
+   24,
+   "R",
+   4,
+   2
+  ],
+  "opus_blind": {
+   "name": "Wright Wm. R",
+   "trade": "Gro.",
+   "cap": "M",
+   "cred": "3½",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "broken R, not B",
+  "opus_choice_conf": "medium",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d148": {
+  "kept": 2,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p1",
+   200,
+   "L",
+   1,
+   1
+  ],
+  "opus_blind": {
+   "name": "Monaghan Chas",
+   "trade": "Saloon",
+   "cap": "G",
+   "cred": "3½",
+   "confidence": "medium",
+   "note": "ascender of h is broken so it prints like 'Monagnan'"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "2",
+  "opus_choice_why": "print shows Monagnan (broken h)",
+  "opus_choice_conf": "medium",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d149": {
+  "kept": 2,
+  "diff": [
+   "trade",
+   "cap"
+  ],
+  "where": [
+   "jan1905v147p2",
+   386,
+   "R",
+   3,
+   1
+  ],
+  "opus_blind": {
+   "name": "Kelly T. S",
+   "trade": "Saloon",
+   "cap": "M",
+   "cred": "",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "M is capital rating",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": true
+ },
+ "d150": {
+  "kept": 2,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p1",
+   282,
+   "L",
+   4,
+   3
+  ],
+  "opus_blind": {
+   "name": "Dodt Daniel",
+   "trade": "Meat & Gro",
+   "cap": "K",
+   "cred": "3½",
+   "confidence": "medium",
+   "note": "surname smudged"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "overinked but ends in t: Dodt",
+  "opus_choice_conf": "medium",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d151": {
+  "kept": 1,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p1",
+   146,
+   "L",
+   1,
+   1
+  ],
+  "opus_blind": {
+   "name": "Arrington Bros. & Co",
+   "trade": "Whol. Gro",
+   "cap": "D",
+   "cred": "1½",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "neither",
+  "opus_choice_why": "print shows Arrlngton; r1 adds letter, r2 has i",
+  "opus_choice_conf": "low",
+  "kept_before_rules": 1,
+  "rule": false
+ },
+ "d152": {
+  "kept": 2,
+  "diff": [
+   "trade",
+   "cap"
+  ],
+  "where": [
+   "jan1905v147p2",
+   386,
+   "L",
+   3,
+   1
+  ],
+  "opus_blind": {
+   "name": "Dannheim E",
+   "trade": "Gro.",
+   "cap": "M",
+   "cred": "",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "M is cap rating",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": true
+ },
+ "d153": {
+  "kept": 2,
+  "diff": [
+   "trade",
+   "cap"
+  ],
+  "where": [
+   "jan1905v147p1",
+   41,
+   "R",
+   1,
+   3
+  ],
+  "opus_blind": {
+   "name": "McSwain L. G",
+   "trade": "G. S",
+   "cap": "M",
+   "cred": "",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "M is capital rating",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": true
+ },
+ "d154": {
+  "kept": 1,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p1",
+   601,
+   "R",
+   3,
+   3
+  ],
+  "opus_blind": {
+   "name": "Curfman A. A",
+   "trade": "Hardware",
+   "cap": "G",
+   "cred": "3",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "print Curfman",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": false
+ },
+ "d155": {
+  "kept": 1,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1905v147p2",
+   280,
+   "R",
+   5,
+   1
+  ],
+  "opus_blind": {
+   "name": "Powers Mnfg. Co",
+   "trade": "Patent Meds",
+   "cap": "",
+   "cred": "3",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "print reads Mnfg.",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": false
+ },
+ "d156": {
+  "kept": 2,
+  "diff": [
+   "name",
+   "trade",
+   "cap"
+  ],
+  "where": [
+   "jan1910v167p2",
+   81,
+   "R",
+   1,
+   3
+  ],
+  "opus_blind": {
+   "name": "Bowtell Chas. W",
+   "trade": "H'ware & Stoves",
+   "cap": "F",
+   "cred": "3",
+   "confidence": "medium",
+   "note": "print very faint; credit digit barely visible"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "capital is F not E; first letter damaged, B likely",
+  "opus_choice_conf": "low",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d157": {
+  "kept": 1,
+  "diff": [
+   "name",
+   "trade",
+   "cap",
+   "cred"
+  ],
+  "where": [
+   "jan1910v167p1",
+   181,
+   "L",
+   4,
+   1
+  ],
+  "opus_blind": {
+   "name": "Allen & Simms",
+   "trade": "Saloon",
+   "cap": "",
+   "cred": "",
+   "confidence": "medium",
+   "note": "heavy show-through; no ratings visible"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "Allen & Simms Saloon, no ratings; r2 bleed-through",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": false
+ },
+ "d158": {
+  "kept": 1,
+  "diff": [
+   "name",
+   "trade",
+   "cap"
+  ],
+  "where": [
+   "jan1905v147p2",
+   358,
+   "L",
+   2,
+   2
+  ],
+  "opus_blind": {
+   "name": "Dorris J. A",
+   "trade": "G. S.",
+   "cap": "M",
+   "cred": "",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "M is capital rating",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": true
+ },
+ "d159": {
+  "kept": 1,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1905v147p2",
+   24,
+   "R",
+   3,
+   2
+  ],
+  "opus_blind": {
+   "name": "Gughelino Luigi",
+   "trade": "Saloon.",
+   "cap": "",
+   "cred": "",
+   "confidence": "low",
+   "note": "middle of surname broken: could be 'Gughelmo' or 'Gughellno'"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "only two tall strokes after e; Gughelino more likely",
+  "opus_choice_conf": "low",
+  "kept_before_rules": 1,
+  "rule": false
+ },
+ "d160": {
+  "kept": 1,
+  "diff": [
+   "name",
+   "trade"
+  ],
+  "where": [
+   "jan1905v147p2",
+   378,
+   "L",
+   1,
+   1
+  ],
+  "opus_blind": {
+   "name": "Buie J. D",
+   "trade": "Gro",
+   "cap": "",
+   "cred": "",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "print Buie",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": false
+ },
+ "d161": {
+  "kept": 1,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p1",
+   464,
+   "L",
+   1,
+   1
+  ],
+  "opus_blind": {
+   "name": "Essex Book Bindery (not inc.)",
+   "trade": "",
+   "cap": "",
+   "cred": "4",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "damaged d in Bindery, not l",
+  "opus_choice_conf": "medium",
+  "kept_before_rules": 1,
+  "rule": false
+ },
+ "d162": {
+  "kept": 1,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1905v147p2",
+   279,
+   "L",
+   1,
+   2
+  ],
+  "opus_blind": {
+   "name": "Meyn Henry",
+   "trade": "Florist.",
+   "cap": "M",
+   "cred": "",
+   "confidence": "medium",
+   "note": "e in Meyn printed like an inverted e"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "second letter is a turned e, so Meyn",
+  "opus_choice_conf": "low",
+  "kept_before_rules": 1,
+  "rule": false
+ },
+ "d163": {
+  "kept": 2,
+  "diff": [
+   "name",
+   "trade"
+  ],
+  "where": [
+   "jan1905v147p1",
+   527,
+   "R",
+   1,
+   1
+  ],
+  "opus_blind": {
+   "name": "Seton Wm. S",
+   "trade": "G. S",
+   "cap": "M",
+   "cred": "",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "print reads Seton",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d164": {
+  "kept": 1,
+  "diff": [
+   "trade",
+   "cap",
+   "cred"
+  ],
+  "where": [
+   "jan1910v167p2",
+   92,
+   "L",
+   4,
+   2
+  ],
+  "opus_blind": {
+   "name": "Widger C. & Son",
+   "trade": "Gro.",
+   "cap": "L",
+   "cred": "3½",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "L cap, 3½ cred",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": true
+ },
+ "d165": {
+  "kept": 2,
+  "diff": [
+   "name",
+   "trade",
+   "cap",
+   "cred"
+  ],
+  "where": [
+   "jan1910v167p1",
+   276,
+   "R",
+   3,
+   1
+  ],
+  "opus_blind": {
+   "name": "Mount Pisgah P. of I. Mercantile Association, The",
+   "trade": "G. S",
+   "cap": "J",
+   "cred": "3½",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "continuation line has name end, G. S J 3½",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d166": {
+  "kept": 1,
+  "diff": [
+   "trade",
+   "cap",
+   "cred"
+  ],
+  "where": [
+   "jan1905v147p2",
+   385,
+   "R",
+   4,
+   2
+  ],
+  "opus_blind": {
+   "name": "Pecos Valley Bank (Private)",
+   "trade": "",
+   "cap": "B",
+   "cred": "1",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "B 1 in cap and cred, no trade",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": true
+ },
+ "d167": {
+  "kept": 1,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p1",
+   276,
+   "L",
+   5,
+   2
+  ],
+  "opus_blind": {
+   "name": "Chisholm H. W",
+   "trade": "Restaurant",
+   "cap": "M",
+   "cred": "4",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "2",
+  "opus_choice_why": "print shows 'Chishoim'",
+  "opus_choice_conf": "medium",
+  "kept_before_rules": 1,
+  "rule": false
+ },
+ "d168": {
+  "kept": 1,
+  "diff": [
+   "name",
+   "trade"
+  ],
+  "where": [
+   "jan1910v167p2",
+   82,
+   "R",
+   4,
+   1
+  ],
+  "opus_blind": {
+   "name": "Kiefer Geo",
+   "trade": "Blacksmith.",
+   "cap": "J",
+   "cred": "3",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "dot over i: Kiefer",
+  "opus_choice_conf": "medium",
+  "kept_before_rules": 1,
+  "rule": false
+ },
+ "d169": {
+  "kept": 2,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p2",
+   81,
+   "L",
+   1,
+   3
+  ],
+  "opus_blind": {
+   "name": "Berns E. J",
+   "trade": "H'ware & Coal.",
+   "cap": "J",
+   "cred": "3",
+   "confidence": "medium",
+   "note": "initial damaged: E or F"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "initial seems E with bottom arm; smudged",
+  "opus_choice_conf": "low",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d170": {
+  "kept": 2,
+  "diff": [
+   "name",
+   "trade"
+  ],
+  "where": [
+   "jan1905v147p2",
+   280,
+   "L",
+   2,
+   2
+  ],
+  "opus_blind": {
+   "name": "Ortel Chas. F",
+   "trade": "Meats",
+   "cap": "H",
+   "cred": "3½",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "print Ortel",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d171": {
+  "kept": 1,
+  "diff": [
+   "trade",
+   "cap",
+   "cred"
+  ],
+  "where": [
+   "jan1905v147p2",
+   385,
+   "L",
+   3,
+   2
+  ],
+  "opus_blind": {
+   "name": "Bowers W. G",
+   "trade": "G. S",
+   "cap": "L",
+   "cred": "4",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "L cap, 4 cred in own fields",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": true
+ },
+ "d172": {
+  "kept": 1,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p1",
+   601,
+   "L",
+   4,
+   1
+  ],
+  "opus_blind": {
+   "name": "Steineger-Rountree Saddlery Co.",
+   "trade": "Mfrs. & Whol",
+   "cap": "D",
+   "cred": "1½",
+   "confidence": "medium",
+   "note": "worn print in name"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "damaged capital looks more like R",
+  "opus_choice_conf": "low",
+  "kept_before_rules": 1,
+  "rule": false
+ },
+ "d173": {
+  "kept": 1,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p1",
+   601,
+   "L",
+   2,
+   1
+  ],
+  "opus_blind": {
+   "name": "Pritchard J. L",
+   "trade": "Meat",
+   "cap": "M",
+   "cred": "",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "damaged P, reads Pritchard",
+  "opus_choice_conf": "medium",
+  "kept_before_rules": 1,
+  "rule": false
+ },
+ "d174": {
+  "kept": 1,
+  "diff": [
+   "name",
+   "trade"
+  ],
+  "where": [
+   "jan1905v147p1",
+   210,
+   "L",
+   5,
+   1
+  ],
+  "opus_blind": {
+   "name": "Whisennand Stephen B",
+   "trade": "Restaurant.",
+   "cap": "M",
+   "cred": "4",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "print Whisennand (double n)",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": false
+ },
+ "d175": {
+  "kept": 1,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p1",
+   463,
+   "L",
+   3,
+   1
+  ],
+  "opus_blind": {
+   "name": "Maravigh John & Co",
+   "trade": "Granite",
+   "cap": "K",
+   "cred": "4",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "print reads Maravigh",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": false
+ },
+ "d176": {
+  "kept": 1,
+  "diff": [
+   "name",
+   "trade"
+  ],
+  "where": [
+   "jan1905v147p2",
+   94,
+   "L",
+   1,
+   2
+  ],
+  "opus_blind": {
+   "name": "Guiltinan Michael",
+   "trade": "Hardware",
+   "cap": "F",
+   "cred": "3",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "print reads Guiltinan",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": false
+ },
+ "d177": {
+  "kept": 1,
+  "diff": [
+   "trade",
+   "cap",
+   "cred"
+  ],
+  "where": [
+   "jan1905v147p2",
+   378,
+   "L",
+   1,
+   3
+  ],
+  "opus_blind": {
+   "name": "Fussell J. M. & Son",
+   "trade": "G. S.",
+   "cap": "G",
+   "cred": "3½",
+   "confidence": "high",
+   "note": "continuation line: (Branch of Cushing.)"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "neither",
+  "opus_choice_why": "trade 'G. S. (d)'; r1 omits (d), r2 shifted",
+  "opus_choice_conf": "medium",
+  "kept_before_rules": 2,
+  "rule": true
+ },
+ "d178": {
+  "kept": 1,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p1",
+   181,
+   "R",
+   3,
+   3
+  ],
+  "opus_blind": {
+   "name": "Andrle Anton P",
+   "trade": "Gro",
+   "cap": "M",
+   "cred": "4",
+   "confidence": "high"
+  },
+  "opus_blind_match": "neither",
+  "opus_choice": "neither",
+  "opus_choice_why": "print reads Andrle",
+  "opus_choice_conf": "medium",
+  "kept_before_rules": 1,
+  "rule": false
+ },
+ "d179": {
+  "kept": 2,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1905v147p2",
+   385,
+   "L",
+   5,
+   3
+  ],
+  "opus_blind": {
+   "name": "Moore H. R",
+   "trade": "Drugs.",
+   "cap": "E",
+   "cred": "2½",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "1",
+  "opus_choice_why": "print reads Mocre",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d180": {
+  "kept": 2,
+  "diff": [
+   "trade",
+   "cap"
+  ],
+  "where": [
+   "jan1905v147p2",
+   24,
+   "R",
+   4,
+   3
+  ],
+  "opus_blind": {
+   "name": "Folsom O. F",
+   "trade": "Carriage Painter",
+   "cap": "M",
+   "cred": "",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "M is cap rating, not trade",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": true
+ },
+ "d181": {
+  "kept": 2,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p1",
+   601,
+   "L",
+   4,
+   3
+  ],
+  "opus_blind": {
+   "name": "Shewey & Lyon",
+   "trade": "Furniture & Und",
+   "cap": "H",
+   "cred": "2½",
+   "confidence": "low",
+   "note": "very faded print; credit digit could be 3½"
+  },
+  "opus_blind_match": "neither",
+  "opus_choice": "1",
+  "opus_choice_why": "print reads Shewey",
+  "opus_choice_conf": "medium",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d182": {
+  "kept": 1,
+  "diff": [
+   "trade",
+   "cap",
+   "cred"
+  ],
+  "where": [
+   "jan1905v147p1",
+   528,
+   "L",
+   1,
+   2
+  ],
+  "opus_blind": {
+   "name": "Krause W. L",
+   "trade": "Wagonmkr.",
+   "cap": "M",
+   "cred": "4",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "M 4 in rating columns",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": true
+ },
+ "d183": {
+  "kept": 2,
+  "diff": [
+   "name",
+   "trade",
+   "cap"
+  ],
+  "where": [
+   "jan1905v147p2",
+   386,
+   "L",
+   3,
+   2
+  ],
+  "opus_blind": {
+   "name": "Samuel E. D. & Co",
+   "trade": "G. S",
+   "cap": "K",
+   "cred": "4",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "G. S. is trade, K cap",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": true
+ },
+ "d184": {
+  "kept": 1,
+  "diff": [
+   "trade",
+   "cap"
+  ],
+  "where": [
+   "jan1905v147p1",
+   324,
+   "L",
+   4,
+   1
+  ],
+  "opus_blind": {
+   "name": "Dunn D. W",
+   "trade": "Butcher.",
+   "cap": "M",
+   "cred": "",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "M is capital rating",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": true
+ },
+ "d185": {
+  "kept": 1,
+  "diff": [
+   "trade",
+   "cap",
+   "cred"
+  ],
+  "where": [
+   "jan1905v147p1",
+   324,
+   "L",
+   4,
+   3
+  ],
+  "opus_blind": {
+   "name": "Isom Moses & Son",
+   "trade": "G. S",
+   "cap": "H",
+   "cred": "3½",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "H cap 3½ cred; 2 shifts fields",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": true
+ },
+ "d186": {
+  "kept": 1,
+  "diff": [
+   "name",
+   "trade"
+  ],
+  "where": [
+   "jan1910v167p1",
+   62,
+   "R",
+   5,
+   3
+  ],
+  "opus_blind": {
+   "name": "Schweikert J., Estate of",
+   "trade": "Butcher",
+   "cap": "G",
+   "cred": "3",
+   "confidence": "medium",
+   "note": "faint print; followed by (Also Pasadena.)"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "Butcher is the trade, not part of name",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": true
+ },
+ "d187": {
+  "kept": 1,
+  "diff": [
+   "trade",
+   "cap"
+  ],
+  "where": [
+   "jan1905v147p1",
+   527,
+   "R",
+   1,
+   1
+  ],
+  "opus_blind": {
+   "name": "Redman T. L.",
+   "trade": "G. S.",
+   "cap": "M",
+   "cred": "",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "M is cap rating",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": true
+ },
+ "d188": {
+  "kept": 1,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p1",
+   181,
+   "L",
+   4,
+   1
+  ],
+  "opus_blind": {
+   "name": "Allen Paint & Putty Works (Inc.)",
+   "trade": "",
+   "cap": "H",
+   "cred": "4",
+   "confidence": "medium",
+   "note": "show-through from reverse page obscures the ratings"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "(Inc.) under show-through",
+  "opus_choice_conf": "medium",
+  "kept_before_rules": 1,
+  "rule": false
+ },
+ "d189": {
+  "kept": 1,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1905v147p1",
+   201,
+   "R",
+   4,
+   1
+  ],
+  "opus_blind": {
+   "name": "Ragghaut Frank",
+   "trade": "Fruit & Confec.",
+   "cap": "L",
+   "cred": "4",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "print Ragghaut",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": false
+ },
+ "d190": {
+  "kept": 2,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p1",
+   145,
+   "L",
+   2,
+   1
+  ],
+  "opus_blind": {
+   "name": "Lester Book & Stat'y Co",
+   "trade": "Retail",
+   "cap": "D+",
+   "cred": "1½",
+   "confidence": "medium",
+   "note": "name faint"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "print Stat'y",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d191": {
+  "kept": 2,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p1",
+   549,
+   "L",
+   2,
+   3
+  ],
+  "opus_blind": {
+   "name": "Dakin R. M",
+   "trade": "G. S",
+   "cap": "F",
+   "cred": "3½",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "zoom shows R",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d192": {
+  "kept": 2,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p1",
+   602,
+   "R",
+   4,
+   1
+  ],
+  "opus_blind": {
+   "name": "Saatman J. W",
+   "trade": "Hotel",
+   "cap": "M",
+   "cred": "4",
+   "confidence": "medium",
+   "note": "aa of Saatman broken"
+  },
+  "opus_blind_match": "neither",
+  "opus_choice": "cant",
+  "opus_choice_why": "u vs n after Sa too damaged",
+  "opus_choice_conf": "low",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d193": {
+  "kept": 2,
+  "diff": [
+   "trade",
+   "cap",
+   "cred"
+  ],
+  "where": [
+   "jan1905v147p1",
+   528,
+   "L",
+   2,
+   1
+  ],
+  "opus_blind": {
+   "name": "Davis R. D. Merc. Co",
+   "trade": "D. G. & Gro",
+   "cap": "F",
+   "cred": "3",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "F and 3 in own fields",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": true
+ },
+ "d194": {
+  "kept": 2,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1905v147p1",
+   204,
+   "L",
+   4,
+   1
+  ],
+  "opus_blind": {
+   "name": "Fiock John & Son",
+   "trade": "Meat.",
+   "cap": "G",
+   "cred": "3",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "print Fiock",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d195": {
+  "kept": 1,
+  "diff": [
+   "cap",
+   "cred"
+  ],
+  "where": [
+   "jan1905v147p2",
+   93,
+   "R",
+   4,
+   1
+  ],
+  "opus_blind": {
+   "name": "Coty Alfred",
+   "trade": "Gro",
+   "cap": "M",
+   "cred": "",
+   "confidence": "medium",
+   "note": "capital letter very faint/broken, read as M"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "faint M cap, no cred number",
+  "opus_choice_conf": "medium",
+  "kept_before_rules": 1,
+  "rule": false
+ },
+ "d196": {
+  "kept": 1,
+  "diff": [
+   "name",
+   "trade",
+   "cap",
+   "cred"
+  ],
+  "where": [
+   "jan1910v167p2",
+   81,
+   "L",
+   2,
+   2
+  ],
+  "opus_blind": {
+   "name": "Scranton H. A",
+   "trade": "Blacksmith",
+   "cap": "L",
+   "cred": "3½",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "neither",
+  "opus_choice_why": "print reads Scrauton; reading 2 shifts ratings",
+  "opus_choice_conf": "medium",
+  "kept_before_rules": 1,
+  "rule": true
+ },
+ "d197": {
+  "kept": 1,
+  "diff": [
+   "name",
+   "trade"
+  ],
+  "where": [
+   "jan1905v147p1",
+   204,
+   "R",
+   5,
+   2
+  ],
+  "opus_blind": {
+   "name": "Triece Noah A",
+   "trade": "Tailor.",
+   "cap": "M",
+   "cred": "",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "print reads Triece",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": false
+ },
+ "d198": {
+  "kept": 2,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1905v147p1",
+   527,
+   "L",
+   5,
+   2
+  ],
+  "opus_blind": {
+   "name": "Rhoades T. J",
+   "trade": "Saw Mill.",
+   "cap": "M",
+   "cred": "3½",
+   "confidence": "medium",
+   "note": "line cut off at the bottom of the crop"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "print reads Rhoades",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d199": {
+  "kept": 1,
+  "diff": [
+   "trade",
+   "cap",
+   "cred"
+  ],
+  "where": [
+   "jan1910v167p1",
+   550,
+   "L",
+   4,
+   1
+  ],
+  "opus_blind": {
+   "name": "Southern Phosphate Co. (not inc.)",
+   "trade": "Mfrs. Cider & Phosphate Drinks, &c",
+   "cap": "H",
+   "cred": "3½",
+   "confidence": "high",
+   "note": "arrow points at the continuation line of this entry"
+  },
+  "opus_blind_match": "neither",
+  "opus_choice": "1",
+  "opus_choice_why": "H cap, 3½ cred; r2 shifted fields",
+  "opus_choice_conf": "medium",
+  "kept_before_rules": 1,
+  "rule": true
+ },
+ "d200": {
+  "kept": 1,
+  "diff": [
+   "name",
+   "trade",
+   "cap",
+   "cred"
+  ],
+  "where": [
+   "jan1905v147p1",
+   41,
+   "R",
+   3,
+   1
+  ],
+  "opus_blind": {
+   "name": "Mueller L. H",
+   "trade": "G. S",
+   "cap": "K",
+   "cred": "3½",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "G. S. K 3½; r2 shifted",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": true
+ },
+ "d201": {
+  "kept": 2,
+  "diff": [
+   "trade",
+   "cap",
+   "cred"
+  ],
+  "where": [
+   "jan1905v147p1",
+   324,
+   "R",
+   4,
+   3
+  ],
+  "opus_blind": {
+   "name": "Hartsfield & English",
+   "trade": "G. S",
+   "cap": "L",
+   "cred": "4",
+   "confidence": "medium",
+   "note": "faded; 'f' in Hartsfield looks like t"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "L cap, 4 cred in own fields",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": true
+ },
+ "d202": {
+  "kept": 1,
+  "diff": [
+   "trade",
+   "cap"
+  ],
+  "where": [
+   "jan1910v167p1",
+   181,
+   "L",
+   5,
+   1
+  ],
+  "opus_blind": {
+   "name": "American Battery Co.",
+   "trade": "Mfrs. Storage Batteries",
+   "cap": "",
+   "cred": "3",
+   "confidence": "medium",
+   "note": "heavy show-through from reverse page"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "Storage Batteries, no cap letter",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": false
+ },
+ "d203": {
+  "kept": 1,
+  "diff": [
+   "trade",
+   "cap",
+   "cred"
+  ],
+  "where": [
+   "jan1905v147p1",
+   324,
+   "L",
+   4,
+   1
+  ],
+  "opus_blind": {
+   "name": "Rich S. L. & Son",
+   "trade": "G. S",
+   "cap": "K",
+   "cred": "3½",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "K and 3½ in own fields",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": true
+ },
+ "d204": {
+  "kept": 2,
+  "diff": [
+   "trade",
+   "cap",
+   "cred"
+  ],
+  "where": [
+   "jan1910v167p2",
+   81,
+   "L",
+   5,
+   1
+  ],
+  "opus_blind": {
+   "name": "Thomas G. D",
+   "trade": "Mfr. Cheese.",
+   "cap": "G",
+   "cred": "3",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "G cap, 3 cred",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": true
+ },
+ "d205": {
+  "kept": 1,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1905v147p2",
+   93,
+   "L",
+   5,
+   3
+  ],
+  "opus_blind": {
+   "name": "Udall J. A",
+   "trade": "Nassau House",
+   "cap": "K",
+   "cred": "3½",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "print reads Udall",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": false
+ },
+ "d206": {
+  "kept": 2,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p2",
+   82,
+   "R",
+   2,
+   3
+  ],
+  "opus_blind": {
+   "name": "Madia Joseph F",
+   "trade": "Saloon",
+   "cap": "F",
+   "cred": "3½",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "1",
+  "opus_choice_why": "no i-dot, reads Madla",
+  "opus_choice_conf": "medium",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d207": {
+  "kept": 2,
+  "diff": [
+   "name",
+   "trade"
+  ],
+  "where": [
+   "jan1905v147p2",
+   280,
+   "L",
+   2,
+   2
+  ],
+  "opus_blind": {
+   "name": "Orttung Wm",
+   "trade": "D. G.",
+   "cap": "L",
+   "cred": "4",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "print reads Orttung",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d208": {
+  "kept": 1,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1905v147p2",
+   93,
+   "R",
+   1,
+   1
+  ],
+  "opus_blind": {
+   "name": "Saltsman Wagon Co. (not inc.)",
+   "trade": "",
+   "cap": "G",
+   "cred": "3",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "print reads Saltsman",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": false
+ },
+ "d209": {
+  "kept": 2,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p1",
+   61,
+   "R",
+   4,
+   1
+  ],
+  "opus_blind": {
+   "name": "Maiti D",
+   "trade": "Gro. & Vegetables",
+   "cap": "M",
+   "cred": "4",
+   "confidence": "medium",
+   "note": "credit '4' faint"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "print Maiti",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d210": {
+  "kept": 1,
+  "diff": [
+   "trade",
+   "cap",
+   "cred"
+  ],
+  "where": [
+   "jan1905v147p1",
+   324,
+   "L",
+   4,
+   3
+  ],
+  "opus_blind": {
+   "name": "Gunning Michael",
+   "trade": "Ret. Liq. & Meat",
+   "cap": "M",
+   "cred": "4",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "M 4 ratings; r2 shifted",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": true
+ },
+ "d211": {
+  "kept": 1,
+  "diff": [
+   "name",
+   "trade"
+  ],
+  "where": [
+   "jan1905v147p1",
+   173,
+   "L",
+   2,
+   2
+  ],
+  "opus_blind": {
+   "name": "Pickett Wm., Son & Co",
+   "trade": "Mfrs.' Agents H'ware & Farm Implts",
+   "cap": "F",
+   "cred": "2½",
+   "confidence": "medium",
+   "note": "'Wm.' partly broken in print"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "2",
+  "opus_choice_why": "print literally W.n. (broken m)",
+  "opus_choice_conf": "medium",
+  "kept_before_rules": 1,
+  "rule": false
+ },
+ "d212": {
+  "kept": 2,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p1",
+   275,
+   "R",
+   3,
+   2
+  ],
+  "opus_blind": {
+   "name": "Woodson & Willits",
+   "trade": "Drugs, Wallpaper, &c",
+   "cap": "F",
+   "cred": "3½",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "print Willits",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d213": {
+  "kept": 2,
+  "diff": [
+   "name",
+   "trade"
+  ],
+  "where": [
+   "jan1910v167p2",
+   81,
+   "R",
+   5,
+   1
+  ],
+  "opus_blind": {
+   "name": "Ines Jos",
+   "trade": "Saloon",
+   "cap": "M",
+   "cred": "",
+   "confidence": "low",
+   "note": "surname damaged: prints like I-n-c-'-s; could be Ines (broken e) or Inc's/Ince's"
+  },
+  "opus_blind_match": "neither",
+  "opus_choice": "cant",
+  "opus_choice_why": "third-fourth letters damaged, Incis/Incus unclear",
+  "opus_choice_conf": "low",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d214": {
+  "kept": 1,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p1",
+   200,
+   "L",
+   3,
+   3
+  ],
+  "opus_blind": {
+   "name": "Moschiano Antonia",
+   "trade": "Bakery",
+   "cap": "M",
+   "cred": "",
+   "confidence": "medium",
+   "note": "h and i broken in print (looks like Moschlano Antoma)"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "n arch then separate i stem: Antonia",
+  "opus_choice_conf": "medium",
+  "kept_before_rules": 1,
+  "rule": false
+ },
+ "d215": {
+  "kept": 1,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p1",
+   275,
+   "L",
+   3,
+   1
+  ],
+  "opus_blind": {
+   "name": "Redding T. M",
+   "trade": "Gro., &c",
+   "cap": "H",
+   "cred": "3",
+   "confidence": "medium",
+   "note": "very faint print"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "faint but reads Redding",
+  "opus_choice_conf": "medium",
+  "kept_before_rules": 1,
+  "rule": false
+ },
+ "d217": {
+  "kept": 1,
+  "diff": [
+   "trade",
+   "cap",
+   "cred"
+  ],
+  "where": [
+   "jan1905v147p1",
+   41,
+   "R",
+   4,
+   3
+  ],
+  "opus_blind": {
+   "name": "Baker M. J. & Son",
+   "trade": "Grist Mill & G. S.",
+   "cap": "K",
+   "cred": "4",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "K cap, 4 cred",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": true
+ },
+ "d218": {
+  "kept": 2,
+  "diff": [
+   "name",
+   "trade"
+  ],
+  "where": [
+   "jan1905v147p1",
+   203,
+   "R",
+   3,
+   1
+  ],
+  "opus_blind": {
+   "name": "Stein A. R",
+   "trade": "D. G. & Gro.",
+   "cap": "K",
+   "cred": "3½",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "Stein with faint i dot",
+  "opus_choice_conf": "medium",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d219": {
+  "kept": 2,
+  "diff": [
+   "trade",
+   "cap",
+   "cred"
+  ],
+  "where": [
+   "jan1905v147p2",
+   358,
+   "R",
+   5,
+   1
+  ],
+  "opus_blind": {
+   "name": "Fischer & Hoehn",
+   "trade": "Meat.",
+   "cap": "K",
+   "cred": "3½",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "K cap, 3½ cred",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": true
+ },
+ "d220": {
+  "kept": 1,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p1",
+   182,
+   "R",
+   4,
+   2
+  ],
+  "opus_blind": {
+   "name": "Belinski S",
+   "trade": "Saloon",
+   "cap": "J",
+   "cred": "3½",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "print Belinski",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": false
+ },
+ "d221": {
+  "kept": 2,
+  "diff": [
+   "trade",
+   "cap",
+   "cred"
+  ],
+  "where": [
+   "jan1905v147p1",
+   324,
+   "L",
+   4,
+   3
+  ],
+  "opus_blind": {
+   "name": "Schoberg Mrs. M",
+   "trade": "G. S",
+   "cap": "H",
+   "cred": "3",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "H cap, 3 cred in own fields",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": true
+ },
+ "d222": {
+  "kept": 1,
+  "diff": [
+   "trade",
+   "cap",
+   "cred"
+  ],
+  "where": [
+   "jan1905v147p1",
+   324,
+   "L",
+   5,
+   1
+  ],
+  "opus_blind": {
+   "name": "Moore Lock",
+   "trade": "G. S.",
+   "cap": "M",
+   "cred": "4",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "M 4 in rating columns",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": true
+ },
+ "d223": {
+  "kept": 1,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1905v147p2",
+   378,
+   "R",
+   4,
+   1
+  ],
+  "opus_blind": {
+   "name": "Jackson-Howie Co",
+   "trade": "H'ware, Implts., &c",
+   "cap": "F",
+   "cred": "3½",
+   "confidence": "high",
+   "note": "followed by '(Branch of Van Alstyne.)'"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "1",
+  "opus_choice_why": "zoom shows Howle, no i dot",
+  "opus_choice_conf": "medium",
+  "kept_before_rules": 1,
+  "rule": false
+ },
+ "d224": {
+  "kept": 1,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p1",
+   199,
+   "R",
+   1,
+   2
+  ],
+  "opus_blind": {
+   "name": "Meyers Mrs Selina",
+   "trade": "Bakery",
+   "cap": "K",
+   "cred": "3½",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "separate i stem then n: Selina",
+  "opus_choice_conf": "medium",
+  "kept_before_rules": 1,
+  "rule": false
+ },
+ "d226": {
+  "kept": 1,
+  "diff": [
+   "name",
+   "trade"
+  ],
+  "where": [
+   "jan1910v167p1",
+   62,
+   "R",
+   4,
+   2
+  ],
+  "opus_blind": {
+   "name": "Phœnix Packing Co",
+   "trade": "Raisin & Fruit Packing",
+   "cap": "",
+   "cred": "",
+   "confidence": "high",
+   "note": "wraps; followed by (See San Francisco.); no ratings printed"
+  },
+  "opus_blind_match": "neither",
+  "opus_choice": "1",
+  "opus_choice_why": "Raisin with R; name has oe ligature",
+  "opus_choice_conf": "medium",
+  "kept_before_rules": 1,
+  "rule": false
+ },
+ "d227": {
+  "kept": 2,
+  "diff": [
+   "trade",
+   "cap",
+   "cred"
+  ],
+  "where": [
+   "jan1905v147p2",
+   280,
+   "R",
+   4,
+   1
+  ],
+  "opus_blind": {
+   "name": "Plumly Geo. W. Co",
+   "trade": "Mfrs. Paper Boxes.",
+   "cap": "D+",
+   "cred": "1½",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "Mfrs Paper Boxes D+ 1½",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": true
+ },
+ "d228": {
+  "kept": 1,
+  "diff": [
+   "trade",
+   "cap",
+   "cred"
+  ],
+  "where": [
+   "jan1905v147p1",
+   324,
+   "R",
+   3,
+   3
+  ],
+  "opus_blind": {
+   "name": "Pieratt A. T",
+   "trade": "G. S.",
+   "cap": "H",
+   "cred": "3",
+   "confidence": "medium",
+   "note": "very faint print; name could be Picratt"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "H 3 are ratings",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": true
+ },
+ "d229": {
+  "kept": 1,
+  "diff": [
+   "trade",
+   "cap",
+   "cred"
+  ],
+  "where": [
+   "jan1905v147p1",
+   42,
+   "R",
+   1,
+   3
+  ],
+  "opus_blind": {
+   "name": "Clements A. J",
+   "trade": "Feed, &c.",
+   "cap": "H",
+   "cred": "3½",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "H cap, 3½ cred",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": true
+ },
+ "d230": {
+  "kept": 1,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p1",
+   601,
+   "L",
+   2,
+   3
+  ],
+  "opus_blind": {
+   "name": "Van Ausdale & Walker",
+   "trade": "Tinshop",
+   "cap": "M",
+   "cred": "4",
+   "confidence": "medium",
+   "note": "blurred scan"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "damaged but Ausdale",
+  "opus_choice_conf": "medium",
+  "kept_before_rules": 1,
+  "rule": false
+ },
+ "d231": {
+  "kept": 2,
+  "diff": [
+   "trade"
+  ],
+  "where": [
+   "jan1905v147p1",
+   41,
+   "L",
+   3,
+   2
+  ],
+  "opus_blind": {
+   "name": "Wright & Coffman",
+   "trade": "G. S",
+   "cap": "M",
+   "cred": "",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "reading 1 duplicates M in trade",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": true
+ },
+ "d232": {
+  "kept": 1,
+  "diff": [
+   "cap"
+  ],
+  "where": [
+   "jan1910v167p1",
+   46,
+   "L",
+   2,
+   3
+  ],
+  "opus_blind": {
+   "name": "Cunningham R. M",
+   "trade": "Restaurant",
+   "cap": "M",
+   "cred": "",
+   "confidence": "medium",
+   "note": "capital letter smudged; M likely"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "smudged letter shows M shape",
+  "opus_choice_conf": "medium",
+  "kept_before_rules": 1,
+  "rule": false
+ },
+ "d233": {
+  "kept": 2,
+  "diff": [
+   "name",
+   "trade"
+  ],
+  "where": [
+   "jan1905v147p1",
+   324,
+   "R",
+   2,
+   3
+  ],
+  "opus_blind": {
+   "name": "Martin R. S",
+   "trade": "Mfr. Tobacco",
+   "cap": "F",
+   "cred": "3",
+   "confidence": "medium",
+   "note": "faint print; followed by '(Branch of Broadhead.)'"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "faint initial looks more like R",
+  "opus_choice_conf": "low",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d234": {
+  "kept": 1,
+  "diff": [
+   "trade",
+   "cap",
+   "cred"
+  ],
+  "where": [
+   "jan1905v147p2",
+   24,
+   "R",
+   4,
+   3
+  ],
+  "opus_blind": {
+   "name": "Brewer E. L",
+   "trade": "Cigars, &c.",
+   "cap": "M",
+   "cred": "4",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "M cap, 4 cred",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": true
+ },
+ "d235": {
+  "kept": 1,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p1",
+   549,
+   "L",
+   3,
+   3
+  ],
+  "opus_blind": {
+   "name": "Moodie F. B",
+   "trade": "H'ware & Novelties",
+   "cap": "",
+   "cred": "",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "print reads Moodie",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": false
+ },
+ "d236": {
+  "kept": 2,
+  "diff": [
+   "name",
+   "trade"
+  ],
+  "where": [
+   "jan1910v167p1",
+   181,
+   "L",
+   4,
+   2
+  ],
+  "opus_blind": {
+   "name": "Aller Nic",
+   "trade": "Meat",
+   "cap": "L",
+   "cred": "3½",
+   "confidence": "medium",
+   "note": "heavy bleed-through"
+  },
+  "opus_blind_match": "neither",
+  "opus_choice": "neither",
+  "opus_choice_why": "name is Nic (undotted i); Saloon is show-through",
+  "opus_choice_conf": "medium",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d237": {
+  "kept": 2,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p1",
+   97,
+   "R",
+   3,
+   1
+  ],
+  "opus_blind": {
+   "name": "Malamus Sam",
+   "trade": "Pool & Cigars",
+   "cap": "",
+   "cred": "",
+   "confidence": "medium",
+   "note": "surname letters blurred; could be read Malauuus"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "1",
+  "opus_choice_why": "print shows 'Malauus' (turned m?)",
+  "opus_choice_conf": "low",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d238": {
+  "kept": 2,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1905v147p2",
+   308,
+   "L",
+   5,
+   2
+  ],
+  "opus_blind": {
+   "name": "Bickhart F",
+   "trade": "Restaurant & Cigars.",
+   "cap": "M",
+   "cred": "4",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "print reads Bickhart",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d239": {
+  "kept": 2,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p1",
+   46,
+   "L",
+   1,
+   3
+  ],
+  "opus_blind": {
+   "name": "Miller A. F. & Co",
+   "trade": "G. S",
+   "cap": "",
+   "cred": "3",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "damaged ll, Miller",
+  "opus_choice_conf": "medium",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d240": {
+  "kept": 1,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p1",
+   181,
+   "L",
+   2,
+   3
+  ],
+  "opus_blind": {
+   "name": "Ahern John (73 Jackson Bvld )",
+   "trade": "Sal",
+   "cap": "F",
+   "cred": "3",
+   "confidence": "medium",
+   "note": "'Bvld' partly broken, could be B'lvd"
+  },
+  "opus_blind_match": "neither",
+  "opus_choice": "1",
+  "opus_choice_why": "Bld with damaged char, not Bldd",
+  "opus_choice_conf": "medium",
+  "kept_before_rules": 1,
+  "rule": false
+ },
+ "d242": {
+  "kept": 2,
+  "diff": [
+   "trade",
+   "cap"
+  ],
+  "where": [
+   "jan1905v147p2",
+   378,
+   "R",
+   5,
+   2
+  ],
+  "opus_blind": {
+   "name": "Clark J. O",
+   "trade": "Confec. & Restaurant.",
+   "cap": "M",
+   "cred": "",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "M is cap rating",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": true
+ },
+ "d243": {
+  "kept": 2,
+  "diff": [
+   "name",
+   "trade",
+   "cap"
+  ],
+  "where": [
+   "jan1910v167p1",
+   463,
+   "L",
+   2,
+   1
+  ],
+  "opus_blind": {
+   "name": "Fagan Antique Furniture Co., The (not inc)",
+   "trade": "",
+   "cap": "M",
+   "cred": "",
+   "confidence": "medium",
+   "note": "entry wraps; '(not inc)' partly damaged, final period not visible"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "neither",
+  "opus_choice_why": "1 puts M in trade; 2 capitalises not",
+  "opus_choice_conf": "medium",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d244": {
+  "kept": 1,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p1",
+   46,
+   "R",
+   3,
+   1
+  ],
+  "opus_blind": {
+   "name": "Bolling N. F",
+   "trade": "Confec",
+   "cap": "M",
+   "cred": "",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "print Bolling",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": false
+ },
+ "d245": {
+  "kept": 2,
+  "diff": [
+   "name",
+   "trade"
+  ],
+  "where": [
+   "jan1905v147p2",
+   378,
+   "R",
+   2,
+   2
+  ],
+  "opus_blind": {
+   "name": "Lantzuester A. G",
+   "trade": "Gro",
+   "cap": "F",
+   "cred": "3",
+   "confidence": "high"
+  },
+  "opus_blind_match": "neither",
+  "opus_choice": "neither",
+  "opus_choice_why": "print reads Lantzuester",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d246": {
+  "kept": 2,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p1",
+   200,
+   "L",
+   5,
+   2
+  ],
+  "opus_blind": {
+   "name": "Mulholland John J",
+   "trade": "Cornice Works",
+   "cap": "M",
+   "cred": "4",
+   "confidence": "high"
+  },
+  "opus_blind_match": "2",
+  "opus_choice": "2",
+  "opus_choice_why": "print reads Mulholland",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": false
+ },
+ "d247": {
+  "kept": 1,
+  "diff": [
+   "name"
+  ],
+  "where": [
+   "jan1910v167p1",
+   182,
+   "L",
+   1,
+   1
+  ],
+  "opus_blind": {
+   "name": "Artists' Wood Specialty Co. (not inc.),",
+   "trade": "Mfrs",
+   "cap": "",
+   "cred": "",
+   "confidence": "medium",
+   "note": "C of Co. broken; no ratings printed"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "bold s resembles a; Artists'",
+  "opus_choice_conf": "medium",
+  "kept_before_rules": 1,
+  "rule": false
+ },
+ "d248": {
+  "kept": 1,
+  "diff": [
+   "trade",
+   "cap"
+  ],
+  "where": [
+   "jan1905v147p1",
+   528,
+   "R",
+   3,
+   2
+  ],
+  "opus_blind": {
+   "name": "Beeschman M J",
+   "trade": "Fish.",
+   "cap": "M",
+   "cred": "",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "M is capital rating",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": true
+ },
+ "d249": {
+  "kept": 1,
+  "diff": [
+   "name",
+   "trade",
+   "cap"
+  ],
+  "where": [
+   "jan1905v147p2",
+   378,
+   "L",
+   1,
+   3
+  ],
+  "opus_blind": {
+   "name": "Grover Wash",
+   "trade": "Mill & Gin.",
+   "cap": "M",
+   "cred": "",
+   "confidence": "high"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "M is capital rating",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 2,
+  "rule": true
+ },
+ "d250": {
+  "kept": 1,
+  "diff": [
+   "cap",
+   "cred"
+  ],
+  "where": [
+   "jan1910v167p1",
+   46,
+   "R",
+   1,
+   1
+  ],
+  "opus_blind": {
+   "name": "Gunnells Drug Store (not inc.)",
+   "trade": "",
+   "cap": "",
+   "cred": "",
+   "confidence": "high",
+   "note": "no trade or ratings printed"
+  },
+  "opus_blind_match": "1",
+  "opus_choice": "1",
+  "opus_choice_why": "no ratings on this line",
+  "opus_choice_conf": "high",
+  "kept_before_rules": 1,
+  "rule": false
+ }
+}
