@@ -1,0 +1,143 @@
+{
+ "issue": "ML_sn84020107_19101123e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014928:1910112301:0820"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 10,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014928:1910112301:0821"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014928:1910112301:0822"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014928:1910112301:0823"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014928:1910112301:0824"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014928:1910112301:0825"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19101123_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.044,
+    0.048,
+    0.204,
+    0.166
+   ],
+   "ocr_hint": "For Beatrice Meat and Produce Co.\nThanksgiving day is drawing near,\nCome and inspect our goods\nTo fill your table with good cheer.\nFor in our line we have turke",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19101123_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.078,
+    0.225,
+    0.204,
+    0.317
+   ],
+   "ocr_hint": "Produce Company",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19101123_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.336,
+    0.012,
+    0.498,
+    0.365
+   ],
+   "ocr_hint": "Quotations on native cattle: Good\nto choice beef steers $6.00 to 6.75;\nfair to good beef steers $5.00 to\n5.75; common to fair beef steers,\n$4.00 to 5.00; good t",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn84020107_19101123_e1_s02",
+    "box": [
+     0.336,
+     0.331,
+     0.647,
+     1
+    ],
+    "ocr_hint": "$7.00 to 7.10.\nCHICAGO LIVE STOCK.\nChicago, Nov. 22.\u2014Cattle \u2014 Re Receipts -\nceipts Receipts estimated at 8,000; market\nsteady; beeves $4.50 to 7.50; Texas\nsteer",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00987,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

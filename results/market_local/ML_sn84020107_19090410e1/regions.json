@@ -1,0 +1,130 @@
+{
+ "issue": "ML_sn84020107_19090410e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014898:1909041001:0438"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014898:1909041001:0439"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014898:1909041001:0440"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014898:1909041001:0441"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19090410_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.168,
+    0.722,
+    0.31,
+    0.88
+   ],
+   "ocr_hint": "No. 2 hard wheat ... 1.22 to 1.28\nNo. 3 hard wheat ... 1.20% to 1.26\nNo. 4 hard wheat .... 1.10 to 1.22\nNo. 2 mixed corn .... 65% to 66\nNo. 3 mixed corn.65 to %",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19090410_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.17,
+    0.593,
+    0.33,
+    0.676
+   ],
+   "ocr_hint": "Local Markets.\nWheat.112\nWhite corn.59\nYellow corn.58\nMixed corn.58\nWhite oats.41\nMixed oats.46\n(This market is furnished by the\nCapital Commission Company, Le ",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn84020107_19090410_e1_s02",
+    "box": [
+     0.168,
+     0.377,
+     0.31,
+     0.678
+    ],
+    "ocr_hint": "Cattle Bring Steady Prices at Chicago\n1,000; steady; steers, $5.00@7.15;\ncows, $3.00\u00ae5.75; heifers, $3.25@6.00;\nbulls\u2019 $3.75@5.25; calves. $3.50@7.50;\nStockers ",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 2,
+    "box": [
+     0.17,
+     0.593,
+     0.33,
+     0.676
+    ],
+    "ocr_hint": "Local Markets.\nWheat.112\nWhite corn.59\nYellow corn.58\nMixed corn.58\nWhite oats.41\nMixed oats.46\n(This market is furnished by the\nCapital Commission Company, Le "
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00663,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
