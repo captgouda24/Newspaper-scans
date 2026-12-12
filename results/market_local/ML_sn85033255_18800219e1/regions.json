@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn85033255_18800219e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6170,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_galky_ver01:data:sn85033255:00514152391:1880021901:0448"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 12351,
+   "ocr_real_words": 0.95,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.96,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_galky_ver01:data:sn85033255:00514152391:1880021901:0449"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12407,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.917,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_galky_ver01:data:sn85033255:00514152391:1880021901:0450"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8747,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.908,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_galky_ver01:data:sn85033255:00514152391:1880021901:0451"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85033255_18800219_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.448,
+    0.732,
+    0.563,
+    0.827
+   ],
+   "ocr_hint": "Oats 30 to 35; corn 35 to 40; potatoes\n30 to 35; butter 15 to 20; eggs 12 to 15;\nhay 37 to 88.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn85033255_18800219_e1_s02",
+    "box": [
+     0.341,
+     0.785,
+     0.457,
+     0.975
+    ],
+    "ocr_hint": "Milwaukee Market.\nMilwaukee. FeX 13.\u2014Flour-Quiet but flrm.\nWheat\u2014Opened steady and 1)4 lower; rioeed\nStrong; No. 1 hard, 1.24; No. 1, 1.22; No.\n2, 1.20; seller ",
+    "distant_cities": [
+     "milwaukee"
+    ]
+   }
+  ]
+ }
+}
