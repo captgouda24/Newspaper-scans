@@ -53,17 +53,21 @@ local_quarters: the quarters (r1c1 top-left, r1c2 top-right, r2c1 bottom-left, r
 is in; [] if there is none."""
 
 _fpt = None
-_FLOCK = threading.Lock()     # module load and the issue-lookup cache file (_issues.json) are not thread-safe
+_FLOCK = threading.Lock()     # the one-time module load only; never held across network I/O (resolve_issue locks
+                              # its own cache, per issue)
 
 
 def _fetcher():
     global _fpt
+    if _fpt is not None:
+        return _fpt
     with _FLOCK:
         if _fpt is not None:
             return _fpt
         spec = importlib.util.spec_from_file_location("fetch_page_tiles", ROOT / "scripts" / "ads" / "fetch_page_tiles.py")
-        _fpt = importlib.util.module_from_spec(spec)
-        spec.loader.exec_module(_fpt)
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+        _fpt = mod            # published only once fully loaded, so the unlocked fast path never sees a half-made module
         return _fpt
 
 
@@ -155,8 +159,7 @@ def native_page(page, pages_dir):
     if os.path.exists(p):
         return p
     F = _fetcher()
-    with _FLOCK:
-        base, _ = F.page_service(page, pages_dir)
+    base, _ = F.page_service(page, pages_dir)
     if not base:
         return None
     svc, b = base, F.get(f"{base}/full/full/0/default.jpg", tries=3)
@@ -205,8 +208,7 @@ def page_views(page, pages_dir, native=False):
         st.convert("L").resize((WIDTH, round(st.height * WIDTH / st.width)), Image.LANCZOS).save(raw, quality=90)
     else:
         F = _fetcher()
-        with _FLOCK:
-            base, _ = F.page_service(page, pages_dir)
+        base, _ = F.page_service(page, pages_dir)
         if not base:
             return None
         b = F.get(f"{base}/full/{WIDTH},/0/default.jpg", tries=3)

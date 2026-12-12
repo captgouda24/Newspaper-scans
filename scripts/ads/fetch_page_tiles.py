@@ -19,7 +19,7 @@ shown at native resolution or downscaled by at most min_scale (default 0.8). The
 a region smaller than 2000 px is requested at native size ("full") and enlarged locally only for viewing.
 If the batch id 404s (LoC reissued it as _ver02, _ver03, ...), later versions are tried, as in fetch_crops.py.
 """
-import json, math, os, re, sys, time, urllib.error, urllib.request
+import json, math, os, re, sys, threading, time, urllib.error, urllib.request
 
 UA = {"User-Agent": "newspaper-scans-research (github.com/captgouda24/Newspaper-scans)"}
 MAX_PX = 2000      # long side of a saved tile or zoom
@@ -105,15 +105,71 @@ def _versions(key=None, value=None):
     return cur
 
 
+_ILOCK = threading.Lock()      # guards _KEYLOCKS, _FILELOCKS, _FAILED
+_KEYLOCKS = {}                 # (cache path, issue key) -> Lock: one loc.gov lookup per issue at a time
+_FILELOCKS = {}                # cache path -> Lock: read-modify-write of _issues.json
+_FAILED = {}                   # (cache path, issue key) -> time.monotonic() when a lookup last failed
+
+
+def _named_lock(table, name):
+    with _ILOCK:
+        lk = table.get(name)
+        if lk is None:
+            lk = table[name] = threading.Lock()
+        return lk
+
+
+def _read_issues(cache_p):
+    try:
+        with open(cache_p) as f:
+            return json.load(f)
+    except (OSError, ValueError):
+        return {}
+
+
+def _store_issue(cache_p, key, entry):
+    """Merge one entry into _issues.json: under a thread lock and a file lock (other processes may share the file),
+    re-read, update, write to a temp file and os.replace, so readers never see a half-written file. No network here."""
+    with _named_lock(_FILELOCKS, cache_p):
+        lf = None
+        try:
+            lf = open(cache_p + ".lock", "a")
+            loc_rate._lock(lf)
+        except OSError:
+            lf = None
+        try:
+            cache = _read_issues(cache_p)
+            cache[key] = entry
+            tmp = f"{cache_p}.{os.getpid()}.{threading.get_ident()}.tmp"
+            with open(tmp, "w") as f:
+                json.dump(cache, f, indent=1)
+            os.replace(tmp, cache_p)
+        finally:
+            if lf is not None:
+                loc_rate._unlock(lf)
+                lf.close()
+
+
 def resolve_issue(page, out):
     """Look up an issue on loc.gov (one request per issue, cached in OUTDIR/_issues.json) and return the IIIF service
     of every page, in page order, from the item record's per-page file list.
     Image file numbers are NOT always consecutive within an issue (e.g. Evening Journal 1910-04-01 skips 0549-0550),
-    so never compute a page's image from page 1's number."""
+    so never compute a page's image from page 1's number.
+    Thread-safe: no lock is held across the loc.gov request except this issue's own, so concurrent pages of the same
+    issue wait for one lookup (and share its failure) while other issues proceed (2026-12-12: a global lock held over
+    a slow lookup froze every page screen on the machine)."""
     key = f"{page['lccn']}/{page['pub_date']}/ed-{page.get('edition') or 1}"
     cache_p = os.path.join(out, "_issues.json")
-    cache = json.load(open(cache_p)) if os.path.exists(cache_p) else {}
-    if not (cache.get(key) or {}).get("pages"):
+    hit = _read_issues(cache_p).get(key) or {}
+    if hit.get("pages"):
+        return hit["pages"], hit.get("n_pages")
+    started = time.monotonic()
+    with _named_lock(_KEYLOCKS, (cache_p, key)):
+        hit = _read_issues(cache_p).get(key) or {}
+        if hit.get("pages"):                     # another thread looked it up while this one waited
+            return hit["pages"], hit.get("n_pages")
+        if _FAILED.get((cache_p, key), -1.0) >= started:   # it failed while this one waited: don't repeat at once
+            return None, None
         d = get(f"https://www.loc.gov/item/{key}/?fo=json", as_json=True)
         pages = []
         for res in (d or {}).get("resources") or []:
@@ -124,9 +180,14 @@ def resolve_issue(page, out):
                     if m:
                         svc = m.group(1); break
                 pages.append(svc)
-        cache[key] = {"pages": pages or None, "n_pages": len(pages) or None}
-        json.dump(cache, open(cache_p, "w"), indent=1)
-    return cache[key]["pages"], cache[key]["n_pages"]
+        entry = {"pages": pages or None, "n_pages": len(pages) or None}
+        if not pages:
+            _FAILED[(cache_p, key)] = time.monotonic()
+        try:
+            _store_issue(cache_p, key, entry)
+        except OSError as e:
+            print(f"  could not write {cache_p}: {e}", file=sys.stderr)
+        return entry["pages"], entry["n_pages"]
 
 
 def page_service(page, out):
