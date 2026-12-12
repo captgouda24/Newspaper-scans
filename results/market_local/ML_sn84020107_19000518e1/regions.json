@@ -1,0 +1,70 @@
+{
+ "issue": "ML_sn84020107_19000518e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517015015:1900051801:0088"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517015015:1900051801:0089"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517015015:1900051801:0090"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517015015:1900051801:0091"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19000518_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.542,
+    0.635,
+    0.684,
+    0.989
+   ],
+   "ocr_hint": "prices:\nWhbat\u2014May. 64%o: July, 66%c\u2019\nCobs\u2014May, 37tic; Jnly, S8c.\nOats\u2014May. 2214c; July, 2214\u00ae229<o.\nPobk\u2014May, til 8J; July, $11.90.\nRib3-M$t, $6.7214; July, $8.",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn84020107_19000518_e1_s02",
+    "box": [
+     0.318,
+     0.743,
+     0.461,
+     0.856
+    ],
+    "ocr_hint": "July.. 11.75 11.30 11.72 11.SO\nSept..\nCars received at Chicago\u2014Today\u2014Wheat,\n20; corn, 91: oats, 197.\n' $ LUIIA( Dll UalO| API.\nEstimate tomorrow\u2014Wheat, 17; corn",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}

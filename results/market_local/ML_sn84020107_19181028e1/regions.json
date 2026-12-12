@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn84020107_19181028e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2542,
+   "ocr_real_words": 0.931,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.936,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014837:1918102801:1340"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3444,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.872,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014837:1918102801:1341"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2943,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.862,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014837:1918102801:1342"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 2842,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.084,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014837:1918102801:1343"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19181028_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.496,
+    0.102,
+    0.667,
+    0.274
+   ],
+   "ocr_hint": ", X>ocal Grain Market\ns Burnished >7 Black Bros.\nOnt3 ...., flBc\nCorn, yellow _ $1.30\nCorn,\u2018No. 3 white _ $>1.40\nNo. 1 wheat f9\u2122\nCask Tmirt aaa Brodnce\nBurnishe",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn84020107_19181028_e1_s04",
+    "box": [
+     0.343,
+     0.561,
+     0.511,
+     0.701
+    ],
+    "ocr_hint": "South Omaha, Oct. 28.\u2014Cattle\u2014Ite 28.\u2014Cattle\u2014Itereipts -\nreipts 28.\u2014Cattle\u2014Itereipts 7,300; market 15c to 25c higher;\nsteers 9.00(&> 18.25; Stockers & feeders\n5.",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "issue": "ML_sn84020107_19031202e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866305:1903120201:0040"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866305:1903120201:0041"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866305:1903120201:0042"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866305:1903120201:0043"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19031202_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.326,
+    0.477,
+    0.471,
+    0.945
+   ],
+   "ocr_hint": "lower. Closing prices:\n75%@75%c.\n41%@42c.\n87c; No. 3 red, 85c; No. 2 spring, 83@85c;\nNo. 3 spring, 80@82c; No. 2 hard, 82i\u00a783c;\nNo. 3 hard, 75@78c. Corn\u2014No. 2 c",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn84020107_19031202_e1_s01",
+    "box": [
+     0.445,
+     0.475,
+     0.592,
+     0.631
+    ],
+    "ocr_hint": "The Express] \u2014Live stock receipts\nat Kansas City last week and corres corresponding -\nponding corresponding week last year were as follows:\nCattle 1903Cattle Ca",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ]
+ }
+}
