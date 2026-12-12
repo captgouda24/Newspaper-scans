@@ -1,0 +1,130 @@
+{
+ "issue": "ML_sn87076794_18721024e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11088,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.876,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775125:1872102401:0510"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 10522,
+   "ocr_real_words": 0.843,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.825,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775125:1872102401:0511"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7531,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775125:1872102401:0512"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5909,
+   "ocr_real_words": 0.823,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.798,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775125:1872102401:0513"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18721024_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.385,
+    0.117,
+    0.494,
+    0.247
+   ],
+   "ocr_hint": "We produce, revenue enough may be\nrai-ed, after a few years of peace and\nconsequent reduction of indebtedness,\nto fulfill all our obligations. A fur further -\nt",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18721024_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.487,
+    0.38,
+    0.604,
+    0.602
+   ],
+   "ocr_hint": "Qkesk, each.-GRAIN- M\nBARLEY.. 80\nClover Seed, per bush.. .4 3O.3J Oil\ncorn ..\nFlax Sekd.. (31 60\nOats .\nRye .... ..65\nTimothy Seed... 2 50a 75\nWheat, red 1 ZV.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18721024_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.578,
+    0.19,
+    0.781,
+    0.314
+   ],
+   "ocr_hint": "COUNTRY PRODUCE.\n75: J H A. T \"till be foun.l at thl Store, and will be pleased to meet all hla\nTiXr A a JrLl i wot a mnxuxgea moa L pleased toanow\nm aawwvw aav",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn87076794_18721024_e1_s02",
+    "box": [
+     0.486,
+     0.644,
+     0.604,
+     0.772
+    ],
+    "ocr_hint": "TELEGRAPH MARKETS.\nToledo, 12 m. Wheat steady; No. 1, Mich.\n161: amber, M'lViK; No. 1 red, 151; No. 2\nrej, 14L Corn quiet; high mixed at 40c.;low\nmixed at Ow'i.",
+    "distant_cities": [
+     "toledo"
+    ]
+   }
+  ]
+ }
+}
