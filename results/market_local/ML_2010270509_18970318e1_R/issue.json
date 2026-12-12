@@ -1,0 +1,18 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2010270509_18970318e1_R",
+ "pages_checked": [
+  1,
+  4
+ ],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   2,
+   3
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "INCOMPLETE: no flagged regions (pages 1 and 4 OCR-screened, 0 candidates). Pages 2 and 3 have no OCR and need overviews (rule 4), but the fetch command was denied (Bash not permitted in this session) and no pre-fetched images were given, so pages 2 and 3 were NOT checked. Re-run with page overviews for s02 and s03 (both need iiif resolve)."
+}

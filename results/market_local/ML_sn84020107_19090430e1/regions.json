@@ -1,0 +1,105 @@
+{
+ "issue": "ML_sn84020107_19090430e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014898:1909043001:0508"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014898:1909043001:0509"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014898:1909043001:0510"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014898:1909043001:0511"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19090430_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.675,
+    0.261,
+    0.746,
+    0.361
+   ],
+   "ocr_hint": "Corn, 63.\nWheat, $1.11.\n'Oats, $48.50.\nHogs, $6.40.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19090430_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.17,
+    0.254,
+    0.312,
+    0.41
+   ],
+   "ocr_hint": "Wheat.$1.20\nWhite corn.60\nYellow corn.58\nMixed corn.68\nMixed oats.46\nWhite oats.47\nButter, per pound .16c\nHiggs per dozen.17c\nOld hens, per pound -.11c\nOld roos",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19090430_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.17,
+    0.527,
+    0.312,
+    0.689
+   ],
+   "ocr_hint": "No. 2 hard wheat .. 1.32 to 1.42\nNo. 3 hard wheat ... 1.28 to 1.38\nNo. 4 hard wheat ... 1.16% to 1.23\nNo. 2 white corn ... 72% to 73\nNo. 3 white com.72%\nNo. 4 w",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   1,
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00702,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
