@@ -1,0 +1,107 @@
+{
+ "issue": "ML_sn84020107_19090513e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014898:1909051301:0556"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014898:1909051301:0557"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014898:1909051301:0558"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014898:1909051301:0559"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014898:1909051301:0560"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014898:1909051301:0561"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19090513_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.173,
+    0.306,
+    0.318,
+    0.816
+   ],
+   "ocr_hint": "prices:\nWheat\u2014May, $1.27; July, $1.13%.\nCorn\u2014May, 72*H<c; July, C87,;\u00a969c.\nOats\u2014May, 58:1,0; July, 52c.\nPork\u2014May, $18.02%; July, $18.20.\nRard\u2014May, $10.55; July,",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84020107_19090513_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.058,
+    0.761,
+    0.125,
+    0.86
+   ],
+   "ocr_hint": "Corn, 66c.\nWheat, $1.20.\nOats, 50c.'\nHogs, $6.50.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   3,
+   6
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00976,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
