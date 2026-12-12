@@ -1,0 +1,15 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2017270211_18940222e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   5,
+   6
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "INCOMPLETE: there were no flagged regions on pages 1-4 (OCR screen found 0 candidates). Pages 5 and 6 have no OCR, so rule 4 says to fetch their overviews, but running fetch_page_tiles.py was denied (Bash permission, don't-ask mode) and no pre-fetched images were found. Pages 5-6 were NOT checked; re-run this issue with image access."
+}
