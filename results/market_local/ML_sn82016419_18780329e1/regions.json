@@ -1,0 +1,135 @@
+{
+ "issue": "ML_sn82016419_18780329e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11120,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472980:1878032901:0296"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 10605,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472980:1878032901:0297"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8826,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472980:1878032901:0298"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7007,
+   "ocr_real_words": 0.795,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.773,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472980:1878032901:0299"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82016419_18780329_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.623,
+    0.781,
+    0.741,
+    0.988
+   ],
+   "ocr_hint": "Hide Dry salt. I213xe. ; rreea salt. 1c.\nPork Dull; Jubbtac ait 7&e.\nry eauateata AuU; oai) smalt Jobbing\nBacon Lower; shoalder $3 8TX: clear\nridea, (5 875 TO.\n",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn82016419_18780329_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.624,
+    0.685,
+    0.741,
+    0.798
+   ],
+   "ocr_hint": "Tbe market dosea weak.\nExtra Vat, steers. 1W to 1300 ...$ 00045\nPrime ar. 13U0 to 1400 ... 8 7fr4 00\nFair to good, av. 1,150 to 1,300. . . . ... S 6&o3 es\nNativ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18780329_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.542,
+    0.662,
+    0.658,
+    0.838
+   ],
+   "ocr_hint": "COUNTRY PRODUCE\nOi all kinds taken in exchange\nCommercial St. 2 Doors above\nthe Fostoffl.ee,\nIu. TP. BAILEY,\nCONTRACTOR AND BUILDER,\nXT a vino bnilt a new shop,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.05625,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
