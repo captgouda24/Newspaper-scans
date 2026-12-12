@@ -1,0 +1,15 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2010270509_18940719e1_R",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "INCOMPLETE: pages 1 and 2 have no OCR and no pre-fetched images (screen folders empty). Fetching their overviews (rule 4) was blocked: the Bash permission for fetch_page_tiles.py was denied. No page image was seen. Pages 3-6 had 0 flagged regions. The empty reports list is NOT a confirmed 'no market report'. Fetch the overviews of pages 1-2 and read this issue again."
+}
