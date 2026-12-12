@@ -1,0 +1,125 @@
+{
+ "issue": "ML_adv30591_18840104e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8083,
+   "ocr_real_words": 0.722,
+   "ocr_clean": 0.866,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.638,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36355909"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6669,
+   "ocr_real_words": 0.784,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.75,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36355910"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5780,
+   "ocr_real_words": 0.798,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.763,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36355911"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8710,
+   "ocr_real_words": 0.865,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.846,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36355912"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv30591_18840104_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.73,
+    0.069,
+    1,
+    0.219
+   ],
+   "ocr_hint": "COUNTRY PRODUCE\nate increase. Calves, oach ,\nA stock of JtBiVTS. \u2022 '\"-%M'C}'\nH W A R E Hams. V$ tb ;W. ShoaldaVl, \u2022jf ^>.'^l.J18\ni\nA\nD\nhand I\u2014Including Stoves- ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "neligh.advantage-preservation.com",
+  "title_id": "adv30591",
+  "source_title_id": "30591",
+  "source_title": "Neligh Republican",
+  "town": "Neligh",
+  "state": "Nebraska",
+  "source_issue": "Padv_neligh_30591_188401_18840104",
+  "source_shard": "20261209-193216_00036",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36355911"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00177,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

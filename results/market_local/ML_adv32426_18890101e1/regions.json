@@ -1,0 +1,106 @@
+{
+ "issue": "ML_adv32426_18890101e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6322,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://northplatte.advantage-preservation.com/viewer/GetPdfFile?53640559"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7518,
+   "ocr_real_words": 0.863,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.865,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://northplatte.advantage-preservation.com/viewer/GetPdfFile?53640560"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8452,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://northplatte.advantage-preservation.com/viewer/GetPdfFile?53640561"
+  },
+  {
+   "page_seq": 4,
+   "ocr": false,
+   "note": "no text layer",
+   "src_url": "https://northplatte.advantage-preservation.com/viewer/GetPdfFile?53640562"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv32426_18890101_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.703,
+    0.295,
+    0.995,
+    0.421
+   ],
+   "ocr_hint": "per bu....................................... 45 $18 to $30 per month is paid. This\npotatoes, per bu........................ 2 00 review of the wages paid is no",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "northplatte.advantage-preservation.com",
+  "title_id": "adv32426",
+  "source_title_id": "32426",
+  "source_title": "North Platte Telegraph",
+  "town": "North Platte",
+  "state": "Nebraska",
+  "source_issue": "Padv_northplatte_32426_188901_18890101",
+  "source_shard": "20261210-195055_00085",
+  "pages": [
+   2
+  ],
+  "page_urls": {
+   "2": "https://northplatte.advantage-preservation.com/viewer/GetPdfFile?53640560"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00295,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
