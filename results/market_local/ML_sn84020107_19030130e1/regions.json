@@ -1,0 +1,104 @@
+{
+ "issue": "ML_sn84020107_19030130e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866287:1903013001:0214"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866287:1903013001:0215"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866287:1903013001:0216"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866287:1903013001:0217"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19030130_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.548,
+    0.476,
+    0.691,
+    0.598
+   ],
+   "ocr_hint": "200 chickens..'.... 50 00\n28 geese. 28 00\n22 ducks. 11 00\nCorn, 1900 bushels... 570 00\nOats, 900 bushels. 925 00\nWheat, 980 bushels. 150 00\n80 bushsls potatoes ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19030130_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.549,
+    0.171,
+    0.692,
+    0.324
+   ],
+   "ocr_hint": "Ifarch 10,10 hogs ......f 79 04\nMarch 10, 9 calves.. 45 09\nAng 80,184 94-100 lb* oats, at\n95 cento. 88 85\nSept IS, 9 bn rye at 49 canto. 8 60\nNov 98, geese. 4 0",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19030130_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.709,
+    0.837,
+    0.766,
+    0.938
+   ],
+   "ocr_hint": "Produce.\n\u25a0* Fowl*.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00708,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
