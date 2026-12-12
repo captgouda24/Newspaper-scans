@@ -1,0 +1,135 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84020107_19141221e1",
+ "pages_checked": [
+  1,
+  1,
+  1,
+  1,
+  3,
+  3,
+  1
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.8,
+    0.585,
+    0.99,
+    0.71
+   ],
+   "distant": false,
+   "heading": "Offering $1.07 for Wheat on the Beatrce Market",
+   "market_place": "Beatrice",
+   "date_text": "today",
+   "source_text": "Black Bros., quoted $1.07 for wheat this morning",
+   "note": "News item; the same $1.07 price is given twice (market and Black Bros. quote), transcribed once.",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "$1.07",
+     "per_text": "a bushel",
+     "side": "buying",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Beatrice",
+    "state": "NE",
+    "lat": 40.267947,
+    "lon": -96.746795,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.68,
+    0.06,
+    0.86,
+    0.125
+   ],
+   "distant": true,
+   "heading": "MARKETS",
+   "market_place": "South Omaha",
+   "date_text": "Dec. 21",
+   "source_text": null,
+   "note": "Stock yards wire report",
+   "rows": [],
+   "place": {
+    "place": "South Omaha",
+    "state": "NE",
+    "lat": 41.2105544,
+    "lon": -95.9625144,
+    "miles": 77.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.68,
+    0.125,
+    0.86,
+    0.29
+   ],
+   "distant": true,
+   "heading": "Kansas City Cash.",
+   "market_place": "Kansas City",
+   "date_text": "December 21",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 138.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.68,
+    0.29,
+    0.86,
+    0.4
+   ],
+   "distant": true,
+   "heading": "Chicago Futures.",
+   "market_place": "Chicago",
+   "date_text": "December 21",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 486.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 1 also has a South Omaha speculators news article (no prices quoted), not a market report."
+}
