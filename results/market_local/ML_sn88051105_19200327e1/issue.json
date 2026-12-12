@@ -1,0 +1,79 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn88051105_19200327e1",
+ "pages_checked": [
+  1,
+  5,
+  16
+ ],
+ "reports": [
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.18,
+    0.15,
+    0.34,
+    0.17
+   ],
+   "distant": false,
+   "heading": null,
+   "market_place": "Everton",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "chickens",
+     "grade_text": null,
+     "price_text": "35c",
+     "per_text": "a pound",
+     "side": "buying",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Everton",
+    "state": "AR",
+    "lat": 36.1553504,
+    "lon": -92.9068374,
+    "miles": 12.3,
+    "tier": "nearby",
+    "terminal": false,
+    "cls": "local"
+   }
+  },
+  {
+   "page_seq": 16,
+   "bbox": [
+    0.5,
+    0.04,
+    0.64,
+    0.15
+   ],
+   "distant": true,
+   "heading": "KANSAS CITY MARKET REPORT",
+   "market_place": "KANSAS CITY, Mo.",
+   "date_text": "Mrch 25",
+   "source_text": "By the United Press.",
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "MO",
+    "lat": 39.0997266,
+    "lon": -94.5785667,
+    "miles": 214.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 4,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": null
+}
