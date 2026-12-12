@@ -1,0 +1,162 @@
+{
+ "issue": "ML_sn84020107_19201220e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4810,
+   "ocr_real_words": 0.951,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.959,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014679:1920122001:0324"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3472,
+   "ocr_real_words": 0.965,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.978,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014679:1920122001:0325"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2087,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014679:1920122001:0326"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 6034,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.941,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014679:1920122001:0327"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3734,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.12,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014679:1920122001:0328"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2739,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.934,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014679:1920122001:0329"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19201220_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.824,
+    0.745,
+    0.966,
+    0.876
+   ],
+   "ocr_hint": "Kansas City receipts, 8,500; mar market, -\nket, market, steady to 10c up; top, $8.95;\nbulk, $8.6008.75.\nKANSAS CITY CASH GRAIN\nWheat market, unchanged to 2e\nlow",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84020107_19201220_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.824,
+    0.321,
+    0.972,
+    0.704
+   ],
+   "ocr_hint": "BEATRICE MARKETS\n(Furnished by Black Bros.\nWheat . $1.52\nYellow corn .\"..50c\nWhite corn .47c\n. \"urnished by arwtft ft Co.\nDucks -.v_...... 16e' Turkeys . 30c\nHe",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.01017,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   12,
+   19,
+   20
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
