@@ -1,0 +1,93 @@
+{
+ "issue": "ML_sn84020107_19020604e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 5,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866275:1902060401:0028"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866275:1902060401:0029"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866275:1902060401:0030"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866275:1902060401:0031"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19020604_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.689,
+    0.646,
+    0.958,
+    0.991
+   ],
+   "ocr_hint": "Steer*.4.50 toa 50\nStocker* and feeder*. 3.f0\u00a94 5fl\nUattle, butcher'* (lock, corn fed\u2014 3.5004 60\nCattle, butcher\u2019* stock, grass fed \u2014 250@3 50\nHoe* . 6.25@6.85\n",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84020107_19020604_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.69,
+    0.509,
+    0.831,
+    0.72
+   ],
+   "ocr_hint": "changed to 5c higher. Closing prices:\nWheat\u2014July. 71%: Sept., 09%; I)ec\u201e 70%.\nCorn\u2014July. 61%c: Sept., 57%: Dec., 43%.\nOats\u2014July, 34%c; Sept., 27%c; Dec., 20%.\nP",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00677,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   12,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
