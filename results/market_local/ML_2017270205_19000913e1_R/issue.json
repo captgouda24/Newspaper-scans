@@ -1,0 +1,16 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2017270205_19000913e1_R",
+ "pages_checked": [8],
+ "reports": [
+  {"page_seq": 8, "bbox": [0.19, 0.395, 0.42, 0.623], "distant": true, "heading": "The Markets. CHICAGO CASH QUOTATIONS.", "market_place": "Chicago",
+   "date_text": null, "source_text": null, "note": "Wire quotations: grain, cattle, hogs, sheep", "rows": []},
+  {"page_seq": 8, "bbox": [0.19, 0.623, 0.42, 0.963], "distant": true, "heading": "SOUTH OMAHA.", "market_place": "South Omaha",
+   "date_text": null, "source_text": null, "note": "Omaha stock yards: hog average prices 1894-1900, representative sales, sheep, cattle; the column ends mid-paragraph at the page bottom", "rows": []}
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": []
+ },
+ "notes": "The only flagged region (p8, col 2, 'The Markets') holds two wire reports: Chicago cash quotations and the South Omaha stock yards. near_wire() lists no exchange within 50 mi of Lincoln, so both are marked distant with no rows. No local Lincoln market report was found."
+}
