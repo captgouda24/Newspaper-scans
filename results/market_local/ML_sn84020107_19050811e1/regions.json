@@ -1,0 +1,116 @@
+{
+ "issue": "ML_sn84020107_19050811e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4212,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.936,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_europeanstarling_ver01:data:sn84020107:00542866330:1905081101:0215"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4504,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.938,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_europeanstarling_ver01:data:sn84020107:00542866330:1905081101:0216"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4800,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.075,
+   "ocr_q": 0.901,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_europeanstarling_ver01:data:sn84020107:00542866330:1905081101:0217"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3372,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.071,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_europeanstarling_ver01:data:sn84020107:00542866330:1905081101:0218"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19050811_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.546,
+    0.724,
+    0.694,
+    0.955
+   ],
+   "ocr_hint": "This dally market report i* furnished by\nt. T. McMahan, commission merchant, 610\nElla street, correspondent Christie Oral a Oo.,\nKansas City\nWheat. 186\nDon. m\nO",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00704,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
