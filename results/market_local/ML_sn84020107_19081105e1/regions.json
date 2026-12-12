@@ -1,0 +1,105 @@
+{
+ "issue": "ML_sn84020107_19081105e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014886:1908110501:0508"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014886:1908110501:0509"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014886:1908110501:0510"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014886:1908110501:0511"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19081105_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.297,
+    0.544,
+    0.441,
+    0.786
+   ],
+   "ocr_hint": "Jan| 16i. 10 16.22| 16.001 16.20\nMay| 16.00 16.0 71 15.9 21 16.07\nDec.! 14.85 14.92| 14.851 14.92\nHanna* City Cash Market.\nNo. 2 hard wheat . . 94% @1.00%\nNo. 3",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84020107_19081105_e1_s03",
+    "box": [
+     0.298,
+     0.312,
+     0.442,
+     0.507
+    ],
+    "ocr_hint": "Kansas City Stock Market.\nCattle \u2014 Receipts, 9,000, includ including -\ning including 500 southerns. Market strong\nto 10c higher. Native steers $4.75\n@7.25; sout",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00679,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
