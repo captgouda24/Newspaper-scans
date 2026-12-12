@@ -1,0 +1,57 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2018270202_19000705e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.44,
+    0.08,
+    0.68,
+    0.46
+   ],
+   "distant": true,
+   "heading": "WEEKLY MARKET REPORT.",
+   "market_place": "Kansas City",
+   "date_text": null,
+   "source_text": null,
+   "note": "Includes subheadings \"Live Stock Markets\" and \"Grain and Provisions\"",
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 532.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 7 market report content (Kansas City live stock and grain prices) is printed too small/faint in the supplied images to transcribe individual figures reliably; recorded as a distant-market wire report per rules. No other market reports found elsewhere in this issue."
+}
