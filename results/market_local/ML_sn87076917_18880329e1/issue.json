@@ -1,0 +1,85 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn87076917_18880329e1",
+ "pages_checked": [
+  1,
+  2
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.33,
+    0.34,
+    0.45,
+    0.495
+   ],
+   "distant": true,
+   "heading": "Chicago.",
+   "market_place": "Chicago",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 240.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.33,
+    0.496,
+    0.45,
+    0.642
+   ],
+   "distant": true,
+   "heading": "New York.",
+   "market_place": "New York",
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 519.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.33,
+    0.643,
+    0.45,
+    0.71
+   ],
+   "distant": true,
+   "heading": "Cincinnati.",
+   "market_place": "Cincinnati",
+   "rows": [],
+   "place": {
+    "place": "Cincinnati",
+    "state": "OH",
+    "lat": 39.1034569,
+    "lon": -84.5152726,
+    "miles": 68.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 1 zoom shows an article warning Clark County farmers about swindlers ('LOOK OUT FOR THEM.'), not a market report. Page 2 'FINANCE AND COMMERCE.' column begins with 'New York Money Market.' (money, exchange, bonds, and stock quotations, bbox [0.33, 0.12, 0.45, 0.34]), followed by the three big-exchange wire reports (Chicago, New York, Cincinnati)."
+}
