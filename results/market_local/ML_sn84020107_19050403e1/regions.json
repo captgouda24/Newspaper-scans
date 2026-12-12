@@ -1,0 +1,116 @@
+{
+ "issue": "ML_sn84020107_19050403e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5011,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.934,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_europeanstarling_ver01:data:sn84020107:00542866329:1905040301:0427"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4733,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.944,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_europeanstarling_ver01:data:sn84020107:00542866329:1905040301:0428"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4966,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_europeanstarling_ver01:data:sn84020107:00542866329:1905040301:0429"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1882,
+   "ocr_real_words": 0.946,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.948,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_europeanstarling_ver01:data:sn84020107:00542866329:1905040301:0430"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19050403_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.579,
+    0.78,
+    0.722,
+    0.991
+   ],
+   "ocr_hint": "Coal oil, par gal.17c\n6 lbs. Choice Japan rice..25c\n2 lbs. Hallowee dates.15c\n0 lbs. Hand Picked Navy Beans.25c\n25 oz. Absolutely Pure Baking Powd 25c\nGem Advo ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19050403_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.44,
+    0.44,
+    1.0,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  1
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.00692,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

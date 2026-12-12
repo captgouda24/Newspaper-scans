@@ -1,0 +1,174 @@
+{
+ "issue": "ML_sn84020107_19091020e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014904:1909102001:0458"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014904:1909102001:0459"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014904:1909102001:0460"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014904:1909102001:0461"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014904:1909102001:0462"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014904:1909102001:0463"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19091020_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.816,
+    0.416,
+    0.958,
+    0.909
+   ],
+   "ocr_hint": "Local Grain Market.\nWheat. . .. .* 61.00\nYellow com.... . .580\nWhite corn... ... $-v$64o\nMixed corn ... *. .\u201e\u2022$*. 58c\nWhite oats .. .\u2022;.. y.. .V. 37c\nMixed oats",
+   "distant_hint": false,
+   "source": "local_override"
+  },
+  {
+   "page_id": "sn84020107_19091020_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.0,
+    0.0,
+    0.56,
+    0.56
+   ],
+   "ocr_hint": "haiku screen: r1c1",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  },
+  {
+   "page_id": "sn84020107_19091020_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.0,
+    0.44,
+    0.56,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c1",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  },
+  {
+   "page_id": "sn84020107_19091020_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.44,
+    0.44,
+    1.0,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  2
+ ],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 5,
+    "page_id": "sn84020107_19091020_e1_s05",
+    "box": [
+     0.814,
+     0.264,
+     0.959,
+     0.609
+    ],
+    "ocr_hint": "Market lOo lower.\nClUc tgo Receipts.\nWheat 28;, torn 141; oats 144'.\nEstimate \u2014\"V. heat 91; corn 168;\noats 198.\nToday\u2019s Kansas City Markets.\nNo. 2 hard wheat . ",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 5,
+    "box": [
+     0.816,
+     0.416,
+     0.958,
+     0.909
+    ],
+    "ocr_hint": "Local Grain Market.\nWheat. . .. .* 61.00\nYellow com.... . .580\nWhite corn... ... $-v$64o\nMixed corn ... *. .\u201e\u2022$*. 58c\nWhite oats .. .\u2022;.. y.. .V. 37c\nMixed oats"
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   2,
+   5
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 3,
+  "cost_usd": 0.01228,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
