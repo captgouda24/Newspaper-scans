@@ -1,0 +1,204 @@
+{
+ "issue": "ML_sn84020107_19200507e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4032,
+   "ocr_real_words": 0.939,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.944,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014667:1920050701:0215"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2058,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014667:1920050701:0216"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2637,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014667:1920050701:0217"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2736,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014667:1920050701:0218"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 3281,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.113,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014667:1920050701:0219"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3331,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.948,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014667:1920050701:0220"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19200507_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.189,
+    0.378,
+    0.359,
+    0.51
+   ],
+   "ocr_hint": "Local Grain Market.\n(Furnished by Black Bros.)\nWheat No. 1, white.$2.(JO\nCorn, No. 3, white . ol.\u2018>u\nCorn, No. 3, yellow .St 1.55\nCorn, mixed .f'.l.lf'\nOuts . S",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 5,
+    "page_id": "sn84020107_19200507_e1_s05",
+    "box": [
+     0.186,
+     0.001,
+     0.356,
+     0.131
+    ],
+    "ocr_hint": "South Omaha, May 7.\u2014Cattle\u2014\nReceipts 2,200: market steady;\nsteers 8.00 @13.50; cows & hoifors\n4.60@ 11.75; Stockers & feeders 6.00\n@ 11.00; calves 9.50@12.00.\nH",
+    "distant_cities": [
+     "omaha"
+    ]
+   },
+   {
+    "page_seq": 5,
+    "page_id": "sn84020107_19200507_e1_s05",
+    "box": [
+     0.187,
+     0.23,
+     0.361,
+     0.558
+    ],
+    "ocr_hint": "Kansas City Cash Grain Markets\nWheat\u2014Market, 3c to 7c up; re reselpts. -\nselpts. reselpts. 92 cars.\nCorn\u2014.Market, 5c to Sc up; re receipts, -\nceipts, receipts, ",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 5,
+    "box": [
+     0.189,
+     0.378,
+     0.359,
+     0.51
+    ],
+    "ocr_hint": "Local Grain Market.\n(Furnished by Black Bros.)\nWheat No. 1, white.$2.(JO\nCorn, No. 3, white . ol.\u2018>u\nCorn, No. 3, yellow .St 1.55\nCorn, mixed .f'.l.lf'\nOuts . S"
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   5
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.01044,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   11,
+   12,
+   19,
+   20
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
