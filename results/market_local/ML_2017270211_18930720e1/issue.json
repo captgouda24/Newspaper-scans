@@ -1,0 +1,20 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2017270211_18930720e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  6
+ ],
+ "reports": [],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [
+   4,
+   5
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "INCOMPLETE: regions.json lists no flagged regions. Pages 4 and 5 have no OCR and their overviews could not be fetched (Bash fetch command was denied; no pre-fetched images found), so they were NOT checked and need re-reading. The screen dropped one page-1 region at about [0.664,0.671,0.756,0.764], OCR 'THE MARKETS. Kansas City Grain' (likely a distant wire report); not verified by image."
+}
