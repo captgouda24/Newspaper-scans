@@ -1,0 +1,71 @@
+{
+ "issue": "ML_sn84020107_19090107e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014898:1909010701:0106"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014898:1909010701:0107"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014898:1909010701:0108"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014898:1909010701:0109"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn84020107_19090107_e1_s02",
+    "box": [
+     0.187,
+     0.827,
+     0.33,
+     1
+    ],
+    "ocr_hint": "Pork | 1\nJan. | 16.47| 16.42| 16.42\nMay| 16.72 16.72) 16.67| 16.67\nKansas City Cash Market.\nNo. 2 hard wheat .. 1.02 at 1.06%\nNo. 3 hard wheat.. .. 99 at 1.04\nN",
+    "distant_cities": [
+     "kansas city"
+    ]
+   },
+   {
+    "page_seq": 2,
+    "page_id": "sn84020107_19090107_e1_s02",
+    "box": [
+     0.188,
+     0.596,
+     0.331,
+     0.803
+    ],
+    "ocr_hint": "Kansas City Dive Stock Market.\nCattle\u2014Receipts, 6,000, Including\n600 southerns. Market strong. Na Native -\ntive Native steers $4.50 at 6.75; southern\nsteers,' $",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ]
+ }
+}

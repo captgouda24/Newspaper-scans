@@ -1,0 +1,82 @@
+{
+ "issue": "ML_sn84020107_19001117e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517015027:1900111701:0064"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517015027:1900111701:0065"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517015027:1900111701:0066"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517015027:1900111701:0067"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19001117_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.535,
+    0.729,
+    0.674,
+    0.823
+   ],
+   "ocr_hint": "ISO; corn, 564: oats, 147.\nEstimate Monday\u2014Wheat, 100; corn, 483\notta 136.\nHogs\u2014Chicago 20,000: Kansas City, 0,000",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84020107_19001117_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.663,
+    0.164,
+    0.806,
+    0.268
+   ],
+   "ocr_hint": "Lagle Pan Cake flour, 3 pkgs.25c\nWheat Manua, 2 pkgs.v..25c\nRalston Breakfast Food, 1 pkg.15c\nSwane-down Pastry Flour, 1 pkg.25c\nVeal Loaf for sandwiches, etc.,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn84020107_19001117_e1_s01",
+    "box": [
+     0.546,
+     0.437,
+     0.688,
+     0.996
+    ],
+    "ocr_hint": "Chicago Grain and Provisions.\nChicago, Nov. 16.\u2014Wheat was a weak\nmarket today, closlug with a net loss of\n114c as a result of bearish news. Corn\nclosed 14c and ",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
