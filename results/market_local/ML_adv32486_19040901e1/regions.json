@@ -1,0 +1,188 @@
+{
+ "issue": "ML_adv32486_19040901e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2752,
+   "ocr_real_words": 0.818,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.828,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54179289"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4021,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.005,
+   "ocr_q": 0.904,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54179290"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3015,
+   "ocr_real_words": 0.836,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.821,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54179291"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2912,
+   "ocr_real_words": 0.817,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.795,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54179292"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2815,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.903,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54179293"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3805,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54179294"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3217,
+   "ocr_real_words": 0.947,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.958,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54179295"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2166,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54179296"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv32486_19040901_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.618,
+    0.879,
+    0.882,
+    1
+   ],
+   "ocr_hint": "Stromsburg Market.\nCOHN.................................. 40\nOATS............................... 25\nWHEA T........................... 88\nB Y E .................",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "polkcountyne.advantage-preservation.com",
+  "title_id": "adv32486",
+  "source_title_id": "32486",
+  "source_title": "Headlight",
+  "town": "Stromsburg",
+  "state": "Nebraska",
+  "source_issue": "Padv_polkcountyne_32486_190409_19040901",
+  "source_shard": "20261212-034648_00132",
+  "pages": [
+   5
+  ],
+  "page_urls": {
+   "5": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54179293"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   5
+  ],
+  "failed": [],
+  "local_pages": [
+   5
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00187,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   8,
+   9
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

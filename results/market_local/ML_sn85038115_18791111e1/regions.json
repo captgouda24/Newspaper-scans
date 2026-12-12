@@ -1,0 +1,119 @@
+{
+ "issue": "ML_sn85038115_18791111e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8539,
+   "ocr_real_words": 0.782,
+   "ocr_clean": 0.923,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.737,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1879111101:0168"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9509,
+   "ocr_real_words": 0.706,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.159,
+   "ocr_q": 0.679,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1879111101:0169"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 5222,
+   "ocr_real_words": 0.755,
+   "ocr_clean": 0.899,
+   "ocr_digits": 0.093,
+   "ocr_q": 0.693,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1879111101:0170"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6239,
+   "ocr_real_words": 0.632,
+   "ocr_clean": 0.874,
+   "ocr_digits": 0.065,
+   "ocr_q": 0.565,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1879111101:0171"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18791111_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.385,
+    0.035,
+    0.594,
+    0.171
+   ],
+   "ocr_hint": "Waodsfielil Produce Market.\n. COBBBCTU VIIUT BT f. SCHFM A0SB8. JB\n7 r,r Monday, November 10, 1879. . n ,\nFloor, per barrel....... ....$6 50? DO\nFlour,, pet hun",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18791111_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.386,
+    0.209,
+    0.512,
+    0.524
+   ],
+   "ocr_hint": "Salt, per barrel... ...............2 25\nSoap, oountry ' 5\nWood, per cord............ 3 00\nWooneQeld Stock Market.\nNovember 10 Cattle 2a3o per pound ;\nSheep 3a4o",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0035,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
