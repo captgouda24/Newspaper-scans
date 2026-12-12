@@ -1,0 +1,57 @@
+{
+ "issue": "ML_sn84020107_19070831e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014862:1907083101:0234"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014862:1907083101:0235"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014862:1907083101:0236"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014862:1907083101:0237"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84020107_19070831_e1_s03",
+    "box": [
+     0.419,
+     0.159,
+     0.564,
+     0.46
+    ],
+    "ocr_hint": "Kansas City Cash Market.\nXUUd;, u *7\u2022 4-Ja.ou v\nKansas City . 3,500\nNo. 2 hard wheat.89@90\nNo. 3 hard wheat.85\nNo. 4 hard wheat.83 @84\nNo. 2 mixed corn.54 @56%\n",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ]
+ }
+}

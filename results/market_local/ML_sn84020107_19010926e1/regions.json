@@ -1,0 +1,95 @@
+{
+ "issue": "ML_sn84020107_19010926e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866251:1901092601:0476"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866251:1901092601:0477"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866251:1901092601:0478"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866251:1901092601:0479"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19010926_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.819,
+    0.257,
+    0.962,
+    0.4
+   ],
+   "ocr_hint": "Bbatrios, Sept. 26. \u2014The market quotations\nfor this locality at 4 p. m. today are:\nWheat..I .60\nCorn.64\nOats,. 37\nBye. 60\nHay, loose. 9.00\n\u2022\u2022 haled.11.00\nLocal ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19010926_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.545,
+    0.877,
+    0.683,
+    0.951
+   ],
+   "ocr_hint": "SL Joseph Live Stock.\nSt. Joseph, Sept. 25.\u2014Cattle\u2014Receipts, 4, 4,100; -\n100; 4,100; steady on best, others 10015c lower;\nnatives, $2.8506.30; Texans and wester",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn84020107_19010926_e1_s01",
+    "box": [
+     0.54,
+     0.506,
+     0.685,
+     0.979
+    ],
+    "ocr_hint": "CHICAGO GRAIN AND PROVISIONS.\nFeatures of the Trading and Closing\nChicago, Sept. 25.\u2014Dullness prevailed\nagain on the board of trade today and De December -\ncemb",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 1,
+    "box": [
+     0.545,
+     0.877,
+     0.683,
+     0.951
+    ],
+    "ocr_hint": "SL Joseph Live Stock.\nSt. Joseph, Sept. 25.\u2014Cattle\u2014Receipts, 4, 4,100; -\n100; 4,100; steady on best, others 10015c lower;\nnatives, $2.8506.30; Texans and wester"
+   }
+  ]
+ }
+}
