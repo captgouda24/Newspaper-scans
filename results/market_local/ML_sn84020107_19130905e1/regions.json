@@ -1,0 +1,131 @@
+{
+ "issue": "ML_sn84020107_19130905e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3124,
+   "ocr_real_words": 0.957,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.966,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:0051701476A:1913090501:1090"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3643,
+   "ocr_real_words": 0.95,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.951,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:0051701476A:1913090501:1091"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2850,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:0051701476A:1913090501:1092"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 4337,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.152,
+   "ocr_q": 0.914,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:0051701476A:1913090501:1093"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19130905_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.492,
+    0.854,
+    0.664,
+    0.984
+   ],
+   "ocr_hint": "Local Grain Market.\nWheat. 74\nWhite corn. 73\nMixed corn. 73\nYellow corn 73\nWhite oats. 40\nMixed oats. 40\n[Ear corn... 76",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19130905_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.492,
+    0.024,
+    0.822,
+    0.69
+   ],
+   "ocr_hint": "Quotations on cattle: Good to\nchoice corn fed steers $8.30 to 9.00;\nfair to good cdrn fed steers $8.00 to\nS.30; common to fair corn fed steers\n$7.25 to 8.00; go",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00711,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   12,
+   19,
+   20
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

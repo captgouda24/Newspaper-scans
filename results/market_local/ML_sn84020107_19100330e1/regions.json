@@ -1,0 +1,147 @@
+{
+ "issue": "ML_sn84020107_19100330e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014916:1910033001:0408"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014916:1910033001:0409"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014916:1910033001:0410"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 10,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014916:1910033001:0411"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014916:1910033001:0412"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014916:1910033001:0413"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19100330_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.455,
+    0.03,
+    0.731,
+    0.533
+   ],
+   "ocr_hint": "Quotations on cattle: Good to\nchoice cornfed steers, $7.25 @ 8.15;\nfair to good cornfed steers, $6.75 @\n7.25; common to fair cornfed steers.\n5.75 @6.75; good to",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84020107_19100330_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.458,
+    0.649,
+    0.599,
+    0.767
+   ],
+   "ocr_hint": "St. Joseph Livestock Market,\nSouth St. Joseph, March 29. \u2022 -\nCattle\u2014Receipts, 2,500. Market\nsteady to lower. Natives, $6.75 @\n8.40; Texas and western, $5.75 @\n7",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn84020107_19100330_e1_s04",
+    "box": [
+     0.456,
+     0.391,
+     0.602,
+     0.795
+    ],
+    "ocr_hint": "Chicago Livestock Market.\nCattle\u2014Receipts estimated at 3, 3,000. -\n000. 3,000. Market weak. Beeves, $3.75 @\n8.70; Texas steers, $5.00 @ 6.50;\nwestern steers, $5",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 4,
+    "box": [
+     0.458,
+     0.649,
+     0.599,
+     0.767
+    ],
+    "ocr_hint": "St. Joseph Livestock Market,\nSouth St. Joseph, March 29. \u2022 -\nCattle\u2014Receipts, 2,500. Market\nsteady to lower. Natives, $6.75 @\n8.40; Texas and western, $5.75 @\n7"
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00942,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   12,
+   19,
+   20
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
