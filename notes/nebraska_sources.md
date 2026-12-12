@@ -178,6 +178,40 @@ page's PDF; text layer via `pdftotext -bbox-layout` (letter-spaced fragments mer
 PDFs of market pages kept. ~25 s per title-month at 3 s a request: ~5-6 days in all. Runs on GitHub Actions (see
 `notes/portal_unt.md`). Draft 1 below now concerns only the Community History Archive (bot-checked).
 
+## Speed-up, 2026-12-12 (Advantage pacing, UNL full job)
+
+**Advantage, measured.** All 29 `*.advantage-preservation.com` hosts resolve to one address (20.9.56.175, IIS 10,
+ASP.NET MVC 4), so the server's total load is what counts; the scraper already used one global pace for all hosts.
+Progress at 2026-12-12 02:45 UTC: 12,604 of the 19,284 sample title-months done (65%; 7,060 issues), 132 shards on HF.
+Rate over the last 24 h: ~3,100-3,500 title-months (~2,600 issues) a day; ~28 s a title-month, ~33 s an issue
+(~10.5-12 requests an issue: 1-2 month browses, 2 viewer pages, one PDF a page). Where the time went: the fixed 3 s
+request delay ~95%; server answers 0.36-1.1 s (mean ~0.5 s; browse ~1.1 s, PDF ~0.6 s, viewer ~0.4 s) fall inside the
+3 s; pdftotext 0.06 s a page and the region finder are hidden in the delay; synchronous HF upload ~1 min per
+100-unit shard (~2.5%); gaps between the chained Actions runs ~3 s plus ~40 s setup per 5.3-h run (<0.5%); queueing
+nil. No 403/429/5xx in the logs. Old ETA for the monthly sample: ~2.1 days (6,680 left).
+**Changed** (`unt_scrape.AdaptivePace`, opt-in; tx/ok keep the fixed robots pace): >= 1.0 s between request starts
+(at most 1 request/s to the server), and after every answer idle at least as long as the server took (so we occupy
+it at most half the time: ~1.0-1.2 s per request at today's answer times); an answer slower than 3 s raises the pace
+x1.5, a 5xx/429 doubles it, Retry-After (seconds or date, up to 15 min) is honored, else 30 s x 2^k after a 429/503;
+fast answers let it decay 3% a request back to the floor; 403, or 429/503 on 4 tries in a row, stop the job (exit 75,
+the workflow waits 55 min). Shard upload now in a background thread. `--min-pace 0` restores the old fixed 3 s.
+Expected: ~2.5x (~12-14 s an issue), the monthly sample's rest in ~0.9 days of runs, then the weekly fill (5,756
+rest-of-month units). Each run logs `server: pace ... answers mean/median/p95 ... totals` every 50 units.
+
+**UNL full job** (`scripts/nebraska/unl_scrape.py`, run by `scripts/nebraska/unl_gha.sh` in the workflow's `unl`
+slot = concurrency group `scrape-unl`, the same adaptive pacing, >= 1 s). Overlap with CA: of UNL's 93 titles, 76 are
+on CA (data/raw/ca_titles.csv) with the same issue counts (largest differences: McCook Tribune +179, Red Cloud Chief
++47 mostly 1923, Nebraska Advertiser +8); per month against the CA market index only 3 title-months are not on CA
+(Nebraska Advertiser 1882-10 and -11, Valentine Democrat 1905-08), so those are the only CA-title months taken.
+Scope: 9,757 issues in 1,501 title-months, 18 titles (`data/nebraska/unl/{inventory,sample}.tsv.gz`); the pilot's
+results count as done. Plan at the start (2026-12-12): town-decades 13 open, 8 pending; to fetch A 3, B 8 (the pilot's
+missing manifests, retried), W 2,449 weekly-fill issues 1870-1922 (2,432 with usual pages), S 551 monthly issues of
+the three UNL student papers (screened last; Lincoln is a CA town with market papers, so low value). Local test
+(14 issues): ~5 requests a weekly issue, answers mean 0.77 s (ALTO ~0.4-0.5 s, IIIF JPEG renders ~5 s), ~13 s a
+weekly issue -> ~9 h weekly fill + ~2.5 h student papers, i.e. ~2-3 Actions runs. HF paths: `nebraska/unl/{regions,
+text,page_images,done}/s<YYYYmmdd-HHMMSS>_<n>.*` next to the pilot's LCCN-named files. The courtesy note to UNL
+(draft 3) still says 2.5 s a request; update it to "at most one request a second" if sent.
+
 ## Permission-request drafts (not sent)
 
 ### Draft 1 — Advantage Archives (covers both platforms)
