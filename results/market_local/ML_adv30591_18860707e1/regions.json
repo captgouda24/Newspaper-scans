@@ -1,0 +1,136 @@
+{
+ "issue": "ML_adv30591_18860707e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6926,
+   "ocr_real_words": 0.786,
+   "ocr_clean": 0.915,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.735,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36356434"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7904,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36356435"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7810,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.91,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36356436"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 7315,
+   "ocr_real_words": 0.773,
+   "ocr_clean": 0.924,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.73,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36356437"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv30591_18860707_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.841,
+    0,
+    0.999,
+    0.213
+   ],
+   "ocr_hint": "Fat Cattle, pgr hund . S 00 4 00\nFat Hog*, \\* , $\nCalve*, each 1* \u2022 \u2022\nHams, per lb... ......10 SUojildcrji, pkr 7\nSides por lb J... 8\nCoal sofr, por ton...7 00 ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "adv30591_18860707_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.852,
+    0.707,
+    0.974,
+    0.806
+   ],
+   "ocr_hint": "PRODUCE EXCHANGED.\nTHE NELIGH MILLS",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "neligh.advantage-preservation.com",
+  "title_id": "adv30591",
+  "source_title_id": "30591",
+  "source_title": "Neligh Republican",
+  "town": "Neligh",
+  "state": "Nebraska",
+  "source_issue": "Padv_neligh_30591_188607_18860707",
+  "source_shard": "20261209-201333_00038",
+  "pages": [
+   4
+  ],
+  "page_urls": {
+   "4": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36356437"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00174,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

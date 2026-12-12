@@ -1,0 +1,131 @@
+{
+ "issue": "ML_sn85038115_18810517e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7545,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1881051701:0469"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8309,
+   "ocr_real_words": 0.827,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.812,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1881051701:0470"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 7,
+   "ocr_words": 7012,
+   "ocr_real_words": 0.848,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.065,
+   "ocr_q": 0.828,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1881051701:0471"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6076,
+   "ocr_real_words": 0.764,
+   "ocr_clean": 0.921,
+   "ocr_digits": 0.076,
+   "ocr_q": 0.718,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1881051701:0472"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18810517_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.149,
+    0.629,
+    0.277,
+    0.889
+   ],
+   "ocr_hint": "Gloss 8.00. ' Jobbing quotations are as\nfollows; White wheat family 5 75a6 00;\nrve flour 5 50 : r \"\nGrain We quote prime .red winter,\nahipping'and milling new W",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18810517_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.59,
+    0.132,
+    0.717,
+    0.316
+   ],
+   "ocr_hint": "COMMERCIAL.\nWoodsfield Prod nee TJarlcet.\nOOBBBOTSD WISKLV BT V. 8CHVlUCiavJK.\nFlour, per barrel......;.. ...5 506 00\nFlour -per hundred.. 2 753 00\nWheat, per b",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18810517_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.591,
+    0.341,
+    0.719,
+    0.681
+   ],
+   "ocr_hint": "Salt, per barrel ...J 50\nSoap, country.. ... .5\nWood, per cord.. .. 3 00\nVTonaafleld Rtoclc NarKet.\nMay 16 Cattle 3a4e per pound;\nSheep 3a4o per pound. Hogs 4a5",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00371,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
