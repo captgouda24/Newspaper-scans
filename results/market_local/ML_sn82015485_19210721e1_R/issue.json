@@ -1,0 +1,60 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn82015485_19210721e1_R",
+ "pages_checked": [
+  2
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.2,
+    0.59,
+    0.3,
+    0.67
+   ],
+   "distant": false,
+   "heading": "The threshing machines have started on the wheat",
+   "market_place": "Wakeeney, Kansas",
+   "date_text": null,
+   "source_text": null,
+   "note": "Running news item on threshing and wheat prices",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "new, threshed",
+     "price_text": "85 cents to $1.05",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "old",
+     "price_text": "$1.15",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Wakeeney",
+    "state": "KS",
+    "lat": 39.0213582,
+    "lon": -99.8808466,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Price item embedded in a local news paragraph about threshing; no other market reports on the page."
+}
