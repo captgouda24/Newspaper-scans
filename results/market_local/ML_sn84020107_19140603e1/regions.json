@@ -1,0 +1,130 @@
+{
+ "issue": "ML_sn84020107_19140603e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2861,
+   "ocr_real_words": 0.951,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.959,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014771:1914060301:1084"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2944,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.936,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014771:1914060301:1085"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3047,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014771:1914060301:1086"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 3921,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.094,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014771:1914060301:1087"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19140603_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.184,
+    0.699,
+    0.353,
+    0.924
+   ],
+   "ocr_hint": "OMh Poultry and Produce,\nfurnished by the Beatrice Poultry\nand Cold Storage Co.\nSprings, per pound ....'.20c\nOld roosters.\\...... .'. ..Be\nHens, per pound .....",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19140603_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.185,
+    0.306,
+    0.353,
+    0.466
+   ],
+   "ocr_hint": "South Otnaba, June 3.\u2014Cattle\u2014\nReceipt* 3,100;- market alow, low lower; -\ner; lower; steers $8.00 tp 8.85; cows anti\nheifers $7.00 to 8LW;. 'sto^jffts and\nfeeder",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00745,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   12,
+   19,
+   20
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

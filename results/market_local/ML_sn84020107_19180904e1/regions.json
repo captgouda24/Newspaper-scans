@@ -1,0 +1,143 @@
+{
+ "issue": "ML_sn84020107_19180904e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2596,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.881,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014837:1918090401:1100"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3411,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.917,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014837:1918090401:1101"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2928,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.891,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014837:1918090401:1102"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 3103,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.094,
+   "ocr_q": 0.907,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014837:1918090401:1103"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19180904_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.177,
+    0.072,
+    0.354,
+    0.307
+   ],
+   "ocr_hint": "Sopt.. 42 75[43 00 42 75(43 00/43 10\nOct. 43 25143 45 43 25/43 45/43 45\n1 .uni\nSept 26 07 27 00 26 95 27 00,26 92\nOct. 26 87/26 07 26 85 26 90/26 87\nItiha\nSept.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn84020107_19180904_e1_s04",
+    "box": [
+     0.013,
+     0.552,
+     0.188,
+     0.756
+    ],
+    "ocr_hint": "South Omaha Live Stock\nSouth Omaha, Kept. 4.\u2014Cattle\u2014Re 4.\u2014Cattle\u2014Receipts -\nceipts 4.\u2014Cattle\u2014Receipts 7,500; murket strong to lOdrHic\nhigher; steers $ 10.00do 1",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00767,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   12,
+   19,
+   20
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

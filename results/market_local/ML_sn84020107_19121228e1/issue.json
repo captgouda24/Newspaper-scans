@@ -1,0 +1,362 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84020107_19121228e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.2,
+    0.61,
+    0.53,
+    0.97
+   ],
+   "distant": true,
+   "heading": "South Omaha Live Stock.",
+   "market_place": "South Omaha, Neb.",
+   "date_text": "Dec. 27",
+   "source_text": null,
+   "note": "Begins under MARKETS heading at bottom of column x0.20-0.35, continues at top of next column to y~0.89",
+   "rows": [],
+   "place": {
+    "place": "South Omaha",
+    "state": "NE",
+    "lat": 41.2105544,
+    "lon": -95.9625144,
+    "miles": 77.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.34,
+    0.62,
+    0.69,
+    0.96
+   ],
+   "distant": true,
+   "heading": "Chicago Live Stock.",
+   "market_place": "Chicago, Ill.",
+   "date_text": "Dec. 27",
+   "source_text": null,
+   "note": "Begins at bottom of column x0.34-0.53, hog prices continue at top of column x0.53-0.69",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 486.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.53,
+    0.655,
+    0.69,
+    0.72
+   ],
+   "distant": false,
+   "heading": "South St. Joseph Live Stock.",
+   "market_place": "South St. Joseph, Mo.",
+   "date_text": "Dec. 27",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": "Cattle",
+     "commodity_text": "Cattle",
+     "grade_text": "steers",
+     "price_text": "$6.75 to 10.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Cattle",
+     "commodity_text": "Cattle",
+     "grade_text": "cows and heifers",
+     "price_text": "$3.75 to 8.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Cattle",
+     "commodity_text": "Cattle",
+     "grade_text": "calves",
+     "price_text": "$5.00 to 9.50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Hogs",
+     "commodity_text": "Hogs",
+     "grade_text": "top",
+     "price_text": "$7.45",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Hogs",
+     "commodity_text": "Hogs",
+     "grade_text": "bulk of sales",
+     "price_text": "$7.30 to 7.37½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Saint Joseph",
+    "state": "MO",
+    "lat": 39.7686055,
+    "lon": -94.8466322,
+    "miles": 106.3,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.53,
+    0.72,
+    0.69,
+    0.845
+   ],
+   "distant": true,
+   "heading": "Kansas City Live Stock.",
+   "market_place": "Kansas City, Mo.",
+   "date_text": "Dec. 27",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "MO",
+    "lat": 39.0997266,
+    "lon": -94.5785667,
+    "miles": 140.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.53,
+    0.86,
+    0.69,
+    0.96
+   ],
+   "distant": true,
+   "heading": "Chicago.",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": "Grain futures table (Open/High/Low/Close) for wheat, corn, oats, set under the Beatrice Grain Market heading",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 486.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.53,
+    0.84,
+    0.99,
+    0.97
+   ],
+   "distant": false,
+   "heading": "BEATRICE GRAIN MARKET.",
+   "market_place": "Beatrice",
+   "date_text": null,
+   "source_text": null,
+   "note": "Wheat line under heading at x0.53-0.69 y0.845-0.86; list continues without heading in columns x0.66-0.80 (corn, oats, Poultry) and x0.80-0.99 (turkeys, eggs, butter, Produce in Trade), y0.885-0.97; bbox also encloses the Chicago futures table",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": ".73",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "White corn",
+     "grade_text": null,
+     "price_text": ".40",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Yellow corn",
+     "grade_text": null,
+     "price_text": ".40",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Mixed corn",
+     "grade_text": null,
+     "price_text": ".38",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "White oats",
+     "grade_text": null,
+     "price_text": ".30",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Mixed oats",
+     "grade_text": null,
+     "price_text": ".28",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "New corn",
+     "grade_text": null,
+     "price_text": ".38",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Poultry",
+     "commodity_text": "Geese",
+     "grade_text": null,
+     "price_text": "7",
+     "per_text": "per pound",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Poultry",
+     "commodity_text": "Hens",
+     "grade_text": null,
+     "price_text": "9½",
+     "per_text": "per pound",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Poultry",
+     "commodity_text": "Ducks",
+     "grade_text": null,
+     "price_text": "9",
+     "per_text": "per pound",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Poultry",
+     "commodity_text": "Turkeys",
+     "grade_text": null,
+     "price_text": ".14",
+     "per_text": "per pound",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Poultry",
+     "commodity_text": "Eggs",
+     "grade_text": null,
+     "price_text": ".20",
+     "per_text": "per dozen",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Poultry",
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": ".19",
+     "per_text": "per pound",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Produce in Trade",
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": ".27",
+     "per_text": "per pound",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Produce in Trade",
+     "commodity_text": "Eggs",
+     "grade_text": null,
+     "price_text": ".2[5]",
+     "per_text": "per dozen",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Produce in Trade",
+     "commodity_text": "Hay",
+     "grade_text": null,
+     "price_text": "$13.50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Beatrice",
+    "state": "NE",
+    "lat": 40.267947,
+    "lon": -96.746795,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 3,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Fetched two extra zooms (x0.66-0.84 and x0.15-0.35) to find the Beatrice list continuation and the South Omaha start. South Omaha treated as Omaha stock yards (distant). Turkeys/Eggs/Butter follow the Poultry subhead in the next column; section assignment assumed."
+}
