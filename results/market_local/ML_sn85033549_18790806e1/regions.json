@@ -1,0 +1,107 @@
+{
+ "issue": "ML_sn85033549_18790806e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4081,
+   "ocr_real_words": 0.792,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.766,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_flint_ver01:data:sn85033549:00296023966:1879080601:0955"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4383,
+   "ocr_real_words": 0.866,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.85,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_flint_ver01:data:sn85033549:00296023966:1879080601:0956"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5164,
+   "ocr_real_words": 0.806,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.779,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_flint_ver01:data:sn85033549:00296023966:1879080601:0957"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5926,
+   "ocr_real_words": 0.749,
+   "ocr_clean": 0.932,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.713,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_flint_ver01:data:sn85033549:00296023966:1879080601:0958"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85033549_18790806_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.082,
+    0.657,
+    0.224,
+    0.83
+   ],
+   "ocr_hint": "Quotations for all kinds of pine\nlumber are unchanged and firm.\nThe Argus says : \"Coarse lumber\nis in active call. The trade gener generally -\nbut dealers here ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00354,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

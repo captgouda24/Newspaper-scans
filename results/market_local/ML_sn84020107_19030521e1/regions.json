@@ -1,0 +1,131 @@
+{
+ "issue": "ML_sn84020107_19030521e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866287:1903052101:0630"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866287:1903052101:0631"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866287:1903052101:0632"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866287:1903052101:0633"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19030521_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.413,
+    0.578,
+    0.557,
+    0.736
+   ],
+   "ocr_hint": "Local Grain Markets.\nThe market quotations for this locality at\n6p. m. today are:\nWheat- ,\n\u2022* 4. 55\nRejected. 50\nCorn CornWhite -\nWhite CornWhite . 34\nYellow...",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19030521_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.367,
+    0.606,
+    0.555,
+    0.724
+   ],
+   "ocr_hint": "Local Grain Markets.\nThe market quotations for this locality at\n6p. m. today are:\nWheat- ,\n\u2022* 4. 55\nRejected. 50\nCorn CornWhite -\nWhite CornWhite . 34\nYellow...",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn84020107_19030521_e1_s04",
+    "box": [
+     0.412,
+     0.384,
+     0.556,
+     0.525
+    ],
+    "ocr_hint": "July 0.47 9.07 9.40 9.50\nSept 0.32\nChicago Car Lots.\nWheat. 11\nOats. 110\nCattle .... 3,000\nCorn. 1*1\nHogs ..29,000\nEstimated Car Loads Tomorrow.\nWheat. 25\nCorn.",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 4,
+    "box": [
+     0.367,
+     0.606,
+     0.555,
+     0.724
+    ],
+    "ocr_hint": "Local Grain Markets.\nThe market quotations for this locality at\n6p. m. today are:\nWheat- ,\n\u2022* 4. 55\nRejected. 50\nCorn CornWhite -\nWhite CornWhite . 34\nYellow..."
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 2,
+  "regions_added": 0,
+  "cost_usd": 0.00708,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   12,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
