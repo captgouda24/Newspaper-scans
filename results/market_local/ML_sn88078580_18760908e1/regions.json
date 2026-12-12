@@ -1,0 +1,121 @@
+{
+ "issue": "ML_sn88078580_18760908e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10619,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.062,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_guildenstern_ver01:data:sn88078580:00280775204:1876090801:0076"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7443,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.153,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_guildenstern_ver01:data:sn88078580:00280775204:1876090801:0077"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9783,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.926,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_guildenstern_ver01:data:sn88078580:00280775204:1876090801:0078"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5816,
+   "ocr_real_words": 0.843,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.827,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_guildenstern_ver01:data:sn88078580:00280775204:1876090801:0079"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88078580_18760908_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.266,
+    0.462,
+    0.391,
+    0.598
+   ],
+   "ocr_hint": "Meat Markets. . ... 4\nMilb'nery Shops. 4\nJewelers 2\nBarber Shops 3\nHotels\nArt Galle V\"\nCrockery . ,\nNotions\". -.\nFancy Stationery, Books, etc.\nPlow Handle Facto",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88078580_18760908_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.595,
+    0.701,
+    0.726,
+    0.859
+   ],
+   "ocr_hint": "Ashtabula Market.\nASHTABULA, Aug. 17th, 1876.\nWheat, No. 1, White,...,- 81.15 1.20\ndo No. 1, Red 1.10 1.15\nCorn, shelled\nOats, 25.00 25\nCorn Meal, ...\nChopped F",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 2,
+  "regions_added": 0,
+  "cost_usd": 0.00519,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

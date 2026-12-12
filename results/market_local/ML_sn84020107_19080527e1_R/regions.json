@@ -1,0 +1,120 @@
+{
+ "issue": "ML_sn84020107_19080527e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014874:1908052701:0578"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014874:1908052701:0579"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014874:1908052701:0580"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014874:1908052701:0581"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19080527_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.447,
+    0.723,
+    0.592,
+    0.87
+   ],
+   "ocr_hint": "erns. southerns. Market steady to 10c lower.'\nNative steers, $5.00 @7.00; southern\nsteers, $3.50 @6.25; southern cows,\n$2.50@4.25; native cows and heif heifers,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19080527_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.576,
+    0,
+    0.719,
+    0.117
+   ],
+   "ocr_hint": "no. 4 hard wheat . .J3..... 90 \u00ae 97\nso. 2 mixed corn .....i.49\n*o. 8 mixed com .68%@89\n<o. 4 mixed corn .. v.., .67 % \u00ae 68\nlo. 2 yellow corn .69%\nSo. 3 yellow c",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn84020107_19080527_e1_s02",
+    "box": [
+     0.455,
+     0.49,
+     0.591,
+     0.586
+    ],
+    "ocr_hint": "LIVE STOCK MARKET\nChicago, May 26,\u2014The wheat",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0069,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   12,
+   19,
+   20
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
