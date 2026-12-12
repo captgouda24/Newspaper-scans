@@ -1,0 +1,93 @@
+{
+ "issue": "ML_unl2016270206_19021218e1",
+ "pages": [
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6110,
+   "ocr_real_words": 0.944,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.949,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth03_ver01%2Fdata%2F2016270206%2F00000000020%2F1902121801%2F0171.jp2"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6230,
+   "ocr_real_words": 0.945,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.958,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth03_ver01%2Fdata%2F2016270206%2F00000000020%2F1902121801%2F0172.jp2"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "unl2016270206_19021218_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.677,
+    0.227,
+    0.815,
+    0.429
+   ],
+   "ocr_hint": "buyer on the opening market, ho that\nsellers did not have much opportunity to\ncut loone. After about 3J loads hail\nhanged hands, trading came to a stand\nstill, ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "unl",
+  "host": "nebnewspapers.unl.edu",
+  "title_id": "unl2016270206",
+  "source_title_id": "2016270206",
+  "source_title": "The Plattsmouth journal",
+  "town": "Plattsmouth",
+  "state": "Nebraska",
+  "source_issue": "ML_2016270206_19021218e1",
+  "source_shard": "s20261212-053151_00004",
+  "pages": [
+   6
+  ],
+  "page_urls": {
+   "6": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth03_ver01%2Fdata%2F2016270206%2F00000000020%2F1902121801%2F0171.jp2/full/pct:75/0/default.jpg"
+  }
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 6,
+    "page_id": "unl2016270206_19021218_e1_s06",
+    "box": [
+     0.686,
+     0.04,
+     0.82,
+     0.126
+    ],
+    "ocr_hint": "Latest Quotations from South Omaha",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ]
+ }
+}
