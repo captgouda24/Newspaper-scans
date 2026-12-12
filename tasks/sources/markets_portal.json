@@ -1,0 +1,29 @@
+{
+ "type": "market_local",
+ "portal": true,
+ "description": "Local market prices from newspaper sites outside Chronicling America (Nebraska: Advantage Archives' county sites, UNL Nebraska Newspapers titles not on CA): issues whose page OCR (the site's own) shows a local market region, the pages with that region only, images staged on Hugging Face (scripts/portal/reading_stage.py). Read right after Chronicling America's Nebraska rows (owner, 2026-12-12).",
+ "index": "tasks/sources/index_markets_portal.tsv.gz",
+ "titles": "tasks/sources/titles/portal_titles.json",
+ "id_prefix": "ML",
+ "pages_per_task": 0,
+ "est_minutes_per_page": 1,
+ "priority": -1,
+ "status": "ready",
+ "replicate_every": 20,
+ "instructions_version": "v1",
+ "screen": false,
+ "after": {
+  "source": "markets_local",
+  "states": [
+   "Nebraska"
+  ]
+ },
+ "n_tasks": 4413,
+ "n_issues": 4413,
+ "n_pages": 5828,
+ "n_papers": 97,
+ "sites": {
+  "adv": 3494,
+  "unl": 919
+ }
+}
