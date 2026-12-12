@@ -1,0 +1,116 @@
+{
+ "issue": "ML_sn84027329_18700310e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9488,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.931,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528864:1870031001:0100"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 10423,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528864:1870031001:0101"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9331,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528864:1870031001:0102"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6444,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528864:1870031001:0103"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027329_18700310_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.647,
+    0.566,
+    0.764,
+    0.92
+   ],
+   "ocr_hint": "and Produce dealers, south west corner of the\nSquare, Oskaloosa,\nWheat per bushel, old. - - $ 75@i10\nFlour \u201c cwt. Fall, - . 8 5002 00\nRnckwhcat, per bn - - - - ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.05645,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   9,
+   11
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
