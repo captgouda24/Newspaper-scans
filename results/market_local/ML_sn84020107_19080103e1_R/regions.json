@@ -1,0 +1,123 @@
+{
+ "issue": "ML_sn84020107_19080103e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 3,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014874:1908010301:0060"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014874:1908010301:0061"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014874:1908010301:0062"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014874:1908010301:0063"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19080103_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.0,
+    0.44,
+    0.56,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c1",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  2
+ ],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn84020107_19080103_e1_s02",
+    "box": [
+     0.296,
+     0.464,
+     0.442,
+     0.626
+    ],
+    "ocr_hint": "South Omaha Stock Market.\nSouth Omaha, Neb., Jan. 2.\u2014\nCattle\u2014Receipts# 2,800; market on\nbeef steers, steady to strong; good\nto choice cornfeds, $5.00 <\u00a7 5.50; f",
+    "distant_cities": [
+     "omaha"
+    ]
+   },
+   {
+    "page_seq": 2,
+    "page_id": "sn84020107_19080103_e1_s02",
+    "box": [
+     0.297,
+     0.667,
+     0.442,
+     0.863
+    ],
+    "ocr_hint": "May| 13.35 13.35 13.27 13.27\nKansas City Cash Market.\nNo. 2 hard wheat.98% @1.02\nNo. 3 hard wheat.96@99\nNo. 4 hard wheat ..96@98\nNo. 2 mixed corn .52@53\nNo. 3 m",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 1,
+  "cost_usd": 0.00713,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   12,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

@@ -1,0 +1,199 @@
+{
+ "issue": "ML_sn84020107_19220603e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4321,
+   "ocr_real_words": 0.954,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.963,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_indigobunting_ver01:data:sn84020107:00517014710:1922060301:0112"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 3020,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.087,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_indigobunting_ver01:data:sn84020107:00517014710:1922060301:0113"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3323,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_indigobunting_ver01:data:sn84020107:00517014710:1922060301:0114"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3185,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.237,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_indigobunting_ver01:data:sn84020107:00517014710:1922060301:0115"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3944,
+   "ocr_real_words": 0.946,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_indigobunting_ver01:data:sn84020107:00517014710:1922060301:0116"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4346,
+   "ocr_real_words": 0.956,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.956,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_indigobunting_ver01:data:sn84020107:00517014710:1922060301:0117"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19220603_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.302,
+    0.145,
+    0.452,
+    0.421
+   ],
+   "ocr_hint": "Wheat ..I.$. $1.10\nCorn.-.. 46c\nEggs.-.-...17c\nHens .-.-.- 18c\nOld roosters.x...7c\nBroilers..\u2014.$... 30c j\nDucks.-.-.10c\nGeese.;.-.$.6c\nTurkeys ..-.-.26c\nCentral",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19220603_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.307,
+    0.73,
+    0.448,
+    0.782
+   ],
+   "ocr_hint": "St. Joseph Live Stock\nSt. Joseph, June\u20183.\u2014Cattle receipts\n400; market, steady.\nHog receipts, 5,000; marke, 5c high higher; -\ner; higher; top, $10.65; bulk, $10.",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn84020107_19220603_e1_s02",
+    "box": [
+     0.305,
+     0.493,
+     0.452,
+     0.81
+    ],
+    "ocr_hint": "Oats\u2014Unchanged to l-2c lower, fair\ndemand, 19 cars.\nOmaha, June 3.\u2014Wheat, No. 2\nhard, $1.17@$1.20; No. 3 hard, $1.14\n@$1.16; No. 4 hard, $1.14.\nCorn, No. 1 whit",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 2,
+    "box": [
+     0.307,
+     0.73,
+     0.448,
+     0.782
+    ],
+    "ocr_hint": "St. Joseph Live Stock\nSt. Joseph, June\u20183.\u2014Cattle receipts\n400; market, steady.\nHog receipts, 5,000; marke, 5c high higher; -\ner; higher; top, $10.65; bulk, $10."
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.0103,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   12,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
