@@ -1,0 +1,174 @@
+{
+ "issue": "ML_sn84020107_19181228e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2527,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014849:1918122801:0260"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3743,
+   "ocr_real_words": 0.939,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.944,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014849:1918122801:0261"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3101,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.074,
+   "ocr_q": 0.917,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014849:1918122801:0262"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3268,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014849:1918122801:0263"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3001,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.92,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014849:1918122801:0264"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3333,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.941,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014849:1918122801:0265"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19181228_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.335,
+    0.616,
+    0.505,
+    0.8
+   ],
+   "ocr_hint": "Cream . 72c\nHens . 221 221Springs -\nSprings 221Springs . 20c\nYoung roosters .:. 20'\nNo. 1 eggs . 50\"\nNo. 2 eggs . 50c\nOld cocks.....,14c\nDucks .. ITc\nGeese . 15",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84020107_19181228_e1_s03",
+    "box": [
+     0.336,
+     0.32,
+     0.506,
+     0.467
+    ],
+    "ocr_hint": "South Omaha, Dec. 28.\u2014Cattle 28.\u2014CattleReceipts --\nReceipts 28.\u2014CattleReceipts 900; \u25a0 market steady; steers\n9.0018.50; cows & heifers 6.75(5)13.00;\ndockers & fe",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.01091,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   12,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
