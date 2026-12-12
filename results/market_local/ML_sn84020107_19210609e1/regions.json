@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn84020107_19210609e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5103,
+   "ocr_real_words": 0.968,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.983,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014680:1921060901:0382"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3598,
+   "ocr_real_words": 0.955,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.959,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014680:1921060901:0383"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2950,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.917,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014680:1921060901:0384"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3441,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.107,
+   "ocr_q": 0.91,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014680:1921060901:0385"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19210609_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.318,
+    0.797,
+    0.442,
+    0.9
+   ],
+   "ocr_hint": "PRODUCE, FEED, FLOUR,\nPhone 93X, Blue Springs",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19210609_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.182,
+    0.355,
+    0.326,
+    0.592
+   ],
+   "ocr_hint": "BEATRICE MARKETS\n(Furnished by Gwift Sc Co.)\nHens . 18p\nEggs . 16c\nBroilers, 1% to 2 pounds.26c\nOld roosters ....._. 6c\nDucks ___... 7c\nGeese 2c\nTurkeys . 18c H",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn84020107_19210609_e1_s04",
+    "box": [
+     0.182,
+     0.651,
+     0.329,
+     0.96
+    ],
+    "ocr_hint": "Kansas City, June 9.\u2014Cattle re receipts, -\nceipts, receipts, 3,54)0; market strong; steers,\n$7.25<0>8.75; cows ft heifers, $1.75\n@8.25; stockers @ feeders, $5@\n",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ]
+ }
+}
