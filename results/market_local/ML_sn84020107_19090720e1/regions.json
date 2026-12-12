@@ -1,0 +1,120 @@
+{
+ "issue": "ML_sn84020107_19090720e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014904:1909072001:0126"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014904:1909072001:0127"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014904:1909072001:0128"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014904:1909072001:0129"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19090720_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.303,
+    0.603,
+    0.459,
+    0.8
+   ],
+   "ocr_hint": "Local Grain Market.\n*\nWheat.11.00\n$\nYellow corn.60c\n*\nWhite corn . 62c\n*\n*\nMixed corn. 60c\n*\nWhite oats.41c\nMixed oats.40c\n* *\nCash Produce Market Today.\nButter",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn84020107_19090720_e1_s02",
+    "box": [
+     0.301,
+     0.438,
+     0.446,
+     0.793
+    ],
+    "ocr_hint": "Market 5c higher.\nCattle \u2014 Chicago 3,000; Kansas\nCity 10,000; Omaha 4,500.\nMarket 10c to 25c lower.\nToday\u2019s Kansas City Markets.\nNo. 2 hard wheat .... 1.14 to 1",
+    "distant_cities": [
+     "chicago",
+     "kansas city",
+     "omaha"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 2,
+    "box": [
+     0.303,
+     0.603,
+     0.459,
+     0.8
+    ],
+    "ocr_hint": "Local Grain Market.\n*\nWheat.11.00\n$\nYellow corn.60c\n*\nWhite corn . 62c\n*\n*\nMixed corn. 60c\n*\nWhite oats.41c\nMixed oats.40c\n* *\nCash Produce Market Today.\nButter"
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00688,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

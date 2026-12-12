@@ -1,0 +1,132 @@
+{
+ "issue": "ML_sn84020107_19090927e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014904:1909092701:0366"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014904:1909092701:0367"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014904:1909092701:0368"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014904:1909092701:0369"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19090927_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.161,
+    0.488,
+    0.306,
+    0.673
+   ],
+   "ocr_hint": "Whte corn.58c\nMixed corn.57c\nWhite oats. 36c\nMixed oats.34c\nOld hens, per pound.10%\nSpring chickens, per pound .. 10 %c\nOld Boosters, per pound.4c\nDucks, per po",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19090927_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.032,
+    0.935,
+    0.171,
+    0.975
+   ],
+   "ocr_hint": "Local Crain Market.\nWheat...93c\nTallow corn. .68c",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn84020107_19090927_e1_s04",
+    "box": [
+     0.03,
+     0.732,
+     0.175,
+     1
+    ],
+    "ocr_hint": "Hogs \u2014 Chicago 24,000; Kansas\nCity 9,000; Omaha 3,500.\nMarket slow.\nCattle \u2014 Chicago 27,000; Kansas\nCity 3,000; Omaha 8,600.\nMarket steady.\nWheat 40; corn 212; ",
+    "distant_cities": [
+     "chicago",
+     "kansas city",
+     "omaha"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 4,
+    "box": [
+     0.032,
+     0.935,
+     0.171,
+     0.975
+    ],
+    "ocr_hint": "Local Crain Market.\nWheat...93c\nTallow corn. .68c"
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0073,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

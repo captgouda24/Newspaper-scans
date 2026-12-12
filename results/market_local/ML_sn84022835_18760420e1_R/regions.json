@@ -1,0 +1,125 @@
+{
+ "issue": "ML_sn84022835_18760420e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 7789,
+   "ocr_real_words": 0.815,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.786,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dunning_ver01:data:sn84022835:00237285001:1876042001:0323"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6049,
+   "ocr_real_words": 0.67,
+   "ocr_clean": 0.856,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.586,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dunning_ver01:data:sn84022835:00237285001:1876042001:0324"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5923,
+   "ocr_real_words": 0.548,
+   "ocr_clean": 0.842,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.472,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dunning_ver01:data:sn84022835:00237285001:1876042001:0325"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6998,
+   "ocr_real_words": 0.766,
+   "ocr_clean": 0.901,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.705,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dunning_ver01:data:sn84022835:00237285001:1876042001:0326"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn84022835_18760420_e1_s01",
+    "box": [
+     0.178,
+     0.343,
+     0.315,
+     0.529
+    ],
+    "ocr_hint": "The Chicago produce markets were\ngenerally slow yesterday. Mess pork\nwas dull and 5c per brl lower, closing\nat $22.35 cash and $22.05 for May. Lard\nwas quiet an",
+    "distant_cities": [
+     "chicago"
+    ]
+   },
+   {
+    "page_seq": 4,
+    "page_id": "sn84022835_18760420_e1_s04",
+    "box": [
+     0.069,
+     0.504,
+     0.208,
+     0.614
+    ],
+    "ocr_hint": "New York, 452,371 beeves, 5,080 cows,\n118,780 calves, 1,233,984 sheep, 1,388, 1,388,-514 -\n514 1,388,-514 swine. Beef averaged for the year\n$11.13 per 100 pound",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00684,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
