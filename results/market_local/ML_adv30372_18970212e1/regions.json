@@ -1,0 +1,103 @@
+{
+ "issue": "ML_adv30372_18970212e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 8,
+   "ocr_words": 7606,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.943,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://dixoncounty.advantage-preservation.com/viewer/GetPdfFile?34358613"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8072,
+   "ocr_real_words": 0.734,
+   "ocr_clean": 0.919,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.689,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://dixoncounty.advantage-preservation.com/viewer/GetPdfFile?34358614"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4914,
+   "ocr_real_words": 0.853,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.827,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://dixoncounty.advantage-preservation.com/viewer/GetPdfFile?34358615"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6928,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://dixoncounty.advantage-preservation.com/viewer/GetPdfFile?34358616"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "dixoncounty.advantage-preservation.com",
+  "title_id": "adv30372",
+  "source_title_id": "30372",
+  "source_title": "Emerson Enterprise",
+  "town": "Emerson",
+  "state": "Nebraska",
+  "source_issue": "Padv_dixoncounty_30372_189702_18970212",
+  "source_shard": "20261211-135203_00114",
+  "pages": [
+   1,
+   2
+  ],
+  "page_urls": {
+   "1": "https://dixoncounty.advantage-preservation.com/viewer/GetPdfFile?34358613",
+   "2": "https://dixoncounty.advantage-preservation.com/viewer/GetPdfFile?34358614"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 2,
+  "regions_added": 0,
+  "cost_usd": 0.00351,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

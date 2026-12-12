@@ -1,0 +1,87 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_adv31975_18920407e1",
+ "pages_checked": [
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.15,
+    0.108,
+    0.28,
+    0.121
+   ],
+   "distant": false,
+   "heading": "Steers $3.25. Hogs $4.20. Wheat 57c. Corn 22c. Oats 20c.",
+   "market_place": "Greeley",
+   "date_text": null,
+   "source_text": null,
+   "note": "Greeley Herald local item Running-text item; the line is cut at the right edge, so \"Wheat\" is read from \"Wh\"",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Steers",
+     "grade_text": null,
+     "price_text": "$3.25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hogs",
+     "grade_text": null,
+     "price_text": "$4.20",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "57c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": null,
+     "price_text": "22c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": "20c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Greeley",
+    "state": "NE",
+    "lat": 41.5486236,
+    "lon": -98.5311848,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The first line of the item is cut at the right edge of image 1, so \"Wheat\" is inferred from the visible \"Wh\". Prices are fully legible."
+}
