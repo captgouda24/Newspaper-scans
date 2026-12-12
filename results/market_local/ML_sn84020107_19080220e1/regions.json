@@ -1,0 +1,92 @@
+{
+ "issue": "ML_sn84020107_19080220e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014874:1908022001:0230"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014874:1908022001:0231"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014874:1908022001:0232"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014874:1908022001:0233"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19080220_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.443,
+    0.311,
+    0.586,
+    0.512
+   ],
+   "ocr_hint": "52 5-8c and sold at 52 3-8c.\nKansas City, Feb. 19.\u2014Cattle\u2014\nReceipts, 7,000, including 100 south southerns. -\nerns. southerns. Market 5c to 10c higher. Na Na;ive",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84020107_19080220_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.443,
+    0.539,
+    0.586,
+    0.74
+   ],
+   "ocr_hint": "May | 11.40| 11.40| 11.121 11.15\nJuly| 11.75| 11.751 11.50| 11.55\nto. 2 hard wheat.90% @95%\nto. 3 hard wheat.91 @93\nto. 4 hard wheat.84% @91\nto. 2 mixed corn.54",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00772,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
