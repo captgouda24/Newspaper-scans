@@ -1,0 +1,139 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_unlsn84022825_18740528e1",
+ "pages_checked": [
+  2
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.46,
+    0.28,
+    0.64,
+    0.4
+   ],
+   "distant": false,
+   "heading": "HOME MARKETS.",
+   "market_place": "Plattsmouth",
+   "date_text": "Reported by White & Darrah",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "90@93",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn Sheld",
+     "grade_text": null,
+     "price_text": "45@48",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": "40@42",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Rye",
+     "grade_text": null,
+     "price_text": "50@60",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Barley",
+     "grade_text": null,
+     "price_text": "1,10",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Plattsmouth",
+    "state": "NE",
+    "lat": 41.0113881,
+    "lon": -95.8822312,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.46,
+    0.33,
+    0.64,
+    0.36
+   ],
+   "distant": true,
+   "heading": "LATEST NEW YORK MARKETS.",
+   "market_place": "New York",
+   "date_text": "May 2",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 1140.3,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.46,
+    0.35,
+    0.64,
+    0.41
+   ],
+   "distant": true,
+   "heading": "LATEST CHICAGO MARKETS.",
+   "market_place": "Chicago",
+   "date_text": "May 20",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 430.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Home markets block at roughly y 0.275-0.31; NY and Chicago blocks are wire (money/gold NY; flour, grain, hogs, cattle Chicago) and noted only. Bboxes approximate."
+}

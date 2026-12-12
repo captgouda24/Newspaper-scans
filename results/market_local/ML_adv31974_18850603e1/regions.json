@@ -1,0 +1,130 @@
+{
+ "issue": "ML_adv31974_18850603e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4093,
+   "ocr_real_words": 0.8,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.794,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://scotiapublic.advantage-preservation.com/viewer/GetPdfFile?47665292"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11905,
+   "ocr_real_words": 0.796,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.786,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://scotiapublic.advantage-preservation.com/viewer/GetPdfFile?47665293"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8158,
+   "ocr_real_words": 0.773,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.748,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://scotiapublic.advantage-preservation.com/viewer/GetPdfFile?47665294"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3536,
+   "ocr_real_words": 0.772,
+   "ocr_clean": 0.918,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.724,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://scotiapublic.advantage-preservation.com/viewer/GetPdfFile?47665295"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv31974_18850603_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.839,
+    0.69,
+    0.994,
+    0.839
+   ],
+   "ocr_hint": "Hogs, psr cwt 2.00\nSheep, per Head 2.2S\nButter, per Hi 10\nYt&s,\nDressed Chickens, per lb 10\nDressed Turkeys, per lb 1C [Corrected Every Wednesday.]\n.* 40",
+   "distant_hint": false
+  },
+  {
+   "page_id": "adv31974_18850603_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.142,
+    0.76,
+    0.299,
+    0.984
+   ],
+   "ocr_hint": "FLAX BEEP\u2014Nominal nt J1.38.\nJ'IIOVISIOKS\u2014Pork, lower; S10.6O@10.S5 for\nciudi and May, S10.u2%&10.55 fut- Jutiu,\nS1O.C3%01O.6B for Jul> Lard, lower: $0.45\u00ae\n0.47%",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "scotiapublic.advantage-preservation.com",
+  "title_id": "adv31974",
+  "source_title_id": "31974",
+  "source_title": "Scotia Herald",
+  "town": "Scotia",
+  "state": "Nebraska",
+  "source_issue": "Padv_scotiapublic_31974_188506_18850603",
+  "source_shard": "20261211-045347_00098",
+  "pages": [
+   1,
+   3
+  ],
+  "page_urls": {
+   "1": "https://scotiapublic.advantage-preservation.com/viewer/GetPdfFile?47665292",
+   "3": "https://scotiapublic.advantage-preservation.com/viewer/GetPdfFile?47665294"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00328,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

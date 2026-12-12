@@ -1,0 +1,120 @@
+{
+ "issue": "ML_sn95073194_18930201e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 1394,
+   "ocr_real_words": 0.955,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.971,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539276:1893020101:0228"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1486,
+   "ocr_real_words": 0.965,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.979,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539276:1893020101:0229"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3736,
+   "ocr_real_words": 0.868,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.868,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539276:1893020101:0230"
+  },
+  {
+   "page_seq": 4,
+   "ocr": false,
+   "note": "OCR unreadable: 'NoneType' object has no attribute 'group'",
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539276:1893020101:0231"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_18930201_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.26,
+    0.709,
+    0.388,
+    0.808
+   ],
+   "ocr_hint": "Cattle, 23.63G; hogs. 30.078; sneep.\n5.171. Tho receipts one year ago for\nthe same period were 13,776 cattle.\n40.964 nogs and 30.470 sheep.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_18930201_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.822,
+    0.832,
+    0.955,
+    0.984
+   ],
+   "ocr_hint": "General Produce Commission Mer Merchants -\n341D Cottasje Grove Avenue, Chicago, HI.\nTo all Shippers of Produce. Wanted: Butter,\nChr-eoe, Eiikh. Potato, Apples, ",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn95073194_18930201_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.44,
+    0.0,
+    1.0,
+    0.56
+   ],
+   "ocr_hint": "haiku screen: r1c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  4,
+  2
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.00672,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
