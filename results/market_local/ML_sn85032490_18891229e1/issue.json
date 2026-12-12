@@ -1,0 +1,883 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85032490_18891229e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.174,
+    0.267,
+    0.301,
+    0.43
+   ],
+   "distant": true,
+   "heading": "Chicago cash quotations, receipts and shipments, butter, eggs",
+   "market_place": "Chicago",
+   "date_text": "Dec. 28",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 588.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.174,
+    0.436,
+    0.301,
+    0.561
+   ],
+   "distant": true,
+   "heading": "Kansas City Produce",
+   "market_place": "Kansas City, Mo.",
+   "date_text": "Dec. 28",
+   "source_text": "The Daily Indicator reports",
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "MO",
+    "lat": 39.0997266,
+    "lon": -94.5785667,
+    "miles": 178.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.174,
+    0.569,
+    0.301,
+    0.605
+   ],
+   "distant": true,
+   "heading": "Kansas City Live Stock",
+   "market_place": "Kansas City, Mo.",
+   "date_text": "Dec. 28",
+   "source_text": "The Daily Indicator reports",
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "MO",
+    "lat": 39.0997266,
+    "lon": -94.5785667,
+    "miles": 178.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.174,
+    0.611,
+    0.301,
+    0.653
+   ],
+   "distant": true,
+   "heading": "Chicago Live Stock",
+   "market_place": "Chicago, Ill.",
+   "date_text": "Dec. 28",
+   "source_text": "The Drovers' Journal reports",
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 588.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.174,
+    0.663,
+    0.301,
+    0.695
+   ],
+   "distant": true,
+   "heading": "St. Louis Live Stock",
+   "market_place": "St. Louis, Mo.",
+   "date_text": "Dec. 28",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Saint Louis",
+    "state": "MO",
+    "lat": 38.6272733,
+    "lon": -90.1978889,
+    "miles": 393.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.048,
+    0.642,
+    0.172,
+    0.674
+   ],
+   "distant": false,
+   "heading": "Wichita Grain Market",
+   "market_place": "Wichita, Kan.",
+   "date_text": "Dec. 28",
+   "source_text": null,
+   "note": "Car lots on track",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "good milling",
+     "price_text": "[5]6@58c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "other grades",
+     "price_text": "50 and down",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": "No. 3",
+     "price_text": "13c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": "12@1[3]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Rye",
+     "grade_text": "No. 2",
+     "price_text": "2[2]@25c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Rye",
+     "grade_text": "No. 3",
+     "price_text": "23@24c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hay",
+     "grade_text": null,
+     "price_text": "$4 50",
+     "per_text": "per ton",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hay",
+     "grade_text": "in car lots",
+     "price_text": "$4 00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Ground corn",
+     "grade_text": "chop, in car lots",
+     "price_text": "55c",
+     "per_text": "per 100 lbs",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Wichita",
+    "state": "KS",
+    "lat": 37.6860234,
+    "lon": -97.335571,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.048,
+    0.682,
+    0.172,
+    0.729
+   ],
+   "distant": false,
+   "heading": "Wichita Produce Market",
+   "market_place": "Wichita, Kan.",
+   "date_text": "Dec. 28",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Potatoes",
+     "grade_text": "Kansas",
+     "price_text": "40c",
+     "per_text": "per bu",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Potatoes",
+     "grade_text": "northern",
+     "price_text": "50c",
+     "per_text": "per bu",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oranges",
+     "grade_text": "Mexican",
+     "price_text": "3 75",
+     "per_text": "per crate",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oranges",
+     "grade_text": "Florida",
+     "price_text": "3 75",
+     "per_text": "per box",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Lemons",
+     "grade_text": "Mes.",
+     "price_text": "5 00",
+     "per_text": "per box",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Apples",
+     "grade_text": null,
+     "price_text": "90c",
+     "per_text": "per bu",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Apples",
+     "grade_text": null,
+     "price_text": "$3 00",
+     "per_text": "per bbl",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cabbages",
+     "grade_text": "northern",
+     "price_text": "$2 50",
+     "per_text": "per 100 lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Onions",
+     "grade_text": "Spanish",
+     "price_text": "?c",
+     "per_text": "per bu",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Onions",
+     "grade_text": "Kansas",
+     "price_text": "[6]0c",
+     "per_text": "per bu",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Bananas",
+     "grade_text": null,
+     "price_text": "$1 50@2 50",
+     "per_text": "per bunch",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Eggs",
+     "grade_text": null,
+     "price_text": "14@15",
+     "per_text": "per doz",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": "fancy creamery",
+     "price_text": "25c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": "choice creamery",
+     "price_text": "22c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": "choice butter",
+     "price_text": "1[5]c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": "fair",
+     "price_text": "1[2]c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": "cooking butter",
+     "price_text": "10c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Chickens",
+     "grade_text": "dressed",
+     "price_text": "6½@8c",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Chickens",
+     "grade_text": "live",
+     "price_text": "$2 50",
+     "per_text": "per doz",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Wichita",
+    "state": "KS",
+    "lat": 37.6860234,
+    "lon": -97.335571,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.048,
+    0.738,
+    0.172,
+    0.761
+   ],
+   "distant": false,
+   "heading": "Wichita Hide and Tallow Market",
+   "market_place": "Wichita, Kan.",
+   "date_text": "Dec. 28",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Hides",
+     "grade_text": "No. 1 green",
+     "price_text": "3c",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hides",
+     "grade_text": "No. 2 green",
+     "price_text": "2c",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hides",
+     "grade_text": "No. 1 green salt",
+     "price_text": "3c",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hides",
+     "grade_text": "No. 2 green salt",
+     "price_text": "2½c",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hides",
+     "grade_text": "dry",
+     "price_text": "4@6½c",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Tallow",
+     "grade_text": "No. 1",
+     "price_text": "3¼c",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Tallow",
+     "grade_text": "No. 2",
+     "price_text": "2½c",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Sheep pelts",
+     "grade_text": null,
+     "price_text": "30@75c",
+     "per_text": "each",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Wichita",
+    "state": "KS",
+    "lat": 37.6860234,
+    "lon": -97.335571,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.048,
+    0.767,
+    0.172,
+    0.869
+   ],
+   "distant": false,
+   "heading": "Wichita Provision Market",
+   "market_place": "Wichita, Kan.",
+   "date_text": "Dec. 28",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Sugar cured meats",
+     "grade_text": "Hams, 15 pounds and up",
+     "price_text": "10c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Sugar cured meats",
+     "grade_text": "Hams, 12½ pounds and up",
+     "price_text": "11c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Sugar cured meats",
+     "grade_text": "Hams, small sizes, 10 to 12 pounds",
+     "price_text": "11c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Sugar cured meats",
+     "grade_text": "Breakfast bacon",
+     "price_text": "8½c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Sugar cured meats",
+     "grade_text": "Dried beef-ham (extra dry)",
+     "price_text": "10c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Sugar cured meats",
+     "grade_text": "Smoked beef tongues",
+     "price_text": "$4 50",
+     "per_text": "per doz",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Sugar cured meats",
+     "grade_text": "Cottage or boneless hams",
+     "price_text": "7½c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Side meats",
+     "grade_text": "Short clear sides (dry salt)",
+     "price_text": "6⅝c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Side meats",
+     "grade_text": "Clear backs",
+     "price_text": "6¼c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Side meats",
+     "grade_text": "Long clear bacon",
+     "price_text": "6⅝c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Side meats",
+     "grade_text": "Bacon shoulders",
+     "price_text": "5¼c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Sausage",
+     "grade_text": "Fresh pork sausage No 1",
+     "price_text": "6c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Sausage",
+     "grade_text": "Fresh pork sausage (extras)",
+     "price_text": "6½c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Lard",
+     "grade_text": "Choice family",
+     "price_text": "6c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Lard",
+     "grade_text": "Bakers' special",
+     "price_text": "6½c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Lard",
+     "grade_text": "Pure leaf",
+     "price_text": "6¾c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Lard",
+     "grade_text": "P. S.",
+     "price_text": "6¼c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Fresh meats",
+     "grade_text": "Sides or whole carcass",
+     "price_text": "3¾@4¼c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Fresh meats",
+     "grade_text": "Hind quarters",
+     "price_text": "5½@?c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Fresh meats",
+     "grade_text": "Forequarters",
+     "price_text": "2½@3½c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Fresh meats",
+     "grade_text": "Loins",
+     "price_text": "7½@9½c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Fresh meats",
+     "grade_text": "Pork loins",
+     "price_text": "6c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Fresh meats",
+     "grade_text": "Tender loins",
+     "price_text": "8c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Fresh meats",
+     "grade_text": "Spare ribs",
+     "price_text": "4c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Fresh meats",
+     "grade_text": "Backbones",
+     "price_text": "2c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Wichita",
+    "state": "KS",
+    "lat": 37.6860234,
+    "lon": -97.335571,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.048,
+    0.878,
+    0.172,
+    0.903
+   ],
+   "distant": false,
+   "heading": "Wichita Flour Market",
+   "market_place": "Wichita, Kan.",
+   "date_text": "Dec. 28",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Flour",
+     "grade_text": "Best patent (standard price)",
+     "price_text": "$2 10",
+     "per_text": "per cwt",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Flour",
+     "grade_text": "Second grade",
+     "price_text": "1 80",
+     "per_text": "per cwt",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Flour",
+     "grade_text": "Extra fancy",
+     "price_text": "1 70",
+     "per_text": "per cwt",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Flour",
+     "grade_text": "Fancy",
+     "price_text": "1 50",
+     "per_text": "per cwt",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Shipstuff",
+     "grade_text": "bulk",
+     "price_text": "40",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Bran",
+     "grade_text": null,
+     "price_text": "35",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Wichita",
+    "state": "KS",
+    "lat": 37.6860234,
+    "lon": -97.335571,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": null
+}
