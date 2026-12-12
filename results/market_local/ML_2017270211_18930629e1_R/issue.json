@@ -1,0 +1,70 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2017270211_18930629e1_R",
+ "pages_checked": [
+  6
+ ],
+ "reports": [
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.225,
+    0.665,
+    0.33,
+    0.865
+   ],
+   "distant": true,
+   "heading": "THE MARKETS. Kansas City Grain.",
+   "market_place": "Kansas City",
+   "date_text": null,
+   "source_text": null,
+   "note": "wire report",
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 160.8,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.225,
+    0.865,
+    0.33,
+    0.99
+   ],
+   "distant": true,
+   "heading": "KANSAS CITY LIVE STOCK.",
+   "market_place": "Kansas City, Mo.",
+   "date_text": "June 27",
+   "source_text": null,
+   "note": "wire report",
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "MO",
+    "lat": 39.0997266,
+    "lon": -94.5785667,
+    "miles": 163.3,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [
+   4,
+   5
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "No flagged regions. Pages 4 and 5 have no OCR and their overviews could not be fetched (loc.gov lists no image), so they are unchecked. Page 6: the region dropped by the distant filter is the Kansas City grain and live stock wire reports, noted as distant with no rows. No local Lincoln market report seen."
+}
