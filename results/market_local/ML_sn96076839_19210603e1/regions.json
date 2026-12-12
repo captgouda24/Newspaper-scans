@@ -1,0 +1,149 @@
+{
+ "issue": "ML_sn96076839_19210603e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3903,
+   "ocr_real_words": 0.97,
+   "ocr_clean": 0.997,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.988,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_flint_ver01:data:sn96076839:00296023930:1921060301:1043"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4623,
+   "ocr_real_words": 0.946,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.957,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_flint_ver01:data:sn96076839:00296023930:1921060301:1044"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 9,
+   "ocr_words": 4214,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.077,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_flint_ver01:data:sn96076839:00296023930:1921060301:1045"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5429,
+   "ocr_real_words": 0.963,
+   "ocr_clean": 0.997,
+   "ocr_digits": 0.002,
+   "ocr_q": 0.981,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_flint_ver01:data:sn96076839:00296023930:1921060301:1046"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2287,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.933,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_flint_ver01:data:sn96076839:00296023930:1921060301:1047"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3084,
+   "ocr_real_words": 0.962,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.977,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_flint_ver01:data:sn96076839:00296023930:1921060301:1048"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn96076839_19210603_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.35,
+    0.794,
+    0.502,
+    0.89
+   ],
+   "ocr_hint": "Butter and Eggs\nBUTTER Best creamery in tubs, 26c\nasked per lb.\nEGGS Fresh current receipts, 23c ask asked, -\ned, asked, 22 l-4c bid per doz.\nLife Sentence for ",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn96076839_19210603_e1_s03",
+    "box": [
+     0.347,
+     0.05,
+     0.505,
+     0.862
+    ],
+    "ocr_hint": "Live atock prices at Chicago trended\nSownward the paat week, lloga broke\nI5fu 60o per 100 pounds. Heef steers down\n15&60O. Dutcher cows and heifers 6040\n75c. Ve",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.35,
+     0.794,
+     0.502,
+     0.89
+    ],
+    "ocr_hint": "Butter and Eggs\nBUTTER Best creamery in tubs, 26c\nasked per lb.\nEGGS Fresh current receipts, 23c ask asked, -\ned, asked, 22 l-4c bid per doz.\nLife Sentence for "
+   }
+  ]
+ }
+}
