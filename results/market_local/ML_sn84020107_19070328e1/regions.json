@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn84020107_19070328e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014850:1907032801:0298"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014850:1907032801:0299"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014850:1907032801:0300"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014850:1907032801:0301"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014850:1907032801:0302"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 4,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014850:1907032801:0303"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19070328_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.415,
+    0.472,
+    0.56,
+    0.883
+   ],
+   "ocr_hint": "Closing prices:\nWheat\u2014May, 75%cf July, 77%c.\nCorn\u2014May, 46@46%c; July, 45%c.\nOats\u2014May, 42%c; July, 37%@37%c.\nPork\u2014May, $16.27%; July, |16.25.\nLard\u2014May, $8.90; Ju",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84020107_19070328_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.675,
+    0.41,
+    0.82,
+    0.53
+   ],
+   "ocr_hint": "Mo, 2 hard wheat.76-73\nNo. 3 \u201c \u201c 67-72*\nNo. 4 \u201c 60-70*\nNo. 2yellow corn.\nNo. 2 white corn. 42\nNo. 2 \u201c \u201c 4J*\nNo. 4 \u201c \" ...80-40\nNo. 2 wired corn. 40*-*\nNo 3 \u2022* 3",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   6
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.01064,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
