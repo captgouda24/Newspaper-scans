@@ -1,0 +1,113 @@
+{
+ "issue": "ML_sn84027398_18731023e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7779,
+   "ocr_real_words": 0.85,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.827,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn84027398:00279528438:1873102301:0374"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6448,
+   "ocr_real_words": 0.699,
+   "ocr_clean": 0.846,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.604,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn84027398:00279528438:1873102301:0375"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5768,
+   "ocr_real_words": 0.781,
+   "ocr_clean": 0.912,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.728,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn84027398:00279528438:1873102301:0376"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7341,
+   "ocr_real_words": 0.593,
+   "ocr_clean": 0.824,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.499,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn84027398:00279528438:1873102301:0377"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027398_18731023_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.372,
+    0.808,
+    0.569,
+    0.909
+   ],
+   "ocr_hint": "Flour, at retail, par sack\u2014 $1 U2 2K)\nCorn meal, ... 35 22 $0 to S20 v'iisim.m\nButter\nKgga\nLard fij 7 Mt MiHtima. than at",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027398_18731023_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.257,
+    0.515,
+    0.465,
+    0.666
+   ],
+   "ocr_hint": "glad to have its Inaccuracics corrected\nby the following kind letter:\nissue of the ADVERTISER an aocouut\nof the death of Mr. Hawley, who lived\nin this vicinity,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00741,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
