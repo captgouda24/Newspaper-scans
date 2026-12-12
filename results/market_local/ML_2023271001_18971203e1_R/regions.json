@@ -1,0 +1,122 @@
+{
+ "issue": "ML_2023271001_18971203e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6637,
+   "ocr_real_words": 0.95,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.954,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "de",
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_indigobunting_ver01:data:2023271001:0054286610A:1897120301:0275"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5026,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "de",
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_indigobunting_ver01:data:2023271001:0054286610A:1897120301:0276"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3994,
+   "ocr_real_words": 0.944,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.951,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "de",
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_indigobunting_ver01:data:2023271001:0054286610A:1897120301:0277"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6474,
+   "ocr_real_words": 0.942,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "de",
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_indigobunting_ver01:data:2023271001:0054286610A:1897120301:0278"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "2023271001_18971203_e1_s01",
+    "box": [
+     0.71,
+     0.711,
+     0.859,
+     1
+    ],
+    "ocr_hint": "Quotations From New York, Chicago, St. |\nI.ouis, Omaha ami Elsewhere.\nRutter- Creamery separator... 21\nRutter\u20141Choice fancy country.. 15\nEggs- I'res 11. 10\nSpri",
+    "distant_cities": [
+     "chicago",
+     "new york",
+     "omaha",
+     "st louis"
+    ]
+   }
+  ]
+ },
+ "keyword_screen": {
+  "skipped": "foreign-language paper",
+  "ocr_regions": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00662,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": true
+ }
+}
