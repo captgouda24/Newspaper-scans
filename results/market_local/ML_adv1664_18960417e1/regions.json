@@ -1,0 +1,189 @@
+{
+ "issue": "ML_adv1664_18960417e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5282,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.005,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://scribner.advantage-preservation.com/viewer/GetPdfFile?4275168"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6713,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://scribner.advantage-preservation.com/viewer/GetPdfFile?4275169"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5981,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://scribner.advantage-preservation.com/viewer/GetPdfFile?4275170"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2322,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://scribner.advantage-preservation.com/viewer/GetPdfFile?4275171"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2382,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.92,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://scribner.advantage-preservation.com/viewer/GetPdfFile?4275172"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5527,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.91,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://scribner.advantage-preservation.com/viewer/GetPdfFile?4275173"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4865,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.901,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://scribner.advantage-preservation.com/viewer/GetPdfFile?4275174"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7737,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.002,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://scribner.advantage-preservation.com/viewer/GetPdfFile?4275175"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "scribner.advantage-preservation.com",
+  "title_id": "adv1664",
+  "source_title_id": "1664",
+  "source_title": "The Scribner News",
+  "town": "",
+  "state": "Nebraska",
+  "source_issue": "Padv_scribner_1664_189604_18960417",
+  "source_shard": "20261210-202416_00086",
+  "pages": [
+   2,
+   5
+  ],
+  "page_urls": {
+   "2": "https://scribner.advantage-preservation.com/viewer/GetPdfFile?4275169",
+   "5": "https://scribner.advantage-preservation.com/viewer/GetPdfFile?4275172"
+  }
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "adv1664_18960417_e1_s02",
+    "box": [
+     0.806,
+     0.576,
+     0.976,
+     0.661
+    ],
+    "ocr_hint": "Quotations From Now York, Chicago, St.",
+    "distant_cities": [
+     "chicago",
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   5
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00344,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
