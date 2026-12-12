@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn88077272_18841211e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6224,
+   "ocr_real_words": 0.479,
+   "ocr_clean": 0.848,
+   "ocr_digits": 0.108,
+   "ocr_q": 0.415,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1884121101:0524"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6368,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1884121101:0525"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8977,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.945,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1884121101:0526"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7646,
+   "ocr_real_words": 0.794,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.094,
+   "ocr_q": 0.759,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1884121101:0527"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18841211_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.815,
+    0.413,
+    0.939,
+    0.52
+   ],
+   "ocr_hint": "PRODUCE\ntaken in exchange for rroceries. Gire\nme a call, and try my prices and jrords.\nEaton, Dec. 20, '83-Iy",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn88077272_18841211_e1_s04",
+    "box": [
+     0.612,
+     0.719,
+     0.744,
+     0.998
+    ],
+    "ocr_hint": "THE MARKETS.\nCINCINNATI, December 8, 1884.\nLIVE STOCK Cattle-Commonjl 50 2 B0\nChoice Butchers 3 75 -4 50\nHOGS Common 3 25 3 15\nGood packers 4 10 4 25\nSHEEP Good",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 2,
+  "regions_added": 0,
+  "cost_usd": 0.00645,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
