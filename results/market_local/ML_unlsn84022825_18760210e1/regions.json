@@ -1,0 +1,100 @@
+{
+ "issue": "ML_unlsn84022825_18760210e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 8220,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.885,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth03_ver01%2Fdata%2Fsn84022825%2F00000000008%2F1876021001%2F0475.jp2"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8638,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.834,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth03_ver01%2Fdata%2Fsn84022825%2F00000000008%2F1876021001%2F0476.jp2"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "unlsn84022825_18760210_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.608,
+    0.524,
+    0.738,
+    0.785
+   ],
+   "ocr_hint": "5.90; white wheat extra, f 5.I8V 73. Wheat No\n2 Chicago, $1.1!1.21; No. Milwaukee spring,\nil.19i3tl.-Zi. Rye Western and State, ttji37c\nBarley SSfgSc. Corn Mixe",
+   "distant_hint": true
+  },
+  {
+   "page_id": "unlsn84022825_18760210_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.627,
+    0.025,
+    0.731,
+    0.125
+   ],
+   "ocr_hint": "THS MARKETS.\n1IOMF. MAUKiri'S.\nKKCOini D BV WI1ITK & IAI!1I Alt.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "unl",
+  "host": "nebnewspapers.unl.edu",
+  "title_id": "unlsn84022825",
+  "source_title_id": "sn84022825",
+  "source_title": "Nebraska herald",
+  "town": "Plattsmouth",
+  "state": "Nebraska",
+  "source_issue": "ML_sn84022825_18760210e1",
+  "source_shard": "s20261212-075517_00009",
+  "pages": [
+   1,
+   2
+  ],
+  "page_urls": {
+   "1": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth03_ver01%2Fdata%2Fsn84022825%2F00000000008%2F1876021001%2F0475.jp2/full/pct:75/0/default.jpg",
+   "2": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth03_ver01%2Fdata%2Fsn84022825%2F00000000008%2F1876021001%2F0476.jp2/full/pct:75/0/default.jpg"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00312,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

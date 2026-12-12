@@ -1,0 +1,127 @@
+{
+ "issue": "ML_sn85038158_18710810e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8156,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283636:1871081001:0411"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8194,
+   "ocr_real_words": 0.838,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.823,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283636:1871081001:0412"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 9680,
+   "ocr_real_words": 0.851,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.086,
+   "ocr_q": 0.832,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283636:1871081001:0413"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6034,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.855,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283636:1871081001:0414"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18710810_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.436,
+    0.466,
+    0.555,
+    0.836
+   ],
+   "ocr_hint": "Timothy Seed bush , a 3 00\nFlax Seed a 1 50\nFlour, cwt a 3 25\nBuckwheat Flour, cwt\nCorn Meal, buahm......\nPotatoes, new 40a 50\nWhite Beans 1 50a 2 00\nPried Appl",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038158_18710810_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.437,
+    0.761,
+    0.554,
+    0.895
+   ],
+   "ocr_hint": "Golden Syrup 75a 1 00\nLard Oil ... . . .. 1 25 1 S5\nCoal Oil .. a 40\nFeathers, lb H 65\nWhite Beans, gal H - 3. 'a 40\nHominy, lb a 04\nSalt, Kanawha aud Ohio, bbl",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00648,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
