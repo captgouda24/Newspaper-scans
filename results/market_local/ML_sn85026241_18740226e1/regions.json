@@ -1,0 +1,123 @@
+{
+ "issue": "ML_sn85026241_18740226e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8225,
+   "ocr_real_words": 0.855,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.842,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775435:1874022601:0256"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8365,
+   "ocr_real_words": 0.803,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.768,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775435:1874022601:0257"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 9791,
+   "ocr_real_words": 0.815,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.071,
+   "ocr_q": 0.798,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775435:1874022601:0258"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7579,
+   "ocr_real_words": 0.784,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.761,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775435:1874022601:0259"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026241_18740226_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.598,
+    0.439,
+    0.733,
+    0.713
+   ],
+   "ocr_hint": "lowing prices:\nHaras, sugar rand 9 ft...... ISc\nShoulders ifc\nBactn, M ttjigctoc\nLard, is .. 10VS13C\nChee-e, ft lb, H(9l5c\nCarbm Oil, gallon 14c\nCorn Meal, cwt.",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85026241_18740226_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.598,
+    0.677,
+    0.733,
+    0.887
+   ],
+   "ocr_hint": "Philadelphia Cattle Mrkt\ncided change. Sales 2050 extra State and West Western -\nern Western steers at 17 2ia7 60, lair to good 6a7, .com-\nSheep Firmly held, sa",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.06495,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
