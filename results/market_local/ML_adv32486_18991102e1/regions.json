@@ -1,0 +1,129 @@
+{
+ "issue": "ML_adv32486_18991102e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3018,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54177867"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10992,
+   "ocr_real_words": 0.82,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.832,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54177868"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6414,
+   "ocr_real_words": 0.828,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.835,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54177869"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3754,
+   "ocr_real_words": 0.841,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.821,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54177870"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv32486_18991102_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.572,
+    0.567,
+    0.815,
+    0.664
+   ],
+   "ocr_hint": "Corrected Every Wednesday. ...20J Eureka\n\u00f1 ' .............................. ...17 48\na\nt\na\n\u2019",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "polkcountyne.advantage-preservation.com",
+  "title_id": "adv32486",
+  "source_title_id": "32486",
+  "source_title": "Headlight",
+  "town": "Stromsburg",
+  "state": "Nebraska",
+  "source_issue": "Padv_polkcountyne_32486_189911_18991102",
+  "source_shard": "20261211-182434_00120",
+  "pages": [
+   1,
+   4
+  ],
+  "page_urls": {
+   "1": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54177867",
+   "4": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54177870"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00362,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   3,
+   4,
+   5,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
