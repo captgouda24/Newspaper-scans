@@ -1,0 +1,292 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn98066406_19210407e1",
+ "pages_checked": [
+  7
+ ],
+ "reports": [
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.569,
+    0.077,
+    0.694,
+    0.554
+   ],
+   "distant": true,
+   "heading": "MARKETS (U. S. BUREAU OF MARKETS)",
+   "market_place": "Chicago, New York, Minneapolis, Kansas City, Philadelphia, Boston, Cincinnati, St. Louis, Milwaukee, Winnipeg",
+   "date_text": "March 31",
+   "source_text": "U. S. Bureau of Markets, Washington, D. C.",
+   "note": "Syndicated national wire summary covering Hay, Feed, Grain, Fruits and Vegetables, Dairy Products, and Live Stock and Meats; big-exchange cities omitted as distant, while non-exception markets inside the column are transcribed separately.",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 262.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.569,
+    0.126,
+    0.694,
+    0.196
+   ],
+   "distant": false,
+   "heading": "Hay",
+   "market_place": "Memphis",
+   "date_text": null,
+   "source_text": "U. S. Bureau of Markets, Washington, D. C.",
+   "note": "Memphis hay quotations from the U. S. Bureau of Markets Hay paragraph.",
+   "rows": [
+    {
+     "section": "Hay",
+     "commodity_text": "Hay",
+     "grade_text": "No. 1 timothy",
+     "price_text": "$27",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Hay",
+     "commodity_text": "Hay",
+     "grade_text": "No. 2 timothy",
+     "price_text": "$25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Hay",
+     "commodity_text": "Hay",
+     "grade_text": "No. 1 alfalfa",
+     "price_text": "$27",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Memphis",
+    "state": "TN",
+    "lat": 35.1495343,
+    "lon": -90.0489801,
+    "miles": 674.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.569,
+    0.325,
+    0.694,
+    0.372
+   ],
+   "distant": false,
+   "heading": "Fruits and Vegetables.",
+   "market_place": "City wholesale markets",
+   "date_text": null,
+   "source_text": "U. S. Bureau of Markets, Washington, D. C.",
+   "note": "City wholesale markets quotation from the U. S. Bureau of Markets Fruits and Vegetables paragraph; Chicago, New York, and Kansas City quotes in the same paragraph are covered under the distant wire report.",
+   "rows": [
+    {
+     "section": "Fruits and Vegetables; city wholesale markets",
+     "commodity_text": "Apples",
+     "grade_text": "New York cold storage Baldwin",
+     "price_text": "$4.75 to $5.75",
+     "per_text": "per bbl",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Yale",
+    "state": "MI",
+    "lat": 43.129961,
+    "lon": -82.798296,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.569,
+    0.399,
+    0.694,
+    0.458
+   ],
+   "distant": false,
+   "heading": "Dairy Products.",
+   "market_place": "Wisconsin primary market",
+   "date_text": null,
+   "source_text": "U. S. Bureau of Markets, Washington, D. C.",
+   "note": "Wisconsin primary market cheese quotations from the U. S. Bureau of Markets Dairy Products section.",
+   "rows": [
+    {
+     "section": "Dairy Products",
+     "commodity_text": "Cheese",
+     "grade_text": "twins",
+     "price_text": "20c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Dairy Products",
+     "commodity_text": "Cheese",
+     "grade_text": "daisies",
+     "price_text": "22 3-4c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Dairy Products",
+     "commodity_text": "Cheese",
+     "grade_text": "double daisies, young Americas and longhorns",
+     "price_text": "22c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Wisconsin primary",
+    "state": null,
+    "lat": null,
+    "lon": null,
+    "miles": null,
+    "tier": "unknown",
+    "terminal": false,
+    "cls": "unknown"
+   }
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.569,
+    0.458,
+    0.694,
+    0.554
+   ],
+   "distant": false,
+   "heading": "Live Stock and Meats",
+   "market_place": "Eastern wholesale markets",
+   "date_text": "March 31",
+   "source_text": "U. S. Bureau of Markets, Washington, D. C.",
+   "note": "Eastern wholesale markets fresh meat quotations from the U. S. Bureau of Markets Live Stock and Meats section; beefs price is printed '115@17' (likely a misprint for '$15@17').",
+   "rows": [
+    {
+     "section": "Live Stock and Meats; eastern wholesale markets; good grade meats",
+     "commodity_text": "Beefs",
+     "grade_text": "good grade",
+     "price_text": "115@17",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Live Stock and Meats; eastern wholesale markets; good grade meats",
+     "commodity_text": "Veal",
+     "grade_text": "good grade",
+     "price_text": "$17@20",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Live Stock and Meats; eastern wholesale markets; good grade meats",
+     "commodity_text": "Lambs",
+     "grade_text": "good grade",
+     "price_text": "$18@22",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Live Stock and Meats; eastern wholesale markets; good grade meats",
+     "commodity_text": "Mutton",
+     "grade_text": "good grade",
+     "price_text": "$12@16",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Live Stock and Meats; eastern wholesale markets; good grade meats",
+     "commodity_text": "Pork loins",
+     "grade_text": "good grade, light",
+     "price_text": "$24@27",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Live Stock and Meats; eastern wholesale markets; good grade meats",
+     "commodity_text": "Pork loins",
+     "grade_text": "good grade, heavy",
+     "price_text": "$18@22",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Eastern",
+    "state": null,
+    "lat": null,
+    "lon": null,
+    "miles": null,
+    "tier": "unknown",
+    "terminal": false,
+    "cls": "unknown"
+   }
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.569,
+    0.556,
+    0.694,
+    0.87
+   ],
+   "distant": true,
+   "heading": "DETROIT QUOTATIONS",
+   "market_place": "Detroit",
+   "date_text": null,
+   "source_text": null,
+   "note": "Detroit wire quotations covering Feed and Grain, Live Stock and Poultry, Farm and Produce, and Butter and Eggs.",
+   "rows": [],
+   "place": {
+    "place": "Detroit",
+    "state": "MI",
+    "lat": 42.331427,
+    "lon": -83.0457538,
+    "miles": 56.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 7 has two market blocks in column 5: a U. S. Bureau of Markets national summary (big-exchange quotes noted as distant; Memphis, City wholesale markets, Wisconsin primary market, and Eastern wholesale markets transcribed) and Detroit Quotations (noted as distant)."
+}
