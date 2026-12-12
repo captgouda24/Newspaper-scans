@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn84020107_19020313e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866263:1902031301:0398"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866263:1902031301:0399"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866263:1902031301:0400"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866263:1902031301:0401"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19020313_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.416,
+    0.869,
+    0.572,
+    0.965
+   ],
+   "ocr_hint": "Local Grain Markets.\nThe market quotations for this loca liy at\ni p. m. today are: '\nWheat 66\n57-66\nOats,.. 40-42\nKye ... 55\nHay, loose. (.50\nhaled... 11.00\nlul",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn84020107_19020313_e1_s04",
+    "box": [
+     0.414,
+     0.819,
+     0.555,
+     0.993
+    ],
+    "ocr_hint": "Kansas City. March 13\u2014No. 2 bard wheat,\n7337314c; No. 3 hard wheat, 72 37214c; No. 2\nmixed corn 623 6214c; No. 3 mixed corn. 6114\n362c; No. 2 whit torn 65366c; ",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 4,
+    "box": [
+     0.416,
+     0.869,
+     0.572,
+     0.965
+    ],
+    "ocr_hint": "Local Grain Markets.\nThe market quotations for this loca liy at\ni p. m. today are: '\nWheat 66\n57-66\nOats,.. 40-42\nKye ... 55\nHay, loose. (.50\nhaled... 11.00\nlul"
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00739,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
