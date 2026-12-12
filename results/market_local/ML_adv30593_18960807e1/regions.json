@@ -1,0 +1,188 @@
+{
+ "issue": "ML_adv30593_18960807e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 11956,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.88,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36278500"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7616,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36278501"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7357,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.845,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36278502"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 15831,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36278503"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7358,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36278504"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7149,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36278505"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv30593_18960807_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.499,
+    0.435,
+    0.739,
+    0.624
+   ],
+   "ocr_hint": "Oats^Old, 12; New 11.\nCorn-13.\nr-Barlpy-No. 1, loots.\nBuckwheat\u201440<?$o0 in exenanging wneat lor flour.\nFARM PIlODl'CE.\nKggs\u20147c ALSO\nPotatoes\u2014-25\nHay\u2014S3 to 85 pe",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "neligh.advantage-preservation.com",
+  "title_id": "adv30593",
+  "source_title_id": "30593",
+  "source_title": "Neligh Leader",
+  "town": "Neligh",
+  "state": "Nebraska",
+  "source_issue": "Padv_neligh_30593_189608_18960807",
+  "source_shard": "20261211-125503_00112",
+  "pages": [
+   1,
+   3
+  ],
+  "page_urls": {
+   "1": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36278500",
+   "3": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36278502"
+  }
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "adv30593_18960807_e1_s01",
+    "box": [
+     0.616,
+     0.718,
+     0.994,
+     0.923
+    ],
+    "ocr_hint": "Janovsky beat Lasker*In a Ruy Lopez, Sheep\u2014Receipts, 1,000. Market strong.\n1\nTarrasch ahd Schlelchter drew a Kansas City, Mo., Aug. 1.\u2014Hogs\u2014Re\u00ad wheels, or twice",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00461,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   7,
+   8,
+   10,
+   16
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

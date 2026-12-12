@@ -1,0 +1,186 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_adv26607_18820804e1",
+ "pages_checked": [
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.8,
+    0.01,
+    0.96,
+    0.14
+   ],
+   "distant": false,
+   "heading": "St. Paul Market Report.",
+   "market_place": "St. Paul",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "60",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn—Mixed",
+     "grade_text": null,
+     "price_text": "50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn—White",
+     "grade_text": null,
+     "price_text": "58",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": "35@40",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": "12",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Eggs",
+     "grade_text": null,
+     "price_text": "15",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Potatoes—Good",
+     "grade_text": null,
+     "price_text": "50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Fat cows",
+     "grade_text": null,
+     "price_text": "2.75",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Fat cows",
+     "grade_text": null,
+     "price_text": "3.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Fat steers and heifers",
+     "grade_text": null,
+     "price_text": "5.75@6.50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Live Hogs",
+     "grade_text": null,
+     "price_text": "7.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Dressed Hogs",
+     "grade_text": null,
+     "price_text": "[1]80@175",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Horses",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Rock Springs Coal",
+     "grade_text": "per ton",
+     "price_text": "9.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oak wood",
+     "grade_text": "per cord",
+     "price_text": "4.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hay",
+     "grade_text": "per ton",
+     "price_text": "3.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "St. Paul",
+    "state": "NE",
+    "lat": 41.2147347,
+    "lon": -98.4581247,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Layout is garbled: the produce and stock sections have prices in a column, apparently offset by one line. Wheat 60, Corn-Mixed 50, Corn-White 58, Oats 35@40 are read straight. Under PRODUCE (corrected by M. Anderson) the prices 12, 15, 50 are listed for Butter, Eggs, Potatoes. Under STOCK the column lists 2.75, 3.00, 5.75@6.50, 7.00, 80@175, so the assignment of values to Fat cows, Live Hogs, Dressed and Horses is uncertain. I read the second price (3.00) as a second Fat cows figure, which is a guess, and the Horses price is not clearly printed."
+}
