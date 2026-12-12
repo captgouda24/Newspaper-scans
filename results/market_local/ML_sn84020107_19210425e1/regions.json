@@ -1,0 +1,131 @@
+{
+ "issue": "ML_sn84020107_19210425e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 4888,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.929,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014680:1921042501:0180"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3735,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.886,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014680:1921042501:0181"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3469,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.861,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014680:1921042501:0182"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3986,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.927,
+   "ocr_digits": 0.134,
+   "ocr_q": 0.824,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014680:1921042501:0183"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19210425_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.061,
+    0.613,
+    0.206,
+    0.824
+   ],
+   "ocr_hint": "Hens .\u20141. 20c\nEggs ...<:.-.... 15c\nEggs .. 15c\nCream ....-. 35c\nCream .-... 35c\nCentral Co-Operative Creamery Co.)\nHens ....~. 20c\nStags .....\u2014. 9c\nCocks ...\u2014 9",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19210425_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.189,
+    0.169,
+    0.334,
+    0.419
+   ],
+   "ocr_hint": "Geese __......_... 8c\nKegs .........___ 15c\nCream................ 33c\nUVE STOCK MARKETS\nOmaha, April 35.\u2014Cattle receipts,\n9,200; market 25c lower; steers,\n$6.50",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00644,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   12,
+   19,
+   20
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
