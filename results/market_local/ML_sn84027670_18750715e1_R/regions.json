@@ -1,0 +1,110 @@
+{
+ "issue": "ML_sn84027670_18750715e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6368,
+   "ocr_real_words": 0.8,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.763,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027670:00237283375:1875071501:0183"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4766,
+   "ocr_real_words": 0.785,
+   "ocr_clean": 0.935,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.75,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027670:00237283375:1875071501:0184"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9165,
+   "ocr_real_words": 0.771,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.072,
+   "ocr_q": 0.745,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027670:00237283375:1875071501:0185"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3836,
+   "ocr_real_words": 0.685,
+   "ocr_clean": 0.884,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.619,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027670:00237283375:1875071501:0186"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027670_18750715_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.443,
+    0.273,
+    0.588,
+    0.378
+   ],
+   "ocr_hint": "43.003 of corn, 40,000 ofwheat.irj.OOO of barley.\nand 47.000 of potatoes; 20,000 pounds ol but butter -\n40.000 head of beef cattle have been slaughter slaughter",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00547,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   5
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

@@ -1,0 +1,116 @@
+{
+ "issue": "ML_sn84027329_18710126e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8341,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528864:1871012601:0298"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 12522,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528864:1871012601:0299"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7487,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.934,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528864:1871012601:0300"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4608,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_celebi_ver01:data:sn84027329:00279528864:1871012601:0301"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027329_18710126_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.738,
+    0.009,
+    0.896,
+    0.22
+   ],
+   "ocr_hint": "OSKALOOSA PRODUCE MARKET.\nWednesday, 3 p no. Jan. 25.\nWbeat . \u2014 A glove\nc \u2019 orn 25(830\nOats 30 pOUND.\u2014 A fur capo\nHogs, 5.50\nButter, 20\nEggs, 15\nFlour, 3,00 CHI",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00761,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   9,
+   11
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
