@@ -1,0 +1,167 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2010270501_19210912e1",
+ "pages_checked": [
+  6,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.51,
+    0.07,
+    0.65,
+    0.19
+   ],
+   "distant": true,
+   "heading": "THE LIVESTOCK MARKET",
+   "market_place": "Omaha, Neb.",
+   "date_text": "Sept. 12",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Omaha",
+    "state": "NE",
+    "lat": 41.2586096,
+    "lon": -95.937792,
+    "miles": 362.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.51,
+    0.07,
+    0.79,
+    0.27
+   ],
+   "distant": true,
+   "heading": "THE LIVESTOCK MARKET",
+   "market_place": "Kansas City, Mo.",
+   "date_text": "Sept. 12",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "MO",
+    "lat": 39.0997266,
+    "lon": -94.5785667,
+    "miles": 481.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.65,
+    0.07,
+    0.94,
+    0.19
+   ],
+   "distant": false,
+   "heading": "THE LIVESTOCK MARKET",
+   "market_place": "St. Joseph, Mo.",
+   "date_text": "Sept. 12",
+   "source_text": null,
+   "note": "Under shared heading THE LIVESTOCK MARKET (col 1); St. Joseph report spans col 2 (hogs, cattle) and top of col 3 (sheep). Stockers and feeders price printed as \"$4.25@ 6 50.\" (missing decimal point).",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Hogs",
+     "grade_text": "top",
+     "price_text": "$8.70",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hogs",
+     "grade_text": "bulk of sales",
+     "price_text": "$6.75@8.70",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cattle",
+     "grade_text": "steers",
+     "price_text": "$4.25@9.50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cattle",
+     "grade_text": "cows and heifers",
+     "price_text": "$3.25@9.25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cattle",
+     "grade_text": "calves",
+     "price_text": "$5.00@9.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cattle",
+     "grade_text": "stockers and feeders",
+     "price_text": "$4.25@6.50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Sheep",
+     "grade_text": "lambs",
+     "price_text": "$8.00@9.25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Sheep",
+     "grade_text": "ewes",
+     "price_text": "$3.00@4.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Saint Joseph",
+    "state": "MO",
+    "lat": 39.7686055,
+    "lon": -94.8466322,
+    "miles": 448.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 3,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 8 zoom1 shows US and state crop production and livestock count estimates (no prices; skipped)."
+}
