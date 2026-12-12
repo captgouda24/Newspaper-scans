@@ -1,0 +1,72 @@
+{
+ "date": "2026-12-12",
+ "test": "notes/screen_test.md pages (50 issues, 334 pages, 26 local) re-run with the production Haiku screen; 333 pages had an image",
+ "results": {
+  "1": {
+   "k": 1,
+   "pages": 333,
+   "calls": 333,
+   "issues": 50,
+   "calls_per_issue": 6.66,
+   "seconds": 194,
+   "local_recall": "25/26",
+   "local_false_alarms": 4,
+   "missed": [
+    "ML_sn85032490_18870323e1 p8"
+   ],
+   "false_alarm_pages": [
+    "ML_sn84038306_19080527e1 p2",
+    "ML_sn85025948_18720516e1 p1",
+    "ML_sn85038158_18760420e1 p1",
+    "ML_sn97070614_19071129e1 p5"
+   ],
+   "any_recall": "52/53",
+   "any_false_alarms": 7,
+   "failed_pages": 0,
+   "cost_usd": 0.5684,
+   "tokens_per_page": 16050
+  },
+  "4": {
+   "k": 4,
+   "pages": 333,
+   "calls": 87,
+   "issues": 50,
+   "calls_per_issue": 1.74,
+   "seconds": 100,
+   "local_recall": "25/26",
+   "local_false_alarms": 0,
+   "missed": [
+    "ML_sn85032490_18870323e1 p8"
+   ],
+   "false_alarm_pages": [],
+   "any_recall": "52/53",
+   "any_false_alarms": 3,
+   "failed_pages": 0,
+   "cost_usd": 0.5203,
+   "tokens_per_page": 14809
+  },
+  "8": {
+   "k": 8,
+   "pages": 333,
+   "calls": 53,
+   "issues": 50,
+   "calls_per_issue": 1.06,
+   "seconds": 77,
+   "local_recall": "24/26",
+   "local_false_alarms": 2,
+   "missed": [
+    "ML_sn85032490_18870323e1 p8",
+    "ML_sn85038161_19080528e1 p2"
+   ],
+   "false_alarm_pages": [
+    "ML_sn85038161_19080528e1 p1",
+    "ML_sn85049838_18931130e1 p4"
+   ],
+   "any_recall": "51/53",
+   "any_false_alarms": 4,
+   "failed_pages": 1,
+   "cost_usd": 1.9433,
+   "tokens_per_page": 14544
+  }
+ }
+}
