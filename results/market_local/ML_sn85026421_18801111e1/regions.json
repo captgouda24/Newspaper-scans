@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn85026421_18801111e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3527,
+   "ocr_real_words": 0.962,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.978,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1880111101:0748"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3798,
+   "ocr_real_words": 0.331,
+   "ocr_clean": 0.85,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.287,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1880111101:0749"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2607,
+   "ocr_real_words": 0.379,
+   "ocr_clean": 0.806,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.312,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1880111101:0750"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2348,
+   "ocr_real_words": 0.742,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.717,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1880111101:0751"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18801111_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.382,
+    0.451,
+    0.617,
+    0.658
+   ],
+   "ocr_hint": "Flour per bbl.. 6 00 5 CO\nWheat per bushel 75 8-j\nPotatoes, So to 60\n1'ork ier lb 4 to7e t irlw:-,l.liT(irl l.r-\nApples, Dried per lb 6 to 8c Vw'OUla frt. Ad.. ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn85026421_18801111_e1_s02",
+    "box": [
+     0.285,
+     0.578,
+     0.41,
+     0.698
+    ],
+    "ocr_hint": "Seed Closer, (4 65(3 4 70 f' bu.; Tim tby\nBwBrr Potatoes 43 4Ce3 60 per bbht\nTatxow 6)o per lb.\nWood 13 UU5 00 per cord 8\nDETROIT STOCK MARKETS.\nCattle Sales we",
+    "distant_cities": [
+     "detroit"
+    ]
+   }
+  ]
+ }
+}

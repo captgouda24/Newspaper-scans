@@ -1,0 +1,136 @@
+{
+ "issue": "ML_2023271004_19190228e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4208,
+   "ocr_real_words": 0.946,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.954,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_junco_ver02:data:2023271004:00542866184:1919022801:0476"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1945,
+   "ocr_real_words": 0.95,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.943,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_junco_ver02:data:2023271004:00542866184:1919022801:0477"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 1464,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.133,
+   "ocr_q": 0.904,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_junco_ver02:data:2023271004:00542866184:1919022801:0478"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1457,
+   "ocr_real_words": 0.947,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.957,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_junco_ver02:data:2023271004:00542866184:1919022801:0479"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 997,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.091,
+   "ocr_q": 0.917,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_junco_ver02:data:2023271004:00542866184:1919022801:0480"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1212,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.938,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_junco_ver02:data:2023271004:00542866184:1919022801:0481"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "2023271004_19190228_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.779,
+    0.183,
+    0.939,
+    0.408
+   ],
+   "ocr_hint": "Quotations on cattle: Good to\nchoice beeves. $17.00\u00ae 18.20; fair to\ngood beeves, $15.00\u00ae 16.75; common to\nlair beeves, $13.50\u00ae 14.75; good to\nchoice yearlings, ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "2023271004_19190228_e1_s03",
+    "box": [
+     0.781,
+     0.013,
+     0.94,
+     0.128
+    ],
+    "ocr_hint": "LIVESTOCK PRICES\nAT SOUTH OMAHA",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ]
+ }
+}
