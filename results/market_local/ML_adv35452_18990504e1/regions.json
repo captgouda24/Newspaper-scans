@@ -1,0 +1,160 @@
+{
+ "issue": "ML_adv35452_18990504e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5042,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://wakefieldrepublicanne.advantage-preservation.com/viewer/GetPdfFile?80185234"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10860,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.946,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://wakefieldrepublicanne.advantage-preservation.com/viewer/GetPdfFile?80185235"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6657,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.91,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://wakefieldrepublicanne.advantage-preservation.com/viewer/GetPdfFile?80185236"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5160,
+   "ocr_real_words": 0.851,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.824,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://wakefieldrepublicanne.advantage-preservation.com/viewer/GetPdfFile?80185237"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv35452_18990504_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.614,
+    0.068,
+    0.989,
+    0.247
+   ],
+   "ocr_hint": "Wakefield Market*.\nIIog3 . $3.00 to 3.25 New Spring Goods.\nFlax 11.00\nCorn; shelled. .22\nNew ear corn. .21 For the past six weeks we have been receiving the bes",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "wakefieldrepublicanne.advantage-preservation.com",
+  "title_id": "adv35452",
+  "source_title_id": "35452",
+  "source_title": "Wakefield Republican",
+  "town": "Wakefield",
+  "state": "Nebraska",
+  "source_issue": "Padv_wakefieldrepublicanne_35452_189905_18990504",
+  "source_shard": "20261211-191559_00121",
+  "pages": [
+   1,
+   2
+  ],
+  "page_urls": {
+   "1": "https://wakefieldrepublicanne.advantage-preservation.com/viewer/GetPdfFile?80185234",
+   "2": "https://wakefieldrepublicanne.advantage-preservation.com/viewer/GetPdfFile?80185235"
+  }
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "adv35452_18990504_e1_s02",
+    "box": [
+     0.256,
+     0.719,
+     0.865,
+     1
+    ],
+    "ocr_hint": "MARKET QUOTATIONS. mise was agreed to.\nChicago\u2014 Cattle, common to prime, Thieves a t Fairfield.\nJ3.00 to $3.75; hogs, shipping grades, While the family of Jacob",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00333,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   16
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
