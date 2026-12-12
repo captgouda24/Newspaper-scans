@@ -1,0 +1,131 @@
+{
+ "issue": "ML_sn84020107_19211230e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4604,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.941,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014692:1921123001:0650"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3900,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014692:1921123001:0651"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4024,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014692:1921123001:0652"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3356,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.079,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014692:1921123001:0653"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19211230_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.676,
+    0.132,
+    0.82,
+    0.387
+   ],
+   "ocr_hint": "Eggs ......32c\nSprings .. . .. . 17c\nHens . ....18c\nDucks . 10c\nGeese . 10c\nTurkeys_..._ 26c\nRoosters.. 7o\nCream . 33p\nCentral Co-Op. cie^mery Co.\nHens .. .....",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19211230_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.676,
+    0.425,
+    0.82,
+    0.736
+   ],
+   "ocr_hint": "Wheat\u20141 to 3c lower, limited de demand, -\nmand, demand, 62 cars.\nCorn\u2014%c to lc lower, 25 cars.\nOats\u2014%c lower, 5 cars.\nOmaha, Dec. 30.\u2014Cattle receipts,\n1,200; ma",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00624,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   12,
+   19,
+   20
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
