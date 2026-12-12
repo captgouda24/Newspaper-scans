@@ -1,0 +1,131 @@
+{
+ "issue": "ML_sn84020107_19210725e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5043,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.941,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014680:1921072501:0576"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3522,
+   "ocr_real_words": 0.951,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.954,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014680:1921072501:0577"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3026,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.941,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014680:1921072501:0578"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 4022,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.098,
+   "ocr_q": 0.885,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014680:1921072501:0579"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19210725_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.284,
+    0.183,
+    0.431,
+    0.391
+   ],
+   "ocr_hint": "Eggs .\u2014 21c\nSprings .!..i~\u201422c\nHens ........ 21c\nOld roosters .-.-.7c j\nDucks ...\u2014-- ?c!\nGeese .\u2014. 3c j\nTurkeys .*-\u2014 18cj\nCentral Co-Operative Creamery Co.) j\nE",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19210725_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.284,
+    0.563,
+    0.431,
+    0.748
+   ],
+   "ocr_hint": "7,500, market steady to strong;\nsteers, $6.75 @9.40; cows & heifers,\n$2@8.50; stockers & feeders, $4.50\n@7.25; calves, $4@9.25.\nsteady to 25c lower; bulk, $8.50",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00628,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   12,
+   19,
+   20
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
