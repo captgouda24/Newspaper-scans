@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn85029234_18950406e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 7955,
+   "ocr_real_words": 0.953,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.955,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_capehart_ver02:data:sn85029234:00211663911:1895040601:0229"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4181,
+   "ocr_real_words": 0.965,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.981,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_capehart_ver02:data:sn85029234:00211663911:1895040601:0230"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4223,
+   "ocr_real_words": 0.947,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.955,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_capehart_ver02:data:sn85029234:00211663911:1895040601:0231"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6909,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.944,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_capehart_ver02:data:sn85029234:00211663911:1895040601:0232"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85029234_18950406_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.137,
+    0.212,
+    0.285,
+    0.572
+   ],
+   "ocr_hint": "5.00 for inferior to extra and lambs sold\n$3,754*5.95. Sales were largely at $L25@4.60\nfor sheep and at $5.25\u00ae5.75 for lambs.\nReceipts\u2014Cattle, 3,000; calves, 1,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85029234_18950406_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.138,
+    0.113,
+    0.284,
+    0.233
+   ],
+   "ocr_hint": "garly beggarly receipts and steady prices for good\ncattle. Common to extra steers were\nsalable at $4.15@6.50, but in the absence of\nbest grades qtiotations for ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn85029234_18950406_e1_s01",
+    "box": [
+     0.138,
+     0.777,
+     0.285,
+     0.88
+    ],
+    "ocr_hint": "Kansas Citv. April 2,-Wheat-Steady;\nNo No 2 hard. 54Rc; No. 2 red, .^c; re rejected. -\njected. rejected. 52c. Corn-Steady; No -\nr</43Vc- No. 2 white, 4o\u20182C. oat",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ]
+ }
+}
