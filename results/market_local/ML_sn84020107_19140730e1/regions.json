@@ -1,0 +1,161 @@
+{
+ "issue": "ML_sn84020107_19140730e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3224,
+   "ocr_real_words": 0.964,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.979,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014771:1914073001:1344"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3017,
+   "ocr_real_words": 0.944,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014771:1914073001:1345"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 4040,
+   "ocr_real_words": 0.946,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.193,
+   "ocr_q": 0.927,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014771:1914073001:1346"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3724,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.945,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014771:1914073001:1347"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3046,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.926,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014771:1914073001:1348"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1495,
+   "ocr_real_words": 0.931,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.191,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014771:1914073001:1349"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19140730_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.501,
+    0.425,
+    0.67,
+    0.652
+   ],
+   "ocr_hint": "Cash Poultry and Produce.\nFurnished by the Beatrice Poultry\nand Cold Storage Co.\nSprings, per pound.15c\nOld roosters.6c\nHens, per pound.ll%c\nDucks per pound .7c",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19140730_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.503,
+    0.055,
+    0.671,
+    0.213
+   ],
+   "ocr_hint": "receipts, SOO; market, S to 10c low lower; -\ner; lower; steers, $9.25 to 9.75; cows and\nheifers, $0.50 to 7.75; Stockers and\nfeeders, $7.75 to 8.25; calves, $7.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.01036,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   12,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
