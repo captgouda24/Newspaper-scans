@@ -1,0 +1,212 @@
+{
+ "issue": "ML_sn84020107_19200602e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3738,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.938,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014667:1920060201:0347"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3076,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014667:1920060201:0348"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2470,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.081,
+   "ocr_q": 0.886,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014667:1920060201:0349"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2228,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014667:1920060201:0350"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 4327,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.072,
+   "ocr_q": 0.898,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014667:1920060201:0351"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2390,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014667:1920060201:0352"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19200602_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.54,
+    0.133,
+    0.708,
+    0.224
+   ],
+   "ocr_hint": "Furnished by Shannon Grain Co\nObtcaga Fituin\nCorn .\u2022t'vjn High Uw Close i\nJuly .. 173 175% 172% 174%\nSep. .. 158% 161% 158% 161%\ntints .\nJuly .. 92% 94 91% 93%\n",
+   "distant_hint": false,
+   "source": "local_override"
+  },
+  {
+   "page_id": "sn84020107_19200602_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.538,
+    0.287,
+    0.706,
+    0.552
+   ],
+   "ocr_hint": "(Furnished by Black Bros.)\nWheat No. 1 hard.$2.70\nCorn, No. 3, white. 1.75\nCorn, No. 3, yellow. 1.70\nCorn, mixed . 1.70\nOats.95\nCentral Co-operative Creamery Co",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 5,
+    "page_id": "sn84020107_19200602_e1_s05",
+    "box": [
+     0.537,
+     0.024,
+     0.71,
+     0.468
+    ],
+    "ocr_hint": "OMAHA LIVE STOCK\nOmaha. Nebr., June 2.\u2014Cattle\u2014\nreceipts, 3200; market. 25 cents\nhigher; steers, ia.50 @ 114.00;\ncows and heifers, $4.00 \u00ae 12.00;\nStockers and fe",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 5,
+    "box": [
+     0.54,
+     0.133,
+     0.708,
+     0.224
+    ],
+    "ocr_hint": "Furnished by Shannon Grain Co\nObtcaga Fituin\nCorn .\u2022t'vjn High Uw Close i\nJuly .. 173 175% 172% 174%\nSep. .. 158% 161% 158% 161%\ntints .\nJuly .. 92% 94 91% 93%\n"
+   },
+   {
+    "page_seq": 5,
+    "box": [
+     0.538,
+     0.287,
+     0.706,
+     0.552
+    ],
+    "ocr_hint": "(Furnished by Black Bros.)\nWheat No. 1 hard.$2.70\nCorn, No. 3, white. 1.75\nCorn, No. 3, yellow. 1.70\nCorn, mixed . 1.70\nOats.95\nCentral Co-operative Creamery Co"
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   5
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.01037,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   12,
+   19,
+   20
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
