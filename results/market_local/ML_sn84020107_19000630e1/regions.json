@@ -1,0 +1,70 @@
+{
+ "issue": "ML_sn84020107_19000630e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 4,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517015015:1900063001:0228"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517015015:1900063001:0229"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517015015:1900063001:0230"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517015015:1900063001:0231"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19000630_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.29,
+    0.671,
+    0.433,
+    0.995
+   ],
+   "ocr_hint": "5.85; muttons, $4.5034.75; Texans, $3.7534.20;\nAngora, <3.9o34.00; feeders, $3.2534.00; culls,\n<2.5038.50. _\nMJ0; steady; naci ve beef steers,$4.5035.50; cows\nc",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn84020107_19000630_e1_s02",
+    "box": [
+     0.441,
+     0.746,
+     0.584,
+     0.86
+    ],
+    "ocr_hint": "July.. 12.65 12.65 12.52 12.55\nSept 12.80 12.85 12.72 12.75\nCars received at Chicago\u2014Today\u2014Wheat,\n53; corn, 772: oats, 300. _\nEstimate tomorrow\u2014Wheat, \u2014; corn, ",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
