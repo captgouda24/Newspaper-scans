@@ -1,0 +1,119 @@
+{
+ "issue": "ML_sn85038115_18771009e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7911,
+   "ocr_real_words": 0.817,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.784,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027418:1877100901:0243"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8171,
+   "ocr_real_words": 0.839,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.806,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027418:1877100901:0244"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7837,
+   "ocr_real_words": 0.716,
+   "ocr_clean": 0.908,
+   "ocr_digits": 0.077,
+   "ocr_q": 0.664,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027418:1877100901:0245"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6994,
+   "ocr_real_words": 0.757,
+   "ocr_clean": 0.917,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.709,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027418:1877100901:0246"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18771009_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.621,
+    0.88,
+    0.746,
+    0.989
+   ],
+   "ocr_hint": "lowing live stock, were received atrthe\nWheeling stock .yards, during the , last\nweeki --r.h .'.- ; :. . ;, ;!. ! ;\ni Cattle 81 head, and sold at 8i4ic.\nHogs 37",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18771009_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.713,
+    0.183,
+    0.851,
+    0.463
+   ],
+   "ocr_hint": "Hay, per ton J8\nHogs, fat, on foot...u.. v i\nHides (green) per pbnnd........ ...... ...5\nLard-- - \" - - - - ....... 124 f October ; 8 Cattle 3a4c per pound;\nShe",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00355,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
