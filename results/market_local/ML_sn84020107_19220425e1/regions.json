@@ -1,0 +1,163 @@
+{
+ "issue": "ML_sn84020107_19220425e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4148,
+   "ocr_real_words": 0.953,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.961,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_indigobunting_ver01:data:sn84020107:00517014709:1922042501:0580"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3511,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_indigobunting_ver01:data:sn84020107:00517014709:1922042501:0581"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2871,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.938,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_indigobunting_ver01:data:sn84020107:00517014709:1922042501:0582"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3126,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.926,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_indigobunting_ver01:data:sn84020107:00517014709:1922042501:0583"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2522,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.931,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_indigobunting_ver01:data:sn84020107:00517014709:1922042501:0584"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3522,
+   "ocr_real_words": 0.957,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.954,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_indigobunting_ver01:data:sn84020107:00517014709:1922042501:0585"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19220425_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.553,
+    0.393,
+    0.695,
+    0.597
+   ],
+   "ocr_hint": "Wheat . $1.20\nYellow corn . 44c\nCLAUSSEN PRODUCE CO.\nDucks . 6c\nStags . 14c\nSprings . 1-lc\nEggs . 19c\nHens .- 18c\nCream . 31c\nRoosters .. 7c\nGeese . 10c\nTurkeys",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19220425_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.679,
+    0.023,
+    0.821,
+    0.15
+   ],
+   "ocr_hint": "Broilers 1 1-2 to 2 lbs ...*\u2022\u2022 35c\nEggs .,.. 20c\nHons .--- 19c\nCream .*. 31c\nUeeae 6c\nHens 19c\nTurkeys 26c",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.01017,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   12,
+   19,
+   20
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
