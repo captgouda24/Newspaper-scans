@@ -1,0 +1,186 @@
+{
+ "issue": "ML_adv30505_19040701e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5022,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.868,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://oaklandne.advantage-preservation.com/viewer/GetPdfFile?35592793"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5514,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.935,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://oaklandne.advantage-preservation.com/viewer/GetPdfFile?35592794"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4019,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://oaklandne.advantage-preservation.com/viewer/GetPdfFile?35592795"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1524,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.885,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://oaklandne.advantage-preservation.com/viewer/GetPdfFile?35592796"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2854,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://oaklandne.advantage-preservation.com/viewer/GetPdfFile?35592797"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4596,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.941,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://oaklandne.advantage-preservation.com/viewer/GetPdfFile?35592798"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4508,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://oaklandne.advantage-preservation.com/viewer/GetPdfFile?35592799"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2901,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://oaklandne.advantage-preservation.com/viewer/GetPdfFile?35592800"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv30505_19040701_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.531,
+    0.064,
+    0.644,
+    0.147
+   ],
+   "ocr_hint": "(Corrected every Thursday.)",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "oaklandne.advantage-preservation.com",
+  "title_id": "adv30505",
+  "source_title_id": "30505",
+  "source_title": "Oakland Independent",
+  "town": "Oakland",
+  "state": "Nebraska",
+  "source_issue": "Padv_oaklandne_30505_190407_19040701",
+  "source_shard": "20261210-043817_00058",
+  "pages": [
+   1
+  ],
+  "page_urls": {
+   "1": "https://oaklandne.advantage-preservation.com/viewer/GetPdfFile?35592793"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00171,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   5,
+   7
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
