@@ -1,0 +1,99 @@
+{
+ "issue": "ML_sn82015485_18940331e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5866,
+   "ocr_real_words": 0.782,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.753,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_earhart_ver01:data:sn82015485:00237283326:1894033101:0500"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5338,
+   "ocr_real_words": 0.858,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.09,
+   "ocr_q": 0.83,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_earhart_ver01:data:sn82015485:00237283326:1894033101:0501"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5430,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_earhart_ver01:data:sn82015485:00237283326:1894033101:0502"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5493,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_earhart_ver01:data:sn82015485:00237283326:1894033101:0503"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82015485_18940331_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.792,
+    0.717,
+    0.931,
+    0.904
+   ],
+   "ocr_hint": "CATTLE Shinoimr steers.. 3 03 I 3 75\nHOGS Fair to choice 3 5J i 4\nBHEEP Muttons . 'W g 3 33\nWHEAT-No.2 hard \"... i94 36\nCORN Mixed 34Ji 3i!4\nOATS No. 2 mixed...",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00624,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
