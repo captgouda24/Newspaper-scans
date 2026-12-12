@@ -1,0 +1,201 @@
+{
+ "issue": "ML_sn84020107_19141028e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3126,
+   "ocr_real_words": 0.952,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.962,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014783:1914102801:0440"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3395,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014783:1914102801:0441"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3129,
+   "ocr_real_words": 0.946,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.072,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014783:1914102801:0442"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3066,
+   "ocr_real_words": 0.946,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.953,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014783:1914102801:0443"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2630,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.901,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014783:1914102801:0444"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3143,
+   "ocr_real_words": 0.949,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.956,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014783:1914102801:0445"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19141028_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.654,
+    0.536,
+    0.824,
+    0.738
+   ],
+   "ocr_hint": "Old roosters.5c\nHens, per pound.Re\nDucks per pound .7c\nGeese, per pound.6c\nTurkeys, per pound.10c\nButter, packing per lb. ISc\nEggs, per dozen.30c\nProduce In Exc",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19141028_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.656,
+    0.461,
+    0.822,
+    0.69
+   ],
+   "ocr_hint": "Local Wheat Market.\nFurnished by ltl.uk llros.\nWheat.K So\nIsical Grain Market.\nFnrnlibed by the Pea** Oram an*\nteed Co\nWhite corn.GOc\nYellow corn. GOc\nMixed cor",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84020107_19141028_e1_s03",
+    "box": [
+     0.656,
+     0.12,
+     0.826,
+     0.274
+    ],
+    "ocr_hint": "MARKETS\nSouth Omaha, Oct. 28.\u2014Cattel \u2014\nReceipts 4,300. Market steady to 10c\nhigher; steers 0.00 to 10.50; cows\nand heifers $5.50 to 0.75; Stockers\nand feeders $",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.656,
+     0.461,
+     0.822,
+     0.69
+    ],
+    "ocr_hint": "Local Wheat Market.\nFurnished by ltl.uk llros.\nWheat.K So\nIsical Grain Market.\nFnrnlibed by the Pea** Oram an*\nteed Co\nWhite corn.GOc\nYellow corn. GOc\nMixed cor"
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.01092,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   12,
+   19,
+   20
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
