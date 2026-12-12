@@ -1,0 +1,99 @@
+{
+ "issue": "ML_2010270504_18960911e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3036,
+   "ocr_real_words": 0.683,
+   "ocr_clean": 0.929,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.648,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_harrison_ver01:data:2010270504:00211102512:1896091101:0476"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7385,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_harrison_ver01:data:2010270504:00211102512:1896091101:0477"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4942,
+   "ocr_real_words": 0.74,
+   "ocr_clean": 0.93,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.703,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_harrison_ver01:data:2010270504:00211102512:1896091101:0478"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4540,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.937,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_harrison_ver01:data:2010270504:00211102512:1896091101:0479"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "2010270504_18960911_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.544,
+    0.632,
+    0.684,
+    0.789
+   ],
+   "ocr_hint": "Cash quotations: No. 2 re I vhrat.\"o93.\"0Kc:\nNo. 3 ml olaafla: No. 2sprinsr. 0g56i:No. 2\ncorn, 19?S2oc; No 2 oats. 15c\nSouth Omaha. Sep;. 9 CATTLE Re\nceipts, 8 ",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.05295,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
