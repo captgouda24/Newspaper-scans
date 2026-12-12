@@ -1,0 +1,189 @@
+{
+ "issue": "ML_adv1805_19010307e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2752,
+   "ocr_real_words": 0.833,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.814,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://ponca.advantage-preservation.com/viewer/GetPdfFile?5878148"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 7,
+   "ocr_words": 6116,
+   "ocr_real_words": 0.851,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.85,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://ponca.advantage-preservation.com/viewer/GetPdfFile?5878149"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4110,
+   "ocr_real_words": 0.843,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.834,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://ponca.advantage-preservation.com/viewer/GetPdfFile?5878150"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4149,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.868,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://ponca.advantage-preservation.com/viewer/GetPdfFile?5878151"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4065,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://ponca.advantage-preservation.com/viewer/GetPdfFile?5878152"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6823,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.866,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://ponca.advantage-preservation.com/viewer/GetPdfFile?5878153"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4903,
+   "ocr_real_words": 0.813,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.797,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://ponca.advantage-preservation.com/viewer/GetPdfFile?5878154"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4023,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.868,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://ponca.advantage-preservation.com/viewer/GetPdfFile?5878155"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv1805_19010307_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.01,
+    0.104,
+    0.506,
+    0.2
+   ],
+   "ocr_hint": "I Potatoes 60\n'Hay 0 60 papers have been putting up qnite a are that it will be a short one. There\nButter IS talk about marketing two or three hogs Is but one c",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "ponca.advantage-preservation.com",
+  "title_id": "adv1805",
+  "source_title_id": "1805",
+  "source_title": "Northern Nebraska Journal",
+  "town": "Ponca",
+  "state": "Nebraska",
+  "source_issue": "Padv_ponca_1805_190103_19010307",
+  "source_shard": "20261211-223408_00125",
+  "pages": [
+   2,
+   5
+  ],
+  "page_urls": {
+   "2": "https://ponca.advantage-preservation.com/viewer/GetPdfFile?5878149",
+   "5": "https://ponca.advantage-preservation.com/viewer/GetPdfFile?5878152"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   5
+  ],
+  "failed": [],
+  "local_pages": [
+   5
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00345,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4,
+   5,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

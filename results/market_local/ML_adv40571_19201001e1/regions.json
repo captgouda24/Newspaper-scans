@@ -1,0 +1,127 @@
+{
+ "issue": "ML_adv40571_19201001e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7373,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://dvoracekmemorialne.advantage-preservation.com/viewer/GetPdfFile?115288530"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4647,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://dvoracekmemorialne.advantage-preservation.com/viewer/GetPdfFile?115288531"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5542,
+   "ocr_real_words": 0.842,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.849,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://dvoracekmemorialne.advantage-preservation.com/viewer/GetPdfFile?115288532"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5434,
+   "ocr_real_words": 0.846,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.078,
+   "ocr_q": 0.846,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://dvoracekmemorialne.advantage-preservation.com/viewer/GetPdfFile?115288533"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv40571_19201001_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.253,
+    0.204,
+    0.478,
+    0.341
+   ],
+   "ocr_hint": "\u2018Toda y\u2019s markets: Wheat $2; corn\nTic;\noats 45\u00a2p eggs 45c; chickens 24c ;\nSprings Zac; geese 12 ducks lic; \u2018Toda y\u2019s markets: Wheat $2; corn\nTic;\noats 45\u00a2p eggs",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "dvoracekmemorialne.advantage-preservation.com",
+  "title_id": "adv40571",
+  "source_title_id": "40571",
+  "source_title": "The Wilber Republican",
+  "town": "",
+  "state": "Nebraska",
+  "source_issue": "Padv_dvoracekmemorialne_40571_192010_19201001",
+  "source_shard": "20261209-183720_00033",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://dvoracekmemorialne.advantage-preservation.com/viewer/GetPdfFile?115288532"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00193,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   9
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
