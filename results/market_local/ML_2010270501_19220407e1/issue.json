@@ -1,0 +1,107 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2010270501_19220407e1",
+ "pages_checked": [
+  7
+ ],
+ "reports": [
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.48,
+    0.06,
+    0.63,
+    0.22
+   ],
+   "distant": true,
+   "heading": "OMAHA GRAIN MARKET",
+   "market_place": "Omaha, Neb.",
+   "rows": [],
+   "place": {
+    "place": "Omaha",
+    "state": "NE",
+    "lat": 41.2586096,
+    "lon": -95.937792,
+    "miles": 362.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.48,
+    0.03,
+    0.77,
+    0.31
+   ],
+   "distant": true,
+   "heading": "THE LIVESTOCK MARKET",
+   "market_place": "Omaha, Neb.",
+   "rows": [],
+   "place": {
+    "place": "Omaha",
+    "state": "NE",
+    "lat": 41.2586096,
+    "lon": -95.937792,
+    "miles": 362.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.63,
+    0.15,
+    0.77,
+    0.23
+   ],
+   "distant": true,
+   "heading": "OMAHA HAY MARKET",
+   "market_place": "Omaha, Neb.",
+   "rows": [],
+   "place": {
+    "place": "Omaha",
+    "state": "NE",
+    "lat": 41.2586096,
+    "lon": -95.937792,
+    "miles": 362.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.63,
+    0.23,
+    0.77,
+    0.26
+   ],
+   "distant": true,
+   "heading": "THE POTATO MARKET",
+   "market_place": "Omaha, Neb.",
+   "rows": [],
+   "place": {
+    "place": "Omaha",
+    "state": "NE",
+    "lat": 41.2586096,
+    "lon": -95.937792,
+    "miles": 362.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "All four reports under the page 7 MARKETS banner are Omaha, Neb. wire reports (April 6-7). THE LIVESTOCK MARKET starts at the bottom of the first column (x 0.48-0.63, y 0.22-0.31) and continues at the top of the adjacent column (x 0.63-0.77, y 0.03-0.14); its bbox encloses both columns. zoom2 shows only an advertisement and a legal notice."
+}
