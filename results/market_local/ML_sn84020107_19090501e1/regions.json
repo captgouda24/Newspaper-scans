@@ -1,0 +1,70 @@
+{
+ "issue": "ML_sn84020107_19090501e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014898:1909050101:0512"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014898:1909050101:0513"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014898:1909050101:0514"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014898:1909050101:0515"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19090501_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.295,
+    0.027,
+    0.438,
+    0.223
+   ],
+   "ocr_hint": "Wheat. .$1.20\nWhite corn. ...60\nYellow corn. . .58\nMixed corn. ...68\nMixed oats.. ...46\nWhite oats. . ..47\nLocal Produce Market Today.\nButter, per pound .16c\nEg",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn84020107_19090501_e1_s02",
+    "box": [
+     0.297,
+     0.288,
+     0.439,
+     0.457
+    ],
+    "ocr_hint": "Today\u2019s Kansas City Markets.\nNo. 2 hard wheat ... 1.32 to 1.42\nNo. 3 hard wheat ... 1.28 to 1.38\nNo. 4 hard wheat . .. 1.16 to 1.33\nNo. 2 white corn.72%\nNo. 3 w",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ]
+ }
+}

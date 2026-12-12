@@ -1,0 +1,83 @@
+{
+ "issue": "ML_sn84020107_19081127e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014886:1908112701:0588"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014886:1908112701:0589"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014886:1908112701:0590"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014886:1908112701:0591"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19081127_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.428,
+    0.629,
+    0.567,
+    0.765
+   ],
+   "ocr_hint": "Local Markets.\nWheat. 91\nMixed corn 52\nYellow corn ..62\nWhite corn ..$. .52\nMixed oais ..42\nWhite oats . ..44\nEar corn (new) . 50\nNotice.\nFive more days left to",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn84020107_19081127_e1_s02",
+    "box": [
+     0.424,
+     0.39,
+     0.569,
+     0.729
+    ],
+    "ocr_hint": "Kansas City Cash Market.\nNo. 2 hard wheat ... 99% at 1.03\nNo. 3 hard wheat .. 95% at 1.00\nNo. 4 hard wheat . 90 at 99\nNo. 2 mixed corn.58 at %\nNo. 3 mixed corn.",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 2,
+    "box": [
+     0.428,
+     0.629,
+     0.567,
+     0.765
+    ],
+    "ocr_hint": "Local Markets.\nWheat. 91\nMixed corn 52\nYellow corn ..62\nWhite corn ..$. .52\nMixed oais ..42\nWhite oats . ..44\nEar corn (new) . 50\nNotice.\nFive more days left to"
+   }
+  ]
+ }
+}
