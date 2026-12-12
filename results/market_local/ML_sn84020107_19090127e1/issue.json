@@ -1,0 +1,200 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84020107_19090127e1",
+ "pages_checked": [
+  2
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.28,
+    0.155,
+    0.465,
+    0.472
+   ],
+   "distant": true,
+   "heading": "LATEST GRAIN AND LIVE STOCK MARKET",
+   "market_place": "Chicago",
+   "date_text": "Chicago, Jan. 26.",
+   "source_text": null,
+   "note": "Running-text Chicago grain report",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 486.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.28,
+    0.478,
+    0.465,
+    0.585
+   ],
+   "distant": true,
+   "heading": "Kansas City Live Stock Market.",
+   "market_place": "Kansas City",
+   "date_text": "Kansas City, Jan. 26.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 138.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.28,
+    0.585,
+    0.465,
+    0.63
+   ],
+   "distant": false,
+   "heading": "Local Markets.",
+   "market_place": "",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "92",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Mixed corn",
+     "grade_text": null,
+     "price_text": "51",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Yellow corn",
+     "grade_text": null,
+     "price_text": "51",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "White corn",
+     "grade_text": null,
+     "price_text": "52",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Mixed oats",
+     "grade_text": null,
+     "price_text": ".44",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "White oats",
+     "grade_text": null,
+     "price_text": ".45",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Beatrice",
+    "state": "NE",
+    "lat": 40.267947,
+    "lon": -96.746795,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.28,
+    0.637,
+    0.465,
+    0.758
+   ],
+   "distant": true,
+   "heading": "Chicago Futures.",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": "This market is furnished by the Christie Grain Co., LePoidevin block, Frank T. McMahon, manager.",
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 486.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.28,
+    0.764,
+    0.465,
+    0.85
+   ],
+   "distant": true,
+   "heading": "Kansas City Cash Market.",
+   "market_place": "Kansas City",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 138.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 3,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Only Local Markets (Beatrice) transcribed; Chicago and Kansas City reports noted as distant wire reports. The Christie Grain Co. note sits between Local Markets and Chicago Futures, assigned to Chicago Futures."
+}
