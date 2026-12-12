@@ -1,0 +1,107 @@
+{
+ "issue": "ML_sn84020107_19091218e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014916:1909121801:0026"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014916:1909121801:0027"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014916:1909121801:0028"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014916:1909121801:0029"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014916:1909121801:0030"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014916:1909121801:0031"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19091218_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.3,
+    0.382,
+    0.441,
+    0.539
+   ],
+   "ocr_hint": "Mo. 2 hard wheat .. .. 1.08 to 1.14\n'Jo. 3 hard wheat .. .. 1.06 to 1.12\nMo. 4 hard wheat .. Sflic to 1.07%\nMo. 2 white corn ... \u2014.62c\nMo. 3 white corn I.62c\nMo",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19091218_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.3,
+    0.564,
+    0.441,
+    0.8
+   ],
+   "ocr_hint": "Market steady.\nChicago Car Lots.\nWheat 13; corn 245; oats 110.\nEstimate \u2014 Wheat 13; corn 225;\nlats 90.\nLocal Grain Market.\nWheat.. .... .....*1.00\nWhite corn ..",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.01043,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   12,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

@@ -1,0 +1,122 @@
+{
+ "issue": "ML_sn84020107_19030626e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866299:1903062601:0116"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866299:1903062601:0117"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866299:1903062601:0118"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866299:1903062601:0119"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19030626_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.417,
+    0.518,
+    0.561,
+    0.657
+   ],
+   "ocr_hint": "Sept 18.07 lt.00 18.00 16.67\nJuly LardJuly 8.GO 8.40 8.42 8.SO\n8.60\nSept 8 67 8.42 8.43 8.63\n8.66\nJuly 8 OS 8.77 8.82 8.9S\nChicago Car Lots.\nWheat. is\nOats.... ",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84020107_19030626_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.417,
+    0.745,
+    0.561,
+    0.888
+   ],
+   "ocr_hint": "The merketquotations tor this \u25a0lae$Bj tl\nIp. m.todny nre:\nWheat Wheatoid. -\noid. Wheatoid. s*\nNot. M\n\u201c .. 87\n\u2022* M\nRejected. U\nOorn\u2014\nWhite .. <2\nYellow.- 41 \u2022\nMi",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19030626_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.44,
+    0.0,
+    1.0,
+    0.56
+   ],
+   "ocr_hint": "haiku screen: r1c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  },
+  {
+   "page_id": "sn84020107_19030626_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.44,
+    0.44,
+    1.0,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  3
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3,
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 2,
+  "cost_usd": 0.00731,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   12,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

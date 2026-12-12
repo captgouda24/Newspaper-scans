@@ -1,0 +1,171 @@
+{
+ "issue": "ML_sn84020107_19130104e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014758:1913010401:1186"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014758:1913010401:1187"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014758:1913010401:1188"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014758:1913010401:1189"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014758:1913010401:1190"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014758:1913010401:1191"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19130104_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.231,
+    0.766,
+    0.337,
+    0.858
+   ],
+   "ocr_hint": "MARKETS",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19130104_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.354,
+    0.046,
+    0.524,
+    0.275
+   ],
+   "ocr_hint": "slow, but prices weak to possibly a\nlittle low^r. Beef steers at the\npresent time are around 25c lower\nthan a week ago for heavyweights\nand as much as 10 to 15c",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19130104_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.355,
+    0.916,
+    0.521,
+    0.971
+   ],
+   "ocr_hint": "Produce in Trade.\nButter, per pound.27\nEggs, per dozen.25\nHay.\nHay.$12.00",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84020107_19130104_e1_s03",
+    "box": [
+     0.353,
+     0.329,
+     0.524,
+     0.68
+    ],
+    "ocr_hint": "Kansas City, Jan. 3.\u2014Cattle\u2014Re 3.\u2014Cattle\u2014Receipts -\nceipts 3.\u2014Cattle\u2014Receipts 1,000, including 300 south southerns; -\nerns; southerns; market steady; dressed be",
+    "distant_cities": [
+     "kansas city"
+    ]
+   },
+   {
+    "page_seq": 3,
+    "page_id": "sn84020107_19130104_e1_s03",
+    "box": [
+     0.353,
+     0.719,
+     0.523,
+     0.999
+    ],
+    "ocr_hint": "Kansas City, Jan. 3.\u2014 Wheat \u2014\nCash, steady; No. 2 hard 83 to 91;\nNo. 3 82% to 87; No. 2 red $1.03 to\n1.06%; No. 2 94% to $1.05%.\nCorn\u2014% to 2c higher; No. 2 mix ",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.355,
+     0.916,
+     0.521,
+     0.971
+    ],
+    "ocr_hint": "Produce in Trade.\nButter, per pound.27\nEggs, per dozen.25\nHay.\nHay.$12.00"
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.01112,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   12,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
