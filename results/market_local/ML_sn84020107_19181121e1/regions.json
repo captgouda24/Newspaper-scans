@@ -1,0 +1,155 @@
+{
+ "issue": "ML_sn84020107_19181121e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2331,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014849:1918112101:0106"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3482,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014849:1918112101:0107"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 4245,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.901,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014849:1918112101:0108"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2871,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.891,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014849:1918112101:0109"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19181121_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.804,
+    0.571,
+    0.973,
+    0.666
+   ],
+   "ocr_hint": "Local r-rain Market\nFnmlahad By Black Bros.\nrsW ...., 05c\nCorn, yellow . $1.10\nSoru, No. 3 white . $1.40 -\nMo. 1 wheat\nFor Burning Eczema JJ\nGreasy salves and o",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84020107_19181121_e1_s03",
+    "box": [
+     0.802,
+     0.407,
+     0.975,
+     0.655
+    ],
+    "ocr_hint": "South Omaha, Nov. 21.\u2014Cattle\u2014Re 21.\u2014Cattle\u2014Reeelptw -\neelptw 21.\u2014Cattle\u2014Reeelptw 5,300; market beat steady to\nstrong, others slow; steers it.00\u00ae 18.50;\ncows & h",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.804,
+     0.571,
+     0.973,
+     0.666
+    ],
+    "ocr_hint": "Local r-rain Market\nFnmlahad By Black Bros.\nrsW ...., 05c\nCorn, yellow . $1.10\nSoru, No. 3 white . $1.40 -\nMo. 1 wheat\nFor Burning Eczema JJ\nGreasy salves and o"
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00711,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   12,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
