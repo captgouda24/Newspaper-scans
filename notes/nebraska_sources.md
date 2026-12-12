@@ -212,6 +212,31 @@ weekly issue -> ~9 h weekly fill + ~2.5 h student papers, i.e. ~2-3 Actions runs
 text,page_images,done}/s<YYYYmmdd-HHMMSS>_<n>.*` next to the pilot's LCCN-named files. The courtesy note to UNL
 (draft 3) still says 2.5 s a request; update it to "at most one request a second" if sent.
 
+## Staging new shards for the reading queue (2026-12-12)
+
+The reader reads portal issues from `market_local/{bulk_regions,page_images}/portal/` on HF, built from the scrape
+shards by `scripts/portal/reading_stage.py` (on main / claude/portal-reading; everything on HF up to 2026-12-12 was
+staged by hand, see data/MANIFEST.md there). New shards are staged automatically by `scripts/portal/stage_new.sh
+BUDGET SITE...`: it fetches reading_stage.py from main (else claude/portal-reading), runs `stage --sites ... --upload`
+without `--force` (only source shards not yet staged; each staged shard is one atomic HF commit and shipped source
+shards never change, so a run cut off by its budget is resumed by the next), under `timeout BUDGET` and `nice`, and
+always exits 0. `STAGE_PORTAL=0` turns it off. Test: `scripts/tests/test_portal_stage_new.py`.
+
+Where it runs: `scripts/nebraska/unl_gha.sh` calls it after the UNL fetch for **both** `unl adv`, in the time left
+before the workflow's `timeout 19800` (5 min margin, at most 25 min); the exit code of the fetch (75 = refused) is
+kept. This branch can only hook the UNL job: main's workflow runs `adv_scrape.py` directly. Once UNL is ALL_DONE its
+job stops dispatching and Advantage shards would no longer be staged, so the durable fix is a step in main's
+`.github/workflows/scrape_portals.yml` `scrape` job, after `work`, for adv and unl (and then drop the call from
+unl_gha.sh, or keep it: staging is idempotent):
+
+```yaml
+      - name: stage new shards for the reading queue
+        if: always() && steps.go.outputs.run == '1' && (matrix.site == 'adv' || matrix.site == 'unl')
+        timeout-minutes: 25
+        run: scripts/portal/stage_new.sh 1400 "$SITE"
+```
+(with the adv fetch budget lowered by ~0.4 h, `H=min(4.9, ...)` for adv, so the job's 345 min leave room.)
+
 ## Permission-request drafts (not sent)
 
 ### Draft 1 — Advantage Archives (covers both platforms)
