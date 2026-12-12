@@ -1,0 +1,191 @@
+{
+ "issue": "ML_sn84020107_19200804e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3907,
+   "ocr_real_words": 0.954,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.964,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014667:1920080401:0665"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2620,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.891,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014667:1920080401:0666"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3354,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.947,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014667:1920080401:0667"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2706,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.922,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014667:1920080401:0668"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 4061,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.917,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014667:1920080401:0669"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2370,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014667:1920080401:0670"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19200804_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.44,
+    0.0,
+    1.0,
+    0.56
+   ],
+   "ocr_hint": "haiku screen: r1c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  5
+ ],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 5,
+    "page_id": "sn84020107_19200804_e1_s05",
+    "box": [
+     0.78,
+     0.226,
+     0.96,
+     0.473
+    ],
+    "ocr_hint": "Kansas City Cash Lenin Markets\n| Chicago Receipts, 19,000 ; mark it\n10 to lt>c up; top *10.20; bulk, i,\n51 3.50 to 51 0.10. (\nSt. Joseph-\u2014Recasts, 8,000.\nKansas",
+    "distant_cities": [
+     "chicago",
+     "kansas city"
+    ]
+   },
+   {
+    "page_seq": 5,
+    "page_id": "sn84020107_19200804_e1_s05",
+    "box": [
+     0.783,
+     0.028,
+     0.961,
+     0.169
+    ],
+    "ocr_hint": "' Omaha, Auk. 4.\u2014Cattle receipts. *:\n3.000; market, steady to strong: \u25a0\nsteers. $7 if 10; cows and heifers,1\n$3.50 11,50; stockers and feed feeders. -\ners. feed",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   5
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.01113,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

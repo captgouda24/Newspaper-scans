@@ -1,0 +1,92 @@
+{
+ "issue": "ML_sn84020107_19060419e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00542866342:1906041901:0412"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00542866342:1906041901:0413"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00542866342:1906041901:0414"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00542866342:1906041901:0415"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19060419_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.186,
+    0.566,
+    0.327,
+    0.916
+   ],
+   "ocr_hint": "Closing prices:\nWheat-May, 81%c; July, 79%c; Sept.,\n77%c. x\nCorn\u2014May, 40%c; July, 46%c; Sept., 46%.\nOats\u2014May, 32%(<j,32%c; July, 31%c; Sept.,\n29%c.\nPork\u2014May, $1",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84020107_19060419_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.441,
+    0.758,
+    0.58,
+    0.89
+   ],
+   "ocr_hint": "May 16 15 16.15 16 15 16 20\nJuly 10.35 10.32 16.32 16.35\nSept\nlo.2 hard wheat.820X\nlo. 3 \u201c \u201d . 74X-80X\n10.4 \u201c \u201c 76\u201478\nlo. 2 yellow corn.46)4\nlo. 2 white corn . ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0073,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
