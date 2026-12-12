@@ -1,0 +1,95 @@
+{
+ "issue": "ML_sn84020107_19100224e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014916:1910022401:0282"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014916:1910022401:0283"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014916:1910022401:0284"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 9,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014916:1910022401:0285"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19100224_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.04,
+    0.518,
+    0.314,
+    0.921
+   ],
+   "ocr_hint": "Good to choice cornfed steers, $6.50\n07.16. i!\nFair to good cornfed steers, $5.75\n@6.50. '\nCommon to fair cornfed steers, $4.75\n@5.75.\nGood to choice cows and h",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19100224_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.297,
+    0.048,
+    0.442,
+    0.443
+   ],
+   "ocr_hint": "St. Joseph Idee Stock Market.\nSooth St. Joseph, Feb. 23.\nCATTLE \u2014Receipts, 2,200. Mar Market -\nket Market steady to strong. Natives, $5.50\nat 7.25; Texas and we",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00739,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   12,
+   19,
+   20
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
