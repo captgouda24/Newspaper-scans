@@ -1,0 +1,186 @@
+{
+ "issue": "ML_sn84020107_19130807e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3245,
+   "ocr_real_words": 0.951,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.961,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:0051701476A:1913080701:0962"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2898,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.908,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:0051701476A:1913080701:0963"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 4123,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.226,
+   "ocr_q": 0.867,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:0051701476A:1913080701:0964"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3095,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.947,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:0051701476A:1913080701:0965"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3469,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.072,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:0051701476A:1913080701:0966"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3936,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:0051701476A:1913080701:0967"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19130807_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.496,
+    0.164,
+    0.663,
+    0.34
+   ],
+   "ocr_hint": "Quotations on cattle: Good ta\nchoice beef steers $8.10 to 9.00; fair\nto good beef steers $7.75 to 8.10;\ncommon to fair beef steers $7.25 to\n7.75; good to choice",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19130807_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.529,
+    0.029,
+    0.633,
+    0.121
+   ],
+   "ocr_hint": "MARKETS",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84020107_19130807_e1_s03",
+    "box": [
+     0.496,
+     0.311,
+     0.815,
+     0.734
+    ],
+    "ocr_hint": "$8.05 to 8.20, with a long string at\n$8.10 and $8.15. Top reached $8.75.\nChicago, 111., Aug. 6.\u2014Hogs\u2014Re 6.\u2014Hogs\u2014Receipts -\nceipts 6.\u2014Hogs\u2014Receipts 24,000; best ",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.01049,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   12,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
