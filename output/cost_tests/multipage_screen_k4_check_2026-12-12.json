@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-12",
+ "test": "multipage_eval.py --k 4 --limit-issues 12 (first 12 issues of the screen test), production grouping (haiku_screen.groups_of; a lone page: classify)",
+ "results": {
+  "4": {
+   "k": 4,
+   "pages": 64,
+   "calls": 17,
+   "issues": 12,
+   "calls_per_issue": 1.42,
+   "seconds": 43,
+   "local_recall": "11/11",
+   "local_false_alarms": 0,
+   "missed": [],
+   "false_alarm_pages": [],
+   "any_recall": "16/16",
+   "any_false_alarms": 0,
+   "failed_pages": 0,
+   "cost_usd": 0.1011,
+   "tokens_per_page": 14784
+  }
+ }
+}

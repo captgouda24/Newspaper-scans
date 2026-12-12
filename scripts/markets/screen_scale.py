@@ -7,7 +7,11 @@ at least the sprint's screen settings where its memory and CPU allow, never fewe
 
 Measured here (2026-12-12, a 4-core, 16 GB cloud session; scripts/markets/haiku_screen.py's call on its test page):
 one headless `claude -p --model haiku` screen process peaks at 148-151 MB RSS (8 at once: 1,136 MB in all) and uses
-about 0.55 CPU-seconds a call of 8-18 s wall time, i.e. ~0.05 of a core while it runs.
+about 0.55 CPU-seconds a call of 8-18 s wall time, i.e. ~0.05 of a core while it runs. Since 2026-12-12 a process
+screens up to 4 pages of an issue (haiku_screen.classify_many, MARKET_SCREEN_PAGES_PER_CALL): it then peaks at
+199-219 MB (8 at once: 1,533 MB in all), 10-12 s a call, so SCREEN_MB grows with the pages a call (235 MB at 4) and
+the same rule plans fewer processes that each do about 4 times the work (a 16 GB session: 24 processes, ~96 pages
+at once, instead of 32 one-page processes).
 
 The rule (choose()):
   calls = the most that fit in HALF of the memory available now less MIN_FREE_MB (a 2x safety margin: the readers,
@@ -15,8 +19,8 @@ The rule (choose()):
           core at the measured CPU cost) and at most MAX_CALLS; never below the old default (12).
   fillers = 3 claim rounds at 20 calls or more (as the sprint), else 2.
   pool = calls + 8 pre-locate workers (24 calls -> 32, the sprint's pool), between 24 and 48.
-A 16 GB / 4-core cloud session with ~13 GB available gets 32 / 3 / 40; an 8 GB laptop with 4 GB available gets 12 / 2
-/ 24 (as before). The Library of Congress limiter (scripts/loc_rate.py, 120 image requests a minute machine-wide) still
+A 16 GB / 4-core cloud session with ~13 GB available gets 24 / 3 / 32 at 4 pages a call (32 / 3 / 40 at one page a
+call); an 8 GB laptop with 4 GB available gets 12 / 2 / 24 (as before). The Library of Congress limiter (scripts/loc_rate.py, 120 image requests a minute machine-wide) still
 paces every page fetch: a screen process starts only once its page image is in hand, so more calls never mean more
 loc.gov requests than the limiter allows; pages staged on Hugging Face (staged_images.py) or the portal bypass it,
 which is where calls above ~24 pay off.
@@ -26,7 +30,21 @@ MARKET_PRE_POOL (MARKET_SCREEN_MAX caps the automatic choice; MARKET_SCREEN_AUTO
 """
 import os, subprocess, sys
 
-SCREEN_MB = int(os.environ.get("MARKET_SCREEN_MB", "160"))     # one screen process, with room (measured 148-151 MB)
+
+
+def _pages_per_call(v):
+    """haiku_screen.PAGES_PER_CALL, read the same way (not imported: haiku_screen loads the image modules)"""
+    try:
+        return max(1, int(v))
+    except (TypeError, ValueError):
+        return 4
+
+
+PAGES_PER_CALL = _pages_per_call(os.environ.get("MARKET_SCREEN_PAGES_PER_CALL", "4"))
+# one screen process, with room: 160 MB for one page a call (measured 148-151 MB) and 25 MB more for each further page
+# in the call (measured 2026-12-12 on the test page's views, 1.4 MB of JPEG a page: 4 pages 199-219 MB peak, 8 at
+# once 1,533 MB in all; 8 pages 310 MB), so 235 MB at the default 4 pages a call
+SCREEN_MB = int(os.environ.get("MARKET_SCREEN_MB") or 160 + 25 * (PAGES_PER_CALL - 1))
 MIN_FREE_MB = 1500          # as scripts/lanes.py: memory never planned for anything
 SAFETY = 2                  # plan screens into 1/SAFETY of the spare memory only
 CALLS_PER_CORE = 8

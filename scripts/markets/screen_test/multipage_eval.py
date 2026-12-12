@@ -1,4 +1,4 @@
-"""PROTOTYPE (branch claude/multipage-screen): the screen accuracy test (notes/screen_test.md: 15/16 local-report pages
+"""The screen accuracy test (notes/screen_test.md: 15/16 local-report pages
 found, 0 false alarms) re-run with the production Haiku screen, one page a call (haiku_screen.classify) against k pages
 a call (haiku_screen.classify_many), on the same pages and the same gold labels (data/markets/screen_test_scores.csv).
 
@@ -25,6 +25,7 @@ def main():
     ap.add_argument("--jobs", type=int, default=8)
     ap.add_argument("--out")
     ap.add_argument("--limit-issues", type=int, default=0)
+    ap.add_argument("--chunks", action="store_true", help="groups as the first test (k, k, ..., remainder)")
     a = ap.parse_args()
     rows = list(csv.DictReader(open(ROOT / "data" / "markets" / "screen_test_scores.csv")))
     if a.haiku_set:
@@ -59,11 +60,15 @@ def main():
         groups = []
         for iss in issues:
             pgs = [pg for pg in pages[iss] if V.get((iss, pg["page_seq"]))]
-            for i in range(0, len(pgs), k):
-                groups.append((iss, pgs[i:i + k]))
+            if a.chunks:        # the 2026-12-12 test: k, k, ..., remainder
+                groups += [(iss, pgs[i:i + k]) for i in range(0, len(pgs), k)]
+            else:               # as production (haiku_screen.screen_issue): even groups, a lone page alone
+                groups += [(iss, g) for g in H.groups_of(pgs, k)]
 
         def run(g):
             iss, pgs = g
+            if len(pgs) == 1 and not a.chunks:
+                return iss, {pgs[0]["page_seq"]: H.classify(V[(iss, pgs[0]["page_seq"])], pgs[0])}
             if k == 1:
                 v = H.classify(V[(iss, pgs[0]["page_seq"])], pgs[0])
                 return iss, {pgs[0]["page_seq"]: v}

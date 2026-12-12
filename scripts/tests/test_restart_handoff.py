@@ -130,6 +130,22 @@ def feeder_cmd(tmp, *args):
 def test_scale():
     sys.path.insert(0, str(ROOT / "scripts" / "markets"))
     import screen_scale as S
+    # the default: 4 pages a Haiku call (haiku_screen.classify_many), 235 MB a process (measured 199-219 MB)
+    assert S.PAGES_PER_CALL == 4 and S.SCREEN_MB == 235 or os.environ.get("MARKET_SCREEN_PAGES_PER_CALL") \
+        or os.environ.get("MARKET_SCREEN_MB")
+    env = dict(os.environ); env.pop("MARKET_SCREEN_MB", None)
+    for k, mb in (("1", 160), ("4", 235), ("8", 335), ("x", 235)):
+        env["MARKET_SCREEN_PAGES_PER_CALL"] = k
+        got = subprocess.run([PY, "-c", "import sys; sys.path.insert(0, sys.argv[1]); import screen_scale as S; "
+                              "print(S.SCREEN_MB)", str(ROOT / "scripts" / "markets")], capture_output=True,
+                             text=True, env=env).stdout.strip()
+        assert got == str(mb), (k, got)
+    old_mb = S.SCREEN_MB
+    S.SCREEN_MB = 235
+    c = S.choose(13000, 4)                                       # 16 GB / 4 cores, 4 pages a call: 11,500 / 470 = 24
+    assert (c["calls"], c["fillers"], c["pool"]) == (24, 3, 32), c
+    assert S.choose(4000, 4)["calls"] == 12
+    S.SCREEN_MB = 160                                            # the rule at one page a call
     assert S.choose(None, 4) == dict(S.DEFAULT, why=S.choose(None, 4)["why"])            # unknown memory: defaults
     c = S.choose(13000, 4)                                       # a 16 GB / 4-core cloud session with ~13 GB free
     assert (c["calls"], c["fillers"], c["pool"]) == (32, 3, 40), c
@@ -154,6 +170,7 @@ def test_scale():
         assert "32 Haiku screen processes" in S.note(S.settings({}))
     finally:
         S.memory_mb, S.cpus = old
+        S.SCREEN_MB = old_mb
     print("1. screen_scale: the rule, the floor, the environment wins: ok")
 
 

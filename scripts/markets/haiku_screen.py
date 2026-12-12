@@ -7,9 +7,10 @@ and all 4 local reports the OCR screen missed; OCR found 21/26 with 33 false ala
 
 Per page: ONE image request to the Library of Congress (IIIF, 2300 px wide; none if the page is staged on Hugging
 Face, staged_images.py), cut locally into an overview and four
-overlapping quarters (as scripts/markets/screen_test/views.py), and ONE headless Haiku call with the five images
-attached, no tools, one turn: about 16,500 input tokens, $0.002 a page at API prices with prompt caching off (the call
-is never repeated, so a cache write would only cost more).
+overlapping quarters (as scripts/markets/screen_test/views.py); then ONE headless Haiku call (no tools, one turn) for
+up to 4 pages of the issue with their five images each (MARKET_SCREEN_PAGES_PER_CALL, default 4; 1 = one page a call,
+as before 2026-12-12; see classify_many): about 16,000 input tokens and $0.002 a page at API prices with prompt
+caching off (the call is never repeated, so a cache write would only cost more).
 
   python3 -I scripts/markets/haiku_screen.py PARAMS.json WORKDIR [--pages 1,3]   (screens and prints the result)
   python3 -I scripts/markets/haiku_screen.py --self-test        (one call on the bundled test page; doctor.py runs it)
@@ -239,19 +240,18 @@ def page_views(page, pages_dir, native=False):
     return paths
 
 
-def classify(paths, page, timeout=240, exe=None):
-    """One Haiku call on the five views. Returns {"market_report", "local_quarters", "confidence", "cost_usd",
-    "tokens"} or None if the call failed or the reply was not understood (the reason: last_failure())."""
-    _LAST.reason = None
-    labels = ["whole page", "top-left quarter (r1c1)", "top-right quarter (r1c2)", "bottom-left quarter (r2c1)",
-              "bottom-right quarter (r2c2)"]
-    content = []
-    for lab, p in zip(labels, paths):
-        content.append({"type": "text", "text": lab})
-        content.append({"type": "image", "source": {"type": "base64", "media_type": "image/jpeg",
-                                                    "data": base64.b64encode(open(p, "rb").read()).decode()}})
-    content.append({"type": "text", "text": QUESTION.format(paper=page.get("paper", ""), date=page.get("pub_date", ""),
-                                                            seq=page["page_seq"])})
+LABELS = ["whole page", "top-left quarter (r1c1)", "top-right quarter (r1c2)", "bottom-left quarter (r2c1)",
+          "bottom-right quarter (r2c2)"]
+
+
+def _image(p):
+    return {"type": "image", "source": {"type": "base64", "media_type": "image/jpeg",
+                                        "data": base64.b64encode(open(p, "rb").read()).decode()}}
+
+
+def _call(content, timeout, exe, tag):
+    """One headless `claude -p --model haiku` call (no tools, one turn) with `content` as the user message. Returns
+    (result text, cost_usd, tokens), or None with the reason in last_failure()."""
     msg = json.dumps({"type": "user", "message": {"role": "user", "content": content}}) + "\n"
     # the full path of the CLI: on Windows `claude` is often a claude.cmd shim, which CreateProcess does not find by
     # its bare name
@@ -272,7 +272,7 @@ def classify(paths, page, timeout=240, exe=None):
         except OSError as e:
             return _fail(f"cannot run {exe}: {type(e).__name__}: {e}")
         finally:
-            _stat("haiku", queued=round(t_c - t_q, 2), call=round(time.time() - t_c, 2), page=page.get("page_seq"))
+            _stat("haiku", queued=round(t_c - t_q, 2), call=round(time.time() - t_c, 2), page=tag)
     res = None
     for line in r.stdout.splitlines():
         try:
@@ -287,26 +287,55 @@ def classify(paths, page, timeout=240, exe=None):
                      (f": {r.stdout.strip()[-200:]}" if r.stdout.strip() else "")))
     if res.get("is_error"):
         return _fail(f"claude error ({res.get('subtype') or 'is_error'}): {str(res.get('result') or '')[:200]}")
-    m = re.search(r"\{.*\}", res.get("result") or "", re.S)
+    u = res.get("usage") or {}
+    return (res.get("result") or "", res.get("total_cost_usd") or 0.0,
+            sum(u.get(k) or 0 for k in ("input_tokens", "cache_creation_input_tokens", "cache_read_input_tokens",
+                                        "output_tokens")))
+
+
+def classify(paths, page, timeout=240, exe=None):
+    """One Haiku call on the five views. Returns {"market_report", "local_quarters", "confidence", "cost_usd",
+    "tokens"} or None if the call failed or the reply was not understood (the reason: last_failure())."""
+    _LAST.reason = None
+    content = []
+    for lab, p in zip(LABELS, paths):
+        content.append({"type": "text", "text": lab})
+        content.append(_image(p))
+    content.append({"type": "text", "text": QUESTION.format(paper=page.get("paper", ""), date=page.get("pub_date", ""),
+                                                            seq=page["page_seq"])})
+    got = _call(content, timeout, exe, page.get("page_seq"))
+    if not got:
+        return None
+    text, cost, tok = got
+    m = re.search(r"\{.*\}", text, re.S)
     try:
         v = json.loads(m.group(0)) if m else None
     except ValueError:
         v = None
     if not isinstance(v, dict) or v.get("market_report") not in ("none", "local", "distant", "both"):
-        return _fail(f"reply not understood: {str(res.get('result') or '')[:120]!r}")
-    u = res.get("usage") or {}
+        return _fail(f"reply not understood: {text[:120]!r}")
     return {"market_report": v["market_report"],
             "local_quarters": [q for q in (v.get("local_quarters") or []) if q in QUARTERS],
-            "confidence": v.get("confidence"), "cost_usd": round(res.get("total_cost_usd") or 0.0, 5),
-            "tokens": sum(u.get(k) or 0 for k in ("input_tokens", "cache_creation_input_tokens",
-                                                  "cache_read_input_tokens", "output_tokens"))}
+            "confidence": v.get("confidence"), "cost_usd": round(cost, 5), "tokens": tok}
 
 
-# ---- PROTOTYPE (branch claude/multipage-screen, not on main): several pages in ONE Haiku call. Each call is a
-# `claude -p` process (~150 MB, ~0.5 CPU-s, a few seconds of start-up); screening k pages a call cuts processes and
-# start-ups by k. Same five views a page and the same question, one JSON line per page in the reply.
-# MARKET_SCREEN_PAGES_PER_CALL (default 1: the production one-page call) sets k in screen_issue().
-PAGES_PER_CALL = int(os.environ.get("MARKET_SCREEN_PAGES_PER_CALL", "1"))
+# ---- several pages of one issue in ONE Haiku call (production since 2026-12-12). Each call is a `claude -p` process
+# (~150 MB, ~0.5 CPU-s, a few seconds of start-up); k pages a call cut processes and start-ups by k. Same five views a
+# page and the same question, one JSON line per page in the reply. Re-run of the screen test (notes/screen_test.md
+# pages, 50 issues, 333 pages with an image; scripts/markets/screen_test/multipage_eval.py,
+# output/cost_tests/multipage_screen_2026-12-12.json): k=1 25/26 local pages, 4 false alarms, 6.66 calls an issue;
+# k=4 25/26, 0 false alarms, 1.74 calls an issue, a little cheaper; k=8 24/26 with 2 false alarms (pages mixed up).
+# MARKET_SCREEN_PAGES_PER_CALL sets k (default 4; 1 = the one-page call of before). A page the reply leaves out, or
+# every page of a call that failed (timeout, error, reply not understood), is screened again alone (classify), unless
+# the call failed for the account (usage limit, login) or a local import error: those fail every call alike.
+def _k(v):
+    try:
+        return max(1, int(v))
+    except (TypeError, ValueError):
+        return 4
+
+
+PAGES_PER_CALL = _k(os.environ.get("MARKET_SCREEN_PAGES_PER_CALL", "4"))
 QUESTION_MANY = """Above: {n} pages of one newspaper issue ({paper}, {date}); for each page, the whole page, then its four
 quarters (slightly overlapping), each block headed by its PAGE number.
 
@@ -326,65 +355,53 @@ is in; [] if there is none."""
 
 def classify_many(paths_by_page, pages, timeout=300, exe=None):
     """One Haiku call on several pages' five views each. paths_by_page: [5 paths] per page, in the order of pages.
-    Returns {page_seq: verdict or None} (verdict as classify(); cost and tokens split evenly over the pages)."""
+    Returns {page_seq: verdict or None} (verdict as classify(); the call's cost and tokens split evenly over the
+    pages it answered). A page without a verdict: the reason is in last_failure()."""
     _LAST.reason = None
-    labels = ["whole page", "top-left quarter (r1c1)", "top-right quarter (r1c2)", "bottom-left quarter (r2c1)",
-              "bottom-right quarter (r2c2)"]
+    out = {pg["page_seq"]: None for pg in pages}
     content = []
     for pg, paths in zip(pages, paths_by_page):
         content.append({"type": "text", "text": f"PAGE {pg['page_seq']}"})
-        for lab, p in zip(labels, paths):
+        for lab, p in zip(LABELS, paths):
             content.append({"type": "text", "text": f"page {pg['page_seq']}, {lab}"})
-            content.append({"type": "image", "source": {"type": "base64", "media_type": "image/jpeg",
-                                                        "data": base64.b64encode(open(p, "rb").read()).decode()}})
+            content.append(_image(p))
     content.append({"type": "text", "text": QUESTION_MANY.format(n=len(pages), paper=pages[0].get("paper", ""),
                                                                  date=pages[0].get("pub_date", ""))})
-    msg = json.dumps({"type": "user", "message": {"role": "user", "content": content}}) + "\n"
-    exe = exe or shutil.which(CLAUDE) or CLAUDE
-    cmd = [exe, "-p", "--input-format", "stream-json", "--output-format", "stream-json", "--verbose",
-           "--system-prompt", SYSTEM, "--tools", "", "--setting-sources", "", "--strict-mcp-config",
-           "--disable-slash-commands", "--no-session-persistence", "--model", MODEL]
-    env = dict(os.environ, DISABLE_PROMPT_CACHING="1")
-    env.pop("FORCE_PROMPT_CACHING_5M", None)
-    out = {pg["page_seq"]: None for pg in pages}
-    with CALLS:
-        try:
-            r = subprocess.run(cmd, input=msg, capture_output=True, text=True, encoding="utf-8", errors="replace",
-                               timeout=timeout, env=env, cwd=_neutral())
-        except subprocess.TimeoutExpired:
-            _fail(f"timeout: no answer in {timeout} s"); return out
-        except OSError as e:
-            _fail(f"cannot run {exe}: {e}"); return out
-    res = None
-    for line in r.stdout.splitlines():
-        try:
-            x = json.loads(line)
-        except ValueError:
-            continue
-        if isinstance(x, dict) and x.get("type") == "result":
-            res = x
-    if not res or res.get("is_error"):
-        _fail(f"claude error: {str((res or {}).get('result') or r.stderr[-200:])[:200]}"); return out
-    u = res.get("usage") or {}
-    tok = sum(u.get(k) or 0 for k in ("input_tokens", "cache_creation_input_tokens", "cache_read_input_tokens",
-                                      "output_tokens"))
-    cost = res.get("total_cost_usd") or 0.0
-    for m in re.finditer(r"\{[^{}]*\}", res.get("result") or ""):
+    got = _call(content, timeout, exe, ",".join(str(pg["page_seq"]) for pg in pages))
+    if not got:
+        return out
+    text, cost, tok = got
+    found = {}
+    for m in re.finditer(r"\{[^{}]*\}", text):
         try:
             v = json.loads(m.group(0))
-        except ValueError:
-            continue
-        try:
             seq = int(v.get("page"))
-        except (TypeError, ValueError):
+        except (ValueError, TypeError, AttributeError):
             continue
-        if seq in out and v.get("market_report") in ("none", "local", "distant", "both"):
-            out[seq] = {"market_report": v["market_report"],
-                        "local_quarters": [q for q in (v.get("local_quarters") or []) if q in QUARTERS],
-                        "confidence": v.get("confidence"), "cost_usd": round(cost / len(pages), 5),
-                        "tokens": tok // len(pages)}
-    if any(v is None for v in out.values()):
-        _fail(f"reply missing pages: {str(res.get('result') or '')[:160]!r}")
+        if seq in out and seq not in found and v.get("market_report") in ("none", "local", "distant", "both"):
+            found[seq] = v
+    for seq, v in found.items():
+        out[seq] = {"market_report": v["market_report"],
+                    "local_quarters": [q for q in (v.get("local_quarters") or []) if q in QUARTERS],
+                    "confidence": v.get("confidence"), "cost_usd": round(cost / len(found), 5),
+                    "tokens": tok // len(found)}
+    if len(found) < len(out):
+        _fail(f"reply not understood for pages {sorted(set(out) - set(found))}: {text[:120]!r}")
+    return out
+
+
+def groups_of(items, k):
+    """items in consecutive groups of at most k, as even as possible (9 pages, k=4: 3, 3, 3; 5 pages: 3, 2), so no
+    page is screened alone when it need not be; as many groups as chunks of k would give"""
+    if not items:
+        return []
+    n = -(-len(items) // max(1, k))
+    q, r = divmod(len(items), n)
+    out, i = [], 0
+    for g in range(n):
+        j = i + q + (1 if g < r else 0)
+        out.append(items[i:j])
+        i = j
     return out
 
 
@@ -410,8 +427,9 @@ def _neutral():
 
 
 def screen_issue(P, W, pages=None, jobs=8, native=()):
-    """Screen the issue's pages (all, or the page_seqs in `pages`; `jobs` pages at once; the pages in `native` from
-    the page at full size, native_page). Writes W/haiku_screen.json and returns
+    """Screen the issue's pages (all, or the page_seqs in `pages`; `jobs` page images fetched at once, then the pages
+    PAGES_PER_CALL to a Haiku call (classify_many; a lone page: classify), `jobs` calls at once; the pages in `native`
+    from the page at full size, native_page). Writes W/haiku_screen.json and returns
     {"pages": {"<seq>": verdict or None}, "cost_usd", "tokens", "seconds"}; a page whose fetch or call failed is None
     (merge() then keeps its OCR regions, as before the screen)."""
     t0 = time.time()
@@ -437,8 +455,10 @@ def screen_issue(P, W, pages=None, jobs=8, native=()):
 
     errors = {}
     ptag = getattr(threading.current_thread(), "prep_tag", None)
+    k = PAGES_PER_CALL
 
-    def one(pg):
+    def views(pg):
+        """the page's five views, or None (the reason in errors)"""
         threading.current_thread().prep_tag = ptag      # the issue being prepared (profiling, loc_rate.stat)
         try:
             t0 = time.time()
@@ -446,45 +466,53 @@ def screen_issue(P, W, pages=None, jobs=8, native=()):
             _stat("screen_image", s=round(time.time() - t0, 2), ok=bool(paths), page=pg["page_seq"])
             if not paths:
                 errors[pg["page_seq"]] = "page image not fetched (Hugging Face and loc.gov)"
-                return pg["page_seq"], None
+            return paths or None
+        except Exception as e:      # e.g. no PIL (Pillow) on this machine
+            errors[pg["page_seq"]] = f"{type(e).__name__}: {e}"[:300]
+            return None
+
+    def alone(pg, paths):
+        """one page, one call"""
+        threading.current_thread().prep_tag = ptag
+        try:
             _LAST.reason = None
             v = classify(paths, pg)
             if not v:
                 errors[pg["page_seq"]] = last_failure() or "no verdict"
             return pg["page_seq"], v
-        except Exception as e:      # e.g. no PIL (Pillow) on this machine
+        except Exception as e:
             errors[pg["page_seq"]] = f"{type(e).__name__}: {e}"[:300]
             return pg["page_seq"], None
 
-    def group(pgs):
-        """PROTOTYPE: k pages a call (PAGES_PER_CALL); a page whose image could not be fetched fails alone"""
+    def group(g):
+        """several pages, one call (classify_many); a page left without a verdict is screened alone, unless the call
+        failed for the account or a local import error (every call fails alike then: no point in k more calls)"""
         threading.current_thread().prep_tag = ptag
-        have, paths_l = [], []
-        for pg in pgs:
-            try:
-                paths = page_views(pg, pages_dir, native=True) if pg["page_seq"] in native else page_views(pg, pages_dir)
-            except Exception as e:
-                errors[pg["page_seq"]] = f"{type(e).__name__}: {e}"[:300]
-                continue
-            if not paths:
-                errors[pg["page_seq"]] = "page image not fetched (Hugging Face and loc.gov)"
-                continue
-            have.append(pg); paths_l.append(paths)
-        res = {pg["page_seq"]: None for pg in pgs}
-        if have:
-            res.update(classify_many(paths_l, have))
-            for pg in have:
-                if not res[pg["page_seq"]]:
-                    errors[pg["page_seq"]] = last_failure() or "no verdict"
-        return list(res.items())
+        if len(g) == 1:
+            return [alone(*g[0])]
+        try:
+            res = classify_many([paths for _, paths in g], [pg for pg, _ in g])
+            why = last_failure()
+        except Exception as e:
+            res, why = {pg["page_seq"]: None for pg, _ in g}, f"{type(e).__name__}: {e}"[:300]
+        out = [(pg["page_seq"], res.get(pg["page_seq"])) for pg, _ in g if res.get(pg["page_seq"])]
+        miss = [(pg, paths) for pg, paths in g if not res.get(pg["page_seq"])]
+        if miss and (account_failure(why) or local_failure(why)):
+            for pg, _ in miss:
+                errors[pg["page_seq"]] = why
+            return out + [(pg["page_seq"], None) for pg, _ in miss]
+        if len(miss) > 1:       # at once, as the pages of a one-page screen would be (CALLS still caps the processes)
+            with concurrent.futures.ThreadPoolExecutor(len(miss)) as ex2:
+                return out + list(ex2.map(lambda gp: alone(*gp), miss))
+        return out + [alone(*gp) for gp in miss]
 
-    if PAGES_PER_CALL > 1:
-        groups = [todo[i:i + PAGES_PER_CALL] for i in range(0, len(todo), PAGES_PER_CALL)]
-        with concurrent.futures.ThreadPoolExecutor(max(1, jobs)) as ex:
-            got = dict(kv for g in ex.map(group, groups) for kv in g)
-    else:
-        with concurrent.futures.ThreadPoolExecutor(max(1, jobs)) as ex:
-            got = dict(ex.map(one, todo))
+    with concurrent.futures.ThreadPoolExecutor(max(1, jobs)) as ex:
+        ready = [(pg, p) for pg, p in zip(todo, ex.map(views, todo)) if p]
+        got = {pg["page_seq"]: None for pg in todo}
+        if k <= 1:
+            got.update(ex.map(lambda gp: alone(*gp), ready))
+        else:
+            got.update(kv for res in ex.map(group, groups_of(ready, k)) for kv in res)
     got.update({int(s): v for s, v in (old.get("pages") or {}).items() if v or int(s) not in got})
     errors = {s: e for s, e in errors.items() if not got.get(s)}
     out = {"model": MODEL, "pages": {str(s): v for s, v in sorted(got.items())},

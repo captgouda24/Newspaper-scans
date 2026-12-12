@@ -35,6 +35,11 @@ def iso(t):
 
 def test_math():
     L = load("lanes_sprint", ROOT / "scripts" / "lanes.py")
+    # 4 pages a Haiku call (the default since 2026-12-12): 235 MB a screen process, so (16384 - 3072 - 24 * 235) // 250
+    assert L.SCREEN_MB == 235 or os.environ.get("MARKET_SCREEN_PAGES_PER_CALL") or os.environ.get("MARKET_SCREEN_MB")
+    L.SCREEN_MB = 235
+    assert L.sprint_max_lanes(16 * 1024, 4, 24) == 30 and L.machine_max_lanes(16 * 1024, 4) == 53
+    L.SCREEN_MB = 160       # the arithmetic at one page a call:
     # 16 GB, 4 cores: (16384 - 3072 - 24 * 160) // 250 = 37; the plain cap would be 53
     assert L.sprint_max_lanes(16 * 1024, 4, 24) == 37 and L.machine_max_lanes(16 * 1024, 4) == 53
     assert L.sprint_max_lanes(8 * 1024, 4, 24) == 5 and L.sprint_max_lanes(4 * 1024, 4, 24) == 4   # floor 4
@@ -63,8 +68,10 @@ def test_math():
     assert L.sprint_advice(2.0, 6.0, 300) is None and L.sprint_advice(6.0, None, 300) is None
     old = {k: os.environ.pop(k, None) for k in ("MARKET_SCREEN_CALLS", "MARKET_FILLERS", "MARKET_PRE_POOL",
                                                "MARKET_SCREEN_AUTO")}
+    SS = L.screen_scale
+    old_mb = (SS.SCREEN_MB, L.SCREEN_MB)
     try:
-        SS = L.screen_scale
+        SS.SCREEN_MB = L.SCREEN_MB = 160                                # the rule at one page a call
         SS.cpus = lambda: 4
         SS.memory_mb = lambda: (16000, 14000)                           # 12,500 MB spare / 320 = 39; 8 a core: 32
         e = L.sprint_feeder_env()
@@ -82,9 +89,16 @@ def test_math():
         assert L.feeder_env(False)[1]["calls"] == 32                    # every run, not only a sprint, scales up
         # the lanes' memory cap leaves room for the screen processes above the usual 12
         assert L.machine_max_lanes(16 * 1024, 4, 32) == (16384 - 3072 - 20 * 160) // 250 == 40
+        # 4 pages a call (the default since 2026-12-12): 235 MB a process, fewer processes doing 4 pages each
+        SS.SCREEN_MB = L.SCREEN_MB = 160 + 25 * 3
+        assert SS.SCREEN_MB == 235 and L.feeder_env(False)[1]["calls"] == 26          # 12,500 / 470
+        SS.memory_mb = lambda: (16000, 10000)                           # 18 by memory: not up to 24 for a sprint
+        assert L.sprint_feeder_env()["MARKET_SCREEN_CALLS"] == "18"
+        assert L.machine_max_lanes(16 * 1024, 4, 26) == (16384 - 3072 - 14 * 235) // 250 == 40
         os.environ["MARKET_SCREEN_CALLS"] = "16"
         assert L.sprint_feeder_env()["MARKET_SCREEN_CALLS"] == "16"     # the volunteer's own setting wins
     finally:
+        SS.SCREEN_MB, L.SCREEN_MB = old_mb
         for k, v in old.items():
             os.environ.pop(k, None)
             if v is not None:

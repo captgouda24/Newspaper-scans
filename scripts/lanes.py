@@ -593,7 +593,7 @@ SPRINT_AUTO_HOURS = float(os.environ.get("LANES_SPRINT_AUTO_HOURS", "24"))  # --
 SPRINT_SCREEN_CALLS = int(os.environ.get("LANES_SPRINT_SCREEN_CALLS", "24"))   # the feeder's Haiku processes
 SPRINT_FILLERS = int(os.environ.get("LANES_SPRINT_FILLERS", "3"))    # the feeder's claim+pre-locate rounds at once
 SPRINT_PRE_POOL = int(os.environ.get("LANES_SPRINT_PRE_POOL", "32"))   # issues the feeder prepares at once
-SCREEN_MB = screen_scale.SCREEN_MB     # one `claude -p --model haiku` screen process (measured RSS 148-151 MB)
+SCREEN_MB = screen_scale.SCREEN_MB     # one `claude -p --model haiku` screen process (235 MB at 4 pages a call)
 
 
 def sprint_max_lanes(total_mb=None, cpus=None, screen_calls=SPRINT_SCREEN_CALLS):
