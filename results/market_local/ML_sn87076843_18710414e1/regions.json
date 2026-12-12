@@ -1,0 +1,130 @@
+{
+ "issue": "ML_sn87076843_18710414e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10012,
+   "ocr_real_words": 0.722,
+   "ocr_clean": 0.917,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.676,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1871041401:0232"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5863,
+   "ocr_real_words": 0.797,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.09,
+   "ocr_q": 0.78,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1871041401:0233"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 4165,
+   "ocr_real_words": 0.773,
+   "ocr_clean": 0.917,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.724,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1871041401:0234"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 8180,
+   "ocr_real_words": 0.686,
+   "ocr_clean": 0.887,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.622,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1871041401:0235"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18710414_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.259,
+    0.802,
+    0.391,
+    0.983
+   ],
+   "ocr_hint": "CORRECTED WEEKLY BY GILBERT BEACH AND\nJAMES P. AVERILL.\nPERRYSBURG, April 13, 1871.\nWheat Vbu. 1 SJJ 40 r'l.mr (1 bl.7 2 bM\nCorn ISO Bij ...4ia Oils 4Sj5iie\ndo ",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn87076843_18710414_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.479,
+    0.125,
+    0.606,
+    0.303
+   ],
+   "ocr_hint": "Cash paid for Qrrtin and Produce\nAugust 1. 180.\nTONTOCANY MILL.\nThis Mill Is now completed, and resdy to do\nWi l Prenmlneas, and In a Satisfactory Manner.\nL to ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 2,
+  "regions_added": 0,
+  "cost_usd": 0.00776,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   13
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
