@@ -42,7 +42,7 @@ raw); curl only for batches that still need bulk_prelocate. When every shard is 
 --max-failures failed runs), it writes the line "nothing left to do" to the log and exits 0; a --hours stop exits 0. With LOC_BLOCK_EXIT=1 (CI
 runners), a second 429/CAPTCHA within the hour stops the run (partial work uploaded) with exit 75 instead of waiting.
 """
-import argparse, collections, csv, gzip, io, json, os, re, shutil, signal, subprocess, sys, tarfile, threading, time
+import argparse, collections, csv, faulthandler, gzip, io, json, os, re, shutil, signal, subprocess, sys, tarfile, threading, time
 import xml.etree.ElementTree as ET
 from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor, FIRST_COMPLETED, wait as fwait
 from pathlib import Path
@@ -67,9 +67,58 @@ MAX_GET_S = 300          # longest one transfer may take (a 15 MB jp2 at 50 KB/s
 STOP = threading.Event()
 BLOCKED = threading.Event()   # set with LOC_BLOCK_EXIT=1 when LoC keeps refusing us: stop, upload partial work, exit 75
 _loglock = threading.Lock()
+# Stall watchdog (2026-12-12). Three of the four loc_prep images jobs before 2026-12-12 hung right after "start:" of a
+# shard (iahi_feebas_ver01.fill5 5 h, mimtptc_chelsea_ver01.fill4 3 h, tu_dottie_ver01 1.6 h) until GitHub killed the
+# job at its timeout; tu_dottie_ver01 then staged in 70 s on another machine, so the hang is transient (a stalled
+# connection or call without a timeout). A process that has made no progress (no log line, no LoC answer, no page)
+# for BULK_STALL_MIN minutes (default 30; 0 = off) writes every thread's stack to the log and exits with code 70,
+# keeping its pages in work/bulk/images/<shard>/: the caller (loc_prep.py, run_downloader.sh) moves on or restarts.
+# Known long quiet phases (a LoC back-off pause, an upload, a bulk OCR download) extend the allowance first.
+STALL_S = float(os.environ.get("BULK_STALL_MIN", "30")) * 60
+STALL_EXIT = 70
+_beat = [time.time(), 0.0]    # last progress, end of the current allowed quiet phase
+
+
+def alive():
+    _beat[0] = time.time()
+
+
+def quiet_for(seconds):
+    """Allow a quiet phase of up to `seconds` (plus STALL_S) from now."""
+    _beat[1] = max(_beat[1], time.time() + seconds)
+
+
+def stalled(now=None):
+    now = time.time() if now is None else now
+    return STALL_S > 0 and now - max(_beat[0], _beat[1]) > STALL_S
+
+
+def _watchdog():
+    while True:
+        time.sleep(min(30.0, max(1.0, STALL_S / 10)))
+        if stalled():
+            log(f"STALLED: no progress for {STALL_S / 60:.0f} min; stacks of every thread follow, then exit "
+                f"{STALL_EXIT} (pages kept in {IMG})")
+            try:
+                with _loglock, open(WORK / "images_log.txt", "a") as f:
+                    faulthandler.dump_traceback(file=f, all_threads=True)
+                faulthandler.dump_traceback(file=sys.stderr, all_threads=True)
+            finally:
+                os._exit(STALL_EXIT)
+
+
+def start_watchdog():
+    if STALL_S > 0:
+        alive()
+        threading.Thread(target=_watchdog, name="stall-watchdog", daemon=True).start()
+    try:     # `kill -USR1 <pid>` prints every thread's stack (diagnosis of a slow run on a server)
+        faulthandler.register(signal.SIGUSR1, all_threads=True)
+    except (AttributeError, ValueError, OSError):
+        pass
 
 
 def log(msg):
+    alive()
     line = f"{time.strftime('%Y-%m-%d %H:%M:%S')} {msg}"
     with _loglock:
         print(line, flush=True)
@@ -114,6 +163,7 @@ def get(url, binary=True, tries=6):
         loc_rate.wait(url)
         try:
             r = session().get(url, timeout=(30, 90), stream=True)
+            alive()
             ctype = r.headers.get("content-type", "")
             if r.status_code == 404:
                 return None
@@ -127,6 +177,7 @@ def get(url, binary=True, tries=6):
                     BLOCKED.set(); STOP.set()
                     return None
                 pause = min(3600, 120 * 2 ** n)      # 2 min, doubling while blocks repeat within the hour
+                quiet_for(pause + 60)
                 log(f"HTTP {r.status_code} ({ctype[:20]}) from {url[:90]}: machine-wide pause {pause} s")
                 loc_rate.backoff(url, pause)
                 continue
@@ -135,6 +186,7 @@ def get(url, binary=True, tries=6):
             buf, t0 = bytearray(), time.time()
             for chunk in r.iter_content(1 << 16):     # a stalled or trickling transfer is abandoned after MAX_GET_S
                 buf += chunk
+                alive()
                 if time.time() - t0 > MAX_GET_S:
                     r.close()
                     raise RuntimeError(f"transfer took over {MAX_GET_S} s")
@@ -214,6 +266,7 @@ def regions_for(batch, index):
         for r in csv.DictReader(load_index(index), delimiter="\t"):   # every issue of the batch, as it expects
             if r["batch"] == batch:
                 issues[f"ML_{r['lccn']}_{r['dateed'][:8]}e{int(r['edition'])}"] = r
+        quiet_for(4 * 3600)       # one bulk OCR download (up to a few GB) and its parsing, without log lines
         if not bulk_prelocate.process(batch, issues):
             return None
     p = retry(lambda: hf_hub_download(REPO, name, repo_type="dataset", local_dir=str(WORK / "regions")),
@@ -354,7 +407,9 @@ def upload(ops, msg):
         assert o[1].startswith(PREFIX), o
     built = [CommitOperationAdd(path_in_repo=o[1], path_or_fileobj=o[2]) if o[0] == "add"
              else CommitOperationDelete(path_in_repo=o[1]) for o in ops]
+    quiet_for(3600)               # a tar of up to a few GB, uploaded in one commit
     retry(lambda: hf().create_commit(REPO, built, commit_message=msg, repo_type="dataset"), f"commit '{msg}'")
+    alive()
 
 
 def restore_partial(shard, d):
@@ -416,6 +471,7 @@ def do_shard(batch, shard, issues, emit, a, deadline, partial_on_hf):
             with lock:
                 stats["fail"] += 1
             return
+        alive()
         m = {"issue": tid, "page_seq": s, "file": fn, "width": w, "height": h,
              "bytes": (d / "pages" / fn).stat().st_size, "src_url": url, "src_bytes": len(b)}
         with lock:
@@ -532,6 +588,7 @@ def main():
     IMG.mkdir(parents=True, exist_ok=True)
     t_start = time.time()
     deadline = t_start + a.hours * 3600 - a.reserve_min * 60 if a.hours else float("inf")
+    start_watchdog()
 
     def on_signal(sig, frame):
         log(f"signal {sig}: finishing pages in flight, then stopping")

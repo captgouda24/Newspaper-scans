@@ -6,7 +6,8 @@
 #    each pre-locating batches (one bulk OCR download per batch, then CPU) until its time budget is used. The claims
 #    branch loc-prep-claims keeps them off each other's batches.
 #  - images: ONE job at a time stages market page images of already pre-located batches. LoC paces image requests per
-#    client; this job is deliberately not multiplied across runners.
+#    client; this job is deliberately not multiplied across runners, and runs at 30 storage requests a minute (variable
+#    LOC_PREP_IMAGES_PER_MIN) because a server (scripts/server/run_downloader.sh) stages the same images at up to 120.
 # Every hour; each shard and the images job has its own concurrency group, so a shard's next run waits for the running
 # one (runs follow each other back to back; a newer waiting run replaces an older waiting one, so nothing piles up).
 # If any job meets a LoC block it writes block.json on the claims branch and every job backs off until it expires.
@@ -129,6 +130,12 @@ jobs:
     env:
       HF_TOKEN: ${{ secrets.HF_TOKEN }}
       LOC_PREP_OWNER: gha:${{ github.run_id }}:images
+      # tile.loc.gov storage requests a minute for this job (scripts/loc_rate.py; can only lower its 120). The server
+      # running scripts/server/run_downloader.sh stages the same market page images at up to 120 a minute, so this job
+      # keeps the two together within LoC's published 150 (one job is never split across machines to multiply a
+      # limit). Raise with the repository variable LOC_PREP_IMAGES_PER_MIN only while that server is stopped.
+      LOC_RATE_STORAGE_PER_MIN: ${{ vars.LOC_PREP_IMAGES_PER_MIN || '30' }}
+      LOC_RATE_IMAGE_PER_MIN: ${{ vars.LOC_PREP_IMAGES_PER_MIN || '30' }}
     steps:
       - uses: actions/checkout@v4
         with:

@@ -683,7 +683,16 @@ def main():
                 cmd += ["--issues", str(ids)]
             if a.max_minutes:
                 cmd += ["--hours", f"{max(0.2, (left_min() - 3) / 60):.2f}", "--reserve-min", "10"]
-            r = subprocess.run(cmd, cwd=ROOT, env=dict(os.environ, LOC_BLOCK_EXIT="1") if one_shot else None)
+            # Hard limit (2026-12-12): a bulk_images run that hung held the images job until GitHub killed it at its
+            # timeout (3 of 4 jobs), so the claim was never released and nothing was logged. bulk_images stops itself
+            # after BULK_STALL_MIN quiet minutes (exit 70); this is the backstop: the step's budget plus 10 minutes.
+            limit = (max(0.2, left_min()) + 10) * 60 if a.max_minutes else None
+            try:
+                r = subprocess.run(cmd, cwd=ROOT, env=dict(os.environ, LOC_BLOCK_EXIT="1") if one_shot else None,
+                                   timeout=limit)
+            except subprocess.TimeoutExpired:
+                log(f"{s}: bulk_images still running after {limit / 60:.0f} min; killed")
+                r = subprocess.CompletedProcess(cmd, 124)
             if g != "0":
                 (W / f"issues_{s}.txt").unlink(missing_ok=True)
             if r.returncode == 0:

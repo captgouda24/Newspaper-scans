@@ -104,9 +104,21 @@ def stat(kind, **kw):
         pass
 
 
+def gap(k):
+    """Seconds between requests to service k. LOC_RATE_<SERVICE>_PER_MIN (e.g. LOC_RATE_STORAGE_PER_MIN=30) can only
+    lower the rate below GAP: .github/workflows/loc_prep.yml's image job uses it so that it and the server that stages
+    the same page images (scripts/server/run_downloader.sh, up to 120 a minute) stay within LoC's 150 together."""
+    v = os.environ.get(f"LOC_RATE_{k.upper()}_PER_MIN", "")
+    try:
+        per = float(v)
+    except ValueError:
+        return GAP[k]
+    return max(GAP[k], 60.0 / per) if per > 0 else GAP[k]
+
+
 def wait(url):
     k = service(url)
-    d = _reserve(k, GAP[k])
+    d = _reserve(k, gap(k))
     stat("loc", svc=k, wait=round(max(0.0, d), 3))
     if d > 0:
         time.sleep(d)

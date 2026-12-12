@@ -114,6 +114,33 @@ owner. To lift a marker early, delete `block.json` from the claims branch.
   setup" with `HF_TOKEN empty`. No other secret besides the default `GITHUB_TOKEN` (`permissions: contents: write`).
 - Scheduled workflows run only from the default branch, so changes take effect once merged to main.
 
+## Hung images steps and the shared LoC budget (audit 2026-12-12)
+
+- **Hangs.** Three of the four images jobs from 2026-12-09 to 2026-12-11 stopped making progress right after
+  `start:` of a shard and sat there until GitHub killed the job at its 330-minute timeout: run 48368046973
+  (mimtptc_chelsea_ver01.fill4, 20:25 -> 23:28), 48691484423 (iahi_feebas_ver01.fill5, 01:58 -> 07:06), 48845187515
+  (tu_dottie_ver01, 22:07 -> 23:45). A killed job runs no `finally`, so the claim stayed `working` until it went stale,
+  and the job's last hours staged nothing. The hang is transient: tu_dottie_ver01 staged in 70 s from a cloud session
+  on 2026-12-12 (now on HF). Fixes: bulk_images.py has a stall watchdog (no log line, LoC answer or finished page for
+  `BULK_STALL_MIN` minutes, default 30: it writes every thread's stack to `images_log.txt` and exits 70, pages kept
+  for the next run; known long phases such as a LoC back-off pause, an upload or a bulk OCR download extend the
+  allowance), and loc_prep.py kills an images step that outlives the job's budget + 10 minutes (exit 124 in
+  steps.tsv). The next hang leaves its stack in the job's `-images` artifact; `kill -USR1 <pid>` prints the stacks of
+  a running bulk_images.py (e.g. on the server).
+- **Budget.** The server that runs scripts/server/run_downloader.sh stages the same market page images (same script,
+  its own batch order, no claims; shards on HF are skipped by both, and no shard was uploaded twice) at up to 120
+  storage requests a minute. The images job therefore runs at 30 a minute (`LOC_RATE_STORAGE_PER_MIN`, repository
+  variable `LOC_PREP_IMAGES_PER_MIN`, can only lower scripts/loc_rate.py's 120), so the two stay within LoC's 150
+  together. Measured before the cap: the images job averaged 13-28 pages a minute while downloading (peak shards
+  ~50), and HF uploads that came from outside any Actions window (2026-12-10 12:31 - 12-11 01:36, 58 shards, 10,836
+  pages) average 14 pages a minute. No page_images shard has been uploaded from outside an Actions window since
+  2026-12-11 07:54, although 1,284 pre-located batches still had no images on 12-11 20:28: the server looks stalled
+  or stopped (check `journalctl -u loc-download`; a restart picks up the watchdog). While it is stopped the variable
+  can go up to 120.
+- **Schedule vs LOC_PREP_CHAIN.** `LOC_PREP_CHAIN=0` stops only the keepalive dispatch: the keepalive job was skipped
+  in every run since 2026-12-10, while GitHub still fired the hourly schedule four times in three days (12-09 17:57,
+  12-10 07:40, 12-11 01:36, 12-11 18:14), each a full 16-job prelocate matrix plus the images job.
+
 ## Locally
 
 ```bash
