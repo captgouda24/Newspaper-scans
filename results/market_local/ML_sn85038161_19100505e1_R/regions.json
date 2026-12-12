@@ -1,0 +1,186 @@
+{
+ "issue": "ML_sn85038161_19100505e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3649,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.927,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4539,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.854,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2775,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.873,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3429,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2912,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4207,
+   "ocr_real_words": 0.86,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.854,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3555,
+   "ocr_real_words": 0.825,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.831,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2632,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.922,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038161_19100505_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.809,
+    0.271,
+    0.973,
+    0.371
+   ],
+   "ocr_hint": "liecresshlpplng J 50a 1:0\n;7.opL ?.wt\" Kros\" 880' 8 0\nStork Hogs, gross SCO' 8 10\nMilch Cows with Calves 00 a 40 00",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038161_19100505_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.833,
+    0.104,
+    0.948,
+    0.189
+   ],
+   "ocr_hint": "HILLSBORO MARKETS.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0138,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   12
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

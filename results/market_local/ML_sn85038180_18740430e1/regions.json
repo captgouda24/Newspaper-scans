@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn85038180_18740430e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": false,
+   "note": "OCR unreadable: 'NoneType' object has no attribute 'group'",
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:00296029014:1874043001:0194"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3289,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:00296029014:1874043001:0195"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 2782,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.908,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:00296029014:1874043001:0196"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1342,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.935,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:00296029014:1874043001:0197"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038180_18740430_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.481,
+    0.376,
+    0.605,
+    0.496
+   ],
+   "ocr_hint": "Tobacco, 60a 1 00\nFish, Mackerel, a\nCorn Meal, bu 75a\nFlour, bbl.... 7 50a 8\nSalt 2 Irta\nMolasses, JN . o., gal 1 wa\n\" Golden Sj'rup 1 00a .\nLard Oil 1 0oa\nCarb",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038180_18740430_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.503,
+    0.24,
+    0.587,
+    0.335
+   ],
+   "ocr_hint": "JACKSON MARKETS.\nSTREET,. JACKSON, O.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [
+  1
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00759,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
