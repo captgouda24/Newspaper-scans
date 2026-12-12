@@ -1,0 +1,127 @@
+{
+ "issue": "ML_sn85038158_18760427e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8711,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.881,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283612:1876042701:0290"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11396,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.944,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283612:1876042701:0291"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 8,
+   "ocr_words": 13991,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283612:1876042701:0292"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 8266,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.905,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283612:1876042701:0293"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18760427_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.338,
+    0.638,
+    0.464,
+    0.853
+   ],
+   "ocr_hint": "Dealers are paying the following prices for the\nvarious articles namea :\nWheat, Red, bushel.old a 1 25\nWheat, Ked,new, . . 1 O0a 1 10\nCorn, 6ua S5\nOats, 35a 40\n",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18760427_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.342,
+    0.824,
+    0.462,
+    0.952
+   ],
+   "ocr_hint": "RETAIL PRICES OF GROCERIES A PRODUCE.\nGroceries and other articles retail from stores at\nthe following prices:\nSngar, N. O. Ib 9a 10\n\" Refined, Crushed & Powder",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 2,
+  "regions_added": 0,
+  "cost_usd": 0.00672,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
