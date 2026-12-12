@@ -1,0 +1,116 @@
+{
+ "issue": "ML_sn84020107_19210517e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4510,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.929,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014680:1921051701:0278"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3969,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014680:1921051701:0279"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4221,
+   "ocr_real_words": 0.858,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.835,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014680:1921051701:0280"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4825,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.08,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014680:1921051701:0281"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19210517_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.306,
+    0.18,
+    0.451,
+    0.528
+   ],
+   "ocr_hint": "BEATRICE MARKETS\n(Furnished dv tswift & Co.)\nHens . 22c\nStags . 6c\nOld roosters A.~.\u2014....6c\nEggs . K.c\nCream . 24c Kansas City, May 17\u2014 Cattle re receipts, -\nce",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00672,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
