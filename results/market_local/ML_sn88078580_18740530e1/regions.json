@@ -1,0 +1,121 @@
+{
+ "issue": "ML_sn88078580_18740530e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8844,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_guildenstern_ver01:data:sn88078580:00280775198:1874053001:0094"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6148,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.885,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_guildenstern_ver01:data:sn88078580:00280775198:1874053001:0095"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8868,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.901,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_guildenstern_ver01:data:sn88078580:00280775198:1874053001:0096"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7347,
+   "ocr_real_words": 0.856,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.841,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_guildenstern_ver01:data:sn88078580:00280775198:1874053001:0097"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88078580_18740530_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.384,
+    0.329,
+    0.511,
+    0.469
+   ],
+   "ocr_hint": "Horses. 484 $27,073\nCatile....... 2133 25,123\nSheep 1601 8,201\nHogs 337 1.340\nMules 4 280\nDogs 12 72\nWheat 6,210 Butter 50,411\nOats ..21,416 Cheese 168,108\nCorn",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88078580_18740530_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.718,
+    0.214,
+    0.849,
+    0.374
+   ],
+   "ocr_hint": "Potatoes 100 to 1 10\nCorn Meal new \" $33 00\nChopped Fxkd Corn and otts. $36 00\nWool 40 to 45\nSalt per bbl. at Harbor 11 TO THE MARKETS.\nAshtabula Market.\nASHTAB",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00526,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
