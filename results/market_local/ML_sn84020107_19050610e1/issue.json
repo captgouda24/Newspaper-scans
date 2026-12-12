@@ -1,0 +1,165 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84020107_19050610e1",
+ "pages_checked": [
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.57,
+    0.915,
+    0.71,
+    0.953
+   ],
+   "distant": false,
+   "heading": "Beatrice Grain Markets",
+   "market_place": "Beatrice",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": "Wheat",
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "85",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Corn",
+     "commodity_text": "Corn",
+     "grade_text": "Mixed",
+     "price_text": "41",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Corn",
+     "commodity_text": "Corn",
+     "grade_text": "White",
+     "price_text": "41",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Oats",
+     "commodity_text": "Oats",
+     "grade_text": "White",
+     "price_text": "28½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Oats",
+     "commodity_text": "Oats",
+     "grade_text": "Mixed",
+     "price_text": "27",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Beatrice",
+    "state": "NE",
+    "lat": 40.267947,
+    "lon": -96.746795,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.575,
+    0.758,
+    0.705,
+    0.856
+   ],
+   "distant": true,
+   "heading": "INDEPENDENT DAILY MARKET.",
+   "market_place": "Chicago",
+   "date_text": "Closed June 10 / June 9",
+   "source_text": "This daily market report is furnished by F. T. McMahan, commission merchant, 510 Ella street, correspondent Christie Grain Co., Kansas City",
+   "note": "Chicago futures (wheat, corn, oats, pork) open/high/low/close; place not printed but these are Chicago board futures",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 486.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.575,
+    0.857,
+    0.705,
+    0.869
+   ],
+   "distant": true,
+   "heading": "Northwest Receipts",
+   "market_place": null,
+   "date_text": null,
+   "source_text": null,
+   "note": "Wheat car receipts (184, last year 141) at northwest markets (Minneapolis/Duluth); no prices",
+   "rows": [],
+   "place": {
+    "place": "Beatrice",
+    "state": "NE",
+    "lat": 40.267947,
+    "lon": -96.746795,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.575,
+    0.875,
+    0.705,
+    0.91
+   ],
+   "distant": true,
+   "heading": "Chicago Car Lots",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": "Car-lot receipts only, no prices",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 486.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Only page 4 images supplied. Independent Daily Market table is futures with no town printed in it; treated as Chicago wire report."
+}
