@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn87075213_19000715e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 4553,
+   "ocr_real_words": 0.771,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.753,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_charlie_ver01:data:sn87075213:00237283491:1900071501:0494"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4723,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.903,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_charlie_ver01:data:sn87075213:00237283491:1900071501:0495"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4089,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.873,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_charlie_ver01:data:sn87075213:00237283491:1900071501:0496"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5238,
+   "ocr_real_words": 0.784,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.071,
+   "ocr_q": 0.75,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_charlie_ver01:data:sn87075213:00237283491:1900071501:0497"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87075213_19000715_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.782,
+    0.561,
+    0.925,
+    0.905
+   ],
+   "ocr_hint": "ent, patent, $4.J0(5; winter fancy, $3.25\n3.50; winter patent, $4 05(3:4.20; extra,\n$2.40(2.55; low grade, $2 05(Jt2,20;j\nNorthwestern te, $3.103 25; do city,\n$",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn87075213_19000715_e1_s03",
+    "box": [
+     0.303,
+     0.612,
+     0.445,
+     0.783
+    ],
+    "ocr_hint": "Chicago Board of Trade, 12 o'clock.\nWheat slipped down another cent\nand was weak thioughout, August clos\ning at 77, September, 77. Coin\nwas firm aiound 44; oats",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
