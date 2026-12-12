@@ -1,0 +1,140 @@
+{
+ "issue": "ML_unlsn84022825_18740723e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9087,
+   "ocr_real_words": 0.944,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.946,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth03_ver01%2Fdata%2Fsn84022825%2F00000000008%2F1874072301%2F0148.jp2"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6505,
+   "ocr_real_words": 0.863,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.847,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth03_ver01%2Fdata%2Fsn84022825%2F00000000008%2F1874072301%2F0149.jp2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6835,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.867,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth03_ver01%2Fdata%2Fsn84022825%2F00000000008%2F1874072301%2F0150.jp2"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1090,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.001,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth03_ver01%2Fdata%2Fsn84022825%2F00000000008%2F1874072301%2F0151.jp2"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10710,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.895,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth03_ver01%2Fdata%2Fsn84022825%2F00000000008%2F1874072301%2F0152.jp2"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "unlsn84022825_18740723_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.272,
+    0.518,
+    0.404,
+    0.889
+   ],
+   "ocr_hint": "Cotton. Middling upland, 175,17!c.\nLive Stock. Heett'attle $11.50 12.50. Hogs\nDressed, $S.iV?i8.37!4. Sheep Live, $4.M);7rnVr.\nFKEAisTi:rrs. Flour Good to choic",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "unl",
+  "host": "nebnewspapers.unl.edu",
+  "title_id": "unlsn84022825",
+  "source_title_id": "sn84022825",
+  "source_title": "Nebraska herald",
+  "town": "Plattsmouth",
+  "state": "Nebraska",
+  "source_issue": "ML_sn84022825_18740723e1",
+  "source_shard": "s20261212-075517_00009",
+  "pages": [
+   1,
+   2
+  ],
+  "page_urls": {
+   "1": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth03_ver01%2Fdata%2Fsn84022825%2F00000000008%2F1874072301%2F0148.jp2/full/pct:75/0/default.jpg",
+   "2": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth03_ver01%2Fdata%2Fsn84022825%2F00000000008%2F1874072301%2F0149.jp2/full/pct:75/0/default.jpg"
+  }
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "unlsn84022825_18740723_e1_s02",
+    "box": [
+     0.385,
+     0.179,
+     0.515,
+     0.399
+    ],
+    "ocr_hint": "THE MARKETS.\nReiorted by White. & D rrah.\nOats\nRye\nReported by Clark & Plummer\nLard\nI'otatoes\nLATEST NEW YORK MARKETS.\nMoney '. SSper cent\ntiohl $1 10U\nLATEST C",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
