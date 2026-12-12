@@ -1,0 +1,201 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84020107_19080110e1",
+ "pages_checked": [
+  2,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.41,
+    0.026,
+    0.585,
+    0.123
+   ],
+   "distant": true,
+   "heading": "Grain market (wheat, corn, oats)",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 486.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.41,
+    0.128,
+    0.585,
+    0.215
+   ],
+   "distant": true,
+   "heading": "South Omaha Stock Market",
+   "market_place": "South Omaha, Neb.",
+   "date_text": "Jan. 9",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "South Omaha",
+    "state": "NE",
+    "lat": 41.2105544,
+    "lon": -95.9625144,
+    "miles": 77.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.8,
+    0.484,
+    0.97,
+    0.567
+   ],
+   "distant": true,
+   "heading": "Chicago Cash Market",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 486.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.8,
+    0.572,
+    0.97,
+    0.64
+   ],
+   "distant": true,
+   "heading": "Kansas City Cash Market",
+   "market_place": "Kansas City",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 138.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.8,
+    0.645,
+    0.97,
+    0.681
+   ],
+   "distant": false,
+   "heading": "Local Markets",
+   "market_place": null,
+   "date_text": null,
+   "source_text": "Midland Grain and Stock Co., Frank T. McMahon, manager",
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "91",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "White corn",
+     "grade_text": null,
+     "price_text": "48½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Yellow corn",
+     "grade_text": null,
+     "price_text": "48½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Mixed corn",
+     "grade_text": null,
+     "price_text": "48½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "White oats",
+     "grade_text": null,
+     "price_text": "44",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Mixed oats",
+     "grade_text": null,
+     "price_text": "43",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Beatrice",
+    "state": "NE",
+    "lat": 40.267947,
+    "lon": -96.746795,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The Chicago grain item at the top of image 1 is untitled. Its continuation text has no printed town, so I treated it as Chicago and noted it only."
+}
