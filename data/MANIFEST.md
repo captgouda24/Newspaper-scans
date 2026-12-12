@@ -284,3 +284,12 @@ the other page_images shards above.
 | `market_local/page_images/portal/<site>-<shard>.tar` + `.manifest.jsonl` | 3-29 MB each (sample) | n/a | The kept market pages of those issues in `bulk_images.py`'s layout (read by `staged_images.py`): Advantage page PDFs (1-bit JBIG2) rendered losslessly to 1-bit PNG at 300 dpi (`pdftoppm -mono`); UNL JPEGs copied unchanged. Public domain (pre-1923 newspapers; Advantage Archives / owning libraries, UNL Nebraska Newspapers credited per page in the manifest `src_url`) | HF `captgouda24/newspaper-ads-data` |
 | Sample staged 2026-12-12 | 83 MB | n/a | 6 shards: `adv-20261209-075029_00001`, `adv-20261209-081901_00002` (20 Advantage issues, strong regions), `unl-2016270200`, `-201`, `-204`, `-205` (10 UNL issues, strong). Staged with `--limit-*`: the full run must use `--force` once to complete these shards | HF |
 | `tasks/sources/markets_portal.json`, `index_markets_portal.tsv.gz`, `titles/portal_titles.json` (queue-state) and `data/portal/reading_titles.csv` (main) | small | n/a | `reading_stage.py queue-files`, from what is staged on HF. NOT on queue-state yet (needs the code on main first) | not yet |
+
+## Doxey–Karger–Nencka high-school panel (2026-12-12; branch `claude/highschools-data`; notes/doxey_karger_nencka_highschools.md)
+The authors' panel of U.S. high schools by town ("High Schools and the Uneven Rise in American Opportunity", NBER WP
+35068 / IZA DP 18580) is **not public**: there is no replication package or deposit as of 2026-12-12, so no copy is
+stored here. To get it, ask the authors (corresponding author Peter Nencka), or rebuild it from the public-domain
+sources listed below.
+| File | Size | SHA-256 (prefix) | Source / how produced | Branch |
+|---|---|---|---|---|
+| `data/doxey_karger_nencka_highschools/primary_sources_internet_archive.csv` | 40K | `f13e0eb845bce0b6` | 198 Internet Archive items (identifier, date, title, URL) for the paper's primary sources: Report of the Commissioner of Education 1870–1919, Accredited Secondary Schools bulletins and NCA lists, and Patterson's 1904 and 1917. From the IA advanced-search API, 2026-12-12; `scripts/highschools/ia_primary_sources.py`. Pointer list only, no scans | claude/highschools-data |
