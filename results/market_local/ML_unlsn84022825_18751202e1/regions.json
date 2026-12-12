@@ -1,0 +1,153 @@
+{
+ "issue": "ML_unlsn84022825_18751202e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7851,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth03_ver01%2Fdata%2Fsn84022825%2F00000000008%2F1875120201%2F0436.jp2"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8630,
+   "ocr_real_words": 0.714,
+   "ocr_clean": 0.889,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.648,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth03_ver01%2Fdata%2Fsn84022825%2F00000000008%2F1875120201%2F0437.jp2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6683,
+   "ocr_real_words": 0.789,
+   "ocr_clean": 0.884,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.713,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth03_ver01%2Fdata%2Fsn84022825%2F00000000008%2F1875120201%2F0438.jp2"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11943,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.852,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth03_ver01%2Fdata%2Fsn84022825%2F00000000008%2F1875120201%2F0439.jp2"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "unlsn84022825_18751202_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.25,
+    0.251,
+    0.497,
+    0.358
+   ],
+   "ocr_hint": "THE MARKETS.\nIfOMi: MAIIKKTS. i he-i I,, .i,i , n .. -:ij t la w.e i i. a-,.t vbrdi !\ntiKrwiTED liV wunr. oaiirah. I pill': , S. se;el! : l!ic !!i I -it;',. ne ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "unl",
+  "host": "nebnewspapers.unl.edu",
+  "title_id": "unlsn84022825",
+  "source_title_id": "sn84022825",
+  "source_title": "Nebraska herald",
+  "town": "Plattsmouth",
+  "state": "Nebraska",
+  "source_issue": "ML_sn84022825_18751202e1",
+  "source_shard": "sn84022825",
+  "pages": [
+   1,
+   2
+  ],
+  "page_urls": {
+   "1": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth03_ver01%2Fdata%2Fsn84022825%2F00000000008%2F1875120201%2F0436.jp2/full/pct:75/0/default.jpg",
+   "2": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth03_ver01%2Fdata%2Fsn84022825%2F00000000008%2F1875120201%2F0437.jp2/full/pct:75/0/default.jpg"
+  }
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "unlsn84022825_18751202_e1_s01",
+    "box": [
+     0.491,
+     0.511,
+     0.62,
+     0.729
+    ],
+    "ocr_hint": "THE MARKETS.\nNEW YORK.\nLivb Stock. Beef Cattle -$10.001S.iO. Hogi\nLive, $S.(K)8.12'.i. Sheep Live, $4.(K'(S6.i'.\nBRSADsTurrs. Flonr Good to choice, $5.55\n6.00 ;",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00338,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
