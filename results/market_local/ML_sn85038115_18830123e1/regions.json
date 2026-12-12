@@ -1,0 +1,119 @@
+{
+ "issue": "ML_sn85038115_18830123e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7208,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.914,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1883012301:0266"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7013,
+   "ocr_real_words": 0.702,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.681,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1883012301:0267"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7269,
+   "ocr_real_words": 0.82,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.075,
+   "ocr_q": 0.799,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1883012301:0268"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6301,
+   "ocr_real_words": 0.814,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.08,
+   "ocr_q": 0.791,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1883012301:0269"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18830123_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.712,
+    0.481,
+    0.839,
+    0.634
+   ],
+   "ocr_hint": "Woodsfiehl Produce Warkef.\nOOBBBCTID WBSKtT B7 P. SCHrw cvn. JB.\nKlour, per barrel .. .... .....85 00a 50\nFlour per hundred 2 50a2 75\nWheat,\" per bushel 8590\nCo",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18830123_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.712,
+    0.657,
+    0.839,
+    0.871
+   ],
+   "ocr_hint": "Salt, per barrel 1 5\"\nSoap, country j?\nWood, per cord 8 0(1\nIf 9Mt4t$J stocK Market.\nJan 22 Cattle 4a6c per pound ;\nSheep 3 iu per pound. Hogs 4a5 pei\npound gro",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00336,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
