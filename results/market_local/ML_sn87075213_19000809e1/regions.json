@@ -1,0 +1,107 @@
+{
+ "issue": "ML_sn87075213_19000809e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5025,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_charlie_ver01:data:sn87075213:00237283491:1900080901:0584"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4486,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.066,
+   "ocr_q": 0.889,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_charlie_ver01:data:sn87075213:00237283491:1900080901:0585"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4189,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_charlie_ver01:data:sn87075213:00237283491:1900080901:0586"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4848,
+   "ocr_real_words": 0.842,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.071,
+   "ocr_q": 0.82,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_charlie_ver01:data:sn87075213:00237283491:1900080901:0587"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn87075213_19000809_e1_s02",
+    "box": [
+     0.452,
+     0.042,
+     0.593,
+     0.206
+    ],
+    "ocr_hint": "Grain Markets.\nScalpers ruled tho roost en the New\nYork Stock Exchange from ten o'ejock\ntill three on Wednesday.\nIt Is pretty safe to say Hint n active\ntrader c",
+    "distant_cities": [
+     "new york"
+    ]
+   },
+   {
+    "page_seq": 2,
+    "page_id": "sn87075213_19000809_e1_s02",
+    "box": [
+     0.455,
+     0.448,
+     0.596,
+     0.617
+    ],
+    "ocr_hint": ".NEW YORK PRODUCE EXCHANGE.\nWheat, Sept. ..80 81 80 80\nWheat, Dec ....82 83 82 82\nGprn,, Sept 43 43 43 43\nCorn, Dec 40 10 40 40\nThe following are closing prices",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
