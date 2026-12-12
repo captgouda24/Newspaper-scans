@@ -1,0 +1,145 @@
+{
+ "issue": "ML_sn84020107_19210910e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4718,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.905,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014692:1921091001:0117"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2880,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.901,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014692:1921091001:0118"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3763,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014692:1921091001:0119"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3314,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.1,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014692:1921091001:0120"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19210910_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.158,
+    0.235,
+    0.304,
+    0.397
+   ],
+   "ocr_hint": "i Cream . 33c\nI Springs .16c\n'Hens .17c\nOld roosters . !)c\ni Geese . 5c\nEggs . asc\nI Central Co-Operative Creamery Co.)\n! Cream . 31c MARKETS\nproduce\n(Furnished",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn84020107_19210910_e1_s04",
+    "box": [
+     0.154,
+     0.578,
+     0.303,
+     0.884
+    ],
+    "ocr_hint": "Omaha, Sept. 10.\u2014Wheat, No. 1\nhard, $1.17 (a 1.20; No. 2 hard, $1.16\n(ft 1.22; No. 3 hard, $1.12If? 1.19;\nNo. 1 hard. $ 1.13 @ 1.78; No. 5\nhard. $1.1 2@1.16; No",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00616,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   11,
+   12,
+   19,
+   20
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
