@@ -1,0 +1,152 @@
+{
+ "issue": "ML_unlsn84022825_18760203e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8403,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.874,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth03_ver01%2Fdata%2Fsn84022825%2F00000000008%2F1876020301%2F0471.jp2"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6610,
+   "ocr_real_words": 0.85,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.836,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth03_ver01%2Fdata%2Fsn84022825%2F00000000008%2F1876020301%2F0472.jp2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7368,
+   "ocr_real_words": 0.814,
+   "ocr_clean": 0.924,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.768,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth03_ver01%2Fdata%2Fsn84022825%2F00000000008%2F1876020301%2F0473.jp2"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13002,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.842,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth03_ver01%2Fdata%2Fsn84022825%2F00000000008%2F1876020301%2F0474.jp2"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "unlsn84022825_18760203_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.496,
+    0.027,
+    0.598,
+    0.117
+   ],
+   "ocr_hint": "HOMB MARKETS.\nEK TOUTED BY WHITE & UARKAII.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "unl",
+  "host": "nebnewspapers.unl.edu",
+  "title_id": "unlsn84022825",
+  "source_title_id": "sn84022825",
+  "source_title": "Nebraska herald",
+  "town": "Plattsmouth",
+  "state": "Nebraska",
+  "source_issue": "ML_sn84022825_18760203e1",
+  "source_shard": "sn84022825",
+  "pages": [
+   1,
+   2
+  ],
+  "page_urls": {
+   "1": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth03_ver01%2Fdata%2Fsn84022825%2F00000000008%2F1876020301%2F0471.jp2/full/pct:75/0/default.jpg",
+   "2": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth03_ver01%2Fdata%2Fsn84022825%2F00000000008%2F1876020301%2F0472.jp2/full/pct:75/0/default.jpg"
+  }
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "unlsn84022825_18760203_e1_s01",
+    "box": [
+     0.606,
+     0.287,
+     0.823,
+     0.513
+    ],
+    "ocr_hint": "5 90; wh te wheat extra, 5.r3,7.75. Wh.;at\nNo. 2 Chicais' \", l.il'j;.i;5; Nc. S Milwaukee\nspring, $1.24 tl.s). Iv.ve Western and Mare,\nSti&S8c. Barley DlN&fl.\";",
+    "distant_cities": [
+     "milwaukee"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00352,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

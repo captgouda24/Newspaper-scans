@@ -1,0 +1,140 @@
+{
+ "issue": "ML_adv30366_19031105e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2908,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://dixoncounty.advantage-preservation.com/viewer/GetPdfFile?34352565"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 19795,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.005,
+   "ocr_q": 0.914,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://dixoncounty.advantage-preservation.com/viewer/GetPdfFile?34352566"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 5643,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.857,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://dixoncounty.advantage-preservation.com/viewer/GetPdfFile?34352567"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3907,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.871,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://dixoncounty.advantage-preservation.com/viewer/GetPdfFile?34352568"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1087,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.418,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://dixoncounty.advantage-preservation.com/viewer/GetPdfFile?34352569"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv30366_19031105_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.561,
+    0.527,
+    0.991,
+    0.664
+   ],
+   "ocr_hint": "MARKET REPORT from Norfolk, Neb. to Salix,Ia.. Leo Byrne is back to school\nHogs H.65 to W 76\nWheat. 54c to 61c A combination sale at the Johnnie Gibbs is back t",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "dixoncounty.advantage-preservation.com",
+  "title_id": "adv30366",
+  "source_title_id": "30366",
+  "source_title": "Newcastle Times",
+  "town": "Newcastle",
+  "state": "Nebraska",
+  "source_issue": "Padv_dixoncounty_30366_190311_19031105",
+  "source_shard": "20261212-011338_00129",
+  "pages": [
+   1,
+   3
+  ],
+  "page_urls": {
+   "1": "https://dixoncounty.advantage-preservation.com/viewer/GetPdfFile?34352565",
+   "3": "https://dixoncounty.advantage-preservation.com/viewer/GetPdfFile?34352567"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0018,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

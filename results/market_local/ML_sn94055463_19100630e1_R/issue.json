@@ -1,0 +1,15 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn94055463_19100630e1_R",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [
+   10,
+   11
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "regions.json lists no flagged regions (the one OCR region was dropped by the haiku screen; local_pages empty). Pages 10 and 11 (pages_without_ocr) could not be fetched: fetch_page_tiles says the issue has only 9 pages on loc.gov, so pages 10-11 do not exist (params issue_n_pages=11 looks wrong). No market reports found."
+}
