@@ -1,0 +1,103 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2010270504_19140911e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.36,
+    0.14,
+    0.5,
+    0.28
+   ],
+   "distant": false,
+   "heading": "COUNTY NEWS",
+   "market_place": "Brady",
+   "date_text": "the first of the week",
+   "source_text": "Brady Vindicator",
+   "note": "Short item: Murphy & Johnson contracted for two thousand bushels of wheat from Henry Schulz at 99 cents; following paragraph notes Brady elevators are paying about the same price for wheat as Gothenburg.",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "wheat",
+     "grade_text": null,
+     "price_text": "99 cents",
+     "per_text": "bushel",
+     "side": "buying",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Brady",
+    "state": "NE",
+    "lat": 41.0222267,
+    "lon": -100.3676328,
+    "miles": 22.0,
+    "tier": "nearby",
+    "terminal": false,
+    "cls": "nearby"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.5,
+    0.55,
+    0.64,
+    0.63
+   ],
+   "distant": false,
+   "heading": "Tomatoes are Cheap in California.",
+   "market_place": "California",
+   "date_text": null,
+   "source_text": "W. J. Crusen",
+   "note": "Letter from W. J. Crusen in California stating he has one hundred bushels of tomatoes for sale but is only offered 'thirty cents a bushel' (printed in words) and is unable to market them at that price.",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "tomatoes",
+     "grade_text": null,
+     "price_text": "30 cents",
+     "per_text": "a bushel",
+     "side": "buying",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "California",
+    "state": null,
+    "lat": null,
+    "lon": null,
+    "miles": null,
+    "tier": "unknown",
+    "terminal": false,
+    "cls": "unknown"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "No formal market table in this issue. Skipped classified/dealer items without market-report prices: page 1 col 2 single-animal classified ('A yearling Holstein Bull, $40.00 if sold at once. Howard ranch.'); page 8 col 4-5 livestock/feed dealer ads (C. H. Walters, Julius Mogensen, Echelbery, North Side Feed Barn) giving no prices."
+}
