@@ -1,0 +1,181 @@
+{
+ "issue": "ML_adv30593_19170706e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4536,
+   "ocr_real_words": 0.81,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.789,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36286818"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8199,
+   "ocr_real_words": 0.508,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.082,
+   "ocr_q": 0.486,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36286819"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11243,
+   "ocr_real_words": 0.617,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.085,
+   "ocr_q": 0.609,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36286820"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3949,
+   "ocr_real_words": 0.727,
+   "ocr_clean": 0.924,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.687,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36286821"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4081,
+   "ocr_real_words": 0.781,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.123,
+   "ocr_q": 0.769,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36286822"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3678,
+   "ocr_real_words": 0.793,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.785,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36286823"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3974,
+   "ocr_real_words": 0.858,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.847,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36286824"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7121,
+   "ocr_real_words": 0.841,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.842,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36286825"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv30593_19170706_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.341,
+    0.208,
+    0.426,
+    0.319
+   ],
+   "ocr_hint": "Rye-\u2014?2 00\nB a r l e y \u2014 $1 00\nMillet \u2014 $ 1 7 5 .\nEggs\u20142nc _ .\nButter- 3 5 c - -",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "neligh.advantage-preservation.com",
+  "title_id": "adv30593",
+  "source_title_id": "30593",
+  "source_title": "Neligh Leader",
+  "town": "Neligh",
+  "state": "Nebraska",
+  "source_issue": "Padv_neligh_30593_191707_19170706",
+  "source_shard": "20261210-144731_00078",
+  "pages": [
+   4,
+   6,
+   8
+  ],
+  "page_urls": {
+   "4": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36286821",
+   "6": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36286823",
+   "8": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36286825"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   4,
+   6,
+   8
+  ],
+  "failed": [],
+  "local_pages": [
+   8
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 2,
+  "regions_added": 0,
+  "cost_usd": 0.0055,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
