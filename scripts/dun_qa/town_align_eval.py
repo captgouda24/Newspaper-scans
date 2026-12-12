@@ -98,15 +98,15 @@ od.append(dict(edition=1920, what='gold page 317L (hand-adjudicated), within tow
                big_reset=round((st[same] == 'big').mean(), 4)))
 od = pd.DataFrame(od); od.to_csv(OUT / 'town_align_order.csv', index=False); print(od.to_string())
 
-# sample of 50 changed rows for the scan check
-allc = pd.concat([d[d.changed].assign(edition=y) for y, d in R.items()])
-s = allc.sample(50, random_state=20261212)[['edition', 'loc_id', 'image', 'side', 'column', 'line', 'state', 'firm_name', 'town',
-                                             'town_new', 'rule', 'bands']]
-s = s.rename(columns={'town': 'pipeline_town', 'town_new': 'rule_town'}).sort_values(['edition', 'loc_id', 'image', 'side', 'column', 'line'])
+# sample of 50 changed rows for the scan check. Drawn once (seed 20261212) from the output before the running-head
+# guard; the verdicts were then entered by hand, so an existing file with verdicts is kept, not redrawn.
 f = OUT / 'town_align_sample.csv'
-if f.exists():      # keep verdicts already entered by hand
-    old = pd.read_csv(f)
-    if {'true_town', 'verdict'} <= set(old.columns):
-        s = s.merge(old[['loc_id', 'image', 'side', 'column', 'line', 'true_town', 'verdict', 'note']], how='left',
-                    on=['loc_id', 'image', 'side', 'column', 'line'])
-s.to_csv(f, index=False)
+if not (f.exists() and 'verdict' in pd.read_csv(f, nrows=1).columns):
+    allc = pd.concat([d[d.changed].assign(edition=y) for y, d in R.items()])
+    s = allc.sample(50, random_state=20261212)[['edition', 'loc_id', 'image', 'side', 'column', 'line', 'state', 'firm_name',
+                                                 'town', 'town_new', 'rule', 'bands']]
+    s = s.rename(columns={'town': 'pipeline_town', 'town_new': 'rule_town'}).sort_values(['edition', 'loc_id', 'image', 'side', 'column', 'line'])
+    s.to_csv(f, index=False)
+else:
+    s = pd.read_csv(f)
+    print(s.verdict.value_counts().to_string()); print(pd.crosstab(s.verdict, s.still_changed_with_guard).to_string())

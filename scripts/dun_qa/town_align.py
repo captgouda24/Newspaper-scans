@@ -78,6 +78,18 @@ def step(a, b):
     return 'big' if ord(a[0]) - ord(b[0]) >= 3 else 'small'
 
 
+def head_city(rh):
+    """City named by a running head ('SYRACUSE. N. Y.—Kau', 'Kos—AKRON, OHIO'), as a town key; None for state heads."""
+    if not isinstance(rh, str): return None
+    for x in re.split(r'\s*[—–]+\s*|\s+--?\s*', rh):
+        x = x.strip()
+        if x.startswith('NEW YORK CITY'): return 'NEWYORKCITY'
+        if ',' in x: return tkey(x.split(',')[0]) or None
+        m = re.match(r"^(.*?)\.?\s+((?:[A-Z][a-z]{0,4}\.\s*){1,2})$", x)
+        if m and len(m.group(1)) > 2: return tkey(m.group(1))
+    return None
+
+
 def load(src, y):
     d = pd.read_parquet(src / f'dun_{y}.parquet')
     for c in d.columns:
@@ -256,7 +268,7 @@ def align_state(order, keys, pipe_town, ev_at, vocab_other, vocab_state, pos_ps,
             if len(k) <= 4: w -= PEN_SHORT
             cands = [(k, name, 0.0 if k in vocab_other else 0.5)]
             for vk, vname in vocab_state.get(k[:1], ()):
-                if vk == k or abs(len(vk) - len(k)) > 3: continue
+                if vk == k or abs(len(vk) - len(k)) > 3 or vk not in vocab_other or k in vocab_other: continue
                 rr = ratio(vk, k)
                 if rr >= ALT_MIN: cands.append((vk, vname, 1.0 + 6 * (1 - rr) + (0.0 if vk in vocab_other else 0.5)))
             H.append(dict(p=p, row=r, name=name, w=w, cands=cands, lower=bool(lower), band=r in band_starts))
@@ -371,6 +383,20 @@ def run(src, y, T, vocab_by_ed):
         nh += n
         for r, (t, ru) in out.items(): res_town[r] = t; res_rule[r] = ru
         for h in rej: rej_rows.append(dict(edition=y, state=st, ps=pos_ps[h['row']], heading=h['name'], firm_after=d.firm_name.iat[h['row']]))
+    # city pages: the running head names the city ("SYRACUSE, N. Y.—Kau"); rows the pipeline gave that city keep it
+    # (a city's band on a page whose own head names a small town is protected by the heads of the two sides before/after)
+    ps_head = {}
+    for ps, ix in d.groupby('ps', sort=False).indices.items():
+        hs_ = [head_city(x) for x in d.running_head.values[ix]]
+        ps_head[ps] = next((h for h in hs_ if h), None)
+    near = {}
+    for i, ps in enumerate(ps_list):
+        vol = ps.split('|')[0]
+        near[ps] = {ps_head[q][:6] for q in ps_list[max(0, i - 2):i + 3] if q.split('|')[0] == vol and ps_head.get(q)}
+    for i in range(len(d)):
+        cs = near[pos_ps[i]]
+        if cs and pipe[i] and tkey(pipe[i])[:6] in cs and tkey(res_town[i] or '') != tkey(pipe[i]):
+            res_town[i] = pipe[i]; res_rule[i] = 'running_head_city'
     d['town_new'] = res_town; d['rule'] = res_rule
     d['bands'] = d.ps.map(lambda p: bands[p][0])
     d['state_new'] = d.state
