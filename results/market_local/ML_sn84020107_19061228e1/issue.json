@@ -1,0 +1,217 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84020107_19061228e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.56,
+    0.09,
+    0.69,
+    0.165
+   ],
+   "distant": true,
+   "heading": "Chicago Grain Market",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": "This market is furnished by the Beatrice Grain and Stock Co., 102 North Sixth street, Frank T. McMahon, manager.",
+   "note": "Futures table under page heading 'Prevailing Prices at Leading Trade Centers'",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 486.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.56,
+    0.18,
+    0.69,
+    0.245
+   ],
+   "distant": true,
+   "heading": "Kansas City Cash Market",
+   "market_place": "Kansas City",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 138.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.56,
+    0.3,
+    0.69,
+    0.355
+   ],
+   "distant": false,
+   "heading": "BEATRICE MARKETS",
+   "market_place": "Beatrice",
+   "date_text": null,
+   "source_text": null,
+   "note": "Grain. 'New Wheat' line has no price printed",
+   "rows": [
+    {
+     "section": "Grain",
+     "commodity_text": "Corn",
+     "grade_text": "Mixed",
+     "price_text": "33",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Grain",
+     "commodity_text": "Corn",
+     "grade_text": "White",
+     "price_text": "34",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Grain",
+     "commodity_text": "Corn",
+     "grade_text": "Yellow",
+     "price_text": "33",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Grain",
+     "commodity_text": "Oats",
+     "grade_text": "Mixed",
+     "price_text": "27",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Grain",
+     "commodity_text": "Oats",
+     "grade_text": "White",
+     "price_text": "29",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Beatrice",
+    "state": "NE",
+    "lat": 40.267947,
+    "lon": -96.746795,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.56,
+    0.36,
+    0.69,
+    0.505
+   ],
+   "distant": true,
+   "heading": "YESTERDAY'S MARKETS",
+   "market_place": "Chicago",
+   "date_text": "Dec. 27",
+   "source_text": null,
+   "note": "Features of the Day's Trading and Closing Quotations",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 486.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.56,
+    0.508,
+    0.69,
+    0.597
+   ],
+   "distant": true,
+   "heading": "South Omaha Live Stock.",
+   "market_place": "South Omaha",
+   "date_text": "Dec. 27",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "South Omaha",
+    "state": "NE",
+    "lat": 41.2105544,
+    "lon": -95.9625144,
+    "miles": 77.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.56,
+    0.597,
+    0.69,
+    0.678
+   ],
+   "distant": true,
+   "heading": "Chicago Live Stock.",
+   "market_place": "Chicago",
+   "date_text": "Dec. 27",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 486.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page heading 'Prevailing Prices at Leading Trade Centers' partly cut at top. Skipped 'Northwestern Receipts' and 'LIVE STOCK. Receipts' (receipt counts, no prices). Beatrice 'New Wheat' has no price printed."
+}
