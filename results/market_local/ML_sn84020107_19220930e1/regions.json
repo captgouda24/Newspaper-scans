@@ -1,0 +1,177 @@
+{
+ "issue": "ML_sn84020107_19220930e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5232,
+   "ocr_real_words": 0.958,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.968,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_indigobunting_ver01:data:sn84020107:00517014722:1922093001:0074"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 2539,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.073,
+   "ocr_q": 0.943,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_indigobunting_ver01:data:sn84020107:00517014722:1922093001:0075"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3263,
+   "ocr_real_words": 0.943,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.948,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_indigobunting_ver01:data:sn84020107:00517014722:1922093001:0076"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2375,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.907,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_indigobunting_ver01:data:sn84020107:00517014722:1922093001:0077"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3495,
+   "ocr_real_words": 0.947,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.948,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_indigobunting_ver01:data:sn84020107:00517014722:1922093001:0078"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4647,
+   "ocr_real_words": 0.96,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.95,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_indigobunting_ver01:data:sn84020107:00517014722:1922093001:0079"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19220930_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.425,
+    0.227,
+    0.57,
+    0.367
+   ],
+   "ocr_hint": "SATURDAY MARKETS\nWheat . 87c\nYellow corn . 49c\nWhite and mixed corn. 43c\nOats . 30c\nOld roosters ,. 6c\nCream . 34c",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn84020107_19220930_e1_s02",
+    "box": [
+     0.691,
+     0.012,
+     0.829,
+     0.178
+    ],
+    "ocr_hint": "Omaha Cash Grain\nOmaha, Sept. 30.\u2014Wheat, No. 1\nCorn, No. 1 white, 57Vic; No. 2\nOats, No. 2 white, 37%c; No. 4\nRye, No. 2, 65c; No. 3, 64%.\nKansas City Live Stoc",
+    "distant_cities": [
+     "kansas city",
+     "omaha"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00999,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   12,
+   19,
+   20
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

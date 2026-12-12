@@ -1,0 +1,124 @@
+{
+ "issue": "ML_adv1977_19071205e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3408,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.937,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://lyons.advantage-preservation.com/viewer/GetPdfFile?6830797"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3438,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://lyons.advantage-preservation.com/viewer/GetPdfFile?6830798"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4201,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://lyons.advantage-preservation.com/viewer/GetPdfFile?6830799"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2352,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.869,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://lyons.advantage-preservation.com/viewer/GetPdfFile?6830800"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv1977_19071205_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.011,
+    0,
+    0.434,
+    0.105
+   ],
+   "ocr_hint": "Hosa.. 4.20 to 4.20 There will\nCorn 43 church next Sunday at the usual hour. a few weeks, ago, lodged a complaint\nNew Com... .... 421 Calling cards at the Sun o",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "lyons.advantage-preservation.com",
+  "title_id": "adv1977",
+  "source_title_id": "1977",
+  "source_title": "Lyons Sun",
+  "town": "Lyons",
+  "state": "Nebraska",
+  "source_issue": "Padv_lyons_1977_190712_19071205",
+  "source_shard": "20261212-075536_00139",
+  "pages": [
+   3,
+   4
+  ],
+  "page_urls": {
+   "3": "https://lyons.advantage-preservation.com/viewer/GetPdfFile?6830799",
+   "4": "https://lyons.advantage-preservation.com/viewer/GetPdfFile?6830800"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00171,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

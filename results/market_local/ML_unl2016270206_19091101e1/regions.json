@@ -1,0 +1,118 @@
+{
+ "issue": "ML_unl2016270206_19091101e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4338,
+   "ocr_real_words": 0.956,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.972,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth02_ver01%2Fdata%2F2016270206%2F00000000026%2F1909110101%2F0122.jp2"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4779,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.007,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth02_ver01%2Fdata%2F2016270206%2F00000000026%2F1909110101%2F0123.jp2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3943,
+   "ocr_real_words": 0.947,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.958,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth02_ver01%2Fdata%2F2016270206%2F00000000026%2F1909110101%2F0124.jp2"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3664,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth02_ver01%2Fdata%2F2016270206%2F00000000026%2F1909110101%2F0125.jp2"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "unl2016270206_19091101_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.501,
+    0.398,
+    0.804,
+    0.529
+   ],
+   "ocr_hint": "of General Thomas H. Hubbard, presi president - We pay the highest prices for poul\ndent president of (he Peary Arctic club, he had try, as follows:\nfound the gu",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "unl",
+  "host": "nebnewspapers.unl.edu",
+  "title_id": "unl2016270206",
+  "source_title_id": "2016270206",
+  "source_title": "The Plattsmouth journal",
+  "town": "Plattsmouth",
+  "state": "Nebraska",
+  "source_issue": "ML_2016270206_19091101e1",
+  "source_shard": "2016270206",
+  "pages": [
+   3,
+   4
+  ],
+  "page_urls": {
+   "3": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth02_ver01%2Fdata%2F2016270206%2F00000000026%2F1909110101%2F0124.jp2/full/pct:75/0/default.jpg",
+   "4": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth02_ver01%2Fdata%2F2016270206%2F00000000026%2F1909110101%2F0125.jp2/full/pct:75/0/default.jpg"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00408,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,130 @@
+{
+ "issue": "ML_adv30592_18870907e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7706,
+   "ocr_real_words": 0.863,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.852,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36276287"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6874,
+   "ocr_real_words": 0.857,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.852,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36276288"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6833,
+   "ocr_real_words": 0.843,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.833,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36276289"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8504,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36276290"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv30592_18870907_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.701,
+    0.665,
+    0.929,
+    0.775
+   ],
+   "ocr_hint": "PRODUCE EXCHANGED.\nTROWBRIDGE & WOMELDORF, M e x i c a n",
+   "distant_hint": false
+  },
+  {
+   "page_id": "adv30592_18870907_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.01,
+    0.192,
+    0.304,
+    0.289
+   ],
+   "ocr_hint": "Hogs, $4 50; Cows, f 2.00<\u00a7 $2 25- agement of Mrs. Dow as matron tide\nWheat, 50 @52; Oats, 20; Corn, 28 ; young ladies will have a model home\nPotatoes, 75 ; Egg",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "neligh.advantage-preservation.com",
+  "title_id": "adv30592",
+  "source_title_id": "30592",
+  "source_title": "Antelope Tribune",
+  "town": "Neligh",
+  "state": "Nebraska",
+  "source_issue": "Padv_neligh_30592_188709_18870907",
+  "source_shard": "20261211-051822_00099",
+  "pages": [
+   2,
+   3
+  ],
+  "page_urls": {
+   "2": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36276288",
+   "3": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36276289"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00328,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
