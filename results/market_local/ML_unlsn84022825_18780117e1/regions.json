@@ -1,0 +1,107 @@
+{
+ "issue": "ML_unlsn84022825_18780117e1",
+ "pages": [
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4971,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2Fsn84022825%2F00000000009%2F1878011701%2F0251.jp2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7277,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.926,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2Fsn84022825%2F00000000009%2F1878011701%2F0252.jp2"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "unlsn84022825_18780117_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.504,
+    0.447,
+    0.626,
+    0.532
+   ],
+   "ocr_hint": "COUNTRY PRODUCE",
+   "distant_hint": false
+  },
+  {
+   "page_id": "unlsn84022825_18780117_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.724,
+    0.421,
+    0.953,
+    0.51
+   ],
+   "ocr_hint": "Country Produce Taken in Exchange",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "unl",
+  "host": "nebnewspapers.unl.edu",
+  "title_id": "unlsn84022825",
+  "source_title_id": "sn84022825",
+  "source_title": "Nebraska herald",
+  "town": "Plattsmouth",
+  "state": "Nebraska",
+  "source_issue": "ML_sn84022825_18780117e1",
+  "source_shard": "s20261212-042159_00001",
+  "pages": [
+   2,
+   3
+  ],
+  "page_urls": {
+   "2": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2Fsn84022825%2F00000000009%2F1878011701%2F0251.jp2/full/pct:75/0/default.jpg",
+   "3": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2Fsn84022825%2F00000000009%2F1878011701%2F0252.jp2/full/pct:75/0/default.jpg"
+  }
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "unlsn84022825_18780117_e1_s03",
+    "box": [
+     0.493,
+     0.089,
+     0.621,
+     0.242
+    ],
+    "ocr_hint": "latest xew york markets\nMoney,. .\nGold 102?i\nLATEST CHICAGO MARJvETS.\nFlour ...4 75t\"tS 79\nWheat 1 07H.l 074\nCorn, ,\nOats... 24 '4\nRye '. .\nBarley, S7',\nNative ",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}

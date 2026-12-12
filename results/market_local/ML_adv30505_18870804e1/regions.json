@@ -1,0 +1,137 @@
+{
+ "issue": "ML_adv30505_18870804e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8730,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://oaklandne.advantage-preservation.com/viewer/GetPdfFile?35590378"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7656,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.917,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://oaklandne.advantage-preservation.com/viewer/GetPdfFile?35590379"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 5229,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://oaklandne.advantage-preservation.com/viewer/GetPdfFile?35590380"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8483,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.863,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://oaklandne.advantage-preservation.com/viewer/GetPdfFile?35590381"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv30505_18870804_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.614,
+    0.919,
+    0.75,
+    1
+   ],
+   "ocr_hint": "Highest Prices Paid for Hides, Furs\nB@\u00b0\"A full line of hams arid bacon\nalways on hand, and nothing'but first-",
+   "distant_hint": false
+  },
+  {
+   "page_id": "adv30505_18870804_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.616,
+    0.165,
+    0.956,
+    0.34
+   ],
+   "ocr_hint": "day of publication, as the markets\nCorn, (in ear) \u00a7 22}\n\" 24\nOats 18\nHard Coal \" \" 10 50\nEggs, per dozen,.... 8\nButter, per pound 8\nPotatoes, per bushel 50\nHogs",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "oaklandne.advantage-preservation.com",
+  "title_id": "adv30505",
+  "source_title_id": "30505",
+  "source_title": "Oakland Independent",
+  "town": "Oakland",
+  "state": "Nebraska",
+  "source_issue": "Padv_oaklandne_30505_188708_18870804",
+  "source_shard": "20261211-051822_00099",
+  "pages": [
+   2,
+   3
+  ],
+  "page_urls": {
+   "2": "https://oaklandne.advantage-preservation.com/viewer/GetPdfFile?35590379",
+   "3": "https://oaklandne.advantage-preservation.com/viewer/GetPdfFile?35590380"
+  }
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "adv30505_18870804_e1_s02",
+    "box": [
+     0.436,
+     0.774,
+     0.757,
+     0.867
+    ],
+    "ocr_hint": "MARKETS.\nCHICAGO, Aug. 1. CniCAGO, July U0.\u2014The opinion is free\u00ad the resignation of Lord Charles Beres-",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
