@@ -1,0 +1,60 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn95073194_19111004e1_R",
+ "pages_checked": [
+  6
+ ],
+ "reports": [
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.44,
+    0.399,
+    0.562,
+    0.436
+   ],
+   "distant": false,
+   "heading": "Prairie hay item (news paragraph)",
+   "market_place": "Lincoln",
+   "date_text": null,
+   "source_text": null,
+   "note": "Prairie hay, excepting that shipped from the Elkhorn valley, is being bought on track in Lincoln",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Prairie hay",
+     "grade_text": "excepting that shipped from the Elkhorn valley",
+     "price_text": "11@12",
+     "per_text": "per ton",
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Elkhorn hay",
+     "grade_text": null,
+     "price_text": "13@13.50",
+     "per_text": "per ton",
+     "side": "buying",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Lincoln",
+    "state": "NE",
+    "lat": 40.8000011,
+    "lon": -96.6669599,
+    "miles": 56.5,
+    "tier": "regional",
+    "terminal": false,
+    "cls": "distant"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": null
+}

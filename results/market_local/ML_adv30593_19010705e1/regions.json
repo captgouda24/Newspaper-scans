@@ -1,0 +1,130 @@
+{
+ "issue": "ML_adv30593_19010705e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12015,
+   "ocr_real_words": 0.816,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.781,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36279744"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6239,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36279745"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4569,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36279746"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12482,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36279747"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv30593_19010705_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.494,
+    0.01,
+    0.631,
+    0.16
+   ],
+   "ocr_hint": "Rye\u201431e; ' - \\\nCattle\u2014.Cows and Heifers, $2.50 to\nSteers, *3.60 to *4.2S; Calves, 4 to\n5oiper pound.\n. Lard\u201410c per pound.\n{Tallow\u20143c per pound.\nPoultry -5c per",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "neligh.advantage-preservation.com",
+  "title_id": "adv30593",
+  "source_title_id": "30593",
+  "source_title": "Neligh Leader",
+  "town": "Neligh",
+  "state": "Nebraska",
+  "source_issue": "Padv_neligh_30593_190107_19010705",
+  "source_shard": "20261210-023446_00053",
+  "pages": [
+   2
+  ],
+  "page_urls": {
+   "2": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36279745"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00194,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   7,
+   8,
+   10,
+   16
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
