@@ -1,0 +1,184 @@
+{
+ "issue": "ML_adv30508_19030101e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6633,
+   "ocr_real_words": 0.659,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.084,
+   "ocr_q": 0.644,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://oaklandne.advantage-preservation.com/viewer/GetPdfFile?35664131"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10191,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.006,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://oaklandne.advantage-preservation.com/viewer/GetPdfFile?35664132"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6175,
+   "ocr_real_words": 0.825,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.807,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://oaklandne.advantage-preservation.com/viewer/GetPdfFile?35664133"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 1966,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.874,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://oaklandne.advantage-preservation.com/viewer/GetPdfFile?35664134"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2658,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.904,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://oaklandne.advantage-preservation.com/viewer/GetPdfFile?35664135"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6999,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://oaklandne.advantage-preservation.com/viewer/GetPdfFile?35664136"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 14493,
+   "ocr_real_words": 0.824,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.83,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://oaklandne.advantage-preservation.com/viewer/GetPdfFile?35664137"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1785,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.075,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://oaklandne.advantage-preservation.com/viewer/GetPdfFile?35664138"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv30508_19030101_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.813,
+    0.004,
+    0.977,
+    0.089
+   ],
+   "ocr_hint": "Quotations\u2014Ella Wheeler Wilcor-",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "oaklandne.advantage-preservation.com",
+  "title_id": "adv30508",
+  "source_title_id": "30508",
+  "source_title": "Oakland Republican",
+  "town": "Oakland",
+  "state": "Nebraska",
+  "source_issue": "Padv_oaklandne_30508_190301_19030101",
+  "source_shard": "20261210-035646_00056",
+  "pages": [
+   4
+  ],
+  "page_urls": {
+   "4": "https://oaklandne.advantage-preservation.com/viewer/GetPdfFile?35664134"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00176,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3,
+   4,
+   5
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

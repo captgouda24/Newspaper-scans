@@ -1,0 +1,128 @@
+{
+ "issue": "ML_sn87075048_18980603e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 5673,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.876,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn87075048:00237282565:1898060301:0197"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5998,
+   "ocr_real_words": 0.824,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.827,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn87075048:00237282565:1898060301:0198"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3724,
+   "ocr_real_words": 0.836,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.831,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn87075048:00237282565:1898060301:0199"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 5357,
+   "ocr_real_words": 0.741,
+   "ocr_clean": 0.928,
+   "ocr_digits": 0.088,
+   "ocr_q": 0.702,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_delta_ver01:data:sn87075048:00237282565:1898060301:0200"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87075048_18980603_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.091,
+    0.223,
+    0.231,
+    0.556
+   ],
+   "ocr_hint": "Chickens, nllvo, per lb 7\nChickens, dretscd, per lb 9\nDucks, nllvo 30\nEggs, frebh 10\nOu-so, dressed 75nl 00\nHickory mils per bu CO\nHoney per lb 15a20 Eggs, fnsh",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87075048_18980603_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.091,
+    0.029,
+    0.23,
+    0.183
+   ],
+   "ocr_hint": "LOGAN MARKETS.\nCorrot led wcokly by Lulto l.ilimnii.\nwholesale MAttKivr.\nTiming\nApples, m w nor lil . tl 00il ft)\nOnin.ct, llnly, perl) ..\nOnitiL'is, Jciiniilcn",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00675,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

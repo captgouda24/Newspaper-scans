@@ -1,0 +1,130 @@
+{
+ "issue": "ML_sn88078580_18760630e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9142,
+   "ocr_real_words": 0.804,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.069,
+   "ocr_q": 0.773,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_guildenstern_ver01:data:sn88078580:00280775204:1876063001:0027"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7481,
+   "ocr_real_words": 0.59,
+   "ocr_clean": 0.873,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.526,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_guildenstern_ver01:data:sn88078580:00280775204:1876063001:0028"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9873,
+   "ocr_real_words": 0.797,
+   "ocr_clean": 0.93,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.757,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_guildenstern_ver01:data:sn88078580:00280775204:1876063001:0029"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7855,
+   "ocr_real_words": 0.742,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.708,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_guildenstern_ver01:data:sn88078580:00280775204:1876063001:0030"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88078580_18760630_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.694,
+    0.386,
+    0.819,
+    0.497
+   ],
+   "ocr_hint": "The Chlcaero prodnoe market were rather\nSlow on Tuesday, and generally steady. Mesa\npork closed 6c big her, as 13 0naiu6. Lard\nclosed 5c per lOOlbg lower, at Si",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88078580_18760630_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.44,
+    0.0,
+    1.0,
+    0.56
+   ],
+   "ocr_hint": "haiku screen: r1c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  },
+  {
+   "page_id": "sn88078580_18760630_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.44,
+    0.44,
+    1.0,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  4
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3,
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 2,
+  "cost_usd": 0.00728,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
