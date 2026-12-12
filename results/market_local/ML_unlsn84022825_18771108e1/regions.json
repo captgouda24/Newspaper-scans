@@ -1,0 +1,96 @@
+{
+ "issue": "ML_unlsn84022825_18771108e1",
+ "pages": [
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6513,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.884,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2Fsn84022825%2F00000000009%2F1877110801%2F0210.jp2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7745,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.858,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2Fsn84022825%2F00000000009%2F1877110801%2F0211.jp2"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "unlsn84022825_18771108_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.612,
+    0.341,
+    0.739,
+    0.53
+   ],
+   "ocr_hint": "COUNTRY PRODUCE\ntaken in exchange for\nG- S ,\nMain Street, Coiner of Fifth,\nFlattsmoutii. - - Neb\nWATCHES J JEWBLRY ! !\nItonialn .nll. so extensively wor.i in\nPa",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "unl",
+  "host": "nebnewspapers.unl.edu",
+  "title_id": "unlsn84022825",
+  "source_title_id": "sn84022825",
+  "source_title": "Nebraska herald",
+  "town": "Plattsmouth",
+  "state": "Nebraska",
+  "source_issue": "ML_sn84022825_18771108e1",
+  "source_shard": "s20261212-081410_00010",
+  "pages": [
+   2,
+   3
+  ],
+  "page_urls": {
+   "2": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2Fsn84022825%2F00000000009%2F1877110801%2F0210.jp2/full/pct:75/0/default.jpg",
+   "3": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2Fsn84022825%2F00000000009%2F1877110801%2F0211.jp2/full/pct:75/0/default.jpg"
+  }
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "unlsn84022825_18771108_e1_s03",
+    "box": [
+     0.271,
+     0.109,
+     0.396,
+     0.361
+    ],
+    "ocr_hint": "latest new york markets\nMoney,\nGold, ltw?\nLATEST CHICAGO MARKETS.\nFlour, ...\" x7tfi no\nWheat 1 ?\nCon\nOats\nRve M\nHarlev CI\nHirs\" nrl4 80\nNative Cattle 3 w3 '0\nTe",
+    "distant_cities": [
+     "chicago",
+     "new york"
+    ]
+   }
+  ]
+ }
+}
