@@ -1,0 +1,103 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2018270203_19110105e1_R",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.0,
+    0.255,
+    0.14,
+    0.325
+   ],
+   "distant": false,
+   "heading": "[M]arket Quotations.",
+   "market_place": null,
+   "date_text": null,
+   "source_text": null,
+   "note": "Left edge of page 3 is folded/cut off in the scan: all commodity names are lost, only the price column is legible.",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "?",
+     "grade_text": null,
+     "price_text": ".34",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "?",
+     "grade_text": null,
+     "price_text": ".75@.80",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "?",
+     "grade_text": null,
+     "price_text": ".26@.28",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "?",
+     "grade_text": null,
+     "price_text": ".60",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "?",
+     "grade_text": null,
+     "price_text": ".30",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "?",
+     "grade_text": null,
+     "price_text": ".25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Loup City",
+    "state": "NE",
+    "lat": 41.274608,
+    "lon": -98.974561,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "Pages 1 and 2 have no image at loc.gov (fetch failed), not checked. Page 3 'Market Quotations' (paper's own, under masthead dated Jan. 5, 1911): six price lines, commodity names lost at the folded page edge; prices read .34, .75@.80, .26@.28, .60, .30, .25. Page 3 also has 'New Meat Market' and 'Farmers Notice' ads (no prices)."
+}
