@@ -1,0 +1,137 @@
+{
+ "issue": "ML_unlsn95069354_19010509e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4153,
+   "ocr_real_words": 0.435,
+   "ocr_clean": 0.891,
+   "ocr_digits": 0.069,
+   "ocr_q": 0.403,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "cs",
+    "en"
+   ],
+   "cz_commodities": 0,
+   "cz_heading": true,
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_czech_ver01%2Fdata%2Fsn95069354%2F00000000014%2F1901050901%2F0717.jp2"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3437,
+   "ocr_real_words": 0.4,
+   "ocr_clean": 0.877,
+   "ocr_digits": 0.089,
+   "ocr_q": 0.365,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "cs",
+    "en"
+   ],
+   "cz_commodities": 2,
+   "cz_heading": true,
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_czech_ver01%2Fdata%2Fsn95069354%2F00000000014%2F1901050901%2F0718.jp2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3834,
+   "ocr_real_words": 0.436,
+   "ocr_clean": 0.874,
+   "ocr_digits": 0.068,
+   "ocr_q": 0.396,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "cs",
+    "en"
+   ],
+   "cz_commodities": 0,
+   "cz_heading": true,
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_czech_ver01%2Fdata%2Fsn95069354%2F00000000014%2F1901050901%2F0719.jp2"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3397,
+   "ocr_real_words": 0.413,
+   "ocr_clean": 0.88,
+   "ocr_digits": 0.095,
+   "ocr_q": 0.378,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "cs",
+    "en"
+   ],
+   "cz_commodities": 4,
+   "cz_heading": true,
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_czech_ver01%2Fdata%2Fsn95069354%2F00000000014%2F1901050901%2F0720.jp2"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "unlsn95069354_19010509_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.0,
+    0.0,
+    0.56,
+    0.56
+   ],
+   "ocr_hint": "haiku screen: r1c1",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  4
+ ],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "unl",
+  "host": "nebnewspapers.unl.edu",
+  "title_id": "unlsn95069354",
+  "source_title_id": "sn95069354",
+  "source_title": "Pr\u030ci\u0301tel lidu",
+  "town": "Wahoo",
+  "state": "Nebraska",
+  "source_issue": "ML_sn95069354_19010509e1",
+  "source_shard": "sn95069354",
+  "pages": [
+   2,
+   4
+  ],
+  "page_urls": {
+   "2": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_czech_ver01%2Fdata%2Fsn95069354%2F00000000014%2F1901050901%2F0718.jp2/full/pct:75/0/default.jpg",
+   "4": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_czech_ver01%2Fdata%2Fsn95069354%2F00000000014%2F1901050901%2F0720.jp2/full/pct:75/0/default.jpg"
+  }
+ },
+ "keyword_screen": {
+  "skipped": "foreign-language paper",
+  "ocr_regions": 2
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.00328,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": true
+ }
+}

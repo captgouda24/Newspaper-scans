@@ -1,0 +1,15 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn94055463_19100901e1_R",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [
+   10,
+   11
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "regions.json lists no flagged regions (the one OCR region was dropped by the screen), so pages 1-9 had nothing to zoom on. Pages 10 and 11 have no OCR; rule 4 overviews could not be fetched (Bash permission denied in this session; the screen also failed to fetch these page images), so pages 10-11 are UNCHECKED and need a re-read."
+}
