@@ -1,0 +1,201 @@
+{
+ "issue": "ML_sn84020107_19181030e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2152,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.936,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014849:1918103001:0004"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3053,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014849:1918103001:0005"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 2540,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.096,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014849:1918103001:0006"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3873,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014849:1918103001:0007"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2413,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014849:1918103001:0008"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3023,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.89,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014849:1918103001:0009"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19181030_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.436,
+    0.082,
+    0.604,
+    0.193
+   ],
+   "ocr_hint": "No. 1 Eggs __ 4i.\n,'No. 2 Eggs 2Sc\nCream _ 59c\nSpring Chickens ....20c\nHeavy Hens .22>",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19181030_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.272,
+    0.608,
+    0.438,
+    0.681
+   ],
+   "ocr_hint": "Furnished By\n\u25bcaaderslice-JVynda Oo.\nPaddock Hotel Block, Beatrice\nopen |hlgh |low jcloee lye\u2019day\nCorn | _ 1 | | |\nOct . |125 | | |120 I12.1i.,\nNov . i 131 1121 ",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84020107_19181030_e1_s03",
+    "box": [
+     0.272,
+     0.509,
+     0.442,
+     0.68
+    ],
+    "ocr_hint": "South Omaha, Oct. 30.\u2014Cattle\u2014Re 30.\u2014Cattle\u2014Receipts -\nceipts 30.\u2014Cattle\u2014Receipts 8,600; market steady; steers\nSI.UU\u00a9.-18.25; cows & heifers 5.75 \u00a911.50;\nStocker",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.272,
+     0.608,
+     0.438,
+     0.681
+    ],
+    "ocr_hint": "Furnished By\n\u25bcaaderslice-JVynda Oo.\nPaddock Hotel Block, Beatrice\nopen |hlgh |low jcloee lye\u2019day\nCorn | _ 1 | | |\nOct . |125 | | |120 I12.1i.,\nNov . i 131 1121 "
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.01101,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   12,
+   19,
+   20
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
