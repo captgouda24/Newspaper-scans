@@ -152,7 +152,7 @@ function drawIdle(c) {
   sum.innerHTML = `<b>${L.length}</b> of the ${(c.with_access || 0).toLocaleString()} people with access to the repository (not counting the owner) ${L.length === 1 ? "has" : "have"} not finished a task yet${nSet ? `; <b>${nSet}</b> of them ran the setup check (outlined)` : ""}. GitHub logins, checked hourly${c.generated ? ` (last check ${esc(ago(c.generated))})` : ""}${c.source === "fallback" ? ". <span class=\"err\">Only people seen pushing or asking for access are counted: the full list of collaborators could not be read.</span>" : "."}`;
   box.innerHTML = L.map(x => { const why = [x.pending_invite ? "invitation pending" + (x.invited_at ? ", sent " + ago(x.invited_at) : "") : "",
       x.ran_setup_check ? "ran setup check" + (x.setup_checked_at ? " " + ago(x.setup_checked_at) : "") : "",
-      x.claimed_tasks ? "claimed, never finished" : ""].filter(Boolean);
+      x.claimed_tasks ? "claimed, never finished" : "", x.other_pushes ? "pushed code to another branch" : ""].filter(Boolean);
     const as = (x.queue_names || []).length ? ` as ${x.queue_names.join("; ")}` : "";
     return `<a class="${x.ran_setup_check ? "set" : ""}" href="https://github.com/${encodeURIComponent(x.login)}" target="_blank" rel="noopener" title="${esc(x.login + as)}"><img src="https://github.com/${encodeURIComponent(x.login)}.png?size=40" alt="" loading="lazy">${esc(x.login)}${why.length ? ` <span class="x">${esc(why.join(", "))}</span>` : ""}</a>`; }).join("")
     || '<div class="empty">Everyone with access has finished at least one task.</div>';

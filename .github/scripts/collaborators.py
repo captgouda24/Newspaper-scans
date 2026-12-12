@@ -20,6 +20,7 @@ What it can see, and how:
     login used. A login has done something when one of its pushes finished a task, or when one of its --who names has
     finished tasks or holds claims in status.json. Logins seen to have done something are remembered in the JSON
     (active_logins) and not looked up again.
+  - Pushes to other branches (other_pushes, e.g. a pull-request branch) are shown but do not count as queue work.
   - Ran the setup check: a "setup check by <who>" push by that login, or a --who name of the login with a setup check
     in status.json (people[].checked) or a collaborators/<slug>.json on queue-state.
 The owner account and bots are left out. Only GitHub logins, avatar URLs and the --who names volunteers chose are
@@ -198,12 +199,19 @@ def build(api, prev=None, now=None):
         if r["active"]:
             active.append(login)
             continue
+        other = 0
+        if not u.get("pending"):     # work outside the queue (a pull-request branch, a fix on main): shown, not counted
+            try:
+                other = sum(1 for a in api(f"/repos/{REPO}/activity?actor={urllib.parse.quote(login)}&per_page=100") or []
+                            if a.get("ref") != f"refs/heads/{BRANCH}")
+            except ApiError:
+                pass
         idle.append({"login": login, "html_url": f"https://github.com/{login}",
                      "avatar_url": u.get("avatar_url") or f"https://github.com/{login}.png",
                      "role": u.get("role_name") or ("invited" if u.get("pending") else None),
                      "pending_invite": bool(u.get("pending")), "invited_at": u.get("invited_at"),
                      "queue_names": r["names"], "ran_setup_check": r["setup"], "setup_checked_at": r["setup_at"],
-                     "claimed_tasks": r["claimed"], "queue_pushes": r["pushes"]})
+                     "claimed_tasks": r["claimed"], "queue_pushes": r["pushes"], "other_pushes": other})
     return {"generated": (now or dt.datetime.now(dt.timezone.utc)).isoformat(timespec="seconds"),
             "source": source, "notes": notes,
             "with_access": len(active) + len(idle), "active_count": len(active),

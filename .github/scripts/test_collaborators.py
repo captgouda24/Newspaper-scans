@@ -49,7 +49,10 @@ class Mock:
             return [{"invitee": user("jo"), "created_at": "2026-12-12T01:00:00Z"}]
         if path.startswith(f"/repos/{R}/activity"):
             if "actor=" in path:
-                return PUSHES.get(path.split("actor=")[1].split("&")[0], [])
+                login = path.split("actor=")[1].split("&")[0]
+                if "ref=" not in path and login == "ivy":
+                    return [{"actor": user("ivy"), "ref": "refs/heads/ivy-fix", "activity_type": "push"}]
+                return PUSHES.get(login, [])
             return [push(l, "z") for l in ("fay", "erin")]
         if path.startswith(f"/repos/{R}/issues"):
             return [{"user": user("kim")}]
@@ -81,6 +84,8 @@ def test_build_from_collaborators():
     assert idle["erin"]["claimed_tasks"] and not idle["erin"]["ran_setup_check"]
     assert idle["hal"]["queue_names"] == [] and idle["hal"]["queue_pushes"] == 1
     assert idle["ivy"]["html_url"] == "https://github.com/ivy" and idle["ivy"]["queue_pushes"] == 0
+    assert idle["ivy"]["other_pushes"] == 1 and idle["dana"]["other_pushes"] == 0
+
     assert d["with_access"] == 6 and d["active_count"] == 2
     assert any("invitations" in n.lower() for n in d["notes"])
     assert "email" not in json.dumps(d)
