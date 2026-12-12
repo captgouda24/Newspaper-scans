@@ -1,0 +1,172 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn2017270202_19170222e1",
+ "pages_checked": [
+  1,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.7,
+    0.655,
+    1.0,
+    0.715
+   ],
+   "distant": true,
+   "heading": "Marktberichte.",
+   "market_place": "Chicago",
+   "date_text": "Korrigiert, Montag, 19. Februar.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 494.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.7,
+    0.715,
+    1.0,
+    0.75
+   ],
+   "distant": true,
+   "heading": "Marktberichte.",
+   "market_place": "Milwaukee",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Milwaukee",
+    "state": "WI",
+    "lat": 43.0389025,
+    "lon": -87.9064736,
+    "miles": 474.8,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.7,
+    0.75,
+    1.0,
+    0.775
+   ],
+   "distant": true,
+   "heading": "Marktberichte.",
+   "market_place": "St. Louis",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Saint Louis",
+    "state": "MO",
+    "lat": 38.6272733,
+    "lon": -90.1978889,
+    "miles": 461.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.7,
+    0.775,
+    1.0,
+    0.8
+   ],
+   "distant": true,
+   "heading": "Marktberichte.",
+   "market_place": "Kansas City",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 278.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.7,
+    0.8,
+    1.0,
+    0.815
+   ],
+   "distant": true,
+   "heading": "Marktberichte.",
+   "market_place": "Minneapolis",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Minneapolis",
+    "state": "MN",
+    "lat": 44.9799654,
+    "lon": -93.2638361,
+    "miles": 257.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.7,
+    0.815,
+    1.0,
+    0.835
+   ],
+   "distant": true,
+   "heading": "Marktberichte.",
+   "market_place": "Duluth",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Duluth",
+    "state": "MN",
+    "lat": 46.7832731,
+    "lon": -92.1065787,
+    "miles": 383.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Only market report in this issue is the \"Marktberichte\" section on page 4 (wire reports of Chicago, Milwaukee, St. Louis, Kansas City, Minneapolis, Duluth, all on the distant-exchange exception list); no local or nearby-town markets printed. The report begins in image 6 and continues complete in image 8; bboxes given per image 8 where fully legible."
+}
