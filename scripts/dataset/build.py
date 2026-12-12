@@ -499,15 +499,17 @@ def build_coverage(queue, eras, stuck, done, facts, sup, prices, papers):
     # reads
     log("coverage: reads ...")
     first_done = {k for k in done if not k.endswith("_R")}
-    rr_done = {k[:-2] for k in done if k.endswith("_R")}
+    rr_done = {k[:-2] for k in done if k.endswith("_R") and not k[:-2].endswith("_R")}
+    n_rr = collections.Counter(re.sub(r"(_R)+$", "", k) for k in done if k.endswith("_R"))   # second and third readings
     cov["read"] = cov.issue_id.isin(first_done)
-    cov["n_readings"] = cov.read.astype(int) + cov.issue_id.isin(rr_done).astype(int)
+    cov["n_readings"] = cov.read.astype(int) + cov.issue_id.map(n_rr).fillna(0).astype(int)
     replaced = set(sup.values())
+    winner = {v: k for k, v in sup.items()}         # issue -> the rescue re-read that replaced it (<id>_R or <id>_R_R)
     cov["reading_used"] = np.where(cov.issue_id.isin(replaced), "rescue_reread",
                                    np.where(cov.read, "first", ""))
     cov["reread_kind"] = np.where(cov.issue_id.isin(replaced), "rescue (replaces first)",
                                   np.where(cov.issue_id.isin(rr_done), "check or rescue (first stands)", ""))
-    used = np.where(cov.reading_used == "rescue_reread", cov.issue_id + "_R", cov.issue_id)
+    used = np.where(cov.reading_used == "rescue_reread", cov.issue_id.map(winner), cov.issue_id)
     d0 = cov.issue_id.map(lambda t: done.get(t, ("", "", ""))[0])
     cov["date_read"] = d0.replace("", np.nan)
     cov["date_reread"] = cov.issue_id.map(lambda t: done.get(t + "_R", ("", "", ""))[0]).replace("", np.nan)

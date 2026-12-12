@@ -425,7 +425,14 @@ def _local_rows(d):
     return sum(len(r.get("rows") or []) for r in (d or {}).get("reports") or [] if not r.get("distant"))
 
 
-def superseding_rereads(results, rescreen=None):
+def issue_root(tid):
+    """<id> for <id>, <id>_R and <id>_R_R (queue.py issue_root)"""
+    while tid.endswith("_R"):
+        tid = tid[:-2]
+    return tid
+
+
+def superseding_rereads(results, rescreen=None, rescues=None):
     """{<id>_R: <id>} for the second readings that REPLACE their issue's first reading in the panel (the first reading
     is then labelled "superseded"; the re-read "first").
     Only rescue re-reads replace: a re-read of a first reading that failed, came back empty, or was read with the old,
@@ -433,10 +440,15 @@ def superseding_rereads(results, rescreen=None):
     the rescue lists, with checks/ winning, as in queue.py). Check readings (_R that clear or measure another reading)
     never replace: they stay "check" and the first reading stands.
     A rescue re-read with no local rows never replaces a first reading that has some: an empty or failed re-read
-    (a screen failure, every model call failed) must not erase rows."""
+    (a screen failure, every model call failed) must not erase rows.
+    A third reading (<id>_R_R, a rescue of an issue whose second reading was never read) is weighed the same way
+    against the reading in use before it (the first reading, or the second if that replaced it): the deepest rescue
+    that qualifies wins, and the value is always the first reading's id <id>, so each issue has one entry at most.
+    rescues: a set, if given, receives every rescue re-read's task id (iter_rows labels the ones that lost to a
+    deeper rescue "superseded")."""
     rd = queue_view_path(results)
     wt = rd.parent.parent if str(rd) != str(rd.parent) else rd
-    lists, out = None, {}
+    lists, chains = None, {}
     ps = sorted(rd.glob("*_R/issue.json"))
     prm = read_many([wt / "tasks" / "params" / f"{p.parent.name}.json" for p in ps])
     for p, ptxt in zip(ps, prm):
@@ -458,12 +470,21 @@ def superseding_rereads(results, rescreen=None):
             new = json.loads(p.read_text(encoding="utf-8"))
         except (OSError, ValueError):
             continue
+        chains.setdefault(issue_root(tid), []).append((tid, new))
+        if rescues is not None:
+            rescues.add(tid)
+    out = {}
+    for root, rr in chains.items():
         try:
-            old = json.loads((rd / base / "issue.json").read_text(encoding="utf-8"))
+            cur = json.loads((rd / root / "issue.json").read_text(encoding="utf-8"))
         except (OSError, ValueError):
-            old = None
-        if _local_rows(new) or not _local_rows(old):
-            out[tid] = base
+            cur = None
+        win = None
+        for tid, new in sorted(rr, key=lambda x: len(x[0])):        # second readings, then third
+            if _local_rows(new) or not _local_rows(cur):
+                win, cur = tid, new
+        if win:
+            out[win] = root
     return out
 
 
@@ -497,12 +518,13 @@ def iter_rows(results):
     above. reading: "first" (the issue's reading in the panel: its first reading, or the rescue re-read that replaced
     it), "superseded" (a first reading a rescue re-read replaced) or "check" (a second reading that checks it):
     superseding_rereads."""
-    sup = superseding_rereads(results)
+    rescues = set()
+    sup = superseding_rereads(results, rescues=rescues)
     replaced = set(sup.values())
     for tid, d in iter_results(results):
-        base = tid[:-2] if tid.endswith("_R") else tid
+        base = issue_root(tid)
         reading = ("first" if tid in sup else "superseded" if tid in replaced
-                   else "check" if tid.endswith("_R") else "first")
+                   or (tid in rescues and base in replaced) else "check" if tid.endswith("_R") else "first")
         m = re.match(r"ML_(\w+?)_(\d{8})e(\d+)", base)
         if not m:
             continue

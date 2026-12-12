@@ -204,6 +204,21 @@ GitHub: https://github.com/captgouda24/Newspaper-scans (public since 2026-12-05)
   `_R` task's params, so queue.py, single_reader.py and commodities.py need not read this list.
 - **Size:** 9 KB; our own list (task ids). **Location:** this repository, `main`.
 
+## market_local third readings and account-limit requeue lists (2026-12-12)
+- **What:** `data/markets/rescreen/requeue_autofinish_third.txt`: the auto-finish population above re-listed against
+  queue-state bb5811e4088. 21 issues whose second reading (`<id>_R`) was itself closed unread ("0 regions: nothing to
+  read" on the OCR alone) are listed as `<id>_R`; `autofinish_requeue.py queue --out` that file makes their THIRD
+  reading `<id>_R_R`, a rescue re-read (queue.py `issue_root`, commodities.superseding_rereads weigh it against the
+  reading in use). The rest are `# skip` lines (second reading read, or queued/claimed already).
+  `data/markets/rescreen/requeue_screen_limit.txt`: 475 market_local readings closed EMPTY on the OCR alone while the
+  claude account behind the Haiku page screen was stopped (usage limit or expired login; 499 found 2026-12-09..12, 24
+  skipped because the next reading exists), requeued as rescue re-reads of the next reading (`<id>_R`; `<id>_R_R` for
+  the 28 that were second readings). The feeder no longer does this (feeder.account_screen_failure).
+- **Made by:** `scripts/markets/autofinish_requeue.py list --out ...` and `scripts/markets/limit_screen_requeue.py list`
+  on queue-state bb5811e4088; queued by their `queue` commands (idempotent; crop_requeue.plan / make_rescue).
+- **Size / checksum:** `requeue_autofinish_third.txt` 14 KB, sha256 `483b373b3dbaaedf`; `requeue_screen_limit.txt`
+  14 KB, sha256 `1fe9e45dcf27d4c9`. Our own lists (task ids). **Location:** this repository, `main`.
+
 ## market_local closed-decade Haiku re-screen (2026-12-08)
 - **What:** `data/markets/rescreen/`: the empty first readings of paper-decades whose sample was read with no local market report (era_status "closed" or "extend" on queue-state commit f9e60009, 241 decades, 1,083 issues not yet Haiku-screened on every page), re-screened with the Haiku page screen (`scripts/markets/haiku_screen.py`) on every page by `scripts/markets/rescreen_closed.py`. Foreign-language papers first, non-commercial last; a decade stops at its first local page.
   - `rescreen_issues.jsonl`: one line per issue: `issue`, `era`, `n_pages`, `screened`, `failed`, `local_pages`, `verdicts` per page (`market_report`, `local_quarters`, `confidence`, `cost_usd`, `tokens`), `cost_usd`, `seconds`, `model`, `at`. (An issue may appear twice if a run was restarted after failed pages; the last line counts.)

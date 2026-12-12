@@ -902,6 +902,15 @@ def list_ids(path):
         return set()
 
 
+def issue_root(tid):
+    """The first reading's task id of any reading of an issue: <id> for <id>, <id>_R (a second reading) and <id>_R_R
+    (a third reading: a rescue re-read of an issue whose second reading was itself never read, made by
+    scripts/markets/autofinish_requeue.py and limit_screen_requeue.py)."""
+    while tid.endswith("_R"):
+        tid = tid[:-2]
+    return tid
+
+
 def reopened_hits():
     """Issues the re-screen found a local page in: offered for a second reading (<id>_R), like checks/. Also the
     issues finished empty on the OCR alone while the Haiku screen was failing on the reader's machine
@@ -1013,7 +1022,7 @@ def prepared_ok(src, tid):
     """True if this market_local issue was pre-located with a local region scoring at least SKIP_SCREEN_MIN."""
     if (src or {}).get("type") != "market_local":
         return False
-    return bulk_scores().get(tid.removesuffix("_R"), -1.0) >= SKIP_SCREEN_MIN
+    return bulk_scores().get(issue_root(tid), -1.0) >= SKIP_SCREEN_MIN
 
 
 def _has_distant(type_, tid):
@@ -1381,7 +1390,7 @@ def screen_state(r, eras, tid, src=None):
     if st == "open":
         return None
     if src is not None and prepared_ok(src, tid):
-        _SKIP_SCREEN[tid] = bulk_scores().get(tid.removesuffix("_R"))
+        _SKIP_SCREEN[tid] = bulk_scores().get(issue_root(tid))
         return None                   # pre-located with a good local region: past the screen
     if ra:
         return "focus"                # read all: a focus state's monthly issue in an undecided or closed decade
@@ -1410,7 +1419,7 @@ def screen_split(tids):
         sample = {_source_tid(r, 1, src) for r in _screen_rows(src)}
         chk = check_ids()
         for t in mine:
-            base = t.removesuffix("_R")
+            base = issue_root(t)
             if t.endswith("_R") and base in chk:
                 continue    # a Claude re-read of a non-Claude reading is always read
             parts = base.split("_")
