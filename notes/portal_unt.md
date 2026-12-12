@@ -131,7 +131,13 @@ background upload): extra x requests/issue x pace x 1.01.
   any candidate at all (so ~3/4 of weekly fills fall back to all pages by rule), and the candidates are mostly
   "country produce bought" ads spread over the paper, not one market column.
 - Real sample (12 weekly rows of open Texas town-decades with usual pages, fetched with the new code at 65 s
-  between requests): MEASURED_PLACEHOLDER
+  between requests): **88 requests for 12 issues (7.33 an issue) against 102 (8.50) for
+  the same issues read in full, -14%**. 3 of the 12 had a candidate on a usual page and took 4 requests each (manifest,
+  2 usual pages' OCR, 1 image) instead of 6-10; the other 9 had no candidate anywhere and were read in full by the
+  fallback rule. So the targeting works as designed, and the remaining cost is the fallback on issues without a market
+  column: 9 of 12 weekly fills in "open" Texas town-decades had no candidate at all, a sign that the candidate-based
+  open rule is loose for UNT; the strict rule (strong regions only) is the better guide until the portal issues are
+  read by the market reader (then open = a confirmed local report, as for CA).
 
 ### Idle time (Actions API, 52 scrape jobs 2026-12-09 07:19 - 12-11 23:44; job logs from the run artifacts)
 - **Queueing behind loc_prep is not the problem**: time from job creation to start, summed: tx 0.3 h over 11 jobs
