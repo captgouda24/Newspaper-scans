@@ -1,0 +1,107 @@
+{
+ "issue": "ML_sn84020107_19101119e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014928:1910111901:0800"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014928:1910111901:0801"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014928:1910111901:0802"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014928:1910111901:0803"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014928:1910111901:0804"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014928:1910111901:0805"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19101119_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.202,
+    0.256,
+    0.515,
+    0.476
+   ],
+   "ocr_hint": "prices fully 20 to 30c lower than a\nweek ago.\nto choice beef steers $6.00 to 6.76;\nfair to good beef steers $6.00 to 5.75\ncommon to fair beef steers $4.00 to\n5.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19101119_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.202,
+    0.633,
+    0.366,
+    1
+   ],
+   "ocr_hint": "Receipts 1,500; market steady; na native -\ntive native steers $4.00 to 6.75; cows and\nheifers $3.00 to 5.25; western steers\n$3.50 to 6.00; Texas steers $3.25\nto",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.011,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   12,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
