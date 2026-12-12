@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn87076843_18800430e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6042,
+   "ocr_real_words": 0.951,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.965,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1880043001:1062"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2892,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.933,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1880043001:1063"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5511,
+   "ocr_real_words": 0.964,
+   "ocr_clean": 0.997,
+   "ocr_digits": 0.002,
+   "ocr_q": 0.982,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1880043001:1064"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 2625,
+   "ocr_real_words": 0.946,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.958,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775733:1880043001:1065"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18800430_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.469,
+    0.35,
+    0.606,
+    0.495
+   ],
+   "ocr_hint": "CORRECTED BY KINGSBURY & WILSON. PERRYSBURG, O., April 30. 1880.\nWheal l 10 Rig He\nCorn?) 100 II 52c Flour )blJ6 757 00\ndo shelled. 37c Oats. 33e\nDressed Beef; ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn87076843_18800430_e1_s04",
+    "box": [
+     0.612,
+     0.421,
+     0.746,
+     0.697
+    ],
+    "ocr_hint": "THE MARKETS. NEW YORK, April 27, 1880.\nFLOUR Extra Ohio I-j0 (j 75\nWHEAT Ked Winter No. 2. . I Slii 1 XI\nNo. 1 White 1 aj i 1 ft\nCORN-No. 2 (T D4\nOATH Mixed Wes",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
