@@ -1,0 +1,119 @@
+{
+ "issue": "ML_sn85038115_18720611e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7774,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.907,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027431:1872061101:0245"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8705,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.866,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027431:1872061101:0246"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7120,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.065,
+   "ocr_q": 0.845,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027431:1872061101:0247"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6331,
+   "ocr_real_words": 0.819,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.787,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027431:1872061101:0248"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18720611_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.605,
+    0.251,
+    0.845,
+    0.498
+   ],
+   "ocr_hint": "WQODSFIELD PRODUCE RK KT\nCORBKCTRn WIBKLT BT KKTTBBBR & XOmg.\nWheat per bfltihei. ....S 00\nFlour per barrel... ..11,00\nFlour per hundred..'. , R,00\nCorn per bus",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18720611_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.715,
+    0.02,
+    0.842,
+    0.149
+   ],
+   "ocr_hint": "ket market is closing firm with a fair prospect\nahead. Extra, 1400 to . 1500 pound\nsteers, at 87 CO to 7 25; prime, 1200 to\n1300 pound, at 0 7f to 6 87; medium,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0039,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
