@@ -1,0 +1,60 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn95070058_19031127e1_R",
+ "pages_checked": [
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.11,
+    0.04,
+    0.25,
+    0.245
+   ],
+   "distant": false,
+   "heading": "GATHERING HAY IN O'NEILL",
+   "market_place": "O'Neill",
+   "date_text": null,
+   "source_text": null,
+   "note": "Hay prices in running text of a news item: 'The baled product is selling for $4.50 a ton, and loose $3 to $3.50.'",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Hay",
+     "grade_text": "baled",
+     "price_text": "$4.50",
+     "per_text": "a ton",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hay",
+     "grade_text": "loose",
+     "price_text": "$3 to $3.50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "O'Neill",
+    "state": "NE",
+    "lat": 42.4577811,
+    "lon": -98.6475872,
+    "miles": 69.7,
+    "tier": "regional",
+    "terminal": false,
+    "cls": "distant"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Only page 8 supplied. The only prices are hay prices in the O'Neill news article (O'Neill correspondence); no formal market table on this page."
+}

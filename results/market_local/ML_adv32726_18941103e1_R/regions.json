@@ -1,0 +1,113 @@
+{
+ "issue": "ML_adv32726_18941103e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4260,
+   "ocr_real_words": 0.826,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.834,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://sidneypl.advantage-preservation.com/viewer/GetPdfFile?55185054"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 159,
+   "ocr_real_words": 0.82,
+   "ocr_clean": 0.912,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.122,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://sidneypl.advantage-preservation.com/viewer/GetPdfFile?55185055"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2872,
+   "ocr_real_words": 0.616,
+   "ocr_clean": 0.911,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.573,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://sidneypl.advantage-preservation.com/viewer/GetPdfFile?55185056"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5017,
+   "ocr_real_words": 0.771,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.755,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://sidneypl.advantage-preservation.com/viewer/GetPdfFile?55185057"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv32726_18941103_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.67,
+    0.582,
+    0.993,
+    0.671
+   ],
+   "ocr_hint": "Produce taken in Exchange at Highest",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "sidneypl.advantage-preservation.com",
+  "title_id": "adv32726",
+  "source_title_id": "32726",
+  "source_title": "Sidney Telegraph",
+  "town": "Sidney",
+  "state": "Nebraska",
+  "source_issue": "Padv_sidneypl_32726_189411_18941103",
+  "source_shard": "20261211-102046_00108",
+  "pages": [
+   2
+  ],
+  "page_urls": {
+   "2": "https://sidneypl.advantage-preservation.com/viewer/GetPdfFile?55185055"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00176,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
