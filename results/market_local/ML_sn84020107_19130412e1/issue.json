@@ -1,0 +1,831 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84020107_19130412e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.67,
+    0.085,
+    0.826,
+    0.425
+   ],
+   "distant": true,
+   "heading": "South Omaha live stock (MARKETS)",
+   "market_place": "South Omaha, Neb.",
+   "date_text": "April 11",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "South Omaha",
+    "state": "NE",
+    "lat": 41.2105544,
+    "lon": -95.9625144,
+    "miles": 77.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.67,
+    0.438,
+    0.826,
+    0.527
+   ],
+   "distant": true,
+   "heading": "Chicago Live Stock",
+   "market_place": "Chicago, Ill.",
+   "date_text": "April 11",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 486.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.67,
+    0.53,
+    0.826,
+    0.642
+   ],
+   "distant": true,
+   "heading": "Kansas City Live Stock",
+   "market_place": "Kansas City, Mo.",
+   "date_text": "April 11",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "MO",
+    "lat": 39.0997266,
+    "lon": -94.5785667,
+    "miles": 140.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.67,
+    0.647,
+    0.826,
+    0.733
+   ],
+   "distant": false,
+   "heading": "Grain futures (Open, 10:30, 11:30, Close)",
+   "market_place": null,
+   "date_text": null,
+   "source_text": "columns Open / 10:30 / 11:30 / Close",
+   "note": null,
+   "rows": [
+    {
+     "section": "Open",
+     "commodity_text": "Wheat",
+     "grade_text": "May",
+     "price_text": "92",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "10:30",
+     "commodity_text": "Wheat",
+     "grade_text": "May",
+     "price_text": "91 5/8",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "11:30",
+     "commodity_text": "Wheat",
+     "grade_text": "May",
+     "price_text": "91 1/2",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Close",
+     "commodity_text": "Wheat",
+     "grade_text": "May",
+     "price_text": "91 5/8",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Open",
+     "commodity_text": "Wheat",
+     "grade_text": "July",
+     "price_text": "90 3/4",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "10:30",
+     "commodity_text": "Wheat",
+     "grade_text": "July",
+     "price_text": "90 1/8",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "11:30",
+     "commodity_text": "Wheat",
+     "grade_text": "July",
+     "price_text": "90 1/8",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Close",
+     "commodity_text": "Wheat",
+     "grade_text": "July",
+     "price_text": "90 3/8",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Open",
+     "commodity_text": "Wheat",
+     "grade_text": "Sept",
+     "price_text": "90 1/8",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "10:30",
+     "commodity_text": "Wheat",
+     "grade_text": "Sept",
+     "price_text": "90",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "11:30",
+     "commodity_text": "Wheat",
+     "grade_text": "Sept",
+     "price_text": "90",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Close",
+     "commodity_text": "Wheat",
+     "grade_text": "Sept",
+     "price_text": "90 1/8",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Open",
+     "commodity_text": "Corn",
+     "grade_text": "May",
+     "price_text": "55 7/8",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "10:30",
+     "commodity_text": "Corn",
+     "grade_text": "May",
+     "price_text": "55 5/8",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "11:30",
+     "commodity_text": "Corn",
+     "grade_text": "May",
+     "price_text": "55 3/4",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Close",
+     "commodity_text": "Corn",
+     "grade_text": "May",
+     "price_text": "56 1/8",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Open",
+     "commodity_text": "Corn",
+     "grade_text": "July",
+     "price_text": "56 1/2",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "10:30",
+     "commodity_text": "Corn",
+     "grade_text": "July",
+     "price_text": "56 1/2",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "11:30",
+     "commodity_text": "Corn",
+     "grade_text": "July",
+     "price_text": "56 1/2",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Close",
+     "commodity_text": "Corn",
+     "grade_text": "July",
+     "price_text": "56 7/8",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Open",
+     "commodity_text": "Corn",
+     "grade_text": "Sept",
+     "price_text": "57 3/8",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "10:30",
+     "commodity_text": "Corn",
+     "grade_text": "Sept",
+     "price_text": "57 3/8",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "11:30",
+     "commodity_text": "Corn",
+     "grade_text": "Sept",
+     "price_text": "57 1/2",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Close",
+     "commodity_text": "Corn",
+     "grade_text": "Sept",
+     "price_text": "57 3/4",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Open",
+     "commodity_text": "Oats",
+     "grade_text": "May",
+     "price_text": "35 3/4",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "10:30",
+     "commodity_text": "Oats",
+     "grade_text": "May",
+     "price_text": "35 5/8",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "11:30",
+     "commodity_text": "Oats",
+     "grade_text": "May",
+     "price_text": "35 5/8",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Close",
+     "commodity_text": "Oats",
+     "grade_text": "May",
+     "price_text": "35 3/4",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Open",
+     "commodity_text": "Oats",
+     "grade_text": "July",
+     "price_text": "35",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "10:30",
+     "commodity_text": "Oats",
+     "grade_text": "July",
+     "price_text": "35",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "11:30",
+     "commodity_text": "Oats",
+     "grade_text": "July",
+     "price_text": "35",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Close",
+     "commodity_text": "Oats",
+     "grade_text": "July",
+     "price_text": "35",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Open",
+     "commodity_text": "Oats",
+     "grade_text": "Sept",
+     "price_text": "34 7/8",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "10:30",
+     "commodity_text": "Oats",
+     "grade_text": "Sept",
+     "price_text": "34 3/4",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "11:30",
+     "commodity_text": "Oats",
+     "grade_text": "Sept",
+     "price_text": "34 7/8",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Close",
+     "commodity_text": "Oats",
+     "grade_text": "Sept",
+     "price_text": "34 7/8",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Beatrice",
+    "state": "NE",
+    "lat": 40.267947,
+    "lon": -96.746795,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.67,
+    0.745,
+    0.826,
+    0.867
+   ],
+   "distant": false,
+   "heading": "WHEAT / CORN / OATS (grain grade quotations)",
+   "market_place": null,
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "No. 2 red",
+     "price_text": "1.01 to 1.06",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "No. 3 red",
+     "price_text": ".91 to 1.03",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "No. 4 red",
+     "price_text": "85 to 96",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "No. 2 hard",
+     "price_text": "86 1/2 to 89",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "No. 3 hard",
+     "price_text": "85 1/2 to 87",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "No. 4 hard",
+     "price_text": "83 1/2 to 86",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": "No. 2 white",
+     "price_text": "56 to 56 1/2",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": "No. 3 white",
+     "price_text": "56",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": "No. 2 mixed",
+     "price_text": "56 1/2",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": "No. 3 mixed",
+     "price_text": "55 1/2",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": "No. 2 yellow",
+     "price_text": "56 1/2 to 57",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": "No. 3 yellow",
+     "price_text": "56",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": "No. 2 white",
+     "price_text": "36 1/2 to 37",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": "No. 3 white",
+     "price_text": "35 1/2",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": "No. 2 mixed",
+     "price_text": "34 to 34 1/4",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": "No. 3 mixed",
+     "price_text": "33 1/2",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Beatrice",
+    "state": "NE",
+    "lat": 40.267947,
+    "lon": -96.746795,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.67,
+    0.872,
+    0.826,
+    0.932
+   ],
+   "distant": false,
+   "heading": "Grain and poultry list (unheaded)",
+   "market_place": null,
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "77",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "White corn",
+     "grade_text": null,
+     "price_text": "45",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Mixed corn",
+     "grade_text": null,
+     "price_text": "45",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Yellow corn",
+     "grade_text": null,
+     "price_text": "45",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "White oats",
+     "grade_text": null,
+     "price_text": "30",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Mixed oats",
+     "grade_text": null,
+     "price_text": "28",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Ear corn",
+     "grade_text": null,
+     "price_text": "45",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Poultry",
+     "commodity_text": "Turkeys",
+     "grade_text": null,
+     "price_text": "15",
+     "per_text": "per pound",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Beatrice",
+    "state": "NE",
+    "lat": 40.267947,
+    "lon": -96.746795,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.828,
+    0.04,
+    0.977,
+    0.085
+   ],
+   "distant": false,
+   "heading": "Poultry (continued)",
+   "market_place": null,
+   "date_text": null,
+   "source_text": null,
+   "note": "continued from previous column",
+   "rows": [
+    {
+     "section": "Poultry",
+     "commodity_text": "Geese",
+     "grade_text": null,
+     "price_text": "7",
+     "per_text": "per pound",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Poultry",
+     "commodity_text": "Hens",
+     "grade_text": null,
+     "price_text": "12 1/2",
+     "per_text": "per pound",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Poultry",
+     "commodity_text": "Ducks",
+     "grade_text": null,
+     "price_text": "10",
+     "per_text": "per pound",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Eggs",
+     "grade_text": null,
+     "price_text": "14",
+     "per_text": "per dozen",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": "20",
+     "per_text": "per pound",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Beatrice",
+    "state": "NE",
+    "lat": 40.267947,
+    "lon": -96.746795,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.828,
+    0.075,
+    0.977,
+    0.1
+   ],
+   "distant": false,
+   "heading": "Produce in Trade",
+   "market_place": null,
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": "Produce in Trade",
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": "27",
+     "per_text": "per pound",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Produce in Trade",
+     "commodity_text": "Eggs",
+     "grade_text": null,
+     "price_text": "17",
+     "per_text": "per dozen",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Beatrice",
+    "state": "NE",
+    "lat": 40.267947,
+    "lon": -96.746795,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 4,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Cattle and hog prices in the South Omaha, Chicago and Kansas City reports are noted only. The futures table and cash grain table have no town printed. The unheaded list from \"Wheat 77\" through \"Turkeys\" has no buying/selling label. The first lines of the right-hand continuation (Geese through Butter) appear to be the same list as the Poultry heading; the Eggs/Butter 14/20 lines have no heading of their own."
+}
