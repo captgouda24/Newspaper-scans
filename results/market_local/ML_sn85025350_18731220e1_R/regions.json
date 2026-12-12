@@ -1,0 +1,144 @@
+{
+ "issue": "ML_sn85025350_18731220e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7670,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.953,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mdu:batch_mdu_annapolis_ver02:data:sn85025350:00415627610:1873122001:0499"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4866,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mdu:batch_mdu_annapolis_ver02:data:sn85025350:00415627610:1873122001:0500"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5319,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.885,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mdu:batch_mdu_annapolis_ver02:data:sn85025350:00415627610:1873122001:0501"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 9515,
+   "ocr_real_words": 0.842,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.061,
+   "ocr_q": 0.824,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mdu:batch_mdu_annapolis_ver02:data:sn85025350:00415627610:1873122001:0502"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85025350_18731220_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.3,
+    0.133,
+    0.451,
+    0.266
+   ],
+   "ocr_hint": "[Corrected Weekly by IllTrlllNs UitoTHElts.]\nI'riistlmrg Retail Market.\nFLOUR. Family, $ 50 9 25\n! RAI'ON, Shoulder**. 10\nlliinirt, S. 11\nCORN, Shelled. V hurdl",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85025350_18731220_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.563,
+    0.317,
+    0.831,
+    0.49
+   ],
+   "ocr_hint": "and prices about half their value.\nExtra Flour, $8.50 per barrel,\nBest Family Flour, 9.25 \u201c \u201c\nPotatoes, .75 \u201c bushel,\nCorn Meal, 1.65 \u201c 100 lbs.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn85025350_18731220_e1_s04",
+    "box": [
+     0.574,
+     0.296,
+     0.72,
+     0.613
+    ],
+    "ocr_hint": "| Flour- Snnorfino \\Ye*toni f 50 (o' f 60\nWheat N<*.\u20182 Milwaukee I 52 fm 1 51\n| Corn -Mixe.l Wcsterr/ 70 <\u00a7) 75\n: Oats 5<J 68\n; Kyi; Western !U (5) 1 00\nBarley ",
+    "distant_cities": [
+     "milwaukee"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00336,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
