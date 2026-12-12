@@ -1277,7 +1277,14 @@ def pre_one(t):
         with st("bulk"):
             rec = bulk_record(t["claimed"].removesuffix("_R"), prm["pages"][0].get("batch", ""))
     except Exception:
-        rec = None
+        prm, rec = None, None
+    why = portal_unready(prm, rec)
+    if why:     # a portal issue whose regions or page images are not reachable here: never live OCR or loc.gov
+        try:
+            st.done(source="portal", ok=False, zooms=0, flagged=False, pages=len((prm or {}).get("pages") or []))
+        except Exception:
+            pass
+        return t, subprocess.CompletedProcess([], 1, "", why), time.time() - t0, None
     if rec:      # pre-located from the bulk OCR: no loc.gov request at all; zooms use the IIIF address directly
         # Bulk OCR files from most batches carry a producer's internal path in the ALTO <fileName>, which makes an
         # IIIF address that 404s (e.g. "...:data::mnt:...:ocr:0605"). Use only well-formed addresses; otherwise
@@ -1290,7 +1297,8 @@ def pre_one(t):
         json.dump(prm, open(P, "w", encoding="utf-8"), indent=1)
         os.makedirs(os.path.join(W, "out"), exist_ok=True)
         json.dump({"issue": t["claimed"], "pages": rec["pages"], "regions": rec["regions"],
-                   "pages_without_ocr": rec["pages_without_ocr"], "source": "bulk OCR"},
+                   "pages_without_ocr": rec["pages_without_ocr"], "source": "bulk OCR",
+                   **({"portal": rec["portal"]} if rec.get("portal") else {})},     # where a portal issue comes from
                   open(os.path.join(W, "regions.json"), "w", encoding="utf-8"), indent=1)
         out = os.path.join(W, "out", "issue.json")
         if not os.path.exists(out):
@@ -1329,6 +1337,30 @@ def pre_one(t):
     return t, pr, time.time() - t0, zooms
 
 
+def portal_unready(prm, rec):
+    """Why a portal issue (pages marked "portal": scripts/portal/reading_stage.py) cannot be prepared on this machine,
+    or None (also None for every Chronicling America issue). Its OCR regions and page images exist only on Hugging
+    Face (market_local/bulk_regions/portal/, market_local/page_images/portal/): with either unreachable it is given
+    back (released) for another machine, instead of falling back to live OCR or loc.gov as a CA issue does."""
+    pages = (prm or {}).get("pages") or []
+    if not any(pg.get("portal") for pg in pages):
+        return None
+    if not rec:
+        return "portal issue: its regions (Hugging Face market_local/bulk_regions/portal/) could not be read here"
+    miss = [pg["page_seq"] for pg in pages if prefetch_zooms.staged_images.page_image(pg) is None]
+    if miss:
+        return (f"portal issue: page image(s) {miss} not readable from Hugging Face here (market_local/page_images/"
+                f"portal/; MARKET_STAGED_IMAGES=0 or host us.aws.cdn.hf.co blocked?)")
+    return None
+
+
+def portal_issue(P):
+    try:
+        return any(pg.get("portal") for pg in json.load(open(P, encoding="utf-8"))["pages"])
+    except Exception:
+        return False
+
+
 def after_one(d, notes, t, pr, zooms):
     """What becomes of a pre-located issue: ("ready", None, cost) once added to the ready list; ("empty", done-many
     entry, cost) for an issue with nothing to read; ("release", why, cost) for one to give back; ("broken", why, cost)
@@ -1346,6 +1378,10 @@ def after_one(d, notes, t, pr, zooms):
         # not an OCR-only empty verdict, not an unscreened reading: give it back for a machine whose screen works
         return "broken", lf, scost
     if reg["regions"] or reg.get("pages_without_ocr"):
+        if zooms is None and portal_issue(P):
+            # a portal page's zooms come only from its staged image: a reader could not fetch its own from loc.gov
+            log(d, f"zoom pre-fetch failed for portal issue {tid}; releasing")
+            return "release", "portal zooms failed", scost
         if zooms is None:
             log(d, f"zoom pre-fetch failed for {tid}: its reader fetches its own zooms")
         with locked(d):

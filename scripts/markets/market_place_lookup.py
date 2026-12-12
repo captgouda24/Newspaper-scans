@@ -152,7 +152,7 @@ class Lookup:
                 self.overrides[(r["lccn_or_state"].strip(), key(r["printed"]))] = (
                     r["state"], float(r["lat"]), float(r["lon"]), r["place"], r["county"])
         self.papers = {}
-        for r in csv.DictReader(open(os.path.join(ROOT, "data/raw/ca_titles.csv"), encoding="utf-8")):
+        for r in title_rows():
             try:
                 self.papers[r["lccn"]] = dict(town=r["city"], state=ABBR.get(r["state"].lower()),
                                               ll=(float(r["lat"]), float(r["lon"])), county=r.get("county") or "")
@@ -326,11 +326,22 @@ WIRE_FOREIGN = ("Liverpool", "London")
 _PAPERS = {}
 
 
+PORTAL_TITLES = "data/portal/reading_titles.csv"    # portal papers in the reading queue (scripts/portal/reading_stage.py)
+
+
+def title_rows():
+    """The papers' records: data/raw/ca_titles.csv, then the portal papers (same columns; ids such as "adv32482")."""
+    yield from csv.DictReader(open(os.path.join(ROOT, "data/raw/ca_titles.csv"), encoding="utf-8"))
+    p = os.path.join(ROOT, PORTAL_TITLES)
+    if os.path.exists(p):
+        yield from csv.DictReader(open(p, encoding="utf-8"))
+
+
 def paper_ll(lccn):
     """(town, state, (lat, lon)) of a paper from ca_titles.csv (+ coordinate fixes), without loading the gazetteer;
     None if unknown"""
     if not _PAPERS:
-        for r in csv.DictReader(open(os.path.join(ROOT, "data/raw/ca_titles.csv"), encoding="utf-8")):
+        for r in title_rows():
             try:
                 _PAPERS[r["lccn"]] = (r["city"], r["state"], (float(r["lat"]), float(r["lon"])))
             except ValueError:

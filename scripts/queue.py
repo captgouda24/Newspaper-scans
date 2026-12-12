@@ -729,7 +729,18 @@ def read_jsons(paths):
 
 
 # ---- task sources: every issue of every paper, made into tasks only when claimed ----
-_TITLES = {}
+_TITLES = {}     # titles file (a source's "titles") -> {lccn: {"title", "city", "state", ...}}
+
+
+def titles_of(src):
+    """The source's titles ({lccn: record}), read once per file: sources may have different files (the portal
+    source, markets_portal.json, has its own: its title ids are not LoC LCCNs)."""
+    f = (src or {}).get("titles")
+    if not f:
+        return {}
+    if f not in _TITLES:
+        _TITLES[f] = read_json(WT / f) or {}
+    return _TITLES[f]
 
 
 def load_sources():
@@ -1342,9 +1353,7 @@ def every_issue_state(src, r, tid):
 
 
 def state_of_lccn(src, lccn):
-    if not _TITLES and (src or {}).get("titles"):
-        _TITLES.update(read_json(WT / src["titles"]) or {})
-    return (_TITLES.get(lccn) or {}).get("state", "")
+    return (titles_of(src).get(lccn) or {}).get("state", "")
 
 
 def read_all_row(src, r):
@@ -1416,6 +1425,8 @@ def screen_split(tids):
             parts = base.split("_")
             if base in sample or len(parts) < 3:
                 continue
+            if parts[1] in portal_ids():
+                continue    # a portal issue (markets_portal.json): pre-screened by its own OCR, read in its order
             era = f"{parts[1]}:{int(parts[2][:4]) // 10 * 10}"
             row = {"screen": "0", "era": era}
             plan = _month_plan(src)
@@ -1534,6 +1545,7 @@ def _row_cands(src, r, taken, done_ids, checks, allow_r, who, n, every, out, k):
     """Append the open tasks of one index row to out (source_candidates); True once out holds k."""
     npg = int(r["n_pages"])
     step = n if n > 0 else max(npg, 1)   # pages_per_task 0 = the whole issue in one task
+    only = portal_pages(r)
     for first in range(1, npg + 1, step):
         tid = _source_tid(r, first, src)
         cand = None
@@ -1545,10 +1557,55 @@ def _row_cands(src, r, taken, done_ids, checks, allow_r, who, n, every, out, k):
             if who and slug((read_json(WT / "done" / f"{tid}.json") or {}).get("who", "")) == slug(who):
                 cand = None     # a second reading must be by someone else, not by whoever read it first
         if cand:
-            out.append((cand, r, list(range(first, min(first + step, npg + 1)))))
+            out.append((cand, r, only or list(range(first, min(first + step, npg + 1)))))
             if len(out) >= k:
                 return True
     return False
+
+
+# ---- portal issues (newspaper sites outside Chronicling America; tasks/sources/markets_portal.json) ----
+# The portal source's index rows name the pages whose images are staged on Hugging Face (column "pages", e.g. "2,3":
+# the pages where the portal's own OCR showed a market region; scripts/portal/reading_stage.py). A task holds only
+# those pages, each marked "portal" (site) with its source address; no loc.gov request is ever made for them
+# (feeder.py pre_one, fetch_page_tiles.py --zoom). Same type (market_local), prompts and output as CA issues.
+
+
+def portal_pages(r):
+    """The staged page_seqs of a portal index row ([] for a Chronicling America row)."""
+    return [int(x) for x in (r.get("pages") or "").split(",") if x.strip()]
+
+
+def portal_ids():
+    """The title ids of the portal sources (their task ids look like CA's, ML_<id>_<date>e<ed>, but the CA source's
+    paper-decade screen does not apply to them)."""
+    if "ids" not in _PORTAL:
+        _PORTAL["ids"] = frozenset(k for _, s in load_sources() if s.get("portal") for k in titles_of(s))
+    return _PORTAL["ids"]
+
+
+_PORTAL = {}
+
+
+def merge_after(parts):
+    """Candidates of several sources, in claim order. parts: [(name, src, [item])], an item's third field the candidate
+    (tid, row, pages). A source with "after": {"source": <name>, "states": [...]} (the portal source: right after
+    Chronicling America's Nebraska rows; owner 2026-12-12) is put into that source's list before its first candidate
+    whose paper is not in those states (after all of them if there is none); every other source keeps its place."""
+    names = {n for n, _, _ in parts}
+    out = {n: list(items) for n, _, items in parts}
+    order = [n for n, s, _ in parts if not ((s.get("after") or {}).get("source") in names)]
+    for n, s, items in parts:
+        aft = s.get("after") or {}
+        tgt = aft.get("source")
+        if tgt not in names:
+            continue
+        tsrc = next(x for m, x, _ in parts if m == tgt)
+        sts = set(aft.get("states") or ())
+        lst = out[tgt]
+        k = next((i for i, it in enumerate(lst) if not (len(it) > 3 and it[3])
+                  and state_of_lccn(tsrc, it[2][1].get("lccn", "")) not in sts), len(lst))
+        out[tgt] = lst[:k] + list(items) + lst[k:]
+    return [it for n in order for it in out[n]]
 
 
 def prefer_batches(a):
@@ -1586,9 +1643,7 @@ def _prefer_rows(src, batches, first=frozenset()):
 def materialize(name, src, cand):
     """Write the task's params and its row (tasks/virtual/<id>.json) so the rest of the queue treats it like any task."""
     tid, r, pages = cand
-    if not _TITLES and src.get("titles"):
-        _TITLES.update(read_json(WT / src["titles"]) or {})
-    ti = _TITLES.get(r["lccn"], {})
+    ti = titles_of(src).get(r["lccn"], {})
     date = r["date"]
     P = {"task_id": tid, "type": src["type"], "instructions_version": src.get("instructions_version", "v2"),
          "replicate_of": tid[:-2] if tid.endswith("_R") else None, "source": name,
@@ -1596,6 +1651,13 @@ def materialize(name, src, cand):
                     "paper": ti.get("title", ""), "place": ti.get("city", ""), "state": ti.get("state", ""),
                     "pub_date": date, "edition": int(r["edition"]), "page_seq": k, "issue_n_pages": int(r["n_pages"]),
                     "batch": r.get("batch", ""), "reel": r.get("reel", ""), "resolve": True} for k in pages]}
+    if portal_pages(r):     # a portal issue: images only from Hugging Face; where it comes from, for the results
+        urls = dict(zip(portal_pages(r), (r.get("page_src") or "").split("|")))
+        for pg in P["pages"]:
+            pg.update(resolve=False, portal=r.get("site", ""), source_url=urls.get(pg["page_seq"], ""))
+        P["portal"] = {"site": r.get("site", ""), "title_id": r["lccn"], "source_title": ti.get("source_title", ""),
+                       "source_title_id": ti.get("source_title_id", ""), "host": ti.get("host", ""),
+                       "pub_date": date, "pages": [pg["page_seq"] for pg in P["pages"]]}
     if tid.endswith("_R"):
         P["reread"] = reread_kind(tid)      # "check" (Opus lean reader) or "rescue" (single-shot reader)
     (WT / "tasks" / "params").mkdir(parents=True, exist_ok=True)
@@ -2059,9 +2121,7 @@ def focus_progress(src, done_ids, eras):
     foc = (src.get("focus") or {}).get("states") or []
     if not foc or not src.get("index"):
         return None
-    if not _TITLES and src.get("titles"):
-        _TITLES.update(read_json(WT / src["titles"]) or {})
-    state_of = {k: (v or {}).get("state", "") for k, v in _TITLES.items()}
+    state_of = {k: (v or {}).get("state", "") for k, v in titles_of(src).items()}
     pfx = src.get("id_prefix", "AP") + "_"
     blank = lambda: {"total": 0, "done": 0, "left_open": 0, "left_pending": 0, "left_empty": 0}
     by_state = {s: {"papers": set(), **{p: blank() for p in FOCUS_PARTS + EXTRA_PARTS}} for s in foc}
@@ -2404,7 +2464,8 @@ def write_status(force=False, max_age=None):
     for name, src in load_sources():
         pre = src.get("id_prefix", "AP") + "_"
         made = sum(1 for t in tasks if t["type"] == src["type"] and t["task_id"].startswith(pre)
-                   and not t["task_id"].endswith("_R"))  # every task with the source's prefix is one of its tasks
+                   and not t["task_id"].endswith("_R")   # every task with the source's prefix is one of its tasks,
+                   and t.get("source", name) in (name, ""))  # unless it names another source (portal vs CA: both ML)
         d = by_type.setdefault(src["type"], {"ready": 0, "held": 0, "pilot": 0, "claimed": 0, "stale": 0, "done": 0})
         d[src.get("status", "ready")] = d.get(src.get("status", "ready"), 0) + max(0, int(src.get("n_tasks", 0)) - made)
     ttype = {t["task_id"]: t["type"] for t in tasks}
@@ -2898,15 +2959,16 @@ def _claim_pool(a, n, wide):
     taken = {p.stem for d in ("claims", "done") for p in (WT / d).glob("*.json")} | {t["task_id"] for t in tasks}
     done_ids = {p.stem for p in (WT / "done").glob("*.json")}
     nc, chk = no_rereads(a), check_ids()
-    cands, pref = [], prefer_batches(a)
+    parts, pref = [], prefer_batches(a)
     for name, src in load_sources():
         if src.get("status", "ready") == "ready" and (not a.type or src["type"] == a.type) and calibrated(a.who, src["type"]):
             pc = source_candidates(src, taken, done_ids, wide, chk, not nc, a.who,
                                    rows=_prefer_rows(src, pref, prefer_first(a))) if pref else []
             seen = {c[0] for c in pc}
-            cands += [(name, src, c, True) for c in pc]
-            cands += [(name, src, c, False) for c in source_candidates(src, taken, done_ids, wide, chk, not nc, a.who)
-                      if c[0] not in seen]
+            parts.append((name, src, [(name, src, c, True) for c in pc] +
+                          [(name, src, c, False) for c in source_candidates(src, taken, done_ids, wide, chk, not nc, a.who)
+                           if c[0] not in seen]))
+    cands = merge_after(parts)      # the portal source right after CA's Nebraska rows
     pool = [(_later_key((int(t.get("priority") or 9), 0, t["task_id"], 0), t["task_id"] in later), t, None)
             for t in open_]
     # --prefer: within its priority, an issue of a preferred batch sorts before the source's own order
@@ -3038,10 +3100,13 @@ def claim_one(a, quiet_empty=False):
             taken = {p.stem for d in ("claims", "done") for p in (WT / d).glob("*.json")} | {t["task_id"] for t in tasks}
             done_ids = {p.stem for p in (WT / "done").glob("*.json")}
             nc, chk = no_rereads(a), check_ids()
+            parts = []
             for name, src in load_sources():
                 if src.get("status", "ready") == "ready" and (not a.type or src["type"] == a.type) \
                         and calibrated(a.who, src["type"]):
-                    cands += [(name, src, c) for c in source_candidates(src, taken, done_ids, 20, chk, not nc, a.who)]
+                    parts.append((name, src, [(name, src, c) for c in
+                                              source_candidates(src, taken, done_ids, 20, chk, not nc, a.who)]))
+            cands = merge_after(parts)
         if not a.pilot:
             blocked = sorted({t["type"] for t in open_ if not calibrated(a.who, t["type"])})
             open_ = [t for t in open_ if t["type"] not in blocked]

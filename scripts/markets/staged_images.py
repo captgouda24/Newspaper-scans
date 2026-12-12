@@ -193,6 +193,8 @@ def page_image(page):
         Image.MAX_IMAGE_PIXELS = None
         im = Image.open(io.BytesIO(data))
         im.load()
+        if im.mode == "1":      # a bilevel page (portal: Advantage's 1-bit scans, PNG): grayscale, so crops and
+            im = im.convert("L")    # downscales are smoothed (Pillow resizes mode "1" by nearest neighbour only)
         loc_rate.stat("staged", hit=True)
         return im
     except Exception as e:
