@@ -1,0 +1,130 @@
+{
+ "issue": "ML_sn84026853_18781120e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12417,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:scu:batch_scu_joshwhite_ver01:data:sn84026853:00237287253:1878112001:0029"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13992,
+   "ocr_real_words": 0.841,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.825,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:scu:batch_scu_joshwhite_ver01:data:sn84026853:00237287253:1878112001:0030"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9805,
+   "ocr_real_words": 0.861,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.845,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:scu:batch_scu_joshwhite_ver01:data:sn84026853:00237287253:1878112001:0031"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 14314,
+   "ocr_real_words": 0.844,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.821,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:scu:batch_scu_joshwhite_ver01:data:sn84026853:00237287253:1878112001:0032"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84026853_18781120_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.111,
+    0.82,
+    0.335,
+    0.964
+   ],
+   "ocr_hint": "I CORRECTED BY\n, \"Barnwell & Co.\nCotton Bayers and Dealers in General\nAbbeville, Nov. 10.?Receipts light?De, To Debtors aud Credit\nmand good?Prices Arm. The bes",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84026853_18781120_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.571,
+    0.7,
+    0.679,
+    0.809
+   ],
+   "ocr_hint": "The Markets.\nvfftp rrtnir\nTexas anil Chorokees.. 0?00X i\nSheep 03.5s@ Ot?*' |",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84026853_18781120_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.757,
+    0.4,
+    0.998,
+    0.538
+   ],
+   "ocr_hint": "LEADING MARKETS\nIN TONE. | directions accompanying each can for makfafHaM,\nMade and In n>e. New Designs constantly. , Phe market is flooded with (no-called) Oou",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn84026853_18781120_e1_s04",
+    "box": [
+     0.543,
+     0.835,
+     0.78,
+     1
+    ],
+    "ocr_hint": "Wheat No. 1 Milwaukee I @ >.7\nCorn Mixed 4010>tf !\nOats 23 @ ? ]\nBarley DO @ w |?\nBarley Malt 110 @120\nFlour Pennsylvania Extra 4 75 <4 4 75 I I\nWheat Red Wosle",
+    "distant_cities": [
+     "milwaukee"
+    ]
+   }
+  ]
+ }
+}
