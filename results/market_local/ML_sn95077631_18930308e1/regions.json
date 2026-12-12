@@ -1,0 +1,93 @@
+{
+ "issue": "ML_sn95077631_18930308e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5678,
+   "ocr_real_words": 0.861,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.062,
+   "ocr_q": 0.846,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_flint_ver01:data:sn95077631:00296023991:1893030801:0567"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6947,
+   "ocr_real_words": 0.861,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.859,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_flint_ver01:data:sn95077631:00296023991:1893030801:0568"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5218,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.89,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_flint_ver01:data:sn95077631:00296023991:1893030801:0569"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6520,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_flint_ver01:data:sn95077631:00296023991:1893030801:0570"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn95077631_18930308_e1_s02",
+    "box": [
+     0.823,
+     0.568,
+     0.953,
+     0.715
+    ],
+    "ocr_hint": "Tho following quotations are copied\nfrom tho Detroit Free Press :\nApples, $1.75 to S3.U5 per barrel.\nButter, 22c to 27c per pound.\nLive fowls, We to lie per pou",
+    "distant_cities": [
+     "detroit"
+    ]
+   }
+  ]
+ }
+}

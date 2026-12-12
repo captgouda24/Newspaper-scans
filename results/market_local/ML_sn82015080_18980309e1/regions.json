@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn82015080_18980309e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5833,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.938,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_harvey_ver03:data:sn82015080:00212473819:1898030901:0614"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5436,
+   "ocr_real_words": 0.862,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.839,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_harvey_ver03:data:sn82015080:00212473819:1898030901:0615"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4673,
+   "ocr_real_words": 0.942,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.953,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_harvey_ver03:data:sn82015080:00212473819:1898030901:0616"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 5165,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.951,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_harvey_ver03:data:sn82015080:00212473819:1898030901:0617"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82015080_18980309_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.815,
+    0.523,
+    0.957,
+    0.653
+   ],
+   "ocr_hint": "Flour... $ 25\n3 pkgs Aunt Jemima Pancake\nFlour 25\n3 pVgs Ralston Pancake Flour... 25\n3 pkgs King's Buckwheat Flour. . 25\n1 pkg Columbia Oats 05\n12 lbs Bulk Scot",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn82015080_18980309_e1_s04",
+    "box": [
+     0.559,
+     0.188,
+     0.953,
+     0.363
+    ],
+    "ocr_hint": "growth of the live stock business.\nTwenty years ago, in 1877, Kansas\nCity received only 215,678 cattle, ten\nyears ago 669,224, and last year, 1,817-\n526. In 187",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ]
+ }
+}
