@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn85026034_18741113e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10908,
+   "ocr_real_words": 0.866,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.832,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774984:1874111301:0451"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7966,
+   "ocr_real_words": 0.845,
+   "ocr_clean": 0.931,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.803,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774984:1874111301:0452"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10244,
+   "ocr_real_words": 0.85,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.823,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774984:1874111301:0453"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6371,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.095,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774984:1874111301:0454"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026034_18741113_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.324,
+    0.083,
+    0.4,
+    0.185
+   ],
+   "ocr_hint": "Shelled corn 50 cents.\nWheat No. 1, 91 cents.\nWheat No. 2. cents.\nSide meat 8 to o cents.\nLard 10 and 12 1-2 rent.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00665,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
