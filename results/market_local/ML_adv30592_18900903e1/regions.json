@@ -1,0 +1,130 @@
+{
+ "issue": "ML_adv30592_18900903e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8618,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.88,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36276903"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3913,
+   "ocr_real_words": 0.821,
+   "ocr_clean": 0.935,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.784,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36276904"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3902,
+   "ocr_real_words": 0.845,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.814,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36276905"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7330,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.861,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36276906"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv30592_18900903_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.285,
+    0.666,
+    0.994,
+    1
+   ],
+   "ocr_hint": "over $100,000 must be placed in real es\u00ad CATTLE\u2014Steers,\ntate, exclusive of power houses and HOGS\u2014All grades, $3.5l @i.u2>$.\na i t d e f a u l t s for s i x m o ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "adv30592_18900903_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.016,
+    0.76,
+    0.373,
+    0.873
+   ],
+   "ocr_hint": "Hogs, $3.60(9 ; Cows, $1.50 fice to the National Bank Building,\n#)3.fi0; Fat Steors, $3.00 @ $3.30; up stairs. Entrance west side, next\nWheat. 62; Oats, 35 @ ; ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "neligh.advantage-preservation.com",
+  "title_id": "adv30592",
+  "source_title_id": "30592",
+  "source_title": "Antelope Tribune",
+  "town": "Neligh",
+  "state": "Nebraska",
+  "source_issue": "Padv_neligh_30592_189009_18900903",
+  "source_shard": "20261211-070550_00102",
+  "pages": [
+   1,
+   3
+  ],
+  "page_urls": {
+   "1": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36276903",
+   "3": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36276905"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0034,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
