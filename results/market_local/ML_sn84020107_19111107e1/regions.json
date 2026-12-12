@@ -1,0 +1,70 @@
+{
+ "issue": "ML_sn84020107_19111107e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014941:1911110701:0254"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 5,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014941:1911110701:0255"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014941:1911110701:0256"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014941:1911110701:0257"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19111107_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.199,
+    0.289,
+    0.513,
+    0.814
+   ],
+   "ocr_hint": "Quotations on native cattle: Good\nto choice beef steers $7.00 to 7.75;\nfair to good beef steers $6.00 to\n7.00; common to fair beef steers\n$4.75 to 5.75; good to",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn84020107_19111107_e1_s02",
+    "box": [
+     0.346,
+     0.089,
+     0.511,
+     0.351
+    ],
+    "ocr_hint": "duces produces such wonderful results In curlnf\ncatarrh. Send for testimonials, free.\nS\u2019. J. CHENEY & CO., Props.. Toledo, O\nSold by Druggists, price 75c.\nTake ",
+    "distant_cities": [
+     "toledo"
+    ]
+   }
+  ]
+ }
+}
