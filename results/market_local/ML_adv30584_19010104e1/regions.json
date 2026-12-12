@@ -1,0 +1,127 @@
+{
+ "issue": "ML_adv30584_19010104e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3205,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://northloup.advantage-preservation.com/viewer/GetPdfFile?36247607"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9199,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.924,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://northloup.advantage-preservation.com/viewer/GetPdfFile?36247608"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5280,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://northloup.advantage-preservation.com/viewer/GetPdfFile?36247609"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3465,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.864,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://northloup.advantage-preservation.com/viewer/GetPdfFile?36247610"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv30584_19010104_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.022,
+    0.823,
+    0.444,
+    0.959
+   ],
+   "ocr_hint": "Wheat 48 @5(V. hereafter made by the hoard of Trustees undet\nRye 84u the provisions of this ordinance and,it is hereb.x\nOats \u202220c to do and perform any,and all ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "northloup.advantage-preservation.com",
+  "title_id": "adv30584",
+  "source_title_id": "30584",
+  "source_title": "The North Loup Loyalist",
+  "town": "",
+  "state": "Nebraska",
+  "source_issue": "Padv_northloup_30584_190101_19010104",
+  "source_shard": "20261210-210215_00087",
+  "pages": [
+   3,
+   4
+  ],
+  "page_urls": {
+   "3": "https://northloup.advantage-preservation.com/viewer/GetPdfFile?36247609",
+   "4": "https://northloup.advantage-preservation.com/viewer/GetPdfFile?36247610"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00177,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   4,
+   5,
+   8
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
