@@ -1,0 +1,119 @@
+{
+ "issue": "ML_sn85038115_18840422e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7888,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.891,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1884042201:0498"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7076,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1884042201:0499"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 7671,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.866,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1884042201:0500"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6743,
+   "ocr_real_words": 0.778,
+   "ocr_clean": 0.917,
+   "ocr_digits": 0.122,
+   "ocr_q": 0.729,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:0029602739A:1884042201:0501"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18840422_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.706,
+    0.505,
+    0.948,
+    0.986
+   ],
+   "ocr_hint": "GROCER MARKET\nooaaaonD waaai.t ar r. soartaot. jb k aao\n; Flour, per bbl. ohoioe .... $5 50\n\" \" sack 70\nCom meal, per bushel 80\nBuckwheat flour, per lb S\nCoffee",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18840422_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.708,
+    0.479,
+    0.837,
+    0.595
+   ],
+   "ocr_hint": "GROCER MARKET\nooaaaonD waaai.t ar r. soartaot. jb k aao\n; Flour, per bbl. ohoioe .... $5 50\n\" \" sack 70\nCom meal, per bushel 80\nBuckwheat flour, per lb S\nCoffee",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00334,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
