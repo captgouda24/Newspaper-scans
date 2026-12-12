@@ -1,0 +1,109 @@
+{
+ "issue": "ML_sn85026309_18700223e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10180,
+   "ocr_real_words": 0.841,
+   "ocr_clean": 0.935,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.803,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85026309:00280775915:1870022301:0436"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10183,
+   "ocr_real_words": 0.706,
+   "ocr_clean": 0.889,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.641,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85026309:00280775915:1870022301:0438"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8925,
+   "ocr_real_words": 0.792,
+   "ocr_clean": 0.923,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.747,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85026309:00280775915:1870022301:0439"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7228,
+   "ocr_real_words": 0.624,
+   "ocr_clean": 0.849,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.541,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85026309:00280775915:1870022301:0440"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026309_18700223_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.811,
+    0.324,
+    0.936,
+    0.431
+   ],
+   "ocr_hint": "\" ilakei S'5'l\" Potatoes 3oGi.5n\nDried beef ....!.\" Meal l.l\nFlax Seed per bu... .. l.im Chickens 3.( l.i\nTimothy \" '... .. 4.00 Rice 15\n' lover . 10. on Coal O",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00486,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
