@@ -1,0 +1,57 @@
+{
+ "issue": "ML_sn84020107_19000604e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517015015:1900060401:0140"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517015015:1900060401:0141"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517015015:1900060401:0142"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517015015:1900060401:0143"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn84020107_19000604_e1_s02",
+    "box": [
+     0.33,
+     0.721,
+     0.465,
+     0.896
+    ],
+    "ocr_hint": "July.. 11.05 11.30 11.05 11.27\nBepc.. 11.12 11.3214 11.12 11.32\nCars received at Chicago\u2014Today\u2014Wheat,\nEstimate Monday-Wheat, 75; corn, 700;\nHogs\u2014Kansas City, 8,",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
