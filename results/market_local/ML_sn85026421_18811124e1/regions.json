@@ -1,0 +1,138 @@
+{
+ "issue": "ML_sn85026421_18811124e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5238,
+   "ocr_real_words": 0.345,
+   "ocr_clean": 0.863,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.304,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1881112401:0968"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8811,
+   "ocr_real_words": 0.823,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.796,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1881112401:0969"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4533,
+   "ocr_real_words": 0.284,
+   "ocr_clean": 0.784,
+   "ocr_digits": 0.086,
+   "ocr_q": 0.227,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1881112401:0970"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2473,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.873,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1881112401:0971"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18811124_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.361,
+    0.697,
+    0.487,
+    0.826
+   ],
+   "ocr_hint": "Flour per bbl 7 00 8 00\nWheat per bushel 1 \"501 10\nPotatoes, .. 80 to 1 00\nPork per lb 12 J\nDressed Hogs 7 to 8c\nAnnies. Dried ter lb '. . . 8 to 10c\nBeans per ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn85026421_18811124_e1_s02",
+    "box": [
+     0.176,
+     0.157,
+     0.3,
+     0.334
+    ],
+    "ocr_hint": "DETROIT MARKETS. -AfPLXS\nchoice, per bbL .... f 2 50 3f 3 00\nBkbswax D lb. .20 23\nHOT rxn Best grade 20 27\nChkksk-OuIo and Mictk,Vfb 14 15\nCoal ritove and nut..",
+    "distant_cities": [
+     "detroit"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00641,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
