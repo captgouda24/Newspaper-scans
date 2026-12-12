@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn95073194_18910923e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3140,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539264:1891092301:0651"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4179,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539264:1891092301:0652"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4842,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.087,
+   "ocr_q": 0.885,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539264:1891092301:0653"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3859,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.948,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539264:1891092301:0654"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_18910923_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.581,
+    0.439,
+    0.706,
+    0.61
+   ],
+   "ocr_hint": "Potatoes.'. 20625\nFat hogs.. $4258450\nFat cows.. it 256150\nFat sheep. S3 666409\nFat steers. fi 256400\nYMIWbTS $2256250\nHams 12K615 COLUMBUS MARKETS.\nfSrQBrnnnta",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn95073194_18910923_e1_s01",
+    "box": [
+     0.516,
+     0.807,
+     0.584,
+     0.898
+    ],
+    "ocr_hint": "THE MARKETS.\nCHICAGO.",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
