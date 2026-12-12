@@ -16,6 +16,12 @@ How the platform serves pages (tested 2026-12-09):
 Sample: titles with >= 100 pages and >= 50 pages a year; one issue per title per month, years 1850-1922, the month's first issue. Claim order: layer 1 one issue per
 title-year (October, else April, July, January), 2 quarterly, 3 other months; within a layer, title-years whose town
 has no Chronicling America issue that year (output/analysis_panel/nebraska/gap_town_years.csv) first.
+Weekly fill (default; --no-weekly for the monthly sample alone): once a town-decade is open (scripts/portal/weekly.py
+rules: a strong region or >= 2 issues with a non-distant candidate among its fetched monthly units), each of its
+town-months gets a rest-of-month unit <unit>_rest for the town's title with the best hit rate: the month browsed in
+full, every issue after the monthly one fetched with page targeting (the title's usual pages first, the others only if
+no usual page shows a non-distant candidate). Order: monthly units of undecided town-decades, open ones' monthly units,
+rest-of-month units, empty ones' monthly units (weekly_plan).
 Per issue: every page's PDF -> pdftotext -bbox-layout -> minimal ALTO -> scripts/markets/prelocate.page_regions;
 keep the PDFs of pages with a candidate region (else all pages when the issue has no text layer).
 HF (captgouda24/newspaper-ads-data): portal/adv/pages/<shard>.tar (manifest.jsonl + PDFs), portal/adv/ocr/<shard>.jsonl.gz
@@ -183,24 +189,32 @@ def pubdate_id(url):
     return int(m.group(1)) if m else None
 
 
-def fetch_unit(u, prelocate):
-    mi = month_issue(u)
-    if mi is None:
-        return {"unit": u["unit"], "empty": True}
-    date, pages = mi
-    ids = {}
+def page_ids(pages):
+    """{page: PubdateId} for one issue's [(page, viewer_url)]: first and last page's viewer (ids are consecutive), else
+    one viewer request per page."""
     p0, plast = pages[0], pages[-1]
     i0 = pubdate_id(p0[1])
     il = pubdate_id(plast[1]) if len(pages) > 1 else i0
     if i0 is not None and il is not None and il - i0 == plast[0] - p0[0]:
-        ids = {p: i0 + (p - p0[0]) for p, _ in pages}
-    else:
-        for p, url in pages:
-            ids[p] = pubdate_id(url)
+        return {p: i0 + (p - p0[0]) for p, _ in pages}
+    return {p: pubdate_id(url) for p, url in pages}
+
+
+def fetch_issue(u, date, pages, prelocate, usual=()):
+    """One issue's page PDFs -> text -> regions. With usual pages: those first; the others are skipped when a usual
+    page shows a non-distant candidate region (recorded in page_filter), else read as usual."""
+    ids = page_ids(pages)
     issue = f"{u['unit']}_{date}"
     (W / "pdf").mkdir(parents=True, exist_ok=True)
     pgs, regs, no_text, ocr, keep = [], [], [], [], []
-    for p, url in pages:
+    have = [p for p, _ in pages]
+    usual = [p for p in usual if p in have]
+    order = usual + [p for p in have if p not in usual]
+    skipped = []
+    for i, p in enumerate(order):
+        if usual and i == len(usual) and any(not x.get("distant_hint") for x in regs):
+            skipped = order[i:]
+            break
         if ids.get(p) is None:
             pgs.append({"page_seq": p, "ocr": False, "note": "no PubdateId"}); continue
         src = f"https://{u['host']}/viewer/GetPdfFile?{ids[p]}"
@@ -233,13 +247,109 @@ def fetch_unit(u, prelocate):
             f.unlink()
     files = [{"page_seq": p, "file": fp.name, "bytes": fp.stat().st_size, "src_url": src, "regions": rb}
              for p, fp, src, rb in keep]
-    return {"unit": u["unit"], "issue": issue, "ocr": ocr,
-            "regions": {"issue": issue, "pages": pgs, "regions": regs, "pages_without_ocr": no_text},
+    reg = {"issue": issue, "pages": sorted(pgs, key=lambda x: x["page_seq"]), "regions": regs,
+           "pages_without_ocr": no_text}
+    if usual:
+        reg["page_filter"] = {"usual_pages": usual, "skipped": sorted(skipped),
+                              "rule": "usual pages first; the rest skipped only when a usual page has a non-distant "
+                                      "candidate region (scripts/portal/weekly.py)"}
+    return {"unit": u["unit"], "issue": issue, "ocr": ocr, "regions": reg,
             "manifest": {"issue": issue, "unit": u["unit"], "rank": int(u["layer"]), "host": u["host"],
                          "pub_id": u["pub_id"], "title": u["title"], "town": u["town"], "state": "Nebraska",
                          "date": f"{date[:4]}-{date[4:6]}-{date[6:]}", "n_pages": len(pages), "gap": int(u["gap"]),
                          "source": f"https://{u['host']}", "note": "" if regs else "no candidate region",
-                         "pages": files}}
+                         "pages_skipped": sorted(skipped), "pages": files}}
+
+
+def fetch_unit(u, prelocate):
+    mi = month_issue(u)
+    if mi is None:
+        return {"unit": u["unit"], "empty": True}
+    date, pages = mi
+    return fetch_issue(u, date, pages, prelocate)
+
+
+def month_issues(u, max_pages=12):
+    """Every issue of the unit's month: {date: [(page, viewer_url)]} (all browse result pages, 10 page hits each)."""
+    h, pid, y, m = u["host"], u["pub_id"], int(u["year"]), int(u["month"])
+    hits = []
+    for bcn in range(1, max_pages + 1):
+        body = U.get(f"https://{h}/search?t={pid}&i=t&bdd={y // 10 * 10}&by={y}&bm={m}&bcn={bcn}")
+        if not body:
+            break
+        s = html.unescape(html.unescape(body.decode("utf-8", "replace")))
+        L = re.findall(r'href = "(https?://[^"]*/viewer/\?[^"]*fn=([^"&]*?)_(\d{8})_[a-z]+_(\d+)&[^"]*)"', s)
+        if not L:
+            break
+        hits += [(d, int(p), url) for url, fn, d, p in L]
+        if len(L) < 10:
+            break
+    by = collections.defaultdict(set)
+    for d, p, url in hits:
+        by[d].add((p, url))
+    return {d: sorted(v) for d, v in by.items()}
+
+
+def fetch_rest(u, prelocate):
+    """Weekly fill for one title-month: every issue of the month after the monthly sample's (first) issue, with page
+    targeting. Returns a list of issue records (possibly empty)."""
+    first = u["first_issue"].rsplit("_", 1)[1]
+    usual = [int(x) for x in (u.get("usual_pages") or "").split(",") if x.strip().isdigit()]
+    out = []
+    for date, pages in sorted(month_issues(u).items()):
+        if date == first:
+            continue
+        rec = fetch_issue(u, date, pages, prelocate, usual)
+        out.append(rec)
+    return out
+
+
+# ---------------------------------------------------------------- weekly plan (town-decade screen, rest-of-month units)
+def weekly_plan(units, done, results):
+    """Fetch order [(tier, unit)] for units not done: A monthly units of pending town-decades, B monthly units of open
+    ones, W rest-of-month units (weekly fill) of open town-decades, C monthly units of empty ones.
+    Town-decade screen and usual pages as scripts/portal/weekly.py; a rest unit is made for each town-month of an open
+    decade whose monthly unit gave an issue, for the town's title with the best hit rate that month, so the town gets
+    one paper per week."""
+    import weekly as WK
+    st = collections.defaultdict(lambda: {"fetched": 0, "hits": 0, "strong": 0, "monthly": 0,
+                                          "papers": collections.defaultdict(lambda: [0, 0])})
+    tk = lambda u: (u["town"] or u["host"], int(u["year"]) // 10 * 10)
+    table = collections.defaultdict(list)
+    for u in units:
+        s = st[tk(u)]
+        what = done.get(u["unit"])
+        if what == "empty":
+            continue
+        s["monthly"] += 1
+        rec = results.get(what) if what else None
+        if rec is None:
+            continue
+        hp = WK.hit_pages(rec)
+        s["fetched"] += 1; s["hits"] += bool(hp); s["strong"] += any(WK.strong(x) for x in rec["regions"])
+        pp = s["papers"][u["pub_id"] + u["host"]]; pp[0] += 1; pp[1] += bool(hp)
+        if hp:
+            table[u["host"] + u["pub_id"]].append((int(u["year"]), len(rec["pages"]), hp))
+    for s in st.values():
+        s["status"] = ("open" if s["strong"] >= 1 or s["hits"] >= WK.OPEN_HITS else
+                       "empty" if s["fetched"] >= min(WK.SCREEN_MIN, max(s["monthly"], 1)) else "pending")
+    A, B, C, rest = [], [], [], {}
+    for u in units:
+        k = tk(u)
+        status = st[k]["status"]
+        what = done.get(u["unit"])
+        if what is None:
+            (A if status == "pending" else B if status == "open" else C).append(u)
+        elif what != "empty" and status == "open":
+            f, h = st[k]["papers"][u["pub_id"] + u["host"]]
+            score = (h / f if f else 0, f)
+            tm = (k[0], u["year"], u["month"])
+            if tm not in rest or score > rest[tm][0]:
+                ru = dict(u, unit=u["unit"] + "_rest", layer="5", first_issue=what,
+                          usual_pages=",".join(map(str, WK.usual_pages(table, u["host"] + u["pub_id"], int(u["year"])))))
+                rest[tm] = (score, ru)
+    Wl = sorted((ru for _, ru in rest.values() if ru["unit"] not in done), key=lambda x: (x["year"], x["month"], x["unit"]))
+    return [("A", u) for u in A] + [("B", u) for u in B] + [("W", u) for u in Wl] + [("C", u) for u in C], st
 
 
 def ship(n_shards):
@@ -300,7 +410,7 @@ def hf_done():
     return done, n
 
 
-def fetch(hours, shard_size, max_units):
+def fetch(hours, shard_size, max_units, weekly_on=True):
     import prelocate  # noqa
     W.mkdir(parents=True, exist_ok=True)
     t_end = time.time() + hours * 3600 if hours else None
@@ -315,40 +425,56 @@ def fetch(hours, shard_size, max_units):
     for v in units:
         by_year[f"Padv_{v['host'].split('.')[0]}_{v['pub_id']}_{v['year']}"].append(v)
     empty_years = set()
-    # a title-year already has its yearly issue if any of its units produced an issue
-    have_year = {u.rsplit("_", 1)[0] + "_" + u.rsplit("_", 1)[1][:4] for u, w in done.items() if w != "empty"}
-    log(f"fetch: {len(done)} units done, {len(units) - len(done)} to go, {n_shards} shards on HF")
-    if all(u["unit"] in done for u in units):
+    if weekly_on:
+        import weekly as WK
+        todo, st = weekly_plan(units, done, WK.load_results("adv"))
+        log(f"plan: town-decades {dict(collections.Counter(s['status'] for s in st.values()))}; to fetch by tier "
+            f"{dict(collections.Counter(t for t, _ in todo))} (A screening, B open monthly, W rest-of-month weekly "
+            f"fill, C empty monthly)")
+    else:
+        todo = [("M", u) for u in units if u["unit"] not in done]
+    log(f"fetch: {len(done)} units done, {len(todo)} to go, {n_shards} shards on HF")
+    if not todo:
         (W / "ALL_DONE").touch()
-    n = 0
-    for u in units:
+    n, stats = 0, collections.Counter()
+    for tier, u in todo:
         if u["unit"] in done:
             continue
         if (t_end and time.time() > t_end) or (max_units and n >= max_units):
             break
         key = f"Padv_{u['host'].split('.')[0]}_{u['pub_id']}_{u['year']}"
+        n0 = U._nreq[0]
         try:
-            rec = fetch_unit(u, prelocate)
+            if tier == "W":
+                recs = fetch_rest(u, prelocate) or [{"unit": u["unit"], "empty": True, "note": "no other issue"}]
+            else:
+                recs = [fetch_unit(u, prelocate)]
         except U.Blocked as e:
             log(f"STOPPED: {e}"); ship(n_shards); sys.exit(75)
-        recs = [rec]
-        if rec.get("empty") and key not in empty_years:
+        rec = recs[0]
+        full = [r for r in recs if not r.get("empty")]
+        stats[tier + "_req"] += U._nreq[0] - n0; stats[tier + "_iss"] += len(full); stats[tier + "_units"] += 1
+        if tier != "W" and rec.get("empty") and key not in empty_years:
             if year_count(u) == 0:        # the whole title-year is missing: mark its other months too
                 empty_years.add(key)
-        if rec.get("empty") and key in empty_years:
+        if tier != "W" and rec.get("empty") and key in empty_years:
             recs += [{"unit": v["unit"], "empty": True, "note": "year empty"} for v in by_year.get(key, [])
                      if v["unit"] not in done and v["unit"] != u["unit"]]
         with open(pend, "a") as f:
             for r2 in recs:
                 f.write(json.dumps(r2) + "\n")
                 done[r2["unit"]] = "empty" if r2.get("empty") else r2["issue"]
-        if not rec.get("empty"):
-            have_year.add(key)
         n += 1
+        if n % 50 == 0:
+            log("requests per issue so far: " + ", ".join(
+                f"{t} {stats[t + '_req'] / stats[t + '_iss']:.2f} ({stats[t + '_iss']} issues, {stats[t + '_units']} units)"
+                for t in "ABWCM" if stats[t + "_iss"]))
         if sum(1 for _ in open(pend)) >= shard_size:
             n_shards = ship(n_shards)
     ship(n_shards)
-    log(f"fetch: stopped after {n} units this run")
+    log(f"fetch: stopped after {n} units this run; requests per issue: " + ", ".join(
+        f"{t} {stats[t + '_req'] / stats[t + '_iss']:.2f} ({stats[t + '_iss']} issues, {stats[t + '_units']} units)"
+        for t in "ABWCM" if stats[t + "_iss"]))
 
 
 def main():
@@ -357,8 +483,10 @@ def main():
     ap.add_argument("--hours", type=float, default=0)
     ap.add_argument("--shard-size", type=int, default=100)
     ap.add_argument("--max-units", type=int, default=0)
+    ap.add_argument("--no-weekly", action="store_true", help="monthly sample only, in claim order")
     a = ap.parse_args()
-    {"inventory": inventory, "sample": sample}.get(a.cmd, lambda: fetch(a.hours, a.shard_size, a.max_units))()
+    {"inventory": inventory, "sample": sample}.get(a.cmd, lambda: fetch(a.hours, a.shard_size, a.max_units,
+                                                                         not a.no_weekly))()
 
 
 if __name__ == "__main__":

@@ -248,6 +248,78 @@ def test_ship_uploads_in_background():
             del sys.modules["huggingface_hub"]
 
 
+# ---------------------------------------------------------------- Advantage (adv_scrape.py): rest-of-month weekly units
+import adv_scrape as A      # noqa: E402
+
+
+def aunit(town, pub, y, m, layer="1", host="h.advantage-preservation.com"):
+    return dict(unit=f"Padv_h_{pub}_{y}{m:02d}", host=host, pub_id=pub, title=f"T{pub}", town=town, year=str(y),
+                month=str(m), layer=layer, gap="1", title_pages="500")
+
+
+def test_adv_weekly_plan():
+    units = [aunit("Crete", "1", 1880, m) for m in (1, 2, 3)] + [aunit("Crete", "2", 1880, m) for m in (1, 2, 3)]
+    units += [aunit("Pend", "3", 1880, m) for m in (1, 2)] + [aunit("Empty", "4", 1880, m) for m in range(1, 9)]
+    done, res = {}, {}
+    for u in units[:6]:
+        iss = u["unit"] + f"_{u['year']}{int(u['month']):02d}02"
+        done[u["unit"]] = iss
+        hits = [4] if u["pub_id"] == "2" or u["month"] == "1" else []
+        res[iss] = reg(iss, 8, hits=hits)
+    done[units[2]["unit"]] = "empty"                                   # title 1 has no March issue
+    for u in units[8:15]:
+        iss = u["unit"] + "_x"; done[u["unit"]] = iss; res[iss] = reg(iss, 4)
+    plan, st = A.weekly_plan(units, done, res)
+    tiers = [(t, u["unit"]) for t, u in plan]
+    assert ("A", "Padv_h_3_188001") == tiers[0] and ("A", "Padv_h_3_188002") == tiers[1]
+    rest = [u for t, u in plan if t == "W"]
+    assert [u["unit"] for u in rest] == ["Padv_h_2_188001_rest", "Padv_h_2_188002_rest", "Padv_h_2_188003_rest"]
+    assert all(u["usual_pages"] == "4" and u["first_issue"].endswith("02") for u in rest)
+    assert tiers[-1] == ("C", "Padv_h_4_188008")
+    # rest units already done are not planned again
+    done["Padv_h_2_188001_rest"] = "x"
+    assert "Padv_h_2_188001_rest" not in [u["unit"] for t, u in A.weekly_plan(units, done, res)[0]]
+
+
+def test_adv_fetch_rest_skips_the_monthly_issue():
+    seen = []
+    om, of = A.month_issues, A.fetch_issue
+    A.month_issues = lambda u: {"18800102": [(1, "a")], "18800109": [(1, "b")], "18800116": [(1, "c")]}
+    A.fetch_issue = lambda u, date, pages, pl, usual=(): seen.append((date, tuple(usual))) or {"issue": date}
+    try:
+        u = dict(aunit("Crete", "2", 1880, 1), first_issue="Padv_h_2_188001_18800102", usual_pages="3,4")
+        out = A.fetch_rest(u, None)
+    finally:
+        A.month_issues, A.fetch_issue = om, of
+    assert seen == [("18800109", (3, 4)), ("18800116", (3, 4))] and len(out) == 2
+
+
+def test_adv_fetch_issue_targeting():
+    import subprocess
+    words = "".join(f'<word xMin="{10 * i}" yMin="10" xMax="{10 * i + 8}" yMax="20">w{i}</word>' for i in range(25))
+    xh = ('<page width="600" height="800"><block xMin="0" yMin="0" xMax="600" yMax="30">'
+          f'<line xMin="0" yMin="10" xMax="600" yMax="20">{words}</line></block></page>')
+    fetched = []
+    og, opi, orun, ow = A.U.get, A.page_ids, subprocess.run, A.W
+    A.U.get = lambda url, **k: fetched.append(url) or b"%PDF-1.4 x"
+    A.page_ids = lambda pages: {p: 100 + p for p, _ in pages}
+    subprocess.run = lambda *a, **k: types.SimpleNamespace(returncode=0, stdout=xh.encode())
+    try:
+        with tempfile.TemporaryDirectory() as d:
+            A.W = Path(d)
+            u = aunit("Crete", "2", 1880, 1)
+            pages = [(p, f"v{p}") for p in range(1, 9)]
+            rec = A.fetch_issue(u, "18800109", pages, FakePrelocate({4}), usual=[4])
+            assert [x.rsplit("?", 1)[1] for x in fetched] == ["104"]
+            assert rec["regions"]["page_filter"]["skipped"] == [1, 2, 3, 5, 6, 7, 8]
+            fetched.clear()
+            rec = A.fetch_issue(u, "18800116", pages, FakePrelocate({6}), usual=[4])
+            assert len(fetched) == 8 and rec["regions"]["page_filter"]["skipped"] == []
+            assert [f["page_seq"] for f in rec["manifest"]["pages"]] == [6]
+    finally:
+        A.U.get, A.page_ids, subprocess.run, A.W = og, opi, orun, ow
+
+
 if __name__ == "__main__":
     n = 0
     for k, f in list(globals().items()):
