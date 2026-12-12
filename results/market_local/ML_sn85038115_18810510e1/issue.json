@@ -1,0 +1,982 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85038115_18810510e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.597,
+    0.057,
+    0.706,
+    0.076
+   ],
+   "distant": false,
+   "heading": "Woodsfield Stock Market.",
+   "market_place": "Woodsfield",
+   "date_text": "May 9",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cattle",
+     "grade_text": null,
+     "price_text": "3¼@4½",
+     "per_text": "per pound",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Sheep",
+     "grade_text": null,
+     "price_text": "3¼",
+     "per_text": "per pound",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hogs",
+     "grade_text": null,
+     "price_text": "4@5",
+     "per_text": "per pound gross",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Woodsfield",
+    "state": "OH",
+    "lat": 39.762246,
+    "lon": -81.114658,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.597,
+    0.081,
+    0.706,
+    0.098
+   ],
+   "distant": true,
+   "heading": "Baltimore.",
+   "market_place": "Baltimore",
+   "date_text": "May 6",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Baltimore",
+    "state": "MD",
+    "lat": 39.2903848,
+    "lon": -76.6121893,
+    "miles": 242.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.597,
+    0.101,
+    0.706,
+    0.119
+   ],
+   "distant": true,
+   "heading": "Cincinnati.",
+   "market_place": "Cincinnati",
+   "date_text": "May 6",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Cincinnati",
+    "state": "OH",
+    "lat": 39.1034569,
+    "lon": -84.5152726,
+    "miles": 187.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.597,
+    0.122,
+    0.706,
+    0.142
+   ],
+   "distant": true,
+   "heading": "Chicago.",
+   "market_place": "Chicago",
+   "date_text": "May 6",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 370.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.597,
+    0.145,
+    0.706,
+    0.166
+   ],
+   "distant": true,
+   "heading": "New York.",
+   "market_place": "New York",
+   "date_text": "May 6",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 380.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.597,
+    0.172,
+    0.706,
+    0.238
+   ],
+   "distant": false,
+   "heading": "Wheeling Live Stock Market.",
+   "market_place": "Wheeling",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Hogs",
+     "grade_text": "prime packing lots",
+     "price_text": "5 75@6 00",
+     "per_text": "per hundred",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hogs",
+     "grade_text": "butchers'",
+     "price_text": "6 00",
+     "per_text": "per hundred",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Sheep",
+     "grade_text": null,
+     "price_text": "4 00@4 50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cattle",
+     "grade_text": "500 to 600 lbs.",
+     "price_text": "4½c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cattle",
+     "grade_text": "bulls",
+     "price_text": "3½c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cattle",
+     "grade_text": "600 to 900 lbs.",
+     "price_text": "4½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cattle",
+     "grade_text": "900 to 1,000 lbs.",
+     "price_text": "4 60@5 25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Wheeling",
+    "state": "WV",
+    "lat": 40.0639616,
+    "lon": -80.7209149,
+    "miles": 29.5,
+    "tier": "nearby",
+    "terminal": false,
+    "cls": "nearby"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.597,
+    0.237,
+    0.706,
+    0.325
+   ],
+   "distant": true,
+   "heading": "Baltimore.",
+   "market_place": "Baltimore",
+   "date_text": "May 2",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Baltimore",
+    "state": "MD",
+    "lat": 39.2903848,
+    "lon": -76.6121893,
+    "miles": 242.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.155,
+    0.7,
+    0.262,
+    0.9
+   ],
+   "distant": false,
+   "heading": "The latest market quotations in Wheeling are as follows:",
+   "market_place": "Wheeling",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Apples",
+     "grade_text": null,
+     "price_text": "1 20@1 50",
+     "per_text": "per barrel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": "choice to fancy grades",
+     "price_text": "18@20c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cheese",
+     "grade_text": "prime new Ohio and Western factory",
+     "price_text": "10c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cheese",
+     "grade_text": "New York cream",
+     "price_text": "16c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cheese",
+     "grade_text": "Sweitzer",
+     "price_text": "15c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Dried Fruits",
+     "grade_text": "Apples",
+     "price_text": "4c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Dried Fruits",
+     "grade_text": "Peaches, prime halves",
+     "price_text": "7c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Eggs",
+     "grade_text": "strictly fresh",
+     "price_text": "10@11c",
+     "per_text": "per doz.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Feathers",
+     "grade_text": "Live geese",
+     "price_text": "40@50c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Feathers",
+     "grade_text": "duck",
+     "price_text": "40c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Flour",
+     "grade_text": "Patent Satin Gloss",
+     "price_text": "8 00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Flour",
+     "grade_text": "jobbing, white wheat family",
+     "price_text": "5 75@6 25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Flour",
+     "grade_text": "rye flour",
+     "price_text": "5 50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Grain",
+     "grade_text": "new wheat, prime red winter",
+     "price_text": "1 05@1 10",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": "jobbing lots",
+     "price_text": "50@55",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": "40@45c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Rye",
+     "grade_text": null,
+     "price_text": "70c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hay",
+     "grade_text": "baled",
+     "price_text": "18 00@22 00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hay",
+     "grade_text": "loose",
+     "price_text": "18 00@20 00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Nails",
+     "grade_text": "10d to 60d",
+     "price_text": "3 15",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Poultry",
+     "grade_text": "Chickens",
+     "price_text": "2 75@3 00",
+     "per_text": "per dozen",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Poultry",
+     "grade_text": "Dressed turkeys",
+     "price_text": "10@11c",
+     "per_text": "per lb.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Poultry",
+     "grade_text": "Ducks, dressed",
+     "price_text": "12½c",
+     "per_text": "per lb.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Rags",
+     "grade_text": null,
+     "price_text": "2c",
+     "per_text": "per pound",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Salt",
+     "grade_text": "Ohio river",
+     "price_text": "1 00@1 05",
+     "per_text": "per barrel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Seeds",
+     "grade_text": "Timothy seed",
+     "price_text": "2 75",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Seeds",
+     "grade_text": "clover",
+     "price_text": "5 00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Seeds",
+     "grade_text": "Mammoth Clover",
+     "price_text": "6 00",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Seeds",
+     "grade_text": "Kentucky Blue Grass",
+     "price_text": "1 00c",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Seeds",
+     "grade_text": "Orchard Grass",
+     "price_text": "2 00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wool",
+     "grade_text": "washed",
+     "price_text": "40@45c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Wheeling",
+    "state": "WV",
+    "lat": 40.0639616,
+    "lon": -80.7209149,
+    "miles": 29.5,
+    "tier": "nearby",
+    "terminal": false,
+    "cls": "nearby"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.487,
+    0.73,
+    0.598,
+    0.94
+   ],
+   "distant": false,
+   "heading": "Woodsfield Produce Market.",
+   "market_place": "Woodsfield",
+   "date_text": "Monday, May 9, 1881",
+   "source_text": "Corrected weekly by P. Schumacher, Jr.",
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Flour",
+     "grade_text": null,
+     "price_text": "3 50@6 00",
+     "per_text": "per barrel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Flour",
+     "grade_text": null,
+     "price_text": "2 75@3 00",
+     "per_text": "per hundred",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "95@1 00",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": null,
+     "price_text": "40@45",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn meal",
+     "grade_text": null,
+     "price_text": "50",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Barley",
+     "grade_text": null,
+     "price_text": "85",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Beans",
+     "grade_text": null,
+     "price_text": "1 25@1 75",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": "30@35",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Potatoes",
+     "grade_text": null,
+     "price_text": "75@80",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": "18",
+     "per_text": "per pound",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Beeswax",
+     "grade_text": null,
+     "price_text": "20",
+     "per_text": "per pound",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Beef",
+     "grade_text": null,
+     "price_text": "10@12",
+     "per_text": "per pound",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Bacon",
+     "grade_text": null,
+     "price_text": "9@12½",
+     "per_text": "per pound",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Lard",
+     "grade_text": null,
+     "price_text": "10@12½",
+     "per_text": "per pound",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Calf skins",
+     "grade_text": null,
+     "price_text": "10",
+     "per_text": "per pound",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Candles",
+     "grade_text": null,
+     "price_text": "12@15",
+     "per_text": "per pound",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Fish",
+     "grade_text": null,
+     "price_text": "4@8",
+     "per_text": "per pound",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Feathers",
+     "grade_text": null,
+     "price_text": "45",
+     "per_text": "per pound",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Rags",
+     "grade_text": null,
+     "price_text": "1@1¼",
+     "per_text": "per pound",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Sugar",
+     "grade_text": null,
+     "price_text": "10@15",
+     "per_text": "per pound",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Sugar, maple",
+     "grade_text": null,
+     "price_text": "12",
+     "per_text": "per pound",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Tallow",
+     "grade_text": null,
+     "price_text": "8",
+     "per_text": "per pound",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Tea",
+     "grade_text": null,
+     "price_text": "60@1 20",
+     "per_text": "per pound",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Apples, green",
+     "grade_text": null,
+     "price_text": "30@40",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Apples, dried",
+     "grade_text": null,
+     "price_text": "2½",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Peaches, dried",
+     "grade_text": null,
+     "price_text": "5",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Coffee, green",
+     "grade_text": null,
+     "price_text": "15@20",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Coffee, browned",
+     "grade_text": null,
+     "price_text": "20@22",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Coal",
+     "grade_text": null,
+     "price_text": "10@11",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Eggs",
+     "grade_text": null,
+     "price_text": "10",
+     "per_text": "per dozen",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hay",
+     "grade_text": null,
+     "price_text": "14@15 00",
+     "per_text": "per ton",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hides, green",
+     "grade_text": null,
+     "price_text": "5",
+     "per_text": "per pound",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Onions",
+     "grade_text": null,
+     "price_text": "1 40",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Molasses, Orleans",
+     "grade_text": null,
+     "price_text": "75",
+     "per_text": "per gallon",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Sorghum molasses",
+     "grade_text": "by the barrel",
+     "price_text": "35",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Sorghum molasses",
+     "grade_text": null,
+     "price_text": "50",
+     "per_text": "per gallon",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Syrup",
+     "grade_text": null,
+     "price_text": "60@75",
+     "per_text": "per gallon",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Salt",
+     "grade_text": null,
+     "price_text": "1 50",
+     "per_text": "per barrel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Soap, country",
+     "grade_text": null,
+     "price_text": "5",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wood",
+     "grade_text": null,
+     "price_text": "3 00",
+     "per_text": "per cord",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Woodsfield",
+    "state": "OH",
+    "lat": 39.762246,
+    "lon": -81.114658,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 3,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": null
+}
