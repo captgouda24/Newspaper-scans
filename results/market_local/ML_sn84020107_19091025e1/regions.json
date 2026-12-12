@@ -1,0 +1,84 @@
+{
+ "issue": "ML_sn84020107_19091025e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014904:1909102501:0480"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014904:1909102501:0481"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014904:1909102501:0482"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014904:1909102501:0483"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19091025_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.422,
+    0.376,
+    0.563,
+    0.547
+   ],
+   "ocr_hint": "Local Grain Matfcet.\nWheat ..98c\nYellow corn... ..63c\nWhite corA.54c\nMixed corn ..53c\nWhite oats.37c\nMixed oats'.34c\nCash Produce Market Today.\nOld hens per pou",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn84020107_19091025_e1_s04",
+    "box": [
+     0.42,
+     0.195,
+     0.566,
+     0.575
+    ],
+    "ocr_hint": "Market 10c higher.\ni Chicago Receipts.\nWheat 33; corn 109; oats 159.\nEstimate,\u2014 Wheat 98; corn 227;\noats 328.\nToday\u2019s Kansas City Markets.\nNo. 2 hard wheat . . ",
+    "distant_cities": [
+     "chicago",
+     "kansas city"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 4,
+    "box": [
+     0.422,
+     0.376,
+     0.563,
+     0.547
+    ],
+    "ocr_hint": "Local Grain Matfcet.\nWheat ..98c\nYellow corn... ..63c\nWhite corA.54c\nMixed corn ..53c\nWhite oats.37c\nMixed oats'.34c\nCash Produce Market Today.\nOld hens per pou"
+   }
+  ]
+ }
+}
