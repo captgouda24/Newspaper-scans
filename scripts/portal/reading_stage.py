@@ -498,7 +498,7 @@ def cmd_dryrun(a):
             first = prefetch_zooms.reader_prompt(tid, str(P), str(W), z)
     if first:
         print("\n---- reader prompt of the first issue (images and the issue block; rules as for CA) ----")
-        print(first[first.index("ISSUE "):])
+        print(first[first.index("\nISSUE ML_") + 1:])
 
 
 def main():
