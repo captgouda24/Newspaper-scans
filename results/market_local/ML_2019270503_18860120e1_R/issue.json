@@ -1,0 +1,221 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2019270503_18860120e1_R",
+ "pages_checked": [
+  1
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.02,
+    0.25,
+    0.17,
+    0.35
+   ],
+   "distant": true,
+   "heading": "Chicago Markedet",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 560.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.02,
+    0.35,
+    0.17,
+    0.48
+   ],
+   "distant": false,
+   "heading": "St. Paul Markedet",
+   "market_place": "St. Paul",
+   "date_text": null,
+   "source_text": "Följende Markeds-Berctninger rettes ugentlig og ere paalidelige",
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "[H]vede",
+     "grade_text": null,
+     "price_text": "50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "[K]orn",
+     "grade_text": null,
+     "price_text": "12½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "[H]avre",
+     "grade_text": null,
+     "price_text": "18",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "[R]ug",
+     "grade_text": null,
+     "price_text": "30",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "[B]yg",
+     "grade_text": null,
+     "price_text": "30",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "[?]ör",
+     "grade_text": null,
+     "price_text": "60@75",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "[M]illet",
+     "grade_text": null,
+     "price_text": "30",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "[le]vende Svin",
+     "grade_text": null,
+     "price_text": "$2.85@3 00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "[?] Kvæg",
+     "commodity_text": "per hundred",
+     "grade_text": null,
+     "price_text": "2 50@3 00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "[s]lagtede Höns",
+     "commodity_text": "per lb",
+     "grade_text": null,
+     "price_text": "07",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "[le]vende Höns",
+     "commodity_text": "per lb",
+     "grade_text": null,
+     "price_text": "05",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "[s]lagtede Kalkuner",
+     "grade_text": null,
+     "price_text": "09",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "[?]vende",
+     "grade_text": null,
+     "price_text": "07",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "[Ka]rtofler",
+     "grade_text": null,
+     "price_text": "35",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "[S]mör godt",
+     "grade_text": null,
+     "price_text": "10@15",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "[Æ]g",
+     "grade_text": null,
+     "price_text": "16",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "[?]dt",
+     "grade_text": null,
+     "price_text": "07",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Dannebrog",
+    "state": "NE",
+    "lat": 41.214337,
+    "lon": -98.45145,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Left edge of the scan cuts off the first letters of the commodity names, so some names are reconstructed in square brackets or shown as \"?\". The Chicago report is noted only as a wire report."
+}
