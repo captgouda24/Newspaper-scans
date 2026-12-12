@@ -1,0 +1,78 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84027107_19150701e1_R",
+ "pages_checked": [
+  5
+ ],
+ "reports": [
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.17,
+    0.61,
+    0.3,
+    0.64
+   ],
+   "distant": false,
+   "heading": null,
+   "market_place": "Rock Island",
+   "date_text": "gegenwärtig",
+   "source_text": null,
+   "note": "Short item in \"Neues aus Rock Island\" column: \"Der Marktpreis für Eier ist hier ...\"",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Eier",
+     "grade_text": null,
+     "price_text": "19c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": "23c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": "27c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Eier",
+     "grade_text": null,
+     "price_text": "20c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Davenport",
+    "state": "IA",
+    "lat": 41.523527,
+    "lon": -90.577036,
+    "miles": 1.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Only market item is a short German news note in the \"Neues aus Rock Island\" column; market_place taken from that column heading (\"hier\"). Butter \"23c resp. 27c\" given as two rows; \"Eier kosten noch immer 20c\" given as a separate row."
+}
