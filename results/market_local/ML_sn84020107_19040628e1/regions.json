@@ -1,0 +1,131 @@
+{
+ "issue": "ML_sn84020107_19040628e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5221,
+   "ocr_real_words": 0.943,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_europeanstarling_ver01:data:sn84020107:00542866317:1904062801:0111"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4660,
+   "ocr_real_words": 0.951,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.953,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_europeanstarling_ver01:data:sn84020107:00542866317:1904062801:0112"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 3988,
+   "ocr_real_words": 0.946,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.065,
+   "ocr_q": 0.937,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_europeanstarling_ver01:data:sn84020107:00542866317:1904062801:0113"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2717,
+   "ocr_real_words": 0.943,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_europeanstarling_ver01:data:sn84020107:00542866317:1904062801:0114"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19040628_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.287,
+    0.407,
+    0.432,
+    0.895
+   ],
+   "ocr_hint": "- $2.7505.00; native cows, $1.5004.50; native\n> heifers, $2.5005.40; bulls, $2.5004.25;\nI calves, $2.2504.50. Hogs\u2014Receipts, 5,000; 25c. Closing prices:\nWheat-J",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84020107_19040628_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.044,
+    0.817,
+    0.187,
+    0.883
+   ],
+   "ocr_hint": "Local drain Markets\nWheat \u2014\nWheat ;. 80\nCorn\u2014'\nWhite. 41\nMixed. 41\nOat*\u2014\n* Oats.38\nDriven to Desperation.",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn84020107_19040628_e1_s01",
+    "box": [
+     0.05,
+     0.508,
+     0.193,
+     0.881
+    ],
+    "ocr_hint": "Kansas City Cash Markets\nNo. 2 lutrd wheat, 92; No. 2 red, 100; No. 3\nhard wheat, 86-8034,' No4 hard wheat, 74-77.\nNo. 3 red 92-97; No. 2 white corn, 48-4834\n48",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 1,
+    "box": [
+     0.044,
+     0.817,
+     0.187,
+     0.883
+    ],
+    "ocr_hint": "Local drain Markets\nWheat \u2014\nWheat ;. 80\nCorn\u2014'\nWhite. 41\nMixed. 41\nOat*\u2014\n* Oats.38\nDriven to Desperation."
+   }
+  ]
+ }
+}
