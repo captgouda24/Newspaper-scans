@@ -1,0 +1,143 @@
+{
+ "issue": "ML_2023271004_19190307e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4161,
+   "ocr_real_words": 0.957,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.973,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_junco_ver02:data:2023271004:00542866184:1919030701:0486"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 2331,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.078,
+   "ocr_q": 0.922,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_junco_ver02:data:2023271004:00542866184:1919030701:0487"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2053,
+   "ocr_real_words": 0.969,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.984,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_junco_ver02:data:2023271004:00542866184:1919030701:0488"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1944,
+   "ocr_real_words": 0.951,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.961,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_junco_ver02:data:2023271004:00542866184:1919030701:0489"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2400,
+   "ocr_real_words": 0.964,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.007,
+   "ocr_q": 0.973,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_junco_ver02:data:2023271004:00542866184:1919030701:0490"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1878,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.007,
+   "ocr_q": 0.952,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_junco_ver02:data:2023271004:00542866184:1919030701:0491"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "2023271004_19190307_e1_s02",
+    "box": [
+     0.198,
+     0.011,
+     0.359,
+     0.45
+    ],
+    "ocr_hint": "IIVESTOCKPRICES\nAT SOUTH OMAHA\nSteers Steady to 10c Lower;\nPrime Load Sells at $18.75\nHOGS FROM 15-25 GENTS UP\nBulk $17.15@17.50, Top $17.75. Shoep\n25(g<40c Hig",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.07588,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
