@@ -1,0 +1,67 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84020107_19161104e1",
+ "pages_checked": [
+  10
+ ],
+ "reports": [
+  {
+   "page_seq": 10,
+   "bbox": [
+    0.35,
+    0.74,
+    0.51,
+    0.836
+   ],
+   "distant": true,
+   "heading": "MARKETS",
+   "market_place": "South Omaha",
+   "date_text": "Nov. 4",
+   "source_text": null,
+   "note": "Omaha stock yards wire report (cattle, hogs)",
+   "rows": [],
+   "place": {
+    "place": "South Omaha",
+    "state": "NE",
+    "lat": 41.2105544,
+    "lon": -95.9625144,
+    "miles": 77.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 10,
+   "bbox": [
+    0.35,
+    0.836,
+    0.51,
+    0.922
+   ],
+   "distant": true,
+   "heading": "Kansas City Cash.",
+   "market_place": "Kansas City",
+   "date_text": "November 4",
+   "source_text": null,
+   "note": "wheat and corn cash prices",
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 138.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Only wire reports (South Omaha live stock, Kansas City cash grain) under MARKETS heading; no local Beatrice market in the image."
+}
