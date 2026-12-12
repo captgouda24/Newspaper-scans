@@ -1,0 +1,164 @@
+{
+ "issue": "ML_adv30593_18970806e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9320,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.861,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36278741"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6226,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36278742"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9311,
+   "ocr_real_words": 0.804,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.777,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36278743"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5429,
+   "ocr_real_words": 0.839,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.835,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36278744"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6509,
+   "ocr_real_words": 0.849,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.824,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36278745"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8583,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.862,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36278746"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv30593_18970806_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.497,
+    0.472,
+    0.756,
+    0.659
+   ],
+   "ocr_hint": "District No. 20 is repairing their Buckwheat\u201440c to 50c.\nfor the fall term which begins the fir st Hogs\u201452 90.\nWe suggest as a foundation 3.00; Steers, $3.60; C",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "neligh.advantage-preservation.com",
+  "title_id": "adv30593",
+  "source_title_id": "30593",
+  "source_title": "Neligh Leader",
+  "town": "Neligh",
+  "state": "Nebraska",
+  "source_issue": "Padv_neligh_30593_189708_18970806",
+  "source_shard": "20261211-143949_00115",
+  "pages": [
+   1,
+   5
+  ],
+  "page_urls": {
+   "1": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36278741",
+   "5": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36278745"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   5
+  ],
+  "failed": [],
+  "local_pages": [
+   5
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.0055,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   7,
+   8,
+   9,
+   10,
+   16
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
