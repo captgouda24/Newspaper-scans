@@ -32,6 +32,29 @@ STATES = {
                 "claude/analysis-panel, output/analysis_panel/nebraska/), the platform is named; otherwise the "
                 "directory's holdings are given (most Nebraska titles are on History Nebraska microfilm).",
         nc_film_code=None,
+        # source layers (layers.py): the page opens on where the papers are, from every source we read
+        title="Nebraska newspapers: where they are and what we've read",
+        search_extra="The page opens on an all-years view with one layer per source: Chronicling America titles, "
+                     "Advantage county-archive titles, UNL Nebraska Newspapers titles, archives not yet obtained, and "
+                     "towns where local market reports were found, with a filter by source and a popup per place. ",
+        lede="Every paper we can read, by where it was printed: Chronicling America (blue circles), the "
+                   "Advantage county archives (orange squares), UNL Nebraska Newspapers (purple diamonds), archives "
+                   "we have not obtained yet (hollow triangles), and red rings where a local market report turned up. "
+                   "Click a place for its titles; switch to year by year for the Chronicling America detail, year slider and price charts.",
+        ov_note="<p>Source layers (all years). Chronicling America: the Nebraska titles of the market_local titles "
+                "file (queue-state, tasks/sources/markets_local.json), placed at their paper town; “issues in CA” are "
+                "Chronicling America's issues 1870–1922. Advantage: the county-archive titles listed in "
+                "data/portal/adv/titles.tsv (branch claude/nebraska-sources) that publish in some year 1870–1922, "
+                "placed at their town in data/portal/reading_titles.csv (main) where we read them, else at the "
+                "NebraskAccess entry on the same archive with the most similar title, else at the archive's town. "
+                "UNL: data/portal/unl_titles.tsv (main), titles on UNL Nebraska Newspapers but not in Chronicling "
+                "America. “Issues downloaded” counts the issues queued for reading from those sites (the portal index: "
+                "issues whose page text shows a market column). “Read” counts issues the queue has finished (ML_ done "
+                "files; a re-read counts once) and “with a local report” issues whose reading found a market report "
+                "that is not a distant market and has price rows. Not yet obtained: NebraskAccess entries on the "
+                "Community History Archive (historyarchives.online), the Ord Township Library and the City of Wayne "
+                "archive that overlap 1870–1922, less titles we already have in the same town. Red rings: towns with "
+                "at least one issue with a local report from any source read, sized by the number of such issues.</p>",
     ),
 }
 

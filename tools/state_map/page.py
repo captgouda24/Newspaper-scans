@@ -11,6 +11,9 @@ if D.get("ncstats", {}).get("film_added"):
     film = (f"; the directory's {cfg['name']} records are mostly catalogued from microfilm, so the "
             f"{D['ncstats']['film_added']:,} microfilm records that do not repeat a print or Chronicling America title "
             f"(same title and town) are counted as papers, and {D['ncstats']['film_dup']:,} that do are left out")
+s = s.replace("{{TITLE}}", cfg.get("title", f"{cfg['name']} newspapers: local prices by town and year"))
+s = s.replace("{{SEARCH_EXTRA}}", cfg.get("search_extra", "")).replace("{{LEDE}}", cfg.get("lede", "Every {{STATE}} paper Chronicling America holds for 1870–1922, pinned to its town. Move the year to see which papers exist, which we have read, and where a local market report turned up; pick a town for its price history."))
+s = s.replace("{{OV_NOTE}}", cfg.get("ov_note", "") if D.get("ov") else "")
 s = s.replace("{{STATE}}", cfg["name"]).replace("{{NC_NOTE}}", html.escape(cfg["nc_note"], quote=False)).replace("{{NC_FILM}}", film)
 assert "{{" not in s
 open(S + "/site/index.html", "w", encoding="utf-8").write(s)

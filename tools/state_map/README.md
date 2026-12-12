@@ -16,6 +16,7 @@ python3 extract.py --state NE --work <work>   # market_local rows + issue facts 
 python3 build.py   --state NE --work <work>   # site/data.json                        (needs data/rows.parquet)
 python3 rail.py    --state NE --work <work>   # railroads, stops, town arrival        (needs <work>/rr)
 python3 nonca.py   --state NE --work <work>   # papers not in CA, lineage gaps
+python3 layers.py  --state NE --work <work>   # Nebraska only: source layers (CA, Advantage, UNL, not obtained, reports)
 python3 page.py    --state NE --work <work>   # site/index.html from the index.html template
 NODE_PATH=$(npm root -g) node shot.js <work>/site <work>/shots    # Playwright check
 ```
@@ -38,3 +39,15 @@ skipping any that repeat a print or CA title in the same town. A non-CA title's 
 platform when the title is on that list (same town, similar title, overlapping years), else History Nebraska film if
 the directory lists an NHT holding. CA titles filed under the state whose place qualifier names another state, or
 whose coordinates fall off the page, are left out (`build.py` prints them).
+
+Nebraska source layers (`layers.py`, page title "Nebraska newspapers: where they are and what we've read"): the page
+opens on an all-years map with one layer per source and a filter by source: Chronicling America titles (the titles file
+named in queue-state `tasks/sources/markets_local.json`), Advantage county-archive titles (`u/adv_titles.tsv` =
+`data/portal/adv/titles.tsv` on claude/nebraska-sources, 1870-1922 overlap; places from `data/portal/reading_titles.csv`
+on main, else the NebraskAccess entry with the most similar title on the same archive host), UNL titles
+(`data/portal/unl_titles.tsv`), archives not yet obtained (NebraskAccess Community History Archive, Ord, Wayne entries),
+and red rings for towns with issues whose reading found a local market report (non-distant report with rows, as
+`scripts/dataset/build.py`), sized by those issues. Issues downloaded = rows of the portal index
+(`tasks/sources/index_markets_portal.tsv.gz`); read = ML_ done files (re-reads count once). `extract.py` also pulls
+the facts of the portal titles (ids `adv<pub_id>`, `unl<lccn>`). `<work>/q` may be a symlink to an up-to-date
+queue-state checkout (read only). "Year by year" switches to the original map.

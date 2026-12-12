@@ -9,6 +9,11 @@ sys.path.insert(0, ROOT + "/scripts/markets")
 import pandas as pd
 t = pd.read_csv(ROOT + "/data/raw/ca_titles.csv", dtype=str)
 LCCNS = set(t[t.state == cfg["name"]].lccn)
+# titles read from newspaper sites outside CA (Advantage county archives, UNL): ids adv<pub_id>, unl<lccn>
+_pt = ROOT + "/data/portal/reading_titles.csv"
+if os.path.exists(_pt):
+    _p = pd.read_csv(_pt, dtype=str)
+    LCCNS |= set(_p[_p.state == cfg["name"]].lccn)
 import commodities as C
 from pathlib import Path
 res = Path(S + "/q/results/market_local")
@@ -30,7 +35,7 @@ def iter_state(results):
         yield p.parent.name, d
 C.iter_results = iter_state
 _orig_glob_sup = C.superseding_rereads
-def sup_state(results, rescreen=None):
+def sup_state(results, *a, **kw):
     rd = C.queue_view_path(results)
     class RD:
         def __init__(s, rd): s.rd = rd
@@ -45,7 +50,7 @@ def sup_state(results, rescreen=None):
     orig = C.queue_view_path
     C.queue_view_path = lambda x: RD(orig(x)) if str(x) == str(results) else orig(x)
     try:
-        return _orig_glob_sup(results, rescreen)
+        return _orig_glob_sup(results, *a, **kw)
     finally:
         C.queue_view_path = orig
 C.superseding_rereads = sup_state

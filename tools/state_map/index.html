@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{{STATE}} newspapers: local prices by town and year</title>
-<meta name="claude:search" content="An interactive map of {{STATE}} with one pin per newspaper town, coloured by what Chronicling America holds and what has been read for local market prices in the chosen year. A year slider with a play button steps from 1870 to 1922; clicking a town opens its papers' year-by-year coverage and small line charts of local commodity prices such as wheat, corn, hogs, butter and eggs, with a statewide median for comparison. Grey rings mark papers known from the newspaper directory but not digitized in Chronicling America. Railroad lines draw into place by the year they appear on historical maps, with inferred stops. Also a historical price atlas or newspaper coverage map.">
+<title>{{TITLE}}</title>
+<meta name="claude:search" content="An interactive map of {{STATE}} with one pin per newspaper town, coloured by what Chronicling America holds and what has been read for local market prices in the chosen year. A year slider with a play button steps from 1870 to 1922; clicking a town opens its papers' year-by-year coverage and small line charts of local commodity prices such as wheat, corn, hogs, butter and eggs, with a statewide median for comparison. Grey rings mark papers known from the newspaper directory but not digitized in Chronicling America. Railroad lines draw into place by the year they appear on historical maps, with inferred stops. {{SEARCH_EXTRA}}Also a historical price atlas or newspaper coverage map.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
@@ -12,7 +12,7 @@
 :root{color-scheme:light dark;
 --bg:light-dark(#ffffff,#12161b);--ink:light-dark(#1d1b16,#ece8de);--mute:light-dark(#5f5a50,#a7a294);
 --gold:#e0a526;--land:light-dark(#f3efe4,#1d242c);--line:light-dark(#ffffff,#12161b);--rule:light-dark(#e4ded0,#2a323b);
---held:light-dark(#b8b09e,#6b6558);--read:light-dark(#3f5f7f,#86a9cc);--price:light-dark(#c8371d,#ff6a45);--panel:light-dark(#faf8f3,#181d23);--miss:light-dark(#efd9a3,#5b4b26);--scat:light-dark(#e8a796,#8a4a3c)}
+--held:light-dark(#b8b09e,#6b6558);--read:light-dark(#3f5f7f,#86a9cc);--price:light-dark(#c8371d,#ff6a45);--panel:light-dark(#faf8f3,#181d23);--miss:light-dark(#efd9a3,#5b4b26);--scat:light-dark(#e8a796,#8a4a3c);--adv:light-dark(#d9822b,#f0a050);--unl:light-dark(#7b4ea3,#b48ad8)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0}
@@ -111,25 +111,53 @@ footer{border-top:1px solid var(--rule);font-size:15px;color:var(--mute)}
 footer p{max-width:75ch;margin:0 0 8px}
 #load{color:#1d1b16;font-size:15px;margin-top:10px}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}#map .rl.draw{stroke-dasharray:none}}
+#map .ov{cursor:pointer;stroke:var(--bg);stroke-width:1.2}
+#map .ov.ca{fill:var(--read)}#map .ov.adv{fill:var(--adv)}#map .ov.unl{fill:var(--unl)}
+#map .ov.na{fill:var(--bg);stroke:var(--mute);stroke-width:1.6}
+#map .ov.rep{fill:var(--price);fill-opacity:.22;stroke:var(--price);stroke-width:1.4}
+#map .ov:focus-visible{outline:none;stroke:var(--ink);stroke-width:3}
+#map.mode-ov #pins,#map.mode-yr #ov{display:none}
+.mode-ov-only,.mode-yr-only{display:none}
+body.ov .mode-ov-only{display:flex}body.yr .mode-yr-only{display:flex}body.yr .mode-yr-only.blk,body.ov .mode-ov-only.blk{display:block}
+.lay{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.lay label{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--rule);border-radius:20px;padding:0 12px 0 10px;min-height:40px;font-size:14px;cursor:pointer;background:var(--bg)}
+.lay input{width:16px;height:16px;margin:0;accent-color:var(--ink)}
+.lay label:has(input:checked){border-color:var(--ink)}
+.lay svg{width:16px;height:16px;flex:none}
+.lay small{color:var(--mute)}
+#pop{position:absolute;z-index:5;max-width:min(380px,92vw);background:var(--panel);color:var(--ink);border:1px solid var(--rule);border-top:4px solid var(--gold);box-shadow:0 6px 24px rgba(0,0,0,.18);padding:12px 14px 10px;font-size:14px;display:none}
+#pop h4{margin:0 26px 2px 0;font:700 22px/1.1 "Barlow Condensed",sans-serif}
+#pop .x{position:absolute;top:4px;right:4px;width:36px;height:36px;border:0;background:none;color:var(--mute);font-size:20px;cursor:pointer}
+#pop ul{list-style:none;margin:6px 0 0;padding:0;max-height:300px;overflow:auto}
+#pop li{padding:5px 0;border-top:1px solid var(--rule)}
+#pop li b{font-weight:600}#pop small{color:var(--mute);font-size:13px;display:block}
+#pop .tag{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:5px;vertical-align:0}
+.mapwrap{position:relative}
+[hidden]{display:none!important}
 #rnote{font-size:14px;color:var(--mute);margin:6px 0 0;max-width:70ch}
 </style>
 </head>
 <body>
 <header class="band"><div class="in">
-<h1>{{STATE}} newspapers: local prices by town and year</h1>
-<p id="lede">Every {{STATE}} paper Chronicling America holds for 1870–1922, pinned to its town. Move the year to see which papers exist, which we have read, and where a local market report turned up; pick a town for its price history.</p>
+<h1>{{TITLE}}</h1>
+<p id="lede">{{LEDE}}</p>
 <div class="figs" id="figs"></div>
 <div id="load">Loading data…</div>
 </div></header>
 <main class="band">
 <section>
-<svg id="map" role="img" aria-label="Map of {{STATE}} counties with newspaper towns"></svg>
-<div class="ctl">
+<div class="ctl sizeby mode-any" id="modes" hidden>Map:
+<button id="md-ov" aria-pressed="true">where the papers are (all years)</button>
+<button id="md-yr" aria-pressed="false">year by year</button>
+</div>
+<div class="lay mode-ov-only" id="lay"></div>
+<div class="mapwrap"><svg id="map" role="img" aria-label="Map of {{STATE}} counties with newspaper towns"></svg><div id="pop" role="dialog" aria-label="Papers at this place"></div></div>
+<div class="ctl mode-yr-only">
 <button id="play" aria-label="Play years">▶</button>
 <span id="year">1885</span>
 <input id="yr" type="range" min="1868" max="1922" step="1" value="1868" aria-label="Year">
 </div>
-<div class="legend">
+<div class="legend mode-yr-only">
 <span><i style="border:1.5px solid var(--held);opacity:.6;width:8px;height:8px"></i>No issues in Chronicling America</span>
 <span><i style="border:2px solid var(--held)"></i>Published, not in Chronicling America (grey ring round a coloured pin: both)</span>
 <span><i style="background:var(--held)"></i>Held, not yet read</span>
@@ -142,7 +170,7 @@ footer p{max-width:75ch;margin:0 0 8px}
 <span><i style="border-radius:0;height:0;border-top:2px dashed var(--mute)"></i>Built between two maps</span>
 <span><i style="width:6px;height:6px;background:var(--mute)"></i>Stop (inferred)</span>
 </div>
-<div class="ctl sizeby">Pin size:
+<div class="ctl sizeby mode-yr-only">Pin size:
 <button id="sz-iss" aria-pressed="true">issues held</button>
 <button id="sz-q" aria-pressed="false">price quotes</button>
 </div>
@@ -157,7 +185,7 @@ footer p{max-width:75ch;margin:0 0 8px}
 <aside id="panel" aria-live="polite"></aside>
 </main>
 <footer class="band"><div class="in" id="foot">
-<p>Sources: papers and issues held from the Chronicling America title list and issue counts (1870–1922); issues read and local reports from the project's market_local queue; prices transcribed from those reports. County lines are the Census Bureau's 2017 cartographic boundaries (us-atlas), so they show today's counties, not those of the year shown.</p>
+{{OV_NOTE}}<p>Sources: papers and issues held from the Chronicling America title list and issue counts (1870–1922); issues read and local reports from the project's market_local queue; prices transcribed from those reports. County lines are the Census Bureau's 2017 cartographic boundaries (us-atlas), so they show today's counties, not those of the year shown.</p>
 <p>Railroads: Jeremy Atack, “Historical Geographic Information Systems (GIS) database of U.S. Railroads for 1826–1911” (May 2016; revised October 31, 2023), <a href="https://my.vanderbilt.edu/jeremyatack/data-downloads/">my.vanderbilt.edu/jeremyatack/data-downloads</a>; method in Atack, “Creating Historical Transportation Shapefiles of Navigable Rivers, Canals, and Railroads for the United States before World War I” (rev. 2021). Lines here are simplified to about 300 m and limited to segments Atack assigns to {{STATE}}. Town arrival and inferred stops use the first dated line within 2 km; map years lag or lead true opening dates by a year or two in many checked towns. Stop places are from the USGS Geographic Names Information System.</p>
 </div></footer>
 <script>
@@ -194,9 +222,9 @@ function townYear(t,y){
 function drawMap(){
   const m=$("#map");m.setAttribute("viewBox",`0 0 ${D.w} ${D.h}`);
   m.innerHTML=D.counties.map(c=>`<path class="co" d="${c[1]}"><title>${esc(c[0])} County</title></path>`).join("")+
-   `<path class="st" d="${D.state}"/><g id="rail"></g><g id="stops"></g><g id="pins"></g><g id="sel"></g>`;
-  m.addEventListener("click",e=>{const p=e.target.closest(".pin");if(p)pick(+p.dataset.t)});
-  m.addEventListener("keydown",e=>{const p=e.target.closest(".pin");if(p&&(e.key==="Enter"||e.key===" ")){e.preventDefault();pick(+p.dataset.t)}});
+   `<path class="st" d="${D.state}"/><g id="rail"></g><g id="stops"></g><g id="ov"></g><g id="pins"></g><g id="sel"></g>`;
+  m.addEventListener("click",e=>{const p=e.target.closest(".pin");if(p)pick(+p.dataset.t);const o=e.target.closest(".ov");if(o)ovClick(o);else if(!p)hidePop()});
+  m.addEventListener("keydown",e=>{const p=e.target.closest(".pin"),o=e.target.closest(".ov");if((p||o)&&(e.key==="Enter"||e.key===" ")){e.preventDefault();p?pick(+p.dataset.t):ovClick(o)}});
 }
 
 function drawPins(){
@@ -229,6 +257,12 @@ function drawRail(){
 }
 
 function drawSum(){
+  if(mode==="ov"){const S=D.ov.stats,f=k=>S[k];
+    $("#sum").innerHTML=[[fmt(S.ca.titles),`Chronicling America titles in ${S.ca.towns} towns; ${fmt(S.ca.read)} issues read, ${fmt(S.ca.rep)} with a local report`],
+     [fmt(S.adv.titles),`Advantage archive titles in ${S.adv.towns} towns; ${fmt(S.adv.dl)} issues downloaded, ${fmt(S.adv.read)} read, ${fmt(S.adv.rep)} with a local report`],
+     [fmt(S.unl.titles),`UNL titles in ${S.unl.towns} towns; ${fmt(S.unl.dl)} issues downloaded, ${fmt(S.unl.read)} read, ${fmt(S.unl.rep)} with a local report`],
+     [fmt(S.na.titles),`titles in archives not yet obtained, ${S.na.towns} towns`],
+     [fmt(S.rep_towns),`towns with a local market report (${fmt(S.rep_issues)} issues)`]].map(a=>`<div><b>${a[0]}</b>${a[1]}</div>`).join("");return}
   const i=year-D.y0;let sc=0,ph=0,ih=0,pr=0,ir=0,pl=0,il=0,q=0,th=new Set(),tl=new Set();
   D.papers.forEach(p=>{const v=p.y[i];if(!v)return;if(v[0]){ph++;ih+=v[0];th.add(p.town)}if(v[1]){pr++;ir+=v[1]}if(v[4]===2){pl++;il+=v[2];tl.add(p.town)}else if(v[4]===1)sc++;q+=v[3]});
   let nn=0;D.nc.forEach((p,k)=>{if(ncPub(k,year))nn++});
@@ -322,6 +356,63 @@ function drawMini(el){
   svg.onpointerleave=()=>{hd.textContent=base};
 }
 
+// ---- source layers (all years): where the papers are, what has been read, where local reports were found
+const LAY=[["rep","Local market reports found","towns sized by issues with a report"],["ca","Chronicling America",""],["adv","Advantage county archives",""],["unl","UNL Nebraska Newspapers",""],["na","Archives not yet obtained","Community History Archive, Ord, Wayne"]];
+const SRC={ca:"Chronicling America",adv:"Advantage Archives",unl:"UNL Nebraska Newspapers",na:"not yet obtained"};
+const on={rep:true,ca:true,adv:true,unl:true,na:true};let mode="yr";
+const OFF={ca:[0,0],adv:[5,1],unl:[-5,1],na:[0,-6]};
+function shape(s,x,y,r){
+  if(s==="adv")return `<rect x="${(x-r).toFixed(1)}" y="${(y-r).toFixed(1)}" width="${(2*r).toFixed(1)}" height="${(2*r).toFixed(1)}"`;
+  if(s==="unl")return `<path d="M${x},${(y-r*1.35).toFixed(1)}L${(x+r*1.35).toFixed(1)},${y}L${x},${(y+r*1.35).toFixed(1)}L${(x-r*1.35).toFixed(1)},${y}Z"`;
+  if(s==="na")return `<path d="M${x},${(y-r*1.3).toFixed(1)}L${(x+r*1.2).toFixed(1)},${(y+r*0.8).toFixed(1)}L${(x-r*1.2).toFixed(1)},${(y+r*0.8).toFixed(1)}Z"`;
+  return `<circle cx="${x}" cy="${y}" r="${r.toFixed(1)}"`}
+const swatch=s=>s==="rep"?`<svg viewBox="0 0 16 16"><circle class="ov rep" cx="8" cy="8" r="6.5" style="fill:var(--price);fill-opacity:.22;stroke:var(--price);stroke-width:1.4"/></svg>`:
+  `<svg viewBox="0 0 16 16">${shape(s,8,8.5,s==="na"?5:4.8)} style="fill:${s==="na"?"none":`var(--${s==="ca"?"read":s})`};stroke:${s==="na"?"var(--mute)":"none"};stroke-width:1.6"/></svg>`;
+function tsum(st){return st.t.reduce((a,t)=>[a[0]+(+t[3]||0),a[1]+t[4],a[2]+t[5]],[0,0,0])}
+function drawLay(){const S=D.ov.stats;
+  $("#lay").innerHTML=LAY.map(([k,n,sub])=>{const c=k==="rep"?`${S.rep_towns} towns`:`${S[k].titles} titles`;
+    return `<label><input type="checkbox" id="ly-${k}" ${on[k]?"checked":""}>${swatch(k)}${esc(n)} <small>${c}${sub?" · "+esc(sub):""}</small></label>`}).join("");
+  LAY.forEach(([k])=>$("#ly-"+k).addEventListener("change",e=>{on[k]=e.target.checked;hidePop();drawOv();drawSum()}));
+}
+function drawOv(){
+  const g=$("#ov");if(!g)return;
+  const rep=on.rep?D.ov.rep.map((e,i)=>{const r=3+Math.sqrt(e.k)*1.5,b=Object.entries(e.by).map(([s,k])=>`${k} ${SRC[s]}`).join(", ");
+    const tip=`${e.n}: local market reports in ${fmt(e.k)} issues read (${b})`;
+    return `<circle class="ov rep" data-r="${i}" cx="${e.x}" cy="${e.y}" r="${r.toFixed(1)}" tabindex="0" role="button" aria-label="${esc(tip)}"><title>${esc(tip)}</title></circle>`}).join(""):"";
+  const ord=["na","ca","unl","adv"];
+  const mk=D.ov.sites.map((st,i)=>[st,i]).filter(([st])=>on[st.s]).sort((a,b)=>ord.indexOf(a[0].s)-ord.indexOf(b[0].s)).map(([st,i])=>{
+    const n=st.t.length,[d,rd,rp]=tsum(st),r=st.s==="na"?3.2+Math.sqrt(n)*0.9:3+Math.sqrt(n)*1.2,o=OFF[st.s];
+    const tip=st.s==="na"?`${st.n}: ${n} title${n>1?"s":""} in archives not yet obtained`:`${st.n}: ${n} ${SRC[st.s]} title${n>1?"s":""}, ${fmt(rd)} issues read, ${fmt(rp)} with a local report`;
+    return shape(st.s,+(st.x+o[0]).toFixed(1),+(st.y+o[1]).toFixed(1),r)+` class="ov ${st.s}" data-i="${i}" tabindex="0" role="button" aria-label="${esc(tip)}"><title>${esc(tip)}</title>${st.s==="adv"?"</rect>":st.s==="ca"?"</circle>":"</path>"}`}).join("");
+  g.innerHTML=rep+mk;
+}
+function hidePop(){const p=$("#pop");p.style.display="none";p.innerHTML=""}
+function showPop(name,x,y){
+  const k=name.toLowerCase(),here=D.ov.sites.filter(st=>st.n.toLowerCase()===k);
+  const re=D.ov.rep.find(e=>e.n.toLowerCase()===k);
+  const li=here.flatMap(st=>st.t.map(t=>{const col=st.s==="ca"?"read":st.s==="na"?"mute":st.s;
+    const what=st.s==="na"?`${esc(t[2])}${t[6]?` (${esc(t[6])})`:""} · not yet obtained${t[3]?` · ${fmt(+t[3])} pages`:""}`:
+      `${SRC[st.s]}${st.s==="adv"&&t[6]?` (${esc(t[6])})`:""} · ${st.s==="ca"?`${fmt(t[3])} issues in CA`:`${fmt(t[3])} issues downloaded`} · ${fmt(t[4])} read · ${t[5]?`<b style="color:var(--price)">${fmt(t[5])} with a local report</b>`:"no local report found"}${st.s==="ca"?` · ${esc(t[2])}`:""}`;
+    return `<li><span class="tag" style="background:var(--${col})"></span><b>${esc(t[0])}</b>${t[1]?` <span>${esc(t[1])}</span>`:""}<small>${what}</small></li>`}));
+  const co=here[0]?here[0].co:"";
+  const p=$("#pop"),m=$("#map"),bx=m.getBoundingClientRect(),sc=bx.width/D.w;
+  p.innerHTML=`<button class="x" aria-label="Close">×</button><h4>${esc(name)}</h4><div style="color:var(--mute)">${co?esc(co)+" County · ":""}${li.length} title${li.length===1?"":"s"}${re?` · local reports in <b style="color:var(--price)">${fmt(re.k)}</b> issues read`:""}</div><ul>${li.join("")}</ul>`;
+  p.style.display="block";
+  const pw=p.offsetWidth,ph=p.offsetHeight;let L=x*sc+14,T=y*sc-20;
+  if(L+pw>bx.width)L=Math.max(0,x*sc-pw-14);if(T+ph>bx.height+120)T=Math.max(0,bx.height+120-ph);if(T<0)T=0;
+  p.style.left=L+"px";p.style.top=T+"px";
+  p.querySelector(".x").addEventListener("click",hidePop);p.querySelector(".x").focus({preventScroll:true});
+}
+function ovClick(el){
+  if(el.dataset.r!=null){const e=D.ov.rep[+el.dataset.r];showPop(e.n,e.x,e.y);return}
+  const st=D.ov.sites[+el.dataset.i];showPop(st.n,st.x,st.y);
+  const ti=D.towns.findIndex(t=>t.p.length&&t.n.toLowerCase()===st.n.toLowerCase());if(ti>=0&&ti!==town)pick(ti);
+}
+function setMode(m){mode=m;document.body.classList.toggle("ov",m==="ov");document.body.classList.toggle("yr",m==="yr");
+  $("#map").classList.toggle("mode-ov",m==="ov");$("#map").classList.toggle("mode-yr",m==="yr");
+  $("#md-ov").setAttribute("aria-pressed",m==="ov");$("#md-yr").setAttribute("aria-pressed",m==="yr");
+  if(m==="ov"&&timer)play();hidePop();drawSum()}
+
 function play(){
   if(timer){clearInterval(timer);timer=null;$("#play").textContent="▶";$("#play").setAttribute("aria-label","Play years");return}
   if(year>=D.y1)setYear(YMIN);
@@ -333,7 +424,7 @@ function figs(){
   const st=D.stats,papers=D.papers.filter(p=>p.y.some(v=>v&&v[0]));const towns=new Set(papers.map(p=>p.town));
   let ih=0,ir=0,il=0;D.papers.forEach(p=>p.y.forEach(v=>{if(v){ih+=v[0];ir+=v[1];il+=v[2]}}));
   const tq=D.towns.filter(t=>t.q).length;
-  $("#figs").innerHTML=[[papers.length,`papers in ${towns.size} towns`],[fmt(ih),"issues held"],[fmt(ir),"issues read"],[fmt(il),"with a home-town market report"],[fmt(st.kept),`usable local quotes, ${tq} towns`],[fmt(D.nc.length),`more papers not in Chronicling America, ${fmt(D.ncstats.new_towns)} more towns`]]
+  $("#figs").innerHTML=[[papers.length,`papers in ${towns.size} towns`],[fmt(ih),"issues held"],[fmt(ir),"issues read"],[fmt(il),"with a home-town market report"],[fmt(st.kept),`usable local quotes, ${tq} towns`],[fmt(D.nc.length),`more papers not in Chronicling America, ${fmt(D.ncstats.new_towns)} more towns`]].concat(D.ov?[[fmt(D.ov.stats.adv.titles+D.ov.stats.unl.titles),`titles from Advantage and UNL archives, ${fmt(D.ov.stats.adv.read+D.ov.stats.unl.read)} issues read`]]:[])
    .map(a=>`<div><b>${a[0]}</b>${a[1]}</div>`).join("");
   $("#foot").insertAdjacentHTML("beforeend",`<p>Prices: home-town rows of each issue's first reading (or the rescue re-read that replaced it), ${fmt(st.home_priced)} priced rows, read from the queue on ${esc(D.built)}. Dropped from the charts: ${fmt(st.drop_flag)} with guessed or illegible digits or 8× off a typical price, ${fmt(st.drop_low_repair)} with only a low-confidence or inferred repair (factor-of-10, unit or digit), ${fmt(st.drop_out_of_band)} that the analysis panel (built 2026-12-09) found out of range with no repair, and ${fmt(st.drop_outlier)} more than 2.5× from the {{STATE}} median for that commodity, unit and year (${fmt(st.drop_outlier_not_in_panel)} of them read after the panel was built). ${fmt(st.repaired_used)} high- or medium-confidence repairs are used as repaired. Store (retail) prices are kept apart from prices paid to farmers. Each point is a town's monthly median.</p>
   <p>Papers not in Chronicling America: ${fmt(D.nc.length)} {{STATE}} titles that the Library of Congress US Newspaper Directory lists as publishing in some year 1870–1922 (${D.ncstats.online} online-edition records left out){{NC_FILM}}. Directory years are approximate, taken from each title's first and last dates; “u” or “?” in a date marks an uncertain year. Places: matched to a paper town above by name, else to a USGS GNIS place in the same county, else placed at the county centre (${fmt(D.ncstats.approx_towns)} towns, marked approximate). {{NC_NOTE}} Pale gold years in a paper's strip are years its lineage (the paper and its linked predecessors and successors) was published but Chronicling America holds none of them.</p>
@@ -342,6 +433,9 @@ function figs(){
 }
 
 load().then(d=>{D=d;$("#load").remove();drawMap();figs();
+  if(D.ov){$("#modes").hidden=false;drawLay();drawOv();$("#md-ov").addEventListener("click",()=>setMode("ov"));$("#md-yr").addEventListener("click",()=>setMode("yr"));
+    document.addEventListener("keydown",e=>{if(e.key==="Escape")hidePop()});}
+  setMode(D.ov?"ov":"yr");
   const best=D.towns.map((t,i)=>[t.q,i]).sort((a,b)=>b[0]-a[0])[0][1];
   $("#yr").addEventListener("input",e=>setYear(e.target.value));
   document.addEventListener("keydown",e=>{
