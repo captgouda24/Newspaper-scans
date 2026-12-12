@@ -1,0 +1,125 @@
+{
+ "issue": "ML_adv30592_18921207e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6449,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.938,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36277378"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4955,
+   "ocr_real_words": 0.838,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.816,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36277379"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4740,
+   "ocr_real_words": 0.819,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.791,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36277380"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8723,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.003,
+   "ocr_q": 0.948,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36277381"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv30592_18921207_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.009,
+    0.464,
+    0.555,
+    0.578
+   ],
+   "ocr_hint": "and Ueiters, $1.JU $1.75; Wheat, 65\n@ 20; Corn 3U; Rye, COLLEGE NOTES.\nrift; Buekwhcut . 50 ; Hay, $ : F L Chaney of Creighton who\n11S; Short < 75 c s per c.xvt",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "neligh.advantage-preservation.com",
+  "title_id": "adv30592",
+  "source_title_id": "30592",
+  "source_title": "Antelope Tribune",
+  "town": "Neligh",
+  "state": "Nebraska",
+  "source_issue": "Padv_neligh_30592_189212_18921207",
+  "source_shard": "20261211-081658_00105",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36277380"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0022,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   5
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

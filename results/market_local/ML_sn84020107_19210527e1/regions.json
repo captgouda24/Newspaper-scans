@@ -1,0 +1,158 @@
+{
+ "issue": "ML_sn84020107_19210527e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4835,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014680:1921052701:0326"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3769,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.064,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014680:1921052701:0327"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3453,
+   "ocr_real_words": 0.946,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.95,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014680:1921052701:0328"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 4297,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.105,
+   "ocr_q": 0.91,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014680:1921052701:0329"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19210527_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.449,
+    0.19,
+    0.593,
+    0.386
+   ],
+   "ocr_hint": "BEATRICE MARKETS\n\u2022 .PRODUCE)\n(Furnished by tfwift ft Co.)\nliens . 16c\nEggs . 14c\nBroilers, 1 >4 to 2 pounds...30c\nOld roosters . 5c\nDucks ...\u2014 7c\nGeese . 3c\nTur",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn84020107_19210527_e1_s04",
+    "box": [
+     0.447,
+     0.162,
+     0.596,
+     0.531
+    ],
+    "ocr_hint": "i Wheat ... $1.36\nj Corn ....,.............. 41c\n[ Kansas \"City, May 27.\u2014Cattle re rei -\ni rei cepta,-. .600;- njarket steady; steers,\n| $ 7 @ S.50; cows and he",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 4,
+    "box": [
+     0.449,
+     0.19,
+     0.593,
+     0.386
+    ],
+    "ocr_hint": "BEATRICE MARKETS\n\u2022 .PRODUCE)\n(Furnished by tfwift ft Co.)\nliens . 16c\nEggs . 14c\nBroilers, 1 >4 to 2 pounds...30c\nOld roosters . 5c\nDucks ...\u2014 7c\nGeese . 3c\nTur"
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00624,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   11,
+   12,
+   19,
+   20
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

@@ -1,0 +1,128 @@
+{
+ "issue": "ML_adv32351_19170104e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3680,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.876,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://liedpiercelibraryne.advantage-preservation.com/viewer/GetPdfFile?52680842"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4324,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.852,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://liedpiercelibraryne.advantage-preservation.com/viewer/GetPdfFile?52680843"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4054,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.871,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://liedpiercelibraryne.advantage-preservation.com/viewer/GetPdfFile?52680844"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3391,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://liedpiercelibraryne.advantage-preservation.com/viewer/GetPdfFile?52680845"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv32351_19170104_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.017,
+    0.478,
+    0.508,
+    0.604
+   ],
+   "ocr_hint": "prices in Pierce this morning: > Randolph Saturday.\nWheat \u2014'\u2014 $1 70 Miss Genevieve Kechtcr returned to at the -county capitol on Tuesday.\nCorn - \u2014 .80 Hit: Stat",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "liedpiercelibraryne.advantage-preservation.com",
+  "title_id": "adv32351",
+  "source_title_id": "32351",
+  "source_title": "Pierce County Leader",
+  "town": "Pierce",
+  "state": "Nebraska",
+  "source_issue": "Padv_liedpiercelibraryne_32351_191701_19170104",
+  "source_shard": "20261210-144731_00078",
+  "pages": [
+   2,
+   3
+  ],
+  "page_urls": {
+   "2": "https://liedpiercelibraryne.advantage-preservation.com/viewer/GetPdfFile?52680843",
+   "3": "https://liedpiercelibraryne.advantage-preservation.com/viewer/GetPdfFile?52680844"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0018,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3,
+   4,
+   5,
+   7,
+   12
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
