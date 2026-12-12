@@ -34,6 +34,7 @@ from pathlib import Path
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "..", "markets"))
+sys.path.insert(0, HERE)
 ROOT = Path(HERE).parents[1]
 REPO = "captgouda24/newspaper-ads-data"
 UA = "newspaper-scans-research (historical farm-price study; github.com/captgouda24/Newspaper-scans)"
@@ -41,6 +42,14 @@ SITES = {"tx": ("https://texashistory.unt.edu", "collection:TDNP"),
          "ok": ("https://gateway.okhistory.org", "collection:ODNP")}
 PACE = 3.2          # seconds between requests to one host (robots: Crawl-delay 3, Request-rate 1/3)
 _last = [0.0]
+_code = [""]        # HTTP status of the last request ("000": no answer)
+_nreq = [0]         # HTTP requests made (every attempt counts): requests per issue are logged from this
+DEAD_AFTER = 3      # consecutive issues whose manifest cannot be fetched (not 404) -> stop as refused (exit 75)
+# Why: on 2026-12-10 03:22-08:51 and 2026-12-11 11:27-16:57 (tx) and 2026-12-10 19:39 - 12-11 06:18 (ok) whole
+# 5.3-hour jobs got no manifest at all, ~12.7 min an issue in retries, and shipped nothing (22 job-hours lost); each
+# time the next job (a new runner) worked at once. Now the job stops after DEAD_AFTER such issues and the workflow's
+# refusal path waits 55 minutes before the next run, as for a 403/429.
+CHALLENGE = (b"challenge-platform", b"altcha", b"validating your request")   # bot-check pages (UNT "DAM": altcha)
 
 
 class Blocked(Exception):
@@ -62,11 +71,15 @@ def get(url, tries=4, max_time=300):
         if dt > 0:
             time.sleep(dt)
         _last[0] = time.time()
+        _nreq[0] += 1
         r = subprocess.run(["curl", "-sL", "--max-time", str(max_time), "-A", UA, "-w", "\n%{http_code}", url],
                            capture_output=True)
         body, _, code = r.stdout.rpartition(b"\n")
+        _code[0] = code.decode(errors="replace")
         if r.returncode == 0 and code == b"200" and body:
-            if b"challenge-platform" in body[:5000] or b"captcha" in body[:5000].lower():
+            head = body[:5000].lower()
+            html_page = head.lstrip()[:14] in (b"<!doctype html", ) or head.lstrip()[:5] == b"<html"
+            if b"captcha" in head or (html_page and any(c in head for c in CHALLENGE)):
                 raise Blocked(f"challenge page at {url}")
             return body
         if code in (b"403", b"429"):
@@ -272,7 +285,29 @@ def hf_done(site):
     return done, len(files)
 
 
-def fetch(site, hours, shard_size, max_issues):
+def fetch_plan(site, done, weekly_on=True):
+    """[(tier, row)] still to fetch. With weekly_on (default): monthly rows of undecided town-decades, then open
+    town-decades' monthly rows and weekly fill, then empty town-decades' monthly rows (scripts/portal/weekly.py,
+    rebuilt from the results on HF). Without it: the monthly sample in claim order, as before."""
+    with gzip.open(ROOT / "data" / "portal" / site / "sample.tsv.gz", "rt") as f:
+        sample = list(csv.DictReader(f, delimiter="\t"))
+    if not weekly_on:
+        return [("M", r) for r in sample if r["issue"] not in done]
+    import weekly
+    results = weekly.load_results(site)
+    status = weekly.screen(sample, results)
+    with gzip.open(ROOT / "data" / "portal" / site / "inventory.tsv.gz", "rt") as f:
+        inv = list(csv.DictReader(f, delimiter="\t"))
+    rows = weekly.weekly_rows(site, inv, sample, results, status)
+    p = weekly.plan(sample, rows, status, done | set(results))
+    c = collections.Counter(s["status"] for s in status.values())
+    log(site, f"plan: town-decades {dict(c)}; to fetch by tier {dict(collections.Counter(t for t, _ in p))} "
+              f"(A screening, B open monthly, W weekly fill, C empty monthly); weekly rows with usual pages "
+              f"{sum(1 for r in rows if r['usual_pages'])} of {len(rows)}")
+    return p
+
+
+def fetch(site, hours, shard_size, max_issues, weekly_on=True):
     import prelocate  # noqa  (read-only use of the project's region finder)
     base, _ = SITES[site]
     t_end = time.time() + hours * 3600 if hours else None
@@ -282,15 +317,15 @@ def fetch(site, hours, shard_size, max_issues):
     local_done = w / "issues.jsonl"      # issues processed but not yet shipped in a shard
     pending = [json.loads(l) for l in open(local_done)] if local_done.exists() else []
     done |= {p["issue"] for p in pending}
-    with gzip.open(ROOT / "data" / "portal" / site / "sample.tsv.gz", "rt") as f:
-        todo = [r for r in csv.DictReader(f, delimiter="\t") if r["issue"] not in done]
+    todo = fetch_plan(site, done, weekly_on)
     log(site, f"fetch: {len(done)} issues done, {len(todo)} to go, {n_shards} shards on HF")
     if not todo:
         (w.parent / "ALL_DONE").touch()
-    n = 0
-    for r in todo:
+    n, dead, stats = 0, 0, collections.Counter()
+    for tier, r in todo:
         if (t_end and time.time() > t_end) or (max_issues and n >= max_issues):
             break
+        n0 = _nreq[0]
         try:
             rec = fetch_issue(site, base, r, w, prelocate)
         except Blocked as e:
@@ -298,37 +333,64 @@ def fetch(site, hours, shard_size, max_issues):
             ship(site, w, n_shards, final=True)
             sys.exit(75)
         if rec is None:
-            log(site, f"{r['issue']}: manifest missing, skipped")
+            dead = dead + 1 if _code[0] != "404" else 0       # a 404 is a missing item, not a dead host
+            log(site, f"{r['issue']}: manifest missing (HTTP {_code[0]}), skipped ({dead} in a row)")
+            if dead >= DEAD_AFTER:
+                log(site, f"STOPPED: {dead} issues in a row without a manifest: host unreachable from this runner")
+                ship(site, w, n_shards, final=True)
+                sys.exit(75)
             continue
+        dead = 0
+        rec["manifest"]["requests"] = _nreq[0] - n0
+        rec["manifest"]["tier"] = tier
+        stats[tier + "_n"] += 1; stats[tier + "_req"] += _nreq[0] - n0
         with open(local_done, "a") as f:
             f.write(json.dumps(rec) + "\n")
         n += 1
+        if n % 50 == 0:
+            log(site, "requests per issue so far: " + ", ".join(
+                f"{t} {stats[t + '_req'] / stats[t + '_n']:.2f} ({stats[t + '_n']})" for t in "ABWCM" if stats[t + "_n"]))
         if sum(1 for _ in open(local_done)) >= shard_size:
             n_shards = ship(site, w, n_shards)
     ship(site, w, n_shards, final=True)
-    log(site, f"fetch: stopped after {n} issues this run")
+    log(site, f"fetch: stopped after {n} issues this run; requests per issue: " + ", ".join(
+        f"{t} {stats[t + '_req'] / stats[t + '_n']:.2f} ({stats[t + '_n']})" for t in "ABWCM" if stats[t + "_n"]))
+
+
+def page_words(raw):
+    words = []
+    if raw:
+        for a in json.loads(raw).get("resources", []):
+            m = re.search(r"xywh=(\d+),(\d+),(\d+),(\d+)", a.get("on", ""))
+            t = a.get("resource", {}).get("chars", "")
+            if m and t:
+                words.append([t] + [int(v) for v in m.groups()])
+    return words
 
 
 def fetch_issue(site, base, r, w, prelocate):
+    """Manifest, then page OCR -> regions, then images of pages with a region (or of pages without OCR).
+    With r["usual_pages"] (weekly fill rows): those pages' OCR first; if one shows a non-distant candidate region the
+    other pages are skipped (recorded in "page_filter"), else every other page is read as usual."""
     ark = r["ark"]
     man = get(f"{base}/ark:/67531/{ark}/manifest/")
     if not man:
         return None
     canv = json.loads(man)["sequences"][0]["canvases"]
-    pages, regs, no_ocr, ocr_lines = [], [], [], []
-    for s, c in enumerate(canv, 1):
+    n = len(canv)
+    usual = [int(x) for x in (r.get("usual_pages") or "").split(",") if x.strip().isdigit() and 1 <= int(x) <= n]
+    order = usual + [s for s in range(1, n + 1) if s not in usual]
+    pages, regs, no_ocr, ocr_lines, skipped = {}, [], [], [], []
+    for i, s in enumerate(order):
+        if usual and i == len(usual) and any(not x.get("distant_hint") for x in regs):
+            skipped = order[i:]
+            break
+        c = canv[s - 1]
         W, H = c.get("width") or 2000, c.get("height") or 3000
         svc = c["images"][0]["resource"]["service"]["@id"]
-        raw = get(f"{base}/ark:/67531/{ark}/m1/{s}/annotations/ocr/")
-        words = []
-        if raw:
-            for a in json.loads(raw).get("resources", []):
-                m = re.search(r"xywh=(\d+),(\d+),(\d+),(\d+)", a.get("on", ""))
-                t = a.get("resource", {}).get("chars", "")
-                if m and t:
-                    words.append([t] + [int(v) for v in m.groups()])
+        words = page_words(get(f"{base}/ark:/67531/{ark}/m1/{s}/annotations/ocr/"))
         if not words:
-            pages.append({"page_seq": s, "ocr": False, "note": "no OCR on portal", "iiif_base": svc}); no_ocr.append(s)
+            pages[s] = {"page_seq": s, "ocr": False, "note": "no OCR on portal", "iiif_base": svc}; no_ocr.append(s)
             continue
         ocr_lines.append({"issue": r["issue"], "page_seq": s, "width": W, "height": H, "words": words})
         tmp = w / "page.xml"
@@ -339,12 +401,12 @@ def fetch_issue(site, base, r, w, prelocate):
         except Exception as e:
             pg, rs = {"page_seq": s, "ocr": True, "note": f"region finder failed: {e}"}, []
         pg["iiif_base"] = svc
-        pages.append(pg); regs += rs
-    want = sorted({x["page_seq"] for x in regs}) or no_ocr
+        pages[s] = pg; regs += rs
+    want = sorted({x["page_seq"] for x in regs}) or sorted(no_ocr)
     imgs = []
     (w / "images").mkdir(exist_ok=True)
     for s in want:
-        svc = pages[s - 1]["iiif_base"]
+        svc = pages[s]["iiif_base"]
         src = f"{svc}/full/max/0/default.jpg"
         body = get(src)
         if not body:
@@ -354,17 +416,32 @@ def fetch_issue(site, base, r, w, prelocate):
         c = canv[s - 1]
         imgs.append({"page_seq": s, "file": fn, "width": c.get("width"), "height": c.get("height"), "bytes": len(body),
                      "src_url": src, "src_bytes": len(body), "regions": [x["box"] for x in regs if x["page_seq"] == s]})
-    return {"issue": r["issue"], "ocr": ocr_lines,
-            "regions": {"issue": r["issue"], "pages": pages, "regions": regs, "pages_without_ocr": no_ocr},
+    reg = {"issue": r["issue"], "pages": [pages[s] for s in sorted(pages)], "regions": regs,
+           "pages_without_ocr": sorted(no_ocr), "n_pages": n}
+    if usual:
+        reg["page_filter"] = {"usual_pages": usual, "skipped": sorted(skipped),
+                              "rule": "usual pages first; the rest skipped only when a usual page has a non-distant "
+                                      "candidate region (scripts/portal/weekly.py)"}
+    return {"issue": r["issue"], "ocr": ocr_lines, "regions": reg,
             "manifest": {"issue": r["issue"], "rank": int(r["layer"]), "lccn": r["lccn"], "date": r["date"],
-                         "edition": 1, "n_pages": len(canv), "ark": ark, "serial": r["serial"], "town": r["town"],
-                         "county": r["county"], "state": r["state"], "in_ca": int(r["in_ca"]),
-                         "source": SITES[site][0], "note": "" if regs else "no candidate region", "pages": imgs}}
+                         "edition": 1, "n_pages": n, "ark": ark, "serial": r["serial"], "town": r["town"],
+                         "county": r["county"], "state": r["state"], "in_ca": int(r.get("in_ca") or 0),
+                         "source": SITES[site][0], "note": "" if regs else "no candidate region",
+                         "pages_skipped": sorted(skipped), "pages": imgs}}
+
+
+_upload = [None]     # the shard upload running in the background (one at a time)
 
 
 def ship(site, w, n_shards, final=False):
-    """Pack the pending issues into shard n_shards and upload it in one HF commit; then clear local files."""
+    """Pack the pending issues into shard n_shards and upload it in one HF commit, in a background thread, so fetching
+    goes on meanwhile (a 200-issue shard took 2-4 minutes to upload, ~4% of a job, with the host idle). The previous
+    upload is waited for first; final=True also waits for this one. Images go into the tar at once and are deleted."""
+    import threading
     local_done = w / "issues.jsonl"
+    if _upload[0] is not None:
+        _upload[0].join()
+        _upload[0] = None
     if not local_done.exists() or local_done.stat().st_size == 0:
         return n_shards
     recs = [json.loads(l) for l in open(local_done)]
@@ -380,30 +457,39 @@ def ship(site, w, n_shards, final=False):
     ocr = gzip.compress("".join(json.dumps(o, ensure_ascii=False) + "\n" for r in recs for o in r["ocr"]).encode())
     reg = gzip.compress("".join(json.dumps(r["regions"]) + "\n" for r in recs).encode())
     ids = "".join(r["issue"] + "\n" for r in recs).encode()
+    for r in recs:
+        for p in r["manifest"]["pages"]:
+            (w / "images" / p["file"]).unlink(missing_ok=True)
+    held = w / f"{shard}.issues.jsonl"          # kept until the upload succeeds
+    local_done.rename(held)
     pre = f"portal/{site}/"
     ops = [CommitOperationAdd(pre + f"page_images/{shard}.tar", str(tp)),
            CommitOperationAdd(pre + f"page_images/{shard}.manifest.jsonl", man),
            CommitOperationAdd(pre + f"ocr/{shard}.jsonl.gz", ocr),
            CommitOperationAdd(pre + f"regions/{shard}.jsonl.gz", reg),
            CommitOperationAdd(pre + f"done/{shard}.txt", ids)]
-    for k in range(5):
-        try:
-            HfApi().create_commit(REPO, repo_type="dataset", operations=ops,
-                                  commit_message=f"portal/{site}: shard {shard} ({len(recs)} issues)")
-            break
-        except Exception as e:
-            log(site, f"upload of {shard} failed ({e}); retry")
-            time.sleep(60 * 2 ** k)
-    else:
-        log(site, f"upload of {shard} failed 5 times; keeping local files")
-        return n_shards
-    nb = tp.stat().st_size
-    for r in recs:
-        for p in r["manifest"]["pages"]:
-            (w / "images" / p["file"]).unlink(missing_ok=True)
-    tp.unlink(); local_done.unlink()
-    log(site, f"shipped {shard}: {len(recs)} issues, {sum(len(r['manifest']['pages']) for r in recs)} images, "
-              f"{nb / 1e6:.0f} MB")
+    n_img = sum(len(r["manifest"]["pages"]) for r in recs)
+
+    def up():
+        for k in range(5):
+            try:
+                HfApi().create_commit(REPO, repo_type="dataset", operations=ops,
+                                      commit_message=f"portal/{site}: shard {shard} ({len(recs)} issues)")
+                break
+            except Exception as e:
+                log(site, f"upload of {shard} failed ({e}); retry")
+                time.sleep(60 * 2 ** k)
+        else:
+            log(site, f"upload of {shard} failed 5 times; keeping {tp.name} and {held.name}")
+            return
+        nb = tp.stat().st_size
+        tp.unlink(); held.unlink()
+        log(site, f"shipped {shard}: {len(recs)} issues, {n_img} images, {nb / 1e6:.0f} MB")
+    th = threading.Thread(target=up)
+    th.start()
+    _upload[0] = th
+    if final:
+        th.join(); _upload[0] = None
     return n_shards + 1
 
 
@@ -414,6 +500,7 @@ def main():
     ap.add_argument("--hours", type=float, default=0)
     ap.add_argument("--shard-size", type=int, default=200)
     ap.add_argument("--max-issues", type=int, default=0)
+    ap.add_argument("--no-weekly", action="store_true", help="fetch the monthly sample only, in claim order")
     a = ap.parse_args()
     if a.cmd == "inventory":
         try:
@@ -424,7 +511,7 @@ def main():
     elif a.cmd == "sample":
         sample(a.site)
     else:
-        fetch(a.site, a.hours, a.shard_size, a.max_issues)
+        fetch(a.site, a.hours, a.shard_size, a.max_issues, not a.no_weekly)
 
 
 if __name__ == "__main__":
