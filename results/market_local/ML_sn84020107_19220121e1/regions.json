@@ -1,0 +1,161 @@
+{
+ "issue": "ML_sn84020107_19220121e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4078,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.924,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_indigobunting_ver01:data:sn84020107:00517014709:1922012101:0102"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3475,
+   "ocr_real_words": 0.944,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.951,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_indigobunting_ver01:data:sn84020107:00517014709:1922012101:0103"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3031,
+   "ocr_real_words": 0.86,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.08,
+   "ocr_q": 0.83,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_indigobunting_ver01:data:sn84020107:00517014709:1922012101:0104"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 489,
+   "ocr_real_words": 0.968,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.477,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_indigobunting_ver01:data:sn84020107:00517014709:1922012101:0105"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4679,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.061,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_indigobunting_ver01:data:sn84020107:00517014709:1922012101:0106"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2767,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.061,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_indigobunting_ver01:data:sn84020107:00517014709:1922012101:0107"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19220121_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.565,
+    0,
+    0.838,
+    0.394
+   ],
+   "ocr_hint": "Wheat 99c\nYellow corn .I... 34c\nWhite corn ... 34c\nFurnished by Farmer\u2019s Elevator.\nWheat . 92c\nOats ................V . v.,26c\nY\u2019ellow corn ...'. . $\u25a0> .. i 33c",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84020107_19220121_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.571,
+    0,
+    0.698,
+    0.093
+   ],
+   "ocr_hint": "Markets",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00984,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   12,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

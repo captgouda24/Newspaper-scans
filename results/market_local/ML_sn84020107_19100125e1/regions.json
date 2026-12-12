@@ -1,0 +1,93 @@
+{
+ "issue": "ML_sn84020107_19100125e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014916:1910012501:0166"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014916:1910012501:0167"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014916:1910012501:0168"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 6,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014916:1910012501:0169"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19100125_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.053,
+    0.284,
+    0.451,
+    0.817
+   ],
+   "ocr_hint": "Quotations of Cattle.\nGood to choice beef steers, $6.00@\n7.25.\nFair to good beef steers, $5.00 @\n$6.00.\nCommon to fair beef steers, $4.00@\n$5.00.\nGood to choice",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84020107_19100125_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.434,
+    0.002,
+    0.578,
+    0.16
+   ],
+   "ocr_hint": "Yellow corn.57c\nMixed corn . .57c\nWhite oats.42c\nMixed oats. 40c\nCash Produce Market Today.\nOld hens, per pound ... ... ..12c\nSpring chickens, per pound ... 11c",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00715,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   12,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

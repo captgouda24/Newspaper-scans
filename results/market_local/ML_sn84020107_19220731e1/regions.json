@@ -1,0 +1,161 @@
+{
+ "issue": "ML_sn84020107_19220731e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4354,
+   "ocr_real_words": 0.969,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.982,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_indigobunting_ver01:data:sn84020107:00517014710:1922073101:0424"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 3617,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.926,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_indigobunting_ver01:data:sn84020107:00517014710:1922073101:0425"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3285,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.944,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_indigobunting_ver01:data:sn84020107:00517014710:1922073101:0426"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2931,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.107,
+   "ocr_q": 0.904,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_indigobunting_ver01:data:sn84020107:00517014710:1922073101:0427"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 349,
+   "ocr_real_words": 0.97,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.086,
+   "ocr_q": 0.339,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_indigobunting_ver01:data:sn84020107:00517014710:1922073101:0428"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4236,
+   "ocr_real_words": 0.946,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_indigobunting_ver01:data:sn84020107:00517014710:1922073101:0429"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19220731_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.287,
+    0.224,
+    0.565,
+    0.526
+   ],
+   "ocr_hint": "Old wheat . $1.00\nNew wheat .\u201e.90c\n| Yellow corn .7..48c\nWhite corn . 46c\nMixed corn .46c\nOats .. 40c\nOld roosters___Be\nCream . 26c\nEggs . 12c\nMONDAY MARKETS\n> ",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84020107_19220731_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.419,
+    0.046,
+    0.565,
+    0.252
+   ],
+   "ocr_hint": "Eggs .... 12c\nCream (..... 26c\nBroilers _.\u2014........ 20c\nFurnished by Swift & Co.\nHens _____ 16c\nBroilers ___\u201e.. 20c\nCream ....\u2014. 26c\nEggs... 13c\nOld roosters ro",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.0103,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   12,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
