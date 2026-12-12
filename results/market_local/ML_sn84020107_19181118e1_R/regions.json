@@ -1,0 +1,169 @@
+{
+ "issue": "ML_sn84020107_19181118e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2721,
+   "ocr_real_words": 0.961,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.968,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014849:1918111801:0094"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3258,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.082,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014849:1918111801:0095"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3470,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.075,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014849:1918111801:0096"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4385,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.926,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014849:1918111801:0097"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19181118_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.785,
+    0.731,
+    0.953,
+    0.843
+   ],
+   "ocr_hint": "No. 1 eggs. 55c\nNo. 2 eggs ---*.__ 432\nHeavy lions ... 19c\nSpring chickens . ISc\nLight hens _ 19c",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19181118_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.764,
+    0.74,
+    0.951,
+    0.871
+   ],
+   "ocr_hint": "Cash Poultry and Prodnoe\nPnrnlshed by tbs Beatrice Cold\n\u25a0tcrags\nC.roam . 64c\nNo. 1 eggs. 55c\nNo. 2 eggs ---*.__ 432\nHeavy lions ... 19c\nSpring chickens . ISc\nLi",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84020107_19181118_e1_s03",
+    "box": [
+     0.784,
+     0.538,
+     0.954,
+     0.65
+    ],
+    "ocr_hint": "South Omaha. Nov. 18.\u2014Cattle\u2014Re 18.\u2014Cattle\u2014Receipts -\nceipts 18.\u2014Cattle\u2014Receipts 12,800; market steady: steers\n8.0o\u00ae18.50; cows & heifers 4.75\u00ae 11 60'\nStockers ",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.764,
+     0.74,
+     0.951,
+     0.871
+    ],
+    "ocr_hint": "Cash Poultry and Prodnoe\nPnrnlshed by tbs Beatrice Cold\n\u25a0tcrags\nC.roam . 64c\nNo. 1 eggs. 55c\nNo. 2 eggs ---*.__ 432\nHeavy lions ... 19c\nSpring chickens . ISc\nLi"
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00664,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   12,
+   19,
+   20
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

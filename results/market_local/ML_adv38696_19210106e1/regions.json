@@ -1,0 +1,127 @@
+{
+ "issue": "ML_adv38696_19210106e1",
+ "pages": [
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2726,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://sargentleaderne.advantage-preservation.com/viewer/GetPdfFile?99647803"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 533,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.137,
+   "ocr_q": 0.481,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://sargentleaderne.advantage-preservation.com/viewer/GetPdfFile?99647804"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4727,
+   "ocr_real_words": 0.853,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.848,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://sargentleaderne.advantage-preservation.com/viewer/GetPdfFile?99647805"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3567,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://sargentleaderne.advantage-preservation.com/viewer/GetPdfFile?99647806"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv38696_19210106_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.332,
+    0.793,
+    0.482,
+    0.99
+   ],
+   "ocr_hint": "LOCAL MARKETS.\nWheat - - $1.00 to\nCorn | ear -\nBhelled\nRye \u2022\nOats\nHogs\nHides\nHens - \u2022\nSprings -\nRoosters (stags)\nDucks - \u2022\nGeese -\ni Turkeys",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "sargentleaderne.advantage-preservation.com",
+  "title_id": "adv38696",
+  "source_title_id": "38696",
+  "source_title": "Sargent Leader",
+  "town": "Sargent",
+  "state": "Nebraska",
+  "source_issue": "Padv_sargentleaderne_38696_192101_19210106",
+  "source_shard": "20261210-182129_00083",
+  "pages": [
+   5
+  ],
+  "page_urls": {
+   "5": "https://sargentleaderne.advantage-preservation.com/viewer/GetPdfFile?99647803"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   5
+  ],
+  "failed": [],
+  "local_pages": [
+   5
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00203,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
