@@ -1,0 +1,147 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84020107_19140507e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.507,
+    0.635,
+    0.655,
+    0.67
+   ],
+   "distant": true,
+   "heading": "(Kansas City stock yards, heading cut off)",
+   "market_place": "Kansas City",
+   "date_text": "May 7?",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 138.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.507,
+    0.667,
+    0.655,
+    0.766
+   ],
+   "distant": true,
+   "heading": "Chicago Futures.",
+   "market_place": "Chicago",
+   "date_text": "May 7",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 486.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.507,
+    0.777,
+    0.655,
+    0.915
+   ],
+   "distant": true,
+   "heading": "Kansas City Cash.",
+   "market_place": "Kansas City",
+   "date_text": "May 7",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 138.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.507,
+    0.917,
+    0.655,
+    0.957
+   ],
+   "distant": false,
+   "heading": "Local Grain Market.",
+   "market_place": "Beatrice",
+   "date_text": null,
+   "source_text": "Furnished by the Pease Grain and Seed Co.",
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "78c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "White oats",
+     "grade_text": null,
+     "price_text": "36",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Mixed oats",
+     "grade_text": null,
+     "price_text": "36",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Beatrice",
+    "state": "NE",
+    "lat": 40.267947,
+    "lon": -96.746795,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Cash Poultry and Produce (Beatrice Poultry) heading at the bottom has its rows cut off, and the Produce in Exchange for Merchants list (butter, eggs) at the right has its prices cut off. Both are left out for lack of price rows. The Kansas City stock yards item at the top is cut off, so its date is assumed."
+}
