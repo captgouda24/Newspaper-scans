@@ -1,0 +1,110 @@
+{
+ "issue": "ML_sn84027670_18740820e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6859,
+   "ocr_real_words": 0.839,
+   "ocr_clean": 0.93,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.797,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027670:00237283363:1874082001:0681"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6098,
+   "ocr_real_words": 0.851,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.843,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027670:00237283363:1874082001:0682"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5679,
+   "ocr_real_words": 0.791,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.756,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027670:00237283363:1874082001:0683"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6369,
+   "ocr_real_words": 0.633,
+   "ocr_clean": 0.825,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.534,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027670:00237283363:1874082001:0684"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027670_18740820_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.297,
+    0.418,
+    0.445,
+    0.525
+   ],
+   "ocr_hint": "sown in 1S73 to winter wheat, 12.MM, spring\nwheat. !'.Ki;. ryr 1.717: corn on sod planted in\nIS7I. 2.!NiI. rorti on old land 1 1.277. Iri'li pota potatoes -\ntoe",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00514,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   5
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
