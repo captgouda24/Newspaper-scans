@@ -1,0 +1,146 @@
+{
+ "issue": "ML_sn84020107_19081218e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014898:1908121801:0028"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014898:1908121801:0029"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014898:1908121801:0030"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014898:1908121801:0031"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014898:1908121801:0032"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014898:1908121801:0033"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19081218_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.425,
+    0.308,
+    0.564,
+    0.414
+   ],
+   "ocr_hint": "Local Markets.\nWheat. ,.89\nMixed corn.. ... 51\nYellow corn.61\nWhte corn.51\nMixed oats.44\nWhite oats.44\nWARNED BY THE PHOTOGRAPH.\nDisciplinary Measure Adopted by",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn84020107_19081218_e1_s02",
+    "box": [
+     0.292,
+     0.836,
+     0.437,
+     0.996
+    ],
+    "ocr_hint": "52 l-4c and sold off to 52c.\nKansas City Live Stock Market.\nCattle \u2014 Receipts, 6,000, includ including -\ning including 200 southerns. Market steady.\nNative stee",
+    "distant_cities": [
+     "kansas city"
+    ]
+   },
+   {
+    "page_seq": 2,
+    "page_id": "sn84020107_19081218_e1_s02",
+    "box": [
+     0.423,
+     0.167,
+     0.566,
+     0.392
+    ],
+    "ocr_hint": "Jan. 15.70 15.75 15.6?| 15.70\nMayj 16.02 16.12 16.02| 16.07\nKansas City Cash Market.\nNo. 2 hard wheat .. 1.00 at 1.04 %\nNo. 3 (hard wheat ... >97 at 1.01%\nNo. 4",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 2,
+    "box": [
+     0.425,
+     0.308,
+     0.564,
+     0.414
+    ],
+    "ocr_hint": "Local Markets.\nWheat. ,.89\nMixed corn.. ... 51\nYellow corn.61\nWhte corn.51\nMixed oats.44\nWhite oats.44\nWARNED BY THE PHOTOGRAPH.\nDisciplinary Measure Adopted by"
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.01063,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
