@@ -1,0 +1,57 @@
+{
+ "issue": "ML_sn84020107_19040505e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866305:1904050501:0552"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866305:1904050501:0553"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866305:1904050501:0554"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866305:1904050501:0555"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84020107_19040505_e1_s03",
+    "box": [
+     0.427,
+     0.537,
+     0.568,
+     0.964
+    ],
+    "ocr_hint": "Oats\u2014 Mu7\nPork\u2014May,\n$12.02V4.\nLard\u2014May, $6.55; $G.85\nRiba\u2014May, $6.25; Sept.,\n$6.62)4\nChicago Cash Prices\u2014No. 2 spring\nwheat, 90004c; Nb. 2 hard wheat, 89@92c;\nN",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
