@@ -1,0 +1,78 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2018270202_19020206e1",
+ "pages_checked": [
+  1
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.21,
+    0.43,
+    0.35,
+    0.565
+   ],
+   "distant": false,
+   "heading": "Stock Report",
+   "market_place": null,
+   "date_text": null,
+   "source_text": "Receipts of fat cattle the past week",
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Lambs",
+     "grade_text": null,
+     "price_text": "$5.00 to $5.80",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Yearlings",
+     "grade_text": null,
+     "price_text": "$4.60 to $5.10",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Ewes",
+     "grade_text": null,
+     "price_text": "$3.75 to $4.25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Harrison",
+    "state": "NE",
+    "lat": 42.39459,
+    "lon": -103.8318,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "The stock report names no town. The lamb and yearling prices are split across the image 3 and image 4 crops, so I read them together. The cattle paragraph gives only price changes in cents, so I left it out."
+}
