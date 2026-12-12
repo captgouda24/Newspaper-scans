@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn84020107_19050525e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4346,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.937,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_europeanstarling_ver01:data:sn84020107:00542866329:1905052501:0615"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4634,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_europeanstarling_ver01:data:sn84020107:00542866329:1905052501:0616"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4453,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.92,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_europeanstarling_ver01:data:sn84020107:00542866329:1905052501:0617"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3275,
+   "ocr_real_words": 0.945,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.108,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_europeanstarling_ver01:data:sn84020107:00542866329:1905052501:0618"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19050525_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.317,
+    0.531,
+    0.458,
+    0.902
+   ],
+   "ocr_hint": "unchanged. Closing prices:\nWheat\u2014May, $1.05%; July, 90%c; Sept.,\n83Vfce.\nCorn\u2014May, GC\\4c; July, 49%c; Sept., 48%.\nOats\u2014May, 81%c; July, 30%c; Sept., 28ft.\nPork-",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn84020107_19050525_e1_s01",
+    "box": [
+     0.675,
+     0.708,
+     0.82,
+     0.937
+    ],
+    "ocr_hint": "Ilia street, correspondent Christie Grain Co.,\nKansas City\nWheat, 200\nLast year, 99\nWheat.. 5\nCorn. . 270\nOats...mm...... 78\nEstimated for Tomorrow TomorrowWhea",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ]
+ }
+}
