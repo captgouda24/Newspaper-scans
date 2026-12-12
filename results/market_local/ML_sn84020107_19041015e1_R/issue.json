@@ -1,0 +1,130 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84020107_19041015e1_R",
+ "pages_checked": [
+  1
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.55,
+    0.65,
+    0.68,
+    0.77
+   ],
+   "distant": true,
+   "heading": "CHICAGO DAILY MARKET",
+   "market_place": "Chicago",
+   "date_text": "Oct. 15",
+   "source_text": "F. T. McMahan, commission merchant, Lincoln, Neb.",
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 486.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.55,
+    0.8,
+    0.68,
+    0.84
+   ],
+   "distant": false,
+   "heading": "Beatrice Grain Markets",
+   "market_place": "Beatrice",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "Wheat",
+     "price_text": "96",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": "Mixed",
+     "price_text": "41",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": "White",
+     "price_text": "42",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": "Oats",
+     "price_text": "26",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Beatrice",
+    "state": "NE",
+    "lat": 40.267947,
+    "lon": -96.746795,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.81,
+    0.69,
+    0.94,
+    0.82
+   ],
+   "distant": true,
+   "heading": "HOGS ARE LOWER",
+   "market_place": "Omaha, Neb.",
+   "date_text": "Oct. 15",
+   "source_text": "Special to The Express",
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Omaha",
+    "state": "NE",
+    "lat": 41.2586096,
+    "lon": -95.937792,
+    "miles": 80.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Chicago column of bank statement and car lots included in the Chicago bbox, not rows. Beatrice grain prices have no unit printed."
+}
