@@ -1,0 +1,212 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_adv34921_18850702e1",
+ "pages_checked": [
+  5
+ ],
+ "reports": [
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.0,
+    0.17,
+    0.35,
+    0.29
+   ],
+   "distant": false,
+   "heading": "City Markets.",
+   "market_place": "Crete",
+   "date_text": "Wednesday, July 1",
+   "source_text": "Prices of produce in Crete market; paid by buyers on the street and by the stores in exchange for produce",
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "70 cts.",
+     "per_text": "per bu",
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn, shelled, brisk",
+     "grade_text": null,
+     "price_text": "30 cts.",
+     "per_text": "per bu",
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn, ear, brisk",
+     "grade_text": null,
+     "price_text": "30 cts.",
+     "per_text": "per bu",
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Barley",
+     "grade_text": null,
+     "price_text": "40@45",
+     "per_text": "per bu",
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Rye",
+     "grade_text": null,
+     "price_text": "35 cts.",
+     "per_text": "per bu",
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": "6@10",
+     "per_text": "per lb",
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Eggs",
+     "grade_text": null,
+     "price_text": "8 cts.",
+     "per_text": "per doz",
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Potatoes",
+     "grade_text": null,
+     "price_text": "80 cts.",
+     "per_text": "per bu",
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "New Potatoes",
+     "grade_text": null,
+     "price_text": "1.00",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hogs, live",
+     "grade_text": null,
+     "price_text": "3.00@3.25",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Beef cattle",
+     "grade_text": null,
+     "price_text": "3.00@5.00",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Sheep",
+     "grade_text": null,
+     "price_text": "3.00@3.50",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Lard",
+     "grade_text": null,
+     "price_text": "6 cts.",
+     "per_text": "per lb",
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Tallow",
+     "grade_text": null,
+     "price_text": "4 cts.",
+     "per_text": "per lb",
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hides, dry",
+     "grade_text": null,
+     "price_text": "6 cts.",
+     "per_text": "per lb",
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hides, green",
+     "grade_text": null,
+     "price_text": "4 cts.",
+     "per_text": "per lb",
+     "side": "buying",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Crete",
+    "state": "NE",
+    "lat": 40.6277824,
+    "lon": -96.9614174,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.04,
+    0.4,
+    0.17,
+    0.44
+   ],
+   "distant": true,
+   "heading": "Wheat and corn are dull in Chicago; cattle and hogs are stronger",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 490.8,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The Chicago item is a short news note in the local items with no prices; the bbox for that item is approximate."
+}
