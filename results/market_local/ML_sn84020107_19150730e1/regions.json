@@ -1,0 +1,185 @@
+{
+ "issue": "ML_sn84020107_19150730e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3106,
+   "ocr_real_words": 0.951,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.953,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014795:1915073001:0517"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3544,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.142,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014795:1915073001:0518"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2503,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014795:1915073001:0519"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3066,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.901,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014795:1915073001:0520"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19150730_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.33,
+    0.707,
+    0.499,
+    0.852
+   ],
+   "ocr_hint": "Hens, per pound ..... .. . 10c\nSprings,.15c\nOld roosters... ..... ., go\nDucks per pound.8c\nGeese, per pound.. .. .. 6e\nTurkeys, per pound.10e Produce In Exchang",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19150730_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.331,
+    0.682,
+    0.523,
+    0.845
+   ],
+   "ocr_hint": "focal Grain Market.\nFurnished by Black Broa.\nNew wheat.. .$1.00\nCorn .. .70c\nData\nCush Poultry and Produce.\nFurnished by the Beatrice Cold\n< Storage Co.'\nHens, ",
+   "distant_hint": false,
+   "source": "local_override"
+  },
+  {
+   "page_id": "sn84020107_19150730_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.0,
+    0.44,
+    0.56,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c1",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  4
+ ],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn84020107_19150730_e1_s02",
+    "box": [
+     0.332,
+     0.256,
+     0.501,
+     0.425
+    ],
+    "ocr_hint": "MARKETS\n' South Omaha, July 30.\u2014Cattle\n\u2014Receipts 1,200; .market steady;\nsteers $9.25 to 9.65; . cows and\nheifers $6.50 to 8.50; Stockers and\nfeeders $5.50 to 8.",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 2,
+    "box": [
+     0.331,
+     0.682,
+     0.523,
+     0.845
+    ],
+    "ocr_hint": "focal Grain Market.\nFurnished by Black Broa.\nNew wheat.. .$1.00\nCorn .. .70c\nData\nCush Poultry and Produce.\nFurnished by the Beatrice Cold\n< Storage Co.'\nHens, "
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2,
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.00742,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   12,
+   19,
+   20
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
