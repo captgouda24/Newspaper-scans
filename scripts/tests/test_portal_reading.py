@@ -143,7 +143,11 @@ def test_screen_never_holds_portal():
         held, later = q.screen_split([tid, "ML_snks_18851001e1"])
         assert tid not in held and tid not in later
         assert "ML_snks_18851001e1" in held                  # a CA issue outside the sample is still held
-        q0 = load_queue(make_wt(Path(t) / "x", portal=False))
+        # second and third readings (queue.issue_root): a portal re-read is never held, a CA one like its first reading
+        held, later = q.screen_split([tid + "_R", tid + "_R_R", "ML_snks_18851001e1_R_R"])
+        assert tid + "_R" not in held | later and tid + "_R_R" not in held | later
+        assert "ML_snks_18851001e1_R_R" in held
+        q0 =load_queue(make_wt(Path(t) / "x", portal=False))
         assert tid in q0.screen_split([tid])[0]              # what would happen without the portal rule
 
 
