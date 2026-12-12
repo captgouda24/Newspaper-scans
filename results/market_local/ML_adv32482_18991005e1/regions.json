@@ -1,0 +1,127 @@
+{
+ "issue": "ML_adv32482_18991005e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3589,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54116697"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7320,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.901,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54116698"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6033,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.92,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54116699"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4241,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.907,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54116700"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv32482_18991005_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.012,
+    0.831,
+    0.72,
+    1
+   ],
+   "ocr_hint": "Corrected by N elson Bros. I hgve purchased H. A . Scott\u2019s Coa' and collar after making your toilet. concludes as follows regarding Miss\nWheat..................",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "polkcountyne.advantage-preservation.com",
+  "title_id": "adv32482",
+  "source_title_id": "32482",
+  "source_title": "Osceola Record",
+  "town": "Osceola",
+  "state": "Nebraska",
+  "source_issue": "Padv_polkcountyne_32482_189910_18991005",
+  "source_shard": "20261209-093359_00004",
+  "pages": [
+   1
+  ],
+  "page_urls": {
+   "1": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54116697"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00176,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   3,
+   4,
+   5,
+   8,
+   9
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

@@ -1,0 +1,151 @@
+{
+ "issue": "ML_adv30592_18910902e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 7019,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.884,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36277111"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4740,
+   "ocr_real_words": 0.838,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.821,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36277112"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4664,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.917,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36277113"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5546,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.89,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36277114"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4842,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36277115"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7566,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36277116"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv30592_18910902_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.004,
+    0.492,
+    0.298,
+    0.599
+   ],
+   "ocr_hint": "@2.50; Fat Steers, $3.00 @ $3.80; home on\nWheat, 70; Oats, 20@ ; Corn, 40 @ ; Mr. Estes reports the trijp of him\u00ad\nRye, 65; Hu^k wheal, 40 ; Hay, $ : self and Mr",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "neligh.advantage-preservation.com",
+  "title_id": "adv30592",
+  "source_title_id": "30592",
+  "source_title": "Antelope Tribune",
+  "town": "Neligh",
+  "state": "Nebraska",
+  "source_issue": "Padv_neligh_30592_189109_18910902",
+  "source_shard": "20261211-074119_00103",
+  "pages": [
+   1,
+   2,
+   5
+  ],
+  "page_urls": {
+   "1": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36277111",
+   "2": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36277112",
+   "5": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36277115"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   5
+  ],
+  "failed": [],
+  "local_pages": [
+   5
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 3,
+  "regions_added": 0,
+  "cost_usd": 0.0054,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
