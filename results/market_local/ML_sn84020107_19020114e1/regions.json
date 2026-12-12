@@ -1,0 +1,105 @@
+{
+ "issue": "ML_sn84020107_19020114e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866263:1902011401:0198"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866263:1902011401:0199"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866263:1902011401:0200"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866263:1902011401:0201"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19020114_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.186,
+    0.902,
+    0.328,
+    0.995
+   ],
+   "ocr_hint": "and oat chop, $1 35; cracked corn, $.125\ncorn and cob meal, f 1 00; corn, rye and\noats, $1.30. Phone X129.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn84020107_19020114_e1_s01",
+    "box": [
+     0.308,
+     0.537,
+     0.448,
+     0.684
+    ],
+    "ocr_hint": "CHICAGO GRAIN AND PROVISIONS.\nFeatures of the Day\u2019s Trading and\nChicago, Jan. 13.\u2014Growing bearish sym sympathy -\npathy sympathy In the wheat pit combatted the\nm",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00736,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
