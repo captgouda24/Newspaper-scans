@@ -1,0 +1,15 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2017270204_18940322e1_R",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   3,
+   4
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "INCOMPLETE: no flagged regions; pages 3 and 4 have no OCR and need overviews (rule 4), but the fetch command (fetch_page_tiles.py --overview-only) was denied permission in this session and no pre-fetched images were found in pages/. Pages 3 and 4 were NOT checked; empty reports does not mean there is no market report. Re-run with fetch permission."
+}
