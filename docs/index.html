@@ -425,9 +425,11 @@ async function load() {
 var render = function (d) {
   focusPanel(d); goal(d); crew(d);
   const ip = d.in_progress || [];
-  const humans = new Set(ip.map(c => c.who));
-  document.getElementById("title").textContent = ip.length ? `${humans.size} ${humans.size === 1 ? "person" : "people"} working on ${ip.length} ${ip.length === 1 ? "task" : "tasks"}` : "Nobody is working right now";
-  document.getElementById("sub").textContent = `Queue last changed ${ago(d.generated)} (${local(d.generated)}). Showing people and their open claims; a claim over 48 hours old reopens for others.`;
+  // stale claims (never worked on for 12 hours, or no heartbeat for 48) are open to others again: not "working on"
+  const live = ip.filter(c => !c.stale), nStale = ip.length - live.length;
+  const humans = new Set(live.map(c => c.who));
+  document.getElementById("title").textContent = live.length ? `${humans.size} ${humans.size === 1 ? "person" : "people"} working on ${live.length.toLocaleString()} ${live.length === 1 ? "task" : "tasks"}` : "Nobody is working right now";
+  document.getElementById("sub").textContent = `Queue last changed ${ago(d.generated)} (${local(d.generated)}). Showing people and their open claims; a claim never worked on reopens for others after 12 hours, one worked on 48 hours after its last sign of work${nStale ? ` (${nStale.toLocaleString()} stale claims are open again)` : ""}.`;
 
   document.getElementById("board").innerHTML = ip.length ? ip.sort((a, b) => (a.claimed_at || "").localeCompare(b.claimed_at || "")).map(c =>
     `<div class="card${c.stale ? " stale" : ""}"><div class="who"><span class="dot"></span>${esc(c.who)}</div>

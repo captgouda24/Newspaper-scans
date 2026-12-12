@@ -1188,6 +1188,29 @@ def screen_health(d, hs):
 
 
 BROKEN_RELEASE = "haiku screen broken on this machine (local import error): released"
+ACCOUNT_RELEASE = "haiku screen stopped by the account (usage limit or login): released"
+SCREEN_LIMIT_PAUSE = float(os.environ.get("MARKET_SCREEN_LIMIT_PAUSE", "900"))   # seconds without claims after one
+_SCREEN_PAUSE = {"until": 0.0, "why": ""}
+
+
+def account_screen_failure(hs):
+    """The reason, if the Haiku screen failed on any page of this issue because the claude account hit its usage limit
+    or lost its login (haiku_screen.account_failure), else None. Such an issue is released, not closed as empty on
+    the OCR alone nor read half-screened, and the feeder claims nothing for SCREEN_LIMIT_PAUSE (2026-12-12: 499 issues
+    closed as empty on the OCR alone during usage limits and expired logins, 2026-12-09..12)."""
+    if not hs or not hs.get("failed"):
+        return None
+    why = hs.get("fail_reason") or ""
+    return why if haiku_screen.account_failure(why) else None
+
+
+def screen_pause(d, why):
+    """No claims until SCREEN_LIMIT_PAUSE from now (claim_tasks): the account's limit or login stops the screen."""
+    first = time.time() >= _SCREEN_PAUSE["until"]
+    _SCREEN_PAUSE.update(until=time.time() + SCREEN_LIMIT_PAUSE, why=why)
+    if first:
+        log(d, f"HAIKU SCREEN STOPPED BY THE ACCOUNT ({why[:200]}): issues being prepared are released, none is "
+               f"closed as empty; no claims for {SCREEN_LIMIT_PAUSE / 60:.0f} min, then the feeder tries again")
 
 
 def local_screen_failure(hs):
@@ -1225,6 +1248,8 @@ def claim_tasks(who, d, chunk):
     bh = haiku_screen.broken_here()
     if bh:      # claim nothing on a machine whose screen cannot work (no Pillow)
         screen_broken(d, bh)
+        return -1
+    if time.time() < _SCREEN_PAUSE["until"]:      # the account's usage limit or login stopped the screen: wait
         return -1
     pf = prefer_file(d)
     # timeout: a claim waits for the machine's queue lock (another fill round's claim, up to QUEUE_CLAIM_SECONDS) before
@@ -1266,6 +1291,13 @@ def claim_tasks(who, d, chunk):
     return tasks
 
 
+def issue_root(tid):
+    """<id> for <id>, <id>_R and <id>_R_R (a third reading; queue.issue_root)"""
+    while tid.endswith("_R"):
+        tid = tid[:-2]
+    return tid
+
+
 def pre_one(t):
     """Pre-locate one claimed issue: bulk or live OCR, filters, Haiku screen, zooms. Returns (t, pr, seconds, zooms)."""
     t0 = time.time()
@@ -1275,7 +1307,7 @@ def pre_one(t):
     try:
         prm = json.load(open(P, encoding="utf-8"))
         with st("bulk"):
-            rec = bulk_record(t["claimed"].removesuffix("_R"), prm["pages"][0].get("batch", ""))
+            rec = bulk_record(issue_root(t["claimed"]), prm["pages"][0].get("batch", ""))
     except Exception:
         rec = None
     if rec:      # pre-located from the bulk OCR: no loc.gov request at all; zooms use the IIIF address directly
@@ -1345,6 +1377,11 @@ def after_one(d, notes, t, pr, zooms):
     if lf:
         # not an OCR-only empty verdict, not an unscreened reading: give it back for a machine whose screen works
         return "broken", lf, scost
+    af = account_screen_failure(reg.get("haiku_screen"))
+    if af:
+        # the account's usage limit or a dead login: neither an OCR-only empty verdict nor a half-screened reading
+        screen_pause(d, af)
+        return "release", ACCOUNT_RELEASE, scost
     if reg["regions"] or reg.get("pages_without_ocr"):
         if zooms is None:
             log(d, f"zoom pre-fetch failed for {tid}: its reader fetches its own zooms")

@@ -12,10 +12,13 @@ market report in 15 (37.5%, 23-54%).
       The population exactly as Part 2 (scripts/experiments/ocr_screen_missrate.py, ocr_lib.issues): base market_local
       issues at the snapshot commit whose regions.json has no region and no page without OCR. Each is checked against
       the live queue (--ref): only issues still finished, with no second reading done, claimed or queued and not in
-      checks/, are listed. Writes data/markets/rescreen/requeue_autofinish.txt (one base id per line, "# skip" lines
-      with the reason for the rest).
+      checks/, are listed. An issue whose second reading (<id>_R) is done but was itself closed unread is listed as
+      <id>_R (2026-12-12): `queue` makes its third reading <id>_R_R, a rescue re-read like the others (queue.py
+      issue_root, commodities.superseding_rereads weigh it against the reading in use). Writes
+      data/markets/rescreen/requeue_autofinish.txt (one id per line, "# skip" lines with the reason for the rest).
   python3 -I scripts/markets/autofinish_requeue.py queue [--dry-run]
-      Under the queue lock, on the latest queue-state: makes <id>_R a ready rescue task for every listed id
+      Under the queue lock, on the latest queue-state: makes <id>_R a ready rescue task for every listed id (<id>_R_R
+      for a listed <id>_R)
       (crop_requeue.plan / make_rescue: the same mechanism as the crop requeue) and pushes. Idempotent.
 """
 import argparse, json, subprocess, sys
@@ -64,12 +67,29 @@ def auto_finished(issue_dirs, regions):
     return out
 
 
-def classify(ids, done, claims, tasks, checks):
-    """([ids to requeue], [(id, skip reason)]) against the live queue's file stems."""
+def unread(notes):
+    """True for a done record's notes that say the issue was closed without any model reading it: "nothing to read"
+    from the OCR alone (the old feeder's "0 regions", or a Haiku screen that did not give every page a verdict). An
+    issue the Haiku screen saw on every page ("N pages screened, all pages") and found empty was read."""
+    n = notes or ""
+    return "nothing to read" in n and ("OCR ONLY" in n or "pages screened, all pages" not in n)
+
+
+def classify(ids, done, claims, tasks, checks, unread_r=frozenset()):
+    """([ids to requeue], [(id, skip reason)]) against the live queue's file stems. An issue whose second reading
+    (<id>_R) is done but was itself never read (unread_r: the second readings' ids whose notes say so, `unread`) is
+    requeued as <id>_R: its THIRD reading <id>_R_R (crop_requeue.plan / make_rescue work on any task id), unless that
+    is done, claimed or queued already."""
     keep, skip = [], []
     for i in ids:
-        why = ("not_done" if i not in done else "second_done" if i + "_R" in done
-               else "second_claimed" if i + "_R" in claims else "second_queued" if i + "_R" in tasks
+        r = i + "_R"
+        if i in done and r in done and r in unread_r:
+            why = ("third_done" if r + "_R" in done else "third_claimed" if r + "_R" in claims
+                   else "third_queued" if r + "_R" in tasks else "check" if r in checks else None)
+            (skip.append((i, why)) if why else keep.append(r))
+            continue
+        why = ("not_done" if i not in done else "second_done" if r in done
+               else "second_claimed" if r in claims else "second_queued" if r in tasks
                else "check" if i in checks else None)
         (skip.append((i, why)) if why else keep.append(i))
     return keep, skip
@@ -81,14 +101,19 @@ def cmd_list(a):
     ids = auto_finished(dirs, {p.split("/")[2]: v for p, v in regs.items()})
     stems = {d: CR._ls(a.ref, d) for d in ("done", "claims", "tasks/virtual")}
     checks = set(CR._git("ls-tree", "--name-only", f"{a.ref}:checks").stdout.split())
-    keep, skip = classify(ids, stems["done"], stems["claims"], stems["tasks/virtual"], checks)
+    seconds = [i + "_R" for i in ids if i + "_R" in stems["done"]]
+    recs = _cat(a.ref, [f"done/{r}.json" for r in seconds])
+    unread_r = {r for r in seconds if unread((recs.get(f"done/{r}.json") or {}).get("notes"))}
+    keep, skip = classify(ids, stems["done"], stems["claims"], stems["tasks/virtual"], checks, unread_r)
     head = (f"# market_local issues finished UNREAD by the old feeder on 2026-12-06/07 (\"0 regions: nothing to read\",\n"
             f"# before the Haiku page screen): the Part 2 population of output/cost_tests/ocr_screen_v2.md (queue-state\n"
             f"# {a.snapshot[:10]}: {len(ids)} issues), still finished unread at {a.ref} "
             f"{CR._git('rev-parse', '--short', a.ref).stdout.strip()}. A 40-issue Opus audit found a local\n"
             "# report in 15 of 40. Requeued as rescue re-reads (<id>_R) through the current feeder by\n"
-            "# scripts/markets/autofinish_requeue.py queue. '# skip' lines are not requeued: second_done = the issue\n"
-            "# already has a finished second reading (no task id exists for a third); check = in checks/.\n")
+            "# scripts/markets/autofinish_requeue.py queue. A line <id>_R: the issue's second reading was itself\n"
+            "# closed unread (\"nothing to read\" on the OCR alone): queued as its THIRD reading <id>_R_R, a rescue too.\n"
+            "# '# skip' lines are not requeued: second_done = the issue has a second reading that was read;\n"
+            "# third_* = the third reading is done, claimed or queued; check = in checks/.\n")
     with open(a.out, "w", encoding="utf-8") as f:
         f.write(head + "".join(f"{i}\n" for i in keep) + "".join(f"# skip {i}\t{w}\n" for i, w in skip))
     sk = {}
@@ -111,7 +136,8 @@ def cmd_queue(a):
     paths = []
     for b, t0 in todo:
         paths += CR.make_rescue(Q, b, t0)
-    msg = (f"queue: {len(todo)} rescue re-reads (<id>_R) of market_local issues finished unread by the old feeder on "
+    msg = (f"queue: {len(todo)} rescue re-reads (<id>_R; <id>_R_R for a second reading closed unread) of market_local "
+           "issues finished unread by the old feeder on "
            "2026-12-06/07 (data/markets/rescreen/requeue_autofinish.txt; output/cost_tests/ocr_screen_v2.md Part 2)\n\n"
            "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n"
            "Claude-Session: https://claude.ai/code/session_017NT9s9DDBX6U6Wx5kcG54W")

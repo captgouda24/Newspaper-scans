@@ -93,6 +93,22 @@ def pillow_problem():
         return f"{type(e).__name__}: {e}"[:300]
 
 
+# ---- a screen stopped by the ACCOUNT (2026-12-12): the claude CLI answers every call with the plan's usage limit
+# ("You've hit your 5-hour limit", "session limit", "weekly limit") or a dead login ("Failed to authenticate: OAuth
+# session expired"). Like a local import error it fails every page until it lifts, but it does lift: the feeder
+# releases the issue (never an OCR-only empty verdict) and claims nothing for a while. Between 2026-12-09 and 12-12,
+# 484 issues were closed as empty on the OCR alone during a usage limit, and 15 during an expired login.
+ACCOUNT_FAIL = re.compile(r"hit your (?:[\w-]+ )?limit|(?:session|weekly|usage|5-hour) limit|rate.?limit(?:ed| reached| "
+                          r"exceeded)|\b429\b|too many requests|failed to authenticate|oauth (?:session|token)"
+                          r"|please run /login|invalid api key|not logged in", re.I)
+
+
+def account_failure(reason):
+    """True if a screen failure reason is the claude account's usage limit or a dead login: every call fails until
+    it lifts (or the person signs in again), so no issue may be closed on the OCR alone meanwhile."""
+    return bool(reason) and bool(ACCOUNT_FAIL.search(reason))
+
+
 def local_failure(reason):
     """True if a screen failure reason is a local import error (a module missing or broken on this machine): it will
     fail every page of every issue, so no issue may be finished on what the OCR alone says."""
