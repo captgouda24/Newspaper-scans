@@ -1,0 +1,142 @@
+{
+ "issue": "ML_sn82015080_18921228e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7620,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.106,
+   "ocr_q": 0.857,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_harvey_ver03:data:sn82015080:00212473807:1892122801:0208"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 6931,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.095,
+   "ocr_q": 0.922,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_harvey_ver03:data:sn82015080:00212473807:1892122801:0209"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5737,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.949,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_harvey_ver03:data:sn82015080:00212473807:1892122801:0210"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 7967,
+   "ocr_real_words": 0.812,
+   "ocr_clean": 0.927,
+   "ocr_digits": 0.079,
+   "ocr_q": 0.768,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_harvey_ver03:data:sn82015080:00212473807:1892122801:0211"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82015080_18921228_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.505,
+    0.458,
+    0.635,
+    0.725
+   ],
+   "ocr_hint": "House. 20c: held steady. 18319c, Butter Large\nreceipts, fair demand; unchanged: creamery,\nsteadv; fancy, 26a28c; good, 25c: store packed,\n13315c. Dairy, quiet, ",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn82015080_18921228_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.505,
+    0.362,
+    0.636,
+    0.552
+   ],
+   "ocr_hint": "Receipts ot wheat to-day were 99 oars.\nPrices were quoted as follows: No. 2 hard\nwheat, 57.3r.74c; No. 8 hard wheat, 6640664c;\nNo. 4 hard wheat, 6355c; rejected",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn82015080_18921228_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.17,
+    0.268,
+    0.296,
+    0.524
+   ],
+   "ocr_hint": "rather firm early but Inter ruld easier prices\nwithout material change. Sales ranged at 8. M\n&6. 50 for light; ro 20 8 35 for routfh packing;\npacking and shippi",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82015080_18921228_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.172,
+    0.587,
+    0.298,
+    0.719
+   ],
+   "ocr_hint": "house, 20c; held steady. ISAlSe. Butter Lame\nreceipts, fair demand: creamery, steady; fancy,\nneaaso; gooa, Sac; -uro packed, Vi,lbc. Dairy,\ninlet, steady; fancy",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn82015080_18921228_e1_s04",
+    "box": [
+     0.17,
+     0.009,
+     0.297,
+     0.119
+    ],
+    "ocr_hint": "MARKET REPORTS.\nKansas City Livt Htoclc.\nCattle-Becelpts, 4,122. calves, 10 1; shipped\nyesterday, 2.20 calve. 133. The market was\nvery dull: choice steers stead",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ]
+ }
+}
