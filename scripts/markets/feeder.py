@@ -39,6 +39,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import prefetch_zooms  # noqa: E402  pre-fetched zooms and the compact reader prompt
 import compact_tsv  # noqa: E402  compact (TSV) reader output, converted to issue.json by `finish`
 import haiku_screen  # noqa: E402  low-res Haiku page screen (notes/screen_test.md); MARKET_HAIKU_SCREEN=0 turns it off
+import screen_scale  # noqa: E402  screen processes / claim rounds / pool from this machine's memory and cores
 import spots  # noqa: E402  pinned spots: where a paper prints its local report (off unless MARKET_PIN_SPOTS=1)
 import importlib.util  # noqa: E402
 # loaded by path: putting scripts/ on sys.path would shadow the stdlib `queue` with scripts/queue.py
@@ -601,6 +602,71 @@ WIDTH_FILE = "lanes_width.txt"
 # ---------------------------------------------------------------- background loop
 UPDATE_TO = []      # cmd_run: main moved; main() restarts the feeder once cmd_run has stopped cleanly
 
+# Restart without draining (2026-12-12). Before, a restart on new code (self-update, lanes.py's or the feeder's own)
+# stopped the feeder like `stop`: every claimed and already screened issue in the read-ahead was released ("feeder
+# stopped before reading", "readers stopped before reading"), the new process claimed and screened others from
+# scratch, and the machine waited ~4 minutes for its first ready issue. On 2026-12-12 (5 pushes to scripts/, 157
+# machine restarts) that released ~2,990 claimed+screened issues, ~8% of the day's screen work. Now a restart HANDS
+# OFF: the state file (work/market-feed/<who>/state.json) already holds everything (ready = prepared issues,
+# preparing = claimed, not yet prepared, handed = being read, submit_pending = read, not yet submitted), so the old
+# process only stops claiming, lets a claim in progress record its issues and issues being prepared finish if quick
+# (HANDOFF_PREP_WAIT), keeps the rest under "preparing", marks the state "handoff" and exits; the new process adopts
+# it all (cmd_run). Readers: under lanes.py (`stop --handoff`) `next` tells lanes FINISHED, they finish the issue they
+# are reading and exit (lanes.py ends any still running after LANES_HANDOFF_WAIT; the new run hands their issues out
+# again); a standalone feeder's own readers (a Claude session's subagents) go on reading across the restart
+# (keep_handed). MARKET_HANDOFF=0 restores the old drain-and-release restart.
+HANDOFF = os.environ.get("MARKET_HANDOFF", "1") != "0"
+HANDOFF_PREP_WAIT = float(os.environ.get("MARKET_HANDOFF_PREP_WAIT", "90"))   # s for issues being prepared to finish
+HANDOFF_MAX_AGE = 1800      # s: a handoff no new run took up by then is stale (lanes FINISHED, finish queues) no more
+
+
+def handoff_live(s):
+    """True while a restart's handoff waits for the new process: the state says so and is recent"""
+    h = (s or {}).get("handoff")
+    return isinstance(h, dict) and time.time() - h.get("at", 0) < HANDOFF_MAX_AGE
+
+
+def lanes_handoff(s):
+    """a handoff whose readers (lanes) stop after their issue (lanes.py's `stop --handoff`)"""
+    return handoff_live(s) and not s["handoff"].get("keep_handed")
+
+
+def begin_handoff(d, keep_handed, why):
+    """Mark the state as handing off (`next` then says FINISHED to lanes unless keep_handed) and ask the running
+    `run` to hand off (HANDOFF file)."""
+    with locked(d):
+        s = load(d) or {}
+        s["handoff"] = {"at": time.time(), "keep_handed": bool(keep_handed), "why": why}
+        save(d, s)
+    (d / "HANDOFF").write_text(now().isoformat(), encoding="utf-8")
+
+
+def hand_off(d, feed, fills):
+    """The running `run`'s side of a restart: claim nothing more; wait for a claim in progress (its issues must be in
+    the state); issues not started stay claimed under "preparing" for the next process; issues being prepared get
+    HANDOFF_PREP_WAIT seconds to reach `ready` (any still running stay under "preparing" and are prepared again);
+    releases already decided (broken pages) go out. Nothing else is released."""
+    t0 = time.time()
+    log(d, "handing off to the restarted feeder: no new claims; claimed and prepared issues are kept for it")
+    while any(not f.done() for f in fills) and time.time() - t0 < CLAIM_TIMEOUT + 60:
+        time.sleep(2)
+    kept = feed.cancel_pending(keep=True)
+    t1 = time.time()
+    while feed.inflight() and time.time() - t1 < HANDOFF_PREP_WAIT:
+        time.sleep(2)
+    if feed.to_release:
+        feed.flush_releases(force=True)
+    feed.book()
+    with locked(d):
+        s = load(d)
+        h = s.get("handoff") or {"at": time.time(), "keep_handed": False}
+        h.update(done=time.time(), ready=len(s.get("ready") or []), preparing=len(s.get("preparing") or []),
+                 handed=len(s.get("handed") or {}))
+        s["handoff"] = h
+        save(d, s)
+    log(d, f"handed off in {time.time() - t0:.0f} s: {h['ready']} prepared issues ready, {h['preparing']} claimed "
+           f"issues to prepare ({len(kept)} not started), {h['handed']} being read; nothing released")
+
 
 def cmd_run(a):
     d = sdir(a.who)
@@ -611,11 +677,18 @@ def cmd_run(a):
               "empty_done": s.get("empty_done", 0), "empties_pending": s.get("empties_pending", []), "flag_rate": s.get("flag_rate", 3.0),
               "reader_min": s.get("reader_min", READER_MIN), "pid": os.getpid(), "submits_pid": os.getpid()})
     (d / "STOP").unlink(missing_ok=True)
+    (d / "HANDOFF").unlink(missing_ok=True)
+    # a restart's handoff (hand_off): everything in the state is adopted. Its readers either stopped (lanes.py: their
+    # issues are read again, below) or go on reading across the restart (keep_handed: they stay handed out)
+    ho = s.pop("handoff", None)
+    keep = bool(isinstance(ho, dict) and ho.get("keep_handed") and time.time() - ho.get("at", 0) < HANDOFF_MAX_AGE)
     # a previous run was cut off (usage limit, crash) while these readers ran, or a release failed when it stopped:
     # still claimed by us, so read the prepared ones again; stubs never prepared are released (see readable)
-    back, stubs = split_readable([{k2: v for k2, v in it.items() if k2 not in ("at", "tok0")}
-                                  for it in s["handed"].values()] + s.pop("unreleased", []) + s["ready"])
-    s["ready"], s["handed"] = back, {}
+    back, stubs = split_readable(([] if keep else [{k2: v for k2, v in it.items() if k2 not in ("at", "tok0")}
+                                                   for it in s["handed"].values()]) + s.pop("unreleased", []) + s["ready"])
+    s["ready"] = back
+    if not keep:
+        s["handed"] = {}
     if stubs:
         left = release_many(a.who, stubs, "feeder restarted: claimed but never prepared")
         if left:
@@ -674,6 +747,12 @@ def cmd_run(a):
         threading.Thread(target=sampler, daemon=True).start()
     log(d, f"feeder started: budget {a.budget}" + (f"; run budget {budget_note(s['limit'])}" if s.get("limit") else "")
            + f"; {s.get('pace_note')}")
+    if SCREEN:
+        log(d, screen_scale.note(SCREEN))
+    if isinstance(ho, dict):
+        log(d, f"adopted from the feeder before the restart: {len(s['ready'])} prepared issues ready, "
+               f"{len(s.get('preparing') or [])} claimed issues to prepare, {len(s['handed'])} being read, "
+               f"{len(s.get('submit_pending') or [])} read and waiting to be submitted (nothing was released)")
     if disk_guard.keep_cache():
         log(d, disk_guard.keep_cache_warning())
     bh = haiku_screen.broken_here()
@@ -718,10 +797,17 @@ def cmd_run(a):
             new = self_update.pending(upd)      # claims pull main (queue.update_main): no pull here
             if new:
                 UPDATE_TO.append(new)
-                log(d, f"main updated to {new[:10]}: stopping after the running readers, then restarting")
-                (d / "STOP").write_text(now().isoformat(), encoding="utf-8")
+                if HANDOFF:
+                    log(d, f"main updated to {new[:10]}: restarting on it, handing the read-ahead to the new process")
+                    begin_handoff(d, keep_handed=True, why=f"main updated to {new[:10]}")
+                else:
+                    log(d, f"main updated to {new[:10]}: stopping after the running readers, then restarting")
+                    (d / "STOP").write_text(now().isoformat(), encoding="utf-8")
         if (d / "STOP").exists():
             s["stopping"] = True
+        if not s.get("stopping") and (d / "HANDOFF").exists():
+            hand_off(d, feed, fills)
+            return
         if s.get("submit_pending") or s.get("empties_pending"):
             submit_readings(a.who, d, force=s["stopping"])
             s = load(d)
@@ -1878,15 +1964,16 @@ class Feed:
                 self.jobs.pop(t["claimed"], None)
             self._forget({t["claimed"]})
 
-    def cancel_pending(self):
-        """Take back the issues not started yet (stopping): returns them, for release."""
+    def cancel_pending(self, keep=False):
+        """Take back the issues not started yet (stopping): returns them, for release. keep (a restart's handoff):
+        they stay in the state's "preparing", still claimed, for the next process to prepare."""
         out = []
         with self.lock:
             for tid, (fut, t) in list(self.jobs.items()):
                 if fut.cancel():
                     out.append({"task_id": tid})
                     del self.jobs[tid]
-        if out:
+        if out and not keep:
             self._forget({x["task_id"] for x in out})
         return out
 
@@ -2015,11 +2102,16 @@ def cmd_next(a):
     while True:
         s = load(d)
         full = len(s["handed"]) >= s["width"] and not getattr(a, "one", False) if s else False
-        if not s or s.get("done") or s["ready"] or full or s["stopping"] or time.time() >= t_end:
+        if not s or s.get("done") or s["ready"] or full or s["stopping"] or lanes_handoff(s) or time.time() >= t_end:
             break
         time.sleep(10)
     if not s:
         sys.exit("feeder not started: run `feeder.py run` first")
+    if lanes_handoff(s):
+        # lanes.py restarts on new code: this lane stops after its issue; the restarted run hands out the rest
+        print(f"FINISHED: the feeder is restarting on new code; {len(s['ready'])} prepared issues are kept for the "
+              "restarted run (this reader stops here)")
+        return
     running = len(s["handed"])
     if s.get("done") or (s["stopping"] and not s["ready"] and running == 0):
         print(f"FINISHED: {len(s['finished'])} issues read, {s['empty_done']} empty issues finished; {s.get('pace_note', '')}")
@@ -2313,7 +2405,8 @@ def cmd_finish(a):
     queued = False
     with locked(d):
         s = load(d)
-        if _feeder_alive(s) and os.environ.get("MARKET_SYNC_FINISH") != "1":
+        if (_feeder_alive(s) or handoff_live(s)) and os.environ.get("MARKET_SYNC_FINISH") != "1":
+            # (during a restart's handoff the restarted feeder submits it, first thing)
             # the running feeder submits it with others in one commit (submit_readings): no queue command here
             s.setdefault("submit_pending", []).append({**entry, "at": time.time()})
             s["handed"].pop(a.id, None)
@@ -2371,6 +2464,7 @@ def release_left(who, why, tries=6):
                 seen.add(it["task_id"])
                 items.append({k: v for k, v in it.items() if k not in ("at", "tok0")})
         s["ready"], s["handed"], s["unreleased"], s["preparing"] = [], {}, [], []
+        s.pop("handoff", None)
         if not s.get("solo"):
             s["stopping"] = True
         save(d, s)
@@ -2417,6 +2511,19 @@ def cmd_release_left(a):
 def cmd_stop(a):
     d = sdir(a.who)
     s = load(d)
+    if getattr(a, "handoff", False):
+        # lanes.py restarts on new code: keep every claim for the restarted run (see HANDOFF)
+        if not s or s.get("solo") or s.get("done"):
+            print("HANDOFF: nothing held (no feeder state, a solo session, or a finished run)")
+            return
+        begin_handoff(d, keep_handed=False, why="restart (stop --handoff)")
+        if not (s.get("pid") and pid_alive(s["pid"])):
+            (d / "HANDOFF").unlink(missing_ok=True)
+            print("HANDOFF: no feeder running; its state (ready, preparing, being read) is kept for the next run")
+            return
+        print("HANDOFF requested: the feeder stops claiming, keeps its claimed and prepared issues for the restarted "
+              "run, and exits; readers get FINISHED after their issue.")
+        return
     if s and not s.get("solo") and not s.get("done") and not (s.get("pid") and pid_alive(s["pid"])):
         # no feeder is running to act on STOP (it crashed or was killed): submit its finished issues and release the
         # unread ones here, now
@@ -2462,6 +2569,21 @@ def few_arenas():
             pass
 
 
+SCREEN = {}         # run / solo: the screen settings chosen for this machine (scale_screen)
+
+
+def scale_screen():
+    """Set the Haiku screen processes, claim rounds and pre-locate pool for this machine (screen_scale: from its
+    memory and cores, never below 12 / 2 / 24; MARKET_SCREEN_CALLS / MARKET_FILLERS / MARKET_PRE_POOL win), before
+    any issue is prepared. The values go into the environment too, for the processes this one starts."""
+    global PRE_POOL, FILLERS
+    c = screen_scale.apply()
+    haiku_screen.CALLS = threading.Semaphore(c["calls"])
+    PRE_POOL, FILLERS = c["pool"], c["fillers"]
+    SCREEN.clear(); SCREEN.update(c)
+    return c
+
+
 def main():
     few_arenas()
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -2469,6 +2591,10 @@ def main():
     for n in ("run", "next", "finish", "stop", "status", "solo", "release-left"):
         p = sp.add_parser(n)
         p.add_argument("--who", required=True)
+        if n == "stop":
+            p.add_argument("--handoff", action="store_true", help="a restart on new code (lanes.py): keep the claimed, "
+                           "prepared issues for the restarted run instead of releasing them; readers stop after their "
+                           "issue")
         if n == "release-left":
             p.add_argument("--why", default="", help="the release note")
             p.add_argument("--tries", type=int, default=6, help="release attempts (busy queue branch)")
@@ -2517,6 +2643,7 @@ def main():
     a = ap.parse_args()
     if a.cmd in ("run", "solo"):
         check_no_meter_args(ap, a)
+        scale_screen()
     {"run": cmd_run, "next": cmd_next, "finish": cmd_finish, "stop": cmd_stop, "status": cmd_status, "solo": cmd_solo,
      "release-left": cmd_release_left}[a.cmd](a)
     if a.cmd == "run" and (load(sdir(a.who)) or {}).get("screen_broken"):

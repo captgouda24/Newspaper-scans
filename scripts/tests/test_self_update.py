@@ -10,7 +10,8 @@ real ones. About 2 minutes.
 2. pending(): a data-only change on main moves the start commit on (no restart); a change under scripts/ is an
    update; never while the checkout has local pipeline changes.
 3. lanes.py live: main gets a data-only commit (no restart), then a scripts/reader_settings.json change (model
-   "sonnet"): lanes.py pulls it, drains (feeder stopped, the running lane finishes), restarts once with the same
+   "sonnet"): lanes.py pulls it, hands off (feeder told `stop --handoff`, the running lane finishes, nothing is
+   released and the restarted feeder adopts the ready list), restarts once with the same
    command line, logs "updated to <sha>", and its next lane runs --model sonnet. A later commit while the checkout has a
    local edit to a script: no restart.
 4. feeder.py run (standalone, not under lanes.py): stops cleanly and restarts on a pipeline change.
@@ -153,6 +154,10 @@ cmd, who = sys.argv[1], sys.argv[sys.argv.index("--who") + 1]
 d = Path(os.environ["MARKET_FEED_DIR"]) / re.sub(r"[^a-z0-9]+", "-", who.lower()).strip("-")
 d.mkdir(parents=True, exist_ok=True)
 ev = open(os.environ["EVENTS"], "a")
+if cmd == "stop" and "--handoff" in sys.argv:
+    st = json.loads((d / "state.json").read_text())
+    st["handoff"] = {"at": time.time(), "keep_handed": False}; (d / "state.json").write_text(json.dumps(st))
+    (d / "HANDOFF").write_text("x"); ev.write("feeder-handoff\n"); print("HANDOFF requested"); sys.exit(0)
 if cmd == "stop":
     (d / "STOP").write_text("x"); ev.write("feeder-stop\n"); sys.exit(0)
 if cmd == "release-left":
@@ -160,11 +165,20 @@ if cmd == "release-left":
     st.update(ready=[], handed={}, stopping=True); (d / "state.json").write_text(json.dumps(st))
     (d / "STOP").write_text("x"); ev.write("feeder-release-left\n"); print("RELEASED"); sys.exit(0)
 (d / "STOP").unlink(missing_ok=True)
+(d / "HANDOFF").unlink(missing_ok=True)
 ev.write("feeder-run\n"); ev.flush()
-st = {"ready": [{"task_id": f"T{i}"} for i in range(50)], "handed": {}, "finished": [], "done": False}
+old = json.loads((d / "state.json").read_text()) if (d / "state.json").exists() else {}
+if old.pop("handoff", None):                     # a restart's handoff: adopt the ready list as it is
+    st = old; ev.write(f"feeder-adopted:{len(st['ready'])}\n"); ev.flush()
+else:
+    st = {"ready": [{"task_id": f"T{i}"} for i in range(50)], "handed": {}, "finished": [], "done": False}
 (d / "state.json").write_text(json.dumps(st))
 while True:
     time.sleep(1)
+    if (d / "HANDOFF").exists():
+        st = json.loads((d / "state.json").read_text()); st["handoff"]["done"] = time.time()
+        (d / "state.json").write_text(json.dumps(st)); ev.write("feeder-handed-off\n"); ev.flush()
+        sys.exit(0)
     if (d / "STOP").exists():
         st.update(ready=[], stopping=True, idle_stop=True)
         (d / "state.json").write_text(json.dumps(st)); ev.write("feeder-released\n"); ev.flush()
@@ -180,7 +194,8 @@ d = Path(os.environ["MARKET_FEED_DIR"])
 for _ in range(600):
     time.sleep(1)
     try:
-        if any(json.loads(f.read_text()).get("stopping") for f in d.glob("*/state.json")):
+        if any(json.loads(f.read_text()).get("stopping") or json.loads(f.read_text()).get("handoff")
+               for f in d.glob("*/state.json")):
             break
     except ValueError:
         pass
@@ -214,13 +229,17 @@ def test_lanes_live():
         new = push(base, "scripts/reader_settings.json",
                    json.dumps({"claude": {"model": "sonnet", "effort": "medium", "structure": "lean"}}), "to sonnet")
         wait_for(lambda: f"main updated to {new[:10]}" in txt(), 60, "update noticed")
-        wait_for(lambda: "feeder-stop" in evs() and "lane-exit" in evs(), 90, "drained")
+        wait_for(lambda: "feeder-handoff" in evs() and "lane-exit" in evs() and "feeder-handed-off" in evs(), 90,
+                 "handed off (no drain)")
         wait_for(lambda: f"updated to {new[:10]}" in txt().split("restarting on main", 1)[-1], 90, "restarted")
         wait_for(lambda: "lane-start:sonnet" in evs(), 90, "a lane on the central model")
         assert p.poll() is None, "same process id, re-executed"
         assert "NOTICE: --model opus overridden by the central setting sonnet" in txt(), txt()
         assert evs().index("lane-exit") < evs().index("lane-start:sonnet"), evs()
         assert evs().count("feeder-run") == 2, evs()
+        # nothing released: the restarted feeder adopted the 50 prepared issues of the first one
+        assert "feeder-adopted:50" in evs() and "feeder-stop" not in evs() and "feeder-release-left" not in evs() \
+            and "feeder-released" not in evs(), evs()
         # local edit: no further restart
         (vol / "scripts" / "queue.py").write_text((vol / "scripts" / "queue.py").read_text() + "\n# local\n")
         push(base, "scripts/reader_settings.json", json.dumps({"claude": {"model": "haiku", "structure": "lean"}}),
@@ -236,7 +255,7 @@ def test_lanes_live():
                 p.kill()
         out.close()
         subprocess.run(["pkill", "-f", str(tmp / "fake_")], capture_output=True)
-    print("3. lanes.py: data-only commit ignored; pipeline commit -> drain, one restart, central model; "
+    print("3. lanes.py: data-only commit ignored; pipeline commit -> handoff (no release), one restart, central model; "
           "local edits -> no restart: ok")
 
 

@@ -5,7 +5,8 @@ Library of Congress requests. About 1 minute.
   python3 scripts/tests/test_sprint.py
 
 1. sprint_max_lanes / sprint_lanes / sprinting / sprint_advice / week_pace(min_span): the arithmetic. The sprint cap
-   leaves memory for the feeder's Haiku screen processes; it doubles while the lanes are the limit and the week is
+   leaves memory for the feeder's Haiku screen processes (scaled to the machine by screen_scale); it doubles
+   while the lanes are the limit and the week is
    behind; it never steps down for pace; --auto sprints by itself within 24 h of the reset when behind.
 2. queue.resume_own (an unattended Dun/ads run): never resumes, or waits BUSY for, market_local claims, which belong
    to a feeder on whichever machine of that person claimed them.
@@ -60,13 +61,27 @@ def test_math():
     adv = L.sprint_advice(6.0, 2.0, 300, {"five_hour": {"used_pct": 40}})
     assert "about 3 sessions" in adv and "5-hour window" in adv, adv
     assert L.sprint_advice(2.0, 6.0, 300) is None and L.sprint_advice(6.0, None, 300) is None
-    old = {k: os.environ.pop(k, None) for k in ("MARKET_SCREEN_CALLS", "MARKET_FILLERS")}
+    old = {k: os.environ.pop(k, None) for k in ("MARKET_SCREEN_CALLS", "MARKET_FILLERS", "MARKET_PRE_POOL",
+                                               "MARKET_SCREEN_AUTO")}
     try:
-        L.memory_mb = lambda: (16000, 14000)
+        SS = L.screen_scale
+        SS.cpus = lambda: 4
+        SS.memory_mb = lambda: (16000, 14000)                           # 12,500 MB spare / 320 = 39; 8 a core: 32
         e = L.sprint_feeder_env()
-        assert e["MARKET_SCREEN_CALLS"] == "24" and e["MARKET_FILLERS"] == "3"
-        L.memory_mb = lambda: (16000, 4000)                             # memory short: the usual 12 screen calls
+        assert e["MARKET_SCREEN_CALLS"] == "32" and e["MARKET_FILLERS"] == "3" and e["MARKET_PRE_POOL"] == "40", e
+        SS.memory_mb = lambda: (16000, 10000)                           # 26 by memory: at least the sprint's 24
+        assert L.sprint_feeder_env()["MARKET_SCREEN_CALLS"] == "26"
+        SS.memory_mb = lambda: (16000, 8000)                            # 20 by memory: not up to 24 for a sprint
+        e, c = L.feeder_env(True)
+        assert e["MARKET_SCREEN_CALLS"] == "20" and e["MARKET_PRE_POOL"] == "32" and e["MARKET_FILLERS"] == "3", e
+        SS.memory_mb = lambda: (16000, 4000)                            # memory short: the usual 12 screen calls
         assert L.sprint_feeder_env()["MARKET_SCREEN_CALLS"] == "12"
+        e, c = L.feeder_env(False)                                      # not a sprint: the old defaults
+        assert (e["MARKET_SCREEN_CALLS"], e["MARKET_FILLERS"], e["MARKET_PRE_POOL"]) == ("12", "2", "24"), e
+        SS.memory_mb = lambda: (16000, 14000)
+        assert L.feeder_env(False)[1]["calls"] == 32                    # every run, not only a sprint, scales up
+        # the lanes' memory cap leaves room for the screen processes above the usual 12
+        assert L.machine_max_lanes(16 * 1024, 4, 32) == (16384 - 3072 - 20 * 160) // 250 == 40
         os.environ["MARKET_SCREEN_CALLS"] = "16"
         assert L.sprint_feeder_env()["MARKET_SCREEN_CALLS"] == "16"     # the volunteer's own setting wins
     finally:
@@ -99,7 +114,7 @@ def test_sprint_live(tmp):
         "os.environ.get('MARKET_SCREEN_CALLS'), os.environ.get('MARKET_FILLERS')))\n"
         f"exec(open({str(tmp / 'fake_feeder.py')!r}).read())\n")
     env["LANES_FEEDER"] = str(tmp / "env_feeder.py")
-    for k in ("MARKET_SCREEN_CALLS", "MARKET_FILLERS"):
+    for k in ("MARKET_SCREEN_CALLS", "MARKET_FILLERS", "MARKET_PRE_POOL"):
         env.pop(k, None)
     CS.meters(tmp, 60)
     who = "Sprint Test (Claude test)"
@@ -107,8 +122,9 @@ def test_sprint_live(tmp):
     try:
         CS.wait_for(lambda: CS.width(tmp, who) == 5, 90, "--sprint starts at the most lanes allowed")
         CS.wait_for(lambda: CS.events(tmp).count("lane-start") >= 5, 120, "5 lanes started")
-        ev = CS.events(tmp)          # 24 screen calls, or 12 where this machine's free memory is short
-        assert ("screen-calls=24" in ev or "screen-calls=12" in ev) and "fillers=3" in ev, ev
+        ev = CS.events(tmp)          # 24 or more screen calls, or 12 where this machine's free memory is short
+        calls = int(" ".join(ev).split("screen-calls=")[1].split()[0])
+        assert (calls >= 24 or calls == 12) and "fillers=3" in ev, ev
         CS.meters(tmp, 98)
         CS.wait_for(lambda: p.poll() is not None, 150, "exit at the weekly stop line")
     finally:

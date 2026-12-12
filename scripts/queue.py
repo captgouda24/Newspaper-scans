@@ -241,6 +241,17 @@ def session_id():
     return "unknown"
 
 
+def machine_id():
+    """A stable, anonymous id of this computer and checkout (a hash: no host name or path is recorded), so that the
+    dashboard counts session hours per machine where no session id is known (a terminal on a volunteer's computer)."""
+    import hashlib, socket
+    try:
+        host = socket.gethostname()
+    except OSError:
+        host = "?"
+    return "m-" + hashlib.sha256(f"{host}|{ROOT.resolve()}".encode("utf-8", "replace")).hexdigest()[:12]
+
+
 def main_commit():
     r = sh("git", "rev-parse", "HEAD", cwd=ROOT, check=False)
     return r.stdout.strip()
@@ -2363,14 +2374,49 @@ def _union_hours(iv, gap_min=MERGE_GAP_MIN):
     return tot / 3600
 
 
+LANE_SESSION_MAX = 20     # a session id with fewer tasks than this in the window is one lane's, not a machine's
+
+
+def _machine_of(d, lane_sessions=()):
+    """Which machine finished a task: the anonymous machine id (machine_id(), recorded since 2026-12-12), else its
+    session id, else only the name is known ("who:<name>"). Before the feeder submitted readings in batches
+    (2026-12-09), each lanes.py lane (its own `claude -p`, with its own session id) submitted its issues itself: a
+    person's one machine shows hundreds of session ids of a few tasks each (lane_sessions: session ids with fewer than
+    LANE_SESSION_MAX tasks in the window); those count under the name."""
+    if d.get("machine"):
+        return d["machine"]
+    s = d.get("session")
+    if s and s != "unknown" and s not in lane_sessions:
+        return "s:" + s
+    return "who:" + (d.get("who") or "?")
+
+
+def _machine_hours(recs, since):
+    """Session hours of (claimed_at, done_at, machine) records: the union of each machine's intervals (from `since`),
+    summed over machines. Per machine, not per name (2026-12-12): one person's three machines working the same hour
+    are three session hours, as their three machines' tasks are counted; per name they were one, which made
+    "tasks per session hour" look three times as fast."""
+    by = {}
+    for a, b, m in recs:
+        by.setdefault(m, []).append((max(a, since) if a else b, b))
+    return sum(_union_hours(iv) for iv in by.values())
+
+
 def activity(done, claims, states, by_type, local):
-    """Who is working now and how fast; per task type: rate per person-hour of session time, usage per task, and
-    the person-hours and weekly allowances left. Session time = the stretches in which a person's tasks were being
-    worked (claim to finish, joined across gaps under MERGE_GAP_MIN), over the last 7 days."""
+    """Who is working now and how fast; per task type: tasks per session hour (7 days, and the last 24 hours), usage
+    per task, and the person-hours and weekly allowances left. Session time = the stretches in which a machine's
+    tasks were being worked (claim to finish, joined across gaps under MERGE_GAP_MIN), summed over machines
+    (_machine_of: one computer or Claude Code session)."""
     t = now()
     wk = t - dt.timedelta(days=7)
+    day = t - dt.timedelta(days=1)
     ttype = {}
     per = {}
+    n_sess = collections.Counter(d.get("session") for d in done if (_ts(d.get("done_at", "")) or wk) > wk)
+    lane_sessions = {k for k, n in n_sess.items() if n < LANE_SESSION_MAX}
+
+    def machine_of(d):
+        return _machine_of(d, lane_sessions)
     for d in done:
         w = d.get("who") or "?"
         a, b = _ts(d.get("claimed_at", "")), _ts(d.get("done_at", ""))
@@ -2381,7 +2427,7 @@ def activity(done, claims, states, by_type, local):
     people, types = [], {}
     for w, x in per.items():
         recent = [(a, b, ty, d) for a, b, ty, d in x["done"] if b and b >= wk]
-        hrs = _union_hours([(max(a, wk) if a else b, b) for a, b, _, _ in recent])
+        hrs = _machine_hours([(a, b, machine_of(d)) for a, b, _, d in recent], wk)
         last_done = max((b for _, b, _, _ in x["done"] if b), default=None)
         last_claim = max((_ts(c.get("claimed_at", "")) for c in x["open"] if _ts(c.get("claimed_at", ""))), default=None)
         last = max([v for v in (last_done, last_claim) if v], default=None)
@@ -2392,16 +2438,22 @@ def activity(done, claims, states, by_type, local):
         people.append({"who": w, "status": "working" if mins is not None and mins <= ACTIVE_MIN else ("idle" if x["open"] else "off"),
                        "open": len(x["open"]), "open_by_type": dict(open_by), "oldest_claim": min((c.get("claimed_at", "") for c in x["open"]), default=""),
                        "last": last.isoformat() if last else "", "done_1h": d1, "done_24h": d24, "done_7d": len(recent),
-                       "hours_7d": round(hrs, 2), "per_hour_7d": round(len(recent) / hrs, 1) if hrs > 0.05 else None})
-        # per type, per person session time (a person rarely works two types at once)
+                       "hours_7d": round(hrs, 2), "per_hour_7d": round(len(recent) / hrs, 1) if hrs > 0.05 else None,
+                       "machines_7d": len({machine_of(d) for _, _, _, d in recent})})
+        # per type: session time per machine (a machine rarely works two types at once)
         for ty in {ty for _, _, ty, _ in recent}:
-            r = [(a, b) for a, b, tt, _ in recent if tt == ty]
-            T = types.setdefault(ty, {"done_1h": 0, "done_24h": 0, "done_7d": 0, "hours_7d": 0.0, "people_7d": 0, "items_7d": 0,
+            r = [(a, b, machine_of(d)) for a, b, tt, d in recent if tt == ty]
+            T = types.setdefault(ty, {"done_1h": 0, "done_24h": 0, "done_7d": 0, "hours_7d": 0.0, "hours_24h": 0.0,
+                                      "people_7d": 0, "machines_7d": set(), "machines_24h": set(), "items_7d": 0,
                                       "tokens_7d": 0, "week_pct": 0.0, "week_pct_tasks": 0})
             T["done_7d"] += len(r); T["people_7d"] += 1
-            T["hours_7d"] += _union_hours([(max(a, wk) if a else b, b) for a, b in r])
-            T["done_1h"] += sum(1 for _, b in r if (t - b).total_seconds() <= 3600)
-            T["done_24h"] += sum(1 for _, b in r if (t - b).total_seconds() <= 86400)
+            T["hours_7d"] += _machine_hours(r, wk)
+            r24 = [x for x in r if x[1] >= day]
+            T["hours_24h"] += _machine_hours(r24, day)
+            T["machines_7d"] |= {m for _, _, m in r}
+            T["machines_24h"] |= {m for _, _, m in r24}
+            T["done_1h"] += sum(1 for _, b, _ in r if (t - b).total_seconds() <= 3600)
+            T["done_24h"] += len(r24)
             for _, _, tt, d in recent:
                 if tt == ty:
                     T["items_7d"] += int(d.get("items") or 0); T["tokens_7d"] += int(d.get("tokens") or 0)
@@ -2421,9 +2473,14 @@ def activity(done, claims, states, by_type, local):
         if ty == "market_local" and local.get("expected_left") is not None:
             left, note = local["expected_left"], local.get("expected_note", "")
         T["hours_7d"] = round(T["hours_7d"], 2)
+        T["hours_24h"] = round(T["hours_24h"], 2)
+        T["machines_7d"], T["machines_24h"] = len(T["machines_7d"]), len(T["machines_24h"])
         rate = T["done_7d"] / T["hours_7d"] if T["hours_7d"] > 0.05 else None
+        rate24 = T["done_24h"] / T["hours_24h"] if T["hours_24h"] > 0.05 else None
         ppt = T["week_pct"] / T["week_pct_tasks"] if T["week_pct_tasks"] >= 5 else None
-        T.update({"per_person_hour": round(rate, 1) if rate else None, "left": int(left), "left_note": note,
+        T.update({"per_person_hour": round(rate, 1) if rate else None,     # per session hour, 7 days (name kept)
+                  "per_session_hour_24h": round(rate24, 1) if rate24 else None,
+                  "left": int(left), "left_note": note,
                   "person_hours_left": round(left / rate) if rate else None,
                   "week_pct_per_task": round(ppt, 3) if ppt is not None else None,
                   "weekly_allowances_left": round(left * ppt / 100, 1) if ppt else None,
@@ -2432,8 +2489,8 @@ def activity(done, claims, states, by_type, local):
     return {"generated": t.isoformat(), "active_min": ACTIVE_MIN, "people": sorted(people, key=lambda p: p["last"], reverse=True),
             "types": types, "working_now": len(working), "done_1h": sum(p["done_1h"] for p in people),
             "done_24h": sum(p["done_24h"] for p in people),
-            "hours_24h": round(sum(_union_hours([(max(a, t - dt.timedelta(days=1)) if a else b, b) for a, b, _, _ in x["done"]
-                                                 if b and (t - b).total_seconds() <= 86400]) for x in per.values()), 1)}
+            "hours_24h": round(sum(_machine_hours([(a, b, machine_of(d)) for a, b, _, d in x["done"] if b and b >= day], day)
+                                   for x in per.values()), 1)}
 
 
 STATUS_EVERY = float(os.environ.get("QUEUE_STATUS_EVERY", "300"))   # seconds; 0 rebuilds on every action
@@ -3254,7 +3311,8 @@ def cmd_done(a):
         QV.rmtree(dst)
     shutil.copytree(src, dst)
     rec = {"task_id": a.id, "type": c["type"], "who": a.who, "claimed_at": c["claimed_at"], "done_at": now().isoformat(),
-           "session": session_id(), "main_commit": main_commit(), "code_changes": code_changes(), "items": a.items,
+           "session": session_id(), "machine": machine_id(), "main_commit": main_commit(), "code_changes": code_changes(),
+           "items": a.items,
            "tokens": a.tokens, "notes": a.notes,
            "limits": (other_probe(a.who) if non_claude(a.who) else None) or limits_probe()}
     (WT / "done").mkdir(exist_ok=True)
@@ -3304,7 +3362,8 @@ def cmd_done_many(a):
             QV.rmtree(dst)
         shutil.copytree(src, dst)
         rec = {"task_id": tid, "type": c["type"], "who": a.who, "claimed_at": c["claimed_at"], "done_at": now().isoformat(),
-               "session": session_id(), "main_commit": main_commit(), "code_changes": cc, "items": int(e.get("items", 0)),
+               "session": session_id(), "machine": machine_id(), "main_commit": main_commit(), "code_changes": cc,
+               "items": int(e.get("items", 0)),
                "tokens": int(e.get("tokens", 0)), "notes": e.get("notes", ""), "limits": lim}
         (WT / "done").mkdir(exist_ok=True)
         (WT / "done" / f"{tid}.json").write_text(json.dumps(rec, indent=1))

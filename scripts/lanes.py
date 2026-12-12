@@ -84,6 +84,7 @@ LOGS = Path(os.environ.get("LANES_LOG_DIR", str(ROOT / "work" / "lanes")))   # t
 sys.path.insert(0, str(ROOT / "scripts" / "markets"))
 import prefetch_zooms  # noqa: E402  the reader rules, inline (no instruction file to read)
 import reader_auth  # noqa: E402  a reader's CLI login failed: stop every lane, release the claims, say how to sign in
+import screen_scale  # noqa: E402  the feeder's Haiku screen processes / claim rounds / pool, from memory and cores
 # loaded by path: putting scripts/ on sys.path would shadow the stdlib `queue` with scripts/queue.py
 _su_spec = importlib.util.spec_from_file_location("self_update", Path(__file__).resolve().parents[1] / "scripts" / "self_update.py")
 self_update = importlib.util.module_from_spec(_su_spec)  # noqa: E402  restart on main's new code; central reader settings (scripts/reader_settings.json)
@@ -313,6 +314,23 @@ def feeder_state(who):
         return {}
 
 
+def qwho_after_update(a):
+    """The queue --who the restarted lanes.py will use: for Codex it names the central model, which the update may have
+    changed; then the claims (made under the old label, in the old label's feeder state) cannot be handed off and are
+    released as before. None if it cannot be told."""
+    if a.engine != "codex":
+        return qwho(a)
+    saved = getattr(a, "_codex_fixed", None)
+    try:
+        a._codex_fixed = None
+        c = reader_conf(a)
+        return self_update.who_label(a.who, c["model"], c["effort"])
+    except Exception:
+        return None
+    finally:
+        a._codex_fixed = saved
+
+
 def _slug(who):
     import re
     return re.sub(r"[^a-z0-9]+", "-", who.lower()).strip("-") or "anon"
@@ -495,13 +513,15 @@ def memory_mb():
     return None, None
 
 
-def machine_max_lanes(total_mb=None, cpus=None):
-    """The most lanes this computer should run: its memory less 3 GB for the system, the feeder and the browser,
-    divided by LANE_MB; and 25 a CPU core (lanes mostly wait on the model; their short commands need some CPU)."""
+def machine_max_lanes(total_mb=None, cpus=None, screen_calls=12):
+    """The most lanes this computer should run: its memory less 3 GB for the system, the feeder (with its usual 12
+    Haiku screen processes) and the browser, less SCREEN_MB for each screen process above those 12
+    (screen_scale.choose() gives the feeder more where memory allows), divided by LANE_MB; and 25 a CPU core (lanes
+    mostly wait on the model; their short commands need some CPU)."""
     if total_mb is None:
         total_mb = memory_mb()[0]
     cpus = cpus or os.cpu_count() or 4
-    by_mem = (total_mb - 3072) // LANE_MB if total_mb else 40
+    by_mem = (total_mb - 3072 - max(0, screen_calls - 12) * SCREEN_MB) // LANE_MB if total_mb else 40
     return int(max(4, min(400, by_mem, 25 * cpus)))
 
 
@@ -573,7 +593,7 @@ SPRINT_AUTO_HOURS = float(os.environ.get("LANES_SPRINT_AUTO_HOURS", "24"))  # --
 SPRINT_SCREEN_CALLS = int(os.environ.get("LANES_SPRINT_SCREEN_CALLS", "24"))   # the feeder's Haiku processes
 SPRINT_FILLERS = int(os.environ.get("LANES_SPRINT_FILLERS", "3"))    # the feeder's claim+pre-locate rounds at once
 SPRINT_PRE_POOL = int(os.environ.get("LANES_SPRINT_PRE_POOL", "32"))   # issues the feeder prepares at once
-SCREEN_MB = 160           # one `claude -p --model haiku` screen process (measured RSS ~145 MB)
+SCREEN_MB = screen_scale.SCREEN_MB     # one `claude -p --model haiku` screen process (measured RSS 148-151 MB)
 
 
 def sprint_max_lanes(total_mb=None, cpus=None, screen_calls=SPRINT_SCREEN_CALLS):
@@ -632,18 +652,34 @@ def sprint_advice(want, got, rate_h, lim=None):
     return s
 
 
-def sprint_feeder_env():
-    """The feeder's environment in a sprint: more Haiku screen processes and claim rounds (a setting the volunteer
-    gave in the environment wins)."""
+def feeder_env(sprint=False):
+    """The feeder's environment: its Haiku screen processes, claim rounds and pre-locate pool for this machine
+    (scripts/markets/screen_scale.py: sprint-level or more where memory and cores allow, never below the old 12 / 2 /
+    24); a sprint asks for at least SPRINT_SCREEN_CALLS / SPRINT_FILLERS / SPRINT_PRE_POOL where memory allows the
+    calls (2026-12-10: on a session shared with other heavy jobs, memory ran out and the kernel killed the feeder).
+    A setting the volunteer gave in the environment wins. Returns (env, settings)."""
     e = dict(os.environ)
-    avail = memory_mb()[1]
-    # the extra screen processes only where memory is free for them (2026-12-10: on a session shared with other heavy
-    # jobs, memory ran out and the kernel killed the feeder)
-    calls = SPRINT_SCREEN_CALLS if avail is None or avail >= MIN_FREE_MB + 2 * SPRINT_SCREEN_CALLS * SCREEN_MB else 12
-    e.setdefault("MARKET_SCREEN_CALLS", str(calls))
-    e.setdefault("MARKET_FILLERS", str(SPRINT_FILLERS))
-    e.setdefault("MARKET_PRE_POOL", str(SPRINT_PRE_POOL))
-    return e
+    c = screen_scale.settings(e, floor=SPRINT_SCREEN_CALLS if sprint else None)
+    if sprint:
+        if not e.get("MARKET_FILLERS"):
+            c["fillers"] = max(c["fillers"], SPRINT_FILLERS)
+        if not e.get("MARKET_PRE_POOL"):
+            c["pool"] = max(c["pool"], SPRINT_PRE_POOL)
+    for k, v in screen_scale.ENV.items():
+        e[v] = str(c[k])
+    return e, c
+
+
+def sprint_feeder_env():
+    """The feeder's environment in a sprint (feeder_env(sprint=True))."""
+    return feeder_env(True)[0]
+
+
+# restart on new code without draining (scripts/markets/feeder.py, HANDOFF): lanes get this long to finish the issue
+# they are reading; the feeder this long to record a claim in progress and finish issues being prepared
+HANDOFF = os.environ.get("MARKET_HANDOFF", "1") != "0"
+HANDOFF_WAIT = int(os.environ.get("LANES_HANDOFF_WAIT", "180"))
+HANDOFF_FEEDER_WAIT = int(os.environ.get("LANES_HANDOFF_FEEDER_WAIT", "600"))
 
 
 SCREEN_BROKEN_EXIT = 11      # this machine's Haiku page screen cannot work (no Pillow): not worth restarting
@@ -789,12 +825,15 @@ def main():
     stop = until_dt(a.until)
     lanes = {}            # lane -> (Popen, start time)
     fd = {"p": None}      # the running feeder
+    # the feeder's screen settings, chosen once from this machine's memory and cores (logged below); the lanes'
+    # memory cap leaves room for its screen processes
+    fenv, fscr = feeder_env(a.sprint)
     if a.sprint:
         # never over memory: the most lanes memory allows with the sprint's Haiku screen processes, or --max-lanes
         # if lower
-        hi = min(a.max_lanes or 10 ** 6, sprint_max_lanes())
+        hi = min(a.max_lanes or 10 ** 6, sprint_max_lanes(screen_calls=fscr["calls"]))
     else:
-        hi = (a.max_lanes or machine_max_lanes()) if a.auto else a.lanes      # lane numbers 1..hi
+        hi = (a.max_lanes or machine_max_lanes(screen_calls=fscr["calls"])) if a.auto else a.lanes      # lane numbers 1..hi
     au = {"cap": hi if a.sprint else min(a.lanes, hi), "changed": time.time(), "peak": 0, "hist": [], "crashes": [],
           "reads": []}
 
@@ -817,7 +856,7 @@ def main():
         fd["p"] = subprocess.Popen([PY, str(FEEDER), "run", "--who", qwho(a), "--budget",
                                     "fixed", "--fixed-width", str(au["cap"]), "--notes",
                                     f"lanes.py {a.engine} x{au['cap']}" + (" sprint" if a.sprint else " auto" if a.auto else "")] + extra,
-                                   cwd=ROOT, env=sprint_feeder_env() if a.sprint else None, stdin=subprocess.DEVNULL, stdout=open(LOGS / "feeder.log", "a", encoding="utf-8"),
+                                   cwd=ROOT, env=fenv, stdin=subprocess.DEVNULL, stdout=open(LOGS / "feeder.log", "a", encoding="utf-8"),
                                    stderr=subprocess.STDOUT)
 
     def stop_feeder():
@@ -908,6 +947,51 @@ def main():
             time.sleep(10)
         shutdown()
 
+    def handoff(why):
+        """Restart on new code without draining (feeder.py HANDOFF): the feeder keeps its claimed and prepared issues
+        for the restarted run instead of releasing them; running lanes finish their issue (`next` tells them FINISHED)
+        for up to HANDOFF_WAIT seconds, then any still running are ended (the restarted run hands their issues out
+        again). Falls back to drain() (release) if the feeder cannot hand off. Returns True if it handed off."""
+        r = subprocess.run([PY, str(FEEDER), "stop", "--who", qwho(a), "--handoff"], cwd=ROOT,
+                           stdin=subprocess.DEVNULL, capture_output=True, text=True, encoding="utf-8", errors="replace")
+        if r.returncode != 0 or not (r.stdout or "").startswith("HANDOFF"):
+            drain(why)
+            return False
+        log(f"{why}: restarting without draining; running readers finish their issue (up to {HANDOFF_WAIT} s); the "
+            "claimed and prepared issues are kept for the restarted run")
+        t_end = time.time() + HANDOFF_WAIT
+        while any(p.poll() is None for p, _ in lanes.values()) and time.time() < t_end:
+            time.sleep(3)
+        left = [p for p, _ in lanes.values() if p.poll() is None]
+        for p in left:
+            p.terminate()
+        for p in left:
+            try:
+                p.wait(30)
+            except subprocess.TimeoutExpired:
+                p.kill()
+        if left:
+            log(f"ended {len(left)} lanes still reading after {HANDOFF_WAIT} s; the restarted run reads their issues again")
+        lanes.clear()
+        feeder = fd["p"]
+        if feeder:
+            # it records a claim in progress and lets issues being prepared finish (MARKET_HANDOFF_PREP_WAIT), then exits
+            t_end = time.time() + HANDOFF_FEEDER_WAIT
+            while feeder.poll() is None and time.time() < t_end and not feeder_state(qwho(a)).get("idle_stop"):
+                time.sleep(2)       # (idle_stop: it was stopping anyway, released and waits only for readers)
+            if feeder.poll() is None:
+                log(f"the feeder did not hand off within {HANDOFF_FEEDER_WAIT} s: ending it (its state is kept)")
+                feeder.terminate()
+                try:
+                    feeder.wait(30)
+                except subprocess.TimeoutExpired:
+                    feeder.kill()
+            fd["p"] = None
+        st = feeder_state(qwho(a))
+        log(f"handed off: {len(st.get('ready') or [])} prepared issues, {len(st.get('preparing') or [])} to prepare, "
+            f"{len(st.get('handed') or {})} to read again, {len(st.get('submit_pending') or [])} to submit")
+        return True
+
     def on_signal(sig, frm):
         log("interrupted (Ctrl-C or kill): stopping lanes and releasing unread issues")
         shutdown()
@@ -935,9 +1019,8 @@ def main():
     self_update.announce(log)
     rc = reader_conf(a)
     log(f"lanes started: {a.engine}" + f" ({rc['structure']} reader)" + ", " +
-        (f"--sprint from {au['cap']} lanes (the most this computer's memory allows; at least {a.min_lanes}), feeder "
-         f"with {sprint_feeder_env()['MARKET_SCREEN_CALLS']} screen calls and "
-         f"{sprint_feeder_env()['MARKET_FILLERS']} claim rounds" if a.sprint else
+        (f"--sprint from {au['cap']} lanes (the most this computer's memory allows; at least {a.min_lanes})"
+         if a.sprint else
          f"--auto from {au['cap']} lanes (between {a.min_lanes} and {hi})" if a.auto else f"{a.lanes} lanes") +
         f", for {qwho(a)}" + (f", until {stop:%H:%M}" if stop else "") +
         (f"; stops at {a.stop_at:g}% of each 5-hour window, " if a.stop_at is not None else "; ") +
@@ -946,6 +1029,7 @@ def main():
                                                   f"{a.hours:g} h" if a.hours is not None else "",
                                                   f"until {stop:%H:%M}" if stop else "") if x) if
            (a.max_issues is not None or a.hours is not None) else ""))
+    log("feeder " + screen_scale.note(fscr))
     if not a._metered:
         log("Codex runs unmetered: no usage meter is read and nothing stops at a usage percentage (or "
             "--week-stop-at); when Codex's own usage limit is hit, readers release their issue and lanes.py pauses "
@@ -970,10 +1054,13 @@ def main():
             break
         new = self_update.pending(upd, do_pull=True)
         if new:
-            # main has new pipeline code: finish what is being read (no claim is lost: unread issues are released,
-            # issues being read are submitted), then restart with the same command line on the new code
+            # main has new pipeline code: hand the claimed and prepared issues to the restarted run (handoff; lanes
+            # finish the issue they are reading), then restart with the same command line on the new code
             if fd["p"] or lanes:
-                drain(f"main updated to {new[:10]}")
+                if HANDOFF and qwho_after_update(a) == qwho(a):
+                    handoff(f"main updated to {new[:10]}")
+                else:
+                    drain(f"main updated to {new[:10]}")
             self_update.reexec(new, log)
         if stop_path(a.who).exists():
             if fd["p"]:

@@ -2,8 +2,9 @@
 
 `queue.py claim` already pulls main before each claim (update_main), so a volunteer's checkout is current on disk; but
 a process started days ago still runs the code it loaded at its start. These helpers let it notice that main moved
-(and touched the pipeline: queue.PIPELINE_PATHS) and restart itself with the same command line once its readers have
-finished, logging "updated to <sha>".
+(and touched the pipeline: queue.PIPELINE_PATHS) and restart itself with the same command line, logging "updated to
+<sha>". The restart hands the feeder's claimed and prepared issues to the new process instead of releasing them
+(scripts/markets/feeder.py, HANDOFF; MARKET_HANDOFF=0: the old drain-and-release restart).
 
 - pending(start): the new HEAD if HEAD differs from `start` and the change touches pipeline paths, else None.
   Never while the checkout has local pipeline changes (queue.code_changes(): such a machine is refused work anyway,
