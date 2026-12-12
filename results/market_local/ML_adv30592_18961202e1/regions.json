@@ -1,0 +1,115 @@
+{
+ "issue": "ML_adv30592_18961202e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8783,
+   "ocr_real_words": 0.828,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.804,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36278209"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3606,
+   "ocr_real_words": 0.687,
+   "ocr_clean": 0.824,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.578,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36278210"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3977,
+   "ocr_real_words": 0.791,
+   "ocr_clean": 0.917,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.741,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36278211"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6147,
+   "ocr_real_words": 0.833,
+   "ocr_clean": 0.928,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.79,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36278212"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv30592_18961202_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.305,
+    0.745,
+    0.419,
+    0.83
+   ],
+   "ocr_hint": "NELIGH MARKETS.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "neligh.advantage-preservation.com",
+  "title_id": "adv30592",
+  "source_title_id": "30592",
+  "source_title": "Antelope Tribune",
+  "town": "Neligh",
+  "state": "Nebraska",
+  "source_issue": "Padv_neligh_30592_189612_18961202",
+  "source_shard": "20261211-120901_00111",
+  "pages": [
+   2
+  ],
+  "page_urls": {
+   "2": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36278210"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00184,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
