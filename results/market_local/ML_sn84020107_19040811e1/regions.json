@@ -1,0 +1,128 @@
+{
+ "issue": "ML_sn84020107_19040811e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 4928,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.929,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_europeanstarling_ver01:data:sn84020107:00542866317:1904081101:0255"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3703,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_europeanstarling_ver01:data:sn84020107:00542866317:1904081101:0256"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3812,
+   "ocr_real_words": 0.939,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_europeanstarling_ver01:data:sn84020107:00542866317:1904081101:0257"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2300,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.067,
+   "ocr_q": 0.935,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_europeanstarling_ver01:data:sn84020107:00542866317:1904081101:0258"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19040811_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.424,
+    0.55,
+    0.568,
+    0.774
+   ],
+   "ocr_hint": "Bept PorkBept 12.02 11.96 11.96 1216\nOct 12.12 12.00 12.06 12 23\n12.10\nChicago\u2014Hog*. 28,000; Oattle, 8,000. -\nKansas OUT\u2014Hogs, 14,000 Cattle, 6,000\nSouth Omaha\u2014",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84020107_19040811_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.424,
+    0.79,
+    0.568,
+    0.908
+   ],
+   "ocr_hint": "Bept. wheat\u2014Opened 87-14; close 90\nDec Wheat-Opened (8814; close, 9014;\nHay opened 89k; closed 92\nSept corn\u2014Opened 47k; close 4814-14\nDec. son\u2014Opened 4414; dose",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00725,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
