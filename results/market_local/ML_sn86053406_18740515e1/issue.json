@@ -1,0 +1,51 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn86053406_18740515e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.01,
+    0.79,
+    0.14,
+    0.805
+   ],
+   "distant": false,
+   "heading": "Corn is selling at $4 per barrel",
+   "market_place": "Columbia, Tennessee",
+   "date_text": null,
+   "source_text": null,
+   "note": "Over the County item",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": null,
+     "price_text": "4",
+     "per_text": "per barrel",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Columbia",
+    "state": "TN",
+    "lat": 35.616214,
+    "lon": -87.048754,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The \"Columbia Market\" table at the top right of the page (about x 0.78-0.88, y 0.04-0.10) lies outside the supplied image boxes, so it is not transcribed. Cotton talk at \"20 cents per pound next fall\" in the Silver Creek items is an expectation, not a market report."
+}
