@@ -1,0 +1,127 @@
+{
+ "issue": "ML_sn85038158_18720208e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7308,
+   "ocr_real_words": 0.86,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.846,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283636:1872020801:0519"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 7098,
+   "ocr_real_words": 0.757,
+   "ocr_clean": 0.922,
+   "ocr_digits": 0.086,
+   "ocr_q": 0.713,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283636:1872020801:0520"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7875,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.934,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283636:1872020801:0521"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8391,
+   "ocr_real_words": 0.723,
+   "ocr_clean": 0.913,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.675,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283636:1872020801:0522"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18720208_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.252,
+    0.508,
+    0.374,
+    0.676
+   ],
+   "ocr_hint": "Corn alcal, bush 10\nPotatoes, 50a '0\nWhite Beans ........ .0a 2 00\nPried Apples, lb.. 5t 11 Hillsboro Prices Current\nCorrected Weekly by Soott t Boads, Wholesal",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18720208_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.252,
+    0.793,
+    0.374,
+    0.927
+   ],
+   "ocr_hint": "Carefully Corrected from tbrCity Dallies of Toei\nWLeat Wbfte, winter, baih 1 ftO I to\n\" Bod, winter, I tout I c&\nCorn 4c.o( !M\nOati AWtiU 44\nBarley, fall ....w ",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00675,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
