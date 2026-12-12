@@ -1,0 +1,131 @@
+{
+ "issue": "ML_sn84020107_19200707e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3818,
+   "ocr_real_words": 0.96,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.971,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014667:1920070701:0525"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3055,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.926,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014667:1920070701:0526"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 4741,
+   "ocr_real_words": 0.842,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.066,
+   "ocr_q": 0.807,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014667:1920070701:0527"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3548,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.91,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014667:1920070701:0528"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19200707_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.338,
+    0.045,
+    0.512,
+    0.274
+   ],
+   "ocr_hint": "market opened .strong, closed, weak;\nsteers, $10 @16.SO* cows & hotfora.\n$3.7S@ l-2i7.fi; Stockers & feodors\n'\u25a0 Hogs receipts. ,8,200; market 10\nto 15^oents hig",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19200707_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.339,
+    0.207,
+    0.515,
+    0.498
+   ],
+   "ocr_hint": "St. Joseph\u2014Receipt s, 6,006; mar market, -\nket, market, steady to 15 up; top, $15.80;\nBulk. 14.50 15.65.\nKansas City\u2014-Receipts,, 5,000;!\nmarket, 10 up: top,-$15",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00728,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   12,
+   19,
+   20
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
