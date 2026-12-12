@@ -1,0 +1,104 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84020107_19041105e1",
+ "pages_checked": [
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.685,
+    0.512,
+    0.807,
+    0.636
+   ],
+   "distant": true,
+   "heading": "CHICAGO DAILY MARKET",
+   "market_place": "Chicago",
+   "date_text": "Nov. 5",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 486.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.685,
+    0.674,
+    0.807,
+    0.707
+   ],
+   "distant": false,
+   "heading": "Beatrice Grain Markets",
+   "market_place": "Beatrice",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "Wheat",
+     "price_text": "$1.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": "Mixed",
+     "price_text": "42",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": "White",
+     "price_text": "42",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": "25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Beatrice",
+    "state": "NE",
+    "lat": 40.267947,
+    "lon": -96.746795,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Northwest Receipts, Chicago Car Lots and Bank Statement are included in the Chicago wire block or skipped."
+}
