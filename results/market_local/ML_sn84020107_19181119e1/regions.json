@@ -1,0 +1,169 @@
+{
+ "issue": "ML_sn84020107_19181119e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2393,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.927,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014849:1918111901:0098"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3137,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.089,
+   "ocr_q": 0.884,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014849:1918111901:0099"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4254,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.07,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014849:1918111901:0100"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2906,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014849:1918111901:0101"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19181119_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.8,
+    0.683,
+    0.97,
+    0.85
+   ],
+   "ocr_hint": "Corn, yellow __*l.i0\nCorn, No. 0 i\\ nte .JI.49\nNo. 1 wheat _ -$2M\nCream ....\u2014 -64c\nNo. 1 eggs. 58c\nNo. 2 eggs.50c\nHeavy hens .*.20c\nSpring chickens and roosters",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19181119_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.794,
+    0.735,
+    0.968,
+    0.877
+   ],
+   "ocr_hint": "Ckfb roartry ana Produce\nPnrnlebed by tha Beatrice Cold\n\u25a0tc rag.\nCream ....\u2014 -64c\nNo. 1 eggs. 58c\nNo. 2 eggs.50c\nHeavy hens .*.20c\nSpring chickens and roosters.",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84020107_19181119_e1_s03",
+    "box": [
+     0.799,
+     0.505,
+     0.978,
+     0.618
+    ],
+    "ocr_hint": "South Omaha, Nov. 19.\u2014Cattle\u2014RetJ\ncelpt.s 15,000; market slow, lower* besftig\nsteady; steers 9.00\u00ae 18.50; cows St heifrvfi\neis 4.75\u00ae 1150; Stockers & feeders 5.",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.794,
+     0.735,
+     0.968,
+     0.877
+    ],
+    "ocr_hint": "Ckfb roartry ana Produce\nPnrnlebed by tha Beatrice Cold\n\u25a0tc rag.\nCream ....\u2014 -64c\nNo. 1 eggs. 58c\nNo. 2 eggs.50c\nHeavy hens .*.20c\nSpring chickens and roosters."
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00623,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   12,
+   19,
+   20
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
