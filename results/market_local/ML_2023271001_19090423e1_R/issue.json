@@ -1,0 +1,223 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2023271001_19090423e1_R",
+ "pages_checked": [
+  4,
+  5
+ ],
+ "reports": [
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.17,
+    0.34,
+    0.57,
+    0.38
+   ],
+   "distant": false,
+   "heading": "Wheat market last Friday",
+   "market_place": "Gordon",
+   "date_text": "last Friday",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "No. 2",
+     "price_text": "$1.02",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "Macaroni",
+     "price_text": ".86",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Gordon",
+    "state": "NE",
+    "lat": 42.8078399,
+    "lon": -102.2032785,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.27,
+    0.34,
+    0.57,
+    0.38
+   ],
+   "distant": false,
+   "heading": "Wheat market last Friday",
+   "market_place": "Rushville",
+   "date_text": "last Friday",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "No. 2",
+     "price_text": "$1.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "Macaroni",
+     "price_text": ".50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Rushville",
+    "state": "NE",
+    "lat": 42.7183176,
+    "lon": -102.4640647,
+    "miles": 14.6,
+    "tier": "nearby",
+    "terminal": false,
+    "cls": "local"
+   }
+  },
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.34,
+    0.14,
+    0.46,
+    0.21
+   ],
+   "distant": false,
+   "heading": "Market report, Thursday.",
+   "market_place": null,
+   "date_text": "Thursday",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "No. 2",
+     "price_text": "$1.03",
+     "per_text": "bu.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "Macaroni",
+     "price_text": ".87",
+     "per_text": "bu.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": ".43",
+     "per_text": "bu.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Rye",
+     "grade_text": null,
+     "price_text": ".60",
+     "per_text": "bu.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Barley",
+     "grade_text": null,
+     "price_text": ".50",
+     "per_text": "bu.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Shell corn",
+     "grade_text": null,
+     "price_text": ".54",
+     "per_text": "bu.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Potatoes",
+     "grade_text": null,
+     "price_text": ".40",
+     "per_text": "bu.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": ".25",
+     "per_text": "lb.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cream",
+     "grade_text": null,
+     "price_text": ".25",
+     "per_text": "lb.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Eggs",
+     "grade_text": null,
+     "price_text": ".15",
+     "per_text": "doz.",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Gordon",
+    "state": "NE",
+    "lat": 42.8078399,
+    "lon": -102.2032785,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 4 wheat table bboxes are approximate; the two columns share one small table (Gordon left, Rushville right), so the Gordon bbox 0.17-0.57 should really end near x 0.43 and the Rushville bbox starts near x 0.33. Wheat market last Friday is the only date printed."
+}
