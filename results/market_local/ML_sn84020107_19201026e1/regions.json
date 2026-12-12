@@ -1,0 +1,131 @@
+{
+ "issue": "ML_sn84020107_19201026e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4748,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.944,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014679:1920102601:0076"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3441,
+   "ocr_real_words": 0.95,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.955,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014679:1920102601:0077"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 2866,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.097,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014679:1920102601:0078"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2916,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014679:1920102601:0079"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19201026_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.179,
+    0.33,
+    0.322,
+    0.438
+   ],
+   "ocr_hint": "Wheat market, 4 to 8c up; re receipts -\nceipts receipts 131 cars.\nCorn market, 1 to 2c up; receipts\n25 cars. ,\nOats market, 1 to 12c up; re receipts -",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19201026_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.179,
+    0,
+    0.324,
+    0.285
+   ],
+   "ocr_hint": "BEATRICE MARKETS\n(Furnished by Black Bros.)\nWheat .-. $1.85\nOats No. 2- 46c\nCorn No. 2 old...6Cc Ducks ........................ ................. 15ci\nEggs . 46",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00628,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   12,
+   19,
+   20
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
