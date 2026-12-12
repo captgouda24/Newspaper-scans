@@ -1,0 +1,109 @@
+{
+ "issue": "ML_sn84020107_19080903e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014886:1908090301:0282"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014886:1908090301:0283"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014886:1908090301:0284"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014886:1908090301:0285"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19080903_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.353,
+    0.708,
+    0.421,
+    0.792
+   ],
+   "ocr_hint": "Local Markets.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19080903_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.319,
+    0.736,
+    0.455,
+    0.801
+   ],
+   "ocr_hint": "Local Markets.\nWheat ..\nWhite corn .66\nYellow corn .65\nMixed corn .64\nWThite oats.43\nMixed oats.42",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84020107_19080903_e1_s03",
+    "box": [
+     0.317,
+     0.355,
+     0.457,
+     0.671
+    ],
+    "ocr_hint": "Kansas City Live Stock Market.\nCATTLE\u2014Receipts, 10,000, in including -\ncluding including 1,500 southerns. Market\nsteady. Native steers, $4.25@7.50;\nsouthern ste",
+    "distant_cities": [
+     "kansas city"
+    ]
+   },
+   {
+    "page_seq": 3,
+    "page_id": "sn84020107_19080903_e1_s03",
+    "box": [
+     0.336,
+     0.007,
+     0.456,
+     0.103
+    ],
+    "ocr_hint": "LIVE STOCK MARKET\nChicao.g Sept. 2.",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.319,
+     0.736,
+     0.455,
+     0.801
+    ],
+    "ocr_hint": "Local Markets.\nWheat ..\nWhite corn .66\nYellow corn .65\nMixed corn .64\nWThite oats.43\nMixed oats.42"
+   }
+  ]
+ }
+}
