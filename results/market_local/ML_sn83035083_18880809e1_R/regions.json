@@ -1,0 +1,139 @@
+{
+ "issue": "ML_sn83035083_18880809e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7155,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.935,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296026839:1888080901:0362"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6875,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296026839:1888080901:0363"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6001,
+   "ocr_real_words": 0.866,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.856,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296026839:1888080901:0366"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9683,
+   "ocr_real_words": 0.841,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.826,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296026839:1888080901:0367"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9230,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296026839:1888080901:0364"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8579,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.066,
+   "ocr_q": 0.952,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296026839:1888080901:0365"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035083_18880809_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.159,
+    0.083,
+    0.283,
+    0.223
+   ],
+   "ocr_hint": "CORN. Ears. 25o\nOATS 35o\nBAT. per ton\nPOTATOES, per ba. 7ssoo\narriiis 1x1911\nBUTTER, per lb.. 12c\nLARD 80\nEG OS, per dot. '. 11a\nCHICKENS, per lb,live. 687e. dr",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.04549,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
