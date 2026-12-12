@@ -1,0 +1,107 @@
+{
+ "issue": "ML_sn85067106_18991125e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3322,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.904,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_capehart_ver02:data:sn85067106:00211664034:1899112501:0111"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3479,
+   "ocr_real_words": 0.959,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.967,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_capehart_ver02:data:sn85067106:00211664034:1899112501:0112"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3253,
+   "ocr_real_words": 0.95,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.952,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_capehart_ver02:data:sn85067106:00211664034:1899112501:0113"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2893,
+   "ocr_real_words": 0.857,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.848,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_capehart_ver02:data:sn85067106:00211664034:1899112501:0114"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85067106_18991125_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.845,
+    0.041,
+    0.994,
+    0.215
+   ],
+   "ocr_hint": "CORN-No. 2 W \u00a9 7\nOATS\u2014No. 2. \u201e\nrye\u2014 No. 2\nHAY\u2014Choice timothy. \u00ae \u201e 52\nBUTTER.... \u2022 7 W \u00a97a\nEGGS ..... J * 23 WHEAT-No. 2 red 3 \u00a95 75\nCORN\u2014No. 2 ,u \u00a97l\nOATS\u2014No. 2",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00366,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
