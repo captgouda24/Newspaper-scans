@@ -1,0 +1,93 @@
+{
+ "issue": "ML_sn84020107_19110825e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:0051701493A:1911082501:1154"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:0051701493A:1911082501:1155"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:0051701493A:1911082501:1156"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:0051701493A:1911082501:1157"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19110825_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.325,
+    0.658,
+    0.635,
+    0.855
+   ],
+   "ocr_hint": "to pay current prices.\nchoice beef steers $6.2b to 6.60; fair\nto good beef steers $6.00 to 6.2b;\ncommon to fair beef steers $b.OO to\n5.90; good to choice heifer",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19110825_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.467,
+    0.217,
+    0.637,
+    0.549
+   ],
+   "ocr_hint": "the same time, the market at tn<\nopening was none too active, thi\ntrade being a little dull.\nChicago, Aug. 2 4\u2014Cattle \u2014 Re\nceipts estimated at 4,000; marke\nweak",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00696,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   12,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

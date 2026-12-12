@@ -1,0 +1,93 @@
+{
+ "issue": "ML_sn84020107_19090206e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014898:1909020601:0214"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014898:1909020601:0215"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014898:1909020601:0216"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014898:1909020601:0217"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19090206_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.444,
+    0.008,
+    0.588,
+    0.154
+   ],
+   "ocr_hint": "LATEST GRAIN AND\nWheat . '\nMixed corn 51\n(fellow corn. .*\u2022. 51\nWhite corn . .. ..52\nMixed oats . \u2014 .. \u2014 44\nWhite oats.... 45",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19090206_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.444,
+    0.207,
+    0.587,
+    0.351
+   ],
+   "ocr_hint": "No. 2 hard wheat .... 1.03 to 1.09\nNo. 3 hard wheat 1.01% to 1.07%\nNo. 4 hard wheat .... <97 to 1.03%\nNo. 2 mixed corn.58%\nNo. 3 mixed com {. 58%\nNo. 2 yellow c",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00694,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   12,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
