@@ -1,0 +1,184 @@
+{
+ "issue": "ML_adv34918_19010110e1",
+ "pages": [
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7118,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.931,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://creteheritagesocietyne.advantage-preservation.com/viewer/GetPdfFile?77464906"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4828,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.824,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://creteheritagesocietyne.advantage-preservation.com/viewer/GetPdfFile?77464907"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3778,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.857,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://creteheritagesocietyne.advantage-preservation.com/viewer/GetPdfFile?77464908"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 5900,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://creteheritagesocietyne.advantage-preservation.com/viewer/GetPdfFile?77464909"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4496,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://creteheritagesocietyne.advantage-preservation.com/viewer/GetPdfFile?77464910"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3537,
+   "ocr_real_words": 0.852,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.836,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://creteheritagesocietyne.advantage-preservation.com/viewer/GetPdfFile?77464911"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv34918_19010110_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.01,
+    0.226,
+    0.609,
+    0.357
+   ],
+   "ocr_hint": "paid for Block, grain, etc.: J M Rhine\nIlogs $4 00to 430 \u2022lames F McCargar\nCattle $3.50 to 430\nWheat 55 1u John G Franta\nCorn 27c r>u\nOats JOc bn was a fine sup",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "creteheritagesocietyne.advantage-preservation.com",
+  "title_id": "adv34918",
+  "source_title_id": "34918",
+  "source_title": "Crete Vidette",
+  "town": "Crete",
+  "state": "Nebraska",
+  "source_issue": "Padv_creteheritagesocietyne_34918_190101_19010110",
+  "source_shard": "20261210-015948_00052",
+  "pages": [
+   5,
+   6
+  ],
+  "page_urls": {
+   "5": "https://creteheritagesocietyne.advantage-preservation.com/viewer/GetPdfFile?77464908",
+   "6": "https://creteheritagesocietyne.advantage-preservation.com/viewer/GetPdfFile?77464909"
+  }
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 6,
+    "page_id": "adv34918_19010110_e1_s06",
+    "box": [
+     0.661,
+     0,
+     0.841,
+     0.14
+    ],
+    "ocr_hint": "THE LIVE STOCK MARKET.\nLatest Quotations from South Omaha\nUnion Stock Yards\u2014Cattle\u2014There was\na * o o d run o f c a t t l e a n d as o t h e r mar\nk e t s w e r ",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   5
+  ],
+  "failed": [],
+  "local_pages": [
+   5
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00184,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   5,
+   7,
+   9,
+   10
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
