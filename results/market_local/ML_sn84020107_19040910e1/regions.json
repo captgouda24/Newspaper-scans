@@ -1,0 +1,116 @@
+{
+ "issue": "ML_sn84020107_19040910e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4734,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_europeanstarling_ver01:data:sn84020107:00542866317:1904091001:0355"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4044,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.937,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_europeanstarling_ver01:data:sn84020107:00542866317:1904091001:0356"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5000,
+   "ocr_real_words": 0.944,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.944,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_europeanstarling_ver01:data:sn84020107:00542866317:1904091001:0357"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3091,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.927,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_europeanstarling_ver01:data:sn84020107:00542866317:1904091001:0358"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19040910_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.426,
+    0.604,
+    0.569,
+    0.731
+   ],
+   "ocr_hint": "Oct 10.92 10.77 10 80-82 10.90-9\n10.02\nJan. 12.57 12 47 12.47 12.S2\n12.55\nChicago\u2014Hogs. 7,000; Cattle, 800\nKansas Out\u2014Hogs, 3,000 Oattle, 1,000\nWheat. 177\nOorn.",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00698,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
