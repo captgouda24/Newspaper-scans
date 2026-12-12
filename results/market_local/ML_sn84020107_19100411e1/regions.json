@@ -1,0 +1,134 @@
+{
+ "issue": "ML_sn84020107_19100411e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014916:1910041101:0458"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014916:1910041101:0459"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014916:1910041101:0460"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014916:1910041101:0461"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014916:1910041101:0462"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014916:1910041101:0463"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19100411_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.553,
+    0.76,
+    0.694,
+    0.915
+   ],
+   "ocr_hint": "Local Grain Market:\nWheat . ~. .... ... ..$1.00\nWhite corn ............ 52c\nYellow corn ..... lo\nMixed corn . $\u2022\u2022\u2022. $ ..... \u2022\u2022\u2022...... 51o\nEar corn ,. tOc\nWhite ",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84020107_19100411_e1_s03",
+    "box": [
+     0.55,
+     0.554,
+     0.696,
+     0.895
+    ],
+    "ocr_hint": "Wheat 10; corn 195; oats 86.\nHogs \u2014 Chicago 28,000; Kansas\nCity 9,000; Omaha 3,700.\nMarket 15c to 25c lower.\nCattle \u2014 Chicago 26,000; Kansas Market 10c lower. '",
+    "distant_cities": [
+     "chicago",
+     "kansas city",
+     "omaha"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.553,
+     0.76,
+     0.694,
+     0.915
+    ],
+    "ocr_hint": "Local Grain Market:\nWheat . ~. .... ... ..$1.00\nWhite corn ............ 52c\nYellow corn ..... lo\nMixed corn . $\u2022\u2022\u2022. $ ..... \u2022\u2022\u2022...... 51o\nEar corn ,. tOc\nWhite "
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00951,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
