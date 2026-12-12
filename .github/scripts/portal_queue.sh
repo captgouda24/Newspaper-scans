@@ -1,0 +1,109 @@
+#!/usr/bin/env bash
+# Put every portal shard staged on Hugging Face into the reading queue (run by .github/workflows/portal_queue.yml).
+#
+# The scrape jobs (scrape_portals.yml -> scripts/portal/stage_new.sh) stage new Advantage / UNL shards on HF
+# (market_local/page_images/portal/, bulk_regions/portal/) but commit nothing: a shard is read only once it is in the
+# queue's portal index on queue-state. This script runs main's scripts/portal/reading_stage.py queue-files and
+#   1. commits the new regions files (data/markets/bulk_regions/portal/) and data/portal/reading_titles.csv to main
+#      (data only: never scripts/ or anything else under queue.PIPELINE_PATHS, so no volunteer restarts),
+#   2. commits tasks/sources/{markets_portal.json, index_markets_portal.tsv.gz, titles/portal_titles.json} to
+#      queue-state,
+# each only when it changed, with [skip ci], retrying a refused push on a fresh copy of the branch (never a force
+# push, never a rebase left behind). Refuses to commit an index that would drop any task already queued (an HF
+# listing that failed half-way would otherwise empty the queue's portal source).
+#
+#   bash .github/scripts/portal_queue.sh [--dry-run]       # from the root of a main checkout
+set -euo pipefail
+export GIT_AUTHOR_NAME=${GIT_AUTHOR_NAME:-portal-queue} GIT_AUTHOR_EMAIL=${GIT_AUTHOR_EMAIL:-portal-queue@users.noreply.github.com}
+export GIT_COMMITTER_NAME=${GIT_COMMITTER_NAME:-$GIT_AUTHOR_NAME} GIT_COMMITTER_EMAIL=${GIT_COMMITTER_EMAIL:-$GIT_AUTHOR_EMAIL}
+
+DRY=0
+[ "${1:-}" = "--dry-run" ] && DRY=1
+ROOT=$(pwd)
+TMP=${RUNNER_TEMP:-$(mktemp -d)}/portal_queue
+rm -rf "$TMP"; mkdir -p "$TMP/out" "$TMP/main_files"
+QWT="$TMP/queue"
+SRC=tasks/sources
+QFILES=("$SRC/markets_portal.json" "$SRC/index_markets_portal.tsv.gz" "$SRC/titles/portal_titles.json")
+MAIN_PATHS=(data/markets/bulk_regions/portal data/portal/reading_titles.csv)
+
+note() { echo "::notice::$*"; echo "- $*" >> "${GITHUB_STEP_SUMMARY:-/dev/null}"; }
+
+# ---- 1. build the queue files from what is staged on HF (regions copied into the checkout's data/)
+python3 -I scripts/portal/reading_stage.py queue-files --out "$TMP/out" \
+  --titles-csv data/portal/reading_titles.csv | tee "$TMP/result.json"
+# a scrape town that is no gazetteer place ("Lincoln (UNL campus)"): retry without the "(...)"
+python3 -I .github/scripts/portal_titles_fix.py data/portal/reading_titles.csv \
+  "$TMP/out/titles/portal_titles.json" > "$TMP/nocoords.json"
+
+# ---- the queue branch's current portal source (sparse, shallow clone: only tasks/sources)
+git clone -q --depth 1 --filter=blob:none --sparse -b queue-state \
+  "https://github.com/${GITHUB_REPOSITORY:-captgouda24/Newspaper-scans}.git" "$QWT"
+git -C "$QWT" sparse-checkout set "$SRC"
+
+python3 -I - "$QWT/$SRC/index_markets_portal.tsv.gz" "$TMP/out/index_markets_portal.tsv.gz" "$TMP/nocoords.json" <<'EOF'
+import collections, gzip, json, sys
+def ids(p):
+    try:
+        with gzip.open(p, "rt", encoding="utf-8") as fh:
+            next(fh)
+            return {(r.split("\t")[1], r.split("\t")[6]): r.split("\t")[13] for r in fh if r.strip()}
+    except FileNotFoundError:
+        return {}
+old, new = ids(sys.argv[1]), ids(sys.argv[2])
+lost = set(old) - set(new)
+if lost:
+    sys.exit(f"::error::the new portal index would drop {len(lost)} queued issue(s) (e.g. {sorted(lost)[:3]}): "
+             "HF listing incomplete? nothing committed")
+added = collections.Counter(new[k] for k in set(new) - set(old))
+print(f"portal index: {len(old)} -> {len(new)} issues, added by site {dict(added)}")
+for t in json.loads(open(sys.argv[3]).read()):
+    print(f"::warning::portal title without coordinates (no town in the gazetteer): {t}")
+EOF
+
+# ---- 2. main: regions + titles CSV (data only)
+git add -A -- "${MAIN_PATHS[@]}"
+changed_main=$(git diff --cached --name-only)
+if [ -n "$changed_main" ]; then
+  bad=$(echo "$changed_main" | grep -v '^data/' || true)
+  [ -z "$bad" ] || { echo "::error::refusing to commit outside data/: $bad"; exit 1; }
+  for p in "${MAIN_PATHS[@]}"; do mkdir -p "$TMP/main_files/$(dirname "$p")"; cp -a "$p" "$TMP/main_files/$p"; done
+fi
+
+commit_push() {      # dir branch message paths... ; files to restore are in $RESTORE (a copy of the paths)
+  local dir=$1 branch=$2 msg=$3; shift 3
+  for k in 1 2 3 4 5 6; do
+    git -C "$dir" add -A -- "$@"
+    if git -C "$dir" diff --cached --quiet; then echo "$branch: nothing to commit"; return 0; fi
+    git -C "$dir" commit -q -m "$msg"
+    if [ "$DRY" = 1 ]; then
+      echo "dry run: would push to $branch:"; git -C "$dir" show --stat --format='%s' HEAD | tail -n +1 | head -20
+      return 0
+    fi
+    if git -C "$dir" push -q origin "HEAD:$branch"; then
+      note "$branch: pushed $(git -C "$dir" rev-parse --short HEAD) ($msg)"
+      return 0
+    fi
+    echo "push to $branch refused (attempt $k); retrying on a fresh copy of the branch"
+    sleep $((k * 5 + RANDOM % 10))
+    git -C "$dir" fetch -q --depth 1 origin "$branch"
+    git -C "$dir" reset -q --hard FETCH_HEAD
+    (cd "$RESTORE" && for p in "$@"; do [ -e "$p" ] && mkdir -p "$dir/$(dirname "$p")" && cp -a "$p" "$dir/$(dirname "$p")/"; done)
+  done
+  echo "::error::could not push to $branch"; return 1
+}
+
+N=$(python3 -c "import json;d=json.load(open('$TMP/out/markets_portal.json'));print(f\"{d['n_issues']:,} issues, {d['n_pages']:,} pages, {d['n_papers']} papers\")")
+if [ -n "$changed_main" ]; then
+  git reset -q      # unstage; commit_push stages again
+  RESTORE="$TMP/main_files" commit_push "$ROOT" main \
+    "data: portal regions + reading titles for the queue's portal source ($N) [skip ci]" "${MAIN_PATHS[@]}"
+fi
+
+# ---- 3. queue-state: the portal source
+mkdir -p "$TMP/qfiles/$SRC/titles"
+cp "$TMP/out/markets_portal.json" "$TMP/out/index_markets_portal.tsv.gz" "$TMP/qfiles/$SRC/"
+cp "$TMP/out/titles/portal_titles.json" "$TMP/qfiles/$SRC/titles/"
+(cd "$TMP/qfiles" && for p in "${QFILES[@]}"; do mkdir -p "$QWT/$(dirname "$p")"; cp -a "$p" "$QWT/$p"; done)
+RESTORE="$TMP/qfiles" commit_push "$QWT" queue-state \
+  "queue: portal source markets_portal refreshed from HF ($N; .github/scripts/portal_queue.sh) [skip ci]" "${QFILES[@]}"

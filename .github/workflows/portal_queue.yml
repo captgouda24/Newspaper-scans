@@ -1,0 +1,56 @@
+# Every 2 hours: put the portal shards that the scrape jobs staged on Hugging Face (scrape_portals.yml ->
+# scripts/portal/stage_new.sh) into the reading queue, so newly scraped Advantage / UNL Nebraska issues never wait for a
+# session to run reading_stage.py queue-files by hand (before this, the portal index stalled at 165 of 222 shards).
+# .github/scripts/portal_queue.sh runs main's scripts/portal/reading_stage.py queue-files and commits, when changed:
+#   main:        data/markets/bulk_regions/portal/*.jsonl.gz + data/portal/reading_titles.csv (data only, never
+#                scripts/: no volunteer restart)
+#   queue-state: tasks/sources/markets_portal.json, index_markets_portal.tsv.gz, titles/portal_titles.json
+# with [skip ci] and push retries (never a force push). It refuses an index that would drop a queued issue.
+# Run by hand: Actions -> portal_queue -> Run workflow (dry_run: build and show, push nothing).
+# Stop: disable the workflow, or set the repository variable PORTAL_QUEUE=0.
+name: portal_queue
+
+on:
+  schedule:
+    - cron: "23 */2 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Build the files and show the diff, push nothing"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: portal-queue
+  cancel-in-progress: false
+
+jobs:
+  queue:
+    if: vars.PORTAL_QUEUE != '0'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+      HF_HUB_DISABLE_PROGRESS_BARS: "1"
+      GIT_AUTHOR_NAME: portal-queue
+      GIT_AUTHOR_EMAIL: portal-queue@users.noreply.github.com
+      GIT_COMMITTER_NAME: portal-queue
+      GIT_COMMITTER_EMAIL: portal-queue@users.noreply.github.com
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          persist-credentials: false     # one Authorization header, set below for every github.com clone
+      - name: Let git push with this run's token
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          git config --global http.https://github.com/.extraheader \
+            "AUTHORIZATION: basic $(printf 'x-access-token:%s' "$TOKEN" | base64 -w0)"
+      - run: pip install --quiet huggingface_hub
+      - name: Queue the staged portal shards
+        run: bash .github/scripts/portal_queue.sh ${{ inputs.dry_run && '--dry-run' || '' }}
