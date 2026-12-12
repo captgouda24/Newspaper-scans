@@ -1,0 +1,176 @@
+{
+ "issue": "ML_sn84020107_19211112e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4900,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.867,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014692:1921111201:0416"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3421,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014692:1921111201:0417"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3473,
+   "ocr_real_words": 0.848,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.814,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014692:1921111201:0418"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3824,
+   "ocr_real_words": 0.847,
+   "ocr_clean": 0.927,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.802,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014692:1921111201:0419"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 3865,
+   "ocr_real_words": 0.844,
+   "ocr_clean": 0.916,
+   "ocr_digits": 0.063,
+   "ocr_q": 0.79,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014692:1921111201:0420"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3514,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.835,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014692:1921111201:0421"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19211112_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.178,
+    0,
+    0.326,
+    0.261
+   ],
+   "ocr_hint": "Turkeys ......... 2 6c\nlicnr. lie\nSprings . 14 c\nDucks) .-..T :.\u2014.v- lie\nGeese ..... 12C\nj Furnis cd by Black Bros.\nj Wheat .. 90st\nj \u2014\n| Furnished hy Farmers\u2019 ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 5,
+    "page_id": "sn84020107_19211112_e1_s05",
+    "box": [
+     0.178,
+     0.331,
+     0.326,
+     0.626
+    ],
+    "ocr_hint": "Oats\u2014Unchanged 9 cars. j\nOmaha, Nov. 12.\u2014Whaat, No. 11\nhard, $1.04 \u00a9M.08; No. 3 hard, 98\u00a9]\n1.10; No. 4 hard, 96@99c; No. Gj\nhard, 02c; No. 3 mixed, 99c. i\nCorn,",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   5
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00924,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   12,
+   19,
+   20
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
