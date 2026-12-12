@@ -1,0 +1,128 @@
+{
+ "issue": "ML_sn84020107_19131001e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3281,
+   "ocr_real_words": 0.969,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.978,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:0051701476A:1913100101:1214"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4454,
+   "ocr_real_words": 0.948,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.953,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:0051701476A:1913100101:1215"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3628,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.945,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:0051701476A:1913100101:1216"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 3116,
+   "ocr_real_words": 0.942,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.113,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:0051701476A:1913100101:1217"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19131001_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.485,
+    0.546,
+    0.654,
+    0.702
+   ],
+   "ocr_hint": "Wheat .75c\nWhite oats.42\nMixed oats.....42\nSprings, per pound.12%c\nHens, per pound.11 %c Cash Produce Market,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19131001_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.486,
+    0.217,
+    0.656,
+    0.384
+   ],
+   "ocr_hint": "tle\u2014Receipts 1.\u2014Cattle\u2014Receipts 10,000; market steady\nto 10c lower; steers $8.80 to 9.25;\ncows and heifers $4.25 to 9.00;\ncalves $6.00 to 10.00.\n5c lower; bulk ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00743,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
