@@ -1,0 +1,128 @@
+{
+ "issue": "ML_sn84020107_19040820e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5074,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_europeanstarling_ver01:data:sn84020107:00542866317:1904082001:0283"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4626,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_europeanstarling_ver01:data:sn84020107:00542866317:1904082001:0284"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3019,
+   "ocr_real_words": 0.958,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.966,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_europeanstarling_ver01:data:sn84020107:00542866317:1904082001:0285"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2625,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.073,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_europeanstarling_ver01:data:sn84020107:00542866317:1904082001:0286"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19040820_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.566,
+    0.552,
+    0.706,
+    0.674
+   ],
+   "ocr_hint": "Corn.... 20\nOats.... It\nWheat. 110\nDora.. 160\nOat*........ 887\nWheat... 140\nCorn. 160\nOats...\u2022\u2022\u2022\u2022\u2022\u2022\u2022\u2022 870",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19040820_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.053,
+    0.773,
+    0.951,
+    0.976
+   ],
+   "ocr_hint": "and Kansas City markets\u2014but\nyou would miss the county\nnews and editorials on county\nsubjects, and county corre- -\nspondence and court news and\nlocal markets. On",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00684,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

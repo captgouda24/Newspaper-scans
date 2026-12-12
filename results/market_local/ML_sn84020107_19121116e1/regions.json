@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn84020107_19121116e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014758:1912111601:0932"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014758:1912111601:0933"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 7,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014758:1912111601:0934"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014758:1912111601:0935"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014758:1912111601:0936"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014758:1912111601:0937"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19121116_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.534,
+    0.827,
+    0.64,
+    0.919
+   ],
+   "ocr_hint": "MARKETS",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19121116_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.654,
+    0.625,
+    0.984,
+    0.996
+   ],
+   "ocr_hint": "South St. Joseph Live Stock.\nSouth St. Joseph, Mo.. Nov. 15.\u2014\nCattle\u2014 Receipts 400; market\nsteady; steers $6.00 to 10.25; cows\nand heifers $3.05 to 8.25; calves",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84020107_19121116_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.656,
+    0.379,
+    0.993,
+    0.689
+   ],
+   "ocr_hint": "Quotations on native cattle: Good\nio choice beef steers $S,25 to 10.00;\nfair to good beef steers $7.25 to\nS.25; common to fair beef steers\n$0,00 to 7.25; good t",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.01027,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
