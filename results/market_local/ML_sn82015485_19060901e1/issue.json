@@ -1,0 +1,78 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn82015485_19060901e1",
+ "pages_checked": [
+  1,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.648,
+    0.739,
+    0.79,
+    0.76
+   ],
+   "distant": false,
+   "heading": null,
+   "market_place": "Voda",
+   "date_text": null,
+   "source_text": null,
+   "note": "Short local item: \"There has been a scramble for hogs around Voda, and some buyers paid as high as 15 cents per pound.\"",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "hogs",
+     "grade_text": null,
+     "price_text": "as high as 15 cents",
+     "per_text": "per pound",
+     "side": "buying",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Voda",
+    "state": "KS",
+    "lat": 39.0491741,
+    "lon": -100.0198478,
+    "miles": 7.7,
+    "tier": "nearby",
+    "terminal": false,
+    "cls": "local"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.094,
+    0.295,
+    0.382,
+    0.945
+   ],
+   "distant": true,
+   "heading": "Kansas City Markets.",
+   "market_place": "Kansas City, Mo.",
+   "date_text": "Tuesday, August 28, 1906",
+   "source_text": "J. A. RICKART, L. S. Correspondent.",
+   "note": "Begins at bottom of col 1 ([0.094, 0.905, 0.238, 0.945]) with dateline \"Stock Yards, Kansas City, Mo., Tuesday, August 28, 1906.\" and continues in col 2 ([0.238, 0.295, 0.382, 0.752]).",
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "MO",
+    "lat": 39.0997266,
+    "lon": -94.5785667,
+    "miles": 284.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 8 col 1 above Kansas City Markets has a 7-year county average wheat yield table (bu. per acre), skipped as crop yields. Page 1 col 6 has an optician notice mentioning Kansas City, not a market report."
+}

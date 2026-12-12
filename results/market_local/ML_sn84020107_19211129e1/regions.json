@@ -1,0 +1,148 @@
+{
+ "issue": "ML_sn84020107_19211129e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4695,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.946,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014692:1921112901:0488"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3468,
+   "ocr_real_words": 0.931,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.917,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014692:1921112901:0489"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3988,
+   "ocr_real_words": 0.939,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.947,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014692:1921112901:0490"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 1051,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014692:1921112901:0491"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3562,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.075,
+   "ocr_q": 0.874,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014692:1921112901:0492"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2436,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.905,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014692:1921112901:0493"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19211129_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.351,
+    0.155,
+    0.504,
+    0.25
+   ],
+   "ocr_hint": "Produce Go.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19211129_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.175,
+    0,
+    0.32,
+    0.257
+   ],
+   "ocr_hint": "Springs ...j6e\nCream .\u2014, \u2014.* 38c\nEggs ......................... 44c\nHens ... .....15c\nDucks ....-.. l*c\nGeese .\u2014 ...12c\nTurkeys .....\u2014-. 26c\nRoosters ..-.s-\u2022s\u2022\u2022",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 5,
+    "page_id": "sn84020107_19211129_e1_s05",
+    "box": [
+     0.175,
+     0.327,
+     0.32,
+     0.625
+    ],
+    "ocr_hint": "Oats\u2014Steady, 23 cars.\nOmaha, Nov. 29.\u2014Cattle receipts,\n5,000; market 10 to 15 cents higher;\nsteers, $5.25@9; cows and heifers,\n$2.60@6; stockers and feeders, $4",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ]
+ }
+}
