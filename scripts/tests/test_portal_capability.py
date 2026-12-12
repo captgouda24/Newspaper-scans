@@ -11,6 +11,12 @@ batches are listed by their full name. No network, a few seconds.
    worked, retries a failed probe after PORTAL_PROBE_EVERY, and stops portal claims again after an issue with nothing
    readable (portal_failed); MARKET_PORTAL=0/1 override it; claim_tasks passes --no-portal exactly when portal_ok is
    False; portal_check blames the machine only when nothing of the issue is readable.
+2b. (2026-12-12 evening) a portal issue that fails to prepare (any page, or its zooms) stops portal claims for
+   PORTAL_PROBE_EVERY, then until a probe reads a page again; the probe picks batches at random with their manifests
+   fetched afresh; the verdict is kept in the machine's state file, which new feeder processes and queue.py claims
+   without --no-portal follow. queue.py: a portal issue released 3 times for a failed preparation goes last, and
+   whoever released it so in the last day does not get it again. feeder.read_ahead keeps the pre-locate pool full
+   whatever the lane count.
 3. feeder.py hf_batch_names: portal batches keep their "portal/" folder (the name their tasks' pages carry), so they
    are preferred and marked staged; CA names are unchanged; prefer_file lists the repo's portal copies, and queue.py
    then prefers the portal issues.
@@ -82,9 +88,17 @@ def test_queue_cli_flag():
 
 
 # ---------------------------------------------------------------- feeder
-def fresh_portal(F, mode="auto", every=3600.0):
+_STATE_DIR = tempfile.mkdtemp(prefix="portal_state_")
+
+
+def fresh_portal(F, mode="auto", every=3600.0, keep_file=False):
+    """A new feeder process's portal state; the machine's verdict file in a temporary folder (emptied unless
+    keep_file)."""
     F.PORTAL_MODE, F.PORTAL_PROBE_EVERY = mode, every
-    F._PORTAL.update(ok=None, at=0.0, why="not probed yet", running=False, said=None)
+    F.PORTAL_STATE = Path(_STATE_DIR) / "_portal.json"
+    if not keep_file:
+        F.PORTAL_STATE.unlink(missing_ok=True)
+    F._PORTAL.update(ok=None, at=0.0, why="not probed yet", running=False, said=None, loaded=False)
 
 
 def wait_probe(F, s=10):
@@ -150,9 +164,12 @@ def test_portal_ok_cache_and_retry():
         for _ in range(5):
             F.portal_ok()
         assert n[0] == 2                       # working: no more probes
-        F.portal_failed("nothing readable")    # an issue with nothing readable: portal claims stop ...
-        assert F.portal_ok() is False          # ... at once, and a new probe starts right away
-        wait_probe(F)
+        F.portal_failed("nothing readable")    # an issue that failed to prepare: portal claims stop at once ...
+        assert F.portal_ok() is False
+        time.sleep(0.1)
+        assert n[0] == 2 and F.portal_ok() is False     # ... and no probe passes them again within the hour
+        F._PORTAL["at"] -= 3601                # an hour later: probed again (afresh), and it works
+        F.portal_ok(); wait_probe(F)
         assert n[0] == 3 and F.portal_ok() is True
         fresh_portal(F, mode="0")
         assert F.portal_ok() is False and n[0] == 3
@@ -210,6 +227,142 @@ def test_portal_check_blames_machine_only_when_nothing_readable():
             ca = dict(TP.ppage(4)); ca.pop("portal")
             assert F.portal_check({"pages": [ca]}, None) == (None, False)            # CA: unchanged
             assert F.portal_unready({"pages": [TP.ppage(2)]}, rec) == F.portal_check({"pages": [TP.ppage(2)]}, rec)[0]
+
+
+def test_portal_verdict_kept_for_the_machine():
+    """A portal failure is written to the machine's state file: a new feeder process (a `solo` call, a restarted run)
+    claims no portal issue and starts no probe until it runs out, and queue.py claims made on the machine without
+    --no-portal (an agent's own workflow) drop portal issues too; a working probe lets a new process claim them at once."""
+    import feeder as F
+    n = [0]
+    old = F.portal_probe
+    F.portal_probe = lambda batches=None: (n.__setitem__(0, n[0] + 1), (True, "read"))[1]
+    try:
+        fresh_portal(F)
+        F.portal_failed("page image(s) [3] not readable")
+        st = json.loads(F.PORTAL_STATE.read_text())
+        assert st["ok"] is False and st["until"] > time.time() + 3500 and "[3]" in st["why"], st
+        fresh_portal(F, keep_file=True)            # a new process on the same machine
+        assert F.portal_ok() is False
+        time.sleep(0.1)
+        assert n[0] == 0 and "[3]" in F._PORTAL["why"]
+        with tempfile.TemporaryDirectory() as t:
+            q = TP.load_queue(TP.make_wt(Path(t)))
+            rel = released_portal_task(q)
+            q.PORTAL_STATE = F.PORTAL_STATE
+            assert q.portal_blocked_here() and q.no_portal(claim_args())
+            got = ids(q._claim_pool(claim_args(), 1, 100))
+            assert got and not any(i.startswith("ML_adv") for i in got), got
+            assert q.portal_blocked_here(time.time() + 3700) is None       # an hour later: no longer blocked
+            q.PORTAL_STATE = Path(t) / "none.json"
+            assert rel in ids(q._claim_pool(claim_args(), 1, 100))
+            assert not q.no_portal(claim_args(type="dun"))
+        # a probe that read a page: written, and a new process takes it up without probing again
+        fresh_portal(F)
+        F.portal_ok(); wait_probe(F)
+        assert n[0] == 1 and F.portal_ok() is True
+        fresh_portal(F, keep_file=True)
+        assert F.portal_ok() is True and n[0] == 1
+        # an old verdict (over PORTAL_PROBE_EVERY) is not taken up: probed again
+        st = json.loads(F.PORTAL_STATE.read_text()); st["at"] -= 7200
+        F.PORTAL_STATE.write_text(json.dumps(st))
+        fresh_portal(F, keep_file=True)
+        assert F.portal_ok() is False
+        wait_probe(F)
+        assert n[0] == 2 and F.portal_ok() is True
+    finally:
+        F.portal_probe = old
+        fresh_portal(F)
+
+
+def test_probe_reads_afresh():
+    """portal_probe() with no batches given: two batches picked at random, their cached manifests dropped first (a page
+    read earlier, now in memory, proved nothing: the probe passed while every preparation failed)."""
+    import feeder as F
+    SI = F.prefetch_zooms.staged_images
+    seen = []
+    saved = (F.repo_portal_batches, F._bulk_download)
+    F.repo_portal_batches = lambda: [f"portal/adv-b{k}" for k in range(20)]
+    F._bulk_download = lambda b: seen.append((b, b in SI._BATCH)) or None
+    try:
+        for k in range(20):
+            SI._BATCH[f"portal/adv-b{k}"] = (time.time(), {})
+        picks = set()
+        for _ in range(5):
+            seen.clear()
+            ok, why = F.portal_probe()
+            assert not ok and len(seen) == 2 and not any(cached for _, cached in seen), seen
+            picks |= {b for b, _ in seen}
+        assert len(picks) > 2, picks                       # not always the same two
+    finally:
+        F.repo_portal_batches, F._bulk_download = saved
+        for k in range(20):
+            SI._BATCH.pop(f"portal/adv-b{k}", None)
+
+
+def test_bounced_portal_issues_go_last():
+    """queue.py: a portal issue released PORTAL_BOUNCE_MAX times for a failed preparation goes behind all other open
+    work; whoever released it so in the last day does not get it again (pool and single claims)."""
+    import datetime as dt
+    with tempfile.TemporaryDirectory() as t:
+        q = TP.load_queue(TP.make_wt(Path(t)))
+        a_, b_ = released_portal_task(q, "ML_adv1_18721003e1"), released_portal_task(q, "ML_adv1_18731003e1")
+        (q.WT / "released").mkdir(exist_ok=True)
+        now = dt.datetime.now(dt.timezone.utc)
+        rows = [((now - dt.timedelta(hours=30)).isoformat(), a_, "X", "prelocate failed"),
+                ((now - dt.timedelta(hours=2)).isoformat(), a_, "Y", "prelocate failed"),
+                ((now - dt.timedelta(hours=1)).isoformat(), a_, "Z", "Nebraska portal issue: page images could not "
+                                                                     "be fetched on this cloud machine"),
+                ((now - dt.timedelta(hours=1)).isoformat(), b_, "tester", "prelocate failed"),
+                ((now - dt.timedelta(hours=1)).isoformat(), "ML_snne_18801001e1", "tester", "feeder stopped before reading")]
+        (q.WT / "released" / "log.csv").write_text("".join(",".join(f'"{x}"' for x in r) + "\n" for r in rows))
+        b = q.portal_bounces()
+        assert b[a_][0] == 3 and b[b_] == (1, {"tester"}) and "ML_snne_18801001e1" not in b, b
+        pool = q._claim_pool(claim_args(), 100, 100)     # n 100: deprioritised tasks stay in the pool
+        got = ids(pool)
+        assert b_ not in got, got                          # tester released it for a failed preparation today
+        key = next(x[0] for x in pool if x[1] and x[1]["task_id"] == a_)
+        assert key[0] >= q.LATER_PRIORITY - 100 and got[-1] == a_, (key, got)      # three times: last
+        q._BOUNCES.clear()
+        got = ids(q._claim_pool(claim_args(who="someone else"), 100, 100))
+        assert b_ in got and got[-1] == a_, got
+        q.push_change = lambda *a, **k: True
+        q.write_status = lambda *a, **k: None
+        q._task_params_out = lambda t, tid: {}
+        q._BOUNCES.clear()
+        claimed = [g["claimed"] for g in (q.claim_one(claim_args(), quiet_empty=True) for _ in range(12)) if g]
+        assert b_ not in claimed and claimed[-1] == a_, claimed
+        assert q.portal_fail_release("portal zooms failed") and not q.portal_fail_release("rebalancing")
+
+
+def test_read_ahead_keeps_the_pool_full():
+    """feeder.read_ahead: the pre-locate pool plus one issue a lane, at least 2 x lanes (sprint unchanged at 2 x 24 or
+    more); claims ask the queue's open-claim cap for room for it."""
+    import feeder as F
+    saved = (F.PRE_POOL, F.LOOKAHEAD)
+    try:
+        F.PRE_POOL, F.LOOKAHEAD = 32, 0
+        assert F.read_ahead(6) == 38 and F.read_ahead(10) == 42 and F.read_ahead(24) == 56 and F.read_ahead(40) == 80
+        F.LOOKAHEAD = 100
+        assert F.read_ahead(6) == 100
+        F.LOOKAHEAD = 0
+        seen = []
+
+        def fake_q(*args, timeout=600):
+            seen.append(args)
+            return subprocess.CompletedProcess(args, 3, "NO WORK OPEN\n", "")
+        s2 = (F.q, F.prefer_file, F.lanes_width, F.haiku_screen.broken_here, F.portal_ok)
+        F.q, F.prefer_file, F.lanes_width = fake_q, (lambda d: None), (lambda d: 6)
+        F.haiku_screen.broken_here, F.portal_ok = (lambda: None), (lambda d=None: True)
+        try:
+            with tempfile.TemporaryDirectory() as td:
+                assert F.claim_tasks("tester", Path(td), 4) == 0
+            a = seen[-1]
+            assert a[a.index("--lanes") + 1] == "19", a        # cap max(50, 4 x 19) = 76 for 38 ahead + 6 lanes
+        finally:
+            F.q, F.prefer_file, F.lanes_width, F.haiku_screen.broken_here, F.portal_ok = s2
+    finally:
+        F.PRE_POOL, F.LOOKAHEAD = saved
 
 
 # ---------------------------------------------------------------- batch names

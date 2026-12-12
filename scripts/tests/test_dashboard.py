@@ -36,7 +36,10 @@ def render(status_text):
     with sync_playwright() as p:
         b = p.chromium.launch()
         pg = b.new_page()
-        pg.on("console", lambda m: errs.append(f"{m.type}: {m.text}") if m.type == "error" else None)
+        # a relative fetch (the Nebraska section's last fallback, docs/nebraska_progress.json) cannot load from file://
+        # in this test; served from a host it works, so that one error is not the page's
+        pg.on("console", lambda m: errs.append(f"{m.type}: {m.text}") if m.type == "error" and not (
+            "Fetch API cannot load file:" in m.text) else None)
         pg.on("pageerror", lambda e: errs.append(f"pageerror: {e}"))
 
         def route(r):
@@ -128,6 +131,75 @@ def test_activity_per_machine():
     assert m.startswith("m-") and len(m) == 14 and m == Q.machine_id()
 
 
+def load_q(tag):
+    os.environ.setdefault("QUEUE_WORKTREE", str(ROOT / "work" / "no-queue"))
+    spec = importlib.util.spec_from_file_location(f"queue_dash_{tag}", ROOT / "scripts" / "queue.py")
+    Q = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(Q)
+    return Q
+
+
+def test_machine_id_unique_per_install():
+    """machine_id(): two checkouts at the same path on the same host name (two cloud containers) get different ids
+    (a random token kept in the checkout, and the cloud session's id); one checkout keeps its id across processes."""
+    import tempfile
+    from pathlib import Path as P
+    saved = {k: os.environ.pop(k, None) for k in ("CLAUDE_CODE_REMOTE_SESSION_ID", "CLAUDE_CODE_CONTAINER_ID")}
+    try:
+        with tempfile.TemporaryDirectory() as t1, tempfile.TemporaryDirectory() as t2:
+            ids = []
+            for t in (t1, t2, t1):
+                Q = load_q("mid")
+                Q.ROOT = P(t) / "Newspaper-scans"          # the same path name in both "containers" ...
+                Q.ROOT.mkdir(exist_ok=True)
+                import socket
+                real = socket.gethostname
+                socket.gethostname = lambda: "vm"          # ... and the same host name
+                try:
+                    ids.append(Q.machine_id())
+                finally:
+                    socket.gethostname = real
+                assert (Q.ROOT / "work" / ".machine-id").read_text().strip()
+            assert ids[0] != ids[1] and ids[0] == ids[2], ids
+            assert all(i.startswith("m-") and len(i) == 14 for i in ids), ids
+            # a cloud session's id is part of it: two sessions on one (snapshotted) checkout differ
+            os.environ["CLAUDE_CODE_REMOTE_SESSION_ID"] = "session_a"
+            Q = load_q("mid2"); Q.ROOT = P(t1) / "Newspaper-scans"
+            a = Q.machine_id()
+            os.environ["CLAUDE_CODE_REMOTE_SESSION_ID"] = "session_b"
+            Q = load_q("mid3"); Q.ROOT = P(t1) / "Newspaper-scans"
+            assert a != Q.machine_id() and a != ids[0]
+    finally:
+        for k, v in saved.items():
+            os.environ.pop(k, None)
+            if v is not None:
+                os.environ[k] = v
+
+
+def test_collided_cloud_id_split_by_session():
+    """activity(): records under the old id every cloud session shared (m-1a9090c76518) count per session id; other
+    machine ids stay one machine whatever their session ids."""
+    Q = load_q("split")
+    now = dt.datetime.now(dt.timezone.utc)
+    iso = lambda h: (now - dt.timedelta(hours=h)).isoformat()
+    done = []
+    for s in ("sess-1", "sess-2", "sess-3"):        # three cloud sessions working the same hour under the old id
+        for i in range(25):
+            done.append({"task_id": f"T{len(done)}", "type": "market_local", "who": "P", "claimed_at": iso(3),
+                         "done_at": iso(2 + i / 25), "session": s, "machine": "m-1a9090c76518"})
+    for s in ("sess-4", "sess-5"):                   # one new-style machine, two sessions: still one machine
+        for i in range(25):
+            done.append({"task_id": f"T{len(done)}", "type": "market_local", "who": "R", "claimed_at": iso(3),
+                         "done_at": iso(2 + i / 25), "session": s, "machine": "m-0123456789ab"})
+    T = Q.activity(done, [], {}, {}, {})["types"]["market_local"]
+    assert T["machines_24h"] == 4, T
+    assert abs(T["hours_24h"] - 4.0) < 0.05, T      # 3 sessions x 1 h + 1 machine x 1 h
+    assert "m-1a9090c76518" in Q.COLLIDED_MACHINE_IDS
+    import hashlib
+    cloud = "/".join(("", "home", "user", "Newspaper-scans"))      # the cloud containers' checkout
+    assert "m-" + hashlib.sha256(f"vm|{cloud}".encode()).hexdigest()[:12] in Q.COLLIDED_MACHINE_IDS
+
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--status")
@@ -138,6 +210,8 @@ if __name__ == "__main__":
         print("ok   live status.json")
     else:
         test_activity_per_machine()
+        test_machine_id_unique_per_install()
+        test_collided_cloud_id_split_by_session()
         print("ok   test_activity_per_machine")
         test_dashboard_synthetic()
         print("ok   test_dashboard_synthetic")

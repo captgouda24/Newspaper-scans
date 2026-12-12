@@ -86,7 +86,19 @@ SUBMIT_EVERY = float(os.environ.get("MARKET_SUBMIT_EVERY", "150"))   # else when
 # re-writes the lane's whole context (~13k tokens) on the next turn; measured on 2026-12-08, 376 of 449 turns after
 # a wait of 300 s or more missed the cache, none after a wait under 300 s. 240 s leaves room for the turn itself.
 WAIT_CAP = int(os.environ.get("MARKET_WAIT_CAP", "240"))
-LOOKAHEAD = int(os.environ.get("MARKET_LOOKAHEAD", "0"))   # issues kept ready at least (default 2 x width; profiling)
+LOOKAHEAD = int(os.environ.get("MARKET_LOOKAHEAD", "0"))   # issues kept ready at least (default: read_ahead; profiling)
+
+
+def read_ahead(width):
+    """Issues a background `run` keeps claimed ahead of its readers (ready + being prepared + being claimed): its whole
+    pre-locate pool (PRE_POOL) plus one ready issue a reader, and at least 2 x width as before.
+    Why (2026-12-12, queue done records 18:40-22:40 UTC): it was max(4, 2 x width), which tied the FEED to the lane
+    count. Readers take under a minute an issue and about half the issues prove empty in preparation (no reader at
+    all), so machines run with few lanes were starved of prepared issues, not of lanes: lanes.py x6 finished ~112
+    issues an hour, x10 ~131, x16 ~200, x24 (sprint) ~490, x32 ~670, i.e. about read-ahead / preparation time. The
+    pool (screen_scale: from the machine's memory and cores) is the preparation capacity; keeping it full is what the
+    sprint's 2 x 24 = 48 did. MARKET_LOOKAHEAD still sets a floor."""
+    return max(4, 2 * width, PRE_POOL + width, LOOKAHEAD)
 T0 = time.time()         # when this command started
 STATUS_CHECK_EVERY = 60  # seconds between `queue.py status` runs (they rebuild the dashboard when it is 5 minutes old)
 
@@ -931,7 +943,7 @@ def cmd_run(a):
                     s = load(d); s["width"] = w; s["pace_note"] = f"width {w} (scripts/lanes.py --auto)"; save(d, s)
         feed.flush_releases()
         feed.book()
-        lookahead = max(4, 2 * s["width"], LOOKAHEAD)
+        lookahead = read_ahead(s["width"])
         # issues ready plus those still being prepared: claims no longer wait for a round's preparation to end
         pending = len(s["ready"]) + feed.inflight() + sum(claiming.values())
         if pending >= lookahead:
@@ -1534,6 +1546,10 @@ def claim_tasks(who, d, chunk):
     npo = () if portal_ok(d) else ("--no-portal",)
     st = load(d) or {}
     lanes = lanes_width(d) or st.get("width")          # the queue caps open claims at max(50, 4 x lanes)
+    if lanes and not st.get("solo"):
+        # room in that cap for the read-ahead (read_ahead: the pre-locate pool, not only 2 x lanes) and as much again
+        # being read or waiting to be submitted
+        lanes = max(int(lanes), -(-read_ahead(int(lanes)) // 2))
     r = q("claim", "--who", who, "--type", "market_local", "--batch", str(chunk), *(("--prefer", str(pf)) if pf else ()),
           *nrr, *nst, *npo, *(("--lanes", str(lanes)) if lanes else ()), timeout=CLAIM_TIMEOUT)
     stat("claim", s=round(time.time() - t_claim, 1), asked=chunk, rc=r.returncode,
@@ -1585,8 +1601,9 @@ def pre_one(t):
         prm, rec = None, None
     why, here = portal_check(prm, rec)
     if why:     # a portal issue whose regions or page images are not reachable here: never live OCR or loc.gov
-        if here:        # nothing of it readable: this machine's access, not the issue; no portal claims for a while
-            portal_failed(why)
+        # this machine's access, not the issue (every one of the 32 portal issues released for this on 2026-12-12
+        # prepared fine elsewhere): no portal claims here for a while, whether some or all of its pages failed
+        portal_failed(why)
         try:
             st.done(source="portal", ok=False, zooms=0, flagged=False, pages=len((prm or {}).get("pages") or []))
         except Exception:
@@ -1685,11 +1702,48 @@ def portal_issue(P):
 # issue that cannot be prepared (portal_unready) stops portal claims again until the next probe, which runs at once.
 # MARKET_PORTAL=0: never claim portal issues; MARKET_PORTAL=1: always (no probe). Chronicling America issues are not
 # affected in any case.
+# Since 2026-12-12 evening a portal issue that fails to prepare here (any page unreadable, or its zooms) stops portal
+# claims for PORTAL_PROBE_EVERY, not until the next claim's probe: the probe read the same, by then cached, page and
+# passed at once, so two machines kept claiming portal issues and releasing them ("prelocate failed": 32 issues
+# released 49 times in 3.5 hours, the same ones 3-4 times; each of them prepares fine on a machine that can read them).
+# The probe now reads a page of a batch picked at random, its manifest fetched afresh. The machine's verdict is kept in
+# PORTAL_STATE (work/market-feed/_portal.json), so every feeder process on it (a `solo` call, a restarted `run`,
+# another name) and every `queue.py claim` made here (an agent's own workflow) follows it.
 PORTAL_MODE = os.environ.get("MARKET_PORTAL", "auto")
 PORTAL_PROBE_EVERY = float(os.environ.get("MARKET_PORTAL_PROBE_EVERY", "3600"))
 PORTAL_PROBE_TIMEOUT = float(os.environ.get("MARKET_PORTAL_PROBE_TIMEOUT", "120"))
 PORTAL_HOSTS = "huggingface.co and us.aws.cdn.hf.co"
-_PORTAL = {"ok": None, "at": 0.0, "why": "not probed yet", "running": False, "said": None}
+_PORTAL = {"ok": None, "at": 0.0, "why": "not probed yet", "running": False, "said": None, "loaded": False}
+PORTAL_STATE = Path(os.environ.get("MARKET_FEED_DIR", str(ROOT / "work" / "market-feed"))) / "_portal.json"
+
+
+def _portal_save():
+    """Write the machine's portal verdict (PORTAL_STATE: queue.py portal_blocked_here reads it). Call with the lock."""
+    try:
+        PORTAL_STATE.parent.mkdir(parents=True, exist_ok=True)
+        st = {"ok": bool(_PORTAL["ok"]), "at": _PORTAL["at"], "why": _PORTAL["why"],
+              "until": (_PORTAL["at"] + PORTAL_PROBE_EVERY) if not _PORTAL["ok"] else None}
+        tmp = PORTAL_STATE.with_name(PORTAL_STATE.name + f".{os.getpid()}.tmp")
+        tmp.write_text(json.dumps(st), encoding="utf-8")
+        os.replace(tmp, PORTAL_STATE)
+    except OSError:
+        pass
+
+
+def _portal_load():
+    """Once per process: take up the machine's last verdict (PORTAL_STATE) if it is younger than PORTAL_PROBE_EVERY: a
+    failure keeps portal claims off until it runs out, a working probe lets them in without waiting for a new one.
+    Call with the lock."""
+    if _PORTAL["loaded"]:
+        return
+    _PORTAL["loaded"] = True
+    try:
+        st = json.loads(PORTAL_STATE.read_text(encoding="utf-8"))
+        at = float(st.get("at") or 0)
+    except (OSError, ValueError, TypeError, AttributeError):
+        return
+    if _PORTAL["ok"] is None and 0 <= time.time() - at < PORTAL_PROBE_EVERY:
+        _PORTAL.update(ok=bool(st.get("ok")), at=at, why=st.get("why") or "", said=bool(st.get("ok")))
 _PORTAL_LOCK = threading.Lock()
 
 
@@ -1711,6 +1765,11 @@ def portal_probe(batches=None):
         return False, "MARKET_STAGED_IMAGES=0 (staged page images turned off)"
     if batches is None:
         batches = repo_portal_batches() or sorted(b for b in hf_bulk_batches() if b.startswith("portal/"))
+        # two batches at random, their manifests fetched afresh: a page read (and cached) earlier proves nothing now
+        batches = random.sample(batches, min(2, len(batches)))
+        with SI._LOCK:
+            for b in batches:
+                SI._BATCH.pop(b, None)
     if not batches:
         return False, "no portal batch known here (data/markets/bulk_regions/portal/ is empty and Hugging Face unlisted)"
     why = "no page tried"
@@ -1742,14 +1801,18 @@ def portal_probe(batches=None):
 
 
 def _portal_probe_run(d):
-    box = {}
+    t0, box = time.time(), {}
     t = threading.Thread(target=lambda: box.update(r=portal_probe()), daemon=True)
     t.start(); t.join(PORTAL_PROBE_TIMEOUT)
     ok, why = box.get("r") or (False, f"no answer from Hugging Face within {PORTAL_PROBE_TIMEOUT:.0f} s "
                                       f"(hosts {PORTAL_HOSTS} not allowed?)")
     with _PORTAL_LOCK:
+        if _PORTAL.get("failed_at", 0) >= t0:     # an issue failed to prepare while this probe ran: that counts
+            _PORTAL["running"] = False
+            return
         _PORTAL.update(ok=ok, why=why, at=time.time(), running=False)
         said, _PORTAL["said"] = _PORTAL["said"], ok
+        _portal_save()
     if d is not None and said != ok:
         try:
             if ok:
@@ -1770,6 +1833,7 @@ def portal_ok(d=None):
     if PORTAL_MODE == "1":
         return True
     with _PORTAL_LOCK:
+        _portal_load()
         ans = bool(_PORTAL["ok"])       # this claim's answer: a probe started now counts from the next claim on
         due = not _PORTAL["running"] and not ans and time.time() - _PORTAL["at"] >= PORTAL_PROBE_EVERY
         if due:
@@ -1779,12 +1843,22 @@ def portal_ok(d=None):
     return ans
 
 
-def portal_failed(why):
-    """No page of a claimed portal issue was readable here: claim no more portal issues until a new probe (started by
-    the next claim) has read one again."""
+def portal_failed(why, d=None):
+    """A claimed portal issue could not be prepared here (a page image or its zooms unreadable): claim no more portal
+    issues for PORTAL_PROBE_EVERY, then until a probe has read a portal page again. Kept in PORTAL_STATE for every
+    process on this machine. MARKET_PORTAL=1 (always claim) is not overridden."""
     with _PORTAL_LOCK:
-        if _PORTAL["ok"]:
-            _PORTAL.update(ok=False, at=0.0, why=why)
+        _portal_load()
+        was = _PORTAL["ok"]
+        _PORTAL.update(ok=False, at=time.time(), failed_at=time.time(), said=False,
+                       why=f"a portal issue failed to prepare here: {why}"[:300])
+        _portal_save()
+    if d is not None and was is not False:
+        try:
+            log(d, f"PORTAL ISSUES NOT CLAIMED on this machine for {PORTAL_PROBE_EVERY / 60:.0f} min, then until a "
+                   f"probe reads a portal page again: {why}")
+        except Exception:
+            pass
 
 
 def after_one(d, notes, t, pr, zooms):
@@ -1812,6 +1886,7 @@ def after_one(d, notes, t, pr, zooms):
         if zooms is None and portal_issue(P):
             # a portal page's zooms come only from its staged image: a reader could not fetch its own from loc.gov
             log(d, f"zoom pre-fetch failed for portal issue {tid}; releasing")
+            portal_failed(f"zooms of {tid} could not be cut from its staged page images", d)
             return "release", "portal zooms failed", scost
         if zooms is None:
             log(d, f"zoom pre-fetch failed for {tid}: its reader fetches its own zooms")
