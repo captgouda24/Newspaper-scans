@@ -342,7 +342,7 @@ def align_state(order, keys, pipe_town, ev_at, vocab_other, vocab_state, pos_ps,
     out = {}
     for s in range(len(P)):
         for i in range(P[s], seg_end[s]):
-            out[order[i]] = (B[s]['name'] if B[s]['name'] is not None else pipe_town[order[i]], B[s]['rule'])
+            out[order[i]] = (B[s]['name'] if B[s]['name'] is not None else pipe_town[order[i]], B[s]['rule'], s, i)
     rejected = [h for hi, h in enumerate(H) if hi not in acc]
     return out, rejected, len(H)
 
@@ -372,6 +372,7 @@ def run(src, y, T, vocab_by_ed):
     state_of = d.state.values; pos_ps = d.ps.values
     other = 1913 if y == 1920 else 1920
     res_town = np.empty(len(d), dtype=object); res_rule = np.empty(len(d), dtype=object)
+    res_seg = np.full(len(d), -1, dtype=np.int64); res_pos = np.full(len(d), -1, dtype=np.int64)
     rej_rows = []; nh = 0
     for st in pd.unique(state_of[order_all]):
         if os.environ.get('TA_STATE') and st != os.environ['TA_STATE']: continue
@@ -381,7 +382,7 @@ def run(src, y, T, vocab_by_ed):
         for k, nm in {**vocab_by_ed[y].get(st, {}), **vo}.items(): vs[k[:1]].append((k, nm))
         out, rej, n = align_state(o, keys, pipe, ev, set(vo), vs, pos_ps, band_starts)
         nh += n
-        for r, (t, ru) in out.items(): res_town[r] = t; res_rule[r] = ru
+        for r, (t, ru, sg, ps_) in out.items(): res_town[r] = t; res_rule[r] = ru; res_seg[r] = sg; res_pos[r] = ps_
         for h in rej: rej_rows.append(dict(edition=y, state=st, ps=pos_ps[h['row']], heading=h['name'], firm_after=d.firm_name.iat[h['row']]))
     # city pages: the running head names the city ("SYRACUSE, N. Y.—Kau"); rows the pipeline gave that city keep it
     # (a city's band on a page whose own head names a small town is protected by the heads of the two sides before/after)
@@ -398,6 +399,7 @@ def run(src, y, T, vocab_by_ed):
         if cs and pipe[i] and tkey(pipe[i])[:6] in cs and tkey(res_town[i] or '') != tkey(pipe[i]):
             res_town[i] = pipe[i]; res_rule[i] = 'running_head_city'
     d['town_new'] = res_town; d['rule'] = res_rule
+    d['seg'] = res_seg; d['pos'] = res_pos      # segment number and reading-order position within the state
     d['bands'] = d.ps.map(lambda p: bands[p][0])
     d['state_new'] = d.state
     print(f'{y}: rows {len(d)}, headings {nh}, rejected {len(rej_rows)}, state fixes {len(fixes)} page sides, '
@@ -428,7 +430,7 @@ def main():
     for y in years:
         d, rej, fixes = run(src, y, T, vocab_by_ed)
         keep = ['rowid', 'task_id', 'loc_id', 'image', 'side', 'column', 'segment', 'line', 'state', 'firm_name', 'town',
-                'town_new', 'rule', 'bands']
+                'town_new', 'rule', 'bands', 'seg', 'pos', 'running_head']
         d[keep].to_parquet(out / f'town_align_{y}.parquet', index=False)
         rej.to_csv(out / f'town_align_rejected_{y}.csv', index=False)
         ch = (d.town.map(norm_town) != d.town_new.map(norm_town))
