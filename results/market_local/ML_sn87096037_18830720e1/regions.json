@@ -1,0 +1,93 @@
+{
+ "issue": "ML_sn87096037_18830720e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8945,
+   "ocr_real_words": 0.953,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.958,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ndhi:batch_ndhi_argon_ver01:data:sn87096037:00271740839:1883072001:0062"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8945,
+   "ocr_real_words": 0.949,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.954,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ndhi:batch_ndhi_argon_ver01:data:sn87096037:00271740839:1883072001:0063"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3917,
+   "ocr_real_words": 0.959,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.005,
+   "ocr_q": 0.969,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ndhi:batch_ndhi_argon_ver01:data:sn87096037:00271740839:1883072001:0064"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6425,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.907,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ndhi:batch_ndhi_argon_ver01:data:sn87096037:00271740839:1883072001:0065"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn87096037_18830720_e1_s02",
+    "box": [
+     0.553,
+     0.722,
+     0.694,
+     0.918
+    ],
+    "ocr_hint": "inside prices USMcJuly $1.00ig August 1.02%\nSeptember $1.0356 October $1.048 November\n98:,4C the year: No. 2 Chicago spring, 98%c No. 3,\n82u No. 2 red winter, $",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
