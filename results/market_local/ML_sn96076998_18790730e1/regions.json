@@ -1,0 +1,107 @@
+{
+ "issue": "ML_sn96076998_18790730e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4249,
+   "ocr_real_words": 0.757,
+   "ocr_clean": 0.912,
+   "ocr_digits": 0.103,
+   "ocr_q": 0.705,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn96076998:00415669239:1879073001:0040"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4799,
+   "ocr_real_words": 0.75,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.723,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn96076998:00415669239:1879073001:0041"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3260,
+   "ocr_real_words": 0.95,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.961,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn96076998:00415669239:1879073001:0042"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1258,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.161,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn96076998:00415669239:1879073001:0043"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn96076998_18790730_e1_s02",
+    "box": [
+     0.807,
+     0.794,
+     0.952,
+     0.942
+    ],
+    "ocr_hint": "Wool New York quotations; domestic- fleece,\ncattle, 754; hos, 12,682; and, sheep 700.\nThe cattle market wa very dull; with no t\nchange In prices. Rales were as ",
+    "distant_cities": [
+     "new york"
+    ]
+   },
+   {
+    "page_seq": 2,
+    "page_id": "sn96076998_18790730_e1_s02",
+    "box": [
+     0.827,
+     0.608,
+     0.949,
+     0.722
+    ],
+    "ocr_hint": "DETROIT MARKETS.\nCountry 5 00i5 a.r\nPatents 6 a.rxtf6 60\nLow Krades 2 75S On\nNo. 1 white 1 00,(r,l 0(5\nAmber 1 OOftl 0",
+    "distant_cities": [
+     "detroit"
+    ]
+   }
+  ]
+ }
+}
