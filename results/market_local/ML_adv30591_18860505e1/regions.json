@@ -1,0 +1,118 @@
+{
+ "issue": "ML_adv30591_18860505e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5978,
+   "ocr_real_words": 0.829,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.809,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36356398"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7391,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36356399"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7964,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.87,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36356400"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7222,
+   "ocr_real_words": 0.828,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.81,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36356401"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv30591_18860505_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.702,
+    0,
+    0.96,
+    0.155
+   ],
+   "ocr_hint": "From Pole to Pole Corrected\nThe Marpoonor's Story. Corn ft bush :\nDit. J. C. ATXB & Co.\u2014Twenty years ago I Flax, $ bush...\nwas a harpooncr in tho North Pacific,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "neligh.advantage-preservation.com",
+  "title_id": "adv30591",
+  "source_title_id": "30591",
+  "source_title": "Neligh Republican",
+  "town": "Neligh",
+  "state": "Nebraska",
+  "source_issue": "Padv_neligh_30591_188605_18860505",
+  "source_shard": "20261211-045347_00098",
+  "pages": [
+   2,
+   4
+  ],
+  "page_urls": {
+   "2": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36356399",
+   "4": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36356401"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00388,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
