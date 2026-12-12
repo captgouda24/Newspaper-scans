@@ -1,0 +1,115 @@
+{
+ "issue": "ML_sn84020109_18771122e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6486,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237285190:1877112201:0300"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6139,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237285190:1877112201:0301"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6069,
+   "ocr_real_words": 0.8,
+   "ocr_clean": 0.932,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.761,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237285190:1877112201:0302"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7785,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.87,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_gibson_ver01:data:sn84020109:00237285190:1877112201:0303"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020109_18771122_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.13,
+    0.054,
+    0.284,
+    0.214
+   ],
+   "ocr_hint": "Produce wanted by Stevenson &\nCross\nParlor Sets St. Joe prices at\nHannaford'e.\nHARDWARE ; big stock, cheap,\nby Stevenson &. Cross.\nFire proof lamp chimneys, at\n",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00646,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

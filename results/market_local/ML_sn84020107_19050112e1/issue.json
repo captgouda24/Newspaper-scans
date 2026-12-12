@@ -1,0 +1,139 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84020107_19050112e1",
+ "pages_checked": [
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.297,
+    0.685,
+    0.421,
+    0.845
+   ],
+   "distant": true,
+   "heading": "CHICAGO DAILY MARKET",
+   "market_place": "Chicago",
+   "date_text": "Jan. 12",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 486.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.297,
+    0.848,
+    0.421,
+    0.884
+   ],
+   "distant": false,
+   "heading": "Beatrice Grain Markets",
+   "market_place": "Beatrice",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "90",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": "Mixed",
+     "price_text": "35½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": "White",
+     "price_text": "35½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": "White",
+     "price_text": "28",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": "Mixed",
+     "price_text": "27½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Beatrice",
+    "state": "NE",
+    "lat": 40.267947,
+    "lon": -96.746795,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.425,
+    0.839,
+    0.548,
+    0.94
+   ],
+   "distant": true,
+   "heading": "SLOW OPENING IN CATTLE",
+   "market_place": "South Omaha, Neb.",
+   "date_text": "Jan. 12",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "South Omaha",
+    "state": "NE",
+    "lat": 41.2105544,
+    "lon": -95.9625144,
+    "miles": 77.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Skipped: Fishbach poultry ads (hens 8 cents a pound), Goble's boiling beef ad, and a news anecdote on butter prices. Images are listed as page_seq 1-8, but all belong to pages 1 and 4; the P line uses the image numbers 4 as the market page."
+}
