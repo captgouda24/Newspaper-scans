@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85032573_18790724e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2622,
+   "ocr_real_words": 0.866,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.062,
+   "ocr_q": 0.858,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032573:00237281883:1879072401:0206"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4970,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.951,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032573:00237281883:1879072401:0207"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3481,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.134,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032573:00237281883:1879072401:0208"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2894,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032573:00237281883:1879072401:0209"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85032573_18790724_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.338,
+    0.235,
+    0.473,
+    0.378
+   ],
+   "ocr_hint": "THE MARKETS.\nOld wheat, No. 2, TO cents; new wheat.\nNo. 4, 05; new wheat, rejected, CT cents.\nCorn, Is worth 23 cents.\nHogs ?2.23$2.C0. THE MARKETS.\nOld wheat, ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00737,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
