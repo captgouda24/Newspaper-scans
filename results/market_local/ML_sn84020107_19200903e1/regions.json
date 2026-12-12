@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn84020107_19200903e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4185,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.927,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014667:1920090301:0805"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3175,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014667:1920090301:0806"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1069,
+   "ocr_real_words": 0.948,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.951,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014667:1920090301:0807"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3109,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014667:1920090301:0808"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 1776,
+   "ocr_real_words": 0.861,
+   "ocr_clean": 0.926,
+   "ocr_digits": 0.1,
+   "ocr_q": 0.814,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014667:1920090301:0809"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3069,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.898,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014667:1920090301:0810"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19200903_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.503,
+    0.265,
+    0.672,
+    0.396
+   ],
+   "ocr_hint": "ket. market. steady; top, $10.00; hulk,\n$14.10 Sj> 15,90.\nSt. \u201eosepa\u20142,000.\nKansas City\u2014Receipts, 1,200.\n(Fumisoea ay Mark tiros.)\nWheat No. 1.;. . . . $2.31\nCo",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 5,
+    "page_id": "sn84020107_19200903_e1_s05",
+    "box": [
+     0.504,
+     0.027,
+     0.832,
+     0.184
+    ],
+    "ocr_hint": "Omaha. Nebr., Sept. 3.\u2014Cattle re recofpt^. -\ncofpt^. recofpt^. 1.200; market steady; ntmth\n@17,10; cows * nailers, $3.25#\n0.25; stockers & feeders. $5.50#\n12; c",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ]
+ }
+}

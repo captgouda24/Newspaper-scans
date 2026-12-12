@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn84020107_19211202e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4742,
+   "ocr_real_words": 0.946,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.952,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014692:1921120201:0504"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2939,
+   "ocr_real_words": 0.939,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.936,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014692:1921120201:0505"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 3147,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.084,
+   "ocr_q": 0.835,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014692:1921120201:0506"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2122,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.884,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014692:1921120201:0507"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19211202_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.174,
+    0.331,
+    0.318,
+    0.594
+   ],
+   "ocr_hint": "Springs. 14c\nEggs ..... t........ 43fe\nCream,... 38c\nHens ....158\nDucks . 14c\nGeese . 12fc\nTurkeys.;.. 26e\nRoosters . 7C\nCentral Co-Op. creamery Co.\nTurkeys . 2",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19211202_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.427,
+    0.112,
+    0.571,
+    0.272
+   ],
+   "ocr_hint": "Produce Co$ nAO-di!'\nThe Congregational Id dies for the\nnext tiro weeks will take orders for\nsteamed trait pudding. Phone IS or\n582J. nSOtS \u2022 sy* > '\nMiss Grace",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84020107_19211202_e1_s03",
+    "box": [
+     0.172,
+     0.667,
+     0.318,
+     0.888
+    ],
+    "ocr_hint": "Oats\u2014About steady 10 cars.\nOmaha, Dec. 2.\u2014Cattle receipts,\n1,500; market steady; steers $5.25\u00ae\n8.25; cows and heifers, $2.75@6.75 $2.75@6.75stockers -\nstockers ",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ]
+ }
+}

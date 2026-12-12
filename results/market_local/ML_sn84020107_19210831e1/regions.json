@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn84020107_19210831e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4816,
+   "ocr_real_words": 0.95,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.955,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014692:1921083101:0071"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3724,
+   "ocr_real_words": 0.945,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.951,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014692:1921083101:0072"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2588,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.922,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014692:1921083101:0073"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3582,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.088,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014692:1921083101:0074"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19210831_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.171,
+    0.176,
+    0.315,
+    0.366
+   ],
+   "ocr_hint": "MARKETS\n(Furnished by Swift A Co.)\nCream .. 31c\nSprings .... 18c\nHens ....., 20c\nCocks ..*....\u25a0. 10c\njeese .......................................... i... 5c\nEg",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn84020107_19210831_e1_s04",
+    "box": [
+     0.171,
+     0.473,
+     0.316,
+     0.845
+    ],
+    "ocr_hint": "OMAHA GRAIN\nOmaha, Aug. \u201831.\u2014Wheat, No. 1\nhard, $1.16; No. 2 hard, $1.12@\n1.20; No. 3 hard, $1.06@1.14r No.\n4 hard, $1.02@1.10; No. 5 hard,\n$1.03\u00ae' 1.12; No. 1 ",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ]
+ }
+}
