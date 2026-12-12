@@ -1,0 +1,185 @@
+{
+ "issue": "ML_adv32729_19130111e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 36,
+   "ocr_real_words": 0.0,
+   "ocr_clean": 1.0,
+   "ocr_digits": 0.0,
+   "ocr_q": 0.0,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://sidneypl.advantage-preservation.com/viewer/GetPdfFile?55191389"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 32,
+   "ocr_real_words": 0.0,
+   "ocr_clean": 1.0,
+   "ocr_digits": 0.0,
+   "ocr_q": 0.0,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://sidneypl.advantage-preservation.com/viewer/GetPdfFile?55191390"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 36,
+   "ocr_real_words": 0.0,
+   "ocr_clean": 1.0,
+   "ocr_digits": 0.0,
+   "ocr_q": 0.0,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://sidneypl.advantage-preservation.com/viewer/GetPdfFile?55191391"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7360,
+   "ocr_real_words": 0.854,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.855,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://sidneypl.advantage-preservation.com/viewer/GetPdfFile?55191392"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4001,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.905,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://sidneypl.advantage-preservation.com/viewer/GetPdfFile?55191393"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 3180,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.91,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://sidneypl.advantage-preservation.com/viewer/GetPdfFile?55191394"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4629,
+   "ocr_real_words": 0.863,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.863,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://sidneypl.advantage-preservation.com/viewer/GetPdfFile?55191395"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3005,
+   "ocr_real_words": 0.841,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.838,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://sidneypl.advantage-preservation.com/viewer/GetPdfFile?55191396"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "sidneypl.advantage-preservation.com",
+  "title_id": "adv32729",
+  "source_title_id": "32729",
+  "source_title": "Telegraph",
+  "town": "Sidney",
+  "state": "Nebraska",
+  "source_issue": "Padv_sidneypl_32729_191301_19130111",
+  "source_shard": "20261210-121011_00075",
+  "pages": [
+   6
+  ],
+  "page_urls": {
+   "6": "https://sidneypl.advantage-preservation.com/viewer/GetPdfFile?55191394"
+  }
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 6,
+    "page_id": "adv32729_19130111_e1_s06",
+    "box": [
+     0.331,
+     0.459,
+     0.673,
+     0.777
+    ],
+    "ocr_hint": "Chicago, Jan 8 \u2014Closing prices:\nWheat\u2014May, 91Re; July, SO'J^-Vl'C\nCorn-M ay. 49,lsc; July, 50>.Ac\nOats-M aj. 33Mc; July, 33:5<,c\nFolk\u2014Jan, $17 S5, May, $18 17V\u00a3",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   6
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 2,
+  "regions_added": 0,
+  "cost_usd": 0.00176,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
