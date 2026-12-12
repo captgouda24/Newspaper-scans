@@ -1,0 +1,123 @@
+{
+ "issue": "ML_sn85026241_18720613e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8924,
+   "ocr_real_words": 0.659,
+   "ocr_clean": 0.876,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.59,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775423:1872061301:0232"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8587,
+   "ocr_real_words": 0.769,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.74,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775423:1872061301:0233"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 8091,
+   "ocr_real_words": 0.802,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.785,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775423:1872061301:0234"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8096,
+   "ocr_real_words": 0.698,
+   "ocr_clean": 0.903,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.644,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775423:1872061301:0235"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026241_18720613_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.138,
+    0.745,
+    0.266,
+    0.841
+   ],
+   "ocr_hint": "10.508, value, ' $326,710; Cattle, 24,098,\nvalue: : $535,840; Sheep, 136,290, value\n527,784; Hogs, .27,789, . value $33,458.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026241_18720613_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.471,
+    0.489,
+    0.605,
+    0.728
+   ],
+   "ocr_hint": "CHEESE Ohio factory, 18c; Goshen 16.\nrA RRTIN nrr24c IS sal.\nDRIED FRUIT. Peaches 78c; Apples ScV h.\nEGGS Fresh t7cSc B dos.\nFLOUR Red winter, 88 75089 25 bbl; ",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00721,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
