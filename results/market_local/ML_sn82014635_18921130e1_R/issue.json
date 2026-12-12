@@ -1,0 +1,158 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn82014635_18921130e1_R",
+ "pages_checked": [
+  7
+ ],
+ "reports": [
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.185,
+    0.495,
+    0.306,
+    0.541
+   ],
+   "distant": false,
+   "heading": "OF WICHITA.",
+   "market_place": null,
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Timothy",
+     "grade_text": null,
+     "price_text": "$1 98",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Bagging",
+     "grade_text": "Steady",
+     "price_text": "5@6½c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn meal",
+     "grade_text": null,
+     "price_text": "$1 85",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hay",
+     "grade_text": "Dull, Prairie",
+     "price_text": "$7 00@9 00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hay",
+     "grade_text": "timothy",
+     "price_text": "$9 50@13 00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": "Creamery",
+     "price_text": "20@29c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": "dairy",
+     "price_text": "19@27c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Eggs",
+     "grade_text": null,
+     "price_text": "22@25c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Pork",
+     "grade_text": null,
+     "price_text": "$13 50@13 35",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Lard",
+     "grade_text": null,
+     "price_text": "$7 25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Wichita",
+    "state": "KS",
+    "lat": 37.6860234,
+    "lon": -97.335571,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.185,
+    0.574,
+    0.306,
+    0.707
+   ],
+   "distant": true,
+   "heading": "Chicago Grain and Produce",
+   "market_place": "Chicago",
+   "date_text": "CHICAGO, Nov. 29",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 588.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Heading above \"OF WICHITA.\" is cut off, so the market place is unknown. The receipts and shipments tables hold quantities only, not prices, so they are skipped."
+}

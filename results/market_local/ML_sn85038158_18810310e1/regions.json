@@ -1,0 +1,127 @@
+{
+ "issue": "ML_sn85038158_18810310e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7727,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:0028077585A:1881031001:0391"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8364,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.924,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:0028077585A:1881031001:0392"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 10490,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:0028077585A:1881031001:0393"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10904,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.806,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:0028077585A:1881031001:0394"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18810310_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.857,
+    0.58,
+    0.967,
+    0.679
+   ],
+   "ocr_hint": "Wool, fleece, S S.'Sa 3;\n\" tcD-wtahed and picked- 40\nnDviiaH...WM,.tMH. .- 37\nLt?e chickens, 2 V 3 UJ\nPoultry, Dreated\nDretBed Chickens Art ..j ;.t 3 oe",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18810310_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.858,
+    0.757,
+    0.972,
+    0.988
+   ],
+   "ocr_hint": "Timothy Seed... ..1 T\" 1 If,\nriax seed I 1 I IS\nFlour, superfine, bbl.. I SO J SS\nFlour, tamiiy 4 '6 40\nButter, prime roll. Ik . 1 Potatoes, bbl 1 iia 40\nOi I, ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00638,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

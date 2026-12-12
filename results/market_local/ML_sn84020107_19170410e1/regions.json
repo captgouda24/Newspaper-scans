@@ -1,0 +1,169 @@
+{
+ "issue": "ML_sn84020107_19170410e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3103,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.953,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014813:1917041001:1171"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4783,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014813:1917041001:1172"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3211,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014813:1917041001:1173"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 8,
+   "ocr_words": 3196,
+   "ocr_real_words": 0.945,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.118,
+   "ocr_q": 0.937,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014813:1917041001:1174"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19170410_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.184,
+    0.874,
+    0.352,
+    0.992
+   ],
+   "ocr_hint": "five cents on Jhe local market to today, -\nday, today, after having started down the\nincline Monday. Wheat was quoted\nat $2.13 today as against $2.10\nMonday; co",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19170410_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0,
+    0.747,
+    0.171,
+    0.917
+   ],
+   "ocr_hint": "market this morning, cattle selling\n-it a top of $12.85, sheep at $13.40\n(and hogs at an even $16. Consist Consistent - three' divisions of the live stock\nmarke",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19170410_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.314,
+    0.796,
+    0.639,
+    1
+   ],
+   "ocr_hint": "2.10; 1 at 2.11 spg mxd; 1 at\n2.05 smtty.\nNo. 4 Barley. 1 at 1.20.\nNo. 3 Rye. 1 at 1.66.\nShorts.. 1 at 2.10 BH.\nNo. 2 white corn. 2 at 1.40; 2\nat 1.39 Vi: 6 at ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn84020107_19170410_e1_s04",
+    "box": [
+     0.31,
+     0.44,
+     0.638,
+     0.724
+    ],
+    "ocr_hint": "South Omaha, April 10.\u2014Cattle\n\u2014Receipts 8,000; market steady to\nhigher; steers $0.50 to 10,05; cows\nand heifers $5.50 to 10.85; Stock Stockers -\ners Stockers an",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   1,
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00704,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   12,
+   19,
+   20
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
