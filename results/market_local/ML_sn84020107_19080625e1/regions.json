@@ -1,0 +1,120 @@
+{
+ "issue": "ML_sn84020107_19080625e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014886:1908062501:0048"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014886:1908062501:0049"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014886:1908062501:0050"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014886:1908062501:0051"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19080625_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.435,
+    0.27,
+    0.579,
+    0.448
+   ],
+   "ocr_hint": "St. Joseph Live Stock Market.\nSouth St. Joseph, Mo., June 24.\nCATTLE\u2014Receipts, 1,500; steady\nto strong. Natives, $4.50 @5.75;\nTexas and westerns, $4.75@6.50;\nco",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84020107_19080625_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.435,
+    0.474,
+    0.579,
+    0.681
+   ],
+   "ocr_hint": "July| 14.60' 14.65| 14.50! 14.50\nSep. I 14.75| 14.75\nNo. 2 hard wheat .94@99\nNo. 3 hard wheat.93@9S%\nNo. 4 hard wheat .97@95\nNo. 2 mixed corn .74\nNo. 3 mixed co",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn84020107_19080625_e1_s02",
+    "box": [
+     0.453,
+     0,
+     0.58,
+     0.094
+    ],
+    "ocr_hint": "LIVE STOCK MARKET\nChicago, June 24:",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00693,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   12,
+   19,
+   20
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

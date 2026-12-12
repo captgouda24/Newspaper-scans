@@ -1,0 +1,119 @@
+{
+ "issue": "ML_sn85038115_18840812e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7268,
+   "ocr_real_words": 0.812,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.082,
+   "ocr_q": 0.797,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027388:1884081201:0034"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6480,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027388:1884081201:0035"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7521,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.876,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027388:1884081201:0036"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7249,
+   "ocr_real_words": 0.791,
+   "ocr_clean": 0.922,
+   "ocr_digits": 0.138,
+   "ocr_q": 0.745,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027388:1884081201:0037"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18840812_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.712,
+    0.61,
+    0.841,
+    0.845
+   ],
+   "ocr_hint": "Baoon Hog roand,per lb 10\nButter par lb IS J6\nEggs per do ten 10 IS\nGreen Apples per bushelT 40 60\nBeans, navy, per lb 3 4\nDried peaches \" .. 8 \"10\nDried apples",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18840812_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.715,
+    0.451,
+    0.844,
+    0.586
+   ],
+   "ocr_hint": "COMMERCIAL.\nCOSBCCTKD WIIKVT BT V. SCBrw inig. IK & BRQJ\nFlour, per bbl, choice $5 SO\n\" i sack 65\nWheat, per bushel, new 85\nOats, per bushel, new, , 50\nCornmeal",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00357,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
