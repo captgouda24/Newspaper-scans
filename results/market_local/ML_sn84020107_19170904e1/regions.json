@@ -1,0 +1,129 @@
+{
+ "issue": "ML_sn84020107_19170904e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3230,
+   "ocr_real_words": 0.946,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.95,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014825:1917090401:0563"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4015,
+   "ocr_real_words": 0.95,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.954,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014825:1917090401:0564"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3558,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.941,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014825:1917090401:0565"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 3662,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.084,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014825:1917090401:0566"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19170904_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.319,
+    0.065,
+    0.489,
+    0.287
+   ],
+   "ocr_hint": "Receipts 12,000; market slow to 10\nto 15c lower; steers $9.00 (a) 15.55;\ncows & heifers, $5.00 (a) 0.00; stack stackers -\ners stackers & feeders $5.50 (a) 11.50",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19170904_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.319,
+    0.379,
+    0.488,
+    0.581
+   ],
+   "ocr_hint": "No. 1 wheat . $2.08\nCorn . $1.83\nOats . 49c Cream . 46c\nHens . 18c\nCocks. 9c\nBroilers .. 19c\nTurkeys, first grade _ 16c\nDucks, per pound _._ 9c\nGeese, per pound",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19170904_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.44,
+    0.44,
+    1.0,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  3
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3,
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.008,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
