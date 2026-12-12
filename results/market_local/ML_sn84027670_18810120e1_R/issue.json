@@ -1,0 +1,174 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84027670_18810120e1_R",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.18,
+    0.93,
+    0.29,
+    0.97
+   ],
+   "distant": false,
+   "heading": "Grain Market.",
+   "market_place": "Salina",
+   "date_text": "Messrs. F. Goodnow & Co. report",
+   "source_text": "F. Goodnow & Co.",
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "No. 2",
+     "price_text": "68c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "No. 3",
+     "price_text": "65c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "No. 4",
+     "price_text": "55c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": "shelled",
+     "price_text": "25c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": "22c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Rye",
+     "grade_text": null,
+     "price_text": "50c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Salina",
+    "state": "KS",
+    "lat": 38.8405577,
+    "lon": -97.6124091,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.28,
+    0.88,
+    0.42,
+    0.94
+   ],
+   "distant": true,
+   "heading": "To-days' Markets.",
+   "market_place": "Chicago",
+   "date_text": "Chicago, Ills.—9:30 A. M.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 563.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.28,
+    0.9,
+    0.42,
+    0.94
+   ],
+   "distant": true,
+   "heading": "To-days' Markets.",
+   "market_place": "St. Louis",
+   "date_text": "St. Louis, Mo.—1:10 P. M.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Saint Louis",
+    "state": "MO",
+    "lat": 38.6272733,
+    "lon": -90.1978889,
+    "miles": 399.8,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.28,
+    0.91,
+    0.42,
+    0.95
+   ],
+   "distant": true,
+   "heading": "To-days' Markets.",
+   "market_place": "Kansas City",
+   "date_text": "Kansas City, Mo.—1 P. M.",
+   "source_text": null,
+   "note": "hogs report included",
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 161.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The To-days' Markets column has three wire reports (Chicago, St. Louis, Kansas City) printed under one heading; the bboxes overlap because they are stacked in the same column."
+}
