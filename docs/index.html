@@ -58,6 +58,8 @@ th{color:var(--mute);font-weight:500;font-size:13px}
 td.n{text-align:right;white-space:nowrap}td.t{white-space:nowrap}
 td.note{max-width:520px;color:var(--mute)}
 .err{color:var(--red)}
+.idle{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.idle a{display:inline-flex;align-items:center;gap:6px;background:var(--panel);border:1px solid var(--rule);border-radius:999px;padding:3px 10px 3px 4px;font-size:14px;text-decoration:none}
+.idle a img{width:20px;height:20px;border-radius:50%}.idle a .x{color:var(--mute);font-size:12.5px}.idle a.set{border-color:#e0a21a}
 a{color:var(--go)}
 h2.fold{cursor:pointer;user-select:none}h2.fold::before{content:"\25BE";display:inline-block;width:1.1em;color:var(--mute);transition:transform .15s}
 h2.fold.shut::before{transform:rotate(-90deg)}.fold-body.shut{display:none}
@@ -94,6 +96,10 @@ td.hot{background:light-dark(#dfeced,#21363a)}
     <button type="button" id="cadd">Add person</button><button type="button" id="cexp">Export CSV</button><label class="btn"><input type="file" id="cimp" accept=".csv,text/csv" hidden>Import CSV</label><span id="cmsg" class="sub" style="font-size:13px"></span>
   </details>
 
+  <h2>Have access, nothing done yet</h2>
+  <p class="sub" id="idlesum">Loading the list of people with access&hellip;</p>
+  <div class="idle" id="idle"></div>
+
   <h2>Running now</h2>
   <p class="sub" id="runsum"></p>
   <div class="scroll"><table class="stack sortable" id="run"><thead><tr><th>Who</th><th>Status</th><th>Holding</th><th title="Tasks finished in the last hour">Last hour</th><th title="Tasks finished in the last 24 hours">Last 24 h</th><th title="Hours their tasks were being worked in the last 7 days (claim to finish, joined across gaps under 15 minutes), summed over their machines">Session hours (7 d)</th><th title="Tasks finished per session hour, last 7 days">Tasks per hour</th><th>Last activity</th></tr></thead><tbody></tbody></table></div>
@@ -127,6 +133,31 @@ const RAW = "https://raw.githubusercontent.com/captgouda24/Newspaper-scans/queue
 const TGT_API = "https://api.github.com/repos/captgouda24/Newspaper-scans/contents/docs/issue_target.json?ref=main";
 const TGT_RAW = "https://raw.githubusercontent.com/captgouda24/Newspaper-scans/main/docs/issue_target.json";
 let target = null;
+// ---- Have access, nothing done yet: docs/collaborators.json, written hourly by .github/workflows/collaborators.yml ----
+const IDLE_RAW = "https://raw.githubusercontent.com/captgouda24/Newspaper-scans/main/docs/collaborators.json";
+const IDLE_API = "https://api.github.com/repos/captgouda24/Newspaper-scans/contents/docs/collaborators.json?ref=main";
+let idleAt = 0;
+async function loadIdle() {
+  if (Date.now() - idleAt < 15 * 60000) return;      // the file changes at most hourly; spare the API rate limit
+  let c = null;
+  try { const r = await fetch(IDLE_RAW + "?t=" + Date.now()); if (!r.ok) throw 0; c = await r.json(); }
+  catch (e) { try { const r = await fetch(IDLE_API, {headers: {Accept: "application/vnd.github.raw"}, cache: "no-store"}); if (!r.ok) throw 0; c = await r.json(); } catch (e2) { c = null; } }
+  idleAt = Date.now();
+  drawIdle(c);
+}
+function drawIdle(c) {
+  const sum = document.getElementById("idlesum"), box = document.getElementById("idle");
+  if (!c || !Array.isArray(c.inactive)) { sum.textContent = "The list of people with access is not available yet (it is refreshed hourly)."; box.innerHTML = ""; return; }
+  const L = c.inactive, nSet = L.filter(x => x.ran_setup_check).length;
+  sum.innerHTML = `<b>${L.length}</b> of the ${(c.with_access || 0).toLocaleString()} people with access to the repository (not counting the owner) ${L.length === 1 ? "has" : "have"} not finished a task yet${nSet ? `; <b>${nSet}</b> of them ran the setup check (outlined)` : ""}. GitHub logins, checked hourly${c.generated ? ` (last check ${esc(ago(c.generated))})` : ""}${c.source === "fallback" ? ". <span class=\"err\">Only people seen pushing or asking for access are counted: the full list of collaborators could not be read.</span>" : "."}`;
+  box.innerHTML = L.map(x => { const why = [x.pending_invite ? "invitation pending" + (x.invited_at ? ", sent " + ago(x.invited_at) : "") : "",
+      x.ran_setup_check ? "ran setup check" + (x.setup_checked_at ? " " + ago(x.setup_checked_at) : "") : "",
+      x.claimed_tasks ? "claimed, never finished" : ""].filter(Boolean);
+    const as = (x.queue_names || []).length ? ` as ${x.queue_names.join("; ")}` : "";
+    return `<a class="${x.ran_setup_check ? "set" : ""}" href="https://github.com/${encodeURIComponent(x.login)}" target="_blank" rel="noopener" title="${esc(x.login + as)}"><img src="https://github.com/${encodeURIComponent(x.login)}.png?size=40" alt="" loading="lazy">${esc(x.login)}${why.length ? ` <span class="x">${esc(why.join(", "))}</span>` : ""}</a>`; }).join("")
+    || '<div class="empty">Everyone with access has finished at least one task.</div>';
+}
+
 async function loadTarget() {
   try { const r = await fetch(TGT_API, {headers: {Accept: "application/vnd.github.raw"}, cache: "no-store"}); if (!r.ok) throw 0; target = await r.json(); }
   catch (e) { try { target = await (await fetch(TGT_RAW + "?t=" + Date.now())).json(); } catch (e2) { target = null; } }
@@ -409,6 +440,7 @@ document.addEventListener("keydown", e => { const h = e.target.closest && e.targ
 const isBot = w => /^Claude (pilot|worker)/.test(w || "");
 
 async function load() {
+  loadIdle();
   let d;
   try {
     const r = await fetch(API, {headers: {Accept: "application/vnd.github.raw"}, cache: "no-store"});

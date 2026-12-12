@@ -1,0 +1,44 @@
+# Hourly list of everyone with access to the repository who has not done anything yet, for the dashboard
+# (docs/index.html, section "Have access, nothing done yet"): .github/scripts/collaborators.py writes
+# docs/collaborators.json on main through the contents API, only when the list changed ([skip ci] commit).
+# docs/ is not one of queue.PIPELINE_PATHS, so these commits never restart volunteers' machines.
+#
+# What it can see (details in the script's docstring):
+#  - collaborators: GET /repos/{repo}/collaborators with this run's GITHUB_TOKEN. If that is refused, it falls back
+#    to the logins seen pushing or asking for access (misses people who never touched the repo; the JSON says so).
+#  - pending invitations need admin rights, which GITHUB_TOKEN cannot have. Optional: a repository secret
+#    COLLABORATORS_TOKEN (a fine-grained token of a repo admin with "Administration: read" and "Contents: read and
+#    write" on this repo) is used instead of GITHUB_TOKEN when set, and then invitations (with dates) are listed too.
+#  - "done something": the login pushed a queue-state commit that finished a task, or one of its --who names has
+#    finished tasks or holds claims in status.json (repository activity API: who pushed each queue-state commit).
+#
+# Run by hand: Actions tab -> collaborators -> Run workflow.
+name: collaborators
+
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write     # update docs/collaborators.json on main; reading collaborators needs only metadata (implicit)
+
+concurrency:
+  group: collaborators
+  cancel-in-progress: false
+
+jobs:
+  list:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          sparse-checkout: .github
+          persist-credentials: false
+      - name: List who has access and has done nothing yet
+        env:
+          GH_TOKEN: ${{ secrets.COLLABORATORS_TOKEN || github.token }}
+        run: python3 -I .github/scripts/collaborators.py --commit docs/collaborators.json
