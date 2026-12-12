@@ -1,0 +1,93 @@
+{
+ "issue": "ML_sn84029656_18910822e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5122,
+   "ocr_real_words": 0.969,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.985,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_mead_ver01:data:sn84029656:00220720421:1891082201:0001"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5411,
+   "ocr_real_words": 0.944,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.953,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_mead_ver01:data:sn84029656:00220720421:1891082201:0002"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5485,
+   "ocr_real_words": 0.946,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.953,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_mead_ver01:data:sn84029656:00220720421:1891082201:0003"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 4456,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_mead_ver01:data:sn84029656:00220720421:1891082201:0004"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn84029656_18910822_e1_s04",
+    "box": [
+     0.373,
+     0.642,
+     0.531,
+     0.908
+    ],
+    "ocr_hint": "THE GENERAL MARKETS.\n. KANSAS CITY. Aug. 20.\nCATTLE\u2014Shipping Steers. ...$ 44 > (a 500\nButchers\u2019 steers... 370 \u00a9 400\nNative cows 20) <a 235\nHOGS\u2014Good to choice h",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ]
+ }
+}
