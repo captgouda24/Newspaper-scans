@@ -1,0 +1,67 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2017270205_19000412e1_R",
+ "pages_checked": [
+  7
+ ],
+ "reports": [
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.41,
+    0.19,
+    0.6,
+    0.93
+   ],
+   "distant": true,
+   "heading": "The Markets",
+   "market_place": null,
+   "date_text": "Lincoln, Neb., April 11.",
+   "source_text": null,
+   "note": "Dateline is Lincoln but quoted cash prices are for Chicago grain market",
+   "rows": [],
+   "place": {
+    "place": "Lincoln",
+    "state": "NE",
+    "lat": 40.813599,
+    "lon": -96.70261,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.41,
+    0.93,
+    0.6,
+    1.0
+   ],
+   "distant": true,
+   "heading": "Hogs This Morning",
+   "market_place": "Chicago, Omaha, Kansas City",
+   "date_text": "April 11, 12",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 474.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 3,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Report 1 is a long market-commentary column headed \"The Markets,\" dated Lincoln, Neb., April 11, discussing general wheat/corn/oats conditions, but all specific cash price quotations given (\"Cash prices in Chicago: No. 2, red, 69½@70½...\") are explicitly for Chicago, a listed exchange city, so it is noted as a distant/wire report only. Report 2, \"Hogs This Morning,\" gives hog receipts/prices for Chicago, Omaha, and Kansas City, all cities on the exempt exchange list, so it is likewise noted only."
+}
