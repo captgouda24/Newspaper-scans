@@ -1,0 +1,188 @@
+{
+ "issue": "ML_sn84020107_19181004e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2382,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.937,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014837:1918100401:1238"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2541,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014837:1918100401:1239"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 4368,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.073,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014837:1918100401:1240"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2357,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014837:1918100401:1241"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3068,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014837:1918100401:1242"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 605,
+   "ocr_real_words": 0.962,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.218,
+   "ocr_q": 0.571,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014837:1918100401:1243"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19181004_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.825,
+    0.279,
+    0.998,
+    0.444
+   ],
+   "ocr_hint": "Cash rnut^ and Produce\nPunished by the Beatrlee Odd\nEftKs, ptT dozen., iiii\nRoosters ....... ] 2,\nTurkeys \u2014.1%\u2019\nOats ___\u2014., (ft\npirn, yellow .... $|li\nNo. 1 whe",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19181004_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.825,
+    0.068,
+    0.995,
+    0.217
+   ],
+   "ocr_hint": "Wheat . 77 73\nCorn . 285 .. 296\nOats . 115 US\n. Today Ago ,ak?\nWheat . 54 21 87\nCorn . 21 13 15\nOats . g 25 53 '\nWheat 10 13 59\nCorn . 68 $0 66\nOats . 23 16 75",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84020107_19181004_e1_s03",
+    "box": [
+     0.668,
+     0.665,
+     0.843,
+     0.796
+    ],
+    "ocr_hint": "South Omaha. Opt. 4.\u2014Cattle\u2014Re- '\ncelpts 2,30#; market steady to 10c to\nlac lower; steers 10.00s< 10.00; cows &\nheifers 6.00(h) 12.00; atockers & feeders\nO.uOih",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.01029,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   12,
+   19,
+   20
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
