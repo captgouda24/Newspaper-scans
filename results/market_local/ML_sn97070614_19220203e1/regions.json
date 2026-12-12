@@ -1,0 +1,175 @@
+{
+ "issue": "ML_sn97070614_19220203e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4166,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.927,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_evart_ver01:data:sn97070614:00296023723:1922020301:0081"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4071,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.947,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_evart_ver01:data:sn97070614:00296023723:1922020301:0082"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3925,
+   "ocr_real_words": 0.953,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.965,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_evart_ver01:data:sn97070614:00296023723:1922020301:0083"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1827,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_evart_ver01:data:sn97070614:00296023723:1922020301:0084"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2045,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_evart_ver01:data:sn97070614:00296023723:1922020301:0085"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 7,
+   "ocr_words": 4781,
+   "ocr_real_words": 0.95,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.961,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_evart_ver01:data:sn97070614:00296023723:1922020301:0086"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3677,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.946,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_evart_ver01:data:sn97070614:00296023723:1922020301:0087"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 358,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.142,
+   "ocr_q": 0.318,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_evart_ver01:data:sn97070614:00296023723:1922020301:0088"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 6,
+    "page_id": "sn97070614_19220203_e1_s06",
+    "box": [
+     0.794,
+     0.012,
+     0.957,
+     0.884
+    ],
+    "ocr_hint": "Closing prices in Chicago cash market:\nNo. 2 red winter wheat $1.23; No. 2 hard\nwinter wheat $1.15; No. 2 mixed corn 49c;\nNo. 2 yellow corn 49c; No. 3 white\noat",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.01256,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

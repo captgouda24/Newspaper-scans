@@ -1,0 +1,119 @@
+{
+ "issue": "ML_unlsn84022825_18740129e1",
+ "pages": [
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 7,
+   "ocr_words": 6890,
+   "ocr_real_words": 0.858,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.831,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth03_ver01%2Fdata%2Fsn84022825%2F00000000008%2F1874012901%2F0033.jp2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6884,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.876,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth03_ver01%2Fdata%2Fsn84022825%2F00000000008%2F1874012901%2F0034.jp2"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "unlsn84022825_18740129_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.158,
+    0.238,
+    0.367,
+    0.579
+   ],
+   "ocr_hint": "The amount of produce and stocks\nshipped from Plattsmouth station by\nthe C. B. & Q'R. 11., as shown by their\nshipping books, for the year 1S73, is as\nfollows:\nW",
+   "distant_hint": true
+  },
+  {
+   "page_id": "unlsn84022825_18740129_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.159,
+    0.61,
+    0.29,
+    0.81
+   ],
+   "ocr_hint": "352 cars of wheat; 6 cars of r3'e; 23\ncars of barley; 37 cars ofoats; 114\ncars of corn ; 90 cars of hogs; 79 cars\nof cattle ; 7 cars of potatoes ; 2 cars of The",
+   "distant_hint": false
+  },
+  {
+   "page_id": "unlsn84022825_18740129_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.392,
+    0.895,
+    0.51,
+    0.986
+   ],
+   "ocr_hint": "Highest prices paid for Farmer's Produce..\ntt-ly. '",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "unl",
+  "host": "nebnewspapers.unl.edu",
+  "title_id": "unlsn84022825",
+  "source_title_id": "sn84022825",
+  "source_title": "Nebraska herald",
+  "town": "Plattsmouth",
+  "state": "Nebraska",
+  "source_issue": "ML_sn84022825_18740129e1",
+  "source_shard": "s20261212-070741_00008",
+  "pages": [
+   2
+  ],
+  "page_urls": {
+   "2": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth03_ver01%2Fdata%2Fsn84022825%2F00000000008%2F1874012901%2F0033.jp2/full/pct:75/0/default.jpg"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00193,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
