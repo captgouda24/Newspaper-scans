@@ -1,0 +1,103 @@
+{
+ "issue": "ML_adv32486_18851203e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8577,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.859,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54175294"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4514,
+   "ocr_real_words": 0.849,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.833,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54175295"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 206,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.18,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54175296"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6949,
+   "ocr_real_words": 0.804,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.795,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54175297"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "polkcountyne.advantage-preservation.com",
+  "title_id": "adv32486",
+  "source_title_id": "32486",
+  "source_title": "Headlight",
+  "town": "Stromsburg",
+  "state": "Nebraska",
+  "source_issue": "Padv_polkcountyne_32486_188512_18851203",
+  "source_shard": "20261211-045347_00098",
+  "pages": [
+   1,
+   3
+  ],
+  "page_urls": {
+   "1": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54175294",
+   "3": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54175296"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   3
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 2,
+  "regions_added": 0,
+  "cost_usd": 0.00352,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

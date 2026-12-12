@@ -1,0 +1,125 @@
+{
+ "issue": "ML_sn88059319_18960710e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6787,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.914,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:0041566879A:1896071001:0364"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5579,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.917,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:0041566879A:1896071001:0365"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6551,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:0041566879A:1896071001:0366"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6793,
+   "ocr_real_words": 0.835,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.81,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:0041566879A:1896071001:0367"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88059319_18960710_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.669,
+    0.366,
+    0.81,
+    0.496
+   ],
+   "ocr_hint": "Corn, condition 92 per cent, and\nacreage compared with last year 98\nper cent winter wheat, condition 91\nspring wheat, S7 oats, 01 rye, 93\nbarley, 97 timothy, 95",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88059319_18960710_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.694,
+    0.785,
+    0.79,
+    0.881
+   ],
+   "ocr_hint": "CRESCO MARKETS\n(Corrected each issue.)\naitAiN.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00679,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

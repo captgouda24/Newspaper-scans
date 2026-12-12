@@ -1,0 +1,176 @@
+{
+ "issue": "ML_sn87076794_18750923e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13780,
+   "ocr_real_words": 0.813,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.782,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1875092301:0503"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 8406,
+   "ocr_real_words": 0.848,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.825,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1875092301:0504"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10458,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.876,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1875092301:0505"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9252,
+   "ocr_real_words": 0.821,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.805,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1875092301:0506"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11867,
+   "ocr_real_words": 0.806,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.811,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1875092301:0507"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12380,
+   "ocr_real_words": 0.784,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.78,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775137:1875092301:0508"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18750923_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.296,
+    0.81,
+    0.409,
+    0.937
+   ],
+   "ocr_hint": "TIFFIN MARKETS.\nTIFFIN MARKETS. CORRECTED WEEKLY BY BUSINESS MEN.\nAeri.cs, dried, per Tb . . es7\nA.PPL.K8, green-... ..tiQ&iur\nBkrswax x\nJUTTKB\nUna MciL, pur 10",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18750923_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.682,
+    0.889,
+    0.767,
+    0.976
+   ],
+   "ocr_hint": "Farm Produce.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn87076794_18750923_e1_s02",
+    "box": [
+     0.389,
+     0.044,
+     0.503,
+     0.283
+    ],
+    "ocr_hint": "TELEGRAPH MARKETS.\nTOLEDO, Sept. 12, '75.\nWheat Firmer : Mo 1 white Mlrfhisan\n136 , old amber Michigan. 115 cash ; lw Nov Nov-Ko2aiuheT -\nCorn ituiet and Arm : ",
+    "distant_cities": [
+     "toledo"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00634,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   6
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
