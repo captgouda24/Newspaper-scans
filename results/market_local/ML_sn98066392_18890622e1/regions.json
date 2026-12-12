@@ -1,0 +1,153 @@
+{
+ "issue": "ML_sn98066392_18890622e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5599,
+   "ocr_real_words": 0.628,
+   "ocr_clean": 0.862,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.553,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_ionia_ver01:data:sn98066392:00296024429:1889062201:0397"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6010,
+   "ocr_real_words": 0.625,
+   "ocr_clean": 0.853,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.544,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_ionia_ver01:data:sn98066392:00296024429:1889062201:0398"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6255,
+   "ocr_real_words": 0.666,
+   "ocr_clean": 0.858,
+   "ocr_digits": 0.063,
+   "ocr_q": 0.583,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_ionia_ver01:data:sn98066392:00296024429:1889062201:0399"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7796,
+   "ocr_real_words": 0.57,
+   "ocr_clean": 0.852,
+   "ocr_digits": 0.062,
+   "ocr_q": 0.496,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_ionia_ver01:data:sn98066392:00296024429:1889062201:0400"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5672,
+   "ocr_real_words": 0.718,
+   "ocr_clean": 0.886,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.649,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_ionia_ver01:data:sn98066392:00296024429:1889062201:0401"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4640,
+   "ocr_real_words": 0.72,
+   "ocr_clean": 0.883,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.649,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_ionia_ver01:data:sn98066392:00296024429:1889062201:0402"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5197,
+   "ocr_real_words": 0.641,
+   "ocr_clean": 0.853,
+   "ocr_digits": 0.063,
+   "ocr_q": 0.559,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_ionia_ver01:data:sn98066392:00296024429:1889062201:0403"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5303,
+   "ocr_real_words": 0.646,
+   "ocr_clean": 0.857,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.566,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_ionia_ver01:data:sn98066392:00296024429:1889062201:0404"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn98066392_18890622_e1_s04",
+    "box": [
+     0.374,
+     0.564,
+     0.493,
+     0.661
+    ],
+    "ocr_hint": "THE MARKETS.\nGrata aal 1'rovUlons.\nNtw York. June 21.",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
