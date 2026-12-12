@@ -1,0 +1,119 @@
+{
+ "issue": "ML_adv34578_19220714e1",
+ "pages": [
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3099,
+   "ocr_real_words": 0.866,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.861,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://humphreylibraryne.advantage-preservation.com/viewer/GetPdfFile?73157885"
+  },
+  {
+   "page_seq": 9,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2674,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.006,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://humphreylibraryne.advantage-preservation.com/viewer/GetPdfFile?73157886"
+  },
+  {
+   "page_seq": 10,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3439,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.141,
+   "ocr_q": 0.901,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://humphreylibraryne.advantage-preservation.com/viewer/GetPdfFile?73157887"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv34578_19220714_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.23,
+    0.25,
+    0.667,
+    0.348
+   ],
+   "ocr_hint": "at right angles. This The market report w as: hogs 4T7.00, State and County Primary election\nadds greatly to the corn 48c; wheat 54c; oats 34c; rye day, at the ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "humphreylibraryne.advantage-preservation.com",
+  "title_id": "adv34578",
+  "source_title_id": "34578",
+  "source_title": "Humphrey Democrat",
+  "town": "Humphrey",
+  "state": "Nebraska",
+  "source_issue": "Padv_humphreylibraryne_34578_192207_19220714",
+  "source_shard": "20261210-191306_00084",
+  "pages": [
+   8,
+   9
+  ],
+  "page_urls": {
+   "8": "https://humphreylibraryne.advantage-preservation.com/viewer/GetPdfFile?73157885",
+   "9": "https://humphreylibraryne.advantage-preservation.com/viewer/GetPdfFile?73157886"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   8,
+   9
+  ],
+  "failed": [],
+  "local_pages": [
+   8
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00376,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   13
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

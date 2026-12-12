@@ -1,0 +1,118 @@
+{
+ "issue": "ML_unlsn84022825_18780418e1",
+ "pages": [
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6271,
+   "ocr_real_words": 0.828,
+   "ocr_clean": 0.922,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.78,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2Fsn84022825%2F00000000009%2F1878041801%2F0303.jp2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7560,
+   "ocr_real_words": 0.837,
+   "ocr_clean": 0.929,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.794,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2Fsn84022825%2F00000000009%2F1878041801%2F0304.jp2"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "unlsn84022825_18780418_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.473,
+    0.498,
+    0.6,
+    0.686
+   ],
+   "ocr_hint": "for grain and cattle dealers. 40tf\nif you want a square meal for 25 cents\ngo to John Leach's Restaurant one\ndoor east of Fitgerald's Block. 52tf\nGeo. II. Shafer",
+   "distant_hint": false
+  },
+  {
+   "page_id": "unlsn84022825_18780418_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.494,
+    0.335,
+    0.579,
+    0.434
+   ],
+   "ocr_hint": "THE MARKETS.\nHOME MAKKETS.\nRKl'OKTF.I) HV F. K. WHITF.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "unlsn84022825_18780418_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.809,
+    0.736,
+    0.937,
+    0.822
+   ],
+   "ocr_hint": "CGVNTRY PRODUCE'",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "unl",
+  "host": "nebnewspapers.unl.edu",
+  "title_id": "unlsn84022825",
+  "source_title_id": "sn84022825",
+  "source_title": "Nebraska herald",
+  "town": "Plattsmouth",
+  "state": "Nebraska",
+  "source_issue": "ML_sn84022825_18780418e1",
+  "source_shard": "s20261212-042159_00001",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2Fsn84022825%2F00000000009%2F1878041801%2F0304.jp2/full/pct:75/0/default.jpg"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00225,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
