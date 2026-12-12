@@ -1,0 +1,82 @@
+{
+ "issue": "ML_sn84020107_19081107e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014886:1908110701:0516"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014886:1908110701:0517"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014886:1908110701:0518"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014886:1908110701:0519"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19081107_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.546,
+    0.466,
+    0.692,
+    0.602
+   ],
+   "ocr_hint": "!feeders, $2.76@4.50; bulla, $2.20@\n3.60; calves, $3.50@7.00; western\nsteers, $3.40 @ 5.00; western cows,\n! $2.50@4.00.\nHogs\u2014Receipts 15,000. Market 5\nto 10c lo",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19081107_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.547,
+    0.635,
+    0.691,
+    0.774
+   ],
+   "ocr_hint": "Pork | 4 I\nDec. | 14.72| 14.80| 14.72| 14.80\nJan.| 15.92*| 16.12 j 15.921 16.10\nMayj 15.90| 18.07| 15. 16.02\nWheat .89\nMixed corn. 60\nYellow corn.61\nWhite corn ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84020107_19081107_e1_s03",
+    "box": [
+     0.421,
+     0.877,
+     0.565,
+     1.0
+    ],
+    "ocr_hint": "Kansas City live Stock Slarket.\nCattle\u2014Receipts, 3,000, including\n200 southerns. Market steady; na native -\ntive native steers, $4.50 @7.25; southern\ncows, $2.0",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ]
+ }
+}

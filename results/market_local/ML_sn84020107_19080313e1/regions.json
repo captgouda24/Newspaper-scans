@@ -1,0 +1,82 @@
+{
+ "issue": "ML_sn84020107_19080313e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014874:1908031301:0306"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014874:1908031301:0307"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014874:1908031301:0308"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014874:1908031301:0309"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19080313_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.407,
+    0.642,
+    0.551,
+    0.818
+   ],
+   "ocr_hint": "No. 2 hard wheat . ,94%@97\nNo. 3 hard wheat . .93 @96%\nNo. 4 hard wheat . .88 @91%\nNo. 2 mixed corn 58% @58%\nNo. 3 mixed corn .58%\nNo. 4 yellow corn .57%\nNo. 2 ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19080313_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.408,
+    0.434,
+    0.552,
+    0.591
+   ],
+   "ocr_hint": "southerns. Market strong. Native\nsteers, $4.60@6.00; southern steers,\n$4.25@5.50; southern cows, $2.60@\n$4.00; native cows and heifers, $3.00\n@$5.50; stockers a",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn84020107_19080313_e1_s04",
+    "box": [
+     0.416,
+     0.259,
+     0.552,
+     0.357
+    ],
+    "ocr_hint": "GRAIN MARKETS.\nChicago, March 12.\u2014The wheat",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn96080161_18980721e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "No flagged regions on pages with OCR (pages 1, 13, 14). Pages 2-12 are in pages_without_ocr, and loc.gov lists no image (null) for page_seq 2-12 in the issue record (pages/_issues.json has 25 slots: slot 1 is 0023, slots 2-12 are null, slots 13-25 are 0024-0036, while params.json lists page_seq 1-14)."
+}

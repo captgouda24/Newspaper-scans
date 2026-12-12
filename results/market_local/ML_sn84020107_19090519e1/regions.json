@@ -1,0 +1,109 @@
+{
+ "issue": "ML_sn84020107_19090519e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014898:1909051901:0578"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 7,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014898:1909051901:0579"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014898:1909051901:0580"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014898:1909051901:0581"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19090519_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.187,
+    0.7,
+    0.329,
+    0.88
+   ],
+   "ocr_hint": "Final quotations on July were off\n5-8c at $1.13 5-8. May closed at\n$1.28 1-4.\nCorn \u2014- Shorts were active bid bidders -\nders bidders for corn owing to the unusua",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19090519_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.187,
+    0.202,
+    0.452,
+    0.318
+   ],
+   "ocr_hint": "Local Markets.\nWheat. $1-18\nto the farmers of\nWhite corn .68c\nYellow corn . ,.67c\nour county?\nMixed corn.67c\nWhite oats.58c\nMixed oats.19c\nCash Produce Market T",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn84020107_19090519_e1_s02",
+    "box": [
+     0.184,
+     0.058,
+     0.454,
+     0.436
+    ],
+    "ocr_hint": "Grain receipts\u2014Chicago, wheat,\nnone; corn, 119 cars contract grade,\n65 cars oats; 118 cars contract\ngrade; 26 cars. Estimated for to tomorrow; -\nmorrow; tomorro",
+    "distant_cities": [
+     "chicago"
+    ]
+   },
+   {
+    "page_seq": 2,
+    "page_id": "sn84020107_19090519_e1_s02",
+    "box": [
+     0.185,
+     0.445,
+     0.327,
+     0.645
+    ],
+    "ocr_hint": "Today\u2019s Kansas City Markets.\nNo. 2 hard wheat .... 1.30 to 1.37\nNo. 3 hard wheat .... 1.30 to 1.36\nNo. 4 hard wheat . _. . 1.10 to 1.33\nNo. 2 white corn.74%\nNo.",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 2,
+    "box": [
+     0.187,
+     0.202,
+     0.452,
+     0.318
+    ],
+    "ocr_hint": "Local Markets.\nWheat. $1-18\nto the farmers of\nWhite corn .68c\nYellow corn . ,.67c\nour county?\nMixed corn.67c\nWhite oats.58c\nMixed oats.19c\nCash Produce Market T"
+   }
+  ]
+ }
+}
