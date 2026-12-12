@@ -1,0 +1,122 @@
+{
+ "issue": "ML_adv33943_19020307e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2307,
+   "ocr_real_words": 0.706,
+   "ocr_clean": 0.896,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.646,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://nuckollscountyne.advantage-preservation.com/viewer/GetPdfFile?68084492"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4532,
+   "ocr_real_words": 0.79,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.77,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://nuckollscountyne.advantage-preservation.com/viewer/GetPdfFile?68084493"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5154,
+   "ocr_real_words": 0.757,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.741,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://nuckollscountyne.advantage-preservation.com/viewer/GetPdfFile?68084494"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1526,
+   "ocr_real_words": 0.598,
+   "ocr_clean": 0.85,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.519,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://nuckollscountyne.advantage-preservation.com/viewer/GetPdfFile?68084495"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv33943_19020307_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.336,
+    0.214,
+    0.549,
+    0.356
+   ],
+   "ocr_hint": "Local quotations:\nWheat............................... \u2014(got)\nCom, sbeUed\u2014 68 ear corn60\nOata...............................@87\nButter..........................",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "nuckollscountyne.advantage-preservation.com",
+  "title_id": "adv33943",
+  "source_title_id": "33943",
+  "source_title": "Oak News",
+  "town": "Oak",
+  "state": "Nebraska",
+  "source_issue": "Padv_nuckollscountyne_33943_190203_19020307",
+  "source_shard": "20261211-234424_00127",
+  "pages": [
+   1
+  ],
+  "page_urls": {
+   "1": "https://nuckollscountyne.advantage-preservation.com/viewer/GetPdfFile?68084492"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00184,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
