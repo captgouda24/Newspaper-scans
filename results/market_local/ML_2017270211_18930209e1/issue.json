@@ -1,0 +1,131 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2017270211_18930209e1",
+ "pages_checked": [
+  3,
+  6,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.209,
+    0.755,
+    0.359,
+    0.829
+   ],
+   "distant": true,
+   "heading": "South Omaha Live Stock.",
+   "market_place": "South Omaha",
+   "date_text": "Feb. 7",
+   "source_text": "Union Stock Yards",
+   "note": "Under overall heading 'THE MARKETS.'; Omaha Union Stock Yards wire report.",
+   "rows": [],
+   "place": {
+    "place": "South Omaha",
+    "state": "NE",
+    "lat": 41.2105544,
+    "lon": -95.9625144,
+    "miles": 47.3,
+    "tier": "nearby",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.209,
+    0.83,
+    0.359,
+    0.876
+   ],
+   "distant": true,
+   "heading": "Chicago Live Stock.",
+   "market_place": "Chicago",
+   "date_text": "Feb. 7",
+   "source_text": "Union Stock Yards",
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 474.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.209,
+    0.878,
+    0.36,
+    0.924
+   ],
+   "distant": true,
+   "heading": "Chicago Grain and Provisions.",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 474.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.209,
+    0.927,
+    0.36,
+    0.961
+   ],
+   "distant": false,
+   "heading": "Sioux City.",
+   "market_place": "Sioux City",
+   "date_text": "Feb. 7",
+   "source_text": null,
+   "note": "HOGS: Receipts today, 700; market 5c to 10c higher. CATTLE: Receipts, 200; official yesterday 440; shipments, 452; market steady and unchanged (no cattle prices quoted).",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Hogs",
+     "grade_text": "heavy",
+     "price_text": "$7.90@8.05",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Sioux City",
+    "state": "IA",
+    "lat": 42.4999942,
+    "lon": -96.4003069,
+    "miles": 117.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 4,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 3 (zoom1-2) and page 8 (zoom1-2) show only advertisements (including commission merchants and grain buyers without price lists); page 6 (zoom1-2) shows an article on Chicago Board of Trade speculation."
+}
