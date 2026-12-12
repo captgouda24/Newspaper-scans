@@ -1,0 +1,94 @@
+{
+ "issue": "ML_sn84020107_19101201e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014928:1910120101:0858"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014928:1910120101:0859"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 7,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014928:1910120101:0860"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014928:1910120101:0861"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014928:1910120101:0862"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014928:1910120101:0863"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19101201_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.347,
+    0.41,
+    0.661,
+    0.718
+   ],
+   "ocr_hint": "Quotations on native cattle: good\nto choice beef steers $6.00 to 6.75;\nfair to good beef steers $5.20 to\n6.00; common to fair beef steers,\n$3.75 to 5.20; good t",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19101201_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.351,
+    0.79,
+    0.515,
+    1
+   ],
+   "ocr_hint": "prices. The market was active\nthroughout and close was strong.\nTop on hogs here today $7.15, bulk\nof all grades selling $7.05 to 7.15.\nstrong, 10c higher. Steer",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84020107_19101201_e1_s03",
+    "box": [
+     0.496,
+     0.005,
+     0.729,
+     0.383
+    ],
+    "ocr_hint": "pigs $6.30 4o 6.90; bulk of sales\n$6.95 to 7.15.\nKANSAS CITY LIVE STOCK. President\nKansas City, Nov. 30.\u2014Cattle \u2014\nReceipts 6,000 including 300 south southern; -",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ]
+ }
+}

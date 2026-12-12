@@ -1,0 +1,82 @@
+{
+ "issue": "ML_sn84020107_19061219e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00542866354:1906121901:0590"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00542866354:1906121901:0591"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00542866354:1906121901:0592"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00542866354:1906121901:0593"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00542866354:1906121901:0594"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00542866354:1906121901:0595"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19061219_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.286,
+    0.761,
+    0.431,
+    1
+   ],
+   "ocr_hint": "YESTERDAY\u2019S MARKETS.\nFeatures of the Day\u2019s Trading and\nmarket was firm today because of\n. small receipts in the northwest. At\nthe close wheat for May delivery w",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84020107_19061219_e1_s03",
+    "box": [
+     0.413,
+     0.042,
+     0.559,
+     0.329
+    ],
+    "ocr_hint": "f Pork\u2014Jan, $15.95; May, $16.32%.\nLard\u2014Dec., $8.72%; Jan, $8.75\u00a9\n#\u202277%.\nRibs\u2014Jan, $8.52%; May, $8.70.\nChicago Cash Prices\u2014No. 2 hard\nwheat, ,74@75%c; No. 3 whit",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
