@@ -1,0 +1,123 @@
+{
+ "issue": "ML_adv31974_18890806e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3826,
+   "ocr_real_words": 0.808,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.811,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://scotiapublic.advantage-preservation.com/viewer/GetPdfFile?47666144"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10126,
+   "ocr_real_words": 0.818,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.076,
+   "ocr_q": 0.81,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://scotiapublic.advantage-preservation.com/viewer/GetPdfFile?47666145"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7812,
+   "ocr_real_words": 0.751,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.748,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://scotiapublic.advantage-preservation.com/viewer/GetPdfFile?47666146"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5840,
+   "ocr_real_words": 0.862,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.85,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://scotiapublic.advantage-preservation.com/viewer/GetPdfFile?47666147"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv31974_18890806_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.011,
+    0.125,
+    0.964,
+    0.266
+   ],
+   "ocr_hint": "$18.05; 1,624,327 cattle, valued at $7, plexity. Tho head of the house a few ing. T h o platform represents tho party as prominent citizens wero present and tho",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "scotiapublic.advantage-preservation.com",
+  "title_id": "adv31974",
+  "source_title_id": "31974",
+  "source_title": "Scotia Herald",
+  "town": "Scotia",
+  "state": "Nebraska",
+  "source_issue": "Padv_scotiapublic_31974_188908_18890806",
+  "source_shard": "20261211-063328_00101",
+  "pages": [
+   2
+  ],
+  "page_urls": {
+   "2": "https://scotiapublic.advantage-preservation.com/viewer/GetPdfFile?47666145"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00213,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
