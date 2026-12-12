@@ -1,0 +1,105 @@
+{
+ "issue": "ML_sn84020107_18860713e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 4,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:sn84020107:00517013997:1886071301:0441"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:sn84020107:00517013997:1886071301:0442"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:sn84020107:00517013997:1886071301:0443"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:sn84020107:00517013997:1886071301:0444"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_18860713_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.414,
+    0.634,
+    0.536,
+    0.816
+   ],
+   "ocr_hint": "Lard\u2014lOe; bucket. 12jc.\nI tin eh Beef\u2014211c.\nHIDES, wool. AMI TAI.I.OW.\n\\ Hides\u2014Green. 4c.\nTai.i.ow\u2014 4c.\nFat Hons\u2014a IXK//3 37.\nFat Cows-a mK//37i. *\nSheet\u20142 .7IK",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn84020107_18860713_e1_s01",
+    "box": [
+     0.415,
+     0.283,
+     0.555,
+     0.603
+    ],
+    "ocr_hint": "CHICAOO MARKETS.\nFmii b\u2014Steady; unchanged. Winter\nwheat Ilnur. 4 l.'Ko l '70; southern .1 HOC\"\n4 In; Wisconsin 4 uufs4 70; Mulligan\nBull spring wheat.3 7U(h3 77",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.06914,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
