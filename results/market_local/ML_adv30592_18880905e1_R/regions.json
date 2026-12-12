@@ -1,0 +1,128 @@
+{
+ "issue": "ML_adv30592_18880905e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8608,
+   "ocr_real_words": 0.869,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.864,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36276487"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6366,
+   "ocr_real_words": 0.848,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.838,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36276488"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6320,
+   "ocr_real_words": 0.814,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.798,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36276489"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8859,
+   "ocr_real_words": 0.812,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.78,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36276490"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv30592_18880905_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.016,
+    0.467,
+    0.306,
+    0.579
+   ],
+   "ocr_hint": "Hogs, $5.00 @ $5 25. Cows, $2.25. prospects.\nWheat 50@55; Oats, 16; Corn, 30;Rye, The Supervisors have been in ses-\nnew, 28; Buckwheat, ; Hay, $3. s i o n t h e",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "neligh.advantage-preservation.com",
+  "title_id": "adv30592",
+  "source_title_id": "30592",
+  "source_title": "Antelope Tribune",
+  "town": "Neligh",
+  "state": "Nebraska",
+  "source_issue": "Padv_neligh_30592_188809_18880905",
+  "source_shard": "20261211-055452_00100",
+  "pages": [
+   1,
+   2,
+   3
+  ],
+  "page_urls": {
+   "1": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36276487",
+   "2": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36276488",
+   "3": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36276489"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.0037,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

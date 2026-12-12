@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn89067274_19141210e1_R",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: no flagged regions; all 4 pages are listed in pages_without_ocr, so rule 4 requires page overviews, but the Bash permission to run fetch_page_tiles.py was denied and no pre-fetched images were found. No page was examined; reports=[] does NOT mean the issue has no market report. Re-queue this issue."
+}
