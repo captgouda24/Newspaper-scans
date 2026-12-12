@@ -1,0 +1,93 @@
+{
+ "issue": "ML_unlsn84022825_18780530e1",
+ "pages": [
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 5366,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.851,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2Fsn84022825%2F00000000009%2F1878053001%2F0327.jp2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7464,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.854,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2Fsn84022825%2F00000000009%2F1878053001%2F0328.jp2"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "unlsn84022825_18780530_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.713,
+    0.881,
+    0.942,
+    0.984
+   ],
+   "ocr_hint": "Country Produce Taken in Exchange\n. for Goods.. 1 7",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "unl",
+  "host": "nebnewspapers.unl.edu",
+  "title_id": "unlsn84022825",
+  "source_title_id": "sn84022825",
+  "source_title": "Nebraska herald",
+  "town": "Plattsmouth",
+  "state": "Nebraska",
+  "source_issue": "ML_sn84022825_18780530e1",
+  "source_shard": "s20261212-081410_00010",
+  "pages": [
+   2
+  ],
+  "page_urls": {
+   "2": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2Fsn84022825%2F00000000009%2F1878053001%2F0327.jp2/full/pct:75/0/default.jpg"
+  }
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "unlsn84022825_18780530_e1_s02",
+    "box": [
+     0.379,
+     0.216,
+     0.507,
+     0.465
+    ],
+    "ocr_hint": "LATEST CHICAGO MARKETS.\nFlour 5 OWfK', 2 7\nWheat 1 044\nCorn, . 3H\nOats 23\nRye f.3\nParley 48\nNative Cattle... 3 (KVTi3 10\nTexas Cattle,... 2 453 fvi THE MARKETS.",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
