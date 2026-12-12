@@ -1,0 +1,133 @@
+{
+ "issue": "ML_sn2001061779_18850523e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6589,
+   "ocr_real_words": 0.673,
+   "ocr_clean": 0.922,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.633,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_ionia_ver01:data:sn2001061779:00296024338:1885052301:0138"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3666,
+   "ocr_real_words": 0.502,
+   "ocr_clean": 0.866,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.444,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_ionia_ver01:data:sn2001061779:00296024338:1885052301:0139"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3251,
+   "ocr_real_words": 0.56,
+   "ocr_clean": 0.881,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.504,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_ionia_ver01:data:sn2001061779:00296024338:1885052301:0140"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3425,
+   "ocr_real_words": 0.55,
+   "ocr_clean": 0.875,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.492,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_ionia_ver01:data:sn2001061779:00296024338:1885052301:0141"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn2001061779_18850523_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.44,
+    0.44,
+    1.0,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  1
+ ],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn2001061779_18850523_e1_s01",
+    "box": [
+     0.573,
+     0.472,
+     0.716,
+     0.596
+    ],
+    "ocr_hint": "Chicago Markets.\nOmoiof F. V. Taylor. Powers\". Block.\nSauna Rarisa. May BL im.\n\"ail. Wi,ait and Corn uuchanged. i ontsds\nJuly . pIA VI MM Vl\nAug... Mj M Ml i Wh",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.00165,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
