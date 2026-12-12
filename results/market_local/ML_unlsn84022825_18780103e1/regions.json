@@ -1,0 +1,150 @@
+{
+ "issue": "ML_unlsn84022825_18780103e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6726,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2Fsn84022825%2F00000000009%2F1878010301%2F0242.jp2"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 6026,
+   "ocr_real_words": 0.853,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.819,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2Fsn84022825%2F00000000009%2F1878010301%2F0243.jp2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9263,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.855,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2Fsn84022825%2F00000000009%2F1878010301%2F0244.jp2"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3614,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2Fsn84022825%2F00000000009%2F1878010301%2F0245.jp2"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "unlsn84022825_18780103_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.732,
+    0.151,
+    0.856,
+    0.301
+   ],
+   "ocr_hint": "COUNTRY PRODUCE\ntaken in exchange for\nSIS?\nAlain Street, Corner of FifUi,\nl'LATTSMOITTH. Xi:n\nROBERT DONNELLY'S",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "unl",
+  "host": "nebnewspapers.unl.edu",
+  "title_id": "unlsn84022825",
+  "source_title_id": "sn84022825",
+  "source_title": "Nebraska herald",
+  "town": "Plattsmouth",
+  "state": "Nebraska",
+  "source_issue": "ML_sn84022825_18780103e1",
+  "source_shard": "sn84022825",
+  "pages": [
+   2
+  ],
+  "page_urls": {
+   "2": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2Fsn84022825%2F00000000009%2F1878010301%2F0243.jp2/full/pct:75/0/default.jpg"
+  }
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "unlsn84022825_18780103_e1_s02",
+    "box": [
+     0.396,
+     0.038,
+     0.523,
+     0.266
+    ],
+    "ocr_hint": "Latest new york markets\nMoney tin\nGold,...\nFlour 4 \"'' \"9\nWheat... 1 t!' I Oil\nI 'orn 42 'i\nOil's. 24'.\nKve 5t\"\nIlarlev.. .\nNative Caitle. . ..4 7.7\"-\" Ml\nTexas",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0019,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
