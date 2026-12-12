@@ -1,0 +1,60 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2019270502_19170524e1_R",
+ "pages_checked": [
+  5
+ ],
+ "reports": [
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.8,
+    0.32,
+    0.92,
+    0.6
+   ],
+   "distant": false,
+   "heading": "Markt-Bericht",
+   "market_place": "Grand Island",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": "Getreide",
+     "commodity_text": "Weizen",
+     "grade_text": null,
+     "price_text": "2.6[5]",
+     "per_text": "per bu",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Getreide",
+     "commodity_text": "Korn",
+     "grade_text": null,
+     "price_text": "1.4[9]",
+     "per_text": "per bu",
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Grand Island",
+    "state": "NE",
+    "lat": 40.920027,
+    "lon": -98.351412,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The Markt-Bericht column sits at the right edge of the page (about x 0.80-0.92), outside every supplied image. Only the first two grain prices could be read, and only from the low-resolution overview. The rest of the list (Getreide, Mehl und Proviant, Geflügel, Schlachtvieh, Häute und Felle) is not legible."
+}
