@@ -282,6 +282,29 @@ def test_stage_convert():
     assert ub["portal"]["town"] == "Plattsmouth" and ub["portal"]["source_title"] == "Nebraska herald"   # unl_titles.tsv
 
 
+def test_paper_town():
+    """Towns and coordinates of portal papers: the scrape's town (St. Paul = GNIS Saint Paul); an empty town (some
+    Advantage titles) from the title's words (not "Western": The Western Nebraska Observer is Kimball's) or the host."""
+    import reading_stage as RS
+    gz = RS.gazetteer()
+    t = lambda title, host, city="": RS.paper_town({"title": title, "source_title": title, "city": city,
+                                                    "host": host + ".advantage-preservation.com"}, gz)
+    assert t("Phonograph", "saintpaulne", "St. Paul")[1]["county"] == "Howard"
+    assert t("Osceola Record", "polk", "Osceola")[1]["county"] == "Polk"
+    for title, host, town, county in [("The Scribner News", "scribner", "Scribner", "Dodge"),
+                                      ("The Snyder Banner", "scribner", "Snyder", "Dodge"),
+                                      ("The Allen News", "dixoncounty", "Allen", "Dixon"),
+                                      ("The Loyalist", "northloup", "North Loup", "Valley"),
+                                      ("The North Loup Loyalist", "northloup", "North Loup", "Valley"),
+                                      ("The Pierce Times - Call", "liedpiercelibraryne", "Pierce", "Pierce"),
+                                      ("The Western Nebraska Observer", "kimballpublicne", "Kimball", "Kimball"),
+                                      ("The Wilber Republican", "dvoracekmemorialne", "Wilber", "Saline"),
+                                      ("The Howells Journal", "howellspublicne", "Howells", "Colfax")]:
+        town_, g = t(title, host)
+        assert (town_, g.get("county")) == (town, county), (title, town_, g)
+    assert t("The Weekly News", "nowherene") == ("", {})
+
+
 if __name__ == "__main__":
     for k, f in list(globals().items()):
         if k.startswith("test_"):

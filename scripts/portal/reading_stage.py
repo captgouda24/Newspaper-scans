@@ -359,8 +359,52 @@ def gazetteer():
     with gzip.open(ROOT / "data/national/gazetteer_gnis_us.csv.gz", "rt", encoding="utf-8") as fh:
         for r in csv.DictReader(fh):
             if r["state"] == "NE":
-                g[re.sub(r"[^a-z]", "", r["name"].lower())].append(r)
+                g[gkey(r["name"])].append(r)
     return g
+
+
+def gkey(name):
+    """gazetteer key of a place name: lower case, letters only, "St." = "Saint" (GNIS spells Saint Paul)"""
+    name = re.sub(r"^\s*st\.?\s+", "saint ", name.lower())
+    return re.sub(r"[^a-z]", "", name)
+
+
+# words of newspaper titles that are also Nebraska place names but never name the paper's town (Western, Saline Co.:
+# "The Western Nebraska Observer" is Kimball's)
+TITLE_NOT_TOWN = {"western", "eastern", "northern", "southern", "central", "republican", "democrat", "union", "star",
+                  "eagle", "news", "journal", "times", "call", "record", "banner", "observer", "herald", "enterprise",
+                  "leader", "echo", "press", "weekly", "daily", "nebraska", "loyalist", "rustler", "phonograph", "the",
+                  "independent", "advocate", "gazette", "tribune", "sun", "chief", "register", "reporter", "review"}
+# Advantage host prefixes that name the town once these words are dropped (kimballpublicne -> kimball)
+HOST_NOISE = re.compile(r"(county|public|library|memorial|lied|ne)$|^lied")
+
+
+def paper_town(v, gz):
+    """(town, gazetteer row or {}) of a portal paper. The scrape's town when it has one (St. Paul = GNIS Saint Paul);
+    some Advantage titles come with an empty town ("The Scribner News ()"): then the longest run of title words that is
+    a Nebraska place (The North Loup Loyalist -> North Loup), else the Advantage host's name (kimballpublicne ->
+    Kimball)."""
+    town = (v.get("city") or "").strip()
+    if town:
+        c = gz.get(gkey(town), [])
+        return town, (c[0] if c else {})
+    words = re.findall(r"[A-Za-z.]+", v.get("source_title") or v.get("title") or "")
+    for n in range(min(3, len(words)), 0, -1):
+        for i in range(len(words) - n + 1):
+            ws = words[i:i + n]
+            if all(w.lower().strip(".") in TITLE_NOT_TOWN for w in ws):
+                continue
+            c = gz.get(gkey(" ".join(ws)), [])
+            if c:
+                return c[0]["name"], c[0]
+    h = (v.get("host") or "").split(".")[0]
+    while True:
+        h2 = HOST_NOISE.sub("", h)
+        if h2 == h:
+            break
+        h = h2
+    c = gz.get(gkey(h), []) if h else []
+    return (c[0]["name"], c[0]) if c else ("", {})
 
 
 def queue_rows(staged_lines):
@@ -403,6 +447,10 @@ def cmd_queue_files(a):
         fh.write("\t".join(INDEX_COLS) + "\n")
         for r in rows:
             fh.write("\t".join(r[c] for c in INDEX_COLS) + "\n")
+    gz = gazetteer()
+    town_of = {k: paper_town(v, gz) for k, v in titles.items()}
+    for k, v in titles.items():
+        v["city"] = town_of[k][0]       # also the PAPER line's place (queue.materialize reads "city")
     qt = {k: {x: v[x] for x in ("title", "city", "state", "site", "host", "source_title", "source_title_id")}
           for k, v in titles.items()}
     (out / "titles" / "portal_titles.json").write_text(json.dumps(qt, ensure_ascii=False, indent=0))
@@ -420,12 +468,9 @@ def cmd_queue_files(a):
            "n_papers": len(titles), "sites": dict(collections.Counter(r["site"] for r in rows))}
     (out / "markets_portal.json").write_text(json.dumps(src, indent=1, ensure_ascii=False) + "\n")
     # data/portal/reading_titles.csv (main): ca_titles.csv columns, for market_place_lookup / ocr_quality
-    gz = gazetteer()
     trows = []
     for k, v in sorted(titles.items()):
-        town = v["city"] or ""
-        cands = gz.get(re.sub(r"[^a-z]", "", town.lower()), [])
-        g = cands[0] if cands else {}
+        town, g = town_of[k]
         ds = sorted(v["dates"])
         trows.append({"lccn": k, "title": v["title"], "state": v["state"], "city": town.lower(),
                       "county": (g.get("county") or "").lower(), "lat": g.get("lat", ""), "lon": g.get("lon", ""),
