@@ -1,0 +1,111 @@
+{
+ "issue": "ML_2010270509_18820713e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8300,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.885,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_americanrobin_ver01:data:2010270509:00517013869:1882071301:0134"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8284,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.901,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_americanrobin_ver01:data:2010270509:00517013869:1882071301:0135"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4717,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.844,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_americanrobin_ver01:data:2010270509:00517013869:1882071301:0136"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8644,
+   "ocr_real_words": 0.862,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.847,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_americanrobin_ver01:data:2010270509:00517013869:1882071301:0137"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "2010270509_18820713_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.714,
+    0.697,
+    0.954,
+    0.794
+   ],
+   "ocr_hint": "Prices Reasonable. \u2022 Produce Taken.\n40*Agent for the Sale of TOWN LOTS.^g 1",
+   "distant_hint": false
+  },
+  {
+   "page_id": "2010270509_18820713_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.592,
+    0.834,
+    0.72,
+    0.97
+   ],
+   "ocr_hint": "FARM PRODUCE,\nFar thcCHlyhest Market Prices.\nWrite for Price 'Current.\nOMAHA. : NEB.\nTBIITU la Miniitt. Fwt HABTinn,\nI ItU I n *\u2022 GrtM SIMM Bssc, isnM*\n\u2022ad Piyi",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00783,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
