@@ -1,0 +1,70 @@
+{
+ "issue": "ML_sn84020107_19100818e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014928:1910081801:0358"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014928:1910081801:0359"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 6,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014928:1910081801:0360"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014928:1910081801:0361"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19100818_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.666,
+    0.307,
+    0.83,
+    0.545
+   ],
+   "ocr_hint": "Quotations of native cattle: Good\nto choice beef steers $7.00@7.75;\nfair to good beef steers $6.10@7.00;\ncommon to fair beef steers $4.75@\n6.10; good to choice ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84020107_19100818_e1_s03",
+    "box": [
+     0.664,
+     0.395,
+     0.978,
+     0.995
+    ],
+    "ocr_hint": "Bales were $8.10@8.45.\nSouth Omalm Live Stock.\nSouth Omaha, Aug. 17. \u2014 Cattle\n\u2014Receipts 6,400; market steady;\nnative steers $4.75 @7.85; cows and\nheifers $3.25 ",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ]
+ }
+}
