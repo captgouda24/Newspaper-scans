@@ -1,0 +1,159 @@
+{
+ "issue": "ML_sn84020107_19110330e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:0051701493A:1911033001:0394"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:0051701493A:1911033001:0395"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:0051701493A:1911033001:0396"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:0051701493A:1911033001:0397"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:0051701493A:1911033001:0398"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:0051701493A:1911033001:0399"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:0051701493A:1911033001:0400"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 6,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:0051701493A:1911033001:0401"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19110330_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.022,
+    0.278,
+    0.351,
+    0.841
+   ],
+   "ocr_hint": "Quotations on cattle: Good to\nchoice beef steers $6.00 to 6.25; fair\nto good beef steers f5.7f> to 6.00;\ncommon to fair beef steers $4.75 to\n6.73; good to choic",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84020107_19110330_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.324,
+    0.117,
+    0.485,
+    0.267
+   ],
+   "ocr_hint": "LOCAL DRAIN MARKET.\nWheat :. .75*:\nYellow corn... . 38 V4c\nWhite corn.. ..38 Vfee\nMixed corn.... 38%c\nEar corn.. .-.. 38 %c\nWhits oats..25c\nMixed oats .........",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 8,
+    "page_id": "sn84020107_19110330_e1_s08",
+    "box": [
+     0.323,
+     0.049,
+     0.487,
+     0.257
+    ],
+    "ocr_hint": "City 3,500; Omaha 5,000. Market\n10c lower.\nEggs, per doz.11 %c\nButter, per pound .. lSc\nWheat :. .75*:\nYellow corn... . 38 V4c\nWhite corn.. ..38 Vfee\nMixed corn",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 8,
+    "box": [
+     0.324,
+     0.117,
+     0.485,
+     0.267
+    ],
+    "ocr_hint": "LOCAL DRAIN MARKET.\nWheat :. .75*:\nYellow corn... . 38 V4c\nWhite corn.. ..38 Vfee\nMixed corn.... 38%c\nEar corn.. .-.. 38 %c\nWhits oats..25c\nMixed oats ........."
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "failed": [],
+  "local_pages": [
+   8
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.01402,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   12,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
