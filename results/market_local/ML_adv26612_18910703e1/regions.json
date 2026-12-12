@@ -1,0 +1,187 @@
+{
+ "issue": "ML_adv26612_18910703e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5844,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.063,
+   "ocr_q": 0.92,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://saintpaulne.advantage-preservation.com/viewer/GetPdfFile?11825345"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7259,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://saintpaulne.advantage-preservation.com/viewer/GetPdfFile?11825346"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8012,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.007,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://saintpaulne.advantage-preservation.com/viewer/GetPdfFile?11825347"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3068,
+   "ocr_real_words": 0.944,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.953,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://saintpaulne.advantage-preservation.com/viewer/GetPdfFile?11825348"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4587,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.935,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://saintpaulne.advantage-preservation.com/viewer/GetPdfFile?11825349"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6912,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.922,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://saintpaulne.advantage-preservation.com/viewer/GetPdfFile?11825350"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7235,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.869,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://saintpaulne.advantage-preservation.com/viewer/GetPdfFile?11825351"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3850,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://saintpaulne.advantage-preservation.com/viewer/GetPdfFile?11825352"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv26612_18910703_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.043,
+    0.013,
+    0.127,
+    0.096
+   ],
+   "ocr_hint": "(CORRECTED WEEKLY.)",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "saintpaulne.advantage-preservation.com",
+  "title_id": "adv26612",
+  "source_title_id": "26612",
+  "source_title": "St. Paul Phonograph",
+  "town": "St. Paul",
+  "state": "Nebraska",
+  "source_issue": "Padv_saintpaulne_26612_189107_18910703",
+  "source_shard": "20261210-195055_00085",
+  "pages": [
+   5
+  ],
+  "page_urls": {
+   "5": "https://saintpaulne.advantage-preservation.com/viewer/GetPdfFile?11825349"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   5
+  ],
+  "failed": [],
+  "local_pages": [
+   5
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0017,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
