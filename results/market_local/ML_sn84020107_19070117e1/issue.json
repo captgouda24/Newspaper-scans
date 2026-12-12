@@ -1,0 +1,226 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84020107_19070117e1",
+ "pages_checked": [
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.3,
+    0.153,
+    0.474,
+    0.265
+   ],
+   "distant": true,
+   "heading": "Chicago Grain Market.",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": "This market is furnished by the Beatrice Grain and Stock Co., 102 North Sixth street, Frank T. McMahon, manager.",
+   "note": "Under heading 'Prevailing Prices at Leading Trade Centers.'",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 486.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.31,
+    0.282,
+    0.44,
+    0.341
+   ],
+   "distant": true,
+   "heading": "Kansas City Cash Market.",
+   "market_place": "Kansas City",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 138.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.31,
+    0.402,
+    0.44,
+    0.455
+   ],
+   "distant": false,
+   "heading": "BEATRICE MARKETS. Grain.",
+   "market_place": "Beatrice",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": "Grain",
+     "commodity_text": "Wheat",
+     "grade_text": "New Wheat",
+     "price_text": "60",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Grain",
+     "commodity_text": "Corn",
+     "grade_text": "Mixed",
+     "price_text": "30",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Grain",
+     "commodity_text": "Corn",
+     "grade_text": "White",
+     "price_text": "31",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Grain",
+     "commodity_text": "Corn",
+     "grade_text": "Yellow",
+     "price_text": "30½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Grain",
+     "commodity_text": "Oats",
+     "grade_text": "Mixed",
+     "price_text": "30",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Grain",
+     "commodity_text": "Oats",
+     "grade_text": "White",
+     "price_text": "31",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Beatrice",
+    "state": "NE",
+    "lat": 40.267947,
+    "lon": -96.746795,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.31,
+    0.472,
+    0.445,
+    0.581
+   ],
+   "distant": true,
+   "heading": "Features of the Day's Trading and Closing Quotations.",
+   "market_place": "Chicago",
+   "date_text": "Jan. 16",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 486.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.31,
+    0.583,
+    0.445,
+    0.673
+   ],
+   "distant": true,
+   "heading": "South Omaha Live Stock.",
+   "market_place": "South Omaha",
+   "date_text": "Jan. 16",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "South Omaha",
+    "state": "NE",
+    "lat": 41.2105544,
+    "lon": -95.9625144,
+    "miles": 77.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.31,
+    0.674,
+    0.445,
+    0.753
+   ],
+   "distant": true,
+   "heading": "Chicago Live Stock.",
+   "market_place": "Chicago",
+   "date_text": "Jan. 16",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 486.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Skipped 'Northwestern Receipts' (car receipts count, no prices) and 'LIVE STOCK. Receipts.' (head counts for Chicago, Kansas City, South Omaha, St. Joe; no prices). Fetched one extra zoom (y 0.15-0.28) to see the column top with the Chicago Grain Market table."
+}
