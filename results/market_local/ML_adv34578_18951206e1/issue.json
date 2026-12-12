@@ -1,0 +1,194 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_adv34578_18951206e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.01,
+    0.598,
+    0.115,
+    0.672
+   ],
+   "distant": false,
+   "heading": "Humphrey Market Reports.",
+   "market_place": "Humphrey",
+   "date_text": "Corrected Weekly",
+   "source_text": null,
+   "note": "commodity names lost in black scan margin at left page edge",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "[commodity lost]",
+     "grade_text": null,
+     "price_text": "$3 00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "[commodity lost]",
+     "grade_text": null,
+     "price_text": "$2.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "[commodity lost]",
+     "grade_text": null,
+     "price_text": "16",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "[commodity lost]",
+     "grade_text": null,
+     "price_text": "42",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "[commodity lost]",
+     "grade_text": null,
+     "price_text": "13",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "[commodity lost]",
+     "grade_text": null,
+     "price_text": "20 @ 25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "[commodity lost]",
+     "grade_text": null,
+     "price_text": "18",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "[commodity lost]",
+     "grade_text": null,
+     "price_text": "10",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "[commodity lost]",
+     "grade_text": null,
+     "price_text": "15",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Humphrey",
+    "state": "NE",
+    "lat": 41.6916753,
+    "lon": -97.4844907,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.119,
+    0.862,
+    0.234,
+    0.9
+   ],
+   "distant": false,
+   "heading": null,
+   "market_place": "Humphrey",
+   "date_text": null,
+   "source_text": null,
+   "note": "local item comparing Humphrey with Chicago cash prices",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cash oats",
+     "grade_text": null,
+     "price_text": "13",
+     "per_text": "cents",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cash corn",
+     "grade_text": null,
+     "price_text": "16",
+     "per_text": "cents",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Humphrey",
+    "state": "NE",
+    "lat": 41.6916753,
+    "lon": -97.4844907,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.119,
+    0.862,
+    0.234,
+    0.9
+   ],
+   "distant": true,
+   "heading": null,
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": "same item: cash oats 16½, cash corn 25¼ in Chicago Wednesday",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 506.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Humphrey Market Reports table: left part of every line (commodity names, and heading start) is lost in the black scan margin even at page x=0; prices legible but commodities unknown. Gluten feed 70c/hundred and bran & shorts 70c/hundred at Omaha Elevator Co. are sale ads, not transcribed."
+}
