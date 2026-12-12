@@ -1,0 +1,130 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2010270504_19200806e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10
+ ],
+ "reports": [
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.07,
+    0.79,
+    0.21,
+    0.87
+   ],
+   "distant": true,
+   "heading": "Wheat Lowest in Two Years.",
+   "market_place": "Chicago, Ill.",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 679.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 9,
+   "bbox": [
+    0.2,
+    0.87,
+    0.35,
+    0.9
+   ],
+   "distant": false,
+   "heading": null,
+   "market_place": "Kimball county",
+   "date_text": null,
+   "source_text": null,
+   "note": "Short item under CORNHUSKER ITEMS: 'The first 1920 Kimball county wheat was marketed, the other day, by William Gray, and brought $2.50 per bushel. It was from a field averaging forty bushels to the acre.'",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "wheat",
+     "grade_text": "1920",
+     "price_text": "$2.50",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Kimball county",
+    "state": null,
+    "lat": null,
+    "lon": null,
+    "miles": null,
+    "tier": "unknown",
+    "terminal": false,
+    "cls": "unknown"
+   }
+  },
+  {
+   "page_seq": 10,
+   "bbox": [
+    0.23,
+    0.34,
+    0.51,
+    0.52
+   ],
+   "distant": false,
+   "heading": "Attention Cream Sellers.",
+   "market_place": "North Platte",
+   "date_text": null,
+   "source_text": "The Dickey Cream Co., Successors to THE NORTH PLATTE CREAMERY.",
+   "note": "Creamery buying notice: '51c Highest Price Paid for Cream. 51c'",
+   "rows": [
+    {
+     "section": "Highest Price Paid for Cream",
+     "commodity_text": "Cream",
+     "grade_text": null,
+     "price_text": "51c",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "North Platte",
+    "state": "NE",
+    "lat": 41.132507,
+    "lon": -100.763969,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "No regular local market table in this issue. Skipped close non-market items: Page 6 'Blames Speculators' (national coal cost/realization article), Page 7 Harrington Mercantile Co. hay/grain buyer notice (no prices), Page 8 L. Lipshitz hides/furs/junk buyer notice (no prices), Page 9 county school fund table, wheat carryover statistics, and 'Food Prices Depend Largely on Supply' general article."
+}
