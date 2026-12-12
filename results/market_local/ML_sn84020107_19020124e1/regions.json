@@ -1,0 +1,93 @@
+{
+ "issue": "ML_sn84020107_19020124e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866263:1902012401:0234"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866263:1902012401:0235"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866263:1902012401:0236"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866263:1902012401:0237"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19020124_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.443,
+    0.852,
+    0.636,
+    0.991
+   ],
+   "ocr_hint": "Butbio*. Jan, 24.\u2014The market quotation!\nfor this locality at 6 p. m. today are:\nWheat.-.\u2022\u2022 #\nCorn.. 58-68\nGate. *4-44\nBye. 66\nHay. looee. 8.00 THE\nSteer*.14.000",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19020124_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.573,
+    0.596,
+    0.72,
+    0.741
+   ],
+   "ocr_hint": "Meat Markets\u2014W. H. Goble, Sol. M.\nHershey, Neitman, Jesse Gesssll.\nMineral and Soda Waters \u2014 George\nSegelke.\nMilk Depot\u2014F. D. Warthen.\nMiscellaneous Wants\u2014Want ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00718,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   12,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
