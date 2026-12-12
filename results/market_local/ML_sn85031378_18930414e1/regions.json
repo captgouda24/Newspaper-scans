@@ -1,0 +1,150 @@
+{
+ "issue": "ML_sn85031378_18930414e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2562,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.931,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_bouie_ver01:data:sn85031378:00211663790:1893041401:0239"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5762,
+   "ocr_real_words": 0.962,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.967,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_bouie_ver01:data:sn85031378:00211663790:1893041401:0240"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5382,
+   "ocr_real_words": 0.964,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.978,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_bouie_ver01:data:sn85031378:00211663790:1893041401:0241"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 5158,
+   "ocr_real_words": 0.951,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.956,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_bouie_ver01:data:sn85031378:00211663790:1893041401:0242"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4695,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.947,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_bouie_ver01:data:sn85031378:00211663790:1893041401:0243"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2743,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.91,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_bouie_ver01:data:sn85031378:00211663790:1893041401:0244"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85031378_18930414_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.486,
+    0.824,
+    0.649,
+    0.988
+   ],
+   "ocr_hint": "steady. Quotations are: Timothy, choice, \u00a59;\ngood, 87.5038; clover, mixel, \u00a55.^6 59 per ton;\nfancy prairie. 87.50^8; good to choice, f5(%G.50;\ncommon, 82.50@4.\n",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn85031378_18930414_e1_s04",
+    "box": [
+     0.491,
+     0.609,
+     0.647,
+     0.709
+    ],
+    "ocr_hint": "THE MARKETS.\nKansas City. Mo., April 10 \u2014Whe.it by",
+    "distant_cities": [
+     "kansas city"
+    ]
+   },
+   {
+    "page_seq": 4,
+    "page_id": "sn85031378_18930414_e1_s04",
+    "box": [
+     0.635,
+     0.331,
+     0.799,
+     0.475
+    ],
+    "ocr_hint": "age average of $195.29\nSwift & Co., of Chicago, in 1892,\nslaughtered 1,189,498 cattle; 1,013,527\nsheep and 1,134,000 hogs, represent representing -\ning represen",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
