@@ -1,0 +1,134 @@
+{
+ "issue": "ML_sn87058308_18850827e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11455,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529029:1885082701:0011"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11490,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.908,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529029:1885082701:0012"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 12903,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529029:1885082701:0013"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10909,
+   "ocr_real_words": 0.942,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.949,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529029:1885082701:0014"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9629,
+   "ocr_real_words": 0.943,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.951,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529029:1885082701:0015"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87058308_18850827_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.49,
+    0.855,
+    0.591,
+    0.971
+   ],
+   "ocr_hint": "Local Market*.\nPOTATOES Q 30\nCORN, <5 37\nBUTTfeR, <0 HI\nlIOUB, 3.7854.00\nOkloago Market*.\nChicago, August 26, uws.\nWHEAT\u2014TWi cash: 78k September.\nCORN~43Vh$4i c",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00823,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
