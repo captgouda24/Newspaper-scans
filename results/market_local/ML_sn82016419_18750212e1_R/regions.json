@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn82016419_18750212e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9333,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.901,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472979:1875021201:0325"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10273,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.937,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472979:1875021201:0326"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7807,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.904,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472979:1875021201:0327"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4563,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.873,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472979:1875021201:0328"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82016419_18750212_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.751,
+    0.591,
+    0.867,
+    0.773
+   ],
+   "ocr_hint": "Country Produce Bought\nBuv his trooilH for cash and sells at\nthever lowest cash prices.\nEmporia Candy Factory !\nMorris fc Bottger,\nManufacturers of choice and\nI",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00616,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
