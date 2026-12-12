@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn87076794_18761214e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13734,
+   "ocr_real_words": 0.856,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.846,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1876121401:0141"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 11972,
+   "ocr_real_words": 0.83,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.819,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1876121401:0142"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12072,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.88,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1876121401:0143"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8900,
+   "ocr_real_words": 0.855,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.843,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1876121401:0144"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18761214_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.38,
+    0.411,
+    0.489,
+    0.556
+   ],
+   "ocr_hint": "!!,'c on last week's quotations, and tolay\nclosed weak at about last Tuesday a rates\nsales, 60 ears of native steers at S4 7135 SO ;\nbatchers' cattle, t3 7534 6",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18761214_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.381,
+    0.041,
+    0.495,
+    0.319
+   ],
+   "ocr_hint": "TIFFIN MARKETS.\nCORRECTED WEEKLY BY BUSINESS MEN.\nXAIS\nj WLeat-oid choice ia\nj soW2 'i!\n. Xog'-de\nOat. -\nCorx Hhelled..\n- r\ntLUVISHltU. IS 0)\nr LAI ItEO lui\nArf",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn87076794_18761214_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.44,
+    0.0,
+    1.0,
+    0.56
+   ],
+   "ocr_hint": "haiku screen: r1c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  3
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2,
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.00407,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   6
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
