@@ -1,0 +1,203 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84020107_19131021e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.835,
+    0.25,
+    0.99,
+    0.345
+   ],
+   "distant": true,
+   "heading": "Chicago Futures",
+   "market_place": "Chicago",
+   "date_text": "October 21.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 486.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.835,
+    0.35,
+    0.99,
+    0.425
+   ],
+   "distant": false,
+   "heading": "Local Grain Market",
+   "market_place": "Beatrice",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": "Local Grain Market",
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "73c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Local Grain Market",
+     "commodity_text": "White oats",
+     "grade_text": null,
+     "price_text": "42c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Local Grain Market",
+     "commodity_text": "Mixed oats",
+     "grade_text": null,
+     "price_text": "42c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Poultry",
+     "commodity_text": "Springs",
+     "grade_text": null,
+     "price_text": "10c",
+     "per_text": "per pound",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Poultry",
+     "commodity_text": "Hens",
+     "grade_text": null,
+     "price_text": "10c",
+     "per_text": "per pound",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Poultry",
+     "commodity_text": "Ducks",
+     "grade_text": null,
+     "price_text": "10c",
+     "per_text": "per pound",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Poultry",
+     "commodity_text": "Geese",
+     "grade_text": null,
+     "price_text": "7c",
+     "per_text": "per pound",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Poultry",
+     "commodity_text": "Turkeys",
+     "grade_text": null,
+     "price_text": "10c",
+     "per_text": "per pound",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Poultry",
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": "21c",
+     "per_text": "per pound",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Poultry",
+     "commodity_text": "Eggs",
+     "grade_text": null,
+     "price_text": "23c",
+     "per_text": "per dozen",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Beatrice",
+    "state": "NE",
+    "lat": 40.267947,
+    "lon": -96.746795,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.835,
+    0.427,
+    0.99,
+    0.445
+   ],
+   "distant": false,
+   "heading": "Cash Produce Market",
+   "market_place": "Beatrice",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": "Cash Produce Market",
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": "28c",
+     "per_text": "per pound",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Cash Produce Market",
+     "commodity_text": "Eggs",
+     "grade_text": null,
+     "price_text": "23c",
+     "per_text": "per dozen",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Beatrice",
+    "state": "NE",
+    "lat": 40.267947,
+    "lon": -96.746795,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Chicago cash grain quotations (No. 2 white, No. 3 white, mixed oats) appear cut off at the top of image 1; their heading is not visible, so they are not transcribed. Beatrice is assumed as the paper's own market town."
+}
