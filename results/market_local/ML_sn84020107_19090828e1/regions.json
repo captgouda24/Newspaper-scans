@@ -1,0 +1,108 @@
+{
+ "issue": "ML_sn84020107_19090828e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014904:1909082801:0266"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014904:1909082801:0267"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014904:1909082801:0268"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014904:1909082801:0269"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19090828_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.547,
+    0.309,
+    0.694,
+    0.508
+   ],
+   "ocr_hint": "No. 3 mixed oats 36%\nWheat ... . ,.886'\nYellow corn.68c\nWhite corn ..61c\nMixed corn ... .68c\nWhite oats. ^-37c\nMixed oats.34c\nCash Produce Market Today.\nOld hen",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn84020107_19090828_e1_s04",
+    "box": [
+     0.418,
+     0.7,
+     0.563,
+     0.85
+    ],
+    "ocr_hint": "Today\u2019s Kansas City Markets.\nNo. 2 hard wheat .. . .98 to 1.00%\nNo. 3 hard wheat .. .. 94 to 96c\nNo. 4 hard wheat .. ..90% to 93c\nNo. 2 white corn.65c\nNo. 3 whi",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.007,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   12,
+   19,
+   20
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
