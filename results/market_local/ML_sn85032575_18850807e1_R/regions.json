@@ -1,0 +1,123 @@
+{
+ "issue": "ML_sn85032575_18850807e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3760,
+   "ocr_real_words": 0.869,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.861,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281901:1885080701:0359"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 0,
+   "ocr_real_words": 0.0,
+   "ocr_clean": 0.0,
+   "ocr_digits": 0.0,
+   "ocr_q": 0.0,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281901:1885080701:0360"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3983,
+   "ocr_real_words": 0.854,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.83,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281901:1885080701:0361"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2854,
+   "ocr_real_words": 0.837,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.817,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281901:1885080701:0362"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85032575_18850807_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.763,
+    0.539,
+    0.871,
+    0.678
+   ],
+   "ocr_hint": "MARKETS BV TELEGRAPH.\nMoney On call easj at IX percent ; prime\nmercantile paiier at 4&3.\nForeign Exchange Quiet at St Si for sity\ndays ami $t SO V for it mna-i.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85032575_18850807_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.855,
+    0.058,
+    0.964,
+    0.278
+   ],
+   "ocr_hint": "head; market slow and lie lower: exporters,\nS3 155 M; cowl to choice shipping, SI S3J\na IOr common to medians St4Sw4sO; Blockers\nand feeders, es30tl4: cows, S;.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00702,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
