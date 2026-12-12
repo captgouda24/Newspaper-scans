@@ -1,0 +1,77 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84029386_19210421e1_R",
+ "pages_checked": [
+  1
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.31,
+    0.84,
+    0.46,
+    0.93
+   ],
+   "distant": false,
+   "heading": "Wheat Is $1.10",
+   "market_place": null,
+   "date_text": "Abilene",
+   "source_text": "today",
+   "note": "Abilene paid $1.10 for wheat today; towns around below $1, Abilene no lower than $1.06",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "1.10",
+     "per_text": "per bu",
+     "side": "buying",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Abilene",
+    "state": "KS",
+    "lat": 38.9173235,
+    "lon": -97.2139196,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.31,
+    0.86,
+    0.46,
+    0.97
+   ],
+   "distant": true,
+   "heading": "KANSAS CITY MARKET",
+   "market_place": "Kansas City",
+   "date_text": "April 20",
+   "source_text": "Associated Press",
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 139.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": null
+}
