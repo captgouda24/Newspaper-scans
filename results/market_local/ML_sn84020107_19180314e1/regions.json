@@ -1,0 +1,201 @@
+{
+ "issue": "ML_sn84020107_19180314e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2765,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014837:1918031401:0220"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2160,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.83,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014837:1918031401:0221"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3638,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.857,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014837:1918031401:0222"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3138,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.922,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.831,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014837:1918031401:0223"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2856,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.849,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014837:1918031401:0224"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2278,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.078,
+   "ocr_q": 0.868,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014837:1918031401:0225"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19180314_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.815,
+    0.702,
+    0.984,
+    0.819
+   ],
+   "ocr_hint": "Young roosters _ ,23c\nOld cocks_ 16c\nDucks, per pound___Site\nGeese, per pound _ 19c\nButter _ 3&s\nEggs, per dozen ........30e:",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19180314_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.817,
+    0.653,
+    0.982,
+    0.857
+   ],
+   "ocr_hint": "Local Orate Markot\n, Furnished by Black Brag. \u2019\u25a0}\u2019\nSo. 1 wheat f yfctiF\nCom -,\u2014 --\u2014\nOats___ ' \u201c\nThe Daily Express asllsarsi til\nrour door. 10s oar weak.\nCash Po",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84020107_19180314_e1_s03",
+    "box": [
+     0.813,
+     0.228,
+     0.982,
+     0.394
+    ],
+    "ocr_hint": "MARKETS\nw\nSouth Omaha, March 14.\u2014Cattle 14.\u2014CattleReceipts -\nReceipts 14.\u2014CattleReceipts 5,600; market strong 10\nhigher; steer* $9 @'Kf.35t tows\nheifers-#&5Q <g",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.817,
+     0.653,
+     0.982,
+     0.857
+    ],
+    "ocr_hint": "Local Orate Markot\n, Furnished by Black Brag. \u2019\u25a0}\u2019\nSo. 1 wheat f yfctiF\nCom -,\u2014 --\u2014\nOats___ ' \u201c\nThe Daily Express asllsarsi til\nrour door. 10s oar weak.\nCash Po"
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.01084,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   12,
+   19,
+   20
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
