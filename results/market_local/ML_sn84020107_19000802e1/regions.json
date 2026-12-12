@@ -1,0 +1,92 @@
+{
+ "issue": "ML_sn84020107_19000802e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517015015:1900080201:0336"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517015015:1900080201:0337"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517015015:1900080201:0338"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517015015:1900080201:0339"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19000802_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.581,
+    0.726,
+    0.656,
+    0.81
+   ],
+   "ocr_hint": "-Local Markets.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19000802_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.677,
+    0.841,
+    0.818,
+    0.941
+   ],
+   "ocr_hint": "!64; corn, 281: oats, 326.\nEstimate tomorrow\u2014Wheat, 250; corn, 260;\naats, 380.\nHogs\u2014Kansas City, 7.000; Chicago, 18,000;\nSouth Omaha, 5.000.\nCattle\u2014Kansas City,",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 2,
+  "regions_added": 0,
+  "cost_usd": 0.0072,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
