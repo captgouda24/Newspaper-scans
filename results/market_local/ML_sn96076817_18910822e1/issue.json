@@ -1,0 +1,157 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn96076817_18910822e1",
+ "pages_checked": [
+  3,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.584,
+    0.69,
+    0.745,
+    0.763
+   ],
+   "distant": true,
+   "heading": "Chicago.",
+   "market_place": "Chicago",
+   "date_text": "Aug. 17.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 295.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.584,
+    0.767,
+    0.745,
+    0.834
+   ],
+   "distant": true,
+   "heading": "New York Stocks.",
+   "market_place": "New York",
+   "date_text": "Aug. 17.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 808.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.584,
+    0.839,
+    0.745,
+    0.887
+   ],
+   "distant": false,
+   "heading": "Grain and Provisions.",
+   "market_place": null,
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "No. 2 red winter, cash",
+     "price_text": "$1.15",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "No. 2 red winter, August",
+     "price_text": "$1.1[2] 5-8",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "No. 2 red winter, September",
+     "price_text": "$1.13 1-2",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "No. 2 red winter, October",
+     "price_text": "$1.13 1-2",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Crystal Falls",
+    "state": "MI",
+    "lat": 46.0977914,
+    "lon": -88.3347883,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.584,
+    0.893,
+    0.745,
+    0.922
+   ],
+   "distant": true,
+   "heading": "London Stocks.",
+   "market_place": "London",
+   "date_text": "Aug. 17.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "London",
+    "state": null,
+    "lat": null,
+    "lon": null,
+    "miles": null,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": null
+}
