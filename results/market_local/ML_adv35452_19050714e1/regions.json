@@ -1,0 +1,131 @@
+{
+ "issue": "ML_adv35452_19050714e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3431,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.843,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://wakefieldrepublicanne.advantage-preservation.com/viewer/GetPdfFile?80186390"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2933,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.849,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://wakefieldrepublicanne.advantage-preservation.com/viewer/GetPdfFile?80186391"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2378,
+   "ocr_real_words": 0.803,
+   "ocr_clean": 0.924,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.758,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://wakefieldrepublicanne.advantage-preservation.com/viewer/GetPdfFile?80186392"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1683,
+   "ocr_real_words": 0.715,
+   "ocr_clean": 0.86,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.628,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://wakefieldrepublicanne.advantage-preservation.com/viewer/GetPdfFile?80186393"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv35452_19050714_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.011,
+    0.639,
+    0.668,
+    0.785
+   ],
+   "ocr_hint": "Corrected erery' Thursday for ' ge bakery^.'' A v\n. reader* of t h e Republican'. ' An Ifallsn begger was in town: Sun\u00ad\nHogs 4.80 day, lie wanted money and pres",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "wakefieldrepublicanne.advantage-preservation.com",
+  "title_id": "adv35452",
+  "source_title_id": "35452",
+  "source_title": "Wakefield Republican",
+  "town": "Wakefield",
+  "state": "Nebraska",
+  "source_issue": "Padv_wakefieldrepublicanne_35452_190507_19050714",
+  "source_shard": "20261210-053906_00062",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://wakefieldrepublicanne.advantage-preservation.com/viewer/GetPdfFile?80186392"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00172,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   8,
+   9,
+   10,
+   16
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
