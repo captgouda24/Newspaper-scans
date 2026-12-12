@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn84020107_19200206e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3495,
+   "ocr_real_words": 0.931,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.935,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014655:1920020601:1018"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3466,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014655:1920020601:1019"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3070,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014655:1920020601:1020"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 4749,
+   "ocr_real_words": 0.931,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.074,
+   "ocr_q": 0.922,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014655:1920020601:1021"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19200206_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.664,
+    0.739,
+    0.835,
+    0.915
+   ],
+   "ocr_hint": "\u201cOther cattle total 2,011,000 com\npared to 2,001,000 last year and\n2.318.000 in 1910. The number as\nsessed April 1, 1919, was 2535,383\ncompared to 1,517,790 ass",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19200206_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.194,
+    0.216,
+    0.363,
+    0.481
+   ],
+   "ocr_hint": "Wheat, No. 1 hard, new, . $2.40\nCorn ....$1.3e\nCASH FOULTBY AND PBODUOB\nTarnished by ths Beatrice Cold Storage\nOld roosters . 12c\nStaggy young rtostera . 20c\nSm",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn84020107_19200206_e1_s04",
+    "box": [
+     0.195,
+     0,
+     0.364,
+     0.139
+    ],
+    "ocr_hint": "j Sotitli Omaha, Feb. 6.\u2014 Cattle -\nReceipts, 1,500; market, gcnerallj\nsteady; steers $8.00 (a) 13.00; cows\nand fieifers, $3.25 (a) 11.00; stockers\n'and feeders,",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ]
+ }
+}
