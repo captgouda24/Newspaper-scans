@@ -1,0 +1,125 @@
+{
+ "issue": "ML_sn85038121_18800819e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4348,
+   "ocr_real_words": 0.862,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.838,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn85038121:00280775368:1880081901:0466"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6670,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn85038121:00280775368:1880081901:0467"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7188,
+   "ocr_real_words": 0.863,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.859,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn85038121:00280775368:1880081901:0468"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6388,
+   "ocr_real_words": 0.829,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.803,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_edgar_ver01:data:sn85038121:00280775368:1880081901:0469"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038121_18800819_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.051,
+    0.81,
+    0.178,
+    0.912
+   ],
+   "ocr_hint": "Produce and Provisions,\nGALLIPOLIS, .... OHIO\nJan. 2, 1879.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038121_18800819_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.721,
+    0.905,
+    0.849,
+    0.999
+   ],
+   "ocr_hint": "COUNXBY PRODUCE ol all kinds\nwanted, for whlok the highest market\nprice wm Depftia.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038121_18800819_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.49,
+    0.799,
+    0.615,
+    0.962
+   ],
+   "ocr_hint": "Markets.\nCincinnati. Wheat S2 to 90;\n30; Cattle, $3 50 to\" U 00 for\nto choice butcher grades, and\n00 to $4 65 for fair to good ship shippers. -\npers. shippers. ",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00686,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

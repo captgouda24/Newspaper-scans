@@ -1,0 +1,163 @@
+{
+ "issue": "ML_sn95073194_18970804e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12093,
+   "ocr_real_words": 0.793,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.764,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539288:1897080401:0470"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4939,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539288:1897080401:0471"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12473,
+   "ocr_real_words": 0.85,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.84,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539288:1897080401:0474"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 0,
+   "ocr_real_words": 0.0,
+   "ocr_clean": 0.0,
+   "ocr_digits": 0.0,
+   "ocr_q": 0.0,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539288:1897080401:0475"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2859,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.948,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539288:1897080401:0472"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 12669,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539288:1897080401:0473"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_18970804_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.822,
+    0.841,
+    0.949,
+    0.995
+   ],
+   "ocr_hint": "gheat market prices paid for\nd Tallow.\nTHIRTEENTH ST.,\nBUS, - - NEBRASKA\nLLISTK&. W. M. COBMEUUB\nA USTCII CORHIXITJS,\nATTORNEYS AT LAW,\nCOMWBrs, - - HXMAarA",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_18970804_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.0,
+    0.44,
+    0.56,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c1",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  },
+  {
+   "page_id": "sn95073194_18970804_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.0,
+    0.44,
+    0.56,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c1",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  3,
+  5
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   3,
+   5
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 2,
+  "cost_usd": 0.01,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
