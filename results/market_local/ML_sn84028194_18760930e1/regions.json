@@ -1,0 +1,107 @@
+{
+ "issue": "ML_sn84028194_18760930e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11952,
+   "ocr_real_words": 0.931,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.947,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:0029602899A:1876093001:0485"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10080,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:0029602899A:1876093001:0486"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9661,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.061,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:0029602899A:1876093001:0487"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12948,
+   "ocr_real_words": 0.946,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.006,
+   "ocr_q": 0.96,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:0029602899A:1876093001:0488"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028194_18760930_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.449,
+    0.669,
+    0.567,
+    0.906
+   ],
+   "ocr_hint": "XX spring Wheat Flour do 6 75\nXX Red Winter 6 25\nXXi Amber 6 75\nXXX Pastrv Flour.. . 1 25\nXXX X White Wheat. 7 75\nRve 6 00\nGraham Flour per bbl I.:.. 7 50\nCorn ",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00544,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
