@@ -1,0 +1,119 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2018270202_19011212e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.78,
+    0.05,
+    0.93,
+    0.35
+   ],
+   "distant": true,
+   "heading": "THE LIVE STOCK MARKET. / SOUTH OMAHA.",
+   "market_place": "South Omaha",
+   "date_text": null,
+   "source_text": null,
+   "note": "Subheading: Latest Quotations From South Omaha and Kansas City.",
+   "rows": [],
+   "place": {
+    "place": "South Omaha",
+    "state": "NE",
+    "lat": 41.2105544,
+    "lon": -95.9625144,
+    "miles": 413.3,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.78,
+    0.35,
+    0.93,
+    0.44
+   ],
+   "distant": true,
+   "heading": "KANSAS CITY.",
+   "market_place": "Kansas City",
+   "date_text": null,
+   "source_text": null,
+   "note": "Under THE LIVE STOCK MARKET.",
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 532.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.76,
+    0.79,
+    0.9,
+    0.84
+   ],
+   "distant": false,
+   "heading": "Corn is Still King.",
+   "market_place": "Arlington, Neb.",
+   "date_text": "Dec. 3",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": null,
+     "price_text": "56 cents",
+     "per_text": "per bushel",
+     "side": "buying",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Arlington",
+    "state": "NE",
+    "lat": 41.4524974,
+    "lon": -96.3511329,
+    "miles": 389.9,
+    "tier": "regional",
+    "terminal": false,
+    "cls": "distant"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "Skipped page 1 col 2 ad 'Fence Posts' (cutting and putting up fence posts at ten cents apiece) and page 4 col 4 'PRICES REACH HIGH LEVEL' (Dun's Review general price index)."
+}
