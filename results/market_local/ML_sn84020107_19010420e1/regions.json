@@ -1,0 +1,70 @@
+{
+ "issue": "ML_sn84020107_19010420e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517015027:1901042001:0584"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517015027:1901042001:0585"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517015027:1901042001:0586"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517015027:1901042001:0587"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19010420_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.669,
+    0.439,
+    0.812,
+    0.847
+   ],
+   "ocr_hint": "visions pmvisions from 5c higher in July lard to 30o\nImproved In July pork. Closing prices:\nWheat\u2014April 70V*c: May, 70%@70%C;\nJuly. TIVsiC. -\nCom\u2014April, 43%c; M",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn84020107_19010420_e1_s02",
+    "box": [
+     0.421,
+     0.877,
+     0.561,
+     0.968
+    ],
+    "ocr_hint": "41: corn. 112: oats, 237.\nGraded-Wheat 0: corn. 13: oate n\nHogs\u2014Chlcavo 13.000: Kansas Olty', 7.031:",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ]
+ }
+}

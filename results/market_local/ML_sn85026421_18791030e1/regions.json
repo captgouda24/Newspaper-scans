@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn85026421_18791030e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2841,
+   "ocr_real_words": 0.554,
+   "ocr_clean": 0.93,
+   "ocr_digits": 0.13,
+   "ocr_q": 0.526,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1879103001:0530"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3734,
+   "ocr_real_words": 0.946,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.953,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1879103001:0531"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3705,
+   "ocr_real_words": 0.314,
+   "ocr_clean": 0.838,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.269,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1879103001:0532"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6741,
+   "ocr_real_words": 0.757,
+   "ocr_clean": 0.923,
+   "ocr_digits": 0.071,
+   "ocr_q": 0.713,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669215:1879103001:0533"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18791030_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.381,
+    0.222,
+    0.618,
+    0.527
+   ],
+   "ocr_hint": "Timothy 44 2 60 to 3 00\nClover 44 4.4 0 00\nBuckwheat 44 CO to 00c\nih 1 iiKles per M 1 00 to 2 00\nLumber 44 44 common.... 0 00\nCom 44 bush CO to 70\nMeal 44 cwt 1",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85026421_18791030_e1_s03",
+    "box": [
+     0.615,
+     0.211,
+     0.725,
+     0.327
+    ],
+    "ocr_hint": "DETROIT MARKETS.\nBUte brands 6 60 6 75\nPatents 6 60fl8 60\nLow grades 8 60(34 00\nllye 5 25(35 60\nNo. 1 white 1 2D31 82\nAmber 1 20&1 30",
+    "distant_cities": [
+     "detroit"
+    ]
+   }
+  ]
+ }
+}
