@@ -1,0 +1,201 @@
+{
+ "issue": "ML_sn84020107_19200213e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3527,
+   "ocr_real_words": 0.862,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.846,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014655:1920021301:1056"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2580,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.066,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014655:1920021301:1057"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 3357,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.063,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014655:1920021301:1058"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2798,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.886,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014655:1920021301:1059"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2598,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.081,
+   "ocr_q": 0.857,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014655:1920021301:1060"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3712,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.067,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014655:1920021301:1061"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19200213_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.338,
+    0.124,
+    0.512,
+    0.27
+   ],
+   "ocr_hint": "Sou til Omalia, Keb. 13.\u2014Cattle\u2014\nReceipts, 2,100; market, strong;\nsteers, $8.00 (s) 13.00; cows and heif heifers, -\ners, heifers, $5.25 (g) U.25; Stockers and\nf",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19200213_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.339,
+    0.487,
+    0.512,
+    0.664
+   ],
+   "ocr_hint": "LOCAL OBA.Hr UllST \u2018\nrnraliliM I17 Black Bros.\nOats __ 85c\nWheat No. 1, hard, new, .. $22)5\nCom - $1.35\nCASK PODLTSY ABB PBOBUOB\nTnrnlehed hy the Beatrice Cold ",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84020107_19200213_e1_s03",
+    "box": [
+     0.337,
+     0.351,
+     0.514,
+     0.643
+    ],
+    "ocr_hint": "Kansas City Cash Grain Markets\n(Wheat\u2014Market, unchanged to 2c\nup; receipts, 182 cars.\n\u25a0Corn\u2014Market, .unchanged / to 3c\nup; receipts, 112 Cars.\nOats\u2014Market, lc u",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.339,
+     0.487,
+     0.512,
+     0.664
+    ],
+    "ocr_hint": "LOCAL OBA.Hr UllST \u2018\nrnraliliM I17 Black Bros.\nOats __ 85c\nWheat No. 1, hard, new, .. $22)5\nCom - $1.35\nCASK PODLTSY ABB PBOBUOB\nTnrnlehed hy the Beatrice Cold "
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.01251,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   12,
+   19,
+   20
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
