@@ -1,0 +1,168 @@
+{
+ "issue": "ML_sn84020107_19111227e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014941:1911122701:0516"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 6,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014941:1911122701:0517"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014941:1911122701:0518"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014941:1911122701:0519"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014941:1911122701:0520"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014941:1911122701:0521"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19111227_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.349,
+    0.901,
+    0.509,
+    0.997
+   ],
+   "ocr_hint": "the prices paid were genealrly stea\ndy with last week.\nHogs \u2014 Receipts 3,500. Hot",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19111227_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.492,
+    0.062,
+    0.658,
+    0.304
+   ],
+   "ocr_hint": "tle\u2014Receipts Cattle\u2014Receipts 2,300; market strong\nThere was a fairly good holiday\nweek run of cattle here today. The\nbulk of the receipts was steers,\n.which are",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19111227_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.496,
+    0.708,
+    0.659,
+    0.841
+   ],
+   "ocr_hint": "Eggs, per dozen . 30\nButter, per pound. 25\nHens, per pound . 7%\nSprings, per pound . 7%\nDucks, per pound . :\nTurkeys, per pound . IS\nEggs, per dozen. 2 2\nButter",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19111227_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.496,
+    0.507,
+    0.655,
+    0.569
+   ],
+   "ocr_hint": "(Furnished by th* Nenraska Corn\nProducts Co., Beatrice.)\nLOCAL GIIALV MARKET.\nWheat . 92\nNew corn . 5 6 Vi\nMixed corn . 55\nYellow corn . 55",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn84020107_19111227_e1_s02",
+    "box": [
+     0.494,
+     0.284,
+     0.657,
+     0.551
+    ],
+    "ocr_hint": "Kansas City live Stock.\nKansas City, Dec. 2 6\u2014 Cattle\u2014\nReceipts 6,000 including 600 south southerns; -\nerns; southerns; market 10 to 15c higher; na native -\ntiv",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 2,
+    "box": [
+     0.496,
+     0.507,
+     0.655,
+     0.569
+    ],
+    "ocr_hint": "(Furnished by th* Nenraska Corn\nProducts Co., Beatrice.)\nLOCAL GIIALV MARKET.\nWheat . 92\nNew corn . 5 6 Vi\nMixed corn . 55\nYellow corn . 55"
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.01068,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
