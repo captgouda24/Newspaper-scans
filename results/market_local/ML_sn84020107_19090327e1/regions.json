@@ -1,0 +1,70 @@
+{
+ "issue": "ML_sn84020107_19090327e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014898:1909032701:0386"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014898:1909032701:0387"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014898:1909032701:0388"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014898:1909032701:0389"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19090327_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.175,
+    0.452,
+    0.317,
+    0.856
+   ],
+   "ocr_hint": "provisions firm. Closing prices:\nWheat\u2014May, $1.17%; July, fl-04%\nCorn\u2014May, 66%c; July, 65%\u00ae65%\nOats\u2014May, 53%c; July, 46%c.\nPork\u2014May, $17.82%; July, *17.85.\nLard",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn84020107_19090327_e1_s01",
+    "box": [
+     0.417,
+     0.742,
+     0.56,
+     0.899
+    ],
+    "ocr_hint": "Close of Today\u2019s Market.\nSpecial by wire Mar. 27, 3:10 p. m.\nChicago\u2014Wheat: May, $1.18 5-8c;\nJuly, $1.05%c; September, 99 995-8c. -\n5-8c. 995-8c.\nCorn: May, 66 ",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
