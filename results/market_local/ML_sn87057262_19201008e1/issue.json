@@ -1,0 +1,15 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn87057262_19201008e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [
+   6,
+   7
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "No flagged regions (regions.json empty; 2 OCR regions dropped by haiku screen). Pages 6 and 7 have no OCR and their overviews were NOT checked: the haiku screen could not fetch them (no iiif_base, resolve: true) and the overview fetch command was denied in this session. These pages still need reading."
+}
