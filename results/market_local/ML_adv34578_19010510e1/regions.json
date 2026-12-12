@@ -1,0 +1,161 @@
+{
+ "issue": "ML_adv34578_19010510e1",
+ "pages": [
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3859,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.926,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://humphreylibraryne.advantage-preservation.com/viewer/GetPdfFile?73148781"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3238,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.895,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://humphreylibraryne.advantage-preservation.com/viewer/GetPdfFile?73148782"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 7,
+   "ocr_words": 6482,
+   "ocr_real_words": 0.847,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.063,
+   "ocr_q": 0.829,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://humphreylibraryne.advantage-preservation.com/viewer/GetPdfFile?73148783"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6917,
+   "ocr_real_words": 0.828,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.813,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://humphreylibraryne.advantage-preservation.com/viewer/GetPdfFile?73148784"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4781,
+   "ocr_real_words": 0.866,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.866,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://humphreylibraryne.advantage-preservation.com/viewer/GetPdfFile?73148785"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv34578_19010510_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.002,
+    0.567,
+    0.814,
+    0.757
+   ],
+   "ocr_hint": "Elevator. Top prices paid. ner.\n\u2014Hob Linaberry visited his parents It. 1\u2019. Drake residence. Arthur Wolf\nand friends In town this week.\n\u2014T. K. Ottls spent a part",
+   "distant_hint": false
+  },
+  {
+   "page_id": "adv34578_19010510_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.003,
+    0.213,
+    0.493,
+    0.328
+   ],
+   "ocr_hint": "Hogs .......................................... 5 5 10\nCorn ................... \u2022............................... 11\nWheat 'Mill price 2c. highe r)......... 5-1 ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "humphreylibraryne.advantage-preservation.com",
+  "title_id": "adv34578",
+  "source_title_id": "34578",
+  "source_title": "Humphrey Democrat",
+  "town": "Humphrey",
+  "state": "Nebraska",
+  "source_issue": "Padv_humphreylibraryne_34578_190105_19010510",
+  "source_shard": "20261211-214408_00124",
+  "pages": [
+   5,
+   6
+  ],
+  "page_urls": {
+   "5": "https://humphreylibraryne.advantage-preservation.com/viewer/GetPdfFile?73148782",
+   "6": "https://humphreylibraryne.advantage-preservation.com/viewer/GetPdfFile?73148783"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   5
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00348,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   13
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

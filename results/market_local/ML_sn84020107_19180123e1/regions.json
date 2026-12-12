@@ -1,0 +1,203 @@
+{
+ "issue": "ML_sn84020107_19180123e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3181,
+   "ocr_real_words": 0.953,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.959,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014825:1918012301:1307"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2103,
+   "ocr_real_words": 0.95,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.956,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014825:1918012301:1308"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 4285,
+   "ocr_real_words": 0.954,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.076,
+   "ocr_q": 0.935,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014825:1918012301:1309"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3009,
+   "ocr_real_words": 0.952,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.961,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014825:1918012301:1310"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3455,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.926,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014825:1918012301:1311"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3135,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014825:1918012301:1312"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19180123_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.493,
+    0.298,
+    0.66,
+    0.647
+   ],
+   "ocr_hint": "Local Grain Market\nFurnished by Black Bros.\nNo. 1 wheat___$2.05.\nNo. 3 white corn. $1.40\nOats . 75c\nCash Poultry and Produce\nFurnished by the Beatrice Cold\nStor",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84020107_19180123_e1_s03",
+    "box": [
+     0.34,
+     0.777,
+     0.509,
+     0.946
+    ],
+    "ocr_hint": "South Omaha, Jan. 23.\u2014Cattle\u2014\nReceipts 4,700; market strong, 10\nto 15c higher; steers $8.50 (<7) 13.10;\ncows & heifers $6.25 @ 10.25; stock\ners & feeders $0.25 ",
+    "distant_cities": [
+     "omaha"
+    ]
+   },
+   {
+    "page_seq": 3,
+    "page_id": "sn84020107_19180123_e1_s03",
+    "box": [
+     0.491,
+     0.19,
+     0.661,
+     0.485
+    ],
+    "ocr_hint": "Corn . 279 235 230\nOats . 94 108 139\nKansas City Receipts.\nWheat . 27 32 05\nCorn . 110 125 14\nOats . 27 30 10\nWheat ,. 18 s. 4 51\nCorn . 132 111 ,03\nOats . 18 4",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.493,
+     0.298,
+     0.66,
+     0.647
+    ],
+    "ocr_hint": "Local Grain Market\nFurnished by Black Bros.\nNo. 1 wheat___$2.05.\nNo. 3 white corn. $1.40\nOats . 75c\nCash Poultry and Produce\nFurnished by the Beatrice Cold\nStor"
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.01035,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   12,
+   19,
+   20
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

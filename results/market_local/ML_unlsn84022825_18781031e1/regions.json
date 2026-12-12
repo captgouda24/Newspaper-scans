@@ -1,0 +1,107 @@
+{
+ "issue": "ML_unlsn84022825_18781031e1",
+ "pages": [
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 6199,
+   "ocr_real_words": 0.869,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.852,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2Fsn84022825%2F00000000009%2F1878103101%2F0417.jp2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7825,
+   "ocr_real_words": 0.784,
+   "ocr_clean": 0.909,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.728,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2Fsn84022825%2F00000000009%2F1878103101%2F0418.jp2"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "unlsn84022825_18781031_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.496,
+    0.724,
+    0.621,
+    0.874
+   ],
+   "ocr_hint": "Oats ids 12\nBarley, No. 2 80\n\"3 ...\n\" rejected\nRye, 22 THE MARKETS.\nHOME MARKETS.\nKErORTKU 15 T. F.. WHIT.\nWheat. No. 2 ro\na 40\nrejected\nCorn, IS\nOats ids 12\nBa",
+   "distant_hint": false
+  },
+  {
+   "page_id": "unlsn84022825_18781031_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.715,
+    0.896,
+    0.939,
+    0.987
+   ],
+   "ocr_hint": "Country Produce Taken in Exchange",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "unl",
+  "host": "nebnewspapers.unl.edu",
+  "title_id": "unlsn84022825",
+  "source_title_id": "sn84022825",
+  "source_title": "Nebraska herald",
+  "town": "Plattsmouth",
+  "state": "Nebraska",
+  "source_issue": "ML_sn84022825_18781031e1",
+  "source_shard": "s20261212-081410_00010",
+  "pages": [
+   2
+  ],
+  "page_urls": {
+   "2": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2Fsn84022825%2F00000000009%2F1878103101%2F0417.jp2/full/pct:75/0/default.jpg"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00203,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
