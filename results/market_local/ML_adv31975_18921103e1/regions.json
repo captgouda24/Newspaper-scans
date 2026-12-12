@@ -1,0 +1,122 @@
+{
+ "issue": "ML_adv31975_18921103e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4083,
+   "ocr_real_words": 0.828,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.816,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://scotiapublic.advantage-preservation.com/viewer/GetPdfFile?47666781"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10589,
+   "ocr_real_words": 0.763,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.738,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://scotiapublic.advantage-preservation.com/viewer/GetPdfFile?47666782"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7029,
+   "ocr_real_words": 0.744,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.72,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://scotiapublic.advantage-preservation.com/viewer/GetPdfFile?47666783"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4563,
+   "ocr_real_words": 0.789,
+   "ocr_clean": 0.926,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.746,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://scotiapublic.advantage-preservation.com/viewer/GetPdfFile?47666784"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv31975_18921103_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.415,
+    0.762,
+    0.851,
+    0.852
+   ],
+   "ocr_hint": "Hogs $4.70 Wheat 40c. Corn 20c. adaughtor whom we lovo, and we bolieve Smith brought you an affidavit duly\nOats 20u.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "scotiapublic.advantage-preservation.com",
+  "title_id": "adv31975",
+  "source_title_id": "31975",
+  "source_title": "Greeley Herald",
+  "town": "Greeley",
+  "state": "Nebraska",
+  "source_issue": "Padv_scotiapublic_31975_189211_18921103",
+  "source_shard": "20261211-081658_00105",
+  "pages": [
+   1
+  ],
+  "page_urls": {
+   "1": "https://scotiapublic.advantage-preservation.com/viewer/GetPdfFile?47666781"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00199,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

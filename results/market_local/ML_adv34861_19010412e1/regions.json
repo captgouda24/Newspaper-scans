@@ -1,0 +1,125 @@
+{
+ "issue": "ML_adv34861_19010412e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3069,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://creteheritagesocietyne.advantage-preservation.com/viewer/GetPdfFile?77091323"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7616,
+   "ocr_real_words": 0.855,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.863,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://creteheritagesocietyne.advantage-preservation.com/viewer/GetPdfFile?77091324"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4945,
+   "ocr_real_words": 0.801,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.769,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://creteheritagesocietyne.advantage-preservation.com/viewer/GetPdfFile?77091325"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3490,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://creteheritagesocietyne.advantage-preservation.com/viewer/GetPdfFile?77091326"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv34861_19010412_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.285,
+    0.545,
+    0.576,
+    0.657
+   ],
+   "ocr_hint": "Corn ........................................................................... 32\nO a ts......................................................................",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "creteheritagesocietyne.advantage-preservation.com",
+  "title_id": "adv34861",
+  "source_title_id": "34861",
+  "source_title": "Crete Herald",
+  "town": "Crete",
+  "state": "Nebraska",
+  "source_issue": "Padv_creteheritagesocietyne_34861_190104_19010412",
+  "source_shard": "20261210-015948_00052",
+  "pages": [
+   1
+  ],
+  "page_urls": {
+   "1": "https://creteheritagesocietyne.advantage-preservation.com/viewer/GetPdfFile?77091323"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00183,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   4,
+   5
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
