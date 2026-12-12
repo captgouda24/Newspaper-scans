@@ -1,0 +1,131 @@
+{
+ "issue": "ML_sn85038115_18850707e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7423,
+   "ocr_real_words": 0.816,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.804,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027388:1885070701:0229"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7548,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.873,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027388:1885070701:0230"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7615,
+   "ocr_real_words": 0.813,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.081,
+   "ocr_q": 0.793,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027388:1885070701:0231"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8149,
+   "ocr_real_words": 0.811,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.208,
+   "ocr_q": 0.787,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027388:1885070701:0232"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18850707_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.6,
+    0.846,
+    0.725,
+    0.985
+   ],
+   "ocr_hint": "The market is very good, this week\nMessrs. Hudson & Bavba furnished the\nfollowing quotation t\nCattle Extra, 1,000 to 1,100 lb, cat cattle -\ntle cattle 5o per lb",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18850707_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.6,
+    0.617,
+    0.727,
+    0.811
+   ],
+   "ocr_hint": "Green Apples per tnshel...... 40 60\nBeans, nary, pet .b., .. . .... 21 8\nDried poaches - .... .. .. 8 .10\nDried apples ........ 3 4\nPotatoes pf bdshet..... ... ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18850707_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.6,
+    0.419,
+    0.726,
+    0.559
+   ],
+   "ocr_hint": "COMMERCIAL.\nCOBBBCTBD WIIKLT BT t. CHI,i1''B. IB & a0\nFlour, per bbl, choice $5 60\n\" i sacB. ...'.......;...... 70\nWheat, per bushel, new...... . .81 00\nOats, p",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.004,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
