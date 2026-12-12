@@ -1,0 +1,88 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn94056446_19060518e1_R",
+ "pages_checked": [
+  5,
+  6,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.52,
+    0.6,
+    0.68,
+    0.71
+   ],
+   "distant": false,
+   "heading": "Cream Wanted.",
+   "market_place": null,
+   "date_text": null,
+   "source_text": "P. H. Hermes",
+   "note": "buying ad for cream",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cream",
+     "grade_text": "skimmed",
+     "price_text": "14",
+     "per_text": "cents",
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cream",
+     "grade_text": "separated",
+     "price_text": "17",
+     "per_text": "cents",
+     "side": "buying",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Falls City",
+    "state": "NE",
+    "lat": 40.060746,
+    "lon": -95.601829,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.05,
+    0.18,
+    0.3,
+    0.52
+   ],
+   "distant": true,
+   "heading": "Market Letter",
+   "market_place": "Kansas City, Mo.",
+   "date_text": "May 14, '06",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "MO",
+    "lat": 39.0997266,
+    "lon": -94.5785667,
+    "miles": 85.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Kansas City market letter columns run past the right edge of image 7; the right-hand part was not seen."
+}

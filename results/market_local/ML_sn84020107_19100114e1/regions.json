@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn84020107_19100114e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014916:1910011401:0124"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014916:1910011401:0125"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014916:1910011401:0126"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014916:1910011401:0127"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19100114_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.56,
+    0.184,
+    0.702,
+    0.399
+   ],
+   "ocr_hint": "Good to choice beef steers, |6.OO0\n\u25a0 7-55.\nFair , to good beef 'steers, $5.00 0\n8.00.\nCommon to fair beef steers, $4,000\n8.00.\nGood to chdice cows and heifers\n$",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19100114_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.56,
+    0.817,
+    0.702,
+    0.954
+   ],
+   "ocr_hint": "; CATTLE\u2014Receplts, 2,300. Mai^,\nket steady. Native steers, 34,00\u00ae\n7.25; cows and heifers, $3.40\u00a99.wn\nwestern steers, |4.00 \u00a96.00; <*JWi\nmd heifers, $2.00\u00ae4.40; ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn84020107_19100114_e1_s02",
+    "box": [
+     0.574,
+     0.531,
+     0.827,
+     0.783
+    ],
+    "ocr_hint": "\u2022 Kahsas City Cfraln Market.'. * *\nKansas City, Jan. 14. .\n2 hard wheat .. .. 1.09\u00ae 1.14\n3 hard wheat .. .. 1.07\u00ae 1.13\n4\u201chard wheat .. .. i 96 \u00a91.09\n2 White ffl",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00664,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   12,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
