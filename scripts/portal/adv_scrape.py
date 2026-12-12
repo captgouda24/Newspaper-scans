@@ -45,7 +45,7 @@ D = ROOT / "data" / "portal" / "adv"
 W = ROOT / "work" / "portal" / "adv"
 U.PACE = 3.0        # fixed pace (--min-pace 0); the default is adaptive pacing from MIN_PACE (unt_scrape.AdaptivePace)
 MIN_PACE = 1.0      # at most 1 request/s to the one server behind all 29 hosts (owner's limit, 2026-12-12)
-SLOW = 3.0          # an answer slower than this (s) raises the pace (answers were 0.4-1.1 s, 2026-12-12)
+SLOW = 5.0          # an answer slower than this (s) raises the pace (answers were 0.4-1.1 s from here, 2026-12-12)
 GAP = 0.2       # max gap (x line height) between fragments of one letter-spaced word
 
 
@@ -435,7 +435,7 @@ def hf_done():
 def fetch(hours, shard_size, max_units, weekly_on=True, min_pace=MIN_PACE):
     import prelocate  # noqa
     if min_pace > 0:
-        U.ADAPT = U.AdaptivePace(min_pace=max(1.0, min_pace), slow=SLOW)
+        U.ADAPT = U.AdaptivePace(min_pace=max(1.0, min_pace), slow=SLOW, rest_cap=3.0)
         log(f"pacing: adaptive, >= {U.ADAPT.min:.1f} s between requests (all 29 hosts are one server, "
             f"20.9.56.175), idle >= the server's answer time after each answer, back-off on slow/5xx/429")
     else:

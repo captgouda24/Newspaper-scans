@@ -68,12 +68,15 @@ def log(site, msg):
 # Adaptive pacing (opt-in; tx/ok keep the fixed robots.txt pace above). Set ADAPT = AdaptivePace(...) to use it.
 # Rules, for one client per server: (1) start-to-start interval >= pace, and pace >= min_pace (adv/unl: 1.0 s, i.e.
 # at most 1 request/s); (2) after every answer we stay idle at least as long as the server took (rest=1.0), so we
-# occupy the server at most half the time; (3) a slow answer (> slow s) or a 5xx/429 multiplies the pace (x1.5 / x2,
-# capped at max_pace); every fast 200 lets it decay 3% back toward min_pace; (4) Retry-After (seconds or HTTP date) is
-# honored (up to 15 min); 429 or 503 answered on every try -> Blocked (the job stops; the workflow waits 55 min).
+# occupy the server at most half the time; (3) a slow answer (> slow s) or a 5xx/429 multiplies the pace (x1.25 / x2,
+# capped at max_pace); every fast 200 lets it decay 10% back toward min_pace (so the pace only climbs while more than
+# ~1/3 of answers are slow; the first version, x1.5 up / 3% down, ratcheted to the cap on occasional slow answers); (4) Retry-After (seconds or HTTP date) is
+# honored (up to 15 min); 429 or 503 answered on every try -> Blocked; rest_cap: the rest of rule (2) never pushes the
+# start-to-start interval past this (the site's earlier fixed pace), so a server answering in 1.5-3 s is not read
+# more slowly than before (back-off on slow answers and errors still applies) (the job stops; the workflow waits 55 min).
 class AdaptivePace:
-    def __init__(self, min_pace=1.0, max_pace=30.0, rest=1.0, slow=5.0):
-        self.min, self.max, self.rest, self.slow = min_pace, max_pace, rest, slow
+    def __init__(self, min_pace=1.0, max_pace=30.0, rest=1.0, slow=5.0, rest_cap=None):
+        self.min, self.max, self.rest, self.slow, self.cap = min_pace, max_pace, rest, slow, rest_cap
         self.pace = min_pace
         self.next_ok = 0.0
         self.stats = collections.Counter()
@@ -89,11 +92,13 @@ class AdaptivePace:
         self.stats["req"] += 1
         self.rt.append(t)
         self.next_ok = time.time() + self.rest * t
+        if self.cap:            # the rest rule alone never makes the cadence slower than the site's old fixed pace
+            self.next_ok = min(self.next_ok, _last[0] + self.cap)
         if code == b"200" or code == b"404":
             if t > self.slow:
-                self.pace = min(self.max, self.pace * 1.5); self.stats["slow"] += 1
+                self.pace = min(self.max, self.pace * 1.25); self.stats["slow"] += 1
             else:
-                self.pace = max(self.min, self.pace * 0.97)
+                self.pace = max(self.min, self.pace * 0.9)
         elif code in (b"429", b"503") or code[:1] == b"5" or code == b"000":
             self.pace = min(self.max, self.pace * 2); self.stats["err_" + code.decode(errors="replace")] += 1
             self.errs += 1

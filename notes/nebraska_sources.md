@@ -196,7 +196,12 @@ x1.5, a 5xx/429 doubles it, Retry-After (seconds or date, up to 15 min) is honor
 fast answers let it decay 3% a request back to the floor; 403, or 429/503 on 4 tries in a row, stop the job (exit 75,
 the workflow waits 55 min). Shard upload now in a background thread. `--min-pace 0` restores the old fixed 3 s.
 Expected: ~2.5x (~12-14 s an issue), the monthly sample's rest in ~0.9 days of runs, then the weekly fill (5,756
-rest-of-month units). Each run logs `server: pace ... answers mean/median/p95 ... totals` every 50 units.
+rest-of-month units). **First Actions run with it (05:04 UTC) was slower, not faster**: shard 136 = 647 pages in 72 min
+(6.7 s a page) against 4.6-4.7 s a page for the last fixed-pace shards. Likely causes, both fixed the same morning
+(commit after 3a04897): the slow-answer back-off ratcheted (x1.5 up, only 3% down a fast answer, slow = 3 s), and the
+rest rule doubled any answer of 1.5-3 s into a cycle longer than the old 3 s. Now x1.25 up / 10% down, slow = 5 s, and
+the rest never pushes a cycle past the old pace (adv 3 s, unl 2.5 s). The run log (artifact log-adv, `server:` lines)
+shows which it was. Each run logs `server: pace ... answers mean/median/p95 ... totals` every 50 units.
 
 **UNL full job** (`scripts/nebraska/unl_scrape.py`, run by `scripts/nebraska/unl_gha.sh` in the workflow's `unl`
 slot = concurrency group `scrape-unl`, the same adaptive pacing, >= 1 s). Overlap with CA: of UNL's 93 titles, 76 are

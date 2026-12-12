@@ -303,7 +303,7 @@ def ship(n_shards, final=False):
 def fetch(hours, shard_size, max_issues, min_pace=MIN_PACE):
     import prelocate  # noqa  (read-only use of the project's region finder)
     W.mkdir(parents=True, exist_ok=True)
-    U.ADAPT = U.AdaptivePace(min_pace=max(1.0, min_pace), slow=SLOW)
+    U.ADAPT = U.AdaptivePace(min_pace=max(1.0, min_pace), slow=SLOW, rest_cap=2.5)    # 2.5 s: the pilot's pace
     t_end = time.time() + hours * 3600 if hours else None
     results, done, n_shards = hf_state()
     pend = W / "issues.jsonl"

@@ -37,7 +37,7 @@ def test_retry_after_honored_then_success():
                               (b"200", b"ok", "")], ad)
     assert body == b"ok" and len(fake.calls) == 2
     assert max(sleeps) >= 119          # waited for Retry-After before the retry
-    assert ad.pace == 2.0 * 0.97       # doubled on the 429, then one fast 200
+    assert abs(ad.pace - 2.0 * 0.9) < 1e-9   # doubled on the 429, then one fast 200
 
 
 def test_persistent_429_blocks():
@@ -76,9 +76,16 @@ def test_pace_floor_and_slow_answers():
         ad.done(0.5, b"200")
     assert ad.pace == 1.0               # never below the floor
     ad.done(4.0, b"200")
-    assert ad.pace == 1.5               # slow answer -> x1.5
+    assert ad.pace == 1.25              # slow answer -> x1.25
     ad.done(0.5, b"500")
-    assert ad.pace == 3.0 and ad.errs == 1
+    assert ad.pace == 2.5 and ad.errs == 1
+
+
+def test_occasional_slow_answers_do_not_ratchet():
+    ad = U.AdaptivePace(min_pace=1.0, slow=5.0)
+    for i in range(1000):
+        ad.done(6.0 if i % 5 == 0 else 0.6, b"200")     # 20% slow
+    assert ad.pace < 1.6
 
 
 def test_rest_after_answer():
@@ -86,3 +93,10 @@ def test_rest_after_answer():
     t0 = U.time.time()
     ad.done(5.0, b"200")
     assert ad.next_ok >= t0 + 5.0       # idle at least as long as the server worked
+
+
+def test_rest_capped_at_old_pace():
+    ad = U.AdaptivePace(min_pace=1.0, rest=1.0, rest_cap=3.0)
+    U._last[0] = U.time.time() - 2.0      # the request started 2 s ago and took 2 s
+    ad.done(2.0, b"200")
+    assert ad.next_ok <= U._last[0] + 3.0 + 1e-6
