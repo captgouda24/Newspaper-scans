@@ -1,0 +1,80 @@
+{
+ "issue": "ML_sn87076843_18861008e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282735:1886100801:0101"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282735:1886100801:0102"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282735:1886100801:0103"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282735:1886100801:0104"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18861008_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.735,
+    0.41,
+    0.904,
+    0.613
+   ],
+   "ocr_hint": "POTATOES 41 50\nSKEDS-Tmothy 2 (-0 Sa 2 10\nClover 4 01 it 4 CO\nHAY Bated 12 M a H 00\nHulk, on market IS 00 C W 00\nn.orrn-Famlly 3 20 at3 40\nWHEAT 7',!l 7H'J\nItYB",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18861008_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.0,
+    0.44,
+    0.56,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c1",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  3
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.00689,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
