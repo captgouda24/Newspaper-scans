@@ -1,0 +1,130 @@
+{
+ "issue": "ML_sn87058308_18870512e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12706,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529029:1887051201:0430"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11631,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.937,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529029:1887051201:0431"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9822,
+   "ocr_real_words": 0.943,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.954,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529029:1887051201:0432"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11446,
+   "ocr_real_words": 0.945,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.956,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_ditto_ver02:data:sn87058308:00279529029:1887051201:0433"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87058308_18870512_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.482,
+    0.64,
+    0.587,
+    0.783
+   ],
+   "ocr_hint": "POTATOES 703100\nCOHN, 400 60\nOATS 200 30\nBUTTKK 12*0 15\nEGGS 093 10\nHOGS, per 100 lbs 4.2504.50\nHAY, per tou 10.00\nWHEAI\u2014B3k cash; 85* June.\nCORN\u20143B* cash; 40 1",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87058308_18870512_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.835,
+    0.522,
+    0.939,
+    0.645
+   ],
+   "ocr_hint": "PRICES\n14 pound* strictly granulat'd sugar f 1 Oo\n15 strictly A sugar 1 0(1\ns pounds strictly extra t' sugar 1 oo\n17 pounds strictly C sugar 1 0$\nvO pounds stri",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00721,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

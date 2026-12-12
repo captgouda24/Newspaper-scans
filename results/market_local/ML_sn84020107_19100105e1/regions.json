@@ -1,0 +1,156 @@
+{
+ "issue": "ML_sn84020107_19100105e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014916:1910010501:0088"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014916:1910010501:0089"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014916:1910010501:0090"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014916:1910010501:0091"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19100105_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.541,
+    0.734,
+    0.682,
+    1
+   ],
+   "ocr_hint": "9.000. Market weak; 10c lower.\nBeeves, $4.15 07.85; Texas steers,\n$4.00@5.00; western steers* $4.00\n@6.20; Stockers and feeders, $3.00\n@5.25; cows and heifers; ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19100105_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.544,
+    0.532,
+    0.808,
+    0.609
+   ],
+   "ocr_hint": "Local Gram Market. '\nNo. 4 yellow corn .. . 63%@63%c\nWheat ......... .... .. $li00\n\u25a0No. 2 mixed corn ... .. .....64c\nNo. 3 -mixed corn ,. . .i63@63%c\nWhite corn",
+   "distant_hint": false,
+   "source": "local_override"
+  },
+  {
+   "page_id": "sn84020107_19100105_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.544,
+    0.621,
+    0.807,
+    0.66
+   ],
+   "ocr_hint": "Produce ta Trada,\nJuly 66% 66\nButter taken In trade ... ... 28c\nEggs taken In trade.. 28c",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn84020107_19100105_e1_s02",
+    "box": [
+     0.542,
+     0.375,
+     0.81,
+     0.688
+    ],
+    "ocr_hint": "May 22.02 22.151) 21.90 21.90\nPorte\nJan 21.85[ 2^. 10|21.80| 21.80\nKansas City Grain Market.\n, Kansas City, Jan. 5.\nNo. 2 hard wheat .. . 1.09@1.14\nNo. 3 hard w",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 2,
+    "box": [
+     0.544,
+     0.532,
+     0.808,
+     0.609
+    ],
+    "ocr_hint": "Local Gram Market. '\nNo. 4 yellow corn .. . 63%@63%c\nWheat ......... .... .. $li00\n\u25a0No. 2 mixed corn ... .. .....64c\nNo. 3 -mixed corn ,. . .i63@63%c\nWhite corn"
+   },
+   {
+    "page_seq": 2,
+    "box": [
+     0.544,
+     0.621,
+     0.807,
+     0.66
+    ],
+    "ocr_hint": "Produce ta Trada,\nJuly 66% 66\nButter taken In trade ... ... 28c\nEggs taken In trade.. 28c"
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00704,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   12,
+   19,
+   20
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
