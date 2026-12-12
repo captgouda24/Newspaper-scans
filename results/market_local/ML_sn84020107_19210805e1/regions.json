@@ -1,0 +1,160 @@
+{
+ "issue": "ML_sn84020107_19210805e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4367,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.949,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014680:1921080501:0624"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3711,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.935,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014680:1921080501:0625"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3338,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014680:1921080501:0626"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4062,
+   "ocr_real_words": 0.952,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.957,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014680:1921080501:0627"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 4438,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.07,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014680:1921080501:0628"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 548,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.082,
+   "ocr_q": 0.476,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014680:1921080501:0629"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19210805_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.326,
+    0.173,
+    0.473,
+    0.437
+   ],
+   "ocr_hint": "I Cream ..._......:. /37c\njEggB ....\u2022>\u2014.\u2014. 22c\n;Hens ...f..;.\u2014. 22c\nSprings \u2014__.................. Me\nOld roosters .. 11c\n! Geese ..'. 5c\n; Ducks ...... 9c Cream",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19210805_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.327,
+    0.491,
+    0.473,
+    0.763
+   ],
+   "ocr_hint": "ceipts, receipts, 1,200; market steady; steers,\n$7.75<\u00a7> 10; cows & heifers, $1.50@\n9775; stockers & feeders, $4@7.25:\ncalves, $5@8.25.\n40c lower; bulk, $9.25@1",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   5
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 2,
+  "regions_added": 0,
+  "cost_usd": 0.01029,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
