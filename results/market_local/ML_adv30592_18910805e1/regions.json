@@ -1,0 +1,126 @@
+{
+ "issue": "ML_adv30592_18910805e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7035,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.92,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36277095"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4100,
+   "ocr_real_words": 0.866,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.844,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36277096"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4674,
+   "ocr_real_words": 0.855,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.836,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36277097"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7490,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.895,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36277098"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv30592_18910805_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.008,
+    0.639,
+    0.441,
+    0.747
+   ],
+   "ocr_hint": "(\u00a32.50; Fat Steers, 13.00 @ 13.30; Rev. Turner has gone on a few five cents for a threo months trial\nWheat, 70 T.Oats, @32; Corn, 40 @ ; weeks' vacation to N Y ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "neligh.advantage-preservation.com",
+  "title_id": "adv30592",
+  "source_title_id": "30592",
+  "source_title": "Antelope Tribune",
+  "town": "Neligh",
+  "state": "Nebraska",
+  "source_issue": "Padv_neligh_30592_189108_18910805",
+  "source_shard": "20261211-074119_00103",
+  "pages": [
+   2,
+   3
+  ],
+  "page_urls": {
+   "2": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36277096",
+   "3": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36277097"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00202,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   3,
+   5
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

@@ -1,0 +1,201 @@
+{
+ "issue": "ML_sn84020107_19200901e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3668,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014667:1920090101:0793"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2954,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.91,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014667:1920090101:0794"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2819,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.898,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014667:1920090101:0795"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2802,
+   "ocr_real_words": 0.931,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014667:1920090101:0796"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 2952,
+   "ocr_real_words": 0.858,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.166,
+   "ocr_q": 0.837,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014667:1920090101:0797"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2723,
+   "ocr_real_words": 0.869,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.175,
+   "ocr_q": 0.856,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014667:1920090101:0798"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19200901_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.656,
+    0.233,
+    0.827,
+    0.464
+   ],
+   "ocr_hint": "Chicago\u2014Receipts, 14,000; mar market. -\nket. market. 10c higher; top, $1G.20; bill):,\n$1 4.20 @ 1 (5,00.\nSt. Joseph\u2014Market, steady to 10c\nup; top, $1 fi.fiO.\nKa",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84020107_19200901_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.655,
+    0.116,
+    0.846,
+    0.281
+   ],
+   "ocr_hint": "CmicoRo Fniutwi\nFurnished by ft. V. r,eland Co.\nWhent . Open High Dow Close\nDec ... 23414 236% 233% 235\nMur 231 232 , 229% 230*%\nIll .\nCorn , Open. mgu DOW Clos",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 5,
+    "page_id": "sn84020107_19200901_e1_s05",
+    "box": [
+     0.654,
+     0.021,
+     0.828,
+     0.162
+    ],
+    "ocr_hint": "Omaha, Nebr., Sept. 1.\u2014Cattle re receipts, -\nceipts, receipts, 4,400; market, steady to\nstrong: steers, $8 (f> 17.1 h; cows1\nand heifers, $3.75 <&> 9,10; stocke",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 5,
+    "box": [
+     0.655,
+     0.116,
+     0.846,
+     0.281
+    ],
+    "ocr_hint": "CmicoRo Fniutwi\nFurnished by ft. V. r,eland Co.\nWhent . Open High Dow Close\nDec ... 23414 236% 233% 235\nMur 231 232 , 229% 230*%\nIll .\nCorn , Open. mgu DOW Clos"
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   5
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.01014,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   12,
+   19,
+   20
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
