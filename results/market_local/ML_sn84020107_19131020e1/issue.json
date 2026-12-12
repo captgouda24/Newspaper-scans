@@ -1,0 +1,230 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84020107_19131020e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.84,
+    0.305,
+    1.0,
+    0.385
+   ],
+   "distant": true,
+   "heading": "Grain futures (Open, 10:30, 11:30, Close)",
+   "market_place": null,
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Beatrice",
+    "state": "NE",
+    "lat": 40.267947,
+    "lon": -96.746795,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.84,
+    0.387,
+    1.0,
+    0.413
+   ],
+   "distant": false,
+   "heading": "Local Grain Market",
+   "market_place": "Beatrice",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "73",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "White oats",
+     "grade_text": null,
+     "price_text": "42",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Mixed oats",
+     "grade_text": null,
+     "price_text": "42",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Beatrice",
+    "state": "NE",
+    "lat": 40.267947,
+    "lon": -96.746795,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.84,
+    0.413,
+    1.0,
+    0.465
+   ],
+   "distant": false,
+   "heading": "Poultry",
+   "market_place": "Beatrice",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Springs",
+     "grade_text": null,
+     "price_text": "10",
+     "per_text": "per pound",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hens",
+     "grade_text": null,
+     "price_text": "10",
+     "per_text": "per pound",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Ducks",
+     "grade_text": null,
+     "price_text": "10",
+     "per_text": "per pound",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Geese",
+     "grade_text": null,
+     "price_text": "7",
+     "per_text": "per pound",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Turkeys",
+     "grade_text": null,
+     "price_text": "10",
+     "per_text": "per pound",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": "21",
+     "per_text": "per pound",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Eggs",
+     "grade_text": null,
+     "price_text": "23",
+     "per_text": "per dozen",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Beatrice",
+    "state": "NE",
+    "lat": 40.267947,
+    "lon": -96.746795,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.84,
+    0.465,
+    1.0,
+    0.483
+   ],
+   "distant": false,
+   "heading": "Cash Produce Market",
+   "market_place": "Beatrice",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": "27",
+     "per_text": "per pound",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Eggs",
+     "grade_text": null,
+     "price_text": "22",
+     "per_text": "per dozen",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Beatrice",
+    "state": "NE",
+    "lat": 40.267947,
+    "lon": -96.746795,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Futures table heading not visible, so market_place left empty. Price digits on the local lists are cut off at the right edge, so the last digit or cent figure may be missing."
+}
