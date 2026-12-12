@@ -1,0 +1,83 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2018270202_19001213e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.36,
+    0.05,
+    0.5,
+    0.47
+   ],
+   "distant": true,
+   "heading": "PRICES GO DOWN",
+   "market_place": "Chicago, Ill.",
+   "date_text": "Nov. 20",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 828.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.79,
+    0.05,
+    0.93,
+    0.42
+   ],
+   "distant": true,
+   "heading": "SOUTH OMAHA MARKET REPORT.",
+   "market_place": "South Omaha, Neb.",
+   "date_text": "Nov. 17, 1900",
+   "source_text": "Live Stock Report Furnished by the Flato Commission Co. of South Omaha, Neb.",
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "South Omaha",
+    "state": "NE",
+    "lat": 41.2105544,
+    "lon": -95.9625144,
+    "miles": 413.3,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "No local market report in this issue. Skipped non-market articles and statistics: page 3 'COST OF LIVING GREATLY INCREASED.' (Chicago old/new retail food and fuel prices), page 4 'BEEF TRUST RAISES PRICES ON MEATS.' (Chicago old/new retail meat prices), page 2 national hog census values in 'BRIEF FARM NEWS NOTES.', and page 8 Sioux County domestic animal counts (no prices)."
+}
