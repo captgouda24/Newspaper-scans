@@ -75,6 +75,13 @@ td.hot{background:light-dark(#dfeced,#21363a)}
 .wtools details{background:var(--panel);border:1px solid var(--rule);border-radius:8px;padding:4px 10px}
 .wtools details summary{cursor:pointer}.cols{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:2px 12px;padding:6px 0;font-size:13px}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px}.stack td{display:flow-root;border:0;padding:2px 10px;padding-inline-start:7.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;color:var(--mute)}.stack td:empty{display:none}}
+#ne .row{margin-top:12px}#ne .row .hd{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-weight:500}
+#ne .row .hd .num{font-variant-numeric:tabular-nums;white-space:nowrap}#ne .x{color:var(--mute);font-size:13px;margin-top:2px}
+#ne .bar{height:8px;margin:5px 0 2px}#ne .big .bar{height:14px;border-radius:7px}#ne .big .hd{font:600 clamp(19px,2.6vw,24px)/1.2 "Inter Tight",Inter,sans-serif}
+#ne h3{font:600 17px/1.25 "Inter Tight",Inter,sans-serif;margin:0}#ne .card+.card{margin-top:12px}#ne .sub2{padding-left:12px;border-left:2px solid var(--rule);margin-top:10px}
+#ne .tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-top:10px}#ne .tiles div{border:1px solid var(--rule);border-radius:8px;padding:8px 10px}
+#ne .tiles b{display:block;font:600 22px/1.15 "Inter Tight",Inter,sans-serif;font-variant-numeric:tabular-nums}#ne .tiles span{color:var(--mute);font-size:13px}
+#ne ul{margin:8px 0 0;padding-left:18px}#ne li{margin-top:4px}
 </style>
 </head>
 <body>
@@ -83,6 +90,9 @@ td.hot{background:light-dark(#dfeced,#21363a)}
   <p class="sub" id="sub">Loading the shared work queue&hellip;</p>
   <p class="sub"><b>Want to help?</b> <a href="https://github.com/captgouda24/Newspaper-scans/issues/new?template=request-access.yml" target="_blank" rel="noopener">Request write access</a> with your GitHub username, then follow <a href="https://github.com/captgouda24/Newspaper-scans/blob/main/COLLABORATE.md" target="_blank" rel="noopener">COLLABORATE.md</a>.</p>
   <button type="button" class="foldall" data-fold="1">Collapse all</button> <button type="button" class="foldall" data-fold="0">Expand all</button>
+  <h2>Nebraska</h2>
+  <p class="sub" id="nesub">Nebraska is the first state we are reading in full. Loading&hellip;</p>
+  <div id="ne"></div>
   <h2>Progress</h2>
   <div class="goal" id="focus" hidden></div>
   <div class="goal" id="goal"><div class="k">Loading progress&hellip;</div></div>
@@ -530,6 +540,47 @@ document.getElementById("cimp").addEventListener("change", async e => { const f 
   saveC(cs); drawContacts(); if (last) crew(last); document.getElementById("cmsg").textContent = ` Imported ${cs.length} people.`; e.target.value = ""; });
 load();
 setInterval(load, 120000);
+}
+</script>
+<script>
+// Nebraska section: docs/nebraska_progress.json, rewritten hourly by .github/workflows/nebraska_progress.yml
+{
+const NE_API = "https://api.github.com/repos/captgouda24/Newspaper-scans/contents/docs/nebraska_progress.json?ref=main";
+const NE_RAW = "https://raw.githubusercontent.com/captgouda24/Newspaper-scans/main/docs/nebraska_progress.json";
+const f = x => x == null ? "?" : Number(x).toLocaleString();
+const pc = (a, b) => b ? Math.floor(1000 * a / b) / 10 : 0;
+const e = t => String(t).replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"})[c]);
+const row = (label, a, b, note, big, unit) => `<div class="row${big ? " big" : ""}"><div class="hd"><span>${label}</span><span class="num">${f(a)} of ${f(b)}${unit ? " " + unit : ""} (${pc(a, b)}%)</span></div>
+  <div class="bar" role="img" aria-label="${pc(a, b)} percent"><i style="width:${Math.min(100, pc(a, b))}%"></i></div>${note ? `<div class="x">${note}</div>` : ""}</div>`;
+async function neLoad() {
+  let d = null;
+  try { const r = await fetch(NE_API, {headers: {Accept: "application/vnd.github.raw"}, cache: "no-store"}); if (!r.ok) throw 0; d = await r.json(); }
+  catch (x) { for (const u of [NE_RAW + "?t=" + Date.now(), "nebraska_progress.json?t=" + Date.now()]) { try { const r = await fetch(u, {cache: "no-store"}); if (r.ok) { d = await r.json(); break; } } catch (y) {} } }
+  const sub = document.getElementById("nesub"), box = document.getElementById("ne");
+  if (!d || !d.ca) { sub.textContent = "Nebraska is the first state we are reading in full. Its progress numbers are not available yet (they are computed once an hour)."; box.innerHTML = ""; return; }
+  const when = new Date(d.generated);
+  sub.innerHTML = `Nebraska is the first state we are reading in full: every surviving issue of its papers, 1870&ndash;1922, looking for the local market report (the town's own prices for wheat, corn, hogs, butter, eggs&hellip;). Numbers as of <b>${e(when.toLocaleString([], {dateStyle: "medium", timeStyle: "short"}))}</b>; recomputed every hour.`;
+  const C = d.ca, R = d.rereads || {}, O = d.other || {}, S = O.sites || {}, F = d.found || {}, A = S.adv || {}, U = S.unl || {};
+  let h = `<div class="card"><h3>Library of Congress newspapers</h3><div class="x">Every issue of ${f(C.papers)} Nebraska papers on the Library of Congress site (Chronicling America) that we plan to read. &ldquo;Read&rdquo; means a reader has gone through the issue and recorded any market report it found.</div>
+    ${row("Issues read", C.read, C.planned, "", true)}<div class="sub2">
+    ${C.stages.map(s => row(e(s.label), s.read, s.planned, e(s.explain))).join("")}</div></div>`;
+  if (R.queued) h += `<div class="card"><h3>Second readings</h3>${row("Done", R.done, R.queued, "Some issues are read a second time by a different reader: as a spot check of accuracy, or because the first reading could not check every page for a market report (for example, a quick screen of the pages failed on that reader's computer). This counts those second readings, out of all that have been scheduled.")}</div>`;
+  const dl = O.planned ? row("Downloaded", O.downloaded, O.planned, `Pages fetched and searched for a market column. County library sites: ${f(A.downloaded)} of ${f(A.planned)} sampled paper-months. University of Nebraska: ${f(U.downloaded)} of ${f(U.planned)} issues.` +
+      (() => { const r = (A.per_day || 0) + (U.per_day || 0), dl = Math.max(A.days_left || 0, U.days_left || 0), left = O.planned - O.downloaded;
+               return !left ? " All downloaded." : r ? ` At the pace of the last 24 hours (${f(r)} a day), the rest takes about ${dl < 1 ? "less than a day" : Math.ceil(dl) + " days"}.` : " No downloads in the last 24 hours."; })()) : (O.download_error ? `<div class="x">Download counts unavailable right now.</div>` : "");
+  const pr = O.batches ? row("Prepared for reading", O.batches_staged, O.batches, `Downloaded batches whose market pages are cut out and uploaded for readers: so far ${f(O.prepared)} issues with a market column are ready (county sites ${f(A.prepared)}, University of Nebraska ${f(U.prepared)}).`, false, "batches") : `<div class="row"><div class="hd"><span>Prepared for reading</span><span class="num">${f(O.prepared)} issues</span></div></div>`;
+  h += `<div class="card"><h3>Other Nebraska archives</h3><div class="x">Papers that are not on the Library of Congress site: county library archives (Advantage Archives) and the University of Nebraska's Nebraska Newspapers site. Only issues whose pages show a market column go on to be read.</div>
+    ${dl}${pr}${row("Read", O.read, O.prepared, "Prepared issues a reader has gone through.")}</div>`;
+  if (F.issues_read != null) h += `<div class="card"><h3>What we found so far</h3><div class="x">A &ldquo;local price report&rdquo; is a market column giving prices in the paper's own town (not prices wired from Chicago or Omaha).</div>
+    <div class="tiles"><div><b>${f(F.towns_with_local)}</b><span>towns with at least one local price report (of ${f(F.towns_with_paper)} towns with a paper)</span></div>
+    <div><b>${f(F.issues_with_local)}</b><span>issues with a local report (of ${f(F.issues_read)} read)</span></div>
+    <div><b>${f(F.price_rows)}</b><span>price lines copied out (one product, one price)</span></div></div>
+    ${row("Weeks covered", F.town_weeks_with_local, F.town_weeks, "Of all the weeks 1870&ndash;1922 in which a Nebraska town had a surviving newspaper issue, the share where we have that town's local prices.")}</div>`;
+  if ((d.unavailable || []).length) h += `<div class="card"><h3>Not yet available</h3><ul>${d.unavailable.map(u => `<li><b>${e(u.name)}</b>: ${e(u.status)}</li>`).join("")}</ul></div>`;
+  box.innerHTML = h;
+}
+neLoad();
+setInterval(neLoad, 600000);
 }
 </script>
 </body>

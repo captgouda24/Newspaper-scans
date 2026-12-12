@@ -1,0 +1,102 @@
+{
+ "generated": "2026-12-12T23:50:51Z",
+ "queue_commit": "622b91f9955e",
+ "ca": {
+  "planned": 36898,
+  "read": 34228,
+  "papers": 57,
+  "stages": [
+   {
+    "key": "monthly",
+    "label": "One issue a month",
+    "explain": "Every paper, one issue per month (starting with a few test issues, then one a year, then one a quarter).",
+    "planned": 7999,
+    "read": 7954
+   },
+   {
+    "key": "weekly",
+    "label": "Every week",
+    "explain": "Filling in the other weeks, so each paper is read once a week.",
+    "planned": 20201,
+    "read": 20196
+   },
+   {
+    "key": "every_issue",
+    "label": "Every other issue",
+    "explain": "All remaining issues of the weekly papers (and of those printed two or three times a week), plus one test week of each daily.",
+    "planned": 826,
+    "read": 825
+   },
+   {
+    "key": "daily_rest",
+    "label": "Daily papers: the other days",
+    "explain": "Only for daily papers whose test week shows prices changing from day to day.",
+    "planned": 7872,
+    "read": 5253
+   }
+  ]
+ },
+ "rereads": {
+  "queued": 12323,
+  "done": 12248,
+  "ca_done": 12051,
+  "other_done": 197
+ },
+ "other": {
+  "sites": {
+   "adv": {
+    "prepared": 3494,
+    "read": 3143,
+    "planned": 19284,
+    "downloaded": 17845,
+    "batches": 186,
+    "batches_staged": 176,
+    "per_day": 5541,
+    "days_left": 0.3
+   },
+   "unl": {
+    "prepared": 919,
+    "read": 628,
+    "planned": 9715,
+    "downloaded": 4202,
+    "batches": 35,
+    "batches_staged": 34,
+    "per_day": 3263,
+    "days_left": 1.7
+   }
+  },
+  "prepared": 4413,
+  "read": 3771,
+  "planned": 28999,
+  "downloaded": 22047,
+  "batches": 221,
+  "batches_staged": 210
+ },
+ "found": {
+  "issues_read": 37999,
+  "issues_with_local": 17157,
+  "towns_with_local": 70,
+  "price_rows": 265989,
+  "by_source": {
+   "ca": 15034,
+   "other": 2123
+  },
+  "town_weeks": 32798,
+  "town_weeks_with_local": 12279,
+  "towns_with_paper": 75
+ },
+ "unavailable": [
+  {
+   "name": "Community History Archive (about 38 county papers)",
+   "status": "Waiting for permission: the site blocks automated downloads behind a bot check."
+  },
+  {
+   "name": "Ord Township Library (Ord Quiz)",
+   "status": "Waiting for permission from the library."
+  },
+  {
+   "name": "City of Wayne archive",
+   "status": "Unreachable: our machines cannot connect to the city's archive server."
+  }
+ ]
+}

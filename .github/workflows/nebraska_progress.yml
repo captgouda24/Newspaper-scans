@@ -1,0 +1,62 @@
+# Hourly Nebraska progress for the dashboard (docs/index.html, section "Nebraska"): .github/scripts/nebraska_progress.py
+# reads queue-state (git objects only), the Hugging Face dataset's download markers and the sample plans on branch
+# claude/nebraska-sources, and writes docs/nebraska_progress.json on main. Commits only when a number changed
+# (the time stamp alone does not count), with [skip ci]. Reads everything else; changes nothing but that one file.
+# Run by hand: Actions -> nebraska_progress -> Run workflow.
+name: nebraska_progress
+
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nebraska-progress
+  cancel-in-progress: false
+
+jobs:
+  progress:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          sparse-checkout: |
+            docs
+            .github
+      - name: Clone of queue-state (objects only, no files checked out)
+        run: |
+          git clone --quiet --depth 1 --branch queue-state --single-branch --no-checkout \
+            "https://github.com/${{ github.repository }}" "$RUNNER_TEMP/queue"
+          git -C "$RUNNER_TEMP/queue" log --oneline -1
+      - name: Count
+        run: python3 -I .github/scripts/nebraska_progress.py --queue "$RUNNER_TEMP/queue" --ref HEAD --out "$RUNNER_TEMP/new.json"
+      - name: Commit if a number changed
+        run: |
+          strip() { python3 -c "import json,sys; d=json.load(open(sys.argv[1])); [d.pop(k, None) for k in ('generated','queue_commit')]; print(json.dumps(d, sort_keys=True))" "$1"; }
+          if [ -f docs/nebraska_progress.json ] && [ "$(strip docs/nebraska_progress.json)" = "$(strip "$RUNNER_TEMP/new.json")" ]; then
+            echo "No number changed; nothing to commit."; exit 0
+          fi
+          git config user.name nebraska-progress
+          git config user.email nebraska-progress@users.noreply.github.com
+          for i in 1 2 3 4 5; do
+            git fetch --quiet --depth 1 origin main && git reset --quiet --hard origin/main
+            cp "$RUNNER_TEMP/new.json" docs/nebraska_progress.json
+            git add docs/nebraska_progress.json
+            if git diff --cached --quiet; then echo "main already has these numbers"; exit 0; fi
+            git commit --quiet -m "Nebraska progress for the dashboard [skip ci]"
+            if git push --quiet origin HEAD:main; then echo "pushed"; exit 0; fi
+            sleep $((i * 10))
+          done
+          echo "::error::could not push docs/nebraska_progress.json"; exit 1
+      - name: Summary
+        if: always()
+        run: |
+          if [ -f "$RUNNER_TEMP/new.json" ]; then
+            { echo '### Nebraska progress'; echo '```json'; cat "$RUNNER_TEMP/new.json"; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          fi
