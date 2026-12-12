@@ -96,10 +96,10 @@ def _after(tid, reason, count):
     with patched(feeder, reread_fail_releases=lambda t_: count), \
             patched(feeder.prefetch_zooms, prefetch=zoom), patched(haiku_screen, broken_here=lambda: None):
         feeder._SCREEN_RUN.update(fails=0, said=0.0)
-        feeder._SCREEN_PAUSE.update(until=0.0, why="")
+        feeder.screen_pause_clear()
         kind, x, _ = feeder.after_one(d, "", t, subprocess.CompletedProcess([], 0, "bulk", ""), None)
     paused = feeder._SCREEN_PAUSE["until"] > 0
-    feeder._SCREEN_PAUSE.update(until=0.0, why="")
+    feeder.screen_pause_clear()
     return kind, x, json.load(open(os.path.join(W, "regions.json"))), feeder.load(d), calls, paused
 
 

@@ -1191,6 +1191,8 @@ def screen_health(d, hs):
     volunteers' machines every issue was screened by OCR alone for a day."""
     if not hs:
         return
+    if hs.get("screened"):
+        _SCREEN_PAUSE["level"] = 0      # the account works: the next stop waits SCREEN_LIMIT_PAUSE again
     if hs.get("screened") or not hs.get("failed"):
         if _SCREEN_RUN["fails"] >= SCREEN_ALARM:
             log(d, f"Haiku screen works again (after {_SCREEN_RUN['fails']} issues in a row without it)")
@@ -1209,7 +1211,21 @@ def screen_health(d, hs):
 BROKEN_RELEASE = "haiku screen broken on this machine (local import error): released"
 ACCOUNT_RELEASE = "haiku screen stopped by the account (usage limit or login): released"
 SCREEN_LIMIT_PAUSE = float(os.environ.get("MARKET_SCREEN_LIMIT_PAUSE", "900"))   # seconds without claims after one
-_SCREEN_PAUSE = {"until": 0.0, "why": ""}
+# An account stop is not over when the pause is: before (2026-12-12), the feeder claimed a full batch (48) the moment
+# its 15 min were up, every issue failed the screen again and was released, and it paused again: one machine
+# released 138 issues in an hour. Now (screen_gate): no claim until the pause is over AND one screen call on the
+# bundled test page (haiku_screen.self_test, one Haiku call) passes; the wait is until the reset time the limit
+# message names ("resets 3pm (America/Chicago)"), else SCREEN_LIMIT_PAUSE doubled after each stop or failed probe
+# with no screened issue in between (15, 30, 60 min, at most SCREEN_LIMIT_PAUSE_MAX); and the first claim after a
+# stop takes SCREEN_PROBE_CHUNK issues, not a full batch.
+SCREEN_LIMIT_PAUSE_MAX = float(os.environ.get("MARKET_SCREEN_LIMIT_PAUSE_MAX", "7200"))
+SCREEN_RESET_MAX = float(os.environ.get("MARKET_SCREEN_RESET_MAX", str(8 * 86400)))   # longest wait for a named reset
+SCREEN_PROBE_CHUNK = max(1, int(os.environ.get("MARKET_SCREEN_PROBE_CHUNK", "2")))
+SCREEN_PROBE_TIMEOUT = float(os.environ.get("MARKET_SCREEN_PROBE_TIMEOUT", "180"))
+# until: end of the wait (0: no stop pending; past: the probe is due); level: stops and failed probes since the last
+# screened issue (the backoff); small: the next claim takes SCREEN_PROBE_CHUNK issues
+_SCREEN_PAUSE = {"until": 0.0, "why": "", "level": 0, "small": False}
+_PAUSE_LOCK = threading.Lock()
 
 # A second reading (<id>_R, <id>_R_R) whose Haiku screen fails on EVERY page is not finished on the OCR alone: it is
 # released for a machine whose screen works (REREAD_FAIL_RELEASE). Some issues fail the screen everywhere (2026-12-12:
@@ -1258,13 +1274,122 @@ def account_screen_failure(hs):
     return why if haiku_screen.account_failure(why) else None
 
 
+_MONTHS = ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"]
+_RESET_RE = re.compile(r"resets?\s+(?:at\s+|on\s+)?(?:(?P<mon>jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?"
+                       r"\s+(?P<day>\d{1,2})(?:st|nd|rd|th)?,?\s+(?:at\s+)?)?(?P<h>\d{1,2})(?::(?P<mi>\d{2}))?\s*"
+                       r"(?P<ap>[ap]\.?m\.?)?(?:\s*\((?P<tz>[^)]+)\))?", re.I)
+
+
+def limit_reset_at(why, now_=None):
+    """When the account's limit lifts, as epoch seconds, from the limit message: "...limit reached|1765555200" or
+    "You've hit your 5-hour limit · resets 5am (UTC)" / "resets 3pm (America/Chicago)" / "resets Dec 14, 2pm (UTC)"
+    (no zone: this machine's). None if the message names no time (or a zone this machine does not know), or only an
+    hour that has just passed."""
+    if not why:
+        return None
+    now_ = time.time() if now_ is None else now_
+    m = re.search(r"limit reached\|(\d{10})\b", why, re.I)
+    if m:
+        return float(m.group(1))
+    m = _RESET_RE.search(why)
+    if not m or (not m.group("ap") and not m.group("mi")):      # "resets 5" alone is no time
+        return None
+    h, mi = int(m.group("h")), int(m.group("mi") or 0)
+    ap = (m.group("ap") or "").lower().replace(".", "")
+    if ap:
+        if not 1 <= h <= 12:
+            return None
+        h = h % 12 + (12 if ap == "pm" else 0)
+    if h > 23 or mi > 59:
+        return None
+    tzname = (m.group("tz") or "").strip()
+    try:
+        if not tzname:
+            tz = dt.datetime.now().astimezone().tzinfo
+        elif tzname.upper() in ("UTC", "GMT", "Z"):
+            tz = dt.timezone.utc
+        else:
+            from zoneinfo import ZoneInfo
+            tz = ZoneInfo(tzname)
+    except Exception:
+        return None
+    now_l = dt.datetime.fromtimestamp(now_, tz)
+    try:
+        if m.group("mon"):
+            mon, day = _MONTHS.index(m.group("mon").lower()[:3]) + 1, int(m.group("day"))
+            t = dt.datetime(now_l.year, mon, day, h, mi, tzinfo=tz)
+            if t.timestamp() < now_ - 2 * 86400:     # "resets Jan 2" read in late December
+                t = t.replace(year=now_l.year + 1)
+        else:
+            t = now_l.replace(hour=h, minute=mi, second=0, microsecond=0)
+            if t.timestamp() <= now_:
+                t += dt.timedelta(days=1)
+            if t.timestamp() - now_ > 20 * 3600:    # the hour named has just passed (a probe a minute after the
+                return None                         # reset): not tomorrow's, the backoff decides
+    except ValueError:
+        return None
+    return t.timestamp()
+
+
+def screen_pause_seconds(why, level, now_=None):
+    """(seconds to wait, how) after an account stop: until the reset time its message names (plus a minute), else
+    SCREEN_LIMIT_PAUSE * 2**level, at most SCREEN_LIMIT_PAUSE_MAX."""
+    now_ = time.time() if now_ is None else now_
+    r = limit_reset_at(why, now_)
+    if r is not None and 0 < r - now_ <= SCREEN_RESET_MAX:
+        return r - now_ + 60, "until the limit resets"
+    return min(SCREEN_LIMIT_PAUSE * 2 ** min(level, 20), max(SCREEN_LIMIT_PAUSE_MAX, SCREEN_LIMIT_PAUSE)), "backoff"
+
+
+def screen_pause_clear():
+    """Forget any account stop (tests; a fresh feeder starts so)."""
+    with _PAUSE_LOCK:
+        _SCREEN_PAUSE.update(until=0.0, why="", level=0, small=False)
+
+
 def screen_pause(d, why):
-    """No claims until SCREEN_LIMIT_PAUSE from now (claim_tasks): the account's limit or login stops the screen."""
-    first = time.time() >= _SCREEN_PAUSE["until"]
-    _SCREEN_PAUSE.update(until=time.time() + SCREEN_LIMIT_PAUSE, why=why)
+    """No claims until the account's stop is over (screen_pause_seconds) and a screen probe passes (screen_gate): the
+    account's limit or login stops the screen. Issues still being prepared that hit it too do not extend the wait."""
+    with _PAUSE_LOCK:
+        first = not _SCREEN_PAUSE["until"]
+        if first:
+            secs, how = screen_pause_seconds(why, _SCREEN_PAUSE["level"])
+            _SCREEN_PAUSE.update(until=time.time() + secs, why=why, level=_SCREEN_PAUSE["level"] + 1)
     if first:
         log(d, f"HAIKU SCREEN STOPPED BY THE ACCOUNT ({why[:200]}): issues being prepared are released, none is "
-               f"closed as empty; no claims for {SCREEN_LIMIT_PAUSE / 60:.0f} min, then the feeder tries again")
+               f"closed as empty; no claims for {secs / 60:.0f} min ({how}), then only once a screen test call "
+               f"passes, and the first claim takes {SCREEN_PROBE_CHUNK}")
+
+
+def screen_gate(d):
+    """True if claims may go on: no account stop pending, or its wait is over and one screen call on the test page
+    (haiku_screen.self_test) passes; then the next claim is small (SCREEN_PROBE_CHUNK). A probe the account stops
+    again waits once more, longer (backoff, or the reset time it names). A probe that fails for another reason (no
+    claude CLI, a timeout) lets a small claim go ahead: those issues then show whether the account works."""
+    with _PAUSE_LOCK:
+        until = _SCREEN_PAUSE["until"]
+    if not until:
+        return True
+    if time.time() < until:
+        return False
+    if haiku_screen.available():
+        ok, detail = haiku_screen.self_test(timeout=SCREEN_PROBE_TIMEOUT)
+    else:
+        ok, detail = False, "the screen does not run here (MARKET_HAIKU_SCREEN=0 or no claude CLI)"
+    stat("screen_probe", ok=ok, why=str(detail)[:200])
+    if not ok and haiku_screen.account_failure(detail):
+        with _PAUSE_LOCK:
+            secs, how = screen_pause_seconds(detail, _SCREEN_PAUSE["level"])
+            _SCREEN_PAUSE.update(until=time.time() + secs, why=detail, level=_SCREEN_PAUSE["level"] + 1)
+        log(d, f"screen test call still stopped by the account ({str(detail)[:200]}): no claims for another "
+               f"{secs / 60:.0f} min ({how})")
+        return False
+    with _PAUSE_LOCK:
+        _SCREEN_PAUSE.update(until=0.0, small=True)
+    log(d, (f"screen test call passed ({detail}): " if ok else
+            f"screen test call failed, not by the account ({str(detail)[:200]}): ") +
+        f"claiming again, {SCREEN_PROBE_CHUNK} issues first")
+    return True
 
 
 def local_screen_failure(hs):
@@ -1303,8 +1428,11 @@ def claim_tasks(who, d, chunk):
     if bh:      # claim nothing on a machine whose screen cannot work (no Pillow)
         screen_broken(d, bh)
         return -1
-    if time.time() < _SCREEN_PAUSE["until"]:      # the account's usage limit or login stopped the screen: wait
+    if not screen_gate(d):      # the account's usage limit or login stopped the screen: wait, then probe
         return -1
+    small = _SCREEN_PAUSE["small"]
+    if small:                   # the first claim after an account stop: a few issues, not a full batch
+        chunk = min(chunk, SCREEN_PROBE_CHUNK)
     pf = prefer_file(d)
     # timeout: a claim waits for the machine's queue lock (another fill round's claim, up to QUEUE_CLAIM_SECONDS) before
     # its own 420 s start; killing it at 600 s cut queued claims off mid-git (2026-12-08 report)
@@ -1344,6 +1472,8 @@ def claim_tasks(who, d, chunk):
             return -1
         log(d, f"claim got nothing (push contention or a network error?), retrying: {(r.stdout + r.stderr).strip()[-200:]}")
         return -1
+    if small:
+        _SCREEN_PAUSE["small"] = False
     note_claimed(d, tasks)
     return tasks
 

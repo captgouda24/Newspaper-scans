@@ -4,7 +4,8 @@ reading_stage.py), on a small fake queue worktree and a fake staged shard. No ne
   python3 scripts/tests/test_portal_reading.py      # or: python3 -m pytest scripts/tests/test_portal_reading.py
 
 1. Order: the portal source's candidates come right after the CA source's Nebraska candidates and before every other
-   state's (merge_after, "after" in the source); without a portal source the CA candidates and their order are exactly
+   state's (merge_after, "after" in the source), among the preferred candidates (claim --prefer) as among the others;
+   without a portal source the CA candidates and their order are exactly
    as before; a portal source whose target source is missing keeps its own place.
 2. Tasks: a portal row becomes a task of only its staged pages, each marked portal (no loc.gov resolve) with its
    source address; a CA row's task is unchanged.
@@ -109,6 +110,57 @@ def test_order():
         assert [x[2][0] for x in q.merge_after(parts)][:2] == portal
         q2 = load_queue(make_wt(Path(t) / "c", after="no_such_source"))
         assert pool_ids(q2, q2.WT) == base + portal               # no target: the portal source keeps its own place
+
+
+def pref_pool(q, prefer):
+    """(preferred ids, other ids) of a claim pool for `claim --prefer <prefer>`, each in claim order (as
+    _claim_picks splits them: preferred keys are negative)"""
+    a = type("A", (), {"type": "market_local", "who": "tester", "prefer": prefer, "no_rereads": True})()
+    pool = [x for x in q._claim_pool(a, 1, 100) if x[2]]
+    return [x[2][2][0] for x in pool if x[0][3] < 0], [x[2][2][0] for x in pool if x[0][3] >= 0]
+
+
+def test_order_preferred():
+    """--prefer (every feeder; since main 0fa80d8ab93 its list holds the portal batches): the portal candidates come
+    right after CA's Nebraska candidates in the preferred window too, not after every preferred CA candidate (live
+    queue 2026-12-12: 2,000 preferred CA candidates first, the portal out of every claim's window of 2,000)"""
+    with tempfile.TemporaryDirectory() as t:
+        ne = [f"ML_snne_18{80 + k}1001e1" for k in range(3)]
+        ks = [f"ML_snks_18{80 + k}1001e1" for k in range(3)]
+        portal = ["ML_adv1_18701001e1", "ML_adv1_18711002e1"]
+        q0 = load_queue(make_wt(Path(t) / "a", portal=False))
+        # Kansas batches staged ("!": first among the preferred), Nebraska's preferred too
+        assert pref_pool(q0, "!b_snks,b_snne") == (ks + ne, [])          # no portal source: CA order as before
+        assert pref_pool(q0, "!b_snks") == (ks, ne)
+        q = load_queue(make_wt(Path(t) / "b"))
+        pw, rest = pref_pool(q, "!b_snks,b_snne,!portal/adv-s0")
+        assert (pw, rest) == (ne + portal + ks, []), (pw, rest)          # Nebraska, portal, then the other states
+        pw, rest = pref_pool(q, "!b_snks,!portal/adv-s0")
+        assert (pw, rest) == (portal + ks, ne), (pw, rest)               # no preferred Nebraska left: portal leads
+        pw, rest = pref_pool(q, "!b_snks")                               # portal not preferred: in the other window
+        assert (pw, rest) == (ks, ne + portal), (pw, rest)
+        pw, rest = pref_pool(q, "b_snne")
+        assert (pw, rest) == (ne, portal + ks), (pw, rest)
+        # with a window of 3 (live: 2,000) the portal candidates are in view of a preferred pick
+        a = type("A", (), {"type": "market_local", "who": "tester", "prefer": "!b_snks,!portal/adv-s0",
+                           "no_rereads": True})()
+        pool = q._claim_pool(a, 1, 100)
+        seen = set()
+        for _ in range(200):
+            seen |= {x[2][2][0] for x in q._claim_picks(pool, 2, window=3, share=0.5, take=1.0)}
+        assert set(portal) <= seen, seen
+        # a CA list whose preferred Nebraska and Kansas candidates interleave: Nebraska's first, then the portal
+        srcs = dict(q.load_sources())
+        cs, ps = srcs["markets_local"], srcs["markets_portal"]
+        cc = {c[0]: c for c in q.source_candidates(cs, set(), set(), 20)}
+        pc = q.source_candidates(ps, set(), set(), 20)
+        mix = [ks[0], ne[0], ks[1], ne[1]]
+        parts = [("markets_local", cs, [("markets_local", cs, cc[i], True) for i in mix] +
+                  [("markets_local", cs, cc[i], False) for i in (ks[2], ne[2])]),
+                 ("markets_portal", ps, [("markets_portal", ps, pc[0], True), ("markets_portal", ps, pc[1], False)])]
+        assert [x[2][0] for x in q.merge_after(parts)] == [ne[0], ne[1], portal[0], ks[0], ks[1],
+                                                           ne[2], portal[1], ks[2]]
+        assert [x[2][0] for x in q.merge_after(parts[:1])] == mix + [ks[2], ne[2]]    # no portal: unchanged
 
 
 def test_tasks():

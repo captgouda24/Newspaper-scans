@@ -1597,12 +1597,20 @@ _PORTAL = {}
 
 def merge_after(parts):
     """Candidates of several sources, in claim order. parts: [(name, src, [item])], an item's third field the candidate
-    (tid, row, pages). A source with "after": {"source": <name>, "states": [...]} (the portal source: right after
-    Chronicling America's Nebraska rows; owner 2026-12-12) is put into that source's list before its first candidate
-    whose paper is not in those states (after all of them if there is none); every other source keeps its place."""
+    (tid, row, pages) and its fourth, if any, True for a candidate of a preferred batch (claim --prefer). A source with
+    "after": {"source": <name>, "states": [...]} (the portal source: right after Chronicling America's Nebraska rows;
+    owner 2026-12-12) is ordered by state, whatever the preference: in the target source's preferred candidates and
+    again in its other ones, the target's candidates whose paper is in those states come first, then this source's
+    candidates of that kind (preferred or not), then the target's others (each part keeps its own order). Every other
+    source keeps its place, and without such a source every list is unchanged.
+    Before (main 0fa80d8ab93), the portal candidates went before the target's first non-preferred candidate outside
+    those states: once the feeders' --prefer list held the portal batches, they sorted after all 2,000 preferred CA
+    candidates of the claim window (live queue, 2026-12-12: first portal candidate 2,000th of the preferred ones, out
+    of every claim's view), and claims moved on to other states when the Nebraska CA issues ran out."""
     names = {n for n, _, _ in parts}
     out = {n: list(items) for n, _, items in parts}
     order = [n for n, s, _ in parts if not ((s.get("after") or {}).get("source") in names)]
+    pref = lambda it: bool(len(it) > 3 and it[3])
     for n, s, items in parts:
         aft = s.get("after") or {}
         tgt = aft.get("source")
@@ -1610,10 +1618,13 @@ def merge_after(parts):
             continue
         tsrc = next(x for m, x, _ in parts if m == tgt)
         sts = set(aft.get("states") or ())
-        lst = out[tgt]
-        k = next((i for i, it in enumerate(lst) if not (len(it) > 3 and it[3])
-                  and state_of_lccn(tsrc, it[2][1].get("lccn", "")) not in sts), len(lst))
-        out[tgt] = lst[:k] + list(items) + lst[k:]
+        lst, res = out[tgt], []
+        for p in (True, False):         # the preferred window, then the others (claim_one: every candidate)
+            tl = [it for it in lst if pref(it) == p]
+            inside = [it for it in tl if state_of_lccn(tsrc, it[2][1].get("lccn", "")) in sts]
+            res += inside + [it for it in items if pref(it) == p] + [it for it in tl if not (
+                state_of_lccn(tsrc, it[2][1].get("lccn", "")) in sts)]
+        out[tgt] = res
     return [it for n in order for it in out[n]]
 
 
@@ -2997,7 +3008,7 @@ def _claim_pool(a, n, wide):
             parts.append((name, src, [(name, src, c, True) for c in pc] +
                           [(name, src, c, False) for c in source_candidates(src, taken, done_ids, wide, chk, not nc, a.who)
                            if c[0] not in seen]))
-    cands = merge_after(parts)      # the portal source right after CA's Nebraska rows
+    cands = merge_after(parts)      # the portal source right after CA's Nebraska rows, preferred or not
     pool = [(_later_key((int(t.get("priority") or 9), 0, t["task_id"], 0), t["task_id"] in later), t, None)
             for t in open_]
     # --prefer: within its priority, an issue of a preferred batch sorts before the source's own order
