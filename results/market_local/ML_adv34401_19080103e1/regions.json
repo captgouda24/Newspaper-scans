@@ -1,0 +1,186 @@
+{
+ "issue": "ML_adv34401_19080103e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 1283,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.934,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://casscountyne.advantage-preservation.com/viewer/GetPdfFile?72611762"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4634,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.943,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://casscountyne.advantage-preservation.com/viewer/GetPdfFile?72611763"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4891,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.004,
+   "ocr_q": 0.933,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://casscountyne.advantage-preservation.com/viewer/GetPdfFile?72611764"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2777,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://casscountyne.advantage-preservation.com/viewer/GetPdfFile?72611765"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1975,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.872,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://casscountyne.advantage-preservation.com/viewer/GetPdfFile?72611766"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6486,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.088,
+   "ocr_q": 0.859,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://casscountyne.advantage-preservation.com/viewer/GetPdfFile?72611767"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4311,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://casscountyne.advantage-preservation.com/viewer/GetPdfFile?72611768"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3254,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.946,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://casscountyne.advantage-preservation.com/viewer/GetPdfFile?72611769"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv34401_19080103_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.006,
+    0.079,
+    0.574,
+    0.262
+   ],
+   "ocr_hint": "farm produce. ing aouut\nButter, per pound........................ 18\nEggs, per dozen ........................... 18 query.\"\nHens, per pound ....................",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "casscountyne.advantage-preservation.com",
+  "title_id": "adv34401",
+  "source_title_id": "34401",
+  "source_title": "Elmwood Leader Echo",
+  "town": "Elmwood",
+  "state": "Nebraska",
+  "source_issue": "Padv_casscountyne_34401_190801_19080103",
+  "source_shard": "20261210-070708_00066",
+  "pages": [
+   1,
+   8
+  ],
+  "page_urls": {
+   "1": "https://casscountyne.advantage-preservation.com/viewer/GetPdfFile?72611762",
+   "8": "https://casscountyne.advantage-preservation.com/viewer/GetPdfFile?72611769"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   8
+  ],
+  "failed": [],
+  "local_pages": [
+   8
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00177,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   4,
+   5,
+   8
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
