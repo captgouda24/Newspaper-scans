@@ -1,0 +1,126 @@
+{
+ "issue": "ML_sn85038229_18700610e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3795,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775812:1870061001:0405"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6042,
+   "ocr_real_words": 0.664,
+   "ocr_clean": 0.856,
+   "ocr_digits": 0.155,
+   "ocr_q": 0.58,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775812:1870061001:0406"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 9705,
+   "ocr_real_words": 0.728,
+   "ocr_clean": 0.9,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.67,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775812:1870061001:0407"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5763,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.931,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn85038229:00280775812:1870061001:0408"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038229_18700610_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.635,
+    0.236,
+    0.757,
+    0.395
+   ],
+   "ocr_hint": "FREMONT RETAIL MARKET.\nJOURNAL OFFICE, FREMONT, June 2. O. 1870.\nPOUK-Perbll , ,.828.00\nDressed Hogs .$10.00\nBEEF-Pcr lb ..3ca6c\nPRODUCE.\nCheese, 15alfe ; Potat",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038229_18700610_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.636,
+    0.429,
+    0.757,
+    0.625
+   ],
+   "ocr_hint": "Turkeys perlb 8c Geese perlb 6c\nDressed .mcicens...ioc. Liressed Ducks per lb 12c\n\" Turkeys. ...12c Geese per lb.. 6c\nSMOKER MEATS.\nHams perlb, 18a20c I Bacon i",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00699,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
