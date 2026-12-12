@@ -1,0 +1,131 @@
+{
+ "issue": "ML_sn84020107_19210112e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4584,
+   "ocr_real_words": 0.948,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.95,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014679:1921011201:0418"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 3403,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.067,
+   "ocr_q": 0.855,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014679:1921011201:0419"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3329,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.943,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014679:1921011201:0420"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4118,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014679:1921011201:0421"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19210112_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.426,
+    0.77,
+    0.569,
+    0.977
+   ],
+   "ocr_hint": "BEATRICE MARKETS\n' ; .. ... GRAIN . ; *:\u2022 5 v\n(Furnished by Black Bros.)\nWheat . $1.63\nr\u2014n 1 \" 111 ... . \u25a0 . '\nI - MIUTANT- MARY~ J\nI\u2019d-We \u2022to'\nfbinh-tbattWa\nfj",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19210112_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.553,
+    0.005,
+    0.698,
+    0.382
+   ],
+   "ocr_hint": "Turkeys -----\u2022 30c\nHens \u2014-\u2014 -\u2014. 23c\nSprings \u2014- \u2014-7\u2014 20c\nCream . 43c\nEggs . 52c\nOld roosters ..-12c\nCentral Co-Operative Creamery Co.)\nEggs . 50c\nSprings _-...\u2022\u2022",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00765,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   12,
+   19,
+   20
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
