@@ -1,0 +1,87 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn82015485_19071026e1",
+ "pages_checked": [
+  6,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.34,
+    0.47,
+    0.5,
+    0.54
+   ],
+   "distant": false,
+   "heading": "Live Stock Prices Higher.",
+   "market_place": null,
+   "date_text": null,
+   "source_text": null,
+   "note": "Prices reported for Western Kansas; mares were shipped from Norton.",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Mares",
+     "grade_text": null,
+     "price_text": "$195",
+     "per_text": "per head",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Mules",
+     "grade_text": "Good",
+     "price_text": "$200",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Wakeeney",
+    "state": "KS",
+    "lat": 39.0213582,
+    "lon": -99.8808466,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.52,
+    0.03,
+    0.67,
+    0.57
+   ],
+   "distant": true,
+   "heading": "Kansas City Market Report.",
+   "market_place": "Kansas City",
+   "date_text": "Oct. 22nd, 1907",
+   "source_text": "J. A. Rickart, L.S. Correspondent.",
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 281.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": null
+}
