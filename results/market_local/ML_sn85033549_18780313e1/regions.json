@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn85033549_18780313e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5064,
+   "ocr_real_words": 0.747,
+   "ocr_clean": 0.91,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.694,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_flint_ver01:data:sn85033549:00296023966:1878031301:0665"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4771,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.88,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_flint_ver01:data:sn85033549:00296023966:1878031301:0666"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5622,
+   "ocr_real_words": 0.84,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.823,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_flint_ver01:data:sn85033549:00296023966:1878031301:0667"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5725,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_flint_ver01:data:sn85033549:00296023966:1878031301:0668"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85033549_18780313_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.441,
+    0.611,
+    0.697,
+    0.77
+   ],
+   "ocr_hint": "ard A's; off A's, 9 l-8a9 l-4c:\ngranulated, 9 3-4al0c; powered,\nlOalO l-4c; crushed, 10 l-2c, and\nyellows 7 3-4a8 l-2c per lb.\nHour and grain for the week under",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85033549_18780313_e1_s03",
+    "box": [
+     0.453,
+     0.129,
+     0.583,
+     0.237
+    ],
+    "ocr_hint": "Detroit Markets.\nThe Detroit Free Press in its\nets, markets, under date of March Gth, says :\nThe final settlement of the Sil",
+    "distant_cities": [
+     "detroit"
+    ]
+   }
+  ]
+ }
+}
