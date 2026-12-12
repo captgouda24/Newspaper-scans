@@ -1,0 +1,143 @@
+{
+ "issue": "ML_sn85032585_19080815e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3927,
+   "ocr_real_words": 0.962,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.005,
+   "ocr_q": 0.973,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_bouie_ver01:data:sn85032585:00211664101:1908081501:0651"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3207,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.944,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_bouie_ver01:data:sn85032585:00211664101:1908081501:0652"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2232,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.941,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_bouie_ver01:data:sn85032585:00211664101:1908081501:0655"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4943,
+   "ocr_real_words": 0.942,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.95,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_bouie_ver01:data:sn85032585:00211664101:1908081501:0656"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4523,
+   "ocr_real_words": 0.945,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.951,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_bouie_ver01:data:sn85032585:00211664101:1908081501:0653"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3573,
+   "ocr_real_words": 0.948,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.953,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_bouie_ver01:data:sn85032585:00211664101:1908081501:0654"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 5,
+    "page_id": "sn85032585_19080815_e1_s05",
+    "box": [
+     0.628,
+     0.722,
+     0.797,
+     0.984
+    ],
+    "ocr_hint": "Kansas City. Aug. 12.\u2014Cattle\u2014Common\nsteers. s3.so<fi 4.50; heifers, $5.25@6.50;\nwestern stockers and feeders, $3.40(& 4.60.\nHogs\u2014Bulk of sales. $6.40416.75. She",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00999,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
