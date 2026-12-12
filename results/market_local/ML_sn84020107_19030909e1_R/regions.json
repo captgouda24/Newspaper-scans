@@ -1,0 +1,101 @@
+{
+ "issue": "ML_sn84020107_19030909e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866299:1903090901:0382"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866299:1903090901:0383"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866299:1903090901:0384"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866299:1903090901:0385"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19030909_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.3,
+    0.815,
+    0.442,
+    0.964
+   ],
+   "ocr_hint": "St Joseph Live Stock.\nSt. Joseph, Sept. 8.\u2014Cuttle\u2014Receipts, 8, 8,300; -\n300; 8,300; steady to 10c higher; natives, $4.00\u00ae\n5.75; cows and heifers, $1.75@5.15; st",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84020107_19030909_e1_s03",
+    "box": [
+     0.298,
+     0.425,
+     0.446,
+     0.992
+    ],
+    "ocr_hint": "Chicago, Sept. 8.\u2014Grain* were all weak\nand lpwer, December wheat closing %<3\u00ae6c\nlower, December corn %c lower and oat*\ndown %c. Provisions were Irregular, clos ",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.3,
+     0.815,
+     0.442,
+     0.964
+    ],
+    "ocr_hint": "St Joseph Live Stock.\nSt. Joseph, Sept. 8.\u2014Cuttle\u2014Receipts, 8, 8,300; -\n300; 8,300; steady to 10c higher; natives, $4.00\u00ae\n5.75; cows and heifers, $1.75@5.15; st"
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 2,
+  "regions_added": 0,
+  "cost_usd": 0.00659,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
