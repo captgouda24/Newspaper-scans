@@ -1,0 +1,106 @@
+{
+ "issue": "ML_2023271004_19190117e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4128,
+   "ocr_real_words": 0.966,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.98,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_junco_ver02:data:2023271004:00542866184:1919011701:0404"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1992,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.947,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_junco_ver02:data:2023271004:00542866184:1919011701:0405"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1147,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_junco_ver02:data:2023271004:00542866184:1919011701:0406"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1281,
+   "ocr_real_words": 0.967,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.977,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_junco_ver02:data:2023271004:00542866184:1919011701:0407"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "2023271004_19190117_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.787,
+    0.885,
+    0.949,
+    1
+   ],
+   "ocr_hint": "LOCAL RhodLOCAL MARKET REPORT.\nWheat, No. 1 . $2.05\nOats .58 to 60\nKve . $1.85\nCom . $1.35\nPotatoes . 50c\n0utter . 60 to 70\nflay, per bale.$1.25\nBeans . j)5",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00167,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   5
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
