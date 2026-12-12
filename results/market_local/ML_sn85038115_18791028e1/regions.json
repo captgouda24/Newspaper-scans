@@ -1,0 +1,131 @@
+{
+ "issue": "ML_sn85038115_18791028e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9291,
+   "ocr_real_words": 0.836,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.811,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1879102801:0160"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8157,
+   "ocr_real_words": 0.823,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.793,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1879102801:0161"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 6688,
+   "ocr_real_words": 0.771,
+   "ocr_clean": 0.922,
+   "ocr_digits": 0.08,
+   "ocr_q": 0.727,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1879102801:0162"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6646,
+   "ocr_real_words": 0.722,
+   "ocr_clean": 0.908,
+   "ocr_digits": 0.063,
+   "ocr_q": 0.669,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1879102801:0163"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18791028_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.486,
+    0.905,
+    0.644,
+    0.995
+   ],
+   "ocr_hint": "35al 48 ; Coin 6la62c ; Oats 40a4ic ; Rye\n89a90cr Barley 45o. o t 'lit.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18791028_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.584,
+    0.039,
+    0.748,
+    0.402
+   ],
+   "ocr_hint": "Woodsfield Produce Market.\ncoaasoTiD. wirklt nr. scbwacvib. jb.\n' Monday, October 27, 1879.\nFlour, per barrel...:..:. ..86 0C6 80\nFlour, per hundred 3 003 75\nWh",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18791028_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.589,
+    0.425,
+    0.714,
+    0.535
+   ],
+   "ocr_hint": "both eheep and lambs at 3 60(?4 75\nfcr poor t good sheep; 0 2o(ftb 25\nfor ordinarv to prime lambs\nHogs Market firmer; btste .? and\nWestern hogs, alive 3 854 20.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00342,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
