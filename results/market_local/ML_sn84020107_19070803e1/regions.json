@@ -1,0 +1,107 @@
+{
+ "issue": "ML_sn84020107_19070803e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014862:1907080301:0124"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014862:1907080301:0125"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014862:1907080301:0126"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014862:1907080301:0127"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014862:1907080301:0128"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 3,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014862:1907080301:0129"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19070803_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.668,
+    0.564,
+    0.81,
+    0.931
+   ],
+   "ocr_hint": "market was quiet and prices were\njasy. September pork was 10 cents\nlower at $16.35. Lard waB up 2%\n:ents at $9.15. Ribs were 5 cents\niowier at $8.62%.\nCATTLE \u2014 ",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84020107_19070803_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.793,
+    0.362,
+    0.947,
+    0.469
+   ],
+   "ocr_hint": "Wheat. 77\nI White corn . 41\nYellow corn ...*. 40\nMixed corn . 40\nWhite oats . 41 s\nMixed oats . 40",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   6
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.01042,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   12,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
