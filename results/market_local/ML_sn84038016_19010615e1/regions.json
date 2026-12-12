@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn84038016_19010615e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4956,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.895,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_johnwooden_ver01:data:sn84038016:00271744547:1901061501:0570"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7330,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.845,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_johnwooden_ver01:data:sn84038016:00271744547:1901061501:0571"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7663,
+   "ocr_real_words": 0.852,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.819,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_johnwooden_ver01:data:sn84038016:00271744547:1901061501:0572"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4301,
+   "ocr_real_words": 0.855,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.844,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_johnwooden_ver01:data:sn84038016:00271744547:1901061501:0573"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84038016_19010615_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.611,
+    0.183,
+    0.726,
+    0.307
+   ],
+   "ocr_hint": "ioua and Livestock ou June 14.\nIndlanapolid tirain and Livestock.\nWheat Wacnn, tiSr; N. 'X fiSc.\nCoru Steady ; No. J ttiixeal, 41-1o.\nOau Stealy ; No. J iitictl",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84038016_19010615_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.056,
+    0.036,
+    0.272,
+    0.224
+   ],
+   "ocr_hint": "MARKETS OF GERMANY. The turf review.\nTheir Importance Pointed Out\nIn Consular Reports.\nTEUTOKS EOW TO YANKEE EEILL.\nSaperlorltr ! Amrrlraa MrikoO\nR alaed r.rrmt",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn84038016_19010615_e1_s02",
+    "box": [
+     0.61,
+     0.349,
+     0.722,
+     0.462
+    ],
+    "ocr_hint": "Lambs Steady at f 1 i (..\".. 75.\nCincinnati (irain anil IiiveNiock.\nWh.-ut - Pull: No. -2 red, 71e.\nCorn Kasy; No. 2 mixed, 44c.\nlat s Kiisy ; No. 2 mixed, Hoc.",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ }
+}

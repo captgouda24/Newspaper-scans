@@ -1,0 +1,95 @@
+{
+ "issue": "ML_adv34859_18911202e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6149,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://creteheritagesocietyne.advantage-preservation.com/viewer/GetPdfFile?77080619"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7688,
+   "ocr_real_words": 0.708,
+   "ocr_clean": 0.89,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.643,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://creteheritagesocietyne.advantage-preservation.com/viewer/GetPdfFile?77080620"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6037,
+   "ocr_real_words": 0.666,
+   "ocr_clean": 0.869,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.591,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://creteheritagesocietyne.advantage-preservation.com/viewer/GetPdfFile?77080621"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "creteheritagesocietyne.advantage-preservation.com",
+  "title_id": "adv34859",
+  "source_title_id": "34859",
+  "source_title": "Crete Democrat",
+  "town": "Crete",
+  "state": "Nebraska",
+  "source_issue": "Padv_creteheritagesocietyne_34859_189112_18911202",
+  "source_shard": "20261211-070550_00102",
+  "pages": [
+   1
+  ],
+  "page_urls": {
+   "1": "https://creteheritagesocietyne.advantage-preservation.com/viewer/GetPdfFile?77080619"
+  }
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "adv34859_18911202_e1_s01",
+    "box": [
+     0.614,
+     0.682,
+     0.874,
+     0.822
+    ],
+    "ocr_hint": "WHEAT:\u201492@92^ corn 73@8t C h icag o M a rk e t.\nCATTLE:\u2014prime steers 3.00@5.53 CATTLE:\u2014prime steers 3.00@5.50\nH O G S :\u2014 light 3.20\u00a93.60, mixed 3.15@\n3.90, heav",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
