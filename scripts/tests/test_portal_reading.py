@@ -83,6 +83,7 @@ def load_queue(wt):
     m.BULK_REGIONS = wt / "no_bulk"
     m.BULK_SCORE_CACHE = wt / "scores.json"
     m.calibrated = lambda who, t: True
+    m.PORTAL_STATE = wt / "no_portal_state.json"     # not this machine's own portal verdict (work/market-feed/)
     return m
 
 

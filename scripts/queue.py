@@ -241,15 +241,43 @@ def session_id():
     return "unknown"
 
 
+_MACHINE = []
+
+
 def machine_id():
     """A stable, anonymous id of this computer and checkout (a hash: no host name or path is recorded), so that the
-    dashboard counts session hours per machine where no session id is known (a terminal on a volunteer's computer)."""
-    import hashlib, socket
+    dashboard counts session hours per machine where no session id is known (a terminal on a volunteer's computer).
+    Besides host name and checkout path it hashes a random token kept in this checkout (work/.machine-id, made on first
+    use) and, in a Claude Code cloud session, that session's id: every cloud container has the same host name ("vm")
+    and checkout path, so before 2026-12-12 (main a8831c776cb) one id covered every cloud session (5 people, 10
+    sessions merged into m-1a9090c76518; activity() splits those old records by session: COLLIDED_MACHINE_IDS)."""
+    if _MACHINE:
+        return _MACHINE[0]
+    import hashlib, secrets, socket
     try:
         host = socket.gethostname()
     except OSError:
         host = "?"
-    return "m-" + hashlib.sha256(f"{host}|{ROOT.resolve()}".encode("utf-8", "replace")).hexdigest()[:12]
+    tok = ""
+    f = ROOT / "work" / ".machine-id"
+    try:
+        tok = f.read_text(encoding="utf-8").strip() if f.exists() else ""
+        if not tok:
+            f.parent.mkdir(parents=True, exist_ok=True)
+            tok = secrets.token_hex(16)
+            f.write_text(tok + "\n", encoding="utf-8")
+    except OSError:
+        pass
+    cloud = os.environ.get("CLAUDE_CODE_REMOTE_SESSION_ID") or os.environ.get("CLAUDE_CODE_CONTAINER_ID") or ""
+    _MACHINE.append("m-" + hashlib.sha256(f"{host}|{ROOT.resolve()}|{tok}|{cloud}".encode("utf-8", "replace"))
+                    .hexdigest()[:12])
+    return _MACHINE[0]
+
+
+# machine ids recorded before the fix above (main a8831c776cb and earlier) that stood for every Claude Code cloud
+# session (host "vm", the cloud's default checkout path, Newspaper-scans or newspaper-scans in its home folder):
+# sha256("vm|<path>")[:12]. activity() counts their records per session id instead (_machine_of).
+COLLIDED_MACHINE_IDS = frozenset({"m-1a9090c76518", "m-c19c09d6665e"})
 
 
 def main_commit():
@@ -2383,9 +2411,11 @@ def _machine_of(d, lane_sessions=()):
     (2026-12-09), each lanes.py lane (its own `claude -p`, with its own session id) submitted its issues itself: a
     person's one machine shows hundreds of session ids of a few tasks each (lane_sessions: session ids with fewer than
     LANE_SESSION_MAX tasks in the window); those count under the name."""
+    s = d.get("session")
+    if d.get("machine") in COLLIDED_MACHINE_IDS and s and s != "unknown":
+        return d["machine"] + "|s:" + s     # one old id for every cloud session: tell them apart by session id
     if d.get("machine"):
         return d["machine"]
-    s = d.get("session")
     if s and s != "unknown" and s not in lane_sessions:
         return "s:" + s
     return "who:" + (d.get("who") or "?")
@@ -3027,16 +3057,89 @@ def no_portal(a):
     """claim --no-portal: this machine cannot prepare portal issues (feeder.py portal_ok: their page images come only
     from Hugging Face, which its network or Python does not reach), so it gets none: no candidate of a source marked
     "portal" (tasks/sources/markets_portal.json) and no open task made from one (a released portal issue). Before
-    (2026-12-12), such machines claimed portal issues and released every one at once ("prelocate failed")."""
-    return bool(getattr(a, "no_portal", False))
+    (2026-12-12), such machines claimed portal issues and released every one at once ("prelocate failed").
+    Also without the flag while the machine's portal state (feeder.py portal_ok, kept in PORTAL_STATE) says a portal
+    issue failed to prepare here and no probe has read a portal page since: a claim made by any other path (an
+    agent's own workflow calling `queue.py claim`) is filtered the same way."""
+    if getattr(a, "no_portal", False):
+        return True
+    return (getattr(a, "type", None) or "market_local") == "market_local" and bool(portal_blocked_here())
+
+
+# the machine's portal capability, written by feeder.py (portal_ok / portal_failed), read by every claim here
+PORTAL_STATE = Path(os.environ.get("MARKET_FEED_DIR", str(ROOT / "work" / "market-feed"))) / "_portal.json"
+
+
+def portal_blocked_here(now_=None):
+    """Why this machine must not claim portal issues now (feeder.py recorded a failed portal preparation or probe,
+    and the block has not run out), else None."""
+    try:
+        st = json.loads(PORTAL_STATE.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return None
+    if not isinstance(st, dict) or st.get("ok") is not False:
+        return None
+    if (now_ or time.time()) >= float(st.get("until") or 0):
+        return None
+    return st.get("why") or "a portal issue failed to prepare here"
+
+
+# A portal issue released this often for a failed preparation goes behind all other open work, and the person who
+# released it that way in the last PORTAL_BOUNCE_HOURS does not get it again (2026-12-12 evening: 32 portal issues
+# released 49 times, the same issues 3-4 times, by two machines that kept claiming them back).
+PORTAL_BOUNCE_MAX = int(os.environ.get("QUEUE_PORTAL_BOUNCE_MAX", "3"))
+PORTAL_BOUNCE_HOURS = 24
+_BOUNCES = {}
+
+
+def portal_fail_release(note):
+    """True for a release note that says the issue could not be prepared (feeder.py: "prelocate failed",
+    "portal zooms failed"; a session's own words about portal page images that could not be fetched)."""
+    n = (note or "").lower()
+    return n.startswith(("prelocate failed", "portal zooms failed")) or "could not be fetched" in n
+
+
+def portal_bounces():
+    """{task id: (releases for a failed preparation, {slug of who released it so in the last PORTAL_BOUNCE_HOURS})}
+    from released/log.csv (read once per process)."""
+    if "b" not in _BOUNCES:
+        out = {}
+        try:
+            txt = (WT / "released" / "log.csv").read_text(encoding="utf-8")
+        except (OSError, ValueError):
+            txt = ""
+        cut = (now() - dt.timedelta(hours=PORTAL_BOUNCE_HOURS)).isoformat()
+        for r in csv.reader(txt.splitlines()):
+            if len(r) >= 4 and portal_fail_release(r[3]):
+                n, who = out.get(r[1], (0, set()))
+                if r[0] >= cut:
+                    who.add(slug(r[2]))
+                out[r[1]] = (n + 1, who)
+        _BOUNCES["b"] = out
+    return _BOUNCES["b"]
 
 
 def drop_portal(a, open_, sources):
-    """open_ without the tasks of portal sources when the claim asks for --no-portal (else unchanged)."""
-    if not no_portal(a):
-        return open_
+    """open_ without the tasks of portal sources when the claim asks for --no-portal (else unchanged), and without
+    the portal tasks this person released for a failed preparation lately (portal_bounces)."""
     names = {n for n, s in sources if s.get("portal")}
-    return [t for t in open_ if t.get("source") not in names]
+    if no_portal(a):
+        return [t for t in open_ if t.get("source") not in names]
+    if not names or not any(t.get("source") in names for t in open_):
+        return open_
+    b, me = portal_bounces(), slug(a.who)
+    return [t for t in open_ if t.get("source") not in names or me not in b.get(t["task_id"], (0, ()))[1]]
+
+
+def portal_later(open_, sources):
+    """The open portal tasks released PORTAL_BOUNCE_MAX times or more for a failed preparation: claimed after all
+    other open work (_later_key)."""
+    names = {n for n, s in sources if s.get("portal")}
+    if not names:
+        return set()
+    b = portal_bounces() if any(t.get("source") in names for t in open_) else {}
+    return {t["task_id"] for t in open_ if t.get("source") in names
+            and b.get(t["task_id"], (0, ()))[0] >= PORTAL_BOUNCE_MAX}
 
 
 def _claim_pool(a, n, wide):
@@ -3051,6 +3154,7 @@ def _claim_pool(a, n, wide):
     open_ = [t for t in open_ if not _own_first_reading(t["task_id"], a.who)]
     sources = load_sources()
     open_ = drop_portal(a, open_, sources)
+    later = set(later) | portal_later(open_, sources)
     taken = {p.stem for d in ("claims", "done") for p in (WT / d).glob("*.json")} | {t["task_id"] for t in tasks}
     done_ids = {p.stem for p in (WT / "done").glob("*.json")}
     nc, chk = no_rereads(a), check_ids()
@@ -3194,6 +3298,7 @@ def claim_one(a, quiet_empty=False):
         open_ = [t for t in open_ if not _own_first_reading(t["task_id"], a.who)]
         sources = load_sources()
         open_ = drop_portal(a, open_, sources)
+        sl = set(sl) | portal_later(open_, sources)
         cands = []  # (name, src, cand) from task sources, in source order
         if not a.pilot:
             taken = {p.stem for d in ("claims", "done") for p in (WT / d).glob("*.json")} | {t["task_id"] for t in tasks}

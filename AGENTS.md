@@ -8,6 +8,8 @@
 
 You can't start Claude subagents, so don't use `feeder.py run`/`next` or any step that says "Agent", "scan-worker" or "subagent". Use **solo mode** inside a chat (you read each issue yourself, one at a time), or `scripts/lanes.py --engine codex` from a terminal.
 
+**Your own workflow around a background `feeder.py run` (e.g. a lean batch reader that calls `next`/`finish`):** to restart it (new `main`, a new wave), run `python3 scripts/markets/feeder.py stop --handoff --who "<who>"`, wait for the `run` process to exit, then start `run` again with the same `--who` on the same checkout: it adopts every issue the old run held (prepared, being prepared, handed out, read but not yet submitted) and releases nothing, as `lanes.py` restarts do. Don't release your open claims before a run (they are the read-ahead the new run would adopt); a plain `stop` releases unread issues and is for ending work. Portal issues (Nebraska sites, ids `ML_adv…`/`ML_unl…`): if one fails to prepare on your machine, the feeder and `queue.py claim` stop giving you portal issues for an hour, then until a probe reads a portal page again; nothing to do on your side.
+
 ## Codex Cloud (a task at chatgpt.com/codex, not the codex CLI)
 The doctor detects Codex Cloud and says so. There, `lanes.py` can't run (it starts nested `codex exec` readers, which need the Codex CLI logged in on the machine, and a cloud task has a time limit), and your plan's usage meter can't be read (the cloud agent runs outside the task container). That no longer matters: **Codex runs unmetered** (see below). So:
 1. `python3 scripts/doctor.py --who "<your name> (GPT-6.1 Terra, xhigh)"` until `READY`. It says Codex runs unmetered.
