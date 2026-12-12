@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn84020107_19220131e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3998,
+   "ocr_real_words": 0.943,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.062,
+   "ocr_q": 0.948,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_indigobunting_ver01:data:sn84020107:00517014709:1922013101:0148"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3342,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.945,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_indigobunting_ver01:data:sn84020107:00517014709:1922013101:0149"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 4164,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_indigobunting_ver01:data:sn84020107:00517014709:1922013101:0150"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3724,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.068,
+   "ocr_q": 0.889,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_indigobunting_ver01:data:sn84020107:00517014709:1922013101:0151"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19220131_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.575,
+    0,
+    0.72,
+    0.281
+   ],
+   "ocr_hint": "Eggs ....~ 30e\nHens . 19c \u25a0\nSprings ......J\u2014.i. 15c\nDucks . -.10c\nGeese ...... ....... \u2022 \u2022 \u2022 .10c\nTurkeys - 2Cc\nRoosters ---A ---ACream -\nCream ---ACream r..-. ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84020107_19220131_e1_s03",
+    "box": [
+     0.576,
+     0.322,
+     0.722,
+     0.575
+    ],
+    "ocr_hint": "OMAHA LIVE STOCK\nOmaha, Jan. 31.\u2014Cattle receipts,\n7,50Q; market, 15c higher; steers,\n$5.00 @ $8.00; cows and heifers,\n$2.00@$6.50; Stockers and feeders,\n$5.00@$",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ]
+ }
+}
