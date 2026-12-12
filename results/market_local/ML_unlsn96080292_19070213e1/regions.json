@@ -1,0 +1,111 @@
+{
+ "issue": "ML_unlsn96080292_19070213e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1361,
+   "ocr_real_words": 0.394,
+   "ocr_clean": 0.835,
+   "ocr_digits": 0.109,
+   "ocr_q": 0.342,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "cs",
+    "en"
+   ],
+   "cz_commodities": 0,
+   "cz_heading": false,
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_czech_ver01%2Fdata%2Fsn96080292%2F00000000016%2F1907021301%2F0359.jp2"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1126,
+   "ocr_real_words": 0.386,
+   "ocr_clean": 0.859,
+   "ocr_digits": 0.16,
+   "ocr_q": 0.344,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "cs",
+    "en"
+   ],
+   "cz_commodities": 3,
+   "cz_heading": true,
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_czech_ver01%2Fdata%2Fsn96080292%2F00000000016%2F1907021301%2F0360.jp2"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "unlsn96080292_19070213_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.0,
+    0.0,
+    0.56,
+    0.56
+   ],
+   "ocr_hint": "haiku screen: r1c1",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  },
+  {
+   "page_id": "unlsn96080292_19070213_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.44,
+    0.0,
+    1.0,
+    0.56
+   ],
+   "ocr_hint": "haiku screen: r1c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  2
+ ],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "unl",
+  "host": "nebnewspapers.unl.edu",
+  "title_id": "unlsn96080292",
+  "source_title_id": "sn96080292",
+  "source_title": "Wilberske\u0301 listy",
+  "town": "Wilber",
+  "state": "Nebraska",
+  "source_issue": "ML_sn96080292_19070213e1",
+  "source_shard": "s20261212-054842_00005",
+  "pages": [
+   2
+  ],
+  "page_urls": {
+   "2": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_czech_ver01%2Fdata%2Fsn96080292%2F00000000016%2F1907021301%2F0360.jp2/full/pct:75/0/default.jpg"
+  }
+ },
+ "keyword_screen": {
+  "skipped": "foreign-language paper",
+  "ocr_regions": 1
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 2,
+  "cost_usd": 0.00201,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": true
+ }
+}
