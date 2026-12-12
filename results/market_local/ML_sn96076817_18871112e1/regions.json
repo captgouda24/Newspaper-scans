@@ -1,0 +1,153 @@
+{
+ "issue": "ML_sn96076817_18871112e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3725,
+   "ocr_real_words": 0.767,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.734,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_douglas_ver01:data:sn96076817:00415669434:1887111201:0354"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6195,
+   "ocr_real_words": 0.797,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.772,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_douglas_ver01:data:sn96076817:00415669434:1887111201:0355"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3683,
+   "ocr_real_words": 0.702,
+   "ocr_clean": 0.906,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.65,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_douglas_ver01:data:sn96076817:00415669434:1887111201:0356"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4128,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.945,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_douglas_ver01:data:sn96076817:00415669434:1887111201:0357"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5129,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_douglas_ver01:data:sn96076817:00415669434:1887111201:0358"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3943,
+   "ocr_real_words": 0.866,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.852,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_douglas_ver01:data:sn96076817:00415669434:1887111201:0359"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4256,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.873,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_douglas_ver01:data:sn96076817:00415669434:1887111201:0360"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1632,
+   "ocr_real_words": 0.671,
+   "ocr_clean": 0.902,
+   "ocr_digits": 0.07,
+   "ocr_q": 0.618,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_douglas_ver01:data:sn96076817:00415669434:1887111201:0361"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 6,
+    "page_id": "sn96076817_18871112_e1_s06",
+    "box": [
+     0.451,
+     0.642,
+     0.547,
+     0.738
+    ],
+    "ocr_hint": "THE MARKETS.\nCHICAGO.",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}

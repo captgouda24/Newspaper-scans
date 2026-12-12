@@ -1,0 +1,149 @@
+{
+ "issue": "ML_sn84020107_19200511e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3264,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.934,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014667:1920051101:0233"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2864,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014667:1920051101:0234"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2543,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014667:1920051101:0235"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2333,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014667:1920051101:0236"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3327,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.064,
+   "ocr_q": 0.853,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014667:1920051101:0237"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1386,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014667:1920051101:0238"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19200511_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.186,
+    0.693,
+    0.392,
+    0.92
+   ],
+   "ocr_hint": "Local drain Harkat.\n(Famished by Black Bros.)\nWheat No. 1, hard. ;........ $2.80\nCorn, No. 3, white,. i. 1,7\u00a7\nCorn, No. 3, yellow.,.... 1.70\nCorn, mixed.1.70\nOa",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 5,
+    "page_id": "sn84020107_19200511_e1_s05",
+    "box": [
+     0.184,
+     0.587,
+     0.355,
+     0.851
+    ],
+    "ocr_hint": "~ MARKETS :\nSouth Omaha, May 11.\u2014Cattle\n\u2014Receipts\u20145,600; market 10 to\n15 cents lower; steers 8.00 @13.50;,\ncows and heifers 4.60@11.75;\nStockers and feeders 6.0",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 5,
+    "box": [
+     0.186,
+     0.693,
+     0.392,
+     0.92
+    ],
+    "ocr_hint": "Local drain Harkat.\n(Famished by Black Bros.)\nWheat No. 1, hard. ;........ $2.80\nCorn, No. 3, white,. i. 1,7\u00a7\nCorn, No. 3, yellow.,.... 1.70\nCorn, mixed.1.70\nOa"
+   }
+  ]
+ }
+}

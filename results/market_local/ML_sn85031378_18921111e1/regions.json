@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn85031378_18921111e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4726,
+   "ocr_real_words": 0.954,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.958,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_bouie_ver01:data:sn85031378:00211663790:1892111101:0177"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3127,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.199,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_bouie_ver01:data:sn85031378:00211663790:1892111101:0178"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2746,
+   "ocr_real_words": 0.944,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.952,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_bouie_ver01:data:sn85031378:00211663790:1892111101:0179"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3828,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.946,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_bouie_ver01:data:sn85031378:00211663790:1892111101:0180"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85031378_18921111_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.356,
+    0.361,
+    0.52,
+    0.66
+   ],
+   "ocr_hint": "later: prices without material change; sales\nranged at 55.25gi5.83 for light; 55.35^5.55 for\nrough packing; 85.40^5 93 for mixed; $5.63^\n6.00 for heavy packing ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn85031378_18921111_e1_s02",
+    "box": [
+     0.357,
+     0.683,
+     0.52,
+     0.91
+    ],
+    "ocr_hint": "St. Louis, Nov. 6.\u2014Receipts wheat. 117,000\nbu; shipments, 51,000 bu; receipts, corn, 40 0 0\nbu: shipments, 28,000 bu; oats, receipts, 44, $00\nbu; shipments, 19,",
+    "distant_cities": [
+     "st louis"
+    ]
+   }
+  ]
+ }
+}
