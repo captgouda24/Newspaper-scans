@@ -1,0 +1,216 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2018270201_18890912e1",
+ "pages_checked": [
+  1,
+  2
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.02,
+    0.205,
+    0.28,
+    0.305
+   ],
+   "distant": false,
+   "heading": "Harrison Market.",
+   "market_place": "Harrison",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": "Oats",
+     "commodity_text": "$1.40",
+     "grade_text": null,
+     "price_text": "per 100 lb",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Corn",
+     "commodity_text": "65c",
+     "grade_text": null,
+     "price_text": "per 100 lb",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Bran",
+     "commodity_text": "$1.10",
+     "grade_text": null,
+     "price_text": "per 100 lb",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Feed chopped",
+     "commodity_text": "$1.35",
+     "grade_text": null,
+     "price_text": "per 100 lb",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Harrison",
+    "state": "NE",
+    "lat": 42.39459,
+    "lon": -103.8318,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.72,
+    0.705,
+    0.88,
+    0.775
+   ],
+   "distant": true,
+   "heading": "LIVE STOCK AND PRODUCE",
+   "market_place": "Omaha",
+   "date_text": null,
+   "source_text": null,
+   "note": "Quotations from New York, Chicago and Elsewhere.",
+   "rows": [],
+   "place": {
+    "place": "Omaha",
+    "state": "NE",
+    "lat": 41.2586096,
+    "lon": -95.937792,
+    "miles": 413.8,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.72,
+    0.775,
+    0.88,
+    0.8
+   ],
+   "distant": true,
+   "heading": "LIVE STOCK AND PRODUCE",
+   "market_place": "New York",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 1538.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.72,
+    0.8,
+    0.88,
+    0.865
+   ],
+   "distant": true,
+   "heading": "LIVE STOCK AND PRODUCE",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 828.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.72,
+    0.865,
+    0.88,
+    0.895
+   ],
+   "distant": true,
+   "heading": "LIVE STOCK AND PRODUCE",
+   "market_place": "St. Louis",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Saint Louis",
+    "state": "MO",
+    "lat": 38.6272733,
+    "lon": -90.1978889,
+    "miles": 761.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.72,
+    0.895,
+    0.88,
+    0.935
+   ],
+   "distant": true,
+   "heading": "LIVE STOCK AND PRODUCE",
+   "market_place": "Kansas City",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 532.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "Prices in the Omaha/New York/Chicago/St. Louis/Kansas City table are illegible due to image quality (rows obscured/blank in scan); only headings noted per exception rule."
+}

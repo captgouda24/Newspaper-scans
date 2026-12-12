@@ -1,0 +1,198 @@
+{
+ "issue": "ML_sn84020107_19161002e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2827,
+   "ocr_real_words": 0.946,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.953,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014813:1916100201:0202"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3376,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.924,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014813:1916100201:0203"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 2822,
+   "ocr_real_words": 0.943,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.107,
+   "ocr_q": 0.914,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014813:1916100201:0204"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2727,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.926,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014813:1916100201:0205"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2796,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014813:1916100201:0206"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3434,
+   "ocr_real_words": 0.944,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.947,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014813:1916100201:0207"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19161002_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.497,
+    0.78,
+    0.666,
+    0.949
+   ],
+   "ocr_hint": "Wheat.61.50\nYellow corn ..77c\nWhite corn .77c\nMixed corn .77c\nOats.40c Springs, per pound . 16c\nTurkeys, first grade .16c\nOld cocks. 7c\nDucks, per pound.8c",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19161002_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.499,
+    0.795,
+    0.683,
+    0.97
+   ],
+   "ocr_hint": "local Rnia Ihrtn.\nftmltM by Black Bros.\nler. Kessler.\nWheat.61.50\nYellow corn ..77c\nWhite corn .77c\nMixed corn .77c\nOats.40c\nCash Poultry and Prod ana.\nt'crnJah",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84020107_19161002_e1_s03",
+    "box": [
+     0.498,
+     0.414,
+     0.668,
+     0.582
+    ],
+    "ocr_hint": "MARKETS\nSouth Omaha, Oct. 2.\u2014Cattle 2.\u2014CattleReceipts -\nReceipts 2.\u2014CattleReceipts 12,700; market steady to\nstrong; steers $6.50 to 10-.60; cows\nand heifers |4.",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.499,
+     0.795,
+     0.683,
+     0.97
+    ],
+    "ocr_hint": "local Rnia Ihrtn.\nftmltM by Black Bros.\nler. Kessler.\nWheat.61.50\nYellow corn ..77c\nWhite corn .77c\nMixed corn .77c\nOats.40c\nCash Poultry and Prod ana.\nt'crnJah"
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.07923,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
