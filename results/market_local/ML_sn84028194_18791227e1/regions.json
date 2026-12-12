@@ -1,0 +1,107 @@
+{
+ "issue": "ML_sn84028194_18791227e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11579,
+   "ocr_real_words": 0.955,
+   "ocr_clean": 0.997,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.972,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296029002:1879122701:0451"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8159,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.064,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296029002:1879122701:0452"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9091,
+   "ocr_real_words": 0.862,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.859,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296029002:1879122701:0453"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12287,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296029002:1879122701:0454"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028194_18791227_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.337,
+    0.261,
+    0.45,
+    0.418
+   ],
+   "ocr_hint": "XaX White Wheat 1 60\nGraham Flour per bbl 7 00\nCorn Meal, per cwt l 10\nran ner cwt so\nChop Feed per cwt l 10\nSalt, per bbl 1 is White Wheat 1 80 ....\nRye 65 ...",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00407,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
