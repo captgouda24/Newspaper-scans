@@ -127,7 +127,7 @@ footer p{max-width:75ch;margin:0 0 8px}
 <div class="ctl">
 <button id="play" aria-label="Play years">▶</button>
 <span id="year">1885</span>
-<input id="yr" type="range" min="1870" max="1922" step="1" value="1885" aria-label="Year">
+<input id="yr" type="range" min="1868" max="1922" step="1" value="1868" aria-label="Year">
 </div>
 <div class="legend">
 <span><i style="border:1.5px solid var(--held);opacity:.6;width:8px;height:8px"></i>No issues in Chronicling America</span>
@@ -168,7 +168,7 @@ const fmt=n=>n.toLocaleString("en-US");
 const MON=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
 const UNIT={bu:"bushel",lb:"lb",cwt:"100 lb",doz:"dozen",ton:"ton",bbl:"barrel",each:"each",head:"head",sack:"sack",gal:"gallon",cord:"cord",pk:"peck",qt:"quart",box:"box",bunch:"bunch",pair:"pair",yd:"yard",M:"1,000 board feet",pack:"package"};
 const DEF=["wheat","corn","hogs_live","butter","eggs"];
-let D,year=1885,town=null,sizeBy="iss",timer=null,picked=null,showKm=true,allChips=false;
+const YMIN=1868;let D,year=1868,town=null,sizeBy="iss",timer=null,picked=null,showKm=true,allChips=false;
 const svgNS="http://www.w3.org/2000/svg";
 
 async function load(){
@@ -252,7 +252,7 @@ function drawPanel(){
     const decs=[0,1,2,3,4,5].map(d=>{const e=p.e[d],lab=1870+d*10;const span=d===5?3:10;
       return `<span class="${e==="n"?"n":e==="o"?"o":e==="s"?"s":""}" style="grid-column:span ${span}" title="${lab}s: ${e==="o"?"local market found":e==="s"?"scattered mentions only":e==="n"?"issues read, no local market found":"not read yet"}">${d===5?"’20":lab+"s"}${e==="n"?" ✗":e==="o"?" ✓":e==="s"?" ~":""}</span>`}).join("");
     return `<div class="ppr"><b>${esc(p.t)}</b> <small>${esc(p.yr)} · ${esc(p.l)}</small></div><div class="strip">${cells}</div><div class="decs">${decs}</div>`}).join("");
-  P.innerHTML=`<h2>${esc(t.n)}</h2>${t.p.length?`<div class="sub">\${esc(t.co||"Unknown")} County\${t.approx?" (placed at the county centre: town not found in GNIS)":""} · \${t.p.length} paper\${t.p.length===1?"":"s"} in Chronicling America\${ncs.length?\`, \${ncs.length} more not in it\`:""} · \${fmt(tot[0])} issues held, \${fmt(tot[1])} read, \${fmt(tot[2])} with a local report, \${fmt(t.q)} usable home-town quotes</div>
+  P.innerHTML=`<h2>${esc(t.n)}</h2>${t.p.length?`<div class="sub">${esc(t.co||"Unknown")} County${t.approx?" (placed at the county centre: town not found in GNIS)":""} · ${t.p.length} paper${t.p.length===1?"":"s"} in Chronicling America${ncs.length?`, ${ncs.length} more not in it`:""} · ${fmt(tot[0])} issues held, ${fmt(tot[1])} read, ${fmt(tot[2])} with a local report, ${fmt(t.q)} usable home-town quotes</div>
    `:`<div class="sub">${esc(t.co||"Unknown")} County${t.approx?" (placed at the county centre: town not found in GNIS)":""} · no paper in Chronicling America · ${ncs.length} in the newspaper directory</div>`}<div class="sub">${t.rr?`Railroad: first line within 2 km is on Atack's ${t.rr[1]} map${t.rr[1]-t.rr[0]>1?`, so it opened between ${t.rr[0]+1} and ${t.rr[1]}`:` (${t.rr[1]})`}${t.p.length?"; shaded gold on the charts":""}.`:"Railroad: no line within 2 km on Atack's maps through 1911."}</div>
    ${t.p.length?`<div class="sub" style="font-size:14px">Bars per year, 1870–1922: grey issues held, blue issues read, red issues with a home-town market report (light red: scattered mentions only), pale gold years published but missing from Chronicling America. Click a bar to jump to that year.</div>`:""}
    ${papers}<div id="ncl">${ncList(ncs)}</div>${t.p.length?`<h3>Local price history</h3><div id="chk"></div><div id="charts"></div>`:""}`;
@@ -324,7 +324,7 @@ function drawMini(el){
 
 function play(){
   if(timer){clearInterval(timer);timer=null;$("#play").textContent="▶";$("#play").setAttribute("aria-label","Play years");return}
-  if(year>=D.y1)setYear(D.y0);
+  if(year>=D.y1)setYear(YMIN);
   $("#play").textContent="❚❚";$("#play").setAttribute("aria-label","Pause");
   timer=setInterval(()=>{if(year>=D.y1){play();return}setYear(year+1)},matchMedia("(prefers-reduced-motion: reduce)").matches?1400:650);
 }
@@ -348,7 +348,7 @@ load().then(d=>{D=d;$("#load").remove();drawMap();figs();
     if(e.altKey||e.ctrlKey||e.metaKey)return;
     const t=e.target;if(t===$("#yr")||(t&&(t.isContentEditable||/^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName)&&t.type!=="checkbox")))return;
     const d=e.key==="ArrowRight"?1:e.key==="ArrowLeft"?-1:0;if(!d)return;
-    e.preventDefault();const y=Math.min(D.y1,Math.max(D.y0,year+d));if(y!==year)setYear(y);
+    e.preventDefault();const y=Math.min(D.y1,Math.max(YMIN,year+d));if(y!==year)setYear(y);
   });
   $("#play").addEventListener("click",play);
   for(const [id,v] of [["#sz-iss","iss"],["#sz-q","q"]])$(id).addEventListener("click",()=>{sizeBy=v;$("#sz-iss").setAttribute("aria-pressed",v==="iss");$("#sz-q").setAttribute("aria-pressed",v==="q");drawPins()});
