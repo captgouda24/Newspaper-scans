@@ -1,0 +1,109 @@
+{
+ "issue": "ML_sn83035083_18780425e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7093,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027194:1878042501:0194"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7030,
+   "ocr_real_words": 0.942,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.95,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027194:1878042501:0195"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6433,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027194:1878042501:0196"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7669,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027194:1878042501:0197"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035083_18780425_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.514,
+    0.624,
+    0.641,
+    0.865
+   ],
+   "ocr_hint": "POTATOES Buyers pay 1820c.\nBEANS Choice haud picked in smalldeniand\nat $2 00 per bu. Medium $1 35.\nVINEGAR Pure cider , re tails 25S8Uc per gal\nTALLOW Buyers pa",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.05274,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
