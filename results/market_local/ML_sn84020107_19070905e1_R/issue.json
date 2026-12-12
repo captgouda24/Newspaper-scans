@@ -1,0 +1,122 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84020107_19070905e1_R",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.449,
+    0.3,
+    0.575,
+    0.385
+   ],
+   "distant": true,
+   "heading": "Chicago Grain Markets.",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": "Midland Grain and Stock Co., 102 North Sixth street, Frank T. McMahon, manager",
+   "note": "under \"Grain and Live Stock Markets.\" heading (y 0.22)",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 486.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.449,
+    0.388,
+    0.575,
+    0.418
+   ],
+   "distant": false,
+   "heading": "Home Markets.",
+   "market_place": null,
+   "date_text": null,
+   "source_text": "Midland Grain and Stock Co., 102 North Sixth street, Frank T. McMahon, manager",
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "80",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "White corn",
+     "grade_text": null,
+     "price_text": "49",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Yellow corn",
+     "grade_text": null,
+     "price_text": "50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Mixed corn",
+     "grade_text": null,
+     "price_text": "48",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "White oats",
+     "grade_text": null,
+     "price_text": "46",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Mixed oats",
+     "grade_text": null,
+     "price_text": "45",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Beatrice",
+    "state": "NE",
+    "lat": 40.267947,
+    "lon": -96.746795,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Northwestern Receipts and Hog and Cattle Receipts (Chicago, Kansas City, South Omaha, St. Joseph) are head counts, not prices; skipped."
+}
