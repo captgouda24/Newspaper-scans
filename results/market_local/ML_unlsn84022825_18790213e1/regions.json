@@ -1,0 +1,93 @@
+{
+ "issue": "ML_unlsn84022825_18790213e1",
+ "pages": [
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 6548,
+   "ocr_real_words": 0.868,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.844,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2Fsn84022825%2F00000000009%2F1879021301%2F0478.jp2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7966,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.865,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2Fsn84022825%2F00000000009%2F1879021301%2F0479.jp2"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "unlsn84022825_18790213_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.728,
+    0.878,
+    0.958,
+    0.967
+   ],
+   "ocr_hint": "Country Produce Taken in Exchange",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "unl",
+  "host": "nebnewspapers.unl.edu",
+  "title_id": "unlsn84022825",
+  "source_title_id": "sn84022825",
+  "source_title": "Nebraska herald",
+  "town": "Plattsmouth",
+  "state": "Nebraska",
+  "source_issue": "ML_sn84022825_18790213e1",
+  "source_shard": "s20261212-042159_00001",
+  "pages": [
+   2
+  ],
+  "page_urls": {
+   "2": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2Fsn84022825%2F00000000009%2F1879021301%2F0478.jp2/full/pct:75/0/default.jpg"
+  }
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "unlsn84022825_18790213_e1_s02",
+    "box": [
+     0.629,
+     0.018,
+     0.756,
+     0.247
+    ],
+    "ocr_hint": "LATEST CHICAGO MARKETS.\nFlour 503 25\nWheat 5\nCorn 30\nOat 19\nBarlev R3\nNative Cattle 3 90O5 oo\nTexas Cattle 2 70W3 10 LATEST CHICAGO MARKETS.\nFlour 503 25\nWheat ",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
