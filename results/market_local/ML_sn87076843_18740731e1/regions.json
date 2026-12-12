@@ -1,0 +1,143 @@
+{
+ "issue": "ML_sn87076843_18740731e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7685,
+   "ocr_real_words": 0.857,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.817,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1874073101:0935"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2991,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1874073101:0936"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 1859,
+   "ocr_real_words": 0.805,
+   "ocr_clean": 0.92,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.756,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1874073101:0937"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5423,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.951,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87076843:00280775745:1874073101:0938"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18740731_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.472,
+    0.087,
+    0.61,
+    0.23
+   ],
+   "ocr_hint": "PEmitBURO MARKETS\nvuannrin waiai.T IV OtllSST SSACII AND\nneat ...ji nnffll IS Flour Vbbl 7 00\n10\nCorn yiOOIhi.-S j;(7llr Oat.... 0,S JSc\ndt lielld....M'dJ1nlRTl",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn87076843_18740731_e1_s01",
+    "box": [
+     0.037,
+     0.874,
+     0.169,
+     1
+    ],
+    "ocr_hint": "THE MARKETS.\nNEW YORK.\nJULY 27, 1874.\nCorroa. Middling upland, lCU7c.\nLivi Btock. Bf Cattle 0.vWi.H0. Hog\nDresscd, $8.73&9.(I0. Hhocp Live, $4.50\nso.\nRHiADsTvrr",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 2,
+  "regions_added": 0,
+  "cost_usd": 0.00711,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   13
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
