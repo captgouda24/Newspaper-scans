@@ -1,0 +1,123 @@
+{
+ "issue": "ML_sn82016419_18750122e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10280,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.886,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472979:1875012201:0313"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9542,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472979:1875012201:0314"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9033,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.851,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472979:1875012201:0315"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4779,
+   "ocr_real_words": 0.82,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.107,
+   "ocr_q": 0.784,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212472979:1875012201:0316"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82016419_18750122_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.147,
+    0.417,
+    0.264,
+    0.53
+   ],
+   "ocr_hint": "Hams 5\nM augar cured l.\" 55\nw canvas-s !Sa2.\"i\nDried Beef 15a20\nChlcken, live per tiz sfl.00 1..V)\nTurkeys, ' \" 0s4\nGeese. \" OS .10\nChickens dressed \"a.7",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18750122_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.745,
+    0.58,
+    0.862,
+    0.763
+   ],
+   "ocr_hint": "Country Produce lioulit\nliny his goods for rasa and oclls at\nthe v cr lowest cash prices.\nEmporia Candy Factory !\nJF,01liM 13 Ott .JJ5f,\nMamil.ir.Uirem of cliol",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.006,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
