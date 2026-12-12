@@ -1,0 +1,119 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn82014635_18960915e1_R",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.68,
+    0.06,
+    0.83,
+    0.32
+   ],
+   "distant": true,
+   "heading": null,
+   "market_place": "New York",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 1262.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.68,
+    0.32,
+    0.83,
+    0.53
+   ],
+   "distant": true,
+   "heading": "ST. LOUIS MARKETS.",
+   "market_place": "St. Louis",
+   "date_text": "Sept. 14",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Saint Louis",
+    "state": "MO",
+    "lat": 38.6272733,
+    "lon": -90.1978889,
+    "miles": 393.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.68,
+    0.53,
+    0.83,
+    0.55
+   ],
+   "distant": true,
+   "heading": "NEW ORLEANS MARKETS",
+   "market_place": "New Orleans",
+   "date_text": "Sept. 14",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New Orleans",
+    "state": "LA",
+    "lat": 29.9546482,
+    "lon": -90.075072,
+    "miles": 677.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.68,
+    0.55,
+    0.83,
+    0.69
+   ],
+   "distant": true,
+   "heading": "FOREIGN MARKETS",
+   "market_place": "Liverpool; London",
+   "date_text": "Sept. 14",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Liverpool",
+    "state": null,
+    "lat": null,
+    "lon": null,
+    "miles": null,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The first block (top of page, heading not visible) is probably a New York wire report: live stock, hay, provisions and coffee. The market_place is inferred. The weather item is not a market report."
+}
