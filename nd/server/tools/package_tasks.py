@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Turn accepted nd results into the folders the project queue takes, with no further reading.
-Usage: package_tasks.py <coordinator data dir> [--task ID ...] [--jobs N] [--loop SECONDS]
+Usage: package_tasks.py <coordinator data dir> [--jobs N] [--loop SECONDS] [--again] [--task ID ...]
+--again: package everything once more, also what is up to date. Do it once when an edition's run has finished: a
+task packaged while its neighbour was not read yet could not look over its edge (neighbour_heads).
 
 For every accepted task that has a trace (worker 0.4.0 on) and no up-to-date package (PACKAGER), package() builds the
 task's rows again from the two stored readings, with the rules of this checkout:
@@ -115,7 +117,19 @@ def recover_cities(trace, work):
     return named
 
 
-def package(data, task, sub_id, path, summary, carry=None):
+def neighbour_heads(data, task, where):
+    """The running heads kept in the traces of the tasks just before and after `task` (worker 0.6.0 on), so that the
+    town rules can look one page over a task's edge: {} when those tasks are not read yet or hold none.
+    `where`: {task id: results path} of the accepted tasks."""
+    m = re.match(r"(D.+_)(\d{4})$", task); out = {}
+    for step in (-2, 2):
+        nb = f"{m.group(1)}{int(m.group(2)) + step:04d}" if m else None
+        try: out.update(dun_trace.load(data / where[nb] / nb / "trace.json.gz").get("running_heads") or {})
+        except (KeyError, OSError, ValueError): pass
+    return out
+
+
+def package(data, task, sub_id, path, summary, carry=None, where=None):
     """Build the package of one task. The rows are built again from the stored readings (rebuild_task.py: sanitising,
     towns and build_rows.py as they are in this checkout), with the running heads of the volume (<data>/running_heads/,
     read by running_heads.py for results older than worker 0.6.0) and those the worker stored in the trace, and with
@@ -125,7 +139,7 @@ def package(data, task, sub_id, path, summary, carry=None):
     t = dun_trace.load(tr); log = open(dst / "package.log", "w")
     try: vol = json.load(open(data / "running_heads" / f"{t['loc_id']}.json"))
     except (OSError, ValueError): vol = {}
-    heads = {**vol, **(t.get("running_heads") or {})}; hf = None
+    heads = {**vol, **neighbour_heads(data, task, where or {}), **(t.get("running_heads") or {})}; hf = None
     if heads: hf = dst / "heads.json"; json.dump(heads, open(hf, "w"), ensure_ascii=False)
     cf = None
     if t.get("city_headings"): cf = dst / "city_headings.json"; json.dump(t["city_headings"], open(cf, "w"), ensure_ascii=False)
@@ -164,7 +178,7 @@ def package(data, task, sub_id, path, summary, carry=None):
     return entry
 
 
-def package_volume(data, tasks):
+def package_volume(data, tasks, where=None):
     """Package the tasks of one volume in page order, each with what the task before it carried out (from this run, or
     from that task's package when it is up to date). `tasks`: [(task, submission id, path, summary)]."""
     done = []
@@ -175,7 +189,7 @@ def package_volume(data, tasks):
                 x = json.load(open(data / "submissions" / f"{m.group(1)}{int(m.group(2)) - 2:04d}" / "entry.json"))
                 if x.get("packager") == PACKAGER: carry = x.get("carry_out")
             except (OSError, ValueError): pass
-        try: e = package(data, task, sub_id, path, summary, carry)
+        try: e = package(data, task, sub_id, path, summary, carry, where)
         except Exception as ex: print(f"packaging {task} failed: {ex!r}", flush=True); e = None
         if e: done.append(e)
     return done
@@ -298,7 +312,7 @@ def finish(data):
     return n
 
 
-def pending(data, con, only=None):
+def pending(data, con, only=None, again=False):
     todo = []
     for task, sub_id, path, summary in accepted(con):
         if only and task not in only: continue
@@ -306,7 +320,7 @@ def pending(data, con, only=None):
         e = data / "submissions" / task / "entry.json"
         try:
             x = json.load(open(e))
-            if x.get("submission_id") == sub_id and x.get("packager") == PACKAGER: continue      # already packaged from this reading
+            if x.get("submission_id") == sub_id and x.get("packager") == PACKAGER and not again: continue      # already packaged from this reading
         except (OSError, ValueError): pass
         todo.append((task, sub_id, path, summary))
     return todo
@@ -326,15 +340,16 @@ def main():
     a = sys.argv[1:]
     opt = lambda n, d=None: a[a.index(n) + 1] if n in a else d
     data = Path(a[0]).expanduser(); jobs = int(opt("--jobs", 4)); loop = opt("--loop")
-    only = set(a[a.index("--task") + 1:]) if "--task" in a else None
+    only = set(a[a.index("--task") + 1:]) if "--task" in a else None; again = "--again" in a
     (data / "submissions").mkdir(exist_ok=True)
     while True:
-        con = sqlite3.connect(f"file:{data / 'nd.sqlite3'}?mode=ro", uri=True); todo = pending(data, con, only); con.close()
+        con = sqlite3.connect(f"file:{data / 'nd.sqlite3'}?mode=ro", uri=True); todo = pending(data, con, only, again)
+        where = {t: p for t, _, p, _ in accepted(con)}; con.close(); again = False
         if todo:
             vols = {}
             for t in todo: vols.setdefault(re.sub(r"_\d{4}$", "", t[0]), []).append(t)
             with ThreadPoolExecutor(jobs) as ex:              # the volumes side by side, each in page order
-                done = [e for es in ex.map(lambda ts: package_volume(data, ts), vols.values()) for e in es]
+                done = [e for es in ex.map(lambda ts: package_volume(data, ts, where), vols.values()) for e in es]
             print(f"{time.strftime('%H:%M')} packaged {len(done)} of {len(todo)} tasks; {batch(data)} packages in all", flush=True)
             print(f"{time.strftime('%H:%M')} finished rows: {finish(data)}", flush=True)
         if not loop: break
