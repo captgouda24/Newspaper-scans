@@ -1,0 +1,188 @@
+{
+ "issue": "ML_adv30372_18990324e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7505,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://dixoncounty.advantage-preservation.com/viewer/GetPdfFile?34358929"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7411,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.007,
+   "ocr_q": 0.952,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://dixoncounty.advantage-preservation.com/viewer/GetPdfFile?34358930"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6103,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.924,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://dixoncounty.advantage-preservation.com/viewer/GetPdfFile?34358931"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5203,
+   "ocr_real_words": 0.801,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.774,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://dixoncounty.advantage-preservation.com/viewer/GetPdfFile?34358932"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4661,
+   "ocr_real_words": 0.85,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.833,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://dixoncounty.advantage-preservation.com/viewer/GetPdfFile?34358933"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7114,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.007,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://dixoncounty.advantage-preservation.com/viewer/GetPdfFile?34358934"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7114,
+   "ocr_real_words": 0.842,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.823,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://dixoncounty.advantage-preservation.com/viewer/GetPdfFile?34358935"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7428,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://dixoncounty.advantage-preservation.com/viewer/GetPdfFile?34358936"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "dixoncounty.advantage-preservation.com",
+  "title_id": "adv30372",
+  "source_title_id": "30372",
+  "source_title": "Emerson Enterprise",
+  "town": "Emerson",
+  "state": "Nebraska",
+  "source_issue": "Padv_dixoncounty_30372_189903_18990324",
+  "source_shard": "20261211-173631_00119",
+  "pages": [
+   1,
+   5
+  ],
+  "page_urls": {
+   "1": "https://dixoncounty.advantage-preservation.com/viewer/GetPdfFile?34358929",
+   "5": "https://dixoncounty.advantage-preservation.com/viewer/GetPdfFile?34358933"
+  }
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "adv30372_18990324_e1_s01",
+    "box": [
+     0.423,
+     0.678,
+     0.996,
+     1
+    ],
+    "ocr_hint": "MARKET QUOTATIONS. 'nod Sioux, for abusing his white wi\nChicago\u2014Cattle, common to prime, arrest, killing one Indian )>oticeman and led. was held a few nights si",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   5
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 2,
+  "regions_added": 0,
+  "cost_usd": 0.00332,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
