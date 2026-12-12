@@ -1,0 +1,88 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2017270205_18971104e1",
+ "pages_checked": [
+  5,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.15,
+    0.84,
+    0.3,
+    0.94
+   ],
+   "distant": false,
+   "heading": "Hay Market.",
+   "market_place": "Omaha",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Hay",
+     "grade_text": "Upland",
+     "price_text": "$6½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hay",
+     "grade_text": "midland",
+     "price_text": "$5",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Rye straw",
+     "grade_text": null,
+     "price_text": "$4½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": "No. 2",
+     "price_text": "21c",
+     "per_text": "per bu",
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": "No. 3 white",
+     "price_text": "18c",
+     "per_text": "per bu",
+     "side": "buying",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Omaha",
+    "state": "NE",
+    "lat": 41.2586096,
+    "lon": -95.937792,
+    "miles": 50.3,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "A market report headed \"THE MARKETS\" (Kansas City Grain and Live Stock, etc.) is visible on page 5 overview (image 9) in the upper-right area, but falls outside the bounding boxes of the detail crops provided (images 1-4), so it could not be reliably transcribed; it may need a dedicated crop to read."
+}
