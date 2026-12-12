@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn95077631_18940328e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4252,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.907,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_flint_ver01:data:sn95077631:00296023991:1894032801:0787"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4875,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.91,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_flint_ver01:data:sn95077631:00296023991:1894032801:0788"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6448,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_flint_ver01:data:sn95077631:00296023991:1894032801:0789"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6477,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.855,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_flint_ver01:data:sn95077631:00296023991:1894032801:0790"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95077631_18940328_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.696,
+    0.728,
+    0.823,
+    0.885
+   ],
+   "ocr_hint": "Farm Produce Hotight.\nM. -JOHNSTON.\n).\nFEED STORE.\nSecond aud Lockwood streets.\nELECTION NOTICE.\nTo the Electors of the County of Al Alpena. -\npena. Alpena. Not",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn95077631_18940328_e1_s02",
+    "box": [
+     0.597,
+     0.332,
+     0.722,
+     0.479
+    ],
+    "ocr_hint": "Tha following quotations aopled\nfrom the Detroit Free Press i\nApples, 15.00 to $7.00 per barrel.\nButter, Ifle to J3e per pound.\nFowls, 8c to 10c per pound.\nTurk",
+    "distant_cities": [
+     "detroit"
+    ]
+   }
+  ]
+ }
+}

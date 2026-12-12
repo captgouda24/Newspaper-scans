@@ -1,0 +1,148 @@
+{
+ "issue": "ML_sn84020107_19210809e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4244,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.933,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014680:1921080901:0644"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3513,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.908,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014680:1921080901:0645"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3294,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014680:1921080901:0646"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1550,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.069,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014680:1921080901:0647"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 4243,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.077,
+   "ocr_q": 0.89,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014680:1921080901:0648"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1524,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014680:1921080901:0649"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19210809_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.557,
+    0.144,
+    0.701,
+    0.236
+   ],
+   "ocr_hint": "Better Markets for Farm Products,\n** \u201cFrozen Credits\u201d Thawed,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19210809_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.319,
+    0.431,
+    0.593,
+    0.695
+   ],
+   "ocr_hint": "Cream ...... 38c\nEggs .i-.'.-j,;..;.,.. 25c\nHens ...a.24c\nSprings .-.. F4c\nOld roosters . 11c\nGeese ........ 5c\nDucks .\u2014.'.. 3.c\nTurkeys _\u201e.l.......-....-- 18c\n",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 5,
+    "page_id": "sn84020107_19210809_e1_s05",
+    "box": [
+     0.32,
+     0.864,
+     0.467,
+     0.995
+    ],
+    "ocr_hint": "'* Kansas City, * Aug. \u2022 9.-~Cattle re- \u2018\nceipts, 15,000; market / steady;\nsteers, $7.75 @10.10,; cows & heff^\ners, $1.50@9.25; , Stockers & feed feeders. -\ners",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ]
+ }
+}

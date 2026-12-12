@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn84020107_19200720e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3804,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014667:1920072001:0585"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2580,
+   "ocr_real_words": 0.948,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.952,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014667:1920072001:0586"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 4384,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.077,
+   "ocr_q": 0.889,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014667:1920072001:0587"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3087,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014667:1920072001:0588"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19200720_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.494,
+    0.373,
+    0.671,
+    0.633
+   ],
+   "ocr_hint": "Kansas t'lt.v tosh. Grain Markets\nWheat\u2014Unchanged; receipts. 173\ncars.\nCorn\u2014Unchanged to 3 up: re receipts. -\nceipts. receipts. 33 cars.\nOats\u20141 *% lower: receip",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84020107_19200720_e1_s03",
+    "box": [
+     0.496,
+     0.145,
+     0.671,
+     0.287
+    ],
+    "ocr_hint": "Omaha. July 20.\u2014Cattle receipts.\n4,500: market, steady to lower;\nsteers, $9 (h 16.25: cows and heifers,\n$1 (<(\u2022 12.75; stoekers and feeders,\n'$6.5o (o 11; calve",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ]
+ }
+}
