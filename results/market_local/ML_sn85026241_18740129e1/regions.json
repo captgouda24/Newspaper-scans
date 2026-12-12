@@ -1,0 +1,123 @@
+{
+ "issue": "ML_sn85026241_18740129e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9026,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.863,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775435:1874012901:0240"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8339,
+   "ocr_real_words": 0.793,
+   "ocr_clean": 0.927,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.751,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775435:1874012901:0241"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 8,
+   "ocr_words": 9374,
+   "ocr_real_words": 0.788,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.079,
+   "ocr_q": 0.756,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775435:1874012901:0242"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7679,
+   "ocr_real_words": 0.782,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.754,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775435:1874012901:0243"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026241_18740129_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.149,
+    0.868,
+    0.277,
+    0.969
+   ],
+   "ocr_hint": "Belmont Farmer, of 1847, shows that\nthe price of butter in thoso days in\nBridgeport was 13 cents, eggs 5 cents,\nflour $4,25 per bbl., hams 10 cents, and",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026241_18740129_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.483,
+    0.475,
+    0.618,
+    0.992
+   ],
+   "ocr_hint": "Corn Meal. ewt 1 h\nDressed Hogs, V ft.\nFlour, bbl 7008 50\nOofteb Oreen Choice S4e prime 3c; good\n8081c; fair mWZ Java 41c Roasted-iu pa papers, - Grain We conti",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.0075,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
