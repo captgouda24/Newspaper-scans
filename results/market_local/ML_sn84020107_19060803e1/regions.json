@@ -1,0 +1,71 @@
+{
+ "issue": "ML_sn84020107_19060803e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00542866354:1906080301:0128"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00542866354:1906080301:0129"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00542866354:1906080301:0130"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00542866354:1906080301:0131"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn84020107_19060803_e1_s01",
+    "box": [
+     0.571,
+     0.646,
+     0.712,
+     0.996
+    ],
+    "ocr_hint": "Ribs\u2014Sept.. $11.07;' Oct., $8.85.\nChicago cash prices: Wheat, No. 2 hard,\n71%0\"2c: corn. No. 2 cash, 3O%051c; oats.\nNo. 2 cash, new, 30c.\nChicago Live Stock.\nCh",
+    "distant_cities": [
+     "chicago"
+    ]
+   },
+   {
+    "page_seq": 4,
+    "page_id": "sn84020107_19060803_e1_s04",
+    "box": [
+     0.576,
+     0.724,
+     0.718,
+     0.845
+    ],
+    "ocr_hint": "Kansas City Cash Market\nNo,Shard wheat.68\u201470\nNo. 3 \u201c - ...67X-69\nNo. 4 \" \u201c 87-67X\nNo. 2 yellow corn...48X\nNo. 2 white corn . .49X\u201449*\nNo. 2 \u201c *\u2022 .. 49)4\nNo. 2 m",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ]
+ }
+}
