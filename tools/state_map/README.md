@@ -1,0 +1,40 @@
+# State newspaper-and-markets map (Kansas, Nebraska)
+
+One interactive page per state: a pin per Chronicling America (CA) paper town, a year slider (1868-1922, arrow keys
+step it), railroads that draw in by Atack map year plus inferred stops, papers the LoC US Newspaper Directory lists
+but CA lacks (grey rings), and a town panel with year-by-year coverage strips and home-town price charts with a
+commodity checklist. Generalized from `tools/kansas_map/` on `claude/print-run-gaps`; `--state KS` rebuilds the
+Kansas page (checked against the published Kansas build: identical except that "Soldier's Letter (Kansas City, Mo.)",
+a Missouri title filed under Kansas, is now left out, which also moves three non-CA Fort Riley titles from the
+Missouri line to Fort Riley).
+
+Settings per state are in `states.py`. Run, from any folder, with `<work>` = a scratch folder:
+
+```
+python3 geo.py     --state NE --work <work>   # county/state outlines -> data/geo.json   (needs <work>/dl/counties-10m.json)
+python3 extract.py --state NE --work <work>   # market_local rows + issue facts       (needs <work>/q, data/done_ml.txt)
+python3 build.py   --state NE --work <work>   # site/data.json                        (needs data/rows.parquet)
+python3 rail.py    --state NE --work <work>   # railroads, stops, town arrival        (needs <work>/rr)
+python3 nonca.py   --state NE --work <work>   # papers not in CA, lineage gaps
+python3 page.py    --state NE --work <work>   # site/index.html from the index.html template
+NODE_PATH=$(npm root -g) node shot.js <work>/site <work>/shots    # Playwright check
+```
+
+Inputs (all in git or on HF; copy into `<work>`):
+- `q`: a sparse clone of `queue-state` (`git clone --shared --no-checkout <main checkout> q`, fetch
+  `refs/remotes/origin/queue-state`, `git sparse-checkout set --cone` with `queue.SPARSE_CONE`); `data/done_ml.txt`
+  = `git ls-tree --name-only queue-state done/` (ML_ ids).
+- `data/rows.parquet`: the analysis panel (`output/analysis_panel/rows.parquet`, claude/analysis-panel), for repairs.
+- `dl/counties-10m.json`: us-atlas 3.0 (Census 2017 cartographic boundaries).
+- `rr/atack/RR1826-1911Modified103123.shp`: Atack railroad GIS (`data/raw/maps/atack/`, claude/maps);
+  `rr/tra.csv.gz`: `data/national/town_rail_arrival.csv.gz` (claude/rail-arrival).
+- `NS_GAPS`: `output/print_run_gaps/` (claude/print-run-gaps); `NS_UNIVERSE`: `titles_universe.csv` from
+  `output/analysis_panel/universe/code/coverage.py` (claude/analysis-panel); for Nebraska also `ne_digitized.csv`
+  beside it (= `output/analysis_panel/nebraska/nebraska_digitized_newspapers.csv`, the NebraskAccess list).
+
+Nebraska differences: most Nebraska directory records are catalogued from History Nebraska microfilm (format
+"microfilm"), which the print-run-gap universe leaves out, so `nonca.py` adds those film records (same date rule),
+skipping any that repeat a print or CA title in the same town. A non-CA title's source line names the NebraskAccess
+platform when the title is on that list (same town, similar title, overlapping years), else History Nebraska film if
+the directory lists an NHT holding. CA titles filed under the state whose place qualifier names another state, or
+whose coordinates fall off the page, are left out (`build.py` prints them).
