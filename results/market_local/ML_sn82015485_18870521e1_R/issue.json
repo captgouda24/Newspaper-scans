@@ -1,0 +1,107 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn82015485_18870521e1_R",
+ "pages_checked": [
+  1,
+  2,
+  4,
+  6,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.34,
+    0.62,
+    0.527,
+    0.905
+   ],
+   "distant": true,
+   "heading": "MARKET REPORTS. Kansas City Grain and Produce Market.",
+   "market_place": "Kansas City",
+   "date_text": "KANSAS CITY, MAY 17, 1887.",
+   "source_text": "Live Stock Indicator reports",
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 281.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.34,
+    0.905,
+    0.527,
+    0.97
+   ],
+   "distant": true,
+   "heading": "Kansas City Live Stock Market.",
+   "market_place": "Kansas City",
+   "date_text": "KANSAS CITY, MAY 17, 1887.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 281.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.66,
+    0.325,
+    0.805,
+    0.36
+   ],
+   "distant": false,
+   "heading": "Jewell County Republican:",
+   "market_place": "Jewell County",
+   "date_text": null,
+   "source_text": "Jewell County Republican",
+   "note": "Item in KANSAS STOCK AND FARM column: \"Hay is a scarce commodity in this market. It goes quick at $10 a ton. In the north part of the county it will probably be worth $15 if the railroaders go to work.\"",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Hay",
+     "grade_text": null,
+     "price_text": "$10",
+     "per_text": "a ton",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Jewell County",
+    "state": null,
+    "lat": null,
+    "lon": null,
+    "miles": null,
+    "tier": "unknown",
+    "terminal": false,
+    "cls": "unknown"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 4,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 1 Thomas Caddick store ad (highest market prices for country produce, no prices) and page 2 City Meat Market ad (best prices paid, cash paid for hides, no prices) skipped. Page 4 Trego county statistics skipped. Jewell County hay item: speculative '$15 if the railroaders go to work' not transcribed as a row."
+}
