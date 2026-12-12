@@ -1,0 +1,157 @@
+{
+ "issue": "ML_sn84020107_19160909e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3305,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.95,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014813:1916090901:0074"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2977,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.941,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014813:1916090901:0075"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3031,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.926,
+   "ocr_digits": 0.141,
+   "ocr_q": 0.871,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014813:1916090901:0076"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2723,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.927,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014813:1916090901:0077"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3649,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.926,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014813:1916090901:0078"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2035,
+   "ocr_real_words": 0.955,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.961,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014813:1916090901:0079"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19160909_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.506,
+    0.749,
+    0.677,
+    0.927
+   ],
+   "ocr_hint": "Wheat .$1.44\nYellow corn ..78c\nWhite corn .78c\nMixed corn ..75c\nOats . 6.39c Hens, per pound.13 %c\nSprings, 1% to 2% lbs.16c\nTurkeys, first grade.16c\nOld cocks.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19160909_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.509,
+    0.402,
+    0.677,
+    0.534
+   ],
+   "ocr_hint": "South Omaha, Sept. 9.\u2014Cattle\u2014\nReceipts 150; market steady; steers\n$6.25 to 10.75; cows and heifers\n$4.50 to 7.25; Stockers and feederj\n$6.00 to 8.25; calves $8.",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84020107_19160909_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.649,
+    0.559,
+    0.943,
+    0.67
+   ],
+   "ocr_hint": "Wisconsin Pedigree Winter Rye...$1.40 per bu.\nAlfalfa, New Crop Seed.$12.00 per bu.\nMedium Red Clover.$12.00 per bu.\nTimothy...$3.00 per bu.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.01059,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
