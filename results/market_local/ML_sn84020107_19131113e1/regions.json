@@ -1,0 +1,176 @@
+{
+ "issue": "ML_sn84020107_19131113e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3158,
+   "ocr_real_words": 0.963,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.974,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014771:1913111301:0096"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1404,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.922,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014771:1913111301:0097"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 1252,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.161,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014771:1913111301:0098"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2237,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014771:1913111301:0099"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2800,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014771:1913111301:0100"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2753,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.061,
+   "ocr_q": 0.91,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014771:1913111301:0101"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19131113_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.348,
+    0.399,
+    0.517,
+    0.542
+   ],
+   "ocr_hint": "Wheat . 74c\nWhite oats. 40c\nMixed oats. 40c\nCorn .65c\nSprings per .pound. 9c\nHens, per pound. 9c\nDucks, per pound. 10c\n'leese, per pound..'.... 7c\nTurkeys, per ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84020107_19131113_e1_s03",
+    "box": [
+     0.348,
+     0.038,
+     0.518,
+     0.204
+    ],
+    "ocr_hint": "Kansas City, Kas., Nov. 13.\u2014Cat 13.\u2014Cattle\u2014Receipts -\ntle\u2014Receipts 13.\u2014Cattle\u2014Receipts 25,000; market steady;\nsteers $S.75 to 9.40; cows and heif heifers -\ners ",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.01124,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   12,
+   19,
+   20
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
