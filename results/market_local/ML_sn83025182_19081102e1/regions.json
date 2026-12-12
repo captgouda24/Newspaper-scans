@@ -1,0 +1,175 @@
+{
+ "issue": "ML_sn83025182_19081102e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3379,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_allison_ver01:data:sn83025182:00295877261:1908110201:0213"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1017,
+   "ocr_real_words": 0.865,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.85,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_allison_ver01:data:sn83025182:00295877261:1908110201:0214"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4832,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.876,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_allison_ver01:data:sn83025182:00295877261:1908110201:0215"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5234,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_allison_ver01:data:sn83025182:00295877261:1908110201:0216"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3755,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_allison_ver01:data:sn83025182:00295877261:1908110201:0217"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4110,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.914,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_allison_ver01:data:sn83025182:00295877261:1908110201:0218"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3349,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.901,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_allison_ver01:data:sn83025182:00295877261:1908110201:0219"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2983,
+   "ocr_real_words": 0.951,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.951,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_allison_ver01:data:sn83025182:00295877261:1908110201:0220"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn83025182_19081102_e1_s03",
+    "box": [
+     0.547,
+     0.831,
+     0.71,
+     0.98
+    ],
+    "ocr_hint": "CHICAGO, Nov. 2.\u2014Cattle. 15.000\n20c higher beeves, $4.95@7.50\nstockers, $2.50@4.50.\nHogs\u201440.00C 10c higher light,\n$5.15\u00ae5.S5 heavy, $5.G5@6.15 pigs\n$3.25@4.80.\n",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.01212,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
