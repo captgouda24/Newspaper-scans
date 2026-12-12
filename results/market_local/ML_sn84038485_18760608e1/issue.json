@@ -1,0 +1,165 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84038485_18760608e1",
+ "pages_checked": [
+  1
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.32,
+    0.73,
+    0.43,
+    0.77
+   ],
+   "distant": true,
+   "heading": null,
+   "market_place": "St. Louis",
+   "rows": [],
+   "place": {
+    "place": "Saint Louis",
+    "state": "MO",
+    "lat": 38.6272733,
+    "lon": -90.1978889,
+    "miles": 264.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.84,
+    0.84,
+    0.95,
+    0.88
+   ],
+   "distant": true,
+   "heading": "NEW YORK.",
+   "market_place": "New York",
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 965.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.84,
+    0.88,
+    0.95,
+    0.94
+   ],
+   "distant": true,
+   "heading": "CHICAGO.",
+   "market_place": "Chicago",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 253.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.84,
+    0.94,
+    0.95,
+    0.97
+   ],
+   "distant": false,
+   "heading": "EAST LIBERTY.",
+   "market_place": "East Liberty",
+   "date_text": null,
+   "source_text": null,
+   "note": "Under column heading THE MARKETS.",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "CATTLE",
+     "grade_text": "Best",
+     "price_text": "$5.30@$5.50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "CATTLE",
+     "grade_text": "Medium",
+     "price_text": "5.00@5.[1]5",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "HOGS",
+     "grade_text": "Yorkers",
+     "price_text": "6.00@6.20",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "HOGS",
+     "grade_text": "Philadelphias",
+     "price_text": "6.50@6.75",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "SHEEP",
+     "grade_text": "Best (shorn)",
+     "price_text": "5.50@5.80",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "SHEEP",
+     "grade_text": "Medium",
+     "price_text": "4.00@5.25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Pittsburgh",
+    "state": "PA",
+    "lat": 40.4406248,
+    "lon": -79.9958864,
+    "miles": 662.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "In zoom2.jpg, NEW YORK., CHICAGO., and EAST LIBERTY. appear under the umbrella heading THE MARKETS. (bbox [0.84, 0.83, 0.95, 0.84]). East Liberty (Pittsburgh stockyards) is transcribed in full because neither Pittsburgh nor East Liberty is on the big-exchange exception list. On the Hogs Philadelphias line, a stray closing parenthesis is printed after Philadelphias; on Cattle Medium, the tens-of-cents digit of 5.[1]5 is broken/partially missing; on Hogs Yorkers, the decimal point in 6.20 did not ink."
+}
