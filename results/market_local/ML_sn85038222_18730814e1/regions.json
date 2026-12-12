@@ -1,0 +1,101 @@
+{
+ "issue": "ML_sn85038222_18730814e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 0,
+   "ocr_real_words": 0.0,
+   "ocr_clean": 0.0,
+   "ocr_digits": 0.0,
+   "ocr_q": 0.0,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_kent_ver02:data:sn85038222:00280774911:1873081401:0561"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3543,
+   "ocr_real_words": 0.823,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.793,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_kent_ver02:data:sn85038222:00280774911:1873081401:0562"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3595,
+   "ocr_real_words": 0.777,
+   "ocr_clean": 0.922,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.732,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_kent_ver02:data:sn85038222:00280774911:1873081401:0563"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6469,
+   "ocr_real_words": 0.815,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.795,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_kent_ver02:data:sn85038222:00280774911:1873081401:0564"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038222_18730814_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.435,
+    0.773,
+    0.578,
+    0.895
+   ],
+   "ocr_hint": "McArthur Market.\nFlour, per suck $100\nCorn\nOuts\nWheat 1.30a 1.40\nBoans 2.5U3.U0\nI'otatoej 1.00\nDried Apples 75",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00773,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
