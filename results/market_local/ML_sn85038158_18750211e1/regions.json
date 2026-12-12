@@ -1,0 +1,153 @@
+{
+ "issue": "ML_sn85038158_18750211e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8321,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.914,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283612:1875021101:0027"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12840,
+   "ocr_real_words": 0.948,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.963,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283612:1875021101:0028"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 8,
+   "ocr_words": 12752,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.861,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283612:1875021101:0029"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 9146,
+   "ocr_real_words": 0.862,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.067,
+   "ocr_q": 0.85,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283612:1875021101:0030"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18750211_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.536,
+    0.333,
+    0.655,
+    0.525
+   ],
+   "ocr_hint": "Potatoes, ' SOa 89\nSweet I'otatoes, bnsh il SS\nWhite Beans bushel 1 sa 1 Ml\nDried Apples, lb 4a 6\n\" Peaches Ta 8\nGreen Apples 60s 1 (10\nFeathers, lb..... ......",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18750211_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.536,
+    0.505,
+    0.654,
+    0.631
+   ],
+   "ocr_hint": "RETAIL PRICES OF GROCERIES A PRODUCE,\nGroceries and other articles retail from stores at\nthe following prices:\nSnirar. N. O. It. 9a 10\nKeiiued, Crushed & Powder",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85038158_18750211_e1_s03",
+    "box": [
+     0.652,
+     0.34,
+     0.777,
+     0.95
+    ],
+    "ocr_hint": "The Markets.\nNEW YORK.\nNative Stkeks . 9 UK\nSheep - 6 b-X\nHOGS City dressed. 8;g(9 9\nW estern dressed o im e\nCotton Middling npland.. 15J( 15,7-8\nFLOUR Superfin",
+    "distant_cities": [
+     "chicago",
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00667,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
