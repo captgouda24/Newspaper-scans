@@ -1,0 +1,119 @@
+{
+ "issue": "ML_sn84028194_18731122e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12885,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.895,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296028988:1873112201:0508"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12056,
+   "ocr_real_words": 0.835,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.83,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296028988:1873112201:0509"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 10993,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.812,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296028988:1873112201:0510"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9886,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.872,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:00296028988:1873112201:0511"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028194_18731122_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.548,
+    0.731,
+    0.653,
+    0.834
+   ],
+   "ocr_hint": "White Wheat. ..1 45 1 55\nKed Wheat... . .1 35 1 40\nKyc..-\nCorn, shelled \". 68 . 70\nCorn, ear, New,fi ' .. 50 60\nOats, .. 40 45\nButter .. 28 33\nLard .. '' 11",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028194_18731122_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.645,
+    0.147,
+    0.761,
+    0.244
+   ],
+   "ocr_hint": "PociTBY Chickens scarce and steartv nt 8ida\n9c live weight; Turkeys 910e; Docks Bioc;\nDressed Chickens 10c; do. THrkeys, lSf513e; do.\nducks lSc; Geese, each, 75",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00358,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
