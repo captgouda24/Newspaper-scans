@@ -1,0 +1,78 @@
+{
+ "issue": "ML_sn84020107_19090610e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014898:1909061001:0654"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 5,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014898:1909061001:0655"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014898:1909061001:0656"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014898:1909061001:0657"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19090610_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.175,
+    0.395,
+    0.32,
+    0.875
+   ],
+   "ocr_hint": "Today\u2019s Kansas City Markets.\nNo. 2 hard wheat . . . 1.39 to 1.45\nNo. 3 hard wheat .... 1.38 to 1.42\nNo. 4 hard wheat .... 1.15 to 1.37\nNo. 2 white corn.73 1-4\nN",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84020107_19090610_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.175,
+    0.464,
+    0.25,
+    0.563
+   ],
+   "ocr_hint": "Corn G5c to 66c.\nWheat, $1.20.\nOats, 52c.\nHogs, $6.70.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2,
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00746,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
