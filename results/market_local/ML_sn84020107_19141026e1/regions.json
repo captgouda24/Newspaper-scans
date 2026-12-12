@@ -1,0 +1,201 @@
+{
+ "issue": "ML_sn84020107_19141026e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3237,
+   "ocr_real_words": 0.949,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.96,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014783:1914102601:0428"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3250,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014783:1914102601:0429"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 4437,
+   "ocr_real_words": 0.942,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.061,
+   "ocr_q": 0.938,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014783:1914102601:0430"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2660,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014783:1914102601:0431"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2814,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014783:1914102601:0432"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4194,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.927,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014783:1914102601:0433"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19141026_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.343,
+    0.749,
+    0.51,
+    0.955
+   ],
+   "ocr_hint": "Oaah Poultry and Produce.\nFurnished by the Beatrice Ponltyy\nand Cold Storage Co.\nSprings per pound. 9c\nOld roosters.5c\nHens, per pound. 9c\nDucks per pound .7c\nG",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19141026_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.344,
+    0.699,
+    0.508,
+    0.927
+   ],
+   "ocr_hint": "Iiocal Wheat Market.\nFurnished l$y Black Bros.\nWheat.$1.00\nDecal Grain Market.\nFurnished by the Pease Grata and\nSeed Co\nWhite corn.60c\nYellow corn. 60c\nMixed co",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84020107_19141026_e1_s03",
+    "box": [
+     0.343,
+     0.375,
+     0.511,
+     0.513
+    ],
+    "ocr_hint": "South Omaha, Oct. 26.\u2014-Cattle\u2014\nReceipts 8,500; market steady to 5\nto 15 cents higher; steers $0.00 to\n10.50; cows and heifers $5.50 to\n6.35; stockers and feeder",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.344,
+     0.699,
+     0.508,
+     0.927
+    ],
+    "ocr_hint": "Iiocal Wheat Market.\nFurnished l$y Black Bros.\nWheat.$1.00\nDecal Grain Market.\nFurnished by the Pease Grata and\nSeed Co\nWhite corn.60c\nYellow corn. 60c\nMixed co"
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0106,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   12,
+   19,
+   20
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
