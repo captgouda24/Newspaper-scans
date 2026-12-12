@@ -1,0 +1,153 @@
+{
+ "issue": "ML_unl2016270207_19010705e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3488,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.091,
+   "ocr_q": 0.947,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2F2016270207%2F00000000021%2F1901070501%2F0329.jp2"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4617,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.945,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2F2016270207%2F00000000021%2F1901070501%2F0330.jp2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4771,
+   "ocr_real_words": 0.946,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.949,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2F2016270207%2F00000000021%2F1901070501%2F0331.jp2"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3004,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2F2016270207%2F00000000021%2F1901070501%2F0332.jp2"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5412,
+   "ocr_real_words": 0.964,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.005,
+   "ocr_q": 0.98,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2F2016270207%2F00000000021%2F1901070501%2F0333.jp2"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4063,
+   "ocr_real_words": 0.826,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.798,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2F2016270207%2F00000000021%2F1901070501%2F0334.jp2"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "unl2016270207_19010705_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.66,
+    0.268,
+    0.82,
+    0.448
+   ],
+   "ocr_hint": "Sheep The following quotations are\ngiven: Choice wethers, t3.3r.1i3.jj; fair to\ngood wethers. $C.Xfa 3.20; choice ewes, 12.75\n5(3.10; fiiir to good. $2.25f:2.7j",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "unl",
+  "host": "nebnewspapers.unl.edu",
+  "title_id": "unl2016270207",
+  "source_title_id": "2016270207",
+  "source_title": "Plattsmouth weekly journal",
+  "town": "Plattsmouth",
+  "state": "Nebraska",
+  "source_issue": "ML_2016270207_19010705e1",
+  "source_shard": "2016270207",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2F2016270207%2F00000000021%2F1901070501%2F0331.jp2/full/pct:75/0/default.jpg"
+  }
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "unl2016270207_19010705_e1_s03",
+    "box": [
+     0.662,
+     0.016,
+     0.821,
+     0.183
+    ],
+    "ocr_hint": "THE LIVE STOCK MARKET.\nLatest Ouotationa from Sooth Omaha\nCattle There was not a heavy supply\nof cattle, but the market was very slow\nin opening and when traili",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,125 @@
+{
+ "issue": "ML_adv32437_18951001e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3348,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://northplatte.advantage-preservation.com/viewer/GetPdfFile?53623162"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4618,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://northplatte.advantage-preservation.com/viewer/GetPdfFile?53623163"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5911,
+   "ocr_real_words": 0.856,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.834,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://northplatte.advantage-preservation.com/viewer/GetPdfFile?53623164"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4816,
+   "ocr_real_words": 0.85,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.822,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://northplatte.advantage-preservation.com/viewer/GetPdfFile?53623165"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv32437_18951001_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.005,
+    0.221,
+    0.169,
+    0.321
+   ],
+   "ocr_hint": "COUNTRY PRODUCE.\nFLOUR and FEED.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "northplatte.advantage-preservation.com",
+  "title_id": "adv32437",
+  "source_title_id": "32437",
+  "source_title": "North Platte Semi Weekly Tribune",
+  "town": "North Platte",
+  "state": "Nebraska",
+  "source_issue": "Padv_northplatte_32437_189510_18951001",
+  "source_shard": "20261209-162313_00024",
+  "pages": [
+   2,
+   3
+  ],
+  "page_urls": {
+   "2": "https://northplatte.advantage-preservation.com/viewer/GetPdfFile?53623163",
+   "3": "https://northplatte.advantage-preservation.com/viewer/GetPdfFile?53623164"
+  }
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "adv32437_18951001_e1_s03",
+    "box": [
+     0.015,
+     0.895,
+     0.698,
+     0.992
+    ],
+    "ocr_hint": "masculine garb and false whiskers and denies the statement sent out from St. cey Hoffman of Cincinnati as his pri\u00ad steers, t2.aXS4.*r TlT h n svsteers, *2.2533.",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ }
+}
