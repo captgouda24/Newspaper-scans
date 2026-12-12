@@ -1,0 +1,92 @@
+{
+ "issue": "ML_sn84020107_19020325e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 3,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866263:1902032501:0438"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866263:1902032501:0439"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866263:1902032501:0440"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866263:1902032501:0441"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19020325_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.301,
+    0.523,
+    0.448,
+    0.993
+   ],
+   "ocr_hint": "22%c to She higher. Closing prices: ,\nWheat\u2014May, 72%@72%c; July, 73c.\nCorn\u2014May, 58%e; July, 39%c.\nOats\u2014May, 12%e; July, 42%c.\nPork-May, $1B.$3; July, $16.10.\nLa",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84020107_19020325_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.814,
+    0.828,
+    0.958,
+    0.945
+   ],
+   "ocr_hint": "Local Lire stock Markets.\nSteers.*\u2014 t3.50it5.00\nStockers and feeders.. 3.00t\u00a34.00\nCattle, butcher\u2019s stock. . 2.50Q3 50\nBogs. 5 5000 00\nPigs-. 4.5005.26\nEggs.\u2022\u2022\u2022",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00655,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
