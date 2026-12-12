@@ -1,0 +1,119 @@
+{
+ "issue": "ML_sn84028194_18760902e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11898,
+   "ocr_real_words": 0.954,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.969,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:0029602899A:1876090201:0469"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10507,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:0029602899A:1876090201:0470"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9034,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.072,
+   "ocr_q": 0.873,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:0029602899A:1876090201:0471"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12699,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.947,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data:sn84028194:0029602899A:1876090201:0472"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028194_18760902_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.46,
+    0.855,
+    0.576,
+    0.979
+   ],
+   "ocr_hint": "than quotations\nBeiow we give whatever chances have taken\nplace:\nXX spring Wheat Flour do. 5 50\nXX Bed Winter 6 00\nXXX Amber , 6 50\nXXX Pastry Flour ; 7 00\nXXX ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028194_18760902_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.558,
+    0.257,
+    0.674,
+    0.429
+   ],
+   "ocr_hint": "White Wheat 1 15 ... 1 20\nRed Wheat 1 10.... 1 15\nRye... 50\nCorn, shelled 50\nCorn, ear, 70 lbs 50 60\nOats 25 80\nButter 20 25\nLard 13 15\nCheese 10 12\nTallow 6 8\n",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.04253,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
