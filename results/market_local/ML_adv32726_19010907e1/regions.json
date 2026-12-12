@@ -1,0 +1,178 @@
+{
+ "issue": "ML_adv32726_19010907e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 23,
+   "ocr_real_words": 0.0,
+   "ocr_clean": 1.0,
+   "ocr_digits": 0.0,
+   "ocr_q": 0.0,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://sidneypl.advantage-preservation.com/viewer/GetPdfFile?55186727"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 22,
+   "ocr_real_words": 0.0,
+   "ocr_clean": 1.0,
+   "ocr_digits": 0.0,
+   "ocr_q": 0.0,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://sidneypl.advantage-preservation.com/viewer/GetPdfFile?55186728"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 50,
+   "ocr_real_words": 0.0,
+   "ocr_clean": 1.0,
+   "ocr_digits": 0.0,
+   "ocr_q": 0.0,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://sidneypl.advantage-preservation.com/viewer/GetPdfFile?55186729"
+  },
+  {
+   "page_seq": 4,
+   "ocr": false,
+   "note": "no text layer",
+   "src_url": "https://sidneypl.advantage-preservation.com/viewer/GetPdfFile?55186730"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5871,
+   "ocr_real_words": 0.849,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.831,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://sidneypl.advantage-preservation.com/viewer/GetPdfFile?55186731"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5212,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://sidneypl.advantage-preservation.com/viewer/GetPdfFile?55186732"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3904,
+   "ocr_real_words": 0.858,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.861,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://sidneypl.advantage-preservation.com/viewer/GetPdfFile?55186733"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3254,
+   "ocr_real_words": 0.852,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.847,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://sidneypl.advantage-preservation.com/viewer/GetPdfFile?55186734"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv32726_19010907_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.177,
+    0.16,
+    0.865,
+    0.339
+   ],
+   "ocr_hint": "Eggs, per doz............. ........... 1 ing relatives in the city for the past\nButter, per lb.............\nChickens, per doz . . . $2. -10 0 b 3. week.\nHogs, p",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "sidneypl.advantage-preservation.com",
+  "title_id": "adv32726",
+  "source_title_id": "32726",
+  "source_title": "Sidney Telegraph",
+  "town": "Sidney",
+  "state": "Nebraska",
+  "source_issue": "Padv_sidneypl_32726_190109_19010907",
+  "source_shard": "20261211-223408_00125",
+  "pages": [
+   6,
+   8
+  ],
+  "page_urls": {
+   "6": "https://sidneypl.advantage-preservation.com/viewer/GetPdfFile?55186732",
+   "8": "https://sidneypl.advantage-preservation.com/viewer/GetPdfFile?55186734"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   8
+  ],
+  "failed": [],
+  "local_pages": [
+   8
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0018,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   5,
+   8,
+   12
+  ],
+  "dropped": 2,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
