@@ -1,0 +1,97 @@
+{
+ "issue": "ML_sn84020107_19090204e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014898:1909020401:0206"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014898:1909020401:0207"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014898:1909020401:0208"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014898:1909020401:0209"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19090204_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.185,
+    0.859,
+    0.339,
+    0.939
+   ],
+   "ocr_hint": "local Markets.\nWheat . 92\nMixed corn. 51\nYellow corn ... 51\nWhite corn. 52\nMixed oats. 44\nWhite oats. 45\nFrank Gotch Arrives.\nall.",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn84020107_19090204_e1_s02",
+    "box": [
+     0.183,
+     0.714,
+     0.327,
+     0.951
+    ],
+    "ocr_hint": "Pork | .1\nJan. I 17 .Obf 17.05| 16.95[ 16.95\nMayj 17.051 17.06] 16.85| 1'6.90\nKansas City Gash Market.\nNo. 2 hard wheat . 1.03 to 1.08%\nNo. 3 hard wfoeat_1.01 t",
+    "distant_cities": [
+     "kansas city"
+    ]
+   },
+   {
+    "page_seq": 2,
+    "page_id": "sn84020107_19090204_e1_s02",
+    "box": [
+     0.183,
+     0.49,
+     0.328,
+     0.673
+    ],
+    "ocr_hint": "Kansas City Live Stock Market.\nCattle \u2014 Receipts, 7,000, incit inciting -\ning inciting 400 southerns. \u2022 Market 6c to\n10c lower. Native steers, $4.80 to\n6.65; so",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 2,
+    "box": [
+     0.185,
+     0.859,
+     0.339,
+     0.939
+    ],
+    "ocr_hint": "local Markets.\nWheat . 92\nMixed corn. 51\nYellow corn ... 51\nWhite corn. 52\nMixed oats. 44\nWhite oats. 45\nFrank Gotch Arrives.\nall."
+   }
+  ]
+ }
+}
