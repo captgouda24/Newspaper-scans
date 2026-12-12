@@ -1,0 +1,83 @@
+{
+ "issue": "ML_sn84020107_19091004e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014904:1909100401:0390"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014904:1909100401:0391"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014904:1909100401:0392"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014904:1909100401:0393"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19091004_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.432,
+    0.696,
+    0.592,
+    0.935
+   ],
+   "ocr_hint": "Local Grata Market.\nWheat..97c\nYellow corn.55c\nWhite corn.56c\nMisfed corn .*.55c\nWhite oata.36c\nMixed oata...34c\nCash Produce Market 'Today.\nOld hens, per pound",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84020107_19091004_e1_s03",
+    "box": [
+     0.43,
+     0.514,
+     0.576,
+     0.909
+    ],
+    "ocr_hint": "Market 1,600.Market steady.\nWheat 42; corn 386; oats 139.\nEstimate \u2014 Wheat 69; com 511;\noats 254.\nToday's Kansas City Markets.\nNo. 2 hard wheat .. .. 1.0b to 1.",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.432,
+     0.696,
+     0.592,
+     0.935
+    ],
+    "ocr_hint": "Local Grata Market.\nWheat..97c\nYellow corn.55c\nWhite corn.56c\nMisfed corn .*.55c\nWhite oata.36c\nMixed oata...34c\nCash Produce Market 'Today.\nOld hens, per pound"
+   }
+  ]
+ }
+}
