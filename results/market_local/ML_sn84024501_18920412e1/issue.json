@@ -1,0 +1,174 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84024501_18920412e1",
+ "pages_checked": [
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.03,
+    0.165,
+    0.29,
+    0.35
+   ],
+   "distant": true,
+   "heading": "Marketsberetninger.",
+   "market_place": "Chicago",
+   "date_text": "11te April.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 233.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.03,
+    0.165,
+    0.29,
+    0.35
+   ],
+   "distant": true,
+   "heading": "Marketsberetninger.",
+   "market_place": "Minneapolis",
+   "date_text": "11te April.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Minneapolis",
+    "state": "MN",
+    "lat": 44.9799654,
+    "lon": -93.2638361,
+    "miles": 137.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.03,
+    0.355,
+    0.29,
+    0.38
+   ],
+   "distant": true,
+   "heading": "Duluths Hvedepriser.",
+   "market_place": "Duluth",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Duluth",
+    "state": "MN",
+    "lat": 46.7832731,
+    "lon": -92.1065787,
+    "miles": 240.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.03,
+    0.385,
+    0.29,
+    0.475
+   ],
+   "distant": false,
+   "heading": "Decorah-Marked.",
+   "market_place": "Decorah",
+   "date_text": "11te April, 1892.",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Linfrø",
+     "grade_text": "Flax",
+     "price_text": "83—84",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Poteter",
+     "grade_text": "Wholesale",
+     "price_text": "25—",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Smör",
+     "grade_text": "extra",
+     "price_text": "24—",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Smör",
+     "grade_text": "Creamery",
+     "price_text": "30—",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Svin",
+     "grade_text": "Levende",
+     "price_text": "4 25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Flöde",
+     "grade_text": "sidste Uge",
+     "price_text": "19—",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Decorah",
+    "state": "IA",
+    "lat": 43.3032932,
+    "lon": -91.7883408,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Heading of Duluth table (\"Duluths Hvedepriser.\") is a best-effort reading of faint/garbled Gothic print; wire-report rows for Chicago/Minneapolis (Marketsberetninger) and Duluth not transcribed per rules (distant markets, no local column in those tables)."
+}
