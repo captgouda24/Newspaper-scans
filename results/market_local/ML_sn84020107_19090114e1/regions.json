@@ -1,0 +1,133 @@
+{
+ "issue": "ML_sn84020107_19090114e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014898:1909011401:0132"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014898:1909011401:0133"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014898:1909011401:0134"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014898:1909011401:0135"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19090114_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.31,
+    0.482,
+    0.449,
+    0.572
+   ],
+   "ocr_hint": "Local Markets.\nWheat. 92\nMixed corn.51\nfellow corn.51\nWhite'corn . 51\nMixed oats.'... .. 44\nWhite oats.45\n[This market is furnished by the\nChristie Grain Co., L",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn84020107_19090114_e1_s02",
+    "box": [
+     0.307,
+     0.344,
+     0.453,
+     0.575
+    ],
+    "ocr_hint": "Kansas City Live Stock Market.\nCattle \u2014 Receipts, 9,000, includ including -\ning including 200 southerns. Market steady.\nNative steers, $4.75 at 6.80; south sout",
+    "distant_cities": [
+     "kansas city"
+    ]
+   },
+   {
+    "page_seq": 2,
+    "page_id": "sn84020107_19090114_e1_s02",
+    "box": [
+     0.308,
+     0.612,
+     0.451,
+     0.793
+    ],
+    "ocr_hint": "Pork 1 I\nMay|\nKansas City Cash Market.\nNo. 2 hard wheat .. 1.00 at 1.06,%\nNo. 3 hard wheat .... 97 at 1.05\nNo. 4 hard wheat .. 94% at 1.00%\nNo. 2 mixed corn.58\n",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 2,
+    "box": [
+     0.31,
+     0.482,
+     0.449,
+     0.572
+    ],
+    "ocr_hint": "Local Markets.\nWheat. 92\nMixed corn.51\nfellow corn.51\nWhite'corn . 51\nMixed oats.'... .. 44\nWhite oats.45\n[This market is furnished by the\nChristie Grain Co., L"
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00688,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   12,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

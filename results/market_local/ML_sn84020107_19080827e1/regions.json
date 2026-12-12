@@ -1,0 +1,93 @@
+{
+ "issue": "ML_sn84020107_19080827e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014886:1908082701:0256"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014886:1908082701:0257"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014886:1908082701:0258"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014886:1908082701:0259"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19080827_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.209,
+    0.542,
+    0.353,
+    0.921
+   ],
+   "ocr_hint": "| CORN\u2014The corn market opened\nj tinued favorable weauier for the new\nl crop. There was very little selling\n: firmer, the December and May deliv deliveries -\nj l",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19080827_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.336,
+    0.146,
+    0.477,
+    0.279
+   ],
+   "ocr_hint": "15.95) 15.97|\nWheat . 85\nWhite corn . 06\nYellow corn . 65\nMixed corn . 64\nWhite oats. 43\nMixed oats. 42",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00726,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   12,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
