@@ -100,6 +100,18 @@ def test_plan_order():
     assert [(t, r["ark"]) for t, r in p] == [("A", "b"), ("B", "a2"), ("W", "w"), ("C", "c")]
 
 
+def test_weekly_prefers_papers_not_on_ca():
+    sample = [srow("m1", "1880-01-02", "p1"), srow("m2", "1880-02-06", "p1"),
+              dict(srow("n1", "1880-01-03", "p2"), in_ca="1"), dict(srow("n2", "1880-02-07", "p2"), in_ca="1")]
+    res = {r["issue"]: reg(r["issue"], 4, hits=[2]) for r in sample}
+    res["Ptx_m2_18800206"] = reg("Ptx_m2_18800206", 4)                # p1 hit rate 1/2 < p2's 2/2, but p2 is on CA
+    invent = [inv(r["ark"], r["date"], r["lccn"]) for r in sample]
+    invent += [inv("x1", "1880-01-16", "p1"), inv("y1", "1880-01-17", "p2"), inv("y2", "1880-01-24", "p2")]
+    rows = W.weekly_rows("tx", invent, sample, res)
+    by = {r["date"]: (r["paper"], r["in_ca"]) for r in rows}
+    assert by["1880-01-16"] == ("p1", "0") and by["1880-01-24"] == ("p2", "1")
+
+
 # ---------------------------------------------------------------- fetch with fakes
 class FakeSite:
     def __init__(self, n_pages, region_pages):

@@ -14,7 +14,8 @@ Decade screen (per town-decade, from the monthly sample issues fetched so far, a
 Weekly rows (layer 4 = the fill week nearest the 16th of each month, so with the monthly issue (first of the month)
 the town is twice-monthly first; layer 5 = every other week): every ISO week of an open town-decade that has no
 monthly-sample issue of that town; the town's paper with the best hit rate in that decade that has an issue that week
-(ties: more issues fetched, then more issues on the portal), its first issue of the week.
+(papers not on Chronicling America first, as in the monthly sample; ties: more issues fetched, then more issues on
+the portal), its first issue of the week.
 Fetch order (plan): A monthly rows of pending town-decades (screening, in the sample's claim order) -> B monthly rows
 of open town-decades, then weekly layer 4, then layer 5 (date order) -> C monthly rows of empty town-decades.
 So the monthly layers keep priority until a decade is decided; weekly work never displaces screening.
@@ -160,6 +161,7 @@ def weekly_rows(site, inventory, sample, results, status=None):
     table = usual_table(sample, results)
     covered = {(town_key(r), isoweek(r["date"])) for r in sample}     # weeks with a monthly-sample issue
     in_sample = {r["issue"] for r in sample}
+    in_ca = {r["paper"]: r.get("in_ca", "0") for r in sample}     # papers on Chronicling America: the CA reader covers them
     inv_n = collections.Counter()
     weeks = collections.defaultdict(lambda: collections.defaultdict(list))   # (town, decade) -> week -> issues
     for r in inventory:
@@ -182,14 +184,14 @@ def weekly_rows(site, inventory, sample, results, status=None):
 
         def rank(p):
             f, h = pap.get(p, (0, 0))
-            return (-(h / f if f else 0), -f, -inv_n[p], p)
+            return (in_ca.get(p, "0") == "1", -(h / f if f else 0), -f, -inv_n[p], p)
         for w, L in W.items():
             best = min(L, key=lambda r: (rank(r["paper"]), r["date"], r["ark"]))
             issue = f"P{site}_{best['ark']}_{best['date'].replace('-', '')}"
             if issue in in_sample:
                 continue
             f, h = pap.get(best["paper"], (0, 0))
-            rows.append(dict(best, issue=issue, in_ca="0", paper_hit_rate=f"{h / f:.3f}" if f else "",
+            rows.append(dict(best, issue=issue, in_ca=in_ca.get(best["paper"], "0"), paper_hit_rate=f"{h / f:.3f}" if f else "",
                              usual_pages=",".join(map(str, usual_pages(table, best["paper"], int(best["date"][:4]))))))
     # layer 4: per (town, month) the fill issue nearest the 16th; layer 5: the rest
     by_tm = collections.defaultdict(list)
