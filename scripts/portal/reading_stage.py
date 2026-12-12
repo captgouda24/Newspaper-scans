@@ -26,8 +26,10 @@ PDF, a grey JPEG would be 5-10x); UNL pages are already JPEGs (IIIF pct:75) and 
   python3 -I scripts/portal/reading_stage.py count [--strong]                 # issues that would become tasks
   python3 -I scripts/portal/reading_stage.py stage [--sites adv unl] [--limit-adv 20 --limit-unl 10] [--strong]
                                                    [--upload] [--force]       # build (and upload) the staged shards
-  python3 -I scripts/portal/reading_stage.py queue-files --out DIR [--wt WT]  # source + index + titles from what is
+  python3 -I scripts/portal/reading_stage.py queue-files --out DIR            # source + index + titles from what is
                                                                                 staged on HF (copy into queue-state)
+  python3 -I scripts/portal/reading_stage.py dryrun [--n 3]                    # tasks + a feeder's preparation of
+                                                                                staged issues, in a scratch folder
 
 Order of the portal index: layer (1 one issue per paper-year, 2 quarterly, 3 monthly, 4-5 weekly fill: the scrape's
 own claim order), then date. queue.py puts the whole portal source right after CA's Nebraska rows (merge_after,
@@ -423,6 +425,65 @@ def cmd_queue_files(a):
                       "strong": sum(r["strong"] == "1" for r in rows), "no_coordinates": nog}, ensure_ascii=False))
 
 
+def cmd_dryrun(a):
+    """Build the portal source from what is staged on HF into a scratch queue folder (no queue-state change), make
+    tasks of the first --n portal issues as a claim would (queue.py materialize), and prepare each as a volunteer's
+    feeder does (feeder.pre_one's portal path: regions from HF, every page image readable, zooms cut from the staged
+    images; the Haiku screen is skipped here) and fetch one extra zoom as a reader would (fetch_page_tiles.py --zoom).
+    Prints one line per issue and the reader prompt of the first; images stay in --work for inspection."""
+    work = Path(a.work)
+    shutil.rmtree(work, ignore_errors=True)
+    wt = work / "wt"
+    (wt / "tasks" / "sources").mkdir(parents=True)
+    (wt / "done").mkdir(); (wt / "claims").mkdir()
+    cmd_queue_files(argparse.Namespace(out=str(wt / "tasks" / "sources"), titles_csv=str(work / "reading_titles.csv")))
+    os.environ["QUEUE_WORKTREE"] = str(wt)
+    sys.path.insert(0, str(ROOT / "scripts" / "markets"))
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("queue_dry", ROOT / "scripts" / "queue.py")
+    q = importlib.util.module_from_spec(spec); spec.loader.exec_module(q); q.WT = wt
+    import feeder, prefetch_zooms
+    src = dict(q.load_sources())["markets_portal"]
+    cands = q.source_candidates(src, set(), set(), 10 ** 6)
+    by_site = collections.defaultdict(list)
+    for c in cands:
+        by_site[c[1]["site"]].append(c)
+    pick = [c for s in sorted(by_site) for c in by_site[s][:a.n]]
+    first = None
+    for c in pick:
+        q.materialize("markets_portal", src, c)
+        tid = c[0]
+        P = wt / "tasks" / "params" / f"{tid}.json"
+        W = work / "issues" / tid
+        (W / "out").mkdir(parents=True)
+        prm = json.loads(P.read_text())
+        t0 = time.time()
+        rec = feeder.bulk_record(tid, prm["pages"][0]["batch"])
+        why = feeder.portal_unready(prm, rec)
+        if why:
+            print(f"{tid}: NOT READY: {why}")
+            continue
+        json.dump({"issue": tid, "pages": rec["pages"], "regions": rec["regions"],
+                   "pages_without_ocr": rec["pages_without_ocr"], "source": "bulk OCR", "portal": rec["portal"]},
+                  open(W / "regions.json", "w"), indent=1)
+        z = prefetch_zooms.prefetch(str(P), str(W))
+        extra = "-"
+        if z:
+            b = z[0]["box"]
+            r = subprocess.run([sys.executable, "-I", str(ROOT / "scripts/ads/fetch_page_tiles.py"), "--zoom",
+                                z[0]["page_id"], str(b[0]), str(b[1]), str(b[2]), str(b[3]), str(P),
+                                str(W / "pages")], capture_output=True, text=True)
+            extra = r.stdout.strip().split()[0] if r.stdout.strip() else "FAILED " + r.stderr[-200:]
+        print(f"{tid}: {prm['pages'][0]['paper']} ({prm['pages'][0]['place']}), pages {[p['page_seq'] for p in prm['pages']]}"
+              f" of {prm['pages'][0]['issue_n_pages']}, regions {len(rec['regions'])}, zooms "
+              f"{len(z) if z else 'FAILED'}, reader zoom {extra}, {time.time() - t0:.1f}s")
+        if z and first is None:
+            first = prefetch_zooms.reader_prompt(tid, str(P), str(W), z)
+    if first:
+        print("\n---- reader prompt of the first issue (images and the issue block; rules as for CA) ----")
+        print(first[first.index("ISSUE "):])
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -441,8 +502,11 @@ def main():
     q = sub.add_parser("queue-files")
     q.add_argument("--out", required=True)
     q.add_argument("--titles-csv", help="where to write reading_titles.csv (default: OUT/reading_titles.csv)")
+    d = sub.add_parser("dryrun")
+    d.add_argument("--n", type=int, default=3, help="issues per site")
+    d.add_argument("--work", default=str(ROOT / "work" / "portal_dryrun"))
     a = ap.parse_args()
-    {"count": cmd_count, "stage": cmd_stage, "queue-files": cmd_queue_files}[a.cmd](a)
+    {"count": cmd_count, "stage": cmd_stage, "queue-files": cmd_queue_files, "dryrun": cmd_dryrun}[a.cmd](a)
 
 
 if __name__ == "__main__":
