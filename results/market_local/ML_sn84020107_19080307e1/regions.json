@@ -1,0 +1,120 @@
+{
+ "issue": "ML_sn84020107_19080307e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014874:1908030701:0286"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014874:1908030701:0287"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014874:1908030701:0288"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014874:1908030701:0289"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19080307_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.418,
+    0.63,
+    0.562,
+    0.805
+   ],
+   "ocr_hint": "GRAIN MARKETS.\nChicago, March 6.\u2014Active realiz realizing -\ning realizing 'by a leading long caused weak weakness -\nness weakness today in the local wheat market",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84020107_19080307_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.418,
+    0.85,
+    0.562,
+    1
+   ],
+   "ocr_hint": "Kansas City Live Stock.\nKansas City, March 6.\u2014Cattle\u2014\nReceipts, 2,000, including 200 south southerns. -\nerns. southerns. Market steady. Native steers,\n34.65@5.7",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn84020107_19080307_e1_s02",
+    "box": [
+     0.547,
+     0.143,
+     0.692,
+     0.333
+    ],
+    "ocr_hint": "Kansas City Cash Market.\nNo. 2 hard wheat . ..97@1.00\nNo. 3 hard wheat . ...i-. .95% @99\nNo. 4 hard wheat.. ...90 @90\nNo. 2 mixed corn ..57%\nNo. 3 mixed corn ..",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00685,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   12,
+   19,
+   20
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
