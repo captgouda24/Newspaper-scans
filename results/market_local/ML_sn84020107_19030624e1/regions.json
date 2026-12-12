@@ -1,0 +1,145 @@
+{
+ "issue": "ML_sn84020107_19030624e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866299:1903062401:0108"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866299:1903062401:0109"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866299:1903062401:0110"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866299:1903062401:0111"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19030624_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.564,
+    0.299,
+    0.709,
+    0.537
+   ],
+   "ocr_hint": "day today paying for grain delivered\nat our Beatrice elevator. Be\nsure and see us before selling.\nWheat, 1901 crop.62\nWhite Corn.40\nYellow Com.40\nMixed Corn..40",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19030624_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.42,
+    0.608,
+    0.564,
+    0.752
+   ],
+   "ocr_hint": "July PorkJuly 18.40 18.20 16.15 15.50\n16.10\nSept 18.80 15.42 16.43 18.70\n18.80\nsept\nJuly 8.47 8.47 8.45 8 67\n8.40\nSept 8 85 8.50 8 57 8.72\n8.50\nRibs.\u2014\nJuly 8 97",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19030624_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.307,
+    0.813,
+    0.448,
+    0.928
+   ],
+   "ocr_hint": "St. Joseph Live Stock.\n8t. Joseph, June 23.\u2014Cattle\u2014Receipts, 5, 5,000; -\n000; 5,000; steady; natives, $4.3505.40) Texas and\nwesterns, $3.7503.10; cows and heife",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84020107_19030624_e1_s03",
+    "box": [
+     0.303,
+     0.437,
+     0.449,
+     0.92
+    ],
+    "ocr_hint": "Chicago, June 23.\u2014The wheat market was\nrather nervous today, but the close was\nabout steady, with September Vic lower.\nSeptember corn was unchanged and oats\nVfc",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.307,
+     0.813,
+     0.448,
+     0.928
+    ],
+    "ocr_hint": "St. Joseph Live Stock.\n8t. Joseph, June 23.\u2014Cattle\u2014Receipts, 5, 5,000; -\n000; 5,000; steady; natives, $4.3505.40) Texas and\nwesterns, $3.7503.10; cows and heife"
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3,
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00733,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   12,
+   19,
+   20
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

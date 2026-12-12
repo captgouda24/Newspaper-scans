@@ -1,0 +1,110 @@
+{
+ "issue": "ML_sn84027670_18820323e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7419,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.855,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027670:00237283399:1882032301:0262"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8548,
+   "ocr_real_words": 0.841,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.819,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027670:00237283399:1882032301:0263"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6077,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027670:00237283399:1882032301:0264"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8435,
+   "ocr_real_words": 0.796,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.763,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_funston_ver01:data:sn84027670:00237283399:1882032301:0265"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027670_18820323_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.493,
+    0.803,
+    0.615,
+    0.96
+   ],
+   "ocr_hint": "Salina Markets.\nWINTER WHEAT-Xo. 1. No.\njected, Rejected, .\nMILLET-JJOc\nCORN 60ca,63c.\nOATS 50c.\nRYE 75c(3i78c,\nPOTATOES-!. 50 11.75 per bush,\nHOO3-f3.00.fgt3.2",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00525,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   5
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
