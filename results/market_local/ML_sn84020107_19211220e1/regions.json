@@ -1,0 +1,163 @@
+{
+ "issue": "ML_sn84020107_19211220e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4168,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014692:1921122001:0602"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3412,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.934,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014692:1921122001:0603"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3113,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.093,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014692:1921122001:0604"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2663,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014692:1921122001:0605"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4288,
+   "ocr_real_words": 0.86,
+   "ocr_clean": 0.933,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.819,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014692:1921122001:0606"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2872,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.872,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014692:1921122001:0607"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19211220_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.314,
+    0.38,
+    0.457,
+    0.545
+   ],
+   "ocr_hint": "local markets. \"\nPersons bringing eggjfs to market,\nmilk, or anything else to be sold as\nfood, must see that it meets the re reliHred -\nliHred reliHred test. If",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19211220_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.567,
+    0.029,
+    0.839,
+    0.31
+   ],
+   "ocr_hint": "Eggs ......C. 34c\nSprings .v. 15c\nHens ..-i-..\u2014 16c\nDucks ...*..... 10c\nGeese .' .. 10c\nTurkeys ---- 26c\nRoosters .... 7c\nCream . 33c\nHens . .. ..16c\nSprings .-",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.01018,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   12,
+   19,
+   20
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
