@@ -1,0 +1,93 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85032490_18890409e1",
+ "pages_checked": [
+  6
+ ],
+ "reports": [
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.044,
+    0.58,
+    0.17,
+    0.838
+   ],
+   "distant": true,
+   "heading": null,
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": "Heading above the viewed crops; board-of-trade style report (futures table, cash quotations, receipts/shipments, butter, eggs), presumed Chicago",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 588.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.044,
+    0.843,
+    0.17,
+    0.885
+   ],
+   "distant": true,
+   "heading": "New York Produce.",
+   "market_place": "New York",
+   "date_text": "April 8",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 1262.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.044,
+    0.892,
+    0.17,
+    0.948
+   ],
+   "distant": true,
+   "heading": "Kansas City Produce.",
+   "market_place": "Kansas City",
+   "date_text": "April 8",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 176.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "First report's heading not visible in fetched images; market_place Chicago inferred from content (futures, whisky, short ribs)."
+}
