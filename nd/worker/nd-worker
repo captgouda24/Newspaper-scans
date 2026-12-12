@@ -1,0 +1,17 @@
+#!/bin/sh
+# nd-worker launcher: runs nd_worker.py with the worker's own Python environment.
+# Usage: ~/.nd-worker/nd-worker run | status | stop | update
+# Installed as <ND_HOME>/nd-worker (ND_HOME is then the folder holding it); inside the archive it sits beside nd_worker.py.
+here=$(cd "$(dirname "$0")" && pwd)
+if [ -f "$here/nd_worker.py" ]; then
+    app=$here; ND_HOME=${ND_HOME:-$HOME/.nd-worker}
+else
+    ND_HOME=${ND_HOME:-$here}; app=$ND_HOME/app
+fi
+export ND_HOME
+py=$ND_HOME/venv/bin/python
+if [ ! -x "$py" ]; then
+    echo "The worker's Python environment is missing ($py). Run the install command again." >&2
+    exit 1
+fi
+exec "$py" "$app/nd_worker.py" "$@"

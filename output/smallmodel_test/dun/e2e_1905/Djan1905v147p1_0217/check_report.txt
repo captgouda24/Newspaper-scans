@@ -1,0 +1,149 @@
+files: 60  rows: 2815  (overlap duplicates removed: 152)  towns: 164
+rated (capital code): 2449  credit-only: 104  unrated: 262
+HARD ERRORS (25):
+jan1905v147p1_0217_L_c1_s1.txt:2: unknown_capital_code: Delphi | Chicago 
+jan1905v147p1_0217_L_c1_s1.txt:4: unknown_capital_code: Logansport | Chicago 
+jan1905v147p1_0217_L_c1_s1.txt:6: unknown_capital_code: Jeffersonville | Louisville 
+jan1905v147p1_0217_L_c1_s1.txt:8: unknown_capital_code: Brazil | Cincinnati 
+jan1905v147p1_0217_L_c1_s1.txt:10: unknown_capital_code: Frankfort | Cincinnati 
+jan1905v147p1_0217_L_c1_s1.txt:13: unknown_capital_code: Wayne | 200 Banking Town Richmond
+jan1905v147p1_0217_L_c5_s2.txt:2: unknown_capital_code: Conner Louis | 3½ 
+jan1905v147p1_0217_L_c5_s2.txt:30: unknown_capital_code: Buckhart & Strattman | 3 
+jan1905v147p1_0217_R_c1_s3.txt:31: unknown_capital_code: Bulletin Printing & Mfg. Co., The, Pub'rs & Mfrs. Paper Buckets | 3 
+jan1905v147p1_0217_R_c5_s1.txt:4: unknown_capital_code: Angola Railway & Power Co., The Electric Lighting, &c. | 3 
+jan1905v147p1_0218_L_c1_s3.txt:6: unknown_capital_code: Edmonson J. N. | 3½ 
+jan1905v147p1_0218_L_c1_s3.txt:20: unknown_capital_code: Casebeer Curtis | 4 
+jan1905v147p1_0218_L_c1_s3.txt:27: unknown_capital_code: O'Brien Mrs. Hattie | 4 
+jan1905v147p1_0218_L_c1_s3.txt:40: unknown_capital_code: McCullough Lewis | 3 
+jan1905v147p1_0218_L_c2_s1.txt:3: credit_only_not_valid: Daisy Mfg. Co. (not inc.) |  See Carlisle & Webber.
+jan1905v147p1_0218_R_c3_s2.txt:6: unknown_capital_code: Denny W. L. | 4 
+jan1905v147p1_0218_R_c4_s2.txt:2: unknown_capital_code: Chicago & Big Muddy Coal & Coke Co. | 2 Branch of Chicago, Ill.
+jan1905v147p1_0218_R_c5_s1.txt:2: unknown_capital_code: Moore Howard | 4 
+jan1905v147p1_0218_R_c5_s1.txt:13: unknown_capital_code: Gudgel Bros. | 3 
+jan1905v147p1_0218_R_c5_s1.txt:18: unknown_capital_code: McCurry Ellison | 4 
+jan1905v147p1_0218_R_c5_s1.txt:29: unknown_capital_code: Barmuth Adam | 4 
+jan1905v147p1_0218_R_c5_s3.txt:17: unknown_capital_code: Powers & Perdue | 4 
+jan1905v147p1_0218_R_c5_s3.txt:24: unknown_capital_code: Chamness L. C. | 4 
+jan1905v147p1_0218_R_c5_s3.txt:28: unknown_capital_code: Knight Mrs. Dora | 4 
+jan1905v147p1_0218_R_c5_s3.txt:41: unknown_capital_code: Baugh & Kinser | 3½ 
+segments with <20 rows (check they are really short, e.g. page end) (1):
+(217, 'L', 5, 1): 18 rows
+X problem notes (118):
+jan1905v147p1_0217_L_c1_s1.txt:3: line read only by the first reader
+jan1905v147p1_0217_L_c1_s1.txt:5: line read only by the first reader
+jan1905v147p1_0217_L_c1_s1.txt:7: line read only by the first reader
+jan1905v147p1_0217_L_c1_s1.txt:9: line read only by the first reader
+jan1905v147p1_0217_L_c1_s1.txt:11: line read only by the first reader
+jan1905v147p1_0217_L_c1_s1.txt:14: line read only by the first reader
+jan1905v147p1_0217_L_c1_s2.txt:47: the two readers differ; other reading: F//Golledgey James/Ret. Meats/M//
+jan1905v147p1_0217_L_c1_s3.txt:50: the two readers differ; other reading: F/Z/Sott Emery L/Drugs & Wallpaper/J/3½/
+jan1905v147p1_0217_L_c2_s1.txt:49: the first reader looped on this crop; second reader's text used alone
+jan1905v147p1_0217_L_c2_s2.txt:8: the two readers differ; other reading: F//Albany Mining & Investment Co., The//2/Also Salem, Ky.
+jan1905v147p1_0217_L_c3_s2.txt:3: line read only by the first reader
+jan1905v147p1_0217_L_c3_s2.txt:50: line read only by the second reader: browncdson
+jan1905v147p1_0217_L_c3_s2.txt:52: line read only by the second reader: browningco
+jan1905v147p1_0217_L_c3_s2.txt:58: the two readers differ; other reading: F/▲/Cartwright & Headington Co., The, Ret. D. G., Not., B. & S. & Clo/F/3/
+jan1905v147p1_0217_L_c3_s3.txt:33: line read only by the first reader
+jan1905v147p1_0217_L_c4_s1.txt:15: unparsed model line: F/■/Jack F. A./Bicycles & Sewing M. (See Elwood.)
+jan1905v147p1_0217_L_c5_s1.txt:25: the first reader looped on this crop; second reader's text used alone
+jan1905v147p1_0217_L_c5_s2.txt:3: the two readers differ; other reading: F/*/Conner Louis/G. S/K/3½/
+jan1905v147p1_0217_L_c5_s2.txt:7: the two readers differ; other reading: F/*/Ethrington Thos. F./G. S. M///
+jan1905v147p1_0217_L_c5_s2.txt:9: the two readers differ; other reading: F/*/Works H. M./G. S. M///
+jan1905v147p1_0217_L_c5_s2.txt:12: the two readers differ; other reading: F/T/Smith Mrs. Amelia/Gro/M//
+jan1905v147p1_0217_L_c5_s2.txt:16: the two readers differ; other reading: F/*/Chance E. I./G. S. & Grain. H/3½/
+jan1905v147p1_0217_L_c5_s2.txt:18: the two readers differ; other reading: F/═/Foster J. L./Job Printer. M/4/
+jan1905v147p1_0217_L_c5_s2.txt:21: the two readers differ; other reading: F/*/Chance O. L./G. S. K/3½/
+jan1905v147p1_0217_L_c5_s2.txt:23: the two readers differ; other reading: F/●/Garrett Alfred/Shoemkr. M///
+jan1905v147p1_0217_L_c5_s2.txt:25: the two readers differ; other reading: F/S/Young Lee/Blacksmith. M///
+jan1905v147p1_0217_L_c5_s2.txt:28: the two readers differ; other reading: F/*/Mullikin E. G./G. S. M///
+jan1905v147p1_0217_L_c5_s2.txt:31: the two readers differ; other reading: F/‖/Buckhart & Strattman/Milling, &c/F/3/
+jan1905v147p1_0217_L_c5_s2.txt:33: the two readers differ; other reading: F/*/Doughty Wm. L./G. S. M/4/
+jan1905v147p1_0217_L_c5_s2.txt:35: the two readers differ; other reading: F/Z/Hermann W. A./Drugs/L/4/
+jan1905v147p1_0217_L_c5_s2.txt:63: the two readers differ; other reading: F/‖/New Pittsburg Coal & Coke Co. (Inc.)/B/1/(near) Branch of Chicago, Ill.
+jan1905v147p1_0217_R_c1_s1.txt:15: the two readers differ; other reading: F//Miami County Bank, Cole, Roberds & Co., Prop'rs/D+/2/
+jan1905v147p1_0217_R_c1_s2.txt:21: the two readers differ; other reading: F/S/Anderson Pole & Shaft Co. (not inc.), Jobbers//G/3/
+jan1905v147p1_0217_R_c1_s3.txt:12: the two readers differ; other reading: F/‖/Bower Robert R./Feed/M/4/
+jan1905v147p1_0217_R_c1_s3.txt:30: line read only by the second reader: bulletinprintingmfgcothe
+jan1905v147p1_0217_R_c1_s3.txt:32: line read only by the first reader
+jan1905v147p1_0217_R_c1_s3.txt:46: line read only by the first reader
+jan1905v147p1_0217_R_c2_s1.txt:6: the two readers differ; other reading: F//Computing Cheese Catter Co., The//J/3½/
+jan1905v147p1_0217_R_c3_s1.txt:18: the two readers differ; other reading: F/T/Kress Henry/Ret. Gro. & Notions/M/4/
+jan1905v147p1_0217_R_c3_s1.txt:61: the two readers differ; other reading: F/T/Mallott & Shoemaker/Jobbers & Cigars/G/3/
+jan1905v147p1_0217_R_c3_s2.txt:18: the two readers differ; other reading: F/‖/Melletto J. H./Bakery/M//
+jan1905v147p1_0217_R_c3_s2.txt:35: the two readers differ; other reading: F/⊐/Munchhof Jos. A./Furniture, Stoves & Queensware/E/2½/
+jan1905v147p1_0217_R_c3_s3.txt:35: the two readers differ; other reading: F/V/Remy Electric Co., The//F/3/
+jan1905v147p1_0217_R_c5_s1.txt:3: line read only by the second reader: angolarailwaypowercothe
+jan1905v147p1_0217_R_c5_s1.txt:5: line read only by the first reader
+jan1905v147p1_0218_L_c1_s1.txt:32: the two readers differ; other reading: F/‖/Bock Leonard/Grist Mill/F/3/
+jan1905v147p1_0218_L_c1_s3.txt:5: the two readers differ; other reading: F/S/Ault R. S./Blacksmith. M///
+jan1905v147p1_0218_L_c1_s3.txt:7: the two readers differ; other reading: F/*/Edmonson J. N./G. S/H/3½/
+jan1905v147p1_0218_L_c1_s3.txt:9: the two readers differ; other reading: F/‖/Richwine J. H./Flour & Feed. L/4/
+jan1905v147p1_0218_L_c1_s3.txt:12: the two readers differ; other reading: F/*/Graham W. T./G. S. M/4/
+jan1905v147p1_0218_L_c1_s3.txt:16: the two readers differ; other reading: F/*/Pollock W. F./G. S. M///
+jan1905v147p1_0218_L_c1_s3.txt:18: the two readers differ; other reading: F/*/Skinner M. & Son/G. S. G/3/
+jan1905v147p1_0218_L_c1_s3.txt:21: the two readers differ; other reading: F/S/Casebeer Curtis/Blacksmith/M/4/
+jan1905v147p1_0218_L_c1_s3.txt:23: the two readers differ; other reading: F/*/Williams R. W./G. S. L/4/
+jan1905v147p1_0218_L_c1_s3.txt:26: the two readers differ; other reading: F/*/Hicks J. G./G. S. M///
+jan1905v147p1_0218_L_c1_s3.txt:28: the two readers differ; other reading: F/T/O'Brien Mrs. Hattie/Gro/M/4/
+jan1905v147p1_0218_L_c1_s3.txt:30: the two readers differ; other reading: F//Smith Mrs. Jas./Restaurant/M//
+jan1905v147p1_0218_L_c1_s3.txt:32: the two readers differ; other reading: F/*/Tribble Sam T./G. S. L/4/
+jan1905v147p1_0218_L_c1_s3.txt:34: the two readers differ; other reading: F/▲/Watt M. J./D. G. & Gro. L/4/
+jan1905v147p1_0218_L_c1_s3.txt:37: the two readers differ; other reading: F/Z/Elliott J. T./Drugs. J/3½/
+jan1905v147p1_0218_L_c1_s3.txt:39: the two readers differ; other reading: F/C/Foschauer David/Liquors. M///
+jan1905v147p1_0218_L_c1_s3.txt:41: the two readers differ; other reading: F/*/McCullough Lewis/G. S/F/3/
+jan1905v147p1_0218_L_c1_s3.txt:43: the two readers differ; other reading: F/Z/Payne W. H./Drugs & Gro. J/3/
+jan1905v147p1_0218_L_c2_s1.txt:4: the two readers differ; other reading: F//Daisy Mfg. Co. (not inc.)/Novelties///See Carlisle & Webber.
+jan1905v147p1_0218_L_c2_s1.txt:10: the two readers differ; other reading: F/S/Goner Daniel E./Carriage Dealer/L/3½/
+jan1905v147p1_0218_L_c2_s1.txt:16: the two readers differ; other reading: F//Holcomb Manufacturing Co., The Mfrs. Bed Springs//J/3/
+jan1905v147p1_0218_L_c2_s2.txt:3: line read only by the second reader: dalaglacomalouis
+jan1905v147p1_0218_L_c3_s2.txt:46: the two readers differ; other reading: F/▲/Frederick, Sharrow & Co./Millinery./M/4/
+jan1905v147p1_0218_L_c4_s1.txt:56: line read only by the first reader
+jan1905v147p1_0218_L_c4_s2.txt:42: line read only by the second reader: hillmanchas
+jan1905v147p1_0218_L_c4_s2.txt:49: the two readers differ; other reading: F/C/Juerger A./Saloon/J/3/
+jan1905v147p1_0218_L_c5_s3.txt:3: line read only by the first reader
+jan1905v147p1_0218_R_c1_s1.txt:56: line read only by the first reader
+jan1905v147p1_0218_R_c2_s1.txt:18: the two readers differ; other reading: F/X/Art Paint & Wallpaper Co. (not inc.)/F/2½/
+jan1905v147p1_0218_R_c2_s2.txt:54: the two readers differ; other reading: F/‖/Home Artificial Ice Co (not inc.)/Mfrs./K/4/
+jan1905v147p1_0218_R_c3_s3.txt:30: the two readers differ; other reading: F/V/Berne Electric Light Co., The/G/3/
+jan1905v147p1_0218_R_c3_s3.txt:45: the two readers differ; other reading: F/▲/Fuhman & Winans/Millinery./M/4/
+jan1905v147p1_0218_R_c4_s1.txt:12: line read only by the second reader: nationalsupplycothe
+jan1905v147p1_0218_R_c4_s1.txt:14: line read only by the first reader
+jan1905v147p1_0218_R_c4_s1.txt:57: the two readers differ; other reading: F/‖/Chicago & Big Muddy Coal & Coke Co.//2/Branch of Chicago, Ill.
+jan1905v147p1_0218_R_c4_s2.txt:3: the two readers differ; other reading: F/‖/Chicago & Big Muddy Coal & Coke Co.///2/Branch of Chicago, Ill.
+jan1905v147p1_0218_R_c4_s2.txt:49: the two readers differ; other reading: F/¬/Teegarden & Teegarden/Saw Mill//4/
+jan1905v147p1_0218_R_c5_s1.txt:3: the two readers differ; other reading: F/*/Moore Howard/G. S/L/4/
+jan1905v147p1_0218_R_c5_s1.txt:6: the two readers differ; other reading: F/T/Blankenbaker D. O/Gro/M//
+jan1905v147p1_0218_R_c5_s1.txt:9: the two readers differ; other reading: F/*/Sargent H. L./G. S. L/4/
+jan1905v147p1_0218_R_c5_s1.txt:12: the two readers differ; other reading: F/T/Blocher J. B./Gro. & Drugs. J/3½/
+jan1905v147p1_0218_R_c5_s1.txt:14: the two readers differ; other reading: F/■/Gudgel Bros/Implts. & Bone Dust/G/3/
+jan1905v147p1_0218_R_c5_s1.txt:17: the two readers differ; other reading: F/*/Humphrey W. G., jr./G. S. G/3/Branch of Paris Crossing.
+jan1905v147p1_0218_R_c5_s1.txt:19: the two readers differ; other reading: F/■/McCurry Ellison/Hware & Implts/L/4/
+jan1905v147p1_0218_R_c5_s1.txt:21: the two readers differ; other reading: F/*/Roberts E. A./G. S. J/3½/
+jan1905v147p1_0218_R_c5_s1.txt:23: the two readers differ; other reading: F/S/Shearer John W./Blacksmith. M///
+jan1905v147p1_0218_R_c5_s1.txt:25: the two readers differ; other reading: F/T/Sweet W. R./Gro. K/3½/
+jan1905v147p1_0218_R_c5_s1.txt:28: the two readers differ; other reading: F/S/Allison R. A./Livery. L/4/
+jan1905v147p1_0218_R_c5_s1.txt:30: the two readers differ; other reading: F/+/Barmuth Adam/Mer. Tailor/M/4/
+jan1905v147p1_0218_R_c5_s1.txt:66: the two readers differ; other reading: F/⊐/Kuapp C. B/Cabinetmkr/L/4/
+jan1905v147p1_0218_R_c5_s2.txt:37: the two readers differ; other reading: F/*/Vannmeter Fleming R./G. S./H/3½/
+jan1905v147p1_0218_R_c5_s2.txt:39: the two readers differ; other reading: F/¬/Vannmeter Lumber Co. (Inc.)//G/3/Also Darling, Miss.
+jan1905v147p1_0218_R_c5_s3.txt:3: the two readers differ; other reading: F/*/Newlin C. O. & Co/G. S. F/2½/Also Bank of Bloomingdale.
+jan1905v147p1_0218_R_c5_s3.txt:5: the two readers differ; other reading: F/S/Parker & Russell/Blacksmiths./M//
+jan1905v147p1_0218_R_c5_s3.txt:7: the two readers differ; other reading: F/O/Pickett J. H./Plumber & Pumps. M/4/
+jan1905v147p1_0218_R_c5_s3.txt:9: the two readers differ; other reading: F/Z/Woodard O./Drugs, Gro. & Shoes. G/3/
+jan1905v147p1_0218_R_c5_s3.txt:11: the two readers differ; other reading: F/⊐/Woody J. M./Furniture & Und. H/3½/
+jan1905v147p1_0218_R_c5_s3.txt:14: the two readers differ; other reading: F/S/Ferris Harry/B'smith & Implts./M//
+jan1905v147p1_0218_R_c5_s3.txt:16: the two readers differ; other reading: F/T/Kennedy J. K./Gro., &c./M//
+jan1905v147p1_0218_R_c5_s3.txt:18: the two readers differ; other reading: F/▲/Powers & Perdue/D. G. & Gro./L/4/
+jan1905v147p1_0218_R_c5_s3.txt:20: the two readers differ; other reading: F/S/Sherwood John N./Blacksmith. M/3½/
+jan1905v147p1_0218_R_c5_s3.txt:23: the two readers differ; other reading: F/*/Beeson I. N./G. S. M/4/
+jan1905v147p1_0218_R_c5_s3.txt:25: the two readers differ; other reading: F/S/Chamness L. C./Blacksmith./M/4/
+jan1905v147p1_0218_R_c5_s3.txt:27: the two readers differ; other reading: F/*/Frame E./G. S. M//
+jan1905v147p1_0218_R_c5_s3.txt:29: the two readers differ; other reading: F//Knight Mrs. Dora/Creamery./M/4/
+jan1905v147p1_0218_R_c5_s3.txt:34: the two readers differ; other reading: F/●/Atkinson G. T./Boots & Shoes. J/3½/
+jan1905v147p1_0218_R_c5_s3.txt:36: the two readers differ; other reading: F//Bailey W. L./Pictures, &c./M//
+jan1905v147p1_0218_R_c5_s3.txt:38: the two readers differ; other reading: F/S/Baker L. A./Blacksmith. M/4/
+jan1905v147p1_0218_R_c5_s3.txt:40: the two readers differ; other reading: F/*/Barton O. L. & Co/G. S. G/3/
+jan1905v147p1_0218_R_c5_s3.txt:42: the two readers differ; other reading: F/S/Baugh & Kinser/Livery./J/3½/
+jan1905v147p1_0218_R_c5_s3.txt:44: the two readers differ; other reading: F/¬/Bayne Thos/Saw Mill. D/2/Branch of Greencastle.
+(town set by the town index) jan1905v147p1_0217_R_c1_s1.txt:1: town check: 5 columns of this page continue ANDERSON at segment 1, but this crop continues ALBION; check for a full-width city heading above it
+(town set by the town index) jan1905v147p1_0217_R_c5_s1.txt:1: town check: 5 columns of this page continue ANDERSON at segment 1, but this crop continues ANGOLA; check for a full-width city heading above it

@@ -1,0 +1,38 @@
+#!/bin/sh
+# Start the nd worker inside the ready-made image (nd/worker/Dockerfile). The image's default command, and what
+# nd/tools/vast_workers.sh runs at instance start (Vast --onstart-cmd).
+# The worker token is never in the image. It is taken from, in this order:
+#   ND_TOKEN (environment), the file $ND_TOKEN_FILE (default /root/.ndtok, which vast_workers.sh writes over ssh),
+#   or the token already in $ND_HOME/config.json (a restart).
+# Until one is there it waits (up to ND_TOKEN_WAIT seconds, default 7200), reading the model files into the page cache
+# meanwhile so the model servers load them faster. The token goes into config.json (mode 600) and the file is deleted.
+# Output: $ND_HOME/logs/run.out, as with the install-script setup.
+ND_HOME=${ND_HOME:-/root/.nd-worker}; export ND_HOME
+tf=${ND_TOKEN_FILE:-/root/.ndtok}; py=$ND_HOME/venv/bin/python
+mkdir -p "$ND_HOME/logs"; exec >> "$ND_HOME/logs/run.out" 2>&1
+echo "[$(date +%H:%M:%S)] nd-start: image $(cat "$ND_HOME/IMAGE" 2>/dev/null), worker $(cat "$ND_HOME/app/VERSION" 2>/dev/null)"
+if "$ND_HOME/nd-worker" status 2>/dev/null | grep -q "is running"; then echo "nd-start: the worker is already running."; exit 0; fi
+( find "$ND_HOME/models" "${HF_HOME:-/root/.cache/huggingface}" -name '*.safetensors' -exec cat {} + > /dev/null 2>&1 & )
+has_token() { "$py" -c 'import json,sys; sys.exit(0 if json.load(open(sys.argv[1])).get("token") else 1)' "$ND_HOME/config.json" 2>/dev/null; }
+waited=0
+while [ -z "${ND_TOKEN:-}" ] && [ ! -s "$tf" ] && ! has_token; do
+    [ "$waited" = 0 ] && echo "nd-start: waiting for the worker token ($tf or ND_TOKEN)."
+    [ "$waited" -ge "${ND_TOKEN_WAIT:-7200}" ] && { echo "nd-start: no token after $waited s; giving up."; exit 1; }
+    sleep 2; waited=$((waited + 2))
+done
+tok=${ND_TOKEN:-}; [ -n "$tok" ] || [ ! -s "$tf" ] || tok=$(tr -d ' \r\n' < "$tf")
+if [ -n "$tok" ]; then
+    printf '%s' "$tok" | "$py" -c '
+import json, os, sys
+p = sys.argv[1]
+try: cfg = json.load(open(p))
+except (OSError, ValueError): cfg = {}
+cfg.update(token=sys.stdin.read().strip()); cfg.setdefault("backend", "vllm")
+tmp = p + ".tmp"
+with open(os.open(tmp, os.O_WRONLY | os.O_CREAT | os.O_TRUNC, 0o600), "w") as f: json.dump(cfg, f, indent=1)
+os.replace(tmp, p)' "$ND_HOME/config.json" || exit 1
+    rm -f "$tf"
+fi
+unset ND_TOKEN tok
+echo "[$(date +%H:%M:%S)] nd-start: starting the worker."
+cd "$ND_HOME" && exec "$ND_HOME/nd-worker" run
