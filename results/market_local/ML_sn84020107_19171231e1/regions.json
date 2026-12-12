@@ -1,0 +1,160 @@
+{
+ "issue": "ML_sn84020107_19171231e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2609,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.907,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014825:1917123101:1189"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2854,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.905,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014825:1917123101:1190"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3086,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.904,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014825:1917123101:1191"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 4423,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.091,
+   "ocr_q": 0.865,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014825:1917123101:1192"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19171231_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.316,
+    0.523,
+    0.488,
+    0.778
+   ],
+   "ocr_hint": "Vo. 1 wheat .....___$2.05\nVo. 3 while corn . $1 45\nOats .07\nFurnished by the Beatrice Cold\nCream ,...)..'.... 53r\nMens . IS, IS,Young -\nYoung IS,Young roosters ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19171231_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.44,
+    0.44,
+    1.0,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  1
+ ],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn84020107_19171231_e1_s04",
+    "box": [
+     0.316,
+     0.239,
+     0.485,
+     0.376
+    ],
+    "ocr_hint": "South Omaha, Dec. 31.\u2014Cattle\nHeceipts (5,300; market 10 to I\u2019m\nhigher; steers .$7.00 (S> 14.00; cows\n* heifers $5.50 (jii 10.50; Stockers\nfeeders $ti (a) 10.75;",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   1,
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.0064,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   12,
+   19,
+   20
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
