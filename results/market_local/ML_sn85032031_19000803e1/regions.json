@@ -1,0 +1,88 @@
+{
+ "issue": "ML_sn85032031_19000803e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5077,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4272,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.064,
+   "ocr_q": 0.922,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6045,
+   "ocr_real_words": 0.95,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.965,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 5341,
+   "ocr_real_words": 0.955,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.964,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn85032031_19000803_e1_s04",
+    "box": [
+     0.573,
+     0.5,
+     0.719,
+     0.739
+    ],
+    "ocr_hint": "yards Stockyard \u2014 Better Prices Paid.\nOmaha\u2019s stockyards show the follow following -\ning following receipts:\nHogs 121,376 244,598\nCattle 37,590 81,902\nSheep 60.",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ]
+ }
+}
