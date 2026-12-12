@@ -1,0 +1,188 @@
+{
+ "issue": "ML_adv37183_19060406e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1410,
+   "ocr_real_words": 0.781,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.064,
+   "ocr_q": 0.749,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://decaturne.advantage-preservation.com/viewer/GetPdfFile?84185330"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7462,
+   "ocr_real_words": 0.787,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.8,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://decaturne.advantage-preservation.com/viewer/GetPdfFile?84185331"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7309,
+   "ocr_real_words": 0.784,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.004,
+   "ocr_q": 0.798,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://decaturne.advantage-preservation.com/viewer/GetPdfFile?84185332"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1507,
+   "ocr_real_words": 0.829,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.066,
+   "ocr_q": 0.819,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://decaturne.advantage-preservation.com/viewer/GetPdfFile?84185333"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 1814,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.886,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://decaturne.advantage-preservation.com/viewer/GetPdfFile?84185334"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6582,
+   "ocr_real_words": 0.795,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.006,
+   "ocr_q": 0.799,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://decaturne.advantage-preservation.com/viewer/GetPdfFile?84185335"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4619,
+   "ocr_real_words": 0.812,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.817,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://decaturne.advantage-preservation.com/viewer/GetPdfFile?84185336"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2054,
+   "ocr_real_words": 0.769,
+   "ocr_clean": 0.927,
+   "ocr_digits": 0.072,
+   "ocr_q": 0.728,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://decaturne.advantage-preservation.com/viewer/GetPdfFile?84185337"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv37183_19060406_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.018,
+    0.34,
+    0.212,
+    0.425
+   ],
+   "ocr_hint": "Corrected every Thursday afternoon by",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "decaturne.advantage-preservation.com",
+  "title_id": "adv37183",
+  "source_title_id": "37183",
+  "source_title": "Decatur Herald",
+  "town": "Decatur",
+  "state": "Nebraska",
+  "source_issue": "Padv_decaturne_37183_190604_19060406",
+  "source_shard": "20261210-053906_00062",
+  "pages": [
+   5
+  ],
+  "page_urls": {
+   "5": "https://decaturne.advantage-preservation.com/viewer/GetPdfFile?84185334"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   5
+  ],
+  "failed": [],
+  "local_pages": [
+   5
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00183,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   7,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
