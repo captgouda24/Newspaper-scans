@@ -1,0 +1,125 @@
+{
+ "issue": "ML_sn83025167_18900814e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8785,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.947,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528426:1890081401:0353"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7878,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.885,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528426:1890081401:0354"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6179,
+   "ocr_real_words": 0.81,
+   "ocr_clean": 0.914,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.756,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528426:1890081401:0355"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8534,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_lapras_ver01:data:sn83025167:00279528426:1890081401:0356"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83025167_18900814_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.053,
+    0.268,
+    0.182,
+    0.488
+   ],
+   "ocr_hint": "CRESCO MARKET.\nTO-DAYS QUOTATION*.\nWheat No. 2, &Ue. \\\\iieat Ai\u00a9. 8,70.|\nUai'ley, 30 to 40\nOats, to 32u.\nCorn, 33to\nHay, tame $0.01) Wild $3*\nTiuu thy seed. $l.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83025167_18900814_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.06,
+    0.895,
+    0.291,
+    0.999
+   ],
+   "ocr_hint": "Highest Prices Paid for Fine Table\nButter aud Freshly laid Eggs.\n0Ome and examine our stock, learn I at the Briek and Tile Works of\nour prices and try our goods",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00688,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   7
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
