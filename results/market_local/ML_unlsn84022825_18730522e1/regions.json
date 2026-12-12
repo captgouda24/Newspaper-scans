@@ -1,0 +1,125 @@
+{
+ "issue": "ML_unlsn84022825_18730522e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8802,
+   "ocr_real_words": 0.82,
+   "ocr_clean": 0.933,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.782,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth02_ver01%2Fdata%2Fsn84022825%2F00000000007%2F1873052201%2F0273.jp2"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7859,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth02_ver01%2Fdata%2Fsn84022825%2F00000000007%2F1873052201%2F0274.jp2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7353,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.864,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth02_ver01%2Fdata%2Fsn84022825%2F00000000007%2F1873052201%2F0275.jp2"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5901,
+   "ocr_real_words": 0.742,
+   "ocr_clean": 0.872,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.661,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth02_ver01%2Fdata%2Fsn84022825%2F00000000007%2F1873052201%2F0276.jp2"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "unlsn84022825_18730522_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.385,
+    0.032,
+    0.515,
+    0.199
+   ],
+   "ocr_hint": "\" HOME MARKETS.\nmeat,....: 105110\nBarley.... 6070\nCorn 1920\nOats ... J323\nBye 4550\nReported by Ctjtleb & White.\nBusiness is business, and so are the Cigars at\nt",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "unl",
+  "host": "nebnewspapers.unl.edu",
+  "title_id": "unlsn84022825",
+  "source_title_id": "sn84022825",
+  "source_title": "Nebraska herald",
+  "town": "Plattsmouth",
+  "state": "Nebraska",
+  "source_issue": "ML_sn84022825_18730522e1",
+  "source_shard": "s20261212-070741_00008",
+  "pages": [
+   2,
+   3
+  ],
+  "page_urls": {
+   "2": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth02_ver01%2Fdata%2Fsn84022825%2F00000000007%2F1873052201%2F0274.jp2/full/pct:75/0/default.jpg",
+   "3": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth02_ver01%2Fdata%2Fsn84022825%2F00000000007%2F1873052201%2F0275.jp2/full/pct:75/0/default.jpg"
+  }
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "unlsn84022825_18730522_e1_s02",
+    "box": [
+     0.61,
+     0.684,
+     0.74,
+     0.854
+    ],
+    "ocr_hint": "THE MARKETS.\nNE Y YORK, Jf-y 21.\nMonev . a (4 pr. el.\nGold.. . l 174\nCHICAGO May 21.\nFlour Quiet 3 OOtf.fl 7-\nWheat Kegular 1 .'13\nbin-lev Dull 90\nHAGAIT'S j",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
