@@ -1,0 +1,164 @@
+{
+ "issue": "ML_sn84020107_19220403e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4193,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.943,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_indigobunting_ver01:data:sn84020107:00517014709:1922040301:0462"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 7,
+   "ocr_words": 2938,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.099,
+   "ocr_q": 0.914,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_indigobunting_ver01:data:sn84020107:00517014709:1922040301:0463"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3694,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_indigobunting_ver01:data:sn84020107:00517014709:1922040301:0464"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2553,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_indigobunting_ver01:data:sn84020107:00517014709:1922040301:0465"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2456,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_indigobunting_ver01:data:sn84020107:00517014709:1922040301:0466"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4165,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_indigobunting_ver01:data:sn84020107:00517014709:1922040301:0467"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19220403_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.053,
+    0.636,
+    0.199,
+    0.795
+   ],
+   "ocr_hint": "Average prices to producers for\nfarm products row and a month ago\nbased upon one eport from each\ncounty are ag follows: -Corn, 3Sc and\n38c: wheat 99c and $1.00;",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19220403_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.432,
+    0.06,
+    0.711,
+    0.333
+   ],
+   "ocr_hint": "Wheat ..I,!.$1.13\nYellow corn .;.'.\u2018.. 45c\nFurnished by Farmers\u2019 Eleyator\nWheat .. $1.02\nCorn .. 40c\nOats .. 25c\nCLAUSSEN PRODUCE CO.\nDucks _....... 6c\nSte-s ..",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   1,
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 2,
+  "regions_added": 0,
+  "cost_usd": 0.01045,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   12,
+   19,
+   20
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
