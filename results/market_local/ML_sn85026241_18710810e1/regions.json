@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn85026241_18710810e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9547,
+   "ocr_real_words": 0.788,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.756,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775423:1871081001:0049"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8421,
+   "ocr_real_words": 0.675,
+   "ocr_clean": 0.859,
+   "ocr_digits": 0.081,
+   "ocr_q": 0.592,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775423:1871081001:0050"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8426,
+   "ocr_real_words": 0.791,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.757,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775423:1871081001:0051"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8707,
+   "ocr_real_words": 0.714,
+   "ocr_clean": 0.904,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.659,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775423:1871081001:0052"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026241_18710810_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.371,
+    0.075,
+    0.502,
+    0.265
+   ],
+   "ocr_hint": "J'KOVTSIONa Shoulders plain 77)jfcribbed\nsides Se; sides clear 10c; sugar ' cared hams\nHIDE3. Green Cow and Steer) 7&8c; Kip\nIB; Catr,lB18. -\nPOTATOES 22 50 f b",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00683,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
