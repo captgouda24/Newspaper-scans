@@ -1,0 +1,167 @@
+{
+ "issue": "ML_sn95073194_18890724e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5219,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539264:1889072401:0191"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4829,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539264:1889072401:0192"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 2869,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539264:1889072401:0193"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3699,
+   "ocr_real_words": 0.946,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.961,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data:sn95073194:00206539264:1889072401:0194"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_18890724_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.669,
+    0.521,
+    0.87,
+    0.729
+   ],
+   "ocr_hint": "Irish produce declined and it became\nmore difficult for the Irish tenants to\npay their large rents. In many in instances, -\nevictions. That is, the delinquent t",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_18890724_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.705,
+    0.617,
+    0.835,
+    0.788
+   ],
+   "ocr_hint": "Flax 1 10\nBatter 8510\nEggs 10\nPotatoes.... 30635\nnams 15\nShoulders.. 103124\nSidea 12Ki\nFat hogs.... $200(2:3 70\nFat cows.... $2014225\nFat sheep... $3 00j3 50\nFa",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_18890724_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.44,
+    0.0,
+    1.0,
+    0.56
+   ],
+   "ocr_hint": "haiku screen: r1c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  1
+ ],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn95073194_18890724_e1_s03",
+    "box": [
+     0.146,
+     0.165,
+     0.275,
+     0.271
+    ],
+    "ocr_hint": "Range of prices at South Omaha\nTuesday: Hogs, $4.15 430; cattle,\nprime steers, $&80 4.00; good to choice,\ncorn-fed, cows $2.40 2.75; common to\nmedium cows, $1.7",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   1,
+   2,
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.00564,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   6,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
