@@ -1,0 +1,125 @@
+{
+ "issue": "ML_adv30591_18870309e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5942,
+   "ocr_real_words": 0.712,
+   "ocr_clean": 0.899,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.654,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36276190"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 178,
+   "ocr_real_words": 0.537,
+   "ocr_clean": 0.91,
+   "ocr_digits": 0.073,
+   "ocr_q": 0.089,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36276191"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6769,
+   "ocr_real_words": 0.772,
+   "ocr_clean": 0.916,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.723,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36276192"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5140,
+   "ocr_real_words": 0.726,
+   "ocr_clean": 0.896,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.665,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36276193"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv30591_18870309_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.699,
+    0.75,
+    0.852,
+    0.865
+   ],
+   "ocr_hint": "PRODUCE EXCHANGED.\nT H E N E L I G H M I L L S\nCoal & Lumber Co",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "neligh.advantage-preservation.com",
+  "title_id": "adv30591",
+  "source_title_id": "30591",
+  "source_title": "Neligh Republican",
+  "town": "Neligh",
+  "state": "Nebraska",
+  "source_issue": "Padv_neligh_30591_188703_18870309",
+  "source_shard": "20261211-051822_00099",
+  "pages": [
+   4
+  ],
+  "page_urls": {
+   "4": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36276193"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00172,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
