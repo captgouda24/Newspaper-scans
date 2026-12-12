@@ -1,0 +1,123 @@
+{
+ "issue": "ML_sn85026034_18721115e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11900,
+   "ocr_real_words": 0.826,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.796,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774984:1872111501:0033"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9534,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.863,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774984:1872111501:0034"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 8747,
+   "ocr_real_words": 0.799,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.777,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774984:1872111501:0035"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7287,
+   "ocr_real_words": 0.822,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.794,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn85026034:00280774984:1872111501:0036"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026034_18721115_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.482,
+    0.464,
+    0.596,
+    0.621
+   ],
+   "ocr_hint": "Illinois steers, ranging flora 1,220 to 1,822 tsv.at\n50ia575; 20 Indiana steers, averaging 1,068\nSt 56 ; 20 do. cows and heifers, ranging from\nto U81 t,at 2S5 5",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85026034_18721115_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.483,
+    0.156,
+    0.596,
+    0.326
+   ],
+   "ocr_hint": "FINDLAY MARKETS.\nJEFFERSONIAN OFFICE.\nThursday, Nov. 14, 1872.\nCIS.\nTkadk dull\nUbaih. Wbeatbetter at $1.2091 2S; Oats 2\nButtm Dull at Hcts for cbolca.\nA.PPI.SH ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00707,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
