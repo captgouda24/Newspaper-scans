@@ -1,0 +1,112 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2010270504_19161114e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.05,
+    0.34,
+    0.2,
+    0.41
+   ],
+   "distant": false,
+   "heading": "The Car Shortage",
+   "market_place": "",
+   "date_text": null,
+   "source_text": null,
+   "note": "Local news item about hay car shortage affecting Leypoldt & Pennington; 'praiaie' printed for 'prairie'.",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "alfalfa",
+     "grade_text": "Good baled",
+     "price_text": "$12",
+     "per_text": "per ton on track",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "praiaie hay",
+     "grade_text": "good",
+     "price_text": "$8.50",
+     "per_text": "per ton on track",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "North Platte",
+    "state": "NE",
+    "lat": 41.132507,
+    "lon": -100.763969,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.05,
+    0.41,
+    0.2,
+    0.48
+   ],
+   "distant": false,
+   "heading": "Wheat One Seventy.",
+   "market_place": "",
+   "date_text": "yesterday",
+   "source_text": null,
+   "note": "Short local news item; printed in words as 'One dollar and seventy cents' (heading 'Wheat One Seventy.'); also mentions Omaha price advancing six or eight cents and speculates farmers may sell wheat for two dollars a bushel.",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "wheat",
+     "grade_text": null,
+     "price_text": "$1.70",
+     "per_text": "per bushel",
+     "side": "buying",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "North Platte",
+    "state": "NE",
+    "lat": 41.132507,
+    "lon": -100.763969,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "No regular market table in this issue. Skipped North Platte Junk House classified ad on page 5 offering $1.00 per 100 for rags (no price for hides) and unpriced dealer ads for hay/grain/hides/livestock on pages 2, 4, 5, and 8."
+}
