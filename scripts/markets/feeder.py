@@ -382,6 +382,19 @@ def note_claimed(d, tasks):
         save(d, s)
 
 
+def readable(it):
+    """an item a reader can be handed: prepared (params file, regions). `cancel_pending` gives back bare
+    {"task_id"} stubs of issues claimed but never prepared; those are released, never handed out (2026-12-12: a
+    restart put 44 stubs in `ready` and every lane died on KeyError: 'regions')."""
+    return isinstance(it, dict) and "params_file" in it and "regions" in it and "workdir" in it
+
+
+def split_readable(items):
+    """(items a reader can read, stubs to release)"""
+    items = list(items)
+    return [x for x in items if readable(x)], [x for x in items if not readable(x)]
+
+
 def release_many(who, items, notes, tries=6):
     """Release claims in one queue commit, retrying on push contention. Returns the items still not released."""
     ids = [it["task_id"] for it in items]
@@ -592,11 +605,15 @@ def cmd_run(a):
               "empty_done": s.get("empty_done", 0), "empties_pending": s.get("empties_pending", []), "flag_rate": s.get("flag_rate", 3.0),
               "reader_min": s.get("reader_min", READER_MIN), "pid": os.getpid(), "submits_pid": os.getpid()})
     (d / "STOP").unlink(missing_ok=True)
-    if s["handed"]:   # a previous run was cut off (usage limit, crash) while these readers ran: read them again
-        s["ready"] = list(s["handed"].values()) + s["ready"]
-        s["handed"] = {}
-    if s.get("unreleased"):   # a release that failed when the last run stopped: still claimed by us, so read them
-        s["ready"] = s.pop("unreleased") + s["ready"]
+    # a previous run was cut off (usage limit, crash) while these readers ran, or a release failed when it stopped:
+    # still claimed by us, so read the prepared ones again; stubs never prepared are released (see readable)
+    back, stubs = split_readable([{k2: v for k2, v in it.items() if k2 not in ("at", "tok0")}
+                                  for it in s["handed"].values()] + s.pop("unreleased", []) + s["ready"])
+    s["ready"], s["handed"] = back, {}
+    if stubs:
+        left = release_many(a.who, stubs, "feeder restarted: claimed but never prepared")
+        if left:
+            s["unreleased"] = left
     s["done"] = False
     s.pop("screen_broken", None)        # set again below if this machine's screen still cannot work
     s["limit"] = budget_from_args(s, a)
@@ -1599,8 +1616,15 @@ def cmd_next(a):
         # an issue handed out more than 30 minutes ago whose reader died goes back to the front of the queue
         for tid, it in list(s["handed"].items()):
             if (now() - dt.datetime.fromisoformat(it["at"])).total_seconds() > 1800:
-                s["ready"].insert(0, {k2: v for k2, v in it.items() if k2 not in ("at", "tok0")})
+                back = {k2: v for k2, v in it.items() if k2 not in ("at", "tok0")}
+                if readable(back):
+                    s["ready"].insert(0, back)
+                else:
+                    s["unreleased"] = s.get("unreleased", []) + [back]
                 del s["handed"][tid]
+        s["ready"], stubs = split_readable(s["ready"])
+        if stubs:       # released when the feeder stops (or restarts); never handed to a reader
+            s["unreleased"] = s.get("unreleased", []) + stubs
         give, s["ready"] = s["ready"][:k], s["ready"][k:]
         for it in give:
             s["handed"][it["task_id"]] = {**it, "at": now().isoformat()}
@@ -1751,6 +1775,10 @@ def cmd_solo(a):
         s = load(d)
         if s["ready"]:
             it = s["ready"].pop(0)
+            if not readable(it):        # a stub (see readable): release it with the rest, read the next one
+                s["unreleased"] = s.get("unreleased", []) + [it]
+                save(d, s)
+                continue
             lim = probe_for(a.who) or {}
             s["handed"][it["task_id"]] = {**it, "at": now().isoformat(), "tok0": lim.get("tokens_total")}
             save(d, s)
