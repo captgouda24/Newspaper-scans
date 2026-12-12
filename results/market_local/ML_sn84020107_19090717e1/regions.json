@@ -1,0 +1,107 @@
+{
+ "issue": "ML_sn84020107_19090717e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014904:1909071701:0118"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014904:1909071701:0119"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014904:1909071701:0120"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014904:1909071701:0121"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19090717_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.303,
+    0.022,
+    0.447,
+    0.241
+   ],
+   "ocr_hint": "Wheat .. 1.02\nfellow corn.; ... .. .60c\nWhit\u00ae corn .;.... ... . .62c\nMixed corn ........ ... .60c\nWhite oats .... ..... .,. ; .45c\nMixed oats... oats...Filings ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn84020107_19090717_e1_s02",
+    "box": [
+     0.172,
+     0.498,
+     0.316,
+     0.646
+    ],
+    "ocr_hint": "Live Stock Receipts.\nHogs \u2014 Chicago 10,000; Kansai\nCity 2,000; Omaha 5,300.\n\u25a0Market slow.\nCattle \u2014 Chicago 800; Kansai\nCity 2,000; Omaha 200.\nMarket steady.\nTod",
+    "distant_cities": [
+     "chicago",
+     "kansas city",
+     "omaha"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00671,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
