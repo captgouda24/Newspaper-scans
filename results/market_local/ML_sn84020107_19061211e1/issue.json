@@ -1,0 +1,139 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84020107_19061211e1",
+ "pages_checked": [
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.555,
+    0.68,
+    0.71,
+    0.75
+   ],
+   "distant": true,
+   "heading": "Chicago Grain Market",
+   "market_place": "Chicago",
+   "date_text": "Dec. 11",
+   "source_text": "This market is furnished by the Beatrice Grain and Stock Co., 102 North Sixth street, Frank T. McMahon, manager.",
+   "note": "Options table (open/high/low/close) under GRAIN AND LIVE STOCK MARKETS",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 486.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.555,
+    0.765,
+    0.71,
+    0.826
+   ],
+   "distant": true,
+   "heading": "Kansas City Cash Market",
+   "market_place": "Kansas City",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 138.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.555,
+    0.882,
+    0.7,
+    0.931
+   ],
+   "distant": false,
+   "heading": "BEATRICE MARKETS. Grain.",
+   "market_place": "Beatrice",
+   "date_text": null,
+   "source_text": "Beatrice Grain and Stock Co. (furnishes the market column)",
+   "note": "Wheat - New Wheat line has dots but no price printed",
+   "rows": [
+    {
+     "section": "Grain",
+     "commodity_text": "Corn",
+     "grade_text": "Mixed",
+     "price_text": "33",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Grain",
+     "commodity_text": "Corn",
+     "grade_text": "White",
+     "price_text": "34",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Grain",
+     "commodity_text": "Corn",
+     "grade_text": "Yellow",
+     "price_text": "33",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Grain",
+     "commodity_text": "Oats",
+     "grade_text": "Mixed",
+     "price_text": "27",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Grain",
+     "commodity_text": "Oats",
+     "grade_text": "White",
+     "price_text": "29",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Beatrice",
+    "state": "NE",
+    "lat": 40.267947,
+    "lon": -96.746795,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Also in the column: 'Northwestern Receipts' (blank figures) and 'LIVE STOCK. Receipts' (head counts for Chicago, Kansas City, South Omaha, St. Joe) - receipts, not prices, skipped. Beatrice 'New Wheat' printed with no price."
+}
