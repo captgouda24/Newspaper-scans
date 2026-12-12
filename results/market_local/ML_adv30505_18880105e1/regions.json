@@ -1,0 +1,130 @@
+{
+ "issue": "ML_adv30505_18880105e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6914,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.89,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://oaklandne.advantage-preservation.com/viewer/GetPdfFile?35590466"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8988,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://oaklandne.advantage-preservation.com/viewer/GetPdfFile?35590467"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5202,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://oaklandne.advantage-preservation.com/viewer/GetPdfFile?35590468"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12277,
+   "ocr_real_words": 0.816,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.807,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://oaklandne.advantage-preservation.com/viewer/GetPdfFile?35590469"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv30505_18880105_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.252,
+    0.848,
+    0.508,
+    1
+   ],
+   "ocr_hint": "day of publication, as the markets SADDLERY GOODS.\nare liable to change every day. A full line of Whips, Halters, Combs and\nCorn, (new, in ear) ....5 S3 Brushes",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "oaklandne.advantage-preservation.com",
+  "title_id": "adv30505",
+  "source_title_id": "30505",
+  "source_title": "Oakland Independent",
+  "town": "Oakland",
+  "state": "Nebraska",
+  "source_issue": "Padv_oaklandne_30505_188801_18880105",
+  "source_shard": "20261209-201333_00038",
+  "pages": [
+   2,
+   3
+  ],
+  "page_urls": {
+   "2": "https://oaklandne.advantage-preservation.com/viewer/GetPdfFile?35590467",
+   "3": "https://oaklandne.advantage-preservation.com/viewer/GetPdfFile?35590468"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00365,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   5,
+   6,
+   7
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
