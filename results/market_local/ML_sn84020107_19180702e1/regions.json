@@ -1,0 +1,198 @@
+{
+ "issue": "ML_sn84020107_19180702e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2794,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.91,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014837:1918070201:0790"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3236,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.934,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014837:1918070201:0791"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3328,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014837:1918070201:0792"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4119,
+   "ocr_real_words": 0.855,
+   "ocr_clean": 0.924,
+   "ocr_digits": 0.086,
+   "ocr_q": 0.807,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014837:1918070201:0793"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19180702_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.655,
+    0.392,
+    0.83,
+    0.616
+   ],
+   "ocr_hint": "Wheat ..1.... 0 .... \u25a0 0\nCorn'.301 811\nOats ... 299 ... 289\nWheat . 26 3 (26\nCom . 30 ' 28: 0\nOats . 4 9, 6\nKaaaaa Mty ftscslpW\n\u25a0Wheat ..72 ' ,4 0\nCorn ... 37 3",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19180702_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.658,
+    0.145,
+    0.828,
+    0.226
+   ],
+   "ocr_hint": "Uh| feral* aortal\nFurnished by Slack Bros.\nNo. 1 wheat_ 82.05\nOats ....---. ,69\nCorn,\u2019 No. 3, white*\u2122.4,\\.:..'. $1.65\nCorn- yellow .. $1.56\nyinisM Bf\nVandarslte",
+   "distant_hint": false,
+   "source": "local_override"
+  },
+  {
+   "page_id": "sn84020107_19180702_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.0,
+    0.44,
+    0.56,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c1",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  },
+  {
+   "page_id": "sn84020107_19180702_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.44,
+    0.44,
+    1.0,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  2
+ ],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn84020107_19180702_e1_s04",
+    "box": [
+     0.656,
+     0.028,
+     0.83,
+     0.235
+    ],
+    "ocr_hint": "MARKETS\nSouth Qmaha, July 2.\u2014Cattle\u2014\nReceipts 6,800 market, best 'steady,\nothers 10c to 15c lower; steers J3.0O\n@18.30; cows; & heifers J.25@14,00;\nStockers & f",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 4,
+    "box": [
+     0.658,
+     0.145,
+     0.828,
+     0.226
+    ],
+    "ocr_hint": "Uh| feral* aortal\nFurnished by Slack Bros.\nNo. 1 wheat_ 82.05\nOats ....---. ,69\nCorn,\u2019 No. 3, white*\u2122.4,\\.:..'. $1.65\nCorn- yellow .. $1.56\nyinisM Bf\nVandarslte"
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2,
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 2,
+  "cost_usd": 0.00767,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   12,
+   19,
+   20
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
