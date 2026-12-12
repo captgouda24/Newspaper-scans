@@ -1,0 +1,219 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85030221_18830621e1_R",
+ "pages_checked": [
+  2,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.7,
+    0.62,
+    0.77,
+    0.72
+   ],
+   "distant": true,
+   "heading": "BUSINESS MARTS. Kansas City Stock Yards",
+   "market_place": "Kansas City",
+   "date_text": "June 20",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 97.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.7,
+    0.72,
+    0.77,
+    0.755
+   ],
+   "distant": true,
+   "heading": "At Chicago.",
+   "market_place": "Chicago",
+   "date_text": "June 20",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 510.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.7,
+    0.755,
+    0.77,
+    0.795
+   ],
+   "distant": true,
+   "heading": "At St. Louis.",
+   "market_place": "St. Louis",
+   "date_text": "June 20",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Saint Louis",
+    "state": "MO",
+    "lat": 38.6272733,
+    "lon": -90.1978889,
+    "miles": 324.8,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.72,
+    0.795,
+    0.77,
+    0.935
+   ],
+   "distant": false,
+   "heading": "EMPORIA MARKETS.",
+   "market_place": "Emporia, Kas.",
+   "date_text": "June 21",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": "Grain",
+     "commodity_text": "Wheat",
+     "grade_text": "choice",
+     "price_text": ".90@.95",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Grain",
+     "commodity_text": "Wheat",
+     "grade_text": "No. 2, straight",
+     "price_text": ".80@.90",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Produce, etc.",
+     "commodity_text": "Chickens",
+     "grade_text": "retail",
+     "price_text": "25@30",
+     "per_text": null,
+     "side": "selling",
+     "legible": false
+    },
+    {
+     "section": "Produce, etc.",
+     "commodity_text": "Potatoes",
+     "grade_text": "per peck, new",
+     "price_text": "50@60",
+     "per_text": "peck",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Produce, etc.",
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": "10@12½",
+     "per_text": "per pound",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Live stock (per 100 pounds, wholesale)",
+     "commodity_text": "Fat hogs",
+     "grade_text": null,
+     "price_text": "$4.50@4.60",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Live stock (per 100 pounds, wholesale)",
+     "commodity_text": "Fat steers",
+     "grade_text": null,
+     "price_text": "4.50@4.75",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Live stock (per 100 pounds, wholesale)",
+     "commodity_text": "Fat cows",
+     "grade_text": null,
+     "price_text": "2.7[5]@3.25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Emporia",
+    "state": "KS",
+    "lat": 38.412303,
+    "lon": -96.2001681,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.72,
+    0.93,
+    0.77,
+    0.96
+   ],
+   "distant": true,
+   "heading": "Boston Wool Market.",
+   "market_place": "Boston",
+   "date_text": "June 18",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Boston",
+    "state": "MA",
+    "lat": 42.3584308,
+    "lon": -71.0597732,
+    "miles": 1345.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The Emporia Markets column is cut by the image seam and is hard to read; flour, feed and fresh meat rows were mostly illegible and are omitted or uncertain. Page 4 images are advertisements only (no market reports)."
+}
