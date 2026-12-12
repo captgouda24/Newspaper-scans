@@ -1,6 +1,6 @@
 {
  "type": "market_local",
- "description": "Local market prices: every issue of every paper in Chronicling America, 1870-1922, except papers in market cities whose prices published series already cover (data/market_cities.csv on main: 301 papers, 307,590 issues left out). Kansas, Nebraska, Iowa, Ohio and Michigan first, then all other states. Paper-decade screen: sample first, rest only where the sample finds a local market. Monthly sample: one issue per paper per month (scripts/markets/month_sample.py). Order: Kansas first, every issue (layers 0-6, whatever the screen); Then the other focus states; within each, scope before thickness (screen samples, then one issue per paper-year, quarterly, monthly, then weekly: twice a month, then every week; open paper-decades first, then every undecided and closed decade too; scripts/markets/scope_order.py), then everything else as before.",
+ "description": "Local market prices: every issue of every paper in Chronicling America, 1870-1922, except papers in market cities whose prices published series already cover (data/market_cities.csv on main: 301 papers, 307,590 issues left out). Kansas, Nebraska, Iowa, Ohio and Michigan first, then all other states. Paper-decade screen: sample first, rest only where the sample finds a local market. Monthly sample: one issue per paper per month (scripts/markets/month_sample.py). Order: Nebraska first, every issue (layers 0-6, whatever the screen); Then the other focus states; within each, scope before thickness (screen samples, then one issue per paper-year, quarterly, monthly, then weekly: twice a month, then every week; open paper-decades first, then every undecided and closed decade too; scripts/markets/scope_order.py), then everything else as before.",
  "index": "tasks/sources/index_markets_local.tsv.gz",
  "titles": "tasks/sources/titles/ca_titles.json",
  "id_prefix": "ML",
@@ -43,8 +43,8 @@
  "sampling": "one issue per paper per month (month_rank 0: the screen sample issue of that month, else the first issue on or after the 15th); up to 2 fall-back issues of the month are read only if the earlier ones had no local market report; all other issues are never read",
  "focus": {
   "states": [
-   "Kansas",
    "Nebraska",
+   "Kansas",
    "Iowa",
    "Ohio",
    "Michigan"
@@ -57,95 +57,55 @@
    "3": "monthly",
    "4": "weekly fill, twice a month",
    "5": "weekly fill, the other weeks",
-   "6": "every other issue of weekly paper-decades, and the daily ones' cadence probe (Kansas only)",
-   "7": "the other days of daily paper-decades, read only if their probe shows daily price changes (Kansas only)",
+   "6": "every other issue of weekly paper-decades, and the daily ones' cadence probe (Nebraska only)",
+   "7": "the other days of daily paper-decades, read only if their probe shows daily price changes (Nebraska only)",
    "9": "not read"
   },
   "weekly": true,
   "every_issue": [
-   "Kansas"
+   "Nebraska"
   ],
   "every_issue_rule": "every digitized issue of these states' weekly (and semi-/tri-weekly) paper-decades is read (layers 0-6), whatever the decade screen, before the other focus states; a daily paper-decade reads one issue a week (layers 0-5) plus a probe of 6 consecutive issues (layer 6), and its other days (layer 7) only once the probe shows its local prices change from day to day (queue.py cadence_status) (owner, 2026-12-11)",
   "probes": {
-   "sn82016014:1910": [
-    "1915070101",
-    "1915070201",
-    "1915070301",
-    "1915070501",
-    "1915070601",
-    "1915070701"
-   ],
-   "sn83045705:1880": [
-    "1884060101",
-    "1884060301",
-    "1884060401",
-    "1884060501",
-    "1884060601",
-    "1884060701"
-   ],
-   "sn83045789:1880": [
-    "1885070701",
-    "1885070801",
-    "1885070901",
-    "1885071001",
-    "1885071101",
-    "1885071201"
-   ],
-   "sn82016014:1900": [
+   "sn84020107:1900": [
     "1905070101",
     "1905070301",
-    "1905070401",
     "1905070501",
     "1905070601",
-    "1905070701"
+    "1905070801",
+    "1905071001"
    ],
-   "sn85032490:1880": [
-    "1887070101",
-    "1887070201",
-    "1887070301",
-    "1887070501",
-    "1887070601",
-    "1887070701"
+   "sn84020107:1910": [
+    "1915070601",
+    "1915070701",
+    "1915070801",
+    "1915070901",
+    "1915071001",
+    "1915071201"
    ],
-   "sn85032490:1890": [
-    "1890010101",
-    "1890010201",
-    "1890010301",
-    "1890010401",
-    "1890010501",
-    "1890010701"
-   ],
-   "sn82014635:1890": [
-    "1895070201",
-    "1895070301",
-    "1895070401",
-    "1895070501",
-    "1895070601",
-    "1895070701"
-   ],
-   "sn82016014:1890": [
-    "1895070101",
-    "1895070201",
-    "1895070301",
-    "1895070401",
-    "1895070501",
-    "1895070601"
-   ],
-   "sn82014635:1900": [
-    "1903070101",
-    "1903070201",
-    "1903070301",
-    "1903070401",
-    "1903070501",
-    "1903070701"
-   ],
-   "sn82016014:1920": [
+   "sn84020107:1920": [
     "1922070101",
     "1922070301",
-    "1922070401",
     "1922070501",
     "1922070601",
-    "1922070701"
+    "1922070701",
+    "1922070801"
+   ],
+   "sn84020107:1880": [
+    "1886071301",
+    "1886071401",
+    "1886071501",
+    "1886071601",
+    "1886071701",
+    "1886071901"
+   ],
+   "sn84020107:1890": [
+    "1894070201",
+    "1894070301",
+    "1894070501",
+    "1894070601",
+    "1894070701",
+    "1894070901"
    ]
   },
   "read_all": true,
@@ -157,9 +117,9 @@
    "3": 23520,
    "4": 31290,
    "5": 70002,
-   "6": 149,
-   "7": 11596,
-   "9": 30225
+   "6": 826,
+   "7": 7872,
+   "9": 33272
   }
  }
 }
