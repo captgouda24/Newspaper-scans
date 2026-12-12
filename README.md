@@ -24,6 +24,6 @@ OpenAI models must be **GPT-6.1 Terra at xhigh** (GPT-6.1 Sol at medium is still
 - [`work/types/market_local.md`](work/types/market_local.md): the task, worker rules and output format.
 - [`AGENTS.md`](AGENTS.md): for agents that are not Claude Code.
 - [`notes/optimization.md`](notes/optimization.md): everything done to cut the cost per issue, and why (useful when adapting the pipeline to another model).
-- Progress dashboard: [docs/index.html](https://htmlpreview.github.io/?https://github.com/captgouda24/Newspaper-scans/blob/main/docs/index.html).
+- Progress dashboard: https://captgouda24.github.io/Newspaper-scans/.
 
 Never push to `main`; the queue scripts push your work to the `queue-state` branch. Data storage rules: [`DATA_STORAGE.md`](DATA_STORAGE.md).
