@@ -1,0 +1,109 @@
+{
+ "issue": "ML_sn85038153_18990623e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5550,
+   "ocr_real_words": 0.943,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.954,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038153:00415665830:1899062301:0334"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7357,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038153:00415665830:1899062301:0335"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4816,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.949,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038153:00415665830:1899062301:0336"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4780,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.905,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_odoric_ver01:data:sn85038153:00415665830:1899062301:0337"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038153_18990623_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.819,
+    0.039,
+    0.946,
+    0.367
+   ],
+   "ocr_hint": "Peaches, per can, 10Sc.\nBellefontalne creamery butter. 2c\nCLEVELAND LIVE STOCK. , '\nCleveland, June 21, 1899. Hogs Receipts 40\ncars. Market active and 5c higher",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00505,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
