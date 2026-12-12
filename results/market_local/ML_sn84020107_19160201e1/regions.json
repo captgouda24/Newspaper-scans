@@ -1,0 +1,173 @@
+{
+ "issue": "ML_sn84020107_19160201e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3212,
+   "ocr_real_words": 0.943,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.95,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014801:1916020101:0226"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3747,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014801:1916020101:0227"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3629,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.079,
+   "ocr_q": 0.903,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014801:1916020101:0228"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2974,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014801:1916020101:0229"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3268,
+   "ocr_real_words": 0.857,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.841,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014801:1916020101:0230"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3057,
+   "ocr_real_words": 0.944,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.948,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014801:1916020101:0231"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19160201_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.35,
+    0.778,
+    0.519,
+    0.987
+   ],
+   "ocr_hint": "New wheat.$1.17\nNew corn yellow.63c\nNew corn white .62c\nOats.34c Hens, per pound.12c\nSmooth young roosters.11c\nTurkeys, per pound.)3c\nStags. 10c\nOld roosters. 6",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84020107_19160201_e1_s03",
+    "box": [
+     0.352,
+     0.452,
+     0.518,
+     0.596
+    ],
+    "ocr_hint": "South Omaha, Feb. 1,\u2014Cattle \u2014\nReceipts 6,700; market steady;\nsteers $0.25 to 8.50; cows and heif heifers -\ners heifers $4.00 to 6.7 a; stockers and\nfeeders $5.5",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.08478,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
