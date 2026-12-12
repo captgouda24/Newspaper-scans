@@ -1,0 +1,135 @@
+{
+ "issue": "ML_sn84020107_19060219e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00542866342:1906021901:0212"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00542866342:1906021901:0213"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00542866342:1906021901:0214"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00542866342:1906021901:0215"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19060219_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.434,
+    0.81,
+    0.573,
+    0.953
+   ],
+   "ocr_hint": "Beatrice Seals Markets\nWheat\u2014\nHew Wheal...\u2014........ 09\nCorn\u2014\nMixed MixedWhile -- 30) 4\nWhile MixedWhile . 31) 4\nYellow . 31\nOats\u2014\nMixed. 25\nWhite. .26\nBUY A WHE",
+   "distant_hint": false,
+   "source": "local_override"
+  },
+  {
+   "page_id": "sn84020107_19060219_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.0,
+    0.0,
+    0.56,
+    0.56
+   ],
+   "ocr_hint": "haiku screen: r1c1",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  2
+ ],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn84020107_19060219_e1_s04",
+    "box": [
+     0.433,
+     0.575,
+     0.577,
+     0.822
+    ],
+    "ocr_hint": "Chicago Market\u2014Wheat, puts 82X1 call*\nOIK- Corn, puts 43*\u2014* i calls 4354\u2014>4.\nKansas City Market\u2014Wheat, puts 7514;\ncalls, 76)4. Corn, puts 39; calls 39M.\nNo. 2 h",
+    "distant_cities": [
+     "chicago",
+     "kansas city"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 4,
+    "box": [
+     0.434,
+     0.81,
+     0.573,
+     0.953
+    ],
+    "ocr_hint": "Beatrice Seals Markets\nWheat\u2014\nHew Wheal...\u2014........ 09\nCorn\u2014\nMixed MixedWhile -- 30) 4\nWhile MixedWhile . 31) 4\nYellow . 31\nOats\u2014\nMixed. 25\nWhite. .26\nBUY A WHE"
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2,
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.00711,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
