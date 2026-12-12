@@ -1,0 +1,81 @@
+{
+ "issue": "ML_sn84020107_19090710e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014904:1909071001:0094"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 5,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014904:1909071001:0095"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014904:1909071001:0096"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014904:1909071001:0097"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19090710_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.171,
+    0.452,
+    0.315,
+    0.891
+   ],
+   "ocr_hint": "Wheat 4; com 126; oats 67.\nEstimate \u2014Wheat 2; corn 131;\noats 71.\nlive Stock Receipts.\nHogs \u2014 Chicago 9.000;. Kansu\nCity 3.000; Omaha 4,200.\nMarket 5c lower.\nCat",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00783,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   12,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
