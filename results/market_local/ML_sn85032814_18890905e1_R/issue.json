@@ -1,0 +1,68 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85032814_18890905e1_R",
+ "pages_checked": [
+  5,
+  5,
+  5,
+  5,
+  2,
+  5,
+  5
+ ],
+ "reports": [
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.225,
+    0.61,
+    0.37,
+    0.678
+   ],
+   "distant": false,
+   "heading": null,
+   "market_place": "Colby",
+   "date_text": null,
+   "source_text": "Grain dealers ask us to correct the mistake",
+   "note": "Local item correcting other papers' quotes of wheat 50 to 60 cents per bushel and rye 25 to 30 cents; dealers say wheat is 35 to 53 cents and rye 20 to 23; farmers expecting 55 to 60 cents for wheat told Colby dealers will not pay it.",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "wheat",
+     "grade_text": null,
+     "price_text": "35 to 53 cents",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "rye",
+     "grade_text": null,
+     "price_text": "20 to 23",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Colby",
+    "state": "KS",
+    "lat": 39.397065,
+    "lon": -101.04584,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   2
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 5 personals item gives the dealers' corrected Colby grain prices; the misquoted figures (wheat 50 to 60 cents per bushel, rye 25 to 30) are kept in the note, not as rows. Page 2 (overview only) is fiction and farm articles, with no market report."
+}
