@@ -1,0 +1,185 @@
+{
+ "issue": "ML_sn84020107_19200420e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3931,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014667:1920042001:0121"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2821,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.934,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014667:1920042001:0122"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3395,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.078,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014667:1920042001:0123"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2538,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014667:1920042001:0124"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19200420_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.181,
+    0.317,
+    0.348,
+    0.517
+   ],
+   "ocr_hint": "Chicago\u2014Receipts, 29,000; mar market, -\nket, market, 25c lower; bulk of sales $14.85\n@ 16.25; top. $10.50.\nSt. Joseph\u2014Receipts. 6,000; mar market -\nket market 1",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84020107_19200420_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.183,
+    0.402,
+    0.346,
+    0.568
+   ],
+   "ocr_hint": "Local Grain Market.\n(Furnished by Black Bros.)\nWheat.o. 1, hard .,....$2.65\nCorn, No. 3, white .$1.50\nCorn, No. 3, yellow .$1.55\nCorn, mixed .$1.40\nOats . 86r\nB",
+   "distant_hint": false,
+   "source": "local_override"
+  },
+  {
+   "page_id": "sn84020107_19200420_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.44,
+    0.44,
+    1.0,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  1
+ ],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84020107_19200420_e1_s03",
+    "box": [
+     0.181,
+     0.081,
+     0.348,
+     0.223
+    ],
+    "ocr_hint": "South Omaha. April 20.\u2014Cattle\u2014\u25a0\nReceipts, 8,300; market, 2Ge lower;\nsteers, $10.60 <fi> 14.00; cows and\nheifers, $4.75 <(C 12.00; stockers\nand feeders. $6.00 @ ",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.183,
+     0.402,
+     0.346,
+     0.568
+    ],
+    "ocr_hint": "Local Grain Market.\n(Furnished by Black Bros.)\nWheat.o. 1, hard .,....$2.65\nCorn, No. 3, white .$1.50\nCorn, No. 3, yellow .$1.55\nCorn, mixed .$1.40\nOats . 86r\nB"
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   1,
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.00624,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   12,
+   19,
+   20
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

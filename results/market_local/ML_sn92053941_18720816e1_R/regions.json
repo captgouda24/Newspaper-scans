@@ -1,0 +1,119 @@
+{
+ "issue": "ML_sn92053941_18720816e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7226,
+   "ocr_real_words": 0.735,
+   "ocr_clean": 0.93,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.698,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iune:batch_iune_broadsheet_ver01:data:sn92053941:00295873607:1872081601:0403"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7931,
+   "ocr_real_words": 0.601,
+   "ocr_clean": 0.899,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.552,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iune:batch_iune_broadsheet_ver01:data:sn92053941:00295873607:1872081601:0404"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6726,
+   "ocr_real_words": 0.725,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.7,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iune:batch_iune_broadsheet_ver01:data:sn92053941:00295873607:1872081601:0405"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7320,
+   "ocr_real_words": 0.749,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.725,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iune:batch_iune_broadsheet_ver01:data:sn92053941:00295873607:1872081601:0406"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn92053941_18720816_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.366,
+    0.182,
+    0.495,
+    0.287
+   ],
+   "ocr_hint": "Chickens Live, per dot ..... 2 5a2 60\nCattle Goad thippiag 4 50a5 50\nHogs Live S4a3\nSheep fatteaed, par lb... 4a6\nLambt Kach.... , J (flat 00\nLard 1",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn92053941_18720816_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.371,
+    0.376,
+    0.549,
+    0.544
+   ],
+   "ocr_hint": "COMMERCIAL.\nFlour Dall and lower; super wettcrn and\nWhisky Quiet and easier, 82Ja93.\nWheat Heavy aad lower; Ke. 2 Chlcaeo\nLye Dull; western afloat 744.\nCorn In ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00462,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

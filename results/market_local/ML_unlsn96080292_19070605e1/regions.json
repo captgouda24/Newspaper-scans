@@ -1,0 +1,165 @@
+{
+ "issue": "ML_unlsn96080292_19070605e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1883,
+   "ocr_real_words": 0.57,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.567,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "cs",
+    "en"
+   ],
+   "cz_commodities": 1,
+   "cz_heading": true,
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_czech_ver01%2Fdata%2Fsn96080292%2F00000000017%2F1907060501%2F0003.jp2"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1431,
+   "ocr_real_words": 0.513,
+   "ocr_clean": 0.918,
+   "ocr_digits": 0.064,
+   "ocr_q": 0.489,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "cs",
+    "en"
+   ],
+   "cz_commodities": 4,
+   "cz_heading": true,
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_czech_ver01%2Fdata%2Fsn96080292%2F00000000017%2F1907060501%2F0004.jp2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2153,
+   "ocr_real_words": 0.574,
+   "ocr_clean": 0.907,
+   "ocr_digits": 0.074,
+   "ocr_q": 0.541,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "cs",
+    "en"
+   ],
+   "cz_commodities": 1,
+   "cz_heading": true,
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_czech_ver01%2Fdata%2Fsn96080292%2F00000000017%2F1907060501%2F0005.jp2"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2092,
+   "ocr_real_words": 0.676,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.665,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "cs",
+    "en"
+   ],
+   "cz_commodities": 4,
+   "cz_heading": true,
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_czech_ver01%2Fdata%2Fsn96080292%2F00000000017%2F1907060501%2F0006.jp2"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "unlsn96080292_19070605_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.0,
+    0.44,
+    0.56,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c1",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  },
+  {
+   "page_id": "unlsn96080292_19070605_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.44,
+    0.44,
+    1.0,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  },
+  {
+   "page_id": "unlsn96080292_19070605_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.0,
+    0.44,
+    0.56,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c1",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  2,
+  4
+ ],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "unl",
+  "host": "nebnewspapers.unl.edu",
+  "title_id": "unlsn96080292",
+  "source_title_id": "sn96080292",
+  "source_title": "Wilberske\u0301 listy",
+  "town": "Wilber",
+  "state": "Nebraska",
+  "source_issue": "ML_sn96080292_19070605e1",
+  "source_shard": "sn96080292",
+  "pages": [
+   2,
+   4
+  ],
+  "page_urls": {
+   "2": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_czech_ver01%2Fdata%2Fsn96080292%2F00000000017%2F1907060501%2F0004.jp2/full/pct:75/0/default.jpg",
+   "4": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_czech_ver01%2Fdata%2Fsn96080292%2F00000000017%2F1907060501%2F0006.jp2/full/pct:75/0/default.jpg"
+  }
+ },
+ "keyword_screen": {
+  "skipped": "foreign-language paper",
+  "ocr_regions": 2
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2,
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 3,
+  "cost_usd": 0.00362,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": true
+ }
+}
