@@ -1,0 +1,123 @@
+{
+ "issue": "ML_sn85026241_18711123e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9293,
+   "ocr_real_words": 0.844,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.828,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775423:1871112301:0113"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8611,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.867,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775423:1871112301:0114"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9026,
+   "ocr_real_words": 0.808,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.78,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775423:1871112301:0115"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6753,
+   "ocr_real_words": 0.711,
+   "ocr_clean": 0.896,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.65,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_feste_ver01:data:sn85026241:00280775423:1871112301:0116"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026241_18711123_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.362,
+    0.395,
+    0.601,
+    0.539
+   ],
+   "ocr_hint": "Pittsburgh Produce Market. conveying valuable lessors .for all.\nFrom the Pittsburgh Papers of Monday.\nAPPLES. Prims t2 50; good S 00 btu. who\nBUTTER 22a23c.\nEQG",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85026241_18711123_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.364,
+    0.217,
+    0.607,
+    0.362
+   ],
+   "ocr_hint": "Pittsburgh Live Stock Market.\nSATURDAY, Nov. 18, 1871.\nCatttc The arrivals of cattle for the week\nhare been lair and about equal ;to the demand. Twenty ooDles. ",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00802,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
