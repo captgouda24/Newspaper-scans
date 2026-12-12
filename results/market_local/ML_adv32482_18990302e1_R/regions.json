@@ -1,0 +1,126 @@
+{
+ "issue": "ML_adv32482_18990302e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3922,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54116581"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7452,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54116582"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6512,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.891,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54116583"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4386,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.865,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54116584"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv32482_18990302_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.002,
+    0.681,
+    0.713,
+    0.85
+   ],
+   "ocr_hint": "Wheat.............................................. 49 The G. A. R. and W. R. C. have their Tuesday, in which she says that she saw have seen the wife follow th",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "polkcountyne.advantage-preservation.com",
+  "title_id": "adv32482",
+  "source_title_id": "32482",
+  "source_title": "Osceola Record",
+  "town": "Osceola",
+  "state": "Nebraska",
+  "source_issue": "Padv_polkcountyne_32482_189903_18990302",
+  "source_shard": "20261211-182434_00120",
+  "pages": [
+   1
+  ],
+  "page_urls": {
+   "1": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54116581"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00175,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   4,
+   5,
+   8,
+   9
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

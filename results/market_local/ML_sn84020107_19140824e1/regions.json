@@ -1,0 +1,131 @@
+{
+ "issue": "ML_sn84020107_19140824e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2698,
+   "ocr_real_words": 0.968,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.981,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014783:1914082401:0116"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4228,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.945,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014783:1914082401:0117"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3325,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014783:1914082401:0118"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 3694,
+   "ocr_real_words": 0.948,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.118,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014783:1914082401:0119"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19140824_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.644,
+    0.739,
+    0.809,
+    0.898
+   ],
+   "ocr_hint": "Cattle\u2014Receipts 11,000; market\nsteady to 10c lower; steers 9.50 to\n10.50; cows aud infers $?o to\n7:75; stockers and feeders $7.75 to\n8.35; calves $7.00 to 10.25",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19140824_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.796,
+    0.224,
+    0.977,
+    0.449
+   ],
+   "ocr_hint": "Wheat.85c\nWhite corn.68c\nYellow corn.68c\nMixed corn.66c\nWhite oats . . . . ... . . .. .. . .35c\nMlxeu oats.32c Springs, per pound.12c\nOld roosters.6c\nHens, per ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00729,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   12,
+   19,
+   20
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
