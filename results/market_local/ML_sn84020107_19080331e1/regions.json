@@ -1,0 +1,117 @@
+{
+ "issue": "ML_sn84020107_19080331e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014874:1908033101:0370"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014874:1908033101:0371"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014874:1908033101:0372"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014874:1908033101:0373"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19080331_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.406,
+    0.446,
+    0.55,
+    0.633
+   ],
+   "ocr_hint": "Xo. 2 hard wheat 92 % (n 96 %\nXo. 3 hard wheat . . 92 ft 95 %\nXo. 4 hard wheat . .85 (ft: 93%\nXo. 2 mixed corn . . 60 % ft %\nXo. 3 mixed corn .60%\nXo. 4 mixed c",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19080331_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.408,
+    0.233,
+    0.551,
+    0.398
+   ],
+   "ocr_hint": "Texans. Market steady to 10c low lower. -\ner. lower. Native steers, $4.80 @7.00;\nsouthern cows, $3.25@5.00; native\ncows and heifers, $3.00 @ 6.25;\nstockers and ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn84020107_19080331_e1_s02",
+    "box": [
+     0.417,
+     0.008,
+     0.551,
+     0.106
+    ],
+    "ocr_hint": "LIVE STOCK MARKET\nChicago, March 30.\u2014The wheat",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00687,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
