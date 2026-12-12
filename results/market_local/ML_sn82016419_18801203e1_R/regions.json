@@ -1,0 +1,123 @@
+{
+ "issue": "ML_sn82016419_18801203e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12003,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.863,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212473005:1880120301:0063"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12613,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212473005:1880120301:0064"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 10187,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.864,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212473005:1880120301:0065"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9953,
+   "ocr_real_words": 0.817,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.807,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brown_ver01:data:sn82016419:00212473005:1880120301:0066"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82016419_18801203_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.855,
+    0.165,
+    0.965,
+    0.304
+   ],
+   "ocr_hint": "I Market Quotations.\nll.MI'OlilA makki: TS.\nWtn-.il, No . 1 r iui., who. -\nwhtfitt. No\nWlit-ar, ificrtni.\nCom, jfCMit. wliol.\nXin, ri'tJti!\nO.U, TYUo'O.llO..\nat",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016419_18801203_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.861,
+    0.38,
+    0.97,
+    0.573
+   ],
+   "ocr_hint": "FOREIGN MARKETS.\nMi-ii.i-y ..-lio; i crcpni.\nI'rinii- Vi.ivai.tiU' I'iU'i-r -V.'.ii ir .. hi\nliuvrrr-ir-i'i.t K'miN Sirn-iv.\nl;nill'H:t ISOTliI? fllSftlltrtl\".\n",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00754,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
