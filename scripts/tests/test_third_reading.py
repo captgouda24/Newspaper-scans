@@ -78,6 +78,33 @@ def test_classify_third_readings():
     assert keep == ["X", "Y_R"] and skip == [("W", "next_queued"), ("Z", "next_done")], (keep, skip)
 
 
+def test_limit_list_end_to_end():
+    """limit_screen_requeue.py list on a throwaway git repo: done records read by blob id, the account-limit empties
+    listed (a second reading as <id>_R), the others not, an issue whose next reading exists skipped"""
+    import argparse, subprocess
+    repo = Path(tempfile.mkdtemp(dir=_TMP))
+    env = dict(os.environ, GIT_AUTHOR_NAME="t", GIT_AUTHOR_EMAIL="t@t", GIT_COMMITTER_NAME="t", GIT_COMMITTER_EMAIL="t@t")
+    g = lambda *a: subprocess.run(["git", "-C", str(repo), *a], check=True, capture_output=True, env=env)
+    g("init", "-q", "-b", "live")
+    recs = {"ML_a_19000101e1": LIMIT_NOTE, "ML_b_19000101e1": "0 regions: nothing to read (feeder)",
+            "ML_c_19000101e1": "x", "ML_c_19000101e1_R": LIMIT_NOTE, "ML_d_19000101e1": LIMIT_NOTE,
+            "ML_d_19000101e1_R": "1 regions; reader 0 min"}
+    for t, n in recs.items():
+        _wj(repo / "done" / f"{t}.json", {"task_id": t, "notes": n, "done_at": "2026-12-11T01:00:00+00:00"})
+    _wj(repo / "claims" / "x.json", {}); _wj(repo / "tasks" / "virtual" / "x.json", {}); _wj(repo / "checks" / "x", {})
+    g("add", "-A"); g("commit", "-qm", "live")
+    old = (CR.ROOT, LS.ROOT)
+    CR.ROOT = LS.ROOT = repo
+    out = repo / "list.txt"
+    try:
+        assert set(LS.done_records("live")) == set(recs)
+        LS.cmd_list(argparse.Namespace(ref="live", out=str(out)))
+    finally:
+        CR.ROOT, LS.ROOT = old
+    assert [t for t, _ in CR.read_list(out)] == ["ML_a_19000101e1", "ML_c_19000101e1_R"]
+    assert "# skip ML_d_19000101e1\tnext_done" in out.read_text()
+
+
 def test_plan_makes_third_reading_task():
     Q = _load("queue_third_q", "scripts/queue.py")
     wt = Path(tempfile.mkdtemp(dir=_TMP))
