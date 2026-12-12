@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn82015080_18940613e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 9508,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.903,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_harvey_ver03:data:sn82015080:00212473807:1894061301:0508"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6602,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.905,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_harvey_ver03:data:sn82015080:00212473807:1894061301:0509"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6299,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.938,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_harvey_ver03:data:sn82015080:00212473807:1894061301:0510"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7418,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_harvey_ver03:data:sn82015080:00212473807:1894061301:0511"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82015080_18940613_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.712,
+    0.069,
+    0.838,
+    0.371
+   ],
+   "ocr_hint": "ket market higher 'timothy, eaolce !0g9.VI: No. 1,\n8ifS5'). low grade. ? 1 T tO f uuy prairie, 7ft\n7 \") choice, 16 r rt Mi. pr.uio tth'-'iu, low\ncr d6. B - 4.\nS",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn82015080_18940613_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.712,
+    0.714,
+    0.839,
+    0.836
+   ],
+   "ocr_hint": "Sc brown, 2 .c Tallow, h't' c,c BeSS BeSS-wax. -\nwax. BeSS-wax. 2irn ISc Sheep pelts. -J lc dry. 4&.\"c\nper lb Deerskins summer. 23c. fall. 20 c win winter. -\nte",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn82015080_18940613_e1_s01",
+    "box": [
+     0.711,
+     0.58,
+     0.837,
+     0.689
+    ],
+    "ocr_hint": "Cheese New York and ihio full ere on 12c\nWisconsin fancy full cream 1 W Missouri.\nKansas and Iowa full ere. im, 9c lifhl skim 3\nto 5c per pound\nPoultry Rooster-",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
