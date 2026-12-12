@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn88078580_18741114e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9470,
+   "ocr_real_words": 0.855,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.842,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_guildenstern_ver01:data:sn88078580:00280775198:1874111401:0202"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5296,
+   "ocr_real_words": 0.866,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.852,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_guildenstern_ver01:data:sn88078580:00280775198:1874111401:0203"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8196,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.901,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_guildenstern_ver01:data:sn88078580:00280775198:1874111401:0204"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4750,
+   "ocr_real_words": 0.811,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.062,
+   "ocr_q": 0.785,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_guildenstern_ver01:data:sn88078580:00280775198:1874111401:0205"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88078580_18741114_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.59,
+    0.565,
+    0.719,
+    0.723
+   ],
+   "ocr_hint": "Hams 11 to 13\nLakd 15.\nEgos - 18 to 22\nPotatoes ... 65 to 60\nCorn Msal old \" ... $36 00\nChopped Feed Corn and oats, $-16 00\nBran Per Ton $ 00\nWool 40 to 45\nSalt",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn88078580_18741114_e1_s02",
+    "box": [
+     0.275,
+     0.298,
+     0.405,
+     0.439
+    ],
+    "ocr_hint": "Chicago Market.\nlnacive on 1 nesday. Mesa pork waB active and ad\nvanced 610c per brl, bnt closed .weak at $18.00\ncaSh. Lard was active and 66610c W 100 lbs.\nhig",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
