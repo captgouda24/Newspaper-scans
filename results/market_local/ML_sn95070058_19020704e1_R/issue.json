@@ -1,0 +1,23 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn95070058_19020704e1_R",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "reports": [],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [
+   6,
+   7,
+   8,
+   9
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "regions.json has no flagged regions (the OCR screen found no market report on pages 1-5). Pages 6-9 have no OCR and no iiif_base in params; their overviews (rule 4) could not be fetched because Bash permission was denied in this session, so pages 6-9 were NOT checked. Re-read pages 6-9 once their images can be fetched."
+}
