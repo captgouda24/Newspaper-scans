@@ -1,0 +1,139 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2019270503_18920512e1_R",
+ "pages_checked": [
+  1
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.0,
+    0.38,
+    0.13,
+    0.465
+   ],
+   "distant": true,
+   "heading": "MARKEDS-TIDENDE",
+   "market_place": "Chicago",
+   "date_text": "d. 9. Maj",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 560.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.0,
+    0.47,
+    0.13,
+    0.57
+   ],
+   "distant": true,
+   "heading": "MARKEDS-TIDENDE",
+   "market_place": "Omaha",
+   "date_text": "d. 9. Maj",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Omaha",
+    "state": "NE",
+    "lat": 41.2586096,
+    "lon": -95.937792,
+    "miles": 130.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.0,
+    0.573,
+    0.13,
+    0.612
+   ],
+   "distant": false,
+   "heading": "MARKEDS-TIDENDE",
+   "market_place": "Dannebrog",
+   "date_text": "d. 11. Maj",
+   "source_text": "Dannebrog, d. 11. Maj.",
+   "note": "left edge cut off; commodity names not visible",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "?",
+     "grade_text": null,
+     "price_text": "[5]8@60",
+     "per_text": "Cts.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "?",
+     "grade_text": null,
+     "price_text": "?7",
+     "per_text": "Cts.",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "?",
+     "grade_text": null,
+     "price_text": "?3",
+     "per_text": "Cts.",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "?",
+     "grade_text": null,
+     "price_text": "?.80@3.90",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Smør",
+     "grade_text": null,
+     "price_text": "12½",
+     "per_text": "Cts.",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Dannebrog",
+    "state": "NE",
+    "lat": 41.214337,
+    "lon": -98.45145,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Left edge of the page is cropped, so most commodity names in the Dannebrog list are missing. Chicago and Omaha are noted as wire reports only."
+}
