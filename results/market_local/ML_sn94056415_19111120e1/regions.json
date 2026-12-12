@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn94056415_19111120e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3106,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.077,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_indianola_ver01:data:sn94056415:00206536743:1911112001:0522"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2200,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_indianola_ver01:data:sn94056415:00206536743:1911112001:0523"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2750,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.872,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_indianola_ver01:data:sn94056415:00206536743:1911112001:0524"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2561,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.073,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_indianola_ver01:data:sn94056415:00206536743:1911112001:0525"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn94056415_19111120_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.79,
+    0.351,
+    0.949,
+    0.494
+   ],
+   "ocr_hint": "Corn chop per 100 140\nBran per 100 1 20\nShorts per 100 135\nBarley chop per 100 130\nWheat per bushel 100\nCorn per bushel 75\nOats per bushel 60\nBarW per bushel v ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0619,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   16
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
