@@ -1,0 +1,183 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_adv31976_19220406e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.15,
+    0.14,
+    0.29,
+    0.31
+   ],
+   "distant": true,
+   "heading": "LIVESTOCK",
+   "market_place": "Omaha",
+   "date_text": null,
+   "source_text": null,
+   "note": "Market Review compiled by the Nebraska State Bureau",
+   "rows": [],
+   "place": {
+    "place": "Omaha",
+    "state": "NE",
+    "lat": 41.2586096,
+    "lon": -95.937792,
+    "miles": 144.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.15,
+    0.317,
+    0.29,
+    0.423
+   ],
+   "distant": true,
+   "heading": "GRAIN",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": "Chicago and Kansas City wheat and corn, narrative",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 570.8,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.15,
+    0.426,
+    0.29,
+    0.5
+   ],
+   "distant": true,
+   "heading": "POTATOES",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": "Chicago and Kansas City carlot sales",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 570.8,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.15,
+    0.503,
+    0.29,
+    0.55
+   ],
+   "distant": false,
+   "heading": "POULTRY",
+   "market_place": "Nebraska",
+   "date_text": null,
+   "source_text": null,
+   "note": "Local prices",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Eggs",
+     "grade_text": null,
+     "price_text": "6.45@6.75",
+     "per_text": "per case",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Eggs",
+     "grade_text": null,
+     "price_text": "20c",
+     "per_text": "per dozen",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Live poultry",
+     "grade_text": "Springs",
+     "price_text": "20c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Live poultry",
+     "grade_text": "Stags",
+     "price_text": "17c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Live poultry",
+     "grade_text": "Hens (light)",
+     "price_text": "20c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Live poultry",
+     "grade_text": "Hens (heavy)",
+     "price_text": "22c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Live poultry",
+     "grade_text": "Old Roosters",
+     "price_text": "12c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Nebraska",
+    "state": null,
+    "lat": null,
+    "lon": null,
+    "miles": null,
+    "tier": "unknown",
+    "terminal": false,
+    "cls": "unknown"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Market Review is a state-bureau summary. Livestock is Omaha, grain is Chicago and Kansas City, potatoes are Chicago, Kansas City and North-Central points. Only the poultry and egg paragraph gives local prices. Its market_place is left blank in the text and \"Nebraska\" is inferred from the bureau name."
+}
