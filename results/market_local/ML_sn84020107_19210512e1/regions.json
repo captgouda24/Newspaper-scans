@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn84020107_19210512e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4718,
+   "ocr_real_words": 0.95,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.956,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014680:1921051201:0258"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3676,
+   "ocr_real_words": 0.947,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.95,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014680:1921051201:0259"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3796,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.927,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014680:1921051201:0260"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3573,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.117,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014680:1921051201:0261"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19210512_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.185,
+    0.168,
+    0.328,
+    0.553
+   ],
+   "ocr_hint": "BEATRICE MARKETS\n(Furnished by Swift A Co.)\nHens .., . 22c\nStags . 6c\nOld roosters .\u2014\u20146c\nEggs .JK. 16c\nCream . 24c\nCentral Co-Operative Creamery Co.)\nHens . 21c",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn84020107_19210512_e1_s04",
+    "box": [
+     0.184,
+     0.625,
+     0.328,
+     0.838
+    ],
+    "ocr_hint": "KANSAS CITY CASH GRAIN\nWheat, unchanged to 2c lower;'\n150 cars.\nCorn, %c lower, 25 cars.\n[ Oats, %cto lc higherr 3 cars.\nI Kansas City call bid $1.39 for No.\n! ",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ]
+ }
+}
