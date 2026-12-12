@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn84020107_19210705e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4330,
+   "ocr_real_words": 0.956,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.964,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014680:1921070501:0496"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3848,
+   "ocr_real_words": 0.96,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.967,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014680:1921070501:0497"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3535,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.935,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014680:1921070501:0498"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3697,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.08,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014680:1921070501:0499"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19210705_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.417,
+    0.172,
+    0.563,
+    0.38
+   ],
+   "ocr_hint": "BEATRICE MARKETS\n(Furnished by tfwift ft Co.)\nEggs . 22c\nSprings ...- 21c\nHens . 19c\nOld roosters . 7<\nBroilers, 1 Ms to 2 poundss.23c\nDUCkS 7C\nGeese _ 3c\nTurke",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn84020107_19210705_e1_s04",
+    "box": [
+     0.414,
+     0.533,
+     0.56,
+     0.834
+    ],
+    "ocr_hint": "Omaha, July 5.\u2014Cattle receipts\n5,000; market slow, steady; steers\n$6 @8.35; cows & heifers, $1.50 Cu\n7.50; stockers & feeders, $4@6.50;\ncalves, $4.50@8.50.\nHog ",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ]
+ }
+}

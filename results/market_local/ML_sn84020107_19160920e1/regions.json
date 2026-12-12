@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn84020107_19160920e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3343,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.946,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014813:1916092001:0130"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3790,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.87,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014813:1916092001:0131"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3072,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.895,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014813:1916092001:0132"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 3351,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.091,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014813:1916092001:0133"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19160920_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.488,
+    0.793,
+    0.658,
+    1
+   ],
+   "ocr_hint": "Wheat.61.45\nYellow corn .76c\nWhite corn.76c\nMixed corn .76c\nOats.39c Hens.15 %c\nSprings, per pound....17c\nTurkeys, first grade.12c\nOld cocks.7c\nDucks, per pound",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn84020107_19160920_e1_s04",
+    "box": [
+     0.484,
+     0.426,
+     0.655,
+     0.595
+    ],
+    "ocr_hint": "... South Omaha, Sept. 20.\u2014Cattle\n\u2014Receipts 7,400; market steady to\neasier; steers $6.76 to 10.85; cop-s\nand heifers $4.50 to 7.25; stackers\nand feeders $6.00 t",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ]
+ }
+}
