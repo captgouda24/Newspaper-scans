@@ -1,0 +1,82 @@
+{
+ "issue": "ML_sn84020107_19091207e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014904:1909120701:0632"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014904:1909120701:0633"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014904:1909120701:0634"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014904:1909120701:0635"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014904:1909120701:0636"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014904:1909120701:0637"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19091207_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.431,
+    0.323,
+    0.575,
+    0.529
+   ],
+   "ocr_hint": "Market steady.\nWheat 36; corn 540; oats 144.\nWheat. .. 98c\nLellow corn.. .. 53c\nWhite corn. . .63c\nMixed corn.53c\nWhite oats.. 37c\nMixed oats.1 .. 36c\nCash Prod",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 5,
+    "page_id": "sn84020107_19091207_e1_s05",
+    "box": [
+     0.432,
+     0.126,
+     0.576,
+     0.286
+    ],
+    "ocr_hint": "Today\u2019s Kansas City Markets.\nNo. 2 hard wheat ,. . .1.05 to 1.10\n3 hard wheat .\nNo. . . . 1.03 to 1.06\n4 hard wheat .\nNo. . . ^97 to 1.02%\nNo. ...60%\n2 white co",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ]
+ }
+}
