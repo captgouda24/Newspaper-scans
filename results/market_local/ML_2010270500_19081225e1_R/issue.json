@@ -1,0 +1,60 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2010270500_19081225e1_R",
+ "pages_checked": [
+  1
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.06,
+    0.878,
+    0.185,
+    0.902
+   ],
+   "distant": false,
+   "heading": "Sioux City Live Stock Market.",
+   "market_place": "Sioux City",
+   "date_text": "Wednesday's quotations",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Top beeves",
+     "grade_text": null,
+     "price_text": "$.65",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Top hogs",
+     "grade_text": null,
+     "price_text": "$5.55",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Sioux City",
+    "state": "IA",
+    "lat": 42.4999942,
+    "lon": -96.4003069,
+    "miles": 5.9,
+    "tier": "nearby",
+    "terminal": true,
+    "cls": "terminal_near"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Top beeves price printed as \"$.65\" (dollar digit apparently dropped in print). Only page 1 supplied."
+}
