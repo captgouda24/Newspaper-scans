@@ -1,0 +1,130 @@
+{
+ "issue": "ML_sn84020107_19020312e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 3,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866263:1902031201:0394"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866263:1902031201:0395"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866263:1902031201:0396"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00542866263:1902031201:0397"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19020312_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.547,
+    0.536,
+    0.688,
+    0.995
+   ],
+   "ocr_hint": "closed 2$\u00a3l$10c higher. Closing prices:\nWheat\u2014May. 7G\u2019607O%c: July, T7c.\nCorn\u2014May, 82c; July, 81%c.\nOats\u2014May. 4414c; July, 35%c.\nPork\u2014May, $1.7.35; July. $15.50",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84020107_19020312_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.799,
+    0.753,
+    0.946,
+    0.967
+   ],
+   "ocr_hint": "Local Grain Markets.\nThe market quotations for this loca ity at\nS p. m. today are:.\nWheat. 67\nOorn. 58-60\nOats. 40-42\nEye. 55\nHay, loose. 9.50\n\u2022\u2019 baled. 11.00\nL",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn84020107_19020312_e1_s01",
+    "box": [
+     0.797,
+     0.703,
+     0.943,
+     0.879
+    ],
+    "ocr_hint": "Kansas;City. March 12-No. 2 Pork 81; No.\n2 hard wheat, P2c; No. 3 hard wheat, 72%c;\nNo. 2 mixed corn 62% to 62%c; No. 3 com,\n61% No. 2 white com 64%c; No. 2 whi",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 1,
+    "box": [
+     0.799,
+     0.753,
+     0.946,
+     0.967
+    ],
+    "ocr_hint": "Local Grain Markets.\nThe market quotations for this loca ity at\nS p. m. today are:.\nWheat. 67\nOorn. 58-60\nOats. 40-42\nEye. 55\nHay, loose. 9.50\n\u2022\u2019 baled. 11.00\nL"
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00753,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
