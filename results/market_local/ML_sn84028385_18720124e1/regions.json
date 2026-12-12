@@ -1,0 +1,144 @@
+{
+ "issue": "ML_sn84028385_18720124e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11899,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.907,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286856:1872012401:0115"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11722,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286856:1872012401:0116"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 10309,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286856:1872012401:0117"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7906,
+   "ocr_real_words": 0.809,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.781,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_ariel_ver02:data:sn84028385:00237286856:1872012401:0118"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028385_18720124_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.636,
+    0.372,
+    0.749,
+    0.478
+   ],
+   "ocr_hint": "Foultrt I he market ia well sup\nplied and easier. Chickens selling at\n8a 9c for live, lOallc dressed; Turkeys\nloc nve, Liaiac dressed; ducks iuo live.\n12al3c dr",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028385_18720124_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.641,
+    0.01,
+    0.848,
+    0.167
+   ],
+   "ocr_hint": "FLAX SEED 1.60.\nPOULTRY\nTurkeys live Sc.\nChickens live 7c\nHID Eft Green, 07 c. calf skins 12! 10 Retail Price Current .Corrected Weekly\n' W Aa&ax, Ohio, JhbI 1K",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn84028385_18720124_e1_s04",
+    "box": [
+     0.355,
+     0.019,
+     0.468,
+     0.157
+    ],
+    "ocr_hint": "PTREVER A BRAYTON. Produce Com\nd ni ibsion Merchan ts, 79 Barclay Street, New\nYork. Tlie hlgheat price obtained for But Butter, -\nter, Butter, Cheese, Kggs. Pou",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00351,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
