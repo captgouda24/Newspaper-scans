@@ -1,0 +1,121 @@
+{
+ "issue": "ML_sn83035083_18850709e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7244,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.917,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027224:1885070901:0189"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7655,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.876,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027224:1885070901:0190"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5308,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027224:1885070901:0191"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9152,
+   "ocr_real_words": 0.81,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.782,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027224:1885070901:0192"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035083_18850709_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.042,
+    0.286,
+    0.173,
+    0.394
+   ],
+   "ocr_hint": "FEED Bran, 80c. per 100 lbs.; Middling)\n11,10s Chop. $1.15 ; Corn Meal. $1 26; Oil Mea\nNew. Process. I1.S5. Old. .; Cotton Seer\nMaal.tl.lB\nWHEAT 95 m 98\n- CORN ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83035083_18850709_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.491,
+    0.344,
+    0.618,
+    0.454
+   ],
+   "ocr_hint": "Produce Taken in Kxehange for Goods\nUaycuna, June 11, 1S35. 87?\n4th JEY NOTICE!",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00502,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
