@@ -1,0 +1,133 @@
+{
+ "issue": "ML_sn84020107_19100611e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014928:1910061101:0078"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014928:1910061101:0079"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014928:1910061101:0080"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014928:1910061101:0081"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19100611_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.257,
+    0.091,
+    0.419,
+    0.612
+   ],
+   "ocr_hint": "stockers are 26 to 40 cents lower.\nQuotations on cattle: Good to\nJ9t3\nchoice cornfed steers 7.SO to 8.20;\nfair to good cornfed steers 6.66 to\n7.40; common to fa",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84020107_19100611_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.281,
+    0.85,
+    0.419,
+    0.967
+   ],
+   "ocr_hint": "LOCAL GRAIN MARKET.\nWheat.88c\nWhite oorn.51c\nYellow corn.50c\nMixed corn.50c\nEar Corn.44c\nWhite oats.lie\nMixed oats.29c\nPOULTRY.\nOld hens, per pound.11c\nRoosters",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn84020107_19100611_e1_s02",
+    "box": [
+     0.278,
+     0.723,
+     0.421,
+     0.995
+    ],
+    "ocr_hint": "City 3.500; Omaha 6,600. Market\nsteady.\nCattle \u2014 Chicago 300; Kansas\nCity 300; Omaha 200. Market steady.\nNo. 2 hard wheat.98 to 1.02\nNo. 3 hard wheat.92 to 1.00",
+    "distant_cities": [
+     "chicago",
+     "kansas city",
+     "omaha"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 2,
+    "box": [
+     0.281,
+     0.85,
+     0.419,
+     0.967
+    ],
+    "ocr_hint": "LOCAL GRAIN MARKET.\nWheat.88c\nWhite oorn.51c\nYellow corn.50c\nMixed corn.50c\nEar Corn.44c\nWhite oats.lie\nMixed oats.29c\nPOULTRY.\nOld hens, per pound.11c\nRoosters"
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00707,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   12,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
