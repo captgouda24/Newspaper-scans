@@ -1,0 +1,201 @@
+{
+ "issue": "ML_sn84020107_19190305e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2882,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014849:1919030501:0616"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3440,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.891,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014849:1919030501:0617"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3090,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.066,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014849:1919030501:0618"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3288,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014849:1919030501:0619"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3946,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014849:1919030501:0620"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2429,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014849:1919030501:0621"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19190305_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.502,
+    0.655,
+    0.668,
+    0.792
+   ],
+   "ocr_hint": "Hens .'.. 26c\nSmooth young roosters . 20c\nStnggy young roosters . 17c\nCggs . 33c\n)ld cocks..14c\nDucks _ 17c\n\u2019\u25a0cose . 12c\nTurkeys .. 20c\nCream . 55c",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19190305_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.504,
+    0.748,
+    0.691,
+    0.854
+   ],
+   "ocr_hint": "local errain Market\nVnrnlabad By Black Bron.\n-- ffct\nCorn, yellow . $1.20\nCorn, No. 3, while . $1.20\nNo. 1 wheat . $2.15\n152 X.\n15 THAT\nxou xouJlCC.'b? - 'g\nJlC",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84020107_19190305_e1_s03",
+    "box": [
+     0.503,
+     0.354,
+     0.669,
+     0.515
+    ],
+    "ocr_hint": "South Omaha, March 5.\u2014Cattle\u2014\nReceipts 4,900; market steady;\nsteers, $13.75@T8.75; cows and heif heifers, -\ners, heifers, $G.25@15.00; stockers and feel feelers",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.504,
+     0.748,
+     0.691,
+     0.854
+    ],
+    "ocr_hint": "local errain Market\nVnrnlabad By Black Bron.\n-- ffct\nCorn, yellow . $1.20\nCorn, No. 3, while . $1.20\nNo. 1 wheat . $2.15\n152 X.\n15 THAT\nxou xouJlCC.'b? - 'g\nJlC"
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.01155,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   12,
+   19,
+   20
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
