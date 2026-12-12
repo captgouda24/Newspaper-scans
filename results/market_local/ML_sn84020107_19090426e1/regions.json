@@ -1,0 +1,93 @@
+{
+ "issue": "ML_sn84020107_19090426e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014898:1909042601:0492"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 5,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014898:1909042601:0493"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014898:1909042601:0494"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014898:1909042601:0495"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19090426_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.16,
+    0.268,
+    0.303,
+    0.474
+   ],
+   "ocr_hint": "Wheat.$1.20\nWhite corn.60\nyellow corn.58\nMixed corn.58\nVlixed oats.46\nWhite oats.47 Local Produce Market4 Today.\n3utter, per pound .16c\n3ggs per dozen.17c\nDid h",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19090426_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.16,
+    0.532,
+    0.303,
+    0.69
+   ],
+   "ocr_hint": "Mo. 2 hard wheat ...1.23 to 1.33\nMo. 3 hard wheat .... 1.22 to 1.32\nM,o. 4 hard wheat .... 1.10 to 1.26\nMo. 2 white corn.69%\nMo. 3 white corn.'69\nMo. 4 white co",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00697,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   12,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
