@@ -1,0 +1,140 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_adv30593_19140102e1",
+ "pages_checked": [
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.51,
+    0.75,
+    0.66,
+    0.9
+   ],
+   "distant": true,
+   "heading": "South Omaha Market.",
+   "market_place": "South Omaha, Neb.",
+   "date_text": "Dec. 30, 1913",
+   "source_text": "Standard Live Stock Commission Co.",
+   "note": "Weekly market letter; cattle and hog quotations, noted only",
+   "rows": [],
+   "place": {
+    "place": "South Omaha",
+    "state": "NE",
+    "lat": 41.2105544,
+    "lon": -95.9625144,
+    "miles": 124.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.32,
+    0.95,
+    0.45,
+    1.0
+   ],
+   "distant": false,
+   "heading": "Neligh Markets.",
+   "market_place": "Neligh, Neb.",
+   "date_text": "Jan 1, 1914",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "71c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": null,
+     "price_text": "5[6]c and 57c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": "34c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Rye",
+     "grade_text": null,
+     "price_text": "50c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Farm produce",
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": "25c",
+     "per_text": "per pound",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Farm produce",
+     "commodity_text": "Eggs",
+     "grade_text": null,
+     "price_text": "25c",
+     "per_text": "per dozen",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Farm produce",
+     "commodity_text": "Potatoes",
+     "grade_text": null,
+     "price_text": "80c",
+     "per_text": "per bu.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Live stock",
+     "commodity_text": "Hogs",
+     "grade_text": null,
+     "price_text": "$7.10",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Neligh",
+    "state": "NE",
+    "lat": 42.1286177,
+    "lon": -98.0297887,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Neligh report is cut off at the bottom of the image; the bbox y1 is the image edge."
+}
