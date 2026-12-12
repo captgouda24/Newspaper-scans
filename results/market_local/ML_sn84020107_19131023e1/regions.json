@@ -1,0 +1,199 @@
+{
+ "issue": "ML_sn84020107_19131023e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3159,
+   "ocr_real_words": 0.958,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.964,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:0051701476A:1913102301:1324"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3887,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:0051701476A:1913102301:1325"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 3353,
+   "ocr_real_words": 0.947,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:0051701476A:1913102301:1326"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3426,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.933,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:0051701476A:1913102301:1327"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2960,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.924,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:0051701476A:1913102301:1328"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2124,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:0051701476A:1913102301:1329"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19131023_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.662,
+    0.387,
+    0.834,
+    0.556
+   ],
+   "ocr_hint": "Wheat-.. . 1.73c\nWhite oats...4 3c\nMixed oats.4 2c\nSprings, per pound....10c\nHens, per pound.10c\nDucks, per pound....,10c\nGeese, per pound. 7c\nTurkeys, per poun",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19131023_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.663,
+    0.409,
+    0.832,
+    0.724
+   ],
+   "ocr_hint": "Local drain Market.\nWheat-.. . 1.73c\nWhite oats...4 3c\nMixed oats.4 2c\nPoultry.\nSprings, per pound....10c\nHens, per pound.10c\nDucks, per pound....,10c\nGeese, pe",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84020107_19131023_e1_s03",
+    "box": [
+     0.663,
+     0.045,
+     0.836,
+     0.259
+    ],
+    "ocr_hint": "Kansan City Live stock.\nKansas City, Kas., Oct. 23\u2014Cattle\nleeelpts 1,000; market strong. Steers\n$8.85 to 9.10; cows and heifers\n$-1.25 to 9.25; calves $<i.00 to",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.663,
+     0.409,
+     0.832,
+     0.724
+    ],
+    "ocr_hint": "Local drain Market.\nWheat-.. . 1.73c\nWhite oats...4 3c\nMixed oats.4 2c\nPoultry.\nSprings, per pound....10c\nHens, per pound.10c\nDucks, per pound....,10c\nGeese, pe"
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.01047,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   12,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
