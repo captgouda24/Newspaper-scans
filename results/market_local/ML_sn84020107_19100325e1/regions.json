@@ -1,0 +1,145 @@
+{
+ "issue": "ML_sn84020107_19100325e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014916:1910032501:0388"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014916:1910032501:0389"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014916:1910032501:0390"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014916:1910032501:0391"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014916:1910032501:0392"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 6,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014916:1910032501:0393"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19100325_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.06,
+    0.755,
+    0.334,
+    1
+   ],
+   "ocr_hint": "and the market was dull. It was late\nbefore a clearance was effected.\nQuotatians ion cattle: Good to\nchoice cornfed steers $7.25 @8.30;\nfair to good cornfed ste",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84020107_19100325_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.3,
+    0.292,
+    0.483,
+    0.59
+   ],
+   "ocr_hint": "St. Joseph Livestock Market.\nSouth St. Joseph, March 24.\nCattle\u2014Receipts, 2,000. -Market\nself!\u201d myself!\u201d\nweak. 10c lower. Natives, $6.65\u00ae\n8.40; Texas and wester",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 6,
+    "page_id": "sn84020107_19100325_e1_s06",
+    "box": [
+     0.298,
+     0.15,
+     0.462,
+     0.586
+    ],
+    "ocr_hint": "110.75\u00ae 11.00; pigs, $9.70\u00ae 10.60;\n>ulk of sales, $10.80\u00ae 10.90.\nKansas Citjr Umtoel Market.\nCattle\u2014Receipts, 4.000 Including\n500 southerns; market strong. Na N",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 6,
+    "box": [
+     0.3,
+     0.292,
+     0.483,
+     0.59
+    ],
+    "ocr_hint": "St. Joseph Livestock Market.\nSouth St. Joseph, March 24.\nCattle\u2014Receipts, 2,000. -Market\nself!\u201d myself!\u201d\nweak. 10c lower. Natives, $6.65\u00ae\n8.40; Texas and wester"
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   6
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.01055,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   12,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
