@@ -1,0 +1,201 @@
+{
+ "issue": "ML_sn84020107_19180425e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3103,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014837:1918042501:0440"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2203,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.924,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014837:1918042501:0441"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 2540,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.084,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014837:1918042501:0442"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2685,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.941,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014837:1918042501:0443"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2881,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.948,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014837:1918042501:0444"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2131,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.079,
+   "ocr_q": 0.89,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014837:1918042501:0445"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19180425_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.512,
+    0.39,
+    0.678,
+    0.618
+   ],
+   "ocr_hint": "Corn . 70 50 41\nOats .). 12 10 18\nWheat . 14 9 .64\nCorn . IK) 162 49\nOats . 28 v 58 49 Hens ..:. 19c\nCream . 43c\nYoung roosters . 14c\nOld cocks . 12c\nDucks, per",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19180425_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.492,
+    0.466,
+    0.711,
+    0.658
+   ],
+   "ocr_hint": "Local Grain Market\nFurnished by Black Bros.\nNo. 1 wheat ...,..$2.05\nOats--- .75\nStorage Co.\nFurnished by the Beatrice Cold\nCash Poultry and Probuea\nHens ..:. 19",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84020107_19180425_e1_s03",
+    "box": [
+     0.512,
+     0.035,
+     0.677,
+     0.195
+    ],
+    "ocr_hint": "South Omaha, April 25.\u2014Cattle\u2014\nReceipts 0,000; market steady; steers\n$12.50(0)17.05; cows & heifers $11.50\n(<(13.50; stockers & feeders $9.50@\n12.50; calves $9(",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.492,
+     0.466,
+     0.711,
+     0.658
+    ],
+    "ocr_hint": "Local Grain Market\nFurnished by Black Bros.\nNo. 1 wheat ...,..$2.05\nOats--- .75\nStorage Co.\nFurnished by the Beatrice Cold\nCash Poultry and Probuea\nHens ..:. 19"
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.01042,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   12,
+   19,
+   20
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
