@@ -1,0 +1,94 @@
+{
+ "issue": "ML_sn84020107_19081106e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014886:1908110601:0512"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014886:1908110601:0513"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014886:1908110601:0514"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:sn84020107:00517014886:1908110601:0515"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19081106_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.326,
+    0.403,
+    0.469,
+    0.533
+   ],
+   "ocr_hint": "500 southerns. Market strong. Na Native -\ntive Native steers $4.75 @5.25; southern\nsteers, $3.00@4.50; southern cows,\n$2.00@3.35; native cows and heif heifers, ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19081106_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.326,
+    0.648,
+    0.469,
+    0.852
+   ],
+   "ocr_hint": "No. 2 hard wheat.96@1.00\nNo. 3 hard wheat .93@9S\nNo. 4 hard wheat.89% @96\nNo. 2 mixed corn.63 old\nNo. 3 mixed corn (new) .59%\nNo. 2 yellow corn (new) .62\nNo. 3 ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.007,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   12,
+   19,
+   20
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
