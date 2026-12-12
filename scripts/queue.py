@@ -2955,6 +2955,22 @@ def no_rereads(a):
     return non_claude(a.who) or bool(getattr(a, "no_rereads", False))
 
 
+def no_portal(a):
+    """claim --no-portal: this machine cannot prepare portal issues (feeder.py portal_ok: their page images come only
+    from Hugging Face, which its network or Python does not reach), so it gets none: no candidate of a source marked
+    "portal" (tasks/sources/markets_portal.json) and no open task made from one (a released portal issue). Before
+    (2026-12-12), such machines claimed portal issues and released every one at once ("prelocate failed")."""
+    return bool(getattr(a, "no_portal", False))
+
+
+def drop_portal(a, open_, sources):
+    """open_ without the tasks of portal sources when the claim asks for --no-portal (else unchanged)."""
+    if not no_portal(a):
+        return open_
+    names = {n for n, s in sources if s.get("portal")}
+    return [t for t in open_ if t.get("source") not in names]
+
+
 def _claim_pool(a, n, wide):
     """Every candidate a batch claim may pick from, sorted: open tasks, then each source's first `wide` candidates."""
     tasks = [t for t in load_tasks() if (not a.type or t["type"] == a.type)]
@@ -2965,11 +2981,15 @@ def _claim_pool(a, n, wide):
     if no_rereads(a):
         open_ = [t for t in open_ if not t["task_id"].endswith("_R")]
     open_ = [t for t in open_ if not _own_first_reading(t["task_id"], a.who)]
+    sources = load_sources()
+    open_ = drop_portal(a, open_, sources)
     taken = {p.stem for d in ("claims", "done") for p in (WT / d).glob("*.json")} | {t["task_id"] for t in tasks}
     done_ids = {p.stem for p in (WT / "done").glob("*.json")}
     nc, chk = no_rereads(a), check_ids()
     parts, pref = [], prefer_batches(a)
-    for name, src in load_sources():
+    for name, src in sources:
+        if src.get("portal") and no_portal(a):
+            continue
         if src.get("status", "ready") == "ready" and (not a.type or src["type"] == a.type) and calibrated(a.who, src["type"]):
             pc = source_candidates(src, taken, done_ids, wide, chk, not nc, a.who,
                                    rows=_prefer_rows(src, pref, prefer_first(a))) if pref else []
@@ -3104,13 +3124,17 @@ def claim_one(a, quiet_empty=False):
             if no_rereads(a):
                 open_ = [t for t in open_ if not t["task_id"].endswith("_R")]
         open_ = [t for t in open_ if not _own_first_reading(t["task_id"], a.who)]
+        sources = load_sources()
+        open_ = drop_portal(a, open_, sources)
         cands = []  # (name, src, cand) from task sources, in source order
         if not a.pilot:
             taken = {p.stem for d in ("claims", "done") for p in (WT / d).glob("*.json")} | {t["task_id"] for t in tasks}
             done_ids = {p.stem for p in (WT / "done").glob("*.json")}
             nc, chk = no_rereads(a), check_ids()
             parts = []
-            for name, src in load_sources():
+            for name, src in sources:
+                if src.get("portal") and no_portal(a):
+                    continue
                 if src.get("status", "ready") == "ready" and (not a.type or src["type"] == a.type) \
                         and calibrated(a.who, src["type"]):
                     parts.append((name, src, [(name, src, c) for c in
@@ -3522,6 +3546,9 @@ if __name__ == "__main__":
                                 "running feeder refreshes them itself every minute (`status`), off its claims' path")
             q.add_argument("--no-rereads", action="store_true",
                            help="claim no second readings (<id>_R): the feeder asks for this while its Haiku screen fails")
+            q.add_argument("--no-portal", action="store_true",
+                           help="claim no portal issues (sources marked \"portal\"): the feeder asks for this while it "
+                                "cannot read their page images from Hugging Face")
             q.add_argument("--lanes", type=int, default=None,
                            help="the caller's lane count: caps this person's open market_local claims at max(50, 4 x lanes)")
             q.add_argument("--unattended", action="store_true",

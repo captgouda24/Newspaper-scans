@@ -11,6 +11,16 @@ exactly like a CA issue (same prompts, same issue.json), with no loc.gov request
   market_local/page_images/portal/<site>-<shard>.tar           the market pages (bulk_images.py layout: manifest.jsonl
   market_local/page_images/portal/<site>-<shard>.manifest.jsonl  first, then the pages), read by staged_images.py
   (batch name "portal/<site>-<shard>": one staged shard per source shard on Hugging Face)
+  data/markets/bulk_regions/portal/<site>-<shard>.jsonl.gz       a copy of the regions in the repo (main), as for CA
+                                                                 batches: feeder.py reads it first, so volunteers need
+                                                                 Hugging Face only for the page images. `stage` and
+                                                                 `queue-files` write it; commit it to main (data only,
+                                                                 no volunteer restart) when the queue files go live.
+                                                                 (scripts/portal/stage_new.sh, run by the scrape jobs
+                                                                 on claude/nebraska-sources, stages from a temporary
+                                                                 copy of this script and commits nothing to main: new
+                                                                 shards reach the queue, and the repo, only through
+                                                                 `queue-files`.)
 
 and the queue's source (tasks/sources/markets_portal.json + index_markets_portal.tsv.gz + titles/portal_titles.json on
 queue-state) plus data/portal/reading_titles.csv (the papers' town, coordinates and language for the reader's PAPER
@@ -42,6 +52,7 @@ ROOT = Path(__file__).resolve().parents[2]
 REPO = "captgouda24/newspaper-ads-data"
 STAGE_REGIONS = "market_local/bulk_regions/portal/"
 STAGE_IMAGES = "market_local/page_images/portal/"
+REPO_REGIONS = ROOT / "data" / "markets" / "bulk_regions" / "portal"     # the repo copy of STAGE_REGIONS (main)
 SITES = {
     # site: (source regions folder, regions file suffix, manifest folder, manifest suffix, tar suffix, host label)
     "adv": ("portal/adv/regions/", ".jsonl.gz", "portal/adv/pages/", ".manifest.jsonl", ".tar",
@@ -348,6 +359,9 @@ def cmd_stage(a):
                 f"{tp.stat().st_size / 1e6:.1f} MB")
             if a.upload:
                 upload(name, mp, tp, rp)
+                if getattr(a, "repo_regions", None):      # the repo copy (commit it to main with the queue files)
+                    Path(a.repo_regions).mkdir(parents=True, exist_ok=True)
+                    shutil.copyfile(rp, Path(a.repo_regions) / (name + ".jsonl.gz"))
                 for f in (mp, tp, rp):
                     f.unlink()
                 log(f"{name}: uploaded")
@@ -436,8 +450,16 @@ def cmd_queue_files(a):
     cache = Path(tempfile.mkdtemp(prefix="portal_q_"))
     names = [Path(p).name.removesuffix(".jsonl.gz") for p in list_dir(STAGE_REGIONS) if p.endswith(".jsonl.gz")]
     staged = []
+    rdir, added = getattr(a, "regions_dir", None), []
     for nm in names:
-        brecs = {b["issue"]: b for b in read_jsonl(dl(STAGE_REGIONS + nm + ".jsonl.gz", cache))}
+        rf = dl(STAGE_REGIONS + nm + ".jsonl.gz", cache)
+        brecs = {b["issue"]: b for b in read_jsonl(rf)}
+        if rdir:        # every queued shard's regions in the repo too (data/markets/bulk_regions/portal/)
+            dst = Path(rdir) / (nm + ".jsonl.gz")
+            if not dst.exists() or dst.read_bytes() != Path(rf).read_bytes():
+                dst.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copyfile(rf, dst)
+                added.append(nm)
         for m in read_jsonl(dl(STAGE_IMAGES + nm + ".manifest.jsonl", cache)):
             if m["issue"] in brecs:
                 staged.append(("portal/" + nm, m, brecs[m["issue"]]))
@@ -484,7 +506,11 @@ def cmd_queue_files(a):
         w.writerows(trows)
     nog = [r["lccn"] + " " + r["city"] for r in trows if not r["lat"]]
     print(json.dumps({"tasks": len(rows), "papers": len(titles), "sites": src["sites"],
-                      "strong": sum(r["strong"] == "1" for r in rows), "no_coordinates": nog}, ensure_ascii=False))
+                      "strong": sum(r["strong"] == "1" for r in rows), "no_coordinates": nog,
+                      "regions_written": len(added)}, ensure_ascii=False))
+    if added:
+        log(f"{len(added)} portal regions file(s) written to {rdir}: commit them to main (data only) together with "
+            f"the queue files, e.g. git add data/markets/bulk_regions/portal && git commit && git push origin main")
 
 
 def cmd_dryrun(a):
@@ -561,9 +587,14 @@ def main():
     s.add_argument("--upload", action="store_true")
     s.add_argument("--force", action="store_true", help="also shards already staged")
     s.add_argument("--work", default=str(ROOT / "work" / "portal_stage"))
+    s.add_argument("--repo-regions", default=str(REPO_REGIONS),
+                   help="also copy each uploaded regions file here (the repo copy; '' for none)")
     q = sub.add_parser("queue-files")
     q.add_argument("--out", required=True)
     q.add_argument("--titles-csv", help="where to write reading_titles.csv (default: OUT/reading_titles.csv)")
+    q.add_argument("--regions-dir", default=str(REPO_REGIONS),
+                   help="write every queued shard's regions file here (default: the repo copy, data/markets/"
+                        "bulk_regions/portal/; '' for none)")
     d = sub.add_parser("dryrun")
     d.add_argument("--n", type=int, default=3, help="issues per site")
     d.add_argument("--work", default=str(ROOT / "work" / "portal_dryrun"))

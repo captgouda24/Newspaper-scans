@@ -17,7 +17,12 @@ laptops on the dashboard ran 40–130.
 - Network access: limited, package managers allowed, and these allowed hosts: `www.loc.gov`, `tile.loc.gov`,
   `chroniclingamerica.loc.gov`, `huggingface.co`, `us.aws.cdn.hf.co`, `github.com`. Without `us.aws.cdn.hf.co` the
   Hugging Face downloads hang (the pre-located OCR in the repo still works); without `chroniclingamerica.loc.gov` bulk
-  OCR downloads fail.
+  OCR downloads fail. **Nebraska portal issues** (`ML_adv...`, `ML_unl...`: papers from sites outside Chronicling
+  America) have their page images only on Hugging Face: a machine that cannot reach `huggingface.co` and
+  `us.aws.cdn.hf.co` (or lacks the Python package `huggingface_hub`: `pip install huggingface_hub`) is given none of
+  them. The feeder checks this itself when it starts and every hour after (feeder log: `PORTAL ISSUES NOT CLAIMED`)
+  and reads Chronicling America issues as usual. No other Hugging Face host is needed (the scripts download without
+  `cas-server.xethub.hf.co`).
 - Repository: `captgouda24/Newspaper-scans`, and GitHub connected (claude.ai Settings → Connectors) so it can push.
 
 **Then each time, open a new session on that environment and send one prompt:**
@@ -37,7 +42,7 @@ This guide is for collaborators who give some of their weekly Claude usage to th
 ## One-time setup (for the human)
 1. The repository is public, so anyone can read it. To claim and push work you need write access: fill in the [access request form](https://github.com/captgouda24/Newspaper-scans/issues/new?template=request-access.yml) (your GitHub username; no need to message the owner) and the owner will add you as a collaborator, then accept the invitation to `captgouda24/Newspaper-scans` (by email, or at github.com/captgouda24/Newspaper-scans/invitations).
 2. In Claude, connect GitHub (claude.ai Settings → Connectors) so your cloud sessions can push to the repo.
-3. Your computer or cloud environment needs network access to `www.loc.gov`, `tile.loc.gov`, `chroniclingamerica.loc.gov`, `huggingface.co`, `us.aws.cdn.hf.co` and `github.com`. If the doctor reports one blocked, add those hosts to your environment's allowed hosts (cloud) or try another network (some VPNs and office networks get a bot-check page from loc.gov).
+3. Your computer or cloud environment needs network access to `www.loc.gov`, `tile.loc.gov`, `chroniclingamerica.loc.gov`, `huggingface.co`, `us.aws.cdn.hf.co` and `github.com` (the two Hugging Face hosts carry the page images of the Nebraska portal issues; without them your machine simply gets none of those). If the doctor reports one blocked, add those hosts to your environment's allowed hosts (cloud) or try another network (some VPNs and office networks get a bot-check page from loc.gov).
 4. Run `python3 scripts/doctor.py --who "Your Name"` until it prints `READY`. Use the same `--who` every time; it is how your work is counted on the dashboard.
 
 ## What is open now

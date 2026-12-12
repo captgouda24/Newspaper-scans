@@ -566,14 +566,19 @@ def check_network(a):
         r = probe(url)
         if r is None:
             ok("network " + name)
-        elif url == HF:     # optional: the pre-located OCR is in the repo; HF only adds batches made since
-            note(f"network {name}: {r[0]}. Optional; reading works without it. For the newest pre-located OCR, "
-                 "allow huggingface.co and us.aws.cdn.hf.co.")
+        elif url == HF:     # optional: the pre-located OCR is in the repo; HF adds batches made since, and the
+            # page images of the Nebraska portal issues (feeder.py portal_ok: without them none is claimed here)
+            note(f"network {name}: {r[0]}. Optional; reading works without it, but this machine then gets no "
+                 "Nebraska portal issues (their page images are only on Hugging Face). Allow huggingface.co and "
+                 "us.aws.cdn.hf.co for them and for the newest pre-located OCR.")
         elif re.search(r"bot-check|tunnel|proxy|407|403", r[0], re.I) or "does not allow" in r[1]:
             good = False
             fail(f"network {name}: {r[0]}.", r[1])
         else:          # a timeout or a server error: probably passing; the scripts retry
             warn(f"network {name}: {r[0]} (a timeout or server error, probably passing; the scripts retry).")
+    if importlib.util.find_spec("huggingface_hub") is None:     # the feeder reads portal page images with it
+        note("Python package huggingface_hub is missing: this machine gets no Nebraska portal issues (their page "
+             f"images come from Hugging Face). Optional; to read them too: {PY} -m pip install huggingface_hub")
     return good
 
 

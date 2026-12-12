@@ -29,6 +29,12 @@ State lives in work/market-feed/<name>/ in the repository (state.json, log.txt; 
 """
 import argparse, collections, concurrent.futures, contextlib, datetime as dt, json, os, random, re, shutil, subprocess, sys, threading, time
 from pathlib import Path
+# Hugging Face downloads over plain HTTPS (huggingface.co, then its CDN us.aws.cdn.hf.co), never the Xet protocol:
+# with the hf_xet package installed (it comes with recent huggingface_hub), hf_hub_download of a Xet-stored file also
+# needs cas-server.xethub.hf.co, and where that host is not allowed it retries for minutes instead of failing
+# (measured 2026-12-12: > 150 s; with this, 0.7 s over the two hosts the project's setup lists). Set before any
+# import of huggingface_hub, which reads it once.
+os.environ.setdefault("HF_HUB_DISABLE_XET", "1")
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import prefetch_zooms  # noqa: E402  pre-fetched zooms and the compact reader prompt
 import compact_tsv  # noqa: E402  compact (TSV) reader output, converted to issue.json by `finish`
@@ -926,12 +932,7 @@ def hf_bulk_batches():
         try:
             from huggingface_hub import HfApi
             fs = HfApi().list_repo_files(BULK_REPO, repo_type="dataset")
-            box["b"] = frozenset(f.rsplit("/", 1)[1].removesuffix(".jsonl.gz") for f in fs
-                                 if f.startswith("market_local/bulk_regions/") and f.endswith(".jsonl.gz"))
-            # batches with page images staged (staged_images.py): their market pages need no LoC image request
-            box["s"] = frozenset(f.rsplit("/", 1)[1].split(".")[0] for f in fs
-                                 if f.startswith(staged_images_prefix()) and f.endswith(".manifest.jsonl")
-                                 and "/_partial/" not in f)
+            box["b"], box["s"] = hf_batch_names(fs)
         except Exception:
             pass
     t = __import__("threading").Thread(target=get, daemon=True)
@@ -948,6 +949,23 @@ def hf_bulk_batches():
 
 def staged_images_prefix():
     return prefetch_zooms.staged_images.PREFIX
+
+
+BULK_PREFIX = "market_local/bulk_regions/"
+
+
+def hf_batch_names(fs):
+    """(batches with a bulk_regions file, batches with staged page images) from a listing of the Hugging Face dataset.
+    A batch is named by its path under the folder, so a portal shard is "portal/<site>-<shard>", the name its tasks'
+    pages carry (reading_stage.py). Before 2026-12-12 the folder part was cut off (rsplit("/")), so portal batches
+    were never listed: never preferred by claims, never marked staged."""
+    b = frozenset(f[len(BULK_PREFIX):].removesuffix(".jsonl.gz") for f in fs
+                  if f.startswith(BULK_PREFIX) and f.endswith(".jsonl.gz"))
+    # batches with page images staged (staged_images.py): their market pages need no LoC image request
+    pre = staged_images_prefix()
+    s = frozenset(f[len(pre):].removesuffix(".manifest.jsonl").split(".")[0] for f in fs
+                  if f.startswith(pre) and f.endswith(".manifest.jsonl") and not f[len(pre):].startswith("_partial/"))
+    return b, s
 
 
 def bulk_record(tid, batch):
@@ -1149,6 +1167,7 @@ def prefer_file(d):
     """A file listing the LoC batches whose bulk OCR is already pre-located (in the repo, or downloaded by this
     feeder), for `claim --prefer`: their issues pre-locate without LoC lookups or ALTO fetches, so they go first."""
     names = {p.name.removesuffix(".jsonl.gz") for p in (ROOT / "data" / "markets" / "bulk_regions").glob("*.jsonl.gz")}
+    names |= set(repo_portal_batches())
     names |= {b for b, (_, recs) in list(_BULK.items()) if recs}
     names |= hf_bulk_batches()
     if not names:
@@ -1296,10 +1315,13 @@ def claim_tasks(who, d, chunk):
     # --no-status: a background run refreshes the summaries itself every minute (status_job in cmd_run), so a claim
     # does not rebuild them on its way (a rebuild reads every task, claim and done file: about 30 s on a busy queue)
     nst = ("--no-status",) if _STATUS_LOOP else ()
+    # no portal issues while this machine cannot read their page images from Hugging Face (portal_ok): before,
+    # such machines claimed them and released every one at once ("prelocate failed", 2026-12-12)
+    npo = () if portal_ok(d) else ("--no-portal",)
     st = load(d) or {}
     lanes = lanes_width(d) or st.get("width")          # the queue caps open claims at max(50, 4 x lanes)
     r = q("claim", "--who", who, "--type", "market_local", "--batch", str(chunk), *(("--prefer", str(pf)) if pf else ()),
-          *nrr, *nst, *(("--lanes", str(lanes)) if lanes else ()), timeout=CLAIM_TIMEOUT)
+          *nrr, *nst, *npo, *(("--lanes", str(lanes)) if lanes else ()), timeout=CLAIM_TIMEOUT)
     stat("claim", s=round(time.time() - t_claim, 1), asked=chunk, rc=r.returncode,
          got=len(re.findall(r'"claimed":', r.stdout or "")))
     for line in (r.stderr or "").splitlines():
@@ -1345,8 +1367,10 @@ def pre_one(t):
             rec = bulk_record(issue_root(t["claimed"]), prm["pages"][0].get("batch", ""))
     except Exception:
         prm, rec = None, None
-    why = portal_unready(prm, rec)
+    why, here = portal_check(prm, rec)
     if why:     # a portal issue whose regions or page images are not reachable here: never live OCR or loc.gov
+        if here:        # nothing of it readable: this machine's access, not the issue; no portal claims for a while
+            portal_failed(why)
         try:
             st.done(source="portal", ok=False, zooms=0, flagged=False, pages=len((prm or {}).get("pages") or []))
         except Exception:
@@ -1409,16 +1433,23 @@ def portal_unready(prm, rec):
     or None (also None for every Chronicling America issue). Its OCR regions and page images exist only on Hugging
     Face (market_local/bulk_regions/portal/, market_local/page_images/portal/): with either unreachable it is given
     back (released) for another machine, instead of falling back to live OCR or loc.gov as a CA issue does."""
+    return portal_check(prm, rec)[0]
+
+
+def portal_check(prm, rec):
+    """(portal_unready's reason or None, True if the fault is this machine's: no regions, or no page image readable)."""
     pages = (prm or {}).get("pages") or []
     if not any(pg.get("portal") for pg in pages):
-        return None
+        return None, False
     if not rec:
-        return "portal issue: its regions (Hugging Face market_local/bulk_regions/portal/) could not be read here"
+        return ("portal issue: its regions (data/markets/bulk_regions/portal/ in the repo, else Hugging Face "
+                "market_local/bulk_regions/portal/) could not be read here"), True
     miss = [pg["page_seq"] for pg in pages if prefetch_zooms.staged_images.page_image(pg) is None]
     if miss:
         return (f"portal issue: page image(s) {miss} not readable from Hugging Face here (market_local/page_images/"
-                f"portal/; MARKET_STAGED_IMAGES=0 or host us.aws.cdn.hf.co blocked?)")
-    return None
+                f"portal/; MARKET_STAGED_IMAGES=0, huggingface_hub missing, or hosts {PORTAL_HOSTS} not allowed?)"),\
+            len(miss) == len(pages)
+    return None, False
 
 
 def portal_issue(P):
@@ -1426,6 +1457,118 @@ def portal_issue(P):
         return any(pg.get("portal") for pg in json.load(open(P, encoding="utf-8"))["pages"])
     except Exception:
         return False
+
+
+# ---------------------------------------------------------------- can this machine prepare portal issues?
+# A portal issue's page images exist only on Hugging Face (its regions are in the repo too: data/markets/bulk_regions/
+# portal/). A machine whose network does not allow huggingface.co and us.aws.cdn.hf.co, or whose Python lacks
+# huggingface_hub, cannot prepare one; on 2026-12-12 five of six machines that claimed portal issues released every
+# one at once ("prelocate failed"), over and over. So the feeder reads one real portal page image (the same code as a
+# preparation: staged_images.page_image) in the background when it starts, and its claims ask for no portal issue
+# (`claim --no-portal`) until that worked. A failed probe is tried again every PORTAL_PROBE_EVERY seconds; a portal
+# issue that cannot be prepared (portal_unready) stops portal claims again until the next probe, which runs at once.
+# MARKET_PORTAL=0: never claim portal issues; MARKET_PORTAL=1: always (no probe). Chronicling America issues are not
+# affected in any case.
+PORTAL_MODE = os.environ.get("MARKET_PORTAL", "auto")
+PORTAL_PROBE_EVERY = float(os.environ.get("MARKET_PORTAL_PROBE_EVERY", "3600"))
+PORTAL_PROBE_TIMEOUT = float(os.environ.get("MARKET_PORTAL_PROBE_TIMEOUT", "120"))
+PORTAL_HOSTS = "huggingface.co and us.aws.cdn.hf.co"
+_PORTAL = {"ok": None, "at": 0.0, "why": "not probed yet", "running": False, "said": None}
+_PORTAL_LOCK = threading.Lock()
+
+
+def repo_portal_batches():
+    """The portal batches ("portal/<site>-<shard>") whose regions are in the repo (data/markets/bulk_regions/portal/)."""
+    return sorted("portal/" + p.name.removesuffix(".jsonl.gz")
+                  for p in (ROOT / "data" / "markets" / "bulk_regions" / "portal").glob("*.jsonl.gz"))
+
+
+def portal_probe(batches=None):
+    """(True, how) if one portal page image can be read here from Hugging Face, else (False, why). Reads the first
+    issue of up to two portal batches (repo copies; else those listed on Hugging Face), as a preparation would."""
+    try:
+        import huggingface_hub  # noqa: F401
+    except Exception as e:
+        return False, f"Python package huggingface_hub missing ({type(e).__name__}); fix: pip install huggingface_hub"
+    SI = prefetch_zooms.staged_images
+    if not SI.ON:
+        return False, "MARKET_STAGED_IMAGES=0 (staged page images turned off)"
+    if batches is None:
+        batches = repo_portal_batches() or sorted(b for b in hf_bulk_batches() if b.startswith("portal/"))
+    if not batches:
+        return False, "no portal batch known here (data/markets/bulk_regions/portal/ is empty and Hugging Face unlisted)"
+    why = "no page tried"
+    for b in batches[:2]:
+        try:
+            recs = _bulk_download(b) or {}
+        except Exception as e:
+            recs, why = {}, f"regions of {b} unreadable ({type(e).__name__})"
+        if not recs:
+            why = f"regions of {b} not readable here"
+            continue
+        tid, rec = next(iter(recs.items()))
+        m = re.match(r"ML_([^_]+)_(\d{4})(\d\d)(\d\d)e(\d+)$", tid)
+        seqs = (rec.get("portal") or {}).get("pages") or [p.get("page_seq") for p in rec.get("pages") or []]
+        if not m or not seqs:
+            why = f"{b}: unexpected record {tid}"
+            continue
+        pg = {"batch": b, "lccn": m.group(1), "pub_date": f"{m.group(2)}-{m.group(3)}-{m.group(4)}",
+              "edition": int(m.group(5)), "page_seq": int(seqs[0])}
+        try:
+            im = SI.page_image(pg)
+        except Exception as e:
+            im, why = None, f"{type(e).__name__}: {e}"[:200]
+        if im is not None:
+            return True, f"read {tid} page {pg['page_seq']} from Hugging Face"
+        why = (f"page image of {tid} not readable from Hugging Face (market_local/page_images/{b}); "
+               f"are hosts {PORTAL_HOSTS} allowed?")
+    return False, why
+
+
+def _portal_probe_run(d):
+    box = {}
+    t = threading.Thread(target=lambda: box.update(r=portal_probe()), daemon=True)
+    t.start(); t.join(PORTAL_PROBE_TIMEOUT)
+    ok, why = box.get("r") or (False, f"no answer from Hugging Face within {PORTAL_PROBE_TIMEOUT:.0f} s "
+                                      f"(hosts {PORTAL_HOSTS} not allowed?)")
+    with _PORTAL_LOCK:
+        _PORTAL.update(ok=ok, why=why, at=time.time(), running=False)
+        said, _PORTAL["said"] = _PORTAL["said"], ok
+    if d is not None and said != ok:
+        try:
+            if ok:
+                log(d, f"portal issues (Nebraska sites outside Chronicling America): claimed here ({why})")
+            else:
+                log(d, f"PORTAL ISSUES NOT CLAIMED on this machine: {why}. Their page images are only on Hugging "
+                       f"Face: allow hosts {PORTAL_HOSTS} (and `pip install huggingface_hub`); tried again every "
+                       f"{PORTAL_PROBE_EVERY / 60:.0f} min. Chronicling America issues are claimed as usual.")
+        except Exception:
+            pass
+
+
+def portal_ok(d=None):
+    """True if this feeder's claims may include portal issues. Never waits: the first call starts the probe in the
+    background and answers False until it has worked; a failed probe is retried after PORTAL_PROBE_EVERY."""
+    if PORTAL_MODE == "0":
+        return False
+    if PORTAL_MODE == "1":
+        return True
+    with _PORTAL_LOCK:
+        ans = bool(_PORTAL["ok"])       # this claim's answer: a probe started now counts from the next claim on
+        due = not _PORTAL["running"] and not ans and time.time() - _PORTAL["at"] >= PORTAL_PROBE_EVERY
+        if due:
+            _PORTAL["running"] = True
+    if due:
+        threading.Thread(target=_portal_probe_run, args=(d,), daemon=True).start()
+    return ans
+
+
+def portal_failed(why):
+    """No page of a claimed portal issue was readable here: claim no more portal issues until a new probe (started by
+    the next claim) has read one again."""
+    with _PORTAL_LOCK:
+        if _PORTAL["ok"]:
+            _PORTAL.update(ok=False, at=0.0, why=why)
 
 
 def after_one(d, notes, t, pr, zooms):
