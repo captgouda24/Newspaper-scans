@@ -7,7 +7,7 @@ Writes to <out dir>:
   town_name_coverage.csv    by edition: target rows, named / flagged, reset_unresolved rows named, rows changed
   town_name_sample.csv      50 rows whose town the naming step changes (seed 20261212), for the scan check
                             (verdicts entered by hand; an existing file with verdicts is kept, not redrawn)
-  duplicate_spreads.csv     page sides whose firm names repeat those of the next image (LoC rescans read twice)
+  town_name_duplicate_spreads.csv page sides whose firm names repeat those of the next image (LoC rescans read twice)
 """
 import sys, re, difflib
 from pathlib import Path
@@ -112,5 +112,5 @@ for y in (1913, 1920):
             if min(len(a), len(b)) > 50 and len(a & b) / min(len(a), len(b)) > 0.5:
                 dup.append(dict(edition=y, loc_id=k[0], image=k[1], side=k[2], image_2=k2[1], side_2=k2[2],
                                 names=len(a), names_2=len(b), shared=len(a & b)))
-pd.DataFrame(dup).to_csv(OUT / 'duplicate_spreads.csv', index=False)
+pd.DataFrame(dup).to_csv(OUT / 'town_name_duplicate_spreads.csv', index=False)
 print('duplicated page sides', len(dup))
