@@ -1,0 +1,153 @@
+{
+ "issue": "ML_sn84020107_19050223e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5758,
+   "ocr_real_words": 0.949,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.957,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_europeanstarling_ver01:data:sn84020107:00542866329:1905022301:0291"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4915,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.945,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_europeanstarling_ver01:data:sn84020107:00542866329:1905022301:0292"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3986,
+   "ocr_real_words": 0.958,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.957,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_europeanstarling_ver01:data:sn84020107:00542866329:1905022301:0293"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3430,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.934,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_europeanstarling_ver01:data:sn84020107:00542866329:1905022301:0294"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19050223_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.297,
+    0.264,
+    0.444,
+    0.438
+   ],
+   "ocr_hint": "No markets today.\n\u2014The snow is on the mo.\n\u2014All public places were closed today.\n\u2014Boiling beef 5c lb. at Goble\u2019s market\n\u2014Wanted\u2014Clean cotton rags at this\noffice.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19050223_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.561,
+    0.569,
+    0.707,
+    0.731
+   ],
+   "ocr_hint": "May 12.57 12.82\nJuly 12.70 12.95\nWheat, 407\nLast year, 233\nWheat. 13\nCorn. 171\nOats.... 103\nEstimated for tomorrow\u2014\nWheat., 40\nCorn... 526\nOats... 235\nWheat Whe",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84020107_19050223_e1_s03",
+    "box": [
+     0.3,
+     0.613,
+     0.445,
+     0.898
+    ],
+    "ocr_hint": "LIVE STOCK-MARKETS\nCattle at Chicago Ruled Steady.\nChicago, Feb. 22.\u2014Cattle\u2014Receipts, 18, 18,000; -\n000; 18,000; steady; good to prime steers, $5.75(3\n0.15; poo",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00662,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
