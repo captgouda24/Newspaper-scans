@@ -1,0 +1,93 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84020107_19060823e1_R",
+ "pages_checked": [
+  1
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.44,
+    0.61,
+    0.57,
+    0.755
+   ],
+   "distant": true,
+   "heading": "CHICAGO GRAIN AND PROVISIONS",
+   "market_place": "Chicago",
+   "date_text": "Aug. 22",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 486.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.44,
+    0.757,
+    0.57,
+    0.853
+   ],
+   "distant": true,
+   "heading": "South Omaha Live Stock.",
+   "market_place": "Chicago",
+   "date_text": "Aug. 22",
+   "source_text": null,
+   "note": "heading says South Omaha but dateline and text are Chicago",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 486.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.44,
+    0.855,
+    0.57,
+    0.95
+   ],
+   "distant": true,
+   "heading": "Chicago Live Stock.",
+   "market_place": "South Omaha",
+   "date_text": "Aug. 22",
+   "source_text": null,
+   "note": "heading says Chicago but dateline and text are South Omaha",
+   "rows": [],
+   "place": {
+    "place": "South Omaha",
+    "state": "NE",
+    "lat": 41.2105544,
+    "lon": -95.9625144,
+    "miles": 77.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Live stock headings appear swapped; market_place taken from datelines. No local Beatrice market in the images."
+}
