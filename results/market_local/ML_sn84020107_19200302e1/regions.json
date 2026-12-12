@@ -1,0 +1,188 @@
+{
+ "issue": "ML_sn84020107_19200302e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3909,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.936,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014655:1920030201:1154"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3384,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.908,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014655:1920030201:1155"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2556,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014655:1920030201:1156"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2586,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014655:1920030201:1157"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 3718,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.077,
+   "ocr_q": 0.881,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014655:1920030201:1158"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 875,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.063,
+   "ocr_q": 0.785,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_housesparrow_ver01:data:sn84020107:00517014655:1920030201:1159"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19200302_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.102,
+    0.658,
+    0.177,
+    0.76
+   ],
+   "ocr_hint": "MARKETS\nTcicpliona S-4.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19200302_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.543,
+    0.493,
+    0.737,
+    0.631
+   ],
+   "ocr_hint": "* 16 HEAD CATTLE 16\n2 cows, trash ,, 1\n2 cows fresh in May\n2 cows frc-jih in summer 1\n1 cow fresh soon ' \u2022\n2 ihaifor calves 10 months old\n7 2-year-old 'heifer c",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 5,
+    "page_id": "sn84020107_19200302_e1_s05",
+    "box": [
+     0.208,
+     0.06,
+     0.379,
+     0.332
+    ],
+    "ocr_hint": "Kansas (Sty Cash Grain Markets\nceipts, receipts, 10.1 cars.\ncars.\n32 cars.\n15 (d 20c Up; bulk of sales $14.40,\n@ 15.25; top, $15.-50.\nmarket, 25 (d> 85c up; top",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   5
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.01092,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   12,
+   19,
+   20
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

@@ -1,0 +1,149 @@
+{
+ "issue": "ML_sn87076794_18780228e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13738,
+   "ocr_real_words": 0.829,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.806,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1878022801:0403"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 11445,
+   "ocr_real_words": 0.866,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.858,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1878022801:0404"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11523,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.908,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1878022801:0405"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7823,
+   "ocr_real_words": 0.845,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.829,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_iago_ver01:data:sn87076794:00280775149:1878022801:0406"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18780228_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.493,
+    0.359,
+    0.605,
+    0.489
+   ],
+   "ocr_hint": "TIFFIN MARKETS\nCORRECTED WEEKLY BY BUSINESS MAN\nOKAIN\nWheat Old choice 115\n\" New 115\n\" No 8 l(fi\n\" No S\nM No s-radA .\nCoax Hhelled..\n\" Jfcara\nKT..\nClovkh Hssr M",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18780228_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.44,
+    0.44,
+    1.0,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  3
+ ],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn87076794_18780228_e1_s02",
+    "box": [
+     0.493,
+     0.511,
+     0.605,
+     0.647
+    ],
+    "ocr_hint": "LIVE STOCK MARKETS.\nNEW YORK, Feb, 25. 78\nBeeves-Kecelpt. 300 head making s .330\nbead for the week, against 10.&M head last\nweek, rhe market waa fair at small f",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2,
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.00417,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   6
+  ],
+  "dropped": 2,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
