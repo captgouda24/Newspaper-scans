@@ -1,0 +1,156 @@
+{
+ "issue": "ML_sn84020107_19140914e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3022,
+   "ocr_real_words": 0.954,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.968,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014783:1914091401:0212"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3883,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.937,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014783:1914091401:0213"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3719,
+   "ocr_real_words": 0.947,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.955,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014783:1914091401:0214"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 3323,
+   "ocr_real_words": 0.951,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.117,
+   "ocr_q": 0.946,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014783:1914091401:0215"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19140914_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.628,
+    0.733,
+    0.793,
+    0.971
+   ],
+   "ocr_hint": "Furnished by the Peat* Grain ant\nSeed Co.\nWheat.85c\nWhite corn.73c\nYellow corn.73c\nMixed corn.73c\nWhite oats.40c\nMixed oats.3Sc Oaah Poultry and Produce.\nFurnis",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19140914_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.78,
+    0.597,
+    0.944,
+    0.688
+   ],
+   "ocr_hint": "FOR SALE \u2014Seed rye, $1.15; al alfalfa -\nfalfa alfalfa $10; choice timothy hay $9",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn84020107_19140914_e1_s04",
+    "box": [
+     0.628,
+     0.378,
+     0.794,
+     0.539
+    ],
+    "ocr_hint": "South Omaha, Sept. 14.\u2014Cattle\u2014\nReceipts 11,500; market steady to\n10c higher; steers $9.50 to 10.50;\ncows and heifers $6 50 to 7.25;\nStockers and feeders $7.50 t",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00731,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   12,
+   19,
+   20
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
