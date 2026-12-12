@@ -1,0 +1,123 @@
+{
+ "issue": "ML_adv31974_18870802e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4601,
+   "ocr_real_words": 0.82,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.815,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://scotiapublic.advantage-preservation.com/viewer/GetPdfFile?47665729"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8154,
+   "ocr_real_words": 0.771,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.756,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://scotiapublic.advantage-preservation.com/viewer/GetPdfFile?47665730"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8234,
+   "ocr_real_words": 0.689,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.674,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://scotiapublic.advantage-preservation.com/viewer/GetPdfFile?47665731"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4855,
+   "ocr_real_words": 0.783,
+   "ocr_clean": 0.92,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.736,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://scotiapublic.advantage-preservation.com/viewer/GetPdfFile?47665732"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv31974_18870802_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.424,
+    0.096,
+    0.988,
+    0.189
+   ],
+   "ocr_hint": "Hogs $1.35 Corn 21cents. No. 2 Wo are informed that Editor Paddock the county, as its name would hint, and $375\u2014tho highest^rice\u2014to $100, tho\nwheat 34 ecnts. HE",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "scotiapublic.advantage-preservation.com",
+  "title_id": "adv31974",
+  "source_title_id": "31974",
+  "source_title": "Scotia Herald",
+  "town": "Scotia",
+  "state": "Nebraska",
+  "source_issue": "Padv_scotiapublic_31974_188708_18870802",
+  "source_shard": "20261211-051822_00099",
+  "pages": [
+   1
+  ],
+  "page_urls": {
+   "1": "https://scotiapublic.advantage-preservation.com/viewer/GetPdfFile?47665729"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00205,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
