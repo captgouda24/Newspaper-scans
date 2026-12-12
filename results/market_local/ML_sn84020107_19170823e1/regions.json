@@ -1,0 +1,174 @@
+{
+ "issue": "ML_sn84020107_19170823e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2880,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014825:1917082301:0507"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2912,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.078,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014825:1917082301:0508"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 3392,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.15,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014825:1917082301:0509"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3224,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.927,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014825:1917082301:0510"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3178,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.85,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014825:1917082301:0511"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2070,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014825:1917082301:0512"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19170823_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.491,
+    0.491,
+    0.657,
+    0.781
+   ],
+   "ocr_hint": "Turkeys, first grade ...:._ 16c\nDucks, per pound _ 9c\nGeese, per pound _ 9c\nButter . 32(\nEggs, per dozen, No. 1 .30c\nProduce In Exchange by Beatrice\n,Butter, pe",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84020107_19170823_e1_s03",
+    "box": [
+     0.493,
+     0.083,
+     0.657,
+     0.225
+    ],
+    "ocr_hint": "LIVE STOCK MRkET\nSouth Omaha, Aitg. 2,!. Cattle\u2014\nIteccipts 3$#;. -mujt\u2019ket steady tc\nlower; steers, IfiO fe) H.50;' cows &\nheifers $7 @ ft; stockers and feed fe",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.01039,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   12,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

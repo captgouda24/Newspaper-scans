@@ -1,0 +1,154 @@
+{
+ "issue": "ML_sn84020107_19170613e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2863,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014825:1917061301:0164"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3842,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.885,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014825:1917061301:0165"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3549,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.852,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014825:1917061301:0166"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 4162,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.112,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014825:1917061301:0167"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19170613_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.457,
+    0.36,
+    0.619,
+    0.487
+   ],
+   "ocr_hint": "Wheat..,: 50\nCorn. 192\nOats-, 133\nKansas City Receipts.\nWheat 19 41 64\nCorn 23 29 21\nOats 10 6",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84020107_19170613_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.458,
+    0.614,
+    0.63,
+    0.845
+   ],
+   "ocr_hint": "Wheat . $2.80\nCorn . 1.58\nOats. 58 Cash Poultry and Produce.\nFurnished by the Beatrice Cold\nCream .. 39e\nHens . 16c\nCocks . 10c\nBroilers . 27c\nTurkeys, first gr",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn84020107_19170613_e1_s04",
+    "box": [
+     0.459,
+     0.043,
+     0.629,
+     0.206
+    ],
+    "ocr_hint": "South Omaha, June 13.\u2014Cattle\u2014\nReceipts 6,000; market slow to 10c\nlower; steers $10.35 to 13.35; cows\nand heifers $6.50 to 11.50; stockers\nand feeders $7 to 11; ",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00724,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   12,
+   19
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
