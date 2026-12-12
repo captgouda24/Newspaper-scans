@@ -5,6 +5,7 @@
 #   tx  = Portal to Texas History (texashistory.unt.edu), robots Crawl-delay 3
 #   ok  = Gateway to Oklahoma History (gateway.okhistory.org), robots Crawl-delay 3
 #   adv = Advantage Archives' older Nebraska sites (*.advantage-preservation.com), 3 s between requests
+# adv and unl jobs then stage their new shards for the market_local reading queue (scripts/portal/stage_new.sh).
 # The code and the claim-ordered samples live on branch claude/nebraska-sources (scripts/portal/, data/portal/); see
 # notes/portal_unt.md and notes/nebraska_sources.md there. This file only schedules them.
 # Run by hand: Actions -> scrape_portals -> Run workflow (choose sites). Stop: disable the workflow, or set the
@@ -83,6 +84,7 @@ jobs:
           case ",$SITES," in *",$SITE,"*) ;; *) echo "run=0" >> "$GITHUB_OUTPUT"; exit 0;; esac
           if [ "$OFF" = "0" ]; then echo "SCRAPE_${SITE^^}=0: skipped"; echo "run=0" >> "$GITHUB_OUTPUT"; exit 0; fi
           echo "run=1" >> "$GITHUB_OUTPUT"
+          echo "JOB_T0=$(date +%s)" >> "$GITHUB_ENV"
       - if: steps.go.outputs.run == '1'
         uses: actions/checkout@v4
         with:
@@ -101,7 +103,8 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          H=$(python3 -c "print(min(5.3, float('$HOURS')))")
+          # adv: 0.4 h less, for the staging step after this one (job limit 345 min)
+          H=$(python3 -c "print(min(4.9 if '$SITE' == 'adv' else 5.3, float('$HOURS')))")
           left() { python3 -c "print(max(0.0, $H - $SECONDS/3600))"; }
           set +e
           rc=0
@@ -127,6 +130,17 @@ jobs:
           if [ $rc = 75 ]; then echo "::warning::$SITE refused us (403/429/challenge); stopped politely"; exit 0; fi
           if [ $rc = 124 ]; then echo "::warning::$SITE hit the job time limit"; exit 0; fi
           exit $rc
+      # Stage the shards this job shipped for the market_local reading queue (scripts/portal/stage_new.sh on
+      # claude/nebraska-sources, the branch checked out above; it fetches reading_stage.py from main and always exits
+      # 0). Idempotent: shards already staged are skipped, a run cut short is finished by the next job. Budget: 1400 s,
+      # less if the job is near its 345-min limit (unl_gha.sh may already have staged within the UNL fetch's timeout).
+      - name: stage new shards for the reading queue
+        if: always() && steps.go.outputs.run == '1' && (matrix.site == 'adv' || matrix.site == 'unl')
+        timeout-minutes: 25
+        run: |
+          left=$(( 345 * 60 - 300 - ($(date +%s) - ${JOB_T0:-$(date +%s)}) ))
+          [ $left -gt 1400 ] && left=1400
+          scripts/portal/stage_new.sh "$left" "$SITE"
       - name: keepalive (dispatch this site's next run)
         if: always() && steps.go.outputs.run == '1' && steps.work.outputs.done != '1' && format('{0}', vars.SCRAPE_PORTALS) != '0' && env.OFF != '0'
         run: |
