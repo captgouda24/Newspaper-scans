@@ -1,0 +1,132 @@
+{
+ "issue": "ML_sn85038115_18790819e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8514,
+   "ocr_real_words": 0.839,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.818,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1879081901:0121"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7622,
+   "ocr_real_words": 0.792,
+   "ocr_clean": 0.927,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.75,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1879081901:0122"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 8361,
+   "ocr_real_words": 0.802,
+   "ocr_clean": 0.928,
+   "ocr_digits": 0.073,
+   "ocr_q": 0.76,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1879081901:0123"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7659,
+   "ocr_real_words": 0.787,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.754,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_byrd_ver01:data:sn85038115:00296027406:1879081901:0124"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18790819_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.592,
+    0.471,
+    0.72,
+    0.979
+   ],
+   "ocr_hint": "Wooasfield Produce TIarket.\nCOBBBOTSD WSIKLT BT T. BCHPHtCBKB. JR.\n. . . v Mqndat, August 18, 1879.\nFlour, ; per barrel. .........$5 005 50\nFlour, per hundred .",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85038115_18790819_e1_s03",
+    "box": [
+     0.698,
+     0.045,
+     0.829,
+     0.2
+    ],
+    "ocr_hint": "Sheep and lambs Quotations ; Sbeep\n3 25a4 50; lambe, 3 0a5 fiO?T;3\nChicago ABgl4iHogf Mixed\n-x . J m. ' A.hn, O .1 n.J.-. OS. 4\nnanuinnr riaiitv nnninr - suj . ",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00345,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

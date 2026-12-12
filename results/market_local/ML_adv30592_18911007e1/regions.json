@@ -1,0 +1,157 @@
+{
+ "issue": "ML_adv30592_18911007e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 6509,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.871,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36277133"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4165,
+   "ocr_real_words": 0.846,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.822,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36277134"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4532,
+   "ocr_real_words": 0.82,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.792,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36277135"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8510,
+   "ocr_real_words": 0.855,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.846,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36277136"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv30592_18911007_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.842,
+    0.644,
+    0.998,
+    0.968
+   ],
+   "ocr_hint": "Hogrs\u2014Light, s4.30@4.40; mixed, S4.40O\n83.00<s\u00a73.50; feeders, $2.80@8.00; stockcrs,\n54.00; yearlings, $3.00@2;25; bulls, sL50@\n2.00; veal calves, $J.50(t$8.00.\n",
+   "distant_hint": false
+  },
+  {
+   "page_id": "adv30592_18911007_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.435,
+    0.764,
+    0.56,
+    0.849
+   ],
+   "ocr_hint": "PRODUCE EXCHANGED.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "adv30592_18911007_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.007,
+    0.347,
+    0.582,
+    0.455
+   ],
+   "ocr_hint": "s2.50; Fat Steers, $3.00 @ $3.30;\nWheat,70; Oat*, 19\u00ae ,Corn 25@40; About $1,600 has boon pledged by the character and to break tip the sale guson, Etta Krebs, L",
+   "distant_hint": false
+  },
+  {
+   "page_id": "adv30592_18911007_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.008,
+    0.844,
+    0.776,
+    1
+   ],
+   "ocr_hint": "OMAHA STOCK MARKET. men. The scries will be call\u00a9I \"Hints reform parties: The members an al\u00ad to do tbJHLIa to take tltn Daily Drov\u00ad Don't storm the system as yo",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "neligh.advantage-preservation.com",
+  "title_id": "adv30592",
+  "source_title_id": "30592",
+  "source_title": "Antelope Tribune",
+  "town": "Neligh",
+  "state": "Nebraska",
+  "source_issue": "Padv_neligh_30592_189110_18911007",
+  "source_shard": "20261209-081901_00002",
+  "pages": [
+   1,
+   2,
+   3
+  ],
+  "page_urls": {
+   "1": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36277133",
+   "2": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36277134",
+   "3": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36277135"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00529,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
