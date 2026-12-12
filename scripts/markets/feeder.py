@@ -1192,6 +1192,41 @@ ACCOUNT_RELEASE = "haiku screen stopped by the account (usage limit or login): r
 SCREEN_LIMIT_PAUSE = float(os.environ.get("MARKET_SCREEN_LIMIT_PAUSE", "900"))   # seconds without claims after one
 _SCREEN_PAUSE = {"until": 0.0, "why": ""}
 
+# A second reading (<id>_R, <id>_R_R) whose Haiku screen fails on EVERY page is not finished on the OCR alone: it is
+# released for a machine whose screen works (REREAD_FAIL_RELEASE). Some issues fail the screen everywhere (2026-12-12:
+# ML_sn89067274_19041229e1_R released 46 times by 9 people, never read). After REREAD_FAIL_MAX such releases (counted
+# in the queue's released/log.csv) the next feeder hands it to a reader with every page read whole, unscreened
+# (hand_unscreened). Only releases with exactly this note count: an account stop (ACCOUNT_RELEASE, the usage-limit
+# pause) has its own note and never counts. Before REREAD_FAIL_SINCE an account stop on a re-read was still released
+# with this note (account_screen_failure came in main e04f3b2, 2026-12-12), so those older releases count once per
+# person only: one person's usage limit or dead login can explain all of that person's releases, not other people's.
+REREAD_FAIL_RELEASE = "haiku screen failed: re-read released"
+REREAD_FAIL_MAX = int(os.environ.get("MARKET_REREAD_FAIL_MAX", "3"))
+REREAD_FAIL_SINCE = "2026-12-12T04:17:12"
+
+
+def reread_fail_releases(tid, log_text=None):
+    """How many times `tid` was released with REREAD_FAIL_RELEASE (released/log.csv of the queue folder: time, task
+    id, who, notes): each release since REREAD_FAIL_SINCE, plus one per person for older ones. 0 if the log cannot
+    be read."""
+    import csv, io
+    if log_text is None:
+        try:
+            with open(os.fspath(queue_mod().WT / "released" / "log.csv"), encoding="utf-8", newline="") as f:
+                log_text = f.read()
+        except Exception:
+            return 0
+    if tid not in log_text:
+        return 0
+    new, old_who = 0, set()
+    for r in csv.reader(io.StringIO(log_text)):
+        if len(r) >= 4 and r[1] == tid and r[3] == REREAD_FAIL_RELEASE:
+            if r[0] >= REREAD_FAIL_SINCE:
+                new += 1
+            else:
+                old_who.add(r[2])
+    return new + len(old_who)
+
 
 def account_screen_failure(hs):
     """The reason, if the Haiku screen failed on any page of this issue because the claude account hit its usage limit
@@ -1421,26 +1456,23 @@ def after_one(d, notes, t, pr, zooms):
             return "release", "portal zooms failed", scost
         if zooms is None:
             log(d, f"zoom pre-fetch failed for {tid}: its reader fetches its own zooms")
-        with locked(d):
-            s = load(d)
-            s["ready"].append({"task_id": tid, "params_file": P, "workdir": W, "regions": len(reg["regions"]),
-                               "ready_at": round(time.time(), 1),
-                               "pages_without_ocr": reg.get("pages_without_ocr") or [],
-                               "zooms": [{k: z[k] for k in ("path", "page_seq", "page_id", "box", "kind")}
-                                         for z in zooms] if zooms else None})
-            save(d, s)
+        add_ready(d, tid, P, W, reg, zooms)
         return "ready", None, scost
     else:
+        hs = reg.get("haiku_screen")
+        if hs and hs.get("failed") and not hs.get("screened") and tid.endswith("_R"):
+            # a second reading whose screen failed on every page would repeat an OCR-only verdict: give it back,
+            # unless it was given back for this REREAD_FAIL_MAX times already: then a reader reads every page whole
+            n = reread_fail_releases(tid)
+            if n >= REREAD_FAIL_MAX:
+                return hand_unscreened(d, t, reg, n) + (scost,)
+            log(d, f"{tid}: Haiku screen failed on every page ({hs.get('fail_reason')}); a re-read is not finished "
+                   f"on the OCR alone: releasing ({n} such releases before)")
+            return "release", REREAD_FAIL_RELEASE, scost
         out = os.path.join(W, "out")
         shutil.copy(os.path.join(W, "regions.json"), out)
         v = subprocess.run([sys.executable, "-I", str(ROOT / "scripts/markets/validate_local.py"), P, out],
                            capture_output=True, text=True, encoding="utf-8", errors="replace")
-        hs = reg.get("haiku_screen")
-        if hs and hs.get("failed") and not hs.get("screened") and tid.endswith("_R"):
-            # a second reading whose screen failed on every page would repeat an OCR-only verdict: give it back
-            log(d, f"{tid}: Haiku screen failed on every page ({hs.get('fail_reason')}); a re-read is not finished "
-                   f"on the OCR alone: releasing")
-            return "release", "haiku screen failed: re-read released", scost
         if v.returncode == 0:
             why = (f"0 regions after the Haiku screen ({len(hs['screened'])} pages screened"
                    f"{', all pages' if hs.get('all_pages') else ''}, ${hs['cost_usd']})"
@@ -1455,6 +1487,48 @@ def after_one(d, notes, t, pr, zooms):
         else:
             log(d, f"validate failed for empty {tid}; releasing")
             return "release", "validate failed", scost
+
+
+def add_ready(d, tid, P, W, reg, zooms):
+    """Put a prepared issue on the ready list (handed to the next free reader)."""
+    with locked(d):
+        s = load(d)
+        s["ready"].append({"task_id": tid, "params_file": P, "workdir": W, "regions": len(reg["regions"]),
+                           "ready_at": round(time.time(), 1),
+                           "pages_without_ocr": reg.get("pages_without_ocr") or [],
+                           "zooms": [{k: z[k] for k in ("path", "page_seq", "page_id", "box", "kind")}
+                                     for z in zooms] if zooms else None})
+        save(d, s)
+
+
+def hand_unscreened(d, t, reg, n):
+    """A re-read whose Haiku screen failed on every page REREAD_FAIL_MAX times: hand it to a reader with EVERY page
+    read whole (pages_without_ocr: the reader gets each page's overview, as for a page without OCR), unscreened,
+    instead of releasing it again. regions.json records it ("unscreened_handoff"). Returns (kind, why)."""
+    tid, P, W = t["claimed"], t["params"]["params_file"], t["params"]["workdir"]
+    try:
+        seqs = [pg["page_seq"] for pg in json.load(open(P, encoding="utf-8"))["pages"]]
+    except Exception as e:
+        log(d, f"{tid}: cannot list its pages for an unscreened reading ({type(e).__name__}: {e}); releasing")
+        return "release", REREAD_FAIL_RELEASE
+    hs = reg.get("haiku_screen") or {}
+    reg = {**reg, "pages_without_ocr": sorted(set(seqs) | set(reg.get("pages_without_ocr") or [])),
+           "unscreened_handoff": {"releases": n, "fail_reason": hs.get("fail_reason"),
+                                  "why": f"Haiku screen failed on every page in {n} earlier preparations: every "
+                                         f"page read whole"}}
+    json.dump(reg, open(os.path.join(W, "regions.json"), "w", encoding="utf-8"), indent=1)
+    try:
+        zooms = prefetch_zooms.prefetch(P, W)
+    except Exception:
+        zooms = None
+    prefetch_zooms.drop_native(W)
+    if zooms is None and portal_issue(P):
+        log(d, f"page overviews failed for portal issue {tid} (unscreened reading); releasing")
+        return "release", "portal zooms failed"
+    log(d, f"{tid}: Haiku screen failed on every page again ({hs.get('fail_reason')}) after {n} releases for it: "
+           f"handed to a reader with all {len(seqs)} pages read whole, unscreened")
+    add_ready(d, tid, P, W, reg, zooms)
+    return "ready", None
 
 
 def queue_empty(d, entry):
