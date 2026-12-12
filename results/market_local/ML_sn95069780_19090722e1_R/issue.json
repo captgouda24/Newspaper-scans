@@ -1,0 +1,52 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn95069780_19090722e1_R",
+ "pages_checked": [
+  4,
+  5
+ ],
+ "reports": [
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.22,
+    0.72,
+    0.35,
+    0.74
+   ],
+   "distant": false,
+   "heading": "A. John & Co. pays cash for cream",
+   "market_place": "Valentine",
+   "date_text": null,
+   "source_text": null,
+   "note": "A. John & Co. Short item; a trailing \"27\" after \"per pound.\" is unclear",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cream",
+     "grade_text": null,
+     "price_text": "22",
+     "per_text": "per pound",
+     "side": "buying",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Valentine",
+    "state": "NE",
+    "lat": 42.873014,
+    "lon": -100.550564,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The trailing \"27\" after the cream price may be the start of another price, but the line is cut off; not transcribed."
+}
