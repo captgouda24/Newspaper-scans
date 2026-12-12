@@ -1,0 +1,17 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn86071197_19011122e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   3,
+   4,
+   5,
+   6
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "No flagged regions on pages 1-2 (good OCR, 0 candidates). Overviews for pages_without_ocr [3, 4, 5, 6] all failed: loc.gov lists no image for pages 3, 4, 5, 6 (_issues.json has n_pages=12 with null at seq 3-6 and 8-9, and images at seq 1, 2, 7, 10, 11, 12, while params.json only lists page_seq 1-6)."
+}
