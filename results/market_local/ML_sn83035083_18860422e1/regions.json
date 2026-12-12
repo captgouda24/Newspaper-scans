@@ -1,0 +1,121 @@
+{
+ "issue": "ML_sn83035083_18860422e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7531,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027224:1886042201:0358"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6607,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.856,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027224:1886042201:0359"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6467,
+   "ocr_real_words": 0.861,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.85,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027224:1886042201:0360"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8786,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027224:1886042201:0361"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035083_18860422_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.036,
+    0.466,
+    0.165,
+    0.595
+   ],
+   "ocr_hint": "FLOUR Best Roller Process, tl 75; Pastry\n(1 GO; Atlantic Mills,\nFKED-Bran, 85c. per 100 lbs.; Middlings\n$1,10; Chop, $1.25 ; Corn Meal. $135; Oil Meal\nNew. Proc",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83035083_18860422_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.826,
+    0.703,
+    0.955,
+    0.818
+   ],
+   "ocr_hint": "Corn Feed Meal) 16.0O\nWhite S\nWheat Middling 16.00 .\nBarley Meal, 16.00 M\nBye Shorts .... l&JiQ\nWe pay 30c for Oati, 90c for",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.005,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
