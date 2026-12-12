@@ -1,0 +1,190 @@
+{
+ "issue": "ML_sn84020107_19170503e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3037,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014813:1917050301:1289"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3448,
+   "ocr_real_words": 0.949,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.95,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014813:1917050301:1290"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 7,
+   "ocr_words": 4122,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.114,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014813:1917050301:1291"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3828,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.873,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014813:1917050301:1292"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3389,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014813:1917050301:1293"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1691,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.073,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_grackle_ver01:data:sn84020107:00517014813:1917050301:1294"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19170503_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.494,
+    0.128,
+    0.663,
+    0.346
+   ],
+   "ocr_hint": "May 39.00j39.00]38.80|38.85l39.30\nJuly 39'J>0|s9150|39.(05|39.15|396:\nLard\nMay 22.62 2 2.4 5^ 2 2*3 o| 22^40 22.50\nJuly 22.60 22.60|22.37)22.52 22.60\nRiba . I i",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84020107_19170503_e1_s03",
+    "box": [
+     0.338,
+     0.217,
+     0.663,
+     0.725
+    ],
+    "ocr_hint": "South Omaha, May 3.-\u2014Cattle\u2014\nReceipts 3,300; market steady;\nsteers $9.25 to 12.70; cows and\nheifers $5.50 to 10.75; Stockers and\nfeeders $6.75 to 9.75; calves $",
+    "distant_cities": [
+     "omaha"
+    ]
+   },
+   {
+    "page_seq": 3,
+    "page_id": "sn84020107_19170503_e1_s03",
+    "box": [
+     0.339,
+     0.817,
+     0.493,
+     0.937
+    ],
+    "ocr_hint": "Oats... .f. '\"e90 \u2022* 114\nKansas City Receipts.\nWheat 59 68 105\nCorn 39 41 52\nOats 23 IS' 2",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.01149,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   12,
+   19,
+   20
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
