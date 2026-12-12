@@ -1,0 +1,126 @@
+{
+ "issue": "ML_adv32486_18901030e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6524,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54176050"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5067,
+   "ocr_real_words": 0.804,
+   "ocr_clean": 0.918,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.754,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54176051"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4422,
+   "ocr_real_words": 0.865,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.851,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54176052"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5952,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.866,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54176053"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv32486_18901030_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.005,
+    0.035,
+    0.327,
+    0.146
+   ],
+   "ocr_hint": "Corn, eary 85 Rye, eo\\ \u2014Money to Loan on chattels at low* livered.\nCom, shelled, Jtu in Hogt, 1 cst rates.\nOats, 34 \u00a1 Flax, S.4 1.15 0\nWheat, 80 i Rarity, SO \u2014 ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "polkcountyne.advantage-preservation.com",
+  "title_id": "adv32486",
+  "source_title_id": "32486",
+  "source_title": "Headlight",
+  "town": "Stromsburg",
+  "state": "Nebraska",
+  "source_issue": "Padv_polkcountyne_32486_189010_18901030",
+  "source_shard": "20261209-081901_00002",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54176052"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00171,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   3,
+   4,
+   5,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

@@ -1,0 +1,129 @@
+{
+ "issue": "ML_adv30584_19020404e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3231,
+   "ocr_real_words": 0.861,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.821,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://northloup.advantage-preservation.com/viewer/GetPdfFile?36247865"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6525,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.876,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://northloup.advantage-preservation.com/viewer/GetPdfFile?36247866"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5722,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.898,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://northloup.advantage-preservation.com/viewer/GetPdfFile?36247867"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2917,
+   "ocr_real_words": 0.868,
+   "ocr_clean": 0.923,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.819,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://northloup.advantage-preservation.com/viewer/GetPdfFile?36247868"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "northloup.advantage-preservation.com",
+  "title_id": "adv30584",
+  "source_title_id": "30584",
+  "source_title": "The North Loup Loyalist",
+  "town": "",
+  "state": "Nebraska",
+  "source_issue": "Padv_northloup_30584_190204_19020404",
+  "source_shard": "20261210-214755_00088",
+  "pages": [
+   1,
+   3
+  ],
+  "page_urls": {
+   "1": "https://northloup.advantage-preservation.com/viewer/GetPdfFile?36247865",
+   "3": "https://northloup.advantage-preservation.com/viewer/GetPdfFile?36247867"
+  }
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "adv30584_19020404_e1_s03",
+    "box": [
+     0.578,
+     0,
+     0.704,
+     0.096
+    ],
+    "ocr_hint": "THE LIVE STOCK MARKET.\narid Kansas City.\nSOUTH OMAHA.'",
+    "distant_cities": [
+     "kansas city",
+     "omaha"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   3
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00344,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
