@@ -3,12 +3,15 @@
 
   coverage   one row per Chronicling America issue 1870-1922 (in the market_local scope or left out as a market-city
              paper): held pages, sample layer, decade screen state, read or not (first reading, re-reads, reader model,
-             date read), local market report found, number of quotes
+             date read), local market report found, number of quotes; plus every issue of the portal (county
+             archive) index, source = portal
   prices     one row per transcribed local price quote (each issue's reading in use: its first reading, or the rescue
              re-read that replaced it): paper and place, commodity (normalized), grade text, price as printed and as a
-             number, printed and standard units, buy/sell side, market place tier, quality flags, reader model
-  papers     one row per paper (lccn) with an issue 1870-1922: title, town, county, state, coordinates (with
-             data/ref/ca_title_coord_fixes.csv), language, non-commercial and market-city flags, years held, railroad
+             number, printed and standard units, buy/sell side, market place tier, quality flags (incl. reprinted
+             'years ago' reports and reports transcribed twice in an issue), reader model
+  papers     one row per paper (lccn) with an issue 1870-1922 (CA) or in the portal index: title, town, county,
+             state, coordinates (with data/ref/ca_title_coord_fixes.csv; portal papers from
+             data/portal/reading_titles.csv), language, non-commercial and market-city flags, years held, railroad
              arrival of its town (Atack/DH bracket from data/national/town_rail_arrival.csv.gz)
 
 Authoritative inputs (nothing is read from the old analysis-panel files):
@@ -182,6 +185,60 @@ def stale_shares(df):
     return rep.drop(columns="k")
 
 
+# reprinted old market reports ("Twenty-four Years Ago", "TWENTY-ONE YEARS AGO THIS WEEK", "Ravenna 43 Years Ago",
+# a section "one year ago"): prices of an earlier year printed under the issue's date (rule of
+# scripts/descriptive_regs/prep.py, claude/descriptive-regs, 2026-12-13)
+YEARS_AGO_HEADING = re.compile(r"(?i)\byears? ago\b|\bago (?:this week|today)\b")
+YEARS_AGO_SECTION = re.compile(r"(?i)\byears? ago\b")
+DUP_MIN_ROWS, DUP_SHARE = 3, 0.9
+
+
+def years_ago_reprint(heading, section):
+    """True where the report's heading or section says it is an old report reprinted ('... years ago')."""
+    h = pd.Series(heading).astype("string").fillna("").str.contains(YEARS_AGO_HEADING, regex=True)
+    c = pd.Series(section).astype("string").fillna("").str.contains(YEARS_AGO_SECTION, regex=True)
+    return (h | c).to_numpy(dtype=bool)
+
+
+def duplicate_reports(df):
+    """The same report transcribed twice in one issue (printed twice, or one report read on two pages). df: issue,
+    page_seq, report, row, commodity_text, grade_text, price_text. A report with >= DUP_MIN_ROWS priced rows whose
+    (commodity, grade, price text) keys are at least DUP_SHARE in an earlier report of the same issue (by page, then
+    report number) duplicates it; the first copy is not flagged, so dropping flagged rows keeps one. Returns a
+    DataFrame issue, report, duplicate_of_report (the earlier copy's report number) for the duplicates only."""
+    out = []
+    ok = df.price_text.notna() & (df.price_text.astype("string").str.strip() != "")
+    # only issues with two or more reports of >= DUP_MIN_ROWS priced rows can hold a duplicate (keeps memory low)
+    n = df.loc[ok].groupby(["issue", "report"]).size()
+    n = n[n >= DUP_MIN_ROWS].reset_index()
+    cand = set(n.issue[n.issue.duplicated(keep=False)])
+    d = df.loc[ok & df.issue.isin(cand), ["issue", "page_seq", "report", "commodity_text", "grade_text", "price_text"]]
+    if d.empty:
+        return pd.DataFrame(columns=["issue", "report", "duplicate_of_report"])
+    k = (d.commodity_text.map(norm_text) + "|" + d.grade_text.map(norm_text) + "|" + d.price_text.map(norm_text))
+    d = d[["issue", "page_seq", "report"]].assign(k=k.values)
+    g = d.groupby(["issue", "report"], sort=False)
+    rep = g.page_seq.min().rename("page").to_frame().join(g.k.agg(list)).reset_index()
+    rep["keys"] = [collections.Counter(x) for x in rep.k]
+    rep["n"] = [len(x) for x in rep.k]
+    rep = rep.drop(columns="k")
+    rep = rep[rep.n >= DUP_MIN_ROWS]
+    multi = rep.issue.map(rep.issue.value_counts()) > 1
+    for iss, g in rep[multi].sort_values(["issue", "page", "report"]).groupby("issue", sort=False):
+        kept = []          # (report, keys) of earlier reports that are not themselves duplicates
+        for r, ks, n in zip(g.report, g["keys"], g.n):
+            hit = None
+            for r0, k0 in kept:
+                if sum(min(c, k0.get(x, 0)) for x, c in ks.items()) / n >= DUP_SHARE:
+                    hit = r0
+                    break
+            if hit is None:
+                kept.append((r, ks))
+            else:
+                out.append((iss, r, hit))
+    return pd.DataFrame(out, columns=["issue", "report", "duplicate_of_report"])
+
+
 # ------------------------------------------------------------------ inputs
 
 def load_queue_module(queue):
@@ -198,14 +255,52 @@ def read_index(path, cols=None):
     return pd.read_csv(path, sep="\t", dtype=str, usecols=cols, keep_default_na=False)
 
 
-def load_papers():
+PORTAL_TITLES = ROOT / "data/portal/reading_titles.csv"     # portal papers (scripts/portal/reading_stage.py)
+
+
+def portal_titles(queue=None):
+    """The portal (county-archive) papers in ca_titles.csv's columns: data/portal/reading_titles.csv (town from the
+    reading stage's paper_town(), county and coordinates from the GNIS gazetteer), plus any paper of the queue's
+    tasks/sources/titles/portal_titles.json not in it yet, placed with the same paper_town()."""
+    cols = ["lccn", "title", "state", "city", "county", "lat", "lon", "language", "first_issue", "last_issue", "site"]
+    t = (pd.read_csv(PORTAL_TITLES, dtype=str, keep_default_na=False) if PORTAL_TITLES.exists()
+         else pd.DataFrame(columns=cols))
+    qj = Path(queue) / "tasks/sources/titles/portal_titles.json" if queue else None
+    if qj is not None and qj.exists():
+        missing = {k: v for k, v in json.loads(qj.read_text(encoding="utf-8")).items()
+                   if k.lower() not in set(t.lccn.str.lower())}
+        if missing:
+            import importlib.util
+            spec = importlib.util.spec_from_file_location("portal_reading_stage",
+                                                          ROOT / "scripts" / "portal" / "reading_stage.py")
+            RS = importlib.util.module_from_spec(spec)
+            spec.loader.exec_module(RS)
+            gz = RS.gazetteer()
+            add = []
+            for k, v in missing.items():
+                town, g = RS.paper_town(v, gz)
+                add.append({"lccn": k, "title": v.get("title", ""), "state": v.get("state", ""),
+                            "city": town.lower(), "county": (g.get("county") or "").lower(),
+                            "lat": g.get("lat", ""), "lon": g.get("lon", ""), "language": "English",
+                            "first_issue": "", "last_issue": "", "site": v.get("site", "")})
+            t = pd.concat([t, pd.DataFrame(add)], ignore_index=True)
+    for c in cols:
+        if c not in t:
+            t[c] = ""
+    return t[cols]
+
+
+def load_papers(queue=None):
     import market_place_lookup as MPL
-    t = pd.read_csv(ROOT / "data/raw/ca_titles.csv", dtype=str, keep_default_na=False)
+    t = pd.read_csv(ROOT / "data/raw/ca_titles.csv", dtype=str, keep_default_na=False).assign(source="ca")
+    pt = portal_titles(queue)
+    t = pd.concat([t, pt.assign(source=pt.site.where(pt.site != "", "portal")).drop(columns="site")],
+                  ignore_index=True).fillna("")
     t = t.assign(lccn=t.lccn.str.lower()).drop_duplicates("lccn")      # LCCNs are case-insensitive (SN85034438)
     fx = pd.read_csv(ROOT / "data/ref/ca_title_coord_fixes.csv", dtype=str, keep_default_na=False)
     fx = fx.assign(lccn=fx.lccn.str.lower())
     fx = fx.drop_duplicates("lccn").set_index("lccn")
-    p = pd.DataFrame({"lccn": t.lccn, "title": t.title, "state": t.state,
+    p = pd.DataFrame({"lccn": t.lccn, "title": t.title, "state": t.state, "source": t.source,
                       "state_abbr": t.state.str.lower().map(MPL.ABBR), "town_loc": t.city, "county_loc": t.county,
                       "lat_loc": pd.to_numeric(t.lat, errors="coerce"), "lon_loc": pd.to_numeric(t.lon, errors="coerce"),
                       "language": t.language, "loc_first_issue": t.first_issue, "loc_last_issue": t.last_issue})
@@ -401,6 +496,11 @@ def build_prices(flat, C, papers, done):
     p = p.merge(st[["issue", "report", "prev_issue", "stale_share"]], on=["issue", "report"], how="left")
     p["flag_stale_reprint"] = (p.stale_share >= STALE_SHARE) & p.issue.map(
         st.groupby("issue").n_rows.sum()).ge(STALE_MIN)
+    p["flag_years_ago_reprint"] = years_ago_reprint(p.heading, p.section)
+    du = duplicate_reports(p).set_index(["issue", "report"]).duplicate_of_report
+    p["duplicate_of_report"] = pd.Series(pd.MultiIndex.from_arrays([p.issue.astype(object), p.report]).map(du),
+                                         index=p.index).astype("Int64")
+    p["flag_duplicate_report"] = p.duplicate_of_report.notna()
     p["flag_check_disagrees"] = p.check_usd.notna() & p.usd.notna() & (
         (p.check_usd - p.usd).abs() > 0.005 * p.usd.abs().clip(lower=0.01))
     for c in [c for c in p.columns if c.startswith("flag_")]:
@@ -416,6 +516,11 @@ def build_prices(flat, C, papers, done):
     p["date_read"] = tri.map(lambda x: x[0] if isinstance(x, tuple) else None)
     p["reader_model"] = tri.map(lambda x: x[1] if isinstance(x, tuple) else "unknown")
     p["reader_lane"] = tri.map(lambda x: x[2] if isinstance(x, tuple) else "")
+    return attach_paper(p, papers)
+
+
+def attach_paper(p, papers):
+    """paper_title/state/town/county/lat/lon of each row's lccn (CA and portal papers alike)."""
     pp = papers.set_index("lccn")
     for a, b in (("paper_title", "title"), ("paper_state", "state"), ("paper_town", "town"), ("paper_county", "county"),
                  ("paper_lat", "lat"), ("paper_lon", "lon")):
@@ -441,7 +546,8 @@ PRICE_COLS = [
     ("side_labelled", ""), ("analysis_default", ""), ("flag_guessed_digit", ""), ("flag_illegible", ""),
     ("flag_missing_print", ""), ("flag_out_of_band", ""), ("flag_repaired_factor10", ""), ("flag_repaired_unit", ""),
     ("flag_repaired_other", ""), ("flag_flour_sack_suspect", ""), ("flag_spike", ""), ("flag_digit_swap_suspect", ""),
-    ("flag_stale_reprint", ""), ("stale_share", ""), ("prev_issue", ""), ("has_check_reading", ""),
+    ("flag_stale_reprint", ""), ("stale_share", ""), ("prev_issue", ""), ("flag_years_ago_reprint", ""),
+    ("flag_duplicate_report", ""), ("duplicate_of_report", ""), ("has_check_reading", ""),
     ("check_price_text", ""), ("check_usd", ""), ("flag_check_disagrees", ""), ("reader_model", ""),
     ("reader_lane", ""), ("date_read", "")]
 RENAME = {"issue": "issue_id", "side": "side_printed", "key_unit": "unit_std", "f_key": "factor_to_std",
@@ -472,11 +578,21 @@ def build_coverage(queue, eras, stuck, done, facts, sup, prices, papers):
     ml["in_scope"] = True
     cov = allca.merge(ml, on=["lccn", "dateed"], how="outer", indicator=True)
     extra = int((cov._merge == "right_only").sum())
+    cov["source"] = "ca"
+    # the portal (county-archive) issues: every issue of the portal source's index (its own scope, 1865-1922)
+    pidx = src_dir / "index_markets_portal.tsv.gz"
+    if pidx.exists():
+        po = read_index(pidx, ["date", "lccn", "edition", "n_pages", "batch", "dateed", "era", "screen", "month_rank",
+                               "layer"])
+        dups["portal_index_duplicate_issue_rows"] = int(po.duplicated(["lccn", "dateed"]).sum())
+        po = po.drop_duplicates(["lccn", "dateed"])
+        po = po[~po.lccn.isin(set(cov.lccn))]
+        cov = pd.concat([cov, po.assign(in_scope=True, source="portal")], ignore_index=True)
     cov["in_scope"] = cov.in_scope.fillna(False).astype(bool)
     cov["issue_id"] = [issue_id(l, d, e if isinstance(e, str) and e else None)
                        for l, d, e in zip(cov.lccn, cov.dateed, cov.edition)]
     cov["date"] = cov.date.fillna(cov.dateed.str[:4] + "-" + cov.dateed.str[4:6] + "-" + cov.dateed.str[6:8])
-    scope_lccn = set(ml.lccn)
+    scope_lccn = set(ml.lccn) | set(cov.lccn[cov.source == "portal"])
     cov["market_city_paper"] = ~cov.lccn.isin(scope_lccn)
     nc = pd.read_csv(ROOT / "data/markets/noncommercial_papers.csv", dtype=str)
     cov["noncommercial"] = cov.lccn.str.lower().isin(set(nc.lccn.str.lower()))
@@ -496,6 +612,7 @@ def build_coverage(queue, eras, stuck, done, facts, sup, prices, papers):
     era = cov.lccn + ":" + cov.decade.astype(str)
     cov["decade_screen_state"] = era.map(eras).where(cov.in_scope, "out_of_scope").fillna("pending")
     cov.loc[era.isin(stuck) & cov.in_scope, "decade_screen_state"] = "deprioritised"
+    cov.loc[cov.source == "portal", "decade_screen_state"] = "no screen (portal source)"
     # reads
     log("coverage: reads ...")
     first_done = {k for k in done if not k.endswith("_R")}
@@ -531,7 +648,8 @@ def build_coverage(queue, eras, stuck, done, facts, sup, prices, papers):
     cov["n_pages"] = pd.to_numeric(cov.n_pages, errors="coerce").astype("Int64")
     cov["edition"] = pd.to_numeric(cov.edition, errors="coerce").astype("Int64")
     cov["dist_mi"] = pd.to_numeric(cov.dist_mi, errors="coerce")
-    cols = ["issue_id", "lccn", "date", "year", "decade", "edition", "state", "town", "n_pages", "batch", "in_scope",
+    cols = ["issue_id", "lccn", "source", "date", "year", "decade", "edition", "state", "town", "n_pages", "batch",
+            "in_scope",
             "market_city_paper", "noncommercial", "sample_layer", "sample_layer_label", "screen_sample", "month_rank",
             "decade_screen_state", "read", "n_readings", "reading_used", "reread_kind", "date_read", "date_reread",
             "reader_model", "reread_model", "schema", "has_local_report", "n_local_reports", "n_quotes",
@@ -559,7 +677,7 @@ def build_papers(papers, cov, prices):
     p["noncommercial_kind"] = nc.assign(lccn=nc.lccn.str.lower()).drop_duplicates("lccn").set_index("lccn").kind.reindex(p.index).fillna("")
     p["noncommercial"] = p.noncommercial_kind != ""
     p = p.join(rail_match(p.reset_index()))
-    cols = ["title", "town", "county", "state", "state_abbr", "lat", "lon", "coord_fixed", "coord_fix_source",
+    cols = ["title", "source", "town", "county", "state", "state_abbr", "lat", "lon", "coord_fixed", "coord_fix_source",
             "town_loc", "county_loc", "lat_loc", "lon_loc", "language", "noncommercial", "noncommercial_kind",
             "market_city_paper", "loc_first_issue", "loc_last_issue", "first_year_held", "last_year_held",
             "n_years_held", "n_issues_held", "n_pages_held", "n_issues_in_scope", "n_issues_read",
@@ -743,7 +861,7 @@ def main():
     done, facts, sup, eras, stuck, flat_counts = (x[k] for k in ("done", "facts", "sup", "eras", "stuck", "counts"))
     os.environ["QUEUE_WORKTREE"] = str(a.queue)
     import commodities as C
-    papers = load_papers()
+    papers = load_papers(a.queue)
     p = build_prices(work / "rows_all.csv.gz", C, papers, done)
     prices = finish_prices(p)
     del p
@@ -757,6 +875,7 @@ def main():
     val["coverage_notes"] = {"index_rows_not_in_all_ca": cov_notes["index_rows_not_in_all_ca"],
                              "all_ca_duplicate_issue_rows": cov_notes["all_ca_duplicate_issue_rows"],
                              "market_index_duplicate_issue_rows": cov_notes["market_index_duplicate_issue_rows"],
+                             "portal_index_duplicate_issue_rows": cov_notes.get("portal_index_duplicate_issue_rows"),
                              "read_issues_not_in_index": len(cov_notes["read_not_in_index"]),
                              "read_issues_not_in_index_examples": cov_notes["read_not_in_index"][:20]}
     val["flags"] = {c: int(prices[c].sum()) for c in prices.columns if c.startswith("flag_")}
