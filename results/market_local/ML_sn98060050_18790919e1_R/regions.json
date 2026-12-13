@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn98060050_18790919e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11022,
+   "ocr_real_words": 0.839,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.844,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vtu:batch_vtu_eden_ver01:data:sn98060050:00280777390:1879091901:0385"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10630,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.917,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vtu:batch_vtu_eden_ver01:data:sn98060050:00280777390:1879091901:0386"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9628,
+   "ocr_real_words": 0.787,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.774,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vtu:batch_vtu_eden_ver01:data:sn98060050:00280777390:1879091901:0387"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9424,
+   "ocr_real_words": 0.783,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.756,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vtu:batch_vtu_eden_ver01:data:sn98060050:00280777390:1879091901:0388"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn98060050_18790919_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.474,
+    0.692,
+    0.601,
+    0.862
+   ],
+   "ocr_hint": "Apples, bbl 7fl a SO Hides, lb\nPotatoes, bu 10 l CO Calfakiua 8\nUeaus 1 15 a 2 00 Pork, drenaed 4 a\nButter, lb 10 a 13 liter, \" S a\nCheese - C a 8 Mutton, the w",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00507,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   5,
+   6,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
