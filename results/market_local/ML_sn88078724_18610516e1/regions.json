@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn88078724_18610516e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6885,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.815,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7592,
+   "ocr_real_words": 0.726,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.706,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7316,
+   "ocr_real_words": 0.713,
+   "ocr_clean": 0.902,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.657,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7582,
+   "ocr_real_words": 0.585,
+   "ocr_clean": 0.864,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.517,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88078724_18610516_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.549,
+    0.465,
+    0.693,
+    0.66
+   ],
+   "ocr_hint": "Hogs (gross) 4,50\nCorn per bush 22a25\nOats per bMi 20a22\nKys per bush . .\".OaCO\nBarley per bush C0a7U\nTimothy seed, per bush 1,50\nclax bced per bush GjsDO\nClove",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88078724_18610516_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.815,
+    0.64,
+    0.929,
+    0.763
+   ],
+   "ocr_hint": "PRODUCE\nhighest current rates.\nLancaster, Ohio, March ISC I.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0164,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
