@@ -294,7 +294,7 @@ Example: `{"l":"sn84029386","t":"Abilene Weekly Reflector","pl":"Abilene, Kan.",
 
 | field | type | meaning |
 |---|---|---|
-| `k` | string | `product|unit|side`, side `""` (farm/unknown) or `"store"` |
+| `k` | string | `product\|unit\|side`, side `""` (farm/unknown) or `"store"` |
 | `n` | string | label: product with `_` → space, capitalised (special: Hogs (live), Flour, Chickens, Spring chickens), + " (store price)" |
 | `u` | string | unit code |
 | `q` | int | kept rows statewide |
