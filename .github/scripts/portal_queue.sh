@@ -104,6 +104,11 @@ fi
 mkdir -p "$TMP/qfiles/$SRC/titles"
 cp "$TMP/out/markets_portal.json" "$TMP/out/index_markets_portal.tsv.gz" "$TMP/qfiles/$SRC/"
 cp "$TMP/out/titles/portal_titles.json" "$TMP/qfiles/$SRC/titles/"
+# the gzip header holds the time it was written: keep the branch's file when the rows are the same
+if [ -f "$QWT/$SRC/index_markets_portal.tsv.gz" ] && \
+   cmp -s <(gzip -dc "$QWT/$SRC/index_markets_portal.tsv.gz") <(gzip -dc "$TMP/qfiles/$SRC/index_markets_portal.tsv.gz"); then
+  cp "$QWT/$SRC/index_markets_portal.tsv.gz" "$TMP/qfiles/$SRC/index_markets_portal.tsv.gz"
+fi
 (cd "$TMP/qfiles" && for p in "${QFILES[@]}"; do mkdir -p "$QWT/$(dirname "$p")"; cp -a "$p" "$QWT/$p"; done)
 RESTORE="$TMP/qfiles" commit_push "$QWT" queue-state \
   "queue: portal source markets_portal refreshed from HF ($N; .github/scripts/portal_queue.sh) [skip ci]" "${QFILES[@]}"
