@@ -1,0 +1,129 @@
+{
+ "issue": "ML_sn85038121_18530317e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6178,
+   "ocr_real_words": 0.949,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.963,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5519,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.95,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7025,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7043,
+   "ocr_real_words": 0.792,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.776,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038121_18530317_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.175,
+    0.289,
+    0.31,
+    0.415
+   ],
+   "ocr_hint": "Flour, per bbl. $4 50\nWheat, per bushel, 70\nCorn, do do SO\nOats, do do 25\nFlaxseed per bush, 75a80\nPotatoes, do do, -Onions 40\ndo do. 40\nDried Apples, per bush.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85038121_18530317_e1_s03",
+    "box": [
+     0.168,
+     0.455,
+     0.311,
+     0.621
+    ],
+    "ocr_hint": "CINCINNATI MARKET.\nMarch 12.\n75.\n10 75.\nges continue plenty, and sell at 2 25n2 50.\n92 75 to $3 75 gross, and 85 75 to 87\nnet; milch cows from $18 to $40 per\nhe",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00495,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 2,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
