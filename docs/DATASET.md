@@ -49,6 +49,12 @@ No personal data: volunteer names are not included (only the reading model).
   About one issue in 20 (and every rescue) is read a second time (`_R`): a *check* reading leaves the first reading
   in use (its prices are in `check_price_text` / `check_usd`); a *rescue* re-read (of a failed, empty or badly
   cropped first reading) replaces it when it has rows (`reading_used = rescue_reread`).
+- **Portal (county-archive) papers** (`source = portal` in `coverage`, `adv` / `unl` in `papers`; ids
+  `ML_adv<pub_id>_*`, `ML_unl<id>_*`): Nebraska papers not on Chronicling America, from Advantage Archives' county
+  sites and UNL's Nebraska Newspapers (`scripts/portal/reading_stage.py`, index `index_markets_portal.tsv.gz`, read
+  after CA's Nebraska rows). `coverage` holds every issue of that index (1865–1922; issues with a local market region
+  in the site's OCR only, so not comparable with CA's sample layers). Their title, town, county and coordinates come
+  from `data/portal/reading_titles.csv` (the reading stage's `paper_town()` and the GNIS gazetteer).
 - **So the read issues are not a random sample of CA issues**: they are weighted toward the five focus states, toward
   decades whose papers print local markets, and toward one issue per month. Weight by `coverage` (e.g. issues read /
   issues in scope per paper-decade) where that matters.
@@ -89,19 +95,21 @@ reports; v2: every report except big-exchange wire reports, each placed by `mark
 | `flag_flour_sack_suspect` | flour with no printed unit (barrel assumed) at 0.15–0.65 of the barrel reference: probably a sack price |
 | `flag_spike` | > 20% from both neighbours of the paper's own series (same place, product, grade, unit; each neighbour ≤ 42 days away and within 5% of the other) |
 | `flag_digit_swap_suspect` | a spike that one 3↔8 or 6↔9 exchange in the printed price explains (worn type or misreading; `notes/typos.md`) |
+| `flag_years_ago_reprint` | the report's heading or section says it reprints old markets ("Twenty-four Years Ago", "TWENTY-ONE YEARS AGO THIS WEEK", a section "one year ago"): its prices belong to an earlier year but carry the issue's date. Drop these for price series |
+| `flag_duplicate_report`, `duplicate_of_report` | the same report transcribed twice in the issue (printed twice, or one report read on two pages): ≥ 3 priced rows, ≥ 90% of its (commodity, grade, price text) in an earlier report of the issue (by page, then report). The first copy is not flagged, so dropping flagged rows keeps one copy |
 | `flag_stale_reprint`, `stale_share`, `prev_issue` | share of this report's rows printed identically (commodity, grade, price text) in the paper's previous read issue ≤ 35 days earlier; flagged at ≥ 90% (≥ 3 rows). Often a standing report not updated: the quotes may be stale |
 | `has_check_reading`, `check_price_text`, `check_usd`, `flag_check_disagrees` | an independent second reading of the issue exists; its text and dollars for the same commodity + grade (k-th occurrence); the two disagree |
 | `reader_model`, `reader_lane`, `date_read` | the model that read it (from the done marker: e.g. `Claude Sonnet`, `Claude Opus`, `GPT-6.1 Terra, xhigh`, `GPT-6.1 Sol, medium`, `Claude (model not recorded)`), the reading lane, when |
 
-## Table `coverage` (one row per CA issue 1870–1922)
+## Table `coverage` (one row per CA issue 1870–1922, and per portal issue)
 
 | column | meaning |
 |---|---|
-| `issue_id`, `lccn`, `date`, `year`, `decade`, `edition`, `state`, `town` | the issue |
+| `issue_id`, `lccn`, `source`, `date`, `year`, `decade`, `edition`, `state`, `town` | the issue; `ca` (Chronicling America) or `portal` (county archives) |
 | `n_pages`, `batch` | pages held by Chronicling America; LoC batch |
 | `in_scope`, `market_city_paper`, `noncommercial` | in the market_local index; paper left out as a market-city paper; non-commercial paper (`data/markets/noncommercial_papers.csv`: religious, African-American, labour, ... press) |
 | `sample_layer`, `sample_layer_label`, `screen_sample`, `month_rank` | sample design (above) |
-| `decade_screen_state` | the paper-decade's screen state at this build (`scripts/queue.py era_status`) |
+| `decade_screen_state` | the paper-decade's screen state at this build (`scripts/queue.py era_status`); `no screen (portal source)` for portal issues |
 | `read`, `n_readings`, `reading_used`, `reread_kind` | first reading finished; 1 or 2 readings; `first` / `rescue_reread`; kind of second reading |
 | `date_read`, `date_reread`, `reader_model`, `reread_model` | when and by which model (reader of the reading in use) |
 | `schema`, `has_local_report`, `n_local_reports`, `n_quotes` | of the reading in use: a local report with rows; local reports; local price rows |
@@ -113,7 +121,7 @@ screen found no market region: `reader_model = none (screen: no market region)`)
 
 ## Table `papers` (one row per paper with an issue 1870–1922)
 
-`lccn`, `title`, `town`, `county`, `state`, `state_abbr`, `lat`, `lon` (LoC place of publication, with
+`lccn`, `title`, `source` (`ca`, or the portal site `adv` / `unl`), `town`, `county`, `state`, `state_abbr`, `lat`, `lon` (LoC place of publication, with
 `data/ref/ca_title_coord_fixes.csv` applied where LoC's coordinates were wrong: `coord_fixed`, `coord_fix_source`;
 the LoC values in `town_loc`, `county_loc`, `lat_loc`, `lon_loc`; the county is the LoC/fix county name, not
 boundary-harmonized), `language`, `noncommercial`, `noncommercial_kind`, `market_city_paper`, `loc_first_issue`,

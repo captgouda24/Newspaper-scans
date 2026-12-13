@@ -107,3 +107,100 @@ def test_stale_shares():
     assert s.at["B", "stale_share"] == 1.0 and s.at["B", "prev_issue"] == "A"
     assert abs(s.at["C", "stale_share"] - 1 / 3) < 1e-9
     assert pd.isna(s.at["D", "prev_issue"])         # more than 35 days later: not compared
+
+
+# ---------------------------------------------------------------- portal (county-archive) papers and report flags
+
+def test_portal_paper_gets_town_state_and_coordinates():
+    papers = B.load_papers()
+    pp = papers.set_index("lccn")
+    assert pp.at["adv1662", "source"] == "adv" and pp.at["sn84027239", "source"] == "ca"
+    rows = pd.DataFrame({"lccn": ["adv1662", "unl2016270200", "sn84027239"]})
+    p = B.attach_paper(rows, papers).set_index("lccn")
+    assert p.at["adv1662", "paper_town"] == "Hooper" and p.at["adv1662", "paper_state"] == "Nebraska"
+    assert p.at["adv1662", "paper_county"] == "Dodge"
+    assert abs(p.at["adv1662", "paper_lat"] - 41.61) < 0.01 and abs(p.at["adv1662", "paper_lon"] + 96.55) < 0.01
+    assert p.at["unl2016270200", "paper_town"] == "Plattsmouth" and pd.notna(p.at["unl2016270200", "paper_lat"])
+    assert p.at["sn84027239", "paper_state"] != "" and pd.notna(p.at["sn84027239", "paper_state"])
+
+
+def test_portal_paper_missing_from_titles_csv_is_placed_from_the_queue(tmp_path):
+    t = tmp_path / "tasks" / "sources" / "titles"
+    t.mkdir(parents=True)
+    (t / "portal_titles.json").write_text(
+        '{"adv99999": {"title": "Test Crete Paper", "city": "Crete", "state": "Nebraska", "site": "adv", '
+        '"host": "x.advantage-preservation.com", "source_title": "Test Crete Paper", "source_title_id": "99999"}}')
+    p = B.load_papers(tmp_path).set_index("lccn")
+    assert p.at["adv99999", "town"] == "Crete" and p.at["adv99999", "state"] == "Nebraska"
+    assert abs(p.at["adv99999", "lat"] - 40.63) < 0.1 and abs(p.at["adv99999", "lon"] + 96.96) < 0.1
+
+
+def _write_index(path, cols, rows):
+    import gzip
+    with gzip.open(path, "wt", encoding="utf-8") as f:
+        f.write("\t".join(cols) + "\n")
+        for r in rows:
+            f.write("\t".join(r.get(c, "") for c in cols) + "\n")
+
+
+def test_coverage_includes_portal_issues(tmp_path):
+    src = tmp_path / "tasks" / "sources"
+    src.mkdir(parents=True)
+    _write_index(src / "index_all_ca_1850_1922.tsv.gz", ["date", "lccn", "edition", "n_pages", "batch", "dateed"],
+                 [{"date": "1880-01-01", "lccn": "sn84027239", "edition": "1", "n_pages": "4", "batch": "b",
+                   "dateed": "1880010101"}])
+    _write_index(src / "index_markets_local.tsv.gz", ["lccn", "dateed", "era", "screen", "month_rank", "layer",
+                                                      "dist_mi", "tier", "band"],
+                 [{"lccn": "sn84027239", "dateed": "1880010101", "era": "sn84027239:1880", "screen": "0",
+                   "month_rank": "0", "layer": "3"}])
+    _write_index(src / "index_markets_portal.tsv.gz", ["date", "lccn", "edition", "n_pages", "batch", "reel",
+                                                       "dateed", "era", "screen", "month_rank", "layer"],
+                 [{"date": "1898-08-04", "lccn": "adv1662", "edition": "1", "n_pages": "1", "batch": "portal/x",
+                   "dateed": "1898080401", "era": "adv1662:1890", "screen": "0", "layer": "2"},
+                  {"date": "1866-05-01", "lccn": "adv1662", "edition": "1", "n_pages": "1", "batch": "portal/x",
+                   "dateed": "1866050101", "era": "adv1662:1860", "screen": "0", "layer": "9"}])
+    tid = "ML_adv1662_18980804e1"
+    done = {tid: ("2026-12-12T00:00:00", "Ann (GPT-6.1 Terra, xhigh)", "lanes.py codex")}
+    facts = {tid: ("v2", 1, 1, 2, False)}
+    prices = pd.DataFrame({"issue_id": [tid, tid], "usd": [0.5, 0.2], "product": ["wheat", "corn"]})
+    papers = B.load_papers()
+    cov, notes = B.build_coverage(tmp_path, {}, set(), done, facts, {}, prices, papers)
+    c = cov.set_index("issue_id")
+    assert {"ML_sn84027239_18800101e1", tid, "ML_adv1662_18660501e1"} <= set(c.index)
+    assert c.at[tid, "source"] == "portal" and c.at["ML_sn84027239_18800101e1", "source"] == "ca"
+    assert c.at[tid, "state"] == "Nebraska" and c.at[tid, "town"] == "Hooper"
+    assert bool(c.at[tid, "read"]) and bool(c.at[tid, "in_scope"]) and not bool(c.at[tid, "market_city_paper"])
+    assert c.at[tid, "n_quotes_in_prices"] == 2 and c.at[tid, "reader_model"] == "GPT-6.1 Terra, xhigh"
+    assert c.at[tid, "sample_layer_label"] == B.LAYERS["2"]
+    assert c.at[tid, "decade_screen_state"] == "no screen (portal source)"
+    assert tid not in notes["read_not_in_index"]
+
+
+def test_years_ago_reprint_flag():
+    heading = ["Twenty-four Years Ago", "TWENTY-ONE YEARS AGO THIS WEEK", "Ravenna 43 Years Ago",
+               "Markets of the day (Twenty-four Years Ago)", "Local Markets", None, "Ago today", "Home Markets"]
+    section = [None, None, None, None, None, "one year ago", None, "Grain"]
+    assert list(B.years_ago_reprint(heading, section)) == [True, True, True, True, False, True, True, False]
+
+
+def test_duplicate_report_flag():
+    rows = []
+
+    def rep(issue, page, report, items):
+        for i, (c, pr) in enumerate(items):
+            rows.append({"issue": issue, "page_seq": page, "report": report, "row": i, "commodity_text": c,
+                         "grade_text": None, "price_text": pr})
+    m = [("Wheat", "60c"), ("Corn", "22c"), ("Oats", "18c"), ("Butter", "15c")]
+    rep("A", 2, 0, m)                      # the first copy
+    rep("A", 3, 1, m[:3] + [("Butter", "15")])     # transcribed again on page 3, one text differs (3 of 4 = 75%)
+    rep("A", 4, 2, m)                      # printed a third time: identical
+    rep("A", 4, 3, [("Wheat", "60c"), ("Corn", "22c")])        # too short to call a duplicate
+    rep("B", 1, 0, m)
+    rep("B", 1, 1, [("Wheat", "62c"), ("Corn", "25c"), ("Oats", "20c")])   # a different report
+    rep("C", 1, 0, m)                      # another issue with the same prices: not a within-issue duplicate
+    d = B.duplicate_reports(pd.DataFrame(rows))
+    got = {(i, r): o for i, r, o in zip(d.issue, d.report, d.duplicate_of_report)}
+    assert got == {("A", 2): 0}
+    rep("A", 5, 4, [("Wheat", "60c"), ("Corn", "22c"), ("Oats", "18c")])  # 3 rows, all in the first copy
+    d = B.duplicate_reports(pd.DataFrame(rows))
+    assert {(i, r): o for i, r, o in zip(d.issue, d.report, d.duplicate_of_report)} == {("A", 2): 0, ("A", 4): 0}
