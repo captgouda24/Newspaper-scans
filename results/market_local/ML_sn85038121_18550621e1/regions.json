@@ -1,0 +1,116 @@
+{
+ "issue": "ML_sn85038121_18550621e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6555,
+   "ocr_real_words": 0.949,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.964,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 6431,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5955,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6174,
+   "ocr_real_words": 0.866,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.863,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038121_18550621_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.695,
+    0.286,
+    0.843,
+    0.464
+   ],
+   "ocr_hint": "GALLIPOLIS MARKET,\nWednesday, June 20. 1855.\nMeal,\nWheat. 1 700 OU Bacon, 8(310\nCorn, 75 Coffee, sack. 1014\nOats, 45 If. O. Sugar, 6 to 8\nFlaxseed. I 25 Loaf do",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038121_18550621_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.697,
+    0.56,
+    0.838,
+    0.667
+   ],
+   "ocr_hint": "and prime Coffee at 10IIfc.\nGrain Wheat sells at 1 751 80\nbushel, but there is very little offering.\nCorn is quiet at 75c for ear, and 76\n78c for shelled. Oats ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00576,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
