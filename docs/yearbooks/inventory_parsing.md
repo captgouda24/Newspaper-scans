@@ -45,3 +45,97 @@ catalog/bulletin/directory/handbook/commencement/program/magazine/literary...); 
 - Non-college rows by decade (doc_type=yearbook): 1890s 1, 1900s 9, 1910s 108, 1920s 275, 1930s 230, 1940s 795,
   1950s 2,074, 1960s 1,762, 1970s 400, later 137. Non-college yearbooks 1910–1945: 938 (826 high school, 111
   unknown), 91,392 page images.
+
+## Internet Archive — `raw/internet_archive.csv`
+
+Script: `scripts/yearbooks/inventory/ia_inventory.py` (harvest + parse; `--parse-only` re-parses the cache;
+`--fetch-imagecount` fills page counts from `/metadata/<id>` only if fewer than 3,000 yearbook rows lack them).
+Cache: `/home/user/yb_cache/ia/<query>/page_NNNN.json` (raw scrape-API pages, descriptions cut to 300 chars, with the
+next cursor, so runs resume). Harvest run 2026-12-13: 38 queries, ~70 min at 1 request per ≥1.2 s, 221 MB cache.
+Metadata only; no images.
+
+**Queries** (IA scrape API `/services/search/v1/scrape`, cursor paging, 3,000 rows/request; every query is ANDed with
+`mediatype:texts AND NOT year:[1961 TO 2100]`, i.e. undated items are kept). Items are deduplicated on identifier;
+`query_hits` lists every query that returned the item.
+
+| name | query | items returned |
+|---|---|---|
+| coll_yearbooks | `collection:yearbooks` (IA umbrella) | 26,243 |
+| coll_yearbooks-miscellaneous | `collection:yearbooks-miscellaneous` | 17,004 |
+| subj_yearbook | `subject:(yearbook OR yearbooks OR "school yearbooks" OR "college yearbooks" OR "high school yearbooks" OR "school annuals" OR "class books")` | 52,332 |
+| subj_yearbook_wild | `subject:yearbook*` | 52,328 |
+| title_yearbook | `title:(yearbook OR "year book" OR "year-book")` | 31,163 |
+| title_hs_annual | `title:("high school annual" OR "senior annual" OR "school annual" OR "class annual")` | 63 |
+| title_senior_class | `title:("senior class" OR "class book" OR "classbook" OR "class of")` | 3,040 |
+| annual_highschool | `title:annual AND (title/subject/creator "high school")` | 796 |
+| creator_highschool | `creator:("high school" OR "senior class")`, minus newspaper subjects | 33,596 |
+| subj_hs_students | `subject:("high school students" OR "high schools")` AND annual/yearbook in title or subject | 5,981 |
+| coll_<library> | `collection:X AND (subject:(yearbook* OR "school annuals" OR "high school" OR "high schools" OR "senior class") OR title:(yearbook OR "year book" OR annual OR "high school" OR "senior class" OR "class book"))` for allen_county (14,431), ncdhc (5,559), libraryofvirginia (2,697), bostonpubliclibrary (2,096), statelibrarynorthcarolina (648), libraryofvirginiayearbooks (621, whole collection), lyrasis (157), mugar (25) | |
+| coll_<big>_strict | same but without the bare title word "annual" (it pulled 126k annual reports from americana): americana (40,952), medicalheritagelibrary (398), library_of_congress (382), cdl (207), university_pittsburgh (18) | |
+| ybcolls_000–010 | the 260 IA collections whose identifier/title/subject mentions yearbooks (found with `mediatype:collection AND (identifier:*yearbook* OR title:yearbook* OR title:"year book" OR title:annuals OR subject:yearbook*)`, minus periodical `pub_*` and `fav-*` collections), 25 per query, whole collections | 49,453 (sum of per-query hits) |
+
+Collections tried that do not exist on IA (0 items): `digitalnc` (DigitalNC is `ncdhc`), `digitalcommonwealth`,
+`californialibraries`, `school-yearbooks`, `allencountypubliclibrary`.
+
+Result: 96,751 unique identifiers, 91,697 after dropping items whose parsed year is > 1960.
+
+**Year** (`year_source`): IA `year` field (91.0% of rows) unless the title holds a season range whose later year is
+`year`+1 ("1923-24" → 1924, graduation year; counted as `title`); else first 4 digits of `date` (0%: the scrape API
+fills `year` whenever `date` exists); else title (3.1%: a range "1923-24"/"1923-1924" → later year, otherwise the
+largest 18xx–20xx number); else the first 300 characters of the description (3.5%); else `none` (2.5%).
+Rows with a parsed year > 1960 are dropped. Parsed year: 97.5% of all rows, 98.5% of `doc_type=yearbook`.
+
+**State** (`state_source`, two-letter postal code). Sources in order: coverage, subject, title, description,
+publisher, creator, contributor; first hit wins. Within a string, patterns in order: `Washington (State)`;
+LC subdivisions `-- Indiana -- Nappanee` (also gives the town); parenthesised old abbreviations `(Nappanee, Ind.)`;
+`Town, State-name`, `Town, Old-abbr.` (Mass., Penn., Conn., Calif., N.C., Va., W. Va., Nebr., …) and `Town, XX`
+postal codes (also give the town); a bare full state name (Washington excluded; case-insensitive only in subject
+tags such as "sanford florida"); subject/coverage tags that are exactly a state name or code ("NJ"); a trailing
+postal code in title/creator ("… YEARBOOK CT"). Last resort `contributor_library`: holding library/collection →
+state (Allen County PL → IN, Boston PL → MA, Library of Virginia → VA, NC Digital Heritage Center/UNC → NC,
+Nappanee PL → IN, Jervis PL → NY, Fogler Library → ME, Indiana State Library → IN); such rows also carry
+`notes=state_from_holding_library` (2,072 rows; Allen County holds out-of-state books too, so treat these as weak).
+Hit rates: subject 44%, description 20% (almost all from the 14k `classmates-yearbook-*` items, whose description
+reads "yearbook of X High School in Town, ST"), publisher 6.7%, title 2.5%, contributor_library 2.3%, creator 1.8%,
+contributor 1.2%, coverage 1.2%, none 19.9%. Parsed state: 80.1% of all rows, 86.5% of yearbooks, 92.5% of
+non-college yearbooks. Rows with no state that mention a Canadian province or a foreign country get
+`notes=non_us?:<place>` (1,748 rows; e.g. Ontario/Alberta school yearbooks in `yearbooks`).
+
+**Town**: from the state match (LC subdivision, "(Town, Abbr.)", "Town, State") or the part of `coverage` before
+the comma. 53% of rows, 78% of non-college yearbooks. `county` is left blank.
+
+**School**: first match in creator, title, publisher, subject of up to six capitalised words ending in High School /
+Junior High / Academy / Seminary / College / University / Institute / Normal School / School etc. 75% of rows,
+96% of non-college yearbooks. Noisy (e.g. "Irving Literary Society of Sanford High School").
+
+**Level**: on title+creator+publisher+school, then also subjects, then collection names: junior high
+(junior high, jr. high, intermediate, middle school) → `junior_high`; high school (high school, senior high, H.S.,
+"XHS", "<Name> High", Academy (not military/naval), free academy, secondary school, class of 19xx, senior class)
+→ `high_school`; elementary/grammar/grade/primary school → `elementary`; college, university, seminary, normal
+school/college, institute, polytechnic, teachers college, nursing/medical/law school, conservatory,
+military/naval academy, textile school, "College yearbooks" → `college`; else `unknown`. Rural NC/IN
+"X Township School"/"X Training School" (grades 1–12) stay `unknown`.
+
+**doc_type** (non-yearbooks are flagged, not dropped): title keywords → `commencement_program`, `catalog`
+(catalogue, bulletin, register, annual announcement, course of study, handbook), `newspaper` (also from
+newspaper subjects), `annual_report` (annual/biennial/town/school report, superintendent, school committee),
+`proceedings` (minutes, annual meeting/session, proceedings, teachers' association), `directory`,
+`literary_magazine` (monthly, quarterly, magazine, "devoted to", vol./no.), `military_unit_book`. Otherwise
+`reference_yearbook` (statistical/church/society/club yearbooks, `pub_*` periodical collections, no school context);
+`yearbook` when there is a yearbook signal (yearbook/annual in title or subject, or "class book"/"senior class"/
+"class of" with a class year in the title, or membership of a yearbook collection) together with school context
+(level known, or school/class/senior/students/graduate words) or a yearbook collection; `yearbook_uncertain` with
+only one of those signals; else `other`.
+Counts: yearbook 57,723; other 9,596; annual_report 5,863; yearbook_uncertain 5,121; newspaper 4,023; catalog 3,319;
+reference_yearbook 2,556; proceedings 1,329; directory 1,124; commencement_program 491; literary_magazine 461;
+military_unit_book 91.
+
+**page_count**: `imagecount` from search (68.6% of rows; 60% of yearbooks, 49% of non-college yearbooks). It is
+missing for PDF uploads, including all `classmates-yearbook-*` items, so 24k+ yearbook rows lack it (well over the
+3,000 limit for per-item lookups); left blank. Median for yearbooks with a count: 106 pages.
+
+**Caveats.** The `classmates-yearbook-*` items (14,457; collection `yearbook-archive`, uploaded 2025 by an
+anonymous account as "catalogue all yearbooks scanned on classmates.com") are mostly 1940s–50s books scanned by a
+commercial site; their status may change. The 1960 rows are kept (`year <= 1960`). `collection:yearbooks` also holds
+some non-yearbooks (Lowell Textile School newspaper, scrapbooks, 1840s–1870s *Southern Planter* issues): these fall
+to `newspaper`/`literary_magazine`/`yearbook_uncertain`.

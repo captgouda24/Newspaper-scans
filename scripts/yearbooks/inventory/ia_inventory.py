@@ -80,6 +80,10 @@ STATIC_QUERIES = [
     ("creator_highschool", 'creator:("high school" OR "senior class") AND NOT subject:(newspaper* OR "student newspapers")'),
     ("subj_hs_students", 'subject:("high school students" OR "high schools") AND (title:(annual OR yearbook) OR subject:(annual* OR yearbook*))'),
 ]
+# For very large general collections the word "annual" pulls in >100k annual reports; use a stricter filter.
+STRICT_FILTER = ('(subject:(yearbook* OR "school annuals" OR "high school" OR "high schools" OR "senior class") '
+                 'OR title:(yearbook OR "year book" OR "senior class" OR "high school annual" OR "class book"))')
+STRICT_COLLECTIONS = {"americana", "cdl", "library_of_congress", "university_pittsburgh", "medicalheritagelibrary"}
 LIB_COLLECTIONS = ["allen_county", "americana", "bostonpubliclibrary", "libraryofvirginia", "libraryofvirginiayearbooks",
                    "ncdhc", "statelibrarynorthcarolina", "digitalnc", "digitalcommonwealth", "lyrasis",
                    "mugar", "cdl", "californialibraries", "school-yearbooks", "yearbooks-miscellaneous",
@@ -107,7 +111,10 @@ def all_queries():
         if c in ("yearbooks-miscellaneous", "school-yearbooks", "libraryofvirginiayearbooks"):
             qs.append((f"coll_{c}", f"collection:{c} AND {BASE}"))
         else:
-            qs.append((f"coll_{c}", f"collection:{c} AND {LIB_FILTER} AND {BASE}"))
+            if c in STRICT_COLLECTIONS:
+                qs.append((f"coll_{c}_strict", f"collection:{c} AND {STRICT_FILTER} AND {BASE}"))
+            else:
+                qs.append((f"coll_{c}", f"collection:{c} AND {LIB_FILTER} AND {BASE}"))
     colls = sorted(x["identifier"] for x in discover_collections())
     for i in range(0, len(colls), 25):
         chunk = colls[i:i + 25]
@@ -191,6 +198,7 @@ RE_COMMA_POSTAL = re.compile(r"([A-Z][A-Za-z.'-]+(?:\s+[A-Z][A-Za-z.'-]+){0,3}),
 BARE_ALT = "|".join(sorted((re.escape(v) for v in STATES.values() if v not in ("Washington",)), key=len, reverse=True))
 RE_BARE = re.compile(r"\b(" + BARE_ALT + r")\b")
 RE_BARE_I = re.compile(RE_BARE.pattern, re.I)
+RE_TRAIL_POSTAL = re.compile(r"\s(" + POSTAL_ALT + r")\.?\s*$")
 
 CONTRIB_STATE = [  # contributor / sponsor / collection library -> state (last resort)
     (r"allen county public library|allen_county", "IN"), (r"boston public library|bostonpubliclibrary", "MA"),
@@ -266,6 +274,10 @@ def parse_state(it):
                 if vv in OLD_ABBR:
                     return OLD_ABBR[vv], src, town[0]
             st = state_from_text(v, town, lower_ok=(src == "subject"))
+            if not st and src in ("title", "creator"):
+                mt = RE_TRAIL_POSTAL.search(v)
+                if mt:
+                    st = mt.group(1)
             if st:
                 return st, src, town[0]
     blob = " ".join(as_list(it.get("contributor")) + as_list(it.get("sponsor")) + as_list(it.get("collection"))).lower()
@@ -276,7 +288,7 @@ def parse_state(it):
 
 
 RE_RANGE = re.compile(r"\b(1[89]\d\d)\s*[-–/]\s*(\d{2}|\d{4})\b")
-RE_YEAR = re.compile(r"\b(1[89]\d\d)\b")
+RE_YEAR = re.compile(r"\b(1[89]\d\d|20[0-3]\d)\b")
 
 
 def year_from_text(s):
@@ -288,7 +300,7 @@ def year_from_text(s):
         later = int(a[:2] + b) if len(b) == 2 else int(b)
         if 0 < later - int(a) <= 2:
             return later
-    ys = [int(y) for y in RE_YEAR.findall(s) if 1850 <= int(y) <= 1999]
+    ys = [int(y) for y in RE_YEAR.findall(s) if 1850 <= int(y) <= 2030]
     return max(ys) if ys else None
 
 
@@ -342,13 +354,13 @@ def parse_school(it):
 
 
 RE_JH = re.compile(r"\b(junior high|jr\.? high|intermediate school|middle school)\b", re.I)
-RE_HS_ABBR = re.compile(r"\b[A-Z]{1,4}HS\b")
+RE_HS_ABBR = re.compile(r"\b[A-Z]{1,4}HS\b|\b[A-Z][\w.'-]+\s+High\b(?!\s+(?:Point|Bridge|Street|Rock))|(?<!Military )(?<!Naval )\bAcademy\b")
 RE_ELEM = re.compile(r"\b(elementary|grammar school|grade school|primary school|grammar grades)\b", re.I)
 RE_HS = re.compile(r"\b(high school|senior high|h\.\s?s\.|hs|high schools|free academy|secondary school|"
                     r"high school yearbooks|class of 19\d\d|senior class)\b", re.I)
 RE_COLLEGE = re.compile(r"\b(college|university|seminary|normal school|normal college|institute|polytechnic|"
                         r"teachers college|school of (?:medicine|nursing|law|pharmacy|dentistry|mines)|"
-                        r"nursing school|training school for nurses|conservatory|military academy|naval academy|"
+                        r"nursing school|training school for nurses|textile school|conservatory|military academy|naval academy|"
                         r"theological|law school|medical school)\b", re.I)
 
 
@@ -375,11 +387,12 @@ RE_REFYB = re.compile(r"\b(statistic|yearbook of (?!the class)|year ?book of agr
                       r"daughters of|sons of|grange)\b", re.I)
 DOC_RULES = [
     ("commencement_program", r"\b(commencement|graduation exercises|baccalaureate|class day exercises|exercises of the graduating)\b"),
-    ("catalog", r"\b(catalog(ue)?|bulletin|register of|announcement of courses|course of study|courses of study|prospectus|handbook)\b"),
+    ("catalog", r"\b(catalog(ue)?|bulletin|register of|announcement of courses|annual announcement|course of study|courses of study|prospectus|handbook)\b"),
     ("newspaper", r"\b(newspaper|student newspapers|weekly|news\b|gazette|courier|herald|tribune|journal\b|bi-weekly|semi-monthly)"),
-    ("annual_report", r"\b(annual report|report of the|reports of the|superintendent of schools|school committee|board of education|treasurer)\b"),
+    ("annual_report", r"\b(annual report|biennial report|town report|town and school report|school report|report of the|reports of the|superintendent of schools|school committee|board of education|treasurer)\b"),
+    ("proceedings", r"\b(minutes of|annual meeting|annual session|proceedings|transactions|teachers'? association|convention)\b"),
     ("directory", r"\b(directory|city directory|telephone)\b"),
-    ("literary_magazine", r"\b(literary magazine|monthly|quarterly|magazine|vol\.\s*\d+,?\s*no\.)\b"),
+    ("literary_magazine", r"\b(devoted to|literary magazine|monthly|quarterly|magazine|vol\.\s*\d+,?\s*no\.)\b"),
     ("military_unit_book", r"\b(naval training|training center|army air|air field|squadron|regiment|battalion|division|cruise book|uss\b|camp\s+[A-Z])"),
 ]
 
@@ -389,8 +402,13 @@ def parse_doc_type(it, level):
     subj = " ".join(as_list(it.get("subject")))
     coll = as_list(it.get("collection"))
     text = title + " | " + subj
-    yb_signal = bool(re.search(r"year ?book|annual|class book|senior class|school annuals", text, re.I)) or \
-        "yearbooks" in coll or any("yearbook" in c for c in coll)
+    title_sig = bool(re.search(r"year ?book|annual|school annuals", text, re.I))
+    # "class book"/"senior class" also name 19th-c. textbooks ("The American first class book"):
+    # count them only with a class year in the title.
+    if not title_sig and re.search(r"class ?book|senior class|class of", title, re.I) and \
+            re.search(r"\b(?:18[6-9]\d|19[0-6]\d)\b", title) and not re.search(r"\b(for|of) (the )?use|lectures?|sermon|poem", title, re.I):
+        title_sig = True
+    coll_sig = "yearbooks" in coll or any("yearbook" in c.lower() for c in coll)
     for dt, rx in DOC_RULES:
         if re.search(rx, title, re.I) or (dt in ("newspaper", "catalog") and re.search(rx, subj, re.I)
                                           and not re.search(r"yearbook", subj, re.I)):
@@ -403,9 +421,9 @@ def parse_doc_type(it, level):
         return "reference_yearbook"
     if re.search(r"year ?book|annual", title, re.I) and RE_REFYB.search(title) and not school_ctx:
         return "reference_yearbook"
-    if yb_signal and (school_ctx or "yearbooks" in coll or any("yearbook" in c for c in coll)):
+    if (title_sig and (school_ctx or coll_sig)) or (coll_sig and school_ctx):
         return "yearbook"
-    if yb_signal:
+    if title_sig or coll_sig:
         return "yearbook_uncertain"
     return "other"
 
