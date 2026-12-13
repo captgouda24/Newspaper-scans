@@ -1,0 +1,130 @@
+{
+ "issue": "ML_sn84037930_18550919e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9090,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.935,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.82,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_abra_ver01:data:sn84037930:00415668880:1855091901:0046"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10985,
+   "ocr_real_words": 0.85,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.814,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_abra_ver01:data:sn84037930:00415668880:1855091901:0047"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11332,
+   "ocr_real_words": 0.818,
+   "ocr_clean": 0.929,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.777,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_abra_ver01:data:sn84037930:00415668880:1855091901:0048"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11497,
+   "ocr_real_words": 0.779,
+   "ocr_clean": 0.891,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.709,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_abra_ver01:data:sn84037930:00415668880:1855091901:0049"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84037930_18550919_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.241,
+    0.205,
+    0.434,
+    0.334
+   ],
+   "ocr_hint": "his borne in Newburyport, he had his car carpct - Rye\u201475 (o,60c.\npct carpct bag, containing $4,000 in latik bills sto stolen. - Corn\u201463(2i68c.\nlen. stolen.\nOn T",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn84037930_18550919_e1_s01",
+    "box": [
+     0.12,
+     0.436,
+     0.252,
+     0.594
+    ],
+    "ocr_hint": "Produce and Commission Brokers.\nJ. J. NIRNAUHS. CHICAGO. OLIV U KHEAD.\nLiberal Advances made on Consignments\nA Co. J. Y. Seiunmon. l'refident Murine linnk J.\nII",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00166,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
