@@ -51,3 +51,16 @@ and red rings for towns with issues whose reading found a local market report (n
 (`tasks/sources/index_markets_portal.tsv.gz`); read = ML_ done files (re-reads count once). `extract.py` also pulls
 the facts of the portal titles (ids `adv<pub_id>`, `unl<lccn>`). `<work>/q` may be a symlink to an up-to-date
 queue-state checkout (read only). "Year by year" switches to the original map.
+
+Papers from other newspaper sites in the year-by-year view (Nebraska): `build.py` adds every portal paper in
+`data/portal/reading_titles.csv` (main) as a held paper with `src` "adv" (and `h`, the Advantage host) or "unl", placed
+at its town there (joined to a CA town of the same name within ~25 km, else a new town). Its "held" issues are the
+issues downloaded and queued from the site (the portal index, `tasks/sources/index_markets_portal.tsv.gz`), its reads,
+home-town reports and prices come from the same queue extraction as CA papers. The town panel names the site, and
+`nonca.py` counts a directory title in the same town with a similar title (ratio >= 0.8) and overlapping years as that
+held paper (its years go to the paper's `pub`) rather than as a grey "not in CA" ring. A CA title's own published years
+that CA lacks are print-run gaps of that paper (pale-gold `m` years and `pub`), not entries in the non-CA list.
+`rail.py` drops duplicate stops (same GNIS name at the same point); `shot.js` checks the all-years view and a portal
+town's panel, then switches to the year-by-year view. The canonical dataset (`market_local/dataset/latest` on HF) is
+not used: up to the 2026-12-12 build its portal rows have no paper town/state and its coverage has no portal issues.
+

@@ -40,7 +40,7 @@ STATES = {
         lede="Every paper we can read, by where it was printed: Chronicling America (blue circles), the "
                    "Advantage county archives (orange squares), UNL Nebraska Newspapers (purple diamonds), archives "
                    "we have not obtained yet (hollow triangles), and red rings where a local market report turned up. "
-                   "Click a place for its titles; switch to year by year for the Chronicling America detail, year slider and price charts.",
+                   "Click a place for its titles; switch to year by year for each paper's coverage (Chronicling America, Advantage and UNL papers we have read), the year slider and price charts.",
         ov_note="<p>Source layers (all years). Chronicling America: the Nebraska titles of the market_local titles "
                 "file (queue-state, tasks/sources/markets_local.json), placed at their paper town; “issues in CA” are "
                 "Chronicling America's issues 1870–1922. Advantage: the county-archive titles listed in "

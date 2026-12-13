@@ -53,11 +53,17 @@ for t, pt in zip(D["towns"], tp):
 # stops: GNIS places with a dated Atack line within 2 km by 1911 (claude/rail-arrival table)
 a = pd.read_csv(S + "/rr/tra.csv.gz", low_memory=False)
 a = a[(a.state == cfg["st"]) & a.earliest_year_upper.notna() & (a.earliest_year_upper <= 1911) & a.source.str.startswith("atack")]
-stops = []
-for r in a.itertuples():
+stops, seen, n_dup = [], set(), 0
+for r in a.sort_values(["earliest_year_upper", "earliest_year_lower"]).itertuples():
     x, y = P(r.lon, r.lat)
     if 0 <= x <= geo["w"] and 0 <= y <= geo["h"]:
+        k = (r.name, round(x), round(y))      # the same place listed twice (one GNIS name at one point): keep the earliest
+        if k in seen:
+            n_dup += 1
+            continue
+        seen.add(k)
         stops.append([r.name, round(x, 1), round(y, 1), int(r.earliest_year_lower), int(r.earliest_year_upper)])
+print("duplicate stops dropped", n_dup)
 D["rail"] = {"lines": lines, "stops": stops}
 json.dump(D, open(S + "/site/data.json", "w"), separators=(",", ":"), allow_nan=False)
 print("line groups", len(lines), "path chars", sum(len(l["d"]) for l in lines), "stops", len(stops),

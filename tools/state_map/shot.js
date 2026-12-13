@@ -19,7 +19,7 @@ const srv = http.createServer((q, r) => {
     const errs = [];
     p.on('console', m => { if (m.type() === 'error' && !/fonts\.g|ERR_FAILED/.test(m.text())) errs.push(m.text()); });
     p.on('pageerror', e => errs.push(String(e)));
-    await p.goto(`http://localhost:${port}/`); await p.waitForSelector('#pins circle', { timeout: 30000 });
+    await p.goto(`http://localhost:${port}/`); await p.waitForSelector('#figs div', { timeout: 30000 });
     const raw = async tag => {
       const t = await p.evaluate(() => document.body.innerText + ' ' + [...document.querySelectorAll('*')]
         .map(e => (e.getAttribute('title') || '') + ' ' + (e.getAttribute('aria-label') || '')).join(' ') + ' ' + document.title);
@@ -30,6 +30,28 @@ const srv = http.createServer((q, r) => {
       'pins', (await p.$$('#pins circle.pin')).length, 'price', (await p.$$('#pins circle.price')).length,
       'nonca', (await p.$$('#pins circle.nonca')).length, 'rail', (await p.$$('#rail path')).length,
       'stops', (await p.$$('#stops circle')).length);
+    // a page with source layers (Nebraska) opens on the all-years view, where the pins are hidden: check it, open a
+    // town from an Advantage site (its panel should name the site), then switch to the year-by-year view
+    if (await p.$eval('#modes', e => !e.hidden)) {
+      await p.waitForSelector('#ov .ov', { timeout: 30000 });
+      console.log(w, 'all-years view: sites', (await p.$$('#ov .ov')).length, 'adv', (await p.$$('#ov .ov.adv')).length,
+        'unl', (await p.$$('#ov .ov.unl')).length, 'report rings', (await p.$$('#ov .ov.rep')).length);
+      await raw('overview'); await p.screenshot({ path: `${out}/overview_${w}.png`, fullPage: w > 500 });
+      for (const s of ['adv', 'unl']) {
+        const site = await p.$(`#ov .ov.${s}`);
+        if (!site) continue;
+        await site.dispatchEvent('click'); await p.waitForTimeout(250);
+        const pop = await p.$eval('#pop', e => e.style.display === 'block' ? e.querySelector('h4').textContent : '');
+        const ph = await p.$eval('#panel', e => e.innerText);
+        const named = /Advantage Archives|UNL Nebraska Newspapers/.test(ph);
+        console.log(w, s, 'site popup', pop, '| panel', await p.$eval('#panel h2', e => e.textContent), 'names site', named);
+        if (!pop || !named) bad++;
+        await p.keyboard.press('Escape');
+      }
+      await (await p.$('#panel')).screenshot({ path: `${out}/portalpanel_${w}.png` });
+      await p.click('#md-yr');
+    }
+    await p.waitForSelector('#pins circle', { timeout: 30000 });
     await info('start'); await raw('start');
     await p.screenshot({ path: `${out}/start_${w}.png`, fullPage: w > 500 });
     for (const y of [1880, 1895, 1910]) {

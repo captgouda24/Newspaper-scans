@@ -114,13 +114,46 @@ def raw(v):
     return (v or "").strip("'")
 papers, qual = [], collections.Counter()
 n_online = 0
+# CA titles' own published years that CA does not hold are print-run gaps of a paper we show, not papers missing from
+# CA: they go to that paper's pale-gold "published, not in CA" years (p["m"]) instead of the non-CA list
+ca_map = {p["l"]: p for p in D["papers"] if "src" not in p}
+ca_ids = set(pd.read_csv(ROOT + "/data/raw/ca_titles.csv", dtype=str, usecols=["lccn"]).lccn)
+ca_gap = collections.defaultdict(set); n_ca_gap_off = 0
+# titles we hold from a newspaper site outside CA (Advantage, UNL): a directory title in the same town with a similar
+# title and overlapping years is that paper, so it is counted as held, not as a "not in CA" ring
+portal = collections.defaultdict(list)
+for i, p in enumerate(D["papers"]):
+    if "src" in p:
+        portal[p["town"]].append(i)
+held_portal = collections.Counter(); held_pairs = []
 for l, grp in nc.groupby("lccn"):
     r = u.loc[l]
+    if l in ca_ids:
+        if l in ca_map:
+            ca_gap[l] |= set(int(y) for y in grp.year if Y0 <= int(y) <= Y1)
+        else:
+            n_ca_gap_off += 1
+        continue
     if re.search(r"\bOnline\b", str(r.title)):      # online-edition records duplicate a print title
         n_online += 1
         continue
     yrs = sorted(set(grp.year))
     ti, qq = town_for(r.city, r.county, r.county_fips)
+    if ti is not None and portal.get(ti):
+        tt = ntitle(re.sub(r"\s*\([^()]*\)\s*$", "", str(r.title)))
+        best = None
+        for pi in portal[ti]:
+            pp = D["papers"][pi]
+            py = [Y0 + k for k, v in enumerate(pp["y"]) if v and v[0]]
+            a, b = (int(pp["yr"][:4]), int(pp["yr"][-4:])) if re.match(r"\d{4}-\d{4}$", pp["yr"]) else (min(py, default=0), max(py, default=0))
+            sc = difflib.SequenceMatcher(None, ntitle(pp["t"]), tt).ratio()
+            if sc >= 0.8 and a <= yrs[-1] + 1 and b >= yrs[0] - 1 and (best is None or sc > best[0]):
+                best = (sc, pi)
+        if best:
+            pp = D["papers"][best[1]]
+            pp["pub"] = sorted(set(pp.get("pub", [])) | {y for y in yrs if Y0 <= y <= Y1}); pp.setdefault("dir", []).append(l)
+            held_portal[pp["src"]] += 1; held_pairs.append((str(r.title), pp["t"], pp["l"], round(best[0], 2)))
+            continue
     qual[qq] += 1
     if ti is None:
         continue
@@ -145,17 +178,27 @@ miss = collections.defaultdict(set)
 for r in f.itertuples():
     if (r.focus_lccn, r.year) not in held:
         miss[r.focus_lccn].add(int(r.year))
+for l, ys in ca_gap.items():
+    miss[l] |= {y for y in ys if (l, y) not in held}
 nm = 0
 for p in D["papers"]:
+    if "src" in p:
+        continue
     m = sorted(miss.get(p["l"], ()))
     if m:
         p["m"] = m; nm += len(m)
-    p["pub"] = sorted(y for y in ca_pub.get(p["l"], ()) if Y0 <= y <= Y1)
+    p["pub"] = sorted(y for y in set(ca_pub.get(p["l"], ())) | ca_gap.get(p["l"], set()) if Y0 <= y <= Y1)
 D["nc"] = papers
-D["ncstats"] = {"titles": len(papers), "online": n_online, "geo": dict(qual), "new_towns": len(newt), "approx_towns": sum(1 for k in newt if k[0] == "c"), "film_added": n_film, "film_dup": n_film_dup, "src": dict(collections.Counter(p[6] for p in papers))}
+D["ncstats"] = {"titles": len(papers), "online": n_online, "geo": dict(qual), "new_towns": len(newt), "approx_towns": sum(1 for k in newt if k[0] == "c"), "film_added": n_film, "film_dup": n_film_dup, "src": dict(collections.Counter(p[6] for p in papers)),
+                "held_portal": dict(held_portal), "ca_gap_titles": len(ca_gap), "ca_gap_years": sum(len(v) for v in ca_gap.values()),
+                "ca_gap_off_map": n_ca_gap_off}
 json.dump(D, open(S + "/site/data.json", "w"), separators=(",", ":"), allow_nan=False)
 nt = len(newt)
 print("non-CA", AB, "titles 1870-1922:", nc.lccn.nunique(), "online-edition records dropped:", n_online, "placed:", len(papers), "geocoding:", dict(qual))
 print("new towns", nt, "of which county-centroid", sum(1 for k in newt if k[0] == "c"), "; title-years", len(nc),
       "; CA lineage-missing paper-years", nm, "on", len(miss), "papers")
+print("CA titles' unheld published years moved to print-run gaps:", len(ca_gap), "titles,", sum(len(v) for v in ca_gap.values()),
+      "years (CA titles off the map:", n_ca_gap_off, "); directory titles held via a portal:", dict(held_portal))
+for a in held_pairs:
+    print("  held via portal:", a)
 print("towns with non-CA papers that also have CA papers", sum(1 for t in D["towns"] if t["p"] and t.get("nc")))
