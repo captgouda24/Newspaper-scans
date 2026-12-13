@@ -1,0 +1,96 @@
+{
+ "issue": "ML_sn86071897_18291211e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7312,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.929,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10050,
+   "ocr_real_words": 0.948,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.005,
+   "ocr_q": 0.96,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8402,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.934,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7459,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn86071897_18291211_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.341,
+    0.838,
+    0.496,
+    0.984
+   ],
+   "ocr_hint": "Prices at Alexandria, Dtc.%. 1829.\nFlour, (new wheat) |5. 04 5 10\nWheal, 1 00 a 0 00\nCorn meal, 46 50\nRye, 65 a 0 00\nOats, 37 a 0 00\nWhiskey, . 24 a 0 25\nBauojr",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.05144,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
