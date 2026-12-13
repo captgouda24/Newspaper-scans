@@ -1,0 +1,109 @@
+{
+ "issue": "ML_sn85042199_18510528e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7563,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.861,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7780,
+   "ocr_real_words": 0.823,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.799,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7996,
+   "ocr_real_words": 0.724,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.696,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9957,
+   "ocr_real_words": 0.695,
+   "ocr_clean": 0.933,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.662,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85042199_18510528_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.814,
+    0.407,
+    0.958,
+    0.529
+   ],
+   "ocr_hint": "fimolhy seed.- i,5u Flour per bbl, . - 43.20\nClover seed, - - - J5:i6 r'loiir er cwl, - - 1.62\nI'hix seed, '- 1,00 lluckwheut flour, - 1Mb\nCorn iiienl, .... 3,r",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85042199_18510528_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.02,
+    0.513,
+    0.302,
+    0.645
+   ],
+   "ocr_hint": ".- be held in Columbus on the 3d of June. NEW YORK MARKET May 27.\nA monument to the late Gov. Shunk, note sales of Flour at $4,25 for common;\n\"of Pennsylvania, ",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2,
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.007,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

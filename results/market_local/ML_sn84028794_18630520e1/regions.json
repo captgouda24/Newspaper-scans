@@ -1,0 +1,114 @@
+{
+ "issue": "ML_sn84028794_18630520e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8926,
+   "ocr_real_words": 0.855,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.857,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8094,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.87,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6569,
+   "ocr_real_words": 0.843,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.82,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6822,
+   "ocr_real_words": 0.839,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.824,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028794_18630520_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.291,
+    0.822,
+    0.436,
+    0.938
+   ],
+   "ocr_hint": "FLOUR Snowflnke ., $0,0. 6.6C\n, XX Family 0,0tt6,50\nSuperfine 0,00rD4,ll\nWHEAT rnme White o,oo i,,7\n..' do Red. ...... t),0ufil,i5\nOat v .... ; 00(345\n! ... Cor",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028794_18630520_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.806,
+    0.725,
+    0.953,
+    0.89
+   ],
+   "ocr_hint": "COUNTRY PRODUCE,\nNow, it you want bargains, bring along youf\nproduce or cavh to. our store, (as we have to\nE.iy cauli exclusively for our goods, and will\nave to",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00336,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
