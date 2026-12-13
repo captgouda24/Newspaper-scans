@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn83025442_18201215e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4002,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.904,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4789,
+   "ocr_real_words": 0.953,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.965,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4041,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.092,
+   "ocr_q": 0.881,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4085,
+   "ocr_real_words": 0.868,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.868,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83025442_18201215_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.212,
+    0.007,
+    0.396,
+    0.162
+   ],
+   "ocr_hint": "PROFIDENCE MARKET.\nWood, Walnut, per cord, <5B\nOak,\nChestnut, 4\nPine, 4\nHay, per ton, 15 l 8\nBeef, 5(o 8 eta. Fish, 2to 4 cis.\nVeal, 3 5 Buller, 18 20\nFolk, 5 C",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83025442_18201215_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.733,
+    0.031,
+    0.911,
+    0.199
+   ],
+   "ocr_hint": "(Corrected every Tkurtday.)\nAlum, best - . 650\nAsbea, Pot, Jst sort 1#)\nPearl, ditto |3O\nBaconed Hama . ]|\nBeans, white \u2022 - w |\nBeef, Mess s . 10\nPrime, No. 1 g",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.03749,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
