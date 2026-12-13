@@ -1,0 +1,15 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn93060356_19160217e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   3,
+   4
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "INCOMPLETE: no flagged regions on pages 1-2 (Finnish-language paper, OCR screen found none). Pages 3 and 4 have no OCR and need overviews (rule 4), but the fetch command (Bash) was denied in this session and no pre-fetched images were found, so pages 3-4 were NOT checked. Re-run with image fetch allowed."
+}
