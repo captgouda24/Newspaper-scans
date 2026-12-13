@@ -1,0 +1,114 @@
+{
+ "issue": "ML_sn85038115_18561217e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6929,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.869,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 6900,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.067,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7439,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.194,
+   "ocr_q": 0.848,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7251,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.935,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.794,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18561217_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.543,
+    0.026,
+    0.814,
+    0.172
+   ],
+   "ocr_hint": "Alliance, O., Dec. 8. The train on i bushel $1,00; Oats per bushel 33cts.; Coin\nthe C. & P. Railroad ran into O. & P. I per bushel 50ct..; Lard per lb 8 cts.;\nE",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18561217_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.672,
+    0.242,
+    0.815,
+    0.388
+   ],
+   "ocr_hint": "tive, active, sales of good lots to-day at 7,50a 7,50a-$7,75, -\n100 los. Sheep in fair demand, sales to\nday at 3,50a$4,50 per 100 lbs gross.\nCincinnati, Dec. 1 ",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0033,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
