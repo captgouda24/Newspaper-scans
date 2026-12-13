@@ -85,6 +85,11 @@ def assemble(roll):
         pt = v.get("page_type", "error" if "error" in v else None)
         if pt == "application" and v.get("covered") is True:
             pt = "attachment"  # a form page mostly hidden under a smaller bound-in sheet
+        if pt == "application" and h["side"] == "L":
+            # page 1 is a recto (right-hand page) in these bound volumes; left-page "applications" seen in the
+            # hand-check were bleed-through / re-filmed pages or backs of attachments (2-7% of application pages)
+            pt = "attachment"
+            h["demoted_left_application"] = True
         h["pt"] = pt
         if pt == "application":
             if cur is not None:
@@ -184,6 +189,7 @@ def assemble(roll):
                                  "det_score": f["det_score"], "crop_url": f"{HF_BASE}/roll_{roll}/faces/{f['crop']}",
                                  "flags": ";".join(fl)})
     stats = {"roll": roll, "halves": len(hs), "pre_first_app_halves": pre, "applications": len(rows),
+             "demoted_left_page_applications": sum(1 for h in hs if h.get("demoted_left_application")),
              "page_types": {}}
     for h in hs:
         stats["page_types"][h["pt"]] = stats["page_types"].get(h["pt"], 0) + 1
