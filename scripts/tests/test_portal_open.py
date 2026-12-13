@@ -341,6 +341,18 @@ def test_ga_raw_then_ocr():
             O.ROOT, O.tesseract_words = old_root, old_tw
 
 
+def test_ga_canvas_without_image():
+    old = O.getj
+    try:
+        O.getj = lambda u, **k: {"sequences": [{"canvases": [{"label": "no image"}]}]}
+        with tempfile.TemporaryDirectory() as d:
+            (Path(d) / "images").mkdir()
+            assert O.fetch_ga({"url": "u", "issue": "Pga_x_18800101"}, Path(d), None) == \
+                ({"n_pages": 1}, [(1, None, None, None, "", None)])
+    finally:
+        O.getj = old
+
+
 def test_ocr_plan(capsys=None):
     import io, contextlib
     old = O.ocr_pending

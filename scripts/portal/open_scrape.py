@@ -105,6 +105,7 @@ DFI_LIBS = {"plainfield": "Plainfield", "woodbridge": "Woodbridge", "oldbridge":
 RAW = "raw"
 _last = collections.defaultdict(float)
 _nreq = [0]
+_treq = [0.0]          # seconds spent in requests (transfer + server time, not the pacing waits)
 _code = [""]
 
 
@@ -156,8 +157,10 @@ def get(url, tries=4, max_time=300, accept_404=True):
                 time.sleep(dt)
             _last[host] = time.time()
             _nreq[0] += 1
+            t_req = time.time()
             r = subprocess.run(["curl", "-s", "--max-time", str(max_time), "-A", UA, "-w",
                                 "\n%{http_code} %{redirect_url}", u], capture_output=True)
+            _treq[0] += time.time() - t_req
             body, _, tail = r.stdout.rpartition(b"\n")
             code, _, loc = tail.decode(errors="replace").partition(" ")
             _code[0] = code
@@ -598,7 +601,10 @@ def fetch_ga(r, w, pool):
     canv = man["sequences"][0]["canvases"]
     pages = []
     for s, c in enumerate(canv, 1):
-        svc = c["images"][0]["resource"]["service"]["@id"]
+        try:
+            svc = c["images"][0]["resource"]["service"]["@id"]
+        except (KeyError, IndexError, TypeError):      # a canvas without an image (seen 2026-12-13): no request
+            pages.append((s, None, None, None, "", None)); continue
         W0 = int(c.get("width") or 0)
         width = min(W0, IMG_W) if W0 else IMG_W
         src = f"{svc}/full/{width},/0/default.jpg"
@@ -825,7 +831,12 @@ def fetch(site, hours, shard_size, max_issues, local=None, upload=True, sample_f
                 break
             if images_only and r["issue"] in done:
                 continue
-            res = fx(r, w, None if images_only else pool)
+            try:
+                res = fx(r, w, None if images_only else pool)
+            except Blocked:
+                raise
+            except Exception as e:                       # one malformed item must not end the job
+                log(site, f"{r['issue']}: skipped ({type(e).__name__}: {str(e)[:200]})"); continue
             if res is None:
                 log(site, f"{r['issue']}: item missing (HTTP {_code[0]}), skipped"); continue
             n += 1
@@ -840,7 +851,7 @@ def fetch(site, hours, shard_size, max_issues, local=None, upload=True, sample_f
                 drain()
             if n % 20 == 0:
                 log(site, f"{n} issues this run, {(_nreq[0] - n0) / n:.2f} requests and {(time.time() - t0) / n:.1f} s "
-                          f"an issue")
+                          f"an issue ({_treq[0] / max(_nreq[0], 1):.1f} s a request in transfer)")
     except Blocked as e:
         log(site, f"STOPPED: {e}")
         rc = 75
