@@ -1,0 +1,191 @@
+{
+ "issue": "ML_adv32477_19210303e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3985,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.872,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54091593"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5780,
+   "ocr_real_words": 0.84,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.843,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54091594"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3922,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.874,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54091595"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 843,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.153,
+   "ocr_q": 0.735,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54091596"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4808,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.907,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54091597"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6151,
+   "ocr_real_words": 0.847,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.849,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54091598"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4544,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54091599"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3256,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.084,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54091600"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv32477_19210303_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.031,
+    0.592,
+    0.181,
+    0.677
+   ],
+   "ocr_hint": "OSCEOLA MARKETS. age.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "polkcountyne.advantage-preservation.com",
+  "title_id": "adv32477",
+  "source_title_id": "32477",
+  "source_title": "Polk County Democrat",
+  "town": "Osceola",
+  "state": "Nebraska",
+  "source_issue": "Padv_polkcountyne_32477_192103_19210303",
+  "source_shard": "20261212-203542_00174",
+  "pages": [
+   4,
+   5
+  ],
+  "page_urls": {
+   "4": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54091596",
+   "5": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54091597"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   4,
+   5
+  ],
+  "failed": [],
+  "local_pages": [
+   5
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00322,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   3,
+   4,
+   5,
+   7,
+   8,
+   10
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
