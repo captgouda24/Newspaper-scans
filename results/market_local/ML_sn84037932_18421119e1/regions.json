@@ -1,0 +1,105 @@
+{
+ "issue": "ML_sn84037932_18421119e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6931,
+   "ocr_real_words": 0.866,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.849,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_abra_ver01:data:sn84037932:00415668934:1842111901:0070"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6375,
+   "ocr_real_words": 0.819,
+   "ocr_clean": 0.91,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.762,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_abra_ver01:data:sn84037932:00415668934:1842111901:0071"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6859,
+   "ocr_real_words": 0.762,
+   "ocr_clean": 0.887,
+   "ocr_digits": 0.086,
+   "ocr_q": 0.69,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_abra_ver01:data:sn84037932:00415668934:1842111901:0072"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8021,
+   "ocr_real_words": 0.819,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.786,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_abra_ver01:data:sn84037932:00415668934:1842111901:0073"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84037932_18421119_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.162,
+    0.863,
+    0.334,
+    0.963
+   ],
+   "ocr_hint": "Flour-\u2014 \u00a73,25 a$3.50. oct 22\nWheat.\u2014Winter, in specie 40 a 44 cts.\nOats.\u2014- lJcts. 100",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00184,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
