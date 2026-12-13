@@ -553,7 +553,7 @@ def ensure_worktree():
         raise
 
 
-UNION_FILES = ("released/log.csv",)     # append-only logs every machine writes to
+UNION_FILES = ("released/log.csv", "adv_fetch/signals.csv")     # append-only logs every machine writes to
 
 
 def _union_merge_logs():
@@ -1918,9 +1918,12 @@ def task_state(t):
 
 def claim_state(c):
     """"claimed" or "stale" for a claim record: stale STALE_HOURS after its last heartbeat, or, if it was never
-    heartbeated, STALE_UNWORKED_HOURS after it was claimed."""
+    heartbeated, STALE_UNWORKED_HOURS after it was claimed; an adv_fetch claim ADV_FETCH_STALE_MIN minutes after
+    either."""
     hb = c.get("heartbeat")
     age = (now() - dt.datetime.fromisoformat(hb or c["claimed_at"])).total_seconds() / 3600
+    if c.get("type") == "adv_fetch":    # a fetch holds one of the few server slots: it expires in minutes, not hours
+        return "claimed" if age * 60 < ADV_FETCH_STALE_MIN else "stale"
     return "claimed" if age < (STALE_HOURS if hb else STALE_UNWORKED_HOURS) else "stale"
 
 
@@ -2043,6 +2046,187 @@ def clear_cap_hits(h):
                                                  "since": h.get("last") or cur.get("since")}), encoding="utf-8")
     except (OSError, ValueError, KeyError):
         pass
+
+
+# ------------------------------------------------------------------ adv_fetch: the Advantage Archives fetch, shared out
+# Owner, 2026-12-13: Iowa alone was 16 days of fetching for one client, so the fetch of the older Advantage platform
+# (*.advantage-preservation.com, every host one server) is split among volunteers' machines. A task is one host and a
+# block of title-months (scripts/portal/adv_fetch.py builds the blocks; `adv-publish` puts them on queue-state as
+# adv_fetch/blocks.jsonl.gz, read only by `claim --type adv_fetch`, never by other claims). Rules, all here, so every
+# client (volunteers' workers and the GitHub Actions job) obeys them alike:
+#   * at most ADV_FETCH_CAP open adv_fetch claims at once, across everyone: a claim takes one of ADV_FETCH_CAP slots
+#     (adv_fetch/slots/<k>.json); two machines writing the same slot conflict on push, so the cap holds under races;
+#   * one open claim per host (adv_fetch/hosts/<host>.json, the same way);
+#   * a claim not heartbeated for ADV_FETCH_STALE_MIN minutes expires (claim_state), freeing its slot and host;
+#   * a 429, 503, slow answer or refusal (`adv-signal`) releases the claim and pauses every claim (adv_fetch/pause.json)
+#     for ADV_PAUSE_BASE_MIN minutes, doubling per further signal within ADV_PAUSE_RESET_H hours, at most
+#     ADV_PAUSE_MAX_MIN; each signal is a line of adv_fetch/signals.csv. Refused claims (cap full, paused) are counted
+#     like CLAIM CAP hits (note_cap_hit) and recorded with the machine's next done record ("claim_cap").
+ADV_FETCH_CAP = int(os.environ.get("QUEUE_ADV_FETCH_CAP", "3"))   # global open adv_fetch claims; 5 = ~1.7 req/s
+ADV_FETCH_STALE_MIN = 45
+ADV_PAUSE_BASE_MIN = 15
+ADV_PAUSE_MAX_MIN = 360
+ADV_PAUSE_RESET_H = 6
+ADV_DIR = "adv_fetch"
+
+
+def adv_blocks():
+    """The published blocks, in claim order: [{"task_id", "host", "group", "tier", "units": [...]}]."""
+    import gzip
+    f = WT / ADV_DIR / "blocks.jsonl.gz"
+    if not f.exists():
+        return []
+    rows = [json.loads(l) for l in gzip.decompress(f.read_bytes()).decode().splitlines() if l.strip()]
+    return [r for r in rows if r.get("task_id")]      # the first line is {"meta": ...}
+
+
+def adv_live(tid):
+    """The open claim record of adv_fetch task tid, or None (no claim, finished, or expired)."""
+    if not tid or (WT / "done" / f"{tid}.json").exists():
+        return None
+    c = read_json(WT / "claims" / f"{tid}.json")
+    try:
+        return c if c and claim_state(c) == "claimed" else None
+    except (KeyError, ValueError, TypeError):
+        return None
+
+
+def adv_pause():
+    """The pause record if adv_fetch claims are paused now, else None."""
+    p = read_json(WT / ADV_DIR / "pause.json")
+    try:
+        return p if p and dt.datetime.fromisoformat(p["until"]) > now() else None
+    except (KeyError, ValueError, TypeError):
+        return None
+
+
+def adv_host_key(host):
+    return slug(host.split(".")[0])
+
+
+def claim_adv_fetch(a):
+    """claim --type adv_fetch: one block, under the global cap, one claim per host, none while paused. Prints the
+    claim ({"claimed", "params": {"host", "units", ...}}) or {"tasks": [], ...} with a CLAIM CAP / ADV PAUSE line."""
+    for attempt in range(8):
+        if attempt:
+            time.sleep(random.uniform(0.5, 3.0))
+            ensure_worktree()
+        p = adv_pause()
+        if p:
+            print(f"ADV PAUSE: Advantage fetching is paused for everyone until {p['until']} ({p.get('reason', '')}); "
+                  "try again then")
+            print(json.dumps({"tasks": [], "n": 0, "paused_until": p["until"]}))
+            note_cap_hit("adv_pause", ADV_FETCH_CAP, 0, ADV_FETCH_CAP, 0)
+            return None
+        slots = {k: read_json(WT / ADV_DIR / "slots" / f"{k}.json") or {} for k in range(ADV_FETCH_CAP)}
+        live = {k: s for k, s in slots.items() if adv_live(s.get("task_id"))}
+        if len(live) >= ADV_FETCH_CAP:
+            print(f"CLAIM CAP: {len(live)} adv_fetch claims are open (global cap {ADV_FETCH_CAP}, all clients); "
+                  f"try again later (claims expire {ADV_FETCH_STALE_MIN} minutes after their last heartbeat)")
+            print(json.dumps({"tasks": [], "n": 0, "cap": ADV_FETCH_CAP, "held": len(live)}))
+            note_cap_hit("adv_fetch", ADV_FETCH_CAP, len(live), ADV_FETCH_CAP, len(live))
+            return None
+        busy = {adv_host_key(s.get("host", "")) for s in live.values()}
+        pick = None
+        for b in adv_blocks():
+            hk = adv_host_key(b["host"])
+            if hk in busy or (WT / "done" / f"{b['task_id']}.json").exists() or adv_live(b["task_id"]):
+                continue
+            if adv_live((read_json(WT / ADV_DIR / "hosts" / f"{hk}.json") or {}).get("task_id")):
+                continue
+            pick = b
+            break
+        if pick is None:
+            print("NO WORK OPEN (adv_fetch: every published block is finished, claimed, or on a host being fetched)")
+            print(json.dumps({"tasks": [], "n": 0}))
+            return None
+        k = min(set(range(ADV_FETCH_CAP)) - set(live))
+        tid, hk, t = pick["task_id"], adv_host_key(pick["host"]), now().isoformat()
+        params = {k2: v for k2, v in pick.items() if k2 != "task_id"}
+        rec = {"task_id": tid, "type": "adv_fetch", "who": a.who, "claimed_at": t, "session": session_id(),
+               "main_commit": main_commit(), "machine": machine_id(), "cap": ADV_FETCH_CAP, "slot": k,
+               "host": pick["host"], "params": params}
+        old = WT / "claims" / f"{tid}.json"
+        if old.exists():
+            old.unlink()        # an expired claim of this block
+        for d in ("claims", f"{ADV_DIR}/slots", f"{ADV_DIR}/hosts"):
+            (WT / d).mkdir(parents=True, exist_ok=True)
+        (WT / "claims" / f"{tid}.json").write_text(json.dumps(rec, indent=1))
+        lock = {"task_id": tid, "host": pick["host"], "who": a.who, "at": t}
+        (WT / ADV_DIR / "slots" / f"{k}.json").write_text(json.dumps(lock, indent=1))
+        (WT / ADV_DIR / "hosts" / f"{hk}.json").write_text(json.dumps(lock, indent=1))
+        if push_change([f"claims/{tid}.json", f"{ADV_DIR}/slots/{k}.json", f"{ADV_DIR}/hosts/{hk}.json"],
+                       f"queue: {a.who} claims {tid} (adv_fetch slot {k})"):
+            out = {"claimed": tid, "type": "adv_fetch", "params": params, "slot": k, "cap": ADV_FETCH_CAP,
+                   "results_dir": f"results/adv_fetch/{tid}"}
+            print(json.dumps(out, indent=1))
+            return out
+        print(f"(adv_fetch slot {k} or host {hk} was taken at the same moment; trying again)", file=sys.stderr)
+    print("Could not claim after several attempts; wait a minute and retry.")
+    sys.exit(4)
+
+
+def adv_pause_after(prev, code, retry_after=0.0):
+    """(level, minutes) of the pause a new signal starts, given the previous pause record (or None)."""
+    level = 0
+    try:
+        if prev and (now() - dt.datetime.fromisoformat(prev["at"])).total_seconds() < ADV_PAUSE_RESET_H * 3600:
+            level = int(prev.get("level", 0)) + 1
+    except (KeyError, ValueError, TypeError):
+        pass
+    mins = ADV_PAUSE_MAX_MIN if code in ("403", "challenge", "moved") else min(ADV_PAUSE_MAX_MIN,
+                                                                                ADV_PAUSE_BASE_MIN * 2 ** level)
+    return level, max(mins, min(ADV_PAUSE_MAX_MIN, (retry_after or 0) / 60))
+
+
+def cmd_adv_signal(a):
+    """The server answered 429/503, slowly, or refused (code: 429, 503, slow, timeout, 403, challenge, moved): in ONE
+    commit release this claim, pause adv_fetch claims for everyone (adv_pause_after) and log the signal."""
+    ensure_worktree()
+    for attempt in range(4):
+        prev = read_json(WT / ADV_DIR / "pause.json")
+        level, mins = adv_pause_after(prev, a.code, a.retry_after)
+        t = now()
+        until = t + dt.timedelta(minutes=mins)
+        cur = adv_pause()
+        if cur and dt.datetime.fromisoformat(cur["until"]) > until:
+            until = dt.datetime.fromisoformat(cur["until"])
+        (WT / ADV_DIR).mkdir(parents=True, exist_ok=True)
+        (WT / ADV_DIR / "pause.json").write_text(json.dumps(
+            {"until": until.isoformat(), "at": t.isoformat(), "level": level, "code": a.code, "who": a.who,
+             "task_id": a.id, "reason": f"{a.code} from the server ({a.seconds:.1f} s) at {a.url}"[:300]}, indent=1))
+        with open(WT / ADV_DIR / "signals.csv", "a", newline="") as fh:
+            csv.writer(fh).writerow([t.isoformat(), a.who, a.id, a.code, f"{a.seconds:.1f}", a.url[:200],
+                                     until.isoformat(), level, machine_id()])
+        paths = [f"{ADV_DIR}/pause.json", f"{ADV_DIR}/signals.csv"]
+        c = read_json(WT / "claims" / f"{a.id}.json")
+        if c and slug(c.get("who", "")) == slug(a.who):
+            (WT / "claims" / f"{a.id}.json").unlink()
+            (WT / "released").mkdir(exist_ok=True)
+            with open(WT / "released" / "log.csv", "a", newline="") as fh:
+                csv.writer(fh).writerow([t.isoformat(), a.id, a.who, f"adv_fetch signal {a.code}"])
+            paths += [f"claims/{a.id}.json", "released/log.csv"]
+        if push_change(paths, f"queue: {a.who} adv_fetch signal {a.code}; paused until {until.isoformat()[:16]}"):
+            note_cap_hit("adv_signal_" + a.code, ADV_FETCH_CAP, 0, ADV_FETCH_CAP, 0)
+            print(f"ADV SIGNAL {a.code}: {a.id} released; adv_fetch paused for everyone until {until.isoformat()} "
+                  f"(level {level})")
+            return
+        ensure_worktree()
+    sys.exit("Signal push failed; retry in a minute.")
+
+
+def cmd_adv_publish(a):
+    """Put a new block list (scripts/portal/adv_fetch.py blocks) on queue-state as adv_fetch/blocks.jsonl.gz."""
+    ensure_worktree()
+    data = Path(a.file).read_bytes()
+    import gzip
+    n = sum(1 for l in gzip.decompress(data).decode().splitlines() if l.strip())
+    (WT / ADV_DIR).mkdir(parents=True, exist_ok=True)
+    (WT / ADV_DIR / "blocks.jsonl.gz").write_bytes(data)
+    if push_change([f"{ADV_DIR}/blocks.jsonl.gz"], f"queue: {a.who} publishes {n} adv_fetch blocks"):
+        print(f"PUBLISHED {n} adv_fetch blocks")
+    else:
+        sys.exit("Publish push failed (someone published at the same moment?); retry later.")
 
 
 def open_claims_of(who, type_="market_local"):
@@ -3253,6 +3437,9 @@ def cmd_claim(a):
               "  git checkout -- " + " ".join(ch[:20]) + "\n  git pull --ff-only origin main\n"
               "then run `python3 scripts/doctor.py --who \"<your name>\"` and start again.")
         sys.exit(10)
+    if getattr(a, "type", None) == "adv_fetch":     # a fetch, not a reading: no model gate, its own cap and order
+        claim_adv_fetch(a)
+        return
     g = model_gate(a.who, getattr(a, "type", None) or "market_local")
     if g:
         print(g)
@@ -3722,6 +3909,10 @@ def cmd_done(a):
            "items": a.items,
            "tokens": a.tokens, "notes": a.notes,
            "limits": (other_probe(a.who) if non_claude(a.who) else None) or limits_probe()}
+    if c["type"] == "adv_fetch":    # the HF shards this fetch shipped (results summary.json, adv_scrape fetch-block)
+        sm = read_json(src / "summary.json") or {}
+        rec["shards"] = sm.get("shards", [])
+        rec["host"] = c.get("host")
     hits = pending_cap_hits()
     if hits:
         rec["claim_cap"] = hits     # this machine's CLAIM CAP hits since its last finished task (note_cap_hit)
@@ -4008,7 +4199,7 @@ if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sp = p.add_subparsers(dest="cmd", required=True)
     for name in ("check", "claim", "done", "release", "status", "calibrate", "calibrate-score", "checkpoint", "done-many",
-                 "sync", "sparse", "heartbeat"):
+                 "sync", "sparse", "heartbeat", "adv-signal", "adv-publish"):
         q = sp.add_parser(name)
         if name not in ("status", "sync", "sparse"):
             q.add_argument("--who", required=True)
@@ -4050,6 +4241,14 @@ if __name__ == "__main__":
             q.add_argument("--no-status", action="store_true", help="do not rebuild the status summaries (as claim)")
         if name == "heartbeat":
             q.add_argument("--id", required=True, nargs="+", help="your claimed task ids (one commit)")
+        if name == "adv-signal":
+            q.add_argument("--id", required=True, help="your adv_fetch claim")
+            q.add_argument("--code", required=True, help="429, 503, slow, timeout, 403, challenge or moved")
+            q.add_argument("--seconds", type=float, default=0.0, help="the answer's time")
+            q.add_argument("--url", default="")
+            q.add_argument("--retry-after", type=float, default=0.0, help="the server's Retry-After, in seconds")
+        if name == "adv-publish":
+            q.add_argument("--file", required=True, help="blocks.jsonl.gz from scripts/portal/adv_fetch.py blocks")
         if name == "checkpoint":
             q.add_argument("--id", required=True)
             q.add_argument("--results", required=True)
@@ -4068,7 +4267,8 @@ if __name__ == "__main__":
     try:
         {"check": cmd_check, "claim": cmd_claim, "done": cmd_done, "done-many": cmd_done_many, "release": cmd_release,
          "status": cmd_status, "calibrate": cmd_calibrate, "calibrate-score": cmd_calibrate_score,
-         "checkpoint": cmd_checkpoint, "sync": cmd_sync, "sparse": cmd_sparse, "heartbeat": cmd_heartbeat}[a.cmd](a)
+         "checkpoint": cmd_checkpoint, "sync": cmd_sync, "sparse": cmd_sparse, "heartbeat": cmd_heartbeat,
+         "adv-signal": cmd_adv_signal, "adv-publish": cmd_adv_publish}[a.cmd](a)
     except QueueCloneError as e:
         print(f"FAILED  {e}", file=sys.stderr)
         sys.exit(11)

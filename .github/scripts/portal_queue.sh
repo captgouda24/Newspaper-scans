@@ -9,7 +9,9 @@
 #      (data only: never scripts/ or anything else under queue.PIPELINE_PATHS, so no volunteer restarts),
 #   2. commits tasks/sources/{markets_portal.json, index_markets_portal.tsv.gz, titles/portal_titles.json} to
 #      queue-state, and, once any Texas / Oklahoma (UNT portals: tx, ok) shard is staged, their own source
-#      tasks/sources/{markets_portal_unt.json, index_markets_portal_unt.tsv.gz, titles/portal_unt_titles.json},
+#      tasks/sources/{markets_portal_unt.json, index_markets_portal_unt.tsv.gz, titles/portal_unt_titles.json}, and,
+#      once an Advantage issue outside Nebraska is staged, tasks/sources/{markets_portal_adv.json,
+#      index_markets_portal_adv.tsv.gz, titles/portal_adv_titles.json},
 # each only when it changed, with [skip ci], retrying a refused push on a fresh copy of the branch (never a force
 # push, never a rebase left behind). Refuses to commit an index that would drop any task already queued (an HF
 # listing that failed half-way would otherwise empty the queue's portal source). The UNL student papers' rows go last
@@ -28,8 +30,10 @@ rm -rf "$TMP"; mkdir -p "$TMP/out" "$TMP/main_files"
 QWT="$TMP/queue"
 SRC=tasks/sources
 QFILES=("$SRC/markets_portal.json" "$SRC/index_markets_portal.tsv.gz" "$SRC/titles/portal_titles.json"
-        "$SRC/markets_portal_unt.json" "$SRC/index_markets_portal_unt.tsv.gz" "$SRC/titles/portal_unt_titles.json")
-INDEXES=(index_markets_portal.tsv.gz index_markets_portal_unt.tsv.gz)     # the UNT one only once tx/ok are staged
+        "$SRC/markets_portal_unt.json" "$SRC/index_markets_portal_unt.tsv.gz" "$SRC/titles/portal_unt_titles.json"
+        "$SRC/markets_portal_adv.json" "$SRC/index_markets_portal_adv.tsv.gz" "$SRC/titles/portal_adv_titles.json")
+# the UNT one only once tx/ok are staged; the adv one once an Advantage issue outside Nebraska is staged
+INDEXES=(index_markets_portal.tsv.gz index_markets_portal_unt.tsv.gz index_markets_portal_adv.tsv.gz)
 MAIN_PATHS=(data/markets/bulk_regions/portal data/portal/reading_titles.csv)
 MANIFEST=data/MANIFEST.md     # its portal regions row is recomputed (on a retry: on the fresh branch), never copied
 manifest() { python3 -I .github/scripts/portal_manifest.py "$MANIFEST" data/markets/bulk_regions/portal; }
@@ -42,7 +46,8 @@ python3 -I scripts/portal/reading_stage.py queue-files --out "$TMP/out" \
 # a scrape town that is no gazetteer place ("Lincoln (UNL campus)"): retry without the "(...)"; and the UNL student
 # papers' index rows last
 python3 -I .github/scripts/portal_titles_fix.py data/portal/reading_titles.csv \
-  "$TMP/out/titles/portal_titles.json,$TMP/out/titles/portal_unt_titles.json" "$TMP/out/index_markets_portal.tsv.gz" \
+  "$TMP/out/titles/portal_titles.json,$TMP/out/titles/portal_unt_titles.json,$TMP/out/titles/portal_adv_titles.json" \
+  "$TMP/out/index_markets_portal.tsv.gz" \
   > "$TMP/nocoords.json"
 
 # ---- the queue branch's current portal source (sparse, shallow clone: only tasks/sources)
@@ -113,6 +118,9 @@ N=$(python3 -c "import json;d=json.load(open('$TMP/out/markets_portal.json'));pr
 if [ -f "$TMP/out/markets_portal_unt.json" ]; then
   N="$N; Texas/Oklahoma $(python3 -c "import json;d=json.load(open('$TMP/out/markets_portal_unt.json'));print(f\"{d['n_issues']:,} issues, {d['n_pages']:,} pages, {d['n_papers']} papers\")")"
 fi
+if [ -f "$TMP/out/markets_portal_adv.json" ]; then
+  N="$N; Advantage outside Nebraska $(python3 -c "import json;d=json.load(open('$TMP/out/markets_portal_adv.json'));print(f\"{d['n_issues']:,} issues, {d['n_pages']:,} pages, {d['n_papers']} papers\")")"
+fi
 if [ -n "$changed_main" ]; then
   git reset -q      # unstage; commit_push stages again
   RESTORE="$TMP/main_files" REFRESH=manifest commit_push "$ROOT" main \
@@ -121,10 +129,11 @@ fi
 
 # ---- 3. queue-state: the portal source
 mkdir -p "$TMP/qfiles/$SRC/titles"
-for f in markets_portal.json index_markets_portal.tsv.gz markets_portal_unt.json index_markets_portal_unt.tsv.gz; do
+for f in markets_portal.json index_markets_portal.tsv.gz markets_portal_unt.json index_markets_portal_unt.tsv.gz \
+         markets_portal_adv.json index_markets_portal_adv.tsv.gz; do
   if [ -f "$TMP/out/$f" ]; then cp "$TMP/out/$f" "$TMP/qfiles/$SRC/"; fi      # (no UNT files before tx/ok are staged)
 done
-for f in portal_titles.json portal_unt_titles.json; do
+for f in portal_titles.json portal_unt_titles.json portal_adv_titles.json; do
   if [ -f "$TMP/out/titles/$f" ]; then cp "$TMP/out/titles/$f" "$TMP/qfiles/$SRC/titles/"; fi
 done
 # the gzip header holds the time it was written: keep the branch's file when the rows are the same

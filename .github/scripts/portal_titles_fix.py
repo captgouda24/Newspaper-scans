@@ -5,9 +5,9 @@ queue-files takes a paper's town from the scrape when it has one, as it is: UNL'
 Nebraskan, The Nebraskan, Hesperian student). For each title without coordinates this retries the gazetteer with a
 trailing "(...)" removed and, when that finds the town, sets it in reading_titles.csv (city, county, lat, lon) and in
 the queue's portal_titles.json (city, the PAPER line's place). The gazetteer is the title's own state's (Texas and
-Oklahoma titles of the UNT portals: reading_stage.unt_place, which already drops the "(...)" and falls back to the
-county). PORTAL_TITLES_JSON may name several files, comma-separated (portal_titles.json,portal_unt_titles.json); a
-missing one is skipped. Uses main's reading_stage.py read-only (gazetteer, gkey, unt_place).
+Oklahoma titles of the UNT portals and Advantage titles outside Nebraska: reading_stage.unt_place, which already drops
+the "(...)" and falls back to the county). PORTAL_TITLES_JSON may name several files, comma-separated
+(portal_titles.json,portal_unt_titles.json,portal_adv_titles.json); a missing one is skipped. Uses main's reading_stage.py read-only (gazetteer, gkey, unt_place).
 Prints the titles still without coordinates (one JSON list).
 
 With INDEX (the queue's index_markets_portal.tsv.gz) it also moves every row of a UNL student paper (STUDENT_LCCNS)
@@ -59,8 +59,8 @@ def main(csv_path, json_path, index_path=None):
         if r["lat"]:
             continue
         town = re.sub(r"\s*\(.*\)\s*$", "", r["city"]).strip()
-        if r.get("site") in RS.UNT_SITES:
-            g = RS.unt_place(town, r.get("county", ""), r.get("state", ""))[1]
+        if r.get("site") in RS.UNT_SITES or (r.get("site") == "adv" and r.get("state") not in ("", "Nebraska")):
+            g = RS.unt_place(town, r.get("county", ""), r.get("state", ""))[1]     # county mean as the fall-back
         else:
             c = RS.gazetteer(RS.STATE_ABBR.get(r.get("state") or "Nebraska", "NE")).get(RS.gkey(town), []) if town else []
             g = c[0] if c else {}
