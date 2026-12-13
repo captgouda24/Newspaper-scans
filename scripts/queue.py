@@ -806,11 +806,86 @@ _FACTS = {}    # (type, task id) -> _facts_of(issue.json), for ARCHIVED issues (
 _HAIKU = {}    # (type, task id) -> haiku_all_pages without rescreen_data, for archived issues
 
 
-def _facts_of(d):
-    """(has a local report with rows, has a distant report, has any local report, local price rows) of issue.json."""
+# Place check (owner 2026-12-13; notes/dead_decades.md): a report opens its paper-decade (and covers a month's
+# fall-backs) only if its market place is the paper's own town or a non-terminal place within 50 miles
+# (scripts/markets/market_place_lookup.py classes own / local / nearby, the definition the dead-decades analysis used).
+# The reader marks only wire reports of the big exchanges distant (market_local/v2), so a syndicated Indianapolis or
+# Pittsburgh price list, St. Paul / Sioux City stock yards or a USDA report was "local" and opened dead decades: a third
+# of the reader's finds in dead decades were such lists. The class is the reading's own place.cls (feeder.py finish
+# stores it since 2026-12-09), else resolved here (market_place_lookup.resolve) and remembered in PLACE_CACHE.
+# Set PLACE_CHECK = False to go back to the reader's definition (any report not marked distant).
+PLACE_CHECK = True
+OPEN_PLACE_CLS = ("own", "local", "nearby")
+PLACE_CACHE = Path(os.environ.get("QUEUE_PLACE_CACHE") or ROOT / "work" / "bulk" / "queue_places.json")
+_PLACES = {}       # "lccn|market_place|heading" -> cls, of readings made before place.cls was stored (PLACE_CACHE)
+_PLACES_NEW = [0]  # entries added this process (saved at exit)
+
+
+def _place_cache():
+    if not _PLACES and PLACE_CACHE.exists():
+        try:
+            _PLACES.update(json.loads(PLACE_CACHE.read_text(encoding="utf-8")))
+        except (OSError, ValueError):
+            pass
+        _PLACES.setdefault("", "")      # loaded (even if empty)
+    return _PLACES
+
+
+def _save_places():
+    if not _PLACES_NEW[0]:
+        return
+    try:
+        PLACE_CACHE.parent.mkdir(parents=True, exist_ok=True)
+        tmp = PLACE_CACHE.with_name(PLACE_CACHE.name + f".{os.getpid()}.tmp")
+        tmp.write_text(json.dumps(_PLACES, separators=(",", ":")), encoding="utf-8")
+        os.replace(tmp, PLACE_CACHE)
+        _PLACES_NEW[0] = 0
+    except OSError:
+        pass
+
+
+def _place_cls(rep, lccn):
+    """market_place_lookup class of a report's market place: its stored place.cls, else resolved (and cached);
+    None if it cannot be resolved here (the report then counts as the reader says)."""
+    pl = rep.get("place")
+    if isinstance(pl, dict) and pl.get("cls"):
+        return pl["cls"]
+    if not (rep.get("market_place") or "").strip() and not (rep.get("heading") or "").strip():
+        return "own"                  # no place printed: the paper's own town (market_place_lookup OWN_WORDS)
+    k = f"{lccn}|{rep.get('market_place') or ''}|{rep.get('heading') or ''}"
+    c = _place_cache().get(k)
+    if c is None:
+        try:
+            if str(ROOT / "scripts" / "markets") not in sys.path:
+                sys.path.insert(0, str(ROOT / "scripts" / "markets"))
+            import market_place_lookup
+            c = market_place_lookup.resolve(rep.get("market_place"), lccn, rep.get("heading")).get("cls") or "unknown"
+        except Exception:
+            return None
+        if not _PLACES_NEW[0]:
+            __import__("atexit").register(_save_places)
+        _PLACES[k] = c
+        _PLACES_NEW[0] += 1
+    return c
+
+
+def _opens(rep, lccn):
+    """Does this (not distant) report with rows open its decade? (PLACE_CHECK)"""
+    if not PLACE_CHECK or not lccn:
+        return True
+    c = _place_cls(rep, lccn)
+    return c is None or c in OPEN_PLACE_CLS
+
+
+def _facts_of(d, tid=None):
+    """(has a local report with rows that passes the place check (PLACE_CHECK; tid gives the paper), has a distant
+    report, has any local report, local price rows) of issue.json. The last two count every report the reader did not
+    mark distant."""
     reps = (d if isinstance(d, dict) else {}).get("reports") or []
     loc = [r for r in reps if not r.get("distant")]
-    return (any(r.get("rows") for r in loc), any(r.get("distant") for r in reps), bool(loc),
+    parts = (tid or "").split("_")
+    lccn = parts[1] if len(parts) >= 3 else ""
+    return (any(r.get("rows") and _opens(r, lccn) for r in loc), any(r.get("distant") for r in reps), bool(loc),
             sum(len(r.get("rows") or []) for r in loc))
 
 
@@ -818,7 +893,7 @@ def _has_local(type_, tid):
     f = _FACTS.get((type_, tid))
     if f is not None:
         return f[0]
-    return _facts_of(read_json(WT / "results" / type_ / tid / "issue.json"))[0]
+    return _facts_of(read_json(WT / "results" / type_ / tid / "issue.json"), tid)[0]
 
 
 def issue_facts(type_, tids):
@@ -837,7 +912,7 @@ def issue_facts(type_, tids):
             d = json.loads(txt) if txt else None
         except ValueError:
             d = None
-        out[todo[i]] = f = _facts_of(d)
+        out[todo[i]] = f = _facts_of(d, todo[i])
         if isinstance(paths[i], QPath) and paths[i]._archived() is not None:
             _FACTS[(type_, todo[i])] = f
     return out
@@ -1079,7 +1154,7 @@ def _has_distant(type_, tid):
     f = _FACTS.get((type_, tid))
     if f is not None:
         return f[1]
-    return _facts_of(read_json(WT / "results" / type_ / tid / "issue.json"))[1]
+    return _facts_of(read_json(WT / "results" / type_ / tid / "issue.json"), tid)[1]
 
 
 def era_status(src):
@@ -1230,6 +1305,7 @@ def _month_plan(src):
         era_days = collections.defaultdict(lambda: array.array("q"))   # era -> dateed of every issue
         fill = set()                                                   # weekly-fill issues (WEEK_FILL_LAYERS)
         layer7 = set()                                                 # daily decades' other days (every_issue)
+        week_layer = {}                                                # tid -> its layer, layers 4-7 (DEAD_WEEKLY_LAYERS)
         for r in _source_rows(src):
             era = r["era"].removeprefix("m:")
             era_days[era].append(int(r["dateed"]))
@@ -1237,6 +1313,8 @@ def _month_plan(src):
                 fill.add(_source_tid(r, 1, src))
             elif r.get("layer") == "7":
                 layer7.add(_source_tid(r, 1, src))
+            if r.get("layer") in DEAD_WEEKLY_LAYERS:
+                week_layer[_source_tid(r, 1, src)] = r["layer"]
             rk = r.get("month_rank")
             if rk is None:
                 continue
@@ -1251,6 +1329,7 @@ def _month_plan(src):
                     era_rest[era].append(t)
         _PLAN[k] = {"tid": tid, "month": {key: [v[i] for i in sorted(v)] for key, v in month.items()},
                     "era_rest": era_rest, "era_sample": era_sample, "fill": fill, "layer7": layer7,
+                    "week_layer": week_layer,
                     "era_days": {e: array.array("q", sorted(v)) for e, v in era_days.items()}}
     return _PLAN[k]
 
@@ -1311,6 +1390,37 @@ def every_issue_states(src):
     --every-issue; owner 2026-12-11: Kansas)."""
     f = (src or {}).get("focus") or {}
     return frozenset(f.get("every_issue") or ()) if f.get("read_all") else frozenset()
+
+
+# Dead decades: monthly only (owner, 2026-12-13: "One a month, then, will do"; notes/dead_decades.md). In a read-all or
+# every-issue focus state, a paper-decade the screen did not open (closed, or "extend": its extra runs read or being
+# read without a local market, _STUCK included) reads only its monthly layers (index layers 1-3, plus layer 0 samples
+# and its extension runs); the weekly fill (layers 4-5) and the every-issue extra layers (6-7) are offered only once
+# the decade is open (a place-checked local report: PLACE_CHECK). Measured on the dead decades read so far: saves a
+# quarter of their reads and loses 2-3% of their local lines. Kept: the AUDIT_EVERY audit issues and prepared issues
+# (prepared_ok: pre-located with a good local region). Undecided ("pending") decades are unchanged. Set
+# DEAD_DECADE_MONTHLY_ONLY = False to read every in-scope paper-week of dead decades again (read all, 2026-12-11).
+DEAD_DECADE_MONTHLY_ONLY = True
+DEAD_WEEKLY_LAYERS = ("4", "5", "6", "7")
+
+
+def dead_week_held(src, eras, era, tid, layer):
+    """True if DEAD_DECADE_MONTHLY_ONLY holds back this row (index layer `layer`) of a read-all / every-issue focus
+    state: a weekly or every-issue row of a decade that is closed or extending, not one of its extension runs, not an
+    audit issue (screen_audit), not prepared (prepared_ok)."""
+    if not DEAD_DECADE_MONTHLY_ONLY or layer not in DEAD_WEEKLY_LAYERS or src is None:
+        return False
+    st = eras.get(era)
+    if st not in ("closed", "extend"):
+        return False                  # open, pending (sample still being read) or no screen: as before
+    if st == "extend" and tid in extension_ids(src, era):
+        return False                  # a closing era's next run
+    if screen_audit(tid):
+        return False
+    if prepared_ok(src, tid):
+        _SKIP_SCREEN[tid] = bulk_scores().get(issue_root(tid))
+        return False
+    return True
 
 
 # ---- update cadence of a daily paper-decade (every-issue states; owner 2026-12-11) ----
@@ -1421,6 +1531,8 @@ def screen_state(r, eras, tid, src=None):
         return None
     if src is not None and every_issue_states(src) and \
             state_of_lccn(src, r.get("lccn", "")) in every_issue_states(src):
+        if dead_week_held(src, eras, (r.get("era") or "").removeprefix("m:"), tid, r.get("layer")):
+            return "gate"             # a dead decade's weekly / extra layers wait for a find (DEAD_DECADE_MONTHLY_ONLY)
         return every_issue_state(src, r, tid)    # every issue of this state (focus.every_issue; dailies: cadence)
     era = r.get("era") or ""
     if src is not None and eras.get(era.removeprefix("m:")) == "extend" and tid in extension_ids(src, era.removeprefix("m:")):
@@ -1429,6 +1541,8 @@ def screen_state(r, eras, tid, src=None):
         return None                   # weekly fill of a focus state (scope_order.py --weekly) in an open decade
     ra = src is not None and read_all_row(src, r)
     if ra and r.get("layer") in WEEK_FILL_LAYERS:
+        if dead_week_held(src, eras, era.removeprefix("m:"), tid, r.get("layer")):
+            return "gate"             # a dead decade: monthly layers only until a find (DEAD_DECADE_MONTHLY_ONLY)
         return "focus"                # read all: weekly fill of a focus state in a decade not (yet) open
     if era.startswith("m:"):          # not the month's issue (monthly sample: scope, not the screen)
         if r.get("month_rank") not in ("1", "2") or not (src and _fallback_due(src, tid)):
@@ -1480,6 +1594,12 @@ def screen_split(tids):
             plan = _month_plan(src)
             if base in plan.get("fill", ()) and eras.get(era) == "open":
                 continue                # weekly fill in an open decade (WEEK_FILL_LAYERS)
+            lay = plan.get("week_layer", {}).get(base)
+            if lay and (state_of_lccn(src, parts[1]) in every_issue_states(src) or (
+                    read_all_states(src) and state_of_lccn(src, parts[1]) in read_all_states(src))) and \
+                    dead_week_held(src, eras, era, base, lay):
+                out.add(t)              # a dead decade's weekly / extra layers (DEAD_DECADE_MONTHLY_ONLY)
+                continue
             if state_of_lccn(src, parts[1]) in every_issue_states(src):
                 lay7 = plan.get("layer7", ())
                 if base in lay7 or (base in plan["tid"] and plan["tid"][base][1]):

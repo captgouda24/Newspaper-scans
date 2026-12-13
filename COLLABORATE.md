@@ -28,13 +28,14 @@ laptops on the dashboard ran 40–130.
 **Then each time, open a new session on that environment and send one prompt:**
 
 > Run `python3 scripts/doctor.py --who "Your Name"` and fix anything it reports until it prints READY. Then start
-> `python3 scripts/lanes.py --who "Your Name" --engine claude --auto --every-week --lanes 32` in the background, detached (setsid nohup),
+> `python3 scripts/lanes.py --who "Your Name" --engine claude --auto --every-week` in the background, detached (setsid nohup),
 > and keep checking it every 20 minutes: report issues per hour, restart it if it stopped, and tell me if anything fails.
 
 Codex Cloud (chatgpt.com/codex) is different: lanes.py can't run there; follow AGENTS.md, "Codex Cloud".
 
-32 lanes fit a cloud machine's 16 GB (each Claude reader uses about 200 MB); don't run other heavy jobs (bulk
-downloads) in the same session. Keep the chat open while it works; for overnight runs see "Keep it running while
+No `--lanes` here: `--auto` sizes the lane count itself, from what the machine's memory and cores allow (a cloud
+machine's 16 GB holds about 32 Claude readers at about 200 MB each) and the week's pace; don't run other heavy jobs
+(bulk downloads) in the same session. Keep the chat open while it works; for overnight runs see "Keep it running while
 you're away" below.
 
 This guide is for collaborators who give some of their weekly Claude usage to the project. Each person runs tasks in **their own** Claude Code session, on their own account. A shared queue makes sure two people never work on the same task.
