@@ -1,0 +1,105 @@
+{
+ "issue": "ML_sn91099193_18390321e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6767,
+   "ocr_real_words": 0.972,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.004,
+   "ocr_q": 0.986,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_jaeger_ver01:data:sn91099193:print:1839032101:0121"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6795,
+   "ocr_real_words": 0.967,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.98,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_jaeger_ver01:data:sn91099193:print:1839032101:0122"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 6953,
+   "ocr_real_words": 0.966,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.974,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_jaeger_ver01:data:sn91099193:print:1839032101:0123"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7483,
+   "ocr_real_words": 0.967,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.979,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_jaeger_ver01:data:sn91099193:print:1839032101:0124"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn91099193_18390321_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.643,
+    0.669,
+    0.815,
+    0.836
+   ],
+   "ocr_hint": "RICHMOND MARKETS.\u2014March 19, 1839.\nWheat\u2014Red $1 40 a 1 50; White SI 55 per bushel.\nFlour\u2014City Mills $8 50, nominal; Canal, $7, sales.\nLeaf, S9 a 13; good and fin",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0018,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
