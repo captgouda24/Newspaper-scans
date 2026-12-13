@@ -1,88 +1,88 @@
 {
- "generated": "2026-12-12T23:55:03Z",
- "queue_commit": "22d527f4ccd6",
+ "generated": "2026-12-13T13:37:34Z",
+ "queue_commit": "63ca3d94267b",
  "ca": {
-  "planned": 36898,
-  "read": 34228,
-  "papers": 57,
+  "planned": 37670,
+  "read": 34292,
+  "papers": 61,
   "stages": [
    {
     "key": "monthly",
     "label": "One issue a month",
     "explain": "Every paper, one issue per month (starting with a few test issues, then one a year, then one a quarter).",
-    "planned": 7999,
-    "read": 7954
+    "planned": 8224,
+    "read": 7962
    },
    {
     "key": "weekly",
     "label": "Every week",
     "explain": "Filling in the other weeks, so each paper is read once a week.",
-    "planned": 20201,
-    "read": 20196
+    "planned": 20748,
+    "read": 20201
    },
    {
     "key": "every_issue",
     "label": "Every other issue",
     "explain": "All remaining issues of the weekly papers (and of those printed two or three times a week), plus one test week of each daily.",
     "planned": 826,
-    "read": 825
+    "read": 826
    },
    {
     "key": "daily_rest",
     "label": "Daily papers: the other days",
     "explain": "Only for daily papers whose test week shows prices changing from day to day.",
     "planned": 7872,
-    "read": 5253
+    "read": 5303
    }
   ]
  },
  "rereads": {
-  "queued": 12324,
-  "done": 12248,
-  "ca_done": 12051,
-  "other_done": 197
+  "queued": 12593,
+  "done": 12561,
+  "ca_done": 12098,
+  "other_done": 463
  },
  "other": {
   "sites": {
    "adv": {
-    "prepared": 3494,
-    "read": 3145,
-    "planned": 19284,
-    "downloaded": 17845,
-    "batches": 186,
-    "batches_staged": 176,
-    "per_day": 5541,
-    "days_left": 0.3
+    "prepared": 6512,
+    "read": 5649,
+    "planned": 21336,
+    "downloaded": 19252,
+    "batches": 224,
+    "batches_staged": 222,
+    "per_day": 4246,
+    "days_left": 0.5
    },
    "unl": {
-    "prepared": 919,
-    "read": 629,
+    "prepared": 1535,
+    "read": 1491,
     "planned": 9715,
     "downloaded": 4202,
     "batches": 35,
     "batches_staged": 34,
-    "per_day": 3263,
-    "days_left": 1.7
+    "per_day": 1085,
+    "days_left": 5.1
    }
   },
-  "prepared": 4413,
-  "read": 3774,
-  "planned": 28999,
-  "downloaded": 22047,
-  "batches": 221,
-  "batches_staged": 210
+  "prepared": 8047,
+  "read": 7140,
+  "planned": 31051,
+  "downloaded": 23454,
+  "batches": 259,
+  "batches_staged": 256
  },
  "found": {
-  "issues_read": 38002,
-  "issues_with_local": 17159,
+  "issues_read": 41432,
+  "issues_with_local": 18949,
   "towns_with_local": 70,
-  "price_rows": 266004,
+  "price_rows": 287538,
   "by_source": {
-   "ca": 15034,
-   "other": 2125
+   "ca": 15094,
+   "other": 3855
   },
-  "town_weeks": 32798,
-  "town_weeks_with_local": 12281,
+  "town_weeks": 35595,
+  "town_weeks_with_local": 13978,
   "towns_with_paper": 75
  },
  "unavailable": [
