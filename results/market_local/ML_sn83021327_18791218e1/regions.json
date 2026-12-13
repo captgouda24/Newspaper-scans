@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn83021327_18791218e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9726,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.874,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:txdn:batch_txdn_audi_ver01:data:sn83021327:0020029712A:1879121801:0312"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8145,
+   "ocr_real_words": 0.855,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.064,
+   "ocr_q": 0.833,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:txdn:batch_txdn_audi_ver01:data:sn83021327:0020029712A:1879121801:0313"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11139,
+   "ocr_real_words": 0.842,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.826,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:txdn:batch_txdn_audi_ver01:data:sn83021327:0020029712A:1879121801:0314"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9665,
+   "ocr_real_words": 0.843,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.822,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:txdn:batch_txdn_audi_ver01:data:sn83021327:0020029712A:1879121801:0315"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83021327_18791218_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.427,
+    0.226,
+    0.546,
+    0.339
+   ],
+   "ocr_hint": "Batter, c. Eggs, 2.c\nGrain. Corn, ,75e. Oats,\nnnghk, OOn. .Wheat, $1.20 Fod Fodder, -\nder, Fodder, $1.50 per hundred. Hay, $1.25\nChickens, $2.50 per dozen. Po P",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn83021327_18791218_e1_s03",
+    "box": [
+     0.855,
+     0.743,
+     0.974,
+     0.888
+    ],
+    "ocr_hint": "CHICAGO MARKETS.\nChicago, Diinber IC. rT-1: c-TU\nDroten' Juunuil r- port a euMle rtitj't\n4'M); thipuieut 500: ina'k-t qiutt fcn 1\nuuthngdl: fr'KIeH!l)o week; tw",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
