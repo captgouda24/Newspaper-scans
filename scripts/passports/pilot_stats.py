@@ -37,7 +37,7 @@ print(f"\nTotals: {tot['frames']} frames, {tot['apps']} applications, raw {tot['
       f"(${tot['cost']/tot['apps']:.4f}/application, ${tot['cost']/tot['frames']:.4f}/frame)")
 apps_per_frame = tot["apps"] / tot["frames"]
 dl = st.mean(tot["dl_s"])
-cyc = max(1.6, dl)  # one request every >=1.6 s (transfer is shorter than the gap)
+cyc = 1.64  # measured wall-clock cycle per frame (frame file mtimes, roll 2540: 602 frames in 984 s); transfer ~0.35 s
 print(f"\nExtrapolation to {F:,} frames (1915-Mar 1925):")
 print(f"- applications ≈ {F*apps_per_frame:,.0f} (at {apps_per_frame:.2f} per frame)")
 for k in (1, 3):
