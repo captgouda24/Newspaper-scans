@@ -335,3 +335,8 @@ the other page_images shards above.
 | `data/portal/sc/sample.tsv.gz` | 191,052 bytes | `718e47addb0e248f` | `state_scrape.py sample --site sc`: 13,295 issues, 154 papers (not on CA: 2,343 in 1870-1922, 62 before) | as above |
 | `data/portal/sc_titles.tsv` | 27,754 bytes | `71f77093d006ab21` | One row per SC title (columns as fl_titles.tsv; GNIS coordinates): 154 titles, 32 not on CA (27 with 1870-1922 issues) | as above |
 | HF `portal/fl/`, `portal/sc/` (`page_images/`, `ocr/`, `regions/`, `done/`) | growing (append-only shards): first shards on HF 2026-12-13, sc `20261213-095012_00000`, fl `20261213-100747_00000` | n/a (append-only shards) | `state_scrape.py fetch` on Actions (`scrape_portals.yml`, sites fl/sc; main since 2026-12-13, batch merge): shards in the `portal/tx/` schema. The 2026-12-13 test shards (50 issues a site) were written locally only and deleted | HF `captgouda24/newspaper-ads-data` (public) |
+
+## Weather persistence statistics (added 2026-12-13, branch claude/model-data)
+| File | Size | sha256 (first 16) | Content | Branch |
+|---|---|---|---|---|
+| `output/model_data/weather_persistence.csv` | 6362 bytes, 90 rows | `c6032d312b3bc167` | Pooled lag-1 autocorrelation of growing-season weather (KS NE IA OH MI MO): claude/gaez county panel 1870-1920, NOAA paleo LBDP climate-division JJA PMDI (CDiv-LBDP-PMDI-v1.0.txt, 210-1978) and USHCN v2.5 raw station Apr-Sep precipitation/tavg 1850-1922 (both public domain, downloaded 2026-12-13, not stored). `scripts/model_data/weather_persistence.py`; see notes/model_data_inventory.md §1.4. Our output | claude/model-data |
