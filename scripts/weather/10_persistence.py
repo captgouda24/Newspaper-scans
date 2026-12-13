@@ -2,7 +2,7 @@
 
 For each state (AHCB state_terr) and variable: pooled within-county AR(1) and AR(2) on county-demeaned values
 (x_ct - mean_c), counties alive in consecutive years (same AHCB version). Reports rho1 (AR(1) slope), the AR(2)
-coefficients (b1, b2) with a county-clustered t-stat on b2, n obs and counties; plus rho1 of the state-mean series.
+coefficients (b1, b2) with a year-clustered t-stat on b2 (cross-county correlation within a year is the main dependence), n obs and counties; plus rho1 of the state-mean series.
 Within-county AR(1) with T years has Nickell bias of about -(1+rho)/T (T=28 -> about -0.04).
 Periods: ppt/temp PRISM 1895-1922; ppt/temp station-based 1850-1894 (counties with a station within 50 km);
 PDSI LBDA v3 1800-1899 (tree-ring) and 1900-1922 (instrumental), and 1800-1922.
@@ -26,12 +26,12 @@ def fit(d, v):
     if len(b) > 50:
         X = b[["l1", "l2"]].values; yv = b.x.values
         XtX = X.T @ X; beta = np.linalg.solve(XtX, X.T @ yv); e = yv - X @ beta
-        # county-clustered sandwich
+        # year-clustered sandwich (counties in a year share one weather shock, so county clustering overstates t)
         S = np.zeros((2, 2))
-        for _, idx in b.groupby("vid").indices.items():
+        for _, idx in b.groupby("year").indices.items():
             u = X[idx].T @ e[idx]; S += np.outer(u, u)
         Vb = np.linalg.inv(XtX) @ S @ np.linalg.inv(XtX)
-        out.update(b1=beta[0], b2=beta[1], t_b2=beta[1] / np.sqrt(Vb[1, 1]), n2=len(b))
+        out.update(b1=beta[0], t_b1=beta[0] / np.sqrt(Vb[0, 0]), b2=beta[1], t_b2=beta[1] / np.sqrt(Vb[1, 1]), n2=len(b))
     st = d.groupby("year")[v].mean()
     st = st.reindex(range(st.index.min(), st.index.max() + 1))
     z = st - st.mean()
