@@ -10,6 +10,8 @@ Writes (repo-relative):
                                                    town, county, pages 1870-1922, CA overlap and gap years)
   data/sources/iowa_advantage_title_years.csv.gz   pages per title-year (browse facets), 1870-1922
   data/sources/iowa_directory_matches.csv          the owner's directory map markers -> host found (or not)
+  data/sources/iowa_newer_platform_archives.csv    archives only on *.historyarchives.online (Cloudflare): moved
+                                                   hosts, directory links and markers with no older-platform host
   data/portal/adv_ia/titles.tsv                    adv_scrape.py inventory format (host, pub_id, title, y0, y1, pages)
   data/portal/adv_ia/iowa_digitized_newspapers.csv (host, title, town, county) as adv_scrape.py's sample() reads
   data/portal/adv_ia/gap_town_years.csv            town-years 1870-1922 with an Advantage paper and no CA issue
@@ -30,13 +32,16 @@ STAGED_SHARE = 0.46            # NE adv: 3,494 staged of ~7,600 fetched issues (
 COST_PER_STAGED = 0.0125       # NE adv done records: mean $ per staged issue (reader + Haiku screen)
 PAGES_STAGED_PER_ISSUE = 4669 / 3494
 MB_PER_STAGED_PAGE = 4950 / 4669   # 1-bit PNG, NE adv staging
-NON_NEWS = re.compile(r"(?i)\b(year ?books?|annuals?|census|director(y|ies)|plat|atlas|cemeter|obituar|minutes|"
-                      r"scrap ?books?|catalog|yearly|school board|proceedings|church records|marriage|births?|deaths?|"
-                      r"photograph|photos?|postcards?|maps?|histor(y|ies) of|history book|abstract|tax list|"
-                      r"index|newsletter|programs?|bulletin|calendar|journal of the|commencement|school records|"
-                      r"class of|alumni|souvenir|biograph)")
-COLLEGE = re.compile(r"(?i)college|university|seminary|academy|high school|student|campus|collegian|"
-                     r"normal school|\bhs\b")
+NON_NEWS = re.compile(r"(?i)\b(year ?books?|annuals?|census|director(y|ies)|plat ?books?|atlas|sectional map|maps?|"
+                      r"cemetery|obituar(y|ies)|minutes|scrap ?books?|catalogs?|proceedings|church records|"
+                      r"marriages?|births?|deaths?|photographs?|photos?|postcards?|history of|historical book|"
+                      r"biographical|newsletters?|programs?|calendar|alumni|souvenir|artifacts|diar(y|ies)|"
+                      r"past and present|assessor|docket|board of education|jubilee|exposition|statistics and "
+                      r"biography|phone books?)\b")
+COLLEGE = re.compile(r"(?i)\b(college|university|seminary|academy|high school|student|campus|collegian|cornellian|"
+                     r"simpsonian|cosmos|royal purple|red and white|central ray|the ray)\b")
+COLLEGE_HOSTS = {"coecollege", "cornellcollege", "centralcollege", "bvu", "morningside", "uiucollegian",
+                 "northwestern", "drakelib", "simpson", "grinnell", "luther", "wartburg", "dordt", "graceland"}
 
 
 def slug(s):
@@ -60,6 +65,31 @@ def wr(p, rows, cols=None, delim=","):
         w.writeheader(); w.writerows(rows)
 
 
+TITLE_NOT_TOWN = {"western", "eastern", "northern", "southern", "central", "republican", "democrat", "union", "star",
+                  "eagle", "news", "journal", "times", "call", "record", "banner", "observer", "herald", "enterprise",
+                  "leader", "echo", "press", "weekly", "daily", "iowa", "the", "independent", "advocate", "gazette",
+                  "tribune", "sun", "chief", "register", "reporter", "review", "county", "and", "argus", "free"}
+HOST_NOISE = re.compile(r"(county|public|library|memorial|ia|iowa|pl)$")
+
+
+def guess_town(title, host, gz):
+    words = re.findall(r"[A-Za-z.]+", title)
+    for n in range(min(3, len(words)), 0, -1):
+        for i in range(len(words) - n + 1):
+            ws = words[i:i + n]
+            if all(w.lower().strip(".") in TITLE_NOT_TOWN for w in ws):
+                continue
+            if gz.get(slug(" ".join(ws))):
+                return gz[slug(" ".join(ws))][0]["name"]
+    h = host.split(".")[0]
+    while True:
+        h2 = HOST_NOISE.sub("", h)
+        if h2 == h:
+            break
+        h = h2
+    return gz[h][0]["name"] if gz.get(h) else ""
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--run", required=True)
@@ -78,6 +108,9 @@ def main():
                 gz[slug(r["name"])].append(r)
 
     # ------------------------------------------------ hosts
+    prior_names = set()
+    if (ROOT / "data/sources/advantage_archives_iowa.csv").exists():
+        prior_names = {r["site"].strip().lower() for r in rd(ROOT / "data/sources/advantage_archives_iowa.csv")}
     probe = rd(run / "probe.tsv", delimiter="\t")
     for r in probe:
         if r["status"] in ("401", "403"):
@@ -125,8 +158,9 @@ def main():
             v = ia_ca.get(r["lccn"])
             if v:
                 y = int(r["date"][:4])
-                ca_ty[(slug(v["city"]), y)] += 1
-                ca_town_titles[slug(v["city"])].add(r["lccn"])
+                for c in v["city"].split(";"):         # "denison;dow city": the paper serves both towns
+                    ca_ty[(slug(c), y)] += 1
+                    ca_town_titles[slug(c)].add(r["lccn"])
     N["ca_iowa_titles"] = len(ia_ca)
     N["ca_iowa_towns_1870_1922"] = len({t for t, y in ca_ty if Y0 <= y <= Y1})
     N["ca_iowa_town_years_1870_1922"] = sum(1 for t, y in ca_ty if Y0 <= y <= Y1)
@@ -138,10 +172,18 @@ def main():
         towns = [x for x in (t.get("towns") or "").split(";") if x]
         town_raw = towns[0] if towns else ""
         town = town_raw.replace("_", " ").replace("-", " ").strip()
-        g = gz.get(slug(town), [])
         state = (t.get("state") or "").split(";")[0]
+        named = bool(towns)
+        if not named and t["in_period"] == "1" and t.get("browse_count"):
+            # page files named like "scan_19180103_19191225_0047a" (no state/town): the host's state, and the town
+            # from the title (longest run of words that is an Iowa place) or from the host name
+            state = host_state(t["host"]) or ("iowa" if t["host"].split(".")[0] in prior_names
+                                              or re.search(r"\bIowa\b", t["site_title"]) else "")
+            town = guess_town(t["title"], t["host"], gz) if state == "iowa" else ""
+        g = gz.get(slug(town), [])
         kind = ("not newspaper" if NON_NEWS.search(t["title"]) else
-                "student/college paper" if COLLEGE.search(t["title"]) else "newspaper")
+                "student/college paper" if (COLLEGE.search(t["title"]) or t["host"].split(".")[0] in COLLEGE_HOSTS)
+                else "newspaper")
         span = int(t["y1"]) - int(t["y0"]) + 1
         thin = int(t["pages"]) < 100 or int(t["pages"]) / span < 50
         ca_years = sorted(y for y in yrs if ca_ty.get((slug(town), y)))
@@ -152,13 +194,22 @@ def main():
                           lon=(g[0]["lon"] if g else ""), language=t.get("language", ""), kind=kind,
                           thin=int(thin), pages_1870_1922=sum(yrs.values()), years_1870_1922=len(yrs),
                           first_year=min(yrs) if yrs else "", last_year=max(yrs) if yrs else "",
-                          ca_town=int(slug(town) in ca_town_titles), ca_years=len(ca_years), gap_years=len(gap_years)))
+                          ca_town=int(slug(town) in ca_town_titles), page_names=("town/date" if named else
+                                                                                  "scan names" if t.get("browse_count")
+                                                                                  else ""), ca_years=len(ca_years), gap_years=len(gap_years)))
         for y, p in sorted(yrs.items()):
             ty_rows.append(dict(host=t["host"], pub_id=t["pub_id"], year=y, pages=p,
                                 ca_issues_in_town=ca_ty.get((slug(town), y), 0)))
 
     # ------------------------------------------------ scope: Iowa newspapers with 1870-1922 pages
-    use = [r for r in trows if r["state"] == "iowa" and r["kind"] != "not newspaper" and r["pages_1870_1922"] > 0]
+    mc = {slug(r["city"]) for r in rd(ROOT / "data/market_cities.csv") if r["state"] == "Iowa" and r["exclude"] == "1"}
+    for r in trows:
+        r["market_city"] = int(r["state"] == "iowa" and slug(r["town"]) in mc)
+    N["market_city_titles_left_out"] = sum(1 for r in trows if r["market_city"] and r["pages_1870_1922"] > 0)
+    # scope: Iowa newspapers with pages 1870-1922, outside the market cities the CA reading also leaves out
+    # (data/market_cities.csv exclude=1: Sioux City)
+    use = [r for r in trows if r["state"] == "iowa" and r["kind"] != "not newspaper" and r["pages_1870_1922"] > 0
+           and not r["market_city"]]
     news = [r for r in use if r["kind"] == "newspaper"]
     elig = [r for r in news if not r["thin"]]
     other_state = [r for r in trows if r["state"] and r["state"] != "iowa" and r["pages_1870_1922"]]
@@ -193,6 +244,7 @@ def main():
     gapset = set(gap_ty)
     eligk = {(x["host"], x["pub_id"]) for x in elig}
     m_all = m_gap = pg_all = pg_gap = 0
+    layers = collections.Counter()      # issues by claim layer: 1 one per paper-year, 2 quarterly, 3 other months
     best = collections.defaultdict(float)          # (town, year) -> issues of the town's fullest paper (gap years)
     for r in ty_rows:
         k = (r["host"], r["pub_id"])
@@ -204,10 +256,15 @@ def main():
         months = min(12.0, iss)
         ppi = p / iss if iss else PAGES_PER_ISSUE
         m_all += months; pg_all += months * ppi
+        for L, v in ((1, min(1.0, months)), (2, min(3.0, max(0.0, months - 1))), (3, max(0.0, months - 4))):
+            layers[L] += v
         if (t["town"], y) in gapset:
             m_gap += months; pg_gap += months * ppi
             best[(t["town"], y)] = max(best[(t["town"], y)], min(52.0, iss))
     w_extra = sum(max(0.0, b - min(12.0, b)) for b in best.values()) * OPEN_SHARE
+    N["monthly_issues_by_layer"] = {L: round(v) for L, v in sorted(layers.items())}
+    N["monthly_issues_by_layer_fetch_days"] = {L: round(v * REQ_MONTHLY * SEC_PER_REQ / 86400, 1)
+                                               for L, v in sorted(layers.items())}
     N["monthly_issues_all"] = round(m_all)
     N["monthly_issues_gap"] = round(m_gap)
     N["monthly_pages_all"] = round(pg_all)
@@ -229,9 +286,9 @@ def main():
     # ------------------------------------------------ directory markers (owner's browser copy)
     drows = []
     if a.markers:
-        live_names = {r["name"]: r for r in hrows}
+        live_names = {r["name"]: r for r in hrows if r["state_from_pages"] in ("iowa", "")}   # not other states
         archive_of = collections.defaultdict(list)
-        for r in hrows:
+        for r in live_names.values():
             archive_of[slug(re.sub(r"(?i)digital archives of (the )?|::.*", "", r["archive_name"]))].append(r["name"])
         dir_hosts = [re.match(r"https?://([a-z0-9-]+)\.", l).group(1) for l in open(a.dir_hosts) if l.strip()] \
             if a.dir_hosts else []
@@ -247,6 +304,13 @@ def main():
                 for suf in ("", "ia", "iowa", "publiclibrary", "library", "historicalsociety", "county"):
                     if town + suf in live_names:
                         hit, how = [town + suf], "host name"; break
+            if not hit:      # every word of the town part (>= 4 letters) in one host name: fondaandnewell -> newellfonda
+                ws = [slug(w) for w in re.findall(r"[A-Za-z]+", re.sub(r"(?i)\b(public|community|free|city|memorial|"
+                      r"carnegie|township|library|libraries|historical|association|society|museum|genealogical|"
+                      r"heritage|center|foundation|inc|the|of|and|soc|county)\b", " ", m)) if len(w) >= 4]
+                c = [n for n in live_names if ws and all(w in n for w in ws)]
+                if c:
+                    hit, how = c, "town words in host name"
             if not hit:
                 c = [n for k, v in archive_of.items() if town and len(town) > 3 and town in k for n in v]
                 if c:
@@ -258,7 +322,30 @@ def main():
         N["markers"] = len(drows)
         N["markers_matched"] = dict(collections.Counter(r["platform"] for r in drows))
 
+    # ------------------------------------------------ newer platform (needs Advantage's permission past Cloudflare)
+    nrows = []
+    for r in hrows:
+        if r["klass"] == "moved_newer":
+            nrows.append(dict(archive=r["name"], newer_host=f"{r['name']}.historyarchives.online", evidence=
+                              "older host answers 301 to the newer platform", older_platform="moved (301)"))
+    have = {x["archive"] for x in nrows}
+    live = {r["name"] for r in hrows if r["klass"] in ("live", "restricted")}
+    if a.dir_hosts:
+        for l in open(a.dir_hosts):
+            m = re.match(r"https?://([a-z0-9-]+)\.", l.strip())
+            if m and m.group(1) not in have and m.group(1) not in live:
+                nrows.append(dict(archive=m.group(1), newer_host=f"{m.group(1)}.historyarchives.online", evidence=
+                                  "linked by the directory; not found on the older platform", older_platform="none"))
+                have.add(m.group(1))
+    for d in drows:
+        if d["platform"] == "unmatched":
+            nrows.append(dict(archive=d["marker"], newer_host="", evidence="directory map marker; no host found on "
+                              "the older platform under its name or town (newer-only, or a name we did not guess)",
+                              older_platform="none found"))
+    N["newer_platform_archives"] = dict(collections.Counter(x["older_platform"] for x in nrows))
+
     # ------------------------------------------------ write
+    wr("data/sources/iowa_newer_platform_archives.csv", nrows)
     wr("data/sources/iowa_advantage_hosts.csv", hrows)
     wr("data/sources/iowa_advantage_titles.csv", trows)
     wr("data/sources/iowa_advantage_title_years.csv.gz", ty_rows)
