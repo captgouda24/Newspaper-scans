@@ -1,0 +1,102 @@
+{
+ "issue": "ML_sn90068958_18500330e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8169,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.927,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8531,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9261,
+   "ocr_real_words": 0.865,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.862,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9334,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn90068958_18500330_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.428,
+    0.631,
+    0.57,
+    0.816
+   ],
+   "ocr_hint": "Wheat per bushel. a 90\nFlour per barrel ......... .5 DO\nCom per bushel ...32\nOats per bushel. ...25\nButter per pound 111111.1 ....8\nEggs per dozen ......... ...",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00432,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
