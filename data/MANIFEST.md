@@ -773,3 +773,43 @@ Notes: `notes/weather.md`. Scripts: `scripts/weather/01-11`. HF paths are in the
 | `data/weather/climdiv/climdiv_div_month_1895_1922.parquet`, `county_year_climdiv.parquet` | 1.3 MB, 4.8 MB | n/a | nClimDiv division-month (mm, deg C) and area-weighted county-year (`05_climdiv.py`) |
 | `data/weather/r20c/20crv3_conus_monthly_1836_1922.nc`, `county_year_20cr.parquet` | 18 MB, 10 MB | n/a | 20CRv3 CONUS subset (C, mm/month) and county-year (`06_20cr.py`) |
 | `data/weather/coverage_by_decade.csv`, `coverage_by_state_decade.csv`, `persistence_state.csv`, `persistence_us.csv` | <0.1 MB | n/a | Coverage and persistence tables (`10_persistence.py`, `11_coverage.py`) |
+
+## Entry and surplus sources (branch `claude/entry-surplus`, 2026-12-13; see `notes/entry_surplus.md`)
+
+Git (branch `claude/entry-surplus`):
+| File | Size | Source / how produced |
+|---|---|---|
+| `data/surplus/surplus_sources.csv`, `data/surplus/terminal_sources.csv` | <20K | Hand-built catalogues of county surplus-shipment tables (MO, NE, OK; KS/IA/IL/AR checked) and terminal exchange reports; IA ids, leaves, printed pages; from IA advancedsearch + full-text search (archive.org/services/search/beta/page_production, fts backend), 2026-12-13 |
+| `data/entry/ia_grain_dealers_journal_items.csv`, `data/entry/ia_american_elevator_grain_trade_items.csv` | ~200K | IA scrape API (`identifier:grain-feed-journals_*`, `identifier:american-elevator-and-grain-trade_*`), all issues 1882-1949 with dates and image counts; `scripts/entry_surplus/iacoll.py` |
+| `data/surplus/ocr/*.pages.jsonl.gz`, `data/entry/ocr/*.pages.jsonl.gz` | 6.6M | Per-leaf IA OCR (hOCR searchtext + pageindex, or djvu.xml words) of the 22 volumes below; `scripts/entry_surplus/iagrep.py` cache, rebuilt per page |
+| `data/surplus/pilot_missouri_1903.csv` | 15K | 180 values, 4 counties, MO BLS 26th report leaves 25-26, transcribed by Claude from page images |
+| `data/entry/pilot_iowa_regular_dealers_1903.csv` | 3K | 28 rows, Iowa regular-dealer directory 1903 leaf 12 (CNW), transcribed by Claude from the page image |
+| `data/entry/journal_dateline_counts.csv` | small | "Town, St.—" news-item counts per GDJ/AEGT issue and state, with entry/exit keyword counts; `scripts/entry_surplus/datelines.py` on the OCR below |
+| `data/surplus/hf_pdf_sha256.txt` | 3K | full SHA-256 and byte size of each PDF on HF |
+
+Hugging Face `captgouda24/newspaper-ads-data` (public; every item is a pre-1923 US public document scanned by Google/UMich, UIUC, UIC or Princeton and served by the Internet Archive; `scripts/entry_surplus/dlpdf.py scripts/entry_surplus/vols.tsv OUT`):
+| File | Size | SHA-256 (prefix) |
+|---|---|---|
+| `surplus/missouri/annualreport04missgoog.pdf` | 22.3 MB | `0c1afcc576ed648a` |
+| `surplus/missouri/annualreport06servgoog.pdf` | 14.4 MB | `440405e976e660e4` |
+| `surplus/missouri/annualreport07servgoog.pdf` | 7.5 MB | `82c45ed713ccca43` |
+| `surplus/missouri/annualreport06missgoog.pdf` | 20.2 MB | `72175e237af4d0d6` |
+| `surplus/missouri/annualreport04servgoog.pdf` | 41.9 MB | `5eade84816f6a04e` |
+| `surplus/missouri/annualreportbur00inspgoog.pdf` | 30.6 MB | `59a807c8be4feca6` |
+| `surplus/missouri/annualreport3839miss.pdf` | 55.0 MB | `1a0a5a95aebc4d11` |
+| `surplus/nebraska/annualreport1899nebr.pdf` | 42.7 MB | `60a135bea2765df7` |
+| `surplus/nebraska/biennialreportb11statgoog.pdf` | 5.0 MB | `7c0e6454b3bfdfa7` |
+| `surplus/nebraska/biennialreportb14statgoog.pdf` | 4.2 MB | `98a281e1903656ad` |
+| `surplus/oklahoma/oklahomaindextos21unit.pdf` | 54.8 MB | `f0417d1bbf529af7` |
+| `entry/directories/officialdirector1903unse.pdf` | 7.9 MB | `748e90e4a5df069f` |
+| `entry/directories/polksflourmillgr00chic.pdf` | 84.8 MB | `4c784f52152275e8` |
+| `surplus/terminal/annualstatemento00merc_0.pdf` | 10.4 MB | `7aa0ea26fa572040` |
+| `surplus/terminal/annualstatement03louigoog.pdf` | 11.2 MB | `54a7402f77cecd0f` |
+| `surplus/terminal/annualstatement00louigoog.pdf` | 25.8 MB | `ff6ee91e9ee4bc43` |
+| `surplus/terminal/annualstatemento00merc.pdf` | 14.1 MB | `3eff9adf1e7b1811` |
+| `surplus/terminal/annualstatement05louigoog.pdf` | 42.8 MB | `a1f2b85423c7bc25` |
+| `surplus/terminal/annualstatement06louigoog.pdf` | 24.3 MB | `a3c448397a23e0ec` |
+| `surplus/terminal/annualreportoftr1187unse.pdf` | 12.1 MB | `48f2aa2a9b4b6666` |
+| `surplus/terminal/eleventhannualre00omahrich.pdf` | 9.7 MB | `f8a2e49aba7490b9` |
+| `surplus/terminal/annualreportofmi00cham.pdf` | 23.3 MB | `fa22cd5e6b0f711d` |
+| `entry/journals_ocr/{ia_id}_hocr_searchtext.txt.gz` + `_hocr_pageindex.json.gz` (2,104 files, 1,052 issues) | 168 MB | per-file (IA-served); *Grain Dealers' Journal* 1898-1922 (IA `grain-feed-journals_*`) and *American Elevator and Grain Trade* 1882-1922 (IA `american-elevator-and-grain-trade_*`), UIC scans, pre-1923 public domain; `scripts/entry_surplus/dljournals.py`, retrieved 2026-12-13 |
