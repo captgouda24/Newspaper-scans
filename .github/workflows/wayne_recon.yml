@@ -1,0 +1,43 @@
+# City of Wayne, Nebraska newspaper archive (https://newspapers.cityofwayne.org:8443), 1870-1922 issues, collected
+# politely on GitHub's runners (port 8443 is not reachable from cloud sessions). Code: .github/scripts/wayne_*.py on
+# branch claude/wayne-archive (checked out by the job); results and state are committed to that branch, files go to the
+# PRIVATE Hugging Face dataset captgouda24/newspaper-scans-data under wayne/. Owner decision 2026-12-13 (terms on
+# https://www.cityofwayne.org/629/Newspapers accepted). Needs the repository secret HF_TOKEN.
+# Recon: push a commit to the branch that changes .github/wayne_recon_trigger (lines starting http = extra start URLs).
+name: wayne_recon
+
+on:
+  push:
+    branches: [claude/wayne-archive]
+    paths: [.github/wayne_recon_trigger]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: wayne-recon
+  cancel-in-progress: false
+
+jobs:
+  recon:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+      HF_HUB_DISABLE_PROGRESS_BARS: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: claude/wayne-archive
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q huggingface_hub requests
+      - run: python3 -I .github/scripts/wayne_recon.py $(grep '^http' .github/wayne_recon_trigger || true)
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f output/wayne_recon
+          git commit -qm "wayne: recon responses (Actions run ${{ github.run_id }})" || exit 0
+          for k in 1 2 3 4; do git pull -q --rebase origin claude/wayne-archive && git push -q origin HEAD:claude/wayne-archive && break; sleep 15; done
