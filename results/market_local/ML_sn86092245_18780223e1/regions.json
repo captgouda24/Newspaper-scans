@@ -1,0 +1,93 @@
+{
+ "issue": "ML_sn86092245_18780223e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7789,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.006,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wvu:batch_wvu_floyd_ver01:data:sn86092245:00414186580:1878022301:0099"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4843,
+   "ocr_real_words": 0.803,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.775,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wvu:batch_wvu_floyd_ver01:data:sn86092245:00414186580:1878022301:0100"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6960,
+   "ocr_real_words": 0.823,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.802,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wvu:batch_wvu_floyd_ver01:data:sn86092245:00414186580:1878022301:0101"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 9248,
+   "ocr_real_words": 0.845,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.81,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wvu:batch_wvu_floyd_ver01:data:sn86092245:00414186580:1878022301:0102"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn86092245_18780223_e1_s04",
+    "box": [
+     0.451,
+     0.158,
+     0.592,
+     0.483
+    ],
+    "ocr_hint": "CINOINNATI. \u2014 Flour\u2014Fancy, $6 2507: spring,\n8V*5 50: patient, $7 2508 25; family, $5 2.504 75;\n\u2022u;x.rOne, $3 7504; low gradts, ($30.1 60. Rye\nflour, 18 2503 60.",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ }
+}

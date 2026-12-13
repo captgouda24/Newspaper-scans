@@ -1,0 +1,119 @@
+{
+ "issue": "ML_unl2016270206_19070620e1",
+ "pages": [
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3262,
+   "ocr_real_words": 0.943,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.947,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2F2016270206%2F00000000022%2F1907062001%2F0420.jp2"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6258,
+   "ocr_real_words": 0.856,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.844,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2F2016270206%2F00000000022%2F1907062001%2F0421.jp2"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "unl2016270206_19070620_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.099,
+    0.211,
+    0.234,
+    0.346
+   ],
+   "ocr_hint": "Corn 27.5\nWheat IS. 7\nOats 35.6\nBarley 32.7\nRye 27.0\nAlfalfa 2.7t\nPotatoes 93. 0\nSpeltz 35.0\nWild hay 1.0",
+   "distant_hint": false
+  },
+  {
+   "page_id": "unl2016270206_19070620_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.235,
+    0.198,
+    0.368,
+    0.344
+   ],
+   "ocr_hint": "Land at $5 to $150 per Acre\nCorn 37.0\nWheat 16.4\nOats 2S.2\nBarley 25.0\nRye 20.0\nAlfalfa 3.8t\nPotatoes 80.0\nSpeltz 23.9\nWild hay 1.5",
+   "distant_hint": false
+  },
+  {
+   "page_id": "unl2016270206_19070620_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.773,
+    0.125,
+    0.92,
+    0.21
+   ],
+   "ocr_hint": "Corrected weekly by Martin ft T.o!,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "unl",
+  "host": "nebnewspapers.unl.edu",
+  "title_id": "unl2016270206",
+  "source_title_id": "2016270206",
+  "source_title": "The Plattsmouth journal",
+  "town": "Plattsmouth",
+  "state": "Nebraska",
+  "source_issue": "ML_2016270206_19070620e1",
+  "source_shard": "s20261212-121045_00018",
+  "pages": [
+   6,
+   7
+  ],
+  "page_urls": {
+   "6": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2F2016270206%2F00000000022%2F1907062001%2F0420.jp2/full/pct:75/0/default.jpg",
+   "7": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2F2016270206%2F00000000022%2F1907062001%2F0421.jp2/full/pct:75/0/default.jpg"
+  }
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 6,
+    "page_id": "unl2016270206_19070620_e1_s06",
+    "box": [
+     0.783,
+     0.847,
+     0.938,
+     0.976
+    ],
+    "ocr_hint": "Omaha markets Tuesday. This nearly\nwinds up the cattle shipping in this sec section -\ntion section for this season.\nFeel languid, weak, run-down? Head Headache?",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ]
+ }
+}
