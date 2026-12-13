@@ -163,3 +163,100 @@ anonymous account as "catalogue all yearbooks scanned on classmates.com") are mo
 commercial site; their status may change. The 1960 rows are kept (`year <= 1960`). `collection:yearbooks` also holds
 some non-yearbooks (Lowell Textile School newspaper, scrapbooks, 1840s–1870s *Southern Planter* issues): these fall
 to `newspaper`/`literary_magazine`/`yearbook_uncertain`.
+
+## KCHistory.org (Kansas City Public Library, Missouri Valley Special Collections) — `kchistory.csv`
+
+Script: `scripts/yearbooks/inventory/kchistory_inventory.py` (rerunnable; parses from cache).
+
+**Platform.** KCHistory runs on AM Digital's **Quartex** platform (not CONTENTdm or Islandora; no
+dmQuery or IIIF search API). The yearbook collection is collection 63 ("Yearbooks"; Item Type facet
+"Yearbook" = 1,166 records on 2026-12-13), linked from `/yearbooks` with one filter link per school.
+The list page is empty HTML filled in by JavaScript from `frontend-api.quartexcollections.com`, which
+requires a bearer token the page embeds. **We did not use that API** (using the page's embedded token
+from a script was judged out of bounds); everything below uses ordinary public pages.
+
+**Route used.**
+1. `robots.txt` (allows everything except /login and /cms) points to `/sitemap.xml`, a sitemap index
+   of 18 `sitemap_urls?type=DOCUMENT&skip=N&take=10000` files listing all ~173.6k document URLs.
+   The URL slug is the title, and every yearbook title has the form
+   `<School> Yearbook - <Annual name>` (e.g. `central-high-school-yearbook-the-centralian/…`), so we
+   keep the 1,170 URLs whose slug contains `yearbook`.
+2. Fetch each public detail page `/Documents/Detail/<slug>/<id>` once (1.2 s apart, cached gzipped).
+   The HTML embeds the record as JSON in `parentInfo.allMetadata` (Title, Description, Item Type,
+   Local Subject = school name, Subject, Date, Identifier such as `BarstowHS-1917`, rights) and the
+   page list `var viewerItems = [...]` (one entry per scanned page image, with pixel sizes).
+   The header `tag-group collections` gives the collection ("Yearbooks").
+3. Keep records with Item Type "Yearbook" or collection "Yearbooks"; the rest (e.g. an Eastern Star
+   roster, "Current Biography Yearbook", a 1955 principals' yearbook article) are logged as excluded.
+   Result: 1,170 candidates → **1,166 yearbooks**, exactly the site's Item Type "Yearbook" facet
+   count, so the slug filter misses nothing.
+
+**Parsing.**
+- `id` = Quartex document id; `url` = canonical detail URL; `title` as given (does not include year).
+- `year`: the Date field (`field_6`), which is the class year (descriptions read "Yearbook for the
+  1917 class of …"); a range "1923-1924" → 1924 (`date_field_range_end`); fallbacks: "class of YYYY"
+  in the description, then the Identifier.
+- `school` = Local Subject (`field_9`). `town`/`county`/`state` come from a hand-made school lookup
+  in the script (`state_source=school_lookup`): Kansas City MO schools → Jackson Co. (KC MO spans
+  Jackson/Clay/Platte; Clay/Platte used for Northland schools), Kansas City KS schools (Wyandotte,
+  Sumner, Washington, Rosedale, Schlagle, Harmon) → Wyandotte Co., KS; Johnson Co. KS (Shawnee
+  Mission, Olathe, Miege); a few outside the metro (St. Joseph, Marshall, Lawrence, Manhattan,
+  St. Louis CBC). "Kansas City High School" is Kansas City, KS (its Local Subject also lists
+  "Kansas City, Kansas Public Schools"); "Saint Mary's High School" town not determined. The lookup
+  tries every Local Subject value (some records list the district first).
+- `level`: all schools are high schools (incl. private K-12 schools whose annual is senior-class);
+  R. T. Coles flagged for checking.
+- `page_count` = number of image entries in `viewerItems`; 2 records are a single PDF with no page
+  images (Centralian 1924, Gleam 1904): page_count left blank and noted.
+- IA mirror check: one IA advancedsearch per annual name (`title:("<annual>") AND mediatype:texts AND
+  (Kansas OR Missouri OR "Kansas City")`); same-year hits are written to `notes` as
+  "possible IA copy: <identifier>". These are leads for dedupe, not verified matches.
+
+- Results (2026-12-13): 1,166 yearbooks, all high_school, 1,118 MO / 48 KS, class years 1898–2019,
+  207,694 pages. Class years 1910–1945: 291 yearbooks (280 MO, 11 KS), 45,967 pages; mostly Kansas
+  City MO public high schools (Central, Manual, Westport 36 each; Northeast 31; Lincoln 27; Southwest,
+  East, Paseo, Southeast) and William Chrisman (Independence, 32). 70 rows (25 in 1910–1945) have a
+  same-year IA lead, e.g. `centralian00cent`, `LHSAnnual1909`.
+
+## Newark Public Library yearbooks — `newark_pl.csv`
+
+Script: `scripts/yearbooks/inventory/newark_inventory.py` (rerunnable; parses from cache).
+
+**Route.** `npl.org/yearbooks/` ("Newark High School Yearbooks": "over 1000 yearbooks including all the
+public high school yearbooks owned by Newark Library, Essex County & the Newark Public Schools, as
+well as a small number of elementary, middle, Catholic and private yearbooks") has no listing of its
+own; its link goes to the **Internet Archive collection `newarkyearbooks`** ("Newark and Essex County
+Yearbooks", uploader NPL staff, parent collections `newarkpubliclibrary`, `americana`). So the
+NPL set is entirely IA-hosted: every row's `notes` says so, and these items will also appear in the IA
+inventory (dedupe on IA identifier = our `id`).
+
+1. IA scrape API `services/search/v1/scrape?q=collection:newarkyearbooks` (identifier, title, creator,
+   subject, date, year, imagecount, …) — 1,230 items on 2026-12-13.
+2. Most items are PDF uploads with no `imagecount` in search. For those we fetch
+   `archive.org/metadata/<id>` and then the tiny OCR derivative `<name>_hocr_pageindex.json.gz`
+   (one entry per page) to get `page_count` (noted "page_count from hocr_pageindex").
+   Result: 194 page counts from `imagecount`, 1,036 from the page index; none missing.
+   Rate limit ≥1 s; all responses cached. IA is slow (~3 s per request), so a cold run takes
+   about 1.5 h.
+
+**Parsing.**
+- `school` = IA `creator` (school name, sometimes misspelled as uploaded, e.g. "Malcom X Shabazz",
+  "Souih Side"); if absent, the first subject that looks like a school.
+- `town`: an IA subject that is exactly a town name (subjects are `[<town>, <school>, "Yearbooks"]`),
+  else a town name in creator/title; `county` Essex for Essex County towns; `state` NJ for all
+  (`state_source` = collection scope).
+- `year`: from the title (titles carry the class, e.g. "East Side High School Yearbook 1939-06",
+  "Athenaeum - Barringer Jan 1945"; Newark schools graduated January and June classes, so a school can
+  have two books per year: mid-year editions are noted); "1923-1924"-style ranges → end year; fallback
+  IA `year`/`date`.
+- `level`: regex on school/title (junior high/middle → junior_high; college/university/normal school →
+  college; high/academy/prep/vocational/tech → high_school; other "… School" → elementary, which in
+  Newark means K-8 grammar schools) plus a hand-checked override table in the script for misleading
+  names (Newark State Normal School, Fawcett School of Industrial Arts, Newark Technical School, etc.).
+- `doc_type`: `yearbook`; `school_magazine` for the 38 monthly Barringer *Acropolis* issues
+  (1916–1922) that NPL put in the collection; `yearbook_compilation` for 3 bound multi-year
+  "Newark High School Yearbook" volumes (1876–1900; year = first year, noted).
+- Results (2026-12-13): 1,230 items (1,111 high_school, 51 elementary, 35 junior_high, 31 college,
+  2 unknown); 154,091 pages. Graduation years 1910–1945: 278 items, of which 222 are high-school
+  yearbooks (20,814 pages). All are in Newark except Bloomfield Tech (34), Irvington Tech (5) and
+  Rutgers New Brunswick (3); 10 rows have no town in the metadata.

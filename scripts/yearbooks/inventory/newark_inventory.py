@@ -119,7 +119,7 @@ ESSEX = ["Newark", "East Orange", "West Orange", "South Orange", "Orange", "Bloo
          "Nutley", "Montclair", "Glen Ridge", "Irvington", "Maplewood", "Millburn", "Livingston",
          "Verona", "Cedar Grove", "Caldwell", "West Caldwell", "North Caldwell", "Essex Fells",
          "Roseland", "Fairfield", "West Essex", "Short Hills"]
-NON_ESSEX = {"Hillside": "Union", "Elizabeth": "Union", "Kearny": "Hudson", "Harrison": "Hudson",
+NON_ESSEX = {"New Brunswick": "Middlesex", "Hillside": "Union", "Elizabeth": "Union", "Kearny": "Hudson", "Harrison": "Hudson",
              "Jersey City": "Hudson", "Union": "Union"}
 
 
@@ -142,7 +142,12 @@ LEVEL_OVERRIDES = {
     "newark state normal school": ("college", "teacher-training normal school"),
     "newark school of physical education": ("college", "post-secondary physical-education school"),
     "fawcett school of industrial arts": ("college", "post-secondary art school"),
-    "newark technical school": ("unknown", "Newark Technical School (NJIT precursor; post-secondary?)"),
+    "newark technical school": ("college", "Newark Technical School = post-secondary precursor of Newark College of "
+                                "Engineering/NJIT (ids NewarkCollegeEngineering*); check"),
+    "newark public school of fine and industrial arts": ("college", "post-secondary art school (later Fawcett)"),
+    "beth israel hospital": ("college", "Beth Israel Hospital school of nursing annual"),
+    "our lady of good counsel": ("high_school", "Our Lady of Good Counsel (HS) assumed"),
+    "rutgers new brunswick": ("college", ""),
     "newark school of fashion and design": ("unknown", "vocational school; level unclear"),
     "prospect hill country day school": ("high_school", "private girls' school; senior-class yearbook assumed"),
     "miss whitman school": ("unknown", "private school; level unclear"),
@@ -160,7 +165,7 @@ def classify(school, title, subjects):
     s = " ".join([school or "", title or ""] + subjects).lower()
     if re.search(r"junior high|jr\.? high|middle school|intermediate", s):
         return "junior_high"
-    if re.search(r"\bcollege\b|university|normal school|seminary(?! high)", s) and "high" not in s:
+    if re.search(r"\bcollege\b|university|rutgers|hospital|normal school|nursing|seminary(?! high)", s) and "high" not in s:
         return "college"
     if re.search(r"high school|\bhigh\b|\bh\.?s\.?\b|academy|prep|preparatory|vocational|technical|\btech\b|"
                  r"arts high|science high", s):
@@ -223,7 +228,16 @@ def main():
         subjects = [s for s in as_list(it.get("subject"))]
         creator = "; ".join(as_list(it.get("creator")))
         title = it.get("title") or ""
-        school = creator or next((s for s in subjects if re.search(r"school|academy|high|prep", s, re.I)), "")
+        generic = {"schools", "yearbooks", "synagogues"} | {t.lower() for t in ESSEX + list(NON_ESSEX)}
+        named = [x for x in subjects if x.strip().lower() not in generic]
+        school = creator
+        if not school or school.lower() == "newark board of education":
+            m = re.match(r"(.+?)\s+(?:yearbook|class of)\b", title, re.I)
+            school = (m.group(1).strip() if m and re.search(r"school|high|academy|college", m.group(1), re.I)
+                      else (named[0] if named else school))
+        if not subjects and not creator:
+            m = re.match(r"(.+?)\s+yearbook\b", title, re.I)
+            school = m.group(1).strip() if m else ""
         town, tsrc = parse_town(subjects, creator, title)
         county = "Essex" if town in ESSEX else NON_ESSEX.get(town, "")
         year, ysrc = grad_year(it)
@@ -233,6 +247,15 @@ def main():
             notes.append(ov[1])
         elif level == "unknown":
             notes.append("level unclear from name")
+        doc_type = "yearbook"
+        if re.match(r"acropolis\b", title, re.I):
+            doc_type = "school_magazine"
+            notes.append("monthly school magazine issue, not a yearbook")
+        if re.search(r"\b1[89]\d\d\s*(;|-)\s*1[89]\d\d\b", title) and not re.search(r"-(0[1-9]|1[0-2])\b", title):
+            yrs = re.findall(r"\b1[89]\d\d\b", title)
+            if len(yrs) >= 2 and int(yrs[-1]) - int(yrs[0]) > 1:
+                doc_type = "yearbook_compilation"
+                notes.append(f"multi-year volume {yrs[0]}-{yrs[-1]}; year = first year")
         if re.search(r"\b(jan|june|feb)\b|-0[16]\b", title, re.I):
             notes.append("mid-year class edition" if re.search(r"\bjan|-01\b|feb", title, re.I) else "")
         if tsrc:
@@ -242,7 +265,7 @@ def main():
             "source": "newark_pl", "id": ident, "url": f"https://archive.org/details/{ident}", "title": title,
             "school": school, "town": town, "county": county, "state": "NJ", "year": year,
             "year_source": ysrc, "state_source": "collection (Newark & Essex County, NJ)", "level": level,
-            "doc_type": "yearbook", "page_count": pages or "",
+            "doc_type": doc_type, "page_count": pages or "",
             "contributor": "; ".join(as_list(it.get("contributor"))) or "Newark Public Library",
             "collection": "; ".join(as_list(it.get("collection"))), "query_hits": f"collection:{COLLECTION}",
             "notes": "; ".join(n for n in notes if n),
