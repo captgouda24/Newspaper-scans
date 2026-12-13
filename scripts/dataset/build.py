@@ -206,16 +206,22 @@ def duplicate_reports(df):
     (commodity, grade, price text) keys are at least DUP_SHARE in an earlier report of the same issue (by page, then
     report number) duplicates it; the first copy is not flagged, so dropping flagged rows keeps one. Returns a
     DataFrame issue, report, duplicate_of_report (the earlier copy's report number) for the duplicates only."""
-    d = df[["issue", "page_seq", "report", "row", "commodity_text", "grade_text", "price_text"]]
-    d = d[d.price_text.notna() & (d.price_text.astype("string").str.strip() != "")]
     out = []
+    ok = df.price_text.notna() & (df.price_text.astype("string").str.strip() != "")
+    # only issues with two or more reports of >= DUP_MIN_ROWS priced rows can hold a duplicate (keeps memory low)
+    n = df.loc[ok].groupby(["issue", "report"]).size()
+    n = n[n >= DUP_MIN_ROWS].reset_index()
+    cand = set(n.issue[n.issue.duplicated(keep=False)])
+    d = df.loc[ok & df.issue.isin(cand), ["issue", "page_seq", "report", "commodity_text", "grade_text", "price_text"]]
     if d.empty:
         return pd.DataFrame(columns=["issue", "report", "duplicate_of_report"])
     k = (d.commodity_text.map(norm_text) + "|" + d.grade_text.map(norm_text) + "|" + d.price_text.map(norm_text))
-    d = d.assign(k=k.values)
-    rep = (d.groupby(["issue", "report"], sort=False)
-           .agg(page=("page_seq", "min"), keys=("k", lambda x: collections.Counter(x))).reset_index())
-    rep["n"] = rep["keys"].map(lambda c: sum(c.values()))
+    d = d[["issue", "page_seq", "report"]].assign(k=k.values)
+    g = d.groupby(["issue", "report"], sort=False)
+    rep = g.page_seq.min().rename("page").to_frame().join(g.k.agg(list)).reset_index()
+    rep["keys"] = [collections.Counter(x) for x in rep.k]
+    rep["n"] = [len(x) for x in rep.k]
+    rep = rep.drop(columns="k")
     rep = rep[rep.n >= DUP_MIN_ROWS]
     multi = rep.issue.map(rep.issue.value_counts()) > 1
     for iss, g in rep[multi].sort_values(["issue", "page", "report"]).groupby("issue", sort=False):
@@ -491,10 +497,10 @@ def build_prices(flat, C, papers, done):
     p["flag_stale_reprint"] = (p.stale_share >= STALE_SHARE) & p.issue.map(
         st.groupby("issue").n_rows.sum()).ge(STALE_MIN)
     p["flag_years_ago_reprint"] = years_ago_reprint(p.heading, p.section)
-    du = duplicate_reports(p)
-    p = p.merge(du, on=["issue", "report"], how="left")
+    du = duplicate_reports(p).set_index(["issue", "report"]).duplicate_of_report
+    p["duplicate_of_report"] = pd.Series(pd.MultiIndex.from_arrays([p.issue.astype(object), p.report]).map(du),
+                                         index=p.index).astype("Int64")
     p["flag_duplicate_report"] = p.duplicate_of_report.notna()
-    p["duplicate_of_report"] = p.duplicate_of_report.astype("Int64")
     p["flag_check_disagrees"] = p.check_usd.notna() & p.usd.notna() & (
         (p.check_usd - p.usd).abs() > 0.005 * p.usd.abs().clip(lower=0.01))
     for c in [c for c in p.columns if c.startswith("flag_")]:
