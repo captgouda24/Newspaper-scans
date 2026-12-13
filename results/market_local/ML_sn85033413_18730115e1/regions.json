@@ -1,0 +1,93 @@
+{
+ "issue": "ML_sn85033413_18730115e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4842,
+   "ocr_real_words": 0.757,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.722,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iune:batch_iune_juliet_ver01:data:sn85033413:00280761497:1873011501:0932"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6867,
+   "ocr_real_words": 0.809,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.802,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iune:batch_iune_juliet_ver01:data:sn85033413:00280761497:1873011501:0933"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5863,
+   "ocr_real_words": 0.709,
+   "ocr_clean": 0.931,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.674,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iune:batch_iune_juliet_ver01:data:sn85033413:00280761497:1873011501:0934"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6774,
+   "ocr_real_words": 0.811,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.802,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iune:batch_iune_juliet_ver01:data:sn85033413:00280761497:1873011501:0935"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn85033413_18730115_e1_s01",
+    "box": [
+     0.294,
+     0.325,
+     0.442,
+     0.499
+    ],
+    "ocr_hint": "MARKET REPORT.\nSr. Louis, Jan. 14. Flour steady and\nfirm. Wliuut spring activo and buoyant,\nNo 3 soft $1 26; No 'J red seller February\n$1 30, No'Jtofl$l J; fall",
+    "distant_cities": [
+     "st louis"
+    ]
+   }
+  ]
+ }
+}
