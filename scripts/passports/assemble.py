@@ -55,8 +55,25 @@ def load(roll):
     return [h for h in hs if "side" in h], fs
 
 
+def load_hash(roll):
+    p = os.path.join(D, "rolls", f"{roll}_facehash.json.gz")
+    if not os.path.exists(p):
+        return {}
+    import numpy as np
+    out = {}
+    for k, v in json.load(gzip.open(p, "rt")).items():
+        a = np.array(v, float)
+        out[k] = a / (np.linalg.norm(a) + 1e-9)
+    return out
+
+
+DUP_SIM = 0.93  # same glued photo re-filmed on a later frame: ~0.96; distinct people: 99.9th pct 0.89
+
+
 def assemble(roll):
     hs, fs = load(roll)
+    fh = load_hash(roll)
+    recent = []  # signatures of the applicant faces of the previous two applications
     order = {"L": 0, "F": 0, "R": 1}
     hs.sort(key=lambda h: (h["frame"], order[h["side"]]))
     faces_by = {}
@@ -112,6 +129,15 @@ def assemble(roll):
         if desc is None:
             flags.append("no_description_page")
         pf = faces_by.get((prim["frame"], prim["side"]), []) if prim else []
+        dup = set()
+        for f in pf:
+            sig = fh.get(f["crop"])
+            if sig is not None and any(float(sig @ r) > DUP_SIM for r in recent):
+                dup.add(f["crop"])
+        if dup:
+            flags.append("dropped_photo_of_previous_application")
+            pf = [f for f in pf if f["crop"] not in dup]
+        recent = (recent + [fh[f["crop"]] for f in pf if f["crop"] in fh])[-6:]
         dv = (desc or {}).get("vlm") or {}
         pv = p1.get("vlm") or {}
         if len(pf) > 1:
@@ -145,7 +171,8 @@ def assemble(roll):
         rows.append(row)
         for h in span:
             for f in faces_by.get((h["frame"], h["side"]), []):
-                role = "applicant" if h is prim else "duplicate_view_or_other"
+                role = "applicant" if (h is prim and f["crop"] not in dup) else (
+                    "previous_applicant_photo" if f["crop"] in dup else "duplicate_view_or_other")
                 fl = ["rescued_lowres"] if f.get("rescued_lowres") else []
                 if role == "applicant" and len(pf) > 1:
                     fl.append("multi_face")
