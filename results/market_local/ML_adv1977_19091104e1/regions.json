@@ -1,0 +1,123 @@
+{
+ "issue": "ML_adv1977_19091104e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2239,
+   "ocr_real_words": 0.953,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.11,
+   "ocr_q": 0.951,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://lyons.advantage-preservation.com/viewer/GetPdfFile?6831242"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5735,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.947,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://lyons.advantage-preservation.com/viewer/GetPdfFile?6831243"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2957,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://lyons.advantage-preservation.com/viewer/GetPdfFile?6831244"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2351,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://lyons.advantage-preservation.com/viewer/GetPdfFile?6831245"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv1977_19091104_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.013,
+    0.306,
+    0.301,
+    0.416
+   ],
+   "ocr_hint": "FTojtf $7.00 to 7.00 last week and saw some of the refugees\nCorn 47i that came down there from Tripp county\nWheat !)0 after last week's big prairie lire. He\nOat",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "lyons.advantage-preservation.com",
+  "title_id": "adv1977",
+  "source_title_id": "1977",
+  "source_title": "Lyons Sun",
+  "town": "Lyons",
+  "state": "Nebraska",
+  "source_issue": "Padv_lyons_1977_190911_19091104",
+  "source_shard": "20261212-092847_00143",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://lyons.advantage-preservation.com/viewer/GetPdfFile?6831244"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00177,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3,
+   5
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
