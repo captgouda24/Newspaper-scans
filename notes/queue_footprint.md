@@ -157,23 +157,36 @@ finished issue again, whatever else moves.
   they see every archived task as done. The test runs cf4715f874's claim against a compacted branch.
 - Tests: scripts/tests/test_queue_archive.py.
 
-### Measured (2026-12-10, real queue-state, before and after compaction)
+### Measured (2026-12-10, the real queue-state before and after the first compaction)
 
-A depth-1 sparse clone of the real branch, compacted locally with the push stubbed, then timed with this code. A
-batch claim of 24 and a done-many of those 24 ran with fetch and push stubbed; everything local ran for real. The
-machine was busy with other work, so the runs were interleaved, two of each.
+The first compaction ran as the GitHub Action (run 48464508137, dispatched by hand) at 03:28 to 03:33 UTC. It made
+17 commits (15 of up to 30,000 files, then 2 small ones for tasks that turned 6 hours old meanwhile). It archived
+84,471 tasks and 432,336 files into 110 hourly parts: 546 files under archive/, 52 MB in all.
+
+An independent check read all 432,336 files of the pre-compaction tree that are no longer loose back through QPath
+from a fresh clone and compared them with the old blob ids. None was missing and none differed. All 93,976 done
+markers are still there.
+
+Old code (cf4715f874) on the compacted branch built a claim pool of 2,035 candidates, none of them done.
+
+The timings come from two sparse clones, one at the pre-compaction commit and one after. A batch claim of 24 and a
+done-many of those 24 ran with fetch and push stubbed and the status rebuild off; every other local step ran for
+real. The runs were interleaved, two of each.
 
 | | Before | After |
 |---|---:|---:|
-| tree entries (files + folders) | 695,519 | 190,658 |
-| git index entries / size | 600,811 / 73.8 MB | 179,091 / 20.0 MB |
-| claim --batch 24 | 58.2-58.7 s | 45.3-47.1 s |
-| done-many (24) | 4.9-5.0 s | 1.7-1.8 s |
-| status --refresh (write_status) | 33.4 s | 30.3 s |
-| peak memory of a claim | 1.16 GB | 1.35 GB |
-| first compaction | | 15 commits, 82,454 tasks, 422,251 files, 107 parts, 50 MB of archive, 218 s |
+| tree entries (files + folders) | 706,792 | 191,313 |
+| git index entries / size | 600,811 / 73.8 MB | 180,081 / 20.1 MB |
+| clone (depth 50, sparse) pack | 211 MB | 143 MB |
+| claim --batch 24 | 31.5-34.3 s | 25.2-26.5 s |
+| done-many (24) | 4.6-5.2 s | 1.7 s |
+| status --refresh (write_status) | 32-33 s | 30-33 s |
+| peak memory of a claim | 0.87 GB | 0.94 GB |
 
-LIVE
+Rough rule for what is left on the branch: done/ holds 95,658 markers, half of the remaining tree. The rest is about
+6 hours of finished tasks plus open work.
+
+A local trial on a copy had compacted 82,454 tasks in 15 commits in 218 s, at a peak of 1.1 GB.
 
 ### What it would take to drop the one-file-per-issue done/ markers
 

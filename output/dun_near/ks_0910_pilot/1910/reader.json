@@ -1,0 +1,488 @@
+{
+ "reader": "sonnet-5.5 single-shot + opus fix",
+ "model": "sonnet",
+ "fix_model": "opus",
+ "effort": "low",
+ "served_read": [
+  "claude-sonnet-5-5"
+ ],
+ "served_fix": [
+  "claude-opus-5-5"
+ ],
+ "key_id": "k1910",
+ "edition": "1910-01",
+ "loc_id": "jan1910v167p1",
+ "images": [
+  329,
+  330,
+  331,
+  332,
+  333,
+  334,
+  335,
+  336,
+  337,
+  338,
+  339,
+  340,
+  341,
+  342,
+  343,
+  344,
+  345,
+  346,
+  347,
+  348
+ ],
+ "crops_written": 386,
+ "lines": 10020,
+ "flagged": 324,
+ "fixed": 316,
+ "format_repaired": 0,
+ "kept_with_note": 9,
+ "cost_read_usd": 4.5876,
+ "cost_fix_usd": 3.005,
+ "cost_usd": 7.5926,
+ "per_side": {
+  "0329_R": {
+   "lines": 184,
+   "flagged": 1,
+   "fixed": 1,
+   "format_repaired": 0,
+   "kept_with_note": 0,
+   "reasons": {
+    "field shift: a rating code in the notes field": 1
+   }
+  },
+  "0329_L": {
+   "lines": 244,
+   "flagged": 5,
+   "fixed": 5,
+   "format_repaired": 0,
+   "kept_with_note": 0,
+   "reasons": {
+    "5 fields instead of 6": 5
+   }
+  },
+  "0330_L": {
+   "lines": 182,
+   "flagged": 0,
+   "fixed": 0,
+   "format_repaired": 0,
+   "kept_with_note": 0,
+   "reasons": {}
+  },
+  "0330_R": {
+   "lines": 130,
+   "flagged": 7,
+   "fixed": 7,
+   "format_repaired": 0,
+   "kept_with_note": 0,
+   "reasons": {
+    "7 fields instead of 6": 1,
+    "5 fields instead of 6": 4,
+    "credit code not in the allowed list": 2
+   }
+  },
+  "0331_L": {
+   "lines": 137,
+   "flagged": 0,
+   "fixed": 0,
+   "format_repaired": 0,
+   "kept_with_note": 0,
+   "reasons": {}
+  },
+  "0332_L": {
+   "lines": 138,
+   "flagged": 9,
+   "fixed": 9,
+   "format_repaired": 0,
+   "kept_with_note": 0,
+   "reasons": {
+    "field shift: a rating code in the trade field": 1,
+    "capital code not in the allowed list": 7,
+    "5 fields instead of 6": 1
+   }
+  },
+  "0331_R": {
+   "lines": 390,
+   "flagged": 3,
+   "fixed": 3,
+   "format_repaired": 0,
+   "kept_with_note": 0,
+   "reasons": {
+    "credit code not in the allowed list": 1,
+    "7 fields instead of 6": 1,
+    "5 fields instead of 6": 1
+   }
+  },
+  "0333_L": {
+   "lines": 291,
+   "flagged": 4,
+   "fixed": 4,
+   "format_repaired": 0,
+   "kept_with_note": 0,
+   "reasons": {
+    "credit code not in the allowed list": 1,
+    "5 fields instead of 6": 1,
+    "7 fields instead of 6": 2
+   }
+  },
+  "0332_R": {
+   "lines": 470,
+   "flagged": 5,
+   "fixed": 5,
+   "format_repaired": 0,
+   "kept_with_note": 0,
+   "reasons": {
+    "capital code not in the allowed list": 1,
+    "field shift: a rating code in the notes field": 1,
+    "7 fields instead of 6": 3
+   }
+  },
+  "0333_R": {
+   "lines": 224,
+   "flagged": 2,
+   "fixed": 1,
+   "format_repaired": 0,
+   "kept_with_note": 1,
+   "reasons": {
+    "empty firm name": 1,
+    "field shift: a rating code in the notes field": 1
+   }
+  },
+  "0334_L": {
+   "lines": 489,
+   "flagged": 23,
+   "fixed": 21,
+   "format_repaired": 0,
+   "kept_with_note": 2,
+   "reasons": {
+    "credit code not in the allowed list": 17,
+    "7 fields instead of 6": 5,
+    "capital/credit pair not allowed by this edition's key": 1
+   }
+  },
+  "0334_R": {
+   "lines": 296,
+   "flagged": 14,
+   "fixed": 14,
+   "format_repaired": 0,
+   "kept_with_note": 0,
+   "reasons": {
+    "field shift: a rating code in the notes field": 13,
+    "7 fields instead of 6": 1
+   }
+  },
+  "0335_R": {
+   "lines": 259,
+   "flagged": 0,
+   "fixed": 0,
+   "format_repaired": 0,
+   "kept_with_note": 0,
+   "reasons": {}
+  },
+  "0335_L": {
+   "lines": 430,
+   "flagged": 0,
+   "fixed": 0,
+   "format_repaired": 0,
+   "kept_with_note": 0,
+   "reasons": {}
+  },
+  "0336_L": {
+   "lines": 296,
+   "flagged": 9,
+   "fixed": 9,
+   "format_repaired": 0,
+   "kept_with_note": 0,
+   "reasons": {
+    "7 fields instead of 6": 9
+   }
+  },
+  "0336_R": {
+   "lines": 635,
+   "flagged": 14,
+   "fixed": 13,
+   "format_repaired": 0,
+   "kept_with_note": 1,
+   "reasons": {
+    "field shift: a rating code in the notes field": 11,
+    "7 fields instead of 6": 2,
+    "credit code not in the allowed list": 1
+   }
+  },
+  "0337_L": {
+   "lines": 473,
+   "flagged": 15,
+   "fixed": 15,
+   "format_repaired": 0,
+   "kept_with_note": 0,
+   "reasons": {
+    "credit code not in the allowed list": 5,
+    "capital/credit pair not allowed by this edition's key": 1,
+    "7 fields instead of 6": 3,
+    "5 fields instead of 6": 2,
+    "field shift: a rating code in the notes field": 4
+   }
+  },
+  "0338_R": {
+   "lines": 161,
+   "flagged": 4,
+   "fixed": 3,
+   "format_repaired": 0,
+   "kept_with_note": 1,
+   "reasons": {
+    "capital code not in the allowed list": 3,
+    "capital/credit pair not allowed by this edition's key": 1
+   }
+  },
+  "0338_L": {
+   "lines": 306,
+   "flagged": 6,
+   "fixed": 5,
+   "format_repaired": 0,
+   "kept_with_note": 1,
+   "reasons": {
+    "field shift: a rating code in the trade field": 1,
+    "5 fields instead of 6": 5
+   }
+  },
+  "0339_R": {
+   "lines": 222,
+   "flagged": 0,
+   "fixed": 0,
+   "format_repaired": 0,
+   "kept_with_note": 0,
+   "reasons": {}
+  },
+  "0340_L": {
+   "lines": 67,
+   "flagged": 0,
+   "fixed": 0,
+   "format_repaired": 0,
+   "kept_with_note": 0,
+   "reasons": {}
+  },
+  "0339_L": {
+   "lines": 500,
+   "flagged": 2,
+   "fixed": 1,
+   "format_repaired": 0,
+   "kept_with_note": 1,
+   "reasons": {
+    "field shift: a rating code in the notes field": 2
+   }
+  },
+  "0340_R": {
+   "lines": 354,
+   "flagged": 3,
+   "fixed": 3,
+   "format_repaired": 0,
+   "kept_with_note": 0,
+   "reasons": {
+    "capital code not in the allowed list": 3
+   }
+  },
+  "0341_L": {
+   "lines": 198,
+   "flagged": 0,
+   "fixed": 0,
+   "format_repaired": 0,
+   "kept_with_note": 0,
+   "reasons": {}
+  },
+  "0341_R": {
+   "lines": 127,
+   "flagged": 12,
+   "fixed": 12,
+   "format_repaired": 0,
+   "kept_with_note": 0,
+   "reasons": {
+    "5 fields instead of 6": 6,
+    "field shift: a rating code in the notes field": 4,
+    "7 fields instead of 6": 1,
+    "credit code not in the allowed list": 1
+   }
+  },
+  "0342_L": {
+   "lines": 348,
+   "flagged": 2,
+   "fixed": 2,
+   "format_repaired": 0,
+   "kept_with_note": 0,
+   "reasons": {
+    "5 fields instead of 6": 1,
+    "7 fields instead of 6": 1
+   }
+  },
+  "0342_R": {
+   "lines": 353,
+   "flagged": 5,
+   "fixed": 5,
+   "format_repaired": 0,
+   "kept_with_note": 0,
+   "reasons": {
+    "capital code not in the allowed list": 1,
+    "5 fields instead of 6": 4
+   }
+  },
+  "0343_L": {
+   "lines": 90,
+   "flagged": 0,
+   "fixed": 0,
+   "format_repaired": 0,
+   "kept_with_note": 0,
+   "reasons": {}
+  },
+  "0344_L": {
+   "lines": 69,
+   "flagged": 1,
+   "fixed": 1,
+   "format_repaired": 0,
+   "kept_with_note": 1,
+   "reasons": {
+    "credit code not in the allowed list": 1
+   }
+  },
+  "0343_R": {
+   "lines": 272,
+   "flagged": 16,
+   "fixed": 15,
+   "format_repaired": 0,
+   "kept_with_note": 1,
+   "reasons": {
+    "7 fields instead of 6": 2,
+    "5 fields instead of 6": 8,
+    "credit code not in the allowed list": 5,
+    "capital/credit pair not allowed by this edition's key": 1
+   }
+  },
+  "0344_R": {
+   "lines": 266,
+   "flagged": 2,
+   "fixed": 2,
+   "format_repaired": 0,
+   "kept_with_note": 0,
+   "reasons": {
+    "5 fields instead of 6": 2
+   }
+  },
+  "0345_L": {
+   "lines": 536,
+   "flagged": 5,
+   "fixed": 5,
+   "format_repaired": 0,
+   "kept_with_note": 0,
+   "reasons": {
+    "credit code not in the allowed list": 1,
+    "field shift: a rating code in the notes field": 3,
+    "7 fields instead of 6": 1
+   }
+  },
+  "0345_R": {
+   "lines": 399,
+   "flagged": 6,
+   "fixed": 6,
+   "format_repaired": 0,
+   "kept_with_note": 0,
+   "reasons": {
+    "5 fields instead of 6": 5,
+    "field shift: a rating code in the notes field": 1
+   }
+  },
+  "0346_R": {
+   "lines": 196,
+   "flagged": 139,
+   "fixed": 139,
+   "format_repaired": 0,
+   "kept_with_note": 0,
+   "reasons": {
+    "5 fields instead of 6": 138,
+    "field shift: a rating code in the notes field": 1
+   }
+  },
+  "0347_R": {
+   "lines": 24,
+   "flagged": 1,
+   "fixed": 1,
+   "format_repaired": 0,
+   "kept_with_note": 0,
+   "reasons": {
+    "5 fields instead of 6": 1
+   }
+  },
+  "0346_L": {
+   "lines": 242,
+   "flagged": 9,
+   "fixed": 9,
+   "format_repaired": 0,
+   "kept_with_note": 0,
+   "reasons": {
+    "field shift: a rating code in the notes field": 6,
+    "capital code not in the allowed list": 2,
+    "credit code not in the allowed list": 1
+   }
+  },
+  "0348_L": {
+   "lines": 22,
+   "flagged": 0,
+   "fixed": 0,
+   "format_repaired": 0,
+   "kept_with_note": 0,
+   "reasons": {}
+  }
+ },
+ "confidence": {
+  "0329_R": "C|unsure|Several margin symbols and some faint codes uncertain; Tyrell & Babb and Taylor & Smith credit placement, Anson Hardware blank column; c3 and c5 starting towns unknown.",
+  "0329_L": "C|unsure|Some margin symbols and fractions (3½ vs 3) hard to read; ACHILLES/ACME heading split across crops; Wiener Henry has no visible rating.",
+  "0330_L": "C|unsure|Some margin symbols and a few codes (e.g. Long-Bell AAA1, small italic (d) marks, BAVARIA grid \"4 I\") were hard to read; the d in c4_s3 first-line note was an X comment.",
+  "0330_R": "C|unsure|Several ratings unclear (e.g. 3 vs 3½ in some lines); the Bethel and Beulah crops and the cut-off Bigspring line are partial; the Big Stranger heading has no map grid; the margin symbols for Bellefont's Rock Milling entry and a few others are approximate.",
+  "0331_L": "C|unsure|Some margin symbols and a few ratings were hard to distinguish, e.g. Foster Lumber Co. AAA1 split as AA/A1; BRONSON and BURDEN headings cut off; Buffalo Brick/Buhler lines at overlap are duplicated.",
+  "0332_L": "C|unsure|Some margin symbols and a few codes (e.g. 3½ vs 3, Coffeyville (d) placement) were hard to read; the c5 s2 Century Cigar line was handled differently from s1.",
+  "0331_R": "C|unsure|Several small margin symbols and some ratings were hard to read (e.g. Centerville Edwards Co. grid, Kaub W. D. credit, Cato Smith Peter capital blank); (See Ridge.) heading line attribution uncertain.",
+  "0333_L": "C|unsure|Many ratings and margin symbols are small or blurred (e.g. 3½ vs 2½, symbols like ⁜ and ‖ vs I); Dodge City Auto Supply, Dolss Park ordering, and some Devon/Dermot lines are uncertain.",
+  "0332_R": "C|unsure|Several credit codes and margin symbols were small or blurry. In c1_s1 the Hickory Creek \"J 4\" and Stallings-McNabb entries are uncertain. COLDWATER and COMISKEY headings are cut off. The Kanokla, Mellison and Potter ratings were partly illegible.",
+  "0333_R": "C|unsure|Some margin symbols and a few ratings (e.g. Edmond Hardware and Edwards & Fair notes, Sherffins, Hennessey) were hard to read; the first lines of several columns were cut off.",
+  "0334_L": "C|unsure|Town for Emporia assumed from context (not visible); several small-symbol and fraction readings (3½ vs 3¼) uncertain; a few capital codes hard to read.",
+  "0334_R": "C|unsure|Town for c1 and c2_s1 not visible (marked T|?). Some margin symbols are guesses (e.g. ‖ for ice/bakery marks). Several names (Congdon, Downard, Piatrowski, Emenitow) and the Standard Oil/Singer ratings were hard to read.",
+  "0335_R": "C|unsure|Many margin symbols were ambiguous. Some town numbers and small notes were hard to read. The HAYS list near the segment overlap was partly cut off.",
+  "0335_L": "C|unsure|Many margin symbols are ambiguous, and a few ratings are small or smudged.",
+  "0336_L": "C|unsure|Some margin symbols and a few faint ratings (e.g. Hiawatha Finley & Shannon, Hanney, Hoisington Creamery) were hard to read; the mixed-fraction 3½/3¼ readings and several margin mark choices are uncertain.",
+  "0336_R": "C|unsure|Many margin symbols are hard to tell apart at this resolution, and several ratings may be misread (3 vs 8, 3½ vs 3½). Some town heading notes were reconstructed.",
+  "0337_L": "C|unsure|Many margin symbols and some fractional credits are hard to read; the c2_s2 top fragment and some c1_s3 names (Stenitz, Tetterington, Wyhe) are uncertain; the JASPER heading in c4_s2 is inferred.",
+  "0338_R": "C|unsure|Several margin symbols and some ratings are hard to read; Lawton population/banking note omitted from T line; Lawrence heading cut off.",
+  "0338_L": "C|unsure|Margin symbols are often tiny or ambiguous; some capital/credit codes were hard to read; Kinsley \"Planos\" spelling per scan and some Kinsley 'Baugher' name possibly 'Baughер'.",
+  "0339_R": "C|unsure|Some margin symbols and a few codes were hard to read; the LOGAN Wiltrout & Son credit code is partly obscured.",
+  "0340_L": "C|unsure|Margin symbols are approximate. Several credit and capital codes are small, and the c1 Weathers and Madsen entries are blurry. In c1, McFarland has no population or banking note visible.",
+  "0339_L": "C|unsure|Town at crop starts is not printed so used T|?; margin symbols are approximate (cigar slash mapped to ✓, bakery/mill/coal to ‖); several top-edge partial lines skipped; a few ratings (e.g. 3½ vs 3¼) hard to read.",
+  "0340_R": "C|unsure|Some margin symbols, a few fractions/codes (e.g. 3½ vs 3¼), and blurred small entries were hard to read; the Melvern/Meredith/Milan-type headings had no visible counties confirmed.",
+  "0341_L": "C|unsure|Faint prints: some margin symbols, and the Worner Grain \"(d)\" placement and a few codes (Ritcha, White Star, Henrenx spelling) are uncertain; the Nashville/Neal etc. headings at crop bottoms and the printed \"tion\" fragment line are guesses.",
+  "0341_R": "C|unsure|Several margin symbols were hard to tell apart, and the Farmers' Grain & Supply Co line in the Olmitz column is missing its dots and may be misread. Also, the Moses Bros. entry in Offerle is a two-line fold, so the notes there may be misplaced.",
+  "0342_L": "C|unsure|Many margin symbols and some fractions/credit codes were hard to read; the c3_s1 \"Oxford Mutual Telephone\" margin and the Oskaloosa Cash Clothing symbol are guesses.",
+  "0342_R": "C|unsure|Crop c1_s1 starts mid-Parsons list; town assumed from entries (county Labette assumed, not printed). Several margin symbols uncertain. A \"Millinery\" line under McAuley in Phillipsburg was oddly placed. Some partial rows at the top of c1_s2 and c3_s3, c4_s1 were not transcribed.",
+  "0343_L": "C|unsure|Some margin symbols and a few ratings uncertain; c2_s2 Roach rating read as H 3 (possibly 3 only); c4_s2 top partial line guessed; c3_s1 repeats the POTTER heading as continuation.",
+  "0344_L": "C|unsure|Margin symbols are approximate; the (d) marks on Ebeling and Leonhard and the Ebeling & Laverentz capital code E are slightly uncertain; the Scott town line in c4_s2 is only a partial heading and was inferred.",
+  "0343_R": "C|unsure|Population fields for ST. MARK (40) and some margin symbols/codes uncertain; c3_s2 Martin & Smith line only partly visible; c5_s1 first-line population; Rosedale Cook & Co-operative lines had no codes visible.",
+  "0344_R": "C|unsure|Margin symbols are small and uncertain in places; several ratings are blurred; Smith Center crops overlap and capital/credit codes are partly guessed; some crops start with partial lines.",
+  "0345_L": "C|unsure|Several margin symbols are ambiguous; some capital/credit codes (e.g. Greif, Gordon Bros., Doe) and the c4_s3 TOPEKA heading context are uncertain; \"Person W. E.\" in c5_s2 was only partly visible; c3_s1 Dickinson/Wood & Layman credits a guess.",
+  "0345_R": "C|unsure|Several margin symbols are hard to distinguish. Some credit codes are blurry. Some column starts are guessed as T|?. A few readings are uncertain, such as AAA1 in the Singer entry and the Kemp, Thomas and Topeka Foundry lines.",
+  "0346_R": "C|unsure|Town of c1 top (Weaver) heading Pop. 18 omitted from field; some margin symbols, 3½ vs 3⅔ fractions, and Hale entries' (d) placement guessed; WELLINGTON pop. 4,402 read.",
+  "0347_R": "C|unsure|Margin symbols uncertain (e.g. Willard Merc. Co., Williamsburg Star); the Williamstown Buchanan credit blank; Williamsburg Star trade field blank; Wolcott first \"Winona\" line is partial; stray character in an empty trade field of one entry.",
+  "0346_L": "C|unsure|Faint margin symbols, some overlap-segment text, and a few codes (e.g. Farmers' Grain Co, Shideler) were hard to read; the Wakeeney rating columns were partly offset.",
+  "0348_L": "C|sure"
+ },
+ "missing_first_pass": {
+  "0343_R": [
+   "jan1910v167p1_0343_R_c3_s3.jpg"
+  ]
+ },
+ "meter": [
+  {
+   "rateLimitType": "five_hour",
+   "utilization": null,
+   "status": "allowed"
+  }
+ ],
+ "errors": []
+}

@@ -1,0 +1,1045 @@
+{
+ "single:sonnet": {
+  "ML_sn82015486_18700113e1": {
+   "text": "P\t3\nR\t3\t0.063 0.707 0.181 0.840\tL\tMARKETS.\tWhite Cloud\t\t\tWhite Cloud column of a three-column table (White Cloud, St. Joseph, St. Louis)\tWhite Cloud is the paper's own town; St. Joseph and St. Louis columns are reported separately as distant\n\t\tWheat\t\t50@80\t\tu\t1\n\t\tCorn\t\t35\t\tu\t1\n\t\tOats\t\t25@30\t\tu\t1\n\t\tBarley\t\t65@80\t\tu\t1\n\t\tPotatoes\t\t20\t\tu\t1\n\t\tFlour\t\t2.25@3.00\tper 100\tu\t1\n\t\tLard\t\t20\t\tu\t1\n\t\tButter\t\t25\t\tu\t1\n\t\tEggs\t\t25\tper doz\tu\t1\n\t\tHides\tflint\t15\tper lb\tu\t1\n\t\tSalt\t\t4.50\tper bbl\tu\t1\n\t\tSugar\t\t14@20\tper lb\tu\t1\n\t\tCoffee\t\t25@28\t\tu\t1\n\t\tWool\twashed\t35@50\t\tu\t1\n\t\tDried Apples\t\t12½\t\tu\t1\n\t\tDried Peaches\t\t15\t\tu\t1\n\t\tFence Wire\t\t9½\t\tu\t1\n\t\tFence Nails\t\t6.00\tper kg\tu\t1\n\t\tLumber\t\t1.75\tper 100 ft\tu\t1\n\t\tHogs\tgross\t7.50\tper 100\tu\t1\nR\t3\t0.063 0.707 0.181 0.840\tD\tMARKETS.\tSt. Joseph\t\t\tSt. Joseph column of the same table\t\nR\t3\t0.063 0.707 0.181 0.840\tD\tMARKETS.\tSt. Louis\t\t\tSt. Louis column of the same table\t\nN\tWhite Cloud column is blank for Bacon and Hams. The table appears to be fully within the image.\nC\tsure",
+   "cost": 0.022274000000000002,
+   "repaired": {
+    "invalid": null,
+    "matched": 19,
+    "differs": 0,
+    "missed": 21,
+    "extra": 1,
+    "joined_matched": 19,
+    "local_reports": 1,
+    "distant_reports": 2
+   },
+   "diffs": [
+    [
+     "hogs|",
+     "750",
+     null
+    ],
+    [
+     "wheat|",
+     "50@95",
+     null
+    ],
+    [
+     "corn|",
+     "50@60",
+     null
+    ],
+    [
+     "oats|",
+     "35",
+     null
+    ],
+    [
+     "barley|",
+     "40@70",
+     null
+    ],
+    [
+     "potatoes|",
+     "25@30",
+     null
+    ],
+    [
+     "flour|",
+     "2?75@325",
+     null
+    ],
+    [
+     "bacon|",
+     "18@19",
+     null
+    ],
+    [
+     "hams|",
+     "18@19",
+     null
+    ],
+    [
+     "lard|",
+     "15@16",
+     null
+    ],
+    [
+     "butter|",
+     "25@30",
+     null
+    ],
+    [
+     "eggs|",
+     "23@28",
+     null
+    ],
+    [
+     "hides|flint",
+     "17",
+     null
+    ],
+    [
+     "salt|",
+     "325",
+     null
+    ],
+    [
+     "sugar|",
+     "15@18",
+     null
+    ],
+    [
+     "coffee|",
+     "21@25",
+     null
+    ],
+    [
+     "wool|washed",
+     "47@50",
+     null
+    ],
+    [
+     "driedapples|",
+     "81/2@9",
+     null
+    ],
+    [
+     "driedpeaches|",
+     "11@12",
+     null
+    ],
+    [
+     "fencenails|",
+     "525",
+     null
+    ],
+    [
+     "hogs|",
+     "700@800",
+     null
+    ],
+    [
+     "hogs|gross",
+     null,
+     "750"
+    ]
+   ]
+  },
+  "ML_sn83035083_18700113e1": {
+   "text": "P\t2 2\nR\t2\t0.51 0.757 0.613 0.790\tL\t\tRavenna\t\tHeading above the crop\t\t\tPrice list cut off at the top of the image; heading and upper rows not visible. Assumed local (Ravenna paper).\n\t\tCorn\t\t70\t\t\tu\t1\n\t\t?\t\t40\t\t\tu\t0\n\t\tBarley\t\t1 00\t\t\tu\t1\n\t\tFlour\t\t6 00@7 40\t\t\tu\t1\n\t\tPotatoes\t\t.30@35\t\t\tu\t1\n\t\tWhite Beans\t\t1 50\t\t\tu\t1\n\t\tGreen Apples\t\t.75@1 00\t\t\tu\t1\n\t\tDried Apples\t\t10\t\t\tu\t1\n\t\tRags\t\t3\t\t\tu\t1\n\t\tHay\t\t12 00@15 00\tton\tu\t1\n\t\tEggs\t\t?@25\t\t\tu\t0\n\t\tBeef\t\t8@9\t\t\tu\t1\n\t\tTallow\t\t9\t\t\tu\t1\n\t\tPork\t\t15@18\t\t\tu\t1\n\t\tHams\t\t18\t\t\tu\t1\n\t\tShoulders\t\t14\t\t\tu\t1\n\t\tSides\t\t16\t\t\tu\t1\n\t\tLard\t\t18\t\t\tu\t1\n\t\tHoney\t\t30\t\t\tu\t1\n\t\tBeeswax\t\t25@30\t\t\tu\t1\nR\t2\t0.51 0.791 0.613 0.884\tD\tMARKETS. CLEVELAND, Jan. 10, 1870.\tCleveland\tJan. 10, 1870\t\t\nR\t2\t0.51 0.884 0.613 0.927\tD\tNEW YORK, Jan. 11, 1870.\tNew York\tJan. 11, 1870\t\t\nN\tImage 2 is a Beecher & Seymour advertisement (\"Highest Market Price paid for all kinds of produce\"); it has no prices. Left-column price list: the second line has an unreadable label with 40, and the Eggs low figure is unclear.\nC\tunsure\tThe local price list is cut off at the top of image 1, with its heading missing. Some labels and figures (the 40 row, the Eggs low figure) were hard to read. The list may continue above the image.",
+   "cost": 0.0330765,
+   "repaired": {
+    "invalid": null,
+    "matched": 17,
+    "differs": 1,
+    "missed": 6,
+    "extra": 2,
+    "joined_matched": 17,
+    "local_reports": 1,
+    "distant_reports": 2
+   },
+   "diffs": [
+    [
+     "wheat|",
+     "110",
+     null
+    ],
+    [
+     "rye|",
+     "90",
+     null
+    ],
+    [
+     "oats|",
+     "40",
+     null
+    ],
+    [
+     "butter|",
+     "25@28",
+     null
+    ],
+    [
+     "cheesedull|",
+     "10@14",
+     null
+    ],
+    [
+     "eggs|",
+     "22@25",
+     "?@25"
+    ],
+    [
+     "honev|",
+     "30",
+     null
+    ],
+    [
+     "?|",
+     null,
+     "40"
+    ],
+    [
+     "honey|",
+     null,
+     "30"
+    ]
+   ]
+  },
+  "ML_sn83035174_18700413e1": {
+   "text": "P\t1 2 3\nR\t3\t0.717 0.169 0.820 0.331\tL\tASHLAND PRICES CURRENT.\tAshland, O.\t\tCORRECTED WEEKLY BY STOFER & KAGEY, West End of Main Street, Ashland, O.\t\n\t\tFlour\t\t6,00\tper barrel\tu\t1\n\t\tWheat\t\t1,00\tper bushel\tu\t1\n\t\tCorn\t\t70\tper bushel\tu\t1\n\t\tOats\t\t48\tbushel\tu\t1\n\t\tRye\t\t75\tper bushel\tu\t1\n\t\tBarley\t\t75 to 1,00\tper bushel\tu\t1\n\t\tButter\t\t26\tper pound\tu\t1\n\t\tEggs\t\t15\tper dozen\tu\t1\n\t\tCheese\t\t20\tper pound\tu\t1\n\t\tLard\t\t14\tper pounds\tu\t1\n\t\tTallow\t\t7\tper pound\tu\t1\n\t\tBeans\t\t2,00\tper bushel\tu\t1\n\t\tDried apples\t\t9\tper pound\tu\t1\n\t\tDried peaches\t\t12\tper pound\tu\t1\n\t\tDried peaches\tpealed\t15\t\tu\t1\n\t\tClover seed\t\t7,50\tper bushel\tu\t1\n\t\tSalt\t\t2,75\tper barrel\tu\t1\n\t\tTimothy seed\t\t3,00\tper bushel\tu\t1\n\t\tHam\t\t16\tper pound\tu\t1\n\t\tShoulder\t\t12\tper pound\tu\t1\n\t\tBacon\t\t—\tper pound\tu\t0\n\t\tNo. 1 white fish\t\t7,00\tper barrel\tu\t1\n\t\tNo. 1 pickerel\t\t6,0?\tper half barrel\tu\t1\n\t\tWhite bass\t\t6,25\tper half barrel\tu\t1\n\t\tHerring\t\t6,00\tper half barrel\tu\t1\n\t\tCoal\t\t4,50\tper ton\tu\t1\nR\t2\t0.715 0.335 0.824 0.436\tD\tCINCINNATI MARKET.\tCincinnati\t\t\t\nR\t2\t0.715 0.445 0.824 0.547\tD\tCLEVELAND MARKET.\tCleveland\t\t\t\nR\t2\t0.715 0.552 0.824 0.614\tD\tNew York Market.\tNew York\t\t\t\nR\t2\t0.715 0.618 0.824 0.670\tD\tPhiladelphia Market.\tPhiladelphia\t\t\t\nN\tPage 1 meat market items (G. J. Saal, John Miller) are advertisements with no prices. Oats price in the Ashland list could be 43 or 48; pickerel last digit is cut off.\nC\tunsure\tOats price (48 vs 43) and the pickerel price are hard to read; bboxes are estimated.",
+   "cost": 0.0330615,
+   "repaired": {
+    "invalid": null,
+    "matched": 23,
+    "differs": 1,
+    "missed": 2,
+    "extra": 2,
+    "joined_matched": 24,
+    "local_reports": 1,
+    "distant_reports": 4
+   },
+   "diffs": [
+    [
+     "oats|",
+     "4?",
+     "48"
+    ],
+    [
+     "driedpeachespealed|",
+     "15",
+     null
+    ],
+    [
+     "no1pickeral|",
+     "60?",
+     null
+    ],
+    [
+     "driedpeaches|pealed",
+     null,
+     "15"
+    ],
+    [
+     "no1pickerel|",
+     null,
+     "60?"
+    ]
+   ]
+  },
+  "ML_sn83035595_18701230e1": {
+   "text": "P\t2 3\nR\t3\t0.26 0.03 0.345 0.09\tL\t\t\tDelaware\t\t\tNo heading visible; short price list in the local news column; Delaware, Ohio paper; list is cut off at the right edge of the image\n\t\tWheat\t\t$1,05\t\t\tu\t1\n\t\tCorn\t\t40@45c\t\t\tu\t1\n\t\tOats\t\t35c\t\t\tu\t1\n\t\tBuckwheat\t\t70c\t\t\tu\t1\n\t\tBuckwheat Flour\t\t4@5c\t\t\tu\t1\n\t\tMeal\t\t80c\t\t\tu\t1\n\t\tFlour\t\t$5,50@$6,50\t\t\tu\t1\n\t\tClover Seed\t\t$5,50\t\t\tu\t1\n\t\tTimothy Seed\t\t$4,50\t\t\tu\t1\n\t\tButter\t\t25c\t\t\tu\t1\n\t\tEggs\t\t25c\t\t\tu\t1\nN\tPage 2 image contains only grocery ads (\"highest market price paid for country produce\") with no prices, so it was skipped. The page 3 list may have a heading above the image top; the list's right edge is clipped.\nC\tunsure\tList is clipped at the right edge and its heading is not visible; the price column may be cut off or the list may continue beyond the image.",
+   "cost": 0.024029000000000002,
+   "repaired": {
+    "invalid": null,
+    "matched": 11,
+    "differs": 0,
+    "missed": 0,
+    "extra": 0,
+    "joined_matched": 11,
+    "local_reports": 1,
+    "distant_reports": 0
+   },
+   "diffs": []
+  },
+  "ML_sn84024207_18700113e1": {
+   "text": "P\t3 4\nR\t3\t0.385 0.695 0.490 0.797\tL\tLancaster Markets\tLancaster\t\t\t\n\t\tFlour\t\t$6 00@6 50\tbbl.\tu\t1\n\t\tWheat\t\t95@1 60\tbu.\tu\t1\n\t\tCorn\t\t60@65\tbu.\tu\t1\n\t\tRye\t\t65@70\tbu.\tu\t1\n\t\tBarley\t\t120@125\tbu.\tu\t1\n\t\tOats\t\t40\tbu.\tu\t1\n\t\tPotatoes\tnew\t40@50\tbu.\tu\t1\n\t\tOnions\t\t60a80\tbu.\tu\t1\n\t\tButter\t\t25@28\tlb.\tu\t1\n\t\tLard\t\t16@20\tlb.\tu\t1\n\t\tHams\t\t18@20\tlb.\tu\t1\n\t\tSides\t\t16@12\tlb.\tu\t1\n\t\tShoulders\t\t15@10\tlb.\tu\t1\n\t\tTallow\t\t8½@9\tlb.\tu\t1\n\t\tEggs\t\t20@25\tdoz.\tu\t1\n\t\tHay\t\t12@10\tton\tu\t1\n\t\tDried Apples\t\t0\tlb.\tu\t0\n\t\tPeaches\tdried\t13\tlb.\tu\t0\nR\t3\t0.372 0.806 0.509 0.883\tD\tCincinnati Market\tCincinnati\tJan. 10\t\t\nR\t3\t0.490 0.030 0.598 0.158\tD\tNew York Market\tNew York\tJan. 10\t\t\nR\t3\t0.490 0.160 0.598 0.231\tD\tNew York Cattle Market\tNew York\tJan. 10\t\t\nN\tLancaster Markets is local, with no date or source printed. The Lancaster, Ohio grocery ads on page 4 (images 3 and 4) say \"Highest Market Price Paid\" but list no prices, so they were skipped. The Cincinnati and New York Cattle reports continue beyond their images. Several Lancaster rows look odd, such as Sides 16@12, Shoulders 15@10 and Hay 12@10, and these were transcribed as printed.\nC\tunsure\tThe Cincinnati and New York Cattle reports run past the image edges. The Dried Apples and Peaches prices at the bottom of the Lancaster list were hard to read. The Onions row was partly faint.",
+   "cost": 0.033679,
+   "repaired": {
+    "invalid": null,
+    "matched": 16,
+    "differs": 1,
+    "missed": 1,
+    "extra": 1,
+    "joined_matched": 16,
+    "local_reports": 1,
+    "distant_reports": 3
+   },
+   "diffs": [
+    [
+     "wheat|",
+     "95@1?0",
+     "95@160"
+    ],
+    [
+     "driedpeaches|",
+     "13",
+     null
+    ],
+    [
+     "peaches|dried",
+     null,
+     "13"
+    ]
+   ]
+  },
+  "ML_sn84024207_18700526e1": {
+   "text": "P\t2 3 4\nN\tImage 1 and 2 are merchant advertisements (Reber, Kutz & Ulrick; Lancaster, Ohio grocer) offering to take country produce and wool without any prices listed. Image 3 is an article about the largest farm in England and grape pruning. No market price reports found.\nC\tsure",
+   "cost": 0.015151500000000002,
+   "repaired": {
+    "invalid": null,
+    "matched": 0,
+    "differs": 0,
+    "missed": 0,
+    "extra": 0,
+    "joined_matched": 0,
+    "local_reports": 0,
+    "distant_reports": 0
+   },
+   "diffs": []
+  },
+  "ML_sn84027183_18700414e1": {
+   "text": "P\t1 2 8\nR\t1\t0.78 0.52 0.92 0.566\tD\tIn Chicago market, same day,\tChicago\tsame day (Monday)\t\t\nR\t1\t0.78 0.569 0.92 0.593\tD\tIn St. Louis market, same day,\tSt. Louis\tsame day (Monday)\t\t\nR\t2\t0.82 0.66 0.97 0.709\tD\tNEW YORK, April 8, 1870.\tNew York\tApril 8, 1870\t\t\nR\t2\t0.82 0.711 0.97 0.79\tD\tCHICAGO\tChicago\t\t\t\nR\t2\t0.82 0.792 0.97 0.838\tD\tCINCINNATI.\tCincinnati\t\t\t\nR\t2\t0.82 0.839 0.97 0.885\tD\tST. LOUIS.\tSt. Louis\t\t\t\nN\tPage 8 image contains only a partnership notice and a mower ad, with no market report. The St. Louis table on page 2 may continue below the image edge.\nC\tunsure\tThe St. Louis table may continue beyond the image bottom; all reports are distant, so no rows were transcribed.",
+   "cost": 0.0237065,
+   "repaired": {
+    "invalid": null,
+    "matched": 0,
+    "differs": 0,
+    "missed": 0,
+    "extra": 0,
+    "joined_matched": 0,
+    "local_reports": 0,
+    "distant_reports": 6
+   },
+   "diffs": []
+  },
+  "ML_sn84027239_18700223e1": {
+   "text": "P\t1\nR\t1\t0.742 0.342 0.854 0.471\tL\tMcGregor Wholesale Market Report.\tMcGregor\tWednesday, Feb. 16, 1870.\tCorrected by Peterson & Larson, Druggists and Grocers\tWholesale list; McGregor is the paper's town, so recorded as local.\n\tPRODUCE\tWheat\tNo. 1\t72\t\t\tu\t1\n\tPRODUCE\tWheat\tNo. 2\t65\t\t\tu\t1\n\tPRODUCE\tCorn\t\t50@55\t\t\tu\t1\n\tPRODUCE\tBarley\t\t75\t\t\tu\t1\n\tPRODUCE\tOats\t\t37\t\t\tu\t1\n\tPRODUCE\tFlour\t\t5@5 50\t\t\tu\t1\n\tPRODUCE\tDressed Hogs\t\t10 00@10 40\tdividing on 200.\t\tu\t1\n\tPRODUCE\tPotatoes\t\t40@50\t\t\tu\t1\n\tPRODUCE\tButter\tfirkin\t20@25\t\t\tu\t1\n\tPRODUCE\tButter\troll\t20\t\t\tu\t1\n\tPRODUCE\tEggs\t\t25\t\t\tu\t1\n\tPRODUCE\tDried Apples\t\t10 12½\t\t\tu\t1\n\tPRODUCE\tGreen Apples\t\t300@4 50\t\t\tu\t1\n\tGROCERIES\tPortland Sugar\t\t12\t\t\tu\t1\n\tGROCERIES\tCuba sugar\tcom.\t12½@13½\t\t\tu\t1\n\tGROCERIES\tN.O.\tcom. to ch'ce\t13@14\t\t\tu\t1\n\tGROCERIES\tCoffee Sugar\t\t14@15\t\t\tu\t1\n\tGROCERIES\tPow'd & Crsh'd\t\t16@16½\t\t\tu\t1\n\tGROCERIES\tSyrup\t\t75@1 10\t\t\tu\t1\n\tGROCERIES\tMolasses\t\t65@90\t\t\tu\t1\n\tGROCERIES\tCandy\t\t18@19\t\t\tu\t1\n\tGROCERIES\tRaisins, layer\tNew\t5 50\t\t\tu\t1\n\tGROCERIES\tAlcohol\t\t2 20\t\t\tu\t1\n\tGROCERIES\tWhisky\t\t1 00\t\t\tu\t1\n\tGROCERIES\tRio Coffee\t\t21@24\t\t\tu\t1\n\tGROCERIES\tJava Coffee\t\t32@34\t\t\tu\t1\n\tGROCERIES\tCrackers\t\t7@8\t\t\tu\t1\n\tGROCERIES\tSaleratus\t\t9@11\t\t\tu\t1\n\tGROCERIES\tTobacco, plug\t\t60@75\t\t\tu\t1\n\tGROCERIES\tTobacco, smoking\t\t25@30\t\t\tu\t1\n\tGROCERIES\tTobacco, fine cut\t\t65@1 10\t\t\tu\t1\n\tGROCERIES\tSalt, coarse\t\t3 25\t\t\tu\t1\n\tGROCERIES\tSalt, fine\t\t3 25\t\t\tu\t1\n\tGROCERIES\tSalt, Dairy\t\t6 75\t\t\tu\t1\n\tGROCERIES\tKerosene Oil\t\t35\t\t\tu\t1\n\tFISH\tMackerel\t½ bbl., 1\t14 00\t\t\tu\t1\n\tFISH\tMackerel\tKitts\t3 00\t\t\tu\t1\n\tFISH\tTrout\t½ bbl.\t8 00\t\t\tu\t1\n\tFISH\tTrout\tKitts\t2 25\t\t\tu\t1\n\tFISH\tWhite\t½ bbl.\t9 00\t\t\tu\t1\n\tFISH\tWhite\tKitts\t2 75\t\t\tu\t1\n\tFISH\tCod\tsummercure\t9 00\t\t\tu\t1\n\tMISCELLANEOUS\tPlaster Paris\t\t6 00\t\t\tu\t1\n\tMISCELLANEOUS\tWater Lime\t\t3 50\t\t\tu\t1\n\tMISCELLANEOUS\tCement\tLouisville\t3 50\t\t\tu\t1\n\tMISCELLANEOUS\tHay\t\t12 00\t\t\tu\t1\nC\tunsure\tGreen Apples price printed \"300@4 50\" and may be 3 00@4 50; \"Mackerel ½ bbl., 1\" grade reading uncertain; no per-unit or buy/sell side printed.",
+   "cost": 0.034213999999999994,
+   "repaired": {
+    "invalid": null,
+    "matched": 38,
+    "differs": 0,
+    "missed": 8,
+    "extra": 8,
+    "joined_matched": 45,
+    "local_reports": 1,
+    "distant_reports": 0
+   },
+   "diffs": [
+    [
+     "dressedhogs|dividingon200",
+     "1000@1040",
+     null
+    ],
+    [
+     "raisins|layernew",
+     "550",
+     null
+    ],
+    [
+     "tobacco|plug",
+     "60@75",
+     null
+    ],
+    [
+     "tobacco|smoking",
+     "25@30",
+     null
+    ],
+    [
+     "tobacco|finecut",
+     "65@110",
+     null
+    ],
+    [
+     "salt|coarse",
+     "325",
+     null
+    ],
+    [
+     "salt|fine",
+     "325",
+     null
+    ],
+    [
+     "salt|dairy",
+     "675",
+     null
+    ],
+    [
+     "dressedhogs|1000@1040",
+     null,
+     "dividingon200"
+    ],
+    [
+     "raisinslayer|new",
+     null,
+     "550"
+    ],
+    [
+     "tobaccoplug|",
+     null,
+     "60@75"
+    ],
+    [
+     "tobaccosmoking|",
+     null,
+     "25@30"
+    ],
+    [
+     "tobaccofinecut|",
+     null,
+     "65@110"
+    ],
+    [
+     "saltcoarse|",
+     null,
+     "325"
+    ],
+    [
+     "saltfine|",
+     null,
+     "325"
+    ],
+    [
+     "saltdairy|",
+     null,
+     "675"
+    ]
+   ]
+  },
+  "ML_sn84028490_18700713e1": {
+   "text": "P\t3\nR\t3\t0.06 0.59 0.16 0.53\tL\tStreet Market.\t\t\t\n\t\tWheat\t\t$1,10@$1,15\t\tu\t1\n\t\tCorn\t\t75 cts.\t\tu\t1\n\t\tOats\t\t45@50cts.\t\tu\t1\n\t\tRye\t\t80 cts.\t\tu\t1\n\t\tNew Potatoes\t\t$1@1,50\t\tu\t1\n\t\tHay\t\t$7.\t\tu\t1\nC\tunsure\tThe bbox y-range was placed with the heading at the lower end of the printed frame; the short item looks complete, but the date and town (Wooster area) are not printed.",
+   "cost": 0.011754,
+   "repaired": {
+    "invalid": "validator: report 1: bbox must be [x0,y0,x1,y1] page fractions",
+    "matched": 0,
+    "differs": 0,
+    "missed": 6,
+    "extra": 0,
+    "joined_matched": 6,
+    "local_reports": 1,
+    "distant_reports": 0
+   },
+   "diffs": []
+  },
+  "ML_sn85038121_18700120e1": {
+   "text": "P\t1 2\nR\t2\t0.618 0.487 0.731 0.630\tL\tWholesale Market.\tGallipolis\tCorrected Weekly\tHENKING, ALLEMONG & Co\tWholesale grocers' list in Gallipolis, Ohio (paper's own town); includes non-farm groceries\n\t\tWheat\tRed\t$1 05 to 1 10\tper bushel\tu\t1\n\t\tWheat\tWhite\t1 10 to 1 15\tper bushel\tu\t1\n\t\tFlour\t\t$5 00 to 7 00\tper barrel\tu\t1\n\t\tApples\tGreen\t2 ?0 to 3 00\t\tu\t1\n\t\tSugar-cured Hams\t\t20 to 22\t\tu\t1\n\t\tOnions\t\t0 80 to 1 00\tper bushel\tu\t1\n\t\tCorn\tin the ear\t60 to 65\t\tu\t1\n\t\tOats\t\t40 to 45\tper bushel\tu\t1\n\t\tFlax Seed\t\t1 50 to 1 60\tper bushel\tu\t1\n\t\tTimothy Seed\t\t0 00 to 5 00\tper bushel\tu\t1\n\t\tClover Seed\t\t9 50 to 0 00\tper bushel\tu\t1\n\t\tPotatoes\t\t40 to 50\tper bushel\tu\t1\n\t\tChickens\t\t0 00 to 2 50\tper dozen\tu\t1\n\t\tBeans\t\t2 00 to 2 50\tper bushel\tu\t1\n\t\tCorn Meal\t\t70 to 80\tper bushel\tu\t1\n\t\tSugar\tCuba\t12 to 13½\tper pound\tu\t1\n\t\tSugar\tN. O.\t14 to 15½\tper pound\tu\t1\n\t\tSugar\tRefined\t15¾ to 17\tper pound\tu\t1\n\t\tCoffee\tRio\t20 to 24\tper pound\tu\t1\n\t\tTea\t\t85 to 1 80\tper pound\tu\t1\n\t\tMolasses\tN.O. choice\t80 to 0?\tper gal\tu\t0\n\t\tSyrup\t\t60 to 1 10\tper gal\tu\t1\n\t\tSorghum\t\t40 to 60\tper gal\tu\t1\n\t\tBacon\tClear Sides\t00 to 00\tper lb.\tu\t1\n\t\tShoulders\t\t00 to 00\tper lb.\tu\t1\n\t\tLard\t\t18 to 20\tper pound\tu\t1\n\t\tCheese\t\t18 to 19\tper pound\tu\t1\n\t\tButter\t\t25 to 30\tper pound\tu\t1\n\t\tEggs\t\t25 to 30\tper dozen\tu\t1\n\t\tSalt\t\t2 40 to 2 50\tper barrel\tu\t1\nN\tImage 1 is a Henking, Allemong & Co. wholesale grocers advertisement with no prices. Syrup/Sorghum/Molasses per-unit is inferred from the ditto marks under the \"per gal\" line.\nC\tunsure\tApples low price and the molasses high price are hard to read; per-unit for syrup and sorghum comes from ditto marks.",
+   "cost": 0.030209,
+   "repaired": {
+    "invalid": null,
+    "matched": 28,
+    "differs": 1,
+    "missed": 1,
+    "extra": 1,
+    "joined_matched": 29,
+    "local_reports": 1,
+    "distant_reports": 0
+   },
+   "diffs": [
+    [
+     "cornintheear|",
+     "60to65",
+     null
+    ],
+    [
+     "flaxseed|",
+     "150160",
+     "150to160"
+    ],
+    [
+     "corn|intheear",
+     null,
+     "60to65"
+    ]
+   ]
+  },
+  "ML_sn85038121_18700421e1": {
+   "text": "P\t1\nN\tImage shows only a wholesale grocers' advertisement (Henking, Allemong & Co., Gallipolis, Ohio) and a grocery and bakery heading; no market reports present.\nC\tsure",
+   "cost": 0.009424,
+   "repaired": {
+    "invalid": null,
+    "matched": 0,
+    "differs": 0,
+    "missed": 0,
+    "extra": 0,
+    "joined_matched": 0,
+    "local_reports": 0,
+    "distant_reports": 0
+   },
+   "diffs": []
+  },
+  "ML_sn87058333_18700825e1": {
+   "text": "P\t3 4\nR\t3\t0.479 0.125 0.584 0.165\tL\tMARKET REPORTS. ORFORD.\tOrford\t\t\t\n\t\tWheat\tNo. 1\t.80\t\tu\t1\n\t\tWheat\tNo. 2\t.78\t\tu\t1\n\t\tWheat\tNo. 3\t.75\t\tu\t1\n\t\tCorn\tin Ear\t.55\t\tu\t1\n\t\tOats\t\t.25\t\tu\t1\n\t\tHogs\tLive\t7to7?\t\tu\t1\n\t\tCattle\tLive\t4to5\t\tu\t1\nR\t3\t0.479 0.168 0.584 0.248\tD\tTOLEDO.\tToledo\t\t\t\nR\t3\t0.479 0.249 0.584 0.362\tL\tPrice Current of Lumber, etc. TAMA CITY.\tTama City\t\t\tLumber price list from a Tama City dealer, treated as local because Tama City is a nearby Iowa town\n\t\tLumber\t1st Clear all thicknesses\t$63 00\t\tu\t1\n\t\tLumber\t2d Clear all thicknesses\t53 00\t\tu\t1\n\t\tLumber\t3d Clear all thicknesses\t38 00\t\tu\t1\n\t\tLumber\tNo. 1 Dressed Flooring\t42 00\t\tu\t1\n\t\tLumber\tNo. 2 Dressed Flooring\t32 00\t\tu\t1\n\t\tLumber\tClear Dressed Siding\t27 00\t\tu\t1\n\t\tLumber\t2d Clear Dressed Siding\t21 00\t\tu\t1\n\t\tLumber\tStock Boards Dressed\t31 00\t\tu\t1\n\t\tLumber\tBattens Dressed\t32 00\t\tu\t1\n\t\tLumber\tBattens O. G. or Beveled\t43 00\t\tu\t1\n\t\tLumber\tStock Boards and Battens Rough\t28 00\t\tu\t1\n\t\tLumber\tCommon Boards 12 and 14 foot\t23 00\t\tu\t1\n\t\tLumber\tCommon Boards 16 foot and over\t21 00\t\tu\t1\n\t\tLumber\tFencing\t22 00\t\tu\t1\n\t\tLumber\tJoist, Studding and Timber 12 and 14 foot\t23 00\t\tu\t1\n\t\tLumber\tJoist, Studding and Timber 16 feet\t22 00\t\tu\t1\n\t\tLumber\tFor each add'l foot over 16\t1 00\tper M\tu\t1\n\t\tShingles\t\"A\" Shingles\t4 70\t\tu\t1\n\t\tShingles\tNo. 1 Shingles\t2 50\t\tu\t1\n\t\tLath\t\t3 70\t\tu\t1\n\t\tPickets\tSquare Pickets\t26 00\tper M\tu\t1\n\t\tPickets\tFlat Pickets\t21 00\t\tu\t1\nN\tPage 4 image is a Dennis Beale (Orford produce dealer) ad saying he pays highest market price for wheat, corn, oats; no prices, so skipped. Orford hog price upper figure unclear (fraction). Lumber list continues below the visible area only with a sheriff's notice heading.\nC\tunsure\tOrford hog upper figure is hard to read, and the lumber list is a dealer price list whose per-unit and local status are inferred.",
+   "cost": 0.032844,
+   "repaired": {
+    "invalid": null,
+    "matched": 4,
+    "differs": 1,
+    "missed": 19,
+    "extra": 24,
+    "joined_matched": 6,
+    "local_reports": 2,
+    "distant_reports": 1
+   },
+   "diffs": [
+    [
+     "wheat|2",
+     "78",
+     null
+    ],
+    [
+     "wheat|3",
+     "75",
+     null
+    ],
+    [
+     "hogs|live",
+     "7to73/4",
+     "7to7?"
+    ],
+    [
+     "flour|",
+     "350",
+     null
+    ],
+    [
+     "middlings|",
+     "125",
+     null
+    ],
+    [
+     "bran|",
+     "75c",
+     null
+    ],
+    [
+     "buckwheat|",
+     "400",
+     null
+    ],
+    [
+     "cornmeal|",
+     "200",
+     null
+    ],
+    [
+     "oats|",
+     "30to?5",
+     null
+    ],
+    [
+     "corn|inear",
+     "25to30",
+     null
+    ],
+    [
+     "potatoes|",
+     "70c",
+     null
+    ],
+    [
+     "beans|",
+     "200",
+     null
+    ],
+    [
+     "butter|",
+     "17c",
+     null
+    ],
+    [
+     "cheese|",
+     "15to25c",
+     null
+    ],
+    [
+     "eggs|",
+     "8c",
+     null
+    ],
+    [
+     "hogs|live",
+     "7c",
+     null
+    ],
+    [
+     "pork|retail",
+     "15c",
+     null
+    ],
+    [
+     "beef|live",
+     "3to31/2",
+     null
+    ],
+    [
+     "beef|retail",
+     "8to121/2c",
+     null
+    ],
+    [
+     "chickens|",
+     "250",
+     null
+    ],
+    [
+     "wheat|no2",
+     null,
+     "78"
+    ],
+    [
+     "wheat|no3",
+     null,
+     "75"
+    ],
+    [
+     "lumber|1stclearallthicknesses",
+     null,
+     "6300"
+    ],
+    [
+     "lumber|2dclearallthicknesses",
+     null,
+     "5300"
+    ],
+    [
+     "lumber|3dclearallthicknesses",
+     null,
+     "3800"
+    ],
+    [
+     "lumber|no1dressedflooring",
+     null,
+     "4200"
+    ],
+    [
+     "lumber|no2dressedflooring",
+     null,
+     "3200"
+    ],
+    [
+     "lumber|cleardressedsiding",
+     null,
+     "2700"
+    ],
+    [
+     "lumber|2dcleardressedsiding",
+     null,
+     "2100"
+    ],
+    [
+     "lumber|stockboardsdressed",
+     null,
+     "3100"
+    ],
+    [
+     "lumber|battensdressed",
+     null,
+     "3200"
+    ],
+    [
+     "lumber|battensogorbeveled",
+     null,
+     "4300"
+    ],
+    [
+     "lumber|stockboardsandbattensrough",
+     null,
+     "2800"
+    ],
+    [
+     "lumber|commonboards12and14foot",
+     null,
+     "2300"
+    ],
+    [
+     "lumber|commonboards16footandover",
+     null,
+     "2100"
+    ],
+    [
+     "lumber|fencing",
+     null,
+     "2200"
+    ],
+    [
+     "lumber|joiststuddingandtimber12and14foot",
+     null,
+     "2300"
+    ],
+    [
+     "lumber|joiststuddingandtimber16feet",
+     null,
+     "2200"
+    ],
+    [
+     "lumber|foreachaddlfootover16",
+     null,
+     "100"
+    ],
+    [
+     "shingles|ashingles",
+     null,
+     "470"
+    ],
+    [
+     "shingles|no1shingles",
+     null,
+     "250"
+    ],
+    [
+     "lath|",
+     null,
+     "370"
+    ],
+    [
+     "pickets|squarepickets",
+     null,
+     "2600"
+    ],
+    [
+     "pickets|flatpickets",
+     null,
+     "2100"
+    ]
+   ]
+  },
+  "ML_sn87075001_18700114e1": {
+   "text": "P\t3\nR\t3\t0.185 0.064 0.300 0.116\tD\tNEW YORK\tNew York\tChicago\t\t\nR\t3\t0.185 0.114 0.300 0.169\tD\tCHICAGO\tChicago\t\t\t\nN\tPage 3 shows \"THE MARKETS\" with New York and Chicago quotations, both distant. The Chicago list continues past the bottom of the image. No local market report is visible.\nC\tunsure\tChicago report is cut off at the bottom of the image, and the rest of the page was not shown; a local market column may appear elsewhere.",
+   "cost": 0.013114,
+   "repaired": {
+    "invalid": null,
+    "matched": 0,
+    "differs": 0,
+    "missed": 0,
+    "extra": 0,
+    "joined_matched": 0,
+    "local_reports": 0,
+    "distant_reports": 2
+   },
+   "diffs": []
+  }
+ },
+ "lean:opus": {
+  "ML_sn82015486_18700113e1": {
+   "text": "P\t3\nR\t3\t0.055 0.708 0.2 0.84\tL\tMARKETS.\tWhite Cloud\t\t\t\tWhite Cloud column of a three-column table (White Cloud / St. Joseph / St. Louis)\n\t\tWheat\t\t50@80\t\t\tu\t1\n\t\tCorn\t\t35\t\t\tu\t1\n\t\tOats\t\t25@30\t\t\tu\t1\n\t\tBarley\t\t65@80\t\t\tu\t1\n\t\tPotatoes\t\t20\t\t\tu\t1\n\t\tFlour\t\t2.25@3.00\tper 100\tu\t1\n\t\tLard\t\t20\t\t\tu\t1\n\t\tButter\t\t25\t\t\tu\t1\n\t\tEggs\t\t25\tper doz.\tu\t1\n\t\tHides\tflint\t15\tper lb\tu\t1\n\t\tSalt\t\t4.50\tper bbl.\tu\t1\n\t\tSugar\t\t14@20\tper lb\tu\t1\n\t\tCoffee\t\t25@28\t\t\tu\t1\n\t\tWool\twashed\t35@50\t\t\tu\t1\n\t\tDried Apples\t\t12½\t\t\tu\t1\n\t\tDried Peaches\t\t15\t\t\tu\t1\n\t\tFence Wire\t\t9½\t\t\tu\t1\n\t\tFence Nails\t\t6.00\tper kg.\tu\t1\n\t\tLumber\t\t1.75\tper 100 ft.\tu\t1\n\t\tHogs\t\t7.50\tper 100 gross\tu\t1\nR\t3\t0.055 0.708 0.2 0.84\tL\tMARKETS.\tSt. Joseph\t\t\t\tSt. Joseph column of same table; recorded as local because St. Joseph, Mo. is the nearby market town for White Cloud, Kan. (unsure)\n\t\tWheat\t\t50@95\t\t\tu\t1\n\t\tCorn\t\t50@60\t\t\tu\t1\n\t\tOats\t\t35\t\t\tu\t1\n\t\tBarley\t\t40@70\t\t\tu\t1\n\t\tPotatoes\t\t25@30\t\t\tu\t1\n\t\tFlour\t\t2 75@3.25\tper 100\tu\t1\n\t\tBacon\t\t18@19\tper lb\tu\t1\n\t\tHams\t\t18@19\t\t\tu\t1\n\t\tLard\t\t15@16\t\t\tu\t1\n\t\tButter\t\t25@30\t\t\tu\t1\n\t\tEggs\t\t23@28\tper doz.\tu\t1\n\t\tHides\tflint\t17\tper lb\tu\t1\n\t\tSalt\t\t3.25\tper bbl.\tu\t1\n\t\tSugar\t\t15@18\tper lb\tu\t1\n\t\tCoffee\t\t21@25\t\t\tu\t1\n\t\tWool\twashed\t47@50\t\t\tu\t1\n\t\tDried Apples\t\t8½@9\t\t\tu\t1\n\t\tDried Peaches\t\t11@12\t\t\tu\t1\n\t\tFence Nails\t\t5.25\tper kg.\tu\t1\n\t\tHogs\t\t7.00@8.00\tper 100 gross\tu\t1\nR\t3\t0.055 0.708 0.2 0.84\tD\tMARKETS.\tSt. Louis\t\t\t\tSt. Louis column of same table\nN\tOne three-column table split into three reports; White Cloud has no Bacon/Hams prices; St. Joseph has no Fence Wire/Lumber prices; St. Joseph flour printed \"2 75@3.25\" (point not visible).\n",
+   "cost": 0.094969,
+   "repaired": {
+    "invalid": null,
+    "matched": 39,
+    "differs": 1,
+    "missed": 0,
+    "extra": 0,
+    "joined_matched": 39,
+    "local_reports": 2,
+    "distant_reports": 1
+   },
+   "diffs": [
+    [
+     "flour|",
+     "2?75@325",
+     "275@325"
+    ]
+   ]
+  },
+  "ML_sn83035083_18700113e1": {
+   "text": "P\t2\nR\t2\t0.50 0.74 0.62 0.79\tL\tRAVENNA MARKET.\tRavenna\tBuyers pay the following prices:\n\t\tWheat\t\t$1 10\t\tb\t1\n\t\tRye\t\t90\t\tb\t1\n\t\tCorn\t\t70\t\tb\t1\n\t\tOats\t\t40\t\tb\t1\n\t\tBarley\t\t1 00\t\tb\t1\n\t\tFlour\t\t6 00@7 40\t\tb\t1\n\t\tPotatoes\t\t30@35\t\tb\t1\n\t\tWhite Beans\t\t1 50\t\tb\t1\n\t\tGreen Apples\t\t75@1 00\t\tb\t1\n\t\tDried Apples\t\t10\t\tb\t1\n\t\tRags\t\t3\t\tb\t1\n\t\tHay\t\t12 00@15 00\t℔ ton\tb\t1\n\t\tButter\t\t25@28\t\tb\t1\n\t\tCheese\tdull\t10@14\t\tb\t1\n\t\tEggs\t\t22@25\t\tb\t1\n\t\tBeef\t\t8@9\t\tb\t1\n\t\tTallow\t\t9\t\tb\t1\n\t\tPork\t\t15@18\t\tb\t1\n\t\tHams\t\t18\t\tb\t1\n\t\tShoulders\t\t14\t\tb\t1\n\t\tSides\t\t16\t\tb\t1\n\t\tLard\t\t18\t\tb\t1\n\t\tHoney\t\t30\t\tb\t1\n\t\tBeeswax\t\t25@30\t\tb\t1\nR\t2\t0.50 0.79 0.62 0.885\tD\tMARKETS. CLEVELAND, Jan. 10, 1870.\tCleveland\tJan. 10, 1870\t\tCleveland is a big city (~40 mi from Ravenna); treated as distant\nR\t2\t0.50 0.88 0.62 0.93\tD\tNEW YORK, Jan. 11, 1870.\tNew York\tJan. 11, 1870\nN\tBeecher & Seymour ad \"Highest Market Price paid for all kinds of produce\" has no prices; skipped.\n",
+   "cost": 0.10457179999999999,
+   "repaired": {
+    "invalid": null,
+    "matched": 22,
+    "differs": 0,
+    "missed": 2,
+    "extra": 2,
+    "joined_matched": 23,
+    "local_reports": 1,
+    "distant_reports": 2
+   },
+   "diffs": [
+    [
+     "cheesedull|",
+     "10@14",
+     null
+    ],
+    [
+     "honev|",
+     "30",
+     null
+    ],
+    [
+     "cheese|dull",
+     null,
+     "10@14"
+    ],
+    [
+     "honey|",
+     null,
+     "30"
+    ]
+   ]
+  },
+  "ML_sn83035174_18700413e1": {
+   "text": "P\t1 3 3\nR\t3\t0.71 0.165 0.81 0.328\tL\tASHLAND PRICES CURRENT.\tAshland\tCorrected weekly\tStofer & Kagey, West End of Main Street, Ashland, O.\n\t\tFlour\t\t6,00\t℔ barrel\tu\t1\n\t\tWheat\t\t1,00\t℔ bushel\tu\t1\n\t\tCorn\t\t70\t℔ bushel\tu\t1\n\t\tOats\t\t48\t℔ bushel\tu\t1\n\t\tRye\t\t75\t℔ bushel\tu\t1\n\t\tBarley\t\t75 to 1,00\t℔ bushel\tu\t1\n\t\tButter\t\t26\t℔ pound\tu\t1\n\t\tEggs\t\t15\t℔ dozen\tu\t1\n\t\tCheese\t\t20\t℔ pound\tu\t1\n\t\tLard\t\t14\t℔ pounds\tu\t1\n\t\tTallow\t\t7\t℔ pound\tu\t1\n\t\tBeans\t\t2,00\t℔ bushel\tu\t1\n\t\tDried apples\t\t9\t℔ pound\tu\t1\n\t\tDried peaches\t\t12\t℔ pound\tu\t1\n\t\tDried peaches pealed\t\t15\t\tu\t1\n\t\tClover seed\t\t7,50\t℔ bushel\tu\t1\n\t\tSalt\t\t2,75\t℔ barrel\tu\t1\n\t\tTimothy seed\t\t3,00\t℔ bushel\tu\t1\n\t\tHam\t\t16\t℔ pound\tu\t1\n\t\tShoulder\t\t12\t℔ pound\tu\t1\n\t\tBacon\t\t—\t℔ pound\tu\t1\n\t\tWhite fish\tNo. 1\t7,00\t℔ barrel\tu\t1\n\t\tPickeral\tNo. 1\t6,00\t℔ half barrel\tu\t1\n\t\tWhite bass\t\t6,25\t℔ half barrel\tu\t1\n\t\tHerring\t\t6,00\t℔ half barrel\tu\t1\n\t\tCoal\t\t4,50\t℔ ton\tu\t1\nR\t3\t0.71 0.333 0.81 0.444\tD\tCINCINNATI MARKET.\tCincinnati\nR\t3\t0.71 0.445 0.81 0.545\tD\tCLEVELAND MARKET.\tCleveland\nR\t3\t0.71 0.552 0.81 0.612\tD\tNew York Market.\tNew York\nR\t3\t0.71 0.618 0.81 0.668\tD\tPhiladelphia Market.\tPhiladelphia\nN\tPage 1 image shows only meat market business cards and church directory, no prices. Ashland Bacon price printed as a dash.\n",
+   "cost": 0.096911,
+   "repaired": {
+    "invalid": null,
+    "matched": 23,
+    "differs": 1,
+    "missed": 2,
+    "extra": 2,
+    "joined_matched": 23,
+    "local_reports": 1,
+    "distant_reports": 4
+   },
+   "diffs": [
+    [
+     "oats|",
+     "4?",
+     "48"
+    ],
+    [
+     "no1whitefish|",
+     "700",
+     null
+    ],
+    [
+     "no1pickeral|",
+     "60?",
+     null
+    ],
+    [
+     "whitefish|no1",
+     null,
+     "700"
+    ],
+    [
+     "pickeral|no1",
+     null,
+     "600"
+    ]
+   ]
+  },
+  "ML_sn83035595_18701230e1": {
+   "text": "P\t2 3\nR\t3\t0.26 0.03 0.32 0.09\tL\t\tDelaware\t\t\tNo heading visible; list starts at top of column (heading not found at foot of preceding column). Assumed local Delaware, Ohio price list among local items.\n\t\tWheat\t\t$1,05\t\tu\t1\n\t\tCorn\t\t40@45c.\t\tu\t1\n\t\tOats\t\t35c.\t\tu\t1\n\t\tBuckwheat\t\t70c.\t\tu\t1\n\t\tBuckwheat Flour\t\t4@5c.\t\tu\t1\n\t\tMeal\t\t80c.\t\tu\t1\n\t\tFlour\t\t$5,50@$6,50.\t\tu\t1\n\t\tClover Seed\t\t$5,50.\t\tu\t1\n\t\tTimothy Seed\t\t$4,50.\t\tu\t1\n\t\tButter\t\t25c.\t\tu\t1\n\t\tEggs\t\t25c.\t\tu\t1\nN\tPage 2 image holds only grocery ads (\"highest market price paid for country produce\"), no prices. Page 3 list heading may be elsewhere (not located).\n",
+   "cost": 0.128286,
+   "repaired": {
+    "invalid": null,
+    "matched": 11,
+    "differs": 0,
+    "missed": 0,
+    "extra": 0,
+    "joined_matched": 11,
+    "local_reports": 1,
+    "distant_reports": 0
+   },
+   "diffs": []
+  },
+  "ML_sn84024207_18700113e1": {
+   "text": "P\t3 4\nR\t3\t0.37 0.69 0.51 0.80\tL\tLancaster Markets.\tLancaster\n\t\tFlour\t\t$6 00@6 50\tbbl.\tu\t1\n\t\tWheat\t\t95@1 00\tbu.\tu\t1\n\t\tCorn\t\t60@65\tbu.\tu\t1\n\t\tRye\t\t65@70\tbu.\tu\t1\n\t\tBarley\t\t120@125\tbu.\tu\t1\n\t\tOats\t\t40\tbu.\tu\t1\n\t\tPotatoes\tnew\t40@50\tbu.\tu\t1\n\t\tOnions\t\t60a80\tbu.\tu\t1\n\t\tButter\t\t25@28\tlb.\tu\t1\n\t\tLard\t\t16@20\tlb.\tu\t1\n\t\tHams\t\t18@20\tlb.\tu\t1\n\t\tSides\t\t16@12\tlb.\tu\t1\n\t\tShoulders\t\t15@10\tlb.\tu\t1\n\t\tTallow\t\t8½@9\tlb.\tu\t1\n\t\tEggs\t\t20@25\tdoz.\tu\t1\n\t\tHay\t\t12@10\tton\tu\t1\n\t\tDried Apples\t\t?\tlb.\tu\t0\n\t\tDried Peaches\t\t1?\tlb.\tu\t0\nR\t3\t0.37 0.80 0.51 0.89\tD\tCincinnati Market.\tCincinnati\tJan. 10.\t\tcut off at bottom of image\nR\t3\t0.48 0.03 0.61 0.16\tD\tNew York Market.\tNew York\tJan. 10.\nR\t3\t0.48 0.16 0.61 0.24\tD\tNew York Cattle Market.\tNew York\tJan. 10.\t\tcut off at bottom of image\nN\tLancaster Sides 16@12, Shoulders 15@10, Hay 12@10 transcribed as printed (reversed ranges). Dried Apples/Peaches prices faint. Page 4 images are store ads (country produce/wool wanted), no prices.\n",
+   "cost": 0.0894672,
+   "repaired": {
+    "invalid": null,
+    "matched": 15,
+    "differs": 3,
+    "missed": 0,
+    "extra": 0,
+    "joined_matched": 15,
+    "local_reports": 1,
+    "distant_reports": 3
+   },
+   "diffs": [
+    [
+     "wheat|",
+     "95@1?0",
+     "95@100"
+    ],
+    [
+     "driedapples|",
+     "0",
+     "?"
+    ],
+    [
+     "driedpeaches|",
+     "13",
+     "1?"
+    ]
+   ]
+  },
+  "ML_sn84024207_18700526e1": {
+   "text": "P\t2 3 4\nN\tNo market report. Images show store ads (\"Wool Wanted\", \"Country Produce\" wanted, no prices) and a farm article on England with livestock values. All skipped.\n",
+   "cost": 0.051512600000000006,
+   "repaired": {
+    "invalid": null,
+    "matched": 0,
+    "differs": 0,
+    "missed": 0,
+    "extra": 0,
+    "joined_matched": 0,
+    "local_reports": 0,
+    "distant_reports": 0
+   },
+   "diffs": []
+  },
+  "ML_sn84027183_18700414e1": {
+   "text": "P\t1 2 8\nR\t2\t0.81 0.65 0.98 0.71\tD\tTHE MARKETS. NEW YORK, April 8, 1870.\tNew York\tApril 8, 1870\nR\t2\t0.81 0.71 0.98 0.79\tD\tCHICAGO.\tChicago\nR\t2\t0.81 0.79 0.98 0.84\tD\tCINCINNATI.\tCincinnati\nR\t2\t0.81 0.84 0.98 0.89\tD\tST. LOUIS.\tSt. Louis\nR\t2\t0.81 0.89 0.98 0.92\tD\tMILWAUKEE.\tMilwaukee\nR\t2\t0.81 0.92 0.98 0.95\tD\tCLEVELAND.\tCleveland\nN\tPage 1 \"Latest News\" item gives Chicago and St. Louis prices in prose (distant news, not recorded as a report). Page 8 is store ads only. No local market report found in the images.\n",
+   "cost": 0.096557,
+   "repaired": {
+    "invalid": null,
+    "matched": 0,
+    "differs": 0,
+    "missed": 0,
+    "extra": 0,
+    "joined_matched": 0,
+    "local_reports": 0,
+    "distant_reports": 6
+   },
+   "diffs": []
+  },
+  "ML_sn84027239_18700223e1": {
+   "text": "P\t2\nR\t2\t0.74 0.34 0.86 0.47\tL\tMcGregor Wholesale Market Report.\tMcGregor\tWednesday, Feb. 16, 1870.\tCorrected by Peterson & Larson, Druggists and Grocers.\twholesale report; groceries/fish/misc sections included as printed\n\tPRODUCE.\tWheat\tNo.1,\t72\t\t\tu\t1\n\tPRODUCE.\tWheat\tNo.2,\t65\t\t\tu\t1\n\tPRODUCE.\tCorn\t\t50@55\t\t\tu\t1\n\tPRODUCE.\tBarley\t\t75\t\t\tu\t1\n\tPRODUCE.\tOats\t\t37\t\t\tu\t1\n\tPRODUCE.\tFlour\t\t5@5 50\t\t\tu\t1\n\tPRODUCE.\tDressed Hogs\t\t10 00@10 40\t(dividing on 200.)\tu\t1\n\tPRODUCE.\tPotatoes\t\t40@50\t\t\tu\t1\n\tPRODUCE.\tButter\tfirkin\t20@25\t\t\tu\t1\n\tPRODUCE.\tButter\troll\t20\t\t\tu\t1\n\tPRODUCE.\tEggs\t\t25\t\t\tu\t1\n\tPRODUCE.\tDried Apples\t\t10?12½\t\t\tu\t1\n\tPRODUCE.\tGreen Apples\t\t300@4 50\t\t\tu\t1\n\tGROCERIES.\tPortland Sugar\t\t12\t\t\tu\t1\n\tGROCERIES.\tCuba sugar\tcom.\t12½@13½\t\t\tu\t1\n\tGROCERIES.\tN.O.\tcom. to ch'ce\t13@14\t\t\tu\t1\n\tGROCERIES.\tCoffee Sugar\t\t14@15\t\t\tu\t1\n\tGROCERIES.\tPow'd & Crsh'd\t\t16@16½\t\t\tu\t1\n\tGROCERIES.\tSyrup\t\t75@1 10\t\t\tu\t1\n\tGROCERIES.\tMolasses\t\t65@90\t\t\tu\t1\n\tGROCERIES.\tCandy\t\t18@19\t\t\tu\t1\n\tGROCERIES.\tRaisins\tlayer, New\t5 50\t\t\tu\t1\n\tGROCERIES.\tAlcohol\t\t2 20\t\t\tu\t1\n\tGROCERIES.\tWhisky\t\t1 00\t\t\tu\t1\n\tGROCERIES.\tRio Coffee\t\t21@24\t\t\tu\t1\n\tGROCERIES.\tJava Coffee\t\t32@34\t\t\tu\t1\n\tGROCERIES.\tCrackers\t\t7@8\t\t\tu\t1\n\tGROCERIES.\tSaleratus\t\t9@11\t\t\tu\t1\n\tGROCERIES.\tTobacco\tplug\t60@75\t\t\tu\t1\n\tGROCERIES.\tTobacco\tsmoking\t25@30\t\t\tu\t1\n\tGROCERIES.\tTobacco\tfine cut\t65@1 10\t\t\tu\t1\n\tGROCERIES.\tSalt\tcoarse\t3 25\t\t\tu\t1\n\tGROCERIES.\tSalt\tfine\t3 25\t\t\tu\t1\n\tGROCERIES.\tSalt\tDairy\t6 75\t\t\tu\t1\n\tGROCERIES.\tKerosene Oil\t\t35\t\t\tu\t1\n\tFISH.\tMackerel\t½ bbl., 1\t14 00\t\t\tu\t1\n\tFISH.\tMackerel\tKitts\t3 00\t\t\tu\t1\n\tFISH.\tTrout\t½ bbl.\t8 00\t\t\tu\t1\n\tFISH.\tTrout\tKitts\t2 25\t\t\tu\t1\n\tFISH.\tWhite\t½ bbl.\t9 00\t\t\tu\t1\n\tFISH.\tWhite\tKitts\t2 75\t\t\tu\t1\n\tFISH.\tCod\tsummercure\t9 00\t\t\tu\t1\n\tMISCELLANEOUS.\tPlaster Paris\t\t6 00\t\t\tu\t1\n\tMISCELLANEOUS.\tWater Lime\t\t3 50\t\t\tu\t1\n\tMISCELLANEOUS.\tCement\tLouisville\t3 50\t\t\tu\t1\n\tMISCELLANEOUS.\tHay\t\t12 00\t\t\tu\t1\nN\tDried Apples printed \"10 12½\" with separator unclear; Green Apples printed \"300@4 50\".\n",
+   "cost": 0.0853492,
+   "repaired": {
+    "invalid": null,
+    "matched": 44,
+    "differs": 1,
+    "missed": 1,
+    "extra": 1,
+    "joined_matched": 44,
+    "local_reports": 1,
+    "distant_reports": 0
+   },
+   "diffs": [
+    [
+     "driedapples|",
+     "10121/2",
+     "10?121/2"
+    ],
+    [
+     "dressedhogs|dividingon200",
+     "1000@1040",
+     null
+    ],
+    [
+     "dressedhogs|",
+     null,
+     "1000@1040"
+    ]
+   ]
+  },
+  "ML_sn84028490_18700713e1": {
+   "text": "P\t3\nR\t3\t0.04 0.505 0.15 0.526\tL\tStreet Market.\t\t\t\tLocal news column; town not printed in item\n\t\tWheat\t\t$1,10@1,15\t\tu\t1\n\t\tCorn\t\t75 cts.\t\tu\t1\n\t\tOats\t\t45@50cts.\t\tu\t1\n\t\tRye\t\t80 cts.\t\tu\t1\n\t\tNew Potatoes\t\t$1@1,50\t\tu\t1\n\t\tHay\t\t$7\t\tu\t1\n",
+   "cost": 0.058180199999999994,
+   "repaired": {
+    "invalid": null,
+    "matched": 6,
+    "differs": 0,
+    "missed": 0,
+    "extra": 0,
+    "joined_matched": 6,
+    "local_reports": 1,
+    "distant_reports": 0
+   },
+   "diffs": []
+  },
+  "ML_sn85038121_18700120e1": {
+   "text": "P\t1 2\nR\t2\t0.61 0.48 0.73 0.63\tL\tWholesale Market.\tGallipolis\t\tCorrected Weekly by HENKING, ALLEMONG & Co\tGallipolis paper; dealer's wholesale list\n\t\tWheat\tRed\t$1 05 to 1 10\tper bushel\tu\t1\n\t\tWheat\tWhite\t1 10 to 1 15\tper bushel\tu\t1\n\t\tFlour\t\t$5 00 to 7 00\tbarrel\tu\t1\n\t\tApples\tGreen\t2 00 to 3 00\tper bushel\tu\t1\n\t\tSugar-cured Hams\t\t20 to 22\t\tu\t1\n\t\tOnions\t\t0 80 to 1 00\tper bushel\tu\t1\n\t\tCorn\tin the ear\t60 to 65\t\tu\t1\n\t\tOats\t\t40 to 45\tper bushel\tu\t1\n\t\tFlax Seed\t\t1 50 1 60\tper bushel\tu\t1\n\t\tTimothy Seed\t\t0 00 to 5 00\tper bushel\tu\t1\n\t\tClover Seed\t\t9 50 to 0 00\tper bushel\tu\t1\n\t\tPotatoes\t\t40 to 50\tper bushel\tu\t1\n\t\tChickens\t\t0 00 to 2 50\tper dozen\tu\t1\n\t\tBeans\t\t2 00 to 2 50\tper bushel\tu\t1\n\t\tCorn Meal\t\t70 to 80\tper bushel\tu\t1\n\t\tSugar\tCuba\t12 to 13½\tper pound\tu\t1\n\t\tSugar\tN. O.\t14 to 15½\tper pound\tu\t1\n\t\tSugar\tRefined\t15¾ to 17\tper pound\tu\t1\n\t\tCoffee\tRio\t20 to 24\tper pound\tu\t1\n\t\tTea\t\t85 to 1 80\tper pound\tu\t1\n\t\tMolasses\tN.O. choice\t80 to ??\tper gal\tu\t1\n\t\tSyrup\t\t60 to 1 10\tper gal\tu\t1\n\t\tSorghum\t\t40 to 60\tper gal\tu\t1\n\t\tBacon\tClear Sides\t00 to 00\tper lb.\tu\t1\n\t\tShoulders\t\t00 to 00\tper lb.\tu\t1\n\t\tLard\t\t18 to 20\tper pound\tu\t1\n\t\tCheese\t\t18 to 19\tper pound\tu\t1\n\t\tButter\t\t25 to 30\tper pound\tu\t1\n\t\tEggs\t\t25 to 30\tper dozen\tu\t1\n\t\tSalt\t\t2 40 to 2 50\tper barrel\tu\t1\nN\tMolasses upper price prints as \"09\" (likely garbled), recorded as ??. Page 1 image is only a Henking, Allemong & Co. ad.\n",
+   "cost": 0.0739902,
+   "repaired": {
+    "invalid": null,
+    "matched": 27,
+    "differs": 2,
+    "missed": 1,
+    "extra": 1,
+    "joined_matched": 28,
+    "local_reports": 1,
+    "distant_reports": 0
+   },
+   "diffs": [
+    [
+     "apples|green",
+     "2?0to300",
+     "200to300"
+    ],
+    [
+     "cornintheear|",
+     "60to65",
+     null
+    ],
+    [
+     "molasses|nochoice",
+     "80to0?",
+     "80to??"
+    ],
+    [
+     "corn|intheear",
+     null,
+     "60to65"
+    ]
+   ]
+  },
+  "ML_sn85038121_18700421e1": {
+   "text": "P\t1\nN\tImage shows only a wholesale grocer ad (Henking, Allemong & Co., Gallipolis); no market report.\n",
+   "cost": 0.0332156,
+   "repaired": {
+    "invalid": null,
+    "matched": 0,
+    "differs": 0,
+    "missed": 0,
+    "extra": 0,
+    "joined_matched": 0,
+    "local_reports": 0,
+    "distant_reports": 0
+   },
+   "diffs": []
+  },
+  "ML_sn87058333_18700825e1": {
+   "text": "P\t3 4\nR\t3\t0.479 0.120 0.584 0.166\tL\tMARKET REPORTS. ORFORD.\tOrford\n\t\tWheat\tNo. 1\t.80\t\tu\t1\n\t\tWheat\tNo. 2\t.78\t\tu\t1\n\t\tWheat\tNo. 3\t.75\t\tu\t1\n\t\tCorn\tin Ear\t.55\t\tu\t1\n\t\tOats\t\t.25\t\tu\t1\n\t\tHogs\tLive\t7to7¾\t\tu\t1\n\t\tCattle\tLive\t4to5\t\tu\t1\nR\t3\t0.479 0.166 0.584 0.246\tL\tTOLEDO.\tToledo\t\t\t\tToledo, Iowa (Tama Co.), near Orford/Tama City; small-town prices, not Toledo, Ohio\n\t\tFlour\t\t3.50\tper 100 pounds\tu\t1\n\t\tMiddlings\t\t1.25\tper 100 pounds\tu\t1\n\t\tBran\t\t75c\tper 100 pounds\tu\t1\n\t\tBuckwheat\t\t4.00\tper 100\tu\t1\n\t\tCorn Meal\t\t2.00\tper 100\tu\t1\n\t\tOats\t\t30to35\tper bushel\tu\t1\n\t\tCorn\tin ear\t25to30\t\tu\t1\n\t\tPotatoes\t\t70c\t\tu\t1\n\t\tBeans\t\t2.00\t\tu\t1\n\t\tButter\t\t17c\tper pound\tu\t1\n\t\tCheese\t\t15 to 25c\t\tu\t1\n\t\tEggs\t\t8c\tper dozen\tu\t1\n\t\tHogs\tlive\t7c\t\tu\t1\n\t\tPork\tretail\t15c\t\ts\t1\n\t\tBeef\tlive\t$3 to 3½\t\tu\t1\n\t\tBeef\tretail\t8 to 12½c\tper pound\ts\t1\n\t\tChickens\t\t$ 2,50\tper doz\tu\t1\nN\tPage 3 also has \"Price Current of Lumber, etc. TAMA CITY\" (lumber/shingles, skipped as not farm produce). Page 4 Dennis Beale produce dealer ad has no prices.\n",
+   "cost": 0.073592,
+   "repaired": {
+    "invalid": null,
+    "matched": 21,
+    "differs": 1,
+    "missed": 2,
+    "extra": 2,
+    "joined_matched": 23,
+    "local_reports": 2,
+    "distant_reports": 0
+   },
+   "diffs": [
+    [
+     "wheat|2",
+     "78",
+     null
+    ],
+    [
+     "wheat|3",
+     "75",
+     null
+    ],
+    [
+     "oats|",
+     "30to?5",
+     "30to35"
+    ],
+    [
+     "wheat|no2",
+     null,
+     "78"
+    ],
+    [
+     "wheat|no3",
+     null,
+     "75"
+    ]
+   ]
+  },
+  "ML_sn87075001_18700114e1": {
+   "text": "P\t3\nR\t3\t0.18 0.06 0.30 0.113\tD\tTHE MARKETS. NEW YORK.\tNew York\nR\t3\t0.18 0.112 0.30 0.206\tD\tCHICAGO.\tChicago\nR\t3\t0.18 0.205 0.30 0.271\tD\tMILWAUKEE.\tMilwaukee\nR\t3\t0.18 0.27 0.30 0.303\tD\tCINCINNATI.\tCincinnati\nR\t3\t0.18 0.302 0.30 0.335\tD\tST. LOUIS.\tSt. Louis\nN\t\"The Markets\" column lists only big-city markets; no local market report found.\n",
+   "cost": 0.0632196,
+   "repaired": {
+    "invalid": null,
+    "matched": 0,
+    "differs": 0,
+    "missed": 0,
+    "extra": 0,
+    "joined_matched": 0,
+    "local_reports": 0,
+    "distant_reports": 5
+   },
+   "diffs": []
+  }
+ }
+}

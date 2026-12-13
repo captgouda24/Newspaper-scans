@@ -1,0 +1,51 @@
+{
+ "reader": "sonnet-5.5 single-shot + opus fix",
+ "model": "sonnet",
+ "fix_model": "opus",
+ "effort": "low",
+ "served_read": [
+  "claude-sonnet-5-5"
+ ],
+ "served_fix": [
+  "claude-opus-5-5"
+ ],
+ "key_id": "k1900",
+ "edition": "1902-01",
+ "loc_id": "jan1902v135p1",
+ "images": [
+  121
+ ],
+ "crops_written": 15,
+ "lines": 657,
+ "flagged": 13,
+ "fixed": 13,
+ "format_repaired": 3,
+ "kept_with_note": 0,
+ "cost_read_usd": 0.4628,
+ "cost_fix_usd": 0.2246,
+ "cost_usd": 0.6874,
+ "per_side": {
+  "0121_L": {
+   "lines": 657,
+   "flagged": 13,
+   "fixed": 13,
+   "format_repaired": 3,
+   "kept_with_note": 0,
+   "reasons": {
+    "5 fields instead of 6": 13
+   }
+  }
+ },
+ "confidence": {
+  "0121_L": "C|unsure|Some margin symbols (Paris B. S. line, Bailey Bros, Variety Works) and a few faint credit fractions (Dismuke & James, Weichselbaum, Goldin) were hard to read; \"Chavous\"/\"Cochakus\" spellings are doubtful. Omitted any S| state line, since Georgia's start is not clear from these crops."
+ },
+ "missing_first_pass": {},
+ "meter": [
+  {
+   "rateLimitType": "seven_day",
+   "utilization": 0.96,
+   "status": "allowed_warning"
+  }
+ ],
+ "errors": []
+}

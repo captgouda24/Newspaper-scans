@@ -283,7 +283,7 @@ def test_workflow():
     job = wf["jobs"]["scrape"]
     assert {"ga", "ma", "nj"} <= set(job["strategy"]["matrix"]["site"])
     ref = next(s for s in job["steps"] if s.get("uses", "").startswith("actions/checkout"))["with"]["ref"]
-    assert "'main'" in ref and "matrix.site == 'ga'" in ref
+    assert ref == "main"          # every site checks out main (since 2026-12-13; notes/branches_2026-12-13.md)
     txt = (ROOT / ".github" / "workflows" / "scrape_portals.yml").read_text()
     assert "open_scrape.py fetch --site $SITE" in txt
     # staging: ma / nj are caught before the branch that runs reading_stage.py stage; ga goes through it

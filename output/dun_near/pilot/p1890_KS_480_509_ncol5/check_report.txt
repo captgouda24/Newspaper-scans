@@ -1,0 +1,23 @@
+files: 30  rows: 798  (overlap duplicates removed: 41)  towns: 56
+rated (capital code): 578  credit-only: 15  unrated: 205
+HARD ERRORS (0):
+segments with <20 rows (check they are really short, e.g. page end) (15):
+(509, 'L', 1, 1): 8 rows
+(509, 'L', 1, 2): 11 rows
+(509, 'L', 1, 3): 6 rows
+(509, 'L', 2, 1): 8 rows
+(509, 'L', 2, 2): 10 rows
+(509, 'L', 2, 3): 7 rows
+(509, 'L', 3, 1): 12 rows
+(509, 'L', 3, 2): 5 rows
+(509, 'L', 3, 3): 7 rows
+(509, 'L', 4, 1): 14 rows
+(509, 'L', 4, 2): 12 rows
+(509, 'L', 4, 3): 13 rows
+(509, 'L', 5, 1): 15 rows
+(509, 'L', 5, 2): 8 rows
+(509, 'L', 5, 3): 5 rows
+X problem notes (3):
+00078734103_0480_L_c1_s1.txt:21: validator: 7 fields instead of 6; kept as read again by Opus: F|¬|Badger Lumber Co|||||See Kansas City, Mo.
+00078734103_0480_L_c1_s1.txt:39: validator: 7 fields instead of 6; kept as read again by Opus: F|¬|Fisher Lumber Co|||||See Fort Scott, Savonburg and Wichita.
+00078734103_0480_L_c1_s1.txt:43: heading Elwood partially cut at bottom

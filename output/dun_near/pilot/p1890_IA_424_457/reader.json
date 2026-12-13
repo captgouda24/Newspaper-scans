@@ -1,0 +1,82 @@
+{
+ "reader": "sonnet-5.5 single-shot + opus fix",
+ "model": "sonnet",
+ "fix_model": "opus",
+ "effort": "low",
+ "served_read": [
+  "claude-sonnet-5-5"
+ ],
+ "served_fix": [
+  "claude-opus-5-5"
+ ],
+ "key_id": "k1890",
+ "edition": "1890-07",
+ "loc_id": "00078734103",
+ "images": [
+  424,
+  457
+ ],
+ "crops_written": 33,
+ "lines": 1221,
+ "flagged": 37,
+ "fixed": 33,
+ "format_repaired": 0,
+ "kept_with_note": 13,
+ "cost_read_usd": 1.5613,
+ "cost_fix_usd": 0.433,
+ "cost_usd": 1.9942,
+ "per_side": {
+  "0424_L": {
+   "lines": 589,
+   "flagged": 18,
+   "fixed": 18,
+   "format_repaired": 0,
+   "kept_with_note": 0,
+   "reasons": {
+    "5 fields instead of 6": 3,
+    "capital code not in the allowed list": 12,
+    "7 fields instead of 6": 2,
+    "credit code not in the allowed list": 1
+   }
+  },
+  "0457_L": {
+   "lines": 632,
+   "flagged": 19,
+   "fixed": 15,
+   "format_repaired": 0,
+   "kept_with_note": 13,
+   "reasons": {
+    "capital/credit pair not allowed by this edition's key": 4,
+    "5 fields instead of 6": 2,
+    "field shift: a rating code in the trade field": 10,
+    "credit code not in the allowed list": 2,
+    "7 fields instead of 6": 1
+   }
+  }
+ },
+ "confidence": {
+  "0424_L": "C|unsure|Des Moines town heading in c2_s1 and c3_s1 unclear; c1_s2 start fragment; many margin symbols guessed; c2_s1 Delta/Denison counties assigned; some DES MOINES headings guessed as Polk/blank inconsistently",
+  "0457_L": "C|unsure|Crops are wide strips: entries merged from adjacent crops and assigned to the crop where the name starts, so c6 files left empty. Credits cut at column edges inferred from neighbours (e.g. Beach & Weld, Boll, Bronson, Hathaway S. C. symbol, Fredrickson & Heffner trade). Margin symbols approximate."
+ },
+ "missing_first_pass": {
+  "0457_L": [
+   "00078734103_0457_L_c1_s1.jpg",
+   "00078734103_0457_L_c1_s2.jpg",
+   "00078734103_0457_L_c1_s3.jpg",
+   "00078734103_0457_L_c2_s1.jpg",
+   "00078734103_0457_L_c2_s2.jpg",
+   "00078734103_0457_L_c2_s3.jpg",
+   "00078734103_0457_L_c3_s1.jpg",
+   "00078734103_0457_L_c3_s2.jpg",
+   "00078734103_0457_L_c3_s3.jpg"
+  ]
+ },
+ "meter": [
+  {
+   "rateLimitType": "five_hour",
+   "utilization": null,
+   "status": "allowed"
+  }
+ ],
+ "errors": []
+}

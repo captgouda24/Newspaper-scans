@@ -1,0 +1,51 @@
+{
+ "reader": "sonnet-5.5 single-shot + opus fix",
+ "model": "sonnet",
+ "fix_model": "opus",
+ "effort": "low",
+ "served_read": [
+  "claude-sonnet-5-5"
+ ],
+ "served_fix": [
+  "claude-opus-5-5"
+ ],
+ "key_id": "k1890",
+ "edition": "1890-07",
+ "loc_id": "00078734103",
+ "images": [
+  410
+ ],
+ "crops_written": 15,
+ "lines": 629,
+ "flagged": 1,
+ "fixed": 1,
+ "format_repaired": 0,
+ "kept_with_note": 0,
+ "cost_read_usd": 0.2759,
+ "cost_fix_usd": 0.0296,
+ "cost_usd": 0.3055,
+ "per_side": {
+  "0410_L": {
+   "lines": 629,
+   "flagged": 1,
+   "fixed": 1,
+   "format_repaired": 0,
+   "kept_with_note": 0,
+   "reasons": {
+    "credit code not in the allowed list": 1
+   }
+  }
+ },
+ "confidence": {
+  "0410_L": "C|unsure|Many margin symbols are small or ambiguous; some ratings are faint. Strip-figure mismatches were not checked."
+ },
+ "missing_first_pass": {},
+ "meter": [
+  {
+   "rateLimitType": "five_hour",
+   "utilization": null,
+   "status": "allowed"
+  }
+ ],
+ "errors": []
+}

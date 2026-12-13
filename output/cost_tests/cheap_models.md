@@ -258,6 +258,15 @@ invalid code or an impossible pair:
 - No validator round trip (production's `feeder.py finish` sends invalid files back). It would rescue some of the
   cheap models' invalid local files, but not their missing rows.
 - The references are earlier Opus readings for markets and ads (agreement, not truth). The Dun gold is hand-adjudicated.
+- **Local markets, adjudicated (`adjudication.md`, 2026-12-08).** A blind Opus check of every disputed row, on
+  native-resolution crops, found these errors in the reference:
+  - 4 over-cautious `?`s;
+  - a 22-row Tama City lumber price list that it left out (Sonnet had it).
+  
+  13 of Sonnet's misses and extras are the same row under a differently split label. Counting those right, the
+  adjudicated scores are Sonnet single 213/225 and Opus lean 219/225 with the lumber list out of scope, or 235/247
+  and 219/247 with it in scope. A re-run of Sonnet single scored only 156/225: it called the St. Joseph and Toledo
+  (Iowa) reports distant, so its local/distant calls vary from run to run.
 - A deterministic repair of field shifts (for ads and Dun, as `local_tsv_fix` does for markets) might recover part of
   Sonnet's ads and Dun losses. It was not built or scored.
 

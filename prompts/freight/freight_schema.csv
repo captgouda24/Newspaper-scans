@@ -1,0 +1,29 @@
+field,type,required,description
+table_id,string,yes,"Stable id: <STATE>_<ISSUER>_<TABLE>_<YEAR>, e.g. GA_RRC_STD_TARIFF_CLASSES_1908"
+state,string,yes,Two-letter state of the issuing body (US for ICC/USRA)
+issuer,string,yes,"Body that published or prescribed the rate (state commission, ICC, USRA, railroad)"
+tariff_name,string,yes,Name of the tariff or table as printed
+basis,enum,yes,distance | point_to_point | percent_change
+origin,string,if point_to_point,Origin station or group as printed
+destination,string,if point_to_point,Destination station or group as printed
+distance_lo_mi,number,if distance,"Lower bound of the distance band, exclusive (previous row's upper bound; 0 for the first row)"
+distance_hi_mi,number,if distance,Upper bound of the distance band as printed (the row label)
+class_code,string,yes,Class column label as printed (1-6; A-R; or commodity column)
+commodity,string,no,Commodity if the table is a commodity tariff; blank for class tables (map via the class map)
+cl_lcl,enum,yes,CL | LCL | any | per classification
+unit,enum,yes,cents_per_100lb | cents_per_bbl | cents_per_bu | dollars_per_ton | dollars_per_car | percent
+rate,number,yes,Rate after resolving flagged cells; fractions as decimals (1/4=.25)
+rate_printed,number or string,yes,Exactly what the page shows (decimal for fractions)
+effective_from,date,no,"YYYY-MM-DD if stated on the page or in the order; else blank"
+effective_to,date,no,As above
+in_force_evidence,string,no,Which reports or orders print this table
+scope,string,no,"intrastate maximum, interstate, through, local, etc."
+source_title,string,yes,Title of the volume
+source_url,url,yes,Archive.org/HathiTrust page URL for the leaf
+printed_page,string,yes,Page number printed on the page
+leaf,integer,yes,0-based scan leaf (archive.org n<leaf>) or HathiTrust seq
+transcription,enum,yes,vision_hand | vision_model | ocr_text
+second_key,string,no,What the cell was double-keyed against
+verify_status,enum,yes,single | double_keyed_agree | double_keyed_disagree_resolved | unresolved
+flag,string,no,print_ambiguous | illegible | footnote | other
+note,string,no,Free text

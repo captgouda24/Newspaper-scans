@@ -293,11 +293,14 @@ def test_workflow_runs_adv_from_main():
     wf = yaml.safe_load((ROOT / ".github/workflows/scrape_portals.yml").read_text())
     steps = wf["jobs"]["scrape"]["steps"]
     co = [s for s in steps if s.get("uses", "").startswith("actions/checkout")][0]
-    ref = co["with"]["ref"]       # adv (and fl / sc) check out main; tx / ok / unl the nebraska-sources branch
-    assert "matrix.site == 'adv'" in ref and "&& 'main' || 'claude/nebraska-sources'" in ref
+    ref = co["with"]["ref"]       # every site checks out main (tx / ok / unl too, since 2026-12-13)
+    assert ref == "main"
     for f in ("scripts/portal/adv_scrape.py", "scripts/portal/unt_scrape.py", "scripts/portal/weekly.py",
               "scripts/portal/stage_new.sh", "scripts/portal/adv_places.py", "data/portal/adv/sample.tsv.gz",
-              "scripts/markets/prelocate.py", "scripts/portal/adv_fetch.py"):
+              "scripts/markets/prelocate.py", "scripts/portal/adv_fetch.py",
+              # tx / ok / unl run from main too (copied from claude/nebraska-sources 2026-12-13)
+              "scripts/nebraska/unl_gha.sh", "scripts/nebraska/unl_scrape.py", "data/nebraska/unl/sample.tsv.gz",
+              "data/portal/tx/sample.tsv.gz", "data/portal/ok/sample.tsv.gz"):
         assert (ROOT / f).exists(), f
     run = [s for s in steps if s.get("id") == "work"][0]["run"]
     assert "adv_fetch.py work" in run and "QUEUE_REPO_URL" in run     # one more capped adv_fetch client

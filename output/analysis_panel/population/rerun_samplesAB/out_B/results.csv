@@ -1,0 +1,269 @@
+table,spec,term,est,se,p,n,papers,counties,note
+1 cross all,lp ~ lcpop | pym + sy,lcpop,-0.0062187254127473645,0.01883154057640702,0.74156072294619,47501,306,208,
+1 cross all,lp ~ lcpop + ldhchi | pym + sy,lcpop,0.00017605467202442575,0.01918890856944078,0.992688496167685,47501,306,208,
+1 cross all,lp ~ lcpop + ldhchi | pym + sy,ldhchi,0.043463289869360405,0.03612495887307587,0.2302973790165408,47501,306,208,
+1 cross all,lp ~ lcpop + lmi_chi + lmi_mkt | pym + sy,lcpop,-0.003946122347467659,0.019229473452889504,0.8376080022236314,47501,306,208,
+1 cross all,lp ~ lcpop + lmi_chi + lmi_mkt | pym + sy,lmi_chi,0.07563398516042141,0.03290395113419317,0.022524238499866067,47501,306,208,
+1 cross all,lp ~ lcpop + lmi_chi + lmi_mkt | pym + sy,lmi_mkt,-0.005872390281738527,0.009122867574330545,0.5204824835612871,47501,306,208,
+1 cross all,lp ~ lcpop + ldhchi + ldhmin + rail | pym + sy,lcpop,-0.004124793457530564,0.019016284784756886,0.8284932983887545,47501,306,208,
+1 cross all,lp ~ lcpop + ldhchi + ldhmin + rail | pym + sy,ldhchi,0.09775605602183482,0.06141213000475283,0.11295474735946565,47501,306,208,
+1 cross all,lp ~ lcpop + ldhchi + ldhmin + rail | pym + sy,ldhmin,-0.05500091673999105,0.0525170593237311,0.2961843045651038,47501,306,208,
+1 cross all,lp ~ lcpop + ldhchi + ldhmin + rail | pym + sy,rail,0.04867164661572273,0.02703857995938677,0.07330377690450574,47501,306,208,
+1 cross all,gap ~ lcpop + ldhchi | py + pm + sy,lcpop,0.006354729391461025,0.01632607445838174,0.6975100788544875,36657,300,203,
+1 cross all,gap ~ lcpop + ldhchi | py + pm + sy,ldhchi,-0.0036526073063981937,0.03942150147560183,0.9262693128945891,36657,300,203,
+1 cross all,lp ~ lcpop + ldhchi | pym + psy,lcpop,0.007405614092261002,0.01655864878936027,0.6552145185449048,47199,280,191,product x state x year FE
+1 cross all,lp ~ lcpop + ldhchi | pym + psy,ldhchi,0.0639489885506576,0.03594015651473764,0.07678617125456944,47199,280,191,product x state x year FE
+1 cross 5 states,lp ~ lcpop | pym + sy,lcpop,-0.00452014210562221,0.01939855648662563,0.8161832948175005,43130,168,111,
+1 cross 5 states,lp ~ lcpop + ldhchi | pym + sy,lcpop,0.0019007083685740871,0.01968632718377545,0.9232597157929057,43130,168,111,
+1 cross 5 states,lp ~ lcpop + ldhchi | pym + sy,ldhchi,0.04423748945955182,0.037158437888328524,0.23640887852210746,43130,168,111,
+1 cross 5 states,lp ~ lcpop + lmi_chi + lmi_mkt | pym + sy,lcpop,-0.000922519429166422,0.01979193735761311,0.9629078852668069,43130,168,111,
+1 cross 5 states,lp ~ lcpop + lmi_chi + lmi_mkt | pym + sy,lmi_chi,0.07678826230498338,0.03305665660470145,0.022022202319890827,43130,168,111,
+1 cross 5 states,lp ~ lcpop + lmi_chi + lmi_mkt | pym + sy,lmi_mkt,-0.0029382286458828856,0.009381809899200037,0.7547342476238867,43130,168,111,
+1 cross 5 states,lp ~ lcpop + ldhchi + ldhmin + rail | pym + sy,lcpop,-0.0015410181716275133,0.019411741590479575,0.9368699411264747,43130,168,111,
+1 cross 5 states,lp ~ lcpop + ldhchi + ldhmin + rail | pym + sy,ldhchi,0.09567094853744006,0.062084635161529594,0.12619445231035975,43130,168,111,
+1 cross 5 states,lp ~ lcpop + ldhchi + ldhmin + rail | pym + sy,ldhmin,-0.051532960606495,0.05310708366137574,0.3339961995907048,43130,168,111,
+1 cross 5 states,lp ~ lcpop + ldhchi + ldhmin + rail | pym + sy,rail,0.05943389523935285,0.026487541607362025,0.026844804631065422,43130,168,111,
+1 cross 5 states,gap ~ lcpop + ldhchi | py + pm + sy,lcpop,0.008388265278088256,0.01667196223420456,0.6158745949791495,33655,168,111,
+1 cross 5 states,gap ~ lcpop + ldhchi | py + pm + sy,ldhchi,-0.008986487092669495,0.03916448156875223,0.8189413788818725,33655,168,111,
+1 cross 5 states,lp ~ lcpop + ldhchi | pym + psy,lcpop,0.008180006143314461,0.01677554855333215,0.6267931233528574,43008,168,111,product x state x year FE
+1 cross 5 states,lp ~ lcpop + ldhchi | pym + psy,ldhchi,0.06315689289537799,0.03607277261380309,0.08276490737056408,43008,168,111,product x state x year FE
+1 cross plains KS NE,lp ~ lcpop | pym + sy,lcpop,-0.0026004180711484493,0.026959975577089894,0.9236181911805996,10699,67,43,
+1 cross plains KS NE,lp ~ lcpop + ldhchi | pym + sy,lcpop,0.017734698102288393,0.020288560766713395,0.3870222709012219,10699,67,43,
+1 cross plains KS NE,lp ~ lcpop + ldhchi | pym + sy,ldhchi,0.11066096561865575,0.08927547105255916,0.22202538438470265,10699,67,43,
+1 cross plains KS NE,lp ~ lcpop + lmi_chi + lmi_mkt | pym + sy,lcpop,0.0148753687552779,0.018889487240713147,0.4354141721926559,10699,67,43,
+1 cross plains KS NE,lp ~ lcpop + lmi_chi + lmi_mkt | pym + sy,lmi_chi,0.5889109718327556,0.19703591413571384,0.004664230099833411,10699,67,43,
+1 cross plains KS NE,lp ~ lcpop + lmi_chi + lmi_mkt | pym + sy,lmi_mkt,-0.1230942552421644,0.038486336763971146,0.0026285794065448176,10699,67,43,
+1 cross plains KS NE,lp ~ lcpop + ldhchi + ldhmin + rail | pym + sy,lcpop,0.010188923408037811,0.02154944906590691,0.6387924576410335,10699,67,43,
+1 cross plains KS NE,lp ~ lcpop + ldhchi + ldhmin + rail | pym + sy,ldhchi,1.2401020812983206,0.7230662888221397,0.09370466391381371,10699,67,43,
+1 cross plains KS NE,lp ~ lcpop + ldhchi + ldhmin + rail | pym + sy,ldhmin,-0.665831889362798,0.3977911710594246,0.10159816888822792,10699,67,43,
+1 cross plains KS NE,lp ~ lcpop + ldhchi + ldhmin + rail | pym + sy,rail,0.08183939271801799,0.04965034590983988,0.10674989706596705,10699,67,43,
+1 cross plains KS NE,gap ~ lcpop + ldhchi | py + pm + sy,lcpop,0.01240529334385295,0.017884918440228978,0.4917405669670205,10182,67,43,
+1 cross plains KS NE,gap ~ lcpop + ldhchi | py + pm + sy,ldhchi,0.08807001170117343,0.08558381991576133,0.3093462752766325,10182,67,43,
+1 cross plains KS NE,lp ~ lcpop + ldhchi | pym + psy,lcpop,0.021753788537342854,0.021713002056724936,0.32213979381702273,10665,67,43,product x state x year FE
+1 cross plains KS NE,lp ~ lcpop + ldhchi | pym + psy,ldhchi,0.12702023786865305,0.09296070012128861,0.1790889088244465,10665,67,43,product x state x year FE
+1 cross east OH IA MI,lp ~ lcpop | pym + sy,lcpop,-0.004637978548647023,0.027005971387858572,0.8641603901907979,31212,101,68,
+1 cross east OH IA MI,lp ~ lcpop + ldhchi | pym + sy,lcpop,-8.963571157674381e-05,0.027370556380230553,0.9973967476042178,31212,101,68,
+1 cross east OH IA MI,lp ~ lcpop + ldhchi | pym + sy,ldhchi,0.03634614901329864,0.04035195599652459,0.3709591289860439,31212,101,68,
+1 cross east OH IA MI,lp ~ lcpop + lmi_chi + lmi_mkt | pym + sy,lcpop,-0.0037092349213828056,0.026625286082739553,0.8896211389246473,31212,101,68,
+1 cross east OH IA MI,lp ~ lcpop + lmi_chi + lmi_mkt | pym + sy,lmi_chi,0.07135022999203793,0.03417108330229308,0.04059972861245176,31212,101,68,
+1 cross east OH IA MI,lp ~ lcpop + lmi_chi + lmi_mkt | pym + sy,lmi_mkt,0.00024813446954090855,0.01074120500444911,0.9816382314100491,31212,101,68,
+1 cross east OH IA MI,lp ~ lcpop + ldhchi + ldhmin + rail | pym + sy,lcpop,-0.002874200972402596,0.026240483214818623,0.9131070949603706,31212,101,68,
+1 cross east OH IA MI,lp ~ lcpop + ldhchi + ldhmin + rail | pym + sy,ldhchi,0.08620351642421807,0.0648203383761902,0.18806631683876018,31212,101,68,
+1 cross east OH IA MI,lp ~ lcpop + ldhchi + ldhmin + rail | pym + sy,ldhmin,-0.06277847003723183,0.06354332996960942,0.3267252198587156,31212,101,68,
+1 cross east OH IA MI,lp ~ lcpop + ldhchi + ldhmin + rail | pym + sy,rail,0.04945113972038465,0.029007204167142416,0.09286717958775403,31212,101,68,
+1 cross east OH IA MI,gap ~ lcpop + ldhchi | py + pm + sy,lcpop,0.0169268123717992,0.023877858421265885,0.4808511971459508,23463,101,68,
+1 cross east OH IA MI,gap ~ lcpop + ldhchi | py + pm + sy,ldhchi,-0.019032629329102855,0.03791377578657783,0.6173149017841175,23463,101,68,
+1 cross east OH IA MI,lp ~ lcpop + ldhchi | pym + psy,lcpop,0.007117497830657827,0.023585188781035216,0.7637558155020785,31147,101,68,product x state x year FE
+1 cross east OH IA MI,lp ~ lcpop + ldhchi | pym + psy,ldhchi,0.05357737247928664,0.03984284263283303,0.18325118171634558,31147,101,68,product x state x year FE
+1 cross by product,lp ~ lcpop | ym + sy,lcpop,0.02269299772911658,0.007977554998466392,0.00506815239914582,8967,224,151,wheat
+1 cross by product,lp ~ lcpop + ldhchi | ym + sy,lcpop,0.018500130572055566,0.00989915177199535,0.0635921982644656,8967,224,151,wheat
+1 cross by product,lp ~ lcpop + ldhchi | ym + sy,ldhchi,-0.02780028634034935,0.027321032924399177,0.31053428603817945,8967,224,151,wheat
+1 cross by product,lp ~ lcpop | ym + sy,lcpop,-0.028612859161791585,0.0328992550959293,0.3857370171525223,9185,239,164,corn
+1 cross by product,lp ~ lcpop + ldhchi | ym + sy,lcpop,0.005614915692843925,0.03249916117924428,0.8630457022394498,9185,239,164,corn
+1 cross by product,lp ~ lcpop + ldhchi | ym + sy,ldhchi,0.2048822048037043,0.080819968939776,0.012184950934632566,9185,239,164,corn
+1 cross by product,lp ~ lcpop | ym + sy,lcpop,-0.059228082742828585,0.020925609606602027,0.005273523428104054,9074,225,154,oats
+1 cross by product,lp ~ lcpop + ldhchi | ym + sy,lcpop,-0.03892850635662675,0.020481181178033228,0.059222396465919314,9074,225,154,oats
+1 cross by product,lp ~ lcpop + ldhchi | ym + sy,ldhchi,0.1337664810216898,0.05571295693990392,0.0175510324854542,9074,225,154,oats
+1 cross by product,lp ~ lcpop | ym + sy,lcpop,-0.01979226686320947,0.029702961550275596,0.5082569313826453,1621,65,51,potatoes
+1 cross by product,lp ~ lcpop + ldhchi | ym + sy,lcpop,-0.027397401389378066,0.029438398056835652,0.3564967766125451,1621,65,51,potatoes
+1 cross by product,lp ~ lcpop + ldhchi | ym + sy,ldhchi,-0.12349179008402146,0.1475924197801095,0.40673786763474706,1621,65,51,potatoes
+1 cross by product,lp ~ lcpop | ym + sy,lcpop,0.031346664716186474,0.012589941438524602,0.014236332991625522,5602,150,114,hogs_live
+1 cross by product,lp ~ lcpop + ldhchi | ym + sy,lcpop,0.0012132817326025265,0.020992190000109996,0.9540125549780298,5602,150,114,hogs_live
+1 cross by product,lp ~ lcpop + ldhchi | ym + sy,ldhchi,-0.1710711619637928,0.07614266203309103,0.026600890505595887,5602,150,114,hogs_live
+1 cross by product,lp ~ lcpop | ym + sy,lcpop,-0.009755037146054291,0.03581618820763785,0.7859396008338091,3792,122,95,cattle
+1 cross by product,lp ~ lcpop + ldhchi | ym + sy,lcpop,-0.024262682765760088,0.032773524638338485,0.4609549205070129,3792,122,95,cattle
+1 cross by product,lp ~ lcpop + ldhchi | ym + sy,ldhchi,-0.07123659431954668,0.1280306681816836,0.5792578489061737,3792,122,95,cattle
+1 cross by product,lp ~ lcpop | ym + sy,lcpop,0.12354302541846168,0.0441141431887884,0.006411532385414809,2441,98,80,butter
+1 cross by product,lp ~ lcpop + ldhchi | ym + sy,lcpop,0.11101279918029379,0.038530743333142194,0.005099403300337091,2441,98,80,butter
+1 cross by product,lp ~ lcpop + ldhchi | ym + sy,ldhchi,-0.30740554988275987,0.18846092333950049,0.10684198701407688,2441,98,80,butter
+1 cross by product,lp ~ lcpop | ym + sy,lcpop,0.05710770510434782,0.020648140238008882,0.006997722137869644,2616,103,84,eggs
+1 cross by product,lp ~ lcpop + ldhchi | ym + sy,lcpop,0.05038722424811311,0.022458197794959004,0.027521425237251984,2616,103,84,eggs
+1 cross by product,lp ~ lcpop + ldhchi | ym + sy,ldhchi,-0.14837822915854332,0.10568502955054153,0.16405959668606962,2616,103,84,eggs
+1 cross by product,lp ~ lcpop | ym + sy,lcpop,0.025397344791160587,0.0411844795183466,0.5388520363322438,3901,132,101,hay
+1 cross by product,lp ~ lcpop + ldhchi | ym + sy,lcpop,0.07159479667763959,0.040960511374423476,0.08355101922555441,3901,132,101,hay
+1 cross by product,lp ~ lcpop + ldhchi | ym + sy,ldhchi,0.3259490708611332,0.10463782097544573,0.0024002064633574793,3901,132,101,hay
+1 cross town pop,lp ~ ltpop | pym + sy,ltpop,0.022692015258078523,0.00942571906868863,0.0180169097200793,26373,148,95,
+1 cross town pop,lp ~ ltpop + lcpop + ldhchi | pym + sy,ltpop,0.007414569794470655,0.026668315540290453,0.7816005860685697,26373,148,95,
+1 cross town pop,lp ~ ltpop + lcpop + ldhchi | pym + sy,lcpop,0.0420221219672872,0.06026693703155134,0.48735693059761953,26373,148,95,
+1 cross town pop,lp ~ ltpop + lcpop + ldhchi | pym + sy,ldhchi,0.10271753147746966,0.052003368149957874,0.05117765731823787,26373,148,95,
+1 cross town pop,lp ~ lcpop + ldhchi | pym + sy,lcpop,0.05452546384372696,0.022380341822881834,0.01672157367791205,26373,148,95,"same sample, county pop only"
+1 cross town pop,lp ~ lcpop + ldhchi | pym + sy,ldhchi,0.09897803228548381,0.047446707799275574,0.03967907516048785,26373,148,95,"same sample, county pop only"
+2 within all,lp ~ lcpop | pym + cty,lcpop,0.07235230536783346,0.023004059770702027,0.0019039094356434472,47506,308,208,
+2 within all,lp ~ lcpop | pym + sy + cty,lcpop,-0.014942377048074234,0.02758336845628247,0.5885989685427502,47500,305,207,
+2 within all,lp ~ lcpop + ldhchi + rail | pym + sy + cty,lcpop,-0.014815470780932451,0.03784634760176786,0.6958591462398225,47500,305,207,
+2 within all,lp ~ lcpop + ldhchi + rail | pym + sy + cty,ldhchi,-0.041875689914687916,0.13381074393305536,0.7546374189354697,47500,305,207,
+2 within all,lp ~ lcpop + ldhchi + rail | pym + sy + cty,rail,0.010398647460333785,0.01504953754390021,0.4903677492592793,47500,305,207,
+2 within all,lp ~ lcpop | pym + lccn,lcpop,0.061604877045576684,0.03179703840433485,0.05405217414639507,47502,304,208,
+2 within all,lp ~ lcpop | pym + psy + cty,lcpop,-0.042856919606475335,0.02971699015235998,0.1509097701481752,47198,279,190,product x state x year FE
+2 within all,lp ~ lcpop_census | pym + cty,lcpop_census,0.049375878540118996,0.07174392511436546,0.4925572300440497,10448,159,129,census years +-1 only
+2 within all,lp ~ lcpop_census | pym + sy + cty,lcpop_census,-0.05153936746681174,0.052921427102640244,0.3319506688602527,10447,159,129,census years +-1 only
+2 within 5 states,lp ~ lcpop | pym + cty,lcpop,0.08680950425396756,0.023453954152087887,0.0003369040839706905,43130,168,111,
+2 within 5 states,lp ~ lcpop | pym + sy + cty,lcpop,-0.01187598843228776,0.02726890849433627,0.6640428471304858,43130,168,111,
+2 within 5 states,lp ~ lcpop + ldhchi + rail | pym + sy + cty,lcpop,-0.00905271976075531,0.038921627945573994,0.8165132290863091,43130,168,111,
+2 within 5 states,lp ~ lcpop + ldhchi + rail | pym + sy + cty,ldhchi,-0.024786537924813945,0.15383768839341203,0.8722933616363164,43130,168,111,
+2 within 5 states,lp ~ lcpop + ldhchi + rail | pym + sy + cty,rail,0.0121509653016524,0.015952532597213256,0.4478720251899051,43130,168,111,
+2 within 5 states,lp ~ lcpop | pym + lccn,lcpop,0.0757604642955292,0.034544798237267665,0.030404670265314904,43128,166,111,
+2 within 5 states,lp ~ lcpop | pym + psy + cty,lcpop,-0.04224573743120434,0.02975493780699836,0.1584969458689789,43008,168,111,product x state x year FE
+2 within 5 states,lp ~ lcpop_census | pym + cty,lcpop_census,0.07082662331762578,0.07042620060839908,0.3171762951047792,9580,122,94,census years +-1 only
+2 within 5 states,lp ~ lcpop_census | pym + sy + cty,lcpop_census,-0.04566622691201209,0.052659368641166715,0.38806425222600494,9580,122,94,census years +-1 only
+2 within plains KS NE,lp ~ lcpop | pym + cty,lcpop,-0.08288679732229946,0.03897710954875603,0.0393765238487378,10701,67,43,
+2 within plains KS NE,lp ~ lcpop | pym + sy + cty,lcpop,-0.08183916047822275,0.032222091370236024,0.014878612411150405,10699,67,43,
+2 within plains KS NE,lp ~ lcpop + ldhchi + rail | pym + sy + cty,lcpop,-0.09412825257785523,0.03945043050483184,0.02161794476356116,10699,67,43,
+2 within plains KS NE,lp ~ lcpop + ldhchi + rail | pym + sy + cty,ldhchi,-0.02845510671896464,0.2477010632410099,0.9090902236927869,10699,67,43,
+2 within plains KS NE,lp ~ lcpop + ldhchi + rail | pym + sy + cty,rail,0.10885551294468265,0.05125450509424617,0.039617191342976366,10699,67,43,
+2 within plains KS NE,lp ~ lcpop | pym + lccn,lcpop,-0.08589676422908836,0.03476927147089645,0.017636347950669595,10699,65,43,
+2 within plains KS NE,lp ~ lcpop | pym + psy + cty,lcpop,-0.08491607844410912,0.035863235268831326,0.02257590488847172,10665,67,43,product x state x year FE
+2 within plains KS NE,lp ~ lcpop_census | pym + cty,lcpop_census,-0.21387387347696105,0.07399503292794359,0.006657597605861598,2540,45,35,census years +-1 only
+2 within plains KS NE,lp ~ lcpop_census | pym + sy + cty,lcpop_census,-0.21161931901618364,0.05669366124647314,0.0006916763455044883,2538,45,35,census years +-1 only
+2 within east OH IA MI,lp ~ lcpop | pym + cty,lcpop,0.1124862982450883,0.04963303833053054,0.026663780563388917,31212,101,68,
+2 within east OH IA MI,lp ~ lcpop | pym + sy + cty,lcpop,0.05098113110761794,0.03154653434184102,0.11078052091331658,31212,101,68,
+2 within east OH IA MI,lp ~ lcpop + ldhchi + rail | pym + sy + cty,lcpop,0.05516556800145721,0.06318431626796357,0.38573271108362284,31212,101,68,
+2 within east OH IA MI,lp ~ lcpop + ldhchi + rail | pym + sy + cty,ldhchi,-0.043697426222979514,0.16597337966636938,0.7931429780159795,31212,101,68,
+2 within east OH IA MI,lp ~ lcpop + ldhchi + rail | pym + sy + cty,rail,0.008372384526022087,0.021724642364228403,0.7011719093885018,31212,101,68,
+2 within east OH IA MI,lp ~ lcpop | pym + lccn,lcpop,0.12048889141741516,0.054189550938599,0.029560403294812687,31212,101,68,
+2 within east OH IA MI,lp ~ lcpop | pym + psy + cty,lcpop,0.048106922935233845,0.0355577698503423,0.18062812232366388,31147,101,68,product x state x year FE
+2 within east OH IA MI,lp ~ lcpop_census | pym + cty,lcpop_census,0.1451754839066559,0.09374769756045871,0.12692325129521542,6813,77,59,census years +-1 only
+2 within east OH IA MI,lp ~ lcpop_census | pym + sy + cty,lcpop_census,0.05186000374760794,0.03538384082706069,0.14814668291448485,6813,77,59,census years +-1 only
+2 within by product,lp ~ lcpop | ym + cty,lcpop,0.04596484549332071,0.026675818375771758,0.08698936441099514,8988,229,147,wheat
+2 within by product,lp ~ lcpop | ym + sy + cty,lcpop,-0.04542258232789301,0.01878394214355829,0.01684846797445161,8960,218,145,wheat
+2 within by product,lp ~ lcpop | ym + cty,lcpop,0.07452437613102285,0.051270937200642686,0.14808254580023616,9202,242,157,corn
+2 within by product,lp ~ lcpop | ym + sy + cty,lcpop,-0.037432192747394476,0.08486524525828995,0.659779176516069,9175,229,154,corn
+2 within by product,lp ~ lcpop | ym + cty,lcpop,-0.05277038268701143,0.030428941413833385,0.08501963798724277,9085,225,145,oats
+2 within by product,lp ~ lcpop | ym + sy + cty,lcpop,-0.16543739298271593,0.022805680592711527,2.4033885992480464e-11,9062,214,143,oats
+2 within by product,lp ~ lcpop | ym + cty,lcpop,-0.03408819373174488,0.2959747277372271,0.908760549405581,1642,70,52,potatoes
+2 within by product,lp ~ lcpop | ym + sy + cty,lcpop,-0.434721782635553,0.5626635808636459,0.44346172694796593,1620,64,50,potatoes
+2 within by product,lp ~ lcpop | ym + cty,lcpop,0.14443738438651982,0.029332583047224317,3.3123779263899422e-06,5602,140,102,hogs_live
+2 within by product,lp ~ lcpop | ym + sy + cty,lcpop,0.017576229940229424,0.07581348494673883,0.8171445955723644,5588,136,100,hogs_live
+2 within by product,lp ~ lcpop | ym + cty,lcpop,0.1572427056608702,0.0888817503714187,0.08054682775444721,3796,113,84,cattle
+2 within by product,lp ~ lcpop | ym + sy + cty,lcpop,-0.047728233585918156,0.06752669772606536,0.48169113512196815,3780,110,83,cattle
+2 within by product,lp ~ lcpop | ym + cty,lcpop,0.21195072963532677,0.23269150782836476,0.36563160666251293,2451,90,68,butter
+2 within by product,lp ~ lcpop | ym + sy + cty,lcpop,0.6141624953212738,0.08719430865210405,1.5598597968846661e-09,2426,83,65,butter
+2 within by product,lp ~ lcpop | ym + cty,lcpop,-0.03561937508261245,0.04398619318895649,0.42055903121340066,2650,100,78,eggs
+2 within by product,lp ~ lcpop | ym + sy + cty,lcpop,-0.11870011543658812,0.06364600741604934,0.06625585642073872,2602,91,73,eggs
+2 within by product,lp ~ lcpop | ym + cty,lcpop,0.15273978405381156,0.046900281893226314,0.001563392967107946,3922,134,96,hay
+2 within by product,lp ~ lcpop | ym + sy + cty,lcpop,-0.12608298123546158,0.05959931179606132,0.03703047816033278,3894,126,95,hay
+2 within plains checks,lp ~ lcpop | pym + psy + cty,lcpop,-0.11270904831208109,0.04742075006576221,0.02209719300292612,9449,66,43,1880-1922 only
+2 within plains checks,lp ~ lcpop | pym + psy + cty,lcpop,-0.06568431379063158,0.041960971120284844,0.12518353241894764,6525,65,42,wheat corn hogs
+2 within plains checks,lp ~ lcpop | pym + psy + cty,lcpop,-0.43880044908704957,0.5467323381956903,0.43782039601218403,325,13,13,butter eggs potatoes
+2 within plains checks,gap ~ lcpop | py + pm + psy + cty,lcpop,-0.08055012372211619,0.02976136206519989,0.009786056262317766,10169,67,43,gap to Chicago/NY
+2 within town pop,lp ~ ltpop | pym + cty,ltpop,0.03975850542569193,0.045794397209848355,0.38752200641990564,26375,148,94,
+2 within town pop,lp ~ ltpop + lcpop | pym + sy + cty,ltpop,-0.05640349949047104,0.04489490474514238,0.21213756195435174,26372,147,94,
+2 within town pop,lp ~ ltpop + lcpop | pym + sy + cty,lcpop,0.10928037179299316,0.10282208356191444,0.2906199707584074,26372,147,94,
+3 spread,spread ~ lcpop | py + pm,lcpop,-0.034967873229292616,0.024496379282034745,0.16140269120962247,3041,52,40,
+3 spread,spread ~ lcpop + ldhchi | py + pm + state,lcpop,0.00031934015271597,0.013592590068830379,0.9813794074005311,3040,51,39,
+3 spread,spread ~ lcpop + ldhchi | py + pm + state,ldhchi,0.0039166813785310095,0.06413862965139941,0.9516268002592994,3040,51,39,
+3 spread,spread ~ lcpop + ldhchi | py + sy,lcpop,-0.013719027697211887,0.01055343553971171,0.20144552541124772,3035,49,39,
+3 spread,spread ~ lcpop + ldhchi | py + sy,ldhchi,0.08029557476421637,0.04538742822303308,0.08490062591124792,3035,49,39,
+3 spread,spread ~ lcpop | py + cty,lcpop,0.05159576844773604,0.07296437479614552,0.4839119009284243,3039,50,38,within county
+3 spread,spread ~ lcpop | py + sy + cty,lcpop,-0.14229061010560248,0.09919839175118428,0.1598554539628736,3034,48,38,within county
+3 spread 5 states,spread ~ lcpop + ldhchi | py + sy,lcpop,-0.02034363712777068,0.010262652953141762,0.05557462476871433,2670,44,35,
+3 spread 5 states,spread ~ lcpop + ldhchi | py + sy,ldhchi,0.10985542822544868,0.0436084213232164,0.016631984289636303,2670,44,35,
+3 spread 5 states,spread ~ lcpop | py + cty,lcpop,0.06142322919843821,0.07545851697295454,0.4214800856942169,2673,45,34,within county
+3 spread town pop,spread ~ ltpop + ldhchi | py + pm + state,ltpop,0.01932795949308311,0.02572030576272594,0.4591202698026646,2370,36,27,
+3 spread town pop,spread ~ ltpop + ldhchi | py + pm + state,ldhchi,0.0022404390940940814,0.06517696196672217,0.9728408983798502,2370,36,27,
+3 spread town pop,spread ~ ltpop | py + cty,ltpop,0.05467617154028645,0.08521280591626607,0.5267220280627962,2370,36,27,within county
+3 spread by product,spread ~ lcpop + ldhchi | year + pm + state,lcpop,-0.009848856802109507,0.02881183402028153,0.7357198064530217,810,30,23,butter
+3 spread by product,spread ~ lcpop + ldhchi | year + pm + state,ldhchi,0.0029227072353135157,0.11876788127833854,0.9805890373380635,810,30,23,butter
+3 spread by product,spread ~ lcpop | year + cty,lcpop,0.4082617877192457,0.23673375038838346,0.09929664782348757,809,29,22,butter within county
+3 spread by product,spread ~ lcpop + ldhchi | year + pm + state,lcpop,-0.01569585793546472,0.013966800254024306,0.27321242377077026,696,31,23,eggs
+3 spread by product,spread ~ lcpop + ldhchi | year + pm + state,ldhchi,-0.09144801032559033,0.07305186438376343,0.22378089838140824,696,31,23,eggs
+3 spread by product,spread ~ lcpop | year + cty,lcpop,-0.0760137685890814,0.13009503347320708,0.5649664932502856,696,31,23,eggs within county
+3 spread by product,spread ~ lcpop + ldhchi | year + pm + state,lcpop,-0.016821770695155003,0.02873825653600133,0.5670188111612982,347,21,16,potatoes
+3 spread by product,spread ~ lcpop + ldhchi | year + pm + state,ldhchi,-0.02832624914859828,0.062195661448324994,0.6553175153351911,347,21,16,potatoes
+3 spread by product,spread ~ lcpop | year + cty,lcpop,0.21746180919345123,0.3014022114906649,0.48247831468521474,346,20,15,potatoes within county
+3 spread by product,spread ~ lcpop + ldhchi | year + pm + state,lcpop,0.08545796507450132,0.056239347914815004,0.14509273909735265,461,28,20,corn
+3 spread by product,spread ~ lcpop + ldhchi | year + pm + state,ldhchi,0.5363161656976106,0.11296829277393171,0.00014008567819012718,461,28,20,corn
+3 spread by product,spread ~ lcpop | year + cty,lcpop,-0.5029701074469058,0.4399657232803202,0.2708725981121807,457,24,16,corn within county
+3 spread by product,spread ~ lcpop + ldhchi | year + pm + state,lcpop,-0.08319328416646078,0.03958179632416897,0.05415182011319586,327,19,15,oats
+3 spread by product,spread ~ lcpop + ldhchi | year + pm + state,ldhchi,-0.008058831428794527,0.1994560078256613,0.968341544566101,327,19,15,oats
+3 spread by product,spread ~ lcpop | year + cty,lcpop,-0.12124488491426626,0.1006539231078178,0.2561031105510656,322,15,11,oats within county
+3 spread by product,spread ~ lcpop + ldhchi | year + pm + state,lcpop,0.20188115016913533,0.04202310244884295,0.001957113407056177,149,8,8,wheat
+3 spread by product,spread ~ lcpop + ldhchi | year + pm + state,ldhchi,0.6165780188461011,0.20699792130544653,0.0205536315054351,149,8,8,wheat
+3 spread by product,spread ~ lcpop | year + cty,lcpop,-0.9950306033162064,1.1689983769795027,0.42732672604501687,148,7,7,wheat within county
+3 spread by product,spread ~ lcpop + ldhchi | year + pm + state,lcpop,0.3197764172650938,0.15395991279286034,0.09241230163660763,246,7,6,hay
+3 spread by product,spread ~ lcpop + ldhchi | year + pm + state,ldhchi,-6.998832519797604,3.098993612203289,0.07349696458457844,246,7,6,hay
+3 spread by product,spread ~ lcpop | year + cty,lcpop,-0.47464323575979045,0.40846160153775374,0.29767243092930573,246,7,6,hay within county
+3 netgap,netgap ~ lcpop | pym + sy,lcpop,-0.07506177498407385,0.03425234614875709,0.029581150580219706,33653,296,200,
+3 netgap,netgap ~ lcpop | pym + cty,lcpop,-1.7471704682217878e-05,0.036034389499616896,0.9996136292761637,33658,295,197,within county
+3 netgap,netgap ~ lcpop | pym + sy + cty,lcpop,-0.09960953087687975,0.03720501989239001,0.00805395722682034,33649,292,196,within county
+3 netgap 5 states,netgap ~ lcpop | pym + sy,lcpop,-0.07193349244381347,0.03536246127521685,0.044339636645835734,30784,168,111,
+3 netgap 5 states,netgap ~ lcpop | pym + sy + cty,lcpop,-0.09727733434527318,0.037369111866874874,0.010522970192413661,30783,167,110,within county
+4 export vs local all,lp ~ lcpop + lcpop_x_local + ldhchi + ldhchi_x_local | pym + psy,lcpop,0.00678619386368087,0.01722629356784606,0.6940712775189612,30432,275,188,product x state x year FE
+4 export vs local all,lp ~ lcpop + lcpop_x_local + ldhchi + ldhchi_x_local | pym + psy,lcpop_x_local,0.05762920934431026,0.021717536362909413,0.00864977468898842,30432,275,188,product x state x year FE
+4 export vs local all,lp ~ lcpop + lcpop_x_local | pym + psy + cty,lcpop,-0.027753413245096517,0.03370202501867231,0.4113108809790822,30425,269,182,"within county, product x state x year FE"
+4 export vs local all,lp ~ lcpop + lcpop_x_local | pym + psy + cty,lcpop_x_local,0.08403544951042322,0.02844745137315566,0.0035530072567757642,30425,269,182,"within county, product x state x year FE"
+4 export vs local all,lp ~ lcpop + lcpop_x_local + ldhchi + ldhchi_x_local | pym + sy,lcpop,0.011147172825029717,0.0183565755793071,0.5443791634920212,30632,293,198,
+4 export vs local all,lp ~ lcpop + lcpop_x_local + ldhchi + ldhchi_x_local | pym + sy,lcpop_x_local,0.011926185247060399,0.022456869262033517,0.5959680214365437,30632,293,198,
+4 export vs local all,lp ~ lcpop + lcpop_x_local + ldhchi + ldhchi_x_local | pym + sy,ldhchi,-0.001258696380805339,0.04188092052237506,0.9760542752540569,30632,293,198,
+4 export vs local all,lp ~ lcpop + lcpop_x_local + ldhchi + ldhchi_x_local | pym + sy,ldhchi_x_local,0.019291411310079495,0.05175740771727983,0.7097519402243764,30632,293,198,
+4 export vs local all,lp ~ lcpop + lcpop_x_local | pym + cty,lcpop,0.07607907596763797,0.035678061343468015,0.034246415682671394,30633,290,193,within county
+4 export vs local all,lp ~ lcpop + lcpop_x_local | pym + cty,lcpop_x_local,-0.028481733241565253,0.020329476731839366,0.1628262705633401,30633,290,193,within county
+4 export vs local all,lp ~ lcpop + lcpop_x_local | pym + sy + cty,lcpop,-0.017224828141819557,0.040156376463792075,0.6684450221925546,30627,288,193,within county
+4 export vs local all,lp ~ lcpop + lcpop_x_local | pym + sy + cty,lcpop_x_local,-0.017079460091123513,0.01998173960499966,0.39375295918183784,30627,288,193,within county
+4 export vs local 5 states,lp ~ lcpop + lcpop_x_local + ldhchi + ldhchi_x_local | pym + psy,lcpop,0.007644007081275657,0.017524765284270702,0.6635665634758019,27662,166,110,product x state x year FE
+4 export vs local 5 states,lp ~ lcpop + lcpop_x_local + ldhchi + ldhchi_x_local | pym + psy,lcpop_x_local,0.052943797886424504,0.022145300984912575,0.018528629481395775,27662,166,110,product x state x year FE
+4 export vs local 5 states,lp ~ lcpop + lcpop_x_local | pym + psy + cty,lcpop,-0.026376703598783326,0.03367389029083582,0.4351822589412375,27660,164,108,"within county, product x state x year FE"
+4 export vs local 5 states,lp ~ lcpop + lcpop_x_local | pym + psy + cty,lcpop_x_local,0.08024424529134594,0.028528886799077943,0.005845594971995105,27660,164,108,"within county, product x state x year FE"
+4 export vs local 5 states,lp ~ lcpop + lcpop_x_local + ldhchi + ldhchi_x_local | pym + sy,lcpop,0.01140318665402782,0.01894038697093821,0.5483867290362885,27766,166,110,
+4 export vs local 5 states,lp ~ lcpop + lcpop_x_local + ldhchi + ldhchi_x_local | pym + sy,lcpop_x_local,0.012883776657316484,0.02299944079859749,0.5765076561743898,27766,166,110,
+4 export vs local 5 states,lp ~ lcpop + lcpop_x_local + ldhchi + ldhchi_x_local | pym + sy,ldhchi,-0.0009974442415001108,0.041593166149031593,0.9809116395499151,27766,166,110,
+4 export vs local 5 states,lp ~ lcpop + lcpop_x_local + ldhchi + ldhchi_x_local | pym + sy,ldhchi_x_local,-0.0038043442615118953,0.055294718103849595,0.9452739012026479,27766,166,110,
+4 export vs local 5 states,lp ~ lcpop + lcpop_x_local | pym + cty,lcpop,0.08710521337144578,0.03801404020439361,0.023899119397188473,27764,164,108,within county
+4 export vs local 5 states,lp ~ lcpop + lcpop_x_local | pym + cty,lcpop_x_local,-0.01930735855780246,0.020411928603611823,0.3463378654744076,27764,164,108,within county
+4 export vs local 5 states,lp ~ lcpop + lcpop_x_local | pym + sy + cty,lcpop,-0.016626184721902266,0.04023833211265568,0.6802923224451978,27764,164,108,within county
+4 export vs local 5 states,lp ~ lcpop + lcpop_x_local | pym + sy + cty,lcpop_x_local,-0.006796739072419902,0.020179862265917094,0.7369213490146374,27764,164,108,within county
+4 export vs local plains KS NE,lp ~ lcpop + lcpop_x_local + ldhchi + ldhchi_x_local | pym + psy,lcpop,0.019575575489406194,0.01981449315769366,0.32883850754629873,6856,66,43,product x state x year FE
+4 export vs local plains KS NE,lp ~ lcpop + lcpop_x_local + ldhchi + ldhchi_x_local | pym + psy,lcpop_x_local,0.06126351037772737,0.052900893826741686,0.25337418254104027,6856,66,43,product x state x year FE
+4 export vs local plains KS NE,lp ~ lcpop + lcpop_x_local | pym + psy + cty,lcpop,-0.06562651323245161,0.04217600764624018,0.12739074634804415,6855,65,42,"within county, product x state x year FE"
+4 export vs local plains KS NE,lp ~ lcpop + lcpop_x_local | pym + psy + cty,lcpop_x_local,0.04969212543232928,0.021864741774201536,0.028353558382727018,6855,65,42,"within county, product x state x year FE"
+4 export vs local plains KS NE,lp ~ lcpop + lcpop_x_local + ldhchi + ldhchi_x_local | pym + sy,lcpop,0.016466898603817257,0.019170089073324736,0.39522270249314784,6877,66,43,
+4 export vs local plains KS NE,lp ~ lcpop + lcpop_x_local + ldhchi + ldhchi_x_local | pym + sy,lcpop_x_local,-0.028792470407673267,0.04796773199659383,0.5515671014750496,6877,66,43,
+4 export vs local plains KS NE,lp ~ lcpop + lcpop_x_local + ldhchi + ldhchi_x_local | pym + sy,ldhchi,0.08357613968765343,0.08139776330176779,0.310409821619142,6877,66,43,
+4 export vs local plains KS NE,lp ~ lcpop + lcpop_x_local + ldhchi + ldhchi_x_local | pym + sy,ldhchi_x_local,-0.29701876306826885,0.1376689551479695,0.03673547772236074,6877,66,43,
+4 export vs local plains KS NE,lp ~ lcpop + lcpop_x_local | pym + cty,lcpop,-0.07766988584593888,0.050545025176778724,0.13206186334511671,6878,65,42,within county
+4 export vs local plains KS NE,lp ~ lcpop + lcpop_x_local | pym + cty,lcpop_x_local,0.0370076703288614,0.021412643266051492,0.09145834829894506,6878,65,42,within county
+4 export vs local plains KS NE,lp ~ lcpop + lcpop_x_local | pym + sy + cty,lcpop,-0.07641611671125832,0.04244356497372367,0.0791548195335825,6876,65,42,within county
+4 export vs local plains KS NE,lp ~ lcpop + lcpop_x_local | pym + sy + cty,lcpop_x_local,0.03678666294174668,0.02003863199041126,0.07364890786341727,6876,65,42,within county
+4 export vs local east OH IA MI,lp ~ lcpop + lcpop_x_local + ldhchi + ldhchi_x_local | pym + psy,lcpop,0.005864041829791014,0.02683312584179646,0.8276847630854083,20146,100,67,product x state x year FE
+4 export vs local east OH IA MI,lp ~ lcpop + lcpop_x_local + ldhchi + ldhchi_x_local | pym + psy,lcpop_x_local,0.058401145842603044,0.027221185489201806,0.035601964007814235,20146,100,67,product x state x year FE
+4 export vs local east OH IA MI,lp ~ lcpop + lcpop_x_local | pym + psy + cty,lcpop,0.0589566380366016,0.058834488510360175,0.32002275694849747,20145,99,66,"within county, product x state x year FE"
+4 export vs local east OH IA MI,lp ~ lcpop + lcpop_x_local | pym + psy + cty,lcpop_x_local,0.06754364329250928,0.03308946563989699,0.04529055127257808,20145,99,66,"within county, product x state x year FE"
+4 export vs local east OH IA MI,lp ~ lcpop + lcpop_x_local + ldhchi + ldhchi_x_local | pym + sy,lcpop,0.010684153170842729,0.029292889592287603,0.7164750544577769,20197,100,67,
+4 export vs local east OH IA MI,lp ~ lcpop + lcpop_x_local + ldhchi + ldhchi_x_local | pym + sy,lcpop_x_local,0.0466487096266821,0.02842114995284347,0.10548457127936572,20197,100,67,
+4 export vs local east OH IA MI,lp ~ lcpop + lcpop_x_local + ldhchi + ldhchi_x_local | pym + sy,ldhchi,-0.010533627514384584,0.046165678462873797,0.8202194454881815,20197,100,67,
+4 export vs local east OH IA MI,lp ~ lcpop + lcpop_x_local + ldhchi + ldhchi_x_local | pym + sy,ldhchi_x_local,-0.08252751272001273,0.11698206626728225,0.4829994267330382,20197,100,67,
+4 export vs local east OH IA MI,lp ~ lcpop + lcpop_x_local | pym + cty,lcpop,0.1250142767659018,0.07120425845259586,0.08384839828564372,20196,99,66,within county
+4 export vs local east OH IA MI,lp ~ lcpop + lcpop_x_local | pym + cty,lcpop_x_local,0.026727778509274516,0.032739953581285015,0.4172728076901664,20196,99,66,within county
+4 export vs local east OH IA MI,lp ~ lcpop + lcpop_x_local | pym + sy + cty,lcpop,0.08185696860558836,0.05715277956727369,0.1568644317641399,20196,99,66,within county
+4 export vs local east OH IA MI,lp ~ lcpop + lcpop_x_local | pym + sy + cty,lcpop_x_local,0.03718477344276493,0.031145558573426654,0.23685497952451273,20196,99,66,within county
+4 export vs local town pop,lp ~ ltpop + ltpop_x_local + ldhchi | pym + sy,ltpop,0.023403056247778182,0.009876756472488812,0.019878556951716142,17066,146,94,
+4 export vs local town pop,lp ~ ltpop + ltpop_x_local + ldhchi | pym + sy,ltpop_x_local,0.03260714373092858,0.018884043539988495,0.0875412208127957,17066,146,94,
+4 export vs local town pop,lp ~ ltpop + ltpop_x_local | pym + cty,ltpop,0.0685736456906923,0.05363990671989383,0.20432164310434997,17074,147,93,within county
+4 export vs local town pop,lp ~ ltpop + ltpop_x_local | pym + cty,ltpop_x_local,0.01619279890914085,0.020383525512265646,0.42900346685804336,17074,147,93,within county
+4b label interaction all,lp ~ lcpop + lcpop_x_local + lcpop_x_unl + lcpop_x_local_x_unl | pymu + psyu,lcpop,0.024615060015243027,0.03310928068955211,0.4581429534360497,30048,272,188,"cells issue x product x side_labelled; FE product x ym x unl, product x state x year x unl"
+4b label interaction all,lp ~ lcpop + lcpop_x_local + lcpop_x_unl + lcpop_x_local_x_unl | pymu + psyu,lcpop_x_local,0.04871054830809429,0.02284514650610144,0.03429481268366663,30048,272,188,"cells issue x product x side_labelled; FE product x ym x unl, product x state x year x unl"
+4b label interaction all,lp ~ lcpop + lcpop_x_local + lcpop_x_unl + lcpop_x_local_x_unl | pymu + psyu,lcpop_x_unl,-0.025200944464615335,0.036068608360658415,0.48561089126090473,30048,272,188,"cells issue x product x side_labelled; FE product x ym x unl, product x state x year x unl"
+4b label interaction all,lp ~ lcpop + lcpop_x_local + lcpop_x_unl + lcpop_x_local_x_unl | pymu + psyu + cty,lcpop,-0.03427895978854495,0.03398409630366099,0.31448379760744016,30040,265,181,within county; cells issue x product x side_labelled
+4b label interaction all,lp ~ lcpop + lcpop_x_local + lcpop_x_unl + lcpop_x_local_x_unl | pymu + psyu + cty,lcpop_x_local,0.08151641562126438,0.020855113227344825,0.00013125540535363633,30040,265,181,within county; cells issue x product x side_labelled
+4b label interaction all,lp ~ lcpop + lcpop_x_local + lcpop_x_unl + lcpop_x_local_x_unl | pymu + psyu + cty,lcpop_x_unl,-0.008270318320865262,0.021903557883093224,0.7061883766233503,30040,265,181,within county; cells issue x product x side_labelled
+4b local split all,lp ~ lcpop + lcpop_x_local | pym + psy,lcpop,0.0027756076459515477,0.015966635880175325,0.8621798405049674,30522,276,189,local labelled only; cross-section
+4b local split all,lp ~ lcpop + lcpop_x_local | pym + psy,lcpop_x_local,0.07055000067738475,0.023872175361788962,0.003523192865317215,30522,276,189,local labelled only; cross-section
+4b local split all,lp ~ lcpop + lcpop_x_local | pym + psy + cty,lcpop,-0.029113399402889328,0.03373261027165083,0.3892381976516528,30515,270,183,local labelled only; within county
+4b local split all,lp ~ lcpop + lcpop_x_local | pym + psy + cty,lcpop_x_local,0.08359259080444713,0.028529004207928896,0.003822722969283987,30515,270,183,local labelled only; within county
+4b local split all,lp ~ lcpop + lcpop_x_local | pym + psy,lcpop,0.0027756076459517225,0.015576247252373112,0.8587681117552157,23844,269,183,local unlabelled (report_goods) only; cross-section
+4b local split all,lp ~ lcpop + lcpop_x_local | pym + psy + cty,lcpop,-0.03577067055389791,0.031039941874593587,0.2507164123760146,23837,263,177,local unlabelled (report_goods) only; within county
+4b label interaction 5 states,lp ~ lcpop + lcpop_x_local + lcpop_x_unl + lcpop_x_local_x_unl | pymu + psyu,lcpop,0.023466086330183173,0.033283096444563794,0.48228600758015583,27220,165,110,"cells issue x product x side_labelled; FE product x ym x unl, product x state x year x unl"
+4b label interaction 5 states,lp ~ lcpop + lcpop_x_local + lcpop_x_unl + lcpop_x_local_x_unl | pymu + psyu,lcpop_x_local,0.046171722118940994,0.022911805181204874,0.04634553972578814,27220,165,110,"cells issue x product x side_labelled; FE product x ym x unl, product x state x year x unl"
+4b label interaction 5 states,lp ~ lcpop + lcpop_x_local + lcpop_x_unl + lcpop_x_local_x_unl | pymu + psyu,lcpop_x_unl,-0.023952468096195615,0.036342744314451426,0.5112397833012579,27220,165,110,"cells issue x product x side_labelled; FE product x ym x unl, product x state x year x unl"
+4b label interaction 5 states,lp ~ lcpop + lcpop_x_local + lcpop_x_unl + lcpop_x_local_x_unl | pymu + psyu + cty,lcpop,-0.032635329517958216,0.03369521252222826,0.3349770079725105,27217,162,107,within county; cells issue x product x side_labelled
+4b label interaction 5 states,lp ~ lcpop + lcpop_x_local + lcpop_x_unl + lcpop_x_local_x_unl | pymu + psyu + cty,lcpop_x_local,0.07782158084790719,0.021026188628568115,0.0003423701223244091,27217,162,107,within county; cells issue x product x side_labelled
+4b label interaction 5 states,lp ~ lcpop + lcpop_x_local + lcpop_x_unl + lcpop_x_local_x_unl | pymu + psyu + cty,lcpop_x_unl,-0.008124446099742007,0.02186061642427647,0.7108970902139153,27217,162,107,within county; cells issue x product x side_labelled
+4b local split 5 states,lp ~ lcpop + lcpop_x_local | pym + psy,lcpop,0.0038414943715029794,0.01633667060236937,0.8145370110417547,27749,166,110,local labelled only; cross-section
+4b local split 5 states,lp ~ lcpop + lcpop_x_local | pym + psy,lcpop_x_local,0.06579631407762117,0.02426236892559265,0.007775966966224068,27749,166,110,local labelled only; cross-section
+4b local split 5 states,lp ~ lcpop + lcpop_x_local | pym + psy + cty,lcpop,-0.0277199012064473,0.03369993688557853,0.4125929532914394,27747,164,108,local labelled only; within county
+4b local split 5 states,lp ~ lcpop + lcpop_x_local | pym + psy + cty,lcpop_x_local,0.07978487588008328,0.028610625113326387,0.006266087801611642,27747,164,108,local labelled only; within county
+4b local split 5 states,lp ~ lcpop + lcpop_x_local | pym + psy,lcpop,0.0038414943715029213,0.01592647568353179,0.8098518687987994,21713,166,110,local unlabelled (report_goods) only; cross-section
+4b local split 5 states,lp ~ lcpop + lcpop_x_local | pym + psy + cty,lcpop,-0.03450892806633118,0.031074469434492206,0.2692862994275944,21710,163,107,local unlabelled (report_goods) only; within county
+4b local goods only,lp ~ lcpop + lcpop_x_unl | pymu + sy,lcpop,0.0694879070084938,0.024708960612541405,0.005954403000852926,6770,123,98,cross-section
+4b local goods only,lp ~ lcpop + lcpop_x_unl | pymu + psyu,lcpop,0.0733256083233365,0.02519664476418682,0.004552184135233173,6678,112,91,"cross-section, prod x state x year x unl"
+4b local goods only,lp ~ lcpop + lcpop_x_unl | pymu + psyu + cty,lcpop,0.10918309347413863,0.07363952503534749,0.1419493262492748,6668,104,84,within county

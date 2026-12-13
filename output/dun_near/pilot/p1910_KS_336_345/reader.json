@@ -1,0 +1,94 @@
+{
+ "reader": "sonnet-5.5 single-shot + opus fix",
+ "model": "sonnet",
+ "fix_model": "opus",
+ "effort": "low",
+ "served_read": [
+  "claude-sonnet-5-5"
+ ],
+ "served_fix": [
+  "claude-opus-5-5"
+ ],
+ "key_id": "k1910",
+ "edition": "1910-01",
+ "loc_id": "jan1910v167p1",
+ "images": [
+  336,
+  345
+ ],
+ "crops_written": 60,
+ "lines": 3188,
+ "flagged": 113,
+ "fixed": 113,
+ "format_repaired": 0,
+ "kept_with_note": 2,
+ "cost_read_usd": 1.4903,
+ "cost_fix_usd": 1.0703,
+ "cost_usd": 2.5606,
+ "per_side": {
+  "0336_R": {
+   "lines": 829,
+   "flagged": 66,
+   "fixed": 66,
+   "format_repaired": 0,
+   "kept_with_note": 1,
+   "reasons": {
+    "credit code not in the allowed list": 1,
+    "capital code not in the allowed list": 1,
+    "field shift: a rating code in the notes field": 40,
+    "7 fields instead of 6": 22,
+    "5 fields instead of 6": 1,
+    "8 fields instead of 6": 1
+   }
+  },
+  "0336_L": {
+   "lines": 820,
+   "flagged": 30,
+   "fixed": 30,
+   "format_repaired": 0,
+   "kept_with_note": 1,
+   "reasons": {
+    "credit code not in the allowed list": 6,
+    "field shift: a rating code in the notes field": 9,
+    "5 fields instead of 6": 11,
+    "7 fields instead of 6": 4
+   }
+  },
+  "0345_R": {
+   "lines": 778,
+   "flagged": 15,
+   "fixed": 15,
+   "format_repaired": 0,
+   "kept_with_note": 0,
+   "reasons": {
+    "credit code not in the allowed list": 13,
+    "5 fields instead of 6": 2
+   }
+  },
+  "0345_L": {
+   "lines": 761,
+   "flagged": 2,
+   "fixed": 2,
+   "format_repaired": 0,
+   "kept_with_note": 0,
+   "reasons": {
+    "7 fields instead of 6": 2
+   }
+  }
+ },
+ "confidence": {
+  "0336_R": "C|unsure|Many margin symbols are guesses; some ratings blurry (e.g. Arnold S. C. at Hudson, Hutchinson Gas/Engineering lines); column 1 first town not visible, and some 3½/3⅜ readings are uncertain.",
+  "0336_L": "C|unsure|Some lines were misformatted (e.g., the Stevens-Scott entry in c1_s1, a spurious \"HAZEN\" first heading and a stray X line that should not have been emitted), plus several credit-code blur readings (3½ vs 3¼) and Continental Creamery capital/notes placement.",
+  "0345_R": "C|unsure|Many margin symbols approximated; some Topeka town names unseen; some small ratings (3½ vs 3¼) hard to read",
+  "0345_L": "C|unsure|Many margin symbols are approximations: the cigar slash is mapped to ✓, single-bar coal marks to ‖, and several others are close calls. Some small-print ratings (3½ vs 3¼, M vs H) were hard to read. The town for c4_s1 is not visible, so it is marked unknown."
+ },
+ "missing_first_pass": {},
+ "meter": [
+  {
+   "rateLimitType": "five_hour",
+   "utilization": null,
+   "status": "allowed"
+  }
+ ],
+ "errors": []
+}

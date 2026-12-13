@@ -1,0 +1,97 @@
+spec,outcome,regressor,sample,est,se,nobs,n_towns,n_counties,cluster,p,wild_p,wild_t,wild_G,wild_reps,se_town
+variation,lnma822,lnma822,all,0.42437,0.048666,27515,113,107,sd raw (est) / sd within town + product x month (se),,,,,,
+variation,lnma822_pop1870,lnma822_pop1870,all,0.25631,0.04543,27515,113,107,sd raw (est) / sd within town + product x month (se),,,,,,
+variation,lntau_chicago,lntau_chicago,all,0.030207,0.0055329,27515,113,107,sd raw (est) / sd within town + product x month (se),,,,,,
+logp_townFE_pymFE,lp,lnma822,all,0.12958,0.097703,26931,113,107,county,0.18764,0.18519,1.406,107,999,0.097675
+gap_townFE_pymFE,gap,lnma822,all (with benchmark),0.23422,0.14589,15370,110,104,county,0.11155,,,,,0.14627
+gap_townFE_pyFE_pmFE,gap,lnma822,all (with benchmark),0.23405,0.13845,15798,110,104,county,0.094012,0.15215,1.7133,104,999,0.13882
+logp_townFE_pymFE,lp,lnma822_step,all,0.052373,0.054997,26931,113,107,county,0.34314,,,,,0.055026
+gap_townFE_pymFE,gap,lnma822_step,all (with benchmark),0.11644,0.065671,15370,110,104,county,0.079263,,,,,0.065773
+gap_townFE_pyFE_pmFE,gap,lnma822_step,all (with benchmark),0.11994,0.061085,15798,110,104,county,0.052338,,,,,0.061175
+logp_townFE_pymFE,lp,lnma305,all,0.36498,0.26677,26931,113,107,county,0.17419,,,,,0.26672
+gap_townFE_pymFE,gap,lnma305,all (with benchmark),0.6664,0.40297,15370,110,104,county,0.10132,,,,,0.40416
+gap_townFE_pyFE_pmFE,gap,lnma305,all (with benchmark),0.65479,0.37847,15798,110,104,county,0.086671,,,,,0.37962
+logp_townFE_pymFE,lp,lnma305_step,all,0.1455,0.15094,26931,113,107,county,0.33728,,,,,0.15102
+gap_townFE_pymFE,gap,lnma305_step,all (with benchmark),0.32309,0.18248,15370,110,104,county,0.079677,,,,,0.18276
+gap_townFE_pyFE_pmFE,gap,lnma305_step,all (with benchmark),0.33285,0.16986,15798,110,104,county,0.0528,,,,,0.17011
+logp_townFE_pymFE,lp,lnma822_pop1870,all,0.11251,0.099775,26931,113,107,county,0.26202,0.25726,1.1955,107,999,0.09974
+gap_townFE_pymFE,gap,lnma822_pop1870,all (with benchmark),0.19278,0.15945,15370,110,104,county,0.22951,,,,,0.15968
+gap_townFE_pyFE_pmFE,gap,lnma822_pop1870,all (with benchmark),0.19709,0.15372,15798,110,104,county,0.20272,0.27728,1.2994,104,999,0.15391
+logp_townFE_pymFE,lp,lnma305_pop1870,all,0.29543,0.27028,26931,113,107,county,0.27686,,,,,0.27018
+gap_townFE_pymFE,gap,lnma305_pop1870,all (with benchmark),0.4969,0.44042,15370,110,104,county,0.26192,,,,,0.441
+gap_townFE_pyFE_pmFE,gap,lnma305_pop1870,all (with benchmark),0.50865,0.4255,15798,110,104,county,0.23472,,,,,0.42597
+logp_townFE_pymFE,lp,lnma822raw,all,0.016048,0.013113,26931,113,107,county,0.22376,,,,,0.0131
+gap_townFE_pymFE,gap,lnma822raw,all (with benchmark),0.033816,0.011741,15370,110,104,county,0.0048617,,,,,0.011887
+gap_townFE_pyFE_pmFE,gap,lnma822raw,all (with benchmark),0.03205,0.010915,15798,110,104,county,0.0041131,,,,,0.011028
+logp_townFE_pymFE_psyFE,lp,lnma822,all,-0.066295,0.13624,26771,113,107,county,0.62756,0.66466,-0.53871,107,999,0.13631
+logp_townFE_pymFE_psyFE,lp,lnma822_pop1870,all,-0.070615,0.13664,26771,113,107,county,0.60638,,,,,0.13669
+logp_townXprodFE_pymFE,lp,lnma822,all,0.12232,0.096386,26857,113,107,county,0.20732,,,,,0.096333
+logp_townFE_pymFE,lp,lnma822,export,0.13443,0.12025,14595,107,101,county,0.26636,0.31732,1.187,101,999,0.1208
+gap_townFE_pyFE_pmFE,gap,lnma822,export,0.17713,0.13537,12522,107,101,county,0.19385,,,,,0.13575
+logp_townFE_pymFE,lp,lnma822_pop1870,export,0.10926,0.12784,14595,107,101,county,0.39485,,,,,0.1282
+gap_townFE_pyFE_pmFE,gap,lnma822_pop1870,export,0.14894,0.14999,12522,107,101,county,0.32319,,,,,0.15019
+logp_townFE_pymFE,lp,lnma305,export,0.38717,0.33215,14595,107,101,county,0.24661,,,,,0.33377
+gap_townFE_pyFE_pmFE,gap,lnma305,export,0.49351,0.36968,12522,107,101,county,0.18505,,,,,0.37078
+gap_pyFE_pmFE_noTownFE,gap,lntau_chicago,export,-1.6451,0.61834,12526,107,101,county,0.0090873,,,,,0.61418
+logp_townFE_pymFE,lp,lntau_chicago,export,-0.75896,0.97406,14595,107,101,county,0.43778,0.45546,-0.82731,101,999,0.97864
+gap_townFE_pyFE_pmFE,gap,lntau_chicago,export,-1.0857,1.1483,12522,107,101,county,0.34679,,,,,1.1506
+logp_townFE_pymFE,lp,lntau_chicago_step,export,-0.31045,0.55662,14595,107,101,county,0.57831,,,,,0.55748
+gap_townFE_pyFE_pmFE,gap,lntau_chicago_step,export,-0.70832,0.48578,12522,107,101,county,0.14808,,,,,0.48638
+logp_townFE_pymFE,lp,lnma822,local,0.12268,0.12576,12331,109,103,county,0.33167,0.33534,1.0325,103,999,0.12577
+gap_townFE_pyFE_pmFE,gap,lnma822,local,-0.026048,0.50888,3271,65,63,county,0.95935,,,,,0.50807
+logp_townFE_pymFE,lp,lnma822_pop1870,local,0.11233,0.12893,12331,109,103,county,0.38572,,,,,0.12888
+gap_townFE_pyFE_pmFE,gap,lnma822_pop1870,local,-0.099078,0.63072,3271,65,63,county,0.87571,,,,,0.62975
+logp_townFE_pymFE,lp,lnma305,local,0.33694,0.34074,12331,109,103,county,0.32512,,,,,0.34083
+gap_townFE_pyFE_pmFE,gap,lnma305,local,0.44367,1.3082,3271,65,63,county,0.73571,,,,,1.3075
+gap_pyFE_pmFE_noTownFE,gap,lntau_chicago,local,-0.80564,0.3406,3274,65,63,county,0.021154,,,,,0.34181
+logp_townFE_pymFE,lp,lntau_chicago,local,-0.7083,1.1755,12331,109,103,county,0.54818,0.56557,-0.63776,103,999,1.1755
+gap_townFE_pyFE_pmFE,gap,lntau_chicago,local,2.8997,4.7927,3271,65,63,county,0.54748,,,,,4.7861
+logp_townFE_pymFE,lp,lntau_chicago_step,local,-0.20193,0.48008,12331,109,103,county,0.67494,,,,,0.48001
+gap_townFE_pyFE_pmFE,gap,lntau_chicago_step,local,2.8614,1.7577,3271,65,63,county,0.10887,,,,,1.7445
+logp_townFE_ymFE,lp,lnma822,wheat,0.094663,0.19772,3733,101,95,county,0.6333,0.73173,0.50368,95,999,0.19775
+logp_townFE_ymFE,lp,lnma822_pop1870,wheat,0.054388,0.20679,3733,101,95,county,0.79316,,,,,0.2068
+gap_townFE_yearFE_monthFE,gap,lntau_chicago,wheat,-0.31985,1.6418,3789,101,95,county,0.84599,,,,,1.6419
+logp_townFE_ymFE,lp,lnma822,corn,0.10392,0.17033,3612,103,98,county,0.54336,0.56256,0.64061,98,999,0.17115
+logp_townFE_ymFE,lp,lnma822_pop1870,corn,0.071357,0.17678,3612,103,98,county,0.68744,,,,,0.17741
+gap_townFE_yearFE_monthFE,gap,lntau_chicago,corn,-0.5377,1.4034,3682,103,98,county,0.70251,,,,,1.409
+logp_townFE_ymFE,lp,lnma822,oats,0.13107,0.12355,3734,101,95,county,0.29169,0.28028,1.116,95,999,0.12372
+logp_townFE_ymFE,lp,lnma822_pop1870,oats,0.13252,0.127,3734,101,95,county,0.29962,,,,,0.12714
+gap_townFE_yearFE_monthFE,gap,lntau_chicago,oats,-13.941,8.7691,1390,64,61,county,0.11762,,,,,8.7694
+logp_townFE_ymFE,lp,lnma822,hogs_live,0.19903,0.13262,2125,84,80,county,0.13798,0.15415,1.6317,80,999,0.13294
+logp_townFE_ymFE,lp,lnma822_pop1870,hogs_live,0.16321,0.13241,2125,84,80,county,0.22191,,,,,0.13283
+gap_townFE_yearFE_monthFE,gap,lntau_chicago,hogs_live,-1.1879,0.94624,2193,84,80,county,0.21351,,,,,0.95436
+logp_townFE_ymFE,lp,lnma822,cattle,0.074849,0.16442,1348,64,61,county,0.6508,0.61261,0.50966,61,999,0.16447
+logp_townFE_ymFE,lp,lnma822_pop1870,cattle,0.11503,0.19347,1348,64,61,county,0.55466,,,,,0.19389
+gap_townFE_yearFE_monthFE,gap,lntau_chicago,cattle,-1.2086,1.5762,1434,64,61,county,0.44663,,,,,1.5713
+logp_townFE_ymFE,lp,lnma822,butter,-0.098169,0.15416,3811,108,102,county,0.52581,0.5966,-0.66901,102,999,0.1544
+logp_townFE_ymFE,lp,lnma822_pop1870,butter,-0.12061,0.15698,3811,108,102,county,0.44425,,,,,0.15722
+gap_townFE_yearFE_monthFE,gap,lntau_chicago,butter,1.0625,8.8473,1301,63,61,county,0.90487,,,,,8.7813
+logp_townFE_ymFE,lp,lnma822,eggs,-0.10786,0.13286,3746,103,97,county,0.41898,0.45245,-0.85356,97,999,0.13265
+logp_townFE_ymFE,lp,lnma822_pop1870,eggs,-0.10229,0.13254,3746,103,97,county,0.44225,,,,,0.13239
+gap_townFE_yearFE_monthFE,gap,lntau_chicago,eggs,-1.1368,3.8244,1169,58,56,county,0.76751,,,,,3.8246
+logp_townFE_ymFE,lp,lnma822,potatoes,0.30871,0.30361,3033,93,88,county,0.31236,0.37838,1.0749,88,999,0.30356
+logp_townFE_ymFE,lp,lnma822_pop1870,potatoes,0.26312,0.30957,3033,93,88,county,0.39792,,,,,0.30952
+gap_townFE_yearFE_monthFE,gap,lntau_chicago,potatoes,-2.0743,17.545,784,56,54,county,0.9064,,,,,17.547
+logp_townFE_ymFE,lp,lnma822,hay,0.64188,0.12942,1715,70,68,county,6.1226e-06,0.005005,5.4519,68,999,0.12922
+logp_townFE_ymFE,lp,lnma822_pop1870,hay,0.67095,0.12308,1715,70,68,county,9.9157e-07,,,,,0.12322
+logp_townFE_ymFE,lp,lnma822_step,hay,0.21053,0.047096,1715,70,68,county,3.5305e-05,,,,,0.047709
+logp_townFE_ymFE,lp,lnma822,"hay, excl. KS NE",0.84811,0.084766,1429,48,46,county,1.4446e-12,0.002002,11.147,46,999,0.086159
+logp_townFE_ymFE,lp,lnma822,"hay, 1870-1889",0.76475,0.11764,1200,47,46,county,8.401e-08,0.023023,7.0244,46,999,0.11746
+logp_townFE_ymFE,lp,lnma822,"hay, Ohio only",0.51398,1.5418,852,25,24,county,0.74217,0.73173,0.37312,24,999,1.5924
+logp_townFE_ymFE_stateyearFE,lp,lnma822,hay,0.6208,0.38595,1685,70,68,county,0.11306,0.12513,1.894,68,999,0.39321
+logp_townFE_pymFE,lp,lnma822,1870-1889,0.059789,0.082844,17212,72,70,county,0.47299,,,,,0.082834
+logp_townFE_pymFE,lp,lnma822_pop1870,1870-1889,0.041884,0.076889,17212,72,70,county,0.58775,,,,,0.076884
+logp_townFE_pymFE,lp,lnma822,1890-1922,0.62357,0.36181,9717,76,73,county,0.08916,,,,,0.3627
+logp_townFE_pymFE,lp,lnma822_pop1870,1890-1922,0.71238,0.44569,9717,76,73,county,0.1144,,,,,0.44556
+logp_townFE_pymFE_ctrl_lnpop_own,lp,lnma822,all,0.20902,0.13432,26931,113,107,county,0.12268,,,,,0.13433
+gap_townFE_pyFE_pmFE_ctrl_lnpop_own,gap,lnma822,all (with benchmark),0.31643,0.23213,15798,110,104,county,0.17588,,,,,0.23216
+absdev_pymFE,dev,lnma822,product-months with 3+ towns,-0.19042,0.024029,26230,113,107,county,2.438e-12,,,,,0.024141
+absdev_pymFE_townFE,dev,lnma822,product-months with 3+ towns,-0.19361,0.10471,26228,113,107,county,0.067266,,,,,0.10466
+absdev_pymFE,dev,lnma822_pop1870,product-months with 3+ towns,-0.16763,0.022307,26230,113,107,county,1.9051e-11,,,,,0.022463
+absdev_pymFE_townFE,dev,lnma822_pop1870,product-months with 3+ towns,-0.15364,0.10561,26228,113,107,county,0.14872,,,,,0.10557
+absdev_pymFE,dev,lntau_chicago,product-months with 3+ towns,1.0816,0.23952,26230,113,107,county,1.6425e-05,,,,,0.23966
+absdev_pymFE_townFE,dev,lntau_chicago,product-months with 3+ towns,1.1478,0.79868,26228,113,107,county,0.15366,,,,,0.79825
+absgap_townFE,agap,lntau_chicago,obs with benchmark,1.2064,0.43818,15798,110,104,county,0.0069982,,,,,0.4389
+pairs_pymFE,absdiff,lntau_ij,"town pairs, same product-month",1.5238,0.11275,152451,112,106,ta+tb,0,,,,,
+pairs_pymFE_lkm,absdiff,lntau_ij,"town pairs, same product-month",1.0202,0.22645,152451,112,106,ta+tb,1.6989e-05,,,,,
+pairs_pymFE_pairFE,absdiff,lntau_ij,"town pairs, same product-month",-0.15488,0.34899,152305,112,106,ta+tb,0.6581,,,,,

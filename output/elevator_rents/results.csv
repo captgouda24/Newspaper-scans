@@ -1,0 +1,101 @@
+product,part,term,coef,se,n_obs,n_towns,note,p25,p75,med_gap,med_freight,med_P,med_excess_share_P
+wheat,1_level_pt,cum_0to3_levels,0.8523,0.02417,3528,93,t vs 1: -6.11; t vs 0.5: 14.58,,,,,,
+wheat,1_level_pt,impact_levels,0.5669,0.04449,3528,93,,,,,,,
+wheat,1_level_pt,cum_0to3_logs_same_sample,0.9593,0.03067,3528,93,,,,,,,
+wheat,1_level_pt,competitive_log_pt_pred_mean_P_over_w,1.1,,3528,93,median 1.052,,,,,,
+wheat,2_gap_on_freight_all,intercept_pooled,-6.299,6.181,3761,101,,,,,,,
+wheat,2_gap_on_freight_all,slope_pooled,0.8274,0.4989,3761,101,,,,,,,
+wheat,2_gap_on_freight_all,slope_ymFE,1.039,0.4849,3761,101,,,,,,,
+wheat,2_gap_on_freight_all,slope_town_means,1.025,,101,101,intercept -4.97,,,,,,
+wheat,2_excess_margin_all,excess_all,-6.065,,3761,101,,-18.51,3.77,5,12.29,100.5,-0.06719
+wheat,2_excess_margin_all,excess_1870,-15.83,,1922,44,,-30.66,3.175,-2.5,12.61,110.5,-0.1425
+wheat,2_excess_margin_all,excess_1880,-4.73,,489,40,,-12.8,7.963,6.6,12.27,92.2,-0.05005
+wheat,2_excess_margin_all,excess_1890,-2.319,,451,40,,-6.874,3.754,9.2,12.05,72.3,-0.02712
+wheat,2_excess_margin_all,excess_1900,-2.57,,578,39,,-9.051,3.1,10.4,12.01,77,-0.02996
+wheat,2_excess_margin_all,excess_1910,-0.9896,,266,29,,-6.032,3.305,9.403,8.971,108.7,-0.008651
+wheat,2_excess_margin_all,excess_1920,-0.3565,,55,13,,-9.275,6.454,10.2,8.971,137.9,-0.002624
+wheat,2_gap_on_freight_west,intercept_pooled,16.34,4.704,1514,52,,,,,,,
+wheat,2_gap_on_freight_west,slope_pooled,0.2282,0.3065,1514,52,,,,,,,
+wheat,2_gap_on_freight_west,slope_ymFE,-0.07162,0.3578,1514,52,,,,,,,
+wheat,2_gap_on_freight_west,slope_town_means,0.5222,,52,52,intercept 9.41,,,,,,
+wheat,2_excess_margin_west,excess_all,4.846,,1514,52,,-1.652,12.19,19.8,14.96,95.6,0.05414
+wheat,2_excess_margin_west,excess_1870,10.03,,637,17,,-0.01869,18.66,24.5,14.29,110.5,0.08962
+wheat,2_excess_margin_west,excess_1880,9.111,,197,21,,0.9919,14,27,17.13,92,0.09878
+wheat,2_excess_margin_west,excess_1890,2.77,,230,26,,-0.9675,7.814,18.05,15.56,72.4,0.03933
+wheat,2_excess_margin_west,excess_1900,1.36,,352,25,,-3.001,5.582,15.9,14.96,77,0.0177
+wheat,2_excess_margin_west,excess_1910,-0.02959,,85,16,,-3.69,4.237,14,13.88,95.7,-0.0001323
+wheat,2_excess_margin_west,excess_1920,-0.163,,13,5,,-4.559,6.866,12,14.18,125.2,-0.001199
+corn,1_level_pt,cum_0to3_levels,0.8401,0.05492,3404,94,t vs 1: -2.91; t vs 0.5: 6.19,,,,,,
+corn,1_level_pt,impact_levels,0.5603,0.08753,3404,94,,,,,,,
+corn,1_level_pt,cum_0to3_logs_same_sample,1.051,0.0576,3404,94,,,,,,,
+corn,1_level_pt,competitive_log_pt_pred_mean_P_over_w,1.192,,3404,94,median 1.118,,,,,,
+corn,2_gap_on_freight_all,intercept_pooled,-2.658,5.013,3630,103,,,,,,,
+corn,2_gap_on_freight_all,slope_pooled,0.5374,0.4122,3630,103,,,,,,,
+corn,2_gap_on_freight_all,slope_ymFE,0.3864,0.3888,3630,103,,,,,,,
+corn,2_gap_on_freight_all,slope_town_means,0.2174,,103,103,intercept 3.22,,,,,,
+corn,2_excess_margin_all,excess_all,-6.439,,3630,103,,-15.58,0.1348,5.499,11.64,46,-0.1349
+corn,2_excess_margin_all,excess_1870,-7.86,,1901,44,,-17.4,1.308,4,11.78,46,-0.1524
+corn,2_excess_margin_all,excess_1880,-6.072,,463,39,,-16.31,0.8438,6.5,11.71,43,-0.1375
+corn,2_excess_margin_all,excess_1890,-4.346,,426,41,,-10.85,-1.111,7.001,11.33,34,-0.1398
+corn,2_excess_margin_all,excess_1900,-5.795,,586,41,,-13.52,-0.8796,6.5,11.22,50,-0.1154
+corn,2_excess_margin_all,excess_1910,-6.233,,216,28,,-16.46,1.598,5,8.797,72,-0.07917
+corn,2_excess_margin_all,excess_1920,-9.206,,38,12,,-21.71,2.783,-0.5001,10.33,65.5,-0.1514
+corn,2_gap_on_freight_west,intercept_pooled,10.91,2.584,1580,54,,,,,,,
+corn,2_gap_on_freight_west,slope_pooled,0.08405,0.1779,1580,54,,,,,,,
+corn,2_gap_on_freight_west,slope_ymFE,-0.03956,0.1945,1580,54,,,,,,,
+corn,2_gap_on_freight_west,slope_town_means,-0.3601,,54,54,intercept 16.38,,,,,,
+corn,2_excess_margin_west,excess_all,-1.314,,1580,54,,-6.965,3.966,12,13.85,46,-0.02993
+corn,2_excess_margin_west,excess_1870,3.214,,601,17,,-3.251,8.091,16.75,13.5,46,0.07457
+corn,2_excess_margin_west,excess_1880,-0.8821,,220,21,,-6.351,2.695,14.75,15.48,44,-0.02238
+corn,2_excess_margin_west,excess_1890,-3.49,,247,27,,-6.644,-0.5115,10.5,14.5,33,-0.1092
+corn,2_excess_margin_west,excess_1900,-4.693,,387,27,,-10.37,-0.8098,8.584,13.84,49,-0.09282
+corn,2_excess_margin_west,excess_1910,-2.526,,110,16,,-7.395,1.828,10,10.38,70,-0.03939
+corn,2_excess_margin_west,excess_1920,4.243,,15,7,,-0.7098,6.879,14.57,13.23,62,0.07072
+oats,1_level_pt,cum_0to3_levels,0.863,0.03956,1230,57,t vs 1: -3.46; t vs 0.5: 9.18,,,,,,
+oats,1_level_pt,impact_levels,0.5324,0.07943,1230,57,,,,,,,
+oats,1_level_pt,cum_0to3_logs_same_sample,0.9425,0.04366,1230,57,,,,,,,
+oats,1_level_pt,competitive_log_pt_pred_mean_P_over_w,1.103,,1230,57,median 1.082,,,,,,
+oats,2_gap_on_freight_all,intercept_pooled,0.1111,1.645,1381,64,,,,,,,
+oats,2_gap_on_freight_all,slope_pooled,0.4091,0.2411,1381,64,,,,,,,
+oats,2_gap_on_freight_all,slope_ymFE,0.5273,0.2095,1381,64,,,,,,,
+oats,2_gap_on_freight_all,slope_town_means,0.2344,,64,64,intercept 1.47,,,,,,
+oats,2_excess_margin_all,excess_all,-3.175,,1381,64,,-6.723,-0.2758,2.999,5.72,32.4,-0.09509
+oats,2_excess_margin_all,excess_1890,-4.719,,444,41,,-7.417,-2.05,1.65,6.071,26.45,-0.186
+oats,2_excess_margin_all,excess_1900,-3.089,,596,40,,-6.882,0.3412,3.299,6.404,33.7,-0.0962
+oats,2_excess_margin_all,excess_1910,-1.57,,287,27,,-3.784,0.7821,3.7,4.784,46.6,-0.03441
+oats,2_excess_margin_all,excess_1920,-1.974,,54,13,,-9.483,1.846,3.05,4.784,43.85,-0.03722
+oats,2_gap_on_freight_west,intercept_pooled,8.683,1.577,723,37,,,,,,,
+oats,2_gap_on_freight_west,slope_pooled,-0.4741,0.2262,723,37,,,,,,,
+oats,2_gap_on_freight_west,slope_ymFE,-0.5641,0.2085,723,37,,,,,,,
+oats,2_gap_on_freight_west,slope_town_means,-0.08706,,37,37,intercept 5.18,,,,,,
+oats,2_excess_margin_west,excess_all,-1.906,,723,37,,-5.479,0.8424,5.4,7.633,31.9,-0.06248
+oats,2_excess_margin_west,excess_1890,-2.343,,227,27,,-5.513,-0.7028,4.9,8.265,24.1,-0.09635
+oats,2_excess_margin_west,excess_1900,-1.917,,379,26,,-6.597,1.367,5.399,7.908,33.7,-0.05406
+oats,2_excess_margin_west,excess_1910,-0.2846,,106,14,,-2.959,1.565,5.999,5.9,44.35,-0.005911
+oats,2_excess_margin_west,excess_1920,0.2215,,11,5,,-3.467,3.685,8.199,7.562,45.9,0.005127
+hogs_live,1_level_pt,cum_0to3_levels,0.9231,0.05529,1992,72,t vs 1: -1.39; t vs 0.5: 7.65,,,,,,
+hogs_live,1_level_pt,impact_levels,0.7036,0.06349,1992,72,,,,,,,
+hogs_live,1_level_pt,cum_0to3_logs_same_sample,0.9981,0.04407,1992,72,,,,,,,
+hogs_live,1_level_pt,competitive_log_pt_pred_mean_P_over_w,1.168,,1992,72,median 1.151,,,,,,
+hogs_live,2_gap_on_freight_all,intercept_pooled,3.646,26.11,2179,84,,,,,,,
+hogs_live,2_gap_on_freight_all,slope_pooled,2.842,0.873,2179,84,,,,,,,
+hogs_live,2_gap_on_freight_all,slope_ymFE,2.659,0.894,2179,84,,,,,,,
+hogs_live,2_gap_on_freight_all,slope_town_means,1.593,,84,84,intercept 31.36,,,,,,
+hogs_live,2_excess_margin_all,excess_all,46.34,,2179,84,,11.73,86.43,69.99,22.27,540,0.08351
+hogs_live,2_excess_margin_all,excess_1870,64.68,,884,34,,5.195,110.1,87.49,21.77,532.5,0.1339
+hogs_live,2_excess_margin_all,excess_1880,63.19,,310,31,,31.94,91.43,90,27.11,500,0.1251
+hogs_live,2_excess_margin_all,excess_1890,30.98,,296,26,,12.1,44.92,54.99,25.71,405,0.07299
+hogs_live,2_excess_margin_all,excess_1900,36.65,,455,36,,14.61,61.65,59.99,23.19,560,0.06122
+hogs_live,2_excess_margin_all,excess_1910,40.05,,206,25,,-4.167,85.4,56.24,15.53,850,0.04151
+hogs_live,2_excess_margin_all,excess_1920,-61.29,,28,8,,-151.7,35.73,-47.53,13.93,958.5,-0.06416
+hogs_live,2_gap_on_freight_west,intercept_pooled,80.29,16.94,1355,48,,,,,,,
+hogs_live,2_gap_on_freight_west,slope_pooled,0.4375,0.6332,1355,48,,,,,,,
+hogs_live,2_gap_on_freight_west,slope_ymFE,0.7624,0.4496,1355,48,,,,,,,
+hogs_live,2_gap_on_freight_west,slope_town_means,0.3681,,48,48,intercept 74.87,,,,,,
+hogs_live,2_excess_margin_west,excess_all,56.7,,1355,48,,28.53,93.89,80.01,24.42,535,0.1057
+hogs_live,2_excess_margin_west,excess_1870,92.06,,459,14,,64.57,132.6,115,22.71,540,0.1784
+hogs_live,2_excess_margin_west,excess_1880,69.85,,211,21,,50.34,95.5,97.49,27.61,500,0.1371
+hogs_live,2_excess_margin_west,excess_1890,31.17,,241,23,,16.17,44.24,55,25.96,405,0.07328
+hogs_live,2_excess_margin_west,excess_1900,36.73,,364,26,,17.75,61.45,61.26,24.29,560,0.06208
+hogs_live,2_excess_margin_west,excess_1910,44.44,,75,15,,26.11,62.79,62.5,16.33,845,0.04696
+hogs_live,2_excess_margin_west,excess_1920,43.37,,5,3,,-24.12,74.37,67,23.63,1362,0.05476
