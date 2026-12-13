@@ -106,6 +106,11 @@ reports; v2: every report except big-exchange wire reports, each placed by `mark
 | `flag_stale_reprint`, `stale_share`, `prev_issue` | share of this report's rows printed identically (commodity, grade, price text) in the paper's previous read issue ≤ 35 days earlier; flagged at ≥ 90% (≥ 3 rows). Often a standing report not updated: the quotes may be stale |
 | `has_check_reading`, `check_price_text`, `check_usd`, `flag_check_disagrees` | an independent second reading of the issue exists; its text and dollars for the same commodity + grade (k-th occurrence); the two disagree |
 | `reader_model`, `reader_lane`, `date_read` | the model that read it (from the done marker: e.g. `Claude Sonnet`, `Claude Opus`, `GPT-6.1 Terra, xhigh`, `GPT-6.1 Sol, medium`, `Claude (model not recorded)`), the reading lane, when |
+| `report_note` | the reader's note on the report (the reading's `note`), as written |
+| `price_currency_basis`, `price_currency_basis_source` | the money the price is in (greenback era, below): `currency` (greenbacks, below gold), `gold` (gold, coin or specie; and every date outside 1862-01..1878-12, when the dollar was on specie), `confederate` (Confederate notes: never converted), `unknown` (no date, or the price text says both); and why: `price text: gold/currency` (a mark printed with the price or in `per_text`: "16¼@18 cents, gold", "per lb. gold"), `list heading/section/note: …` ("Coin Rates", "Pay, IN GREENBACKS", "prices in gold" in `report_note`), `assumed: greenback era …`, `assumed: Pacific coast gold basis …`, `assumed: Confederate state …`, `specie standard (…)` |
+| `gold_premium` | the month's average price of $100 in gold, in greenbacks, New York (1862-01..1878-12; empty otherwise): 258.1 in July 1864, 100.1 in December 1878. (The premium in percent is `gold_premium − 100`.) `data/ref/greenback_gold_monthly.csv` |
+| `price_gold` | `price_std_best` on a gold basis: `price_std_best × 100 / gold_premium` for `currency` rows, `= price_std_best` for `gold` rows (so equal to it outside 1862–1878), empty for `confederate` and `unknown` rows |
+| `chicago_usd_gold` | `chicago_usd` on the same gold basis (`× 100 / gold_premium` in 1862–1878). Use `price_gold / chicago_usd_gold` for a local/Chicago ratio in any year |
 
 ## Table `coverage` (one row per CA issue 1870–1922, and per portal issue)
 
@@ -162,6 +167,37 @@ arrival of the town: `rail_gnis_id`, `rail_match_km` (GNIS place of the same nam
   here (one per paper); `commodities.py panel` merges them if needed.
 - **Benchmarks**: `ref_ext` uses NBER Macrohistory Chicago/NY monthly prices (FRED) for wheat, corn, oats, hogs,
   cattle, potatoes, butter, eggs; other products use the cross-town median (no external check).
+- **Greenback era, 1862–1878** (`price_currency_basis`, `gold_premium`, `price_gold`, `chicago_usd_gold`). From the
+  banks' suspension of specie payments (30 December 1861) to resumption (1 January 1879) prices in the loyal states
+  were quoted in greenbacks, worth less than gold: $100 in gold cost on average 113 greenback dollars in 1862, 203 in
+  1864 (258 in July 1864), 157 in 1865, 133–140 in 1866–69, 111–115 in 1870–76, 105 in 1877 and 101 in 1878. Prices
+  in the dataset are as printed; `price_gold` divides currency prices by the month's gold price.
+  *Series*: E. B. Elliott's (Actuary of the Treasury) monthly averages of the daily New York quotations, as printed in
+  W. C. Mitchell, *Gold, Prices, and Wages under the Greenback Standard* (1908), Table 2; read from two archive.org
+  scans' OCR and reconciled month by month (`scripts/dataset/greenback_series.py`; 186 of 204 months identical in
+  both OCRs, 10 legible in one, 8 differing by a 3/8 misreading and settled by the same row's
+  greenbacks-in-gold column). The 17 annual means reproduce Mitchell's Table 1 to 0.1. Monthly, not daily: within a
+  month the gold price moved by up to 25% in 1864 (daily highs and lows are in Mitchell's appendix Table 1, not
+  transcribed here).
+  *Basis*: a mark printed with the price or a heading / section / reader's note saying "gold", "coin", "specie" or
+  "currency", "greenbacks" decides; otherwise currency is assumed in 1862-01..1878-12 except on the Pacific coast
+  (California, Oregon, Nevada, Washington), which kept gold coin as its money through the war and is assumed gold.
+  The basis follows the state of the market quoted (`place_key`'s state, else the paper's), so a San Francisco quote
+  in an Ohio paper is gold and a Chicago quote in an Oregon paper is currency. Interior mining territories (Idaho,
+  Montana, Utah, Colorado) are assumed currency unless the report says "coin": some of their lists were in coin
+  (Silver City, Idaho, 1870 "Coin Rates"), so treat them with care. Texts that use "currency" to mean prices current
+  (a heading "ASHLAND CURRENCY") or "Gold" as a commodity are not read as marks.
+  *Confederacy*: in the eleven Confederate states from 1861-04 to 1865-05 prices were in Confederate notes (unless
+  marked gold); these rows are `confederate`, have no `price_gold`, and should be analysed separately. Places under
+  Union occupation (New Orleans from May 1862, Nashville from February 1862, …) may have quoted in greenbacks; this
+  is not resolved. Border states (Maryland, Kentucky, Missouri, Delaware, West Virginia) are loyal: greenbacks.
+  *Benchmarks*: the NBER Macrohistory Chicago series (Chicago Board of Trade cash prices; wheat, corn, cattle and hogs
+  from 1865) are currency prices, like the Midwest local quotes; `chicago_usd_gold` puts them on the gold basis.
+  A ratio of two currency prices is unchanged by the conversion; what changes is (a) gold-basis rows (Pacific coast,
+  marked lists) compared with currency benchmarks or towns, and (b) price levels compared across months of the era
+  or with years after 1878. `ref_ext` and the repair bands are still computed on prices as printed (a Pacific-coast
+  gold quote in the 1870s sits ~10% low against the currency benchmark, well inside the bands).
+
 
 ## First build vs the 2026-12-09 analysis panel
 

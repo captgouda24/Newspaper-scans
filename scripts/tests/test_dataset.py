@@ -269,3 +269,76 @@ def test_ord_quiz_coverage_moves_1907_fridays():
     assert "1907-01-03" in d and "1907-01-04" not in d                   # weekly Thursday
     assert "1907-04-05" in d                                             # semi-weekly Friday kept
     assert oc.in_scope.all() and set(oc.lccn) == {"ordquiz"}
+
+
+# ---------------------------------------------------------------- greenback era: currency basis and gold prices
+
+def test_gold_series_covers_the_greenback_era():
+    g = B.gold_series()
+    yms = [f"{y}-{m:02d}" for y in range(1862, 1879) for m in range(1, 13)]
+    assert set(g) == set(yms)
+    assert all(100 <= g[k] <= 290 for k in yms)
+    assert max(g, key=g.get) == "1864-07" and abs(g["1864-07"] - 258.1) < 1e-9
+    # the annual means of the monthly averages reproduce Mitchell's Table 1 (Elliott's annual averages)
+    table1 = {1862: 113.3, 1863: 145.2, 1864: 203.3, 1865: 157.3, 1866: 140.9, 1867: 138.2, 1868: 139.7,
+              1869: 133.0, 1870: 114.9, 1871: 111.7, 1872: 112.4, 1873: 113.8, 1874: 111.2, 1875: 114.9,
+              1876: 111.5, 1877: 104.8, 1878: 100.8}
+    for y, v in table1.items():
+        assert abs(sum(g[f"{y}-{m:02d}"] for m in range(1, 13)) / 12 - v) <= 0.1, y
+
+
+def test_currency_basis_rules():
+    cb = B.currency_basis
+    assert cb("1870-05", "OH") == ("currency", "assumed: greenback era 1862-01..1878-12")
+    assert cb("1861-12", "OH")[0] == "gold" and cb("1879-01", "OH")[0] == "gold"
+    assert cb("1875-03", "CA")[0] == "gold" and cb("1875-03", "OR")[1].startswith("assumed: Pacific")
+    # a mark with the price wins over the list and the assumption
+    assert cb("1873-05", "TX", "16@18c", "per lb. gold") == ("gold", "price text: gold")
+    assert cb("1873-05", "CA", "18@21c", "currency") == ("currency", "price text: currency")
+    assert cb("1873-05", "TX", "9 cents, gold, 10 currency")[0] == "unknown"
+    # the list: a heading / section / reader's note that says so
+    assert cb("1870-01", "ID", "$5", "", "", "Wholesale Prices Current--Coin Rates.")[0] == "gold"
+    assert cb("1871-10", "OH", "18c", "", "Pay, IN GREENBACKS") == ("currency", "list heading/section/note: currency")
+    assert cb("1866-02", "IA", "1.10", "", "", "", "prices are in gold")[0] == "gold"
+    # a bare 'CURRENCY' heading, 'Gold' as a commodity name or pins 'per paper' are not basis marks
+    assert cb("1870-03", "OH", "15c", "", "", "ASHLAND CURRENCY. Corrected weekly")[1].startswith("assumed")
+    assert cb("1870-03", "OH", "12c", "per paper")[1].startswith("assumed")
+    # the Confederacy during the war: flagged, never converted, even when marked 'currency'; Tennessee after the war
+    assert cb("1863-06", "VA")[0] == "confederate"
+    assert cb("1863-06", "GA", "$5", "currency")[0] == "confederate"
+    assert cb("1861-06", "SC")[0] == "confederate"
+    assert cb("1865-07", "TN")[0] == "currency"
+    assert cb("1863-06", "MD")[0] == "currency"           # a loyal border state
+    assert cb("", "OH") == ("unknown", "no date")
+
+
+def test_place_state():
+    assert B.place_state("Pittsburgh, PA", "Ohio") == "PA"
+    assert B.place_state(None, "Oregon") == "OR"
+    assert B.place_state("", "OH") == "OH"
+
+
+def test_add_gold_columns():
+    gold = {"1864-07": 258.1, "1875-01": 112.0}
+    p = pd.DataFrame({"date": ["1864-07-15", "1875-01-02", "1875-01-02", "1863-03-01", "1880-05-01", None],
+                      "paper_state": ["Ohio", "Ohio", "California", "Virginia", "Ohio", "Ohio"],
+                      "place_key": ["Canton, OH", None, "Stockton, CA", "Richmond, VA", "Canton, OH", None],
+                      "price_text": ["$2.58", "1.12", "1.00", "$10", "0.80", "1"], "per_text": [None] * 6,
+                      "section": [None] * 6, "heading": [None] * 6, "report_note": [None] * 6,
+                      "price_std_best": [2.581, 1.12, 1.00, 10.0, 0.80, 1.0],
+                      "chicago_usd": [2.0, 1.0, 1.0, None, 0.9, None]})
+    p = B.add_gold_columns(p, gold)
+    assert list(p.price_currency_basis) == ["currency", "currency", "gold", "confederate", "gold", "unknown"]
+    assert abs(p.price_gold[0] - 1.0) < 1e-9 and abs(p.price_gold[1] - 1.0) < 1e-9
+    assert p.price_gold[2] == 1.0 and p.price_gold[4] == 0.80
+    assert pd.isna(p.price_gold[3]) and pd.isna(p.price_gold[5])
+    assert abs(p.gold_premium[0] - 258.1) < 1e-9 and pd.isna(p.gold_premium[4])
+    # the benchmark on the same basis: a currency row's ratio to Chicago is unchanged, a gold row's is now comparable
+    assert abs(p.chicago_usd_gold[0] - 2.0 * 100 / 258.1) < 1e-9 and p.chicago_usd_gold[4] == 0.9
+    assert abs(p.price_gold[0] / p.chicago_usd_gold[0] - 2.581 / 2.0) < 1e-9
+    assert abs(p.price_gold[2] / p.chicago_usd_gold[2] - 1.0 / (100 / 112.0)) < 1e-9
+
+
+def test_report_note_is_flattened():
+    assert "report_note" in C.COLS
+    assert "report_note" in [c for c, _ in B.PRICE_COLS]
