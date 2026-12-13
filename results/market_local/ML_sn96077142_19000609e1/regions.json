@@ -1,0 +1,153 @@
+{
+ "issue": "ML_sn96077142_19000609e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3441,
+   "ocr_real_words": 0.949,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.962,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_jonesville_ver01:data:sn96077142:00415669987:1900060901:0206"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6162,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.954,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_jonesville_ver01:data:sn96077142:00415669987:1900060901:0207"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4757,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.935,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.794,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_jonesville_ver01:data:sn96077142:00415669987:1900060901:0208"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4157,
+   "ocr_real_words": 0.835,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.82,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_jonesville_ver01:data:sn96077142:00415669987:1900060901:0209"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1673,
+   "ocr_real_words": 0.857,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.837,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_jonesville_ver01:data:sn96077142:00415669987:1900060901:0210"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5574,
+   "ocr_real_words": 0.838,
+   "ocr_clean": 0.916,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.784,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_jonesville_ver01:data:sn96077142:00415669987:1900060901:0211"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6188,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.948,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_jonesville_ver01:data:sn96077142:00415669987:1900060901:0212"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2338,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.076,
+   "ocr_q": 0.872,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_jonesville_ver01:data:sn96077142:00415669987:1900060901:0213"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn96077142_19000609_e1_s03",
+    "box": [
+     0.379,
+     0.608,
+     0.49,
+     0.703
+    ],
+    "ocr_hint": "THE MARKETS.\n. New York, June",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
