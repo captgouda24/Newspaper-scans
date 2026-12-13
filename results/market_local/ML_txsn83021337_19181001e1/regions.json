@@ -1,0 +1,152 @@
+{
+ "issue": "ML_txsn83021337_19181001e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2493,
+   "ocr_real_words": 0.939,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth913590/m1/1"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3938,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth913590/m1/2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1396,
+   "ocr_real_words": 0.836,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.818,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth913590/m1/3"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3959,
+   "ocr_real_words": 0.947,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.958,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth913590/m1/4"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1646,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.873,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth913590/m1/5"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2016,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth913590/m1/6"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "txsn83021337_19181001_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.059,
+    0.414,
+    0.695,
+    0.558
+   ],
+   "ocr_hint": "Roosters per pound------------10c r_____          UonVc\n    Corpus trial of\nGreen Hides per pound------    10c\nay per ton      \u25a0    \nt om mixed per bushel------",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "tx",
+  "host": "texashistory.unt.edu",
+  "title_id": "txsn83021337",
+  "source_title_id": "sn83021337",
+  "source_title": "Bonham News",
+  "town": "Bonham",
+  "state": "Texas",
+  "source_issue": "Ptx_metapth913590_19181001",
+  "source_shard": "20261211-022137_00025",
+  "pages": [
+   1,
+   4
+  ],
+  "page_urls": {
+   "1": "https://texashistory.unt.edu/iiif/ark:/67531/metapth913590/m1/1/full/max/0/default.jpg",
+   "4": "https://texashistory.unt.edu/iiif/ark:/67531/metapth913590/m1/4/full/max/0/default.jpg"
+  },
+  "lccn": "sn83021337",
+  "county": "Fannin County",
+  "ark": "metapth913590",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00339,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
