@@ -1,0 +1,182 @@
+{
+ "issue": "ML_adv35542_19050804e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2785,
+   "ocr_real_words": 0.735,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.72,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://humphreylibraryne.advantage-preservation.com/viewer/GetPdfFile?81535577"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7813,
+   "ocr_real_words": 0.856,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.845,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://humphreylibraryne.advantage-preservation.com/viewer/GetPdfFile?81535578"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7337,
+   "ocr_real_words": 0.832,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.832,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://humphreylibraryne.advantage-preservation.com/viewer/GetPdfFile?81535579"
+  },
+  {
+   "page_seq": 4,
+   "ocr": false,
+   "note": "no text layer",
+   "src_url": "https://humphreylibraryne.advantage-preservation.com/viewer/GetPdfFile?81535580"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7501,
+   "ocr_real_words": 0.838,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.827,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://humphreylibraryne.advantage-preservation.com/viewer/GetPdfFile?81535581"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7071,
+   "ocr_real_words": 0.838,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.006,
+   "ocr_q": 0.842,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://humphreylibraryne.advantage-preservation.com/viewer/GetPdfFile?81535582"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5334,
+   "ocr_real_words": 0.84,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.838,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://humphreylibraryne.advantage-preservation.com/viewer/GetPdfFile?81535583"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 1348,
+   "ocr_real_words": 0.801,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.78,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://humphreylibraryne.advantage-preservation.com/viewer/GetPdfFile?81535584"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv35542_19050804_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.5,
+    0.186,
+    0.829,
+    0.373
+   ],
+   "ocr_hint": "able prices. Satisfaction ap art no t longer; os thc length of time be\u00ad\nWheat GS with lt. I am sure I saved my hops with it\nCorn 41 ltahsct tyimeaer, and\nOats 2",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "humphreylibraryne.advantage-preservation.com",
+  "title_id": "adv35542",
+  "source_title_id": "35542",
+  "source_title": "Creston Statesman",
+  "town": "Creston",
+  "state": "Nebraska",
+  "source_issue": "Padv_humphreylibraryne_35542_190508_19050804",
+  "source_shard": "20261212-043143_00133",
+  "pages": [
+   5,
+   8
+  ],
+  "page_urls": {
+   "5": "https://humphreylibraryne.advantage-preservation.com/viewer/GetPdfFile?81535581",
+   "8": "https://humphreylibraryne.advantage-preservation.com/viewer/GetPdfFile?81535584"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   5,
+   8
+  ],
+  "failed": [],
+  "local_pages": [
+   8
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00352,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   4,
+   5,
+   6,
+   8,
+   17
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
