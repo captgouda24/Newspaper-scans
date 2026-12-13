@@ -1,0 +1,234 @@
+# historyarchives.online hosts (38): /robots.txt returns the React app shell (HTML), i.e. no robots.txt
+== body_casscountyne.advantage-preservation.com__robots.txt
+User-agent: Twitterbot
+Allow: *
+== body_cdr.creighton.edu__robots.txt
+# The URL to the DSpace sitemaps
+# XML sitemap is listed first as it is preferred by most search engines
+Sitemap: https://cdr.creighton.edu/sitemap_index.xml
+Sitemap: https://cdr.creighton.edu/sitemap_index.html
+##########################
+# Default Access Group
+# (NOTE: blank lines are not allowable in a group record)
+##########################
+User-agent: *
+# Disable access to Discovery search and filters; admin pages; processes; submission; workspace; workflow & profile page
+Disallow: /search
+Disallow: /search/*
+Disallow: /entities/*?f
+Disallow: /entities/*?spc.page
+Disallow: /entities/*?view
+Disallow: /entities/*/full
+Disallow: /items/*/full
+Disallow: /admin/*
+Disallow: /processes
+Disallow: /submit
+Disallow: /workspaceitems
+Disallow: /profile
+Disallow: /workflowitems
+# Crawlers should be able to access entity pages, but not the facet search links present on entity pages
+Disallow: /entities/*?f
+Disallow: /community-list
+Disallow: /Shibboleth.sso/*
+Disallow: /login
+Disallow: /password-login
+Crawl-delay: 10
+# Optionally uncomment the following line ONLY if sitemaps are working
+# and you have verified that your site is being indexed correctly.
+Disallow: /browse
+Disallow: /browse/*
+#
+# If you have configured DSpace (Solr-based) Statistics to be publicly
+# accessible, then you may not want this content to be indexed
+Disallow: /statistics
+Disallow: /atmire-cua
+Disallow: /atmire-cua/*
+#
+# You also may wish to disallow access to the following paths, in order
+# to stop web spiders f
+== body_creteheritagesocietyne.advantage-preservation.com__robots.txt
+User-agent: Twitterbot
+Allow: *
+== body_dalton.advantage-preservation.com__robots.txt
+User-agent: Twitterbot
+Allow: *
+== body_decaturne.advantage-preservation.com__robots.txt
+User-agent: Twitterbot
+Allow: *
+== body_dixoncounty.advantage-preservation.com__robots.txt
+User-agent: Twitterbot
+Allow: *
+== body_dvoracekmemorialne.advantage-preservation.com__robots.txt
+User-agent: Twitterbot
+Allow: *
+== body_hometownadamsgagecountyne.advantage-preservation.com__robots.txt
+User-agent: Twitterbot
+Allow: *
+== body_howellspublicne.advantage-preservation.com__robots.txt
+User-agent: Twitterbot
+Allow: *
+== body_humphreylibraryne.advantage-preservation.com__robots.txt
+User-agent: Twitterbot
+Allow: *
+== body_kimballpublicne.advantage-preservation.com__robots.txt
+User-agent: Twitterbot
+Allow: *
+== body_liedpiercelibraryne.advantage-preservation.com__robots.txt
+User-agent: Twitterbot
+Allow: *
+== body_lyons.advantage-preservation.com__robots.txt
+User-agent: Twitterbot
+Allow: *
+== body_neligh.advantage-preservation.com__robots.txt
+User-agent: Twitterbot
+Allow: *
+== body_northloup.advantage-preservation.com__robots.txt
+User-agent: Twitterbot
+Allow: *
+== body_northplatte.advantage-preservation.com__robots.txt
+User-agent: Twitterbot
+Allow: *
+== body_nuckollscountyne.advantage-preservation.com__robots.txt
+User-agent: Twitterbot
+Allow: *
+== body_oaklandne.advantage-preservation.com__robots.txt
+User-agent: Twitterbot
+Allow: *
+== body_omahajewishpress.advantage-preservation.com__robots.txt
+User-agent: Twitterbot
+Allow: *
+== body_ordlibrary.org__robots.txt
+User-agent: *
+Disallow: /wp-admin/
+Allow: /wp-admin/admin-ajax.php
+
+== body_polkcountyne.advantage-preservation.com__robots.txt
+User-agent: Twitterbot
+Allow: *
+== body_ponca.advantage-preservation.com__robots.txt
+User-agent: Twitterbot
+Allow: *
+== body_saintpaulne.advantage-preservation.com__robots.txt
+User-agent: Twitterbot
+Allow: *
+== body_sargentleaderne.advantage-preservation.com__robots.txt
+User-agent: Twitterbot
+Allow: *
+== body_scotiapublic.advantage-preservation.com__robots.txt
+User-agent: Twitterbot
+Allow: *
+== body_scribner.advantage-preservation.com__robots.txt
+User-agent: Twitterbot
+Allow: *
+== body_sidneypl.advantage-preservation.com__robots.txt
+User-agent: Twitterbot
+Allow: *
+== body_spx.stparchive.com__robots.txt
+# As a condition of accessing this website, you agree to abide by the following
+# content signals:
+
+# (a)  If a Content-Signal = yes, you may collect content for the corresponding
+#      use.
+# (b)  If a Content-Signal = no, you may not collect content for the
+#      corresponding use.
+# (c)  If the website operator does not include a Content-Signal for a
+#      corresponding use, the website operator neither grants nor restricts
+#      permission via Content-Signal with respect to the corresponding use.
+
+# The content signals and their meanings are:
+
+# search:   building a search index and providing search results (e.g., returning
+#           hyperlinks and short excerpts from your website's contents). Search does not
+#           include providing AI-generated search summaries.
+# ai-input: inputting content into one or more AI models (e.g., retrieval
+#           augmented generation, grounding, or other real-time taking of content for
+#           generative AI search answers).
+# ai-train: training or fine-tuning AI models.
+# use:      how AI systems may consume the content (immediate, reference, or full).
+
+# ANY RESTRICTIONS EXPRESSED VIA CONTENT SIGNALS ARE EXPRESS RESERVATIONS OF
+# RIGHTS UNDER ARTICLE 4 OF THE EUROPEAN UNION DIRECTIVE 2019/790 ON COPYRIGHT
+# AND RELATED RIGHTS IN THE DIGITAL SINGLE MARKET.
+
+# BEGIN Cloudflare Managed content
+
+
+User-agent: *
+Content-Signal: search=yes,ai-train=no,use=reference
+Allow: /
+
+# Training crawlers
+User-agent: Amazonbot
+Disallow: /
+== body_thereader.advantage-preservation.com__robots.txt
+User-agent: Twitterbot
+Allow: *
+== body_tildennewspapersne.advantage-preservation.com__robots.txt
+User-agent: Twitterbot
+Allow: *
+== body_verdigrepublic.advantage-preservation.com__robots.txt
+User-agent: Twitterbot
+Allow: *
+== body_wakefieldrepublicanne.advantage-preservation.com__robots.txt
+User-agent: Twitterbot
+Allow: *
+== body_www.cityofwayne.org__robots.txt
+user-agent: Baiduspider
+Disallow: /
+User-agent: Yandex
+Disallow: /
+User-agent: *
+Disallow: /activedit
+Disallow: /admin
+Disallow: /common/admin/
+Disallow: /OJA
+Disallow: /support
+Disallow: /currenteventsview.asp
+Disallow: /search.asp
+Disallow: /currenteventsview.aspx
+Disallow: /search.aspx
+Disallow: /currentevents.aspx
+Disallow: /Support
+Disallow: /CurrentEventsView.asp
+Disallow: /Search.asp
+Disallow: /CurrentEventsView.aspx
+Disallow: /Search.aspx
+Disallow: /Search
+Disallow: /CurrentEvents.aspx
+Disallow: /Currentevents.aspx
+Disallow: /map.aspx
+Disallow: /map.asp
+Disallow: /Map.aspx
+Disallow: /Map.asp
+Sitemap: /sitemap.xml
+Disallow: /RSS.aspx
+# added 2026-10-21 by Add-RobotsRules
+Disallow: /rss.aspx
+Disallow: /error.aspx
+Disallow: /Error.aspx
+Disallow: /404.aspx
+Disallow: /common/modules/icalendar/
+Disallow: /common/modules/debug/
+Disallow: /publiclogin.aspx
+Disallow: /PublicLogin.aspx
+Crawl-delay: 10
+User-agent: Siteimprove
+Crawl-delay: 20
+User-agent: Siteimprovebot
+Crawl-delay: 20
+User-agent: Siteimprovebot-crawler
+Crawl-delay: 20
+
+# ---------------------------------------------------------------------------
+# NEW - AI search/training crawlers and SEO scrapers.
+User-agent: meta-webindexer
+User-agent: meta-externalagent
+User-agent: OAI-SearchBot
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: PerplexityBot
+User-agent: Amazonbot
+User-agent: Bytespider
+User-agent: CCBot
+User-agent: cohere

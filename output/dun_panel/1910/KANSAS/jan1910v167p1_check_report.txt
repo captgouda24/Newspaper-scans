@@ -1,0 +1,56 @@
+files: 585  rows: 28506  (overlap duplicates removed: 1601)  towns: 1337
+rated (capital code): 24789  credit-only: 1561  unrated: 2156
+HARD ERRORS (14):
+jan1910v167p1_0332_R_c1_s2.txt:1: town check: this crop continues an unknown town ('?') but another column at segment 2 continues COLUMBUS; look for a full-width city heading above and name the town
+jan1910v167p1_0332_R_c2_s2.txt:1: town check: this crop continues an unknown town ('?') but another column at segment 2 continues COLUMBUS; look for a full-width city heading above and name the town
+jan1910v167p1_0345_L_c2_s2.txt:1: town check: this crop continues an unknown town ('?') but another column at segment 2 continues SUMMERFIELD; look for a full-width city heading above and name the town
+jan1910v167p1_0345_L_c3_s2.txt:1: town check: this crop continues an unknown town ('?') but another column at segment 2 continues SUMMERFIELD; look for a full-width city heading above and name the town
+jan1910v167p1_0345_L_c4_s2.txt:1: town check: this crop continues an unknown town ('?') but another column at segment 2 continues SUMMERFIELD; look for a full-width city heading above and name the town
+jan1910v167p1_0345_L_c5_s2.txt:1: town check: this crop continues an unknown town ('?') but another column at segment 2 continues SUMMERFIELD; look for a full-width city heading above and name the town
+jan1910v167p1_0339_R_c1_s2.txt:1: town check: this crop continues an unknown town ('?') but another column at segment 2 continues LINDSBORG; look for a full-width city heading above and name the town
+jan1910v167p1_0336_R_c2_s1.txt:1: town check: 4 columns of this page continue HUTCHINSON at segment 1, but this crop continues HUDSON; check for a full-width city heading above it
+jan1910v167p1_0332_R_c1_s3.txt:1: town check: this crop continues an unknown town ('?') but another column at segment 3 continues COLDWATER; look for a full-width city heading above and name the town
+jan1910v167p1_0347_R_c2_s1.txt:1: town check: 5 columns of this page continue WICHITA at segment 1, but this crop continues WILSON; check for a full-width city heading above it
+jan1910v167p1_0347_R_c3_s3.txt:1: town check: this crop continues an unknown town ('?') but another column at segment 3 continues WINDOM; look for a full-width city heading above and name the town
+jan1910v167p1_0334_L_c3_s2.txt:32: credit_not_allowed_for_capital: Tarlton J. M | K 3
+jan1910v167p1_0338_R_c2_s1.txt:36: credit_not_allowed_for_capital: Henninger & Son | G 2½
+jan1910v167p1_0342_R_c3_s3.txt:26: empty firm name
+segments with <20 rows (check they are really short, e.g. page end) (7):
+(329, 'L', 1, 1): 15 rows
+(329, 'L', 3, 1): 13 rows
+(329, 'L', 5, 1): 19 rows
+(348, 'L', 2, 1): 14 rows
+(348, 'L', 3, 1): 10 rows
+(348, 'L', 4, 1): 17 rows
+(348, 'L', 5, 1): 13 rows
+X problem notes (30):
+jan1910v167p1_0329_L_c1_s1.txt:2: list of counties at top not transcribed
+jan1910v167p1_0329_L_c1_s2.txt:62: margin symbol slash (pencil-like) used for cigar dealers, written as /
+jan1910v167p1_0329_R_c5_s3.txt:7: R. G. Dun & Co.'s office notice (120 North Fifth St.) between rules, not transcribed
+jan1910v167p1_0333_L_c1_s1.txt:59: symbol for cigar entries is a slanted stroke; transcribed as ✓ (no exact match). Coal/mill single-bar symbols transcribed as ‖.
+jan1910v167p1_0334_L_c3_s2.txt:33: validator: capital/credit pair not allowed by this edition's key; kept as read again by Opus: F|T|Tarlton J. M|Confec|K|3|
+jan1910v167p1_0334_R_c5_s3.txt:58: symbols approximated: slash-shaped cigar mark as ✓, thin vertical bar (ice/coal) as ‖, some symbols (e.g. ⁂ glass) as *; "Fredonia" Kennedy Printing entry spans crops
+jan1910v167p1_0336_L_c5_s3.txt:59: The slash-shaped cigar margin mark transcribed as ✓; the single vertical bar coal mark transcribed as ‖.
+jan1910v167p1_0338_R_c2_s1.txt:37: validator: capital/credit pair not allowed by this edition's key; kept as read again by Opus: F|⊐|Henninger & Son|Furniture|G|2½|
+jan1910v167p1_0340_R_c1_s1.txt:2: symbols: slanted bar (cigars) written as ✓; thick vertical bar (coal/ice) written as I, neither is in the symbol list
+jan1910v167p1_0342_R_c3_s3.txt:27: validator: empty firm name; kept as read again by Opus: F|||Millinery|||orphan line under McAuley W. E., no firm name or rating printed
+jan1910v167p1_0343_L_c2_s1.txt:53: crop starts mid-town after PLEASANTON entries; first T lines above appear to be from the heading region (Plains list continued: Stuckey... etc.), first T|PLEASANTON line may be wrong — town above Stuckey likely PLAINVILLE
+jan1910v167p1_0346_R_c1_s3.txt:17: city heading WICHITA, Sedgwick Co. spans columns (only partial text "Population 31,110 (State Census 1905)" visible here)
+jan1910v167p1_0346_R_c3_s3.txt:17: city heading WICHITA, SEDGWICK CO., KAN. spans columns
+jan1910v167p1_0346_R_c4_s3.txt:13: city heading WICHITA, SEDGWICK CO., KAN. continues
+jan1910v167p1_0346_R_c5_s3.txt:13: R. G. DUN & CO.'S OFFICE, Sedgwick Block, cor. First and Market Sts
+jan1910v167p1_0348_L_c1_s1.txt:26: bank list from here
+jan1910v167p1_0348_L_c1_s2.txt:2: bank list
+jan1910v167p1_0348_L_c1_s3.txt:2: bank list
+jan1910v167p1_0348_L_c2_s1.txt:18: bank list from here
+jan1910v167p1_0348_L_c2_s2.txt:2: bank list
+jan1910v167p1_0348_L_c2_s3.txt:2: bank list
+jan1910v167p1_0348_L_c3_s1.txt:15: bank list from here
+jan1910v167p1_0348_L_c3_s2.txt:2: bank list
+jan1910v167p1_0348_L_c3_s3.txt:2: bank list
+jan1910v167p1_0348_L_c4_s1.txt:20: bank list from here
+jan1910v167p1_0348_L_c4_s2.txt:2: bank list
+jan1910v167p1_0348_L_c4_s3.txt:2: bank list
+jan1910v167p1_0348_L_c5_s1.txt:17: bank list from here
+jan1910v167p1_0348_L_c5_s2.txt:2: bank list
+jan1910v167p1_0348_L_c5_s3.txt:2: bank list

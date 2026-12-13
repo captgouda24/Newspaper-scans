@@ -1,0 +1,85 @@
+{
+ "reader": "sonnet-5.5 single-shot + opus fix",
+ "model": "sonnet",
+ "fix_model": "opus",
+ "effort": "low",
+ "served_read": [
+  "claude-sonnet-5-5"
+ ],
+ "served_fix": [
+  "claude-opus-5-5"
+ ],
+ "key_id": "k1910",
+ "edition": "1910-01",
+ "loc_id": "jan1910v167p1",
+ "images": [
+  336,
+  345
+ ],
+ "crops_written": 38,
+ "lines": 1208,
+ "flagged": 9,
+ "fixed": 9,
+ "format_repaired": 0,
+ "kept_with_note": 0,
+ "cost_read_usd": 0.4657,
+ "cost_fix_usd": 0.1804,
+ "cost_usd": 0.646,
+ "per_side": {
+  "0336_R": {
+   "lines": 188,
+   "flagged": 0,
+   "fixed": 0,
+   "format_repaired": 0,
+   "kept_with_note": 0,
+   "reasons": {}
+  },
+  "0336_L": {
+   "lines": 256,
+   "flagged": 1,
+   "fixed": 1,
+   "format_repaired": 0,
+   "kept_with_note": 0,
+   "reasons": {
+    "5 fields instead of 6": 1
+   }
+  },
+  "0345_R": {
+   "lines": 284,
+   "flagged": 3,
+   "fixed": 3,
+   "format_repaired": 0,
+   "kept_with_note": 0,
+   "reasons": {
+    "5 fields instead of 6": 2,
+    "field shift: a rating code in the notes field": 1
+   }
+  },
+  "0345_L": {
+   "lines": 480,
+   "flagged": 5,
+   "fixed": 5,
+   "format_repaired": 0,
+   "kept_with_note": 0,
+   "reasons": {
+    "credit code not in the allowed list": 1,
+    "5 fields instead of 6": 4
+   }
+  }
+ },
+ "confidence": {
+  "0336_R": "C|unsure|Some margin symbols (e.g. * vs pencil mark for cigars, ▲/⊐ shapes) and a few faint credit codes were hard to distinguish; the c1 Howell and Wisner readings are approximate.",
+  "0336_L": "C|unsure|Some margin symbols and a few capital/credit codes (e.g. 3 vs 8, 3½) are hard to read; the Hiawatha overlap lines were transcribed identically; Hoisington c4 start assumed from c3 end.",
+  "0345_R": "C|unsure|Some margin symbols are uncertain; the left-column ratings in c4_s1 and c5_s1 are cut off and were ignored; Kansas Acetylene, Kellogg-style ratings and a few capital codes (e.g. Singer AAA1 vs AA/A1) were hard to read.",
+  "0345_L": "C|unsure|Several margin symbols, small-print codes, and column-top town headings (c4_s1, c4_s2, c5_s1) were hard to judge; c5_s2 begins with a Topeka continuation assumed from context."
+ },
+ "missing_first_pass": {},
+ "meter": [
+  {
+   "rateLimitType": "five_hour",
+   "utilization": null,
+   "status": "allowed"
+  }
+ ],
+ "errors": []
+}

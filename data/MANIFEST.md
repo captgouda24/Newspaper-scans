@@ -287,7 +287,7 @@ the other page_images shards above.
 | `tasks/sources/markets_portal.json`, `index_markets_portal.tsv.gz`, `titles/portal_titles.json` (queue-state) and `data/portal/reading_titles.csv` (main) | small | n/a | `reading_stage.py queue-files`, from what is staged on HF (4,413 tasks, 97 papers, every paper with town, county and coordinates). Live 2026-12-12 09:03 UTC | queue-state `e620e43413`; main `data/portal/reading_titles.csv` (953346536ae) |
 | `data/markets/bulk_regions/portal/<site>-<shard>.jsonl.gz` (repo copy) | 1.7 MB in all (165 files, 4,413 issues) | `3dc0b2db907962fb` (`cat *.jsonl.gz \| sha256sum`) | Copy of every HF `market_local/bulk_regions/portal/` file, 2026-12-12, as for CA batches: `scripts/markets/feeder.py` reads the repo copy first, so a volunteer machine needs Hugging Face only for the portal page images (hosts huggingface.co and us.aws.cdn.hf.co), not for the regions (whose Xet download also needs cas-server.xethub.hf.co). New shards: `reading_stage.py queue-files` writes their regions here; commit them to main with the queue files | main |
 | `data/markets/bulk_regions/portal/<site>-<shard>.jsonl.gz` (repo copy, 57 new shards of 2026-12-12/13) | 0.59 MB (592,585 bytes; 57 files, 2,036 issues: Advantage 34 files / 1,420 issues, `adv-20261212-090819_00142` to `adv-20261212-203717_00175`; UNL 23 files / 616 issues, `unl-s20261212-085142_00011` to `unl-s20261212-193535_00033`) | `e9a90f344cd68a53` (`LC_ALL=C; cat <the 57 files> \| sha256sum`) | Regions of the portal shards scraped and staged on HF after the full staging above (HF `market_local/bulk_regions/portal/`), copied by `reading_stage.py queue-files` in the first run of `.github/workflows/portal_queue.yml` (main `539f48e45e`, 2026-12-12 23:56 UTC; with `data/portal/reading_titles.csv`, 100 papers); the queue's portal source went from 4,413 to 6,449 issues (queue-state `c376f41241`) | main |
-| `data/markets/bulk_regions/portal/<site>-<shard>.jsonl.gz` (repo copy, all shards; kept current by `.github/workflows/portal_queue.yml`) | 3.82 MB in all (3,816,172 bytes; 351 files, 11,918 issues: Advantage 207 files / 6,043 issues, UNT Oklahoma 41 files / 1,889 issues, UNT Texas 57 files / 2,451 issues, UNL 46 files / 1,535 issues) | `11aa52989a0651b7` (`LC_ALL=C; cat *.jsonl.gz \| sha256sum`) | Every portal regions shard on main: the 165 of 2026-12-12 and the 57 of 2026-12-12/13 above, plus each shard `.github/scripts/portal_queue.sh` (every 2 h) copies from HF `market_local/bulk_regions/portal/` via `reading_stage.py queue-files`; this row is rewritten by `.github/scripts/portal_manifest.py` in the same commit. Last changed 2026-12-13 | main |
+| `data/markets/bulk_regions/portal/<site>-<shard>.jsonl.gz` (repo copy, all shards; kept current by `.github/workflows/portal_queue.yml`) | 3.86 MB in all (3,856,458 bytes; 355 files, 12,088 issues: Advantage 211 files / 6,213 issues, UNT Oklahoma 41 files / 1,889 issues, UNT Texas 57 files / 2,451 issues, UNL 46 files / 1,535 issues) | `b541ddc062ec9d66` (`LC_ALL=C; cat *.jsonl.gz \| sha256sum`) | Every portal regions shard on main: the 165 of 2026-12-12 and the 57 of 2026-12-12/13 above, plus each shard `.github/scripts/portal_queue.sh` (every 2 h) copies from HF `market_local/bulk_regions/portal/` via `reading_stage.py queue-files`; this row is rewritten by `.github/scripts/portal_manifest.py` in the same commit. Last changed 2026-12-13 | main |
 | HF `portal/tx/` (Portal to Texas History, texashistory.unt.edu; set `collection:TDNP`) | 4.47 GB in all (4,472,085,377 bytes; HF API 2026-12-13): `page_images/<shard>.tar` 2,437,591,040 bytes (59 shards) + `.manifest.jsonl` 4,620,243; `ocr/<shard>.jsonl.gz` 2,020,342,102 (59); `regions/<shard>.jsonl.gz` 1,672,021 (59); `done/<shard>.txt` 282,391 (59); `_inventory/` (OAI checkpoint: `partial.tsv.gz`, `state.json`) 7,577,580. Shards `20261209-124459_00000` to `20261213-005101_00058`, 10,334 issues | n/a (append-only shards) | `scripts/portal/unt_scrape.py fetch --site tx` (branch `claude/nebraska-sources`; run by `.github/workflows/scrape_portals.yml` on Actions, Crawl-delay 3 s, one client): per issue of the claim-ordered monthly sample (`data/portal/tx/sample.tsv.gz` there; weekly fill later), the IIIF manifest, every page's word OCR (UNT's own, IIIF annotation list) run through `prelocate.page_regions`, and the largest served JPEG of the pages with a candidate region (or without OCR). Records NoC-US (no known copyright in the US); credit UNT's Portal and the partner (`src_url` per page). notes/portal_unt.md | HF `captgouda24/newspaper-ads-data` (public); code and samples on branch `claude/nebraska-sources` |
 | HF `portal/ok/` (Gateway to Oklahoma History, gateway.okhistory.org; set `collection:ODNP`) | 4.39 GB in all (4,390,198,608 bytes; HF API 2026-12-13): `page_images/<shard>.tar` 2,574,796,800 bytes (57 shards) + `.manifest.jsonl` 4,521,115; `ocr/<shard>.jsonl.gz` 1,804,734,327 (57); `regions/<shard>.jsonl.gz` 1,632,424 (57); `done/<shard>.txt` 261,604 (57); `_inventory/` 4,252,338. Shards `20261209-130018_00000` to `20261213-035903_00056`, 9,873 issues | n/a (append-only shards) | As `portal/tx/`, `unt_scrape.py fetch --site ok` (same UNT platform and rules; Oklahoma Historical Society's Gateway) | HF `captgouda24/newspaper-ads-data` (public); code and samples on branch `claude/nebraska-sources` |
 | `data/portal/tx/inventory.tsv.gz`, `data/portal/tx/sample.tsv.gz`; `data/portal/ok/inventory.tsv.gz`, `data/portal/ok/sample.tsv.gz` | 7,577,533 / 741,019 bytes; 4,252,293 / 1,414,848 bytes | `c2820d4dec9d9a4c`, `4d2f472915b9c0c7`; `adb463043f6f069e`, `13340bf72dd51330` | `unt_scrape.py inventory` (OAI-PMH, every newspaper issue: Texas 1,160,337, Oklahoma 694,609) and `sample` (1850-1922, one issue per paper-month in claim order, `in_ca` from `data/raw/ca_titles.csv`: Texas 42,715 issues / 1,271 papers, Oklahoma 56,026 / 1,533) | branch `claude/nebraska-sources` |
@@ -351,3 +351,370 @@ the other page_images shards above.
 | HF `portal/ga/` (Georgia Historic Newspapers) | 23,097,106 bytes (one test shard `20261213-085841_00000`, 30 issues: `page_images/*.tar` 16,824,320 + `.manifest.jsonl`, `ocr/*.jsonl.gz` 6,250,524, `regions/`, `done/`) | n/a (append-only shards) | `open_scrape.py fetch --site ga`: IIIF manifest, page images at 2,600 px (iiif-ha.galib.uga.edu), OUR tesseract OCR (words with boxes in `ocr/`), `prelocate.page_regions`; images kept only for pages with a candidate region. Then on Actions (`scrape_portals.yml`, site ga, after the merge). Credit: Digital Library of Georgia (`src_url`, `item_url`) | HF `captgouda24/newspaper-ads-data` (public) |
 | HF `portal/ma/` (Digital Commonwealth) | 13,147 bytes (test shard `20261213-081753_00000`, 21 issues; no images) | n/a | `open_scrape.py fetch --site ma`: manifest + three IIIF search-within queries per issue; regions = hit lines (the site's OCR snippets) with >= 3 commodity words. Screen only: the image server (iiif.digitalcommonwealth.org) disallows all robots. Items CC0 / NoC-US | HF `captgouda24/newspaper-ads-data` (public) |
 | HF `portal/nj/` (DigiFind-It) | 55,926,929 bytes (test shard `20261213-080635_00000`, 30 issues: `page_images/*.tar` 49,182,720, `ocr/` 6,724,279, `regions/`, `done/`) | n/a | `open_scrape.py fetch --site nj`: the issue PDF's text layer (`pdftotext -bbox`; tesseract if < 50 words) -> regions; pages with a region rendered at 200 dpi grey JPEG. **Private because of the site's "Copyright Digifind-IT" notice**: volunteers cannot read these pages; not stageable until the terms are resolved | HF `captgouda24/newspaper-scans-data` (PRIVATE) |
+
+## Rows from other branches, gathered 2026-12-13 (notes/branches_2026-12-13.md)
+
+These rows were written on the branches named in each heading and had not reached main. On 2026-12-13 the files they
+describe were copied to main, except those that `notes/branches_2026-12-13.md` lists as left on their branch (large
+test transcripts, bulk caches, superseded panels and files over 4 MB); those are still on the branch named in the row.
+Rows that name Hugging Face locations are unchanged: the data is there.
+
+### From branch `claude/sanborn`
+
+### Sanborn (branch `claude/sanborn`)
+
+| File | Size | SHA-256 / checksum | Source / how produced | Branch |
+|---|---|---|---|---|
+| `data/sanborn/loc_labs_metadata.csv.gz` | 3.2M (68M raw) | `e653bdac4c7a2c0a` (gz) | LoC Labs Sanborn Maps data package v1.1, https://loc-sanborn-maps.s3.amazonaws.com/metadata.csv (50,600 atlas records), retrieved 2026-12-05, gzipped | claude/sanborn |
+| `data/sanborn/loc_labs_README.md` | 35K | `4febd9e029c9065a` | https://loc-sanborn-maps.s3.amazonaws.com/README.md | claude/sanborn |
+| `data/sanborn/loc_labs_summary_*.csv` | 2K | see git | https://loc-sanborn-maps.s3.amazonaws.com/summary/ | claude/sanborn |
+| `output/sanborn/coverage/*.csv` | <1M | see git | `scripts/sanborn/02_coverage.py` from the metadata above | claude/sanborn |
+
+Sanborn page images are NOT stored. Re-fetch from tile.loc.gov IIIF (see `notes/sanborn_plan.md`).
+
+### From branch `claude/freight-rates`
+
+| File | Size | SHA-256 / checksum | Source / how produced | Branch |
+|---|---|---|---|---|
+| `data/freight/ga_1908_standard_tariff_wide.txt` | 4K | `000d603d952acab0` | Hand (vision) transcription of Georgia Railroad Commission Standard Tariff, classes 1-6 and A-H, 36th Report (1908) p.324, https://archive.org/details/reportrailroadc01georgoog/page/n332 ; 56 distance rows x 14 classes | claude/freight-rates |
+| `data/freight/ga_1903_standard_tariff_wide.txt` | 4K | `4ca98a417f67e147` | Second key of the same table from the 31st Report (1903) p.40, https://archive.org/details/reportrailroadc01unkngoog/page/n46 | claude/freight-rates |
+| `data/freight/ga_standard_tariff_1908_long.csv` | 464K | `d7238fc20e778f21` | Long format per `prompts/freight/freight_schema.csv`, 784 rows; `scripts/freight/build_ga_standard_tariff.py` | claude/freight-rates |
+| `data/freight/ga_class_map_1908.csv` | 4K | `d404fed652f4082a` | Commodity-to-class map (grain, flour, hay, livestock) from the 1908 classification, pp.341-350 | claude/freight-rates |
+| `data/freight/news/snippets_<year>.csv.gz` (1900–1925, 26 files) | 14M total | per file, see git | Freight-rate text windows from American Stories (https://huggingface.co/datasets/biglam/AmericanStories-parquet), all papers; `scripts/freight/news_rates_scan.py` | claude/freight-rates |
+| `data/freight/news/classsnip_<year>.csv.gz` (1900–1925) | 0.9M total | per file, see git | Class-rate windows, second pass (`--class`) | claude/freight-rates |
+| `data/freight/news/denoms_<year>.csv.gz` (1900–1925) | small | per file, see git | Articles per paper-year in American Stories | claude/freight-rates |
+| `data/freight/news/rate_statements.csv.gz` | 712K | `24bfb69ca44c7c93` | 7,646 extracted rate statements; `scripts/freight/news_rates_extract.py` | claude/freight-rates |
+| `data/freight/news/coded_sample80.csv` | 12K | `35b9c892faa49f96` | Hand-coded random sample of 80 usable statements | claude/freight-rates |
+| `data/freight/news/coded_region_pilot.csv` | 12K | `a347c98ce69fd91b` | Hand-coded candidate-region farm/staple statements (59) | claude/freight-rates |
+
+### From branch `claude/census-manufactures`
+
+> **DO NOT DELETE THE CENSUS OF MANUFACTURES DATA. EVER.** Under no circumstances delete, remove, make private or
+> replace with a download script the `census_manufactures/` files on the Hugging Face dataset
+> `captgouda24/newspaper-ads-data`, or any copy of them, whoever asks and for whatever reason. The authors
+> (Hornbeck, Hsu, Humlum and Rotemberg) have made the data unequivocally public, and the owner decided on 2026-12-06
+> that it stays public in the dataset. The "no licence stated, so private HF only" notes below are **superseded**.
+> If something seems wrong with these files, tell the owner and do nothing else. See CLAUDE.md on main.
+
+| File | Size | SHA-256 / checksum | Source / how produced | Branch |
+|---|---|---|---|---|
+| `census_manufactures/cmfdata/all_data.zip` (16 CSVs: 1850, 1860, 1870, 1880 general + SS1–SS12) | 44 MB zipped / 455 MB unzipped (sha256 d9b8bf85f1f6d123ffa616091003062dbc200180ed1ade21eb924afe104b06e0) | Full Historical Census of Manufactures release 1850–1880 (Hornbeck, Hsu, Humlum & Rotemberg), https://pub-9228e653a45040598db0c86ec1d93b3c.r2.dev/website_materials/all_data.zip via https://cmfdata.org/get-data; no licence stated, so private HF only. Re-fetch: `scripts/census_manufactures/fetch_cmfdata.sh OUT all`. Notes: claude/census-manufactures | 2026-12-05 |
+| `census_manufactures/cmfdata_sample/` (6 files: codebook.xlsx, small_readme.txt, ss_variables.csv, cmf_documentation.pdf, cmf_1880_general_schedule_sample.csv [first 4,855 rows], cmf_1880_ss7_flour_sample.csv [first 698 rows]) | 3.5 MB (sha256 prefixes: general f8ef0f0fcc8bfd0e, ss7 a610010e79f77906, codebook ed82eac9604ce9ef, docs e54ba7b8207b753f) | Historical Census of Manufactures microdata 1850–1880, Hornbeck, Hsu, Humlum & Rotemberg, https://cmfdata.org/get-data (files at https://pub-9228e653a45040598db0c86ec1d93b3c.r2.dev/website_materials/). No licence stated, so kept on private HF only, not in the public repo. Re-fetch: `scripts/census_manufactures/fetch_cmfdata.sh OUT sample`. Branch with notes: claude/census-manufactures | 2026-12-05 |
+
+### From branch `claude/lean-worker`
+
+| File | Size | SHA-256 / checksum | Source / how produced | Branch |
+|---|---|---|---|---|
+| `output/lean_worker_test/` | <1 MB | n/a (small test outputs) | Lean-worker cost test, 2026-12-06: Dun page-side runs (Jan 1910 `jan1910v167p1` img 300 side L; LoC IIIF crops via `scripts/dun/crops.py` from `claude/dun`, crops not stored) by `general-purpose` vs `scan-worker` subagents: worker `.txt`, `rows.csv`, scores, usage; ads_page runs on two CA pages compared to collaborator records on `queue-state`. README.md has the tables | claude/lean-worker |
+
+### From branch `claude/dun-key1912`
+
+| File | Size | SHA-256 / checksum | Source / how produced | Branch |
+|---|---|---|---|---|
+| `data/dun/loc_refbook_items.csv` | 69K | `25d55f321c5103e0` | loc.gov JSON API, collection dun-and-bradstreet-reference-book (284 items), retrieved 2026-12-05; `scripts/dun/01_loc_inventory.py` | claude/dun |
+| `data/dun/ia_refbook_items.csv` | 111K | `67dd0edfbf66c814` | archive.org advancedsearch (186 items, mostly Canadian editions, U. Toronto), retrieved 2026-12-05; `scripts/dun/02_ia_inventory.py` | claude/dun |
+| `data/dun/key_ratings_1910.csv` | 1K | `b31e0f2ada2bcb47` | Hand transcription of "Key to Ratings", Mercantile Agency Reference Book Jan 1910 (Canada ed.), https://archive.org/details/mercantileagency1910dunr leaf n1 | claude/dun |
+| `data/dun/state_ranges_jan1910v167p1.csv` | 5K | `bb5060baa8bc6f07` | Running heads from LoC ALTO OCR, every 10th image, Jan 1910 vol 167 pt 1; `scripts/dun/04_state_ranges.py` | claude/dun |
+| `data/dun/state_ranges_jan1910v167p2.csv` | 5K | `a54cc0357fe2aece` | Same, Jan 1910 vol 167 pt 2 | claude/dun |
+| `data/dun/loc_ocr_jan1910v167p1_0300.json` | 45K | `0f17fe163356a775` | LoC ALTO full text, image jan1910v167p1:0300 (word-coordinates-service), retrieved 2026-12-05 | claude/dun |
+| `output/dun/handcheck/jan1910_iowa_p16_rows.csv` | 119K | `d81061dc3588e1ad` | Claude vision transcription of Jan 1910 Iowa p.16 (695 rows), hand-check sample; `scripts/dun/03_build_handcheck.py`; crops in output/dun/handcheck/crops/ | claude/dun |
+| `data/dun/tasks_dun_refbook_pages.csv` | 6011K | `aeabfaef8a7a1c3e` | Queue task list (16,503 tasks incl. 498 replicates), annual editions 1900-1924, US pages; `scripts/dun/07_make_tasks.py`; published to queue-state:tasks/tasks.csv by `08_publish_tasks.py` | claude/dun |
+| `data/dun/state_map/*.csv` (53 files) | 217K | per file | State of every 3rd image from LoC OCR running heads; `scripts/dun/06_edition_state_map.py` | claude/dun |
+| `data/dun/keys_ratings.csv` | 3K | `c5a5cfd1e96087a7` | Rating keys 1900/1905/1910 from IA Canadian editions (mercantileagency1900dunr, 1905dunr, 1910dunr leaf n1) | claude/dun |
+| `work/gold/dun_refbook_pages/answers/gold_rows.csv` | 20K | `a6129f2cefe1ed4a` | Calibration gold: Jan 1910 Iowa p.16 cols 1-2, 280 rows (two-pass hand check) | claude/dun, main |
+| `queue-state:results/dun_refbook_pages/Djan1910v167p1_0309R/` | ~400K | — | First completed task: 3,035 rows, Jan 1910 Iowa images 309-310 | queue-state |
+
+### From branch `claude/sampling-check`
+
+### market_local sampling check: full re-read of 100 empty issues (2026-12-08)
+- **What:** 100 market_local issues the pipeline left with no local report, stratified (40 from never-papers, 30 open-decade issues with no screen regions, 20 open-decade issues that were read, 10 from closed decades of papers that report elsewhere). Every page was re-read by Sonnet (overview plus four quarters, 2300 px, no screen).
+  - `data/markets/sampling_check/fullread_pages.json`: verdicts per page (local report, heading, quote, distant places, ad prices, legibility).
+  - `data/markets/sampling_check/fullread_100.csv`: one row per issue, with the hand-checked verdict and the cause of the miss.
+- **Built by:** `scripts/markets/sampling_fullread.py` (about $22 at API prices, 602 pages). Write-up: `notes/sampling_check.md`.
+- **Size:** 224 KB (sha256 prefixes 5e5cae51a2f05349 and c3141b66eebe6dda). Our own outputs.
+- **Location:** this repository, branch `claude/sampling-check`.
+
+### From branch `claude/rail-price-regs`
+
+| File | Size | SHA-256 / checksum | Source / how produced | Branch |
+|---|---|---|---|---|
+| `data/rail_price_regs/chicago_benchmarks.csv` | 348K | `7301103558437bf9` | NBER Macrohistory Database ch. 4 monthly wholesale prices 1865–1925 via FRED (https://fred.stlouisfed.org/graph/fredgraph.csv?id=<series>; public): Chicago wheat, corn, oats (1890–), hogs, cattle, potatoes (1890–); New York creamery butter (1890–1916) and eggs (1890–1913); converted to $ per bu/cwt/lb/doz. Retrieved 2026-12-08; `scripts/rail/fetch_chicago_benchmarks.py` | claude/rail-price-regs |
+| `output/rail_price_regs/*` (panel.csv.gz, towns.csv, results.csv, event_*.csv, figures, README.md) | 1.3M | `7ca824a165e3ef6f` (panel.csv.gz) | Local price x own-town rail arrival regressions: queue-state market_local results (15,505, 2026-12-08 09:44 UTC) flattened by `scripts/markets/commodities.py flatten`, paper towns from claude/dun-near-papers, `data/national/town_rail_arrival.csv.gz`, NBER benchmarks above; `scripts/rail/rail_price_regs.py` | claude/rail-price-regs |
+| `data/market_access/county_ma_1870_1920.csv.gz` | 1.2M | `5e8e4ca3e59654445cc5494b66ba91f32329c2a840e1fc6a1eefdfe70a86e05a` | County market access by decade 1870–1920 on 1890 county boundaries (2,797 counties × 6 decades): MA = Σ_{d≠o} (1 + c_od/38.7)^−θ N_d for θ = 8.22 (DH 2016) and 3.05 (HR 2024), with census population and with 1870 population fixed; DH-literal raw-$ version; freight cost to Chicago (Cook) and New York. Costs: Donaldson–Hornbeck network database (DH2015.rar on HF `maps/nber/`, `NSFtranspCost.dta`, factual network each decade, 1890 cost parameters). Built 2026-12-08 by `scripts/market_access/build_county_ma.py` | claude/rail-price-regs |
+| `data/market_access/county_pop_1890bounds.csv.gz` | 91K | `4ad1a2a7997d4b4c487012ef0c5ea8bfbf0834558de0b251737a8838f56dd284` | County population 1870–1920 reallocated to 1890 county boundaries by area overlap. Population: Haines, ICPSR 2896 county files (DS 11, 15, 18, 20, 22, 24) and area intersections `borderfix/Intersections1890_<year>.csv`, both as shipped in the public Hornbeck–Rotemberg (2024) replication package, Harvard Dataverse doi:10.7910/DVN/RTFFRU (`generate_prestructural.zip`, members read by HTTP range requests, not stored here) | claude/rail-price-regs |
+| `data/market_access/pair_cost_sample.csv.gz` | 383K | `5fb81b88d9a15137c1c0f46fa617d36bc55683bae101fa6f647c4537d5f766ec` | DH least-cost freight ($/ton) between every pair of the 107 price-town counties, by decade 1870–1920 (same source as above) | claude/rail-price-regs |
+| `data/market_access/town_county1890.csv` | 9K | `29d7e168878d9609d32ebb35c0a15fd620072e3651f628a0fe57c0c6027cb5af` | The 113 price towns (output/rail_price_regs/towns.csv, GNIS coordinates) placed in DH's 1890 county polygons (US_county_1890.shp, DH2015.rar) | claude/rail-price-regs |
+| `output/market_access/*` (results.csv, panel_ma.csv.gz, figures, README.md) | 1.2M | `71c67a56b74ba9c4` (results.csv) | Local prices on county market access (DH/HR): panel from output/rail_price_regs, MA from data/market_access; `scripts/market_access/ma_price_regs.py` | claude/rail-price-regs |
+
+### From branch `claude/local-llm-markets`
+
+### Local / open-weight LLM evaluation for market_local (branch claude/local-llm-markets, 2026-12-08)
+- **Eval set (in git):** `data/markets/local_llm_eval/`. `catalog.csv` lists the 9,150 finished market_local issues
+  on `queue-state`. `sample.csv` is the 210-issue sample (seed 7). `issues/<id>/` holds params.json,
+  regions.json, ref.json (the Claude/Codex reading copied from `queue-state` results/market_local) and zooms.json.
+  `runs/<model>/<id>.json` holds the model replies, `screen_runs/` the screen replies, `ocr_text/` the LoC OCR
+  text, and `replicate_agreement.json` the agreement between two production readers. Produced by
+  `scripts/markets/local_llm/{catalog,sample_eval,fetch_eval,replicate_agreement}.py`.
+- **Zoom crops (Hugging Face):** `market_local/local_llm_eval/zooms_v1.tar` in the public HF dataset
+  `captgouda24/newspaper-ads-data`. 125 MB, 210 issues, sha256 `2e2177d0749ec6d8baf6d37d578d1013ed277d96042844c5c741487cda87f073`. Crops of Library of Congress Chronicling
+  America page images (public domain), fetched 2026-12-08 by `fetch_eval.py` (prefetch_zooms on each issue's
+  regions.json, plus an extra zoom of any reference report outside them). Extract into `work/local_llm/` to get
+  `work/local_llm/eval/<id>/pages/...`.
+
+### Repeat-check synthetic test (2026-12-08)
+- **What:** copy and price-swap tests of the pairwise reprint check, 58 report crops; model replies (Qwen4, Qwen4 list-first prompt, Qwen3-VL-235B, Opus CLI) and the 116 doctored/copied test images.
+- **Source:** our own derivative of public-domain Chronicling America (LoC) scans; swaps located with LoC ALTO OCR.
+- **Location:** branch `claude/local-llm-markets`: `data/markets/local_llm_eval/repeat_synth*.json`, `repeat_synth_img/` (9 MB), `repeat_pairs_rows.json` (the 72 pairs). Generated by `scripts/markets/local_llm/synth_repeat.py` and `synth_prompt.py`.
+- **Checksum:** sha256 of the concatenated result JSONs starts 9f96cd21d6593069.
+
+### From branch `claude/state-archives`
+
+| File | Size | SHA-256 / checksum | Source / how produced | Branch |
+|---|---|---|---|---|
+| `data/sources/advantage_archives_iowa.csv` | 20K | `8a1a480a7c33a277` | Advantage Archives library sites for Iowa (county, town, years, site), parsed from the Iowa Old Press list https://iagenweb.org/iowaoldpress/newspaperIAlist.html (retrieved 2026-12-08), with flags for 1870–1920 and town in CA; see `notes/state_newspaper_archives.md` | claude/state-archives |
+| `data/sources/advantage_archives_nebraska.csv` | 44K | `dac21dc68b5f89b9` | Advantage Archives sites for Nebraska (town, site, host, titles, title-years 1870–1920, town in CA), parsed from History Nebraska's "Nebraska Newspapers Online" PDF https://history.nebraska.gov/wp-content/uploads/2025/10/Nebraska-Newspapers-Online.pdf (retrieved 2026-12-08); approximate (PDF text layout) | claude/state-archives |
+
+### From branch `claude/rail-laws`
+
+### State railroad-rate and grain-elevator laws, 1865-1925 (branch `claude/rail-laws`, 2026-12-08)
+Hand-coded from session laws, official compilations, U.S. Reports scans (tile.loc.gov), the Cullom Committee report (1886) and Buck (1913); public-domain sources. Rebuild: `python3 scripts/rail_laws/build.py` from `scripts/rail_laws/rows/*.py`. Codebook and gaps: `data/rail_laws/README.md`.
+
+| File | Size | SHA-256 / checksum | Source / how produced | Branch |
+|---|---|---|---|---|
+| `data/rail_laws/laws.csv` | 89K | `5f9ff7c198b41852` | 102 state acts/schedules/decisions (IA KS NE OH MI MN ND IL WI MO), with citation, quote, source URL, verification and confidence | claude/rail-laws |
+| `data/rail_laws/federal.csv` | 9K | `16e8392026647f7f` | 25 federal acts and Supreme Court decisions 1877-1922 | claude/rail-laws |
+| `data/rail_laws/panel.csv` | 62K | `97beda5eb6494f3a` | State x year 1865-1925 indicators as of July 1 | claude/rail-laws |
+| `data/rail_laws/panel_frac.csv` | 54K | `7c24aa3de8e36783` | Same indicators as share of year in force | claude/rail-laws |
+| `data/rail_laws/sources/*.txt` | 512K | n/a (80 files) | Source excerpts (OCR/text layer) with URL and citation headers, retrieved 2026-12-08 | claude/rail-laws |
+
+### From branch `claude/caps-downgrading`
+
+### Grain grades and state elevator laws (branch `claude/caps-downgrading`, 2026-12-08)
+
+| File | Size | SHA-256 / checksum | Source / how produced | Branch |
+|---|---|---|---|---|
+| `data/grain_grades/terminal_grade_sources.csv` | 76K | `461126363eccb23e` | Located volumes (archive.org ids, URLs, table names, printed pages) of the Chicago Board of Trade *Annual Report of the Trade and Commerce of Chicago* ("Number of cars inspected in, by months", by grade) and Illinois Railroad and Warehouse Commission reports; Minnesota RWC not found on archive.org. Public-domain scans; built by hand/one-off query of archive.org advancedsearch 2026-12-08. No grade counts extracted (OCR is column-scrambled) | claude/caps-downgrading |
+| `output/caps_downgrading/*` (results.csv, grade_counts_*.csv, grade_multi_issue.csv, wheat_yearly_by_state.csv, town_month_grades.csv.gz, figures, README.md) | 732K | `4a7c6f6ef5666365` (results.csv) | Grade counts in local grain quotes and event studies around NE 1891 / KS 1897 / KS 1905 laws: queue-state market_local results (flattened 2026-12-08 22:15 UTC by `scripts/markets/commodities.py flatten`), paper towns from claude/dun-near-papers, DH freight from output/market_access, NBER Chicago prices, data/rail_laws; `scripts/caps_downgrading/town_grades.py` | claude/caps-downgrading |
+
+### From branch `claude/terminal-grades`
+
+### Terminal-market grain inspection by grade (branch `claude/terminal-grades`, 2026-12-08)
+Hand-transcribed from page images of the CBOT *Annual Report of the Trade and Commerce of Chicago* (archive.org microform ids 5222970_21 ... 5222970_65 and 5222970-39 ... -48; public domain), tables furnished by the Illinois State Grain Inspection Department. Rebuild: `python3 scripts/grain_grades/build_terminal_grades.py` then `scripts/grain_grades/plot_terminal_grade_shares.py`. Codebook, grade-definition breaks and totals checks: `data/grain_grades/README.md`.
+
+| File | Size | SHA-256 / checksum | Source / how produced | Branch |
+|---|---|---|---|---|
+| `data/grain_grades/terminal_raw/chicago_*.txt` | 220K | n/a (45 files) | Per-year transcriptions, Chicago 1878-1922: cars inspected on arrival by grain/class/grade (+ lake/canal bushels), with printed totals, report, page, leaf | claude/terminal-grades |
+| `data/grain_grades/terminal_grades.csv` | 1.4M | `0c2c5e5851ab016c` | Long format, 3,802 rows (market, year, table, grain, class, grade, grade_rank, value, source URL) | claude/terminal-grades |
+| `data/grain_grades/terminal_grades_checks.csv` | 12K | `dd6a61fafff41c58` | Rows vs printed grand/monthly/grain totals, 98 tables (87 exact) | claude/terminal-grades |
+| `data/grain_grades/terminal_grade_shares.csv` | 12K | `a5b51087c6dc132f` | Share of rail cars graded No. 2 or better by grain and year | claude/terminal-grades |
+| `output/caps_downgrading/fig_terminal_grade_shares.png` | 288K | `7960e96a0c86f5f4` | Figure of the shares with law dates | claude/terminal-grades |
+
+### From branch `codex/openai-reader-test`
+
+### Codex local-market reader benchmark inputs (2026-12-08, US Eastern)
+- Library of Congress Chronicling America page scans, via the project’s Hugging Face staged public-domain copies when available and the repository’s shared rate-limited LoC helpers otherwise.
+- 1870 benchmark: 13 issues, 26 JPEG crops, 6,327,742 bytes. Rebuild with `scripts/models/market_local_test.py prepare --compact --tsv --dir work/model_tests/market_local/combined_prod`.
+- Held-out benchmark: 25 issues, 44 JPEG crops, 12,089,037 bytes. Rebuild with `scripts/experiments/openai_validation.py prepare` and the pinned `queue-state` revision in `output/cost_tests/openai_validation_cohort.json`.
+- Images are local ignored working files, not uploaded. Per-image checksums, size, page ID and crop coordinates are in `output/cost_tests/openai_inputs.json` on `codex/openai-reader-test`.
+
+### From branch `claude/page-skip`
+
+### market_local page-skip study (2026-12-09)
+- **What:** `output/page_skip/pages.csv.gz` (760K, sha256 `49dca9c0aebe973d`): one line per (issue, flagged page) of every first market_local reading on queue-state commit 50c398ce (27,786 issues): images, estimated image tokens, pre-read signals, local rows/products/places found. `output/page_skip/{all,haiku,no_haiku}/rules.csv`, `later_pages.csv`, `summary.csv`, `live_check.csv`: skip rule x page ordering simulation and a 22-issue check on page images (LoC, public domain; images not kept). Built by `scripts/markets/page_skip.py`; write-up notes/page_skip.md. **Branch:** claude/page-skip.
+
+### From branch `claude/gaez`
+
+### GAEZ-style land quality and weather (branch `claude/gaez`, added 2026-12-09; notes in `notes/gaez.md`)
+
+| File | Size | SHA-256 / checksum | Source / how produced | Branch |
+|---|---|---|---|---|
+| `data/gaez/soils/county_nccpi_sda_modern.csv` | 0.3M | `a2700eef6d8879d4` | NRCS NCCPI 3.0 (overall + corn, soybean, small-grain, cotton submodels) area-weighted per SSURGO survey area (= modern county) for KS NE IA OH MI MO, from NRCS Soil Data Access (https://sdmdataaccess.sc.egov.usda.gov, no login; public domain). `scripts/gaez/sda_county_nccpi.py`. 2026-12-09 | claude/gaez |
+| `data/gaez/counties/ahcb_versions.gpkg`, `county_year.csv` | 1.5M, 1.4M | see `notes/gaez.md` | Newberry Library, Atlas of Historical County Boundaries (https://publications.newberry.org/ahcb/downloads/gis/{ST}_AtlasHCB.zip; free reuse, cite the Newberry Library): county versions alive on 1 June of any year 1870-1925 (EPSG:5070, simplified 50 m) and a county-year table. `scripts/gaez/ahcb_county_years.py`. 2026-12-09 | claude/gaez |
+| `data/gaez/weather/nclimdiv_county_1895_1925.csv.gz` | 3.0M | n/a (regenerated) | NOAA nClimDiv county monthly pcpn, tmax, tmin, tmpc, pdsi, phdi, pmdi, zndx (modern counties) 1895-1920 for the 6 states, files `climdiv-*cy-v1.0.0-20261207` from https://www.ncei.noaa.gov/monitoring-content/data/us/climdiv/monthly/current/ (public domain). `scripts/gaez/nclimdiv_county.py`. 2026-12-09 | claude/gaez |
+| `data/gaez/link/lccn_county_year.csv.gz` | <1M | n/a (regenerated) | Paper (lccn) -> town (`data/dun_near/paper_towns.csv`, branch claude/dun-near-papers) -> AHCB county alive on 1 June of each year 1870-1925 (point in polygon, nearest within 5 km otherwise); 192 towns, 341 lccns in KS NE IA OH MI MO. `scripts/gaez/link_papers_counties.py`. 2026-12-09 | claude/gaez |
+| `data/gaez/counties/xwalk_modern_hist.csv` | <0.1M | n/a (regenerated) | Area crosswalk, modern counties (AHCB versions current 2000-12-31) x historical AHCB county versions 1870-1922 (EPSG:5070 overlay). `scripts/gaez/modern_to_hist.py`. 2026-12-09 | claude/gaez |
+| `data/gaez/panel/county_soil.csv`, `county_year_weather.csv.gz` | <1M | n/a (regenerated) | Modern-county NCCPI and nClimDiv growing-season weather moved onto historical county versions / county-years by area weights. `scripts/gaez/hist_county_measures.py`. 2026-12-09 | claude/gaez |
+| `data/gaez/crops/hornbeck_census_1910_1920.csv` | <0.1M | n/a (regenerated) | County corn/wheat/oats acres (`_a`) and bushels (`_y`), farm land, land and building values, 1910 and 1920 censuses (1909 and 1919 harvests), IA KS NE at 1910 county boundaries, from Hornbeck (2012 AER) Dust Bowl replication data, Harvard Dataverse doi:10.7910/DVN/CLRPAV (CC0 1.0). `scripts/gaez/hornbeck_crops.py`. 2026-12-09 | claude/gaez |
+| `data/gaez/crops/nass_1866_1925.csv.gz` | 0.3M | n/a (regenerated) | USDA NASS Quick Stats bulk file `qs.crops_20261208.txt.gz` (https://www.nass.usda.gov/datasets, keyless; public domain), corn/wheat/oats area, production, yield <= 1925 for KS NE IA OH MI MO: state 1866-, county NE corn 1910-, OH 1918-, MO 1919-. Bulk file (1.1 GB) not kept. `scripts/gaez/nass_extract.py`. 2026-12-09 | claude/gaez |
+| `data/gaez/panel/county_gaez_v4.csv` | <0.2M | n/a (regenerated) | FAO/IIASA GAEZ v4 rain-fed suitability index (sx) and attainable yield (yl, kg DW/ha), low and high input, maize/wheat/oats, 1961-1990 baseline (CRU TS 3.2), 5 arc-min, averaged over AHCB county versions; from the public bucket `gaez-v4-data` (res05/CRUTS32/Hist/6190{L,H}). **Licence CC BY-NC-SA 3.0 IGO** (attribution FAO & IIASA; derived county means under the same licence). `scripts/gaez/gaez_v4_county.py`. 2026-12-09 | claude/gaez |
+| `data/gaez/panel/county_year_yields.csv` | <1M | n/a (regenerated) | County-year corn/wheat/oats acres, bushels, yield on AHCB county versions, from the Hornbeck census file and NASS county estimates (+ Kansas Board of Agriculture when extracted). `scripts/gaez/yield_panel.py`. 2026-12-09 | claude/gaez |
+| `data/gaez/panel/potential_yield_county_year.csv.gz`, `suitability_county.csv`, `output/gaez/yield_model_*.txt` | <2M | n/a (regenerated) | GAEZ-like potential yield: yield-weather-soil model (log yield on NCCPI, GAEZ suitability, quadratic growing-season weather, state and year FE, acre-weighted) predicted for every county-year with weather, and time-invariant suitability at each county's mean weather. `scripts/gaez/yield_model.py`. 2026-12-09 | claude/gaez |
+| `data/gaez/link/lccn_year_measures.csv.gz` | <2M | n/a (regenerated) | **Merge-ready for the price panel**: one row per (lccn, year[, town]) 1870-1925 with county, soil, GAEZ, suitability, weather, potential yields, town rail arrival year. `scripts/gaez/lccn_year_measures.py`. 2026-12-09 | claude/gaez |
+| `data/gaez/crops/ks_board_county_year.csv`, `ks_board_validation.csv` | 0.2M, <0.1M | `3eddbe1ab3c2c5fd` (regenerated) | Kansas State Board of Agriculture county acres and bushels of winter wheat, spring wheat, corn and oats for 1879, 1883, 1884, 1893, 1894, 1917, 1918, rebuilt from Internet Archive word-coordinate OCR (`_djvu.xml`) of `quarterlyreporto00unse`, `kansasagricultur9418kans`, `kansasagricultur1491kans`, `kansasagricultur2621kans` (public domain; HathiTrust copies refuse scripted access). Validation = county sums vs printed state totals and NASS. `scripts/gaez/ks_board_crops.py`. 2026-12-09 | claude/gaez |
+| `data/gaez/panel/county_year_weather_1870_1920.csv.gz` | 2.1M | `05c865f9ba6e7883` | **County-year growing-season weather 1870-1920 on AHCB county versions** (29,140 rows): PRISM AN 4 km (1895-1920, `source=prism`) or station interpolation (1870-1894, `source=station`) gs_pcpn/gs_tmax/gs_tmin/gs_tmpc/gdd_approx (nClimDiv definitions), gdd10_29, edd29, jja/ann_pcpn; station-method values for all years (`st_*`) with station counts/distances; LBDA v3 JJA PMDI (`lbda_pdsi`); nClimDiv (`nc_*`, 1895-1920). PRISM: https://data.prism.oregonstate.edu/time_series/us/an/4km/ (PRISM Group, Oregon State University, accessed 2026-12-09; free to reproduce with citation); national zips not kept. Stations: GHCN-Daily by_year, GHCN-M v4 TAVG qcu (v4.0.1.20261208) and PRCP (archive c20261204) (NOAA, public domain), MRCC CDMP FORTS daily.zip (https://mrcc.purdue.edu/FORTS, cite MRCC). LBDA v3: https://www.ncei.noaa.gov/pub/data/paleo/drought/LBDP-v3/LBDA-v3.nc (doi:10.25921/7xm8-jn36). `scripts/gaez/{prism_fetch,ghcnd_monthly,station_prep,weather_panel,gaez_dd}.py`; method in `notes/gaez.md` "Phase 2: weather". 2026-12-09 | claude/gaez |
+| `data/gaez/weather/prism_county_month_1895_1920.csv.gz` | 2.3M | `f6df829fcb6fb22c` | PRISM monthly tmax, tmin (C), ppt (mm) area-weighted to every AHCB county version alive in each year 1895-1920 (same sources/scripts as above). 2026-12-09 | claude/gaez |
+| `data/gaez/weather/station_county_month_1870_1920.csv.gz` | 7.6M | `60f510fe29bf1113` | Station-method monthly tmax, tmin, ppt per county-year 1870-1920 with n stations and nearest distance (same sources/scripts). 2026-12-09 | claude/gaez |
+| `data/gaez/weather/station_series.csv`, `dd_calibration.csv`, `validation_station_vs_prism.csv`, `station_coverage_by_year.csv`, `weather_panel_log.txt` | 1.1M, <0.1M | `787dd6a2a45fa62b` (series) | Station series used (source, method, location, years, anchoring), degree-day calibration on GHCN-D daily 1895-1920, splice validation, coverage by year, run log. 2026-12-09 | claude/gaez |
+| `data/gaez/panel/county_year_weather_smallgrain.csv.gz` | <2M | n/a (regenerated) | Apr-Jun precipitation, tmax, GDD 10-29C, EDD >29C and Oct-Mar precipitation per historical county-year 1870-1920, from the PRISM (1895-) and station (pre-1895) county-month files. `scripts/gaez/crop_season_weather.py`. 2026-12-09 | claude/gaez |
+
+### From branch `claude/dun-near-papers`
+
+### Dun Reference Books near the newspaper towns (branch claude/dun-near-papers, 2026-12-08)
+All under `data/dun_near/`, made with `scripts/dun_near/` (no paid service). Inputs: queue-state `tasks/sources/index_markets_local.tsv.gz` (blob 48761b33) and `results/market_local/*/issue.json` as of 2026-12-08 08:25 UTC; `data/raw/ca_titles.csv`; `claude/maps:data/national/gazetteer_gnis_us.csv.gz` (USGS GNIS, public domain).
+
+| File | Size | SHA-256 / checksum | Source / how produced | Branch |
+|---|---|---|---|---|
+| File | Size | SHA-256 (prefix) | Contents |
+| `data/dun_near/market_found_issues.csv` | 732K | `171c58e53abbd0c5` | 13,713 read market_local issues: local report found (5,174) or distant only; `market_found.py` |
+| `data/dun_near/paper_titles.csv` | 364K | `b54595fa33896467` | 2,872 market_local papers: town, decades, issues read, local reports found; `paper_towns.py` |
+| `data/dun_near/paper_towns.csv` | 172K | `3095e1c4a2e519aa` | 1,308 paper towns with GNIS point (152 in the five focus states, 113 with a local report found) |
+| `data/dun_near/near_towns.csv.gz` | 3.1M | `ad0881a3b72ec898` | every GNIS populated place within 30 miles of a paper town (band 0/15/30, nearest paper town, miles) |
+
+### Added 2026-12-08 (second session): page mapping, pilot, estimate
+
+| File | Size | SHA-256 / checksum | Source / how produced | Branch |
+|---|---|---|---|---|
+| File | Size | SHA-256 (prefix) | Contents |
+| `data/dun_near/book_index/<vol>_headings.csv.gz`, `_pages.csv` | 7 volumes, 6.2M | – | town headings (image, side, column, state, alphabetical check, n_lines) and printed pages of Jan 1870, Jan 1880, Jul 1890, Mar 1900 p1-2, Jan 1910 p1-2; `book_index.py` |
+| `data/dun_near/town_pages.csv.gz` | 4.9M | `6a2191029b18e053` | every heading matched to GNIS, with band (0/15/30 mi), nearest paper town; `map_towns.py` |
+| `data/dun_near/town_pages_interpolated.csv.gz` | 13.2M | `a72fe2ea5be243ef` | target GNIS places with no matching heading: alphabetical search range |
+| `output/dun_near/estimate.csv` | 14K | `2a73bf3789532e07` | page sides and cost by year, state, group; `estimate.py` |
+| `output/dun_near/pilot/` | 2.8M | – | pilot transcriptions (1910 Iowa, Kansas; 1890 Iowa, Kansas): rows.csv, crop .txt, reader.json |
+| `work/gold/dun_near_1890_ia/`, `work/gold/dun_near_1890_ks/` | small | – | hand-checked answer keys (Jul 1890 Iowa image 410 cols 1-2, 242 rows; Kansas image 497 cols 3-4, 260 rows) |
+| HF `captgouda24/newspaper-ads-data`: `dun_near/loc_ocr_compact/<vol>.tar` | 7 tars, 384 MB | SHA256SUMS there | compact LoC OCR of the 7 volumes (public domain); https://huggingface.co/datasets/captgouda24/newspaper-ads-data/tree/main/dun_near/loc_ocr_compact |
+
+### From branch `claude/analysis-panel`
+
+### Analysis panel of market_local prices (2026-12-09)
+
+| File | Size | SHA-256 / checksum | Source / how produced | Branch |
+|---|---|---|---|---|
+| File | Size | SHA-256 (16) | What | Branch |
+| `output/analysis_panel/rows.parquet` | 10M | `c2d6962ae368a1bd` | Every first-reading market_local price row (366,717 rows, 13,311 issues, 435 papers, 1870-1922) from queue-state `d9b77572`: `commodities.py flatten` + `price_repair.py --all-rows` (main `36f0078a`, benchmarks from claude/rail-price-regs `313b4755`), plus `analysis_default` and paper state/city/title (`code/finalize.py`). Our output. | claude/analysis-panel |
+| `output/analysis_panel/panel.csv.gz` | 3.3M | `57146c7d780b508f` | `commodities.py panel`: 329,402 place-date quotes (identical quotes printed by several papers merged), 666 places. | claude/analysis-panel |
+| `output/analysis_panel/rows_summary.json` (rebuilt 2026-12-09 with main d1c1f98b53: new analysis_default incl. unlabelled-list butter/eggs/potatoes, `side_labelled`; same queue-state d9b77572 input) | 5K | n/a | Counts by schema, product, place tier, decade, state, repair outcome, side. | claude/analysis-panel |
+| `output/analysis_panel/typos/` | 12M | n/a | Reader- and printer-typo analysis of the panel: first/check reading pairs, spike flags, leading-zero tests, compositor-error tests, cross-paper reprints, scripts in `code/`; see `notes/typos.md`. Our output. | claude/analysis-panel |
+
+### Population and transport cost for the price panel (2026-12-09)
+
+| File | Size | SHA-256 / checksum | Source / how produced | Branch |
+|---|---|---|---|---|
+| File | Size | SHA-256 (16) | Source / how produced | Branch |
+| `data/raw/population/county2010_hist_pops.xlsx` | 9.2M | see `sha256sum` (md5 `73ceb2443b00e0d2`) | County population 1790-2010 on fixed 2010 boundaries, Schroeder (2016), CC BY 4.0, doi:10.13020/D6XW2H (U. Minnesota Conservancy); `Schroeder_HistPopEst_1790-2010.pdf` is its documentation | claude/analysis-panel |
+| `data/raw/population/cesta_1790-2010_MASTER.csv` | 2.2M | md5 `ad9c9b6304efd70e` | Historical US city populations 1790-2010, Stanford CESTA (github.com/cestastanford/historical-us-city-populations), public domain per its README; mostly places reaching 2,500 | claude/analysis-panel |
+| `output/analysis_panel/population/dh_cost_to_markets.csv` (+ `_ids.csv`) | 11M | n/a | Least-cost freight ($/ton, 1890 counties, 1890 rates) from every county to 23 market counties, each decade network 1830-1920, extracted from Donaldson & Hornbeck (2016) `NSFtranspCost.dta` (HF `maps/nber/DH2015.rar`) | claude/analysis-panel |
+| `output/analysis_panel/population/` (README, script, results.csv, panel, spreads, papers, coverage) | 3M | n/a | Exploratory regressions of local prices on county/town population and freight cost to Chicago; see its README. Our output. | claude/analysis-panel |
+| `output/analysis_panel/prerail/` | see git | n/a | Chronicling America issues before/inside/after each town's first and second railroad (Atack/DH arrival brackets); candidate towns for a before/after design and the reading cost of extending pre-1870. From `data/ads/issue_index/all_ca_1850_1922.tsv.gz` + pre-1850 batch manifests; see its README. Our output. | claude/analysis-panel |
+| `output/analysis_panel/nebraska/` | ~3M | PDF sha256 `82dba2dae66e5231` | NebraskAccess list of digitized Nebraska newspapers (Nebraska Library Commission, newspapers.pdf, copy supplied by the owner 2026-12-09; the site refuses cloud connections), parsed to 1,010 entries, matched to Chronicling America issues; gap town-years 1870-1922, pre-railroad highlights, platform access tests; see its README. Our output. | claude/analysis-panel |
+| `output/analysis_panel/universe/` | see git | n/a | Newspaper universe vs digitized coverage, KS NE IA OH MI MO IL IN WI MN 1850-1922: LoC US Newspaper Directory records (bulk MARC from chronam-bib.s3.amazonaws.com/worldcat_titles/bulk7, Dec 2024; USNP holdings 2025-09-02), county-year coverage by CA / NebraskAccess / CMU Michigan list / KSHS, Rowell 1880 completeness check (Internet Archive full text), platform access by state; see its README. Our output. | claude/analysis-panel |
+
+### From branch `claude/laughing-curie-melkx5`
+
+| File | Size | SHA-256 / checksum | Source / how produced | Branch |
+|---|---|---|---|---|
+| `city_directory_inventory/interim/ht_candidates.tsv`, `ht_bib_parsed.jsonl`, `hathitrust_volumes.csv`, `ht_excluded.csv`, `sources_checked_hathitrust.csv`, `ht_01_summary.json` + `raw/hathitrust_bib/*.json` (1,604 files) | 4 MB + 18 MB | n/a (regenerated) | HathiTrust stage of the city-directory inventory (IL IN IA KS MI MN MO NE ND SD OH WI OK, 1880-1930), 2026-12-10. Candidates stream-filtered from the full Hathifile `hathi_full_20261201.txt.gz` (1,238,006,014 bytes, sha256 `0a5f60e9a9d332cb90c7ecb985be467adc8b381592a03a49a41a05826bb756f8`; NOT stored, re-download from https://www.hathitrust.org/files/hathifiles/hathi_full_20261201.txt.gz or the newest via hathi_file_list.json); MARC records from the HathiTrust Bibliographic API (metadata CC0). `city_directory_inventory/scripts/ht_01_hathifile.py`, `ht_02_bibapi.py`, `ht_03_build.py` | claude/laughing-curie-melkx5 |
+| `city_directory_inventory/interim/ia_volumes.csv`, `ia_excluded.csv`, `sources_checked_ia.csv` + `raw/ia/*.json.gz` (search responses, ~400 files), `raw/ia/files/*.json.gz` (file lists), `raw/ia/_queries.json`, `_collection_tally.json` | <2 MB + 18 MB | n/a (regenerated) | Internet Archive stage of the city-directory inventory (IL IN IA KS MI MN MO NE ND SD OH WI OK, 1880-1930), 2026-12-10: IA advancedsearch.php responses (title/subject/state/city queries and whole-collection crawls; description truncated to 600 chars) and per-item file lists from archive.org/metadata/<id>/files (IA metadata, freely reusable). Re-fetch by deleting the cache and running `city_directory_inventory/scripts/ia_01_search.py` (then `ia_02_build.py`) | claude/laughing-curie-melkx5 |
+
+### City directory inventory: census place list (branch `claude/laughing-curie-melkx5`)
+- **`city_directory_inventory/interim/census_places.csv`** (824K, sha256 `7198d2f3360c5f6c`, 8,799 places in IL IN IA KS MI MN MO NE ND SD OH WI OK): every place listed in the published incorporated-place tables of 1900, 1920 and 1930, plus places of 1,000+ from the 1890 table and CESTA, with populations 1880-1930 and county. Built 2026-12-10 by `city_directory_inventory/scripts/census_01_ocr.py` (tesseract OCR of column strips) + `census_02_build.py`; lookup helper `cdi_places.py`. Our own output from public-domain census volumes.
+- **`city_directory_inventory/raw/census/ocr/*`** (4.7M): page-layout OCR and per-row OCR readings of the four tables (two readings per number column), committed so the build reruns without the PDFs.
+- **`city_directory_inventory/raw/census/cesta/1790-2010_MASTER.csv`** (2.1M, CR line endings): CESTA "Historical U.S. City Populations" (https://raw.githubusercontent.com/cestastanford/historical-us-city-populations/master/data/1790-2010_MASTER.csv), retrieved 2026-12-10, public domain.
+- **Census PDFs (not committed, gitignored, deleted after use; re-download from www2.census.gov/library/publications/decennial/):** sha256 prefixes: 1930 `population-volume-1/03815512v1ch04.pdf` `2639bf2466d1294e`, ch05 `c356539d04637dc3`, ch06 `d5a123b6905df8ef`, ch07 `06be2ba336351d33`, ch08 `699b36f080d93422`, ch09 `eb1591b722edb276`, ch10 `534fe30bc13f2f99`, ch11 `d8f58e30ad7c770d`; 1920 `volume-1/41084484v1ch2.pdf` `57f83157f74b72cd`, ch3 `e2bd9fb24be8009a`; 1900 `volume-1/volume-1-p9.pdf` `122cdbd14a734684`; 1890 `volume-1/1890a_v1-12.pdf` `782da690cdf3ca40`.
+
+### From branch `claude/land-patents`
+
+### PLSS geometry and land-patent geolocation (branch `claude/land-patents`, 2026-12-11; notes/geo_land_patents.md)
+All on the HF dataset (public). Sources are US federal (public domain). Full SHA-256 in each folder's `SHA256SUMS`.
+GLO land patents were **not** fetched: BLM's bulk downloads now require a login (see notes). The HF root `README.md`
+card was not updated (add-only upload); `data/HF_DATASET_CARD.md` on this branch has the two `geo/` rows to sync.
+
+| File | Size | SHA-256 / checksum | Source / how produced | Branch |
+|---|---|---|---|---|
+| HF path | Size | SHA-256 (prefix) | Source / how produced | Date |
+| `geo/plss/plss_townships_{KS,NE,IA,OH,MI}.parquet` | 12.6 MB (1.3/1.1/4.3/2.4/3.6) | `d0c73180e349` KS, `6c848a1961fa` NE, `7ccdbe262094` IA, `8ecdac59009e` OH, `7334e97a82d1` MI | BLM CadNSDI PLSS Township layer (https://gis.blm.gov/arcgis/rest/services/Cadastral/BLM_Natl_PLSS_CadNSDI/MapServer/1), 2,360/2,243/1,514/1,006/1,915 townships, WKB polygons EPSG:4326 + centroids; `scripts/geo/plss_fetch.py --layers twp` | 2026-12-11 |
+| `geo/plss/plss_sections_{KS,NE,IA,OH,MI}.parquet` | 72 MB (9.7/9.0/28.2/8.7/16.6) | `f529816403dd` KS, `5712218c56b4` NE, `af911f5f7076` IA, `87d2eb38392e` OH, `c671985034c6` MI | CadNSDI PLSS Section layer (…/MapServer/2), 82,466/78,136/56,734/29,140/59,975 first divisions; `plss_fetch.py --layers sec` | 2026-12-11 |
+| `geo/plss/section_centroids_5states.csv.gz` | 5.6 MB | `c899258146c8` | 306,451 rows: state, meridian, twp, rng, division type/no -> lat, lon, true acres; `scripts/geo/plss_locate.py DIR build-lookups OUT` | 2026-12-11 |
+| `geo/plss/plss_qq_{KS,NE,IA,OH,MI}.parquet` | 70 MB (4.0/3.5/29.0/3.0/30.5) | `d0a77ea4aa71` KS, `52a650dda9ba` NE, `9cf01f8fc75c` IA, `007fbc98c9d4` OH, `2b3caf085812` MI | CadNSDI PLSS Intersected layer (…/MapServer/3): 98,883/114,839/890,550/73,217/920,351 second-division pieces (aliquot quarter-quarters, government lots), centroids + acres, no polygons; `plss_fetch.py --layers qq` | 2026-12-11 |
+| `geo/plss/qq_centroids_5states.csv.gz` | 49 MB | `7cd958ecab97` | 2,097,840 rows, flat lookup of the above; `plss_locate.py DIR build-lookups OUT` | 2026-12-11 |
+| `geo/plss/README.md`, `geo/mcd/README.md`, `SHA256SUMS` | small | in folder | Folder descriptions, row counts, caveats, validation (`scripts/geo/plss_validate.py`) | 2026-12-11 |
+| `geo/mcd/tiger2020_cousub_{KS,NE,IA,OH,MI}.parquet` | 30.7 MB | `92a52019d306` KS, `5a7157fef53c` NE, `fc3713e6cb9a` IA, `1de647148b63` OH, `1199526bd258` MI | Census TIGER/Line 2020 county subdivisions (https://www2.census.gov/geo/tiger/TIGER2020/COUSUB/), 1,531/1,193/1,662/1,606/1,579 MCDs, modern boundaries; `scripts/geo/tiger_cousub.py` | 2026-12-11 |
+
+### From branch `claude/rail-distance-regs`
+
+| File | Size | SHA-256 / checksum | Source / how produced | Branch |
+|---|---|---|---|---|
+| `data/rail_distance/town_rail_dist.csv.gz` | 1.9M | `2f394b39e849b7de` | Rail network miles (Atack lines open that year, 1911 network after 1911) from 753 price papers (lccn) to Chicago, Kansas City, Omaha, St. Louis, Minneapolis, Milwaukee, Toledo, Detroit, Cincinnati, Buffalo, New York; straight-line miles; wagon miles to the nearest open line; 1870–1911; `scripts/rail/rail_network_distance.py`; notes/analysis/rail_distance.md | claude/rail-distance-regs |
+| `output/rail_distance/panel_buy.parquet`, `panel_sell.parquet` | 1.1M / 0.2M | `25f2ffb803edd100` / `6eae779a94dec866` | Town × product × month median log farm prices (dataset 2026-12-11+main.8d1fed89fa+queue.fff0e9397e, home tier, 8 products) with rail distances, Chicago/NY benchmark, soils; `scripts/rail/rail_distance_panel.py` | claude/rail-distance-regs |
+
+### From branch `claude/weekly-portals`
+
+### State newspaper portals and Advantage Nebraska sites (branch `claude/nebraska-sources`, 2026-12-09-)
+
+| File | Size | SHA-256 / checksum | Source / how produced | Branch |
+|---|---|---|---|---|
+| Location | What | Source / licence | How produced |
+| `data/portal/{tx,ok}/inventory.tsv.gz` (git) | Every newspaper issue in the Texas (TDNP) / Oklahoma (ODNP) portal sets: ark, date, serial, LCCN, county, town, pages, language, rights, partner | OAI-PMH of texashistory.unt.edu / gateway.okhistory.org (UNT Libraries); metadata | `scripts/portal/unt_scrape.py inventory` |
+| `data/portal/{tx,ok,adv}/sample.tsv.gz`, `data/portal/adv/titles.tsv` (git) | Claim-ordered monthly samples 1850-1922 | ours | `unt_scrape.py sample`, `adv_scrape.py inventory/sample` |
+| HF `portal/{tx,ok}/page_images/<shard>.tar` + `.manifest.jsonl`, `ocr/`, `regions/`, `done/` | Market-page JPEGs (largest the portal serves, ~2000 px), word OCR of every page, candidate regions | Page images and OCR from UNT's portals; newspapers in our period are rightsstatements.org NoC-US; credit the partner (in inventory) and the portal | `unt_scrape.py fetch` on GitHub Actions (`scrape_portals`) |
+| HF `portal/adv/pages/<shard>.tar` + `.manifest.jsonl`, `ocr/`, `regions/`, `done/` | Market-page PDFs (1-bit 300 ppi + text layer), words of every page, regions | Advantage Archives' older Nebraska sites (public-domain pages, owner-approved scrape) | `adv_scrape.py fetch` on GitHub Actions |
+| HF `nebraska/unl/{page_images,text,regions}/<lccn>.*`, git `data/nebraska/unl/` | UNL pilot: Plattsmouth + Hemingford monthly sample, market-page JPEGs (75%), ALTO-derived text, regions | nebnewspapers.unl.edu (Open ONI), public domain | `scripts/nebraska/unl_pilot.py` |
+| `notes/weekly_portals_size.tsv` (git, 2026-12-12, 3 KB) | Weekly-panel size per source and period (town-weeks, town-decades open/empty/pending, panel and extra issues, requests per issue now/after page targeting, days) | ours, from `data/portal/*`, HF `portal/*/regions` and `done`, `data/nebraska/unl/`, queue-state results and CA index | `scripts/portal/weekly_size.py` |
+
+### From branch `claude/nebraska-sources`
+
+| File | Size | SHA-256 / checksum | Source / how produced | Branch |
+|---|---|---|---|---|
+| HF `nebraska/unl/{regions,text,page_images,done}/s<YYYYmmdd-HHMMSS>_<n>.*`; git `data/nebraska/unl/{inventory,sample}.tsv.gz` (2026-12-12, 92 KB + 19 KB) | UNL full job: every UNL issue/month 1850-1922 not on Chronicling America (9,757 issues, 1,501 title-months in 18 titles), monthly sample + weekly fill of open town-decades; shards hold regions, ALTO page text, market-page JPEGs (IIIF pct:75), done lists | nebnewspapers.unl.edu (Open ONI), public domain; credit UNL / History Nebraska | `scripts/nebraska/unl_scrape.py` on GitHub Actions (`scrape_portals`, site unl) |
+
+### From branch `claude/highschools-data`
+
+### Doxey–Karger–Nencka high-school panel (2026-12-12; branch `claude/highschools-data`; notes/doxey_karger_nencka_highschools.md)
+The authors' panel of U.S. high schools by town ("High Schools and the Uneven Rise in American Opportunity", NBER WP
+35068 / IZA DP 18580) is **not public**: there is no replication package or deposit as of 2026-12-12, so no copy is
+stored here. To get it, ask the authors (corresponding author Peter Nencka), or rebuild it from the public-domain
+sources listed below.
+
+| File | Size | SHA-256 / checksum | Source / how produced | Branch |
+|---|---|---|---|---|
+| `data/doxey_karger_nencka_highschools/primary_sources_internet_archive.csv` | 40K | `f13e0eb845bce0b6` | 198 Internet Archive items (identifier, date, title, URL) for the paper's primary sources: Report of the Commissioner of Education 1870–1919, Accredited Secondary Schools bulletins and NCA lists, and Patterson's 1904 and 1917. From the IA advanced-search API, 2026-12-12; `scripts/highschools/ia_primary_sources.py`. Pointer list only, no scans | claude/highschools-data |
+
+### From branch `claude/dun-qa`
+
+| File | Size | SHA-256 / checksum | Source / how produced | Branch |
+|---|---|---|---|---|
+| `data/dun_qa/*.csv` (10 files) | 108K | `1097942031ec9b0d` (all files concatenated in name order) | Quality check of the GPU-pipeline Dun release (HF `captgouda24/r-g-dun`, Jan 1913 and Jan 1920, packager 7, downloaded 2026-12-12): 120-row hand check against LoC scans (`handcheck_rows.csv`, `handcheck_summary.csv`), agreement with the Claude Opus labels of 12 tasks (`claude_label_agreement.csv`), adjudication of 6 town-disagreement pages (`town_adjudication.csv`), and machine-check lists (suspect states, town headings, band carry-over, field-shift strips, loops; `checks_summary.csv`). `scripts/dun_qa/checks.py`, `cmp_claude.py`, `linkage.py`; write-up `notes/dun_gpu_quality.md`. Source scans public domain (LoC); our output | claude/dun-qa |
+| `data/dun_qa/town_align_*.csv` (5 files) | 76K | `1671c8bac41ccd28` (all files concatenated in name order) | Rule-based town assignment of the GPU Dun release (HF `captgouda24/r-g-dun`, Jan 1913/1920, downloaded 2026-12-12) by the book's alphabetical order: evaluation against the 120-row hand check and the 1920 gold page (`town_align_eval.csv`), adjudicated city-edge pages (`town_align_flagged_pages.csv`), changes by edition/state/rule (`town_align_changes.csv`), order statistics (`town_align_order.csv`), 50 changed rows checked by eye on LoC scans (`town_align_sample.csv`). `scripts/dun_qa/town_align.py`, `town_align_eval.py`; write-up `notes/dun_town_align.md`. Per-row output not stored (rebuilds in ~7 min). Source scans public domain (LoC); our output | claude/dun-qa |
+| `data/dun_qa/town_name_*.csv` (5 files) | 92K | `28c43a7fb3896f91` (all files concatenated in name order) | Naming of town segments that `town_align.py` leaves unresolved in the GPU Dun release (HF `captgouda24/r-g-dun`, Jan 1913/1920, downloaded 2026-12-12): coverage by edition and class (`town_name_coverage.csv`), hand check and 1920 gold page re-scored (`town_name_eval.csv`), city-edge pages (`town_name_cases.csv`), 50 changed rows checked on LoC scans with verdicts (`town_name_sample.csv`), page sides scanned twice by LoC (`town_name_duplicate_spreads.csv`). `scripts/dun_qa/town_name.py`, `town_name_eval.py`; write-up `notes/dun_town_name.md`. Per-row output not stored (rebuilds in ~2 min after town_align). Source scans public domain (LoC); our output | claude/dun-qa |
+
+### From branch `claude/descriptive-regs`
+
+### Descriptive regressions re-run, 2026-12-13 (branch `claude/descriptive-regs`; notes/descriptive_regs_2026-12-13.md)
+
+| File | Size | SHA-256 / checksum | Source / how produced | Branch |
+|---|---|---|---|---|
+| HF `market_local/analysis/descriptive_regs_2026-12-13/build/`: `prices.parquet`, `papers.parquet`, `coverage.parquet`, `dataset_info.json`, `validation.json`, `summary_state_decade.csv`, `README.md` | 58 MB | prices `d9203cdf22f1066c`, papers `cee462fe0832ec57`, coverage `c39309743210da8d` | The canonical build the regressions ran on: `scripts/dataset/build.py`, version `2026-12-12+main.b4f2da67cf+queue.622b91f995` (our own transcriptions of public-domain newspapers, as the rest of `market_local/dataset/`) | HF `captgouda24/newspaper-ads-data` |
+| `data/rail_distance/town_rail_dist.csv.gz`, `data/market_access/*`, `data/gaez/link/lccn_year_measures.csv.gz`, `data/rail_price_regs/chicago_benchmarks.csv` | 5 MB | as on the source branches | Copies from `claude/rail-distance-regs` `1b8e4090`, `claude/rail-price-regs` `313b4755`, `claude/gaez` (inputs of the re-run; see the MANIFEST entries on those branches) | this branch |
+| `output/descriptive_regs/` (results.csv per family x sample, figures, `tables.md`, `market_access/*/panel_ma.csv.gz` issue x product panels) | 10 MB | n/a | `scripts/descriptive_regs/run.sh` + `tables.py` on the build above | this branch |
+
+### From branch `claude/iowa-sources`
+
+### Iowa on Advantage Archives: host and title inventory, gap vs CA, collection inputs (2026-12-13; branch `claude/iowa-sources`)
+Metadata only (home pages, one browse page and one browse-facet answer per title; no page images or PDFs), 1 request/s, `scripts/portal/iowa_inventory.py` then `scripts/portal/iowa_plan.py`; write-up `notes/iowa_sources.md`.
+
+| File | Size | SHA-256 / checksum | Source / how produced | Branch |
+|---|---|---|---|---|
+| File | Size | SHA-256 (16) | Description | Location |
+| `data/sources/advantage_archives_iowa.csv` | 16478 B | `8a1a480a7c33a277` | Earlier Iowa Advantage site list (from the Iowa Old Press list; copied from branch claude/state-archives) | claude/iowa-sources |
+| `data/sources/iowa_directory_hosts.txt` | 969 B | `406f1ac74388dde6` | The 24 archive links on the first page of the Advantage Iowa directory (communityhistoryarchives.com), from the owner's browser copy of the directory, 2026-12-13 (the site refuses our client) | claude/iowa-sources |
+| `data/sources/iowa_directory_markers.txt` | 3208 B | `f81cd46f7ac288ff` | 127 map-marker institution names of the same directory page (owner's browser copy, 2026-12-13; the directory says 272 archives) | claude/iowa-sources |
+| `data/raw/census/2020_gaz_place_19.txt` | 206819 B | `f38801b2823391aa` | Census 2020 place gazetteer, Iowa (https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2020_Gazetteer/2020_gaz_place_19.txt), retrieved 2026-12-13; 942 incorporated cities used as probe names | claude/iowa-sources |
+| `data/sources/iowa_advantage_candidates.tsv.gz` | 27920 B | `172c8820f2c7e966` | 6,154 candidate host names and where each came from | claude/iowa-sources |
+| `data/sources/iowa_advantage_probe.tsv.gz` | 34636 B | `dc29f549a69a6de4` | Probe of https://<name>.advantage-preservation.com/ for every candidate (status, redirect, class, archive name), 2026-12-13 | claude/iowa-sources |
+| `data/sources/iowa_advantage_hosts.csv` | 62533 B | `681f530f4859be18` | The 325 hosts that are not 'not found': 292 live, 22 moved to historyarchives.online, 11 closed (401/403); state read from page names | claude/iowa-sources |
+| `data/sources/iowa_advantage_titles.csv` | 516165 B | `ff0458e5fccaa2c2` | All 2,488 titles on the live hosts: years, pages, kind (newspaper / student / not newspaper), state, town, county, GNIS coordinates, pages and years 1870-1922, CA overlap and gap years, page-name format | claude/iowa-sources |
+| `data/sources/iowa_advantage_title_years.csv.gz` | 74147 B | `314410a026c33899` | Pages per title-year (browse facets) 1870-1922, with CA issues in the town that year | claude/iowa-sources |
+| `data/sources/iowa_directory_matches.csv` | 9631 B | `0ba459231895ff39` | Directory markers matched to hosts (or unmatched) | claude/iowa-sources |
+| `data/sources/iowa_newer_platform_archives.csv` | 6048 B | `87172a1a3ead6aa7` | Archives only on the newer, Cloudflare-protected platform (46 entries) | claude/iowa-sources |
+| `data/portal/adv_ia/titles.tsv` | 70421 B | `134061e8dae5d470` | adv_scrape.py inventory format: 911 Iowa newspaper/student titles with 1870-1922 pages | claude/iowa-sources |
+| `data/portal/adv_ia/iowa_digitized_newspapers.csv` | 76132 B | `78b023238cfcbef5` | (host, title, town, county, kind) for adv_scrape.py sample() | claude/iowa-sources |
+| `data/portal/adv_ia/gap_town_years.csv` | 122098 B | `bd642f5bced928bf` | 7,589 Iowa town-years 1870-1922 with an Advantage paper and no CA issue | claude/iowa-sources |
+| `data/portal/adv_ia/sample.tsv.gz` | 1227251 B | `43a6ddfc378562be` | Monthly sample in adv_scrape.py claim order: 125,988 title-months (122,868 in gap town-years). Not run | claude/iowa-sources |
+| `data/portal/adv_ia/reading_titles.csv` | 137157 B | `b64cc17b2930a5eb` | Rows for data/portal/reading_titles.csv (lccn adv<pub_id>, state Iowa) | claude/iowa-sources |
+| `notes/iowa_sources_numbers.json` | 2902 B | `41f2e563cc2d78a6` | The numbers quoted in notes/iowa_sources.md | claude/iowa-sources |
+
+### From branch `claude/model-data`
+
+#### Weather persistence statistics (added 2026-12-13, branch claude/model-data)
+| File | Size | sha256 (first 16) | Content | Branch |
+|---|---|---|---|---|
+| `output/model_data/weather_persistence.csv` | 6362 bytes, 90 rows | `c6032d312b3bc167` | Pooled lag-1 autocorrelation of growing-season weather (KS NE IA OH MI MO): claude/gaez county panel 1870-1920, NOAA paleo LBDP climate-division JJA PMDI (CDiv-LBDP-PMDI-v1.0.txt, 210-1978) and USHCN v2.5 raw station Apr-Sep precipitation/tavg 1850-1922 (both public domain, downloaded 2026-12-13, not stored). `scripts/model_data/weather_persistence.py`; see notes/model_data_inventory.md §1.4. Our output | claude/model-data |

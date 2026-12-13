@@ -12,8 +12,9 @@
 #         a 429/503/slow answer/403/challenge pauses every client (queue-state adv_fetch/)
 # Every job then stages its site's new shards for the market_local reading queue (scripts/portal/stage_new.sh; tx/ok
 # since they got their own queue source, markets_portal_unt: scripts/portal/reading_stage.py).
-# The code and the claim-ordered samples of tx, ok and unl live on branch claude/nebraska-sources (scripts/portal/,
-# data/portal/); see notes/portal_unt.md and notes/nebraska_sources.md there. adv runs main's scripts/portal/
+# Every site checks out main (since 2026-12-13): the tx, ok and unl code and samples (scripts/portal/unt_scrape.py,
+# scripts/nebraska/, data/portal/{tx,ok}/, data/nebraska/unl/) were copied there from branch claude/nebraska-sources;
+# see notes/portal_unt.md, notes/nebraska_sources.md and notes/branches_2026-12-13.md. adv runs main's scripts/portal/
 # adv_scrape.py and data/portal/adv/ (every state since 2026-12-13; notes/advantage_all_states.md). This file only
 # schedules them.
 # Run by hand: Actions -> scrape_portals -> Run workflow (choose sites). Stop: disable the workflow, or set the
@@ -23,7 +24,7 @@
 #         one issue PDF per issue: page images + word text layer), 3.2 s between requests
 #   sc  = Historic Newspapers of South Carolina (historicnewspapers.sc.edu, Open ONI), robots Crawl-delay 3 (3.2 s)
 # fl/sc: code (scripts/portal/state_scrape.py) and samples (data/portal/<site>/sample.tsv.gz, built once from the
-# inventories, 1830-1922) are on main, so these jobs check out main, not claude/nebraska-sources; notes/portal_fl_sc.md.
+# inventories, 1830-1922) are on main; notes/portal_fl_sc.md.
 # Stop one with SCRAPE_FL=0 / SCRAPE_SC=0.
 #   ga  = Georgia Historic Newspapers (gahistoricnewspapers.galileo.usg.edu JSON 2 s, IIIF images 1 s; our own tesseract
 #         OCR: the site's OCR is Turnstile-gated / robots-disallowed and never requested). Since 2026-12-13 the ga job
@@ -111,7 +112,7 @@ jobs:
       - if: steps.go.outputs.run == '1'
         uses: actions/checkout@v4
         with:
-          ref: ${{ (matrix.site == 'adv' || matrix.site == 'fl' || matrix.site == 'sc' || matrix.site == 'ga' || matrix.site == 'ma' || matrix.site == 'nj') && 'main' || 'claude/nebraska-sources' }}
+          ref: main
           fetch-depth: 1
       - if: steps.go.outputs.run == '1'
         uses: actions/setup-python@v5
@@ -158,7 +159,7 @@ jobs:
                 if [ $irc = 0 ]; then
                   python3 -I scripts/portal/unt_scrape.py sample --site $SITE && git add data/portal/$SITE && \
                   git commit -qm "portal/$SITE: OAI inventory and claim-ordered monthly sample 1850-1922 (Actions)" && \
-                  for k in 1 2 3 4; do git pull -q --rebase origin claude/nebraska-sources && git push -q origin HEAD:claude/nebraska-sources && break; sleep 20; done
+                  for k in 1 2 3 4; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 20; done
                 elif [ $irc = 75 ]; then rc=75; fi
               fi
               if [ -f "$f" ] && [ $rc = 0 ]; then
@@ -170,9 +171,8 @@ jobs:
           if [ $rc = 75 ]; then echo "::warning::$SITE refused us (403/429/challenge); stopped politely"; exit 0; fi
           if [ $rc = 124 ]; then echo "::warning::$SITE hit the job time limit"; exit 0; fi
           exit $rc
-      # Stage the shards this job shipped for the market_local reading queue (scripts/portal/stage_new.sh on
-      # claude/nebraska-sources, the branch checked out above; it fetches reading_stage.py from main and always exits
-      # 0). Idempotent: shards already staged are skipped, a run cut short is finished by the next job. Budget: 1400 s,
+      # Stage the shards this job shipped for the market_local reading queue (scripts/portal/stage_new.sh; it fetches
+      # reading_stage.py from main and always exits 0). Idempotent: shards already staged are skipped, a run cut short is finished by the next job. Budget: 1400 s,
       # less if the job is near its 345-min limit (unl_gha.sh may already have staged within the UNL fetch's timeout).
       - name: stage new shards for the reading queue
         if: always() && steps.go.outputs.run == '1'
@@ -183,7 +183,7 @@ jobs:
           if [ "$SITE" = ma ] || [ "$SITE" = nj ]; then
             echo "$SITE: not stageable (notes/portal_open.md)"
           elif [ "$SITE" = fl ] || [ "$SITE" = sc ] || [ "$SITE" = ga ]; then
-            # main checked out: reading_stage.py is here (stage_new.sh is on claude/nebraska-sources only)
+            # reading_stage.py directly (stage_new.sh is the tx/ok/unl/adv path)
             if [ "${{ vars.STAGE_PORTAL }}" = 0 ] || [ $left -lt 120 ]; then echo "staging skipped"; exit 0; fi
             timeout "$left" nice -n 19 python3 -I scripts/portal/reading_stage.py stage --sites "$SITE" --upload \
               --work "$RUNNER_TEMP/stage" --repo-regions '' || echo "::warning::staging $SITE exited $? (scrape not affected)"
@@ -194,7 +194,7 @@ jobs:
         if: always() && steps.go.outputs.run == '1' && (matrix.site == 'adv' || matrix.site == 'unl')
         timeout-minutes: 10
         run: |
-          # unl checks out claude/nebraska-sources: take the guard (and what it reads) from main
+          # every site checks out main now; the fallback below is kept for an older checkout without the guard
           if [ ! -f scripts/portal/nebraska_guard.py ]; then
             git fetch -q --depth 1 origin main && mkdir -p "$RUNNER_TEMP/g" && \
               git archive FETCH_HEAD scripts data/portal/adv/sample.tsv.gz | tar -x -C "$RUNNER_TEMP/g" && cd "$RUNNER_TEMP/g"
