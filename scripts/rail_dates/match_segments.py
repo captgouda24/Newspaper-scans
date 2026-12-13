@@ -114,6 +114,8 @@ def direct_dates(town_results):
     for r in town_results:
         rows = []
         for x in r.get("rows") or []:
+            if x.get("reaches_town") is False:     # the road's date for another section (rail_town/v1 rule)
+                continue
             p = parse_date(x.get("date"))
             if p:
                 rows.append((x.get("event") not in PRIMARY, date_key(p), p, x))

@@ -33,6 +33,7 @@ One row per road and event:
 - from, to: the segment's termini as printed ("" if not printed).
 - town_named: true if the town's own name is in the statement; false if the statement names only the segment's \
 termini and the image shows the town lies on that segment (e.g. in a station list or "via <town>").
+- reaches_town: true only if the date is when the line reached, or was opened at, THIS town: the segment that ends at or passes through the town ("opened to Woodsfield November 27, 1879"; "from Topeka to Emporia, 62 miles, August 1, 1870"; a whole line opened at once). false if the date belongs to another part of the road: "Line of Road: Fremont to Valentine, 269 miles ... road opened in Aug., 1871" dates the road's first section, not its arrival at Valentine; a road that has the town as a terminus "in progress" or "to be extended". When unsure: false.
 - event: opened (opened for traffic / business / operation, trains running), completed, track laid, built, or \
 extended: the word printed.
 - date: as precise as printed: YYYY-MM-DD, YYYY-MM or YYYY. A range ("1877-78", "built 1877 and 1878") as \
@@ -44,8 +45,8 @@ leases; street railways; directors' or officers' addresses; mileage or earnings 
 If no image says when a railroad reached or was built to this town: rows [] and "none_found": true."""
 
 TOWN_SCHEMA = """OUTPUT: JSON only, no code fences:
-{"rows": [{"image": 1, "road": "...", "from": "...", "to": "...", "town_named": true, "event": "opened", \
-"date": "1872-01-01", "quote": "..."}], "none_found": false, "notes": null}
+{"rows": [{"image": 1, "road": "...", "from": "...", "to": "...", "town_named": true, "reaches_town": true, \
+"event": "opened", "date": "1872-01-01", "quote": "..."}], "none_found": false, "notes": null}
 notes: a short remark (a doubtful reading, a date that differs between editions), else null."""
 
 SEGMENT_RULES = """NEW RAILROAD CONSTRUCTION RECORD, ONE PAGE (rail_segment/v1). The images are pieces of one page \
@@ -187,8 +188,9 @@ def validate(P, d):
             for k in ("from", "to"):
                 if not isinstance(r.get(k, ""), str):
                     errs.append(f"row {i}: {k} must be text")
-            if not isinstance(r.get("town_named"), bool):
-                errs.append(f"row {i}: town_named must be true or false")
+            for k in ("town_named", "reaches_town"):
+                if not isinstance(r.get(k), bool):
+                    errs.append(f"row {i}: {k} must be true or false")
             if r.get("event") not in EVENTS:
                 errs.append(f"row {i}: event must be one of {', '.join(EVENTS)}")
             if not isinstance(date, str) or not DATE_RE.match(date):

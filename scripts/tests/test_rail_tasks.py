@@ -31,7 +31,7 @@ SEG_P = {"task_id": "RS_x_n5", "type": "rail_segment", "schema": "rail_segment/v
          "leaf": 5, "page_url": "u", "hf_dir": "rail_sources/rail_segment/x_n5",
          "crops": [{"image": 1, "file": "01.jpg", "column": 1}, {"image": 2, "file": "02.jpg", "column": 1}]}
 GOOD = {"rows": [{"image": 1, "road": "Toledo and North-Western Railway", "from": "Toledo", "to": "Tama",
-                  "town_named": True, "event": "opened", "date": "1872-01-01", "quote": "Opened January 1, 1872"}],
+                  "town_named": True, "reaches_town": True, "event": "opened", "date": "1872-01-01", "quote": "Opened January 1, 1872"}],
         "none_found": False, "notes": None}
 
 
@@ -283,6 +283,10 @@ def test_matching(tmp):
     assert d["p"] == (1872, 1, 1, "day") and d["row"]["road"] == "B" and not d["secondary"] and d["n_roads"] == 3
     d2 = MS.direct_dates([{"town_key": "x", "rows": [{"road": "A", "event": "track laid", "date": "1883"}]}])["x"]
     assert d2["secondary"] and d2["p"][0] == 1883
+    d3 = MS.direct_dates([{"town_key": "v", "rows": [         # a road's first-section date is not the town's
+        {"road": "FE&MV", "event": "opened", "date": "1871-08", "reaches_town": False},
+        {"road": "FE&MV", "event": "opened", "date": "1883", "reaches_town": True}]}])["v"]
+    assert d3["p"][0] == 1883
     assert MS.vs_atack(1872, 1872, 1877) == "at_lower" and MS.vs_atack(1879, 1868, 1872) == "after"
     assert MS.postal_of("Iowa") == "IA" and MS.postal_of("Neb.") == "NE" and MS.postal_of("Dak") in ("ND", "SD")
     assert MS.clean_place("Stillwater Junction (opp. Hudson)") == "Stillwater"

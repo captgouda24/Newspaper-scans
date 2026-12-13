@@ -27,7 +27,9 @@ model call, every crop in one message. An agent lane gets the same rules with th
 List every statement in the crops that a railroad, or a segment of one, was opened, completed, built, extended, or
 had its track laid to, from or through this town (this town in this state). One row per road and event:
 `image`, `road` (as printed), `from`, `to` (segment termini as printed), `town_named` (true if the town's own name is
-in the statement), `event` (opened / completed / track laid / built / extended), `date` (as precise as printed:
+in the statement), `reaches_town` (true only if the date is when the line reached this town; false when it dates
+another section, e.g. "Line of Road: Fremont to Valentine ... road opened in Aug., 1871" is the first section, not
+Valentine; matching uses only true rows), `event` (opened / completed / track laid / built / extended), `date` (as precise as printed:
 YYYY-MM-DD, YYYY-MM, YYYY; a range A/B; a fiscal year as its span), `quote` (the exact words, at most 40).
 Leave out projected, surveyed or graded-only lines, charters and leases, street railways, officers' addresses. No
 crop dates the town: `"rows": []`, `"none_found": true`. Never a date from memory or from the edition's year.
@@ -35,7 +37,7 @@ crop dates the town: `"rows": []`, `"none_found": true`. Never a date from memor
 ## Output (`out/rail.json`)
 ```
 {"rows": [{"image": 4, "road": "Toledo and North-Western Railway", "from": "Toledo", "to": "Tama", "town_named": true,
-  "event": "opened", "date": "1872-01-01", "quote": "Opened January 1, 1872"}], "none_found": false, "notes": null}
+  "reaches_town": true, "event": "opened", "date": "1872-01-01", "quote": "Opened January 1, 1872"}], "none_found": false, "notes": null}
 ```
 `finish` adds to each row its source (`edition`, `ia_identifier`, `page_leaf`, `page_url`) and `quote_ocr` (share of
 the quote's words in the crop's OCR: a check against invented quotes; the OCR is noisy, so it is recorded, not
