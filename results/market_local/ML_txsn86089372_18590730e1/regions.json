@@ -1,0 +1,174 @@
+{
+ "issue": "ML_txsn86089372_18590730e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5763,
+   "ocr_real_words": 0.743,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.724,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth739571/m1/1"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7156,
+   "ocr_real_words": 0.857,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.851,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth739571/m1/2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7895,
+   "ocr_real_words": 0.778,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.745,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth739571/m1/3"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11949,
+   "ocr_real_words": 0.703,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.684,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth739571/m1/4"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "txsn86089372_18590730_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.021,
+    0.175,
+    0.212,
+    0.301
+   ],
+   "ocr_hint": "t gs arc scarce and command high prices \u2014 \u2014    \nCnickens aro selling i$t 2 50 U 3 per dozen \u2014    \u2014\ngeese\n1 per parr ducks 50 to 75 cents per pair \u2022\u2022\ni o turkeys",
+   "distant_hint": false
+  },
+  {
+   "page_id": "txsn86089372_18590730_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.191,
+    0.543,
+    0.323,
+    0.628
+   ],
+   "ocr_hint": "INDIANOLA PRICES CURRENT",
+   "distant_hint": false
+  },
+  {
+   "page_id": "txsn86089372_18590730_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.333,
+    0.069,
+    0.549,
+    0.219
+   ],
+   "ocr_hint": "FLOOR\u2014Prices range from 65 75 to 67fpbbl\nCORN\u2014Selling at 95 9S 9 bushel\nWHEAT\u2014Prices tor ordinary red to prime white ranged\n\u2014\nPORK\u2014Mess retaOing at 817 V bbl\nBU",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "tx",
+  "host": "texashistory.unt.edu",
+  "title_id": "txsn86089372",
+  "source_title_id": "sn86089372",
+  "source_title": "The Indianola Courier",
+  "town": "Indianola",
+  "state": "Texas",
+  "source_issue": "Ptx_metapth739571_18590730",
+  "source_shard": "20261211-192910_00034",
+  "pages": [
+   1,
+   2,
+   3
+  ],
+  "page_urls": {
+   "1": "https://texashistory.unt.edu/iiif/ark:/67531/metapth739571/m1/1/full/max/0/default.jpg",
+   "2": "https://texashistory.unt.edu/iiif/ark:/67531/metapth739571/m1/2/full/max/0/default.jpg",
+   "3": "https://texashistory.unt.edu/iiif/ark:/67531/metapth739571/m1/3/full/max/0/default.jpg"
+  },
+  "lccn": "sn86089372",
+  "county": "Calhoun County",
+  "ark": "metapth739571",
+  "in_ca": 0
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "txsn86089372_18590730_e1_s02",
+    "box": [
+     0.69,
+     0.764,
+     0.877,
+     0.861
+    ],
+    "ocr_hint": "LIVERPOOL MARKETS\nJuly 13 \u2014The flour market dosed\n13s per cental lor American Psinu In the interiek",
+    "distant_cities": [
+     "liverpool"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00546,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
