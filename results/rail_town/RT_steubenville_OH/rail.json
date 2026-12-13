@@ -1,0 +1,45 @@
+{
+ "schema": "rail_town/v1",
+ "task_id": "RT_steubenville_OH",
+ "type": "rail_town",
+ "town_key": "steubenville_OH",
+ "gnis_id": "1065383",
+ "town": "Steubenville",
+ "state": "Ohio",
+ "none_found": false,
+ "notes": "The Pittsburg and Steubenville date is approximate: the text says it was 'then just completed' as of October 1, 1865, not the exact completion day. Its termini come from the line of road in image 4.",
+ "rows": [
+  {
+   "image": 1,
+   "road": "Steubenville and Indiana Railroad",
+   "from": "Steubenville",
+   "to": "Newark",
+   "town_named": true,
+   "reaches_town": true,
+   "event": "opened",
+   "date": "1855-04",
+   "quote": "The Steubenville and Indiana Railroad, from Steubenville to Newark, was opened for traffic in April, 1855.",
+   "edition": "Poor's Manual of the Railroads, 1869 edition",
+   "ia_identifier": "poorsmanualofrai1186unse",
+   "page_leaf": 287,
+   "page_url": "https://archive.org/details/poorsmanualofrai1186unse/page/n287",
+   "quote_ocr": 1.0
+  },
+  {
+   "image": 1,
+   "road": "Pittsburg and Steubenville Railroad",
+   "from": "Pittsburg",
+   "to": "Steubenville",
+   "town_named": true,
+   "reaches_town": true,
+   "event": "completed",
+   "date": "1865-10",
+   "quote": "on the 1st of October, 1865, an arrangement was concluded with the lessees of the Pittsburg and Steubenville Railroad (then just completed)",
+   "edition": "Poor's Manual of the Railroads, 1869 edition",
+   "ia_identifier": "poorsmanualofrai1186unse",
+   "page_leaf": 287,
+   "page_url": "https://archive.org/details/poorsmanualofrai1186unse/page/n287",
+   "quote_ocr": 1.0
+  }
+ ]
+}
