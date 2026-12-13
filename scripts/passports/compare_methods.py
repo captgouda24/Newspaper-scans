@@ -3,6 +3,7 @@
 data/passports/handcheck.csv: one row per (app_key, field) with
   vlm_ok   1 = VLM value correct, 0 = wrong, na = field blank/absent on the form (excluded)
   truth    the correct value when vlm_ok = 0 (else empty: the VLM value is the truth)
+(Generated from handcheck_notes.txt, which lists only the wrong and n/a fields per checked application.)
 Field correctness is judged leniently on substance (spelling variants of a handwritten name that a census search
 would still match count as correct; a wrong/missing day in a date counts as wrong).
 Tesseract values (from the halves that were OCR'd) are compared to the truth by normalized string similarity >= 0.8.
@@ -17,7 +18,25 @@ from assemble import norm  # noqa: E402
 
 D = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "data", "passports")
 apps = {r["app_key"]: r for r in csv.DictReader(open(os.path.join(D, "pilot_applications.csv")))}
-labels = list(csv.DictReader(open(os.path.join(D, "handcheck.csv"))))
+CHECK_FIELDS = ["form_type", "surname", "given_names", "birth_date", "birth_place", "father_name", "father_birthplace",
+                "residence_city", "residence_state", "occupation", "age", "stature", "eyes", "hair", "complexion"]
+labels = []  # from handcheck_notes.txt: "app_key | field=truth;... (wrong) | na fields"
+for line in open(os.path.join(D, "handcheck_notes.txt")):
+    if line.startswith("#") or "|" not in line:
+        continue
+    key, wrong, na = (x.strip() for x in line.split("|"))
+    wrong = dict(w.split("=", 1) for w in wrong.split(";") if w.strip())
+    na = {x.strip() for x in na.split(";") if x.strip()}
+    for f in CHECK_FIELDS:
+        if f in na:
+            labels.append({"app_key": key, "field": f, "vlm_ok": "na", "truth": ""})
+        elif f in wrong:
+            labels.append({"app_key": key, "field": f, "vlm_ok": "0", "truth": wrong[f]})
+        else:
+            labels.append({"app_key": key, "field": f, "vlm_ok": "1", "truth": ""})
+with open(os.path.join(D, "handcheck.csv"), "w", newline="") as fh:
+    w = csv.DictWriter(fh, fieldnames=["app_key", "field", "vlm_ok", "truth"])
+    w.writeheader(); w.writerows(labels)
 
 tess = {}
 for roll in {r["roll"] for r in apps.values()}:
@@ -42,6 +61,8 @@ def tess_fields(a):
 
 def sim(a, b):
     a, b = norm(a), norm(b)
+    if not a and not b:
+        return 1.0
     if not a or not b:
         return 0.0
     return SequenceMatcher(None, a, b).ratio()
@@ -57,8 +78,11 @@ for lab in labels:
     tf = tess_fields(a)
     r = {"app_key": lab["app_key"], "roll": a["roll"], "form_type": a["form_type"], "field": f,
          "vlm_ok": int(lab["vlm_ok"])}
-    if tf is not None and f in tf or (tf is not None and f in tess_parse.DESC):
-        r["tess_ok"] = int(sim(tf.get(f), truth) >= 0.8)
+    if tf is not None:
+        if f == "form_type":
+            r["tess_ok"] = int((tf.get(f) or "") == (truth or ""))
+        else:
+            r["tess_ok"] = int(sim(tf.get(f), truth) >= 0.8)
     rows.append(r)
 with open(os.path.join(D, "method_comparison.csv"), "w", newline="") as fh:
     w = csv.DictWriter(fh, fieldnames=["app_key", "roll", "form_type", "field", "vlm_ok", "tess_ok"])

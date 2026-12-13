@@ -39,8 +39,8 @@ if mode == "fields":
         parts = [top]
         d = page(a, "desc_image")
         if d is not None:
-            dd = d.crop((0, 0, d.size[0], int(d.size[1] * .22)))
-            dd.thumbnail((760, 300))
+            dd = d.crop((0, int(d.size[1] * .05), d.size[0], int(d.size[1] * .40)))
+            dd.thumbnail((760, 420))
             parts.append(dd)
         c = Image.new("L", (760, sum(p.size[1] for p in parts)), 255)
         y = 0
