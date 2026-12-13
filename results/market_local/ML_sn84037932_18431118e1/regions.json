@@ -1,0 +1,105 @@
+{
+ "issue": "ML_sn84037932_18431118e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7162,
+   "ocr_real_words": 0.768,
+   "ocr_clean": 0.883,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.692,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_abra_ver01:data:sn84037932:00415668946:1843111801:0015"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8508,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.837,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_abra_ver01:data:sn84037932:00415668946:1843111801:0016"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7327,
+   "ocr_real_words": 0.695,
+   "ocr_clean": 0.869,
+   "ocr_digits": 0.126,
+   "ocr_q": 0.617,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_abra_ver01:data:sn84037932:00415668946:1843111801:0017"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7285,
+   "ocr_real_words": 0.602,
+   "ocr_clean": 0.828,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.509,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_abra_ver01:data:sn84037932:00415668946:1843111801:0018"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84037932_18431118_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.421,
+    0.132,
+    0.57,
+    0.239
+   ],
+   "ocr_hint": "CORN ME A \u2014per bush. .1.. \u2022\u202225a37 i\nFRUIT\u2014Dried apples per burfw-.'. $1,25\nQaHfH1 Wheat per bush.* .-45a50 specie\nOats $.\u2022\nCorn, Shelled a$v. 15al^",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00169,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
