@@ -1,0 +1,15 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn83040340_18981202e1_R",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [
+   3,
+   10
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "INCOMPLETE: regions.json has no flagged regions (OCR screen of pages 1,2,4-9 found none). Pages 3 and 10 have no OCR and need overviews under rule 4, but the fetch_page_tiles.py --overview-only command was blocked (Bash permission denied in don't-ask mode), and the Haiku screen also failed to fetch these page images. Pages 3 and 10 were NOT examined, so this file must not be treated as 'no market report'. Re-run with fetch permission or with the overviews pre-fetched."
+}
