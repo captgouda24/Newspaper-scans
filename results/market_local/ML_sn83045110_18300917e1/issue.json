@@ -1,0 +1,113 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn83045110_18300917e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.47,
+    0.555,
+    0.565,
+    0.608
+   ],
+   "distant": false,
+   "heading": "TOBACCO.",
+   "market_place": null,
+   "date_text": "Richmond",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Tobacco",
+     "grade_text": "Refused",
+     "price_text": "$2½ to 3¼",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Tobacco",
+     "grade_text": "Com. passed",
+     "price_text": "3¼ to 3¾",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Tobacco",
+     "grade_text": "Middling to good",
+     "price_text": "4 to 6",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Tobacco",
+     "grade_text": "Good to Fine",
+     "price_text": "6 to 8½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Flour",
+     "grade_text": "canal",
+     "price_text": "$4 7-8 to 5",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Richmond",
+    "state": "VA",
+    "lat": 37.540759,
+    "lon": -77.433932,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.47,
+    0.61,
+    0.57,
+    0.68
+   ],
+   "distant": true,
+   "heading": "POSTSCRIPT letter (market news)",
+   "market_place": "New York",
+   "date_text": "Sept. 13",
+   "source_text": null,
+   "note": "letter from a merchant in New York, also cites Liverpool accounts",
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 286.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Prices in the postscript letter (New York flour, wheat; Liverpool flour) are noted only as distant big-exchange/foreign markets per rule; no other market reports found in these images."
+}
