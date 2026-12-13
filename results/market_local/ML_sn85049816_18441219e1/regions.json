@@ -1,0 +1,113 @@
+{
+ "issue": "ML_sn85049816_18441219e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4409,
+   "ocr_real_words": 0.812,
+   "ocr_clean": 0.918,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.761,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_abra_ver01:data:sn85049816:00415668855:1844121901:0195"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4826,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.881,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_abra_ver01:data:sn85049816:00415668855:1844121901:0196"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4975,
+   "ocr_real_words": 0.795,
+   "ocr_clean": 0.914,
+   "ocr_digits": 0.175,
+   "ocr_q": 0.742,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_abra_ver01:data:sn85049816:00415668855:1844121901:0197"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5209,
+   "ocr_real_words": 0.789,
+   "ocr_clean": 0.901,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.726,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_abra_ver01:data:sn85049816:00415668855:1844121901:0198"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85049816_18441219_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.159,
+    0.201,
+    0.324,
+    0.306
+   ],
+   "ocr_hint": "PRODUCE AND GBmUl 15HCiIlNDI3B\n*T ju. I), sroo.iv ruN,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85049816_18441219_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.246,
+    0.718,
+    0.383,
+    0.842
+   ],
+   "ocr_hint": "Wheat 41) a 50\nCorn 25\nOats 25 A 31\nFlax Sead 62 a 70\nHemp f50 a 60\nPotatoes 37 a 40\n\u2022utter 12 a 13\nEggs 10\nCorn Meal 31 a 37",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0068,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

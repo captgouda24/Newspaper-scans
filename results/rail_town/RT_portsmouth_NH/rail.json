@@ -1,0 +1,61 @@
+{
+ "schema": "rail_town/v1",
+ "task_id": "RT_portsmouth_NH",
+ "type": "rail_town",
+ "town_key": "portsmouth_NH",
+ "gnis_id": "869312",
+ "town": "Portsmouth",
+ "state": "New Hampshire",
+ "none_found": false,
+ "notes": "Line of road is Manchester to Portsmouth (41 miles); 'Opened to Manchester, 1852' likely marks completion of the whole line but does not date arrival at Portsmouth, so reaches_town false. Image 6 bottom line partly cut off but legible.",
+ "rows": [
+  {
+   "image": 6,
+   "road": "Eastern Railroad Company in New Hampshire",
+   "from": "Portsmouth",
+   "to": "Massachusetts State Line",
+   "town_named": false,
+   "reaches_town": true,
+   "event": "opened",
+   "date": "1840-12",
+   "quote": "Its construction was commenced in 1839, and the road opened for public use in December, 1840.",
+   "edition": "Poor's History of the Railroads and Canals (1860)",
+   "ia_identifier": "historyrailroad00poorgoog",
+   "page_leaf": 56,
+   "page_url": "https://archive.org/details/historyrailroad00poorgoog/page/n56",
+   "quote_ocr": 0.57
+  },
+  {
+   "image": 5,
+   "road": "Concord and Portsmouth Railroad",
+   "from": "",
+   "to": "Manchester",
+   "town_named": false,
+   "reaches_town": false,
+   "event": "opened",
+   "date": "1852",
+   "quote": "(Opened to Manchester, 1852. Leased to Concord RR. for 99 years from March 1, 1861.)",
+   "edition": "Poor's Manual of the Railroads, 1873 edition",
+   "ia_identifier": "poorsmanualofrai00unse",
+   "page_leaf": 180,
+   "page_url": "https://archive.org/details/poorsmanualofrai00unse/page/n180",
+   "quote_ocr": 1.0
+  },
+  {
+   "image": 2,
+   "road": "Concord and Portsmouth Railroad",
+   "from": "",
+   "to": "Manchester",
+   "town_named": false,
+   "reaches_town": false,
+   "event": "opened",
+   "date": "1852",
+   "quote": "[Op]ened to Manchester 1852. Leased to Concord R. R. for 99 years from March 1, 1861.)",
+   "edition": "Poor's Manual of the Railroads, 1874 edition",
+   "ia_identifier": "poorsmanu1874a1875newyuoft",
+   "page_leaf": 111,
+   "page_url": "https://archive.org/details/poorsmanu1874a1875newyuoft/page/n111",
+   "quote_ocr": 0.9
+  }
+ ]
+}
