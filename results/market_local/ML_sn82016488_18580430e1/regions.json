@@ -1,0 +1,114 @@
+{
+ "issue": "ML_sn82016488_18580430e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7091,
+   "ocr_real_words": 0.824,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.789,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7633,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.901,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7169,
+   "ocr_real_words": 0.833,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.075,
+   "ocr_q": 0.801,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6839,
+   "ocr_real_words": 0.803,
+   "ocr_clean": 0.918,
+   "ocr_digits": 0.063,
+   "ocr_q": 0.753,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82016488_18580430_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.171,
+    0.109,
+    0.308,
+    0.227
+   ],
+   "ocr_hint": "Corrected weekly by George Ac-thi.\n\u2018 250 (<.} _\n' 15 04 \u2014",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016488_18580430_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.174,
+    0.279,
+    0.292,
+    0.364
+   ],
+   "ocr_hint": "Corrected Weekly by Mhliael Lynch.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.02842,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

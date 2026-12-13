@@ -1,0 +1,105 @@
+{
+ "issue": "ML_sn85049908_18580921e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10508,
+   "ocr_real_words": 0.866,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.84,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_abra_ver01:data:sn85049908:00415668892:1858092101:0254"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12435,
+   "ocr_real_words": 0.839,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.8,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_abra_ver01:data:sn85049908:00415668892:1858092101:0255"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 12281,
+   "ocr_real_words": 0.789,
+   "ocr_clean": 0.906,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.73,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_abra_ver01:data:sn85049908:00415668892:1858092101:0256"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10226,
+   "ocr_real_words": 0.796,
+   "ocr_clean": 0.899,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.731,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_abra_ver01:data:sn85049908:00415668892:1858092101:0257"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85049908_18580921_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.253,
+    0,
+    0.462,
+    0.154
+   ],
+   "ocr_hint": "MARKETS. pAaTtcoi ABs or tm Death\nThe river is now tailing at thie point and all\nthe way down from St. Paul, and we may rea reasonably -\nsonably reasonably look",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.01365,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
