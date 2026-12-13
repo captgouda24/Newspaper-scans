@@ -1,0 +1,78 @@
+{
+ "issue": "ML_txsn84022078_18630403e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3706,
+   "ocr_real_words": 0.343,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.341,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1773945/m1/1"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3687,
+   "ocr_real_words": 0.399,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.072,
+   "ocr_q": 0.403,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1773945/m1/2"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "tx",
+  "host": "texashistory.unt.edu",
+  "title_id": "txsn84022078",
+  "source_title_id": "sn84022078",
+  "source_title": "Neu-Braunfelser Zeitung",
+  "town": "New Braunfels",
+  "state": "Texas",
+  "source_issue": "Ptx_metapth1773945_18630403",
+  "source_shard": "20261211-202200_00035",
+  "pages": [
+   2
+  ],
+  "page_urls": {
+   "2": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1773945/m1/2/full/max/0/default.jpg"
+  },
+  "lccn": "sn84022078",
+  "county": "Comal County",
+  "ark": "metapth1773945",
+  "in_ca": 0
+ },
+ "keyword_screen": {
+  "skipped": "foreign-language paper",
+  "ocr_regions": 1
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00177,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": true
+ }
+}
