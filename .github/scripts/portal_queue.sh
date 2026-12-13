@@ -40,6 +40,17 @@ manifest() { python3 -I .github/scripts/portal_manifest.py "$MANIFEST" data/mark
 
 note() { echo "::notice::$*"; echo "- $*" >> "${GITHUB_STEP_SUMMARY:-/dev/null}"; }
 
+# ---- 0. stage the shards of the sites whose scrape jobs do not stage reliably (2026-12-13: the tx/ok jobs' staging
+# step was limited to adv/unl until d79aa459ac, so no Texas / Oklahoma shard was ever staged and the
+# markets_portal_unt source was never written). Idempotent (shards already staged are skipped); time-boxed; never
+# fails the run. PORTAL_QUEUE_STAGE=0 skips it; PORTAL_QUEUE_STAGE_SITES / _BUDGET change it.
+if [ "$DRY" = 0 ] && [ "${PORTAL_QUEUE_STAGE:-1}" != 0 ]; then
+  timeout "${PORTAL_QUEUE_STAGE_BUDGET:-1500}" nice -n 19 python3 -I scripts/portal/reading_stage.py stage \
+    --sites ${PORTAL_QUEUE_STAGE_SITES:-tx ok fl sc} --upload --work "$TMP/stage" --repo-regions '' \
+    || echo "::warning::portal staging exited $? (the queue files are still built from what is staged)"
+  rm -rf "$TMP/stage"
+fi
+
 # ---- 1. build the queue files from what is staged on HF (regions copied into the checkout's data/)
 python3 -I scripts/portal/reading_stage.py queue-files --out "$TMP/out" \
   --titles-csv data/portal/reading_titles.csv | tee "$TMP/result.json"

@@ -265,6 +265,10 @@ def test_queue_files_split(tmp=None):
     for f in ("markets_portal_adv.json", "index_markets_portal_adv.tsv.gz", "portal_adv_titles.json"):
         assert sh.count(f) >= 2, f
     assert RS.ADV_SOURCE == "markets_portal_adv"
+    # portal_queue.sh stages tx/ok/fl/sc itself first (their scrape jobs never staged tx/ok before d79aa459ac), not
+    # in a dry run, and before queue-files
+    i, j = sh.index("reading_stage.py stage \\\n"), sh.index("python3 -I scripts/portal/reading_stage.py queue-files")
+    assert i < j and "tx ok fl sc" in sh[i - 300:i + 300] and '[ "$DRY" = 0 ]' in sh[i - 300:i]
 
 
 def test_paper_town_any_state():

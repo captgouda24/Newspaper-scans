@@ -6,6 +6,7 @@
 #                scripts/: no volunteer restart)
 #   queue-state: tasks/sources/markets_portal.json, index_markets_portal.tsv.gz, titles/portal_titles.json
 # with [skip ci] and push retries (never a force push). It refuses an index that would drop a queued issue.
+# First it stages tx/ok/fl/sc shards not yet staged (portal_queue.sh step 0; the scrape jobs stage too).
 # Run by hand: Actions -> portal_queue -> Run workflow (dry_run: build and show, push nothing).
 # Stop: disable the workflow, or set the repository variable PORTAL_QUEUE=0.
 name: portal_queue
@@ -54,6 +55,7 @@ jobs:
       - uses: actions/setup-python@v5      # its site-packages, which python3 -I still sees (a user-site pip install is not)
         with:
           python-version: "3.12"
-      - run: python3 -m pip install --quiet huggingface_hub && python3 -I -c "import huggingface_hub"
+      - run: python3 -m pip install --quiet huggingface_hub pillow && python3 -I -c "import huggingface_hub, PIL"
+      - run: sudo apt-get install -y -q poppler-utils > /dev/null
       - name: Queue the staged portal shards
         run: bash .github/scripts/portal_queue.sh ${{ inputs.dry_run && '--dry-run' || '' }}

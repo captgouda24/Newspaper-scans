@@ -7,3 +7,17 @@
 2026-12-13 08:23:29 fetch-block AF_a_0123456789: host a.advantage-preservation.com, 2 units (0 done already); fixed pace 3 s, stop on 429/503/slow (> 10 s)
 2026-12-13 08:23:29 shipped 20261213-082329_00007_0123456789 to /tmp/tmpizln3wac/hf (ADV_SHIP_DIR, not uploaded): 2 units, 0 issues
 2026-12-13 08:23:29 fetch-block AF_a_0123456789: 2 units, 0 issues, 0 requests in 0 s; shards 20261213-082329_00007_0123456789; exit 0
+2026-12-13 08:24:20 fetch-block AF_a_0123456789: host a.advantage-preservation.com, 3 units (1 done already); fixed pace 3 s, stop on 429/503/slow (> 10 s)
+2026-12-13 08:24:20 fetch-block AF_a_0123456789: SIGNAL 503 (0.4 s) at https://a.advantage-preservation.com/viewer/GetPdfFile?9; stopping and shipping what is fetched
+2026-12-13 08:24:20 shipped 20261213-082420_00007_0123456789 to /tmp/tmp5j9hjkys/hf (ADV_SHIP_DIR, not uploaded): 1 units, 0 issues
+2026-12-13 08:24:20 fetch-block AF_a_0123456789: 1 units, 0 issues, 0 requests in 0 s; shards 20261213-082420_00007_0123456789; exit 75
+2026-12-13 08:24:20 fetch-block AF_a_0123456789: host a.advantage-preservation.com, 2 units (0 done already); fixed pace 3 s, stop on 429/503/slow (> 10 s)
+2026-12-13 08:24:20 shipped 20261213-082420_00007_0123456789 to /tmp/tmp9jzewrbc/hf (ADV_SHIP_DIR, not uploaded): 2 units, 0 issues
+2026-12-13 08:24:20 fetch-block AF_a_0123456789: 2 units, 0 issues, 0 requests in 0 s; shards 20261213-082420_00007_0123456789; exit 0
+2026-12-13 08:24:23 sample: 50 title-months (2 Nebraska 2026-12-09 rows kept); groups [('Nebraska', 2), ('Iowa', 12), ('Massachusetts', 24), ('Kansas', 12)]; skipped {'not a newspaper': 1, 'title-years on CA': 1, 'scan-named titles': 1}
+2026-12-13 08:29:13 fetch-block AF_a_0123456789: host a.advantage-preservation.com, 2 units (0 done already); fixed pace 3 s, stop on 429/503/slow (> 10 s)
+2026-12-13 08:29:13 shipped 20261213-082913_00007_0123456789 to /tmp/tmp4f9cicuj/hf (ADV_SHIP_DIR, not uploaded): 2 units, 0 issues
+2026-12-13 08:29:13 fetch-block AF_a_0123456789: 2 units, 0 issues, 0 requests in 0 s; shards 20261213-082913_00007_0123456789; exit 0
+2026-12-13 08:31:55 sample: 50 title-months (2 Nebraska 2026-12-09 rows kept); groups [('Nebraska', 2), ('Iowa', 12), ('Massachusetts', 24), ('Kansas', 12)]; skipped {'not a newspaper': 1, 'title-years on CA': 1, 'scan-named titles': 1}
+2026-12-13 08:32:01 sample: 50 title-months (2 Nebraska 2026-12-09 rows kept); groups [('Nebraska', 2), ('Iowa', 12), ('Massachusetts', 24), ('Kansas', 12)]; skipped {'not a newspaper': 1, 'title-years on CA': 1, 'scan-named titles': 1}
+2026-12-13 08:32:08 sample: 50 title-months (2 Nebraska 2026-12-09 rows kept); groups [('Nebraska', 2), ('Iowa', 12), ('Massachusetts', 24), ('Kansas', 12)]; skipped {'not a newspaper': 1, 'title-years on CA': 1, 'scan-named titles': 1}
