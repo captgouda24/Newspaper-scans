@@ -1,0 +1,133 @@
+{
+ "issue": "ML_sn85026335_18491116e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5128,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5171,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.937,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 5977,
+   "ocr_real_words": 0.816,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.804,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5425,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.867,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026335_18491116_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.072,
+    0.764,
+    0.195,
+    0.903
+   ],
+   "ocr_hint": "White beans, ' 75\nBeef cwt, 2,5003,00\nFloor V bbi, VS6\nTimothy seed, 1,25\nr lax seed 75\nClover, 2,5003,00 CORRECTED WEEKLY, BT\nFeathers,' 98\nSmoked hams,\nSmoked",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026335_18491116_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.496,
+    0.617,
+    0.609,
+    0.706
+   ],
+   "ocr_hint": "PRODUCE .",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85026335_18491116_e1_s03",
+    "box": [
+     0.093,
+     0.592,
+     0.192,
+     0.688
+    ],
+    "ocr_hint": "MARKETS.\nNkw York, Nov. 13, 1849.",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.006,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

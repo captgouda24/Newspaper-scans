@@ -1,0 +1,130 @@
+{
+ "issue": "ML_sn84037930_18550815e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8720,
+   "ocr_real_words": 0.853,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.819,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_abra_ver01:data:sn84037930:00415668880:1855081501:0026"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11241,
+   "ocr_real_words": 0.843,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.81,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_abra_ver01:data:sn84037930:00415668880:1855081501:0027"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 11352,
+   "ocr_real_words": 0.826,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.788,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_abra_ver01:data:sn84037930:00415668880:1855081501:0028"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11534,
+   "ocr_real_words": 0.836,
+   "ocr_clean": 0.929,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.793,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_abra_ver01:data:sn84037930:00415668880:1855081501:0029"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84037930_18550815_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.239,
+    0.522,
+    0.586,
+    0.738
+   ],
+   "ocr_hint": "FROM CAPE MAT.\u2014Bathing Scenes \u2014We Corn\u201473(S)74c.\nm.ike the following extract from the Cape May Boans\u2014$1 75 $2 00.\ncorrespondence of the Baltimore American: Lard",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn84037930_18550815_e1_s02",
+    "box": [
+     0.742,
+     0.908,
+     0.96,
+     1
+    ],
+    "ocr_hint": "PRODUCE BROKE US,\nGenet al Commission Merchant*,\nCenter North Water A La Salltst., CHICAGO.\nLiberal adraarei made ta ct$l swaL\nGeo. Smith Rr.ru to fi. Pottatd, ",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00167,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 2,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

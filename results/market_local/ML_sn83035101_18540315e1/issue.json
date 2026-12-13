@@ -1,0 +1,119 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn83035101_18540315e1",
+ "pages_checked": [
+  2,
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.81,
+    0.55,
+    0.95,
+    0.66
+   ],
+   "distant": true,
+   "heading": "LIVERPOOL MARKETS.",
+   "market_place": "Liverpool",
+   "date_text": "Feb. 22",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Liverpool",
+    "state": null,
+    "lat": null,
+    "lon": null,
+    "miles": null,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.04,
+    0.2,
+    0.19,
+    0.29
+   ],
+   "distant": true,
+   "heading": "LIVERPOOL",
+   "market_place": "Liverpool",
+   "date_text": "24",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Liverpool",
+    "state": null,
+    "lat": null,
+    "lon": null,
+    "miles": null,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.04,
+    0.29,
+    0.19,
+    0.35
+   ],
+   "distant": true,
+   "heading": "LONDON",
+   "market_place": "London",
+   "date_text": "24th",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "London",
+    "state": null,
+    "lat": null,
+    "lon": null,
+    "miles": null,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.04,
+    0.35,
+    0.19,
+    0.36
+   ],
+   "distant": true,
+   "heading": "HAVRE",
+   "market_place": "Havre",
+   "date_text": "22d",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Havre",
+    "state": null,
+    "lat": null,
+    "lon": null,
+    "miles": null,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": []
+ },
+ "notes": "The first Liverpool report on page 3 begins above the top of image 3, so its heading is not visible and its bbox starts at the image edge. The Paris Bourse item on page 2 was skipped as a securities report."
+}
