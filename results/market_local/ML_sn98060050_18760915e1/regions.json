@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn98060050_18760915e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9364,
+   "ocr_real_words": 0.848,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.852,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vtu:batch_vtu_eden_ver01:data:sn98060050:00280777389:1876091501:0631"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9110,
+   "ocr_real_words": 0.798,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.111,
+   "ocr_q": 0.789,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vtu:batch_vtu_eden_ver01:data:sn98060050:00280777389:1876091501:0632"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7938,
+   "ocr_real_words": 0.78,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.765,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vtu:batch_vtu_eden_ver01:data:sn98060050:00280777389:1876091501:0633"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8866,
+   "ocr_real_words": 0.784,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.771,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vtu:batch_vtu_eden_ver01:data:sn98060050:00280777389:1876091501:0634"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn98060050_18760915_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.136,
+    0.804,
+    0.268,
+    1
+   ],
+   "ocr_hint": "Store Cattle Working Oxen, V pair, from 1100, 150\n230. Milch Cows aud Calves 35360; extra 65383.\nFarrow Cows 20330. Yearlings 10332 1 two years old\n18(33 J thre",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn98060050_18760915_e1_s03",
+    "box": [
+     0.136,
+     0.656,
+     0.266,
+     0.781
+    ],
+    "ocr_hint": "Market Reports.\nNEW YOUK, Sept. 12. Flour Superfine Wc-iUrn\ntud BUte, JsiW)v-4 60; rbolce do., 4 05(36 30; white\nwheat Western extra 6 31M6S0; patent MlnnetoU\nd",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
