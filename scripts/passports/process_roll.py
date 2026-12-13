@@ -3,9 +3,9 @@
 Per frame: find the binding gutter, split into left/right half-pages, save each half at <=1600 px (JPEG q85),
 detect faces (InsightFace RetinaFace det_10g on a 2048 px copy), crop faces from the full-res frame with margin,
 classify + extract each half with the VLM (thread pool), optionally run tesseract on halves of the first
-TESS_FRAMES frames for the method comparison, then delete the raw frame.
+TESS_FRAMES frames for the method comparison. Raw frames are kept (see DELETE_RAW).
 Output: OUT/halves.jsonl, OUT/faces.jsonl, OUT/pages/*.jpg, OUT/faces/*.jpg, OUT/timing.jsonl
-usage: nice -n 19 python3 process_roll.py ROLL NFRAMES RAWDIR OUTDIR [TESS_FRAMES]
+usage: nice -n 19 python3 process_roll.py ROLL NFRAMES RAWDIR OUTDIR [TESS_FRAMES] [--delete-raw]
 """
 import json, os, subprocess, sys, time
 from collections import deque
@@ -20,7 +20,10 @@ from pages import detect_multiscale, gutter_x, shrink  # noqa: E402
 import vlm  # noqa: E402
 
 roll, n, raw, out = int(sys.argv[1]), int(sys.argv[2]), sys.argv[3], sys.argv[4]
-tess_frames = int(sys.argv[5]) if len(sys.argv) > 5 else 0
+tess_frames = int(sys.argv[5]) if len(sys.argv) > 5 and not sys.argv[5].startswith("--") else 0
+# Owner rule (2026-12-13): keep raw frames (they are tarred and uploaded to HF by pack_raw.py); delete only with
+# --delete-raw.
+DELETE_RAW = "--delete-raw" in sys.argv
 for d in ("pages", "faces"):
     os.makedirs(os.path.join(out, d), exist_ok=True)
 
@@ -82,7 +85,8 @@ def flush(f, recs, futs, frecs, t0, t_det, t_local, path):
         ff.write(json.dumps(r) + "\n")
     ff.flush()
     tf.write(json.dumps({"frame": f, "det_s": round(t_det - t0, 2), "local_s": round(t_local - t0, 2), "total_s": round(time.time() - t0, 2), "n_faces": len(frecs)}) + "\n"); tf.flush()
-    os.remove(path)
+    if DELETE_RAW:
+        os.remove(path)
 
 
 pending = deque()
