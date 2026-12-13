@@ -1,0 +1,157 @@
+{
+ "issue": "ML_adv30592_18911104e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 10189,
+   "ocr_real_words": 0.854,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.837,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36277149"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4625,
+   "ocr_real_words": 0.858,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.841,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36277150"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5633,
+   "ocr_real_words": 0.761,
+   "ocr_clean": 0.931,
+   "ocr_digits": 0.061,
+   "ocr_q": 0.723,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36277151"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10380,
+   "ocr_real_words": 0.84,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.833,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36277152"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv30592_18911104_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.842,
+    0.756,
+    0.995,
+    0.871
+   ],
+   "ocr_hint": "Cattle\u2014Steers, S3.25@6.00; cows, $1 25\u00ae\n2 b\"i, stockers and feeders, $2.00(<$il.7i>\nHogs\u2014All giades, $3.-^5\u00ae4.0a\nFlour\u2014Spring patents. $4 70@4.9J; win\u00ad",
+   "distant_hint": false
+  },
+  {
+   "page_id": "adv30592_18911104_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.878,
+    0.631,
+    0.959,
+    0.715
+   ],
+   "ocr_hint": "THE MARKETS.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "adv30592_18911104_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.44,
+    0.764,
+    0.564,
+    0.85
+   ],
+   "ocr_hint": "PRODUCE EXCHANGED.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "adv30592_18911104_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.002,
+    0.322,
+    0.521,
+    0.425
+   ],
+   "ocr_hint": "and Heifers, 11.50 % $1.7:>; Wheat. 70 * & )\ns 7 2 ; Oats, 18 ai: W ; C.-rn, _0; Kje, M r X V l I d t\n65; Buckwheat, 4U (d 50 , flay, $3 : j with George Mjeis a",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "neligh.advantage-preservation.com",
+  "title_id": "adv30592",
+  "source_title_id": "30592",
+  "source_title": "Antelope Tribune",
+  "town": "Neligh",
+  "state": "Nebraska",
+  "source_issue": "Padv_neligh_30592_189111_18911104",
+  "source_shard": "20261211-074119_00103",
+  "pages": [
+   1,
+   2,
+   3
+  ],
+  "page_urls": {
+   "1": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36277149",
+   "2": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36277150",
+   "3": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36277151"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00507,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
