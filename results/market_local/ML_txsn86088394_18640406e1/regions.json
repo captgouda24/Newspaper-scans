@@ -1,0 +1,74 @@
+{
+ "issue": "ML_txsn86088394_18640406e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2081,
+   "ocr_real_words": 0.754,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.734,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth177132/m1/1"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2750,
+   "ocr_real_words": 0.775,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.763,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth177132/m1/2"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "tx",
+  "host": "texashistory.unt.edu",
+  "title_id": "txsn86088394",
+  "source_title_id": "sn86088394",
+  "source_title": "The Bellville Countryman",
+  "town": "Bellville",
+  "state": "Texas",
+  "source_issue": "Ptx_metapth177132_18640406",
+  "source_shard": "20261211-202200_00035",
+  "pages": [
+   2
+  ],
+  "page_urls": {
+   "2": "https://texashistory.unt.edu/iiif/ark:/67531/metapth177132/m1/2/full/max/0/default.jpg"
+  },
+  "lccn": "sn86088394",
+  "county": "Austin County",
+  "ark": "metapth177132",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00176,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
