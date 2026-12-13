@@ -1,10 +1,10 @@
 """Mirror public-domain Internet Archive scans (PDF) + OCR (djvu.txt) to the public HF dataset
 captgouda24/newspaper-ads-data under <prefix>/scans/<archive_id>/, and append to a checksum index.
 usage: mirror_to_hf.py PREFIX INDEX_CSV ID [ID ...]      (PREFIX = shipments or terminal)"""
-import sys, os, json, csv, hashlib, urllib.request, time, shutil
+import sys, os, tempfile, json, csv, hashlib, urllib.request, time, shutil
 from huggingface_hub import HfApi
 UA = "newspaper-scans research collector (https://github.com/captgouda24/Newspaper-scans)"
-TMP = os.environ.get("SHP_TMP", "/tmp/claude-0/s/359286754046/scratchpad/shp_x9cache/mirror")
+TMP = os.environ.get("SHP_TMP", os.path.join(tempfile.gettempdir(), "shp_cache", "mirror"))
 prefix, index = sys.argv[1], sys.argv[2]
 api = HfApi(token="dummy"); repo = "captgouda24/newspaper-ads-data"
 def get(u, p):

@@ -4,10 +4,10 @@
   python3 ia_tools.py survey REGEX ID [ID...]    leaves (0-based n index, as in /page/nN) whose OCR matches REGEX
   python3 ia_tools.py page ID N                  print OCR text of leaf N
 OCR comes from the item's hocr searchtext + page index, or from _djvu.xml (Google scans). Cache: $SHP_CACHE."""
-import sys, os, re, json, gzip, time, urllib.request, urllib.parse
+import sys, os, tempfile, re, json, gzip, time, urllib.request, urllib.parse
 from collections import Counter
 UA = "newspaper-scans research collector (https://github.com/captgouda24/Newspaper-scans)"
-CACHE = os.environ.get("SHP_CACHE", "/tmp/claude-0/s/359286754046/scratchpad/shp_x9cache")
+CACHE = os.environ.get("SHP_CACHE", os.path.join(tempfile.gettempdir(), "shp_cache"))
 
 def fetch(url, path=None, tries=3):
     if path and os.path.exists(path) and os.path.getsize(path) > 0:
