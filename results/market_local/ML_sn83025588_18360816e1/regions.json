@@ -1,0 +1,105 @@
+{
+ "issue": "ML_sn83025588_18360816e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7926,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nhd:batch_nhd_avalon_ver02:data:sn83025588:00517015180:1836081601:0335"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8927,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.874,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nhd:batch_nhd_avalon_ver02:data:sn83025588:00517015180:1836081601:0336"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8336,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.872,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nhd:batch_nhd_avalon_ver02:data:sn83025588:00517015180:1836081601:0337"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7667,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.075,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nhd:batch_nhd_avalon_ver02:data:sn83025588:00517015180:1836081601:0338"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83025588_18360816_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.347,
+    0.841,
+    0.511,
+    0.945
+   ],
+   "ocr_hint": "Brighton Market, Monday, August 8, 1836\nAt markot 425 Beef Cattle, 12 Cows and Calves, and\n_about 2000 Sheep. - s \u2018.\n~ Prices\u2014Beef Catide\u2014A decline of prices fr",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00208,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
