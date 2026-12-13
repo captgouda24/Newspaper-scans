@@ -1,0 +1,19 @@
+{
+ "type": "news_items",
+ "kind": "pages",
+ "description": "Grain Dealers' Journal news pages (elevator built, bought, sold, burned ...), Iowa, Kansas and Nebraska items first. work/types/news_items.md; notes/table_queue.md.",
+ "index": "tasks/sources/index_news_items_gdj.tsv.gz",
+ "id_prefix": "NI",
+ "priority": 8,
+ "status": "held",
+ "replicate_every": 10,
+ "instructions_version": "v1",
+ "n_tasks": 1741,
+ "tiers": {
+  "1": {
+   "what": "Grain Dealers' Journal news pages with Iowa, Kansas and Nebraska items",
+   "tasks": 1741
+  }
+ },
+ "built_from": "data/stat_tables/tasks.csv (scripts/stat_tables/build_tasks.py)"
+}

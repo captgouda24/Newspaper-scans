@@ -1,0 +1,47 @@
+{
+ "type": "stat_table",
+ "kind": "pages",
+ "description": "Printed statistical tables, one page per task (county surplus shipments, station shipments, Chicago receipts by railroad, county crop tables, dealer directories, terminal prices). work/types/stat_table.md; notes/table_queue.md.",
+ "index": "tasks/sources/index_stat_tables.tsv.gz",
+ "id_prefix": "ST",
+ "priority": 7,
+ "status": "held",
+ "replicate_every": 10,
+ "instructions_version": "v1",
+ "n_tasks": 2788,
+ "tiers": {
+  "1": {
+   "what": "Missouri surplus products 1897 and 1903",
+   "tasks": 168
+  },
+  "2": {
+   "what": "Nebraska surplus 1903 and 1913",
+   "tasks": 38
+  },
+  "3": {
+   "what": "county crop tables, priority 1 (Ohio Secretary of State, Iowa Year Book)",
+   "tasks": 570
+  },
+  "4": {
+   "what": "Minnesota station shipments 1877-1884",
+   "tasks": 147
+  },
+  "5": {
+   "what": "county crop tables, priority 2 (Michigan farms, Illinois, Minnesota)",
+   "tasks": 215
+  },
+  "6": {
+   "what": "Chicago Board of Trade receipts by railroad",
+   "tasks": 151
+  },
+  "7": {
+   "what": "the rest: Missouri 1890/1894/1896/1915-16, Nebraska 1898-99, station tables (Iowa 1869, Colorado, South Dakota, Montana, LS&MS, Michigan Central), Iowa dealers 1903, Polk 1900, terminal prices",
+   "tasks": 754
+  },
+  "8": {
+   "what": "county crop tables, priorities 3-5",
+   "tasks": 745
+  }
+ },
+ "built_from": "data/stat_tables/tasks.csv (scripts/stat_tables/build_tasks.py)"
+}
