@@ -4,13 +4,15 @@
 # The scrape jobs (scrape_portals.yml -> scripts/portal/stage_new.sh) stage new Advantage / UNL shards on HF
 # (market_local/page_images/portal/, bulk_regions/portal/) but commit nothing: a shard is read only once it is in the
 # queue's portal index on queue-state. This script runs main's scripts/portal/reading_stage.py queue-files and
-#   1. commits the new regions files (data/markets/bulk_regions/portal/) and data/portal/reading_titles.csv to main
+#   1. commits the new regions files (data/markets/bulk_regions/portal/), data/portal/reading_titles.csv and the
+#      MANIFEST row that counts the regions files (data/MANIFEST.md, .github/scripts/portal_manifest.py) to main
 #      (data only: never scripts/ or anything else under queue.PIPELINE_PATHS, so no volunteer restarts),
 #   2. commits tasks/sources/{markets_portal.json, index_markets_portal.tsv.gz, titles/portal_titles.json} to
 #      queue-state,
 # each only when it changed, with [skip ci], retrying a refused push on a fresh copy of the branch (never a force
 # push, never a rebase left behind). Refuses to commit an index that would drop any task already queued (an HF
-# listing that failed half-way would otherwise empty the queue's portal source).
+# listing that failed half-way would otherwise empty the queue's portal source). The UNL student papers' rows go last
+# in the index (.github/scripts/portal_titles_fix.py: low value, read after every other portal issue).
 #
 #   bash .github/scripts/portal_queue.sh [--dry-run]       # from the root of a main checkout
 set -euo pipefail
@@ -26,15 +28,18 @@ QWT="$TMP/queue"
 SRC=tasks/sources
 QFILES=("$SRC/markets_portal.json" "$SRC/index_markets_portal.tsv.gz" "$SRC/titles/portal_titles.json")
 MAIN_PATHS=(data/markets/bulk_regions/portal data/portal/reading_titles.csv)
+MANIFEST=data/MANIFEST.md     # its portal regions row is recomputed (on a retry: on the fresh branch), never copied
+manifest() { python3 -I .github/scripts/portal_manifest.py "$MANIFEST" data/markets/bulk_regions/portal; }
 
 note() { echo "::notice::$*"; echo "- $*" >> "${GITHUB_STEP_SUMMARY:-/dev/null}"; }
 
 # ---- 1. build the queue files from what is staged on HF (regions copied into the checkout's data/)
 python3 -I scripts/portal/reading_stage.py queue-files --out "$TMP/out" \
   --titles-csv data/portal/reading_titles.csv | tee "$TMP/result.json"
-# a scrape town that is no gazetteer place ("Lincoln (UNL campus)"): retry without the "(...)"
+# a scrape town that is no gazetteer place ("Lincoln (UNL campus)"): retry without the "(...)"; and the UNL student
+# papers' index rows last
 python3 -I .github/scripts/portal_titles_fix.py data/portal/reading_titles.csv \
-  "$TMP/out/titles/portal_titles.json" > "$TMP/nocoords.json"
+  "$TMP/out/titles/portal_titles.json" "$TMP/out/index_markets_portal.tsv.gz" > "$TMP/nocoords.json"
 
 # ---- the queue branch's current portal source (sparse, shallow clone: only tasks/sources)
 git clone -q --depth 1 --filter=blob:none --sparse -b queue-state \
@@ -61,8 +66,9 @@ for t in json.loads(open(sys.argv[3]).read()):
     print(f"::warning::portal title without coordinates (no town in the gazetteer): {t}")
 EOF
 
-# ---- 2. main: regions + titles CSV (data only)
-git add -A -- "${MAIN_PATHS[@]}"
+# ---- 2. main: regions + titles CSV + the MANIFEST row of the regions (data only)
+manifest
+git add -A -- "${MAIN_PATHS[@]}" "$MANIFEST"
 changed_main=$(git diff --cached --name-only)
 if [ -n "$changed_main" ]; then
   bad=$(echo "$changed_main" | grep -v '^data/' || true)
@@ -70,7 +76,8 @@ if [ -n "$changed_main" ]; then
   for p in "${MAIN_PATHS[@]}"; do mkdir -p "$TMP/main_files/$(dirname "$p")"; cp -a "$p" "$TMP/main_files/$p"; done
 fi
 
-commit_push() {      # dir branch message paths... ; files to restore are in $RESTORE (a copy of the paths)
+commit_push() {      # dir branch message paths... ; files to restore are in $RESTORE (a copy of the paths; a path
+                     # not there is left as the fresh branch has it), then $REFRESH (a command) runs in dir
   local dir=$1 branch=$2 msg=$3; shift 3
   for k in 1 2 3 4 5 6; do
     git -C "$dir" add -A -- "$@"
@@ -88,7 +95,9 @@ commit_push() {      # dir branch message paths... ; files to restore are in $RE
     sleep $((k * 5 + RANDOM % 10))
     git -C "$dir" fetch -q --depth 1 origin "$branch"
     git -C "$dir" reset -q --hard FETCH_HEAD
-    (cd "$RESTORE" && for p in "$@"; do [ -e "$p" ] && mkdir -p "$dir/$(dirname "$p")" && cp -a "$p" "$dir/$(dirname "$p")/"; done)
+    (cd "$RESTORE" && for p in "$@"; do
+       if [ -e "$p" ]; then mkdir -p "$dir/$(dirname "$p")" && cp -a "$p" "$dir/$(dirname "$p")/"; fi; done)
+    if [ -n "${REFRESH:-}" ]; then (cd "$dir" && eval "$REFRESH"); fi
   done
   echo "::error::could not push to $branch"; return 1
 }
@@ -96,8 +105,8 @@ commit_push() {      # dir branch message paths... ; files to restore are in $RE
 N=$(python3 -c "import json;d=json.load(open('$TMP/out/markets_portal.json'));print(f\"{d['n_issues']:,} issues, {d['n_pages']:,} pages, {d['n_papers']} papers\")")
 if [ -n "$changed_main" ]; then
   git reset -q      # unstage; commit_push stages again
-  RESTORE="$TMP/main_files" commit_push "$ROOT" main \
-    "data: portal regions + reading titles for the queue's portal source ($N) [skip ci]" "${MAIN_PATHS[@]}"
+  RESTORE="$TMP/main_files" REFRESH=manifest commit_push "$ROOT" main \
+    "data: portal regions + reading titles for the queue's portal source ($N) [skip ci]" "${MAIN_PATHS[@]}" "$MANIFEST"
 fi
 
 # ---- 3. queue-state: the portal source
