@@ -41,6 +41,7 @@ from pathlib import Path
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "..", "markets"))
+sys.path.insert(0, HERE)
 ROOT = Path(HERE).parents[1]
 REPO = "captgouda24/newspaper-ads-data"            # public
 PRIVATE_REPO = "captgouda24/newspaper-scans-data"  # private (nj: "Copyright Digifind-IT")
