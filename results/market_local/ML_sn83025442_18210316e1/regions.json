@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn83025442_18210316e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3735,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.935,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4968,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.948,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3428,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.102,
+   "ocr_q": 0.903,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4293,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.901,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83025442_18210316_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.738,
+    0.018,
+    0.914,
+    0.197
+   ],
+   "ocr_hint": "PRICES CURRENT,\n[Corrected every Thursday.}\nAlum, best - - | 650 I\nAshes. Put, Ist sort | 120\nPearl, ditto I 130\nBaconelTHams - I :<\nBeans, white - - | 75\nBeef,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83025442_18210316_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.739,
+    0.23,
+    0.861,
+    0.338
+   ],
+   "ocr_hint": "Grain,\nCorn, northern 45\nRye - . 50\nOats ... 30",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.01873,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
