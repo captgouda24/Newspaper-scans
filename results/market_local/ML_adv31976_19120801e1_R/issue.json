@@ -1,0 +1,70 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_adv31976_19120801e1_R",
+ "pages_checked": [
+  1,
+  1
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.57,
+    0.74,
+    0.71,
+    0.8
+   ],
+   "distant": false,
+   "heading": null,
+   "market_place": "Seward",
+   "date_text": "Today",
+   "source_text": "Seward Blade",
+   "note": "prices given in running text of a political paragraph",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "78 cents",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": null,
+     "price_text": "62",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": "25 cents",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Seward",
+    "state": "NE",
+    "lat": 40.906953,
+    "lon": -97.0989229,
+    "miles": 91.9,
+    "tier": "regional",
+    "terminal": false,
+    "cls": "distant"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Only market item is a short paragraph quoting Seward prices from the Seward Blade; no local market table visible in these zooms."
+}

@@ -1,0 +1,93 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn83035546_18741110e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.67,
+    0.06,
+    0.78,
+    0.21
+   ],
+   "distant": true,
+   "heading": "Tržní hlídka. New Vorský peněžní trh.",
+   "market_place": "New York",
+   "date_text": "New York, 5. listop. 1874",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 918.8,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.67,
+    0.21,
+    0.79,
+    0.77
+   ],
+   "distant": true,
+   "heading": "Clevelandský trh.",
+   "market_place": "Cleveland",
+   "date_text": "Cleveland, den 5. listopadu 1874",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Cleveland",
+    "state": "IA",
+    "lat": 41.9780542,
+    "lon": -91.6698616,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.83,
+    0.06,
+    0.95,
+    0.2
+   ],
+   "distant": true,
+   "heading": "Drevní trh.",
+   "market_place": "Cleveland",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Cleveland",
+    "state": "IA",
+    "lat": 41.9780542,
+    "lon": -91.6698616,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Market columns lie outside the zoomed images and are illegible in the overview, so they are noted only. Cleveland was treated as a big-exchange city, though the paper is printed there, so those rows were not transcribed."
+}
