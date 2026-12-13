@@ -648,8 +648,14 @@ def adv_titles():
         _ADVT["t"] = {}
         if ADV_TITLES.exists():
             with open(ADV_TITLES, encoding="utf-8") as fh:
-                _ADVT["t"] = {r["pub_id"]: r for r in csv.DictReader(fh, delimiter="\t")}
+                for r in csv.DictReader(fh, delimiter="\t"):
+                    _ADVT["t"][(r["host"], r["pub_id"])] = r
     return _ADVT["t"]
+
+
+def adv_title(v):
+    """The inventory row of an Advantage title (by host and pub id: pub ids repeat across hosts), or {}."""
+    return adv_titles().get((v.get("host") or "", v.get("source_title_id") or "")) or {}
 
 
 def unt_queue(staged, years=(UNT_YEAR_MIN, UNT_YEAR_MAX)):
@@ -687,7 +693,7 @@ def title_rows(titles, town_of, gz=None):
         ds = sorted(v["dates"])
         lang = "Czech" if k in CZECH else "English"
         if v["site"] == "adv":
-            al = ((adv_titles().get(v.get("source_title_id") or "") or {}).get("language") or "").split(";")[0]
+            al = (adv_title(v).get("language") or "").split(";")[0]
             lang = al.capitalize() if al and al != "english" else lang
         county = (g.get("county") or "").lower()
         title = v["title"]
@@ -717,8 +723,10 @@ def place_titles(titles):
             (town, county, state), _ = v["places"].most_common(1)[0]
             v["state"] = state or UNT_STATE[v["site"]]
             town_of[k] = unt_place(town, county, v["state"])
-        elif v["site"] == "adv" and (adv_titles().get(v.get("source_title_id") or "") or {}).get("lat"):
-            t = adv_titles()[v["source_title_id"]]          # the inventory's town (page file names) and GNIS place
+        elif v["site"] == "adv" and adv_title(v).get("lat") and adv_title(v).get("town"):
+            # the inventory's town (page file names) and GNIS place; a row without a town (placed by its host or the
+            # county mean only, e.g. Hooper Sentinel on the Scribner host) falls to paper_town (title words first)
+            t = adv_title(v)
             v["state"] = t.get("state") or v["state"]
             town_of[k] = (t["town"], {"name": t["town"], "county": t["county"], "lat": t["lat"], "lon": t["lon"]})
         else:
