@@ -241,13 +241,17 @@ def test_reading_stage_other_states_source():
     r3, _, l3 = RS.unt_queue(weak)
     assert l3["dead_decade_weekly"] == 1 and [r["date"] for r in r3] == ["1890-10-02"]
     # towns: the inventory's place (titles_all.tsv) when it has coordinates, else the state's gazetteer
-    RS._ADVT["t"] = {"9": {"pub_id": "9", "town": "Casey", "county": "Guthrie", "lat": "41.5", "lon": "-94.5",
-                           "state": "Kansas", "language": "english"}}
+    hk = (titles["adv9"]["host"], "9")         # keyed by host and pub id (pub ids repeat across hosts)
+    RS._ADVT["t"] = {hk: {"pub_id": "9", "town": "Casey", "county": "Guthrie", "lat": "41.5", "lon": "-94.5",
+                          "state": "Kansas", "language": "english"}}
     try:
         town_of = RS.place_titles(titles)
         assert town_of["adv9"][0] == "Casey" and town_of["adv9"][1]["lat"] == "41.5"
         tr = RS.title_rows(titles, town_of)
         assert tr[0]["state"] == "Kansas" and tr[0]["county"] == "guthrie" and tr[0]["lat"] == "41.5"
+        # a row without a town (placed by host / county mean only) is not used: paper_town decides
+        RS._ADVT["t"] = {hk: dict(RS._ADVT["t"][hk], town="", lat="38.0", lon="-97.0")}
+        assert RS.place_titles(titles)["adv9"][1].get("lat") != "38.0"
         RS._ADVT["t"] = {}
         _, t2 = RS.queue_rows(iowa)
         g = RS.place_titles(t2)["adv7"]

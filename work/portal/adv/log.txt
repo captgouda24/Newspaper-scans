@@ -45,3 +45,13 @@
 2026-12-13 09:11:46 shipped 20261213-091146_00007_0123456789 to /tmp/tmpjcg1jslm/hf (ADV_SHIP_DIR, not uploaded): 2 units, 0 issues
 2026-12-13 09:11:46 fetch-block AF_a_0123456789: 2 units, 0 issues, 0 requests in 0 s; shards 20261213-091146_00007_0123456789; exit 0
 2026-12-13 09:11:48 sample: 50 title-months (2 Nebraska 2026-12-09 rows kept); groups [('Nebraska', 2), ('Iowa', 12), ('Massachusetts', 24), ('Kansas', 12)]; skipped {'not a newspaper': 1, 'title-years on CA': 1, 'scan-named titles': 1}
+2026-12-13 09:18:07 fetch-block AF_a_0123456789: host a.advantage-preservation.com, 3 units (1 done already); fixed pace 3 s, stop on 429/503/slow (> 10 s)
+2026-12-13 09:18:07 fetch-block AF_a_0123456789: SIGNAL 503 (0.4 s) at https://a.advantage-preservation.com/viewer/GetPdfFile?9; stopping and shipping what is fetched
+2026-12-13 09:18:07 shipped 20261213-091807_00007_0123456789 to /tmp/tmplrrn7xcf/hf (ADV_SHIP_DIR, not uploaded): 1 units, 0 issues
+2026-12-13 09:18:07 fetch-block AF_a_0123456789: 1 units, 0 issues, 0 requests in 0 s; shards 20261213-091807_00007_0123456789; exit 75
+2026-12-13 09:18:07 fetch-block AF_a_0123456789: host a.advantage-preservation.com, 2 units (0 done already); fixed pace 3 s, stop on 429/503/slow (> 10 s)
+2026-12-13 09:18:07 shipped 20261213-091807_00007_0123456789 to /tmp/tmpthcdog8d/hf (ADV_SHIP_DIR, not uploaded): 2 units, 0 issues
+2026-12-13 09:18:07 fetch-block AF_a_0123456789: 2 units, 0 issues, 0 requests in 0 s; shards 20261213-091807_00007_0123456789; exit 0
+2026-12-13 09:18:09 sample: 50 title-months (2 Nebraska 2026-12-09 rows kept); groups [('Nebraska', 2), ('Iowa', 12), ('Massachusetts', 24), ('Kansas', 12)]; skipped {'not a newspaper': 1, 'title-years on CA': 1, 'scan-named titles': 1}
+2026-12-13 09:19:20 sample: 50 title-months (2 Nebraska 2026-12-09 rows kept); groups [('Nebraska', 2), ('Iowa', 12), ('Massachusetts', 24), ('Kansas', 12)]; skipped {'not a newspaper': 1, 'title-years on CA': 1, 'scan-named titles': 1}
+2026-12-13 09:19:32 sample: 50 title-months (2 Nebraska 2026-12-09 rows kept); groups [('Nebraska', 2), ('Iowa', 12), ('Massachusetts', 24), ('Kansas', 12)]; skipped {'not a newspaper': 1, 'title-years on CA': 1, 'scan-named titles': 1}
