@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn85042199_18520818e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8289,
+   "ocr_real_words": 0.829,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.801,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9489,
+   "ocr_real_words": 0.626,
+   "ocr_clean": 0.905,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.578,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6720,
+   "ocr_real_words": 0.63,
+   "ocr_clean": 0.887,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.571,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9022,
+   "ocr_real_words": 0.664,
+   "ocr_clean": 0.921,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.624,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85042199_18520818_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.419,
+    0.178,
+    0.564,
+    0.321
+   ],
+   "ocr_hint": "Wheat, p bit 50 Pork, 4,o0\n; q.iUj'( . . 33 3o Stilt, y bbl. 8,00\nBarley, 45 Butter lb. 10\nCorn Meal, - 40 Sugar, fi10\n\"otatoes, 75 Cheese. CtollO\n1 rTed AIea 1",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0021,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
