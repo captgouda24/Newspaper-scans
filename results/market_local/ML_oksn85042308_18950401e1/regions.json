@@ -1,0 +1,129 @@
+{
+ "issue": "ML_oksn85042308_18950401e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5787,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.885,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc103428/m1/1"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5619,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.91,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc103428/m1/2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4865,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc103428/m1/3"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4580,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.904,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc103428/m1/4"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "oksn85042308_18950401_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.693,
+    0.741,
+    0.941,
+    0.88
+   ],
+   "ocr_hint": "Millinery Millinery GUTHRIE MARKETS\n \never attempted Every lady Wheat soft\nA\nCorner Oklahoma and Division Hogs\n f tin Wate \u2022 i ommissioner i Steers\nM arch 30 18",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ok",
+  "host": "gateway.okhistory.org",
+  "title_id": "oksn85042308",
+  "source_title_id": "sn85042308",
+  "source_title": "Daily Oklahoma State Capital",
+  "town": "Guthrie",
+  "state": "Oklahoma",
+  "source_issue": "Pok_metadc103428_18950401",
+  "source_shard": "20261212-223100_00052",
+  "pages": [
+   2
+  ],
+  "page_urls": {
+   "2": "https://gateway.okhistory.org/iiif/ark:/67531/metadc103428/m1/2/full/max/0/default.jpg"
+  },
+  "lccn": "sn85042308",
+  "county": "Logan County",
+  "ark": "metadc103428",
+  "item_url": "",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0018,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   4,
+   6
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
