@@ -260,30 +260,32 @@ PORTAL_TITLES = ROOT / "data/portal/reading_titles.csv"     # portal papers (scr
 
 def portal_titles(queue=None):
     """The portal (county-archive) papers in ca_titles.csv's columns: data/portal/reading_titles.csv (town from the
-    reading stage's paper_town(), county and coordinates from the GNIS gazetteer), plus any paper of the queue's
-    tasks/sources/titles/portal_titles.json not in it yet, placed with the same paper_town()."""
+    reading stage's paper_town() / unt_place(), county and coordinates from the GNIS gazetteer), plus any paper of the
+    queue's tasks/sources/titles/portal*_titles.json not in it yet, placed the same way."""
     cols = ["lccn", "title", "state", "city", "county", "lat", "lon", "language", "first_issue", "last_issue", "site"]
     t = (pd.read_csv(PORTAL_TITLES, dtype=str, keep_default_na=False) if PORTAL_TITLES.exists()
          else pd.DataFrame(columns=cols))
-    qj = Path(queue) / "tasks/sources/titles/portal_titles.json" if queue else None
-    if qj is not None and qj.exists():
-        missing = {k: v for k, v in json.loads(qj.read_text(encoding="utf-8")).items()
-                   if k.lower() not in set(t.lccn.str.lower())}
-        if missing:
-            import importlib.util
-            spec = importlib.util.spec_from_file_location("portal_reading_stage",
-                                                          ROOT / "scripts" / "portal" / "reading_stage.py")
-            RS = importlib.util.module_from_spec(spec)
-            spec.loader.exec_module(RS)
-            gz = RS.gazetteer()
-            add = []
-            for k, v in missing.items():
-                town, g = RS.paper_town(v, gz)
-                add.append({"lccn": k, "title": v.get("title", ""), "state": v.get("state", ""),
-                            "city": town.lower(), "county": (g.get("county") or "").lower(),
-                            "lat": g.get("lat", ""), "lon": g.get("lon", ""), "language": "English",
-                            "first_issue": "", "last_issue": "", "site": v.get("site", "")})
-            t = pd.concat([t, pd.DataFrame(add)], ignore_index=True)
+    qjs = sorted((Path(queue) / "tasks/sources/titles").glob("portal*_titles.json")) if queue else []
+    missing = {}
+    for qj in qjs:          # portal_titles.json (Nebraska), portal_unt_titles.json (Texas, Oklahoma)
+        missing.update({k: v for k, v in json.loads(qj.read_text(encoding="utf-8")).items()
+                        if k.lower() not in set(t.lccn.str.lower())})
+    if missing:
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("portal_reading_stage",
+                                                      ROOT / "scripts" / "portal" / "reading_stage.py")
+        RS = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(RS)
+        gz = RS.gazetteer()
+        add = []
+        for k, v in missing.items():
+            town, g = (RS.unt_place(v.get("city", ""), "", v.get("state", "")) if v.get("site") in RS.UNT_SITES
+                       else RS.paper_town(v, gz))
+            add.append({"lccn": k, "title": v.get("title", ""), "state": v.get("state", ""),
+                        "city": town.lower(), "county": (g.get("county") or "").lower(),
+                        "lat": g.get("lat", ""), "lon": g.get("lon", ""), "language": "English",
+                        "first_issue": "", "last_issue": "", "site": v.get("site", "")})
+        t = pd.concat([t, pd.DataFrame(add)], ignore_index=True)
     for c in cols:
         if c not in t:
             t[c] = ""
@@ -580,10 +582,10 @@ def build_coverage(queue, eras, stuck, done, facts, sup, prices, papers):
     extra = int((cov._merge == "right_only").sum())
     cov["source"] = "ca"
     # the portal (county-archive) issues: every issue of the portal source's index (its own scope, 1865-1922)
-    pidx = src_dir / "index_markets_portal.tsv.gz"
-    if pidx.exists():
-        po = read_index(pidx, ["date", "lccn", "edition", "n_pages", "batch", "dateed", "era", "screen", "month_rank",
-                               "layer"])
+    pidx = sorted(src_dir.glob("index_markets_portal*.tsv.gz"))     # Nebraska (adv, unl); Texas, Oklahoma (_unt)
+    if pidx:
+        po = pd.concat([read_index(f, ["date", "lccn", "edition", "n_pages", "batch", "dateed", "era", "screen",
+                                       "month_rank", "layer"]) for f in pidx], ignore_index=True)
         dups["portal_index_duplicate_issue_rows"] = int(po.duplicated(["lccn", "dateed"]).sum())
         po = po.drop_duplicates(["lccn", "dateed"])
         po = po[~po.lccn.isin(set(cov.lccn))]

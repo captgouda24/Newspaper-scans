@@ -1788,7 +1788,10 @@ def merge_after(parts):
     Before (main 0fa80d8ab93), the portal candidates went before the target's first non-preferred candidate outside
     those states: once the feeders' --prefer list held the portal batches, they sorted after all 2,000 preferred CA
     candidates of the claim window (live queue, 2026-12-12: first portal candidate 2,000th of the preferred ones, out
-    of every claim's view), and claims moved on to other states when the Nebraska CA issues ran out."""
+    of every claim's view), and claims moved on to other states when the Nebraska CA issues ran out.
+    Several sources may follow the same target (markets_portal after Nebraska, markets_portal_unt after the five focus
+    states): each is placed in turn, and a candidate already placed is judged by its own source's paper state (a
+    Nebraska portal issue stays among the target's Nebraska candidates when the next source is placed)."""
     names = {n for n, _, _ in parts}
     out = {n: list(items) for n, _, items in parts}
     order = [n for n, s, _ in parts if not ((s.get("after") or {}).get("source") in names)]
@@ -1798,14 +1801,12 @@ def merge_after(parts):
         tgt = aft.get("source")
         if tgt not in names:
             continue
-        tsrc = next(x for m, x, _ in parts if m == tgt)
         sts = set(aft.get("states") or ())
         lst, res = out[tgt], []
+        ins = lambda it: state_of_lccn(it[1], it[2][1].get("lccn", "")) in sts     # it[1]: the candidate's own source
         for p in (True, False):         # the preferred window, then the others (claim_one: every candidate)
             tl = [it for it in lst if pref(it) == p]
-            inside = [it for it in tl if state_of_lccn(tsrc, it[2][1].get("lccn", "")) in sts]
-            res += inside + [it for it in items if pref(it) == p] + [it for it in tl if not (
-                state_of_lccn(tsrc, it[2][1].get("lccn", "")) in sts)]
+            res += [it for it in tl if ins(it)] + [it for it in items if pref(it) == p] + [it for it in tl if not ins(it)]
         out[tgt] = res
     return [it for n in order for it in out[n]]
 

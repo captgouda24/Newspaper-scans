@@ -4,7 +4,10 @@ queue-files takes a paper's town from the scrape when it has one, as it is: UNL'
 "Lincoln (UNL campus)", which is no Nebraska place, so the title got no county or coordinates (2026-12-12: The daily
 Nebraskan, The Nebraskan, Hesperian student). For each title without coordinates this retries the gazetteer with a
 trailing "(...)" removed and, when that finds the town, sets it in reading_titles.csv (city, county, lat, lon) and in
-the queue's portal_titles.json (city, the PAPER line's place). Uses main's reading_stage.py read-only (gazetteer, gkey).
+the queue's portal_titles.json (city, the PAPER line's place). The gazetteer is the title's own state's (Texas and
+Oklahoma titles of the UNT portals: reading_stage.unt_place, which already drops the "(...)" and falls back to the
+county). PORTAL_TITLES_JSON may name several files, comma-separated (portal_titles.json,portal_unt_titles.json); a
+missing one is skipped. Uses main's reading_stage.py read-only (gazetteer, gkey, unt_place).
 Prints the titles still without coordinates (one JSON list).
 
 With INDEX (the queue's index_markets_portal.tsv.gz) it also moves every row of a UNL student paper (STUDENT_LCCNS)
@@ -13,7 +16,7 @@ order, and the student papers are low value (Lincoln already has CA market paper
 yet the oldest (Hesperian student, 1876) came first. A title with a "(... campus)" scrape town that is not in the set
 is reported (::warning::) so it can be added.
 
-  python3 -I .github/scripts/portal_titles_fix.py TITLES_CSV PORTAL_TITLES_JSON [INDEX]
+  python3 -I .github/scripts/portal_titles_fix.py TITLES_CSV PORTAL_TITLES_JSON[,MORE_JSON] [INDEX]
 """
 import csv, gzip, importlib.util, json, re, sys
 from pathlib import Path
@@ -50,28 +53,34 @@ def main(csv_path, json_path, index_path=None):
         if re.search(r"\(.*campus.*\)", r["city"], re.I) and r["lccn"] not in STUDENT_LCCNS:
             print(f"::warning::{r['lccn']} {r['title']!r} ({r['city']}): campus paper not in STUDENT_LCCNS "
                   "(.github/scripts/portal_titles_fix.py), so not moved to the end of the portal index", file=sys.stderr)
-    titles = json.loads(Path(json_path).read_text(encoding="utf-8"))
-    gz, fixed, left = RS.gazetteer(), [], []
+    jsons = {p: json.loads(Path(p).read_text(encoding="utf-8")) for p in json_path.split(",") if Path(p).exists()}
+    fixed, left, touched = [], [], set()
     for r in rows:
         if r["lat"]:
             continue
         town = re.sub(r"\s*\(.*\)\s*$", "", r["city"]).strip()
-        c = gz.get(RS.gkey(town), []) if town else []
-        if not c:
+        if r.get("site") in RS.UNT_SITES:
+            g = RS.unt_place(town, r.get("county", ""), r.get("state", ""))[1]
+        else:
+            c = RS.gazetteer(RS.STATE_ABBR.get(r.get("state") or "Nebraska", "NE")).get(RS.gkey(town), []) if town else []
+            g = c[0] if c else {}
+        if not g:
             left.append(f"{r['lccn']} {r['city']}")
             continue
-        g = c[0]
         r.update(city=g["name"].lower(), county=(g.get("county") or "").lower(), lat=g.get("lat", ""),
                  lon=g.get("lon", ""))
-        if r["lccn"] in titles:
-            titles[r["lccn"]]["city"] = g["name"]
+        for p, titles in jsons.items():
+            if r["lccn"] in titles:
+                titles[r["lccn"]]["city"] = g["name"]
+                touched.add(p)
         fixed.append(f"{r['lccn']} -> {g['name']}, {g.get('county')}")
     if fixed:
         with open(csv_path, "w", newline="", encoding="utf-8") as fh:
             w = csv.DictWriter(fh, RS.TITLE_COLS)
             w.writeheader()
             w.writerows(rows)
-        Path(json_path).write_text(json.dumps(titles, ensure_ascii=False, indent=0))
+        for p in touched:
+            Path(p).write_text(json.dumps(jsons[p], ensure_ascii=False, indent=0))
     for f in fixed:
         print("town fixed:", f, file=sys.stderr)
     if index_path:

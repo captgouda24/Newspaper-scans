@@ -8,7 +8,8 @@
 #      MANIFEST row that counts the regions files (data/MANIFEST.md, .github/scripts/portal_manifest.py) to main
 #      (data only: never scripts/ or anything else under queue.PIPELINE_PATHS, so no volunteer restarts),
 #   2. commits tasks/sources/{markets_portal.json, index_markets_portal.tsv.gz, titles/portal_titles.json} to
-#      queue-state,
+#      queue-state, and, once any Texas / Oklahoma (UNT portals: tx, ok) shard is staged, their own source
+#      tasks/sources/{markets_portal_unt.json, index_markets_portal_unt.tsv.gz, titles/portal_unt_titles.json},
 # each only when it changed, with [skip ci], retrying a refused push on a fresh copy of the branch (never a force
 # push, never a rebase left behind). Refuses to commit an index that would drop any task already queued (an HF
 # listing that failed half-way would otherwise empty the queue's portal source). The UNL student papers' rows go last
@@ -26,7 +27,9 @@ TMP=${RUNNER_TEMP:-$(mktemp -d)}/portal_queue
 rm -rf "$TMP"; mkdir -p "$TMP/out" "$TMP/main_files"
 QWT="$TMP/queue"
 SRC=tasks/sources
-QFILES=("$SRC/markets_portal.json" "$SRC/index_markets_portal.tsv.gz" "$SRC/titles/portal_titles.json")
+QFILES=("$SRC/markets_portal.json" "$SRC/index_markets_portal.tsv.gz" "$SRC/titles/portal_titles.json"
+        "$SRC/markets_portal_unt.json" "$SRC/index_markets_portal_unt.tsv.gz" "$SRC/titles/portal_unt_titles.json")
+INDEXES=(index_markets_portal.tsv.gz index_markets_portal_unt.tsv.gz)     # the UNT one only once tx/ok are staged
 MAIN_PATHS=(data/markets/bulk_regions/portal data/portal/reading_titles.csv)
 MANIFEST=data/MANIFEST.md     # its portal regions row is recomputed (on a retry: on the fresh branch), never copied
 manifest() { python3 -I .github/scripts/portal_manifest.py "$MANIFEST" data/markets/bulk_regions/portal; }
@@ -39,14 +42,15 @@ python3 -I scripts/portal/reading_stage.py queue-files --out "$TMP/out" \
 # a scrape town that is no gazetteer place ("Lincoln (UNL campus)"): retry without the "(...)"; and the UNL student
 # papers' index rows last
 python3 -I .github/scripts/portal_titles_fix.py data/portal/reading_titles.csv \
-  "$TMP/out/titles/portal_titles.json" "$TMP/out/index_markets_portal.tsv.gz" > "$TMP/nocoords.json"
+  "$TMP/out/titles/portal_titles.json,$TMP/out/titles/portal_unt_titles.json" "$TMP/out/index_markets_portal.tsv.gz" \
+  > "$TMP/nocoords.json"
 
 # ---- the queue branch's current portal source (sparse, shallow clone: only tasks/sources)
 git clone -q --depth 1 --filter=blob:none --sparse -b queue-state \
   "https://github.com/${GITHUB_REPOSITORY:-captgouda24/Newspaper-scans}.git" "$QWT"
 git -C "$QWT" sparse-checkout set "$SRC"
 
-python3 -I - "$QWT/$SRC/index_markets_portal.tsv.gz" "$TMP/out/index_markets_portal.tsv.gz" "$TMP/nocoords.json" <<'EOF'
+python3 -I - "$QWT/$SRC" "$TMP/out" "$TMP/nocoords.json" "${INDEXES[@]}" <<'EOF'
 import collections, gzip, json, sys
 def ids(p):
     try:
@@ -55,7 +59,10 @@ def ids(p):
             return {(r.split("\t")[1], r.split("\t")[6]): r.split("\t")[13] for r in fh if r.strip()}
     except FileNotFoundError:
         return {}
-old, new = ids(sys.argv[1]), ids(sys.argv[2])
+old, new = {}, {}
+for ix in sys.argv[4:]:      # every portal index (Nebraska; Texas / Oklahoma): none may lose a queued issue
+    old.update(ids(f"{sys.argv[1]}/{ix}"))
+    new.update(ids(f"{sys.argv[2]}/{ix}"))
 lost = set(old) - set(new)
 if lost:
     sys.exit(f"::error::the new portal index would drop {len(lost)} queued issue(s) (e.g. {sorted(lost)[:3]}): "
@@ -103,6 +110,9 @@ commit_push() {      # dir branch message paths... ; files to restore are in $RE
 }
 
 N=$(python3 -c "import json;d=json.load(open('$TMP/out/markets_portal.json'));print(f\"{d['n_issues']:,} issues, {d['n_pages']:,} pages, {d['n_papers']} papers\")")
+if [ -f "$TMP/out/markets_portal_unt.json" ]; then
+  N="$N; Texas/Oklahoma $(python3 -c "import json;d=json.load(open('$TMP/out/markets_portal_unt.json'));print(f\"{d['n_issues']:,} issues, {d['n_pages']:,} pages, {d['n_papers']} papers\")")"
+fi
 if [ -n "$changed_main" ]; then
   git reset -q      # unstage; commit_push stages again
   RESTORE="$TMP/main_files" REFRESH=manifest commit_push "$ROOT" main \
@@ -111,13 +121,21 @@ fi
 
 # ---- 3. queue-state: the portal source
 mkdir -p "$TMP/qfiles/$SRC/titles"
-cp "$TMP/out/markets_portal.json" "$TMP/out/index_markets_portal.tsv.gz" "$TMP/qfiles/$SRC/"
-cp "$TMP/out/titles/portal_titles.json" "$TMP/qfiles/$SRC/titles/"
+for f in markets_portal.json index_markets_portal.tsv.gz markets_portal_unt.json index_markets_portal_unt.tsv.gz; do
+  if [ -f "$TMP/out/$f" ]; then cp "$TMP/out/$f" "$TMP/qfiles/$SRC/"; fi      # (no UNT files before tx/ok are staged)
+done
+for f in portal_titles.json portal_unt_titles.json; do
+  if [ -f "$TMP/out/titles/$f" ]; then cp "$TMP/out/titles/$f" "$TMP/qfiles/$SRC/titles/"; fi
+done
 # the gzip header holds the time it was written: keep the branch's file when the rows are the same
-if [ -f "$QWT/$SRC/index_markets_portal.tsv.gz" ] && \
-   cmp -s <(gzip -dc "$QWT/$SRC/index_markets_portal.tsv.gz") <(gzip -dc "$TMP/qfiles/$SRC/index_markets_portal.tsv.gz"); then
-  cp "$QWT/$SRC/index_markets_portal.tsv.gz" "$TMP/qfiles/$SRC/index_markets_portal.tsv.gz"
-fi
-(cd "$TMP/qfiles" && for p in "${QFILES[@]}"; do mkdir -p "$QWT/$(dirname "$p")"; cp -a "$p" "$QWT/$p"; done)
+for ix in "${INDEXES[@]}"; do
+  if [ -f "$QWT/$SRC/$ix" ] && [ -f "$TMP/qfiles/$SRC/$ix" ] && \
+     cmp -s <(gzip -dc "$QWT/$SRC/$ix") <(gzip -dc "$TMP/qfiles/$SRC/$ix"); then
+    cp "$QWT/$SRC/$ix" "$TMP/qfiles/$SRC/$ix"
+  fi
+done
+QPATHS=()      # the queue files written this run (git add fails on a path that is neither there nor tracked)
+for p in "${QFILES[@]}"; do if [ -e "$TMP/qfiles/$p" ]; then QPATHS+=("$p"); fi; done
+(cd "$TMP/qfiles" && for p in "${QPATHS[@]}"; do mkdir -p "$QWT/$(dirname "$p")"; cp -a "$p" "$QWT/$p"; done)
 RESTORE="$TMP/qfiles" commit_push "$QWT" queue-state \
-  "queue: portal source markets_portal refreshed from HF ($N; .github/scripts/portal_queue.sh) [skip ci]" "${QFILES[@]}"
+  "queue: portal sources refreshed from HF ($N; .github/scripts/portal_queue.sh) [skip ci]" "${QPATHS[@]}"

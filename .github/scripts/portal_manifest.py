@@ -13,7 +13,7 @@ import datetime, gzip, hashlib, sys
 from pathlib import Path
 
 MARKER = "| `data/markets/bulk_regions/portal/<site>-<shard>.jsonl.gz` (repo copy, all shards; kept current"
-SITES = {"adv": "Advantage", "unl": "UNL"}
+SITES = {"adv": "Advantage", "unl": "UNL", "tx": "UNT Texas", "ok": "UNT Oklahoma"}
 
 
 def stats(d):
