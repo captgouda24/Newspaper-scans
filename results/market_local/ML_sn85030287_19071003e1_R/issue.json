@@ -1,0 +1,60 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85030287_19071003e1_R",
+ "pages_checked": [
+  1
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.59,
+    0.44,
+    0.7,
+    0.565
+   ],
+   "distant": false,
+   "heading": "Hay $9 Per Ton",
+   "market_place": null,
+   "date_text": null,
+   "source_text": "John Stalder is paying",
+   "note": "Short news item; hay on track here, shipped via a Kansas City house",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Hay",
+     "grade_text": "No. 1 baled alfalfa",
+     "price_text": "$9",
+     "per_text": "per ton",
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hay",
+     "grade_text": "No 2",
+     "price_text": "$8",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Meade",
+    "state": "KS",
+    "lat": 37.28549,
+    "lon": -100.339993,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Only page 1 supplied. Local item on a carload of livestock bought in Missouri, 'prices ranged from $75 to $175' (col 3, ~y0.40), is a purchase note, not a market report; skipped."
+}
