@@ -500,6 +500,21 @@ def fl_path(bibid, vid):
     return "/".join([bibid[i:i + 2] for i in range(0, 10, 2)] + [vid])
 
 
+def fl_downloads(dl):
+    """The UFDC downloads answer as {ext: [file names]}: it is a dict for most items, but a plain list (of names, or
+    of {"name"/"file"/"filename": ...} objects) for some (seen on Actions 2026-12-13); anything else -> {}."""
+    if isinstance(dl, dict):
+        return {k: v if isinstance(v, list) else [] for k, v in dl.items()}
+    out = collections.defaultdict(list)
+    for x in dl if isinstance(dl, list) else []:
+        if isinstance(x, dict):
+            x = x.get("name") or x.get("file") or x.get("filename") or x.get("url") or ""
+        if isinstance(x, str) and "." in x:
+            name = x.rsplit("/", 1)[-1]
+            out[name.rsplit(".", 1)[-1].lower()].append(name)
+    return dict(out)
+
+
 def fetch_issue_fl(r, w, prelocate):
     bibid, vid = r["ark"].rsplit("_", 1)
     base = f"{FL_FILES}/{fl_path(bibid, vid)}"
@@ -511,8 +526,8 @@ def fetch_issue_fl(r, w, prelocate):
     (w / "images").mkdir(exist_ok=True)
     dl = None
     if not ok and _code[0] == "404":    # another PDF name (e.g. 1831011101.pdf), else the page JPEGs without OCR
-        dl = get_json(f"{FL_API}/{bibid}/{vid}/downloads")
-        other = [f for f in (dl or {}).get("pdf") or [] if re.match(r"^[\w.-]+\.pdf$", f)]
+        dl = fl_downloads(get_json(f"{FL_API}/{bibid}/{vid}/downloads"))
+        other = [f for f in dl.get("pdf") or [] if re.match(r"^[\w.-]+\.pdf$", f)]
         if other:
             src_pdf = f"{base}/{other[0]}"
             ok = get(src_pdf, max_time=900, to_file=pdf)
@@ -771,6 +786,14 @@ def fetch(site, hours, shard_size, max_issues, weekly_on=False, local=None, only
             log(site, f"STOPPED: {e}")
             ship(site, w, n_shards, final=True, local=local)
             sys.exit(75)
+        except Exception as e:      # one odd issue must not end the job and lose the unshipped ones
+            log(site, f"{r['issue']}: skipped after an error ({type(e).__name__}: {str(e)[:200]})")
+            stats["errors"] += 1
+            if stats["errors"] >= 50:
+                log(site, "STOPPED: 50 issues failed with errors this run")
+                ship(site, w, n_shards, final=True, local=local)
+                sys.exit(1)
+            continue
         if rec is None:
             dead = dead + 1 if _code[0] != "404" else 0
             log(site, f"{r['issue']}: issue missing (HTTP {_code[0]}), skipped ({dead} in a row)")

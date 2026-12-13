@@ -281,6 +281,14 @@ def test_state_titles_table():
         RS._UNT.clear(); RS._UNT.update(old)
 
 
+
+def test_fl_downloads_shapes():
+    """UFDC's downloads answer is a dict for most items but a list for some (an Actions run died on it, 2026-12-13)."""
+    assert SS.fl_downloads({"pdf": ["a.pdf"], "jp2": None}) == {"pdf": ["a.pdf"], "jp2": []}
+    d = SS.fl_downloads(["x/00001.jp2", "00002.jp2", {"name": "b.pdf"}, "00001.txt", 7])
+    assert d["jp2"] == ["00001.jp2", "00002.jp2"] and d["pdf"] == ["b.pdf"] and d["txt"] == ["00001.txt"]
+    assert SS.fl_downloads(None) == {} and SS.fl_downloads("x") == {}
+
 if __name__ == "__main__":
     for k, f in list(globals().items()):
         if k.startswith("test_"):
