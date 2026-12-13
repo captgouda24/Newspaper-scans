@@ -1,0 +1,93 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn82014635_19011022e1_R",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.033,
+    0.578,
+    0.145,
+    0.667
+   ],
+   "distant": true,
+   "heading": "Chicago",
+   "market_place": "Chicago",
+   "date_text": "Oct. 21",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 588.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.033,
+    0.668,
+    0.145,
+    0.742
+   ],
+   "distant": true,
+   "heading": "Kansas City",
+   "market_place": "Kansas City",
+   "date_text": "Oct. 21",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 176.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.033,
+    0.743,
+    0.145,
+    0.787
+   ],
+   "distant": true,
+   "heading": "St. Louis",
+   "market_place": "St. Louis",
+   "date_text": "Oct. 21",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Saint Louis",
+    "state": "MO",
+    "lat": 38.6272733,
+    "lon": -90.1978889,
+    "miles": 393.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Live Stock Markets column continues from image 1 to image 2 (St. Louis report, hogs cut off at the bottom of the column); all reports are big-exchange wires, noted only. Bboxes are approximate and the Chicago/Kansas City/St. Louis bboxes cover the page region 0.451-0.787 of the combined images; the St. Louis report extends to about y 0.775 on image 2."
+}
