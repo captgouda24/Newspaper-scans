@@ -1,9 +1,9 @@
-"""Inverse-distance interpolation of GHCN-D station-year measures to AHCB county versions, 1850-1922.
+"""Inverse-distance interpolation of GHCN-D (+ GHCN-M v4 where GHCN-D lacks the station-year) station-year measures to AHCB county versions, 1850-1922.
 
 For each year and measure, stations with a valid value that year are used; each county version alive on 1 June
 (plus modern versions) gets the 1/d^2-weighted mean (d floored at 5 km, d to the county representative point) of
 the up to 8 nearest stations within 200 km. No elevation/lapse-rate adjustment. Quality flags per measure group
-(p = gs_ppt, t = gs temperatures/degree days): n stations used, n within 50 km, nearest distance (km).
+(p = gs_ppt, j = jja_ppt, w = win_ppt, t = gs_tmean [daily or GHCN-M TAVG], d = daily-only tmax/tmin/degree days, wt = win_tmean): n stations used, n within 50 km, nearest distance (km).
 Output: data/weather/ghcnd/county_year_ghcnd_idw.parquet
 Usage: python3 scripts/weather/08_ghcnd_county.py
 """
@@ -14,14 +14,17 @@ from pyproj import Transformer
 K, RMAX, DMIN = 8, 200_000, 5_000
 V = gpd.read_parquet("data/weather/geo/ahcb_versions.parquet")
 CY = pd.read_parquet("data/weather/geo/ahcb_county_year.parquet")
-SY = pd.read_parquet("data/weather/ghcnd/station_year.parquet")
-ST = pd.read_csv("data/weather/ghcnd/stations_pre1923.csv").set_index("sid")
+SY = pd.read_parquet("data/weather/ghcnd/station_year.parquet").set_index(["sid", "year"])
+# GHCN-M v4 fills station-years (ppt, mean temperature) that GHCN-D lacks; same 11-character station ids
+SM = pd.read_parquet("data/weather/ghcnm/station_year_ghcnm.parquet").set_index(["sid", "year"])
+SY = SY.combine_first(SM[[c for c in SM.columns]]).reset_index()
+ST = pd.concat([pd.read_csv("data/weather/ghcnd/stations_pre1923.csv"), pd.read_csv("data/weather/ghcnm/stations_ghcnm.csv")]).drop_duplicates("sid").set_index("sid")
 tr = Transformer.from_crs(4326, 5070, always_xy=True)
 ST["x"], ST["y"] = tr.transform(ST.lon.values, ST.lat.values)
 SY = SY.join(ST[["x", "y"]], on="sid")
 Vi = V.set_index("vid")
 modern = list(V.vid[V.modern == 1])
-groups = {"p": ["gs_ppt"], "j": ["jja_ppt"], "w": ["win_ppt"], "t": ["gs_tmax", "gs_tmin", "gs_tmean", "gdd10_29", "edd29"], "wt": ["win_tmean"]}
+groups = {"p": ["gs_ppt"], "j": ["jja_ppt"], "w": ["win_ppt"], "t": ["gs_tmean"], "d": ["gs_tmax", "gs_tmin", "gdd10_29", "edd29"], "wt": ["win_tmean"]}
 out = []
 for y in range(1850, 1923):
     vids = sorted(set(CY.vid[CY.year == y]) | set(modern))
