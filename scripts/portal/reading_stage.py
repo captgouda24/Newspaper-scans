@@ -585,16 +585,21 @@ def market_city(state, town):
     return (state, t) in _MC["s"]
 
 
+UNT_YEAR_MIN, UNT_YEAR_MAX = 1870, 1922  # the project's period; the portals also serve 1850s-60s and post-1922 issues
+
+
 def unt_queue(staged):
     """The UNT (tx, ok) part of the queue from staged manifest lines [(batch, line, regions record)]: (index rows,
     titles, {"on_ca", "market_city", "dead_decade_weekly": issues} left out). Leaves out the issues of papers
     Chronicling America has (on_ca: CA's source reads them), of papers in an excluded market city (market_city, the
     CA source's exclusion), and the weekly-fill rows (layers 4-5) of a paper-decade with no strong region in a monthly
     issue (layers 1-3) of the same paper (dead decades: monthly only; see the docstring)."""
-    keep, n_ca, n_mc = [], 0, 0
+    keep, n_ca, n_mc, n_yr = [], 0, 0, 0
     for x in staged:
         p = x[2]["portal"]
-        if on_ca(p["site"], p.get("lccn"), p.get("in_ca")):
+        if not (UNT_YEAR_MIN <= int(x[1]["date"][:4]) <= UNT_YEAR_MAX):
+            n_yr += 1
+        elif on_ca(p["site"], p.get("lccn"), p.get("in_ca")):
             n_ca += 1
         elif market_city(p.get("state", ""), p.get("town", "")):
             n_mc += 1
@@ -606,7 +611,7 @@ def unt_queue(staged):
     keep = [x for x in keep if (x[1]["lccn"], x[1]["date"].replace("-", "") + f"{int(x[1]['edition']):02d}")
             not in held]
     rows, titles = queue_rows(keep)
-    return rows, titles, {"on_ca": n_ca, "market_city": n_mc, "dead_decade_weekly": len(held)}
+    return rows, titles, {"on_ca": n_ca, "market_city": n_mc, "out_of_period": n_yr, "dead_decade_weekly": len(held)}
 
 
 def title_rows(titles, town_of, gz=None):

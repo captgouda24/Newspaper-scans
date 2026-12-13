@@ -99,6 +99,14 @@ def test_ca_papers_never_queued():
         RS._CA.clear(); RS._CA.update(old)
 
 
+def test_out_of_period_left_out():
+    ms = [tx_man(issue=f"Ptx_y{k}_{d}", lccn=f"sn8609{k:04d}", in_ca=0, date=f"{d[:4]}-{d[4:6]}-{d[6:]}")
+          for k, d in enumerate(["18651011", "18700107", "19221228", "19230104"])]
+    staged = [staged_of(m, tx_rec(m["issue"])) for m in ms]
+    rows, titles, left = RS.unt_queue(staged)
+    assert sorted(r["dateed"][:4] for r in rows) == ["1870", "1922"] and left["out_of_period"] == 2
+
+
 def test_dead_decade_weekly_held():
     old = dict(RS._CA)
     RS._CA["s"] = frozenset()
@@ -115,7 +123,7 @@ def test_dead_decade_weekly_held():
         got = [(r["lccn"], r["date"], r["layer"]) for r in rows]
         assert got == [("txsna", "1885-10-01", "1"), ("txsna", "1891-10-01", "1"), ("txsna", "1885-10-15", "4"),
                        ("txsna", "1886-03-11", "5")], got
-        assert left == {"on_ca": 0, "market_city": 0, "dead_decade_weekly": 2}
+        assert left == {"on_ca": 0, "market_city": 0, "out_of_period": 0, "dead_decade_weekly": 2}
         assert set(titles) == {"txsna"} and len(titles["txsna"]["dates"]) == 4
     finally:
         RS._CA.clear(); RS._CA.update(old)
