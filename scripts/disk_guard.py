@@ -128,7 +128,7 @@ def housekeeping(dry=False):
     b, fb = prune_lane_logs(dry=dry)
     if not (fa or fb):
         return ""
-    return (f"disk: freed {(fa + fb) / 1e9:.1f} GB ({a} submitted issues' images/OCR, {b} old lane logs); "
+    return (f"disk: {'would free' if dry else 'freed'} {(fa + fb) / 1e9:.1f} GB ({a} submitted issues' images/OCR, {b} old lane logs); "
             f"{free_gb():.1f} GB free")
 
 

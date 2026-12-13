@@ -40,6 +40,20 @@ def test_prune():
         assert not old.exists() and new.exists() and day.exists()
 
 
+
+def test_dry_run_wording():
+    """--dry-run deletes nothing, so the summary says "would free", not "freed" """
+    old = (DG.keep_cache, DG.prune_task_caches, DG.prune_lane_logs)
+    try:
+        DG.keep_cache = lambda: False
+        DG.prune_task_caches = lambda dry=False: (2, 3e9)
+        DG.prune_lane_logs = lambda dry=False: (1, 1e9)
+        assert DG.housekeeping(dry=True).startswith("disk: would free 4.0 GB"), DG.housekeeping(dry=True)
+        assert DG.housekeeping(dry=False).startswith("disk: freed 4.0 GB")
+    finally:
+        DG.keep_cache, DG.prune_task_caches, DG.prune_lane_logs = old
+
 if __name__ == "__main__":
     test_prune()
+    test_dry_run_wording()
     print("ok")
