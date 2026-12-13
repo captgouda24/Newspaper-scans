@@ -1,0 +1,72 @@
+{
+ "task_type": "yearbook_seniors",
+ "instructions_version": "draft-v1",
+ "task_id": "YB_LHSAnnual1925_03",
+ "book_id": "LHSAnnual1925",
+ "school": "Lincoln High School",
+ "town": "Kansas City",
+ "state": "MO",
+ "year": "1925",
+ "source_url": "https://archive.org/details/LHSAnnual1925",
+ "hf_repo": "captgouda24/newspaper-ads-data",
+ "hf_tar": "yearbooks/pilot/crops/LHSAnnual1925.tar",
+ "prompt": "prompts/yearbooks/yearbook_senior_v1.md",
+ "schema": "prompts/yearbooks/yearbook_senior_v1.schema.json",
+ "pages": [
+  {
+   "leaf": 34,
+   "printed_page": null,
+   "layout": "row_bio",
+   "n_faces": 2,
+   "page_image": "page/LHSAnnual1925_L0034.jpg"
+  }
+ ],
+ "units": [
+  {
+   "unit_id": "LHSAnnual1925_L0034_U01",
+   "leaf": 34,
+   "face_number": 1,
+   "printed_page": null,
+   "layout": "row_bio",
+   "face_bbox": [
+    2317,
+    1671,
+    2565,
+    2016
+   ],
+   "caption_box": [
+    109,
+    1736,
+    1792,
+    1989
+   ],
+   "pipeline_link": "high",
+   "unit_image": "unit/LHSAnnual1925_L0034_U01.jpg",
+   "page_image": "page/LHSAnnual1925_L0034.jpg",
+   "ocr_hint": "JEFFIE MAE THURMAN\n\u201cThe\ngayest flirt that\never coached it round\nthe town.\u201d"
+  },
+  {
+   "unit_id": "LHSAnnual1925_L0034_U02",
+   "leaf": 34,
+   "face_number": 2,
+   "printed_page": null,
+   "layout": "row_bio",
+   "face_bbox": [
+    3090,
+    2225,
+    3360,
+    2604
+   ],
+   "caption_box": [
+    111,
+    2444,
+    1642,
+    2582
+   ],
+   "pipeline_link": "medium",
+   "unit_image": "unit/LHSAnnual1925_L0034_U02.jpg",
+   "page_image": "page/LHSAnnual1925_L0034.jpg",
+   "ocr_hint": "LESTER KING\n\u201cLet mildness\never attend thy tongue.\u201d"
+  }
+ ]
+}

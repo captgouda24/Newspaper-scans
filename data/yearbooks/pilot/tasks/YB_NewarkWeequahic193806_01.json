@@ -1,0 +1,2246 @@
+{
+ "task_type": "yearbook_seniors",
+ "instructions_version": "draft-v1",
+ "task_id": "YB_NewarkWeequahic193806_01",
+ "book_id": "NewarkWeequahic193806",
+ "school": "Weequahic High School",
+ "town": "Newark",
+ "state": "NJ",
+ "year": "1938",
+ "source_url": "https://archive.org/details/NewarkWeequahic193806",
+ "hf_repo": "captgouda24/newspaper-ads-data",
+ "hf_tar": "yearbooks/pilot/crops/NewarkWeequahic193806.tar",
+ "prompt": "prompts/yearbooks/yearbook_senior_v1.md",
+ "schema": "prompts/yearbooks/yearbook_senior_v1.schema.json",
+ "pages": [
+  {
+   "leaf": 22,
+   "printed_page": null,
+   "layout": "row_bio",
+   "n_faces": 4,
+   "page_image": "page/NewarkWeequahic193806_L0022.jpg"
+  },
+  {
+   "leaf": 23,
+   "printed_page": null,
+   "layout": "row_bio",
+   "n_faces": 10,
+   "page_image": "page/NewarkWeequahic193806_L0023.jpg"
+  },
+  {
+   "leaf": 24,
+   "printed_page": null,
+   "layout": "row_bio",
+   "n_faces": 10,
+   "page_image": "page/NewarkWeequahic193806_L0024.jpg"
+  },
+  {
+   "leaf": 25,
+   "printed_page": "22",
+   "layout": "row_bio",
+   "n_faces": 10,
+   "page_image": "page/NewarkWeequahic193806_L0025.jpg"
+  },
+  {
+   "leaf": 26,
+   "printed_page": "23",
+   "layout": "row_bio",
+   "n_faces": 10,
+   "page_image": "page/NewarkWeequahic193806_L0026.jpg"
+  },
+  {
+   "leaf": 27,
+   "printed_page": "24",
+   "layout": "grid_side",
+   "n_faces": 10,
+   "page_image": "page/NewarkWeequahic193806_L0027.jpg"
+  },
+  {
+   "leaf": 28,
+   "printed_page": "25",
+   "layout": "row_bio",
+   "n_faces": 10,
+   "page_image": "page/NewarkWeequahic193806_L0028.jpg"
+  },
+  {
+   "leaf": 29,
+   "printed_page": "26",
+   "layout": "row_bio",
+   "n_faces": 10,
+   "page_image": "page/NewarkWeequahic193806_L0029.jpg"
+  },
+  {
+   "leaf": 30,
+   "printed_page": "27",
+   "layout": "row_bio",
+   "n_faces": 10,
+   "page_image": "page/NewarkWeequahic193806_L0030.jpg"
+  },
+  {
+   "leaf": 31,
+   "printed_page": "28",
+   "layout": "row_bio",
+   "n_faces": 10,
+   "page_image": "page/NewarkWeequahic193806_L0031.jpg"
+  }
+ ],
+ "units": [
+  {
+   "unit_id": "NewarkWeequahic193806_L0022_U01",
+   "leaf": 22,
+   "face_number": 1,
+   "printed_page": null,
+   "layout": "row_bio",
+   "face_bbox": [
+    447,
+    469,
+    668,
+    769
+   ],
+   "caption_box": [
+    1202,
+    475,
+    1614,
+    506
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0022_U01.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0022.jpg",
+   "ocr_hint": "ARTHUR GOODMAN"
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0022_U02",
+   "leaf": 22,
+   "face_number": 2,
+   "printed_page": null,
+   "layout": "row_bio",
+   "face_bbox": [
+    463,
+    1069,
+    668,
+    1348
+   ],
+   "caption_box": [
+    1184,
+    1103,
+    1634,
+    1135
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0022_U02.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0022.jpg",
+   "ocr_hint": "SEYMOUR DAVID FAST"
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0022_U03",
+   "leaf": 22,
+   "face_number": 3,
+   "printed_page": null,
+   "layout": "row_bio",
+   "face_bbox": [
+    1602,
+    1859,
+    1819,
+    2157
+   ],
+   "caption_box": [
+    691,
+    1931,
+    1097,
+    1963
+   ],
+   "pipeline_link": "medium",
+   "unit_image": "unit/NewarkWeequahic193806_L0022_U03.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0022.jpg",
+   "ocr_hint": "SHIRLEY J. BRODSKY"
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0022_U04",
+   "leaf": 22,
+   "face_number": 4,
+   "printed_page": null,
+   "layout": "row_bio",
+   "face_bbox": [
+    1608,
+    2441,
+    1815,
+    2719
+   ],
+   "caption_box": [
+    628,
+    2422,
+    1159,
+    2457
+   ],
+   "pipeline_link": "medium",
+   "unit_image": "unit/NewarkWeequahic193806_L0022_U04.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0022.jpg",
+   "ocr_hint": "EVELYN GRACE FRIEDRICH"
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0023_U01",
+   "leaf": 23,
+   "face_number": 1,
+   "printed_page": null,
+   "layout": "row_bio",
+   "face_bbox": [
+    327,
+    358,
+    486,
+    571
+   ],
+   "caption_box": [
+    1310,
+    284,
+    1812,
+    404
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0023_U01.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0023.jpg",
+   "ocr_hint": "JANET ALEXANDER\n\"Calm, unruffled, as a\nplacid lake.\ny ) \u306b \u4eba H\n\u306b\n1"
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0023_U02",
+   "leaf": 23,
+   "face_number": 2,
+   "printed_page": null,
+   "layout": "row_bio",
+   "face_bbox": [
+    692,
+    348,
+    858,
+    575
+   ],
+   "caption_box": [
+    1301,
+    534,
+    1783,
+    645
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0023_U02.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0023.jpg",
+   "ocr_hint": "RALPH ALTER\nForward and frolic glee\nwas there\nThe will to do, soul dare.\nthe to"
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0023_U03",
+   "leaf": 23,
+   "face_number": 3,
+   "printed_page": null,
+   "layout": "row_bio",
+   "face_bbox": [
+    351,
+    861,
+    504,
+    1053
+   ],
+   "caption_box": [
+    1284,
+    722,
+    1830,
+    839
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0023_U03.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0023.jpg",
+   "ocr_hint": "LUCILLE AXELRAD\n\"A face with gladness\noverspread\nSoft smiles, by human kindness bred."
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0023_U04",
+   "leaf": 23,
+   "face_number": 4,
+   "printed_page": null,
+   "layout": "row_bio",
+   "face_bbox": [
+    691,
+    879,
+    851,
+    1085
+   ],
+   "caption_box": [
+    1363,
+    1341,
+    1837,
+    1423
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0023_U04.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0023.jpg",
+   "ocr_hint": "ROBERT BEHRENDT\nwho whistles drives away\nsorrow."
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0023_U05",
+   "leaf": 23,
+   "face_number": 5,
+   "printed_page": null,
+   "layout": "row_bio",
+   "face_bbox": [
+    330,
+    1368,
+    492,
+    1588
+   ],
+   "caption_box": [
+    509,
+    2011,
+    1188,
+    2137
+   ],
+   "pipeline_link": "medium",
+   "unit_image": "unit/NewarkWeequahic193806_L0023_U05.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0023.jpg",
+   "ocr_hint": "TILLIE BERDICK\n\"She smiles and smiles and not sigh.\"\nwill\n2: Business Club 1; Certificate of Attainment"
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0023_U06",
+   "leaf": 23,
+   "face_number": 6,
+   "printed_page": null,
+   "layout": "row_bio",
+   "face_bbox": [
+    673,
+    1385,
+    841,
+    1584
+   ],
+   "caption_box": [
+    437,
+    2239,
+    1073,
+    2400
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0023_U06.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0023.jpg",
+   "ocr_hint": "CYRUS BERGER\n\"Full well we laughed\nwith greatest\nglee\nAt all his jokes, many\nfor\na joke had he.\"\nPREPARATORY"
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0023_U07",
+   "leaf": 23,
+   "face_number": 7,
+   "printed_page": null,
+   "layout": "row_bio",
+   "face_bbox": [
+    1506,
+    2037,
+    1674,
+    2255
+   ],
+   "caption_box": [
+    481,
+    2460,
+    1167,
+    2597
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0023_U07.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0023.jpg",
+   "ocr_hint": "RUTH BERGER\n\"To her, mirth is the outline of conversation,\"\n2: Dramatic Club 2, 3, 4, 5;"
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0023_U08",
+   "leaf": 23,
+   "face_number": 8,
+   "printed_page": null,
+   "layout": "row_bio",
+   "face_bbox": [
+    1880,
+    2041,
+    2039,
+    2269
+   ],
+   "caption_box": [
+    1337,
+    1537,
+    1810,
+    1647
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0023_U08.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0023.jpg",
+   "ocr_hint": "KAY BELOV\nnature made her what she is,\nAnd never\nmade another.\""
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0023_U09",
+   "leaf": 23,
+   "face_number": 9,
+   "printed_page": null,
+   "layout": "row_bio",
+   "face_bbox": [
+    1545,
+    2522,
+    1704,
+    2743
+   ],
+   "caption_box": [
+    505,
+    2687,
+    1164,
+    2821
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0023_U09.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0023.jpg",
+   "ocr_hint": "RUTH ROSE BERGER\n\"Noble in every\nthought and every\ndeed.\"\nHockey C\n4; Glee\n2,\n3, 4, 5; \"\u00a9 d\nNew"
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0023_U10",
+   "leaf": 23,
+   "face_number": 10,
+   "printed_page": null,
+   "layout": "row_bio",
+   "face_bbox": [
+    1891,
+    2527,
+    2051,
+    2748
+   ],
+   "caption_box": null,
+   "pipeline_link": "none",
+   "unit_image": "unit/NewarkWeequahic193806_L0023_U10.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0023.jpg",
+   "ocr_hint": null
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0024_U01",
+   "leaf": 24,
+   "face_number": 1,
+   "printed_page": null,
+   "layout": "row_bio",
+   "face_bbox": [
+    1475,
+    335,
+    1642,
+    549
+   ],
+   "caption_box": [
+    523,
+    272,
+    1017,
+    369
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0024_U01.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0024.jpg",
+   "ocr_hint": "GLADYS BERGMAN\nA fair maiden\nwith a kind heart.\u201d"
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0024_U02",
+   "leaf": 24,
+   "face_number": 2,
+   "printed_page": null,
+   "layout": "row_bio",
+   "face_bbox": [
+    1820,
+    330,
+    1975,
+    558
+   ],
+   "caption_box": [
+    467,
+    504,
+    1071,
+    596
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0024_U02.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0024.jpg",
+   "ocr_hint": "DAVID BERKMAN\nWise to resolve, and patient\nto perform.\u201d"
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0024_U03",
+   "leaf": 24,
+   "face_number": 3,
+   "printed_page": null,
+   "layout": "row_bio",
+   "face_bbox": [
+    1474,
+    851,
+    1640,
+    1061
+   ],
+   "caption_box": [
+    594,
+    710,
+    943,
+    829
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0024_U03.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0024.jpg",
+   "ocr_hint": "PEARL BERMAN\n\u0410 real gem\nis Pearl,\nShe's a jewel a\nof girl.\""
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0024_U04",
+   "leaf": 24,
+   "face_number": 4,
+   "printed_page": null,
+   "layout": "row_bio",
+   "face_bbox": [
+    1843,
+    868,
+    2005,
+    1076
+   ],
+   "caption_box": [
+    544,
+    1081,
+    936,
+    1192
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0024_U04.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0024.jpg",
+   "ocr_hint": "ALBERT BERNHEIM\n\"He's little and he's wise,\nHe's a terror\nfor his size.\""
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0024_U05",
+   "leaf": 24,
+   "face_number": 5,
+   "printed_page": null,
+   "layout": "row_bio",
+   "face_bbox": [
+    1475,
+    1361,
+    1640,
+    1575
+   ],
+   "caption_box": [
+    1295,
+    2204,
+    1879,
+    2331
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0024_U05.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0024.jpg",
+   "ocr_hint": "NATALIE BLAUSTEIN\ncountenance is no\nslight advantage.\"\n2; Basketball 3;\nHock : Sagamore P"
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0024_U06",
+   "leaf": 24,
+   "face_number": 6,
+   "printed_page": null,
+   "layout": "row_bio",
+   "face_bbox": [
+    1837,
+    1340,
+    1995,
+    1557
+   ],
+   "caption_box": [
+    1246,
+    1958,
+    1822,
+    2144
+   ],
+   "pipeline_link": "medium",
+   "unit_image": "unit/NewarkWeequahic193806_L0024_U06.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0024.jpg",
+   "ocr_hint": "JULIUS BLAUSTEIN\n\"He lives to build, not to\nboast.\"\nIntramural Basketba \u00a3\nur\nATORY"
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0024_U07",
+   "leaf": 24,
+   "face_number": 7,
+   "printed_page": null,
+   "layout": "row_bio",
+   "face_bbox": [
+    269,
+    2016,
+    443,
+    2245
+   ],
+   "caption_box": [
+    523,
+    1568,
+    1143,
+    1651
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0024_U07.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0024.jpg",
+   "ocr_hint": "GERTRUDE BIERMAN\nto be natural,\nwhen you're\nnaturally nice.\""
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0024_U08",
+   "leaf": 24,
+   "face_number": 8,
+   "printed_page": null,
+   "layout": "row_bio",
+   "face_bbox": [
+    645,
+    2025,
+    811,
+    2226
+   ],
+   "caption_box": [
+    430,
+    1269,
+    1088,
+    1351
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0024_U08.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0024.jpg",
+   "ocr_hint": "BARBARA BERNSTEIN\n\"| have loved my\nfriends as | do my virtue.\""
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0024_U09",
+   "leaf": 24,
+   "face_number": 9,
+   "printed_page": null,
+   "layout": "row_bio",
+   "face_bbox": [
+    301,
+    2527,
+    463,
+    2723
+   ],
+   "caption_box": [
+    1218,
+    2485,
+    1770,
+    2621
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0024_U09.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0024.jpg",
+   "ocr_hint": "YETTA BOBROW\n\"Thy fair hair my heart enchained.\"\n1, 2, 3, 4."
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0024_U10",
+   "leaf": 24,
+   "face_number": 10,
+   "printed_page": null,
+   "layout": "row_bio",
+   "face_bbox": [
+    655,
+    2540,
+    814,
+    2746
+   ],
+   "caption_box": [
+    1202,
+    2729,
+    1820,
+    2864
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0024_U10.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0024.jpg",
+   "ocr_hint": "SALLY BRAVERMAN\n\"And a very, very\nnice you'll find her.\"\ngirl\nH. M. S. Pinafc\n\u0437\u0434\u0430"
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0025_U01",
+   "leaf": 25,
+   "face_number": 1,
+   "printed_page": "22",
+   "layout": "row_bio",
+   "face_bbox": [
+    319,
+    340,
+    486,
+    556
+   ],
+   "caption_box": [
+    1339,
+    600,
+    1807,
+    728
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0025_U01.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0025.jpg",
+   "ocr_hint": "VICTOR J. BROWN,\nJR.\n\"Small in stature, high in\naim.\"\nnd 5ta"
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0025_U02",
+   "leaf": 25,
+   "face_number": 2,
+   "printed_page": "22",
+   "layout": "row_bio",
+   "face_bbox": [
+    669,
+    328,
+    841,
+    549
+   ],
+   "caption_box": [
+    1337,
+    290,
+    1939,
+    456
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0025_U02.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0025.jpg",
+   "ocr_hint": "FLORENCE BROCKMAN\nMaste thee, Nymph,\nand\nbring with thee,\ndest and youthful Jollity.\"\na 4, 4 \u0441\n5"
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0025_U03",
+   "leaf": 25,
+   "face_number": 3,
+   "printed_page": "22",
+   "layout": "row_bio",
+   "face_bbox": [
+    318,
+    842,
+    494,
+    1076
+   ],
+   "caption_box": [
+    1025,
+    1440,
+    1409,
+    1467
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0025_U03.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0025.jpg",
+   "ocr_hint": "COLLEGE PREPARATORY"
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0025_U04",
+   "leaf": 25,
+   "face_number": 4,
+   "printed_page": "22",
+   "layout": "row_bio",
+   "face_bbox": [
+    680,
+    852,
+    833,
+    1062
+   ],
+   "caption_box": [
+    1270,
+    1005,
+    1806,
+    1159
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0025_U04.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0025.jpg",
+   "ocr_hint": "RITA BYEFF\n\"She has a disposition\nsweet and fair\nPlus a very\nfriendly air.\"\nHome |\n3,4,5, 6:"
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0025_U05",
+   "leaf": 25,
+   "face_number": 5,
+   "printed_page": "22",
+   "layout": "row_bio",
+   "face_bbox": [
+    329,
+    1367,
+    496,
+    1579
+   ],
+   "caption_box": [
+    451,
+    1967,
+    1170,
+    2089
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0025_U05.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0025.jpg",
+   "ocr_hint": "CASIMER CHESLOCK\n\"And this tall pine,\nmajestic than the rest.\u201d\nmore\n5 7, 8; \"Pinafore\"; \"Good News\"."
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0025_U06",
+   "leaf": 25,
+   "face_number": 6,
+   "printed_page": "22",
+   "layout": "row_bio",
+   "face_bbox": [
+    664,
+    1342,
+    823,
+    1554
+   ],
+   "caption_box": [
+    1407,
+    1312,
+    2131,
+    1469
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0025_U06.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0025.jpg",
+   "ocr_hint": "LOUIS CAPLAN\nknowledge the sail,\nand mankind the vessel.\"\nClub 5 6\nUNDECIDED"
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0025_U07",
+   "leaf": 25,
+   "face_number": 7,
+   "printed_page": "22",
+   "layout": "row_bio",
+   "face_bbox": [
+    1519,
+    2022,
+    1684,
+    2245
+   ],
+   "caption_box": [
+    1091,
+    2109,
+    1364,
+    2133
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0025_U07.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0025.jpg",
+   "ocr_hint": "OPERATIC STUDY"
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0025_U08",
+   "leaf": 25,
+   "face_number": 8,
+   "printed_page": "22",
+   "layout": "row_bio",
+   "face_bbox": [
+    1873,
+    2022,
+    2026,
+    2235
+   ],
+   "caption_box": [
+    1257,
+    1499,
+    1892,
+    1622
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0025_U08.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0025.jpg",
+   "ocr_hint": "- JOSEPHINE CARR\n\u201cBeauty and wisdom are rarely conjoined.\u201d\n; Dramatic Club 2,\n3; Stamp Club 2;\nDe"
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0025_U09",
+   "leaf": 25,
+   "face_number": 9,
+   "printed_page": "22",
+   "layout": "row_bio",
+   "face_bbox": [
+    1528,
+    2511,
+    1689,
+    2742
+   ],
+   "caption_box": [
+    986,
+    2541,
+    1365,
+    2566
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0025_U09.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0025.jpg",
+   "ocr_hint": "NEW YORK UNIVERSITY"
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0025_U10",
+   "leaf": 25,
+   "face_number": 10,
+   "printed_page": "22",
+   "layout": "row_bio",
+   "face_bbox": [
+    1870,
+    2510,
+    2028,
+    2721
+   ],
+   "caption_box": [
+    1050,
+    2865,
+    1364,
+    2889
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0025_U10.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0025.jpg",
+   "ocr_hint": "/ YORK UNIVERSITY"
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0026_U01",
+   "leaf": 26,
+   "face_number": 1,
+   "printed_page": "23",
+   "layout": "row_bio",
+   "face_bbox": [
+    1477,
+    306,
+    1643,
+    532
+   ],
+   "caption_box": [
+    507,
+    513,
+    1021,
+    630
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0026_U01.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0026.jpg",
+   "ocr_hint": "JUDITH COHEN\nisn't big, she isn't tall,\nBut nevertheless she's loved by all.\u201d"
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0026_U02",
+   "leaf": 26,
+   "face_number": 2,
+   "printed_page": "23",
+   "layout": "row_bio",
+   "face_bbox": [
+    1857,
+    328,
+    2024,
+    551
+   ],
+   "caption_box": [
+    524,
+    771,
+    1061,
+    924
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0026_U02.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0026.jpg",
+   "ocr_hint": "JUNE COHEN\n\"--glowed the wealth\nof\nsimple beauty rustic health.\"\nand\n1\u00bb Sa\nY Aa\n\u0430 \u0421\u043d\u0430"
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0026_U03",
+   "leaf": 26,
+   "face_number": 3,
+   "printed_page": "23",
+   "layout": "row_bio",
+   "face_bbox": [
+    1471,
+    853,
+    1638,
+    1055
+   ],
+   "caption_box": [
+    543,
+    1285,
+    1038,
+    1370
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0026_U03.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0026.jpg",
+   "ocr_hint": "VIRGINIA CONGLETON\nwitty, lithesome,\nwinsome maid.\""
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0026_U04",
+   "leaf": 26,
+   "face_number": 4,
+   "printed_page": "23",
+   "layout": "row_bio",
+   "face_bbox": [
+    1854,
+    834,
+    2019,
+    1042
+   ],
+   "caption_box": [
+    1323,
+    1918,
+    1928,
+    2040
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0026_U04.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0026.jpg",
+   "ocr_hint": "PEGGY CUMMINS\nportrait drawn by her\n` ERP \u00e7\nBe E"
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0026_U05",
+   "leaf": 26,
+   "face_number": 5,
+   "printed_page": "23",
+   "layout": "row_bio",
+   "face_bbox": [
+    1481,
+    1337,
+    1638,
+    1540
+   ],
+   "caption_box": [
+    1291,
+    2150,
+    1841,
+    2269
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0026_U05.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0026.jpg",
+   "ocr_hint": "DORIS CURTIN\nsimple tastes and mind content.\u201d\nwith\nSagamore Patrol 7, 8."
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0026_U06",
+   "leaf": 26,
+   "face_number": 6,
+   "printed_page": "23",
+   "layout": "row_bio",
+   "face_bbox": [
+    1852,
+    1355,
+    2014,
+    1569
+   ],
+   "caption_box": [
+    1649,
+    2587,
+    1980,
+    2611
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0026_U06.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0026.jpg",
+   "ocr_hint": "STATE TEACHERS CC"
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0026_U07",
+   "leaf": 26,
+   "face_number": 7,
+   "printed_page": "23",
+   "layout": "row_bio",
+   "face_bbox": [
+    309,
+    2021,
+    477,
+    2246
+   ],
+   "caption_box": [
+    561,
+    1482,
+    1035,
+    1647
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0026_U07.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0026.jpg",
+   "ocr_hint": "SIDNEY CRASTNOPOL\ngains his heart's desire,\nplugging fellow will not tire.\u201d\n5; Chess 3; |\nFoot!"
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0026_U08",
+   "leaf": 26,
+   "face_number": 8,
+   "printed_page": "23",
+   "layout": "row_bio",
+   "face_bbox": [
+    655,
+    2035,
+    816,
+    2250
+   ],
+   "caption_box": [
+    982,
+    2345,
+    1799,
+    2611
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0026_U08.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0026.jpg",
+   "ocr_hint": "DOROTHY ADELE DAVIS\ncompare thee to a summer\nday?\nlovely.\"\nTyping Club 3, 4; Socia\nterscholasti French Club 4; 4; Intramural\nHocke\n3; Intramural Badminton 5.\nMONTCLAIR"
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0026_U09",
+   "leaf": 26,
+   "face_number": 9,
+   "printed_page": "23",
+   "layout": "row_bio",
+   "face_bbox": [
+    323,
+    2512,
+    481,
+    2722
+   ],
+   "caption_box": [
+    980,
+    2290,
+    1370,
+    2315
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0026_U09.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0026.jpg",
+   "ocr_hint": "COLLEGE PREPARATORY"
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0026_U10",
+   "leaf": 26,
+   "face_number": 10,
+   "printed_page": "23",
+   "layout": "row_bio",
+   "face_bbox": [
+    654,
+    2518,
+    820,
+    2747
+   ],
+   "caption_box": [
+    1197,
+    2637,
+    1941,
+    2825
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0026_U10.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0026.jpg",
+   "ocr_hint": "PEARL De BODOR\nfriendly, and sweet,\nImagine what she'd be if she were\ntall.\u201d\nSociety\n7; Scien\nClub 3 ; Class\n(\n\u201a"
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0027_U01",
+   "leaf": 27,
+   "face_number": 1,
+   "printed_page": "24",
+   "layout": "grid_side",
+   "face_bbox": [
+    325,
+    337,
+    492,
+    574
+   ],
+   "caption_box": [
+    1335,
+    273,
+    1798,
+    357
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0027_U01.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0027.jpg",
+   "ocr_hint": "FRANKLIN DECKERT\n\"Effective in his quietest\nway.\u201d"
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0027_U02",
+   "leaf": 27,
+   "face_number": 2,
+   "printed_page": "24",
+   "layout": "grid_side",
+   "face_bbox": [
+    712,
+    358,
+    864,
+    570
+   ],
+   "caption_box": [
+    1334,
+    455,
+    1854,
+    609
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0027_U02.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0027.jpg",
+   "ocr_hint": "BEATRICE DENBURG\nmore fair nor more\nsweet\nNe'er hath it been my lot to\nmeet.\"\nall\nd Ping Pong\nClub 4; Hor"
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0027_U03",
+   "leaf": 27,
+   "face_number": 3,
+   "printed_page": "24",
+   "layout": "grid_side",
+   "face_bbox": [
+    342,
+    880,
+    505,
+    1085
+   ],
+   "caption_box": [
+    1014,
+    1428,
+    1405,
+    1453
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0027_U03.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0027.jpg",
+   "ocr_hint": "COLLEGE PREPARATORY"
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0027_U04",
+   "leaf": 27,
+   "face_number": 4,
+   "printed_page": "24",
+   "layout": "grid_side",
+   "face_bbox": [
+    671,
+    853,
+    825,
+    1074
+   ],
+   "caption_box": [
+    1392,
+    919,
+    1744,
+    999
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0027_U04.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0027.jpg",
+   "ocr_hint": "LUCILLE DENMAN\n\"Sweet and neat;"
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0027_U05",
+   "leaf": 27,
+   "face_number": 5,
+   "printed_page": "24",
+   "layout": "grid_side",
+   "face_bbox": [
+    348,
+    1352,
+    515,
+    1564
+   ],
+   "caption_box": [
+    604,
+    1947,
+    1367,
+    2135
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0027_U05.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0027.jpg",
+   "ocr_hint": "BLANCHE DORNFELD\neyes are stars of twilight\nfair;\ntwilight, too, her dusky\nhair.\u201d\n\u203a : Horseback\nRiding 6, 7, 8;\nClass Council 7, 8."
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0027_U06",
+   "leaf": 27,
+   "face_number": 6,
+   "printed_page": "24",
+   "layout": "grid_side",
+   "face_bbox": [
+    683,
+    1359,
+    846,
+    1587
+   ],
+   "caption_box": [
+    1283,
+    1485,
+    2126,
+    1673
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0027_U06.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0027.jpg",
+   "ocr_hint": "EUGENE DEUTCH\n\"Happy am |, from care | am free,\nWh\nd like me?\"\nChess and Checker Club 3; Table Tennis\n4, 6\n3;\nOfficial 6;\nCalumet Staff 7, 8; Legend\nStaff;"
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0027_U07",
+   "leaf": 27,
+   "face_number": 7,
+   "printed_page": "24",
+   "layout": "grid_side",
+   "face_bbox": [
+    1529,
+    2005,
+    1689,
+    2225
+   ],
+   "caption_box": [
+    1503,
+    1428,
+    2127,
+    1452
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0027_U07.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0027.jpg",
+   "ocr_hint": "NEWARK COLLEGE OF ENGINEERING"
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0027_U08",
+   "leaf": 27,
+   "face_number": 8,
+   "printed_page": "24",
+   "layout": "grid_side",
+   "face_bbox": [
+    1864,
+    2015,
+    2032,
+    2231
+   ],
+   "caption_box": [
+    1860,
+    1711,
+    2126,
+    1735
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0027_U08.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0027.jpg",
+   "ocr_hint": "PRATT INSTITUTE"
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0027_U09",
+   "leaf": 27,
+   "face_number": 9,
+   "printed_page": "24",
+   "layout": "grid_side",
+   "face_bbox": [
+    1522,
+    2516,
+    1682,
+    2724
+   ],
+   "caption_box": [
+    1048,
+    2399,
+    1369,
+    2424
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0027_U09.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0027.jpg",
+   "ocr_hint": "BARNARD COLLEGE"
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0027_U10",
+   "leaf": 27,
+   "face_number": 10,
+   "printed_page": "24",
+   "layout": "grid_side",
+   "face_bbox": [
+    1888,
+    2527,
+    2043,
+    2737
+   ],
+   "caption_box": [
+    1028,
+    2877,
+    1371,
+    2901
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0027_U10.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0027.jpg",
+   "ocr_hint": "RUTGERS UNIVERSITY"
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0028_U01",
+   "leaf": 28,
+   "face_number": 1,
+   "printed_page": "25",
+   "layout": "row_bio",
+   "face_bbox": [
+    1492,
+    324,
+    1661,
+    551
+   ],
+   "caption_box": [
+    544,
+    722,
+    1050,
+    843
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0028_U01.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0028.jpg",
+   "ocr_hint": "RALPH FANAROFF\none certain element in luck\ngenuine, solid, old Teutonic pluck.\u201d"
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0028_U02",
+   "leaf": 28,
+   "face_number": 2,
+   "printed_page": "25",
+   "layout": "row_bio",
+   "face_bbox": [
+    1830,
+    318,
+    2003,
+    540
+   ],
+   "caption_box": [
+    996,
+    895,
+    1333,
+    918
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0028_U02.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0028.jpg",
+   "ocr_hint": "y OF PENNSYLVANIA"
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0028_U03",
+   "leaf": 28,
+   "face_number": 3,
+   "printed_page": "25",
+   "layout": "row_bio",
+   "face_bbox": [
+    1504,
+    828,
+    1670,
+    1048
+   ],
+   "caption_box": [
+    604,
+    1264,
+    954,
+    1342
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0028_U03.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0028.jpg",
+   "ocr_hint": "IRWIN FINESILVER\n\"He\nknows no sorrow.\""
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0028_U04",
+   "leaf": 28,
+   "face_number": 4,
+   "printed_page": "25",
+   "layout": "row_bio",
+   "face_bbox": [
+    1833,
+    831,
+    1995,
+    1044
+   ],
+   "caption_box": [
+    954,
+    1186,
+    1331,
+    1211
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0028_U04.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0028.jpg",
+   "ocr_hint": "NEW YORK UNIVERSITY"
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0028_U05",
+   "leaf": 28,
+   "face_number": 5,
+   "printed_page": "25",
+   "layout": "row_bio",
+   "face_bbox": [
+    1504,
+    1355,
+    1668,
+    1573
+   ],
+   "caption_box": [
+    1104,
+    1959,
+    2083,
+    2119
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0028_U05.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0028.jpg",
+   "ocr_hint": "GERALD FERDINAND\n\"Thou art a\nfellow of good\nrespect.\u201d\nand Writing Club 3, 4,\nPong Club 4; Golf Club 3, 4;\nCalumet Reporter\n3, 4."
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0028_U06",
+   "leaf": 28,
+   "face_number": 6,
+   "printed_page": "25",
+   "layout": "row_bio",
+   "face_bbox": [
+    1834,
+    1339,
+    1991,
+    1549
+   ],
+   "caption_box": [
+    1706,
+    2131,
+    2084,
+    2155
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0028_U06.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0028.jpg",
+   "ocr_hint": "COLUMBIA UNIVERSITY"
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0028_U07",
+   "leaf": 28,
+   "face_number": 7,
+   "printed_page": "25",
+   "layout": "row_bio",
+   "face_bbox": [
+    283,
+    2008,
+    455,
+    2215
+   ],
+   "caption_box": [
+    601,
+    1487,
+    955,
+    1609
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0028_U07.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0028.jpg",
+   "ocr_hint": "ANNA FELDMAN\n\"Ambition has no rest.\"\n\u3067 \u00bbpeakina\n("
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0028_U08",
+   "leaf": 28,
+   "face_number": 8,
+   "printed_page": "25",
+   "layout": "row_bio",
+   "face_bbox": [
+    672,
+    2012,
+    834,
+    2227
+   ],
+   "caption_box": [
+    1001,
+    2132,
+    1370,
+    2156
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0028_U08.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0028.jpg",
+   "ocr_hint": "OLLEGE PREPARATORY"
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0028_U09",
+   "leaf": 28,
+   "face_number": 9,
+   "printed_page": "25",
+   "layout": "row_bio",
+   "face_bbox": [
+    308,
+    2522,
+    473,
+    2726
+   ],
+   "caption_box": [
+    976,
+    2874,
+    1369,
+    2899
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0028_U09.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0028.jpg",
+   "ocr_hint": "COLLEGE PREPARATORY"
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0028_U10",
+   "leaf": 28,
+   "face_number": 10,
+   "printed_page": "25",
+   "layout": "row_bio",
+   "face_bbox": [
+    648,
+    2519,
+    816,
+    2742
+   ],
+   "caption_box": [
+    1123,
+    2658,
+    2082,
+    2865
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0028_U10.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0028.jpg",
+   "ocr_hint": "SYLVIA PAULINE FINKLER\nsight, and merit\nwins the soul.\"\n3, 4, President\njb 2, 3, 4; Sagamore\n; \u0422\u0443\u0440\u0438!\ns A. Edison Science ul\n5\ntar 7\nHonor Society 6\nEditor; Class Counc"
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0029_U01",
+   "leaf": 29,
+   "face_number": 1,
+   "printed_page": "26",
+   "layout": "row_bio",
+   "face_bbox": [
+    345,
+    338,
+    510,
+    557
+   ],
+   "caption_box": [
+    1374,
+    532,
+    1756,
+    631
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0029_U01.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0029.jpg",
+   "ocr_hint": "RAY FOSTER\n\"Just a 'Ray'\nof sunshine.\""
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0029_U02",
+   "leaf": 29,
+   "face_number": 2,
+   "printed_page": "26",
+   "layout": "row_bio",
+   "face_bbox": [
+    673,
+    322,
+    837,
+    552
+   ],
+   "caption_box": [
+    1247,
+    299,
+    1865,
+    436
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0029_U02.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0029.jpg",
+   "ocr_hint": "CHARLOTTE RUTH FISCHMAN\n\"Not too serious,\nnot too gay,\nJust a real good\nfriend in every\nway.\""
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0029_U03",
+   "leaf": 29,
+   "face_number": 3,
+   "printed_page": "26",
+   "layout": "row_bio",
+   "face_bbox": [
+    342,
+    852,
+    505,
+    1073
+   ],
+   "caption_box": [
+    1279,
+    1035,
+    1851,
+    1130
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0029_U03.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0029.jpg",
+   "ocr_hint": "SOPHIE FRANKLIN\n\"Earnestness alone makes life eternal.\""
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0029_U04",
+   "leaf": 29,
+   "face_number": 4,
+   "printed_page": "26",
+   "layout": "row_bio",
+   "face_bbox": [
+    694,
+    844,
+    855,
+    1055
+   ],
+   "caption_box": [
+    1369,
+    823,
+    1756,
+    956
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0029_U04.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0029.jpg",
+   "ocr_hint": "MATHILDA FOX\n\"Ready,\nwilling and able.\"\nPatr"
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0029_U05",
+   "leaf": 29,
+   "face_number": 5,
+   "printed_page": "26",
+   "layout": "row_bio",
+   "face_bbox": [
+    324,
+    1345,
+    489,
+    1568
+   ],
+   "caption_box": [
+    644,
+    2143,
+    1365,
+    2280
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0029_U05.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0029.jpg",
+   "ocr_hint": "ELLEN GANNON\nand then is relished by her fellowmen.\"\nBUSINESS"
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0029_U06",
+   "leaf": 29,
+   "face_number": 6,
+   "printed_page": "26",
+   "layout": "row_bio",
+   "face_bbox": [
+    686,
+    1345,
+    842,
+    1564
+   ],
+   "caption_box": [
+    543,
+    1972,
+    1364,
+    2109
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0029_U06.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0029.jpg",
+   "ocr_hint": "ROSE GALLO\nis the test a lady.\"\nof\ni. be gente\nv E |\nClub 3, 4; Arts and Writing\nSISTERS\nFILIPINE"
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0029_U07",
+   "leaf": 29,
+   "face_number": 7,
+   "printed_page": "26",
+   "layout": "row_bio",
+   "face_bbox": [
+    1502,
+    2020,
+    1667,
+    2240
+   ],
+   "caption_box": [
+    1172,
+    1553,
+    1744,
+    1693
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0029_U07.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0029.jpg",
+   "ocr_hint": "PHILIP FRIEDMAN\n\"Hale fellow,\nwell met.\u201d\nBasketball 4; Sagamore \u0440 Patrol |\nsaga \u2039 \u0430\n| >"
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0029_U08",
+   "leaf": 29,
+   "face_number": 8,
+   "printed_page": "26",
+   "layout": "row_bio",
+   "face_bbox": [
+    1858,
+    2019,
+    2021,
+    2235
+   ],
+   "caption_box": [
+    1770,
+    1473,
+    2121,
+    1497
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0029_U08.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0029.jpg",
+   "ocr_hint": "CORNELL UNIVERSITY"
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0029_U09",
+   "leaf": 29,
+   "face_number": 9,
+   "printed_page": "26",
+   "layout": "row_bio",
+   "face_bbox": [
+    1531,
+    2525,
+    1697,
+    2742
+   ],
+   "caption_box": [
+    903,
+    2589,
+    1363,
+    2613
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0029_U09.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0029.jpg",
+   "ocr_hint": "UNIVERSITY OF WISCONSIN"
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0029_U10",
+   "leaf": 29,
+   "face_number": 10,
+   "printed_page": "26",
+   "layout": "row_bio",
+   "face_bbox": [
+    1860,
+    2513,
+    2036,
+    2744
+   ],
+   "caption_box": [
+    986,
+    2870,
+    1364,
+    2896
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0029_U10.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0029.jpg",
+   "ocr_hint": "COLUMBIA UNIVERSITY"
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0030_U01",
+   "leaf": 30,
+   "face_number": 1,
+   "printed_page": "27",
+   "layout": "row_bio",
+   "face_bbox": [
+    1515,
+    335,
+    1672,
+    539
+   ],
+   "caption_box": [
+    581,
+    256,
+    1058,
+    393
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0030_U01.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0030.jpg",
+   "ocr_hint": "LORRAINE 7. GASH\nbe the food of\nlove, play\non.\n4\nasketba , i vaoers\nClut\ntra 5"
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0030_U02",
+   "leaf": 30,
+   "face_number": 2,
+   "printed_page": "27",
+   "layout": "row_bio",
+   "face_bbox": [
+    1838,
+    332,
+    1999,
+    551
+   ],
+   "caption_box": [
+    994,
+    438,
+    1334,
+    462
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0030_U02.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0030.jpg",
+   "ocr_hint": "NEWARK UNIVERSITY"
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0030_U03",
+   "leaf": 30,
+   "face_number": 3,
+   "printed_page": "27",
+   "layout": "row_bio",
+   "face_bbox": [
+    1490,
+    846,
+    1656,
+    1072
+   ],
+   "caption_box": [
+    950,
+    961,
+    1013,
+    982
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0030_U03.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0030.jpg",
+   "ocr_hint": "NI NEW"
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0030_U04",
+   "leaf": 30,
+   "face_number": 4,
+   "printed_page": "27",
+   "layout": "row_bio",
+   "face_bbox": [
+    1844,
+    866,
+    2008,
+    1069
+   ],
+   "caption_box": [
+    1133,
+    716,
+    1332,
+    739
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0030_U04.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0030.jpg",
+   "ocr_hint": "OF VIRGINIA"
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0030_U05",
+   "leaf": 30,
+   "face_number": 5,
+   "printed_page": "27",
+   "layout": "row_bio",
+   "face_bbox": [
+    1488,
+    1347,
+    1652,
+    1565
+   ],
+   "caption_box": [
+    949,
+    1690,
+    1331,
+    1713
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0030_U05.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0030.jpg",
+   "ocr_hint": "NEW YORK UNIVERSITY"
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0030_U06",
+   "leaf": 30,
+   "face_number": 6,
+   "printed_page": "27",
+   "layout": "row_bio",
+   "face_bbox": [
+    1855,
+    1340,
+    2016,
+    1558
+   ],
+   "caption_box": [
+    1079,
+    1270,
+    1328,
+    1294
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0030_U06.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0030.jpg",
+   "ocr_hint": "STATE COLLEGE"
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0030_U07",
+   "leaf": 30,
+   "face_number": 7,
+   "printed_page": "27",
+   "layout": "row_bio",
+   "face_bbox": [
+    297,
+    2024,
+    466,
+    2233
+   ],
+   "caption_box": [
+    560,
+    1354,
+    976,
+    1466
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0030_U07.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0030.jpg",
+   "ocr_hint": "BEATRICE GLASSER\n\"She smiles because eternity\nBlossoms for her with stars.\""
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0030_U08",
+   "leaf": 30,
+   "face_number": 8,
+   "printed_page": "27",
+   "layout": "row_bio",
+   "face_bbox": [
+    667,
+    2026,
+    828,
+    2235
+   ],
+   "caption_box": [
+    452,
+    1551,
+    1107,
+    1677
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0030_U08.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0030.jpg",
+   "ocr_hint": "LAURA GLASSER\ndanced,\nsang, and was gay.\u201d\n6, 7, \u20ac; Basketball 7; Hockey\n7; Badminton 8."
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0030_U09",
+   "leaf": 30,
+   "face_number": 9,
+   "printed_page": "27",
+   "layout": "row_bio",
+   "face_bbox": [
+    288,
+    2524,
+    453,
+    2740
+   ],
+   "caption_box": [
+    223,
+    1690,
+    618,
+    1716
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0030_U09.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0030.jpg",
+   "ocr_hint": "COLLEGE PREPARATORY"
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0030_U10",
+   "leaf": 30,
+   "face_number": 10,
+   "printed_page": "27",
+   "layout": "row_bio",
+   "face_bbox": [
+    641,
+    2531,
+    812,
+    2743
+   ],
+   "caption_box": [
+    981,
+    2657,
+    1372,
+    2680
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0030_U10.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0030.jpg",
+   "ocr_hint": "COLLEGE PREPARATORY"
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0031_U01",
+   "leaf": 31,
+   "face_number": 1,
+   "printed_page": "28",
+   "layout": "row_bio",
+   "face_bbox": [
+    325,
+    340,
+    487,
+    564
+   ],
+   "caption_box": [
+    1309,
+    277,
+    1802,
+    388
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0031_U01.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0031.jpg",
+   "ocr_hint": "ROBERT GOLDBERG\n\"We grant\naltho he has much wit,\nHe's very shy using\nof\nit.\""
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0031_U02",
+   "leaf": 31,
+   "face_number": 2,
+   "printed_page": "28",
+   "layout": "row_bio",
+   "face_bbox": [
+    680,
+    346,
+    846,
+    563
+   ],
+   "caption_box": [
+    1220,
+    484,
+    1900,
+    625
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0031_U02.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0031.jpg",
+   "ocr_hint": "STANLEY GOLDBERG\n\"His only method of attack was pleasantness.\"\n4\n5: \u0427\u0430\u043f\u0430\u0439\u044b 1"
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0031_U03",
+   "leaf": 31,
+   "face_number": 3,
+   "printed_page": "28",
+   "layout": "row_bio",
+   "face_bbox": [
+    327,
+    847,
+    488,
+    1067
+   ],
+   "caption_box": [
+    1370,
+    785,
+    1892,
+    959
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0031_U03.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0031.jpg",
+   "ocr_hint": "LEONARD GOLDEN\nheart and a pleasant personality.\"\nU VE R si T\nN"
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0031_U04",
+   "leaf": 31,
+   "face_number": 4,
+   "printed_page": "28",
+   "layout": "row_bio",
+   "face_bbox": [
+    657,
+    849,
+    829,
+    1063
+   ],
+   "caption_box": [
+    1247,
+    993,
+    1871,
+    1101
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0031_U04.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0031.jpg",
+   "ocr_hint": "RUTH ANNE GOLDFARB\n\"Good natured quietness covers\nher over.\"\n$4 b 5. 7 M"
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0031_U05",
+   "leaf": 31,
+   "face_number": 5,
+   "printed_page": "28",
+   "layout": "row_bio",
+   "face_bbox": [
+    324,
+    1356,
+    489,
+    1569
+   ],
+   "caption_box": [
+    572,
+    1977,
+    1349,
+    2097
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0031_U05.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0031.jpg",
+   "ocr_hint": "SIDNEY GOLDMAN\n\"We cannot\nall do all things.\"\n\u203a\u0430\u0434\u0430\u0442 Court 7;\nIntramural Football 2; Intramura"
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0031_U06",
+   "leaf": 31,
+   "face_number": 6,
+   "printed_page": "28",
+   "layout": "row_bio",
+   "face_bbox": [
+    659,
+    1341,
+    820,
+    1556
+   ],
+   "caption_box": [
+    1267,
+    1259,
+    1873,
+    1360
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0031_U06.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0031.jpg",
+   "ocr_hint": "LAURA GOLDIS\nsimplicity is the deepest\nwisdom.\u201d\n2, 3, 4, 5; Cla uncil\n3, 4, 5, \u00e9"
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0031_U07",
+   "leaf": 31,
+   "face_number": 7,
+   "printed_page": "28",
+   "layout": "row_bio",
+   "face_bbox": [
+    1502,
+    2017,
+    1659,
+    2242
+   ],
+   "caption_box": [
+    1015,
+    2152,
+    1355,
+    2175
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0031_U07.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0031.jpg",
+   "ocr_hint": "RUTGERS UNIVERSITY"
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0031_U08",
+   "leaf": 31,
+   "face_number": 8,
+   "printed_page": "28",
+   "layout": "row_bio",
+   "face_bbox": [
+    1873,
+    2047,
+    2036,
+    2260
+   ],
+   "caption_box": [
+    1327,
+    1429,
+    2114,
+    1537
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0031_U08.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0031.jpg",
+   "ocr_hint": "MYRIAM H. GOLDMAN\nthan captivating a\nand personality equally pleasing.\"\n8;\nlyping Club 3\n1, 2 4: Ger"
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0031_U09",
+   "leaf": 31,
+   "face_number": 9,
+   "printed_page": "28",
+   "layout": "row_bio",
+   "face_bbox": [
+    1503,
+    2523,
+    1669,
+    2729
+   ],
+   "caption_box": [
+    1073,
+    2346,
+    1357,
+    2371
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0031_U09.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0031.jpg",
+   "ocr_hint": "TEXAS A, AND M."
+  },
+  {
+   "unit_id": "NewarkWeequahic193806_L0031_U10",
+   "leaf": 31,
+   "face_number": 10,
+   "printed_page": "28",
+   "layout": "row_bio",
+   "face_bbox": [
+    1867,
+    2534,
+    2029,
+    2750
+   ],
+   "caption_box": [
+    1038,
+    2882,
+    1351,
+    2908
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/NewarkWeequahic193806_L0031_U10.jpg",
+   "page_image": "page/NewarkWeequahic193806_L0031.jpg",
+   "ocr_hint": "TEMPLE UNIVERSITY"
+  }
+ ]
+}
