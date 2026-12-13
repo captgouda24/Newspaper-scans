@@ -1,0 +1,132 @@
+{
+ "issue": "ML_sn87076863_18620815e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5706,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6732,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 5508,
+   "ocr_real_words": 0.849,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.069,
+   "ocr_q": 0.821,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7725,
+   "ocr_real_words": 0.829,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.814,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076863_18620815_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.049,
+    0.757,
+    0.196,
+    0.977
+   ],
+   "ocr_hint": "Butter ..'.tr ... 8,10\nWool ...40,50\nTimothy Seed -..1,50\nBeans .............. ,..,.1,00 '.' Corrected weekly by Wjt. Mcl'tE, Gro;er.\n. UrPii SAMOUSKr, August 8",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn87076863_18620815_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.051,
+    0.502,
+    0.192,
+    0.671
+   ],
+   "ocr_hint": "PRODUCE AND LIVE STOCK\nENOCH LEWIS. Gn. Sup.,\nVi. II. HOLMES, Gen. Pas Agt.,\nJndiaimpalisj Indiana\njanM-ea-ly.\nSANDUSKY, DAYTON A CINCINNATI\nM. Bk Hl J9k ill\n' ",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn87076863_18620815_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.0,
+    0.44,
+    0.56,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c1",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  2
+ ],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2,
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.00435,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
