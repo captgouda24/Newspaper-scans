@@ -1,0 +1,159 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84024649_18451211e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.03,
+    0.35,
+    0.18,
+    0.57
+   ],
+   "distant": false,
+   "heading": "FLOUR AND WHEAT MARKET.",
+   "market_place": null,
+   "date_text": null,
+   "source_text": "Lynchburg paper's own market; text report",
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Flour",
+     "grade_text": "buyers offering",
+     "price_text": "$5.75",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Flour",
+     "grade_text": "holders ask",
+     "price_text": "$6",
+     "per_text": null,
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "$1.05 to $1.10",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Pork",
+     "grade_text": null,
+     "price_text": "$5 50",
+     "per_text": "in our market",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Lard",
+     "grade_text": null,
+     "price_text": "7½ cents",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Lynchburg",
+    "state": "VA",
+    "lat": 37.414345,
+    "lon": -79.143204,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.03,
+    0.35,
+    0.18,
+    0.57
+   ],
+   "distant": false,
+   "heading": "FLOUR AND WHEAT MARKET.",
+   "market_place": "Richmond",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Flour",
+     "grade_text": "last sales",
+     "price_text": "$6.50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Richmond",
+    "state": "VA",
+    "lat": 37.5537575,
+    "lon": -77.4602617,
+    "miles": 92.8,
+    "tier": "regional",
+    "terminal": false,
+    "cls": "distant"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.03,
+    0.35,
+    0.18,
+    0.57
+   ],
+   "distant": false,
+   "heading": "Pork.",
+   "market_place": "Louisville",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Hogs",
+     "grade_text": "heavy",
+     "price_text": "$3.50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Louisville",
+    "state": "KY",
+    "lat": 38.2542376,
+    "lon": -85.759407,
+    "miles": 365.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Lard 7½ cents per lb is placed under the paper's own market; the text does not say which market it refers to."
+}
