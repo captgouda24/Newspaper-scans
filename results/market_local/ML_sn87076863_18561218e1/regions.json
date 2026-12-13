@@ -1,0 +1,104 @@
+{
+ "issue": "ML_sn87076863_18561218e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6990,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.083,
+   "ocr_q": 0.871,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7043,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.884,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8285,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.903,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8083,
+   "ocr_real_words": 0.85,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.22,
+   "ocr_q": 0.827,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076863_18561218_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.559,
+    0.56,
+    0.702,
+    0.681
+   ],
+   "ocr_hint": "Flour, ; $7,00\nCora Meal, New 62\nWheat,. 1 ,25\nOats,.. .....25\nCorn,. 37.;\nBarley, . 50\nRye, . 75\nClover Seed,. .6,00\nTimothy Seed,. .. . . .2,50\nFlax Seed,. ..",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00477,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 2,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

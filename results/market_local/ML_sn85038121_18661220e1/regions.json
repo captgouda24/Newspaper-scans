@@ -1,0 +1,104 @@
+{
+ "issue": "ML_sn85038121_18661220e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7629,
+   "ocr_real_words": 0.83,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.821,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7408,
+   "ocr_real_words": 0.856,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.843,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5979,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.818,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6798,
+   "ocr_real_words": 0.762,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.732,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038121_18661220_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.62,
+    0.026,
+    0.758,
+    0.24
+   ],
+   "ocr_hint": "POTATOES 60 Ml\nAPPLES 350 4iH) \"\nFEATHERS 60\" - 70\nHAMS 18 20\nSHOULDERS\nSIDES 15 18\nCOAL OIL 53 70\nCOBX MEAL CO (-0\nGRAIN MARKET.\nWheat Pams 2,60(32.90\nFloi- 10",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00489,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
