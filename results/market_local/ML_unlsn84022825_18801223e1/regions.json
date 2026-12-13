@@ -1,0 +1,121 @@
+{
+ "issue": "ML_unlsn84022825_18801223e1",
+ "pages": [
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8680,
+   "ocr_real_words": 0.781,
+   "ocr_clean": 0.908,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.725,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2Fsn84022825%2F00000000010%2F1880122301%2F0250.jp2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9695,
+   "ocr_real_words": 0.738,
+   "ocr_clean": 0.897,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.676,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2Fsn84022825%2F00000000010%2F1880122301%2F0251.jp2"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "unlsn84022825_18801223_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.75,
+    0.651,
+    0.872,
+    0.789
+   ],
+   "ocr_hint": "Produce Derier,\n-T3\nEAST OF NEW HOTEL.\nDialer in C;.:i Cmds. feu ffv ioneiy ,\nCr-.u k. rs JuinlJ ',-. f '-. am llia'iiiti, tf-e, '\n'KillAi cos n\nI uaiii IViitti",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "unl",
+  "host": "nebnewspapers.unl.edu",
+  "title_id": "unlsn84022825",
+  "source_title_id": "sn84022825",
+  "source_title": "Nebraska herald",
+  "town": "Plattsmouth",
+  "state": "Nebraska",
+  "source_issue": "ML_sn84022825_18801223e1",
+  "source_shard": "s20261212-085142_00011",
+  "pages": [
+   2
+  ],
+  "page_urls": {
+   "2": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2Fsn84022825%2F00000000010%2F1880122301%2F0250.jp2/full/pct:75/0/default.jpg"
+  }
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "unlsn84022825_18801223_e1_s02",
+    "box": [
+     0.465,
+     0.08,
+     0.558,
+     0.169
+    ],
+    "ocr_hint": "CHICAGO MARKETS.\nChicago. Dec. 15. isso",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00209,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
