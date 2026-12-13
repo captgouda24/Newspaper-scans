@@ -104,13 +104,13 @@ def main():
         n = c["last"] - c["first"] + 1; done_pages += n
         print(f"{c['out']}: {n} pages in {time.time() - t1:.0f} s, {tgz.stat().st_size / 1e6:.1f} MB", flush=True)
         if not a.no_upload:
-            for k in range(6):
+            for k in range(12):          # HF allows 128 commits/hour per repo (shared with other writers): wait it out
                 try:
                     api.upload_file(path_or_fileobj=str(tgz), path_in_repo=c["out"], repo_id=REPO,
                                     repo_type="dataset", commit_message=f"ord_quiz OCR {Path(c['out']).name}")
                     break
                 except Exception as e:
-                    print(f"upload retry {k}: {e}", flush=True); time.sleep(20 * (k + 1))
+                    print(f"upload retry {k}: {str(e)[:200]}", flush=True); time.sleep(min(600, 30 * 2 ** k))
             else:
                 sys.exit(f"cannot upload {c['out']}")
             tgz.unlink()
