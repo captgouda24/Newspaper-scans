@@ -428,6 +428,34 @@ def parse_doc_type(it, level):
     return "other"
 
 
+# --- identifier year (fix for serially catalogued yearbooks) -------------------------------------------------
+# Libraries (Allen County PL above all) catalogue a run of yearbooks as one serial, so IA's `date`/`year` is the
+# serial's FIRST year (cruiser1947shel: date 1927, "first published in 1927 ... Description based on: 1979").
+# The identifier, auto-built by IA from title stem + volume year + creator (cruiser1947shel), carries the volume.
+RE_ID_RANGE = re.compile(r"(?<!\d)(18[5-9]\d|19\d\d|20[0-2]\d)[-_](\d{2})(?!\d)")
+RE_ID_YEAR = re.compile(r"(?<!\d)(18[5-9]\d|19\d\d|20[0-2]\d)(?!\d)")
+RE_ID_STAMP = re.compile(r"\d{8}_(\d{4})(?!\d)")  # "_20210729_1332": upload time stamp, not a year
+RE_AUTO_ID = re.compile(r"^[a-z][a-z0-9]*?(18[5-9]\d|19\d\d|20[0-2]\d)[a-z]{2,4}(_\d+)?$")
+RE_SERIAL_NOTE = re.compile(r"first published|description based on|\bbegan\b|began with|\bvol\. ?1\b|\bv\. ?1\b|"
+                            r"some vols|volumes?\s*:|issues lack|ceased|none published", re.I)
+
+
+def id_year(iid):
+    s = RE_ID_STAMP.sub("", iid)
+    m = RE_ID_RANGE.search(s)
+    if m:
+        a, b = int(m.group(1)), int(m.group(1)[:2] + m.group(2))
+        if 0 < b - a <= 2:
+            return b
+    ys = RE_ID_YEAR.findall(s)
+    return int(ys[0]) if ys else None
+
+
+def title_stem(t):
+    t = re.sub(r"\b(18|19|20)\d\d\b", " ", (t or "").lower())
+    return " ".join(re.sub(r"[^a-z]+", " ", t).split())
+
+
 def clean(s, n=None):
     s = re.sub(r"\s+", " ", str(s or "")).strip()
     return s[:n] if n else s
@@ -448,11 +476,31 @@ def build_rows(queries):
                 if name not in hits[iid]:
                     hits[iid].append(name)
     print(f"{len(items)} unique identifiers before year filter")
+    # serial groups: same title stem + contributor + catalogue year, whose identifiers carry >= 2 different years
+    parsed, groups = {}, collections.defaultdict(set)
+    for iid, it in items.items():
+        y, src = parse_year(it)
+        parsed[iid] = (y, src, id_year(iid))
+        key = (title_stem(" ".join(as_list(it.get("title")))), " ".join(as_list(it.get("contributor"))), y)
+        if parsed[iid][2]:
+            groups[key].add(parsed[iid][2])
+    serial_keys = {k for k, v in groups.items() if len(v) >= 2 and k[2]}
     rows = []
     for iid, it in items.items():
         if it.get("mediatype") not in (None, "texts"):
             continue
-        year, ysrc = parse_year(it)
+        year, ysrc, iy = parsed[iid]
+        catalog_year = None
+        if iy and iy != year:
+            key = (title_stem(" ".join(as_list(it.get("title")))), " ".join(as_list(it.get("contributor"))), year)
+            desc = " ".join(as_list(it.get("description")))
+            ty = year_from_text(" ".join(as_list(it.get("title"))))
+            if ty == iy:  # title and identifier agree against the catalogue date (e.g. typo 1848 for 1948)
+                catalog_year, year, ysrc = year, iy, "title"
+            elif year is None or ysrc in ("description", "none"):
+                catalog_year, year, ysrc = year, iy, "identifier"
+            elif iy > year and (key in serial_keys or RE_SERIAL_NOTE.search(desc) or RE_AUTO_ID.match(iid)):
+                catalog_year, year, ysrc = year, iy, "identifier"
         if year and year > MAX_YEAR:
             continue
         state, ssrc, town = parse_state(it)
@@ -473,6 +521,8 @@ def build_rows(queries):
         lang = " ".join(as_list(it.get("language")))
         if lang and not re.search(r"eng|english", lang, re.I):
             notes.append(f"lang:{clean(lang, 20)}")
+        if catalog_year:
+            notes.append(f"catalog_year={catalog_year}")
         if ssrc == "contributor_library":
             notes.append("state_from_holding_library")
         imgc = it.get("imagecount")

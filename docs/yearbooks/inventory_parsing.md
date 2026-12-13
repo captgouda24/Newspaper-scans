@@ -77,13 +77,37 @@ Metadata only; no images.
 Collections tried that do not exist on IA (0 items): `digitalnc` (DigitalNC is `ncdhc`), `digitalcommonwealth`,
 `californialibraries`, `school-yearbooks`, `allencountypubliclibrary`.
 
-Result: 96,751 unique identifiers, 91,697 after dropping items whose parsed year is > 1960.
+Result: 96,751 unique identifiers, 89,454 after dropping items whose parsed year is > 1960.
 
-**Year** (`year_source`): IA `year` field (91.0% of rows) unless the title holds a season range whose later year is
-`year`+1 ("1923-24" → 1924, graduation year; counted as `title`); else first 4 digits of `date` (0%: the scrape API
-fills `year` whenever `date` exists); else title (3.1%: a range "1923-24"/"1923-1924" → later year, otherwise the
-largest 18xx–20xx number); else the first 300 characters of the description (3.5%); else `none` (2.5%).
-Rows with a parsed year > 1960 are dropped. Parsed year: 97.5% of all rows, 98.5% of `doc_type=yearbook`.
+**Year** (`year_source`): first a catalogue year: IA `year` field unless the title holds a season range whose
+later year is `year`+1 ("1923-24" → 1924, graduation year; counted as `title`); else first 4 digits of `date`;
+else title (a range "1923-24"/"1923-1924" → later year, otherwise the largest 18xx–20xx number); else the first
+300 characters of the description.
+
+*Identifier override (serially catalogued yearbooks).* Libraries, Allen County PL above all, catalogue a school's
+run of yearbooks as one serial, so IA's `date`/`year` is the serial's FIRST year: `cruiser1947shel` has date 1927
+("The Cruiser was first published in 1927 … Description based on: 1979"), `bellerophon1951tull` 1924,
+`galleon1955newp` 1932. The identifier, which IA builds from title stem + volume year + creator, holds the volume.
+The identifier year is the first 18xx/19xx/20xx not inside a longer digit run (upload stamps like
+`_20210729_1332` ignored; `1904-05` → 1905). It replaces the catalogue year when (1) title and identifier give the
+same year against the catalogue year (`title`, e.g. year field typo 1848 for "Blotter 1948"); or (2) the catalogue
+year came only from the description or is missing (`identifier`); or (3) the identifier year is later and the item
+looks serial: its description has "first published", "Description based on", "Vol. 1", "some vols", "volumes :",
+"ceased", etc.; or other items with the same title stem, contributor and catalogue year carry two or more different
+identifier years; or the identifier has IA's auto pattern `<stem><year><2-4 letters>` (`identifier`). The replaced
+catalogue year is kept in `notes` as `catalog_year=YYYY` (7,096 rows). The `volume` field was not harvested, so it is
+not used.
+Before the fix, the identifier year disagreed with the parsed year for 10,284 of 58,474 rows that have one
+(year_field 7,557 / 53,891; description 2,285 / 2,871; title 442 / 1,712); 7,554 had an identifier more than one
+year later. The disagreements came mostly from allen_county (5,271), bplgovdocs (605), statelibrarynorthcarolina
+(292), University of Illinois (184), NCDHC member collections (lca, ncdhc, meredithcollege, elonuniversity, uncg,
+asua: 568) and Toronto (248). The fix changed 7,112 years (6,612 `identifier`, 500 `title`). It dropped 2,811
+rows whose volume turns out to be after 1960 (e.g. `cruiser1979shel`, catalogued 1927) and added 568 that a
+description year had pushed past 1960. 2,349 disagreements remain (1,255 by more than a year), mostly
+`digitallibraryindia` reference yearbooks and alumni "class of 18xx" books, where the identifier year is the class
+and not the volume.
+Final shares: year_field 85.8%, identifier 8.0%, title 3.6%, description 1.0%, none 1.5%. Rows with a parsed year
+> 1960 are dropped. Parsed year: 98.5% of all rows, 99.6% of `doc_type=yearbook`.
 
 **State** (`state_source`, two-letter postal code). Sources in order: coverage, subject, title, description,
 publisher, creator, contributor; first hit wins. Within a string, patterns in order: `Washington (State)`;
@@ -94,12 +118,12 @@ tags such as "sanford florida"); subject/coverage tags that are exactly a state 
 postal code in title/creator ("… YEARBOOK CT"). Last resort `contributor_library`: holding library/collection →
 state (Allen County PL → IN, Boston PL → MA, Library of Virginia → VA, NC Digital Heritage Center/UNC → NC,
 Nappanee PL → IN, Jervis PL → NY, Fogler Library → ME, Indiana State Library → IN); such rows also carry
-`notes=state_from_holding_library` (2,072 rows; Allen County holds out-of-state books too, so treat these as weak).
-Hit rates: subject 44%, description 20% (almost all from the 14k `classmates-yearbook-*` items, whose description
-reads "yearbook of X High School in Town, ST"), publisher 6.7%, title 2.5%, contributor_library 2.3%, creator 1.8%,
-contributor 1.2%, coverage 1.2%, none 19.9%. Parsed state: 80.1% of all rows, 86.5% of yearbooks, 92.5% of
+`notes=state_from_holding_library` (2,050 rows; Allen County holds out-of-state books too, so treat these as weak).
+Hit rates: subject 43.6%, description 20.8% (almost all from the 14k `classmates-yearbook-*` items, whose description
+reads "yearbook of X High School in Town, ST"), publisher 6.4%, title 2.5%, contributor_library 2.3%, creator 1.8%,
+contributor 1.2%, coverage 1.2%, none 20.3%. Parsed state: 79.7% of all rows, 86.3% of yearbooks, 92.4% of
 non-college yearbooks. Rows with no state that mention a Canadian province or a foreign country get
-`notes=non_us?:<place>` (1,748 rows; e.g. Ontario/Alberta school yearbooks in `yearbooks`).
+`notes=non_us?:<place>` (1,737 rows; e.g. Ontario/Alberta school yearbooks in `yearbooks`).
 
 **Town**: from the state match (LC subdivision, "(Town, Abbr.)", "Town, State") or the part of `coverage` before
 the comma. 53% of rows, 78% of non-college yearbooks. `county` is left blank.
@@ -126,11 +150,11 @@ newspaper subjects), `annual_report` (annual/biennial/town/school report, superi
 "class of" with a class year in the title, or membership of a yearbook collection) together with school context
 (level known, or school/class/senior/students/graduate words) or a yearbook collection; `yearbook_uncertain` with
 only one of those signals; else `other`.
-Counts: yearbook 57,723; other 9,596; annual_report 5,863; yearbook_uncertain 5,121; newspaper 4,023; catalog 3,319;
-reference_yearbook 2,556; proceedings 1,329; directory 1,124; commencement_program 491; literary_magazine 461;
-military_unit_book 91.
+Counts: yearbook 56,279; other 9,166; annual_report 5,733; yearbook_uncertain 5,043; newspaper 3,981; catalog 3,278;
+reference_yearbook 2,509; proceedings 1,306; directory 1,121; commencement_program 490; literary_magazine 458;
+military_unit_book 90.
 
-**page_count**: `imagecount` from search (68.6% of rows; 60% of yearbooks, 49% of non-college yearbooks). It is
+**page_count**: `imagecount` from search (67.9% of rows; 59% of yearbooks, 48% of non-college yearbooks). It is
 missing for PDF uploads, including all `classmates-yearbook-*` items, so 24k+ yearbook rows lack it (well over the
 3,000 limit for per-item lookups); left blank. Median for yearbooks with a count: 106 pages.
 
