@@ -1,0 +1,89 @@
+{
+ "issue": "ML_sn90061066_18800316e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7580,
+   "ocr_real_words": 0.803,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.768,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6669,
+   "ocr_real_words": 0.773,
+   "ocr_clean": 0.897,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.709,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9515,
+   "ocr_real_words": 0.749,
+   "ocr_clean": 0.902,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.69,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8627,
+   "ocr_real_words": 0.779,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.746,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn90061066_18800316_e1_s01",
+    "box": [
+     0.819,
+     0.358,
+     0.948,
+     0.466
+    ],
+    "ocr_hint": "MARKETS BY TB1VEGBAPH.\nSt. LouisMakkkt.\nSt. Louis. .Mo., March !.'. Flour\nI!elter ; 4\nWheat Otiened hiuher and firm lut",
+    "distant_cities": [
+     "st louis"
+    ]
+   }
+  ]
+ }
+}
