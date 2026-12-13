@@ -36,6 +36,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import compact_tsv  # noqa: E402
 import reader_auth  # noqa: E402  login failures of the reader CLI (not counted as reader failures)
 import prefetch_zooms as pz  # noqa: E402
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "rail_dates"))
+import rail_tasks  # noqa: E402  rail_town / rail_segment tasks the feeder hands out among the issues (rail_one)
 
 PY = sys.executable
 FEEDER = Path(os.environ.get("LANES_FEEDER", str(ROOT / "scripts" / "markets" / "feeder.py")))
@@ -661,7 +663,63 @@ def reread_kind(tid, params_file=None):
     return "rescue" if base in rescue_ids() else "check"
 
 
+RAIL_SYS = ("You are a careful reader of historical railroad reference books. Reply with the JSON object only, in the "
+            "exact format the user gives. Never ask questions.")
+
+
+def rail_content(Pd, images):
+    """a rail task's single-shot message: the fixed rules (cached), the task block, each image with its number"""
+    c = [{"type": "text", "text": rail_tasks.rules(Pd["type"]), "cache_control": {"type": "ephemeral"}},
+         {"type": "text", "text": "\n\n" + rail_tasks.task_block(Pd, images)}]
+    for z in images:
+        c += [{"type": "text", "text": f"image {z['image']}"},
+              {"type": "image", "source": {"type": "base64", "media_type": "image/jpeg",
+                                           "data": base64.b64encode(open(z["path"], "rb").read()).decode()}}]
+    c.append({"type": "text", "text": "Look at every image, then reply with the JSON object only."})
+    return c
+
+
+def rail_one(a, it):
+    """A rail task (rail_town / rail_segment, work/types/rail_town.md): ONE call with every image, the reply checked
+    (rail_tasks.validate) and sent back once with the problems; then `feeder.py finish`. Still invalid, or no reply:
+    nothing is written, and finish releases the task for another reader. Claude only (the feeder claims rail tasks
+    for Claude readers only)."""
+    tid, W = it["task_id"], it["workdir"]
+    Pd = rail_tasks.load_params(it["params_file"])
+    engine = getattr(a, "engine", "claude") or "claude"
+    recs, ok = [], False
+    if engine == "claude":
+        c = rail_content(Pd, it["zooms"])
+        r = single_call(c, a.model, a.effort, a.cmd)
+        recs.append(r)
+        if r.get("auth"):
+            return login_failed(a, engine, tid, r.get("error"))
+        for attempt in (1, 2):
+            try:
+                d = rail_tasks.parse_reply(r["text"]) if r["ok"] else None
+                errs = rail_tasks.validate(Pd, d) if d is not None else [r.get("error") or "no reply"]
+            except ValueError as e:
+                d, errs = None, [f"not valid JSON: {e}"]
+            if not errs:
+                rail_tasks.write(W, Pd, d)
+                ok = True
+                break
+            if attempt == 2 or not r["ok"]:
+                break
+            r = single_call(c + [{"type": "text", "text": "Your earlier reply:\n----\n" + (r["text"] or "").strip() +
+                                  "\n----\nIt failed the format check:\n" + "\n".join("- " + e for e in errs[:20]) +
+                                  "\nReply again with the COMPLETE corrected JSON object only."}],
+                            a.model, a.effort, a.cmd)
+            recs.append(r)
+    tok = sum(x.get("tokens") or 0 for x in recs)
+    how = f"rail single {a.model}" + (" + retry" if len(recs) > 1 else "") + ("" if ok else " (invalid: released)")
+    rc, out = feeder("finish", tid, "--who", a.who, "--tokens", str(tok), "--notes", issue_notes(how, recs, tok))
+    log(f"{tid}: {how} ${sum(x.get('cost') or 0 for x in recs):.4f}; " + (out.strip().splitlines() or ["?"])[-1])
+
+
 def one_issue(a, it):
+    if it.get("kind") in rail_tasks.RAIL_TYPES:
+        return rail_one(a, it)
     tid, P, W = it["task_id"], it["params_file"], it["workdir"]
     engine = getattr(a, "engine", "claude") or "claude"
     lean_model = getattr(a, "lean_model", None) or (a.model if engine == "codex" else LEAN_MODEL)

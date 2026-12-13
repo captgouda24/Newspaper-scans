@@ -41,6 +41,8 @@ import compact_tsv  # noqa: E402  compact (TSV) reader output, converted to issu
 import haiku_screen  # noqa: E402  low-res Haiku page screen (notes/screen_test.md); MARKET_HAIKU_SCREEN=0 turns it off
 import screen_scale  # noqa: E402  screen processes / claim rounds / pool from this machine's memory and cores
 import spots  # noqa: E402  pinned spots: where a paper prints its local report (off unless MARKET_PIN_SPOTS=1)
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "rail_dates"))
+import rail_tasks  # noqa: E402  rail_town / rail_segment tasks: claimed a few at a time ahead of market_local (RAIL_*)
 import importlib.util  # noqa: E402
 # loaded by path: putting scripts/ on sys.path would shadow the stdlib `queue` with scripts/queue.py
 _su_spec = importlib.util.spec_from_file_location("self_update", Path(__file__).resolve().parents[2] / "scripts" / "self_update.py")
@@ -87,6 +89,17 @@ SUBMIT_EVERY = float(os.environ.get("MARKET_SUBMIT_EVERY", "150"))   # else when
 # a wait of 300 s or more missed the cache, none after a wait under 300 s. 240 s leaves room for the turn itself.
 WAIT_CAP = int(os.environ.get("MARKET_WAIT_CAP", "240"))
 LOOKAHEAD = int(os.environ.get("MARKET_LOOKAHEAD", "0"))   # issues kept ready at least (default: read_ahead; profiling)
+# Railroad-date tasks (rail_town, rail_segment: notes/rail_dates.md, owner 2026-12-13: small, and they block the
+# railroad study, so they go AHEAD of market_local, capped). A queue claim takes one --type, and this feeder claims
+# only market_local, so the rail tasks come in through their own small claim: at most RAIL_BATCH of them, at most once
+# every RAIL_EVERY seconds, and only while this machine holds fewer than RAIL_HELD unread ones. They are handed to the
+# next free reader before any prepared issue (add_ready_rail puts them at the front). Claude readers only (a model
+# gate would stop other engines); never in solo mode. At ~1 reading a minute per task, the cap keeps them at a few
+# percent of a machine's reading, so market_local (Nebraska portal issues first) is never starved.
+RAIL_BATCH = int(os.environ.get("MARKET_RAIL_BATCH", "3"))
+RAIL_EVERY = float(os.environ.get("MARKET_RAIL_EVERY", "600"))
+RAIL_HELD = int(os.environ.get("MARKET_RAIL_HELD", "4"))
+RAIL_EMPTY_WAIT = 3600      # a rail type with no open task is not asked for again for an hour
 
 
 def read_ahead(width):
@@ -1589,7 +1602,10 @@ def issue_root(tid):
 
 
 def pre_one(t):
-    """Pre-locate one claimed issue: bulk or live OCR, filters, Haiku screen, zooms. Returns (t, pr, seconds, zooms)."""
+    """Pre-locate one claimed issue: bulk or live OCR, filters, Haiku screen, zooms. Returns (t, pr, seconds, zooms).
+    A rail task (rail_town / rail_segment) only gets its images (rail_pre)."""
+    if t.get("type") in rail_tasks.RAIL_TYPES:
+        return rail_pre(t)
     t0 = time.time()
     threading.current_thread().prep_tag = t["claimed"]     # profiling: LoC requests are counted per issue
     st = Stages(t["claimed"])
@@ -1868,6 +1884,12 @@ def after_one(d, notes, t, pr, zooms):
     when this machine's screen cannot work (no Pillow: release it and stop). cost: its Haiku
     screen's USD."""
     tid, P, W = t["claimed"], t["params"]["params_file"], t["params"]["workdir"]
+    if t.get("type") in rail_tasks.RAIL_TYPES:
+        if pr.returncode != 0 or not zooms:
+            log(d, f"{tid}: {pr.stderr.strip()[-300:] or 'no images'}; releasing")
+            return "release", "rail images not readable here", 0.0
+        add_ready_rail(d, t, zooms)
+        return "ready", None, 0.0
     if pr.returncode != 0:
         log(d, f"prelocate failed for {tid}; releasing: {pr.stderr.strip()[-300:]}")
         return "release", "prelocate failed", 0.0
@@ -2003,7 +2025,8 @@ class Feed:
         with locked(self.d):
             s = load(self.d)
             have = {x["claimed"] for x in s.get("preparing", [])}
-            s["preparing"] = s.get("preparing", []) + [{"claimed": t["claimed"], "params": t["params"]}
+            s["preparing"] = s.get("preparing", []) + [{"claimed": t["claimed"], "params": t["params"],
+                                                        **({"type": t["type"]} if t.get("type") else {})}
                                                        for t in tasks if t["claimed"] not in have]
             save(self.d, s)
         with self.lock:
@@ -2092,9 +2115,90 @@ class Feed:
             save(self.d, s)
 
 
+def rail_held(s):
+    """rail tasks this feeder state holds unread (preparing, ready or handed out)"""
+    return sum(1 for x in s.get("preparing", []) if x.get("type") in rail_tasks.RAIL_TYPES) + \
+        sum(1 for x in s.get("ready", []) if x.get("kind") in rail_tasks.RAIL_TYPES) + \
+        sum(1 for x in s.get("handed", {}).values() if x.get("kind") in rail_tasks.RAIL_TYPES)
+
+
+def claim_rail(who, d):
+    """A few rail tasks (RAIL_* above), or []. Never exits: whatever the queue answers, market_local goes on."""
+    if RAIL_BATCH <= 0:
+        return []
+    with locked(d):
+        s = load(d) or {}
+        if s.get("solo") or time.time() - s.get("rail_claim_at", 0) < RAIL_EVERY:
+            return []
+        n = min(RAIL_BATCH, RAIL_HELD - rail_held(s))
+        if n <= 0:
+            return []
+        empty = s.get("rail_empty") or {}
+        types = [t for t in rail_tasks.RAIL_TYPES if time.time() - empty.get(t, 0) >= RAIL_EMPTY_WAIT]
+        s["rail_claim_at"] = time.time()
+        save(d, s)
+    try:
+        if engine_for(who) != "claude":
+            return []
+    except Exception:
+        return []
+    for t in types:
+        r = q("claim", "--who", who, "--type", t, "--batch", str(n), *(("--no-status",) if _STATUS_LOOP else ()),
+              timeout=CLAIM_TIMEOUT)
+        try:
+            txt = r.stdout or ""
+            tasks = json.loads(txt[txt.index("{"):]).get("tasks") or []
+        except ValueError:
+            tasks = []
+        if tasks:
+            for x in tasks:
+                x.setdefault("type", t)
+            note_claimed(d, tasks)
+            log(d, f"claimed {len(tasks)} {t} tasks (ahead of market_local)")
+            return tasks
+        if "NO WORK OPEN" in (r.stdout or ""):
+            with locked(d):
+                s = load(d) or {}
+                s.setdefault("rail_empty", {})[t] = time.time()
+                save(d, s)
+        elif r.returncode:
+            log(d, f"{t} claim got nothing: {((r.stdout or '') + (r.stderr or '')).strip()[-200:]}")
+    return []
+
+
+def rail_pre(t):
+    """Prepare a claimed rail task: its images from Hugging Face into its work dir. Returns pre_one's tuple."""
+    t0 = time.time()
+    P, W = t["params"]["params_file"], t["params"]["workdir"]
+    try:
+        imgs = rail_tasks.prepare(P, W)
+        return t, subprocess.CompletedProcess([], 0, "rail", ""), time.time() - t0, imgs
+    except Exception as e:
+        return t, subprocess.CompletedProcess([], 1, "", f"rail images not readable here: {e!r}"[:300]), \
+            time.time() - t0, None
+
+
+def add_ready_rail(d, t, imgs):
+    """a prepared rail task goes to the FRONT of the ready list (ahead of market_local issues)"""
+    with locked(d):
+        s = load(d)
+        s["ready"].insert(0, {"task_id": t["claimed"], "params_file": t["params"]["params_file"],
+                              "workdir": t["params"]["workdir"], "regions": len(imgs), "kind": t.get("type"),
+                              "ready_at": round(time.time(), 1), "pages_without_ocr": [],
+                              "zooms": [{k: z.get(k) for k in ("path", "image", "page_seq", "page_id", "box", "kind")} for z in imgs]})
+        save(d, s)
+
+
 def claim_into(feed, chunk):
     """One claim for the streaming feed: its issues go to the pre-locate pool at once. Returns the number claimed
-    (0: no work open, -1: retry)."""
+    (0: no work open, -1: retry). A few rail tasks are claimed first (claim_rail)."""
+    try:
+        rail = claim_rail(feed.who, feed.d)
+    except Exception as e:
+        log(feed.d, f"rail claim failed ({e!r}); market_local goes on")
+        rail = []
+    if rail:
+        feed.add(rail)
     tasks = claim_tasks(feed.who, feed.d, chunk)
     if not isinstance(tasks, list):
         return tasks
@@ -2163,7 +2267,10 @@ PROMPT = ("Transcribe the market prices in one newspaper issue. Read {root}/work
 def reader_text(it, brief=False, out="json"):
     """The reader prompt for a handed-out issue: the compact one when its zooms were pre-fetched (rules, image list,
     steps; with brief, only the issue part, for lanes whose own prompt carries the rules), else the old one.
-    out="tsv" (`--tsv`, Claude lanes): the reader writes the compact WORKDIR/issue.tsv, which `finish` converts."""
+    out="tsv" (`--tsv`, Claude lanes): the reader writes the compact WORKDIR/issue.tsv, which `finish` converts.
+    A rail task gets its own self-contained prompt (it writes WORKDIR/out/rail.json)."""
+    if it.get("kind") in rail_tasks.RAIL_TYPES:
+        return rail_tasks.agent_prompt(rail_tasks.load_params(it["params_file"]), it["zooms"], it["workdir"])
     if it.get("zooms"):
         if brief:
             return prefetch_zooms.issue_block(it["task_id"], it["params_file"], it["workdir"], it["zooms"], out)
@@ -2427,6 +2534,8 @@ def cmd_finish(a):
     it = s["handed"].get(a.id)
     if not it:
         sys.exit(f"{a.id} was not handed out by this feeder")
+    if it.get("kind") in rail_tasks.RAIL_TYPES:
+        return finish_rail(a, d, s, it)
     P, W = it["params_file"], it["workdir"]
     tsv = compact_tsv.pending(W)       # the reader wrote the compact issue.tsv (newer than issue.json): convert it
     fix = "send the worker back with the validator's message, then run finish again"
@@ -2514,6 +2623,57 @@ def cmd_finish(a):
         return
     nxt = f'solo --who "{a.who}"' if s.get("solo") else "next"
     print(f"DONE {a.id}: {rows} prices. Now run `feeder.py {nxt}`.")
+
+
+def finish_rail(a, d, s, it):
+    """`finish` of a rail task: check WORKDIR/out/rail.json (rail_tasks.validate), store it with each row's source,
+    and submit it like a reading (with the next done-many commit). No file: released (NO READING)."""
+    P, W = it["params_file"], it["workdir"]
+    out = os.path.join(W, "out")
+    f = os.path.join(out, rail_tasks.OUT_NAME)
+    if not os.path.exists(f):
+        left = release_many(a.who, [it], "no reading: the reader wrote no rail.json")
+        with locked(d):
+            s = load(d)
+            s["handed"].pop(a.id, None)
+            if left:
+                s["ready"].extend({k: v for k, v in x.items() if k not in ("at", "tok0")} for x in left)
+            save(d, s)
+        print(f"NO READING {a.id}: {f} was not written; the task is " + ("released." if not left else "kept to retry."))
+        sys.exit(4)
+    errs, rows = rail_tasks.check_out(P, out)
+    if errs:
+        print("\n".join(errs[:20]))
+        sys.exit(f"FIX NEEDED: fix {f} (the JSON object of work/types/{it['kind']}.md), then run the same finish again")
+    Pd = rail_tasks.load_params(P)
+    rail_tasks.write(W, Pd, json.load(open(f, encoding="utf-8")))
+    took = (now() - dt.datetime.fromisoformat(it["at"])).total_seconds() / 60
+    notes = f"{it['kind']}; {it['regions']} images; reader {took:.0f} min; feeder" + (f"; {a.notes}" if a.notes else "")
+    entry = {"id": a.id, "results": out, "items": rows, "tokens": a.tokens, "notes": notes}
+    queued = False
+    with locked(d):
+        s = load(d)
+        if (_feeder_alive(s) or handoff_live(s)) and os.environ.get("MARKET_SYNC_FINISH") != "1":
+            s.setdefault("submit_pending", []).append({**entry, "at": time.time()})
+            s["handed"].pop(a.id, None)
+            s["finished"].append(a.id)
+            save(d, s)
+            queued = True
+    if not queued:
+        r = q("done", "--who", a.who, "--id", a.id, "--results", out, "--items", str(rows), "--tokens", str(a.tokens),
+              "--notes", notes)
+        if r.returncode != 0:
+            sys.exit(f"done failed:\n{r.stdout[-500:]}{r.stderr[-500:]}")
+        with locked(d):
+            s = load(d)
+            s["handed"].pop(a.id, None)
+            s["finished"].append(a.id)
+            save(d, s)
+    if getattr(a, "next", False) and not s.get("solo"):
+        print(f"DONE {a.id}: {rows} rows. Next issue:", flush=True)
+        cmd_next(argparse.Namespace(who=a.who, wait=WAIT_CAP, one=True, brief=a.brief, tsv=a.tsv))
+        return
+    print(f"DONE {a.id}: {rows} rows. Now run `feeder.py next`.")
 
 
 def stale_hours():
