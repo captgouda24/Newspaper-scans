@@ -3527,9 +3527,10 @@ def model_gate(who, ttype=None):
     if not ttype and cleared:
         return None
     t = ttype or "market_local"
+    test_cmd = TEST_CMD.get(t, PY + ' scripts/queue.py calibrate --who "' + who + '" --type ' + t)
     return (f"MODEL TEST NEEDED: {mod} is not cleared for {t} (models_tested.md: "
             f"{(row + ' = ' + status) if status else 'no row yet'}). Do not claim tasks. Run the accuracy test first:\n"
-            f"  {TEST_CMD.get(t, PY + ' scripts/queue.py calibrate --who \"' + who + '\" --type ' + t)}\n"
+            f"  {test_cmd}\n"
             f"Then put the scores in your row of models_tested.md on queue-state (status `tested, awaiting owner`) and "
             f"stop. Full steps: AGENTS.md.")
 
