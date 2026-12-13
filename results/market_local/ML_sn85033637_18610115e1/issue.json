@@ -1,0 +1,135 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85033637_18610115e1",
+ "pages_checked": [
+  1,
+  2,
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.72,
+    0.04,
+    0.85,
+    0.14
+   ],
+   "distant": false,
+   "heading": "MARKET AND COMMERCIAL",
+   "market_place": "Hillsdale",
+   "date_text": "January 15, 1861.",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "white",
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "red",
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Hillsdale",
+    "state": "MI",
+    "lat": 41.9199642,
+    "lon": -84.6306764,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.72,
+    0.14,
+    0.85,
+    0.23
+   ],
+   "distant": true,
+   "heading": "DETROIT",
+   "market_place": "Detroit",
+   "date_text": "Jan. 12.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Detroit",
+    "state": "MI",
+    "lat": 42.331427,
+    "lon": -83.0457538,
+    "miles": 86.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.72,
+    0.23,
+    0.85,
+    0.29
+   ],
+   "distant": true,
+   "heading": "NEW YORK",
+   "market_place": "New York",
+   "date_text": "Jan. 11.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 557.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3
+  ]
+ },
+ "notes": "The Hillsdale market list is too small to read reliably in this overview; the rows shown are incomplete."
+}
