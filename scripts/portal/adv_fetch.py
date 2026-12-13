@@ -8,7 +8,8 @@ the other states by expected yield; within a state the town-decade screen's tier
   python3 scripts/portal/adv_fetch.py publish --who "<name>"              # blocks, then queue.py adv-publish
 
 The rules the server sees (all hosts are one server, 20.9.56.175), wherever a client runs:
-  * at most queue.py ADV_FETCH_CAP clients at once across everyone (3; claims beyond it are refused: CLAIM CAP), one
+  * at most queue.py ADV_FETCH_CAP clients at once across everyone (5, ~1.7 requests/s in all at 3 s each, owner
+    2026-12-13; claims beyond it are refused: CLAIM CAP), one
     per host; GitHub Actions' adv job is one of them;
   * each client: one request at a time, BLOCK_PACE (3 s) apart, User-Agent "newspaper-scans research collector
     (https://github.com/captgouda24/Newspaper-scans)" (adv_scrape.py fetch-block);
@@ -16,10 +17,16 @@ The rules the server sees (all hosts are one server, 20.9.56.175), wherever a cl
     the client ships what it has, releases its claim and pauses every client (queue.py adv-signal: 15 min, doubling
     per further signal within 6 h, at most 6 h); running clients see the pause at their next heartbeat (every
     HEARTBEAT_S) and stop too.
-Shards go to Hugging Face exactly as the Actions job's (portal/adv/{pages,ocr,regions,done}/<shard>, shard name
-<time>_<n>_<task hash>); the task's done record on queue-state carries their names ("shards"). Uploading needs a
-Hugging Face write token for captgouda24/newspaper-ads-data (HF_TOKEN or `huggingface-cli login`): `work` checks for it
-first and stops if there is none (ADV_SHIP_DIR=<folder> writes the shards to a local folder instead, for tests).
+Shards go to Hugging Face in the Actions job's layout (portal/adv/{pages,ocr,regions,done}/<shard>, shard name
+<time>_<n>_<task hash>). A volunteer uploads them to their OWN public HF dataset, <their HF user>/newspaper-scans-shards
+(adv_scrape.ship_repo; created on first use), with their own write token (HF_TOKEN or `huggingface-cli login`); no
+volunteer ever needs, or gets, write access to a captgouda24 repository. The task's done record on queue-state carries
+the shard names ("shards") and repo, path, sha256 and size of every file ("uploads"), plus adv_fetch/pending/<id>.json;
+scripts/portal/adv_mirror.py (GitHub Actions, the project's token) checks each sha256, copies the files into
+captgouda24/newspaper-ads-data portal/adv/ and moves the record to adv_fetch/mirrored/. The Actions job itself uploads
+straight to captgouda24/newspaper-ads-data. `work` checks for a token with write access first and stops before
+claiming if there is none (a machine without one still does reading tasks: those never need a token).
+ADV_SHIP_DIR=<folder> writes the shards to a local folder instead (tests).
 """
 import argparse, collections, csv, gzip, hashlib, json, os, subprocess, sys, time
 from pathlib import Path
@@ -34,7 +41,7 @@ WORK = ROOT / "work" / "portal" / "adv" / "af"
 EST_REQ = {"A": 12, "B": 12, "C": 12, "M": 12, "W": 36}  # requests per unit (2026-12-13: 11.9 per issue; a rest-of-
                                                          # month unit is ~3 more issues)
 BLOCK_REQ = 480          # requests per block: ~24 min at 3 s, well inside the 45-minute claim expiry between heartbeats
-MAX_BLOCKS = 400         # blocks published at once (~4 days of work at cap 3); republished when few are left
+MAX_BLOCKS = 400         # blocks published at once (~2.5 days of work at cap 5); republished when few are left
 REPUBLISH_OPEN = 50      # republish when fewer open blocks than this remain, or the list is older than REPUBLISH_H
 REPUBLISH_H = 12
 HEARTBEAT_S = 300        # the worker heartbeats its claim, and checks for a pause, this often
@@ -91,6 +98,10 @@ def build_blocks(out, max_blocks=MAX_BLOCKS, sample_path=None):
     S = _scrape()
     import weekly as WK
     done, n = S.hf_done()
+    try:
+        done.update(pending_done())
+    except Exception as e:      # the queue folder may be missing (blocks run by hand): plan without them
+        print(f"(pending volunteer shards not read: {e})", file=sys.stderr)
     with gzip.open(sample_path or S.D / "sample.tsv.gz", "rt") as f:
         units = list(csv.DictReader(f, delimiter="\t"))
     todo, st = S.weekly_plan(units, done, WK.load_results("adv"))
@@ -158,15 +169,58 @@ def maybe_publish(who, force=False):
     return r.returncode == 0
 
 
-def has_hf_write():
+def hf_target():
+    """(repo, "") where this machine's shards will go, or ("", why not): needs a Hugging Face token with write access
+    (a "read" token is refused) to the volunteer's own dataset (adv_scrape.ship_repo creates it if missing)."""
     if os.environ.get("ADV_SHIP_DIR"):
-        return True
+        return "local:" + os.environ["ADV_SHIP_DIR"], ""
     try:
         from huggingface_hub import HfApi
-        HfApi().whoami()
-        return True
-    except Exception:
-        return False
+        me = HfApi().whoami()
+    except ImportError:
+        return "", "the Python package huggingface_hub is not installed (pip install huggingface_hub)"
+    except Exception as e:
+        return "", f"no Hugging Face token ({type(e).__name__})"
+    role = ((me.get("auth") or {}).get("accessToken") or {}).get("role", "")
+    if role == "read":
+        return "", "the Hugging Face token is read-only (make one with the 'write' role)"
+    try:
+        return _scrape().ship_repo(), ""
+    except Exception as e:
+        return "", f"cannot create or write the shard dataset ({e})"[:300]
+
+
+def has_hf_write():
+    return bool(hf_target()[0])
+
+
+def pending_done():
+    """{unit: issue or "empty"} of shards on volunteers' own HF datasets not yet mirrored into the project's dataset
+    (adv_fetch/pending/): their done lists, read from those public datasets, so a new block list never asks for them
+    again while they wait for adv_mirror.py."""
+    q = _q()
+    d = q.WT / q.ADV_DIR / "pending"
+    out = {}
+    if not d.exists():
+        return out
+    try:
+        from huggingface_hub import hf_hub_download
+    except ImportError:
+        return out
+    for f in sorted(d.iterdir()):
+        rec = q.read_json(f) or {}
+        for u in rec.get("uploads") or []:
+            if not str(u.get("path", "")).startswith("portal/adv/done/"):
+                continue
+            try:
+                txt = Path(hf_hub_download(rec["shard_repo"], u["path"], repo_type="dataset", token=False)).read_text()
+            except Exception:
+                continue
+            for line in txt.splitlines():
+                unit, _, what = line.partition("\t")
+                if unit:
+                    out[unit] = what
+    return out
 
 
 def run_block(who, c, log=print):
@@ -214,9 +268,13 @@ def run_block(who, c, log=print):
 
 def work(who, hours, max_blocks=0, publish=False):
     log = lambda m: print(f"{time.strftime('%H:%M:%S')} {m}", flush=True)
-    if not has_hf_write():
-        sys.exit("adv_fetch needs a Hugging Face write token for captgouda24/newspaper-ads-data (HF_TOKEN, or "
-                 "`huggingface-cli login`); ask the owner for one. Nothing was claimed.")
+    repo, why = hf_target()
+    if not repo:
+        sys.exit(f"adv_fetch needs your own Hugging Face token with write access ({why}): make a free account and a "
+                 "'write' token at https://huggingface.co/settings/tokens, then `huggingface-cli login` (or HF_TOKEN). "
+                 "Shards go to your own public dataset <your HF user>/newspaper-scans-shards; the project copies them. "
+                 "Nothing was claimed; reading tasks do not need a token.")
+    log(f"shards go to Hugging Face dataset {repo}")
     q = _q()
     t_end = time.time() + hours * 3600 if hours else float("inf")
     n = 0

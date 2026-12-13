@@ -237,6 +237,18 @@ After calibration, quality is checked in three ways:
 - **Owner spot checks.** The owner hand-checks a sample of finished tasks of each type against the page images.
 - **Recalibration.** When the instructions for a type change version, calibration is repeated.
 
+## Optional: fetch Advantage Archives pages (adv_fetch)
+A machine can also fetch newspaper pages from the Advantage Archives sites for the queue (no model, no usage; network,
+disk and a Hugging Face account). Reading tasks never need this or any Hugging Face token.
+1. Make a free account at huggingface.co and a token with the **write** role (Settings, Access Tokens). It only writes to
+   your own dataset: never ask for, or use, a token of the project's account.
+2. `pip install huggingface_hub`, then `hf auth login` (older versions: `huggingface-cli login`; or set `HF_TOKEN`).
+3. From the repository folder: `python3 scripts/portal/adv_fetch.py work --who "<your name>" --hours 8`
+Shards go to your own public dataset `<your HF user>/newspaper-scans-shards` (made on first use); the done record lists
+each file's sha256 and the project's GitHub Actions copies them into its dataset after checking. At most 5 machines
+fetch at once (everyone together, ~1.7 requests/s to the server); if the server shows strain, everyone pauses
+automatically. Without a write token the command stops before claiming anything.
+
 ## Rules
 - The repository is public. Everything pushed (code, notes, results) can be seen by anyone. Don't push anything whose terms of use forbid redistribution, and never push secrets.
 - No paid APIs. All model work happens inside your own Claude session.

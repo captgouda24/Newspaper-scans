@@ -285,7 +285,8 @@ def test_workflow_runs_adv_from_main():
     wf = yaml.safe_load((ROOT / ".github/workflows/scrape_portals.yml").read_text())
     steps = wf["jobs"]["scrape"]["steps"]
     co = [s for s in steps if s.get("uses", "").startswith("actions/checkout")][0]
-    assert co["with"]["ref"] == "${{ matrix.site == 'adv' && 'main' || 'claude/nebraska-sources' }}"
+    ref = co["with"]["ref"]       # adv (and fl / sc) check out main; tx / ok / unl the nebraska-sources branch
+    assert "matrix.site == 'adv'" in ref and "&& 'main' || 'claude/nebraska-sources'" in ref
     for f in ("scripts/portal/adv_scrape.py", "scripts/portal/unt_scrape.py", "scripts/portal/weekly.py",
               "scripts/portal/stage_new.sh", "scripts/portal/adv_places.py", "data/portal/adv/sample.tsv.gz",
               "scripts/markets/prelocate.py", "scripts/portal/adv_fetch.py"):

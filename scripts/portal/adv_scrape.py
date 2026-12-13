@@ -41,6 +41,12 @@ HF (captgouda24/newspaper-ads-data): portal/adv/pages/<shard>.tar (manifest.json
 (words with boxes, every page), portal/adv/regions/<shard>.jsonl.gz, portal/adv/done/<shard>.txt (sample units done,
 including empty months). Unit id: Padv_<host>_<pubID>_<YYYYMM>. ADV_SHIP_DIR=<folder>: shards are written there in the
 same layout instead of uploaded (a local dry run; the done lists are still read from HF). Manifest lines carry the paper's state, town and county.
+Where shards go (ship_repo): the project's own token (GitHub Actions; ADV_SHIP_REPO=captgouda24/newspaper-ads-data, or
+a token of the captgouda24 account) uploads straight to captgouda24/newspaper-ads-data. A volunteer's token uploads to
+the volunteer's OWN public dataset, <their HF user>/newspaper-scans-shards (ADV_SHIP_REPO=<user>/<name> picks another
+of their own), in the same layout; the adv_fetch done record names repo, path and sha256 of every file, and
+scripts/portal/adv_mirror.py (GitHub Actions, the project's token) checks the sha256 and copies them into
+captgouda24/newspaper-ads-data. Volunteers never get write access to a captgouda24 repository.
 """
 import argparse, collections, csv, gzip, html, io, json, os, re, subprocess, sys, tarfile, time
 from pathlib import Path
@@ -58,7 +64,9 @@ NEB = ROOT / "output" / "analysis_panel" / "nebraska"
 D = ROOT / "data" / "portal" / "adv"
 W = ROOT / "work" / "portal" / "adv"
 U.PACE = 3.0        # fixed pace (--min-pace 0); the default is adaptive pacing from MIN_PACE (unt_scrape.AdaptivePace)
-MIN_PACE = 1.0      # at most 1 request/s to the one server behind all 29 hosts (owner's limit, 2026-12-12)
+MIN_PACE = 1.0      # `fetch` (one client, by hand only): at most 1 request/s to the one server behind all hosts. The
+                    # Actions job and volunteers use fetch-block (adv_fetch): fixed BLOCK_PACE 3 s, at most queue.py
+                    # ADV_FETCH_CAP = 5 clients, ~1.7 requests/s in all (owner, 2026-12-13)
 SLOW = 5.0          # an answer slower than this (s) raises the pace (answers were 0.4-1.1 s from here, 2026-12-12)
 GAP = 0.2       # max gap (x line height) between fragments of one letter-spaced word
 import adv_inventory as _AI  # noqa: E402
@@ -466,6 +474,40 @@ def weekly_plan(units, done, results):
 
 _upload = [None]     # the shard upload running in the background (one at a time)
 SHIPPED = []         # shards uploaded by this process
+SHIPPED_FILES = []   # [{"repo", "path", "sha256", "bytes"}] of every file uploaded by this process (adv_fetch done record)
+VOLUNTEER_REPO_NAME = "newspaper-scans-shards"
+_ship_repo = [None]
+
+
+def ship_repo():
+    """The HF dataset this process uploads its shards to: ADV_SHIP_REPO if set; the project's REPO for the project's
+    own account (its owner); else the token owner's own public dataset <user>/newspaper-scans-shards (created if
+    missing). Raises if there is no usable token."""
+    if _ship_repo[0]:
+        return _ship_repo[0]
+    from huggingface_hub import HfApi
+    repo = os.environ.get("ADV_SHIP_REPO", "").strip()
+    api = HfApi()
+    if not repo:
+        user = api.whoami()["name"]
+        repo = REPO if user == REPO.split("/")[0] else f"{user}/{VOLUNTEER_REPO_NAME}"
+    if repo != REPO:
+        api.create_repo(repo, repo_type="dataset", private=False, exist_ok=True)
+    _ship_repo[0] = repo
+    return repo
+
+
+def sha256_of(src):
+    import hashlib
+    h, n = hashlib.sha256(), 0
+    if isinstance(src, (str, Path)):
+        with open(src, "rb") as f:
+            for b in iter(lambda: f.read(1 << 20), b""):
+                h.update(b); n += len(b)
+    else:
+        b = src.getvalue() if hasattr(src, "getvalue") else bytes(src)
+        h.update(b); n = len(b)
+    return h.hexdigest(), n
 SHARD_TAG = [""]     # fetch-block: a suffix that keeps shard names of clients working at once apart
 
 
@@ -506,6 +548,7 @@ def ship(n_shards, final=False):
            CommitOperationAdd(pre + f"done/{shard}.txt", ids)]
 
     local = os.environ.get("ADV_SHIP_DIR")     # a dry run's shards: the HF layout in a local folder, no upload
+    sums = [(o.path_in_repo,) + sha256_of(o.path_or_fileobj) for o in ops]
 
     def up():
         if local:
@@ -517,11 +560,14 @@ def ship(n_shards, final=False):
                                 src.getvalue() if hasattr(src, "getvalue") else bytes(src))
             tp.unlink(); held.unlink()
             SHIPPED.append(shard)
+            SHIPPED_FILES.extend({"repo": "local:" + str(local), "path": pth, "sha256": h, "bytes": nb_}
+                                 for pth, h, nb_ in sums)
             log(f"shipped {shard} to {local} (ADV_SHIP_DIR, not uploaded): {len(recs)} units, {len(full)} issues")
             return
+        repo = ship_repo()
         for k in range(5):
             try:
-                HfApi().create_commit(REPO, repo_type="dataset", operations=ops,
+                HfApi().create_commit(repo, repo_type="dataset", operations=ops,
                                       commit_message=f"portal/adv: shard {shard} ({len(full)} issues, {len(recs)} units)")
                 break
             except Exception as e:
@@ -531,7 +577,8 @@ def ship(n_shards, final=False):
         nb = tp.stat().st_size
         tp.unlink(); held.unlink()
         SHIPPED.append(shard)
-        log(f"shipped {shard}: {len(recs)} units, {len(full)} issues, {nb / 1e6:.0f} MB")
+        SHIPPED_FILES.extend({"repo": repo, "path": pth, "sha256": h, "bytes": nb_} for pth, h, nb_ in sums)
+        log(f"shipped {shard} to {repo}: {len(recs)} units, {len(full)} issues, {nb / 1e6:.0f} MB")
     th = threading.Thread(target=up)
     th.start()
     _upload[0] = th
@@ -790,7 +837,8 @@ def fetch_block(block_path, results, shard_size=100, sample_path=None):
             n_shards = ship(n_shards)
     ship(n_shards, final=True)
     left = sum(1 for _, u in todo if u["unit"] not in done)
-    summ = {"task_id": tid, "host": params["host"], "shards": SHIPPED, "units_fetched": n, "issues": iss,
+    summ = {"task_id": tid, "host": params["host"], "shards": SHIPPED, "files": SHIPPED_FILES,
+            "repo": SHIPPED_FILES[0]["repo"] if SHIPPED_FILES else "", "units_fetched": n, "issues": iss,
             "units_left": left, "requests": U._nreq[0] - n0, "seconds": round(time.time() - t0),
             "stopped": {75: "signal", 76: "paused"}.get(rc, "")}
     (res / "summary.json").write_text(json.dumps(summ, indent=1))

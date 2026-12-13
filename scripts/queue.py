@@ -2062,12 +2062,28 @@ def clear_cap_hits(h):
 #     for ADV_PAUSE_BASE_MIN minutes, doubling per further signal within ADV_PAUSE_RESET_H hours, at most
 #     ADV_PAUSE_MAX_MIN; each signal is a line of adv_fetch/signals.csv. Refused claims (cap full, paused) are counted
 #     like CLAIM CAP hits (note_cap_hit) and recorded with the machine's next done record ("claim_cap").
-ADV_FETCH_CAP = int(os.environ.get("QUEUE_ADV_FETCH_CAP", "3"))   # global open adv_fetch claims; 5 = ~1.7 req/s
+ADV_FETCH_CAP = int(os.environ.get("QUEUE_ADV_FETCH_CAP", "5"))   # global open adv_fetch claims: 5 clients at a fixed
+# 3 s each = ~1.7 requests/s at the server (owner, 2026-12-13; was 3 = 1 req/s, the owner's 2026-12-12 limit)
 ADV_FETCH_STALE_MIN = 45
 ADV_PAUSE_BASE_MIN = 15
 ADV_PAUSE_MAX_MIN = 360
 ADV_PAUSE_RESET_H = 6
 ADV_DIR = "adv_fetch"
+ADV_HF_REPO = "captgouda24/newspaper-ads-data"    # where adv shards end up (portal/adv/); volunteers upload to their own
+                                                  # dataset and adv_mirror.py copies (adv_fetch/pending -> mirrored)
+
+
+def adv_pending_paths(tid, rec):
+    """A finished adv_fetch task whose shards are on a volunteer's own HF dataset: adv_fetch/pending/<tid>.json (repo,
+    path, sha256 of each file) for scripts/portal/adv_mirror.py. Returns the paths written ([] if nothing to mirror)."""
+    repo = rec.get("shard_repo") or ""
+    if rec.get("type") != "adv_fetch" or not rec.get("uploads") or not repo or repo == ADV_HF_REPO \
+            or repo.startswith("local:"):
+        return []
+    (WT / ADV_DIR / "pending").mkdir(parents=True, exist_ok=True)
+    (WT / ADV_DIR / "pending" / f"{tid}.json").write_text(json.dumps(
+        {k: rec.get(k) for k in ("task_id", "who", "host", "done_at", "shard_repo", "shards", "uploads")}, indent=1))
+    return [f"{ADV_DIR}/pending/{tid}.json"]
 
 
 def adv_blocks():
@@ -3913,12 +3929,16 @@ def cmd_done(a):
         sm = read_json(src / "summary.json") or {}
         rec["shards"] = sm.get("shards", [])
         rec["host"] = c.get("host")
+        # where they are: [{"repo", "path", "sha256", "bytes"}]; a volunteer's shards are on their own HF dataset
+        # until scripts/portal/adv_mirror.py (GitHub Actions) checks and copies them (adv_fetch/mirrored/<id>.json)
+        rec["uploads"] = sm.get("files", [])
+        rec["shard_repo"] = sm.get("repo", "")
     hits = pending_cap_hits()
     if hits:
         rec["claim_cap"] = hits     # this machine's CLAIM CAP hits since its last finished task (note_cap_hit)
     (WT / "done").mkdir(exist_ok=True)
     (WT / "done" / f"{a.id}.json").write_text(json.dumps(rec, indent=1))
-    paths = done_paths(a.id, c["type"]) + trial_check(a.id, c["type"], a.who)
+    paths = done_paths(a.id, c["type"]) + trial_check(a.id, c["type"], a.who) + adv_pending_paths(a.id, rec)
     if (WT / "wip" / a.id).exists():
         QV.rmtree(WT / "wip" / a.id)
     if not push_change(paths, f"queue: {a.who} finished {a.id}"):
@@ -3926,7 +3946,7 @@ def cmd_done(a):
         ensure_worktree()
         shutil.copytree(src, dst, dirs_exist_ok=True)
         (WT / "done" / f"{a.id}.json").write_text(json.dumps(rec, indent=1))
-        if not push_change(done_paths(a.id, c["type"]), f"queue: {a.who} finished {a.id}"):
+        if not push_change(done_paths(a.id, c["type"]) + adv_pending_paths(a.id, rec), f"queue: {a.who} finished {a.id}"):
             sys.exit("Push failed twice; results are still in your local directory. Retry `done` in a minute.")
     clear_cap_hits(hits)
     print(f"DONE {a.id}: results pushed to branch {BRANCH} at results/{c['type']}/{a.id}")

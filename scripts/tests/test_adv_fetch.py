@@ -4,7 +4,8 @@ fake queue folders (and, for the race test, a local bare git repository as the q
 
   python3 scripts/tests/test_adv_fetch.py
 
-1. The global cap: at most ADV_FETCH_CAP open adv_fetch claims across everyone (3; QUEUE_ADV_FETCH_CAP changes it);
+1. The global cap: at most ADV_FETCH_CAP open adv_fetch claims across everyone (default 5 since 2026-12-13, ~1.7
+   requests/s at a fixed 3 s each; tested at 3 via QUEUE_ADV_FETCH_CAP);
    a claim beyond it is refused (CLAIM CAP, counted like the claim-cap hits and recorded with the next done record).
 2. One open claim per host; a claim expires ADV_FETCH_STALE_MIN minutes after its last heartbeat (other types keep
    their hours); a finished or released claim frees its slot and host.
@@ -25,7 +26,7 @@ from types import SimpleNamespace
 ROOT = Path(__file__).resolve().parents[2]
 os.environ["QUEUE_NO_LIMITS"] = "1"
 os.environ["QUEUE_CAP_HITS_FILE"] = os.path.join(tempfile.mkdtemp(), "cap_hits.json")
-os.environ.pop("QUEUE_ADV_FETCH_CAP", None)
+os.environ["QUEUE_ADV_FETCH_CAP"] = "3"     # the cap logic is tested at 3; the default (5) in test_default_cap
 
 
 def load_queue(wt, real_git=False):
@@ -103,6 +104,27 @@ def test_cap_and_hosts():
     print("ok cap and hosts")
 
 
+def test_default_cap():
+    """Owner, 2026-12-13: 5 clients at a fixed 3 s each (~1.7 requests/s at the server), the Actions job included."""
+    sv = os.environ.pop("QUEUE_ADV_FETCH_CAP")
+    try:
+        with tempfile.TemporaryDirectory() as t:
+            q = load_queue(mkwt(t))
+            assert q.ADV_FETCH_CAP == 5
+    finally:
+        os.environ["QUEUE_ADV_FETCH_CAP"] = sv
+    sys.path.insert(0, str(ROOT / "scripts" / "portal"))
+    import adv_scrape as S
+    assert S.BLOCK_PACE == 3.0
+    assert abs(5 / S.BLOCK_PACE - 1.67) < 0.01
+    import yaml
+    wf = yaml.safe_load((ROOT / ".github/workflows/scrape_portals.yml").read_text())
+    run = [s for s in wf["jobs"]["scrape"]["steps"] if s.get("id") == "work"][0]["run"]
+    adv = run[run.index("adv)"):run.index(";;", run.index("adv)"))]
+    assert "adv_fetch.py work" in adv and "adv_scrape.py fetch " not in adv and "--min-pace" not in adv
+    print("ok default cap 5, fixed 3 s, Actions is a capped client")
+
+
 def test_expiry_and_cap_constant():
     with tempfile.TemporaryDirectory() as t:
         wt = mkwt(t)
@@ -132,7 +154,7 @@ def test_expiry_and_cap_constant():
             got = [quiet(q.claim_adv_fetch, A(f"P{i}"))[0] for i in range(6)]
             assert [bool(g) for g in got] == [True] * 5 + [False]
         finally:
-            os.environ.pop("QUEUE_ADV_FETCH_CAP")
+            os.environ["QUEUE_ADV_FETCH_CAP"] = "3"
     print("ok expiry and cap constant")
 
 
@@ -232,7 +254,8 @@ def test_race_real_git():
             q1.sync()
             assert sorted(p.name for p in Path(t / "m1" / "wt" / "claims").glob("AF_*.json")) == ["AF_a_1.json"]
         finally:
-            for k in ("QUEUE_REPO_URL", "QUEUE_FULL_CHECKOUT", "QUEUE_ADV_FETCH_CAP"):
+            os.environ["QUEUE_ADV_FETCH_CAP"] = "3"
+            for k in ("QUEUE_REPO_URL", "QUEUE_FULL_CHECKOUT"):
                 os.environ.pop(k, None)
     print("ok race (real git)")
 
@@ -353,7 +376,7 @@ def test_fetch_block_signal():
 
 
 if __name__ == "__main__":
-    for f in (test_cap_and_hosts, test_expiry_and_cap_constant, test_pause_and_signal, test_done_record_has_shards,
+    for f in (test_cap_and_hosts, test_default_cap, test_expiry_and_cap_constant, test_pause_and_signal, test_done_record_has_shards,
               test_race_real_git, test_blocks, test_strict_get, test_fetch_block_signal):
         f()
     print("all adv_fetch tests passed")

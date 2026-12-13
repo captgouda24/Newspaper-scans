@@ -7,8 +7,9 @@
 #   adv = Advantage Archives' older-platform sites (*.advantage-preservation.com), every state: Nebraska first, then
 #         Iowa, then the other states by expected yield (data/portal/adv/sample.tsv.gz "group"); all hosts are one
 #         server. Since 2026-12-13 this job is one client of the shared adv_fetch queue (scripts/portal/adv_fetch.py
-#         work): volunteers' machines claim blocks too, at most queue.py ADV_FETCH_CAP clients at once (3), one per
-#         host, 3 s between requests each; a 429/503/slow answer pauses every client (queue-state adv_fetch/)
+#         work): volunteers' machines claim blocks too, at most queue.py ADV_FETCH_CAP = 5 clients at once, one per
+#         host, a fixed 3 s between requests each (~1.7 requests/s in all; this job too, no adaptive speed-up);
+#         a 429/503/slow answer/403/challenge pauses every client (queue-state adv_fetch/)
 # Every job then stages its site's new shards for the market_local reading queue (scripts/portal/stage_new.sh; tx/ok
 # since they got their own queue source, markets_portal_unt: scripts/portal/reading_stage.py).
 # The code and the claim-ordered samples of tx, ok and unl live on branch claude/nebraska-sources (scripts/portal/,
@@ -128,7 +129,9 @@ jobs:
                 nice -n 19 python3 -I scripts/portal/state_scrape.py fetch --site $SITE --hours "$(left)"; rc=$?
               else echo "::warning::data/portal/$SITE/sample.tsv.gz not on main"; rc=1; fi ;;
             adv)  # one more adv_fetch client under the queue's global cap (scripts/portal/adv_fetch.py)
+              # the project's token: shards straight to the project's dataset (volunteers': their own, then adv_mirror)
               QUEUE_REPO_URL="https://x-access-token:${GH_TOKEN}@github.com/$GITHUB_REPOSITORY.git" \
+                ADV_SHIP_REPO=captgouda24/newspaper-ads-data \
                 python3 scripts/portal/adv_fetch.py work --who "GitHub Actions (adv_fetch)" --publish \
                 --hours "$(left)"; rc=$? ;;
             tx|ok)

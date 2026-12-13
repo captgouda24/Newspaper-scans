@@ -123,7 +123,8 @@ A queue task type claimed through `scripts/queue.py` like readings. A task is on
 - `adv_fetch.py publish` (or `work --publish`, and any worker that finds no open block) plans as `adv_scrape.py
   fetch` does (HF done lists, town-decade screen, Nebraska, Iowa, then the rest) and puts the next 400 blocks on
   queue-state as `adv_fetch/blocks.jsonl.gz` (56 KB). Only `claim --type adv_fetch` reads it.
-- `queue.py claim --type adv_fetch`: **at most `ADV_FETCH_CAP` = 3 open claims across all clients** (env
+- `queue.py claim --type adv_fetch`: **at most `ADV_FETCH_CAP` = 5 open claims across all clients** (owner,
+  2026-12-13: 5 clients at a fixed 3 s each, ~1.7 requests/s at the server; it was 3 = 1 request/s; env
   `QUEUE_ADV_FETCH_CAP` or the constant changes it); a claim takes one of the cap's slots
   (`adv_fetch/slots/<k>.json`) and its host's lock (`adv_fetch/hosts/<host>.json`), so two machines racing for the
   last slot or the same host conflict on push and only one wins (tested with real git). One open claim per host.
@@ -139,10 +140,22 @@ A queue task type claimed through `scripts/queue.py` like readings. A task is on
   workers see the pause at their next heartbeat (every 5 minutes) and stop (exit 76, claim released).
 - `queue.py done` for an adv_fetch task records `shards` (and `host`) in the done record.
 - `adv_fetch.py work --who "<name>" [--hours H]`: claim, fetch, heartbeat, done / signal / release, repeat; waits
-  out a pause or a full cap. It needs a Hugging Face write token for `captgouda24/newspaper-ads-data` and stops
-  before claiming if there is none.
+  out a pause or a full cap. It needs the volunteer's OWN Hugging Face token with write access (a read token is
+  refused) and stops before claiming if there is none; reading tasks never need a token.
+- Uploads without the project's token (owner, 2026-12-13): a volunteer's shards go to their own public dataset
+  `<their HF user>/newspaper-scans-shards` (`adv_scrape.ship_repo`, created on first use; `ADV_SHIP_REPO` picks
+  another of theirs). The done record carries `uploads` (repo, path, sha256, bytes of every file) and `shard_repo`,
+  and `done` also writes `adv_fetch/pending/<id>.json`. `.github/workflows/adv_mirror.yml` (every 30 min, the
+  repository's `HF_TOKEN`) runs `scripts/portal/adv_mirror.py`: checks the record (only `portal/adv/` paths of
+  that task's shards, never a captgouda24 repo as source), downloads each file without a token, checks size,
+  sha256 and that the done list is the task's host, copies them in one commit to `captgouda24/newspaper-ads-data`
+  `portal/adv/` (never overwriting a different file), moves the record to `adv_fetch/mirrored/<id>.json`
+  (`mirrored` or `rejected` with the reason; files not there yet wait up to 12 runs) and stages the copied shards.
+  New block lists (`adv_fetch.py publish`) count units in pending volunteer shards as done.
 - GitHub Actions' adv job runs the same worker (`--who "GitHub Actions (adv_fetch)" --publish`), so it is one of
-  the capped clients; it pushes to queue-state with the job's token (`QUEUE_REPO_URL`).
+  the capped clients at the same fixed 3 s (the old adaptive pace from 1 s is gone from Actions); it uploads
+  straight to the project's dataset (`ADV_SHIP_REPO`) and pushes to queue-state with the job's token
+  (`QUEUE_REPO_URL`).
 
 Expected wall time (remaining sample 2026-12-13: 157,964 monthly units, plus 10,234 rest-of-month units the screen
 has opened in Nebraska so far; ~3 s per request; 11.9 requests per issue, ~2 per empty month, ~36 per rest-of-month
@@ -151,15 +164,16 @@ unit; share of months with an issue 0.67 as in Nebraska, or 0.36 as in the casey
 | clients | requests/s at the server | monthly sample | + Nebraska weekly fill so far |
 |---|---|---|---|
 | 1 | 0.33 | 31-47 days | 43-60 days |
-| 3 (cap) | 1.0 | 10-16 days | 14-20 days |
-| 5 | 1.67 | 6-9.5 days | 9-12 days |
+| 3 | 1.0 | 10-16 days | 14-20 days |
+| 5 (cap since 2026-12-13) | 1.67 | 6-9.5 days | 9-12 days |
 
-Weekly fill for the other states is not in these figures (it is opened by the screen as it goes). A cap of 5 goes
-past the owner's 2026-12-12 limit of 1 request/s to this server; 3 clients at 3 s is exactly that limit.
+Weekly fill for the other states is not in these figures (it is opened by the screen as it goes). The owner raised
+the limit on 2026-12-13 from 1 request/s (3 clients) to ~1.7 requests/s: cap 5, a fixed 3 s per client; any sign of
+strain (429, 503, slow, 403, challenge) still pauses every client.
 
 ## Not done / blockers
 
-1. **One client at a time.** The Actions adv job (adaptive pace >= 1 s) runs almost all the time (each run
+1. **One client at a time.** The Actions adv job (before 2026-12-13: adaptive pace >= 1 s; now a capped 3 s client) runs almost all the time (each run
    dispatches the next), so any other client is a second one. This run's inventory was stopped at 07:55 UTC once that was clear;
    from its start at 07:19 it had overlapped Actions adv jobs (at 3 s), as had the 25-unit casey test (~4 minutes).
    What is left needs a window with no other client, or to run as one of the capped `adv_fetch` clients:
@@ -172,6 +186,7 @@ past the owner's 2026-12-12 limit of 1 request/s to this server; 3 clients at 3 
    (re-probes this run's 321 names first, ~16 min), then `build --runs <iowa run> DIR` and `adv_scrape.py sample`.
 2. 47 titles (44 in Iowa) have `scan_<dates>_<n>` page files with no town or date: excluded from the sample until
    they are dated another way.
-3. Volunteers need a Hugging Face write token to upload shards; without one `work` stops before claiming.
-4. The current `fetch` (Actions, before this branch) paces adaptively from 1 s; the cooperative fetch uses a fixed
-   3 s per client.
+3. Volunteers need their own Hugging Face write token (their own dataset; see above); without one `work` stops
+   before claiming.
+4. `adv_scrape.py fetch` (by hand only now) still paces adaptively from 1 s; every Actions and volunteer client uses
+   fetch-block at a fixed 3 s.
