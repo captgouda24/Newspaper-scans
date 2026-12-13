@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Build the canonical market_local dataset: three versioned tables (Parquet + gzipped CSV) from the raw sources.
 
-  coverage   one row per Chronicling America issue 1870-1922 (in the market_local scope or left out as a market-city
+  coverage   one row per Chronicling America issue in the study's years (YEARS, scripts/markets/years.py: 1870-1922
+             until 2026-12-13, no lower bound since; market-city papers' issues only from 1850, the all-CA index's
+             first year) (in the market_local scope or left out as a market-city
              paper): held pages, sample layer, decade screen state, read or not (first reading, re-reads, reader model,
              date read), local market report found, number of quotes; plus every issue of the portal (county
              archive) index, source = portal
@@ -9,7 +11,7 @@
              re-read that replaced it): paper and place, commodity (normalized), grade text, price as printed and as a
              number, printed and standard units, buy/sell side, market place tier, quality flags (incl. reprinted
              'years ago' reports and reports transcribed twice in an issue), reader model
-  papers     one row per paper (lccn) with an issue 1870-1922 (CA) or in the portal index: title, town, county,
+  papers     one row per paper (lccn) with an issue in YEARS (CA) or in the portal index: title, town, county,
              state, coordinates (with data/ref/ca_title_coord_fixes.csv; portal papers from
              data/portal/reading_titles.csv), language, non-commercial and market-city flags, years held, railroad
              arrival of its town (Atack/DH bracket from data/national/town_rail_arrival.csv.gz)
@@ -42,7 +44,8 @@ import pandas as pd  # noqa: E402
 HF_REPO = "captgouda24/newspaper-ads-data"
 HF_PREFIX = "market_local/dataset"
 CHICAGO = ROOT / "data" / "ref" / "chicago_benchmarks.csv"
-YEARS = (1870, 1922)
+import years as YRS  # noqa: E402  (scripts/markets/years.py)
+YEARS = (YRS.MARKET_YEAR_MIN, YRS.MARKET_YEAR_MAX)     # 1870-1922 until 2026-12-13; no lower bound since
 STALE_DAYS, STALE_SHARE, STALE_MIN = 35, 0.9, 3
 SPIKE, SPIKE_NB, SPIKE_DAYS = 0.20, 0.05, 42
 SWAPS = (("3", "8"), ("6", "9"))
@@ -728,7 +731,7 @@ def validate(cov, prices, flat_counts, status, ver, panel_path=None):
         why = collections.Counter()
         for i in dropped:
             if i not in cu.index:
-                why["not in the CA 1870-1922 index"] += 1
+                why["not in the CA index (YEARS)"] += 1
             elif cu.at[i, "reading_used"] == "rescue_reread":
                 why["rescue re-read replaced the first reading and has no local rows"] += 1
             elif not cu.at[i, "read"]:

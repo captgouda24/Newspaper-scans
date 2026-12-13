@@ -1,4 +1,6 @@
-# Local agricultural market prices from Chronicling America newspapers, 1870–1922 (market_local dataset)
+# Local agricultural market prices from Chronicling America newspapers, up to 1922 (market_local dataset)
+
+(The study's years were 1870–1922 until 2026-12-13; since then there is no lower bound, `scripts/markets/years.py`: issues before 1870 are added to the scope, the years around each town's railroad arrival first, `notes/rail_window.md`. Counts below are for builds before that change.)
 
 The canonical, versioned dataset of the project's local market price transcriptions. One script,
 [`scripts/dataset/build.py`](../scripts/dataset/build.py), builds it from the raw readings and the parsing code on
@@ -79,7 +81,7 @@ reports; v2: every report except big-exchange wire reports, each placed by `mark
 | `variety`, `form`, `grade`, `crop`, `channel` | attributes read from the commodity and grade text |
 | `unit`, `unit_qty`, `unit_source` | the unit the price is for: printed (`per`, `grade`, `price`), the product's usual unit (`default`, inferred), or `cents_lb` (livestock in cents: per lb, stored per 100 lb) |
 | `usd_lo`, `usd_hi`, `usd` | the price in dollars per `unit` (range ends and midpoint) |
-| `price_flag` | how the text was read: `ok` (cents/dollars marked), `inferred` (bare number resolved by the product's typical price or the other side of the range), `guessed` (a digit in [brackets], the reader's best reading), `illegible` ('?'), `no_price`, `unparsed` |
+| `price_flag` | how the text was read: `ok` (cents/dollars marked), `inferred` (bare number resolved by the product's typical price or the other side of the range), `guessed` (a digit in [brackets], the reader's best reading), `illegible` ('?'), `no_price`, `unparsed`, `shillings` (shillings and pence, not converted) |
 | `price_check` | `ok` / `high` / `low`: within 8x of the product's typical price in this unit |
 | `unit_std`, `factor_to_std`, `price_std` | standardized unit (bu, cwt, lb, doz, bbl ...) and dollars per standard unit (`usd * factor_to_std`); units that cannot be converted (sack, pack, each for most goods) stay in their own unit |
 | `ref_ext`, `ref_src`, `dev_log10`, `tol_log10`, `in_scope`, `in_band`, `ref_town`, `ref_issue`, `chicago_usd` | reference price for the product-month (Chicago/NY benchmark × typical local ratio, else all towns' median), log10 deviation, the product's tolerance, whether repair is attempted for this product, in band (as parsed), the paper's own and the issue's other in-band prices, the Chicago benchmark (`data/ref/chicago_benchmarks.csv`) |

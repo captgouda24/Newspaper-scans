@@ -585,7 +585,18 @@ def market_city(state, town):
     return (state, t) in _MC["s"]
 
 
-UNT_YEAR_MIN, UNT_YEAR_MAX = 1870, 1922  # the project's period; the portals also serve 1850s-60s and post-1922 issues
+def _study_years():
+    """(MARKET_YEAR_MIN, MARKET_YEAR_MAX) of scripts/markets/years.py, loaded by path (this script runs with -I)."""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("market_years", ROOT / "scripts" / "markets" / "years.py")
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    return m.MARKET_YEAR_MIN, m.MARKET_YEAR_MAX
+
+
+# the study's years (scripts/markets/years.py; 1870-1922 until 2026-12-13, then no lower bound: "We need a before
+# period"). The portals also serve 1850s-60s issues (now inside) and post-1922 ones (still left out).
+UNT_YEAR_MIN, UNT_YEAR_MAX = _study_years()
 
 
 def unt_queue(staged):

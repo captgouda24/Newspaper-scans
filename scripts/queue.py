@@ -1329,7 +1329,10 @@ def _month_plan(src):
         fill = set()                                                   # weekly-fill issues (WEEK_FILL_LAYERS)
         layer7 = set()                                                 # daily decades' other days (every_issue)
         week_layer = {}                                                # tid -> its layer, layers 4-7 (DEAD_WEEKLY_LAYERS)
+        rail = set()                                                   # rail-window rows (RAIL_WINDOW_LAYERS)
         for r in _source_rows(src):
+            if r.get("rail") in RAIL_WINDOW_LAYERS:
+                rail.add(_source_tid(r, 1, src))
             era = r["era"].removeprefix("m:")
             era_days[era].append(int(r["dateed"]))
             if r.get("layer") in WEEK_FILL_LAYERS:
@@ -1352,7 +1355,7 @@ def _month_plan(src):
                     era_rest[era].append(t)
         _PLAN[k] = {"tid": tid, "month": {key: [v[i] for i in sorted(v)] for key, v in month.items()},
                     "era_rest": era_rest, "era_sample": era_sample, "fill": fill, "layer7": layer7,
-                    "week_layer": week_layer,
+                    "week_layer": week_layer, "rail": rail,
                     "era_days": {e: array.array("q", sorted(v)) for e, v in era_days.items()}}
     return _PLAN[k]
 
@@ -1425,6 +1428,22 @@ def every_issue_states(src):
 # DEAD_DECADE_MONTHLY_ONLY = False to read every in-scope paper-week of dead decades again (read all, 2026-12-11).
 DEAD_DECADE_MONTHLY_ONLY = True
 DEAD_WEEKLY_LAYERS = ("4", "5", "6", "7")
+
+
+# Rail window (owner, 2026-12-13: read the years around each town's railroad arrival first, "We need a before period";
+# scripts/markets/rail_window.py, notes/rail_window.md): the monthly-sample rows (screen samples and month_rank 0) of a
+# paper's window [rail_lo - 15, rail_hi + 10] carry an index column `rail` (R1 one issue per paper-year, R2 quarterly,
+# R3 monthly) and sit at the front of the index. Such a row is read in index order whatever its paper-decade's screen
+# says (pending, extend, closed): the before period is mostly decades the screen would close, and their absence of a
+# market is itself a result. Fall-backs are not marked (they keep the screen's rules), and the window holds monthly
+# rows only, which DEAD_DECADE_MONTHLY_ONLY never held. Set RAIL_WINDOW = False to treat them as ordinary rows again.
+RAIL_WINDOW = True
+RAIL_WINDOW_LAYERS = ("R1", "R2", "R3")
+
+
+def rail_window_row(r):
+    """True for a rail-window row (index column rail) while RAIL_WINDOW is on."""
+    return RAIL_WINDOW and r.get("rail") in RAIL_WINDOW_LAYERS
 
 
 def dead_week_held(src, eras, era, tid, layer):
@@ -1552,6 +1571,8 @@ def screen_state(r, eras, tid, src=None):
     fall-back). A prepared issue (prepared_ok) is never held or deprioritised by its decade's state."""
     if r.get("screen") != "0":
         return None
+    if rail_window_row(r):
+        return None                   # the years around the town's railroad: read whatever the screen (RAIL_WINDOW)
     if src is not None and every_issue_states(src) and \
             state_of_lccn(src, r.get("lccn", "")) in every_issue_states(src):
         if dead_week_held(src, eras, (r.get("era") or "").removeprefix("m:"), tid, r.get("layer")):
@@ -1615,6 +1636,8 @@ def screen_split(tids):
             era = f"{parts[1]}:{int(parts[2][:4]) // 10 * 10}"
             row = {"screen": "0", "era": era}
             plan = _month_plan(src)
+            if RAIL_WINDOW and base in plan.get("rail", ()):
+                continue                # a rail-window row: read whatever the screen (RAIL_WINDOW)
             if base in plan.get("fill", ()) and eras.get(era) == "open":
                 continue                # weekly fill in an open decade (WEEK_FILL_LAYERS)
             lay = plan.get("week_layer", {}).get(base)
@@ -2477,7 +2500,7 @@ def focus_progress(src, done_ids, eras):
                       "twice_monthly": "weekly fill, the issue nearest the 1st of each paper-month (index layer 4)",
                       "weekly": "weekly fill, every other week (index layer 5)",
                       "all_weeks": "every in-scope paper-week: the three above together (one issue per paper per ISO "
-                                   "week, 1870-1922)",
+                                   "week, in the study's years: scripts/markets/years.py)",
                       "other_issues": "every issue outside the three above (index layer 6), read only in the "
                                       "every_issue states (Kansas): every issue of a weekly paper-decade, and "
                                       "a daily one's 6-issue cadence probe",
