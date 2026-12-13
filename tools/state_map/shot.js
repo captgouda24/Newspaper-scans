@@ -33,6 +33,10 @@ const srv = http.createServer((q, r) => {
     // a page with source layers (Nebraska) opens on the all-years view, where the pins are hidden: check it, open a
     // town from an Advantage site (its panel should name the site), then switch to the year-by-year view
     if (await p.$eval('#modes', e => !e.hidden)) {
+      // the page opens on the year slider: its pins must be there before any click
+      await p.waitForSelector('#pins circle', { timeout: 30000 });
+      if (!(await p.$eval('body', e => e.classList.contains('yr')))) { console.log(w, 'FAIL: does not open on the year view'); bad++; }
+      await p.click('#md-ov');
       await p.waitForSelector('#ov .ov', { timeout: 30000 });
       console.log(w, 'all-years view: sites', (await p.$$('#ov .ov')).length, 'adv', (await p.$$('#ov .ov.adv')).length,
         'unl', (await p.$$('#ov .ov.unl')).length, 'report rings', (await p.$$('#ov .ov.rep')).length);

@@ -41,7 +41,7 @@ the directory lists an NHT holding. CA titles filed under the state whose place 
 whose coordinates fall off the page, are left out (`build.py` prints them).
 
 Nebraska source layers (`layers.py`, page title "Nebraska newspapers: where they are and what we've read"): the page
-opens on an all-years map with one layer per source and a filter by source: Chronicling America titles (the titles file
+opens on the year slider; "where the papers are (all years)" gives an all-years map with one layer per source and a filter by source: Chronicling America titles (the titles file
 named in queue-state `tasks/sources/markets_local.json`), Advantage county-archive titles (`u/adv_titles.tsv` =
 `data/portal/adv/titles.tsv` on claude/nebraska-sources, 1870-1922 overlap; places from `data/portal/reading_titles.csv`
 on main, else the NebraskAccess entry with the most similar title on the same archive host), UNL titles

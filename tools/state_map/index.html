@@ -443,7 +443,7 @@ function figs(){
 load().then(d=>{D=d;$("#load").remove();drawMap();figs();
   if(D.ov){$("#modes").hidden=false;drawLay();drawOv();$("#md-ov").addEventListener("click",()=>setMode("ov"));$("#md-yr").addEventListener("click",()=>setMode("yr"));
     document.addEventListener("keydown",e=>{if(e.key==="Escape")hidePop()});}
-  setMode(D.ov?"ov":"yr");
+  setMode("yr");   // open on the year slider (owner, 2026-12-13); "where the papers are" is one click away
   const best=D.towns.map((t,i)=>[t.q,i]).sort((a,b)=>b[0]-a[0])[0][1];
   $("#yr").addEventListener("input",e=>setYear(e.target.value));
   document.addEventListener("keydown",e=>{
