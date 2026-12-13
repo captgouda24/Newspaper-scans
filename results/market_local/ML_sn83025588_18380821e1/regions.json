@@ -1,0 +1,105 @@
+{
+ "issue": "ML_sn83025588_18380821e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9101,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.933,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nhd:batch_nhd_bondcliff_ver01:data:sn83025588:00517015192:1838082101:0133"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8459,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.943,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nhd:batch_nhd_bondcliff_ver01:data:sn83025588:00517015192:1838082101:0134"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8014,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.92,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nhd:batch_nhd_bondcliff_ver01:data:sn83025588:00517015192:1838082101:0135"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8127,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nhd:batch_nhd_bondcliff_ver01:data:sn83025588:00517015192:1838082101:0136"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83025588_18380821_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.323,
+    0.68,
+    0.49,
+    0.804
+   ],
+   "ocr_hint": "BRIGHTON MARKET\u2014MoxpaY, Aug 13, 1838,\nAt market 350 Beef Cattle, 150 Stores, 20 Cows and\nCalves, 2800 Sheep, and 40 Swine. \u2018\nPRricgs\u2014Beef Cattle\u2014First quality $",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0021,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

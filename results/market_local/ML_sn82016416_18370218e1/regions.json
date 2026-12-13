@@ -1,0 +1,137 @@
+{
+ "issue": "ML_sn82016416_18370218e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6308,
+   "ocr_real_words": 0.727,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.716,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4926,
+   "ocr_real_words": 0.86,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.853,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4899,
+   "ocr_real_words": 0.743,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.711,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4685,
+   "ocr_real_words": 0.704,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.678,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82016416_18370218_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.358,
+    0.216,
+    0.561,
+    0.384
+   ],
+   "ocr_hint": "We con I brae our quotations of $10,50 from wag wagons -\nGaAnf There have teen sales of German\nWheat at $2,28.\nWhokxy Is firm at 44c for bbds., 46 for\nbbts.\nSug",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016416_18370218_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.571,
+    0.333,
+    0.724,
+    0.434
+   ],
+   "ocr_hint": "Sopsrfine Flour, per 100 lbs. f 3 95\nM idlings do. 1 75\nItock wheat, do. 3 3S\nCorn Meal, ' per bushel 37",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82016416_18370218_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.44,
+    0.0,
+    1.0,
+    0.56
+   ],
+   "ocr_hint": "haiku screen: r1c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  },
+  {
+   "page_id": "sn82016416_18370218_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.44,
+    0.44,
+    1.0,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  1
+ ],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   1,
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 2,
+  "cost_usd": 0.00576,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
