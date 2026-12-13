@@ -23,6 +23,27 @@ def download(url, dest, size=None):
     if dest.exists() and (size is None or dest.stat().st_size == int(size)):
         return "cached"
     part = dest.with_suffix(dest.suffix + ".part")
+    lock = dest.with_suffix(dest.suffix + ".lock")
+    try:   # one downloader per file (the pipeline and a prefetcher may run at once)
+        fd = os.open(lock, os.O_CREAT | os.O_EXCL | os.O_WRONLY); os.write(fd, str(os.getpid()).encode()); os.close(fd)
+    except FileExistsError:
+        try:
+            alive = os.path.exists(f"/proc/{int(lock.read_text() or 0)}")
+        except ValueError:
+            alive = False
+        if alive:
+            while lock.exists() and not dest.exists():
+                time.sleep(5)
+            if dest.exists():
+                return "by_other"
+        lock.write_text(str(os.getpid()))
+    try:
+        return _download(url, dest, part, size)
+    finally:
+        lock.unlink(missing_ok=True)
+
+
+def _download(url, dest, part, size):
     for a in range(6):
         have = part.stat().st_size if part.exists() else 0
         hdr = {"User-Agent": UA}

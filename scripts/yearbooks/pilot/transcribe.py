@@ -14,6 +14,7 @@ from PIL import Image
 sys.path.insert(0, str(Path(__file__).parent))
 from common import CACHE
 import vlm
+EFFORT = "low"   # OpenRouter reasoning effort for the transcription model (cost: thinking tokens)
 
 UNIT_PROMPT = """Image: part of a page of a US high-school yearbook ({year}, {school}, {town} {state}). One portrait is
 outlined in RED; the text the pipeline linked to it is in the same image (beside or below it, or pasted to the right
@@ -61,13 +62,13 @@ def run(book, workers=6, limit=None):
         p = UNIT_PROMPT.format(year=info.get("year", ""), school=info.get("school", ""), town=info.get("town", ""),
                                state=info.get("state", ""), ocr=(u["ocr_hint"] or "(none)")[:1500])
         fu[("u", u["unit_id"])] = pool.submit(vlm.call, p, [Image.open(CACHE / u["unit_image"])], vlm.UNIT_MODEL,
-                                              f"unit:{u['unit_id']}", 1500, 4, 1400)
+                                              f"unit:{u['unit_id']}", 4000, 4, 1800, EFFORT)
     pages = sorted({u["page_image"] for u in units})
     for pi in pages:
         if pi in pres and "error" not in pres[pi]:
             continue
         fu[("p", pi)] = pool.submit(vlm.call, PAGE_PROMPT.format(year=info.get("year", "")), [Image.open(CACHE / pi)],
-                                    vlm.UNIT_MODEL, f"page_read:{pi}", 3000, 4, 2000)
+                                    vlm.UNIT_MODEL, f"page_read:{pi}", 6000, 4, 2000, EFFORT)
     for (k, key), f in fu.items():
         res, rec = f.result()
         res["_cost"] = rec.get("cost"); res["_seconds"] = rec.get("seconds")

@@ -48,7 +48,7 @@ def portrait_box(b, W, H):
     x0, y0, x1, y1 = b
     w, h = x1 - x0, y1 - y0
     cx = (x0 + x1) / 2
-    return [max(0, cx - 1.15 * w), max(0, y0 - 0.55 * h), min(W, cx + 1.15 * w), min(H, y1 + 0.95 * h)]
+    return [max(0, cx - 1.0 * w), max(0, y0 - 0.5 * h), min(W, cx + 1.0 * w), min(H, y1 + 0.9 * h)]
 
 
 def lines_of(words, H):
@@ -59,7 +59,7 @@ def lines_of(words, H):
     for w in ws:
         cy = (w[1] + w[3]) / 2
         for L in lines:
-            if abs(L["cy"] - cy) < 0.5 * mh and (w[0] - L["x1"]) < 2.5 * mh and w[2] > L["x0"] - 2.5 * mh:
+            if abs(L["cy"] - cy) < 0.5 * mh and (w[0] - L["x1"]) < 4 * mh and w[2] > L["x0"] - 4 * mh:
                 L["w"].append(w); L["x0"] = min(L["x0"], w[0]); L["x1"] = max(L["x1"], w[2])
                 L["y0"] = min(L["y0"], w[1]); L["y1"] = max(L["y1"], w[3])
                 break
@@ -119,10 +119,19 @@ def entries_of(lines, mh, pboxes, W, H):
             host["lines"].append(L)
             host["x0"] = min(host["x0"], L["x0"]); host["x1"] = max(host["x1"], L["x1"]); host["y1"] = max(host["y1"], L["y1"])
         elif use_names and not start:
-            continue    # stray text outside any entry (headings, captions)
+            # a line fragment beside an entry (wide justified spacing split the line): attach to the entry whose
+            # vertical range holds it and whose right edge it continues; otherwise stray text (headings, captions)
+            cand = [e for e in ents if e["y0"] - 0.5 * mh <= L["cy"] <= e["y1"] + 1.2 * mh
+                    and e["x0"] - 6 * mh <= L["x0"] <= e["x1"] + 6 * mh and L["x0"] >= e["x0"]]
+            if cand:
+                e = min(cand, key=lambda e: abs(L["x0"] - e["x1"]))
+                e["lines"].append(L)
+                e["x0"] = min(e["x0"], L["x0"]); e["x1"] = max(e["x1"], L["x1"]); e["y1"] = max(e["y1"], L["y1"])
+            continue
         else:
             ents.append({"lines": [L], "x0": L["x0"], "x1": L["x1"], "y0": L["y0"], "y1": L["y1"]})
     for e in ents:
+        e["lines"] = [e["lines"][0]] + sorted(e["lines"][1:], key=lambda L: (round(L["cy"] / mh), L["x0"]))
         e["name_box"] = [e["lines"][0]["x0"], e["lines"][0]["y0"], e["lines"][0]["x1"], e["lines"][0]["y1"]]
         e["box"] = [e["x0"], e["y0"], e["x1"], e["y1"]]
         e["text"] = "\n".join(L["text"] for L in e["lines"])
@@ -225,24 +234,17 @@ def main():
             fc = crop(im, pb, s); fc.thumbnail((600, 600)); fp = od / "face" / f"{uid}.jpg"; fc.save(fp, quality=90)
             # unit image
             if e is not None:
-                cb = [max(0, e["box"][0] - 0.3 * mh), max(0, e["box"][1] - 0.3 * mh), min(W, e["box"][2] + 0.3 * mh),
-                      min(H, e["box"][3] + 0.3 * mh)]
-                ub = [min(pb[0], cb[0]), min(pb[1], cb[1]), max(pb[2], cb[2]), max(pb[3], cb[3])]
-                if (ub[2] - ub[0]) * (ub[3] - ub[1]) <= 3.0 * ((pb[2] - pb[0]) * (pb[3] - pb[1]) + (cb[2] - cb[0]) * (cb[3] - cb[1])):
-                    uim = crop(im, ub, s).copy(); d2 = ImageDraw.Draw(uim)
-                    d2.rectangle([(pb[0] - ub[0]) * s, (pb[1] - ub[1]) * s, (pb[2] - ub[0]) * s, (pb[3] - ub[1]) * s],
-                                 outline=(230, 0, 0), width=4)
-                    kind = "joint"
-                else:
-                    a, b = crop(im, pb, s).copy(), crop(im, cb, s)
-                    ImageDraw.Draw(a).rectangle([0, 0, a.size[0] - 1, a.size[1] - 1], outline=(230, 0, 0), width=4)
-                    hh = max(a.size[1], b.size[1])
-                    uim = Image.new("RGB", (a.size[0] + b.size[0] + 20, hh), "white")
-                    uim.paste(a, (0, 0)); uim.paste(b, (a.size[0] + 20, 0))
-                    kind = "side_by_side"
+                cb = [max(0, e["box"][0] - 1.5 * mh), max(0, e["box"][1] - 0.5 * mh), min(W, e["box"][2] + 2.5 * mh),
+                      min(H, e["box"][3] + 0.5 * mh)]
+                a_, b_ = crop(im, pb, s).copy(), crop(im, cb, s)
+                ImageDraw.Draw(a_).rectangle([0, 0, a_.size[0] - 1, a_.size[1] - 1], outline=(230, 0, 0), width=4)
+                hh = max(a_.size[1], b_.size[1])
+                uim = Image.new("RGB", (a_.size[0] + b_.size[0] + 20, hh), "white")
+                uim.paste(a_, (0, 0)); uim.paste(b_, (a_.size[0] + 20, 0))
+                kind = "side_by_side"
             else:
                 uim = crop(im, pb, s).copy(); kind = "portrait_only"
-            uim.thumbnail((1400, 1400)); up = od / "unit" / f"{uid}.jpg"; uim.save(up, quality=88)
+            uim.thumbnail((1800, 1800)); up = od / "unit" / f"{uid}.jpg"; uim.save(up, quality=88)
             units.append({"unit_id": uid, "book_id": book, "leaf": leaf, "face_number": k, "face_bbox": f["bbox"],
                           "face_score": f["score"], "portrait_box": [round(v) for v in pb],
                           "caption_box": [round(v) for v in e["box"]] if e else None,
