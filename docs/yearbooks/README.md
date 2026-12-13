@@ -8,7 +8,7 @@ outcome models.
   - one script per source writes `raw/<source>.csv` (common schema); `build_inventory.py` merges, dedupes
     cross-source mirrors, and writes `yearbooks_inventory.csv`, `summary_state_decade*.csv`, `summary.md`
   - parsing rules and hit rates: `docs/yearbooks/inventory_parsing.md`
-- Phase 2, pilot extraction (~20 books, 1920–1940): not started; waits for the owner's approval
+- Phase 2, pilot extraction (20 books, 1920–1940): done 2026-12-13, see `docs/yearbooks/pilot_phase2.md`; scripts `scripts/yearbooks/pilot/`, tables `data/yearbooks/pilot/`
 - Phase 3, linkage plan: `docs/yearbooks/linkage_plan.md` (to be written)
 
 Storage: yearbook pages, face crops and name-linked tables go to the repo's public Hugging Face dataset
