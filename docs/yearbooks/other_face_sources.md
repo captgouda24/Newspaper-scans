@@ -203,3 +203,7 @@ around 1920 give strong keys to the 1900–1940 censuses and to death records.
    age, which only the 931 digitized files give).
 3. Atlanta has a rich index but no digitized faces. McNeil Island has a small digitized photo set (about 2.6k).
    Alcatraz is essentially undigitized.
+
+## Status
+
+- 2026-12-13: the owner emailed NARA (API key / access for M1490). Awaiting reply. Until then, image enumeration can use the public AWS catalog export (`s3://nara-national-archives-catalog`, no key) or the per-roll URL pattern above.
