@@ -1,0 +1,131 @@
+{
+ "issue": "ML_txsn86088158_19081001e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 2187,
+   "ocr_real_words": 0.845,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.841,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth520077/m1/1"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2486,
+   "ocr_real_words": 0.505,
+   "ocr_clean": 0.897,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.463,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth520077/m1/2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3468,
+   "ocr_real_words": 0.552,
+   "ocr_clean": 0.914,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.515,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth520077/m1/3"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1665,
+   "ocr_real_words": 0.83,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.827,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth520077/m1/4"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "txsn86088158_19081001_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.252,
+    0.543,
+    0.364,
+    0.632
+   ],
+   "ocr_hint": "LOCAL MARKETS",
+   "distant_hint": false
+  },
+  {
+   "page_id": "txsn86088158_19081001_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.252,
+    0.681,
+    0.488,
+    0.831
+   ],
+   "ocr_hint": "LIVESTOCK\nFischer Bro will pay cash for and one half years\nFat steers 2 c per posed\nFat oows Sc\nYearlings 2 c\nCalves\nHogs\n3c\nGreen hides 6c and nearly every dra",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "tx",
+  "host": "texashistory.unt.edu",
+  "title_id": "txsn86088158",
+  "source_title_id": "sn86088158",
+  "source_title": "Brenham Evening Press",
+  "town": "Brenham",
+  "state": "Texas",
+  "source_issue": "Ptx_metapth520077_19081001",
+  "source_shard": "20261210-121009_00014",
+  "pages": [
+   1
+  ],
+  "page_urls": {
+   "1": "https://texashistory.unt.edu/iiif/ark:/67531/metapth520077/m1/1/full/max/0/default.jpg"
+  },
+  "lccn": "sn86088158",
+  "county": "Washington County",
+  "ark": "metapth520077",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00175,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

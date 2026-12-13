@@ -1,0 +1,104 @@
+{
+ "issue": "ML_sn85038121_18690916e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5327,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.901,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7217,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.926,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6042,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.907,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5531,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.859,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038121_18690916_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.737,
+    0.553,
+    0.87,
+    0.721
+   ],
+   "ocr_hint": "Corrected Weekly by HENKING, ALLEMONG & Co.\nWheat, per bushel. Red $ I 00 1 15\nWheat, \" \" White 120 1 30\nFlour, \" barrel, $ 5 50 8 00\nApples. \" \" Green 1 uu 200",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 2,
+  "regions_added": 0,
+  "cost_usd": 0.00468,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

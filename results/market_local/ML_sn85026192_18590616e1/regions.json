@@ -1,0 +1,107 @@
+{
+ "issue": "ML_sn85026192_18590616e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6206,
+   "ocr_real_words": 0.861,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.853,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7952,
+   "ocr_real_words": 0.807,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.794,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6193,
+   "ocr_real_words": 0.829,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.806,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8379,
+   "ocr_real_words": 0.7,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.679,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026192_18590616_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.188,
+    0.512,
+    0.358,
+    0.668
+   ],
+   "ocr_hint": "Markets.\nPEMtYSBuno. Flour, 7.50; Wlvat 1.40 to\n1.50.; Corn, 70; Potatoes, 50 to 75c; Butter,\n12c; Lard, 12ac; Hams, lie; Bacon, 9 to 10c.\nToledo. Flour, f 7.00",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00522,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   5,
+   6,
+   7
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
