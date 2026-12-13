@@ -1,0 +1,804 @@
+spec,sample,product,term,coef,se,N,towns,clusters,r2,r2_within,fml
+a_lin,buy:west_nc,pooled,r_chi,-0.011255,0.0058504,49214,193,162,0.97803,0.0080328,lp ~ r_chi | prod_ym
+a_log,buy:west_nc,pooled,lr_chi,-0.060084,0.022911,49214,193,162,0.97812,0.011988,lp ~ lr_chi | prod_ym
+a_crow_lin,buy:west_nc,pooled,c_chi,-0.012033,0.0065007,49214,193,162,0.97801,0.0069999,lp ~ c_chi | prod_ym
+a_crow_log,buy:west_nc,pooled,lc_chi,-0.057624,0.02314,49214,193,162,0.97809,0.010485,lp ~ lc_chi | prod_ym
+a_rail_and_crow,buy:west_nc,pooled,r_chi,-0.040271,0.025534,49214,193,162,0.97806,0.0091999,lp ~ r_chi + c_chi | prod_ym
+a_rail_and_crow,buy:west_nc,pooled,c_chi,0.033594,0.026745,49214,193,162,0.97806,0.0091999,lp ~ r_chi + c_chi | prod_ym
+a_lin,buy:west_nc,wheat,r_chi,-0.019848,0.0056601,7508,180,150,0.8492,0.039701,lp ~ r_chi | prod_ym
+a_log,buy:west_nc,wheat,lr_chi,-0.083403,0.025488,7508,180,150,0.84868,0.036371,lp ~ lr_chi | prod_ym
+a_lin,buy:west_nc,corn,r_chi,-0.024256,0.014399,8633,169,139,0.81667,0.026809,lp ~ r_chi | prod_ym
+a_log,buy:west_nc,corn,lr_chi,-0.13186,0.05438,8633,169,139,0.81936,0.041102,lp ~ lr_chi | prod_ym
+a_lin,buy:west_nc,oats,r_chi,-0.0023172,0.013283,7848,165,135,0.78216,0.00036988,lp ~ r_chi | prod_ym
+a_log,buy:west_nc,oats,lr_chi,-0.034518,0.051198,7848,165,135,0.78303,0.0043356,lp ~ lr_chi | prod_ym
+a_lin,buy:west_nc,hogs_live,r_chi,-0.012165,0.0042721,6540,154,122,0.9303,0.02594,lp ~ r_chi | prod_ym
+a_log,buy:west_nc,hogs_live,lr_chi,-0.053044,0.018036,6540,154,122,0.93039,0.027142,lp ~ lr_chi | prod_ym
+a_lin,buy:west_nc,cattle,r_chi,-0.0070226,0.0093941,4190,132,114,0.61745,0.0030599,lp ~ r_chi | prod_ym
+a_log,buy:west_nc,cattle,lr_chi,-0.025355,0.036839,4190,132,114,0.61716,0.0022811,lp ~ lr_chi | prod_ym
+a_lin,buy:west_nc,butter,r_chi,-0.022443,0.010748,5627,158,131,0.78648,0.035586,lp ~ r_chi | prod_ym
+a_log,buy:west_nc,butter,lr_chi,-0.11559,0.049486,5627,158,131,0.78909,0.047377,lp ~ lr_chi | prod_ym
+a_lin,buy:west_nc,eggs,r_chi,-0.013087,0.0048856,5765,154,127,0.88698,0.017249,lp ~ r_chi | prod_ym
+a_log,buy:west_nc,eggs,lr_chi,-0.066939,0.019774,5765,154,127,0.88759,0.022487,lp ~ lr_chi | prod_ym
+a_lin,buy:west_nc,potatoes,r_chi,0.040823,0.016526,3103,132,113,0.6921,0.035806,lp ~ r_chi | prod_ym
+a_log,buy:west_nc,potatoes,lr_chi,0.17722,0.071695,3103,132,113,0.69176,0.034736,lp ~ lr_chi | prod_ym
+a_lin_dec1870,buy:west_nc,export,r_chi,-0.00065566,0.011696,4775,50,50,0.96251,2.0234e-05,lp ~ r_chi | prod_ym
+a_lin_dec1870,buy:west_nc,local,r_chi,0.021756,0.012277,1224,37,37,0.87724,0.012468,lp ~ r_chi | prod_ym
+a_lin_dec1870,buy:west_nc,wheat,r_chi,0.0075537,0.018167,1208,48,48,0.48544,0.0032633,lp ~ r_chi | prod_ym
+a_lin_dec1870,buy:west_nc,corn,r_chi,0.0042495,0.020131,1155,45,45,0.53946,0.00045337,lp ~ r_chi | prod_ym
+a_lin_dec1870,buy:west_nc,hogs_live,r_chi,-0.021121,0.0038657,749,29,28,0.92873,0.081546,lp ~ r_chi | prod_ym
+a_lin_dec1870,buy:west_nc,butter,r_chi,0.026799,0.015534,443,36,36,0.6362,0.027394,lp ~ r_chi | prod_ym
+a_lin_dec1870,buy:west_nc,eggs,r_chi,0.0092442,0.017735,440,35,35,0.68884,0.0024566,lp ~ r_chi | prod_ym
+a_lin_dec1880,buy:west_nc,export,r_chi,-0.028964,0.010221,5254,77,74,0.97412,0.051273,lp ~ r_chi | prod_ym
+a_lin_dec1880,buy:west_nc,local,r_chi,0.011324,0.018084,1951,56,54,0.86716,0.0043926,lp ~ r_chi | prod_ym
+a_lin_dec1880,buy:west_nc,wheat,r_chi,-0.047311,0.0068087,1145,71,69,0.73379,0.18831,lp ~ r_chi | prod_ym
+a_lin_dec1880,buy:west_nc,corn,r_chi,-0.05409,0.021157,1229,61,58,0.6091,0.10925,lp ~ r_chi | prod_ym
+a_lin_dec1880,buy:west_nc,hogs_live,r_chi,-0.013257,0.0074377,975,54,51,0.7735,0.0307,lp ~ r_chi | prod_ym
+a_lin_dec1880,buy:west_nc,butter,r_chi,-0.018591,0.017946,658,52,50,0.52215,0.020277,lp ~ r_chi | prod_ym
+a_lin_dec1880,buy:west_nc,eggs,r_chi,0.0097568,0.013456,659,53,51,0.74846,0.0075282,lp ~ r_chi | prod_ym
+a_lin_dec1890,buy:west_nc,export,r_chi,-0.027326,0.020288,7165,116,101,0.97257,0.033903,lp ~ r_chi | prod_ym
+a_lin_dec1890,buy:west_nc,local,r_chi,0.0043661,0.011022,3433,82,70,0.91005,0.00071636,lp ~ r_chi | prod_ym
+a_lin_dec1890,buy:west_nc,wheat,r_chi,-0.033382,0.0082495,1428,107,93,0.72069,0.098498,lp ~ r_chi | prod_ym
+a_lin_dec1890,buy:west_nc,corn,r_chi,-0.043026,0.039964,1743,95,80,0.63608,0.050481,lp ~ r_chi | prod_ym
+a_lin_dec1890,buy:west_nc,hogs_live,r_chi,-0.015696,0.0063318,1342,84,70,0.78812,0.031904,lp ~ r_chi | prod_ym
+a_lin_dec1890,buy:west_nc,butter,r_chi,-0.02807,0.013252,1263,77,65,0.58803,0.044362,lp ~ r_chi | prod_ym
+a_lin_dec1890,buy:west_nc,eggs,r_chi,-0.013488,0.0081628,1259,74,62,0.80075,0.01346,lp ~ r_chi | prod_ym
+a_lin_dec1900,buy:west_nc,export,r_chi,-0.0092845,0.0086229,11025,99,79,0.98294,0.0091732,lp ~ r_chi | prod_ym
+a_lin_dec1900,buy:west_nc,local,r_chi,-0.0096185,0.0075056,4975,83,66,0.88635,0.0061826,lp ~ r_chi | prod_ym
+a_lin_dec1900,buy:west_nc,wheat,r_chi,-0.021495,0.0063526,2252,83,64,0.72777,0.06427,lp ~ r_chi | prod_ym
+a_lin_dec1900,buy:west_nc,corn,r_chi,-0.019816,0.015879,2739,91,72,0.68824,0.033639,lp ~ r_chi | prod_ym
+a_lin_dec1900,buy:west_nc,hogs_live,r_chi,-0.011132,0.0085385,2209,83,64,0.7039,0.024455,lp ~ r_chi | prod_ym
+a_lin_dec1900,buy:west_nc,butter,r_chi,-0.025569,0.018734,2004,83,66,0.49628,0.056042,lp ~ r_chi | prod_ym
+a_lin_dec1900,buy:west_nc,eggs,r_chi,-0.016507,0.0057648,2016,81,64,0.83152,0.039461,lp ~ r_chi | prod_ym
+a_lin_dec1910,buy:west_nc,export,r_chi,-0.0065192,0.0048857,6500,88,68,0.98871,0.0053001,lp ~ r_chi | prod_ym
+a_lin_dec1910,buy:west_nc,local,r_chi,-0.022634,0.0101,2912,80,62,0.92492,0.049659,lp ~ r_chi | prod_ym
+a_lin_dec1910,buy:west_nc,wheat,r_chi,-0.011193,0.005994,1475,72,56,0.93034,0.025541,lp ~ r_chi | prod_ym
+a_lin_dec1910,buy:west_nc,corn,r_chi,-0.0088985,0.0073638,1767,78,61,0.91981,0.0095495,lp ~ r_chi | prod_ym
+a_lin_dec1910,buy:west_nc,hogs_live,r_chi,-0.0051882,0.0034811,1265,75,57,0.91204,0.004955,lp ~ r_chi | prod_ym
+a_lin_dec1910,buy:west_nc,butter,r_chi,-0.025568,0.014211,1259,76,59,0.77992,0.057582,lp ~ r_chi | prod_ym
+a_lin_dec1910,buy:west_nc,eggs,r_chi,-0.022595,0.0092552,1391,75,58,0.91715,0.082058,lp ~ r_chi | prod_ym
+a_ny,buy:west_nc,pooled,r_ny,-0.016207,0.0069516,43183,186,156,0.97978,0.018423,lp ~ r_ny | prod_ym
+a_ny,buy:west_nc,wheat,r_ny,-0.028443,0.0045021,6308,171,142,0.88607,0.098288,lp ~ r_ny | prod_ym
+a_ny,buy:west_nc,corn,r_ny,-0.033742,0.016737,7488,163,134,0.84624,0.064002,lp ~ r_ny | prod_ym
+a_ny,buy:west_nc,oats,r_ny,-0.011584,0.017609,6776,160,131,0.79397,0.010326,lp ~ r_ny | prod_ym
+a_ny,buy:west_nc,hogs_live,r_ny,-0.012058,0.0047236,5787,151,119,0.92803,0.024664,lp ~ r_ny | prod_ym
+a_ny,buy:west_nc,cattle,r_ny,-0.0039469,0.010141,3613,126,108,0.63892,0.00090564,lp ~ r_ny | prod_ym
+a_ny,buy:west_nc,butter,r_ny,-0.023379,0.010964,5169,148,121,0.79646,0.041622,lp ~ r_ny | prod_ym
+a_ny,buy:west_nc,eggs,r_ny,-0.013577,0.0050592,5309,144,117,0.89799,0.021797,lp ~ r_ny | prod_ym
+a_ny,buy:west_nc,potatoes,r_ny,0.032494,0.017162,2733,124,105,0.68086,0.024522,lp ~ r_ny | prod_ym
+g_townFE,buy:west_nc,pooled,r_chi,-0.0011637,0.026626,49211,193,162,0.98151,4.3847e-07,lp ~ r_chi | prod_ym + town
+g_townFE_export_local,buy:west_nc,pooled,r_chi:C(export)[0],0.011532,0.027572,49211,193,162,0.98157,0.003281,lp ~ r_chi:C(export) | prod_ym + town
+g_townFE_export_local,buy:west_nc,pooled,r_chi:C(export)[1],-0.0034527,0.027089,49211,193,162,0.98157,0.003281,lp ~ r_chi:C(export) | prod_ym + town
+e_from1872,buy:west_nc,pooled,r_chi,-0.011165,0.0058777,48555,190,159,0.97808,0.0079681,lp ~ r_chi | prod_ym
+b_gap_cm,buy:west_nc,pooled,r_chi,-0.014664,0.0056164,42306,193,162,0.30656,0.011559,gap ~ r_chi | prod_cm
+b_gap_year_cm,buy:west_nc,pooled,r_chi,-0.014277,0.0059374,42305,193,162,0.43563,0.012052,gap ~ r_chi | prod_year + prod_cm
+b_gap_cm,buy:west_nc,wheat,r_chi,-0.026728,0.005809,7509,180,150,0.065241,0.060964,gap ~ r_chi | prod_cm
+b_gap_cm,buy:west_nc,corn,r_chi,-0.023478,0.013562,8633,169,139,0.032025,0.020812,gap ~ r_chi | prod_cm
+b_gap_cm,buy:west_nc,oats,r_chi,-0.0080939,0.015062,5610,139,112,0.010098,0.0045297,gap ~ r_chi | prod_cm
+b_gap_cm,buy:west_nc,hogs_live,r_chi,-0.0072959,0.004596,6542,154,122,0.015087,0.0074313,gap ~ r_chi | prod_cm
+b_gap_cm,buy:west_nc,cattle,r_chi,0.0016088,0.0099713,4226,132,114,0.029921,0.00012787,gap ~ r_chi | prod_cm
+b_gap_cm,buy:west_nc,butter,r_chi,-0.034073,0.013145,4058,119,97,0.076039,0.063805,gap ~ r_chi | prod_cm
+b_gap_cm,buy:west_nc,eggs,r_chi,-0.015499,0.0056474,3787,111,89,0.30286,0.020912,gap ~ r_chi | prod_cm
+b_gap_cm,buy:west_nc,potatoes,r_chi,0.028852,0.019399,1941,99,84,0.041487,0.013333,gap ~ r_chi | prod_cm
+c_near,buy:west_nc,pooled,r_near,0.0052376,0.01212,49214,193,162,0.97786,0.0004529,lp ~ r_near | prod_ym
+c_chi_and_near,buy:west_nc,pooled,r_chi,-0.01367,0.0049892,49214,193,162,0.9781,0.010983,lp ~ r_chi + r_near | prod_ym
+c_chi_and_near,buy:west_nc,pooled,r_near,0.01418,0.010681,49214,193,162,0.9781,0.010983,lp ~ r_chi + r_near | prod_ym
+c_chi_wagon,buy:west_nc,pooled,r_chi,-0.011451,0.0059076,49214,193,162,0.97804,0.0082362,lp ~ r_chi + wagon10 | prod_ym
+c_chi_wagon,buy:west_nc,pooled,wagon10,0.0055224,0.022343,49214,193,162,0.97804,0.0082362,lp ~ r_chi + wagon10 | prod_ym
+c_near_wagon,buy:west_nc,pooled,r_near,0.0051843,0.01247,49214,193,162,0.97786,0.00045552,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,buy:west_nc,pooled,wagon10,0.00062944,0.023169,49214,193,162,0.97786,0.00045552,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,buy:west_nc,wheat,r_near,-0.037064,0.0091551,7508,180,150,0.84978,0.043356,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,buy:west_nc,wheat,wagon10,-0.010133,0.010838,7508,180,150,0.84978,0.043356,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,buy:west_nc,corn,r_near,0.02236,0.028602,8633,169,139,0.81668,0.026867,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,buy:west_nc,corn,wagon10,0.066578,0.052302,8633,169,139,0.81668,0.026867,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,buy:west_nc,oats,r_near,0.01803,0.029252,7848,165,135,0.78887,0.031152,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,buy:west_nc,oats,wagon10,0.054084,0.031342,7848,165,135,0.78887,0.031152,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,buy:west_nc,hogs_live,r_near,0.0011108,0.0068824,6540,154,122,0.92976,0.01835,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,buy:west_nc,hogs_live,wagon10,-0.040103,0.0050057,6540,154,122,0.92976,0.01835,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,buy:west_nc,cattle,r_near,-0.033312,0.017785,4190,132,114,0.62928,0.033871,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,buy:west_nc,cattle,wagon10,-0.047451,0.014403,4190,132,114,0.62928,0.033871,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,buy:west_nc,butter,r_near,0.018462,0.013418,5627,158,131,0.78069,0.0094268,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,buy:west_nc,butter,wagon10,-0.02339,0.020093,5627,158,131,0.78069,0.0094268,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,buy:west_nc,eggs,r_near,0.0073786,0.0084993,5765,154,127,0.88553,0.0046066,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,buy:west_nc,eggs,wagon10,0.015685,0.01043,5765,154,127,0.88553,0.0046066,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,buy:west_nc,potatoes,r_near,0.039235,0.025136,3103,132,113,0.69281,0.038019,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,buy:west_nc,potatoes,wagon10,-0.094427,0.037646,3103,132,113,0.69281,0.038019,lp ~ r_near + wagon10 | prod_ym
+d_export_local,buy:west_nc,pooled,r_chi:C(export)[0],-0.004969,0.0061646,49214,193,162,0.97806,0.0090905,lp ~ r_chi:C(export) | prod_ym
+d_export_local,buy:west_nc,pooled,r_chi:C(export)[1],-0.013908,0.0078415,49214,193,162,0.97806,0.0090905,lp ~ r_chi:C(export) | prod_ym
+d_export_local_near,buy:west_nc,pooled,r_near:C(export)[0],0.015864,0.0089238,49214,193,162,0.97788,0.0012381,lp ~ r_near:C(export) | prod_ym
+d_export_local_near,buy:west_nc,pooled,r_near:C(export)[1],0.00076207,0.016293,49214,193,162,0.97788,0.0012381,lp ~ r_near:C(export) | prod_ym
+e_stateFE,buy:west_nc,pooled,r_chi,0.0068548,0.010551,49209,193,162,0.98111,0.00091487,lp ~ r_chi | prod_ym + prod_state
+e_stateFE,buy:west_nc,wheat,r_chi,-0.028948,0.005299,7508,180,150,0.87114,0.027659,lp ~ r_chi | prod_ym + prod_state
+e_stateFE,buy:west_nc,corn,r_chi,0.027336,0.025236,8633,169,139,0.85448,0.011546,lp ~ r_chi | prod_ym + prod_state
+e_stateFE,buy:west_nc,oats,r_chi,0.048346,0.02004,7848,165,135,0.82959,0.049644,lp ~ r_chi | prod_ym + prod_state
+e_stateFE,buy:west_nc,hogs_live,r_chi,-0.010336,0.0059367,6538,154,122,0.93087,0.0049675,lp ~ r_chi | prod_ym + prod_state
+e_stateFE,buy:west_nc,cattle,r_chi,0.010961,0.023904,4189,132,114,0.62681,0.0018049,lp ~ r_chi | prod_ym + prod_state
+e_stateFE,buy:west_nc,butter,r_chi,-0.0078544,0.016106,5627,158,131,0.79291,0.0012423,lp ~ r_chi | prod_ym + prod_state
+e_stateFE,buy:west_nc,eggs,r_chi,-0.00824,0.008907,5764,154,127,0.88927,0.0019599,lp ~ r_chi | prod_ym + prod_state
+e_stateFE,buy:west_nc,potatoes,r_chi,0.0055694,0.022888,3102,132,113,0.73887,0.00020183,lp ~ r_chi | prod_ym + prod_state
+e_stateFE_export_local,buy:west_nc,pooled,r_chi:C(export)[0],-0.0052995,0.011227,49209,193,162,0.98114,0.0021587,lp ~ r_chi:C(export) | prod_ym + prod_state
+e_stateFE_export_local,buy:west_nc,pooled,r_chi:C(export)[1],0.012111,0.012646,49209,193,162,0.98114,0.0021587,lp ~ r_chi:C(export) | prod_ym + prod_state
+e_no_stale,buy:west_nc,pooled,r_chi,-0.01232,0.0057116,46861,191,160,0.97864,0.0096345,lp ~ r_chi | prod_ym
+e_labelled_only,buy:west_nc,pooled,r_chi,-0.014,0.0073771,37057,193,162,0.97959,0.014095,lp ~ r_chi | prod_ym
+e_cluster_town,buy:west_nc,pooled,r_chi,-0.011255,0.0057741,49214,193,193,0.97803,0.0080328,lp ~ r_chi | prod_ym
+e_to1911,buy:west_nc,pooled,r_chi,-0.010838,0.006505,41970,183,155,0.97587,0.0070182,lp ~ r_chi | prod_ym
+e_gaez_base,buy:west_nc,pooled,r_chi,-0.0059706,0.0064478,38329,96,92,0.97805,0.0024309,lp ~ r_chi | prod_ym
+e_gaez_ctrl,buy:west_nc,pooled,r_chi,-0.041328,0.0084232,38329,96,92,0.97898,0.044773,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_ctrl,buy:west_nc,pooled,nccpi,-0.12823,0.14709,38329,96,92,0.97898,0.044773,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_ctrl,buy:west_nc,pooled,suit_corn,-0.0032458,0.0021332,38329,96,92,0.97898,0.044773,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_ctrl,buy:west_nc,pooled,suit_oats,-0.0058028,0.0033799,38329,96,92,0.97898,0.044773,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_base,buy:west_nc,wheat,r_chi,-0.01218,0.0061325,5748,87,83,0.83625,0.015468,lp ~ r_chi | prod_ym
+e_gaez_ctrl,buy:west_nc,wheat,r_chi,-0.039555,0.0086541,5748,87,83,0.84682,0.079038,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_ctrl,buy:west_nc,wheat,nccpi,-0.24415,0.10704,5748,87,83,0.84682,0.079038,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_ctrl,buy:west_nc,wheat,suit_corn,-0.0050313,0.0016575,5748,87,83,0.84682,0.079038,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_ctrl,buy:west_nc,wheat,suit_oats,0.0057526,0.0038884,5748,87,83,0.84682,0.079038,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_base,buy:west_nc,corn,r_chi,-0.015526,0.015504,6935,91,87,0.8101,0.011859,lp ~ r_chi | prod_ym
+e_gaez_ctrl,buy:west_nc,corn,r_chi,-0.085192,0.012782,6935,91,87,0.84623,0.19991,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_ctrl,buy:west_nc,corn,nccpi,-0.43206,0.18212,6935,91,87,0.84623,0.19991,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_ctrl,buy:west_nc,corn,suit_corn,-0.0038686,0.003719,6935,91,87,0.84623,0.19991,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_ctrl,buy:west_nc,corn,suit_oats,-0.014266,0.0064884,6935,91,87,0.84623,0.19991,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_base,buy:west_nc,oats,r_chi,0.0076913,0.014622,6116,83,79,0.78348,0.0044295,lp ~ r_chi | prod_ym
+e_gaez_ctrl,buy:west_nc,oats,r_chi,-0.055187,0.012849,6116,83,79,0.83671,0.24916,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_ctrl,buy:west_nc,oats,nccpi,-0.3544,0.1697,6116,83,79,0.83671,0.24916,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_ctrl,buy:west_nc,oats,suit_corn,-0.0026116,0.0028763,6116,83,79,0.83671,0.24916,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_ctrl,buy:west_nc,oats,suit_oats,-0.016017,0.0057059,6116,83,79,0.83671,0.24916,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+f_dollar_gap,buy:west_nc,wheat,r_chi,-0.01084,0.005067,7508,180,150,0.27137,0.015266,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1870,buy:west_nc,wheat,r_chi,0.015297,0.018774,1208,48,48,0.18822,0.01195,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1880,buy:west_nc,wheat,r_chi,-0.032993,0.0045762,1145,71,69,0.36036,0.18099,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1890,buy:west_nc,wheat,r_chi,-0.018226,0.0048544,1428,107,93,0.47,0.08318,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1900,buy:west_nc,wheat,r_chi,-0.013233,0.0043788,2252,83,64,0.26049,0.050088,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1910,buy:west_nc,wheat,r_chi,-0.0085387,0.0077829,1475,72,56,0.31165,0.0094608,dgap ~ r_chi | prod_ym
+f_dollar_gap,buy:west_nc,corn,r_chi,-0.0064931,0.0056441,8633,169,139,0.33368,0.010225,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1870,buy:west_nc,corn,r_chi,0.014267,0.0095082,1155,45,45,0.21108,0.026841,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1880,buy:west_nc,corn,r_chi,-0.016417,0.0074229,1229,61,58,0.33483,0.08498,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1890,buy:west_nc,corn,r_chi,-0.012929,0.013864,1743,95,80,0.22042,0.039735,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1900,buy:west_nc,corn,r_chi,-0.0084016,0.0070525,2739,91,72,0.17621,0.031057,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1910,buy:west_nc,corn,r_chi,-0.0032978,0.0054762,1767,78,61,0.49524,0.0018723,dgap ~ r_chi | prod_ym
+f_dollar_gap,buy:west_nc,oats,r_chi,-0.00078072,0.0050531,5609,139,112,0.25585,0.00046191,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1890,buy:west_nc,oats,r_chi,-0.0030771,0.0075255,1551,97,82,0.2266,0.0077914,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1900,buy:west_nc,oats,r_chi,0.0011476,0.0054716,2485,86,67,0.27626,0.0012276,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1910,buy:west_nc,oats,r_chi,-0.0023428,0.0033031,1573,70,53,0.20654,0.00276,dgap ~ r_chi | prod_ym
+f_dollar_gap,buy:west_nc,hogs_live,r_chi,-0.069473,0.031686,6540,154,122,0.30545,0.018694,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1870,buy:west_nc,hogs_live,r_chi,-0.072006,0.017236,749,29,28,0.49828,0.05507,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1880,buy:west_nc,hogs_live,r_chi,-0.060602,0.028343,975,54,51,0.4273,0.03929,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1890,buy:west_nc,hogs_live,r_chi,-0.064282,0.030017,1342,84,70,0.2206,0.030233,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1900,buy:west_nc,hogs_live,r_chi,-0.085641,0.070755,2209,83,64,0.097941,0.025135,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1910,buy:west_nc,hogs_live,r_chi,-0.04668,0.029453,1265,75,57,0.35175,0.0040266,dgap ~ r_chi | prod_ym
+f_dollar_gap,buy:west_nc,cattle,r_chi,-0.013681,0.032268,4190,132,114,0.61484,0.00085559,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1870,buy:west_nc,cattle,r_chi,-0.08391,0.05625,566,25,25,0.32292,0.038108,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1880,buy:west_nc,cattle,r_chi,-0.084638,0.049495,763,47,46,0.6236,0.035442,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1890,buy:west_nc,cattle,r_chi,-0.055163,0.051328,1101,79,69,0.38372,0.0182,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1900,buy:west_nc,cattle,r_chi,0.028815,0.032799,1340,58,51,0.43905,0.0049735,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1910,buy:west_nc,cattle,r_chi,0.12081,0.089055,420,47,43,0.47126,0.02231,dgap ~ r_chi | prod_ym
+a_lin,buy:east_nc,pooled,r_chi,0.022475,0.012719,31583,65,61,0.97786,0.0093148,lp ~ r_chi | prod_ym
+a_log,buy:east_nc,pooled,lr_chi,0.061373,0.030957,31583,65,61,0.97788,0.010081,lp ~ lr_chi | prod_ym
+a_crow_lin,buy:east_nc,pooled,c_chi,0.027391,0.015248,31583,65,61,0.97789,0.010732,lp ~ c_chi | prod_ym
+a_crow_log,buy:east_nc,pooled,lc_chi,0.052618,0.031624,31583,65,61,0.97784,0.008517,lp ~ lc_chi | prod_ym
+a_rail_and_crow,buy:east_nc,pooled,r_chi,-0.0020982,0.046037,31583,65,61,0.97789,0.010742,lp ~ r_chi + c_chi | prod_ym
+a_rail_and_crow,buy:east_nc,pooled,c_chi,0.029634,0.055622,31583,65,61,0.97789,0.010742,lp ~ r_chi + c_chi | prod_ym
+a_lin,buy:east_nc,wheat,r_chi,0.019153,0.0060255,5385,62,58,0.95235,0.033735,lp ~ r_chi | prod_ym
+a_log,buy:east_nc,wheat,lr_chi,0.047001,0.015058,5385,62,58,0.95209,0.028529,lp ~ lr_chi | prod_ym
+a_lin,buy:east_nc,corn,r_chi,0.058721,0.025457,5079,64,60,0.71688,0.033337,lp ~ r_chi | prod_ym
+a_log,buy:east_nc,corn,lr_chi,0.15305,0.066588,5079,64,60,0.71632,0.031428,lp ~ lr_chi | prod_ym
+a_lin,buy:east_nc,oats,r_chi,0.034359,0.016516,5401,61,57,0.83386,0.030627,lp ~ r_chi | prod_ym
+a_log,buy:east_nc,oats,lr_chi,0.093656,0.03895,5401,61,57,0.83391,0.030956,lp ~ lr_chi | prod_ym
+a_lin,buy:east_nc,hogs_live,r_chi,-0.042644,0.021382,2233,49,46,0.92071,0.061419,lp ~ r_chi | prod_ym
+a_log,buy:east_nc,hogs_live,lr_chi,-0.095621,0.059778,2233,49,46,0.91912,0.042583,lp ~ lr_chi | prod_ym
+a_lin,buy:east_nc,cattle,r_chi,-0.032102,0.028712,1810,45,42,0.77513,0.015188,lp ~ r_chi | prod_ym
+a_log,buy:east_nc,cattle,lr_chi,-0.056809,0.068364,1810,45,42,0.77339,0.0076013,lp ~ lr_chi | prod_ym
+a_lin,buy:east_nc,butter,r_chi,0.0086166,0.029031,4033,58,54,0.86046,0.0016107,lp ~ r_chi | prod_ym
+a_log,buy:east_nc,butter,lr_chi,0.023968,0.074365,4033,58,54,0.8605,0.0019068,lp ~ lr_chi | prod_ym
+a_lin,buy:east_nc,eggs,r_chi,0.017401,0.018132,4200,56,52,0.93197,0.010471,lp ~ r_chi | prod_ym
+a_log,buy:east_nc,eggs,lr_chi,0.047969,0.046243,4200,56,52,0.93208,0.011991,lp ~ lr_chi | prod_ym
+a_lin,buy:east_nc,potatoes,r_chi,0.048022,0.027935,3442,49,46,0.80526,0.018536,lp ~ r_chi | prod_ym
+a_log,buy:east_nc,potatoes,lr_chi,0.12533,0.055641,3442,49,46,0.80563,0.020373,lp ~ lr_chi | prod_ym
+a_lin_dec1870,buy:east_nc,export,r_chi,0.033414,0.01492,5398,36,35,0.96462,0.03279,lp ~ r_chi | prod_ym
+a_lin_dec1870,buy:east_nc,local,r_chi,0.024783,0.016878,2450,28,27,0.93533,0.014341,lp ~ r_chi | prod_ym
+a_lin_dec1870,buy:east_nc,wheat,r_chi,0.03221,0.0084107,1552,35,34,0.77969,0.092088,lp ~ r_chi | prod_ym
+a_lin_dec1870,buy:east_nc,corn,r_chi,0.087236,0.026944,1578,36,35,0.5707,0.13374,lp ~ r_chi | prod_ym
+a_lin_dec1870,buy:east_nc,hogs_live,r_chi,-0.057364,0.033009,501,21,21,0.77441,0.11862,lp ~ r_chi | prod_ym
+a_lin_dec1870,buy:east_nc,butter,r_chi,0.044678,0.023997,796,28,27,0.80465,0.069069,lp ~ r_chi | prod_ym
+a_lin_dec1870,buy:east_nc,eggs,r_chi,0.020966,0.026529,869,28,27,0.82244,0.015527,lp ~ r_chi | prod_ym
+a_lin_dec1880,buy:east_nc,export,r_chi,0.00098436,0.028731,3437,29,28,0.95899,1.8992e-05,lp ~ r_chi | prod_ym
+a_lin_dec1880,buy:east_nc,local,r_chi,-0.0093713,0.02211,1750,24,23,0.92349,0.0015325,lp ~ r_chi | prod_ym
+a_lin_dec1880,buy:east_nc,wheat,r_chi,0.0081431,0.011734,974,23,22,0.86538,0.0098513,lp ~ r_chi | prod_ym
+a_lin_dec1880,buy:east_nc,corn,r_chi,-0.00027542,0.074962,908,26,25,0.47148,5.9457e-07,lp ~ r_chi | prod_ym
+a_lin_dec1880,buy:east_nc,hogs_live,r_chi,-0.067125,0.014985,346,17,16,0.5348,0.14583,lp ~ r_chi | prod_ym
+a_lin_dec1880,buy:east_nc,butter,r_chi,-0.023751,0.029693,559,23,22,0.67092,0.010286,lp ~ r_chi | prod_ym
+a_lin_dec1880,buy:east_nc,eggs,r_chi,-0.0061371,0.029659,642,22,21,0.83267,0.0011661,lp ~ r_chi | prod_ym
+a_lin_dec1890,buy:east_nc,export,r_chi,0.043533,0.024588,3079,22,22,0.97538,0.033288,lp ~ r_chi | prod_ym
+a_lin_dec1890,buy:east_nc,local,r_chi,0.01548,0.037812,2084,18,18,0.92366,0.0030044,lp ~ r_chi | prod_ym
+a_lin_dec1890,buy:east_nc,wheat,r_chi,0.0059611,0.0068263,847,20,20,0.95028,0.0053415,lp ~ r_chi | prod_ym
+a_lin_dec1890,buy:east_nc,corn,r_chi,0.10675,0.072186,810,20,20,0.56396,0.084085,lp ~ r_chi | prod_ym
+a_lin_dec1890,buy:east_nc,hogs_live,r_chi,-0.0070912,0.0080066,202,10,10,0.86623,0.014495,lp ~ r_chi | prod_ym
+a_lin_dec1890,buy:east_nc,butter,r_chi,-0.024989,0.063867,695,17,17,0.62211,0.011224,lp ~ r_chi | prod_ym
+a_lin_dec1890,buy:east_nc,eggs,r_chi,-0.0056696,0.031831,697,17,17,0.8643,0.0011114,lp ~ r_chi | prod_ym
+a_lin_dec1900,buy:east_nc,export,r_chi,0.011628,0.020228,3624,22,21,0.98194,0.0029274,lp ~ r_chi | prod_ym
+a_lin_dec1900,buy:east_nc,local,r_chi,0.065068,0.029248,2400,21,20,0.93024,0.061284,lp ~ r_chi | prod_ym
+a_lin_dec1900,buy:east_nc,wheat,r_chi,0.005929,0.009095,900,21,20,0.84891,0.0022276,lp ~ r_chi | prod_ym
+a_lin_dec1900,buy:east_nc,corn,r_chi,0.042637,0.044313,910,22,21,0.54741,0.02353,lp ~ r_chi | prod_ym
+a_lin_dec1900,buy:east_nc,hogs_live,r_chi,-0.0029976,0.0093447,427,17,16,0.70291,0.00042912,lp ~ r_chi | prod_ym
+a_lin_dec1900,buy:east_nc,butter,r_chi,0.026503,0.064681,822,21,20,0.61255,0.013045,lp ~ r_chi | prod_ym
+a_lin_dec1900,buy:east_nc,eggs,r_chi,0.046971,0.027438,824,20,19,0.89262,0.090296,lp ~ r_chi | prod_ym
+a_lin_dec1910,buy:east_nc,export,r_chi,0.0066413,0.034977,4370,25,23,0.98333,0.00032136,lp ~ r_chi | prod_ym
+a_lin_dec1910,buy:east_nc,local,r_chi,0.017559,0.017883,2991,23,21,0.93098,0.0038224,lp ~ r_chi | prod_ym
+a_lin_dec1910,buy:east_nc,wheat,r_chi,0.013174,0.018278,1112,23,21,0.97672,0.008486,lp ~ r_chi | prod_ym
+a_lin_dec1910,buy:east_nc,corn,r_chi,0.0086029,0.10917,873,22,20,0.74312,0.00019616,lp ~ r_chi | prod_ym
+a_lin_dec1910,buy:east_nc,hogs_live,r_chi,-0.015575,0.042263,757,19,17,0.90276,0.003053,lp ~ r_chi | prod_ym
+a_lin_dec1910,buy:east_nc,butter,r_chi,-0.011604,0.037165,1161,22,20,0.83019,0.0025571,lp ~ r_chi | prod_ym
+a_lin_dec1910,buy:east_nc,eggs,r_chi,0.02433,0.017587,1168,22,20,0.93438,0.019404,lp ~ r_chi | prod_ym
+a_ny,buy:east_nc,pooled,r_ny,-0.027719,0.010681,24558,59,56,0.97968,0.019107,lp ~ r_ny | prod_ym
+a_ny,buy:east_nc,wheat,r_ny,-0.0099261,0.0049132,4044,55,52,0.96628,0.015966,lp ~ r_ny | prod_ym
+a_ny,buy:east_nc,corn,r_ny,-0.041881,0.033294,3699,56,53,0.74821,0.021462,lp ~ r_ny | prod_ym
+a_ny,buy:east_nc,oats,r_ny,0.0080797,0.01715,4045,54,51,0.88009,0.0032449,lp ~ r_ny | prod_ym
+a_ny,buy:east_nc,hogs_live,r_ny,0.010086,0.016415,1767,42,39,0.9279,0.0027521,lp ~ r_ny | prod_ym
+a_ny,buy:east_nc,cattle,r_ny,0.040136,0.035489,1569,38,35,0.78635,0.022594,lp ~ r_ny | prod_ym
+a_ny,buy:east_nc,butter,r_ny,-0.052303,0.02187,3318,50,47,0.87909,0.084734,lp ~ r_ny | prod_ym
+a_ny,buy:east_nc,eggs,r_ny,-0.039085,0.010067,3397,48,45,0.94412,0.085337,lp ~ r_ny | prod_ym
+a_ny,buy:east_nc,potatoes,r_ny,-0.087464,0.027629,2719,40,38,0.82037,0.080782,lp ~ r_ny | prod_ym
+g_townFE,buy:east_nc,pooled,r_chi,-0.0032931,0.074127,31583,65,61,0.98083,7.988e-07,lp ~ r_chi | prod_ym + town
+g_townFE_export_local,buy:east_nc,pooled,r_chi:C(export)[0],-0.0036959,0.079438,31583,65,61,0.98083,1.9593e-06,lp ~ r_chi:C(export) | prod_ym + town
+g_townFE_export_local,buy:east_nc,pooled,r_chi:C(export)[1],-0.0031664,0.072864,31583,65,61,0.98083,1.9593e-06,lp ~ r_chi:C(export) | prod_ym + town
+e_from1872,buy:east_nc,pooled,r_chi,0.021793,0.013125,30189,60,56,0.97806,0.0086243,lp ~ r_chi | prod_ym
+b_gap_cm,buy:east_nc,pooled,r_chi,0.037224,0.013974,23485,65,61,0.38177,0.020156,gap ~ r_chi | prod_cm
+b_gap_year_cm,buy:east_nc,pooled,r_chi,0.022953,0.013228,23485,65,61,0.48437,0.007468,gap ~ r_chi | prod_year + prod_cm
+b_gap_cm,buy:east_nc,wheat,r_chi,0.045772,0.0082739,5389,62,58,0.12036,0.10001,gap ~ r_chi | prod_cm
+b_gap_cm,buy:east_nc,corn,r_chi,0.067748,0.027556,5083,64,60,0.053797,0.043668,gap ~ r_chi | prod_cm
+b_gap_cm,buy:east_nc,oats,r_chi,0.03923,0.019006,2849,34,32,0.040375,0.027118,gap ~ r_chi | prod_cm
+b_gap_cm,buy:east_nc,hogs_live,r_chi,-0.032234,0.014988,2293,49,46,0.034222,0.028751,gap ~ r_chi | prod_cm
+b_gap_cm,buy:east_nc,cattle,r_chi,0.021121,0.026198,1891,45,42,0.017159,0.0067498,gap ~ r_chi | prod_cm
+b_gap_cm,buy:east_nc,butter,r_chi,0.0072428,0.057036,2124,30,29,0.071784,0.00069163,gap ~ r_chi | prod_cm
+b_gap_cm,buy:east_nc,eggs,r_chi,0.02328,0.025409,1909,28,27,0.2589,0.014197,gap ~ r_chi | prod_cm
+b_gap_cm,buy:east_nc,potatoes,r_chi,0.097381,0.033403,1947,29,28,0.072953,0.037043,gap ~ r_chi | prod_cm
+c_near,buy:east_nc,pooled,r_near,0.026754,0.019531,31583,65,61,0.97785,0.0087423,lp ~ r_near | prod_ym
+c_chi_and_near,buy:east_nc,pooled,r_chi,0.015201,0.016438,31583,65,61,0.97792,0.011803,lp ~ r_chi + r_near | prod_ym
+c_chi_and_near,buy:east_nc,pooled,r_near,0.016842,0.025115,31583,65,61,0.97792,0.011803,lp ~ r_chi + r_near | prod_ym
+c_chi_wagon,buy:east_nc,pooled,r_chi,0.022646,0.012904,31583,65,61,0.97786,0.0093707,lp ~ r_chi + wagon10 | prod_ym
+c_chi_wagon,buy:east_nc,pooled,wagon10,-0.007326,0.018578,31583,65,61,0.97786,0.0093707,lp ~ r_chi + wagon10 | prod_ym
+c_near_wagon,buy:east_nc,pooled,r_near,0.027135,0.019785,31583,65,61,0.97785,0.0088462,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,buy:east_nc,pooled,wagon10,-0.010027,0.017042,31583,65,61,0.97785,0.0088462,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,buy:east_nc,wheat,r_near,0.015364,0.0073673,5385,62,58,0.95141,0.014708,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,buy:east_nc,wheat,wagon10,-0.00083797,0.015044,5385,62,58,0.95141,0.014708,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,buy:east_nc,corn,r_near,0.063522,0.037347,5079,64,60,0.71493,0.026669,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,buy:east_nc,corn,wagon10,0.0077288,0.03935,5079,64,60,0.71493,0.026669,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,buy:east_nc,oats,r_near,0.079322,0.029529,5401,61,57,0.84853,0.11623,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,buy:east_nc,oats,wagon10,-0.050356,0.028279,5401,61,57,0.84853,0.11623,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,buy:east_nc,hogs_live,r_near,-0.035928,0.021404,2233,49,46,0.91933,0.04515,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,buy:east_nc,hogs_live,wagon10,-0.070103,0.064111,2233,49,46,0.91933,0.04515,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,buy:east_nc,cattle,r_near,0.0063365,0.049717,1810,45,42,0.77179,0.00058386,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,buy:east_nc,cattle,wagon10,-0.0294,0.096516,1810,45,42,0.77179,0.00058386,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,buy:east_nc,butter,r_near,0.023316,0.040883,4033,58,54,0.86114,0.0064608,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,buy:east_nc,butter,wagon10,0.0010921,0.027503,4033,58,54,0.86114,0.0064608,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,buy:east_nc,eggs,r_near,0.038719,0.02467,4200,56,52,0.93325,0.029105,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,buy:east_nc,eggs,wagon10,0.00030629,0.016908,4200,56,52,0.93325,0.029105,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,buy:east_nc,potatoes,r_near,-0.055681,0.040091,3442,49,46,0.80421,0.01322,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,buy:east_nc,potatoes,wagon10,0.022532,0.02387,3442,49,46,0.80421,0.01322,lp ~ r_near + wagon10 | prod_ym
+d_export_local,buy:east_nc,pooled,r_chi:C(export)[0],0.023029,0.017578,31583,65,61,0.97786,0.0093179,lp ~ r_chi:C(export) | prod_ym
+d_export_local,buy:east_nc,pooled,r_chi:C(export)[1],0.022172,0.013909,31583,65,61,0.97786,0.0093179,lp ~ r_chi:C(export) | prod_ym
+d_export_local_near,buy:east_nc,pooled,r_near:C(export)[0],0.0071892,0.028335,31583,65,61,0.97789,0.010677,lp ~ r_near:C(export) | prod_ym
+d_export_local_near,buy:east_nc,pooled,r_near:C(export)[1],0.034851,0.02207,31583,65,61,0.97789,0.010677,lp ~ r_near:C(export) | prod_ym
+e_stateFE,buy:east_nc,pooled,r_chi,0.020471,0.012802,31583,65,61,0.97868,0.0066827,lp ~ r_chi | prod_ym + prod_state
+e_stateFE,buy:east_nc,wheat,r_chi,0.01794,0.0059743,5385,62,58,0.95255,0.025393,lp ~ r_chi | prod_ym + prod_state
+e_stateFE,buy:east_nc,corn,r_chi,0.061349,0.02926,5079,64,60,0.71718,0.029898,lp ~ r_chi | prod_ym + prod_state
+e_stateFE,buy:east_nc,oats,r_chi,0.043859,0.014094,5401,61,57,0.84361,0.045972,lp ~ r_chi | prod_ym + prod_state
+e_stateFE,buy:east_nc,hogs_live,r_chi,-0.04194,0.02354,2233,49,46,0.92092,0.054154,lp ~ r_chi | prod_ym + prod_state
+e_stateFE,buy:east_nc,cattle,r_chi,-0.02317,0.038303,1810,45,42,0.77615,0.0063595,lp ~ r_chi | prod_ym + prod_state
+e_stateFE,buy:east_nc,butter,r_chi,0.013538,0.027523,4033,58,54,0.86107,0.0032136,lp ~ r_chi | prod_ym + prod_state
+e_stateFE,buy:east_nc,eggs,r_chi,0.018758,0.0158,4200,56,52,0.932,0.0098185,lp ~ r_chi | prod_ym + prod_state
+e_stateFE,buy:east_nc,potatoes,r_chi,-0.0030963,0.021446,3442,49,46,0.82812,6.769e-05,lp ~ r_chi | prod_ym + prod_state
+e_stateFE_export_local,buy:east_nc,pooled,r_chi:C(export)[0],0.010914,0.017021,31583,65,61,0.9787,0.0074232,lp ~ r_chi:C(export) | prod_ym + prod_state
+e_stateFE_export_local,buy:east_nc,pooled,r_chi:C(export)[1],0.02533,0.014521,31583,65,61,0.9787,0.0074232,lp ~ r_chi:C(export) | prod_ym + prod_state
+e_no_stale,buy:east_nc,pooled,r_chi,0.024766,0.012738,29570,65,61,0.97857,0.011243,lp ~ r_chi | prod_ym
+e_labelled_only,buy:east_nc,pooled,r_chi,0.022186,0.012921,25666,65,61,0.97901,0.0093913,lp ~ r_chi | prod_ym
+e_cluster_town,buy:east_nc,pooled,r_chi,0.022475,0.011914,31583,65,65,0.97786,0.0093148,lp ~ r_chi | prod_ym
+e_to1911,buy:east_nc,pooled,r_chi,0.023897,0.013958,25632,60,57,0.9744,0.011563,lp ~ r_chi | prod_ym
+e_gaez_base,buy:east_nc,pooled,r_chi,0.020401,0.013203,31102,60,56,0.97802,0.0072312,lp ~ r_chi | prod_ym
+e_gaez_ctrl,buy:east_nc,pooled,r_chi,-0.0025976,0.014346,31102,60,56,0.97908,0.055354,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_ctrl,buy:east_nc,pooled,nccpi,-0.20704,0.13641,31102,60,56,0.97908,0.055354,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_ctrl,buy:east_nc,pooled,suit_corn,0.016825,0.0032636,31102,60,56,0.97908,0.055354,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_ctrl,buy:east_nc,pooled,suit_oats,-0.0046607,0.001087,31102,60,56,0.97908,0.055354,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_base,buy:east_nc,wheat,r_chi,0.017717,0.0062796,5301,57,53,0.95367,0.027427,lp ~ r_chi | prod_ym
+e_gaez_ctrl,buy:east_nc,wheat,r_chi,0.015431,0.006598,5301,57,53,0.9552,0.059596,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_ctrl,buy:east_nc,wheat,nccpi,-0.00036996,0.056132,5301,57,53,0.9552,0.059596,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_ctrl,buy:east_nc,wheat,suit_corn,0.0069285,0.0021097,5301,57,53,0.9552,0.059596,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_ctrl,buy:east_nc,wheat,suit_oats,-0.0024947,0.00082309,5301,57,53,0.9552,0.059596,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_base,buy:east_nc,corn,r_chi,0.057481,0.028435,4995,59,55,0.71675,0.02958,lp ~ r_chi | prod_ym
+e_gaez_ctrl,buy:east_nc,corn,r_chi,-0.016506,0.053451,4995,59,55,0.73779,0.10167,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_ctrl,buy:east_nc,corn,nccpi,-0.68049,0.35148,4995,59,55,0.73779,0.10167,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_ctrl,buy:east_nc,corn,suit_corn,0.022711,0.012676,4995,59,55,0.73779,0.10167,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_ctrl,buy:east_nc,corn,suit_oats,-0.0039938,0.0050209,4995,59,55,0.73779,0.10167,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_base,buy:east_nc,oats,r_chi,0.030162,0.017501,5329,56,52,0.83582,0.022939,lp ~ r_chi | prod_ym
+e_gaez_ctrl,buy:east_nc,oats,r_chi,-0.0087314,0.024058,5329,56,52,0.86486,0.19575,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_ctrl,buy:east_nc,oats,nccpi,-0.41214,0.21036,5329,56,52,0.86486,0.19575,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_ctrl,buy:east_nc,oats,suit_corn,0.016085,0.0054628,5329,56,52,0.86486,0.19575,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_ctrl,buy:east_nc,oats,suit_oats,-0.0063616,0.0026194,5329,56,52,0.86486,0.19575,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+f_dollar_gap,buy:east_nc,wheat,r_chi,0.022828,0.006825,5385,62,58,0.64041,0.036901,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1870,buy:east_nc,wheat,r_chi,0.040929,0.01023,1552,35,34,0.55372,0.097543,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1880,buy:east_nc,wheat,r_chi,0.0062638,0.011951,974,23,22,0.48454,0.0061004,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1890,buy:east_nc,wheat,r_chi,0.0048235,0.0047024,847,20,20,0.74295,0.0070449,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1900,buy:east_nc,wheat,r_chi,0.0057869,0.0056169,900,21,20,0.45574,0.0051242,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1910,buy:east_nc,wheat,r_chi,0.016356,0.023592,1112,23,21,0.4375,0.0052826,dgap ~ r_chi | prod_ym
+f_dollar_gap,buy:east_nc,corn,r_chi,0.02651,0.011881,5079,64,60,0.23064,0.017551,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1870,buy:east_nc,corn,r_chi,0.03915,0.014644,1578,36,35,0.30022,0.095863,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1880,buy:east_nc,corn,r_chi,0.021494,0.02831,908,26,25,0.2688,0.020955,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1890,buy:east_nc,corn,r_chi,0.035371,0.025378,810,20,20,0.31141,0.072873,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1900,buy:east_nc,corn,r_chi,0.020519,0.024292,910,22,21,0.24514,0.020059,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1910,buy:east_nc,corn,r_chi,-0.055315,0.092624,873,22,20,0.18853,0.0078955,dgap ~ r_chi | prod_ym
+f_dollar_gap,buy:east_nc,oats,r_chi,0.013419,0.0066815,2845,34,32,0.38944,0.028345,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1890,buy:east_nc,oats,r_chi,-0.0019374,0.0049595,822,19,19,0.42358,0.0018012,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1900,buy:east_nc,oats,r_chi,0.021288,0.0074039,897,20,19,0.41891,0.11322,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1910,buy:east_nc,oats,r_chi,0.020622,0.017463,1126,22,20,0.32395,0.026463,dgap ~ r_chi | prod_ym
+f_dollar_gap,buy:east_nc,hogs_live,r_chi,-0.20745,0.10801,2233,49,46,0.47283,0.029808,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1870,buy:east_nc,hogs_live,r_chi,-0.27899,0.16116,501,21,21,0.39925,0.097439,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1880,buy:east_nc,hogs_live,r_chi,-0.34257,0.068056,346,17,16,0.49962,0.094455,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1890,buy:east_nc,hogs_live,r_chi,-0.029109,0.029541,202,10,10,0.73176,0.017753,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1900,buy:east_nc,hogs_live,r_chi,-0.035167,0.053239,427,17,16,0.41573,0.0021319,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1910,buy:east_nc,hogs_live,r_chi,-0.015147,0.41784,757,19,17,0.4807,2.9468e-05,dgap ~ r_chi | prod_ym
+f_dollar_gap,buy:east_nc,cattle,r_chi,-0.12533,0.10898,1810,45,42,0.79746,0.012774,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1870,buy:east_nc,cattle,r_chi,-0.19713,0.12748,231,14,14,0.4127,0.13566,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1880,buy:east_nc,cattle,r_chi,-0.22567,0.067712,189,13,12,0.78791,0.15752,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1890,buy:east_nc,cattle,r_chi,0.32453,0.2475,398,15,15,0.3333,0.088996,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1900,buy:east_nc,cattle,r_chi,-0.38501,0.19211,490,17,16,0.51407,0.14859,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1910,buy:east_nc,cattle,r_chi,-0.32911,0.39691,502,18,16,0.78621,0.019598,dgap ~ r_chi | prod_ym
+a_lin,buy:all_us,pooled,r_chi,0.0034781,0.004914,86784,500,444,0.96336,0.001069,lp ~ r_chi | prod_ym
+a_log,buy:all_us,pooled,lr_chi,-0.014055,0.021006,86784,500,444,0.96335,0.00081555,lp ~ lr_chi | prod_ym
+a_crow_lin,buy:all_us,pooled,c_chi,-0.0029631,0.0057435,86784,500,444,0.96334,0.00050963,lp ~ c_chi | prod_ym
+a_crow_log,buy:all_us,pooled,lc_chi,-0.029728,0.019409,86784,500,444,0.96345,0.003652,lp ~ lc_chi | prod_ym
+a_rail_and_crow,buy:all_us,pooled,r_chi,0.10815,0.014459,86784,500,444,0.96537,0.056075,lp ~ r_chi + c_chi | prod_ym
+a_rail_and_crow,buy:all_us,pooled,c_chi,-0.13277,0.016968,86784,500,444,0.96537,0.056075,lp ~ r_chi + c_chi | prod_ym
+a_lin,buy:all_us,wheat,r_chi,-0.013434,0.0050184,14095,406,353,0.79044,0.028147,lp ~ r_chi | prod_ym
+a_log,buy:all_us,wheat,lr_chi,-0.08628,0.022459,14095,406,353,0.79554,0.051803,lp ~ lr_chi | prod_ym
+a_lin,buy:all_us,corn,r_chi,0.017936,0.0091653,15330,423,373,0.64355,0.016558,lp ~ r_chi | prod_ym
+a_log,buy:all_us,corn,lr_chi,0.024344,0.042474,15330,423,373,0.63806,0.0014176,lp ~ lr_chi | prod_ym
+a_lin,buy:all_us,oats,r_chi,0.010478,0.006581,14572,401,350,0.66718,0.010978,lp ~ r_chi | prod_ym
+a_log,buy:all_us,oats,lr_chi,0.0090867,0.032543,14572,401,350,0.6636,0.00034906,lp ~ lr_chi | prod_ym
+a_lin,buy:all_us,hogs_live,r_chi,0.0044762,0.0103,9045,262,225,0.88751,0.0038645,lp ~ r_chi | prod_ym
+a_log,buy:all_us,hogs_live,lr_chi,-0.0058222,0.0348,9045,262,225,0.88711,0.00032468,lp ~ lr_chi | prod_ym
+a_lin,buy:all_us,cattle,r_chi,-0.0074535,0.0055451,6232,239,215,0.65564,0.005558,lp ~ r_chi | prod_ym
+a_log,buy:all_us,cattle,lr_chi,-0.034957,0.02672,6232,239,215,0.65592,0.0063763,lp ~ lr_chi | prod_ym
+a_lin,buy:all_us,butter,r_chi,-0.0012764,0.0053651,10106,329,289,0.76932,0.00018849,lp ~ r_chi | prod_ym
+a_log,buy:all_us,butter,lr_chi,-0.032857,0.022481,10106,329,289,0.77072,0.0062415,lp ~ lr_chi | prod_ym
+a_lin,buy:all_us,eggs,r_chi,-0.011287,0.0042412,10472,328,288,0.85998,0.01838,lp ~ r_chi | prod_ym
+a_log,buy:all_us,eggs,lr_chi,-0.078242,0.014738,10472,328,288,0.86348,0.042894,lp ~ lr_chi | prod_ym
+a_lin,buy:all_us,potatoes,r_chi,0.024028,0.009509,6932,268,241,0.66551,0.02387,lp ~ r_chi | prod_ym
+a_log,buy:all_us,potatoes,lr_chi,0.12281,0.045319,6932,268,241,0.66778,0.030511,lp ~ lr_chi | prod_ym
+a_lin_dec1870,buy:all_us,export,r_chi,0.048127,0.0077694,12630,187,181,0.91834,0.15617,lp ~ r_chi | prod_ym
+a_lin_dec1870,buy:all_us,local,r_chi,0.033624,0.0058863,4263,110,109,0.86647,0.067996,lp ~ r_chi | prod_ym
+a_lin_dec1870,buy:all_us,wheat,r_chi,0.02274,0.0082277,3391,156,151,0.40614,0.048969,lp ~ r_chi | prod_ym
+a_lin_dec1870,buy:all_us,corn,r_chi,0.069175,0.0082421,3642,170,165,0.46532,0.2303,lp ~ r_chi | prod_ym
+a_lin_dec1870,buy:all_us,hogs_live,r_chi,0.039295,0.021863,1358,62,61,0.75138,0.18182,lp ~ r_chi | prod_ym
+a_lin_dec1870,buy:all_us,butter,r_chi,0.050151,0.0067841,1442,104,103,0.67581,0.22149,lp ~ r_chi | prod_ym
+a_lin_dec1870,buy:all_us,eggs,r_chi,0.023931,0.0086098,1522,104,103,0.65904,0.045061,lp ~ r_chi | prod_ym
+a_lin_dec1880,buy:all_us,export,r_chi,-0.0011513,0.0088624,10073,212,200,0.93879,9.5264e-05,lp ~ r_chi | prod_ym
+a_lin_dec1880,buy:all_us,local,r_chi,0.011191,0.0083765,4041,122,119,0.86017,0.0093323,lp ~ r_chi | prod_ym
+a_lin_dec1880,buy:all_us,wheat,r_chi,-0.019538,0.0085305,2514,171,160,0.54162,0.048039,lp ~ r_chi | prod_ym
+a_lin_dec1880,buy:all_us,corn,r_chi,0.016428,0.013886,2610,174,162,0.40861,0.011181,lp ~ r_chi | prod_ym
+a_lin_dec1880,buy:all_us,hogs_live,r_chi,-0.0065443,0.012449,1365,90,86,0.57227,0.0072557,lp ~ r_chi | prod_ym
+a_lin_dec1880,buy:all_us,butter,r_chi,0.008485,0.010078,1336,114,111,0.48175,0.0077377,lp ~ r_chi | prod_ym
+a_lin_dec1880,buy:all_us,eggs,r_chi,0.0036879,0.0076323,1433,115,112,0.6994,0.0018068,lp ~ r_chi | prod_ym
+a_lin_dec1890,buy:all_us,export,r_chi,-0.016356,0.0060242,10615,223,203,0.96129,0.02944,lp ~ r_chi | prod_ym
+a_lin_dec1890,buy:all_us,local,r_chi,-7.7263e-05,0.0059751,5686,141,128,0.89143,5.5029e-07,lp ~ r_chi | prod_ym
+a_lin_dec1890,buy:all_us,wheat,r_chi,-0.023569,0.0068459,2351,174,156,0.63034,0.13669,lp ~ r_chi | prod_ym
+a_lin_dec1890,buy:all_us,corn,r_chi,-0.024344,0.01731,2662,172,153,0.52075,0.02687,lp ~ r_chi | prod_ym
+a_lin_dec1890,buy:all_us,hogs_live,r_chi,-0.0044508,0.0041405,1616,115,101,0.74993,0.0055146,lp ~ r_chi | prod_ym
+a_lin_dec1890,buy:all_us,butter,r_chi,-0.00929,0.0082081,2019,132,119,0.50861,0.011328,lp ~ r_chi | prod_ym
+a_lin_dec1890,buy:all_us,eggs,r_chi,-0.0126,0.0074337,2026,132,119,0.76216,0.028118,lp ~ r_chi | prod_ym
+a_lin_dec1900,buy:all_us,export,r_chi,-0.021357,0.0061764,14785,158,137,0.97821,0.058091,lp ~ r_chi | prod_ym
+a_lin_dec1900,buy:all_us,local,r_chi,-0.0089743,0.0052227,7477,129,110,0.88335,0.0078008,lp ~ r_chi | prod_ym
+a_lin_dec1900,buy:all_us,wheat,r_chi,-0.036364,0.0050577,3188,128,108,0.71302,0.24065,lp ~ r_chi | prod_ym
+a_lin_dec1900,buy:all_us,corn,r_chi,-0.037736,0.013498,3679,136,116,0.59896,0.10831,lp ~ r_chi | prod_ym
+a_lin_dec1900,buy:all_us,hogs_live,r_chi,-0.0074439,0.0046781,2655,113,93,0.68287,0.01499,lp ~ r_chi | prod_ym
+a_lin_dec1900,buy:all_us,butter,r_chi,-0.016209,0.0079809,2857,123,105,0.49625,0.034922,lp ~ r_chi | prod_ym
+a_lin_dec1900,buy:all_us,eggs,r_chi,-0.021259,0.0051817,2881,123,104,0.80084,0.084159,lp ~ r_chi | prod_ym
+a_lin_dec1910,buy:all_us,export,r_chi,-0.0083024,0.0047493,11171,150,128,0.98287,0.0096531,lp ~ r_chi | prod_ym
+a_lin_dec1910,buy:all_us,local,r_chi,-0.018683,0.0054305,6043,127,107,0.91039,0.031466,lp ~ r_chi | prod_ym
+a_lin_dec1910,buy:all_us,wheat,r_chi,-0.019316,0.0027995,2651,122,104,0.93495,0.12551,lp ~ r_chi | prod_ym
+a_lin_dec1910,buy:all_us,corn,r_chi,-0.0022752,0.015795,2737,127,108,0.80352,0.00038325,lp ~ r_chi | prod_ym
+a_lin_dec1910,buy:all_us,hogs_live,r_chi,-0.001921,0.0040125,2051,106,86,0.89312,0.00090884,lp ~ r_chi | prod_ym
+a_lin_dec1910,buy:all_us,butter,r_chi,-0.018266,0.0078488,2452,114,95,0.78514,0.037021,lp ~ r_chi | prod_ym
+a_lin_dec1910,buy:all_us,eggs,r_chi,-0.031712,0.0047322,2610,115,96,0.90156,0.163,lp ~ r_chi | prod_ym
+a_ny,buy:all_us,pooled,r_ny,-0.016836,0.0018542,70897,451,398,0.97225,0.081625,lp ~ r_ny | prod_ym
+a_ny,buy:all_us,wheat,r_ny,-0.024412,0.0016087,10964,362,312,0.88246,0.33007,lp ~ r_ny | prod_ym
+a_ny,buy:all_us,corn,r_ny,-0.028175,0.0047517,11979,372,326,0.75719,0.13525,lp ~ r_ny | prod_ym
+a_ny,buy:all_us,oats,r_ny,-0.020162,0.0030902,11469,356,308,0.76742,0.12875,lp ~ r_ny | prod_ym
+a_ny,buy:all_us,hogs_live,r_ny,-0.0065736,0.0018728,7738,245,208,0.90794,0.024539,lp ~ r_ny | prod_ym
+a_ny,buy:all_us,cattle,r_ny,-0.0063087,0.0040369,5345,218,196,0.68217,0.011765,lp ~ r_ny | prod_ym
+a_ny,buy:all_us,butter,r_ny,-0.011695,0.0036306,8727,287,249,0.8009,0.051603,lp ~ r_ny | prod_ym
+a_ny,buy:all_us,eggs,r_ny,-0.018406,0.0018088,8993,287,249,0.89785,0.17195,lp ~ r_ny | prod_ym
+a_ny,buy:all_us,potatoes,r_ny,0.0066125,0.0068279,5682,230,204,0.67004,0.0054821,lp ~ r_ny | prod_ym
+g_townFE,buy:all_us,pooled,r_chi,-0.0079347,0.013189,86766,500,444,0.97503,3.7903e-05,lp ~ r_chi | prod_ym + town
+g_townFE_export_local,buy:all_us,pooled,r_chi:C(export)[0],-0.00092529,0.012979,86766,500,444,0.97509,0.0023748,lp ~ r_chi:C(export) | prod_ym + town
+g_townFE_export_local,buy:all_us,pooled,r_chi:C(export)[1],-0.010906,0.01319,86766,500,444,0.97509,0.0023748,lp ~ r_chi:C(export) | prod_ym + town
+e_from1872,buy:all_us,pooled,r_chi,0.00082889,0.0046122,84238,486,431,0.96438,6.0701e-05,lp ~ r_chi | prod_ym
+b_gap_cm,buy:all_us,pooled,r_chi,-0.0018533,0.0046492,69428,496,440,0.26265,0.00027827,gap ~ r_chi | prod_cm
+b_gap_year_cm,buy:all_us,pooled,r_chi,-0.00149,0.0044981,69428,496,440,0.34362,0.00019338,gap ~ r_chi | prod_year + prod_cm
+b_gap_cm,buy:all_us,wheat,r_chi,-0.015246,0.0054266,14095,406,353,0.035604,0.029756,gap ~ r_chi | prod_cm
+b_gap_cm,buy:all_us,corn,r_chi,0.018351,0.0099393,15330,423,373,0.022156,0.015961,gap ~ r_chi | prod_cm
+b_gap_cm,buy:all_us,oats,r_chi,-0.011132,0.0061278,8636,264,226,0.022392,0.016137,gap ~ r_chi | prod_cm
+b_gap_cm,buy:all_us,hogs_live,r_chi,0.002346,0.0093695,9045,262,225,0.004541,0.00096137,gap ~ r_chi | prod_cm
+b_gap_cm,buy:all_us,cattle,r_chi,-6.1099e-05,0.0059537,6249,239,215,0.021773,2.9263e-07,gap ~ r_chi | prod_cm
+b_gap_cm,buy:all_us,butter,r_chi,-0.018223,0.0063209,6289,204,179,0.04725,0.03342,gap ~ r_chi | prod_cm
+b_gap_cm,buy:all_us,eggs,r_chi,-0.017393,0.005291,5816,196,171,0.25534,0.044447,gap ~ r_chi | prod_cm
+b_gap_cm,buy:all_us,potatoes,r_chi,0.021959,0.01152,3968,171,154,0.042949,0.01701,gap ~ r_chi | prod_cm
+c_near,buy:all_us,pooled,r_near,0.028012,0.0064374,86784,500,444,0.96451,0.032499,lp ~ r_near | prod_ym
+c_chi_and_near,buy:all_us,pooled,r_chi,-0.022988,0.0069406,86784,500,444,0.9653,0.054032,lp ~ r_chi + r_near | prod_ym
+c_chi_and_near,buy:all_us,pooled,r_near,0.052662,0.0090613,86784,500,444,0.9653,0.054032,lp ~ r_chi + r_near | prod_ym
+c_chi_wagon,buy:all_us,pooled,r_chi,0.0033438,0.0049724,86784,500,444,0.96336,0.0011268,lp ~ r_chi + wagon10 | prod_ym
+c_chi_wagon,buy:all_us,pooled,wagon10,0.0013458,0.0034997,86784,500,444,0.96336,0.0011268,lp ~ r_chi + wagon10 | prod_ym
+c_near_wagon,buy:all_us,pooled,r_near,0.028754,0.0066276,86784,500,444,0.96453,0.033052,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,buy:all_us,pooled,wagon10,-0.0041879,0.0033832,86784,500,444,0.96453,0.033052,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,buy:all_us,wheat,r_near,0.0023829,0.0064912,14095,406,353,0.78446,0.00044187,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,buy:all_us,wheat,wagon10,-5.0175e-05,0.0026556,14095,406,353,0.78446,0.00044187,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,buy:all_us,corn,r_near,0.070298,0.0092187,15330,423,373,0.68474,0.13021,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,buy:all_us,corn,wagon10,-0.010344,0.035545,15330,423,373,0.68474,0.13021,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,buy:all_us,oats,r_near,0.042207,0.0077395,14572,401,350,0.69256,0.08641,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,buy:all_us,oats,wagon10,-0.004308,0.0029419,14572,401,350,0.69256,0.08641,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,buy:all_us,hogs_live,r_near,0.019596,0.016225,9045,262,225,0.89065,0.031687,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,buy:all_us,hogs_live,wagon10,-0.040163,0.01744,9045,262,225,0.89065,0.031687,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,buy:all_us,cattle,r_near,-0.0079709,0.0071474,6232,239,215,0.65882,0.014752,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,buy:all_us,cattle,wagon10,-0.052465,0.016333,6232,239,215,0.65882,0.014752,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,buy:all_us,butter,r_near,0.025948,0.0075645,10106,329,289,0.77681,0.032656,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,buy:all_us,butter,wagon10,-0.0029023,0.0144,10106,329,289,0.77681,0.032656,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,buy:all_us,eggs,r_near,0.0037187,0.0056816,10472,328,288,0.85785,0.0034102,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,buy:all_us,eggs,wagon10,0.013439,0.012057,10472,328,288,0.85785,0.0034102,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,buy:all_us,potatoes,r_near,0.011144,0.010385,6932,268,241,0.65803,0.0020646,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,buy:all_us,potatoes,wagon10,-0.0073438,0.021804,6932,268,241,0.65803,0.0020646,lp ~ r_near + wagon10 | prod_ym
+d_export_local,buy:all_us,pooled,r_chi:C(export)[0],0.0015282,0.0040817,86784,500,444,0.96336,0.0012083,lp ~ r_chi:C(export) | prod_ym
+d_export_local,buy:all_us,pooled,r_chi:C(export)[1],0.0042865,0.0059809,86784,500,444,0.96336,0.0012083,lp ~ r_chi:C(export) | prod_ym
+d_export_local_near,buy:all_us,pooled,r_near:C(export)[0],0.013424,0.0057123,86784,500,444,0.96463,0.035763,lp ~ r_near:C(export) | prod_ym
+d_export_local_near,buy:all_us,pooled,r_near:C(export)[1],0.033413,0.0072698,86784,500,444,0.96463,0.035763,lp ~ r_near:C(export) | prod_ym
+e_stateFE,buy:all_us,pooled,r_chi,0.01928,0.0069256,86749,500,444,0.97535,0.00628,lp ~ r_chi | prod_ym + prod_state
+e_stateFE,buy:all_us,wheat,r_chi,-0.0012163,0.00605,14090,406,353,0.8904,5.5077e-05,lp ~ r_chi | prod_ym + prod_state
+e_stateFE,buy:all_us,corn,r_chi,0.047435,0.015839,15325,423,373,0.79471,0.026793,lp ~ r_chi | prod_ym + prod_state
+e_stateFE,buy:all_us,oats,r_chi,0.046851,0.012545,14568,401,350,0.81195,0.043448,lp ~ r_chi | prod_ym + prod_state
+e_stateFE,buy:all_us,hogs_live,r_chi,-0.0096639,0.0067611,9040,262,225,0.91231,0.0033438,lp ~ r_chi | prod_ym + prod_state
+e_stateFE,buy:all_us,cattle,r_chi,0.010816,0.019255,6227,239,215,0.67706,0.0017862,lp ~ r_chi | prod_ym + prod_state
+e_stateFE,buy:all_us,butter,r_chi,0.005778,0.011828,10101,329,289,0.80293,0.00061714,lp ~ r_chi | prod_ym + prod_state
+e_stateFE,buy:all_us,eggs,r_chi,0.0057035,0.0074251,10470,328,288,0.89225,0.00084497,lp ~ r_chi | prod_ym + prod_state
+e_stateFE,buy:all_us,potatoes,r_chi,0.0122,0.015465,6928,268,241,0.71355,0.00090022,lp ~ r_chi | prod_ym + prod_state
+e_stateFE_export_local,buy:all_us,pooled,r_chi:C(export)[0],0.0072984,0.0082154,86749,500,444,0.97537,0.0073229,lp ~ r_chi:C(export) | prod_ym + prod_state
+e_stateFE_export_local,buy:all_us,pooled,r_chi:C(export)[1],0.024432,0.0080772,86749,500,444,0.97537,0.0073229,lp ~ r_chi:C(export) | prod_ym + prod_state
+e_no_stale,buy:all_us,pooled,r_chi,0.0038116,0.0050066,82201,489,433,0.96402,0.0012869,lp ~ r_chi | prod_ym
+e_labelled_only,buy:all_us,pooled,r_chi,0.0045246,0.0056344,68392,498,442,0.96324,0.0018608,lp ~ r_chi | prod_ym
+e_cluster_town,buy:all_us,pooled,r_chi,0.0034781,0.0047874,86784,500,500,0.96336,0.001069,lp ~ r_chi | prod_ym
+e_to1911,buy:all_us,pooled,r_chi,0.0057216,0.005336,73208,462,411,0.9584,0.0027975,lp ~ r_chi | prod_ym
+e_gaez_base,buy:all_us,pooled,r_chi,-0.023866,0.0050008,69862,157,149,0.97035,0.034799,lp ~ r_chi | prod_ym
+e_gaez_ctrl,buy:all_us,pooled,r_chi,-0.028704,0.0075227,69862,157,149,0.97281,0.11488,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_ctrl,buy:all_us,pooled,nccpi,-0.47126,0.089831,69862,157,149,0.97281,0.11488,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_ctrl,buy:all_us,pooled,suit_corn,0.00020124,0.0017438,69862,157,149,0.97281,0.11488,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_ctrl,buy:all_us,pooled,suit_oats,0.0026639,0.001288,69862,157,149,0.97281,0.11488,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_base,buy:all_us,wheat,r_chi,-0.044062,0.0051144,11078,145,137,0.83483,0.18641,lp ~ r_chi | prod_ym
+e_gaez_ctrl,buy:all_us,wheat,r_chi,-0.046289,0.007104,11078,145,137,0.87826,0.40036,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_ctrl,buy:all_us,wheat,nccpi,-0.56909,0.07963,11078,145,137,0.87826,0.40036,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_ctrl,buy:all_us,wheat,suit_corn,-0.0015528,0.0015766,11078,145,137,0.87826,0.40036,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_ctrl,buy:all_us,wheat,suit_oats,0.0062042,0.0011048,11078,145,137,0.87826,0.40036,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_base,buy:all_us,corn,r_chi,-0.039264,0.011549,11961,151,143,0.71024,0.05754,lp ~ r_chi | prod_ym
+e_gaez_ctrl,buy:all_us,corn,r_chi,-0.055368,0.014987,11961,151,143,0.77109,0.25544,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_ctrl,buy:all_us,corn,nccpi,-0.93861,0.11172,11961,151,143,0.77109,0.25544,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_ctrl,buy:all_us,corn,suit_corn,-0.00025459,0.0029222,11961,151,143,0.77109,0.25544,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_ctrl,buy:all_us,corn,suit_oats,0.0043499,0.0029931,11961,151,143,0.77109,0.25544,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_base,buy:all_us,oats,r_chi,-0.025171,0.010025,11479,140,132,0.73405,0.042328,lp ~ r_chi | prod_ym
+e_gaez_ctrl,buy:all_us,oats,r_chi,-0.046581,0.010798,11479,140,132,0.81507,0.33406,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_ctrl,buy:all_us,oats,nccpi,-0.84293,0.10112,11479,140,132,0.81507,0.33406,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_ctrl,buy:all_us,oats,suit_corn,-0.0002361,0.0024706,11479,140,132,0.81507,0.33406,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_ctrl,buy:all_us,oats,suit_oats,0.0016924,0.0017178,11479,140,132,0.81507,0.33406,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+f_dollar_gap,buy:all_us,wheat,r_chi,-0.0058521,0.0044466,14095,406,353,0.26234,0.0063439,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1870,buy:all_us,wheat,r_chi,0.028958,0.0084205,3391,156,151,0.22354,0.069805,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1880,buy:all_us,wheat,r_chi,-0.010638,0.0069944,2514,171,160,0.14714,0.023029,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1890,buy:all_us,wheat,r_chi,-0.012786,0.004584,2351,174,156,0.33307,0.098451,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1900,buy:all_us,wheat,r_chi,-0.025176,0.0037714,3188,128,108,0.32961,0.2273,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1910,buy:all_us,wheat,r_chi,-0.021071,0.0035231,2651,122,104,0.30526,0.092439,dgap ~ r_chi | prod_ym
+f_dollar_gap,buy:all_us,corn,r_chi,0.014249,0.0047109,15330,423,373,0.19943,0.039708,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1870,buy:all_us,corn,r_chi,0.043855,0.0042748,3642,170,165,0.41083,0.35948,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1880,buy:all_us,corn,r_chi,0.013445,0.0060026,2610,174,162,0.16643,0.042091,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1890,buy:all_us,corn,r_chi,-0.0037721,0.0059445,2662,172,153,0.13903,0.0056281,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1900,buy:all_us,corn,r_chi,-0.016882,0.0063426,3679,136,116,0.17264,0.10057,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1910,buy:all_us,corn,r_chi,-0.0073078,0.013644,2737,127,108,0.18105,0.0044224,dgap ~ r_chi | prod_ym
+f_dollar_gap,buy:all_us,oats,r_chi,-0.0032597,0.0018526,8636,264,226,0.21188,0.013894,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1890,buy:all_us,oats,r_chi,-0.0024587,0.0018138,2457,172,153,0.16432,0.013128,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1900,buy:all_us,oats,r_chi,-0.0031602,0.0030791,3417,135,115,0.22842,0.013091,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1910,buy:all_us,oats,r_chi,-0.0049447,0.0020347,2762,116,97,0.16488,0.018163,dgap ~ r_chi | prod_ym
+f_dollar_gap,buy:all_us,hogs_live,r_chi,0.043323,0.062509,9045,262,225,0.235,0.0084034,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1870,buy:all_us,hogs_live,r_chi,0.28414,0.12262,1358,62,61,0.38289,0.28787,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1880,buy:all_us,hogs_live,r_chi,-0.017451,0.062387,1365,90,86,0.25701,0.0019736,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1890,buy:all_us,hogs_live,r_chi,-0.0094703,0.017698,1616,115,101,0.19665,0.0013003,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1900,buy:all_us,hogs_live,r_chi,-0.051361,0.037409,2655,113,93,0.093252,0.013694,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1910,buy:all_us,hogs_live,r_chi,-0.0073818,0.041069,2051,106,86,0.33348,0.00013716,dgap ~ r_chi | prod_ym
+f_dollar_gap,buy:all_us,cattle,r_chi,-0.014177,0.019624,6232,239,215,0.6695,0.001358,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1870,buy:all_us,cattle,r_chi,-0.042977,0.049079,877,53,52,0.25257,0.0094167,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1880,buy:all_us,cattle,r_chi,-0.10996,0.039202,1010,74,72,0.60176,0.075289,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1890,buy:all_us,cattle,r_chi,-0.0097611,0.026433,1529,115,105,0.23069,0.0013083,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1900,buy:all_us,cattle,r_chi,-0.0063848,0.029971,1846,89,81,0.37118,0.00031969,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1910,buy:all_us,cattle,r_chi,0.048022,0.058083,970,80,74,0.66839,0.0070896,dgap ~ r_chi | prod_ym
+a_lin,sell:west_nc,pooled,r_chi,-0.0054446,0.010285,1911,88,84,0.93215,0.0013844,lp ~ r_chi | prod_ym
+a_log,sell:west_nc,pooled,lr_chi,-0.027912,0.042287,1911,88,84,0.9322,0.0019949,lp ~ lr_chi | prod_ym
+a_crow_lin,sell:west_nc,pooled,c_chi,-0.0071709,0.011949,1911,88,84,0.93218,0.0017337,lp ~ c_chi | prod_ym
+a_crow_log,sell:west_nc,pooled,lc_chi,-0.028549,0.043984,1911,88,84,0.93219,0.0018875,lp ~ lc_chi | prod_ym
+a_rail_and_crow,sell:west_nc,pooled,r_chi,0.080619,0.10827,1911,88,84,0.93234,0.0040857,lp ~ r_chi + c_chi | prod_ym
+a_rail_and_crow,sell:west_nc,pooled,c_chi,-0.10168,0.12818,1911,88,84,0.93234,0.0040857,lp ~ r_chi + c_chi | prod_ym
+a_lin,sell:west_nc,wheat,r_chi,-0.018599,0.030781,38,33,33,0.67999,0.017465,lp ~ r_chi | prod_ym
+a_log,sell:west_nc,wheat,lr_chi,-0.047535,0.13742,38,33,33,0.67655,0.0068903,lp ~ lr_chi | prod_ym
+a_lin,sell:west_nc,corn,r_chi,-0.02805,0.016162,354,41,40,0.87001,0.03654,lp ~ r_chi | prod_ym
+a_log,sell:west_nc,corn,lr_chi,-0.15382,0.066898,354,41,40,0.8717,0.049127,lp ~ lr_chi | prod_ym
+a_lin,sell:west_nc,oats,r_chi,0.0053197,0.013632,109,35,35,0.8537,0.0051173,lp ~ r_chi | prod_ym
+a_log,sell:west_nc,oats,lr_chi,0.028413,0.066385,109,35,35,0.85396,0.0068652,lp ~ lr_chi | prod_ym
+a_lin,sell:west_nc,hogs_live,r_chi,-0.25019,0.58265,10,21,20,0.65739,0.033278,lp ~ r_chi | prod_ym
+a_log,sell:west_nc,hogs_live,lr_chi,-2.868,4.5021,10,21,20,0.70467,0.16668,lp ~ lr_chi | prod_ym
+a_lin,sell:west_nc,cattle,r_chi,-0.056802,0.068544,6,18,18,0.67275,0.12359,lp ~ r_chi | prod_ym
+a_log,sell:west_nc,cattle,lr_chi,-0.31111,0.44158,6,18,18,0.66423,0.10077,lp ~ lr_chi | prod_ym
+a_lin,sell:west_nc,butter,r_chi,-0.022758,0.016688,539,56,54,0.77002,0.027891,lp ~ r_chi | prod_ym
+a_log,sell:west_nc,butter,lr_chi,-0.10214,0.063632,539,56,54,0.77111,0.032532,lp ~ lr_chi | prod_ym
+a_lin,sell:west_nc,eggs,r_chi,0.00092024,0.012627,450,48,46,0.87654,5.52e-05,lp ~ r_chi | prod_ym
+a_log,sell:west_nc,eggs,lr_chi,-0.0051129,0.047877,450,48,46,0.87654,9.4683e-05,lp ~ lr_chi | prod_ym
+a_lin,sell:west_nc,potatoes,r_chi,0.024918,0.019747,405,54,51,0.7691,0.016286,lp ~ r_chi | prod_ym
+a_log,sell:west_nc,potatoes,lr_chi,0.096461,0.075752,405,54,51,0.76878,0.014948,lp ~ lr_chi | prod_ym
+a_lin_dec1870,sell:west_nc,export,r_chi,-0.035737,0.031305,154,17,17,0.94499,0.023056,lp ~ r_chi | prod_ym
+a_lin_dec1870,sell:west_nc,local,r_chi,0.036472,0.01685,461,19,19,0.89728,0.043555,lp ~ r_chi | prod_ym
+a_lin_dec1870,sell:west_nc,wheat,r_chi,-0.0040706,0.034305,28,11,11,0.71577,0.00056183,lp ~ r_chi | prod_ym
+a_lin_dec1870,sell:west_nc,corn,r_chi,-0.087184,0.061297,90,12,12,0.82621,0.10734,lp ~ r_chi | prod_ym
+a_lin_dec1870,sell:west_nc,butter,r_chi,0.015856,0.029175,188,16,16,0.56594,0.0083999,lp ~ r_chi | prod_ym
+a_lin_dec1870,sell:west_nc,eggs,r_chi,0.027755,0.016699,161,17,17,0.68069,0.029538,lp ~ r_chi | prod_ym
+a_lin_dec1880,sell:west_nc,export,r_chi,0.0096616,0.037817,159,18,18,0.83503,0.0024259,lp ~ r_chi | prod_ym
+a_lin_dec1880,sell:west_nc,local,r_chi,0.041856,0.014027,215,17,17,0.9064,0.099485,lp ~ r_chi | prod_ym
+a_lin_dec1880,sell:west_nc,corn,r_chi,0.0027617,0.045209,137,13,13,0.64431,0.00017602,lp ~ r_chi | prod_ym
+a_lin_dec1880,sell:west_nc,butter,r_chi,-0.01165,0.024409,99,17,17,0.54429,0.0094262,lp ~ r_chi | prod_ym
+a_lin_dec1880,sell:west_nc,eggs,r_chi,0.045287,0.014203,77,14,14,0.8546,0.23616,lp ~ r_chi | prod_ym
+a_lin_dec1890,sell:west_nc,export,r_chi,0.0070906,0.030337,30,19,18,0.82427,0.0038022,lp ~ r_chi | prod_ym
+a_lin_dec1890,sell:west_nc,local,r_chi,-0.14752,0.037489,10,10,10,0.84428,0.50999,lp ~ r_chi | prod_ym
+a_lin_dec1890,sell:west_nc,corn,r_chi,0.013668,0.032551,24,12,11,0.57143,0.013513,lp ~ r_chi | prod_ym
+a_lin_dec1900,sell:west_nc,export,r_chi,-0.019085,0.0066503,92,18,18,0.94714,0.17415,lp ~ r_chi | prod_ym
+a_lin_dec1900,sell:west_nc,local,r_chi,-0.051437,0.014427,200,19,19,0.95187,0.19736,lp ~ r_chi | prod_ym
+a_lin_dec1900,sell:west_nc,corn,r_chi,-0.015654,0.011556,43,9,9,0.76482,0.093328,lp ~ r_chi | prod_ym
+a_lin_dec1900,sell:west_nc,butter,r_chi,-0.098448,0.017984,72,13,13,0.69026,0.53513,lp ~ r_chi | prod_ym
+a_lin_dec1900,sell:west_nc,eggs,r_chi,-0.067714,0.010788,52,10,10,0.92666,0.53203,lp ~ r_chi | prod_ym
+a_lin_dec1910,sell:west_nc,export,r_chi,-0.020866,0.017928,82,19,19,0.89625,0.057858,lp ~ r_chi | prod_ym
+a_lin_dec1910,sell:west_nc,local,r_chi,-0.03152,0.010736,508,35,32,0.92727,0.041234,lp ~ r_chi | prod_ym
+a_lin_dec1910,sell:west_nc,corn,r_chi,-0.054873,0.017671,60,14,14,0.90988,0.31498,lp ~ r_chi | prod_ym
+a_lin_dec1910,sell:west_nc,butter,r_chi,-0.028955,0.01936,174,31,29,0.81758,0.081393,lp ~ r_chi | prod_ym
+a_lin_dec1910,sell:west_nc,eggs,r_chi,-0.033678,0.011484,158,21,19,0.9099,0.11629,lp ~ r_chi | prod_ym
+a_ny,sell:west_nc,pooled,r_ny,-0.017999,0.0090624,1270,80,76,0.93627,0.018637,lp ~ r_ny | prod_ym
+a_ny,sell:west_nc,wheat,r_ny,-0.012258,0.048178,10,30,30,0.44744,0.01773,lp ~ r_ny | prod_ym
+a_ny,sell:west_nc,corn,r_ny,-0.024271,0.015914,237,37,36,0.86635,0.043223,lp ~ r_ny | prod_ym
+a_ny,sell:west_nc,oats,r_ny,0.0021864,0.012552,83,31,31,0.79213,0.0013413,lp ~ r_ny | prod_ym
+a_ny,sell:west_nc,hogs_live,r_ny,0.12058,0.43837,10,19,18,0.64615,0.0015484,lp ~ r_ny | prod_ym
+a_ny,sell:west_nc,butter,r_ny,-0.040337,0.016995,360,49,47,0.81932,0.1096,lp ~ r_ny | prod_ym
+a_ny,sell:west_nc,eggs,r_ny,-0.010505,0.020718,279,38,36,0.90152,0.010502,lp ~ r_ny | prod_ym
+a_ny,sell:west_nc,potatoes,r_ny,-0.0046805,0.016701,289,45,42,0.75004,0.00056292,lp ~ r_ny | prod_ym
+g_townFE,sell:west_nc,pooled,r_chi,0.25169,0.090119,1889,88,84,0.94768,0.0065053,lp ~ r_chi | prod_ym + town
+g_townFE_export_local,sell:west_nc,pooled,r_chi:C(export)[0],0.25088,0.085154,1889,88,84,0.94814,0.015266,lp ~ r_chi:C(export) | prod_ym + town
+g_townFE_export_local,sell:west_nc,pooled,r_chi:C(export)[1],0.21375,0.087764,1889,88,84,0.94814,0.015266,lp ~ r_chi:C(export) | prod_ym + town
+e_from1872,sell:west_nc,pooled,r_chi,-0.0061584,0.010721,1843,84,80,0.93029,0.0018375,lp ~ r_chi | prod_ym
+b_gap_cm,sell:west_nc,pooled,r_chi,-0.025946,0.009931,2118,77,73,0.39289,0.0238,gap ~ r_chi | prod_cm
+b_gap_year_cm,sell:west_nc,pooled,r_chi,-0.028616,0.0082382,2067,77,73,0.5981,0.026464,gap ~ r_chi | prod_year + prod_cm
+b_gap_cm,sell:west_nc,wheat,r_chi,-0.026938,0.029261,187,33,33,0.074229,0.023614,gap ~ r_chi | prod_cm
+b_gap_cm,sell:west_nc,corn,r_chi,-0.02946,0.022314,622,41,40,0.048972,0.030355,gap ~ r_chi | prod_cm
+b_gap_cm,sell:west_nc,oats,r_chi,0.0010432,0.0088822,205,21,21,0.025791,0.00011231,gap ~ r_chi | prod_cm
+b_gap_cm,sell:west_nc,hogs_live,r_chi,-0.074431,0.034512,79,21,20,0.27833,0.22582,gap ~ r_chi | prod_cm
+b_gap_cm,sell:west_nc,cattle,r_chi,-0.038162,0.026001,68,18,18,0.27678,0.082157,gap ~ r_chi | prod_cm
+b_gap_cm,sell:west_nc,butter,r_chi,-0.073791,0.026614,323,22,22,0.28075,0.22465,gap ~ r_chi | prod_cm
+b_gap_cm,sell:west_nc,eggs,r_chi,-0.064325,0.011942,256,15,15,0.53052,0.24417,gap ~ r_chi | prod_cm
+b_gap_cm,sell:west_nc,potatoes,r_chi,0.010011,0.019125,378,35,32,0.096203,0.0018823,gap ~ r_chi | prod_cm
+c_near,sell:west_nc,pooled,r_near,0.030578,0.015558,1911,88,84,0.93279,0.010698,lp ~ r_near | prod_ym
+c_chi_and_near,sell:west_nc,pooled,r_chi,-0.011153,0.0081581,1911,88,84,0.93314,0.015958,lp ~ r_chi + r_near | prod_ym
+c_chi_and_near,sell:west_nc,pooled,r_near,0.037507,0.01556,1911,88,84,0.93314,0.015958,lp ~ r_chi + r_near | prod_ym
+c_chi_wagon,sell:west_nc,pooled,r_chi,-0.0025111,0.0098257,1911,88,84,0.93466,0.038224,lp ~ r_chi + wagon10 | prod_ym
+c_chi_wagon,sell:west_nc,pooled,wagon10,-0.072758,0.014606,1911,88,84,0.93466,0.038224,lp ~ r_chi + wagon10 | prod_ym
+c_near_wagon,sell:west_nc,pooled,r_near,0.035186,0.01235,1911,88,84,0.93559,0.052015,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,sell:west_nc,pooled,wagon10,-0.076861,0.013827,1911,88,84,0.93559,0.052015,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,sell:west_nc,wheat,r_near,0.0064524,0.070174,38,33,33,0.68536,0.033952,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,sell:west_nc,wheat,wagon10,-0.11638,0.011762,38,33,33,0.68536,0.033952,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,sell:west_nc,corn,r_near,0.0016734,0.03707,354,41,40,0.88877,0.1756,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,sell:west_nc,corn,wagon10,-0.62049,0.23081,354,41,40,0.88877,0.1756,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,sell:west_nc,oats,r_near,-0.0016835,0.048633,109,35,35,0.85455,0.010861,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,sell:west_nc,oats,wagon10,-1.0264,1.2101,109,35,35,0.85455,0.010861,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,sell:west_nc,hogs_live,r_near,0.55612,0.42943,10,21,20,0.98175,0.94851,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,sell:west_nc,hogs_live,wagon10,4.6318,0.33704,10,21,20,0.98175,0.94851,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,sell:west_nc,cattle,r_near,-0.091478,0.053146,6,18,18,0.8456,0.5865,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,sell:west_nc,cattle,wagon10,0.030907,0.0089633,6,18,18,0.8456,0.5865,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,sell:west_nc,butter,r_near,0.039075,0.035009,539,56,54,0.78873,0.10701,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,sell:west_nc,butter,wagon10,-0.079666,0.015221,539,56,54,0.78873,0.10701,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,sell:west_nc,eggs,r_near,0.043184,0.020232,450,48,46,0.89132,0.11979,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,sell:west_nc,eggs,wagon10,-0.070422,0.012591,450,48,46,0.89132,0.11979,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,sell:west_nc,potatoes,r_near,0.042659,0.038082,405,54,51,0.76825,0.012652,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,sell:west_nc,potatoes,wagon10,-0.13255,0.17017,405,54,51,0.76825,0.012652,lp ~ r_near + wagon10 | prod_ym
+d_export_local,sell:west_nc,pooled,r_chi:C(export)[0],-0.001035,0.013345,1911,88,84,0.9323,0.0035359,lp ~ r_chi:C(export) | prod_ym
+d_export_local,sell:west_nc,pooled,r_chi:C(export)[1],-0.015892,0.0092392,1911,88,84,0.9323,0.0035359,lp ~ r_chi:C(export) | prod_ym
+d_export_local_near,sell:west_nc,pooled,r_near:C(export)[0],0.034565,0.018617,1911,88,84,0.93283,0.011331,lp ~ r_near:C(export) | prod_ym
+d_export_local_near,sell:west_nc,pooled,r_near:C(export)[1],0.016708,0.030486,1911,88,84,0.93283,0.011331,lp ~ r_near:C(export) | prod_ym
+e_stateFE,sell:west_nc,pooled,r_chi,0.04388,0.021096,1890,88,84,0.94046,0.016922,lp ~ r_chi | prod_ym + prod_state
+e_stateFE,sell:west_nc,wheat,r_chi,0.011691,0.083468,38,33,33,0.68697,0.0012231,lp ~ r_chi | prod_ym + prod_state
+e_stateFE,sell:west_nc,corn,r_chi,0.055929,0.045931,351,41,40,0.89835,0.036477,lp ~ r_chi | prod_ym + prod_state
+e_stateFE,sell:west_nc,oats,r_chi,-0.0076561,0.052116,104,35,35,0.87973,0.00079661,lp ~ r_chi | prod_ym + prod_state
+e_stateFE,sell:west_nc,hogs_live,r_chi,-5.0753,1.5877e-14,6,21,20,0.99949,0.99949,lp ~ r_chi | prod_ym + prod_state
+e_stateFE,sell:west_nc,cattle,r_chi,-0.09127,0.03825,6,18,18,0.71455,0.22884,lp ~ r_chi | prod_ym + prod_state
+e_stateFE,sell:west_nc,butter,r_chi,0.084184,0.029958,537,56,54,0.81578,0.084495,lp ~ r_chi | prod_ym + prod_state
+e_stateFE,sell:west_nc,eggs,r_chi,0.014662,0.03495,448,48,46,0.889,0.0026828,lp ~ r_chi | prod_ym + prod_state
+e_stateFE,sell:west_nc,potatoes,r_chi,0.018129,0.047817,400,54,51,0.78675,0.0013785,lp ~ r_chi | prod_ym + prod_state
+e_stateFE_export_local,sell:west_nc,pooled,r_chi:C(export)[0],0.045392,0.024991,1890,88,84,0.94047,0.016977,lp ~ r_chi:C(export) | prod_ym + prod_state
+e_stateFE_export_local,sell:west_nc,pooled,r_chi:C(export)[1],0.039722,0.037837,1890,88,84,0.94047,0.016977,lp ~ r_chi:C(export) | prod_ym + prod_state
+e_no_stale,sell:west_nc,pooled,r_chi,-0.0054655,0.010686,1791,87,83,0.93123,0.0013333,lp ~ r_chi | prod_ym
+e_labelled_only,sell:west_nc,pooled,r_chi,-0.0054446,0.010285,1911,88,84,0.93215,0.0013844,lp ~ r_chi | prod_ym
+e_cluster_town,sell:west_nc,pooled,r_chi,-0.0054446,0.010284,1911,88,88,0.93215,0.0013844,lp ~ r_chi | prod_ym
+e_to1911,sell:west_nc,pooled,r_chi,0.0024976,0.011504,1492,72,71,0.92004,0.00026015,lp ~ r_chi | prod_ym
+e_gaez_base,sell:west_nc,pooled,r_chi,-0.014686,0.0088851,1693,59,58,0.93277,0.0099637,lp ~ r_chi | prod_ym
+e_gaez_ctrl,sell:west_nc,pooled,r_chi,-0.065138,0.026615,1693,59,58,0.93431,0.032673,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_ctrl,sell:west_nc,pooled,nccpi,0.037542,0.18144,1693,59,58,0.93431,0.032673,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_ctrl,sell:west_nc,pooled,suit_corn,-0.010347,0.0060188,1693,59,58,0.93431,0.032673,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_ctrl,sell:west_nc,pooled,suit_oats,-0.0058802,0.0055495,1693,59,58,0.93431,0.032673,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_base,sell:west_nc,wheat,r_chi,-0.047514,0.024643,32,25,25,0.73933,0.095792,lp ~ r_chi | prod_ym
+e_gaez_ctrl,sell:west_nc,wheat,r_chi,-0.0008397,0.084011,32,25,25,0.78797,0.26449,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_ctrl,sell:west_nc,wheat,nccpi,-1.6797,0.79434,32,25,25,0.78797,0.26449,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_ctrl,sell:west_nc,wheat,suit_corn,0.0085347,0.022091,32,25,25,0.78797,0.26449,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_ctrl,sell:west_nc,wheat,suit_oats,0.029306,0.020337,32,25,25,0.78797,0.26449,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_base,sell:west_nc,corn,r_chi,-0.029039,0.017898,329,32,31,0.85062,0.036852,lp ~ r_chi | prod_ym
+e_gaez_ctrl,sell:west_nc,corn,r_chi,-0.18091,0.07279,329,32,31,0.8818,0.23788,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_ctrl,sell:west_nc,corn,nccpi,-0.073722,0.27427,329,32,31,0.8818,0.23788,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_ctrl,sell:west_nc,corn,suit_corn,-0.018709,0.020894,329,32,31,0.8818,0.23788,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_ctrl,sell:west_nc,corn,suit_oats,-0.033182,0.013404,329,32,31,0.8818,0.23788,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_base,sell:west_nc,oats,r_chi,-0.0022733,0.0089877,94,25,25,0.88359,0.0013209,lp ~ r_chi | prod_ym
+e_gaez_ctrl,sell:west_nc,oats,r_chi,0.0087362,0.087743,94,25,25,0.89502,0.099323,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_ctrl,sell:west_nc,oats,nccpi,1.1067,0.57291,94,25,25,0.89502,0.099323,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_ctrl,sell:west_nc,oats,suit_corn,0.005869,0.022545,94,25,25,0.89502,0.099323,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_ctrl,sell:west_nc,oats,suit_oats,-0.043129,0.023772,94,25,25,0.89502,0.099323,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+f_dollar_gap,sell:west_nc,wheat,r_chi,-0.028028,0.033628,38,33,33,0.47857,0.011489,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1870,sell:west_nc,wheat,r_chi,-0.037505,0.046659,28,11,11,0.48838,0.011065,dgap ~ r_chi | prod_ym
+f_dollar_gap,sell:west_nc,corn,r_chi,-0.020837,0.011106,354,41,40,0.78543,0.060977,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1870,sell:west_nc,corn,r_chi,-0.031149,0.022407,90,12,12,0.73218,0.084707,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1880,sell:west_nc,corn,r_chi,0.0019247,0.025034,137,13,13,0.45549,0.00037103,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1890,sell:west_nc,corn,r_chi,0.0071376,0.0079244,24,12,11,0.60542,0.043542,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1900,sell:west_nc,corn,r_chi,-0.0079547,0.0055784,43,9,9,0.58189,0.10132,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1910,sell:west_nc,corn,r_chi,-0.057537,0.023039,60,14,14,0.87822,0.26795,dgap ~ r_chi | prod_ym
+f_dollar_gap,sell:west_nc,oats,r_chi,-0.002771,0.0044419,67,21,21,0.56263,0.018445,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1900,sell:west_nc,oats,r_chi,-0.0092519,0.00092581,45,7,7,0.76725,0.30627,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1910,sell:west_nc,oats,r_chi,0.014434,0.0078207,18,10,10,0.51435,0.26774,dgap ~ r_chi | prod_ym
+f_dollar_gap,sell:west_nc,hogs_live,r_chi,-3.2457,6.0155,10,21,20,0.28728,0.04934,dgap ~ r_chi | prod_ym
+f_dollar_gap,sell:west_nc,cattle,r_chi,-0.16041,0.24323,6,18,18,0.36569,0.080368,dgap ~ r_chi | prod_ym
+a_lin,sell:all_us,pooled,r_chi,0.027777,0.0069865,8889,216,209,0.90403,0.05132,lp ~ r_chi | prod_ym
+a_log,sell:all_us,pooled,lr_chi,0.1319,0.040494,8889,216,209,0.90274,0.038531,lp ~ lr_chi | prod_ym
+a_crow_lin,sell:all_us,pooled,c_chi,0.038331,0.0087873,8889,216,209,0.9044,0.054938,lp ~ c_chi | prod_ym
+a_crow_log,sell:all_us,pooled,lc_chi,0.15087,0.042894,8889,216,209,0.90306,0.04167,lp ~ lc_chi | prod_ym
+a_rail_and_crow,sell:all_us,pooled,r_chi,-0.00082561,0.027457,8889,216,209,0.9044,0.054941,lp ~ r_chi + c_chi | prod_ym
+a_rail_and_crow,sell:all_us,pooled,c_chi,0.039397,0.035825,8889,216,209,0.9044,0.054941,lp ~ r_chi + c_chi | prod_ym
+a_lin,sell:all_us,wheat,r_chi,0.033848,0.023717,479,84,84,0.58737,0.075304,lp ~ r_chi | prod_ym
+a_log,sell:all_us,wheat,lr_chi,0.13361,0.11151,479,84,84,0.57366,0.044579,lp ~ lr_chi | prod_ym
+a_lin,sell:all_us,corn,r_chi,0.032819,0.014768,1351,113,112,0.681,0.050744,lp ~ r_chi | prod_ym
+a_log,sell:all_us,corn,lr_chi,0.15185,0.088932,1351,113,112,0.67567,0.034868,lp ~ lr_chi | prod_ym
+a_lin,sell:all_us,oats,r_chi,0.037219,0.010494,1002,105,105,0.6218,0.15769,lp ~ r_chi | prod_ym
+a_log,sell:all_us,oats,lr_chi,0.19312,0.065409,1002,105,105,0.60753,0.12591,lp ~ lr_chi | prod_ym
+a_lin,sell:all_us,hogs_live,r_chi,0.26752,0.11829,18,37,35,0.70068,0.39151,lp ~ r_chi | prod_ym
+a_log,sell:all_us,hogs_live,lr_chi,1.0885,0.32721,18,37,35,0.72004,0.43087,lp ~ lr_chi | prod_ym
+a_lin,sell:all_us,cattle,r_chi,0.029717,0.079037,10,28,27,0.54298,0.042965,lp ~ r_chi | prod_ym
+a_log,sell:all_us,cattle,lr_chi,0.39801,0.60394,10,28,27,0.60212,0.16681,lp ~ lr_chi | prod_ym
+a_lin,sell:all_us,butter,r_chi,0.026746,0.0083317,2203,148,146,0.7169,0.067836,lp ~ r_chi | prod_ym
+a_log,sell:all_us,butter,lr_chi,0.11084,0.050754,2203,148,146,0.70868,0.040768,lp ~ lr_chi | prod_ym
+a_lin,sell:all_us,eggs,r_chi,0.026535,0.012169,2023,134,132,0.78597,0.060449,lp ~ r_chi | prod_ym
+a_log,sell:all_us,eggs,lr_chi,0.10915,0.063213,2023,134,132,0.78011,0.034714,lp ~ lr_chi | prod_ym
+a_lin,sell:all_us,potatoes,r_chi,0.018373,0.0079915,1803,138,135,0.6604,0.014865,lp ~ r_chi | prod_ym
+a_log,sell:all_us,potatoes,lr_chi,0.12514,0.047193,1803,138,135,0.66309,0.022657,lp ~ lr_chi | prod_ym
+a_lin_dec1870,sell:all_us,export,r_chi,0.035641,0.016244,1371,67,67,0.8119,0.064682,lp ~ r_chi | prod_ym
+a_lin_dec1870,sell:all_us,local,r_chi,0.037581,0.0098666,2550,73,73,0.87756,0.081881,lp ~ r_chi | prod_ym
+a_lin_dec1870,sell:all_us,wheat,r_chi,0.00033997,0.017793,314,38,38,0.49555,5.9712e-06,lp ~ r_chi | prod_ym
+a_lin_dec1870,sell:all_us,corn,r_chi,0.036274,0.024175,571,53,53,0.46269,0.043734,lp ~ r_chi | prod_ym
+a_lin_dec1870,sell:all_us,butter,r_chi,0.04261,0.01205,908,66,66,0.54916,0.1439,lp ~ r_chi | prod_ym
+a_lin_dec1870,sell:all_us,eggs,r_chi,0.034728,0.016714,834,60,60,0.5575,0.084605,lp ~ r_chi | prod_ym
+a_lin_dec1880,sell:all_us,export,r_chi,0.053865,0.01179,703,55,54,0.79499,0.21502,lp ~ r_chi | prod_ym
+a_lin_dec1880,sell:all_us,local,r_chi,0.029654,0.01114,1219,57,57,0.88928,0.079361,lp ~ r_chi | prod_ym
+a_lin_dec1880,sell:all_us,wheat,r_chi,0.07094,0.027295,80,29,29,0.66497,0.43318,lp ~ r_chi | prod_ym
+a_lin_dec1880,sell:all_us,corn,r_chi,0.045807,0.01438,376,41,41,0.43755,0.13535,lp ~ r_chi | prod_ym
+a_lin_dec1880,sell:all_us,butter,r_chi,0.027041,0.01278,475,52,52,0.50496,0.08302,lp ~ r_chi | prod_ym
+a_lin_dec1880,sell:all_us,eggs,r_chi,0.028304,0.018317,407,44,44,0.68203,0.085959,lp ~ r_chi | prod_ym
+a_lin_dec1890,sell:all_us,export,r_chi,-0.0072972,0.010823,101,38,37,0.83275,0.0092075,lp ~ r_chi | prod_ym
+a_lin_dec1890,sell:all_us,local,r_chi,0.0017213,0.0042937,252,44,44,0.89964,0.00090817,lp ~ r_chi | prod_ym
+a_lin_dec1890,sell:all_us,corn,r_chi,-0.0025092,0.022439,62,23,22,0.79953,0.00058385,lp ~ r_chi | prod_ym
+a_lin_dec1890,sell:all_us,butter,r_chi,0.018785,0.013685,99,35,35,0.60114,0.086362,lp ~ r_chi | prod_ym
+a_lin_dec1890,sell:all_us,eggs,r_chi,0.018213,0.0055864,97,33,33,0.78731,0.09733,lp ~ r_chi | prod_ym
+a_lin_dec1900,sell:all_us,export,r_chi,0.0018506,0.011793,486,31,31,0.8637,0.00041,lp ~ r_chi | prod_ym
+a_lin_dec1900,sell:all_us,local,r_chi,-0.024456,0.012641,947,31,31,0.91051,0.01912,lp ~ r_chi | prod_ym
+a_lin_dec1900,sell:all_us,wheat,r_chi,0.005496,0.036306,70,13,13,0.79651,0.0022893,lp ~ r_chi | prod_ym
+a_lin_dec1900,sell:all_us,corn,r_chi,0.0059412,0.022843,199,19,19,0.46373,0.002216,lp ~ r_chi | prod_ym
+a_lin_dec1900,sell:all_us,butter,r_chi,-0.048476,0.019343,340,24,24,0.54012,0.11699,lp ~ r_chi | prod_ym
+a_lin_dec1900,sell:all_us,eggs,r_chi,-0.013197,0.030467,321,19,19,0.81256,0.0073474,lp ~ r_chi | prod_ym
+a_lin_dec1910,sell:all_us,export,r_chi,-0.01844,0.019294,199,26,26,0.93713,0.02942,lp ~ r_chi | prod_ym
+a_lin_dec1910,sell:all_us,local,r_chi,-0.016405,0.01052,1061,47,44,0.93827,0.01153,lp ~ r_chi | prod_ym
+a_lin_dec1910,sell:all_us,corn,r_chi,-0.043259,0.023142,143,21,21,0.92746,0.13012,lp ~ r_chi | prod_ym
+a_lin_dec1910,sell:all_us,butter,r_chi,-0.019802,0.018432,381,39,37,0.87615,0.043667,lp ~ r_chi | prod_ym
+a_lin_dec1910,sell:all_us,eggs,r_chi,-0.0087684,0.012189,364,30,28,0.92438,0.0093402,lp ~ r_chi | prod_ym
+a_ny,sell:all_us,pooled,r_ny,-0.013267,0.0040282,5584,180,173,0.92313,0.053125,lp ~ r_ny | prod_ym
+a_ny,sell:all_us,wheat,r_ny,-0.046319,0.01148,253,70,70,0.64527,0.27888,lp ~ r_ny | prod_ym
+a_ny,sell:all_us,corn,r_ny,-0.027187,0.0065254,832,91,90,0.82056,0.20991,lp ~ r_ny | prod_ym
+a_ny,sell:all_us,oats,r_ny,-0.01935,0.0050258,601,80,80,0.67657,0.2136,lp ~ r_ny | prod_ym
+a_ny,sell:all_us,hogs_live,r_ny,-0.020587,0.054365,18,31,29,0.51281,0.0095975,lp ~ r_ny | prod_ym
+a_ny,sell:all_us,butter,r_ny,-0.002751,0.0057076,1445,121,119,0.77555,0.0034077,lp ~ r_ny | prod_ym
+a_ny,sell:all_us,eggs,r_ny,-0.018493,0.0046859,1301,107,105,0.87995,0.17514,lp ~ r_ny | prod_ym
+a_ny,sell:all_us,potatoes,r_ny,0.0015534,0.0046166,1132,108,105,0.72158,0.00036189,lp ~ r_ny | prod_ym
+g_townFE,sell:all_us,pooled,r_chi,0.010053,0.058587,8860,216,209,0.93238,1.1119e-05,lp ~ r_chi | prod_ym + town
+g_townFE_export_local,sell:all_us,pooled,r_chi:C(export)[0],0.0088573,0.056804,8860,216,209,0.93248,0.0014426,lp ~ r_chi:C(export) | prod_ym + town
+g_townFE_export_local,sell:all_us,pooled,r_chi:C(export)[1],0.018302,0.058174,8860,216,209,0.93248,0.0014426,lp ~ r_chi:C(export) | prod_ym + town
+e_from1872,sell:all_us,pooled,r_chi,0.026621,0.0071809,7991,206,199,0.90233,0.049775,lp ~ r_chi | prod_ym
+b_gap_cm,sell:all_us,pooled,r_chi,0.014847,0.0077667,4888,184,178,0.26494,0.013805,gap ~ r_chi | prod_cm
+b_gap_year_cm,sell:all_us,pooled,r_chi,0.016894,0.0083894,4858,184,178,0.40747,0.016411,gap ~ r_chi | prod_year + prod_cm
+b_gap_cm,sell:all_us,wheat,r_chi,0.017155,0.025046,672,84,84,0.057162,0.023706,gap ~ r_chi | prod_cm
+b_gap_cm,sell:all_us,corn,r_chi,0.026537,0.011555,1526,113,112,0.046666,0.037604,gap ~ r_chi | prod_cm
+b_gap_cm,sell:all_us,oats,r_chi,0.0087745,0.007622,427,47,47,0.039987,0.012699,gap ~ r_chi | prod_cm
+b_gap_cm,sell:all_us,hogs_live,r_chi,0.039628,0.030161,127,37,35,0.14136,0.059271,gap ~ r_chi | prod_cm
+b_gap_cm,sell:all_us,cattle,r_chi,-0.030755,0.036559,106,28,27,0.11949,0.027422,gap ~ r_chi | prod_cm
+b_gap_cm,sell:all_us,butter,r_chi,0.0060347,0.0098196,706,57,57,0.038695,0.0042307,gap ~ r_chi | prod_cm
+b_gap_cm,sell:all_us,eggs,r_chi,0.013342,0.0057902,619,49,49,0.20247,0.023933,gap ~ r_chi | prod_cm
+b_gap_cm,sell:all_us,potatoes,r_chi,-0.0020863,0.0099771,705,67,64,0.01753,0.00015187,gap ~ r_chi | prod_cm
+c_near,sell:all_us,pooled,r_near,0.041778,0.010117,8889,216,209,0.90555,0.066323,lp ~ r_near | prod_ym
+c_chi_and_near,sell:all_us,pooled,r_chi,0.0070398,0.010505,8889,216,209,0.90567,0.067515,lp ~ r_chi + r_near | prod_ym
+c_chi_and_near,sell:all_us,pooled,r_near,0.034336,0.015448,8889,216,209,0.90567,0.067515,lp ~ r_chi + r_near | prod_ym
+c_chi_wagon,sell:all_us,pooled,r_chi,0.025834,0.0074959,8889,216,209,0.90427,0.053665,lp ~ r_chi + wagon10 | prod_ym
+c_chi_wagon,sell:all_us,pooled,wagon10,0.0096889,0.009478,8889,216,209,0.90427,0.053665,lp ~ r_chi + wagon10 | prod_ym
+c_near_wagon,sell:all_us,pooled,r_near,0.040017,0.011427,8889,216,209,0.90564,0.067199,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,sell:all_us,pooled,wagon10,0.005995,0.0096217,8889,216,209,0.90564,0.067199,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,sell:all_us,wheat,r_near,0.023857,0.036782,479,84,84,0.56391,0.02274,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,sell:all_us,wheat,wagon10,-0.00054541,0.062752,479,84,84,0.56391,0.02274,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,sell:all_us,corn,r_near,0.078731,0.019584,1351,113,112,0.72219,0.17331,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,sell:all_us,corn,wagon10,-0.17562,0.20873,1351,113,112,0.72219,0.17331,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,sell:all_us,oats,r_near,0.045934,0.019638,1002,105,105,0.62991,0.17576,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,sell:all_us,oats,wagon10,0.010757,0.0094105,1002,105,105,0.62991,0.17576,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,sell:all_us,hogs_live,r_near,0.36468,0.02196,18,37,35,0.98055,0.96046,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,sell:all_us,hogs_live,wagon10,4.3421,0.28378,18,37,35,0.98055,0.96046,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,sell:all_us,cattle,r_near,-0.015021,0.01263,10,28,27,0.57777,0.11581,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,sell:all_us,cattle,wagon10,0.046546,0.0052529,10,28,27,0.57777,0.11581,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,sell:all_us,butter,r_near,0.040349,0.012315,2203,148,146,0.72409,0.091524,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,sell:all_us,butter,wagon10,0.00084742,0.014119,2203,148,146,0.72409,0.091524,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,sell:all_us,eggs,r_near,0.028556,0.016583,2023,134,132,0.78749,0.06712,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,sell:all_us,eggs,wagon10,0.014137,0.017567,2023,134,132,0.78749,0.06712,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,sell:all_us,potatoes,r_near,0.022019,0.013384,1803,138,135,0.66018,0.014208,lp ~ r_near + wagon10 | prod_ym
+c_near_wagon,sell:all_us,potatoes,wagon10,0.005965,0.0066403,1803,138,135,0.66018,0.014208,lp ~ r_near + wagon10 | prod_ym
+d_export_local,sell:all_us,pooled,r_chi:C(export)[0],0.023969,0.0067108,8889,216,209,0.90422,0.05315,lp ~ r_chi:C(export) | prod_ym
+d_export_local,sell:all_us,pooled,r_chi:C(export)[1],0.035,0.010793,8889,216,209,0.90422,0.05315,lp ~ r_chi:C(export) | prod_ym
+d_export_local_near,sell:all_us,pooled,r_near:C(export)[0],0.033086,0.0094343,8889,216,209,0.90613,0.072051,lp ~ r_near:C(export) | prod_ym
+d_export_local_near,sell:all_us,pooled,r_near:C(export)[1],0.05912,0.014745,8889,216,209,0.90613,0.072051,lp ~ r_near:C(export) | prod_ym
+e_stateFE,sell:all_us,pooled,r_chi,0.055835,0.02258,8824,216,209,0.9294,0.023833,lp ~ r_chi | prod_ym + prod_state
+e_stateFE,sell:all_us,wheat,r_chi,0.067384,0.026615,468,84,84,0.7759,0.051737,lp ~ r_chi | prod_ym + prod_state
+e_stateFE,sell:all_us,corn,r_chi,0.15003,0.037451,1343,113,112,0.848,0.16245,lp ~ r_chi | prod_ym + prod_state
+e_stateFE,sell:all_us,oats,r_chi,0.064549,0.042125,991,105,105,0.77259,0.045088,lp ~ r_chi | prod_ym + prod_state
+e_stateFE,sell:all_us,hogs_live,r_chi,0.39707,0.057745,12,37,35,0.71881,0.53146,lp ~ r_chi | prod_ym + prod_state
+e_stateFE,sell:all_us,cattle,r_chi,-0.09127,0.03825,6,28,27,0.71455,0.22884,lp ~ r_chi | prod_ym + prod_state
+e_stateFE,sell:all_us,butter,r_chi,0.046263,0.026544,2199,148,146,0.76478,0.023909,lp ~ r_chi | prod_ym + prod_state
+e_stateFE,sell:all_us,eggs,r_chi,-0.0029633,0.022704,2014,134,132,0.86147,0.00011214,lp ~ r_chi | prod_ym + prod_state
+e_stateFE,sell:all_us,potatoes,r_chi,0.054145,0.031455,1791,138,135,0.69353,0.010718,lp ~ r_chi | prod_ym + prod_state
+e_stateFE_export_local,sell:all_us,pooled,r_chi:C(export)[0],0.032021,0.023228,8824,216,209,0.93013,0.033913,lp ~ r_chi:C(export) | prod_ym + prod_state
+e_stateFE_export_local,sell:all_us,pooled,r_chi:C(export)[1],0.1112,0.029117,8824,216,209,0.93013,0.033913,lp ~ r_chi:C(export) | prod_ym + prod_state
+e_no_stale,sell:all_us,pooled,r_chi,0.027782,0.0070324,8361,212,205,0.90463,0.050833,lp ~ r_chi | prod_ym
+e_labelled_only,sell:all_us,pooled,r_chi,0.027777,0.0069865,8889,216,209,0.90403,0.05132,lp ~ r_chi | prod_ym
+e_cluster_town,sell:all_us,pooled,r_chi,0.027777,0.0069863,8889,216,216,0.90403,0.05132,lp ~ r_chi | prod_ym
+e_to1911,sell:all_us,pooled,r_chi,0.029866,0.0070243,7912,194,191,0.89269,0.060458,lp ~ r_chi | prod_ym
+e_gaez_base,sell:all_us,pooled,r_chi,-0.010929,0.013784,7094,106,103,0.92164,0.0033652,lp ~ r_chi | prod_ym
+e_gaez_ctrl,sell:all_us,pooled,r_chi,0.041554,0.033599,7094,106,103,0.92472,0.04256,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_ctrl,sell:all_us,pooled,nccpi,0.06889,0.17651,7094,106,103,0.92472,0.04256,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_ctrl,sell:all_us,pooled,suit_corn,0.012937,0.0062499,7094,106,103,0.92472,0.04256,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_ctrl,sell:all_us,pooled,suit_oats,-0.0036069,0.0030419,7094,106,103,0.92472,0.04256,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_base,sell:all_us,wheat,r_chi,-0.0060307,0.018193,371,52,52,0.68966,0.0014746,lp ~ r_chi | prod_ym
+e_gaez_ctrl,sell:all_us,wheat,r_chi,0.08759,0.035222,371,52,52,0.74205,0.17004,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_ctrl,sell:all_us,wheat,nccpi,0.08036,0.23066,371,52,52,0.74205,0.17004,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_ctrl,sell:all_us,wheat,suit_corn,0.014862,0.0086726,371,52,52,0.74205,0.17004,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_ctrl,sell:all_us,wheat,suit_oats,0.0037502,0.0079357,371,52,52,0.74205,0.17004,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_base,sell:all_us,corn,r_chi,-0.051884,0.029653,1041,64,63,0.75811,0.060628,lp ~ r_chi | prod_ym
+e_gaez_ctrl,sell:all_us,corn,r_chi,0.011257,0.059185,1041,64,63,0.82058,0.30322,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_ctrl,sell:all_us,corn,nccpi,-0.6611,0.415,1041,64,63,0.82058,0.30322,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_ctrl,sell:all_us,corn,suit_corn,0.0289,0.013482,1041,64,63,0.82058,0.30322,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_ctrl,sell:all_us,corn,suit_oats,-0.0145,0.0086229,1041,64,63,0.82058,0.30322,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_base,sell:all_us,oats,r_chi,-0.014032,0.017809,762,57,57,0.70724,0.014042,lp ~ r_chi | prod_ym
+e_gaez_ctrl,sell:all_us,oats,r_chi,0.10355,0.031654,762,57,57,0.79536,0.31081,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_ctrl,sell:all_us,oats,nccpi,0.23818,0.18704,762,57,57,0.79536,0.31081,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_ctrl,sell:all_us,oats,suit_corn,0.03169,0.0068808,762,57,57,0.79536,0.31081,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+e_gaez_ctrl,sell:all_us,oats,suit_oats,-0.012927,0.0045416,762,57,57,0.79536,0.31081,lp ~ r_chi + nccpi + suit_corn + suit_oats | prod_ym
+f_dollar_gap,sell:all_us,wheat,r_chi,0.066423,0.03561,479,84,84,0.45137,0.13075,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1870,sell:all_us,wheat,r_chi,0.024788,0.026873,314,38,38,0.35404,0.014203,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1880,sell:all_us,wheat,r_chi,0.11516,0.044725,80,29,29,0.65813,0.48548,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1900,sell:all_us,wheat,r_chi,0.0081851,0.03227,70,13,13,0.54547,0.0067599,dgap ~ r_chi | prod_ym
+f_dollar_gap,sell:all_us,corn,r_chi,0.021718,0.007667,1351,113,112,0.41377,0.062503,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1870,sell:all_us,corn,r_chi,0.026339,0.012172,571,53,53,0.31426,0.081364,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1880,sell:all_us,corn,r_chi,0.028667,0.0075582,376,41,41,0.34,0.17605,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1890,sell:all_us,corn,r_chi,0.0012389,0.0085985,62,23,22,0.59765,0.00094404,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1900,sell:all_us,corn,r_chi,0.0016303,0.013904,199,19,19,0.32929,0.00052417,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1910,sell:all_us,corn,r_chi,-0.031543,0.037128,143,21,21,0.5596,0.027493,dgap ~ r_chi | prod_ym
+f_dollar_gap,sell:all_us,oats,r_chi,-0.00081966,0.004079,293,47,47,0.49031,0.0010711,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1890,sell:all_us,oats,r_chi,-0.003123,0.0043593,35,25,25,0.53325,0.03993,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1900,sell:all_us,oats,r_chi,-0.0015046,0.0044371,213,17,17,0.48568,0.0035212,dgap ~ r_chi | prod_ym
+f_dollar_gap_dec1910,sell:all_us,oats,r_chi,0.011183,0.01166,45,16,16,0.50333,0.077032,dgap ~ r_chi | prod_ym
+f_dollar_gap,sell:all_us,hogs_live,r_chi,1.4435,0.72633,18,37,35,0.4121,0.1858,dgap ~ r_chi | prod_ym
+f_dollar_gap,sell:all_us,cattle,r_chi,0.054322,0.19006,10,28,27,0.39266,0.020691,dgap ~ r_chi | prod_ym

@@ -1,0 +1,101 @@
+obs 53315 with MA 53315 towns 24 counties 22
+lnma822: sd 0.380; within town+product-month sd 0.013
+lnma822_pop1870: sd 0.222; within town+product-month sd 0.013
+lntau_chicago: sd 0.026; within town+product-month sd 0.002
+SKIP logp_townFE_ymFE hay, excl. KS NE lp lnma822 EmptyEstimationSampleError
+SKIP logp_townFE_ymFE hay, Ohio only lp lnma822 EmptyEstimationSampleError
+                                   spec          outcome           regressor                          sample        est         se    se_town    wild_p   nobs  n_towns  n_counties
+0                             variation          lnma822             lnma822                             all   0.379531   0.013170        NaN       NaN  53315       24          22
+1                             variation  lnma822_pop1870     lnma822_pop1870                             all   0.222379   0.012764        NaN       NaN  53315       24          22
+2                             variation    lntau_chicago       lntau_chicago                             all   0.025584   0.001610        NaN       NaN  53315       24          22
+3                     logp_townFE_pymFE               lp             lnma822                             all  -0.633436   0.184343   0.184021  0.015015  53022       24          22
+4                      gap_townFE_pymFE              gap             lnma822            all (with benchmark)  -0.635890   0.309355   0.308791       NaN  46476       24          22
+5                  gap_townFE_pyFE_pmFE              gap             lnma822            all (with benchmark)  -0.320564   0.322810   0.322294  0.471471  46603       24          22
+6                     logp_townFE_pymFE               lp        lnma822_step                             all  -0.131914   0.030806   0.030751       NaN  53022       24          22
+7                      gap_townFE_pymFE              gap        lnma822_step            all (with benchmark)  -0.206533   0.058949   0.058812       NaN  46476       24          22
+8                  gap_townFE_pyFE_pmFE              gap        lnma822_step            all (with benchmark)  -0.187811   0.073329   0.073174       NaN  46603       24          22
+9                     logp_townFE_pymFE               lp             lnma305                             all  -1.734340   0.506359   0.505481       NaN  53022       24          22
+10                     gap_townFE_pymFE              gap             lnma305            all (with benchmark)  -1.747643   0.844857   0.843324       NaN  46476       24          22
+11                 gap_townFE_pyFE_pmFE              gap             lnma305            all (with benchmark)  -0.661381   0.819186   0.817910       NaN  46603       24          22
+12                    logp_townFE_pymFE               lp        lnma305_step                             all  -0.360763   0.083944   0.083793       NaN  53022       24          22
+13                     gap_townFE_pymFE              gap        lnma305_step            all (with benchmark)  -0.565188   0.160563   0.160189       NaN  46476       24          22
+14                 gap_townFE_pyFE_pmFE              gap        lnma305_step            all (with benchmark)  -0.513743   0.199763   0.199337       NaN  46603       24          22
+15                    logp_townFE_pymFE               lp     lnma822_pop1870                             all  -0.639336   0.187697   0.187343  0.013013  53022       24          22
+16                     gap_townFE_pymFE              gap     lnma822_pop1870            all (with benchmark)  -0.643154   0.317975   0.317367       NaN  46476       24          22
+17                 gap_townFE_pyFE_pmFE              gap     lnma822_pop1870            all (with benchmark)  -0.369007   0.340928   0.340343  0.392392  46603       24          22
+18                    logp_townFE_pymFE               lp     lnma305_pop1870                             all  -1.761334   0.515268   0.514302       NaN  53022       24          22
+19                     gap_townFE_pymFE              gap     lnma305_pop1870            all (with benchmark)  -1.781623   0.873203   0.871538       NaN  46476       24          22
+20                 gap_townFE_pyFE_pmFE              gap     lnma305_pop1870            all (with benchmark)  -1.019444   0.933840   0.932241       NaN  46603       24          22
+21                    logp_townFE_pymFE               lp          lnma822raw                             all  -0.050975   0.021408   0.021345       NaN  53022       24          22
+22                     gap_townFE_pymFE              gap          lnma822raw            all (with benchmark)  -0.039242   0.032547   0.032464       NaN  46476       24          22
+23                 gap_townFE_pyFE_pmFE              gap          lnma822raw            all (with benchmark)  -0.004647   0.030131   0.030061       NaN  46603       24          22
+24              logp_townFE_pymFE_psyFE               lp             lnma822                             all  -0.633436   0.185184   0.184861  0.015015  53022       24          22
+25              logp_townFE_pymFE_psyFE               lp     lnma822_pop1870                             all  -0.639336   0.188554   0.188198       NaN  53022       24          22
+26               logp_townXprodFE_pymFE               lp             lnma822                             all  -0.663072   0.283527   0.283011       NaN  53004       24          22
+27                    logp_townFE_pymFE               lp             lnma822                          export  -0.933185   0.364191   0.363095  0.041041  38618       24          22
+28                 gap_townFE_pyFE_pmFE              gap             lnma822                          export  -0.596629   0.367253   0.366438       NaN  37564       24          22
+29                    logp_townFE_pymFE               lp     lnma822_pop1870                          export  -0.944705   0.376221   0.375101       NaN  38618       24          22
+30                 gap_townFE_pyFE_pmFE              gap     lnma822_pop1870                          export  -0.643468   0.394014   0.393113       NaN  37564       24          22
+31                    logp_townFE_pymFE               lp             lnma305                          export  -2.564796   0.994733   0.991739       NaN  38618       24          22
+32                 gap_townFE_pyFE_pmFE              gap             lnma305                          export  -1.421467   0.902930   0.901016       NaN  37564       24          22
+33               gap_pyFE_pmFE_noTownFE              gap       lntau_chicago                          export   1.204846   0.994299   0.992315       NaN  37564       24          22
+34                    logp_townFE_pymFE               lp       lntau_chicago                          export   7.790593   2.850035   2.841217  0.038038  38618       24          22
+35                 gap_townFE_pyFE_pmFE              gap       lntau_chicago                          export   5.425465   3.075063   3.067934       NaN  37564       24          22
+36                    logp_townFE_pymFE               lp  lntau_chicago_step                          export   1.729069   0.363160   0.362260       NaN  38618       24          22
+37                 gap_townFE_pyFE_pmFE              gap  lntau_chicago_step                          export   1.654712   0.560778   0.559445       NaN  37564       24          22
+38                    logp_townFE_pymFE               lp             lnma822                           local   0.205395   0.436478   0.435527  0.630631  14403       24          22
+39                 gap_townFE_pyFE_pmFE              gap             lnma822                           local   2.129796   0.639857   0.638941       NaN   9039       21          20
+40                    logp_townFE_pymFE               lp     lnma822_pop1870                           local   0.192932   0.440653   0.439723       NaN  14403       24          22
+41                 gap_townFE_pyFE_pmFE              gap     lnma822_pop1870                           local   2.037341   0.553902   0.553171       NaN   9039       21          20
+42                    logp_townFE_pymFE               lp             lnma305                           local   0.624373   1.203941   1.201314       NaN  14403       24          22
+43                 gap_townFE_pyFE_pmFE              gap             lnma305                           local   6.705814   2.078549   2.075479       NaN   9039       21          20
+44               gap_pyFE_pmFE_noTownFE              gap       lntau_chicago                           local   0.041020   0.550178   0.550449       NaN   9039       21          20
+45                    logp_townFE_pymFE               lp       lntau_chicago                           local  -1.938015   3.346827   3.339522  0.573574  14403       24          22
+46                 gap_townFE_pyFE_pmFE              gap       lntau_chicago                           local -16.204097   3.685746   3.680894       NaN   9039       21          20
+47                    logp_townFE_pymFE               lp  lntau_chicago_step                           local   0.761180   0.675297   0.673834       NaN  14403       24          22
+48                 gap_townFE_pyFE_pmFE              gap  lntau_chicago_step                           local  -4.437089   1.902685   1.900243       NaN   9039       21          20
+49                     logp_townFE_ymFE               lp             lnma822                           wheat   0.080986   0.177896   0.177895  0.686687   9795       23          21
+50                     logp_townFE_ymFE               lp     lnma822_pop1870                           wheat   0.057040   0.175784   0.175797       NaN   9795       23          21
+51            gap_townFE_yearFE_monthFE              gap       lntau_chicago                           wheat  -1.922323   1.407439   1.405791       NaN   9806       23          21
+52                     logp_townFE_ymFE               lp             lnma822                            corn  -1.168070   0.469448   0.467865  0.027027  11135       24          22
+53                     logp_townFE_ymFE               lp     lnma822_pop1870                            corn  -1.181180   0.478935   0.477362       NaN  11135       24          22
+54            gap_townFE_yearFE_monthFE              gap       lntau_chicago                            corn   9.517069   3.514467   3.504967       NaN  11150       24          22
+55                     logp_townFE_ymFE               lp             lnma822                            oats  -1.585627   0.404756   0.404195  0.047047   9514       22          20
+56                     logp_townFE_ymFE               lp     lnma822_pop1870                            oats  -1.581385   0.418101   0.417522       NaN   9514       22          20
+57            gap_townFE_yearFE_monthFE              gap       lntau_chicago                            oats  14.242664   6.735215   6.735215       NaN   8359       21          20
+58                     logp_townFE_ymFE               lp             lnma822                       hogs_live  -0.715793   0.363115   0.362147  0.048048   4880       23          21
+59                     logp_townFE_ymFE               lp     lnma822_pop1870                       hogs_live  -0.743962   0.387212   0.386191       NaN   4880       23          21
+60            gap_townFE_yearFE_monthFE              gap       lntau_chicago                       hogs_live   5.892148   3.818953   3.809835       NaN   4913       23          21
+61                     logp_townFE_ymFE               lp             lnma822                          cattle  -0.580226   0.779342   0.779342  0.448448   3286       20          19
+62                     logp_townFE_ymFE               lp     lnma822_pop1870                          cattle  -0.737669   0.802163   0.802163       NaN   3286       20          19
+63            gap_townFE_yearFE_monthFE              gap       lntau_chicago                          cattle   1.683613   7.439618   7.439618       NaN   3329       20          19
+64                     logp_townFE_ymFE               lp             lnma822                          butter  -1.353889   0.435123   0.434180  0.007007   5376       23          21
+65                     logp_townFE_ymFE               lp     lnma822_pop1870                          butter  -1.401951   0.443067   0.442107       NaN   5376       23          21
+66            gap_townFE_yearFE_monthFE              gap       lntau_chicago                          butter   0.417426   5.356970   5.349555       NaN   4122       20          19
+67                     logp_townFE_ymFE               lp             lnma822                            eggs  -0.311935   0.507713   0.507078  0.538539   5868       22          20
+68                     logp_townFE_ymFE               lp     lnma822_pop1870                            eggs  -0.324948   0.523036   0.522381       NaN   5868       22          20
+69            gap_townFE_yearFE_monthFE              gap       lntau_chicago                            eggs  -6.463221   5.003563   5.003563       NaN   3486       18          17
+70                     logp_townFE_ymFE               lp             lnma822                        potatoes   3.765394   1.036359   1.034333  0.035035   2181       20          18
+71                     logp_townFE_ymFE               lp     lnma822_pop1870                        potatoes   3.787687   1.061008   1.058933       NaN   2181       20          18
+72            gap_townFE_yearFE_monthFE              gap       lntau_chicago                        potatoes -56.492923   6.724602   6.724602       NaN   1427       18          17
+73                     logp_townFE_ymFE               lp             lnma822                             hay  -4.450415   1.124345   1.124345  0.084084    969       19          18
+74                     logp_townFE_ymFE               lp     lnma822_pop1870                             hay  -4.129754   1.124790   1.124790       NaN    969       19          18
+75                     logp_townFE_ymFE               lp        lnma822_step                             hay  -0.991485   1.229485   1.229485       NaN    969       19          18
+76                     logp_townFE_ymFE               lp             lnma822                  hay, 1870-1889  83.140007  42.452829  42.452829  0.291291    299        7           7
+77         logp_townFE_ymFE_stateyearFE               lp             lnma822                             hay  -4.450415   1.147376   1.147376  0.084084    969       19          18
+78                    logp_townFE_pymFE               lp             lnma822                       1870-1889   0.216747   0.329724   0.329724       NaN   8463       10          10
+79                    logp_townFE_pymFE               lp     lnma822_pop1870                       1870-1889   0.217621   0.333069   0.333069       NaN   8463       10          10
+80                    logp_townFE_pymFE               lp             lnma822                       1890-1922  -0.745606   0.482214   0.481758       NaN  44559       23          22
+81                    logp_townFE_pymFE               lp     lnma822_pop1870                       1890-1922  -0.783155   0.516088   0.515581       NaN  44559       23          22
+82     logp_townFE_pymFE_ctrl_lnpop_own               lp             lnma822                             all  -0.597771   0.180569   0.180140       NaN  53022       24          22
+83  gap_townFE_pyFE_pmFE_ctrl_lnpop_own              gap             lnma822            all (with benchmark)  -0.315383   0.371803   0.371079       NaN  46603       24          22
+84                         absdev_pymFE              dev             lnma822    product-months with 3+ towns  -0.188968   0.035623   0.035548       NaN  52582       24          22
+85                  absdev_pymFE_townFE              dev             lnma822    product-months with 3+ towns   0.170027   0.153992   0.153689       NaN  52582       24          22
+86                         absdev_pymFE              dev     lnma822_pop1870    product-months with 3+ towns  -0.185646   0.034496   0.034421       NaN  52582       24          22
+87                  absdev_pymFE_townFE              dev     lnma822_pop1870    product-months with 3+ towns   0.171922   0.156952   0.156642       NaN  52582       24          22
+88                         absdev_pymFE              dev       lntau_chicago    product-months with 3+ towns   1.457132   0.307960   0.307332       NaN  52582       24          22
+89                  absdev_pymFE_townFE              dev       lntau_chicago    product-months with 3+ towns  -1.543954   1.342878   1.340315       NaN  52582       24          22
+90                        absgap_townFE             agap       lntau_chicago              obs with benchmark  -1.159172   0.907793   0.907258       NaN  46603       24          22
+91                          pairs_pymFE          absdiff            lntau_ij  town pairs, same product-month   1.892835   0.283105        NaN       NaN  11012       18          16
+92                      pairs_pymFE_lkm          absdiff            lntau_ij  town pairs, same product-month   1.759618   0.311108        NaN       NaN  11012       18          16
+93                   pairs_pymFE_pairFE          absdiff            lntau_ij  town pairs, same product-month   5.435990   2.248331        NaN       NaN  11007       18          16
