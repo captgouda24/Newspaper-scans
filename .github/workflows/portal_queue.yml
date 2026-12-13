@@ -51,6 +51,9 @@ jobs:
         run: |
           git config --global http.https://github.com/.extraheader \
             "AUTHORIZATION: basic $(printf 'x-access-token:%s' "$TOKEN" | base64 -w0)"
-      - run: pip install --quiet huggingface_hub
+      - uses: actions/setup-python@v5      # its site-packages, which python3 -I still sees (a user-site pip install is not)
+        with:
+          python-version: "3.12"
+      - run: python3 -m pip install --quiet huggingface_hub && python3 -I -c "import huggingface_hub"
       - name: Queue the staged portal shards
         run: bash .github/scripts/portal_queue.sh ${{ inputs.dry_run && '--dry-run' || '' }}
