@@ -14,3 +14,12 @@ outcome models.
 Storage: yearbook pages, face crops and name-linked tables go to the repo's public Hugging Face dataset
 `captgouda24/newspaper-ads-data` under `yearbooks/` (owner's decision, 2026-12-13: the books are ~1920s and the
 subjects are deceased). Files under 100 MB stay in git.
+
+## Owner rule: don't delete (2026-12-13)
+
+The owner prefers that nothing downloaded or built is deleted, because rebuilding has cost hours before.
+Delete a local file only if it is already on Hugging Face and can be restored quickly; otherwise keep it.
+Download caches are backed up to HF `captgouda24/newspaper-ads-data` under `yearbooks/cache/<name>.tar`
+by `scripts/yearbooks/backup_caches.py` (local copies kept). Restore with
+`hf download captgouda24/newspaper-ads-data yearbooks/cache/<name>.tar --repo-type dataset` and untar into
+`/home/user/yb_cache/`.
