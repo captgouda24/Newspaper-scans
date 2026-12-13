@@ -1,16 +1,17 @@
 # Yearbook inventory summary
 
-Rows read: 101,185. Cross-source duplicates: 5,210. In scope (not college, not duplicate, yearbook, year 1900-1959): 37,167. Pages in scope: 4,078,060 (missing page counts filled with the median, 104).
+Rows read: 102,415. Cross-source duplicates: 5,686. In scope (not college, not duplicate, yearbook, year 1900-1959): 37,117. Pages in scope: 4,072,528 (missing page counts filled with the median, 104).
 
-Of these, 13,400 are Classmates.com copies on IA (fragile). A further 3,606 probable yearbooks (doc_type yearbook_uncertain) are not in the tables.
+Of these, 13,395 are Classmates.com copies on IA (fragile). A further 3,606 probable yearbooks (doc_type yearbook_uncertain) are not in the tables.
 
 ## By source
 
 | source | rows | in scope | college | junior high | elementary | no year | no state |
 |---|---|---|---|---|---|---|---|
 | digitalnc | 9,755 | 3,491 | 3,928 | 37 | 5 | 7 | 0 |
-| internet_archive | 89,454 | 33,098 | 25,841 | 649 | 244 | 1,329 | 18,118 |
+| internet_archive | 89,454 | 32,650 | 25,841 | 649 | 244 | 1,329 | 18,118 |
 | kchistory | 1,166 | 513 | 0 | 0 | 0 | 0 | 0 |
+| newark_pl | 1,230 | 398 | 31 | 35 | 51 | 1 | 0 |
 | texas_portal | 810 | 65 | 581 | 10 | 0 | 1 | 0 |
 
 ## Items by state x decade (in scope, top 25 states)
@@ -22,8 +23,8 @@ Of these, 13,400 are Classmates.com copies on IA (fragile). A further 3,606 prob
 | MA | 72 | 162 | 369 | 731 | 1,036 | 1,321 | 3,691 | 1,847 | 31 | 391,159 |
 | VA | 5 | 49 | 215 | 356 | 765 | 1,293 | 2,683 | 977 | 32 | 296,146 |
 | OH | 13 | 73 | 270 | 347 | 658 | 1,303 | 2,664 | 1,006 | 558 | 299,743 |
-| ?? | 85 | 232 | 424 | 482 | 578 | 734 | 2,535 | 1,455 | 7 | 300,362 |
 | IL | 22 | 123 | 283 | 390 | 507 | 802 | 2,127 | 1,080 | 455 | 241,861 |
+| ?? | 84 | 201 | 344 | 398 | 474 | 602 | 2,103 | 1,195 | 7 | 256,334 |
 | PA | 22 | 42 | 139 | 235 | 485 | 965 | 1,888 | 677 | 398 | 209,625 |
 | CA | 89 | 200 | 215 | 300 | 317 | 674 | 1,795 | 894 | 270 | 183,404 |
 | NY | 12 | 37 | 89 | 168 | 325 | 732 | 1,363 | 474 | 247 | 143,138 |
@@ -31,15 +32,15 @@ Of these, 13,400 are Classmates.com copies on IA (fragile). A further 3,606 prob
 | TX | 1 | 10 | 77 | 103 | 335 | 774 | 1,300 | 335 | 229 | 144,646 |
 | MO | 41 | 69 | 107 | 156 | 213 | 300 | 886 | 445 | 76 | 119,370 |
 | IA | 15 | 64 | 99 | 103 | 174 | 315 | 770 | 359 | 89 | 82,319 |
+| NJ | 3 | 31 | 93 | 157 | 187 | 262 | 733 | 393 | 70 | 77,643 |
 | WA | 3 | 21 | 49 | 95 | 115 | 279 | 562 | 220 | 73 | 61,997 |
 | KS | 4 | 20 | 40 | 47 | 101 | 252 | 464 | 154 | 89 | 48,185 |
 | WI | 2 | 6 | 48 | 50 | 100 | 208 | 414 | 164 | 126 | 44,755 |
 | CT | 3 | 12 | 48 | 98 | 91 | 132 | 384 | 213 | 38 | 43,092 |
-| NJ | 3 | 18 | 36 | 77 | 85 | 132 | 351 | 179 | 73 | 39,147 |
 | TN | 0 | 10 | 32 | 26 | 73 | 152 | 293 | 99 | 21 | 36,113 |
 | OK | 0 | 4 | 15 | 15 | 43 | 210 | 287 | 49 | 39 | 30,642 |
 | OR | 2 | 10 | 25 | 28 | 57 | 154 | 276 | 88 | 38 | 28,048 |
 | MN | 0 | 7 | 22 | 24 | 54 | 136 | 243 | 85 | 65 | 25,914 |
 | VT | 2 | 4 | 10 | 46 | 93 | 86 | 241 | 117 | 10 | 24,786 |
 | ME | 0 | 9 | 15 | 26 | 42 | 109 | 201 | 72 | 34 | 20,615 |
-| **all** | 504 | 1,719 | 3,913 | 5,148 | 8,827 | 17,056 | 37,167 | 15,256 | 3,675 | |
+| **all** | 503 | 1,701 | 3,890 | 5,144 | 8,825 | 17,054 | 37,117 | 15,210 | 3,672 | |
