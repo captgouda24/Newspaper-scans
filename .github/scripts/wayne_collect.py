@@ -141,16 +141,24 @@ def slug(title):
     return re.sub(r"[^a-z0-9]+", "_", t).strip("_")
 
 
-MKT_HEAD = re.compile(r"^\W*(?:(?:wayne|local|home|the)\s+)?(?:markets?|market\s+report|market\s+quotations|"
-                      r"grain\s+(?:and|&)\s+(?:live\s*)?stock|produce\s+market)\W*$", re.I | re.M)
+MKT_HEAD = re.compile(r"(?:^\W*(?:(?:wayne|local|home|the)\s+)?markets?\W*$|\bMARKETS?\b(?!\s+[a-z])|"
+                      r"\bMARKET\s+REPORTS?\b|\bGRAIN\s+(?:AND|&)\s+(?:LIVE\s*)?STOCK\b|\bPRODUCE\s+MARKET\b)", re.M)
 COMMOD = re.compile(r"\b(wheat|corn|oats|barley|rye|flax|hogs|cattle|steers|cows|butter|eggs|potatoes|hay|"
                     r"chickens|hens|lard|flour|sheep)\b", re.I)
-PRICE = re.compile(r"(\$\s?\d|\d\s?(?:c|cts?|cents)\b|@\s*\$?\d|\d\.\d\d|\d+\s*[-@]\s*\d+|\b\d{1,2}[½¼¾]|\d+\s*to\s*\d+)")
+PRICE = re.compile(r"(\$\s?\d|\d\s?(?:c|cts?|cents)\b|@\s*\$?\d|\d\.\d\d|\d+\s*[-@]\s*\d+|\b\d{1,2}[\u00bd\u00bc\u00be]|\d+\s*to\s*\d+)")
+
+
+CPRICE = re.compile(COMMOD.pattern + r"[^\n]{0,30}?(?:\$\s?\d|\d+\s*@|@\s*\$?\d|\d\s?(?:c|cts?|cents)\b|\d\.\d\d|"
+                    r"\b\d+\s*(?:to|-)\s*\d+\b|\b\d{1,2}[\u00bd\u00bc\u00be])", re.I)
 
 
 def market_stats(text):
-    head = len(MKT_HEAD.findall(text))
-    lines = sum(1 for ln in text.splitlines() if len(ln) < 160 and COMMOD.search(ln) and PRICE.search(ln))
+    """(market headings, commodity names followed within 30 characters by a price). Layout text: each line is split
+    into its columns (runs of 3+ spaces) so multi-column lines are tested piece by piece; OCR is rough, so these are
+    signals, not counts of quotations."""
+    segs = [g.strip() for ln in text.splitlines() for g in re.split(r"\s{3,}", ln) if g.strip()]
+    head = sum(1 for g in segs if MKT_HEAD.search(g))
+    lines = sum(len(CPRICE.findall(g)) for g in segs)
     return head, lines
 
 
