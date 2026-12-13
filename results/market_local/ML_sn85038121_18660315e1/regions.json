@@ -1,0 +1,104 @@
+{
+ "issue": "ML_sn85038121_18660315e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3381,
+   "ocr_real_words": 0.674,
+   "ocr_clean": 0.877,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.603,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3611,
+   "ocr_real_words": 0.792,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.761,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2884,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.857,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3054,
+   "ocr_real_words": 0.8,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.778,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038121_18660315_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.467,
+    0.028,
+    0.705,
+    0.227
+   ],
+   "ocr_hint": "MARKET.\nBUTTER SS tad 30 evnt.\nEOG3 r ' v 15 - ' 20 \"\nCHEESE 52 25 -\nSUGAR 16 - 22 -\nCOFFEE 29 \" 35 \"\nRICE \" 12-15 -\nCANDLES . -t 19 4U\nLARD 15 \" 18 M\nPORK 10\nW",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0048,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
