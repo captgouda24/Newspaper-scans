@@ -1,0 +1,16 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn91070542_18420216e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "notes": "NOT READ: no page image could be fetched. The overview fetch for pages 1 and 2 failed (loc.gov issue lookup returned HTTP 503 on every retry). Pages 3 and 4 were never tried because the command hit its time limit and was stopped. There are no regions and no OCR, and the screen also failed on all 4 pages. Empty reports do NOT mean this issue has no market report. Re-queue it once loc.gov is back."
+}
