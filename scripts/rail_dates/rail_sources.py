@@ -37,6 +37,33 @@ _list_lock = threading.Lock()
 GAZ_FIRST, GAZ_LAST = 1872, 1917        # record years 1871-1916 appear in issues Dec 15 (Y) - Feb (Y+1)
 
 
+class RangeIgnored(OSError):
+    pass
+
+
+def http_to_file(url, path, tries=3):
+    """GET a large file to PATH (paced like http, streamed, no whole-request deadline)"""
+    for k in range(tries):
+        with _lock:
+            wait = _last[0] + PACE - time.time()
+            if wait > 0:
+                time.sleep(wait)
+            _last[0] = time.time()
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=60) as r, \
+                    open(path + f".part{os.getpid()}", "wb") as fh:
+                while True:
+                    b = r.read(1 << 20)
+                    if not b:
+                        break
+                    fh.write(b)
+            os.replace(path + f".part{os.getpid()}", path)
+            return path
+        except (urllib.error.URLError, OSError):
+            time.sleep(15 * (k + 1))
+    raise OSError(f"failed after {tries} tries: {url}")
+
+
 def http(url, rng=None, tries=4, timeout=120):
     """GET url (bytes), paced and retried; rng=(start, end) inclusive for a byte range."""
     for k in range(tries):
@@ -52,9 +79,9 @@ def http(url, rng=None, tries=4, timeout=120):
             t_end = time.time() + 3 * timeout       # a whole-request deadline: a trickling answer is given up
             with urllib.request.urlopen(urllib.request.Request(url, headers=h), timeout=min(timeout, 60)) as r:
                 if rng and r.status != 206:
-                    # some archive.org data nodes ignore Range and send the whole file (tens of MB of hOCR): never
-                    # take it as the range; ask again
-                    raise OSError(f"range ignored (HTTP {r.status})")
+                    # archive.org streams some items' _hocr.html without a length (decompressed on the fly) and then
+                    # ignores Range: the caller fetches the whole file once instead (page_hocr)
+                    raise RangeIgnored(f"range ignored (HTTP {r.status}): {url}")
                 buf = io.BytesIO()
                 while True:
                     b = r.read(1 << 16)
@@ -65,6 +92,8 @@ def http(url, rng=None, tries=4, timeout=120):
                         raise OSError("range answer longer than asked")
                     if time.time() > t_end:
                         raise OSError("download too slow")
+        except RangeIgnored:
+            raise
         except urllib.error.HTTPError as e:
             if e.code in (403, 404, 410):
                 raise
@@ -78,9 +107,10 @@ def save(url, path):
     if os.path.exists(path):
         return path
     b = http(url)
-    with open(path + ".part", "wb") as fh:
+    part = path + f".part{os.getpid()}.{threading.get_ident()}"
+    with open(part, "wb") as fh:
         fh.write(b)
-    os.replace(path + ".part", path)
+    os.replace(part, path)
     return path
 
 
@@ -223,10 +253,23 @@ def page_hocr(ident, row, cache_dir=None):
     f = os.path.join(cache_dir, f"{ident}_{row[2]}.hocr") if cache_dir else None
     if f and os.path.exists(f) and os.path.getsize(f) <= row[3] - row[2]:
         return open(f, encoding="utf-8").read()
-    b = http(f"https://archive.org/download/{ident}/{ident}_hocr.html", rng=(row[2], row[3] - 1)).decode("utf-8", "replace")
+    url = f"https://archive.org/download/{ident}/{ident}_hocr.html"
+    whole = os.path.join(cache_dir or ".", f"{ident}_hocr.html")
+    try:
+        if os.path.exists(whole):
+            raise RangeIgnored("have the whole file")
+        b = http(url, rng=(row[2], row[3] - 1)).decode("utf-8", "replace")
+    except RangeIgnored:
+        with _list_lock:
+            if not os.path.exists(whole):
+                http_to_file(url, whole)
+        with open(whole, "rb") as fh:
+            fh.seek(row[2])
+            b = fh.read(row[3] - row[2]).decode("utf-8", "replace")
     if f:
-        open(f + ".part", "w", encoding="utf-8").write(b)
-        os.replace(f + ".part", f)
+        part = f + f".part{os.getpid()}.{threading.get_ident()}"
+        open(part, "w", encoding="utf-8").write(b)
+        os.replace(part, f)
     return b
 
 
@@ -340,8 +383,8 @@ def leaf_files(ident, cache_dir):
         if not os.path.exists(f):
             lst = http(f"https://archive.org/download/{ident}/{ident}_jp2.zip/").decode("utf-8", "replace")
             names = sorted(set(re.findall(r'href="[^"]*?/([^/"]+_jp2)%2F([^"/]+\.jp2)"', lst)), key=lambda x: x[1])
-            json.dump(names, open(f + ".part", "w"))
-            os.replace(f + ".part", f)
+            json.dump(names, open(f + f".part{os.getpid()}", "w"))
+            os.replace(f + f".part{os.getpid()}", f)
     return [tuple(x) for x in json.load(open(f))]
 
 
