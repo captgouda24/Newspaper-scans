@@ -1,0 +1,52 @@
+# City of Wayne (NE) newspaper archive OCR on GitHub's runners: tesseract on every page of the 3,352 PDFs in the
+# PRIVATE Hugging Face dataset captgouda24/newspaper-scans-data (wayne/), hOCR + text per page written back to the same
+# PRIVATE dataset under wayne/ocr/. Page images exist only inside the runner and are never uploaded or committed.
+# Code: scripts/portal/wayne_ocr.py on branch claude/wayne-archive (adapted from ord_quiz_ocr.py); see notes/wayne.md.
+# Start or resume: push a commit to claude/wayne-archive that changes .github/wayne_ocr_trigger (files already on HF
+# are skipped). Needs the repository secret HF_TOKEN (read/write to newspaper-scans-data).
+name: wayne_ocr
+
+on:
+  push:
+    branches: [claude/wayne-archive]
+    paths: [.github/wayne_ocr_trigger]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: wayne-ocr
+  cancel-in-progress: false
+
+jobs:
+  ocr:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19,
+                20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39]
+    env:
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+      HF_HUB_DISABLE_PROGRESS_BARS: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: claude/wayne-archive
+          fetch-depth: 1
+          sparse-checkout: |
+            scripts/portal/wayne_ocr.py
+            data/sources/wayne_files.csv
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          if [ -z "$HF_TOKEN" ]; then echo "::error::HF_TOKEN secret missing"; exit 1; fi
+          pip install -q huggingface_hub
+          sudo apt-get update -q > /dev/null
+          sudo apt-get install -y -q tesseract-ocr tesseract-ocr-eng poppler-utils > /dev/null
+          tesseract --version | head -1; nproc
+      - name: ocr
+        run: python3 -I scripts/portal/wayne_ocr.py --shard ${{ matrix.shard }} --nshards 40 --workers $(nproc) --hours 5.0
