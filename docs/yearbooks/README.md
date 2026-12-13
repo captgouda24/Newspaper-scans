@@ -1,5 +1,8 @@
 # Yearbook faces → life outcomes (sub-project)
 
+> **Owner's rule (2026-12-13): no paid model APIs.** The OpenRouter calls in this pilot were a test only. At scale, reading is done through the repo's queue (`scripts/queue.py`), with collaborators' sessions claiming chunks; the dollar estimates below do not apply.
+
+
 Student portraits from US high school yearbooks (~1910–1945), each face matched to the student's name, to be
 linked to the 1940/1950 full-count censuses and CenSoc mortality links. This repo builds the data only; no
 outcome models.

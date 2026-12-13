@@ -1,5 +1,8 @@
 # US passport applications (NARA M1490), extraction pilot, 5 rolls (2026-12-13)
 
+> **Owner's rule (2026-12-13): no paid model APIs.** The OpenRouter calls in this pilot were a test only. At scale, reading is done through the repo's queue (`scripts/queue.py`), with collaborators' sessions claiming chunks; the dollar estimates below do not apply.
+
+
 **Goal:** see whether we can turn NARA's free M1490 microfilm scans (1915–Mar 1925, photo required from
 21 Dec 1914) into a table of applicants (name, birth date and place, father, residence, occupation,
 physical description) with each applicant's face, for linking to later census and death records.

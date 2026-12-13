@@ -59,3 +59,11 @@ The short version:
   each dataset permanently lives and which branch holds it.
 - New sessions clone `main`. If data seems missing, check other branches
   (`git fetch origin && git log --all --oneline -- data/`) before re-downloading.
+
+## No paid model APIs for reading: use the queue (owner's rule, 2026-12-13)
+
+Transcription and image reading (yearbooks, passports, any new source) do **not** go through paid model APIs such as
+OpenRouter. Work is cut into tasks and put through the repo's own queue (`scripts/queue.py`: claim, read, `done
+--results`), so the owner's and collaborators' Claude sessions claim chunks and read them. Pilots that used
+OpenRouter (`scripts/yearbooks/pilot/vlm.py`, `scripts/passports/vlm.py`) were tests only; their cost estimates do not
+apply. Scale-up plans must be written as queue task types, not API runs.

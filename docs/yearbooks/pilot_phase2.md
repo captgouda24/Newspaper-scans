@@ -1,5 +1,8 @@
 # Yearbook faces: Phase 2 pilot (20 books, 1920–1940)
 
+> **Owner's rule (2026-12-13): no paid model APIs.** The OpenRouter calls in this pilot were a test only. At scale, reading is done through the repo's queue (`scripts/queue.py`), with collaborators' sessions claiming chunks; the dollar estimates below do not apply.
+
+
 Status: pilot run on 2026-12-13 (owner-approved). Scripts: `scripts/yearbooks/pilot/`. Tables:
 `data/yearbooks/pilot/`. Page images, OCR and crops: Hugging Face `captgouda24/newspaper-ads-data` under
 `yearbooks/pilot/`. Local caches, kept, not in git: `/home/user/yb_cache/pilot/`.
