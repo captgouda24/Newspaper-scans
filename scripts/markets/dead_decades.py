@@ -35,6 +35,10 @@ def load_queue():
     spec = importlib.util.spec_from_file_location("ns_queue_dead", ROOT / "scripts" / "queue.py")
     q = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(q)
+    # the queue's own definition as it was when this analysis was made (any report the reader did not mark distant);
+    # since 2026-12-13 queue.py place-checks finds itself (PLACE_CHECK), which is this script's "own" definition
+    if hasattr(q, "PLACE_CHECK"):
+        q.PLACE_CHECK = False
     return q
 
 

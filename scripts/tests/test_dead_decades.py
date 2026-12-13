@@ -7,7 +7,8 @@
 2. PLACE_CHECK: a report opens its decade only if its market place is the paper's own town or a non-terminal place
    within 50 miles (market_place_lookup classes own / local / nearby): a terminal-market list the reader did not mark
    distant (Indianapolis, St. Paul stock yards) does not open it; with no place stored, the place is resolved by
-   market_place_lookup (a real Ohio paper: Indianapolis -> terminal, its own town -> own).
+   market_place_lookup (a real Ohio paper: Indianapolis -> terminal, its own town -> own); a paper the lookup cannot
+   place keeps the reader's definition.
 
   python3 scripts/tests/test_dead_decades.py
 """
@@ -146,6 +147,8 @@ def test_place_resolved():
         assert not q._facts_of(rep("Pittsburgh"), tid)[0]
         assert q._facts_of(rep("Logan"), tid)[0], "the paper's own town"
         assert q._facts_of(rep(None, None), tid)[0], "no place printed: own town"
+        assert q._facts_of(rep("Indianapolis"), "ML_sn1_18800101e1")[0], \
+            "a paper the lookup cannot place (every place unknown): the reader's definition"
         f = q._facts_of(rep("Indianapolis"), tid)
         assert f[2] and f[3] == 1, "the reader's counts are kept"
         q.PLACE_CHECK = False

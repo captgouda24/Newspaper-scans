@@ -812,7 +812,8 @@ _HAIKU = {}    # (type, task id) -> haiku_all_pages without rescreen_data, for a
 # The reader marks only wire reports of the big exchanges distant (market_local/v2), so a syndicated Indianapolis or
 # Pittsburgh price list, St. Paul / Sioux City stock yards or a USDA report was "local" and opened dead decades: a third
 # of the reader's finds in dead decades were such lists. The class is the reading's own place.cls (feeder.py finish
-# stores it since 2026-12-09), else resolved here (market_place_lookup.resolve) and remembered in PLACE_CACHE.
+# stores it since 2026-12-09), else resolved here (market_place_lookup.resolve) and remembered in PLACE_CACHE. A paper
+# the lookup cannot place (no coordinates: every named place is "unknown") keeps the reader's definition.
 # Set PLACE_CHECK = False to go back to the reader's definition (any report not marked distant).
 PLACE_CHECK = True
 OPEN_PLACE_CLS = ("own", "local", "nearby")
@@ -874,7 +875,25 @@ def _opens(rep, lccn):
     if not PLACE_CHECK or not lccn:
         return True
     c = _place_cls(rep, lccn)
-    return c is None or c in OPEN_PLACE_CLS
+    if c is None or c in OPEN_PLACE_CLS:
+        return True
+    return c == "unknown" and not _paper_placed(lccn)    # a paper the lookup cannot place: as the reader says
+
+
+_PAPER_PLACED = {}
+
+
+def _paper_placed(lccn):
+    """Does market_place_lookup know where this paper is? (Without its coordinates every named place is "unknown".)"""
+    if lccn not in _PAPER_PLACED:
+        try:
+            if str(ROOT / "scripts" / "markets") not in sys.path:
+                sys.path.insert(0, str(ROOT / "scripts" / "markets"))
+            import market_place_lookup
+            _PAPER_PLACED[lccn] = market_place_lookup.paper_ll(lccn) is not None
+        except Exception:
+            _PAPER_PLACED[lccn] = False
+    return _PAPER_PLACED[lccn]
 
 
 def _facts_of(d, tid=None):

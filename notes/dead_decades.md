@@ -218,3 +218,26 @@ QUEUE_WORKTREE=~/.newspaper-queue nice -n 19 python3 scripts/markets/dead_decade
 The first run reads every finished issue of the five states (~15 min at nice 19); later runs use the cache.
 `--definition reader` gives the queue's own numbers; `policy` keeps `market_place_lookup.is_local` places (adds
 terminal-near and unknown places). `--sample N` lists N random finds in dead decades for a hand check.
+
+## Implemented (2026-12-13)
+
+Owner: "One a month, then, will do." `scripts/queue.py`:
+
+* `DEAD_DECADE_MONTHLY_ONLY` (`dead_week_held`, used by `screen_state` and `screen_split`): in the read-all and
+  every-issue focus states, a decade that is closed or extending (stuck included; pending decades unchanged) offers
+  only its monthly layers 1-3 (with its samples and extension runs); its weekly fill (layers 4-5) and Nebraska's
+  extra layers (6-7) wait until the decade opens. Audit issues (`AUDIT_EVERY`) and prepared issues still go through.
+* `PLACE_CHECK` (`_facts_of`, so `_has_local`, `era_status` and the `_R` path): a report opens its decade, and covers
+  a month's fall-backs, only if its place class is own / local / nearby (stored `place.cls`, else resolved by
+  `market_place_lookup` and cached in `work/bulk/queue_places.json`). Papers the lookup cannot place keep the
+  reader's definition. `dead_decades.py` sets `PLACE_CHECK = False` so its "reader" definition stays reproducible.
+
+Effect on the queue at queue-state `e6220c6547`: 170 paper-decades lose "open" (113 now extend, 31 pending, 15 closed,
+11 portal decades without a screen); in the focus states 14 decades close (Kansas 5, Michigan 4, Nebraska 3, Iowa 1,
+Ohio 1). Of the focus states' unread rows in dead decades (948 monthly, 3,525 weekly), 3,500 weekly rows are now held
+(3,417 in decades already dead, 83 in decades the place check closed); the 948 monthly rows and 97 audit or prepared
+weekly rows are still offered. Claim time unchanged within noise (era_status 36-38 s before and after on a copy;
+the place check itself costs about 0.1 s; a machine's first claim also resolves about 2,600 older reports, ~5 s once).
+Side effects of the place check: about 90 focus-state month fall-backs (and ~700 elsewhere) become due because the
+month's first issue held only a terminal list; outside the focus states the decades that lost "open" hold ~7,500 rows
+again until their screen decides (their extension runs, ~250 rows, are offered).
