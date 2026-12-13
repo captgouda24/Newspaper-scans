@@ -122,12 +122,14 @@ def dates(out):
 
 def exact_dates():
     """gnis_id -> first-railroad year from data/rail_dates/town_rail_dates.csv (Poor's Manual / Railroad Gazette,
-    scripts/rail_dates/match_segments.py); {} if the file is absent"""
+    scripts/rail_dates/match_segments.py; rows with use = 0, dated after the Atack bracket, are left out); {} if the
+    file is absent"""
     f = ROOT / "data" / "rail_dates" / "town_rail_dates.csv"
     if not f.exists():
         return {}
     with open(f, encoding="utf-8") as fh:
-        return {r["gnis_id"]: int(r["rail_year"]) for r in csv.DictReader(fh) if r.get("rail_year") and r.get("gnis_id")}
+        return {r["gnis_id"]: int(r["rail_year"]) for r in csv.DictReader(fh)
+                if r.get("rail_year") and r.get("gnis_id") and r.get("use", "1") != "0"}
 
 
 # ------------------------------------------------------------------ apply

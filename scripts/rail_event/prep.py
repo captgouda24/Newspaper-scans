@@ -21,7 +21,8 @@ Writes into OUT:
                    year where one exists (output/rail_arrival/pilot_wiki_years.csv narrowed_year: L = U = year);
                    second railroad bracket; state, sources (ca / portal). Where data/rail_dates/town_rail_dates.csv
                    has the town (Poor's Manual / Railroad Gazette, scripts/rail_dates/match_segments.py), its year
-                   replaces both (L = U = year; date_source poors_gazette, rail_date and rail_precision kept);
+                   replaces both (L = U = year; date_source poors_gazette, rail_date and rail_precision kept; rows
+                   with use = 0, dated after the Atack bracket, are not used);
                    RAIL_EXACT_DATES=0 turns that off.
 """
 import os, sys, re, numpy as np, pandas as pd
@@ -152,6 +153,8 @@ tw["rail_date"], tw["rail_precision"] = None, None
 RD = ROOT / "data/rail_dates/town_rail_dates.csv"
 if RD.exists() and os.environ.get("RAIL_EXACT_DATES", "1") != "0":
     rd = pd.read_csv(RD, dtype={"gnis_id": str, "town_key": str})
+    if "use" in rd:
+        rd = rd[rd["use"].fillna(1).astype(int) == 1]      # use 0: dated after the Atack bracket (a later road?)
     rd = rd.dropna(subset=["rail_year"]).drop_duplicates("gnis_id").set_index("gnis_id")
     gs = tw.gnis.astype(str).str.replace(r"\.0$", "", regex=True)
     ex = gs.isin(rd.index)

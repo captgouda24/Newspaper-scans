@@ -10,7 +10,7 @@
 3. The town date is the earliest of the two (by year; a direct date wins a tie), with its precision (day, month,
    year, range, record_year) and source.
 
-    python3 scripts/rail_dates/match_segments.py [--results DIR ...] [--git-ref origin/queue-state]
+    python3 scripts/rail_dates/match_segments.py [--results DIR|FILE.jsonl.gz ...] [--git-ref origin/queue-state]
            [--towns data/rail_dates/window_towns.csv] [--out data/rail_dates/town_rail_dates.csv]
            [--validate-out data/rail_dates/validation.json]
 
@@ -43,7 +43,7 @@ PRIMARY = ("opened", "completed")
 PREC_RANK = {"day": 0, "month": 1, "range": 2, "year": 3, "record_year": 4}
 OUT_COLS = ["town_key", "town", "state", "gnis_id", "rail_lo", "rail_hi", "rail_date", "rail_year", "precision",
             "event", "source", "road", "segment", "edition", "ia_identifier", "page_leaf", "quote", "n_roads",
-            "direct_year", "segment_year", "vs_atack"]
+            "direct_year", "segment_year", "vs_atack", "use"]
 
 
 # ---------------------------------------------------------------- dates
@@ -70,8 +70,16 @@ def fmt(p):
 
 # ---------------------------------------------------------------- results
 def results_from_dirs(dirs):
+    """readings from directories (every rail.json under them) or .jsonl.gz files (one reading per line)"""
     out = {"rail_town": [], "rail_segment": []}
     for d in dirs:
+        if str(d).endswith(".jsonl.gz"):
+            with gzip.open(d, "rt", encoding="utf-8") as fh:
+                for line in fh:
+                    r = json.loads(line)
+                    if r.get("type") in out:
+                        out[r["type"]].append(r)
+            continue
         for f in Path(d).rglob("rail.json"):
             try:
                 r = json.load(open(f, encoding="utf-8"))
@@ -300,7 +308,11 @@ def combine(towns, direct, seg):
                     "source": src, "road": road, "segment": seg_txt, "edition": x.get("edition"),
                     "ia_identifier": x.get("ia_identifier"), "page_leaf": x.get("page_leaf"), "quote": quote,
                     "n_roads": (d or {}).get("n_roads"), "direct_year": dy, "segment_year": sy,
-                    "vs_atack": vs_atack(p[0], lo, hi)})
+                    "vs_atack": vs_atack(p[0], lo, hi),
+                    # a date after the Atack bracket is most often a later road (the first one never in the crops:
+                    # Alpena, Oskaloosa, Youngstown in the validation), sometimes an Atack error (Woodsfield): kept
+                    # here, but rail_window.py and rail_event/prep.py use only use == 1
+                    "use": int(vs_atack(p[0], lo, hi) != "after")})
     return out
 
 
