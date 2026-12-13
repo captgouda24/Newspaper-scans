@@ -1,0 +1,96 @@
+{
+ "issue": "ML_unlsn94055309_18961016e1",
+ "pages": [
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 5908,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.889,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_meadowanemone_ver01%2Fdata%2Fsn94055309%2F00237285074%2F1896101601%2F0519.jp2"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4483,
+   "ocr_real_words": 0.806,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.784,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_meadowanemone_ver01%2Fdata%2Fsn94055309%2F00237285074%2F1896101601%2F0525.jp2"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "unlsn94055309_18961016_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.524,
+    0.149,
+    0.799,
+    0.242
+   ],
+   "ocr_hint": "Produce will be taken at top",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "unl",
+  "host": "nebnewspapers.unl.edu",
+  "title_id": "unlsn94055309",
+  "source_title_id": "sn94055309",
+  "source_title": "Hemingford herald",
+  "town": "Hemingford",
+  "state": "Nebraska",
+  "source_issue": "ML_sn94055309_18961016e1",
+  "source_shard": "s20261212-050726_00003",
+  "pages": [
+   2,
+   8
+  ],
+  "page_urls": {
+   "2": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_meadowanemone_ver01%2Fdata%2Fsn94055309%2F00237285074%2F1896101601%2F0519.jp2/full/pct:75/0/default.jpg",
+   "8": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_meadowanemone_ver01%2Fdata%2Fsn94055309%2F00237285074%2F1896101601%2F0525.jp2/full/pct:75/0/default.jpg"
+  }
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "unlsn94055309_18961016_e1_s02",
+    "box": [
+     0.642,
+     0.656,
+     0.803,
+     0.967
+    ],
+    "ocr_hint": "Quotations From New York, Chicago, St.\nButter Creamery separator.. 15 C6 IS\nHutter Cholco fancy country 11 tfft 11\nKfCf-Frcsh .. 13K 14\nPoultry Live honspcrtb 3",
+    "distant_cities": [
+     "chicago",
+     "new york"
+    ]
+   }
+  ]
+ }
+}
