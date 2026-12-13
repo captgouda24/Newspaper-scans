@@ -8,7 +8,7 @@ same photo can appear on several consecutive frames: only the first description 
 faces; later views are flagged duplicate_view.
 usage: python3 assemble.py  (writes data/passports/pilot_applications.csv, pilot_faces.csv)
 """
-import csv, glob, gzip, json, os, re, unicodedata
+import csv, glob, gzip, json, os, re, sys, unicodedata
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..")
 D = os.path.join(ROOT, "data", "passports")
@@ -45,6 +45,11 @@ def surname_in(sur, text):
 
 
 def load(roll):
+    src = os.environ.get("PILOT_SRC")  # optional: read live scratch output <src>/<roll>/halves.jsonl
+    if src:
+        hs = [json.loads(l) for l in open(os.path.join(src, roll, "halves.jsonl"))]
+        fs = [json.loads(l) for l in open(os.path.join(src, roll, "faces.jsonl"))]
+        return [h for h in hs if "side" in h], fs
     hs = [json.loads(l) for l in gzip.open(os.path.join(D, "rolls", f"{roll}_halves.jsonl.gz"), "rt")]
     fs = [json.loads(l) for l in gzip.open(os.path.join(D, "rolls", f"{roll}_faces.jsonl.gz"), "rt")]
     return [h for h in hs if "side" in h], fs
@@ -61,6 +66,8 @@ def assemble(roll):
     for h in hs:
         v = h.get("vlm") or {}
         pt = v.get("page_type", "error" if "error" in v else None)
+        if pt == "application" and v.get("covered") is True:
+            pt = "attachment"  # a form page mostly hidden under a smaller bound-in sheet
         h["pt"] = pt
         if pt == "application":
             if cur is not None:
@@ -68,8 +75,19 @@ def assemble(roll):
                 same = (v.get("certificate_no") and v.get("certificate_no") == p1.get("certificate_no")) or \
                        (norm(v.get("surname")) and norm(v.get("surname")) == norm(p1.get("surname")) and
                         norm(v.get("given_names"))[:3] == norm(p1.get("given_names"))[:3])
-                if same and not any(x["pt"] == "description" for x in cur["halves"]):
+                near = h["frame"] - cur["p1"]["frame"] <= 3
+                if same and near and not any(x["pt"] == "description" for x in cur["halves"]):
                     cur["halves"].append(h); cur["dup_p1"] += 1
+                    continue
+                if same and near:
+                    # the earlier view was the same page 1 seen under an attachment: re-attach that span to the
+                    # previous application and start this one afresh
+                    apps.pop()
+                    if apps:
+                        apps[-1]["halves"] += [cur["p1"]] + cur["halves"]
+                        apps[-1]["merged_repeat"] = apps[-1].get("merged_repeat", 0) + 1
+                    cur = {"p1": h, "halves": [], "dup_p1": 1}
+                    apps.append(cur)
                     continue
             cur = {"p1": h, "halves": [], "dup_p1": 0}
             apps.append(cur)
@@ -142,7 +160,8 @@ def assemble(roll):
 
 
 if __name__ == "__main__":
-    rolls = sorted({os.path.basename(p).split("_")[0] for p in glob.glob(os.path.join(D, "rolls", "*_halves.jsonl.gz"))})
+    rolls = sys.argv[1:] or sorted({os.path.basename(p).split("_")[0]
+                                    for p in glob.glob(os.path.join(D, "rolls", "*_halves.jsonl.gz"))})
     allr, allf, st = [], [], []
     for r in rolls:
         a, f, s = assemble(r)

@@ -8,13 +8,17 @@ URL = "https://openrouter.ai/api/v1/chat/completions"
 MODEL = "google/gemini-3.1-flash-lite"
 
 PROMPT = """This is one page from a bound volume of US passport applications (1914-1925), microfilmed.
+Pages of different sizes are bound together: a smaller sheet (letter, affidavit, certificate) often lies on top
+of a form page and covers part of it. Classify by the document that is on top and dominates the page: if a smaller
+document covers a large part of a form, the page_type is "attachment" (do not extract the partly hidden form).
 Classify the page and transcribe fields exactly as written (keep original spelling; use null if blank/illegible).
 Return ONLY a JSON object with these keys:
-"page_type": one of "application" (page 1 of the application form: oath with applicant name, birth, father, residence; also emergency/supplementary/extension passport application forms), "description" (page with "Description of Applicant" / identification / photograph), "attachment" (affidavit, letter, birth certificate, other document), "target" (microfilm target, roll label, title card), "blank",
+"page_type": one of "application" (page 1 of the application form: oath with applicant name, birth, father, residence; the oath form "... hereby apply to the Department of State, at Washington, for a passport", including emergency and derivative-citizen forms. An "Application for extension and amendment of passport" is NOT an application: classify it as "attachment"), "description" (page with "Description of Applicant" / identification / photograph), "attachment" (affidavit, letter, birth certificate, other document), "target" (microfilm target, roll label, title card), "blank",
 "form_type": for application pages: "native", "naturalized", "derivative" (wife/minor of naturalized/derivative citizen), "emergency", "other", else null,
 "certificate_no": passport/certificate number stamped at the top right (digits) or null,
 For application pages also: "surname", "given_names", "birth_date" (as written, e.g. "April 7, 1866"), "birth_place" (city/town, state or country as written), "father_name", "father_birthplace", "residence_city", "residence_state", "occupation", "application_date" (date sworn), "countries" (to visit), "purpose", "ship", "departure_date",
 For description pages also: "age", "stature" (e.g. "5 ft 8 in"), "forehead", "eyes", "nose", "mouth", "chin", "hair", "complexion", "face", "distinguishing_marks", "has_photo" (true/false), "photo_people" (number of people in the photograph, 0 if none), "name_on_page" (name of the applicant if written anywhere on this page, e.g. signature, identification text, mailing address), 
+"covered": true if a smaller sheet lies on top of a larger page, else false,
 "confidence": your confidence 0-1 that the transcribed fields are correct.
 Omit keys that do not apply to the page type."""
 
@@ -28,7 +32,7 @@ def encode(im, longside=1600):
 
 
 def call(im, model=MODEL, longside=1600, retries=4):
-    body = {"model": model, "temperature": 0, "response_format": {"type": "json_object"},
+    body = {"model": model, "temperature": 0, "max_tokens": 1200, "response_format": {"type": "json_object"},
             "usage": {"include": True},
             "messages": [{"role": "user", "content": [
                 {"type": "text", "text": PROMPT},
@@ -43,8 +47,10 @@ def call(im, model=MODEL, longside=1600, retries=4):
             with urllib.request.urlopen(req, timeout=180) as r:
                 js = json.loads(r.read())
             txt = js["choices"][0]["message"]["content"]
-            m = re.search(r"\{.*\}", txt, re.S)
-            out = json.loads(m.group(0)) if m else {}
+            i = txt.find("{")
+            out = json.JSONDecoder().raw_decode(txt[i:])[0] if i >= 0 else {}
+            if isinstance(out, list):
+                out = out[0] if out and isinstance(out[0], dict) else {}
             u = js.get("usage", {})
             u["seconds"] = round(time.time() - t0, 2)
             u["model"] = js.get("model", model)

@@ -8,6 +8,7 @@ Output: OUT/halves.jsonl, OUT/faces.jsonl, OUT/pages/*.jpg, OUT/faces/*.jpg, OUT
 usage: nice -n 19 python3 process_roll.py ROLL NFRAMES RAWDIR OUTDIR [TESS_FRAMES]
 """
 import json, os, subprocess, sys, time
+from collections import deque
 from concurrent.futures import ThreadPoolExecutor
 
 import cv2
@@ -36,7 +37,7 @@ if os.path.exists(hp):
 hf = open(hp, "a")
 ff = open(os.path.join(out, "faces.jsonl"), "a")
 tf = open(os.path.join(out, "timing.jsonl"), "a")
-pool = ThreadPoolExecutor(4)
+pool = ThreadPoolExecutor(8)
 
 
 def manifest_status():
@@ -65,6 +66,24 @@ def blank(im):
     return float((a < 128).mean())
 
 
+def flush(f, recs, futs, frecs, t0, t_det, t_local, path):
+    """Write one frame's results once its VLM calls have returned (frames are written in order)."""
+    for rec, fu in zip(recs, futs):
+        if fu is not None:
+            try:
+                rec["vlm"], rec["usage"] = fu.result(timeout=300)
+            except Exception as e:  # hung/streaming-forever call: record and move on (revlm.py retries errors)
+                rec["vlm"], rec["usage"] = {"error": "timeout " + repr(e)[:100]}, {}
+        hf.write(json.dumps(rec) + "\n")
+    hf.flush()
+    for r in frecs:
+        ff.write(json.dumps(r) + "\n")
+    ff.flush()
+    tf.write(json.dumps({"frame": f, "det_s": round(t_det - t0, 2), "local_s": round(t_local - t0, 2), "total_s": round(time.time() - t0, 2), "n_faces": len(frecs)}) + "\n"); tf.flush()
+    os.remove(path)
+
+
+pending = deque()
 for f in range(1, n + 1):
     if f in done:
         continue
@@ -77,6 +96,8 @@ for f in range(1, n + 1):
             break
         time.sleep(2)
     if not os.path.exists(path):
+        while pending:
+            flush(*pending.popleft())
         hf.write(json.dumps({"frame": f, "status": st}) + "\n"); hf.flush()
         continue
     t0 = time.time()
@@ -128,15 +149,9 @@ for f in range(1, n + 1):
             rec["tess_text"] = tesseract(h)
             rec["tess_seconds"] = round(time.time() - tt, 2)
         recs.append(rec)
-    for rec, fu in zip(recs, futs):
-        if fu is not None:
-            rec["vlm"], rec["usage"] = fu.result()
-        hf.write(json.dumps(rec) + "\n")
-    hf.flush()
-    for r in frecs:
-        ff.write(json.dumps(r) + "\n")
-    ff.flush()
-    tf.write(json.dumps({"frame": f, "det_s": round(t_det - t0, 2), "total_s": round(time.time() - t0, 2),
-                         "n_faces": len(frecs)}) + "\n"); tf.flush()
-    os.remove(path)
+    pending.append((f, recs, futs, frecs, t0, t_det, time.time(), path))
+    while pending and (len(pending) > 4 or all(fu is None or fu.done() for fu in pending[0][2])):
+        flush(*pending.popleft())
+while pending:
+    flush(*pending.popleft())
 print("DONE", roll, flush=True)

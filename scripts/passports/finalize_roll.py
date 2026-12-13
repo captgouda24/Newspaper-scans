@@ -1,7 +1,7 @@
 """After process_roll.py finishes: upload a roll's half-page images and face crops to the public HF dataset
 (captgouda24/newspaper-ads-data, under passports/pilot/roll_RRRR/ only), copy the jsonl outputs into
 data/passports/rolls/ (gzipped), write a per-roll size/checksum summary, then delete the local images.
-usage: python3 finalize_roll.py ROLL OUTDIR RAWDIR
+usage: python3 finalize_roll.py ROLL OUTDIR RAWDIR [--keep]
 """
 import gzip, hashlib, json, os, shutil, sys
 
@@ -42,5 +42,6 @@ api.upload_folder(repo_id="captgouda24/newspaper-ads-data", repo_type="dataset",
                   commit_message=f"passports pilot: M1490 roll {roll} half-page images and face crops")
 summary["hf_path"] = f"passports/pilot/roll_{roll}/"
 json.dump(summary, open(os.path.join(D, f"{roll}_summary.json"), "w"), indent=1)
-shutil.rmtree(os.path.join(out, "pages")); shutil.rmtree(os.path.join(out, "faces"))
+if "--keep" not in sys.argv:  # keep local images for the hand-check, delete afterwards
+    shutil.rmtree(os.path.join(out, "pages")); shutil.rmtree(os.path.join(out, "faces"))
 print(json.dumps({k: v for k, v in summary.items() if k != "non_ok"}))
