@@ -1,0 +1,88 @@
+{
+ "issue": "ML_sn83002748_19120718e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2925,
+   "ocr_real_words": 0.949,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.963,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wyu:batch_wyu_etna_ver03:data:sn83002748:00514150187:1912071801:0807"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2455,
+   "ocr_real_words": 0.959,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.971,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wyu:batch_wyu_etna_ver03:data:sn83002748:00514150187:1912071801:0808"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4622,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.908,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wyu:batch_wyu_etna_ver03:data:sn83002748:00514150187:1912071801:0809"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2956,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.947,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wyu:batch_wyu_etna_ver03:data:sn83002748:00514150187:1912071801:0810"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   4
+  ],
+  "failed": [
+   3
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.03809,
+  "audit": false,
+  "fail_reason": "claude error (success): API Error: Haiku 4.5 can't help with this. Start a new session to continue.\n\nLearn more: https://www.anthropic.com/legal/aup\n\nDetails: `[general_harms]`\n\nRequest ID: req_011ChzL91h8wDT3fB8peWa4L",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
