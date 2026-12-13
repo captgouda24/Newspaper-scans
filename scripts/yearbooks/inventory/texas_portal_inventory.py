@@ -140,7 +140,7 @@ def harvest():
 
 COLLEGE = re.compile(r"\b(college|university|seminary|institute|normal|academy of medicine|school of nursing|"
                      r"nursing school|medical|law school|theological|bible school|a\s*&\s*m)\b", re.I)
-JUNIOR = re.compile(r"\b(junior high|jr\.? high|intermediate school|middle school)\b", re.I)
+JUNIOR = re.compile(r"\b(junior high|junior school|jr\.? high|intermediate school|middle school)\b", re.I)
 ELEM = re.compile(r"\b(elementary|grammar school|primary school|grade school|ward school)\b", re.I)
 HIGH = re.compile(r"\b(high school|high|h\.\s?s\.|senior high|isd|independent school district|"
                   r"public schools?|schools)\b", re.I)
@@ -292,10 +292,18 @@ def build():
         if not town:
             notes.append("no_town")
         types = f.get("type", [])
+        doc_type = "yearbook" if "Yearbook" in types else ";".join(types)
+        both = f"{school} | {title}"
+        if re.search(r"\b(field|army air|air force|flying school|air base|refresher school|cadets? class|"
+                     r"aviation|naval|navy)\b", both, re.I) and lvl == "unknown":
+            doc_type = "military_training_yearbook"
+        elif re.search(r"\b(club|church|society|sisterhood|fire department|police|association|lodge|"
+                       r"missionary|home demonstration|chapter|league)\b", both, re.I) and lvl not in (
+                "college", "high_school", "junior_high"):
+            doc_type = "organization_yearbook"
         rows.append({"source": "texas_portal", "id": ark, "url": url, "title": title, "school": school,
                      "town": town, "county": county, "state": st, "year": year, "year_source": ysrc,
-                     "state_source": st_src, "level": lvl, "doc_type": "yearbook" if "Yearbook" in types else
-                     ";".join(types), "page_count": pages(f), "contributor": "; ".join(partners),
+                     "state_source": st_src, "level": lvl, "doc_type": doc_type, "page_count": pages(f), "contributor": "; ".join(partners),
                      "collection": "; ".join(colls), "query_hits": "oai_dc:dc_type=Yearbook",
                      "notes": ";".join(notes)})
     rows.sort(key=lambda r: (str(r["year"]), r["school"], r["id"]))
