@@ -1,0 +1,186 @@
+{
+ "issue": "ML_adv30015_19180502e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4907,
+   "ocr_real_words": 0.855,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.844,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://saintpaulne.advantage-preservation.com/viewer/GetPdfFile?30819026"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4285,
+   "ocr_real_words": 0.633,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.061,
+   "ocr_q": 0.604,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://saintpaulne.advantage-preservation.com/viewer/GetPdfFile?30819027"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9357,
+   "ocr_real_words": 0.727,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.705,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://saintpaulne.advantage-preservation.com/viewer/GetPdfFile?30819028"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2829,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.814,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://saintpaulne.advantage-preservation.com/viewer/GetPdfFile?30819029"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4530,
+   "ocr_real_words": 0.795,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.784,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://saintpaulne.advantage-preservation.com/viewer/GetPdfFile?30819030"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5741,
+   "ocr_real_words": 0.67,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.642,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://saintpaulne.advantage-preservation.com/viewer/GetPdfFile?30819031"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4635,
+   "ocr_real_words": 0.713,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.683,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://saintpaulne.advantage-preservation.com/viewer/GetPdfFile?30819032"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4421,
+   "ocr_real_words": 0.835,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.826,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://saintpaulne.advantage-preservation.com/viewer/GetPdfFile?30819033"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv30015_19180502_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.564,
+    0.471,
+    0.713,
+    0.595
+   ],
+   "ocr_hint": "Rye $.06\nCom 06H\nSugar, per pound 09>A\nButter creamery .10\nRice, No 1 12\nPotatoes - 1 2-3",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "saintpaulne.advantage-preservation.com",
+  "title_id": "adv30015",
+  "source_title_id": "30015",
+  "source_title": "St. Paul Republican",
+  "town": "St. Paul",
+  "state": "Nebraska",
+  "source_issue": "Padv_saintpaulne_30015_191805_19180502",
+  "source_shard": "20261212-183720_00168",
+  "pages": [
+   8
+  ],
+  "page_urls": {
+   "8": "https://saintpaulne.advantage-preservation.com/viewer/GetPdfFile?30819033"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   8
+  ],
+  "failed": [],
+  "local_pages": [
+   8
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00216,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   3,
+   4,
+   5,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
