@@ -1,0 +1,72 @@
+{
+ "issue": "ML_sn83021460_18400815e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": false,
+   "note": "issue lookup on loc.gov failed, so the page image could not be identified; wait a few minutes and fetch again (do not guess the image address)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": false,
+   "note": "issue lookup on loc.gov failed, so the page image could not be identified; wait a few minutes and fetch again (do not guess the image address)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": false,
+   "note": "issue lookup on loc.gov failed, so the page image could not be identified; wait a few minutes and fetch again (do not guess the image address)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7230,
+   "ocr_real_words": 0.797,
+   "ocr_clean": 0.929,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.756,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83021460_18400815_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.68,
+    0.37,
+    0.841,
+    0.529
+   ],
+   "ocr_hint": "Market s'.. Providence, Mar. 14.\nr I MIE superior eff.cacy ol Ike 1 homaonian\n1 reim-di* s ever nil others, is fast living\nduly appreciated throughout the \u2022 . r",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [
+  1,
+  2,
+  3
+ ],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

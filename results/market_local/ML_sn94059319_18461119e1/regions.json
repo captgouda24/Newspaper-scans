@@ -1,0 +1,119 @@
+{
+ "issue": "ML_sn94059319_18461119e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7075,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_jaeger_ver01:data:sn94059319:print:1846111901:0053"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7784,
+   "ocr_real_words": 0.945,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.956,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_jaeger_ver01:data:sn94059319:print:1846111901:0054"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8262,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.061,
+   "ocr_q": 0.863,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_jaeger_ver01:data:sn94059319:print:1846111901:0055"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7017,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_jaeger_ver01:data:sn94059319:print:1846111901:0056"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn94059319_18461119_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.311,
+    0.617,
+    0.481,
+    0.829
+   ],
+   "ocr_hint": "44 a 5}; fine shipping 6 a 7.\nFlour\u2014$ 5}\nCorn\u2014New 60, old 65 cts.\nOats\u201430a33 cents from railroads\u2014-in demand.\nWheat\u2014Good parcels or crops $1 20 for red, and\n$1 ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn94059319_18461119_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.466,
+    0.015,
+    0.639,
+    0.127
+   ],
+   "ocr_hint": "Corn-- 65a G8. Oats\u2014OOafO.\nPens- -OOaOO. Hay\u2014UOaOO.\nBeef\u2014 Mess,00 a 1)0 00; prime,00 a 0(1 O'.\nPork\u2014Mess, 00 OOaOO prime,OOaOO.\nFisli\u2014Mackerel, No. 1, OOaOO; No",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00412,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
