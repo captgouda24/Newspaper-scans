@@ -373,6 +373,16 @@ def cmd_issues(a):
     for rec in file_rows():
         stem = Path(rec["hf_path"]).stem
         rows += split_file(rec, P.get(stem, {}))
+    # an issue at a month boundary can be in two files (scanned twice) or one of the two is misdated: note both
+    where = collections.defaultdict(list)
+    for r in rows:
+        if r["issue_date"]:
+            where[r["issue_date"]].append(r)
+    for d, rs in where.items():
+        if len(rs) > 1:
+            for r in rs:
+                oth = [f"{x['file']} p{x['first_page']}-{x['last_page']}" for x in rs if x is not r]
+                r["evidence"] = (f"SAME DATE ALSO: {', '.join(oth)}; " + r["evidence"])[:400]
     with open(OUT / "issues_v2.csv", "w", newline="") as fh:
         w = csv.DictWriter(fh, ["file", "first_page", "last_page", "issue_date", "date_confidence", "evidence"])
         w.writeheader(); w.writerows(rows)
@@ -498,7 +508,8 @@ def cmd_locate(a):
                     best = c
         merged = best and len(best["header_text"]) > 34      # a header read inside a line merged across columns
         if best and ((best["strong"] and (best["ncom"] >= 1 or not merged)) or (best["header_text"] and best["ncom"] >= 3)
-                     or best["ncom"] >= 5 and int(o["file"][:4]) >= 1897):   # no local list before late 1897
+                     or best["ncom"] >= 5 and int(o["file"][:4]) >= 1907):
+            # header-less clusters before 1907 were crop statistics and tariff tables in the spot checks
             W, H = best["W"], best["H"]
             b = best["bbox"]
             out.append(dict(issue_date=o["issue_date"], file=o["file"], page=best["page"],
@@ -520,9 +531,11 @@ def cmd_locate(a):
 MARGIN = (0.035, 0.025, 0.035, 0.06)     # left, top, right, bottom (page fractions): generous, the column may run on
 
 
-def crop_box(bbox):
+def crop_box(bbox, header=True):
+    """the column's box plus generous margins; a column found without its heading gets more room above it"""
     x0, y0, x1, y1 = map(float, bbox.split())
-    return (max(0.0, x0 - MARGIN[0]), max(0.0, y0 - MARGIN[1]), min(1.0, x1 + MARGIN[2]), min(1.0, y1 + MARGIN[3]))
+    top = MARGIN[1] if header else MARGIN[1] + 0.035
+    return (max(0.0, x0 - MARGIN[0]), max(0.0, y0 - top), min(1.0, x1 + MARGIN[2]), min(1.0, y1 + MARGIN[3]))
 
 
 def render_crop(pdf, page, box, out_png, dpi=300):
@@ -559,7 +572,7 @@ def cmd_crops(a):
             key = f"{r['issue_date']}_p{int(r['page'])}"
             name = (key if r["issue_date"] and names[key] == 1 else
                     f"{r['issue_date'] or 'undated'}_{stem}_p{int(r['page'])}") + ".png"
-            todo.append((r, f"ord_quiz/market_crops/{name}", crop_box(r["bbox"])))
+            todo.append((r, f"ord_quiz/market_crops/{name}", crop_box(r["bbox"], bool(r["header_text"]))))
         pdf = None
         for r, path, box in todo:
             png = cd / path

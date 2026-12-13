@@ -151,3 +151,158 @@ Changes needed:
 Cost note: the Quiz is a single title. Its value is a local price series for Ord, which is a gap town not in
 Chronicling America: about 50 issues per year in 1896-1900, 1907-12 and 1919-21. The column is short, so one zoom
 per issue would do once its page is known.
+
+## OCR, dated issues, market column and crops (2026-12-13, second pass)
+
+Everything below keeps the page images private. Page images and crops live only in the **private** HF dataset
+`captgouda24/newspaper-scans-data`. Git holds only derived tables and code.
+
+### 1. OCR of every page (`scripts/portal/ord_quiz_ocr.py`, `.github/workflows/ord_quiz_ocr.yml`)
+- All 5,128 pages were re-OCRed with tesseract 5.3.4 (eng, `--psm 3`) at the scans' native 300 ppi, 1-bit, rendered
+  with `pdftoppm -mono`. This was done for consistency; the old Acrobat text layer is no longer used.
+- It ran on GitHub Actions as a matrix of 20 shards, 4 pages in parallel per runner (about 15 s per page per runner).
+  The workflow runs **on push to `claude/ord-quiz` when `.github/ord_ocr_trigger` changes**, so it never had to go to
+  main. It reads the PDFs from the private dataset with the existing repository secret `HF_TOKEN`.
+- Output: 181 chunks of up to 40 pages, `ord_quiz/ocr/<year>/<stem>_p<first>-<last>.tar.gz`, 574 MB in all. Each chunk
+  holds `pNNNN.hocr` (word boxes in 300-dpi pixels, with confidence) and `pNNNN.txt` for each page.
+- Re-running skips chunks that already exist.
+- The first run hit HF's limit of 128 commits per hour per repository, which is shared with the Wayne collector. The
+  script now waits the limit out, and a second run finished the last 19 chunks.
+- Result: 5,106 of 5,128 pages now have 20 or more words, against 2,395 with the old text layer. The median line
+  confidence is 83.
+
+### 2. Issues with dates (`ord_quiz_build.py issues` -> `data/portal/ord_quiz/issues_v2.csv`)
+- **Front pages** are found from the top 14% of each page, by any of:
+  - the masthead ("Established April 6, 1882", "Ord, Valley County", the title in display type);
+  - the dateline "ORD, NEBRASKA, FRIDAY, ...";
+  - "VOL. nn, NO. nn";
+  - "SECTION ONE".
+- **Page dates** come from the running heads ("THE ORD QUIZ, FRIDAY, APRIL 10, 1896") and from datelines. The parser
+  tolerates fuzzy month names and misread year digits ("1836", "1607").
+  - A date on the publication weekday counts 2: Friday 1896–1907, Thursday from 1908.
+  - Any other date is moved to the nearest publication day and counts 1.
+  - Dates up to a week outside the file's month are accepted only when they fall exactly on the weekday. One example:
+    `1920_11` ends with the issue of Dec. 2.
+- **Issue boundaries**: a new issue starts at a front page or where the running-head date changes. A run much longer
+  than one issue is split evenly. In 1919–21 the paper came in two or three sections, each with its own masthead; these
+  are merged by date.
+- **Dates**:
+  - Each issue's date is taken by vote of its pages.
+  - Issues the vote leaves undated get the free publication dates between dated neighbours, in order.
+  - Short undated leftovers are merged into the previous issue.
+- **Confidence levels**:
+  - `high`: the issue's own date was read on the weekday, or a snapped date on its front page.
+  - `medium`: a snapped date only, or placed between dated issues where the counts match.
+  - `low`: calendar order without a match.
+  - `none`: no date could be given.
+- `evidence` lists the front-page signals and the page dates read. **SAME DATE ALSO** marks a date given to issues in
+  two files. Some are an issue scanned twice at a month boundary; others are a misdated issue.
+- Result: **663 issues, 604 distinct dates, 25 undated.** By confidence: 415 high, 135 medium, 88 low, 25 none. The
+  months on file have 679 publication dates.
+- Pages in the yearly files (1896, 1897) are sometimes out of order, which is where most of the low and none dates
+  come from.
+- 1907-04 contains about 70 duplicate pages. They form 2 undated issues.
+
+### 3. The market column (`ord_quiz_build.py locate` -> `data/portal/ord_quiz/market_locs.csv`)
+- **Headings by period:**
+  - "Ord Markets." (1897), introduced by "Following are the top prices being paid on the Ord markets this
+    morning:";
+  - "Ord Market." (1898–1900);
+  - "Ord Market--Top Prices" (1907–1912);
+  - "THE ORD MARKET", a column boxed in "+" signs, usually on the local-news page (1919–21).
+- **Screen:**
+  - A heading (fuzzy) as a short line of its own, with the commodity lines below it in the same column (wheat, corn,
+    oats, rye, barley, popcorn, potatoes, butter, cream, eggs, hens, springs, cocks, ducks, geese, hogs, steers...).
+    No Omaha, Chicago or other wire words may appear nearby.
+  - Or, from 1907 on, a cluster of 5 or more priced commodity lines in one column with no heading read.
+- One location is kept per issue: the highest score.
+- Columns: `bbox` is page fractions `x0 y0 x1 y1`; `score` is 6 for an Ord heading plus the number of commodities;
+  `n_commodities`; `date_confidence`.
+- **Result: 268 issues with a located column** (252 distinct dates, 12 undated). Located column / dated issues by
+  year:
+
+  | Year | Located | Dated issues |
+  |---|---|---|
+  | 1895 | 0 | 14 |
+  | 1896 | 0 | 52 |
+  | 1897 | 17 | 48 |
+  | 1898 | 4 | 22 |
+  | 1899 | 0 | 34 |
+  | 1900 | 16 | 48 |
+  | 1907 | 43 | 51 |
+  | 1908 | 36 | 47 |
+  | 1909 | 30 | 48 |
+  | 1910 | 41 | 47 |
+  | 1912 | 27 | 50 |
+  | 1919 | 18 | 50 |
+  | 1920 | 11 | 44 |
+  | 1921 | 9 | 49 |
+
+- **How complete this is, by period:**
+  - The local list starts in the second half of 1897. Before it, the Quiz printed no local list in the pages checked:
+    1895–96 have only "Meat Market" ads and Chicago "Grain and Provision Markets" wire reports.
+  - 1899 has none found.
+  - In 1907–1912 the column is found in 60–87% of issues.
+  - In 1919–21 it is found much less often. The OCR does not read the boxed column in many issues, and in some issues
+    it may not have been printed. A low-resolution look at one 1921 issue did not settle this.
+- **Spot checks** (crops looked at by eye): 1897-10-22, 1898-10-07, 1900-04-13, 1907-01-11, 1908-04-09 (first dated 1908-04-16; the final split reads its dateline as Apr. 9), 1910-10-27,
+  1912-01-18, 1919-09-11, 1920-12-02 and 1921-08-18 are all correct, as are 1897-12-24, 1910-03-03, 1919-12-04,
+  1920-01-15, 1920-09-30 and 1909-06-17.
+  - Three header-less clusters were false positives: 1896-07-31 (a Chicago wire report), 1898-06-17 (state crop
+    statistics) and 1900-10-26 (a tariff table). Header-less clusters are therefore accepted only from 1907 on.
+- 1920-11-25 in the first pass was really the Dec. 2 issue (the running head is visible on the crop). This is fixed by
+  the out-of-month rule.
+
+### 4. Crops (`ord_quiz_build.py crops` -> private `ord_quiz/market_crops/`, manifest `data/portal/ord_quiz/market_crops.csv`)
+- One grey PNG per located column, rendered from the PDF at 300 dpi.
+- The box plus margins (as page fractions): 0.035 left and right, 0.025 above (0.06 when no heading was read), 0.06
+  below.
+- Names: `<issue_date>_p<page>.png`. A date that occurs twice, or an undated issue, gets
+  `<date or undated>_<file>_p<page>.png`.
+- The manifest gives the date, file, page, located and cropped boxes, pixel size, bytes, sha256, crop path, heading
+  read and date confidence.
+- The crops go up in one commit. A re-run renders only missing crops and deletes stale ones on HF.
+
+### 5. Transcription: pilot and instruction for workers
+- **Pilot:** `data/portal/ord_quiz/quotes_pilot.csv`, 10 crops and 114 rows, all transcribed by eye: 1897-10-22,
+  1898-10-07, 1900-04-13, 1907-01-11, 1908-04-09, 1910-10-27, 1912-01-18, 1919-09-11, 1920-12-02 and 1921-08-18.
+- **Remaining: 258 crops** (the 268 in `market_crops.csv` minus the pilot's 10).
+- **Row format** (the project's market_local row fields, `scripts/markets/compact_tsv.py`): `crop_path, issue_date,
+  file, page, report, heading, market_place, date_text, row, section, commodity_text, grade_text, price_text,
+  per_text, side, legible, note`.
+
+**Per-crop instruction for workers:**
+
+1. Take one row of `data/portal/ord_quiz/market_crops.csv`. Download its `crop_path` from the **private** dataset
+   `captgouda24/newspaper-scans-data` (repo_type dataset; needs a token with read access). Never copy it anywhere
+   public.
+2. Find the Ord local price list in the crop. It is headed "Ord Markets.", "Ord Market.", "Ord Market--Top Prices" or
+   "THE ORD MARKET".
+   - If the crop holds no such list, write one row with an empty commodity and the note `no Ord market list in crop`,
+     and stop. This happens with a false location or a column cut off at the edge.
+   - If the list runs past the crop's bottom edge, transcribe what is visible and add the note `cut off`. The bottom
+     margin is about 6% of the page.
+3. Write one CSV row per printed price line, in printed order. With two side-by-side columns, as in 1897–98, read the
+   left column first. Fill the fields as follows:
+   - `report` = 1.
+   - `heading`: as printed.
+   - `market_place` = `Ord`.
+   - `date_text`: any time words, e.g. "this morning" or "last evening".
+   - `row` = 1, 2, ...
+   - `section`: empty unless a sub-heading is printed.
+   - `commodity_text`: the commodity word as printed ("Wheat", "Butcher stock", "Springs").
+   - `grade_text`: the qualifier, e.g. "spring", "winter", "new", "No 2", "Tub", "Choice Dairy", "4 lbs. and over",
+     "light", "heavy". Write a line printed indented under the previous commodity (Butter—Tub / Choice Dairy) as a
+     separate row with the same `commodity_text`.
+   - `price_text`: **exactly as printed**, including "$", "c", fractions ("52½c") and spaces ("4 90", "$3 10"). Do not
+     convert anything.
+   - `per_text`: only if a unit is printed ("doz.", "per lb").
+   - `side`: `buying` where the paper says the prices are paid ("top prices being paid on the Ord markets", 1897–98);
+     otherwise `unspecified`.
+   - `legible`: 1, or 0 if you had to guess. Put "?" for an unreadable digit, or the guessed digit in [brackets].
+   - `note`: anything odd, e.g. a running-head date that differs from `issue_date`.
+   - A line with a commodity but no price (e.g. "Barley" with nothing after it in 1907-01-11) is left out; say so in
+     `note`.
+4. Copy `issue_date`, `file` and `page` from the manifest. If the crop shows the issue's date (1919–21 crops often show
+   the running head), check it against `issue_date` and record any difference in `note`.
+5. Append the rows to `data/portal/ord_quiz/quotes_<batch>.csv` with the same header as `quotes_pilot.csv`.
