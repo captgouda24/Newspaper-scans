@@ -1,0 +1,104 @@
+{
+ "issue": "ML_sn85026193_18641116e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7437,
+   "ocr_real_words": 0.728,
+   "ocr_clean": 0.922,
+   "ocr_digits": 0.182,
+   "ocr_q": 0.686,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8305,
+   "ocr_real_words": 0.732,
+   "ocr_clean": 0.924,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.691,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6646,
+   "ocr_real_words": 0.667,
+   "ocr_clean": 0.901,
+   "ocr_digits": 0.065,
+   "ocr_q": 0.614,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7110,
+   "ocr_real_words": 0.711,
+   "ocr_clean": 0.93,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.675,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026193_18641116_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.438,
+    0.004,
+    0.583,
+    0.135
+   ],
+   "ocr_hint": "AN IMPERIAL CROWN PERRYSBURG MARKET. CORRECTED WEEKLY BY F. B. MILLER & CO.\nWheat V k.lMil so Plonrflbrl..$l04U 50\nCorn shelled - C1M Tren S'lo\nCorn In ear-- ..",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.04104,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
