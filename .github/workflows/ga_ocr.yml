@@ -1,0 +1,130 @@
+# Georgia (site ga) OCR in parallel on GitHub's runners. The ga scrape job (scrape_portals.yml, one polite client of
+# gahistoricnewspapers.galileo.usg.edu + its IIIF image server) only downloads page images and ships image-only shards
+# to Hugging Face captgouda24/newspaper-ads-data portal/ga/raw/<shard>.tar (+ raw/<shard>.jsonl, the index). This
+# workflow never contacts the Georgia site: it reads those raw shards from HF and
+#   plan       lists the raw shards without done/<shard>.txt (open_scrape.py ocr-plan) and builds a matrix of at most
+#              max_jobs jobs, per_job shards each (oldest first; a 100-issue shard is ~2 h of OCR on a 4-CPU runner);
+#              frees the LFS storage of raw tars already OCR'd (open_scrape.py ocr-purge: only portal/ga/raw/*.tar
+#              whose done/ file exists)
+#   ocr        one job per matrix entry: tesseract (one process per CPU) + the region finder (prelocate) + the
+#              local-market screen fields, then ONE HF commit per shard that adds ocr/, regions/, page_images/, done/
+#              (the existing layout, same shard name) and deletes the raw files. ~20 jobs x ~0.5 commits/h stays far
+#              below HF's 128 commits/hour/repo.
+#   keepalive  dispatches the next run when this one ends (one chain: not when another ga_ocr run is queued or
+#              running); when nothing was pending it first waits 30 minutes.
+# Staging for the reading queue needs nothing new: portal_queue.yml (every ~40 min) and the ga scrape job run
+# reading_stage.py stage --sites ga, which stages every shard that has regions/ + page_images/ manifest, i.e. only
+# shards this workflow finished.
+# Note: the account runs at most ~20 Actions jobs at once across all workflows; the plan sizes the matrix to the
+# backlog (ceil(pending / per_job)), so in steady state it uses only the few jobs the fetch rate needs.
+# Run by hand: Actions -> ga_ocr -> Run workflow. Stop: disable the workflow, or set the repository variable GA_OCR=0.
+# Needs the repository secret HF_TOKEN (already used by scrape_portals).
+name: ga_ocr
+
+on:
+  push:                        # TEMPORARY: branch test, removed before the merge
+    branches: [claude/ga-ocr-parallel]
+    paths: [.github/workflows/ga_ocr.yml]
+  schedule:
+    - cron: "17 */3 * * *"     # backstop only: does nothing while a ga_ocr run is queued or running
+  workflow_dispatch:
+    inputs:
+      max_jobs:
+        description: "At most this many parallel OCR jobs"
+        default: "20"
+      per_job:
+        description: "Raw shards per job (100 issues each, ~2 h of OCR)"
+        default: "2"
+      hours:
+        description: "Time budget per OCR job in hours"
+        default: "5.0"
+
+permissions:
+  contents: read
+  actions: write
+
+jobs:
+  plan:
+    if: format('{0}', vars.GA_OCR) != '0'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    outputs:
+      matrix: ${{ steps.plan.outputs.matrix }}
+      n: ${{ steps.plan.outputs.n }}
+      skip: ${{ steps.plan.outputs.skip }}
+    env:
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+      HF_HUB_DISABLE_PROGRESS_BARS: "1"
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout: scripts
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q huggingface_hub
+      - id: plan
+        run: |
+          if [ "${{ github.event_name }}" = schedule ]; then
+            n=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/ga_ocr.yml/runs?per_page=20" \
+                --jq "[.workflow_runs[] | select(.id != $GITHUB_RUN_ID) | select(.status==\"in_progress\" or .status==\"queued\" or .status==\"pending\" or .status==\"waiting\")] | length")
+            if [ "$n" != 0 ]; then
+              echo "$n ga_ocr runs active: the chain is alive, nothing to do"
+              { echo "n=0"; echo "skip=1"; echo 'matrix={"include":[]}'; } >> "$GITHUB_OUTPUT"; exit 0
+            fi
+          fi
+          python3 -I scripts/portal/open_scrape.py ocr-purge --site ga || echo "::warning::ocr-purge failed (not fatal)"
+          m=$(python3 -I scripts/portal/open_scrape.py ocr-plan --site ga --max-jobs "${{ inputs.max_jobs || '20' }}" \
+              --per-job "${{ inputs.per_job || '2' }}")
+          echo "$m"
+          n=$(python3 -c "import json,sys; print(len(json.loads(sys.argv[1])['include']))" "$m")
+          { echo "matrix=$m"; echo "n=$n"; echo "skip=0"; } >> "$GITHUB_OUTPUT"
+  ocr:
+    needs: plan
+    if: needs.plan.outputs.n != '0'
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
+    env:
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+      HF_HUB_DISABLE_PROGRESS_BARS: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          pip install -q huggingface_hub pillow
+          sudo apt-get install -y -q tesseract-ocr tesseract-ocr-eng > /dev/null
+          tesseract --version | head -1; nproc
+      - name: OCR ${{ matrix.shards }}
+        run: python3 -I scripts/portal/open_scrape.py ocr --site ga --shards "${{ matrix.shards }}" --hours "${{ inputs.hours || '5.0' }}"
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: log-ga-ocr-${{ matrix.job }}
+          path: work/portal/ga/log.txt
+          if-no-files-found: ignore
+          retention-days: 7
+  keepalive:
+    needs: [plan, ocr]
+    if: always() && github.event_name != 'push' && needs.plan.result == 'success' && needs.plan.outputs.skip != '1' && format('{0}', vars.GA_OCR) != '0'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - run: |
+          if [ "${{ needs.plan.outputs.n }}" = 0 ]; then echo "nothing was pending: waiting 30 min"; sleep 1800; fi
+          others=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/ga_ocr.yml/runs?per_page=20" \
+            --jq "[.workflow_runs[] | select(.id != $GITHUB_RUN_ID and (.status == \"queued\" or .status == \"in_progress\" or .status == \"pending\" or .status == \"waiting\"))] | length")
+          if [ "$others" -gt 0 ]; then echo "another ga_ocr run is queued or running ($others): not dispatching"; exit 0; fi
+          gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/ga_ocr.yml/dispatches" -f ref=main \
+            -f "inputs[max_jobs]=${{ inputs.max_jobs || '20' }}" -f "inputs[per_job]=${{ inputs.per_job || '2' }}" \
+            -f "inputs[hours]=${{ inputs.hours || '5.0' }}" && echo "dispatched the next ga_ocr run"

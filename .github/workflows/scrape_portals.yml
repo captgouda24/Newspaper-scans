@@ -26,7 +26,9 @@
 # inventories, 1830-1922) are on main, so these jobs check out main, not claude/nebraska-sources; notes/portal_fl_sc.md.
 # Stop one with SCRAPE_FL=0 / SCRAPE_SC=0.
 #   ga  = Georgia Historic Newspapers (gahistoricnewspapers.galileo.usg.edu JSON 2 s, IIIF images 1 s; our own tesseract
-#         OCR: the site's OCR is Turnstile-gated / robots-disallowed and never requested)
+#         OCR: the site's OCR is Turnstile-gated / robots-disallowed and never requested). Since 2026-12-13 the ga job
+#         only fetches (fetch --images-only -> HF portal/ga/raw/); the OCR runs in parallel in ga_ocr.yml, which never
+#         contacts the site, so this job stays the site's one client and is no longer held up by tesseract
 #   ma  = Digital Commonwealth (www.digitalcommonwealth.org, robots Crawl-delay 5): screen only (IIIF search-within);
 #         its image server's robots.txt disallows everything, so no page images
 #   nj  = DigiFind-It (www.digifind-it.com, 3 s): issue PDFs; outputs to the PRIVATE dataset ("Copyright Digifind-IT")
@@ -119,7 +121,7 @@ jobs:
         run: |
           pip install -q huggingface_hub pillow
           sudo apt-get install -y -q poppler-utils > /dev/null
-          case "$SITE" in ga|nj) sudo apt-get install -y -q tesseract-ocr tesseract-ocr-eng > /dev/null ;; esac
+          case "$SITE" in nj) sudo apt-get install -y -q tesseract-ocr tesseract-ocr-eng > /dev/null ;; esac
       - if: steps.go.outputs.run == '1'
         id: work
         run: |
@@ -134,7 +136,9 @@ jobs:
             unl) timeout 19800 scripts/nebraska/unl_gha.sh; rc=$? ;;
             ga|ma|nj)
               if [ -f data/portal/$SITE/sample.tsv.gz ]; then
-                nice -n 19 python3 -I scripts/portal/open_scrape.py fetch --site $SITE --hours "$(left)"; rc=$?
+                # ga: page images only (raw/ shards for ga_ocr.yml); ma/nj: fetch + screen/OCR here as before
+                X=""; [ "$SITE" = ga ] && X="--images-only"
+                nice -n 19 python3 -I scripts/portal/open_scrape.py fetch --site $SITE $X --hours "$(left)"; rc=$?
               else echo "::warning::data/portal/$SITE/sample.tsv.gz not on main"; rc=1; fi ;;
             fl|sc)
               if [ -f data/portal/$SITE/sample.tsv.gz ]; then

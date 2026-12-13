@@ -8,6 +8,10 @@ sample -> fetch shards (OCR -> the project's region finder) -> Hugging Face port
   python3 -I scripts/portal/open_scrape.py inventory --site ga [--hours H]  # -> data/portal/<site>/inventory.tsv.gz
   python3 -I scripts/portal/open_scrape.py sample --site ga                 # -> data/portal/<site>/sample.tsv.gz
   python3 -I scripts/portal/open_scrape.py fetch --site ga [--hours H] [--shard-size 100] [--max-issues N]
+  python3 -I scripts/portal/open_scrape.py fetch --site ga --images-only [--hours H]  # ga on Actions: images -> raw/
+  python3 -I scripts/portal/open_scrape.py ocr-plan --site ga [--max-jobs 20 --per-job 2]  # matrix of pending raw/
+  python3 -I scripts/portal/open_scrape.py ocr --site ga --shards "S1 S2" [--hours H]      # raw/ -> ocr/ regions/ ...
+  python3 -I scripts/portal/open_scrape.py ocr-purge --site ga [--no-upload = dry run]    # LFS blobs of OCR'd raw/
   python3 -I scripts/portal/open_scrape.py screen --site ga [--local DIR]   # local-market hit rates of fetched shards
   python3 -I scripts/portal/open_scrape.py report --site ga                 # beyond-CA issues 1830-1922 by decade
   python3 -I scripts/portal/open_scrape.py titles                          # data/portal/open_titles.tsv (reader)
@@ -94,6 +98,11 @@ DFI_LIBS = {"plainfield": "Plainfield", "woodbridge": "Woodbridge", "oldbridge":
             "elizabeth": "Elizabeth", "englewood": "Englewood", "millburn": "Millburn", "lyndhurst": "Lyndhurst",
             "matawan": "Matawan", "rahway": "Rahway", "summit": "Summit", "westfield": "Westfield",
             "hoboken": "Hoboken", "bernardsville/cdpl": "Bernardsville"}
+# ga is fetched image-only (fetch --images-only: no OCR in the fetch job, so the one polite client is never held up
+# by tesseract): portal/ga/raw/<shard>.tar (every page image + index.jsonl) + raw/<shard>.jsonl (the index). The
+# ga_ocr workflow (.github/workflows/ga_ocr.yml, `ocr`) OCRs them in parallel on several runners and writes ocr/,
+# regions/, page_images/, done/ under the same shard name, deleting the raw files in the same commit.
+RAW = "raw"
 _last = collections.defaultdict(float)
 _nreq = [0]
 _code = [""]
@@ -599,7 +608,7 @@ def fetch_ga(r, w, pool):
         fn = f"{r['issue']}_s{s:02d}.jpg"
         (w / "images" / fn).write_bytes(b)
         W, H = jpeg_size(b)
-        pages.append((s, W, H, fn, src, pool.submit(tesseract_words, w / "images" / fn)))
+        pages.append((s, W, H, fn, src, pool.submit(tesseract_words, w / "images" / fn) if pool else None))
     return {"n_pages": len(canv)}, pages
 
 
@@ -702,18 +711,28 @@ def fetch_ma(r, w, pool):
 
 
 # ---------------------------------------------------------------- fetch loop
+def hf_list(site, sub, suffix):
+    from huggingface_hub import HfApi
+    try:
+        return sorted(f.path for f in HfApi().list_repo_tree(SITES[site]["repo"], path_in_repo=f"portal/{site}/{sub}",
+                                                             repo_type="dataset") if f.path.endswith(suffix))
+    except Exception:
+        return []
+
+
 def hf_done(site):
-    from huggingface_hub import HfApi, hf_hub_download
+    """Issues already fetched: done/<shard>.txt (OCR'd shards) plus raw/<shard>.jsonl (image-only shards that the
+    ga_ocr workflow has not OCR'd yet). Returns (issues, number of shards)."""
+    from huggingface_hub import hf_hub_download
     repo = SITES[site]["repo"]
     done = set()
-    try:
-        files = [f.path for f in HfApi().list_repo_tree(repo, path_in_repo=f"portal/{site}/done", repo_type="dataset")
-                 if f.path.endswith(".txt")]
-    except Exception:
-        files = []
+    files = hf_list(site, "done", ".txt")
     for f in files:
         done |= set(Path(hf_hub_download(repo, f, repo_type="dataset")).read_text().split())
-    return done, len(files)
+    raw = hf_list(site, RAW, ".jsonl")
+    for f in raw:
+        done |= {json.loads(l)["issue"] for l in open(hf_hub_download(repo, f, repo_type="dataset")) if l.strip()}
+    return done, len(files) + len(raw)
 
 
 def finish(site, r, meta, pages, w, prelocate):
@@ -765,7 +784,9 @@ def finish(site, r, meta, pages, w, prelocate):
     return {"issue": issue, "ocr": ocr, "regions": rec, "manifest": m}
 
 
-def fetch(site, hours, shard_size, max_issues, local=None, upload=True, sample_file=None):
+def fetch(site, hours, shard_size, max_issues, local=None, upload=True, sample_file=None, images_only=False):
+    if images_only and site != "ga":
+        sys.exit("--images-only: ga only")
     import prelocate  # noqa  (read-only use of the project's region finder)
     t_end = time.time() + hours * 3600 if hours else None
     done, n_shards = hf_done(site) if upload else (set(), 0)
@@ -782,6 +803,9 @@ def fetch(site, hours, shard_size, max_issues, local=None, upload=True, sample_f
     fx = {"ga": fetch_ga, "ma": fetch_ma, "nj": fetch_nj}[site]
     workers = max(1, (os.cpu_count() or 2))
     pool = cf.ThreadPoolExecutor(workers)
+    raw_list = w / "raw.jsonl"
+    if images_only and raw_list.exists():
+        done |= {json.loads(l)["issue"] for l in open(raw_list)}
     pend = collections.deque()
     n, t0, n0 = 0, time.time(), _nreq[0]
     rc = 0
@@ -799,12 +823,21 @@ def fetch(site, hours, shard_size, max_issues, local=None, upload=True, sample_f
         for r in todo:
             if (t_end and time.time() > t_end) or (max_issues and n >= max_issues):
                 break
-            res = fx(r, w, pool)
+            if images_only and r["issue"] in done:
+                continue
+            res = fx(r, w, None if images_only else pool)
             if res is None:
                 log(site, f"{r['issue']}: item missing (HTTP {_code[0]}), skipped"); continue
-            pend.append((r, res[0], res[1]))
             n += 1
-            drain()
+            if images_only:
+                with open(raw_list, "a") as fh:
+                    fh.write(json.dumps({"issue": r["issue"], "row": r, "meta": res[0],
+                                         "pages": [list(p[:5]) for p in res[1]]}) + "\n")
+                if sum(1 for _ in open(raw_list)) >= shard_size:
+                    n_shards = ship_raw(site, w, n_shards, upload=upload)
+            else:
+                pend.append((r, res[0], res[1]))
+                drain()
             if n % 20 == 0:
                 log(site, f"{n} issues this run, {(_nreq[0] - n0) / n:.2f} requests and {(time.time() - t0) / n:.1f} s "
                           f"an issue")
@@ -813,7 +846,10 @@ def fetch(site, hours, shard_size, max_issues, local=None, upload=True, sample_f
         rc = 75
     drain(all_=True)
     pool.shutdown()
-    ship(site, w, n_shards, final=True, upload=upload)
+    if images_only:
+        ship_raw(site, w, n_shards, final=True, upload=upload)
+    else:
+        ship(site, w, n_shards, final=True, upload=upload)
     log(site, f"fetch: {n} issues this run, {(_nreq[0] - n0) / max(n, 1):.2f} requests an issue, "
               f"{(time.time() - t0) / max(n, 1):.1f} s an issue")
     if rc:
@@ -832,6 +868,19 @@ def ship(site, w, n_shards, final=False, upload=True):
         return n_shards
     recs = [json.loads(l) for l in open(local_done)]
     shard = f"{time.strftime('%Y%m%d-%H%M%S')}_{n_shards:05d}"
+    out = pack(w, recs, shard)
+    held = w / f"{shard}.issues.jsonl"
+    local_done.rename(held)
+    if not upload:
+        log(site, f"shard {shard}: {len(recs)} issues kept locally in {out}")
+        return n_shards + 1
+    commit_async(site, out, shard, len(recs), held, final=final)
+    return n_shards + 1
+
+
+def pack(w, recs, shard):
+    """The shard's files (finish() records) under w/shards/<shard>/: page_images/ (tar of the kept pages + manifest),
+    ocr/, regions/, done/. The kept images are moved out of w/images into the tar."""
     out = w / "shards" / shard
     out.mkdir(parents=True, exist_ok=True)
     man = "".join(json.dumps(r["manifest"]) + "\n" for r in recs).encode()
@@ -853,32 +902,181 @@ def ship(site, w, n_shards, final=False, upload=True):
         for r in recs:
             for p in r["manifest"]["pages"]:
                 (w / "images" / p["file"]).unlink(missing_ok=True)
-    held = w / f"{shard}.issues.jsonl"
-    local_done.rename(held)
-    if not upload:
-        log(site, f"shard {shard}: {len(recs)} issues kept locally in {out}")
-        return n_shards + 1
+    return out
+
+
+def commit_async(site, out, shard, n_issues, held=None, deletes=(), final=False, what="shard"):
+    """Upload every file under out to portal/<site>/ (and delete `deletes`, repo paths) in ONE Hugging Face commit, in
+    a background thread (the previous one is joined first; final: wait for this one). Retries with backoff (HF allows
+    128 commits an hour a repo)."""
+    if _upload[0] is not None:
+        _upload[0].join(); _upload[0] = None
     repo = SITES[site]["repo"]
-    from huggingface_hub import HfApi, CommitOperationAdd
-    ops = [CommitOperationAdd(f"portal/{site}/{p.relative_to(out)}", str(p)) for p in sorted(out.rglob("*"))
-           if p.is_file()]
+    from huggingface_hub import HfApi, CommitOperationAdd, CommitOperationDelete
+    adds = [CommitOperationAdd(f"portal/{site}/{p.relative_to(out)}", str(p)) for p in sorted(out.rglob("*"))
+            if p.is_file()]
 
     def up():
-        for k in range(5):
+        for k in range(6):
             try:
-                HfApi().create_commit(repo, repo_type="dataset", operations=ops,
-                                      commit_message=f"portal/{site}: shard {shard} ({len(recs)} issues)")
+                api = HfApi()
+                # (only files still there: a shard OCR'd twice by a race must not fail on a missing raw file)
+                ops = adds + [CommitOperationDelete(d) for d in deletes
+                              if api.file_exists(repo, d, repo_type="dataset")]
+                api.create_commit(repo, repo_type="dataset", operations=ops,
+                                      commit_message=f"portal/{site}: {what} {shard} ({n_issues} issues)")
                 break
             except Exception as e:
-                log(site, f"upload of {shard} failed ({e}); retry"); time.sleep(60 * 2 ** k)
+                log(site, f"upload of {shard} failed ({str(e)[:300]}); retry"); time.sleep(60 * 2 ** k)
         else:
-            log(site, f"upload of {shard} failed 5 times; kept in {out}"); return
-        shutil.rmtree(out, ignore_errors=True); held.unlink(missing_ok=True)
-        log(site, f"shipped {shard} to {repo}: {len(recs)} issues")
+            log(site, f"upload of {shard} failed 6 times; kept in {out}"); return
+        shutil.rmtree(out, ignore_errors=True)
+        if held:
+            held.unlink(missing_ok=True)
+        log(site, f"shipped {what} {shard} to {repo}: {n_issues} issues")
     th = threading.Thread(target=up); th.start(); _upload[0] = th
     if final:
         th.join(); _upload[0] = None
+
+
+def ship_raw(site, w, n_shards, final=False, upload=True):
+    """Image-only shard (fetch --images-only): portal/<site>/raw/<shard>.tar (index.jsonl first, then every fetched
+    page image) + raw/<shard>.jsonl (the index: issue, sample row, n_pages, [page_seq, W, H, file, src_url]); one
+    commit, uploaded in the background while the fetch goes on."""
+    raw_list = w / "raw.jsonl"
+    if _upload[0] is not None:
+        _upload[0].join(); _upload[0] = None
+    if not raw_list.exists() or raw_list.stat().st_size == 0:
+        return n_shards
+    recs = [json.loads(l) for l in open(raw_list)]
+    shard = f"{time.strftime('%Y%m%d-%H%M%S')}_{n_shards:05d}"
+    out = w / "shards" / shard / RAW
+    out.mkdir(parents=True, exist_ok=True)
+    idx = raw_list.read_bytes()
+    (out / f"{shard}.jsonl").write_bytes(idx)
+    with tarfile.open(out / f"{shard}.tar", "w") as t:
+        ti = tarfile.TarInfo("index.jsonl"); ti.size = len(idx); t.addfile(ti, io.BytesIO(idx))
+        for r in recs:
+            for p in r["pages"]:
+                if p[3]:
+                    t.add(w / "images" / p[3], arcname=p[3])
+    for r in recs:
+        for p in r["pages"]:
+            if p[3]:
+                (w / "images" / p[3]).unlink(missing_ok=True)
+    held = w / f"{shard}.raw.jsonl"
+    raw_list.rename(held)
+    if not upload:
+        log(site, f"raw shard {shard}: {len(recs)} issues kept locally in {out}")
+        return n_shards + 1
+    commit_async(site, out.parent, shard, len(recs), held, final=final, what="raw shard")
     return n_shards + 1
+
+
+# ---------------------------------------------------------------- ocr (ga_ocr workflow: image-only shards -> OCR)
+def ocr_pending(site):
+    """Raw shards on HF not yet OCR'd (no done/<shard>.txt), oldest first, with their page counts unknown."""
+    raw = {Path(p).name[:-len(".jsonl")] for p in hf_list(site, RAW, ".jsonl")}
+    done = {Path(p).name[:-len(".txt")] for p in hf_list(site, "done", ".txt")}
+    return sorted(raw - done)
+
+
+def ocr_plan(site, max_jobs, per_job):
+    """GitHub Actions matrix for ga_ocr.yml: the pending raw shards, round-robin, at most per_job a job (oldest first);
+    no job when nothing is pending. Prints {"include": [{"job": k, "shards": "a b"}]}, and the count to stderr."""
+    pend = ocr_pending(site)[:max_jobs * per_job]
+    n = min(max_jobs, -(-len(pend) // per_job)) if pend else 0
+    jobs = [{"job": k, "shards": " ".join(pend[k::n])} for k in range(n)]
+    print(json.dumps({"include": jobs}))
+    print(f"{len(ocr_pending(site)) if pend else 0} raw shards pending; {len(pend)} in {n} jobs", file=sys.stderr)
+
+
+def ocr_purge(site, dry=False):
+    """Free the storage of raw tars already OCR'd: their commit deleted them from the tree, but Git LFS keeps the
+    blobs for the history. Permanently deletes the LFS objects of portal/<site>/raw/<shard>.tar ONLY when
+    done/<shard>.txt exists and the tar is no longer in the tree (nothing else is ever touched)."""
+    from huggingface_hub import HfApi
+    api, repo = HfApi(), SITES[site]["repo"]
+    pre = f"portal/{site}/{RAW}/"
+    done = {Path(p).name[:-len(".txt")] for p in hf_list(site, "done", ".txt")}
+    live = set(hf_list(site, RAW, ".tar"))
+    gone = [f for f in api.list_lfs_files(repo, repo_type="dataset")
+            if (f.filename or "").startswith(pre) and f.filename.endswith(".tar") and f.filename not in live
+            and Path(f.filename).name[:-len(".tar")] in done]
+    log(site, f"ocr-purge: {len(gone)} OCR'd raw tars to delete from LFS ({sum(f.size for f in gone) / 1e9:.2f} GB)"
+              + (" (dry run)" if dry else ""))
+    if gone and not dry:
+        api.permanently_delete_lfs_files(repo, gone, repo_type="dataset")
+
+
+def ocr(site, shards, hours, local=None, upload=True):
+    """OCR image-only shards (tesseract on every page, one process per CPU) -> regions (prelocate) -> the usual shard
+    files under the same shard name, uploaded in one commit per shard that also deletes the raw files. local: read
+    raw/<shard>.{tar,jsonl} from this folder instead of HF (and keep outputs with upload=False)."""
+    import prelocate  # noqa
+    from huggingface_hub import hf_hub_download
+    t_end = time.time() + hours * 3600 if hours else None
+    w = ROOT / "work" / "portal" / site / "ocr"
+    (w / "images").mkdir(parents=True, exist_ok=True)
+    repo = SITES[site]["repo"]
+    done = {Path(p).name[:-len(".txt")] for p in hf_list(site, "done", ".txt")} if upload else set()
+    pool = cf.ThreadPoolExecutor(max(1, os.cpu_count() or 2))
+    s_page = 16.0                        # wall seconds a page, all CPUs busy (4-CPU runner: ~15)
+    from huggingface_hub import HfApi
+    for sh in shards:
+        try:
+            if upload and HfApi().file_exists(repo, f"portal/{site}/done/{sh}.txt", repo_type="dataset"):
+                done.add(sh)
+        except Exception:
+            pass
+        if sh in done:
+            log(site, f"ocr {sh}: already done"); continue
+        try:
+            if local:
+                idx_p, tar_p = Path(local) / RAW / f"{sh}.jsonl", Path(local) / RAW / f"{sh}.tar"
+            else:
+                idx_p = Path(hf_hub_download(repo, f"portal/{site}/{RAW}/{sh}.jsonl", repo_type="dataset",
+                                             local_dir=str(w / "dl")))
+            raws = [json.loads(l) for l in open(idx_p) if l.strip()]
+        except Exception as e:
+            log(site, f"ocr {sh}: index not loaded ({e})"); continue
+        npg = sum(1 for r in raws for p in r["pages"] if p[3])
+        if t_end and time.time() + 1.15 * npg * s_page + 300 > t_end:
+            log(site, f"ocr {sh}: {npg} pages would not fit the time left; left for the next run"); break
+        t0 = time.time()
+        if not local:
+            tar_p = Path(hf_hub_download(repo, f"portal/{site}/{RAW}/{sh}.tar", repo_type="dataset",
+                                         local_dir=str(w / "dl")))
+        with tarfile.open(tar_p) as t:
+            for m in t.getmembers():
+                if m.isfile() and m.name.endswith(".jpg") and "/" not in m.name:
+                    with t.extractfile(m) as fh, open(w / "images" / m.name, "wb") as g:
+                        shutil.copyfileobj(fh, g)
+        if not local:
+            tar_p.unlink(missing_ok=True)
+        jobs = []
+        for x in raws:
+            pages = [(s, W, H, fn, src, pool.submit(tesseract_words, w / "images" / fn) if fn else None)
+                     for s, W, H, fn, src in x["pages"]]
+            jobs.append((x, pages))
+        recs = [finish(site, x["row"], x["meta"], pages, w, prelocate) for x, pages in jobs]
+        out = pack(w, recs, sh)
+        for f in (w / "images").glob("*.jpg"):          # (finish() and pack() took them all; one shard at a time)
+            f.unlink(missing_ok=True)
+        dt = time.time() - t0
+        s_page = dt / max(npg, 1)
+        n_reg = sum(1 for r in recs if r["regions"]["regions"])
+        log(site, f"ocr {sh}: {len(recs)} issues, {npg} pages in {dt / 60:.1f} min ({dt / max(npg, 1):.1f} s a page); "
+                  f"{n_reg} issues with a candidate region")
+        if upload:
+            commit_async(site, out, sh, len(recs), deletes=[f"portal/{site}/{RAW}/{sh}.tar",
+                                                            f"portal/{site}/{RAW}/{sh}.jsonl"], what="OCR'd shard")
+        else:
+            log(site, f"ocr {sh}: kept locally in {out}")
+    pool.shutdown()
+    if _upload[0] is not None:
+        _upload[0].join(); _upload[0] = None
+    shutil.rmtree(w / "dl", ignore_errors=True)
 
 
 # ---------------------------------------------------------------- screen (local-market hit rates)
@@ -985,7 +1183,8 @@ def cmd_titles(out=None):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("cmd", choices=["inventory", "sample", "fetch", "screen", "titles", "report"])
+    ap.add_argument("cmd", choices=["inventory", "sample", "fetch", "screen", "titles", "report", "ocr", "ocr-plan",
+                                    "ocr-purge"])
     ap.add_argument("--site", choices=list(SITES))
     ap.add_argument("--hours", type=float, default=0)
     ap.add_argument("--shard-size", type=int, default=100)
@@ -993,6 +1192,11 @@ def main():
     ap.add_argument("--local", help="fetch: work folder (with --no-upload: shards stay here); screen: read shards here")
     ap.add_argument("--no-upload", action="store_true")
     ap.add_argument("--sample", help="fetch: read the issues from this sample file instead (a test subset)")
+    ap.add_argument("--images-only", action="store_true",
+                    help="fetch (ga): page images only, shipped as raw/ shards for the ga_ocr workflow (no OCR here)")
+    ap.add_argument("--shards", default="", help="ocr: raw shard names (space or comma separated)")
+    ap.add_argument("--max-jobs", type=int, default=20, help="ocr-plan: at most this many OCR jobs")
+    ap.add_argument("--per-job", type=int, default=2, help="ocr-plan: raw shards a job")
     a = ap.parse_args()
     if a.cmd == "titles":
         return cmd_titles()
@@ -1008,7 +1212,13 @@ def main():
     elif a.cmd == "report":
         report(a.site)
     elif a.cmd == "fetch":
-        fetch(a.site, a.hours, a.shard_size, a.max_issues, a.local, not a.no_upload, a.sample)
+        fetch(a.site, a.hours, a.shard_size, a.max_issues, a.local, not a.no_upload, a.sample, a.images_only)
+    elif a.cmd == "ocr-plan":
+        ocr_plan(a.site, a.max_jobs, a.per_job)
+    elif a.cmd == "ocr-purge":
+        ocr_purge(a.site, a.no_upload)
+    elif a.cmd == "ocr":
+        ocr(a.site, [x for x in re.split(r"[\s,]+", a.shards) if x], a.hours, a.local, not a.no_upload)
     else:
         screen(a.site, a.local)
 

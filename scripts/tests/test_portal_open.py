@@ -15,6 +15,8 @@ is replaced by a fake), a few seconds.
 6. reading_stage.py: ga is a state-portal site (ids ga<lccn>, issues from 1830, CA / market-city rules as tx/ok, same
    queue source); ma and nj are not stageable.
 7. The workflow schedules ga/ma/nj from main and stages only ga.
+8. ga split fetch / OCR: an image-only raw shard (fetch --images-only) -> `ocr` -> the usual shard layout (regions,
+   ocr, page_images of the region pages, done) under the same name; ocr-plan's matrix; the workflows wire it.
 """
 import csv, gzip, json, os, subprocess, sys, tempfile, types
 from pathlib import Path
@@ -289,6 +291,87 @@ def test_workflow():
     # staging: ma / nj are caught before the branch that runs reading_stage.py stage; ga goes through it
     i_skip, i_stage = txt.index('[ "$SITE" = ma ] || [ "$SITE" = nj ]'), txt.index('[ "$SITE" = ga ]; then')
     assert i_skip < i_stage < txt.index("reading_stage.py stage --sites")
+
+
+# ---------------------------------------------------------------- 8. ga: image-only fetch, parallel OCR
+def test_ga_raw_then_ocr():
+    from PIL import Image
+    words = [["HOME", 300, 900, 120, 30], ["MARKETS.", 430, 900, 160, 30]]
+    y = 1000
+    for name, price in [("Wheat", "1.05"), ("Corn", ".45"), ("Oats", ".30"), ("Butter", ".20"), ("Eggs", ".15"),
+                        ("Potatoes", ".60"), ("Hogs", "4.25"), ("Lard", ".10")]:
+        words += [[name, 300, y, 110, 26], ["per", 420, y, 50, 26], ["bu", 480, y, 40, 26], [price, 640, y, 70, 26]]
+        y += 34
+    old_root, old_tw = O.ROOT, O.tesseract_words
+    with tempfile.TemporaryDirectory() as d:
+        try:
+            O.ROOT = Path(d)
+            O.tesseract_words = lambda p: words if p.name.endswith("_s02.jpg") else [["Local", 10, 10, 50, 12]]
+            w = Path(d) / "fetch"
+            (w / "images").mkdir(parents=True)
+            row = {"issue": "Pga_sn1e1_18800101", "key": "sn1", "date": "1880-01-01", "edition": "1", "paper": "sn1",
+                   "title": "The Test.", "lccn": "sn1", "town": "Athens", "county": "Clarke", "state": "Georgia",
+                   "language": "eng", "url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn1/1880-01-01/ed-1.json",
+                   "in_ca": "0", "layer": "1"}
+            pages = []
+            for s_ in (1, 2):
+                fn = f"{row['issue']}_s{s_:02d}.jpg"
+                Image.new("L", (260, 380), 255).save(w / "images" / fn)
+                pages.append([s_, 2600, 3800, fn, f"https://iiif-ha.galib.uga.edu/x/full/2600,/0/default.jpg"])
+            pages.append([3, None, None, None, "https://iiif-ha.galib.uga.edu/y/full/2600,/0/default.jpg"])
+            with open(w / "raw.jsonl", "w") as f:
+                f.write(json.dumps({"issue": row["issue"], "row": row, "meta": {"n_pages": 3}, "pages": pages}) + "\n")
+            assert O.ship_raw("ga", w, 7, upload=False) == 8
+            sh = next((w / "shards").iterdir()).name
+            raw = w / "shards" / sh / O.RAW
+            assert (raw / f"{sh}.tar").exists() and (raw / f"{sh}.jsonl").exists()
+            assert not list((w / "images").glob("*.jpg"))
+            O.ocr("ga", [sh], 0, local=str(w / "shards" / sh), upload=False)
+            out = Path(d) / "work" / "portal" / "ga" / "ocr" / "shards" / sh
+            rec = json.loads(gzip.open(out / "regions" / f"{sh}.jsonl.gz", "rt").read())
+            man = json.loads((out / "page_images" / f"{sh}.manifest.jsonl").read_text())
+            assert rec["issue"] == row["issue"] and [x["page_seq"] for x in rec["regions"]] == [2]
+            assert [p["page_seq"] for p in man["pages"]] == [2] and man["town"] == "Athens"
+            assert any(p.get("note") == "image not served" for p in rec["pages"])
+            assert (out / "done" / f"{sh}.txt").read_text().split() == [row["issue"]]
+            assert len(gzip.open(out / "ocr" / f"{sh}.jsonl.gz", "rt").read().splitlines()) == 2
+            import tarfile
+            assert tarfile.open(out / "page_images" / f"{sh}.tar").getnames() == ["manifest.jsonl", f"{row['issue']}_s02.jpg"]
+        finally:
+            O.ROOT, O.tesseract_words = old_root, old_tw
+
+
+def test_ocr_plan(capsys=None):
+    import io, contextlib
+    old = O.ocr_pending
+    try:
+        O.ocr_pending = lambda site: [f"s{k}" for k in range(5)]
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf), contextlib.redirect_stderr(io.StringIO()):
+            O.ocr_plan("ga", 20, 2)
+        m = json.loads(buf.getvalue())["include"]
+        assert len(m) == 3 and sorted(" ".join(j["shards"] for j in m).split()) == [f"s{k}" for k in range(5)]
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf), contextlib.redirect_stderr(io.StringIO()):
+            O.ocr_plan("ga", 2, 1)
+        assert [j["shards"] for j in json.loads(buf.getvalue())["include"]] == ["s0", "s1"]
+        O.ocr_pending = lambda site: []
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf), contextlib.redirect_stderr(io.StringIO()):
+            O.ocr_plan("ga", 20, 2)
+        assert json.loads(buf.getvalue()) == {"include": []}
+    finally:
+        O.ocr_pending = old
+
+
+def test_ga_workflows():
+    import yaml
+    txt = (ROOT / ".github" / "workflows" / "scrape_portals.yml").read_text()
+    assert '[ "$SITE" = ga ] && X="--images-only"' in txt
+    wf = yaml.safe_load(open(ROOT / ".github" / "workflows" / "ga_ocr.yml"))
+    assert set(wf["jobs"]) == {"plan", "ocr", "keepalive"}
+    run = " ".join(s.get("run", "") for s in wf["jobs"]["ocr"]["steps"])
+    assert "open_scrape.py ocr --site ga" in run and "galileo" not in run
 
 
 if __name__ == "__main__":
