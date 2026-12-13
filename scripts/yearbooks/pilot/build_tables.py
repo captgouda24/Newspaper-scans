@@ -18,6 +18,11 @@ from common import CACHE, DATA
 HF_BASE = "yearbooks/pilot/crops"
 
 
+def clean_name(s):
+    """drop a printed form label ("NAME—", "Name:") in front of the name"""
+    return re.sub(r"^\s*name\s*[\u2014\u2013:\-.]+\s*", "", s or "", flags=re.I).strip() or None
+
+
 def norm(s):
     return re.sub(r"\s+", " ", re.sub(r"[^A-Z ]", "", (s or "").upper().replace(".", " "))).strip()
 
@@ -66,8 +71,8 @@ def main():
         for u in U["units"]:
             t = TU.get(u["unit_id"]) or {}
             pr = next((f for f in (TP.get(u["page_image"]) or {}).get("faces", []) if f.get("n") == u["face_number"]), {})
-            pname = pr.get("name")
-            uname = t.get("name_as_printed") if "error" not in t else None
+            pname = clean_name(pr.get("name"))
+            uname = clean_name(t.get("name_as_printed")) if "error" not in t else None
             umatch = t.get("match") if t else None
             sim = similar(uname, pname)
             if uname and umatch == "ok":
