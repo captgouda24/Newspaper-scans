@@ -1,0 +1,96 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn83040198_18900424e1_R",
+ "pages_checked": [
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.19,
+    0.79,
+    0.31,
+    0.83
+   ],
+   "distant": false,
+   "heading": "Corn sold in Great Bend last week",
+   "market_place": "Great Bend",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": null,
+     "price_text": "20 to 22 cents",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "60 to 63 cents",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Great Bend",
+    "state": "KS",
+    "lat": 38.361347,
+    "lon": -98.765085,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.31,
+    0.34,
+    0.44,
+    0.37
+   ],
+   "distant": false,
+   "heading": "Wheat shipped from Claflin",
+   "market_place": "Claflin",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "hard",
+     "price_text": "73 cents",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Claflin",
+    "state": "KS",
+    "lat": 38.525011,
+    "lon": -98.5336841,
+    "miles": 16.9,
+    "tier": "nearby",
+    "terminal": false,
+    "cls": "nearby"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The Great Bend item is split across images 3 and 4, with the right side of the column cut at the image edge; the Claflin item is a short news paragraph that starts above the top of the crop."
+}
