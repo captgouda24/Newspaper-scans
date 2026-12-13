@@ -29,7 +29,7 @@ OUT = os.path.join(REPO, "data/yearbooks/inventory/raw/digitalnc.csv")
 GNIS = os.path.join(REPO, "data/national/gazetteer_gnis_us.csv.gz")
 UA = "yearbook-inventory-research/1.0 (metadata harvest; polite, 1 req/s)"
 DELAY = 1.2
-FIELDS = "identifier,title,date,year,creator,subject,collection,imagecount,ncdhc_partner,volume,coverage,description"
+FIELDS = "mediatype,identifier,title,date,year,creator,subject,collection,imagecount,ncdhc_partner,volume,coverage,description"
 COLS = ["source", "id", "url", "title", "school", "town", "county", "state", "year", "year_source", "state_source",
         "level", "doc_type", "page_count", "contributor", "collection", "query_hits", "notes"]
 STATE_ABBR = {"N.C.": "NC", "S.C.": "SC", "Va.": "VA", "Tenn.": "TN", "Ga.": "GA", "Md.": "MD", "W. Va.": "WV",
@@ -73,7 +73,7 @@ def probe():
 
 
 def harvest():
-    d = os.path.join(CACHE, "ia_scrape")
+    d = os.path.join(CACHE, "ia_scrape_v2")
     os.makedirs(d, exist_ok=True)
     n, cursor = 0, None
     while True:
@@ -99,7 +99,7 @@ def harvest():
 
 
 def items():
-    d = os.path.join(CACHE, "ia_scrape")
+    d = os.path.join(CACHE, "ia_scrape_v2")
     seen = set()
     for fn in sorted(os.listdir(d)):
         if fn.endswith(".json.gz"):
@@ -149,7 +149,15 @@ def school_place(it):
                 return school, pm.group(1).strip(), st, "lc_heading"
             if re.fullmatch(r"(?:[A-Z][a-z]?\.\s?)+", inner.strip()) or inner.strip() in STATE_ABBR:
                 return school, "", STATE_ABBR.get(inner.strip(), ""), "lc_heading_state_only"
+    town = ""
+    for s in aslist(it.get("subject")):
+        m = re.match(r"\s*[\w ]*yearbooks--North Carolina--([^-]+?)\.?\s*$", s, re.I)
+        if m:
+            town = m.group(1).strip()
+            break
     cr = aslist(it.get("creator"))
+    if cr and town:
+        return re.sub(r"\.$", "", cr[0].split("--")[0]).strip(), town, "NC", "lc_genre_heading"
     if cr:
         return re.sub(r"\.$", "", cr[0].split("--")[0]).strip(), "", "", "creator"
     s = [x.split("--")[0] for x in aslist(it.get("subject")) if re.search(r"yearbooks", x, re.I)]
@@ -218,6 +226,9 @@ def grad_year(it):
     ys = re.findall(r"\b(1[89]\d\d|20\d\d)\b", title)
     if ys:
         return int(ys[-1]), "title"
+    m = re.search(r"[a-z](1[89]\d\d|19\d\d|20[0-2]\d)", it["identifier"])
+    if m:
+        return int(m.group(1)), "ia_identifier"
     return "", "none"
 
 
@@ -235,6 +246,36 @@ def norm(s):
     return re.sub(r"[^a-z0-9]", "", s)
 
 
+def resolve_ambiguous(rows):
+    """A town in several NC counties (GNIS): take the county named in the DigitalNC partner's name, else the county
+    where the same partner's unambiguous towns mostly lie
+    (>= 60% of them; same school's other volumes count first)."""
+    by_school, by_partner = defaultdict(lambda: defaultdict(int)), defaultdict(lambda: defaultdict(int))
+    for r in rows:
+        if r["county"]:
+            by_school[r["school"]][r["county"]] += 1
+            by_partner[r["contributor"]][r["county"]] += 1
+    for r in rows:
+        amb = [n for n in r["notes"].split(";") if n.startswith("county_ambiguous:")]
+        if not amb or r["county"]:
+            continue
+        cands = amb[0].split(":", 1)[1].split("|")
+        pick, how = "", ""
+        named = [c for c in cands if re.search(r"\b%s\b" % re.escape(c), r["contributor"] + " " + r["school"])]
+        if len(named) == 1:
+            pick, how = named[0], "name"
+        else:
+            for tab, lab in ((by_school[r["school"]], "school"), (by_partner[r["contributor"]], "partner")):
+                sc = sorted(((tab.get(c, 0), c) for c in cands), reverse=True)
+                tot = sum(tab.values())
+                if sc[0][0] > 0 and sc[0][0] >= 0.6 * tot and (len(sc) == 1 or sc[0][0] > sc[1][0]):
+                    pick, how = sc[0][1], lab + "_majority"
+                    break
+        if pick:
+            r["county"] = pick
+            r["notes"] += ";county_resolved_by_" + how
+
+
 def build():
     gaz = gnis_counties("NC")
     rows, skipped = [], 0
@@ -246,9 +287,9 @@ def build():
         title = " ".join(aslist(it.get("title")))
         subjects = aslist(it.get("subject"))
         school, town, st, how = school_place(it)
-        notes = [] if how == "lc_heading" else ["place_from_" + how]
+        notes = [] if how in ("lc_heading", "lc_genre_heading") else ["place_from_" + how]
         county = ""
-        state_source = "lc_heading" if st else "default_ncdhc"
+        state_source = how if st else "default_ncdhc"
         if not st:
             st = "NC"
         if st == "NC" and town:
@@ -268,6 +309,13 @@ def build():
         notes += cn
         doc_type = "yearbook" if any(h in hits for h in ("subject:yearbooks", "title:yearbook")) else \
             "possible_yearbook"
+        if it.get("mediatype") == "collection":
+            doc_type = "collection_record"
+        elif re.search(r"\b(catalog(ue)?|bulletin|directory|handbook|register|announcements?|commencement|"
+                       r"program|newsletter|magazine|literary)\b", title, re.I):
+            doc_type = "other_school_publication"
+        elif not school and re.search(r"north carolina year ?book", title, re.I):
+            doc_type = "non_school_yearbook"
         colls = [c for c in aslist(it.get("collection")) if c not in ("ncdhc", "unclibraries", "americana")]
         rows.append({"source": "digitalnc", "id": it["identifier"],
                      "url": "https://archive.org/details/" + it["identifier"], "title": title, "school": school,
@@ -276,6 +324,7 @@ def build():
                      "page_count": it.get("imagecount", ""), "contributor": it.get("ncdhc_partner", ""),
                      "collection": ";".join(colls), "query_hits": ";".join(hits),
                      "notes": ";".join(["via_internet_archive_ncdhc"] + notes)})
+    resolve_ambiguous(rows)
     rows.sort(key=lambda r: (str(r["year"]), r["school"], r["id"]))
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w", newline="") as fh:
