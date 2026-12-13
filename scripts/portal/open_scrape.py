@@ -1005,8 +1005,21 @@ def ocr_purge(site, dry=False):
             and Path(f.filename).name[:-len(".tar")] in done]
     log(site, f"ocr-purge: {len(gone)} OCR'd raw tars to delete from LFS ({sum(f.size for f in gone) / 1e9:.2f} GB)"
               + (" (dry run)" if dry else ""))
-    if gone and not dry:
-        api.permanently_delete_lfs_files(repo, gone, repo_type="dataset")
+    if dry:
+        return
+    def rm(part):
+        try:
+            api.permanently_delete_lfs_files(repo, part, repo_type="dataset")
+            return True
+        except Exception as e:
+            log(site, f"ocr-purge: {len(part)} not deleted ({str(e)[:200]})")
+            return False
+    bad = 0
+    for i in range(0, len(gone), 10):           # small batches; one at a time if a batch fails (a 500 once)
+        part = gone[i:i + 10]
+        if not rm(part):
+            bad += sum(1 for f in part if not rm([f]))
+    log(site, f"ocr-purge: done, {bad} left for the next run")
 
 
 def ocr(site, shards, hours, local=None, upload=True):

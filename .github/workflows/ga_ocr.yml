@@ -22,9 +22,6 @@
 name: ga_ocr
 
 on:
-  push:                        # TEMPORARY: branch test, removed before the merge
-    branches: [claude/ga-ocr-parallel]
-    paths: [.github/workflows/ga_ocr.yml]
   schedule:
     - cron: "17 */3 * * *"     # backstop only: does nothing while a ga_ocr run is queued or running
   workflow_dispatch:
@@ -114,7 +111,7 @@ jobs:
           retention-days: 7
   keepalive:
     needs: [plan, ocr]
-    if: always() && github.event_name != 'push' && needs.plan.result == 'success' && needs.plan.outputs.skip != '1' && format('{0}', vars.GA_OCR) != '0'
+    if: always() && needs.plan.result == 'success' && needs.plan.outputs.skip != '1' && format('{0}', vars.GA_OCR) != '0'
     runs-on: ubuntu-latest
     timeout-minutes: 45
     env:
