@@ -1,0 +1,102 @@
+{
+ "issue": "ML_sn84028794_18540517e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7944,
+   "ocr_real_words": 0.822,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.801,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9216,
+   "ocr_real_words": 0.83,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.804,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10043,
+   "ocr_real_words": 0.727,
+   "ocr_clean": 0.898,
+   "ocr_digits": 0.062,
+   "ocr_q": 0.667,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10134,
+   "ocr_real_words": 0.815,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.79,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028794_18540517_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.276,
+    0.244,
+    0.417,
+    0.394
+   ],
+   "ocr_hint": "CADIZ PRICES CURRENT,\nf R TEH WrtKU.\nFrra,; CADIZ .MAY\" 17, 135J\n(VV!\"T ....(50\noat's,!\".'.'.\"!!!.'! 40S..\nf'r..ixVt,V.'.'. '.'.'.'\nU.:as, Witrre !...:!.!!.!i,'",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0038,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
