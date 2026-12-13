@@ -55,7 +55,7 @@ All of these were downloaded (PDFs on HF `surplus/terminal/`, OCR in git).
 
 To fill the gaps:
 - **GDJ and AEGT** (above) carry weekly market letters from these terminals for 1882-1922. That is the realistic weekly series.
-- **USDA Yearbook** wholesale-price tables (1896-1922) give monthly low/high by market. Livestock tables include St Louis and Omaha; the market list of the grain tables is unreadable in OCR and needs an image check.
+- **USDA Yearbook** wholesale-price tables (1896-1922) give monthly low/high by market. The 1909 Yearbook wheat table, checked on the image (`yoa1909` leaf 489, printed p.453), covers New York, Baltimore, Chicago, Detroit, **St Louis (No. 2 red winter)**, **Minneapolis (No. 1 northern)** and San Francisco: annual 1896-1905 and monthly 1906-09. It has **no Kansas City or Omaha**. Each Yearbook repeats the last few years, so about 6 Yearbooks (1909, 1913, 1917, 1921 ...) give monthly St Louis and Minneapolis wheat, corn and oats for 1896-1922. That is about 3 tables x 6 volumes ≈ 20 page tasks. Livestock tables include St Louis and Omaha.
 - HathiTrust likely holds the KC Board of Trade and Omaha Grain Exchange runs (unverified, because search is blocked).
 
 ## 4. Pilots (transcribed from page images by Claude)
