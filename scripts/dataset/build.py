@@ -242,6 +242,109 @@ def duplicate_reports(df):
     return pd.DataFrame(out, columns=["issue", "report", "duplicate_of_report"])
 
 
+# ------------------------------------------------------------------ greenback era: currency basis and gold prices
+# From January 1862 (banks suspended specie payments on 30 December 1861) to specie resumption on 1 January 1879,
+# prices in the loyal states were quoted in greenbacks (legal-tender paper), which traded below gold. The monthly
+# average price of $100 in gold, in greenbacks, New York (E. B. Elliott's averages, Mitchell 1908 Table 2:
+# scripts/dataset/greenback_series.py, data/ref/greenback_gold_monthly.csv) turns a currency price into gold.
+# The Pacific coast kept gold coin as its money through the war (California's Specific Contract Act, 1863): prices
+# there are taken as gold. The Confederate states priced in Confederate notes from the war's start until the
+# surrender (1861-04 .. 1865-05): flagged, never converted (no series here, and their value fell to nothing).
+GOLD_SERIES = ROOT / "data" / "ref" / "greenback_gold_monthly.csv"
+GREENBACK_ERA = ("1862-01", "1878-12")
+CONFED_ERA = ("1861-04", "1865-05")
+CONFED_STATES = {"VA", "NC", "SC", "GA", "FL", "AL", "MS", "LA", "TX", "AR", "TN"}
+PACIFIC_GOLD_STATES = {"CA", "OR", "NV", "WA"}
+STATE_ABBR = {"alabama": "AL", "arkansas": "AR", "california": "CA", "florida": "FL", "georgia": "GA",
+              "louisiana": "LA", "mississippi": "MS", "nevada": "NV", "north carolina": "NC", "oregon": "OR",
+              "south carolina": "SC", "tennessee": "TN", "texas": "TX", "virginia": "VA", "washington": "WA"}
+# a mark printed with the price itself ("16¼@18 cents, gold", per_text "per lb. gold", "$1.10 currency")
+_GOLD_ROW = re.compile(r"(?i)\b(?:gold|coin|specie)\b")
+_CUR_ROW = re.compile(r"(?i)\b(?:currency|greenbacks?|legal[- ]tenders?)\b")     # not "paper": pins per paper
+# a heading, section or reader's note that says the whole list is in gold or currency ("Prices in gold", "currency
+# prices"); a bare "CURRENCY" heading (a misprint of "prices current") or "Gold" as a commodity does not count
+_GOLD_LIST = re.compile(r"(?i)\b(?:in|for|payable in|quoted in|prices? in|at)\s+(?:gold|coin|specie)\b"
+                        r"|\b(?:gold|coin|specie)\s+(?:prices?|basis|values?|rates?|quotations?)\b")
+_CUR_LIST = re.compile(r"(?i)\b(?:in|for|payable in|quoted in|prices? in|at)\s+(?:currency|greenbacks?|paper)\b"
+                       r"|\b(?:currency|greenback|paper)\s+(?:prices?|basis|values?|rates?|quotations?)\b")
+
+
+def _mark(texts, gold_re, cur_re):
+    g = any(bool(gold_re.search(t)) for t in texts)
+    c = any(bool(cur_re.search(t)) for t in texts)
+    return "both" if g and c else "gold" if g else "currency" if c else ""
+
+
+def place_state(place_key, paper_state):
+    """Two-letter state of the market quoted: place_key 'Town, ST', else the paper's state (name or abbreviation)."""
+    m = re.search(r",\s*([A-Z]{2})\s*$", _s(place_key))
+    if m:
+        return m.group(1)
+    st = _s(paper_state).strip()
+    return st.upper() if len(st) == 2 else STATE_ABBR.get(st.lower(), st.upper()[:2] if not st else "")
+
+
+def currency_basis(ym, state, price_text="", per_text="", section="", heading="", report_note=""):
+    """(basis, source) of one price: basis 'currency' (greenbacks, at a discount to gold), 'gold' (gold, coin or
+    specie, or any date outside the greenback era, when the dollar was on specie), 'confederate' (Confederate notes:
+    not converted) or 'unknown' (no date, or the price's own text says both gold and currency). Precedence: a mark
+    with the price (price_text, per_text), then the list (section, heading, the reader's report note), then the
+    assumption for the date and place."""
+    ym = _s(ym)[:7]
+    if not re.match(r"^\d{4}-\d{2}$", ym):
+        return "unknown", "no date"
+    confed = state in CONFED_STATES and CONFED_ERA[0] <= ym <= CONFED_ERA[1]
+    if not confed and not (GREENBACK_ERA[0] <= ym <= GREENBACK_ERA[1]):
+        return "gold", ("specie standard (before the greenbacks)" if ym < GREENBACK_ERA[0]
+                        else "specie standard (after resumption, 1879)")
+    row = _mark([_s(price_text), _s(per_text)], _GOLD_ROW, _CUR_ROW)
+    lst = "" if row else _mark([_s(section), _s(heading), _s(report_note)], _GOLD_LIST, _CUR_LIST)
+    m, where = (row, "price text") if row else (lst, "list heading/section/note")
+    if m == "both":
+        return "unknown", f"{where}: both gold and currency"
+    if m == "gold":
+        return "gold", f"{where}: gold"
+    if confed:          # 'currency' in the Confederacy is Confederate notes as much as greenbacks: never converted
+        return "confederate", "assumed: Confederate state 1861-04..1865-05" + (f" ({where}: currency)" if m else "")
+    if m == "currency":
+        return "currency", f"{where}: currency"
+    if state in PACIFIC_GOLD_STATES:
+        return "gold", "assumed: Pacific coast gold basis 1862-1878"
+    return "currency", "assumed: greenback era 1862-01..1878-12"
+
+
+def gold_series(path=None):
+    """{'YYYY-MM': currency price of $100 in gold} for 1862-01..1878-12."""
+    g = pd.read_csv(path or GOLD_SERIES, dtype={"ym": str})
+    return dict(zip(g.ym, g.gold_premium.astype(float)))
+
+
+def add_gold_columns(p, gold=None):
+    """price_currency_basis(_source), gold_premium, price_gold and chicago_usd_gold on the finished price table
+    (columns date, paper_state, place_key, price_text, per_text, section, heading, report_note, price_std_best,
+    chicago_usd). gold_premium: the month's currency price of $100 in gold (1862-01..1878-12, else empty);
+    price_gold = price_std_best * 100 / gold_premium for currency rows, = price_std_best for gold rows, empty for
+    confederate and unknown rows. chicago_usd_gold: the Chicago/NY benchmark (NBER Macrohistory: Chicago Board of
+    Trade cash prices, quoted in currency) on the same gold basis, so price_gold / chicago_usd_gold is a ratio of two
+    gold prices in every year."""
+    gold = gold if gold is not None else gold_series()
+    ym = p["date"].astype("string").fillna("").str[:7]
+    col = lambda c: p[c].astype(object).where(p[c].notna(), "") if c in p else pd.Series("", index=p.index)  # noqa
+    st = [place_state(a, b) for a, b in zip(col("place_key"), col("paper_state"))]
+    bs = [currency_basis(*z) for z in zip(ym, st, col("price_text"), col("per_text"), col("section"),
+                                           col("heading"), col("report_note"))]
+    p["price_currency_basis"] = pd.Series([b[0] for b in bs], index=p.index, dtype="string")
+    p["price_currency_basis_source"] = pd.Series([b[1] for b in bs], index=p.index, dtype="string")
+    gp = ym.map(gold).astype(float)
+    p["gold_premium"] = gp
+    f = np.where(p.price_currency_basis.eq("currency"), 100.0 / gp,
+                 np.where(p.price_currency_basis.eq("gold"), 1.0, np.nan))
+    p["price_gold"] = pd.to_numeric(p.price_std_best, errors="coerce") * f
+    if "chicago_usd" in p:
+        p["chicago_usd_gold"] = pd.to_numeric(p.chicago_usd, errors="coerce") * np.where(gp.notna(), 100.0 / gp, 1.0)
+    return p
+
+
 # ------------------------------------------------------------------ inputs
 
 def load_queue_module(queue):
@@ -689,7 +792,10 @@ PRICE_COLS = [
     ("flag_stale_reprint", ""), ("stale_share", ""), ("prev_issue", ""), ("flag_years_ago_reprint", ""),
     ("flag_duplicate_report", ""), ("duplicate_of_report", ""), ("has_check_reading", ""),
     ("check_price_text", ""), ("check_usd", ""), ("flag_check_disagrees", ""), ("reader_model", ""),
-    ("reader_lane", ""), ("date_read", "")]
+    ("reader_lane", ""), ("date_read", ""), ("report_note", "the reader's note on the report"),
+    ("price_currency_basis", "currency / gold / confederate / unknown (greenback era 1862-1878: docs/DATASET.md)"),
+    ("price_currency_basis_source", ""), ("gold_premium", "currency price of $100 in gold, month average"),
+    ("price_gold", "price_std_best on a gold basis"), ("chicago_usd_gold", "chicago_usd on a gold basis")]
 RENAME = {"issue": "issue_id", "side": "side_printed", "key_unit": "unit_std", "f_key": "factor_to_std",
           "v": "price_std", "dev": "dev_log10", "tol": "tol_log10", "chi": "chicago_usd",
           "has_check_issue": "has_check_reading"}
@@ -698,6 +804,9 @@ RENAME = {"issue": "issue_id", "side": "side_printed", "key_unit": "unit_std", "
 def finish_prices(p):
     p = p.rename(columns=RENAME)
     p["quote_id"] = p.issue_id + ":" + p.report.astype(str) + ":" + p.row.astype(str)
+    if "report_note" not in p:
+        p["report_note"] = pd.Series(pd.NA, index=p.index, dtype="string")
+    p = add_gold_columns(p)
     return p[[c for c, _ in PRICE_COLS]]
 
 

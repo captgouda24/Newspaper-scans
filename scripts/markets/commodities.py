@@ -558,7 +558,8 @@ def iter_rows(results):
                        "report": ri, "row": k, "heading": rep.get("heading"), "market_place": rep.get("market_place"),
                        "section": w.get("section"), "commodity_text": w.get("commodity_text"),
                        "grade_text": w.get("grade_text"), "price_text": w.get("price_text"), "per_text": w.get("per_text"),
-                       "side": w.get("side"), "legible": w.get("legible"), **where, **c})
+                       "side": w.get("side"), "legible": w.get("legible"), "report_note": rep.get("note"),
+                       **where, **c})
             price_side.assign_report(rep, out)     # buy (paid to farmers) / sell (store prices) / unknown
             yield from out
             ri += 1
@@ -679,7 +680,8 @@ COLS = ["task_id", "issue", "reading", "schema", "lccn", "date", "page_seq", "re
         "place_key", "place_tier", "place_miles", "place_lat", "place_lon", "place_terminal", "section",
         "commodity_text", "grade_text", "price_text", "per_text", "side", "legible", "product", "family", "group",
         "matched_by", "variety", "form", "grade", "crop", "channel", "unit", "unit_qty", "unit_source", "usd_lo",
-        "usd_hi", "usd", "price_flag", "price_check", "side_std", "side_source", *price_side.SIDE_COLS]
+        "usd_hi", "usd", "price_flag", "price_check", "side_std", "side_source", *price_side.SIDE_COLS,
+        "report_note"]
 
 
 def cmd_flatten(a):

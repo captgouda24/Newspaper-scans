@@ -9,6 +9,10 @@ Writes into OUT:
                    price_flag ok/inferred/guessed, > 4x from the product-decade median dropped, dressed hogs dropped),
                    plus the Chicago/NY benchmark (data/ref/chicago_benchmarks.csv; NBER Macrohistory via FRED) and the gap.
                    Rows flagged flag_years_ago_reprint or flag_duplicate_report are dropped first.
+                   Prices on a gold basis (PRICE_BASIS=gold, the default when the build has price_gold): greenback-era
+                   (1862-1878) currency prices divided by the month's gold price (build.py add_gold_columns), the
+                   benchmark the same way, Confederate-currency and unknown-basis rows dropped. PRICE_BASIS=currency
+                   reproduces the 2026-12-13 run (price_std_best and the benchmark as printed).
   issues.parquet   every READ issue (coverage, read == 1): has a local report, number of local quotes, number of the
                    nine products quoted (home tier, any side), home-market quotes and those on the farm buy side
                    (analysis_default == 1): has_buy, buy_share (issues with a home quote); town key
@@ -17,7 +21,7 @@ Writes into OUT:
                    year where one exists (output/rail_arrival/pilot_wiki_years.csv narrowed_year: L = U = year);
                    second railroad bracket; state, sources (ca / portal)
 """
-import sys, re, numpy as np, pandas as pd
+import os, sys, re, numpy as np, pandas as pd
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -41,6 +45,10 @@ abbr = papers.dropna(subset=["state", "state_abbr"]).drop_duplicates("state").se
 
 p = pd.read_parquet(bdir / "prices.parquet")
 n0 = len(p)
+BASIS = os.environ.get("PRICE_BASIS", "gold" if "price_gold" in p else "currency")
+if BASIS == "gold" and "price_gold" not in p:
+    sys.exit("PRICE_BASIS=gold needs a build with price_gold (scripts/dataset/build.py add_gold_columns)")
+print("price basis", BASIS)
 drop = (p.flag_years_ago_reprint.fillna(False).astype(bool) | p.flag_duplicate_report.fillna(False).astype(bool))
 p = p[~drop].copy()
 print("prices", n0, "dropped flagged (years-ago reprint / duplicate report)", int(drop.sum()))
@@ -54,7 +62,8 @@ s = s[s.unit_std == s["product"].map(STD9)]
 s = s[~((s["product"] == "hogs_live") & (s.form.fillna("").astype(str) == "dressed"))]
 s = s[(s.price_check == "ok") & s.price_flag.isin(["ok", "inferred", "guessed"]) & (s.price_std_best > 0)]
 s = s[(s.year >= YEAR_MIN) & (s.year <= YEAR_MAX) & s.state.notna()]
-s["usd_std"] = s.price_std_best.astype(float)
+s["usd_std"] = (s.price_gold if BASIS == "gold" else s.price_std_best).astype(float)
+s = s[s.usd_std > 0]                                  # gold basis: Confederate-currency / unknown-basis rows drop
 s["dec"] = s.date.astype(str).str[:3]
 med = s.groupby(["product", "dec"]).usd_std.transform("median")
 s = s[(s.usd_std / med).between(0.25, 4)]
@@ -62,6 +71,9 @@ s["date"] = s.date.astype(str).str[:10]
 g = (s.groupby(["issue_id", "lccn", "date", "product", "town_key", "state", "source"])
       .agg(lp=("usd_std", lambda v: float(np.median(np.log(v)))), n_rows=("usd_std", "size")).reset_index())
 bm = pd.read_csv(ROOT / "data/ref/chicago_benchmarks.csv")
+if BASIS == "gold":                                   # Chicago Board of Trade cash prices are currency prices
+    gold = pd.read_csv(ROOT / "data/ref/greenback_gold_monthly.csv", dtype={"ym": str}).set_index("ym").gold_premium
+    bm["usd"] = bm.usd * 100.0 / bm.ym.map(gold).fillna(100.0)
 bm["lchi"] = np.log(bm.usd)
 g["ym"] = g.date.str[:7]
 g["year"] = g.date.str[:4].astype(int)
