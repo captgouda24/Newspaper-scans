@@ -11,5 +11,6 @@ outcome models.
 - Phase 2, pilot extraction (~20 books, 1920–1940): not started; waits for the owner's approval
 - Phase 3, linkage plan: `docs/yearbooks/linkage_plan.md` (to be written)
 
-Storage note: the repo's Hugging Face dataset (`captgouda24/newspaper-ads-data`) is **public**. Name-linked face
-crops and anything joined to census outcomes should go to a private dataset; ask the owner before uploading.
+Storage: yearbook pages, face crops and name-linked tables go to the repo's public Hugging Face dataset
+`captgouda24/newspaper-ads-data` under `yearbooks/` (owner's decision, 2026-12-13: the books are ~1920s and the
+subjects are deceased). Files under 100 MB stay in git.
