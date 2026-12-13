@@ -1,0 +1,102 @@
+{
+ "issue": "ML_sn83035045_18590803e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11413,
+   "ocr_real_words": 0.838,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.841,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11566,
+   "ocr_real_words": 0.832,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.824,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9802,
+   "ocr_real_words": 0.781,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.763,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11172,
+   "ocr_real_words": 0.693,
+   "ocr_clean": 0.924,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.654,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035045_18590803_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.84,
+    0.036,
+    0.973,
+    0.179
+   ],
+   "ocr_hint": "Lt. 4' - Farm Produce.\nBDTlaa nr tii Kttoviii riKu .\nwheat fl.S6aI.36 Lard aiaUs\nftya. .sji.OOIBees Wax.......... S22c\nCorn, in Ear.i . 4.1a ci Pork\nOats. 0el\nB",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00324,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

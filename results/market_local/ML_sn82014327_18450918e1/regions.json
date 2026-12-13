@@ -1,0 +1,145 @@
+{
+ "issue": "ML_sn82014327_18450918e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5490,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.862,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_abra_ver01:data:sn82014327:00415668855:1845091801:0311"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5475,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_abra_ver01:data:sn82014327:00415668855:1845091801:0312"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6195,
+   "ocr_real_words": 0.838,
+   "ocr_clean": 0.931,
+   "ocr_digits": 0.072,
+   "ocr_q": 0.797,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_abra_ver01:data:sn82014327:00415668855:1845091801:0313"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6657,
+   "ocr_real_words": 0.843,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.814,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_abra_ver01:data:sn82014327:00415668855:1845091801:0314"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82014327_18450918_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.0,
+    0.081,
+    0.191,
+    0.16
+   ],
+   "ocr_hint": "lie Burlington Market.\nWhoit 40\ni*e Corn 25 12 15\nclii\u00ae 0$t$\nFUifecd 90 a 100\ntlemp *50 a 150\nPo'.ato\"* 20 a 35 n.\\\\Eare\n12\n:r\u00ae4i, BallsT\n5\nCorn Meal 31 37\nFlou",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn82014327_18450918_e1_s03",
+    "box": [
+     0.024,
+     0.095,
+     0.141,
+     0.204
+    ],
+    "ocr_hint": "Corn Meal 31 37\nFlour 350 a 375\nSaint Louis Market.\nWheat 50 a 52",
+    "distant_cities": [
+     "st louis"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.0,
+     0.081,
+     0.191,
+     0.16
+    ],
+    "ocr_hint": "lie Burlington Market.\nWhoit 40\ni*e Corn 25 12 15\nclii\u00ae 0$t$\nFUifecd 90 a 100\ntlemp *50 a 150\nPo'.ato\"* 20 a 35 n.\\\\Eare\n12\n:r\u00ae4i, BallsT\n5\nCorn Meal 31 37\nFlou"
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00314,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

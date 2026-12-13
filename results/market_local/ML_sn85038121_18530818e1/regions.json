@@ -1,0 +1,116 @@
+{
+ "issue": "ML_sn85038121_18530818e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6512,
+   "ocr_real_words": 0.948,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.006,
+   "ocr_q": 0.962,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 6410,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.917,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7481,
+   "ocr_real_words": 0.838,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.076,
+   "ocr_q": 0.826,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6370,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.885,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038121_18530818_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.697,
+    0.195,
+    0.84,
+    0.308
+   ],
+   "ocr_hint": "Sa FrakcIsco Market. Flour was\nin good demand at 315,50 16 for\nGallego and Haxall. Provisions were\nactive, at 930 to t31 for mess pork; 19\nto 20c. for hams; 18c",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038121_18530818_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.823,
+    0.338,
+    0.979,
+    0.58
+   ],
+   "ocr_hint": "CORRECTED WEEKLY, BY E. DELETOMBE & CO.\nFlour, 14 25(34 50 Corn Meal, 40\nWheat, 80 Bacon, 81\nCorn, 45 Coffee, sack, 9k'(3 10\nOats, 35 N. 0. Sugar, 5(35 Beeswax,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00471,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 2,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
