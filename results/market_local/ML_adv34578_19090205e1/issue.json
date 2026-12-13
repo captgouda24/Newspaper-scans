@@ -1,0 +1,78 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_adv34578_19090205e1",
+ "pages_checked": [
+  1,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.83,
+    0.67,
+    0.99,
+    0.71
+   ],
+   "distant": false,
+   "heading": null,
+   "market_place": "Lindsay",
+   "date_text": null,
+   "source_text": null,
+   "note": "Price paid at J. Johnson's hog sale near Lindsay",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "brood sow",
+     "grade_text": null,
+     "price_text": "$102.50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Lindsay",
+    "state": "NE",
+    "lat": 41.7000097,
+    "lon": -97.6939411,
+    "miles": 10.8,
+    "tier": "nearby",
+    "terminal": false,
+    "cls": "local"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.5,
+    0.02,
+    0.67,
+    0.28
+   ],
+   "distant": true,
+   "heading": "OMAHA STOCK MARKET",
+   "market_place": "Omaha",
+   "date_text": null,
+   "source_text": "Nye Schneider Fowler Co., Commission Agents, South Omaha, Nebraska.",
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Omaha",
+    "state": "NE",
+    "lat": 41.2586096,
+    "lon": -95.937792,
+    "miles": 85.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": null
+}

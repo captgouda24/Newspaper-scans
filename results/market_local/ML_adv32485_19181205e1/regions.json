@@ -1,0 +1,183 @@
+{
+ "issue": "ML_adv32485_19181205e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2853,
+   "ocr_real_words": 0.855,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.85,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54158072"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4083,
+   "ocr_real_words": 0.939,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.003,
+   "ocr_q": 0.947,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54158073"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3389,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54158074"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3196,
+   "ocr_real_words": 0.782,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.758,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54158075"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 2969,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.914,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54158076"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4418,
+   "ocr_real_words": 0.931,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.943,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54158077"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4609,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54158078"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1969,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54158079"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv32485_19181205_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.01,
+    0.687,
+    0.661,
+    0.802
+   ],
+   "ocr_hint": "Old Hens......... .......................... 16c\nOlcl Roosters. ................ .......... lie and they are mighty fine.\nSprings______ .................... 14c",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "polkcountyne.advantage-preservation.com",
+  "title_id": "adv32485",
+  "source_title_id": "32485",
+  "source_title": "Shelby Sun",
+  "town": "Shelby",
+  "state": "Nebraska",
+  "source_issue": "Padv_polkcountyne_32485_191812_19181205",
+  "source_shard": "20261212-181757_00167",
+  "pages": [
+   5
+  ],
+  "page_urls": {
+   "5": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54158076"
+  }
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 5,
+    "page_id": "adv32485_19181205_e1_s05",
+    "box": [
+     0.329,
+     0.202,
+     0.497,
+     0.319
+    ],
+    "ocr_hint": "LIVESTOCKPRICES\nAT SOUTH OMAHA",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ]
+ }
+}
