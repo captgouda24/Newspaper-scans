@@ -1,6 +1,6 @@
 # Yearbook inventory summary
 
-Rows read: 102,415. Cross-source duplicates: 5,686. In scope (not college, not duplicate, yearbook, year 1900-1959): 37,117. Pages in scope: 4,072,528 (missing page counts filled with the median, 104).
+Rows read: 103,323. Cross-source duplicates: 5,686. In scope (not college, not duplicate, yearbook, year 1900-1959): 37,315. Pages in scope: 4,096,394 (missing page counts filled with the median, 104).
 
 Of these, 13,395 are Classmates.com copies on IA (fragile). A further 3,606 probable yearbooks (doc_type yearbook_uncertain) are not in the tables.
 
@@ -12,7 +12,7 @@ Of these, 13,395 are Classmates.com copies on IA (fragile). A further 3,606 prob
 | internet_archive | 89,454 | 32,650 | 25,841 | 649 | 244 | 1,329 | 18,118 |
 | kchistory | 1,166 | 513 | 0 | 0 | 0 | 0 | 0 |
 | newark_pl | 1,230 | 398 | 31 | 35 | 51 | 1 | 0 |
-| texas_portal | 810 | 65 | 581 | 10 | 0 | 1 | 0 |
+| texas_portal | 1,718 | 263 | 996 | 19 | 0 | 12 | 0 |
 
 ## Items by state x decade (in scope, top 25 states)
 
@@ -27,9 +27,9 @@ Of these, 13,395 are Classmates.com copies on IA (fragile). A further 3,606 prob
 | ?? | 84 | 201 | 344 | 398 | 474 | 602 | 2,103 | 1,195 | 7 | 256,334 |
 | PA | 22 | 42 | 139 | 235 | 485 | 965 | 1,888 | 677 | 398 | 209,625 |
 | CA | 89 | 200 | 215 | 300 | 317 | 674 | 1,795 | 894 | 270 | 183,404 |
+| TX | 5 | 21 | 110 | 127 | 383 | 852 | 1,498 | 427 | 229 | 168,512 |
 | NY | 12 | 37 | 89 | 168 | 325 | 732 | 1,363 | 474 | 247 | 143,138 |
 | MI | 9 | 57 | 163 | 197 | 293 | 607 | 1,326 | 563 | 232 | 143,699 |
-| TX | 1 | 10 | 77 | 103 | 335 | 774 | 1,300 | 335 | 229 | 144,646 |
 | MO | 41 | 69 | 107 | 156 | 213 | 300 | 886 | 445 | 76 | 119,370 |
 | IA | 15 | 64 | 99 | 103 | 174 | 315 | 770 | 359 | 89 | 82,319 |
 | NJ | 3 | 31 | 93 | 157 | 187 | 262 | 733 | 393 | 70 | 77,643 |
@@ -43,4 +43,4 @@ Of these, 13,395 are Classmates.com copies on IA (fragile). A further 3,606 prob
 | MN | 0 | 7 | 22 | 24 | 54 | 136 | 243 | 85 | 65 | 25,914 |
 | VT | 2 | 4 | 10 | 46 | 93 | 86 | 241 | 117 | 10 | 24,786 |
 | ME | 0 | 9 | 15 | 26 | 42 | 109 | 201 | 72 | 34 | 20,615 |
-| **all** | 503 | 1,701 | 3,890 | 5,144 | 8,825 | 17,054 | 37,117 | 15,210 | 3,672 | |
+| **all** | 507 | 1,712 | 3,923 | 5,168 | 8,873 | 17,132 | 37,315 | 15,302 | 3,672 | |
