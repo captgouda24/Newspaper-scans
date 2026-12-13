@@ -1,0 +1,93 @@
+files: 60  rows: 2938  (overlap duplicates removed: 169)  towns: 98
+rated (capital code): 2671  credit-only: 90  unrated: 177
+HARD ERRORS (3):
+jan1913v179p1_0061_L_c5_s1.txt:9: credit_not_allowed_for_capital: Miller J. G. Bottling Co. (not inc.) | L 3
+jan1913v179p1_0061_R_c5_s2.txt:2: empty firm name
+jan1913v179p1_0062_R_c5_s3.txt:61: credit_not_allowed_for_capital: Hausmann J. & Bro | M 3
+segments with <20 rows (check they are really short, e.g. page end) (2):
+(61, 'R', 2, 3): 12 rows
+(61, 'R', 3, 3): 14 rows
+X problem notes (83):
+jan1913v179p1_0061_L_c1_s3.txt:52: margin symbol like % (confectioners) written as %
+jan1913v179p1_0061_L_c2_s1.txt:61: margin symbols: @ = wheel-like mark (autos/bicycles), % = confectioners mark, ‖ also used for single-bar coal mark, ✓ = slanted stroke (cigars/tobacco)
+jan1913v179p1_0061_L_c2_s2.txt:65: margin symbols: % confectioners mark, @ wheel mark, ✓ slanted stroke, ‖ single bar (coal/ice)
+jan1913v179p1_0061_L_c2_s3.txt:64: margin symbols: % confectioners mark, @ wheel mark, ‖ single bar (coal)
+jan1913v179p1_0061_L_c3_s1.txt:58: margin symbols: % confectioners mark, @ wheel mark, ✓ slanted stroke, ‖ single bar (coal)
+jan1913v179p1_0061_L_c3_s2.txt:61: margin symbols: % confectioners mark, ✓ slanted stroke
+jan1913v179p1_0061_L_c3_s3.txt:60: margin symbols: % confectioners mark, @ wheel mark, ✓ slanted stroke, ‖ single bar (coal)
+jan1913v179p1_0061_L_c4_s1.txt:56: Kresge margin mark is a lambda-like symbol, written ▲; ✓ slanted stroke, ‖ single bar (coal)
+jan1913v179p1_0061_L_c4_s2.txt:61: Lexington Queensware Co. margin mark is a starred hash, written *; % confectioners mark, ✓ slanted stroke, ‖ single bar (coal)
+jan1913v179p1_0061_L_c4_s3.txt:64: margin symbols: % confectioners mark, ‖ single bar (coal)
+jan1913v179p1_0061_L_c5_s1.txt:62: margin symbols: % confectioners mark, ✓ slanted stroke
+jan1913v179p1_0061_L_c5_s2.txt:66: margin symbols: % confectioners mark, @ wheel mark, ✓ slanted stroke, ‖ single bar (coal)
+jan1913v179p1_0061_L_c5_s3.txt:65: margin symbols: % confectioners mark, ✓ slanted stroke, ‖ single bar (coal)
+jan1913v179p1_0061_R_c1_s1.txt:49: Smith & Chick margin mark is a starred hash, written *; % confectioners mark; ‖ single bar (coal)
+jan1913v179p1_0061_R_c1_s2.txt:73: margin symbols: @ wheel mark, ✓ slanted stroke
+jan1913v179p1_0061_R_c2_s1.txt:45: % confectioners margin mark (Walls W. S.)
+jan1913v179p1_0061_R_c3_s1.txt:40: % confectioners/bakery margin mark (Ashby & Renfrow)
+jan1913v179p1_0061_R_c3_s2.txt:65: LOAM heading cut off at bottom; % bakery mark (Livingston Bakery Co.); ‖ single bar (coal)
+jan1913v179p1_0061_R_c4_s2.txt:65: Provence Chas A. margin mark is lambda-like, written ▲; ‖ single bar (coal)
+jan1913v179p1_0061_R_c5_s1.txt:41: stray stamped text in left margin beside LONE ROCK heading, ignored; ‖ single bar (coal)
+jan1913v179p1_0061_R_c5_s2.txt:60: first line is the tail of Tarter A. C. & Co. entry (LORENZ) from previous crop
+jan1913v179p1_0061_R_c5_s3.txt:34: % bakery margin mark (Pening Frederick D.); ‖ single bar (coal)
+jan1913v179p1_0062_L_c1_s1.txt:2: city name only partly visible (LOUISV... in next column); taken from full-width heading
+jan1913v179p1_0062_L_c1_s1.txt:53: margin symbol % before American Baking Co.
+jan1913v179p1_0062_L_c1_s2.txt:6: margin symbol % before American Baking Co.
+jan1913v179p1_0062_L_c1_s3.txt:21: margin symbol % before Auto Sales Gum & Chocolate Co.
+jan1913v179p1_0062_L_c1_s3.txt:34: margin symbol % before Bachman H. Sons Co.
+jan1913v179p1_0062_L_c1_s3.txt:47: margin symbol % before Bailey Walter J.
+jan1913v179p1_0062_L_c1_s3.txt:57: margin symbol % before Baker Wm. J.
+jan1913v179p1_0062_L_c2_s1.txt:23: margin symbol % before Barbero Angeline
+jan1913v179p1_0062_L_c2_s2.txt:12: margin symbol % before Bauer H.
+jan1913v179p1_0062_L_c2_s2.txt:60: margin symbol % before Benedict Jennie C. & Co.
+jan1913v179p1_0062_L_c2_s3.txt:35: margin symbol % before Bickel Asphalt Paving Co.
+jan1913v179p1_0062_L_c3_s3.txt:18: margin symbol % before Bradas & Gheens
+jan1913v179p1_0062_L_c3_s3.txt:35: margin symbol % before Braun & Tabler
+jan1913v179p1_0062_L_c4_s1.txt:40: margin symbol % before Brumleve J. P.
+jan1913v179p1_0062_L_c4_s1.txt:45: margin symbol % before Bryant M. T.
+jan1913v179p1_0062_L_c4_s2.txt:40: margin symbol % before Busath's Candy Shop
+jan1913v179p1_0062_L_c5_s1.txt:28: margin symbol % before Christian Frank
+jan1913v179p1_0062_L_c5_s3.txt:7: margin symbol % before Continental Candy Co.
+jan1913v179p1_0062_L_c5_s3.txt:46: margin symbol % before Cree's (Inc.)
+jan1913v179p1_0062_R_c1_s1.txt:8: margin symbol % before Crutchfield A. H.
+jan1913v179p1_0062_R_c1_s1.txt:25: margin symbol % before Cuscaden Ice Cream Works
+jan1913v179p1_0062_R_c1_s1.txt:43: margin symbol % before David Mrs. J. T.
+jan1913v179p1_0062_R_c1_s2.txt:8: margin symbol % before Day Candy Co.
+jan1913v179p1_0062_R_c1_s2.txt:12: margin symbol % before Dealers Baking Co.
+jan1913v179p1_0062_R_c1_s2.txt:20: margin symbol % before Deckmann Fred
+jan1913v179p1_0062_R_c1_s2.txt:26: margin symbol % before Defier Elizabeth L.
+jan1913v179p1_0062_R_c1_s2.txt:44: margin symbol % before Detig John
+jan1913v179p1_0062_R_c1_s2.txt:52: margin symbol % before Diamond Ben
+jan1913v179p1_0062_R_c1_s2.txt:77: margin symbol % before Disselkemper Henry
+jan1913v179p1_0062_R_c1_s3.txt:7: margin symbol % before Disselkemper Henry
+jan1913v179p1_0062_R_c2_s1.txt:53: margin symbol % before Ehrman V. H.
+jan1913v179p1_0062_R_c2_s1.txt:55: margin symbol % before Ehrmann Mrs. Geo. H.
+jan1913v179p1_0062_R_c2_s2.txt:6: margin symbol % before Ehrman V. H.
+jan1913v179p1_0062_R_c2_s2.txt:8: margin symbol % before Ehrmann Mrs. Geo. H.
+jan1913v179p1_0062_R_c2_s2.txt:12: margin symbol % before Eichhorn Geo. E.
+jan1913v179p1_0062_R_c2_s3.txt:16: margin symbol % before Falisi V.
+jan1913v179p1_0062_R_c2_s3.txt:18: margin symbol % before Falk B.
+jan1913v179p1_0062_R_c2_s3.txt:22: margin symbol % before Fallon Albert L.
+jan1913v179p1_0062_R_c3_s1.txt:54: margin symbol % before Fischer B. & Co.
+jan1913v179p1_0062_R_c3_s2.txt:17: margin symbol % before Fleck S. N.
+jan1913v179p1_0062_R_c3_s2.txt:20: margin symbol % before Fleig Joseph
+jan1913v179p1_0062_R_c3_s2.txt:32: margin symbol % before Fliegel Simon
+jan1913v179p1_0062_R_c3_s3.txt:10: margin symbol % before Frank George
+jan1913v179p1_0062_R_c3_s3.txt:50: margin symbol % before Fuller H. C.
+jan1913v179p1_0062_R_c4_s1.txt:28: margin symbol % before Garrow A. S.
+jan1913v179p1_0062_R_c4_s1.txt:44: margin symbol % before Gauer Wm
+jan1913v179p1_0062_R_c4_s2.txt:9: margin symbol % before Genter Miss Mollie
+jan1913v179p1_0062_R_c4_s2.txt:31: margin symbol % before Gimbel C. C.
+jan1913v179p1_0062_R_c4_s2.txt:33: margin symbol % before Gimbel Geo. & Bro
+jan1913v179p1_0062_R_c5_s1.txt:36: margin symbol % before Grocers' Baking Co
+jan1913v179p1_0062_R_c5_s1.txt:38: margin symbol % before Grocers' Biscuit Co.
+jan1913v179p1_0062_R_c5_s2.txt:17: margin symbol % before Guenther O. G.
+jan1913v179p1_0062_R_c5_s2.txt:21: margin symbol % before Gunn A. L.
+jan1913v179p1_0062_R_c5_s2.txt:26: margin symbol % before Guth Charles
+jan1913v179p1_0062_R_c5_s2.txt:34: margin symbol % before Haas Hurbert
+jan1913v179p1_0062_R_c5_s2.txt:38: margin symbol % before Habich Emil
+jan1913v179p1_0062_R_c5_s3.txt:41: margin symbol % before Harth Max
+jan1913v179p1_0062_R_c5_s3.txt:43: margin symbol % before Hartman August
+(town set by the town index) jan1913v179p1_0061_L_c1_s3.txt:1: town check: 5 columns of this page continue LEXINGTON at segment 3, but this crop continues LEWISPORT; check for a full-width city heading above it
+(town set by the town index) jan1913v179p1_0061_L_c1_s2.txt:1: town check: 5 columns of this page continue LEXINGTON at segment 2, but this crop continues LEVEE; check for a full-width city heading above it
+(town set by the town index) jan1913v179p1_0061_L_c1_s1.txt:1: town check: 5 columns of this page continue LEXINGTON at segment 1, but this crop continues (CONTINUED FROM PREVIOUS PAGE); check for a full-width city heading above it

@@ -1,0 +1,409 @@
+diff --git a/ggml/src/ggml-vulkan/ggml-vulkan-types.h b/ggml/src/ggml-vulkan/ggml-vulkan-types.h
+index 4887152..7e26912 100644
+--- a/ggml/src/ggml-vulkan/ggml-vulkan-types.h
++++ b/ggml/src/ggml-vulkan/ggml-vulkan-types.h
+@@ -1493,6 +1493,7 @@ struct vk_fa_tuning_params {
+     bool flip_direct;
+     bool kv_rows;
+     uint32_t limit_occupancy_shmem;
++    bool gemm64 = false;  // flash_attn_gemm64.comp
+ 
+     void print() const {
+         std::cerr << "path=" << path << " workgroup_size=" << workgroup_size << " subgroup_size=" << subgroup_size <<
+diff --git a/ggml/src/ggml-vulkan/ggml-vulkan.cpp b/ggml/src/ggml-vulkan/ggml-vulkan.cpp
+index c5cf921..efbc095 100644
+--- a/ggml/src/ggml-vulkan/ggml-vulkan.cpp
++++ b/ggml/src/ggml-vulkan/ggml-vulkan.cpp
+@@ -1512,6 +1512,8 @@ vk_fa_tuning_params get_fa_tuning_params(const vk_device& device, uint32_t hsk,
+ 
+ // cm2 only: selects the flash_attn_cm2 SPIR-V built with FA_BIAS_STAGE
+ static constexpr uint32_t FA_FLAG_BIAS_STAGE = 256;
++// scalar path, selects flash_attn_gemm64.comp
++static constexpr uint32_t FA_FLAG_GEMM64 = 4096;
+ 
+ vk_fa_pipeline_state get_fa_pipeline_state(const vk_device& device, const vk_fa_tuning_params& params, uint32_t hsk, uint32_t hsv, bool aligned, bool f32acc,
+                                                   bool use_mask, bool use_mask_opt, bool use_logit_softcap, bool use_sparse, bool use_kv_rows, ggml_type k_type, ggml_type v_type,
+@@ -1527,7 +1529,8 @@ vk_fa_pipeline_state get_fa_pipeline_state(const vk_device& device, const vk_fa_
+                      (params.q_in_regs  ? 32 : 0) |
+                      (params.flip       ? 64 : 0) |
+                      (params.flip_direct ? 128 : 0) |
+-                     (use_kv_rows       ? 512 : 0);
++                     (use_kv_rows       ? 512 : 0) |
++                     (params.gemm64     ? FA_FLAG_GEMM64 : 0);
+ 
+     const uint32_t subgroup_size = params.disable_subgroups ? 0 : params.subgroup_size;
+ 
+@@ -2549,6 +2552,11 @@ void ggml_vk_load_shaders(vk_device& device, vk_pipeline requested) {
+             }
+             name = aligned ? "flash_attn_f32_f16_aligned" : "flash_attn_f32_f16";
+         }
++        if (fa.first.flags & FA_FLAG_GEMM64) {
++            spv_data = device->dot2_f16 ? flash_attn_f32_f16_gemm64_data : flash_attn_f32_f16_gemm64_nodot2_data;
++            spv_size = device->dot2_f16 ? flash_attn_f32_f16_gemm64_len : flash_attn_f32_f16_gemm64_nodot2_len;
++            name = "flash_attn_f32_f16_gemm64";
++        }
+         ggml_vk_create_pipeline(device, fa.second, name, spv_size, spv_data, "main", 10,
+                                 sizeof(vk_flash_attn_push_constants), {Br, 1, 1},
+                                 get_fa_spec_constants(fa.first), aligned ? Bc : 1, true,
+@@ -9759,6 +9767,31 @@ void ggml_vk_flash_attn(ggml_backend_vk_context * ctx, vk_context& subctx, const
+         return (KV % tp.block_cols) == 0 && (q_stride_eff & 7) == 0 &&
+                (cm2_decode_k || (k_stride & 7) == 0) && (cm2_decode_v || (v_stride & 7) == 0);
+     };
++    // GEMM-style dot2 kernel for hs64 prefill on devices without matrix cores.
++    // Measured only on RDNA2 (RX 6800 XT, AMD Windows driver), so limited to RDNA2;
++    // GGML_VK_FA_GEMM64=1 forces it on any scalar-path device, GGML_VK_FA_NO_GEMM64=1 disables it.
++    {
++        static const bool gemm64_off = getenv("GGML_VK_FA_NO_GEMM64") != nullptr;
++        static const bool gemm64_force = getenv("GGML_VK_FA_GEMM64") != nullptr;
++        const bool gemm64_dev = gemm64_force || ctx->device->architecture == vk_device_architecture::AMD_RDNA2;
++        if (!gemm64_off && gemm64_dev && tuning_params.path == FA_SCALAR && ctx->device->fp16 &&
++            HSK == 64 && HSV == 64 && k_type_eff == GGML_TYPE_F16 && v_type_eff == GGML_TYPE_F16 &&
++            gqa_ratio == 1 && gqa_tok == 1 && N >= 64 && !use_sparse && !use_kv_rows && bias_bins == 0 &&
++            logit_softcap == 0.0f && (!mask || mask->type == GGML_TYPE_F16) &&
++            (k_stride % 8) == 0 && (v_stride % 8) == 0 && ((nbk2_eff | nbk3_eff | nbv2_eff | nbv3_eff) % 16) == 0 &&
++            (use_dequant_kv || (ggml_vk_tensor_buffer_offset(ctx, k) % 16 == 0 && ggml_vk_tensor_buffer_offset(ctx, v) % 16 == 0))) {
++            vk_fa_tuning_params g{};
++            g.path = FA_SCALAR;
++            g.workgroup_size = 256;
++            g.subgroup_size = 64;
++            g.block_rows = 64;
++            g.block_cols = 64;
++            g.d_split = 1;
++            g.row_split = 1;
++            g.gemm64 = true;
++            tuning_params = g;
++        }
++    }
+     uint32_t alignment = tuning_params.block_cols;
+     bool aligned = fa_aligned(tuning_params);
+ 
+@@ -9780,7 +9813,7 @@ void ggml_vk_flash_attn(ggml_backend_vk_context * ctx, vk_context& subctx, const
+     }
+ 
+     // Only use mask opt when the mask is fairly large. This hasn't been tuned extensively.
+-    bool use_mask_opt = mask && !use_sparse && nem1 >= 32 && nem0 * nem1 > 32768 && nem0 >= tuning_params.block_cols * 16
++    bool use_mask_opt = mask && !use_sparse && !tuning_params.gemm64 && nem1 >= 32 && nem0 * nem1 > 32768 && nem0 >= tuning_params.block_cols * 16
+                         && (ctx->device->architecture != vk_device_architecture::AMD_GCN || HSK > 256 || HSV > 256);
+     vk_fa_pipeline_state fa_pipeline_state = get_fa_pipeline_state(ctx->device, tuning_params, HSK, HSV, aligned, f32acc,
+                                                                    mask != nullptr, use_mask_opt, logit_softcap != 0, use_sparse, use_kv_rows, k_type_eff, v_type_eff,
+diff --git a/ggml/src/ggml-vulkan/vulkan-shaders/flash_attn_gemm64.comp b/ggml/src/ggml-vulkan/vulkan-shaders/flash_attn_gemm64.comp
+new file mode 100644
+index 0000000..b05ea52
+--- /dev/null
++++ b/ggml/src/ggml-vulkan/vulkan-shaders/flash_attn_gemm64.comp
+@@ -0,0 +1,295 @@
++#version 450
++
++// GEMM-style flash attention for GPUs without matrix cores (RDNA1/2) using v_dot2_f32_f16.
++// Br = Bc = 64, HSK = HSV = 64, 256 threads. f16 K/V, f32 Q, f32 accumulation for S, O, L.
++// Each thread owns a 4x4 register tile of S (rows ty+16i, cols (j>>1)*32 + 2tx + (j&1)) and a 4x4 tile
++// of O (rows ty+16i, d tx+16j). Q, K, P and V^T are staged in LDS (32 KB total, XOR swizzled, no padding).
++// Supports mask, ALiBi, sinks and split_k. Not supported (host must not select it): softcap, GQA folding,
++// sparse/kv_rows, indexed bias, quantized K/V.
++
++#extension GL_EXT_control_flow_attributes : enable
++#extension GL_EXT_shader_16bit_storage : require
++#extension GL_EXT_shader_explicit_arithmetic_types_int32 : require
++#extension GL_EXT_shader_explicit_arithmetic_types_float16 : require
++#extension GL_KHR_shader_subgroup_basic : enable
++#extension GL_KHR_shader_subgroup_shuffle : enable
++
++#include "types.glsl"
++#include "dot_product_funcs.glsl"
++#include "flash_attn_base.glsl"
++
++layout (binding = 0) readonly buffer Q {float data_q[];};
++layout (binding = 1) readonly buffer K {float16_t data_k[];};
++layout (binding = 1) readonly buffer KU4 {uvec4 data_ku4[];};
++layout (binding = 2) readonly buffer V {float16_t data_v[];};
++layout (binding = 2) readonly buffer VU {uint data_vu[];};
++layout (binding = 3) readonly buffer M {float16_t data_m[];};
++
++// [row][chunk of 8 halves], chunk index swizzled with sw(row)
++shared uvec4 Qs[64 * 8];
++shared uvec4 Ks[64 * 8];
++shared uvec4 Vt[64 * 8];   // V transposed: [d][kv chunk]
++shared uint  Ps[64 * 32];  // P: [row][kv pair], 4 pairs per swizzled chunk
++
++#ifdef DOT2_F16
++#define DOT2(a, b, acc) v_dot2_f32_f16(a, b, acc)
++#else
++#define DOT2(a, b, acc) fma(float((a).y), float((b).y), fma(float((a).x), float((b).x), acc))
++#endif
++
++uint sw(const uint r) { return (r ^ (r >> 3)) & 7; }
++
++uint scol(const uint j, const uint tx) { return (j >> 1) * 32 + 2 * tx + (j & 1); }
++
++#define NEG_INF uintBitsToFloat(0xFF800000u)
++
++void main() {
++    init_indices();
++
++    const uint tid = gl_LocalInvocationIndex;
++    const uint tx = tid & 15;
++    const uint ty = tid >> 4;
++
++    // ---- Q tile -> LDS (scaled, f16). Thread: row tid>>2, chunks 2*(tid&3), 2*(tid&3)+1.
++    {
++        const uint r = tid >> 2;
++        const uint row = i * Br + r;
++        const uint q_base = (iq2 * p.nb02 + iq3 * p.nb03) / 4 + min(row, N - 1) * q_stride;
++        [[unroll]] for (uint c = 0; c < 2; ++c) {
++            const uint ch = (tid & 3) * 2 + c;
++            uvec4 v;
++            [[unroll]] for (uint e = 0; e < 4; ++e) {
++                const vec2 f = vec2(data_q[q_base + ch * 8 + 2 * e], data_q[q_base + ch * 8 + 2 * e + 1]) * p.scale;
++                v[e] = packFloat2x16(f16vec2(f));
++            }
++            Qs[r * 8 + (ch ^ sw(r))] = row < N ? v : uvec4(0);
++        }
++    }
++
++    const uint k_off = (ik2 * p.nb12 + ik3 * p.nb13) / 2;
++    const uint v_off = (iv2 * p.nb22 + iv3 * p.nb23) / 2;
++    // host guarantees 16-byte aligned K/V rows
++
++    // K load mapping: chunks tid and tid+256 -> (row idx>>3, chunk idx&7)
++    // V load mapping: d pair dp = tid&31 (d = 2dp, 2dp+1), kv chunk kc = tid>>5, rows kc*8 + e
++    const uint dp = tid & 31;
++    const uint kc = tid >> 5;
++
++    uvec4 kreg[2];
++    uint vreg[8];
++
++    // ALiBi slope: all rows of the tile share head iq2
++    float slope = 1.0;
++    if (p.max_bias > 0.0f) {
++        slope = float(perElemOpComputeSlope(0, 0, ACC_TYPE(0), iq2));
++    }
++
++    uint m_offset = 0;
++    if (p.nem2 != 1 || p.nem3 != 1) {
++        m_offset = ((iq3 % p.nem3) * p.nem2 + (iq2 % p.nem2)) * p.nem1 * KV;
++    }
++
++    float O[4][4];
++    float Lf[4], Mf[4];
++    [[unroll]] for (uint a = 0; a < 4; ++a) {
++        Lf[a] = 0.0;
++        Mf[a] = NEG_FLT_MAX_OVER_2;
++        [[unroll]] for (uint b = 0; b < 4; ++b) {
++            O[a][b] = 0.0;
++        }
++    }
++
++#define LOAD_KV(jj)                                                                     \
++    {                                                                                   \
++        [[unroll]] for (uint c = 0; c < 2; ++c) {                                       \
++            const uint idx = tid + 256 * c;                                             \
++            const uint kv = (jj) * 64 + (idx >> 3);                                     \
++            const uvec4 v = data_ku4[(k_off + min(kv, KV - 1) * k_stride) / 8 + (idx & 7)]; \
++            kreg[c] = kv < KV ? v : uvec4(0);                                           \
++        }                                                                               \
++        [[unroll]] for (uint e = 0; e < 8; ++e) {                                       \
++            const uint kv = (jj) * 64 + kc * 8 + e;                                     \
++            const uint v = data_vu[(v_off + min(kv, KV - 1) * v_stride) / 2 + dp];      \
++            vreg[e] = kv < KV ? v : 0u;                                                 \
++        }                                                                               \
++    }
++
++    if (start_j < end_j) {
++        LOAD_KV(start_j);
++    }
++
++    [[dont_unroll]]
++    for (uint j = start_j; j < end_j; ++j) {
++        barrier();
++        // ---- stage K and V^T
++        [[unroll]] for (uint c = 0; c < 2; ++c) {
++            const uint idx = tid + 256 * c;
++            const uint r = idx >> 3;
++            Ks[r * 8 + ((idx & 7) ^ sw(r))] = kreg[c];
++        }
++        {
++            const uint d0 = 2 * dp;
++            const uint d1 = d0 + 1;
++            uvec4 lo, hi;
++            [[unroll]] for (uint e = 0; e < 4; ++e) {
++                const uint a = vreg[2 * e];
++                const uint b = vreg[2 * e + 1];
++                lo[e] = (a & 0xFFFFu) | (b << 16);
++                hi[e] = (a >> 16) | (b & 0xFFFF0000u);
++            }
++            Vt[d0 * 8 + (kc ^ sw(d0))] = lo;
++            Vt[d1 * 8 + (kc ^ sw(d1))] = hi;
++        }
++        barrier();
++
++        if (j + 1 < end_j) {
++            LOAD_KV(j + 1);
++        }
++
++        // ---- S = Q K^T
++        float S[4][4];
++        [[unroll]] for (uint a = 0; a < 4; ++a) {
++            [[unroll]] for (uint b = 0; b < 4; ++b) {
++                S[a][b] = 0.0;
++            }
++        }
++        for (uint k8 = 0; k8 < 8; ++k8) {
++            uvec4 qa[4], kb[4];
++            [[unroll]] for (uint a = 0; a < 4; ++a) {
++                const uint R = ty + 16 * a;
++                qa[a] = Qs[R * 8 + (k8 ^ sw(R))];
++            }
++            [[unroll]] for (uint b = 0; b < 4; ++b) {
++                const uint C = scol(b, tx);
++                kb[b] = Ks[C * 8 + (k8 ^ sw(C))];
++            }
++            [[unroll]] for (uint e = 0; e < 4; ++e) {
++                [[unroll]] for (uint a = 0; a < 4; ++a) {
++                    [[unroll]] for (uint b = 0; b < 4; ++b) {
++                        S[a][b] = DOT2(unpackFloat2x16(qa[a][e]), unpackFloat2x16(kb[b][e]), S[a][b]);
++                    }
++                }
++            }
++        }
++
++        // ---- mask / bounds
++        if (MASK_ENABLE) {
++            [[unroll]] for (uint a = 0; a < 4; ++a) {
++                const uint row = i * Br + ty + 16 * a;
++                const bool row_ok = row < p.nem1;
++                [[unroll]] for (uint b = 0; b < 4; ++b) {
++                    const uint col = j * 64 + scol(b, tx);
++                    const float mv = float(data_m[m_offset + min(row, p.nem1 - 1) * KV + min(col, KV - 1)]);
++                    S[a][b] += (row_ok && col < KV) ? slope * mv : 0.0;
++                }
++            }
++        }
++        [[unroll]] for (uint b = 0; b < 4; ++b) {
++            const bool oob = j * 64 + scol(b, tx) >= KV;
++            [[unroll]] for (uint a = 0; a < 4; ++a) {
++                S[a][b] = oob ? NEG_INF : S[a][b];
++            }
++        }
++
++        // ---- online softmax; a row is spread over the 16 lanes sharing ty
++        [[unroll]] for (uint a = 0; a < 4; ++a) {
++            float m = max(max(S[a][0], S[a][1]), max(S[a][2], S[a][3]));
++            m = max(m, subgroupShuffleXor(m, 1));
++            m = max(m, subgroupShuffleXor(m, 2));
++            m = max(m, subgroupShuffleXor(m, 4));
++            m = max(m, subgroupShuffleXor(m, 8));
++            const float Mnew = max(Mf[a], m);
++            const float eM = exp(Mf[a] - Mnew);
++            Mf[a] = Mnew;
++            float ls = 0.0;
++            [[unroll]] for (uint b = 0; b < 4; ++b) {
++                S[a][b] = exp(S[a][b] - Mnew);
++                ls += S[a][b];
++                O[a][b] *= eM;
++            }
++            Lf[a] = Lf[a] * eM + ls;
++
++            const uint R = ty + 16 * a;
++            [[unroll]] for (uint h = 0; h < 2; ++h) {
++                const uint c0 = h * 32 + 2 * tx;
++                Ps[R * 32 + (((c0 >> 3) ^ sw(R)) * 4) + ((c0 & 7) >> 1)] = packFloat2x16(f16vec2(S[a][2 * h], S[a][2 * h + 1]));
++            }
++        }
++        barrier();
++
++        // ---- O += P V
++        for (uint k8 = 0; k8 < 8; ++k8) {
++            uvec4 pa[4], vb[4];
++            [[unroll]] for (uint a = 0; a < 4; ++a) {
++                const uint R = ty + 16 * a;
++                const uint base = R * 32 + ((k8 ^ sw(R)) * 4);
++                pa[a] = uvec4(Ps[base], Ps[base + 1], Ps[base + 2], Ps[base + 3]);
++            }
++            [[unroll]] for (uint b = 0; b < 4; ++b) {
++                const uint D = tx + 16 * b;
++                vb[b] = Vt[D * 8 + (k8 ^ sw(D))];
++            }
++            [[unroll]] for (uint e = 0; e < 4; ++e) {
++                [[unroll]] for (uint a = 0; a < 4; ++a) {
++                    [[unroll]] for (uint b = 0; b < 4; ++b) {
++                        O[a][b] = DOT2(unpackFloat2x16(pa[a][e]), unpackFloat2x16(vb[b][e]), O[a][b]);
++                    }
++                }
++            }
++        }
++    }
++
++    // ---- full row sums
++    [[unroll]] for (uint a = 0; a < 4; ++a) {
++        Lf[a] += subgroupShuffleXor(Lf[a], 1);
++        Lf[a] += subgroupShuffleXor(Lf[a], 2);
++        Lf[a] += subgroupShuffleXor(Lf[a], 4);
++        Lf[a] += subgroupShuffleXor(Lf[a], 8);
++    }
++
++    if (p.k_num > 1) {
++        [[unroll]] for (uint a = 0; a < 4; ++a) {
++            const uint row = i * Br + ty + 16 * a;
++            if (row < N) {
++                const uint o_offset = HSV * p.ne1 * (split_k_index + p.k_num * (row + p.ne2 * iq3));
++                [[unroll]] for (uint b = 0; b < 4; ++b) {
++                    data_o[o_offset + iq2 * HSV + tx + 16 * b] = D_TYPE(O[a][b]);
++                }
++                if (tx == 0) {
++                    const uint lm_offset = HSV * p.ne1 * p.k_num * p.ne2 * p.ne3 + p.ne1 * 2 * (split_k_index + p.k_num * (row + p.ne2 * iq3));
++                    data_o[lm_offset + iq2] = D_TYPE(Lf[a]);
++                    data_o[lm_offset + p.ne1 + iq2] = D_TYPE(Mf[a]);
++                }
++            }
++        }
++        return;
++    }
++
++    if ((p.mask_n_head_log2 & SINK_ENABLE_BIT) != 0) {
++        const float sink = data_s[iq2];
++        [[unroll]] for (uint a = 0; a < 4; ++a) {
++            float ms = 1.0f;
++            float vs = 1.0f;
++            if (sink > Mf[a]) {
++                ms = exp(Mf[a] - sink);
++                [[unroll]] for (uint b = 0; b < 4; ++b) {
++                    O[a][b] *= ms;
++                }
++            } else {
++                vs = exp(sink - Mf[a]);
++            }
++            Lf[a] = Lf[a] * ms + vs;
++        }
++    }
++
++    const uint o_offset = iq3 * p.ne2 * p.ne1 * HSV;
++    [[unroll]] for (uint a = 0; a < 4; ++a) {
++        const uint row = i * Br + ty + 16 * a;
++        if (row < N) {
++            const float rcp = Lf[a] == 0.0 ? 0.0 : 1.0 / Lf[a];
++            [[unroll]] for (uint b = 0; b < 4; ++b) {
++                data_o[o_offset + iq2 * HSV + row * p.ne1 * HSV + tx + 16 * b] = D_TYPE(O[a][b] * rcp);
++            }
++        }
++    }
++}
+diff --git a/ggml/src/ggml-vulkan/vulkan-shaders/vulkan-shaders-gen.cpp b/ggml/src/ggml-vulkan/vulkan-shaders/vulkan-shaders-gen.cpp
+index 5e6eab1..c81411c 100644
+--- a/ggml/src/ggml-vulkan/vulkan-shaders/vulkan-shaders-gen.cpp
++++ b/ggml/src/ggml-vulkan/vulkan-shaders/vulkan-shaders-gen.cpp
+@@ -770,6 +770,15 @@ void process_shaders() {
+                 string_to_spv("flash_attn_f32_f16_dot2", "flash_attn.comp",
+                     merge_maps(fa_base_dict, {{"Q_TYPE", "float"}, {"D_TYPE", "float"}, {"D_TYPEV4", "vec4"}, {"DOT2_F16", "1"}}), fp16, false, false, f16acc);
+             }
++            if (fp16 && !f16acc) {
++                // GEMM-style dot2 FA for RDNA1/2 (hs64), always f32 accumulation
++                std::map<std::string, std::string> gemm_dict = fa_base_dict;
++                gemm_dict.erase("DATA_A_IQ4_NL");
++                string_to_spv("flash_attn_f32_f16_gemm64", "flash_attn_gemm64.comp",
++                    merge_maps(gemm_dict, {{"Q_TYPE", "float"}, {"D_TYPE", "float"}, {"D_TYPEV4", "vec4"}, {"DOT2_F16", "1"}}), fp16, false, false, false);
++                string_to_spv("flash_attn_f32_f16_gemm64_nodot2", "flash_attn_gemm64.comp",
++                    merge_maps(gemm_dict, {{"Q_TYPE", "float"}, {"D_TYPE", "float"}, {"D_TYPEV4", "vec4"}}), fp16, false, false, false);
++            }
+ 
+ #if defined(GGML_VULKAN_INTEGER_DOT_GLSLC_SUPPORT)
+             string_to_spv("flash_attn_f32_f16", "flash_attn.comp",

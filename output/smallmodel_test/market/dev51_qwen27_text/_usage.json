@@ -1,0 +1,798 @@
+{
+ "summary": {
+  "clippings": 112,
+  "errors": 0,
+  "wall_sec": 1370.7,
+  "in_tok": 148880,
+  "out_tok": 55041,
+  "prices_kept": 2958,
+  "prices_dropped_not_in_ocr": 0,
+  "model": "qwen27"
+ },
+ "calls": [
+  {
+   "issue": "ML_sn82015486_18700113e1",
+   "file": "r1.jpg",
+   "sec": 293.0,
+   "in_tok": 1503,
+   "out_tok": 819
+  },
+  {
+   "issue": "ML_sn82015486_18700414e1",
+   "file": "r1.jpg",
+   "sec": 275.2,
+   "in_tok": 1167,
+   "out_tok": 786
+  },
+  {
+   "issue": "ML_sn82015486_18701124e1",
+   "file": "r1.jpg",
+   "sec": 279.7,
+   "in_tok": 1187,
+   "out_tok": 795
+  },
+  {
+   "issue": "ML_sn82015486_18710525e1",
+   "file": "r1.jpg",
+   "sec": 325.4,
+   "in_tok": 1463,
+   "out_tok": 907
+  },
+  {
+   "issue": "ML_sn82016419_18700114e1",
+   "file": "r1.jpg",
+   "sec": 128.6,
+   "in_tok": 1476,
+   "out_tok": 381
+  },
+  {
+   "issue": "ML_sn82016419_18700114e1",
+   "file": "r2.jpg",
+   "sec": 3.5,
+   "in_tok": 1130,
+   "out_tok": 2
+  },
+  {
+   "issue": "ML_sn82016419_18700114e1",
+   "file": "r3.jpg",
+   "sec": 773.1,
+   "in_tok": 2293,
+   "out_tok": 2086
+  },
+  {
+   "issue": "ML_sn83025161_18700114e1",
+   "file": "r1.jpg",
+   "sec": 0,
+   "in_tok": 0,
+   "out_tok": 0
+  },
+  {
+   "issue": "ML_sn83035083_18700113e1",
+   "file": "r1.jpg",
+   "sec": 312.5,
+   "in_tok": 2105,
+   "out_tok": 877
+  },
+  {
+   "issue": "ML_sn83035083_18700113e1",
+   "file": "r2.jpg",
+   "sec": 8.8,
+   "in_tok": 896,
+   "out_tok": 2
+  },
+  {
+   "issue": "ML_sn83035174_18700413e1",
+   "file": "r1.jpg",
+   "sec": 9.5,
+   "in_tok": 957,
+   "out_tok": 2
+  },
+  {
+   "issue": "ML_sn83035174_18700413e1",
+   "file": "r2.jpg",
+   "sec": 0,
+   "in_tok": 0,
+   "out_tok": 0
+  },
+  {
+   "issue": "ML_sn83035174_18700413e1",
+   "file": "r3.jpg",
+   "sec": 260.2,
+   "in_tok": 1249,
+   "out_tok": 756
+  },
+  {
+   "issue": "ML_sn83035595_18700114e1",
+   "file": "r1.jpg",
+   "sec": 468.3,
+   "in_tok": 1672,
+   "out_tok": 1289
+  },
+  {
+   "issue": "ML_sn83035595_18700114e1",
+   "file": "r2.jpg",
+   "sec": 22.0,
+   "in_tok": 1313,
+   "out_tok": 70
+  },
+  {
+   "issue": "ML_sn83035595_18700114e1",
+   "file": "r3.jpg",
+   "sec": 8.8,
+   "in_tok": 854,
+   "out_tok": 2
+  },
+  {
+   "issue": "ML_sn83035595_18700114e1",
+   "file": "r4.jpg",
+   "sec": 7.6,
+   "in_tok": 1461,
+   "out_tok": 2
+  },
+  {
+   "issue": "ML_sn83035595_18700415e1",
+   "file": "r1.jpg",
+   "sec": 462.6,
+   "in_tok": 2039,
+   "out_tok": 1282
+  },
+  {
+   "issue": "ML_sn83035595_18700415e1",
+   "file": "r2.jpg",
+   "sec": 222.1,
+   "in_tok": 1225,
+   "out_tok": 661
+  },
+  {
+   "issue": "ML_sn83035595_18700415e1",
+   "file": "r3.jpg",
+   "sec": 2.9,
+   "in_tok": 728,
+   "out_tok": 2
+  },
+  {
+   "issue": "ML_sn83035595_18700826e1",
+   "file": "r1.jpg",
+   "sec": 30.3,
+   "in_tok": 1053,
+   "out_tok": 110
+  },
+  {
+   "issue": "ML_sn83035595_18700826e1",
+   "file": "r2.jpg",
+   "sec": 330.9,
+   "in_tok": 1343,
+   "out_tok": 934
+  },
+  {
+   "issue": "ML_sn83035595_18701125e1",
+   "file": "r1.jpg",
+   "sec": 2.1,
+   "in_tok": 1366,
+   "out_tok": 2
+  },
+  {
+   "issue": "ML_sn83035595_18701125e1",
+   "file": "r2.jpg",
+   "sec": 350.8,
+   "in_tok": 1606,
+   "out_tok": 943
+  },
+  {
+   "issue": "ML_sn83035595_18701125e1",
+   "file": "r3.jpg",
+   "sec": 184.0,
+   "in_tok": 1010,
+   "out_tok": 533
+  },
+  {
+   "issue": "ML_sn83035595_18701125e1",
+   "file": "r4.jpg",
+   "sec": 2.3,
+   "in_tok": 1215,
+   "out_tok": 2
+  },
+  {
+   "issue": "ML_sn83035595_18701125e1",
+   "file": "r5.jpg",
+   "sec": 1.9,
+   "in_tok": 792,
+   "out_tok": 2
+  },
+  {
+   "issue": "ML_sn83035595_18701230e1",
+   "file": "r1.jpg",
+   "sec": 2.3,
+   "in_tok": 1249,
+   "out_tok": 2
+  },
+  {
+   "issue": "ML_sn83035595_18701230e1",
+   "file": "r2.jpg",
+   "sec": 1.9,
+   "in_tok": 871,
+   "out_tok": 2
+  },
+  {
+   "issue": "ML_sn84024207_18700113e1",
+   "file": "r1.jpg",
+   "sec": 215.7,
+   "in_tok": 1293,
+   "out_tok": 570
+  },
+  {
+   "issue": "ML_sn84024207_18700113e1",
+   "file": "r2.jpg",
+   "sec": 283.5,
+   "in_tok": 1175,
+   "out_tok": 719
+  },
+  {
+   "issue": "ML_sn84024207_18700113e1",
+   "file": "r3.jpg",
+   "sec": 1.8,
+   "in_tok": 635,
+   "out_tok": 2
+  },
+  {
+   "issue": "ML_sn84024207_18700113e1",
+   "file": "r4.jpg",
+   "sec": 1.9,
+   "in_tok": 758,
+   "out_tok": 2
+  },
+  {
+   "issue": "ML_sn84024207_18700414e1",
+   "file": "r1.jpg",
+   "sec": 253.1,
+   "in_tok": 1366,
+   "out_tok": 644
+  },
+  {
+   "issue": "ML_sn84024207_18700414e1",
+   "file": "r2.jpg",
+   "sec": 1.8,
+   "in_tok": 720,
+   "out_tok": 2
+  },
+  {
+   "issue": "ML_sn84024207_18700526e1",
+   "file": "r1.jpg",
+   "sec": 1.8,
+   "in_tok": 725,
+   "out_tok": 2
+  },
+  {
+   "issue": "ML_sn84024207_18700526e1",
+   "file": "r2.jpg",
+   "sec": 1.7,
+   "in_tok": 615,
+   "out_tok": 2
+  },
+  {
+   "issue": "ML_sn84024207_18700526e1",
+   "file": "r3.jpg",
+   "sec": 2.3,
+   "in_tok": 1136,
+   "out_tok": 2
+  },
+  {
+   "issue": "ML_sn84024207_18700623e1",
+   "file": "r1.jpg",
+   "sec": 287.7,
+   "in_tok": 1352,
+   "out_tok": 735
+  },
+  {
+   "issue": "ML_sn84024207_18700623e1",
+   "file": "r2.jpg",
+   "sec": 234.8,
+   "in_tok": 1244,
+   "out_tok": 592
+  },
+  {
+   "issue": "ML_sn84024207_18700623e1",
+   "file": "r3.jpg",
+   "sec": 1.8,
+   "in_tok": 723,
+   "out_tok": 2
+  },
+  {
+   "issue": "ML_sn84027183_18700113e1",
+   "file": "r1.jpg",
+   "sec": 1.8,
+   "in_tok": 718,
+   "out_tok": 2
+  },
+  {
+   "issue": "ML_sn84027183_18700113e1",
+   "file": "r2.jpg",
+   "sec": 1.9,
+   "in_tok": 850,
+   "out_tok": 2
+  },
+  {
+   "issue": "ML_sn84027183_18700414e1",
+   "file": "r1.jpg",
+   "sec": 2.3,
+   "in_tok": 1083,
+   "out_tok": 2
+  },
+  {
+   "issue": "ML_sn84027183_18700414e1",
+   "file": "r2.jpg",
+   "sec": 513.2,
+   "in_tok": 2077,
+   "out_tok": 1353
+  },
+  {
+   "issue": "ML_sn84027183_18700414e1",
+   "file": "r3.jpg",
+   "sec": 2.2,
+   "in_tok": 909,
+   "out_tok": 2
+  },
+  {
+   "issue": "ML_sn84027183_18700830e1",
+   "file": "r1.jpg",
+   "sec": 67.6,
+   "in_tok": 806,
+   "out_tok": 161
+  },
+  {
+   "issue": "ML_sn84027183_18700830e1",
+   "file": "r2.jpg",
+   "sec": 402.9,
+   "in_tok": 1308,
+   "out_tok": 1082
+  },
+  {
+   "issue": "ML_sn84027183_18700830e1",
+   "file": "r3.jpg",
+   "sec": 1.8,
+   "in_tok": 726,
+   "out_tok": 2
+  },
+  {
+   "issue": "ML_sn84027186_18700114e1",
+   "file": "r1.jpg",
+   "sec": 2.2,
+   "in_tok": 994,
+   "out_tok": 2
+  },
+  {
+   "issue": "ML_sn84027186_18700114e1",
+   "file": "r2.jpg",
+   "sec": 2.4,
+   "in_tok": 1286,
+   "out_tok": 2
+  },
+  {
+   "issue": "ML_sn84027186_18700114e1",
+   "file": "r3.jpg",
+   "sec": 2.5,
+   "in_tok": 1359,
+   "out_tok": 2
+  },
+  {
+   "issue": "ML_sn84027239_18700112e1",
+   "file": "r1.jpg",
+   "sec": 0,
+   "in_tok": 0,
+   "out_tok": 0
+  },
+  {
+   "issue": "ML_sn84027239_18700223e1",
+   "file": "r1.jpg",
+   "sec": 319.5,
+   "in_tok": 2190,
+   "out_tok": 855
+  },
+  {
+   "issue": "ML_sn84027239_18700413e1",
+   "file": "r1.jpg",
+   "sec": 1.9,
+   "in_tok": 831,
+   "out_tok": 2
+  },
+  {
+   "issue": "ML_sn84027329_18700113e1",
+   "file": "r1.jpg",
+   "sec": 390.5,
+   "in_tok": 1988,
+   "out_tok": 1055
+  },
+  {
+   "issue": "ML_sn84027329_18700113e1",
+   "file": "r2.jpg",
+   "sec": 2.3,
+   "in_tok": 1211,
+   "out_tok": 2
+  },
+  {
+   "issue": "ML_sn84027329_18700414e1",
+   "file": "r1.jpg",
+   "sec": 454.2,
+   "in_tok": 3131,
+   "out_tok": 1210
+  },
+  {
+   "issue": "ML_sn84027352_18700113e1",
+   "file": "r1.jpg",
+   "sec": 120.9,
+   "in_tok": 1338,
+   "out_tok": 327
+  },
+  {
+   "issue": "ML_sn84027352_18700113e1",
+   "file": "r2.jpg",
+   "sec": 2.4,
+   "in_tok": 1173,
+   "out_tok": 2
+  },
+  {
+   "issue": "ML_sn84027352_18700825e1",
+   "file": "r1.jpg",
+   "sec": 2.0,
+   "in_tok": 844,
+   "out_tok": 2
+  },
+  {
+   "issue": "ML_sn84027352_18700825e1",
+   "file": "r2.jpg",
+   "sec": 179.2,
+   "in_tok": 2194,
+   "out_tok": 478
+  },
+  {
+   "issue": "ML_sn84027352_18700825e1",
+   "file": "r3.jpg",
+   "sec": 420.6,
+   "in_tok": 1289,
+   "out_tok": 1112
+  },
+  {
+   "issue": "ML_sn84028385_18700112e1",
+   "file": "r1.jpg",
+   "sec": 2.9,
+   "in_tok": 1711,
+   "out_tok": 2
+  },
+  {
+   "issue": "ML_sn84028385_18700112e1",
+   "file": "r2.jpg",
+   "sec": 580.4,
+   "in_tok": 2066,
+   "out_tok": 2023
+  },
+  {
+   "issue": "ML_sn84028385_18700112e1",
+   "file": "r3.jpg",
+   "sec": 413.1,
+   "in_tok": 1813,
+   "out_tok": 1100
+  },
+  {
+   "issue": "ML_sn84028385_18700112e1",
+   "file": "r4.jpg",
+   "sec": 2.2,
+   "in_tok": 1093,
+   "out_tok": 2
+  },
+  {
+   "issue": "ML_sn84028385_18700112e1",
+   "file": "r5.jpg",
+   "sec": 1.9,
+   "in_tok": 802,
+   "out_tok": 2
+  },
+  {
+   "issue": "ML_sn84028385_18700713e1",
+   "file": "r1.jpg",
+   "sec": 257.8,
+   "in_tok": 1787,
+   "out_tok": 707
+  },
+  {
+   "issue": "ML_sn84028385_18700713e1",
+   "file": "r2.jpg",
+   "sec": 566.9,
+   "in_tok": 2054,
+   "out_tok": 2061
+  },
+  {
+   "issue": "ML_sn84028385_18700713e1",
+   "file": "r3.jpg",
+   "sec": 530.9,
+   "in_tok": 2032,
+   "out_tok": 1859
+  },
+  {
+   "issue": "ML_sn84028490_18700112e1",
+   "file": "r1.jpg",
+   "sec": 266.3,
+   "in_tok": 1475,
+   "out_tok": 708
+  },
+  {
+   "issue": "ML_sn84028490_18700112e1",
+   "file": "r2.jpg",
+   "sec": 2.1,
+   "in_tok": 945,
+   "out_tok": 2
+  },
+  {
+   "issue": "ML_sn84028490_18700420e1",
+   "file": "r1.jpg",
+   "sec": 166.2,
+   "in_tok": 1058,
+   "out_tok": 474
+  },
+  {
+   "issue": "ML_sn84028490_18700420e1",
+   "file": "r2.jpg",
+   "sec": 190.1,
+   "in_tok": 2375,
+   "out_tok": 485
+  },
+  {
+   "issue": "ML_sn84028490_18700713e1",
+   "file": "r1.jpg",
+   "sec": 39.5,
+   "in_tok": 1394,
+   "out_tok": 89
+  },
+  {
+   "issue": "ML_sn84028490_18700831e1",
+   "file": "r1.jpg",
+   "sec": 232.1,
+   "in_tok": 2191,
+   "out_tok": 750
+  },
+  {
+   "issue": "ML_sn84028490_18701021e1",
+   "file": "r1.jpg",
+   "sec": 2.3,
+   "in_tok": 1027,
+   "out_tok": 2
+  },
+  {
+   "issue": "ML_sn84028490_18701021e1",
+   "file": "r2.jpg",
+   "sec": 275.2,
+   "in_tok": 1856,
+   "out_tok": 1056
+  },
+  {
+   "issue": "ML_sn85026241_18700414e1",
+   "file": "r1.jpg",
+   "sec": 2.4,
+   "in_tok": 1210,
+   "out_tok": 2
+  },
+  {
+   "issue": "ML_sn85026241_18700414e1",
+   "file": "r2.jpg",
+   "sec": 2.6,
+   "in_tok": 1282,
+   "out_tok": 2
+  },
+  {
+   "issue": "ML_sn85026241_18700414e1",
+   "file": "r3.jpg",
+   "sec": 388.1,
+   "in_tok": 2043,
+   "out_tok": 1862
+  },
+  {
+   "issue": "ML_sn85026241_18700414e1",
+   "file": "r4.jpg",
+   "sec": 316.9,
+   "in_tok": 1990,
+   "out_tok": 1366
+  },
+  {
+   "issue": "ML_sn85026241_18700414e1",
+   "file": "r5.jpg",
+   "sec": 2.0,
+   "in_tok": 844,
+   "out_tok": 2
+  },
+  {
+   "issue": "ML_sn85026309_18700112e1",
+   "file": "r1.jpg",
+   "sec": 1.9,
+   "in_tok": 630,
+   "out_tok": 2
+  },
+  {
+   "issue": "ML_sn85026309_18700112e1",
+   "file": "r2.jpg",
+   "sec": 214.7,
+   "in_tok": 1603,
+   "out_tok": 832
+  },
+  {
+   "issue": "ML_sn85038115_18700412e1",
+   "file": "r1.jpg",
+   "sec": 230.8,
+   "in_tok": 2374,
+   "out_tok": 1013
+  },
+  {
+   "issue": "ML_sn85038115_18700412e1",
+   "file": "r2.jpg",
+   "sec": 2.5,
+   "in_tok": 1361,
+   "out_tok": 2
+  },
+  {
+   "issue": "ML_sn85038121_18700120e1",
+   "file": "r1.jpg",
+   "sec": 2.0,
+   "in_tok": 854,
+   "out_tok": 2
+  },
+  {
+   "issue": "ML_sn85038121_18700120e1",
+   "file": "r2.jpg",
+   "sec": 152.0,
+   "in_tok": 1666,
+   "out_tok": 576
+  },
+  {
+   "issue": "ML_sn85038121_18700421e1",
+   "file": "r1.jpg",
+   "sec": 1.9,
+   "in_tok": 744,
+   "out_tok": 2
+  },
+  {
+   "issue": "ML_sn85038222_18700113e1",
+   "file": "r1.jpg",
+   "sec": 2.1,
+   "in_tok": 923,
+   "out_tok": 2
+  },
+  {
+   "issue": "ML_sn85038222_18700113e1",
+   "file": "r2.jpg",
+   "sec": 108.8,
+   "in_tok": 1077,
+   "out_tok": 368
+  },
+  {
+   "issue": "ML_sn85038229_18700114e1",
+   "file": "r1.jpg",
+   "sec": 248.4,
+   "in_tok": 2818,
+   "out_tok": 1279
+  },
+  {
+   "issue": "ML_sn85038229_18700114e1",
+   "file": "r2.jpg",
+   "sec": 210.4,
+   "in_tok": 1529,
+   "out_tok": 1201
+  },
+  {
+   "issue": "ML_sn85038229_18700715e1",
+   "file": "r1.jpg",
+   "sec": 189.2,
+   "in_tok": 1966,
+   "out_tok": 1089
+  },
+  {
+   "issue": "ML_sn85038229_18700715e1",
+   "file": "r2.jpg",
+   "sec": 233.7,
+   "in_tok": 2470,
+   "out_tok": 1510
+  },
+  {
+   "issue": "ML_sn86079037_18700831e1",
+   "file": "r1.jpg",
+   "sec": 1.1,
+   "in_tok": 1133,
+   "out_tok": 2
+  },
+  {
+   "issue": "ML_sn87058333_18700113e1",
+   "file": "r1.jpg",
+   "sec": 1.2,
+   "in_tok": 1288,
+   "out_tok": 2
+  },
+  {
+   "issue": "ML_sn87058333_18700113e1",
+   "file": "r2.jpg",
+   "sec": 1.1,
+   "in_tok": 1156,
+   "out_tok": 2
+  },
+  {
+   "issue": "ML_sn87058333_18700825e1",
+   "file": "r1.jpg",
+   "sec": 118.7,
+   "in_tok": 1450,
+   "out_tok": 721
+  },
+  {
+   "issue": "ML_sn87058333_18700825e1",
+   "file": "r2.jpg",
+   "sec": 0.9,
+   "in_tok": 788,
+   "out_tok": 2
+  },
+  {
+   "issue": "ML_sn87075001_18700114e1",
+   "file": "r1.jpg",
+   "sec": 157.1,
+   "in_tok": 1356,
+   "out_tok": 998
+  },
+  {
+   "issue": "ML_sn87075001_18700826e1",
+   "file": "r1.jpg",
+   "sec": 52.1,
+   "in_tok": 1089,
+   "out_tok": 317
+  },
+  {
+   "issue": "ML_sn87075001_18701230e1",
+   "file": "r1.jpg",
+   "sec": 231.4,
+   "in_tok": 2078,
+   "out_tok": 1555
+  },
+  {
+   "issue": "ML_sn87076794_18700114e1",
+   "file": "r1.jpg",
+   "sec": 78.0,
+   "in_tok": 1243,
+   "out_tok": 489
+  },
+  {
+   "issue": "ML_sn87076794_18700114e1",
+   "file": "r2.jpg",
+   "sec": 188.9,
+   "in_tok": 1914,
+   "out_tok": 1264
+  },
+  {
+   "issue": "ML_sn87076794_18700114e1",
+   "file": "r3.jpg",
+   "sec": 25.4,
+   "in_tok": 960,
+   "out_tok": 152
+  },
+  {
+   "issue": "ML_sn87076794_18700114e1",
+   "file": "r4.jpg",
+   "sec": 0.9,
+   "in_tok": 875,
+   "out_tok": 2
+  },
+  {
+   "issue": "ML_sn87076794_18700415e1",
+   "file": "r1.jpg",
+   "sec": 315.1,
+   "in_tok": 2144,
+   "out_tok": 1938
+  },
+  {
+   "issue": "ML_sn87076794_18700415e1",
+   "file": "r2.jpg",
+   "sec": 145.4,
+   "in_tok": 1865,
+   "out_tok": 979
+  },
+  {
+   "issue": "ML_sn87076794_18700415e1",
+   "file": "r3.jpg",
+   "sec": 1.1,
+   "in_tok": 1208,
+   "out_tok": 2
+  }
+ ]
+}

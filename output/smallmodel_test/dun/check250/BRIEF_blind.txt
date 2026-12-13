@@ -1,0 +1,12 @@
+Task: read single printed lines from scans of the R.G. Dun Reference Book (1905 and 1910 editions). Read-only except for the one output file. No outside services.
+
+Input: {batch} is a JSON list of {"id", "image"}. Each image shows a few printed lines of one column; the line to read is the one the red arrow at the left points at. The lines above and below are only context. An entry can wrap onto a second, indented line; then the arrow's entry includes that continuation (the ratings are at the end of the continuation).
+
+A line is: [small trade symbol] Firm name ....... Line of trade   CAPITAL   CREDIT
+- Firm name: exactly as printed, letter for letter, surname first as printed, including things like "(not inc.)" or "& Co." Do not correct spellings. Ignore the small symbol left of the name.
+- Trade: exactly as printed, abbreviations kept ("Gro", "G. S", "H'ware & Implts"); empty if none. Leave out the row of leader dots. An italic "(d)" before the ratings is not part of the trade: leave it out.
+- Capital: the capital rating printed after the trade: a letter or letters, sometimes with + ("K", "M", "AA", "C+", "B+"); empty if none is printed.
+- Credit: the credit rating at the far right: a number, often with a half ("4", "3½", "2½", "1", "A1"); empty if none is printed.
+Each image is already enlarged 2x. If a character is doubtful, zoom further with PIL (/tmp/sm/venv/bin/python) into /tmp/sm/chk/zoom/ before deciding. Decide from the print only.
+
+Output: write {out} as a JSON object: {"<id>": {"name": "...", "trade": "...", "cap": "...", "cred": "...", "confidence": "high|medium|low", "note": "<only if something is unreadable or odd>"}, ...} with every id of the batch. Reply with one line: number of lines read and number with low confidence.

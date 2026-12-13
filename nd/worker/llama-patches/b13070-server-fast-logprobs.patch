@@ -1,0 +1,262 @@
+diff --git a/tools/server/server-common.cpp b/tools/server/server-common.cpp
+index f033ce8..1b8f7ea 100644
+--- a/tools/server/server-common.cpp
++++ b/tools/server/server-common.cpp
+@@ -1964,6 +1964,214 @@ std::vector<llama_token_data> get_token_probabilities(llama_context * ctx, int i
+     return cur;
+ }
+ 
++// ---- fast token probabilities (one vectorised pass each for the maximum, the normalising sum and the top-n scan) ----
++#if defined(__SSE2__) || defined(_M_X64)
++#include <immintrin.h>
++#define ND_SSE2 1
++#endif
++#if defined(ND_SSE2) && defined(__GNUC__) && defined(__x86_64__)
++#define ND_AVX2 1
++#endif
++
++#ifdef ND_SSE2
++// exp(x) for x <= 0, four at a time (Cephes polynomial, relative error about 1e-7); x is clamped at -87
++static inline __m128 nd_exp_ps(__m128 x) {
++    x = _mm_max_ps(x, _mm_set1_ps(-87.0f));
++    const __m128i n  = _mm_cvtps_epi32(_mm_mul_ps(x, _mm_set1_ps(1.44269504088896341f)));
++    const __m128  fn = _mm_cvtepi32_ps(n);
++    __m128 r = _mm_sub_ps(x, _mm_mul_ps(fn, _mm_set1_ps(0.693359375f)));
++    r = _mm_sub_ps(r, _mm_mul_ps(fn, _mm_set1_ps(-2.12194440e-4f)));
++    __m128 y = _mm_set1_ps(1.9875691500e-4f);
++    y = _mm_add_ps(_mm_mul_ps(y, r), _mm_set1_ps(1.3981999507e-3f));
++    y = _mm_add_ps(_mm_mul_ps(y, r), _mm_set1_ps(8.3334519073e-3f));
++    y = _mm_add_ps(_mm_mul_ps(y, r), _mm_set1_ps(4.1665795894e-2f));
++    y = _mm_add_ps(_mm_mul_ps(y, r), _mm_set1_ps(1.6666665459e-1f));
++    y = _mm_add_ps(_mm_mul_ps(y, r), _mm_set1_ps(5.0000001201e-1f));
++    y = _mm_add_ps(_mm_add_ps(_mm_mul_ps(y, _mm_mul_ps(r, r)), r), _mm_set1_ps(1.0f));
++    const __m128i e = _mm_slli_epi32(_mm_add_epi32(n, _mm_set1_epi32(127)), 23);
++    return _mm_mul_ps(y, _mm_castsi128_ps(e));
++}
++#endif
++
++#ifdef ND_AVX2
++__attribute__((target("avx2")))
++static inline __m256 nd_exp_ps256(__m256 x) {
++    x = _mm256_max_ps(x, _mm256_set1_ps(-87.0f));
++    const __m256i n  = _mm256_cvtps_epi32(_mm256_mul_ps(x, _mm256_set1_ps(1.44269504088896341f)));
++    const __m256  fn = _mm256_cvtepi32_ps(n);
++    __m256 r = _mm256_sub_ps(x, _mm256_mul_ps(fn, _mm256_set1_ps(0.693359375f)));
++    r = _mm256_sub_ps(r, _mm256_mul_ps(fn, _mm256_set1_ps(-2.12194440e-4f)));
++    __m256 y = _mm256_set1_ps(1.9875691500e-4f);
++    y = _mm256_add_ps(_mm256_mul_ps(y, r), _mm256_set1_ps(1.3981999507e-3f));
++    y = _mm256_add_ps(_mm256_mul_ps(y, r), _mm256_set1_ps(8.3334519073e-3f));
++    y = _mm256_add_ps(_mm256_mul_ps(y, r), _mm256_set1_ps(4.1665795894e-2f));
++    y = _mm256_add_ps(_mm256_mul_ps(y, r), _mm256_set1_ps(1.6666665459e-1f));
++    y = _mm256_add_ps(_mm256_mul_ps(y, r), _mm256_set1_ps(5.0000001201e-1f));
++    y = _mm256_add_ps(_mm256_add_ps(_mm256_mul_ps(y, _mm256_mul_ps(r, r)), r), _mm256_set1_ps(1.0f));
++    const __m256i e = _mm256_slli_epi32(_mm256_add_epi32(n, _mm256_set1_epi32(127)), 23);
++    return _mm256_mul_ps(y, _mm256_castsi256_ps(e));
++}
++
++// maximum of the first m logits (m a multiple of 8) and the sum of exp(logit - max) over them
++__attribute__((target("avx2")))
++static void nd_max_sum_avx2(const float * logits, int m, float & max_l, double & sum) {
++    __m256 vm = _mm256_loadu_ps(logits);
++    for (int i = 8; i < m; i += 8) {
++        vm = _mm256_max_ps(vm, _mm256_loadu_ps(logits + i));
++    }
++    float t[8];
++    _mm256_storeu_ps(t, vm);
++    max_l = t[0];
++    for (int k = 1; k < 8; k++) {
++        max_l = std::max(max_l, t[k]);
++    }
++    const __m256 vmax = _mm256_set1_ps(max_l);
++    sum = 0.0;
++    for (int i = 0; i < m;) {
++        const int end = std::min(m, i + 8192); // float partial sums over short blocks, added up in double
++        __m256 acc = _mm256_setzero_ps();
++        for (; i < end; i += 8) {
++            acc = _mm256_add_ps(acc, nd_exp_ps256(_mm256_sub_ps(_mm256_loadu_ps(logits + i), vmax)));
++        }
++        _mm256_storeu_ps(t, acc);
++        for (int k = 0; k < 8; k++) {
++            sum += (double) t[k];
++        }
++    }
++}
++#endif
++
++#ifdef ND_SSE2
++static void nd_max_sum_sse2(const float * logits, int m, float & max_l, double & sum) {
++    __m128 vm = _mm_loadu_ps(logits);
++    for (int i = 4; i < m; i += 4) {
++        vm = _mm_max_ps(vm, _mm_loadu_ps(logits + i));
++    }
++    float t[4];
++    _mm_storeu_ps(t, vm);
++    max_l = std::max(std::max(t[0], t[1]), std::max(t[2], t[3]));
++    const __m128 vmax = _mm_set1_ps(max_l);
++    sum = 0.0;
++    for (int i = 0; i < m;) {
++        const int end = std::min(m, i + 4096);
++        __m128 acc = _mm_setzero_ps();
++        for (; i < end; i += 4) {
++            acc = _mm_add_ps(acc, nd_exp_ps(_mm_sub_ps(_mm_loadu_ps(logits + i), vmax)));
++        }
++        _mm_storeu_ps(t, acc);
++        sum += (double) t[0] + (double) t[1] + (double) t[2] + (double) t[3];
++    }
++}
++#endif
++
++// max_l = the largest logit; returns the sum over i of exp(logits[i] - max_l)
++static double nd_max_sum_exp(const float * logits, int n, float & max_l) {
++    int m = 0;          // elements handled by the vector code
++    double sum = 0.0;
++    float vmax = -std::numeric_limits<float>::infinity();
++#ifdef ND_SSE2
++    if (n >= 16) {
++        m = n - n % 8;
++#ifdef ND_AVX2
++        if (__builtin_cpu_supports("avx2")) {
++            nd_max_sum_avx2(logits, m, vmax, sum);
++        } else
++#endif
++        {
++            nd_max_sum_sse2(logits, m, vmax, sum);
++        }
++    }
++#endif
++    max_l = vmax;
++    for (int i = m; i < n; i++) {
++        max_l = std::max(max_l, logits[i]);
++    }
++    if (max_l != vmax) {
++        // the maximum is in the tail: rescale the vector part's sum
++        sum = m > 0 ? sum * exp((double) vmax - (double) max_l) : 0.0;
++    }
++    for (int i = m; i < n; i++) {
++        sum += exp((double) logits[i] - (double) max_l);
++    }
++    return sum;
++}
++
++std::vector<llama_token_data> get_token_probabilities_top(llama_context * ctx, int idx, size_t n_top, llama_token tok, float & tok_p) {
++    const float * logits = llama_get_logits_ith(ctx, idx);
++    const llama_token * ids = llama_get_sampled_candidates_ith(ctx, idx);
++    const int n = llama_get_sampled_logits_count_ith(ctx, idx);
++
++    std::vector<llama_token_data> top;
++    if (n <= 0) {
++        return top;
++    }
++    n_top = std::min(n_top, (size_t) n);
++
++    float max_l;
++    const double sum = nd_max_sum_exp(logits, n, max_l);
++
++    // the n_top largest logits, kept in a small sorted buffer (ties: lower index first)
++    if (n_top > 0) {
++        float worst = -std::numeric_limits<float>::infinity(); // smallest logit in a full buffer
++        top.reserve(n_top + 1);
++        const auto offer = [&](int i) {
++            const float l = logits[i];
++            if (top.size() == n_top && !(l > worst)) {
++                return;
++            }
++            size_t pos = top.size();
++            while (pos > 0 && top[pos - 1].logit < l) {
++                pos--;
++            }
++            top.insert(top.begin() + pos, llama_token_data{ids ? ids[i] : (llama_token) i, l, 0.0f});
++            if (top.size() > n_top) {
++                top.pop_back();
++            }
++            if (top.size() == n_top) {
++                worst = top.back().logit;
++            }
++        };
++        int i = 0;
++        for (; i < n && top.size() < n_top; i++) {
++            offer(i);
++        }
++#ifdef ND_SSE2
++        for (; i + 4 <= n; i += 4) {
++            // skip four at a time when none beats the smallest logit kept so far
++            if (_mm_movemask_ps(_mm_cmpgt_ps(_mm_loadu_ps(logits + i), _mm_set1_ps(worst))) == 0) {
++                continue;
++            }
++            offer(i); offer(i + 1); offer(i + 2); offer(i + 3);
++        }
++#endif
++        for (; i < n; i++) {
++            offer(i);
++        }
++        for (auto & t : top) {
++            t.p = (float) (exp((double) t.logit - (double) max_l) / sum);
++        }
++    }
++
++    // probability of the sampled token
++    int at = -1;
++    if (!ids) {
++        if (tok >= 0 && tok < n) {
++            at = tok;
++        }
++    } else {
++        for (int i = 0; i < n; i++) {
++            if (ids[i] == tok) {
++                at = i;
++                break;
++            }
++        }
++    }
++    if (at >= 0) {
++        tok_p = (float) (exp((double) logits[at] - (double) max_l) / sum);
++    }
++    return top;
++}
++
+ std::string safe_json_to_str(const json & data) {
+     return data.dump_safe();
+ }
+diff --git a/tools/server/server-common.h b/tools/server/server-common.h
+index f757960..4c5031e 100644
+--- a/tools/server/server-common.h
++++ b/tools/server/server-common.h
+@@ -604,6 +604,12 @@ struct server_metrics {
+ 
+ std::vector<llama_token_data> get_token_probabilities(llama_context * ctx, int idx, size_t n_top);
+ 
++// Same probabilities as get_token_probabilities, in one pass and without building or sorting an array of the whole
++// vocabulary: returns the n_top most likely tokens (sorted, with .p set) and sets tok_p to the probability of `tok`
++// (left untouched if `tok` is not among the candidates). On x86 the normalising sum uses a vectorised exp (AVX2 when the
++// processor has it, else SSE2) with a relative error of about 1e-7.
++std::vector<llama_token_data> get_token_probabilities_top(llama_context * ctx, int idx, size_t n_top, llama_token tok, float & tok_p);
++
+ std::string safe_json_to_str(const json & data);
+ 
+ std::string tokens_to_str(llama_context * ctx, const llama_tokens & tokens);
+diff --git a/tools/server/server-context.cpp b/tools/server/server-context.cpp
+index 78d385e..bccae3b 100644
+--- a/tools/server/server-context.cpp
++++ b/tools/server/server-context.cpp
+@@ -2292,18 +2292,9 @@ private:
+                 });
+             }
+         } else {
+-            std::vector<llama_token_data> cur = get_token_probabilities(ctx_tgt, idx, n_probs_request);
+-            const size_t max_probs = cur.size();
+-            const size_t n_probs = std::min(max_probs, n_probs_request);
+-
+-            // set probability for sampled token
+-            for (size_t i = 0; i < max_probs; i++) {
+-                // set probability for sampled token
+-                if (cur[i].id == result.tok) {
+-                    result.prob = cur[i].p;
+-                    break;
+-                }
+-            }
++            // one pass over the logits instead of an array of the whole vocabulary (see get_token_probabilities_top)
++            std::vector<llama_token_data> cur = get_token_probabilities_top(ctx_tgt, idx, n_probs_request, result.tok, result.prob);
++            const size_t n_probs = cur.size();
+ 
+             // set probability for top n_probs tokens
+             result.probs.reserve(n_probs);

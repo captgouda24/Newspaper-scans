@@ -1,0 +1,245 @@
+{
+ "why": "the strip marks a different line from the one the readings are about",
+ "items": [
+  {
+   "id": "d054",
+   "r1": {
+    "name": "Maders John",
+    "trade": "Cigars",
+    "cap": "M",
+    "cred": "3½"
+   },
+   "r2": {
+    "name": "Madera John",
+    "trade": "Cigars",
+    "cap": "M",
+    "cred": "3½"
+   },
+   "edition": "1910-01",
+   "town": "STANCERRY",
+   "w": 1880,
+   "h": 298
+  },
+  {
+   "id": "d086",
+   "r1": {
+    "name": "American Folding Rod Co.",
+    "trade": "Mfrs",
+    "cap": "D",
+    "cred": "3½"
+   },
+   "r2": {
+    "name": "American Folding Bed Co.",
+    "trade": "Mfrs",
+    "cap": "J",
+    "cred": "3½"
+   },
+   "edition": "1910-01",
+   "town": "CHICAGO",
+   "w": 1868,
+   "h": 506
+  },
+  {
+   "id": "d216",
+   "r1": {
+    "name": "Albertelli T. & Co.",
+    "trade": "Mfrs. Banana Crates",
+    "cap": "G",
+    "cred": "3"
+   },
+   "r2": {
+    "name": "Albertelli I. & Co.",
+    "trade": "Mfrs. Banana",
+    "cap": "",
+    "cred": ""
+   },
+   "edition": "1910-01",
+   "town": "CHICAGO",
+   "w": 1872,
+   "h": 482
+  },
+  {
+   "id": "d225",
+   "r1": {
+    "name": "Allis-Galphers Co.",
+    "trade": "Mfrs. & Mfg. & Matt.",
+    "cap": "M",
+    "cred": ""
+   },
+   "r2": {
+    "name": "Allis-Chalmers Co.",
+    "trade": "Mfrs Heavy Engines, Mining Mach., &c",
+    "cap": "AA",
+    "cred": "A1"
+   },
+   "edition": "1910-01",
+   "town": "CHICAGO",
+   "w": 1868,
+   "h": 370
+  },
+  {
+   "id": "d241",
+   "r1": {
+    "name": "O'Donnell Wm",
+    "trade": "West Philadelphia Odorless Excavator Co",
+    "cap": "G",
+    "cred": "3"
+   },
+   "r2": {
+    "name": "O'Donnell Wm",
+    "trade": "Horseshoer",
+    "cap": "M",
+    "cred": "4"
+   },
+   "edition": "1905-01",
+   "town": "(continued from previous task)",
+   "w": 1864,
+   "h": 410
+  }
+ ],
+ "key": {
+  "d216": {
+   "kept": 2,
+   "diff": [
+    "name",
+    "trade",
+    "cap",
+    "cred"
+   ],
+   "where": [
+    "jan1910v167p1",
+    181,
+    "L",
+    3,
+    2
+   ],
+   "opus_blind": {
+    "name": "Alber Emil A",
+    "trade": "Cigars & Confec",
+    "cap": "M",
+    "cred": "",
+    "confidence": "medium",
+    "note": "heavy bleed-through"
+   },
+   "opus_blind_match": "neither",
+   "opus_choice": "neither",
+   "opus_choice_why": "arrowed line is Alber Emil A. Cigars & Confec M",
+   "opus_choice_conf": "high",
+   "kept_before_rules": 2,
+   "rule": false
+  },
+  "d225": {
+   "kept": 2,
+   "diff": [
+    "name",
+    "trade",
+    "cap",
+    "cred"
+   ],
+   "where": [
+    "jan1910v167p1",
+    181,
+    "L",
+    4,
+    2
+   ],
+   "opus_blind": {
+    "name": "Allgaier Geo",
+    "trade": "Bakery",
+    "cap": "H",
+    "cred": "3½",
+    "confidence": "medium",
+    "note": "heavy show-through and smudging; credit could be 8½-looking but 3½ is most plausible"
+   },
+   "opus_blind_match": "neither",
+   "opus_choice": "neither",
+   "opus_choice_why": "line is Allgaier Geo Bakery H 3½",
+   "opus_choice_conf": "high",
+   "kept_before_rules": 2,
+   "rule": false
+  },
+  "d054": {
+   "kept": 1,
+   "diff": [
+    "name"
+   ],
+   "where": [
+    "jan1910v167p1",
+    601,
+    "L",
+    2,
+    2
+   ],
+   "opus_blind": {
+    "name": "Myers Jos",
+    "trade": "Fish",
+    "cap": "M",
+    "cred": "",
+    "confidence": "medium",
+    "note": "faded print"
+   },
+   "opus_blind_match": "neither",
+   "opus_choice": "neither",
+   "opus_choice_why": "arrowed line prints 'Myers Jos ... Fish M', matches neither",
+   "opus_choice_conf": "medium",
+   "kept_before_rules": 1,
+   "rule": false
+  },
+  "d086": {
+   "kept": 2,
+   "diff": [
+    "name",
+    "cap"
+   ],
+   "where": [
+    "jan1910v167p1",
+    181,
+    "L",
+    5,
+    3
+   ],
+   "opus_blind": {
+    "name": "American Linseed Co",
+    "trade": "",
+    "cap": "AAA",
+    "cred": "1",
+    "confidence": "high",
+    "note": "followed by (Branch of New York City.)"
+   },
+   "opus_blind_match": "neither",
+   "opus_choice": "neither",
+   "opus_choice_why": "arrowed line is American Linseed Co AAA1",
+   "opus_choice_conf": "high",
+   "kept_before_rules": 2,
+   "rule": false
+  },
+  "d241": {
+   "kept": 2,
+   "diff": [
+    "trade",
+    "cap",
+    "cred"
+   ],
+   "where": [
+    "jan1905v147p2",
+    280,
+    "L",
+    1,
+    1
+   ],
+   "opus_blind": {
+    "name": "O'Donnell Wm",
+    "trade": "Horseshoer",
+    "cap": "M",
+    "cred": "4",
+    "confidence": "high"
+   },
+   "opus_blind_match": "2",
+   "opus_choice": "2",
+   "opus_choice_why": "arrowed line is Horseshoer M 4",
+   "opus_choice_conf": "high",
+   "kept_before_rules": 2,
+   "rule": false
+  }
+ }
+}

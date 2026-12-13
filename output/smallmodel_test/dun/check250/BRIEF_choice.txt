@@ -1,0 +1,11 @@
+Task: decide which of two readings of a printed line matches the print, in scans of the R.G. Dun Reference Book (1905 and 1910 editions). Read-only except for the one output file. No outside services.
+
+Input: {batch} is a JSON list of {"id", "image", "reading_1", "reading_2"}. Each image shows a few printed lines of one column; the line in question is the one the red arrow at the left points at (an entry can wrap onto a second, indented line, with the ratings at the end of the continuation). Each reading has four fields: name (firm name), trade (line of trade), cap (capital rating letter, e.g. K, M, AA, C+), cred (credit rating number, e.g. 4, 3½, A1); a field is empty when the reader saw nothing there. The two readings come from two different OCR models, in random order.
+
+For each line, look at the print and decide which reading matches it exactly in all four fields: letter for letter in the name (do not prefer the more plausible spelling; follow the print), the trade as printed, and both rating codes in their own fields (a rating written inside the trade field, or shifted into the wrong field, is wrong). Ignore differences in the small symbol left of the name, in leader dots, in a trailing full stop, and "&amp;" for "&".
+- "1" or "2": that reading matches the print and the other does not.
+- "neither": both are wrong somewhere.
+- "cant": the print is too damaged to decide between them.
+Each image is already enlarged 2x. If a character is doubtful, zoom further with PIL (/tmp/sm/venv/bin/python) into /tmp/sm/chk/zoom/ before deciding.
+
+Output: write {out} as a JSON object: {"<id>": {"answer": "1|2|neither|cant", "confidence": "high|medium|low", "why": "<a few words>"}, ...} with every id of the batch. Reply with one line: counts of each answer.

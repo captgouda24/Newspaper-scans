@@ -1,0 +1,32 @@
+services:
+  nd-coordinator:
+    build: .
+    image: nd-coordinator
+    container_name: nd-coordinator
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      ND_DATA: /data
+    volumes:
+      - ./data:/data
+    networks:
+      - webserver-network
+
+  # The dashboard, the row browser and the read-only API (Bun + React). It only reads the data folder.
+  nd-web:
+    build: ../web
+    image: nd-web
+    container_name: nd-web
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      ND_DATA: /data
+      ND_COORDINATOR: "1"     # also answer the worker protocol, downloads and admin (the Python coordinator's paths)
+    volumes:
+      - ./data:/data
+    networks:
+      - webserver-network
+
+networks:
+  webserver-network:
+    external: true
