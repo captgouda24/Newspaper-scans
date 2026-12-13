@@ -1,6 +1,6 @@
 # Exact first-railroad dates for the rail-window towns (2026-12-13)
 
-Branch `claude/rail-dates` (not merged). Follows `notes/rail_event_2026-12-13.md` and `notes/rail_window.md`: the
+Branch `claude/rail-dates`, merged to main 2026-12-13 (section 6: what shipped). Follows `notes/rail_event_2026-12-13.md` and `notes/rail_window.md`: the
 event study and the queue's rail window use Atack GIS brackets (4–8 years wide in the 1870s–80s; true year inside the
 bracket ~70% of the time against Wikipedia). This note finds a source for exact opening dates (year, mostly month and
 day), pilots it on 23 window towns, and designs the full extraction.
@@ -174,6 +174,77 @@ since most window towns are named in their road's history. Revisit only if (a)+(
 - In-session alternative without the queue: this pilot's pace (~20 towns in a few hours of OCR search + page reading)
   would take a few sessions for the 221 both-sided towns.
 
+## 6. Shipped (2026-12-13)
+
+**Tasks.** `scripts/rail_dates/build_tasks.py` builds them from the IA OCR (`rail_sources.py` fetches it, paced one
+request start per second, the project's User-Agent; no HathiTrust):
+- `rail_town` (`RT_<town_key>`, prompt `work/types/rail_town.md`): one per window town; the 221 both-sided towns
+  first (tasks.csv priority 1, the rest 2). Each holds up to 8 crops (≤ 3 per page, ≤ 2 pages per edition) of Poor's
+  paragraphs where the OCR search scored the town's name (and its St./Ft./Mt. forms and GNIS variants) near an
+  opening verb, a year near the bracket and the state; names shared with other states need the state nearby;
+  officers' addresses and "Toledo, Peoria and Western"-type company names score down. Editions searched: rail_lo − 3
+  to rail_hi + 10, the 1860 History for brackets starting by 1860, the first three editions for brackets ending
+  before 1870. Towns with no candidate page get no task.
+- `rail_segment` (`RS_<ident>_n<leaf>`, `work/types/rail_segment.md`): pages of the Railroad Gazette's annual
+  construction record (issues Dec 15 – Feb, 1871–1917, found by the record's heading and its "to ... N miles" rows)
+  and Poor's construction tables, each cut into column strips ≤ 2,000 px high.
+- Images: `rail_sources/rail_town/<town_key>/NN.jpg` and `rail_sources/rail_segment/<page_key>/NN.jpg` on HF
+  `captgouda24/newspaper-ads-data` (public domain scans).
+- Railroad Gazette hOCR is unusable for crops (overlapping columns, doubled words), so town crops come from Poor's
+  only (`GAZETTE_IN_TOWNS = False`); the Gazette enters through `rail_segment`.
+- Two IA traps, both handled in `rail_sources.py`: (1) `/page/n<leaf>.jpg` uses the viewer's page numbers, which skip
+  hidden leaves, so for some items (the 1873 Poor's) it is the next page: page scans are taken from the item's
+  `_jp2.zip` by leaf order instead. (2) For about a third of the Poor's items archive.org streams `_hocr.html` without a length
+  and ignores Range: those files are fetched once (80–280 MB) and sliced.
+
+**Reading.** Claude engine only. The feeder (`scripts/markets/feeder.py`) claims rail tasks in a separate small claim
+in its claim rounds: at most `RAIL_BATCH` = 3 per claim, at most once per `RAIL_EVERY` = 600 s, only while the
+machine holds fewer than `RAIL_HELD` = 4 unread ones, never in solo mode; a type with no open work is not asked for
+again for an hour. Prepared rail tasks go to the front of the ready list, so they are read before the next market
+issue. That is "ahead of market_local" with a cap: at most ~3 tasks per 10 minutes per machine (each 2–4 minutes of
+reading), so market_local, and the Nebraska portal issues inside it, keep nearly all the reading time.
+`single_reader.py` reads a task with one Sonnet call (all crops in one message), retries once on a failed check, and
+`feeder.py finish` validates it (`rail_tasks.validate`) and submits it.
+
+**Rules added after the validation readings.** `reaches_town` (true only if the date is when the line reached this
+town): "Line of Road: Fremont to Valentine, 269 miles ... road opened in Aug., 1871" dated Valentine 1871 (it was
+1883); matching skips rows with `reaches_town: false`. And `use` in `town_rail_dates.csv`: a date after the Atack
+bracket is most often a later road whose first one is not in the crops (Alpena 1893 vs 1886, Oskaloosa 1876 vs 1864,
+Youngstown 1873 vs 1856), sometimes an Atack error (Woodsfield 1879): such rows are kept with `use = 0`, and
+`scripts/markets/rail_window.py` and `scripts/rail_event/prep.py` take only `use = 1` (exact date over the Wikipedia
+year over the Atack bracket).
+
+**Validation** (`data/rail_dates/validation.json`, readings in `validation_readings.jsonl.gz`): 121 towns with a
+Wikipedia year or a pilot date (33 window towns, 88 others), built and read like queue tasks. Of the 121, 57 had a candidate page (23 of the 33 window towns)
+(many validation towns got rail before 1869 or after 1903, outside the IA editions) and 25 got a date (12 to the
+day, 5 to the month); 17 have `use = 1`. Window towns alone: 11 of the 33 dated (7 with `use = 1`), below the pilot's 19 of
+23 by hand search: the automatic crops miss pages a person finds by following a road's name. Expect roughly a third
+to a half of the window towns dated from `rail_town`; segments add some.
+- Against the pilot (hand-read Poor's, 10 towns in common): 9 the same year; the miss is Alpena (the crops held only
+  the 1893 Alpena and Northern, not the 1886 Detroit, Bay City and Alpena). With `use = 1`: 7 of 7.
+- Against Wikipedia (17 towns): 4 the same year, 8 within one year, 10 later here. With `use = 1`: 10 towns, 3 the
+  same year, 6 within one year. The later ones are mostly first roads before 1869 (Youngstown 1856, Oskaloosa and
+  Lawrence 1864, Hearne 1868) that the post-1869 editions describe only as part of a later system; Emporia 1870 vs
+  1869 is the pilot's known case (Wikipedia names a different road).
+- So: inside Poor's coverage (first road 1869–1903) the dates match a hand reading; outside it the town's earliest
+  date found is an upper bound, which `use = 0` keeps out of the event study when Atack says the line came earlier.
+
+**What remains.**
+- Queue results: `python3 scripts/rail_dates/match_segments.py --git-ref origin/queue-state --results
+  data/rail_dates/validation_readings.jsonl.gz` rewrites `town_rail_dates.csv` and `validation.json` once the
+  tasks are read.
+- REMAINING_COUNTS
+- Towns with `rail_hi` > 1903 (81 window towns) and the missing editions (1868, 1870–72, 1875, 1879, 1883, 1886,
+  1888, 1890, 1904–24) need HathiTrust (a dataset request: its site answers scripts with a Cloudflare challenge) or the
+  Railroad Gazette records alone.
+- Big-system towns (McCook, Billings, Cadiz, Charles Town) are not named in their road's history: only segments can
+  date them.
+- Railroad Gazette town crops stay off until a column-aware OCR of the Gazette exists.
+- The Gazette's annual construction record was found (by its heading and its "X to Y ... N miles" rows) only for
+  1872–1886 (46 pages) plus 6 Poor's table pages (1885, 1899, 1903 editions): 52 `rail_segment` tasks, not the ~300
+  planned. The 1887–1916 issues are on IA (11–14 a year, Dec 15 – Feb) but no page carries the record's heading in
+  their OCR; finding it there (another title, a supplement, or the Railway Age's yearly table) is open.
+
 ## Files
 
 - `data/rail_dates/pilot_poors.csv`: the 23 pilot towns (dates, quotes, edition, IA identifier, page leaf, HF image).
@@ -181,3 +252,6 @@ since most window towns are named in their road's history. Revisit only if (a)+(
 - `data/rail_dates/poors_editions.csv`: every Poor's edition on HathiTrust (87) and IA (26) with identifiers and access.
 - `scripts/rail_dates/poors_search.py`: fetch IA OCR, search towns / regex, download page images.
 - HF `captgouda24/newspaper-ads-data` `rail_sources/poors/`: 20 page images read for the pilot (public domain).
+- `scripts/rail_dates/rail_sources.py`, `build_tasks.py`, `rail_tasks.py`, `match_segments.py`: fetch, task build,
+  prompt + validator, matching. Tests: `scripts/tests/test_rail_tasks.py`.
+- `data/rail_dates/town_rail_dates.csv`, `validation.json`, `validation_readings.jsonl.gz`: section 6.

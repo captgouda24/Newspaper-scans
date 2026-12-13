@@ -286,6 +286,14 @@ def town_order(rows):
     return sorted(rows, key=lambda r: (r["both_sided"] != "1", int(r["rail_hi"]) - int(r["rail_lo"]), r["town_key"]))
 
 
+def write_json(path, obj):
+    """atomic: a reader (the queue step, a second build) never sees half a file"""
+    part = f"{path}.part{os.getpid()}"
+    with open(part, "w", encoding="utf-8") as fh:
+        json.dump(obj, fh, indent=1, ensure_ascii=False)
+    os.replace(part, path)
+
+
 def town_tid(key):
     return "RT_" + re.sub(r"[^A-Za-z0-9_]", "", key)
 
@@ -336,7 +344,7 @@ def one_town(a, out, cache, variants, gaz, rec, total, n, t):
              "rail_hi": int(t["rail_hi"]), "both_sided": t["both_sided"] == "1",
              "hf_repo": HF_REPO, "hf_dir": f"{HF_PREFIX}/rail_town/{t['town_key']}",
              "candidates": len(cands), "crops": crops}
-        json.dump(P, open(pf, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
+        write_json(pf, P)
         print(f"[{n}/{total}] {tid}: {len(cands)} candidate pages, {len(crops)} crops", flush=True)
 
 
@@ -426,7 +434,7 @@ def cmd_segments(a):
              "source": r["source"], "label": label, "record_year": r["year"], "ia_identifier": r["ident"],
              "leaf": r["leaf"], "page_url": f"https://archive.org/details/{r['ident']}/page/n{r['leaf']}",
              "ocr_rows": r["rows"], "hf_repo": HF_REPO, "hf_dir": f"{HF_PREFIX}/rail_segment/{key}", "crops": pieces}
-        json.dump(P, open(pf, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
+        write_json(pf, P)
         print(f"[{n}/{len(recs)}] {tid}: {len(pieces)} pieces", flush=True)
 
 
@@ -460,6 +468,8 @@ def cmd_queue(a):
         P = json.load(open(pf, encoding="utf-8"))
         if P["type"] not in a.kind.split(",") or P["task_id"] in have or not P.get("crops"):
             continue
+        if P["type"] == "rail_town" and a.only != "all" and bool(P.get("both_sided")) != (a.only == "both"):
+            continue
         dst = wt / "tasks" / "params" / f"{P['task_id']}.json"
         dst.parent.mkdir(parents=True, exist_ok=True)
         dst.write_text(json.dumps(P, indent=1, ensure_ascii=False), encoding="utf-8")
@@ -484,6 +494,7 @@ def main():
     s.add_argument("--force", action="store_true")
     g = sp.add_parser("stage"); g.add_argument("out"); g.add_argument("--kind", default="rail_town")
     q = sp.add_parser("queue"); q.add_argument("out"); q.add_argument("worktree"); q.add_argument("--kind", default="rail_town")
+    q.add_argument("--only", choices=["both", "rest", "all"], default="all", help="rail_town: both-sided towns, the others, or all")
     a = ap.parse_args()
     {"towns": cmd_towns, "segments": cmd_segments, "stage": cmd_stage, "queue": cmd_queue}[a.cmd](a)
 
