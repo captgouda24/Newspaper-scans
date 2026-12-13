@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn93060116_18750617e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3350,
+   "ocr_real_words": 0.816,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.827,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "de",
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mohi:batch_mohi_archie_ver01:data:sn93060116:00280779866:1875061701:0173"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3637,
+   "ocr_real_words": 0.834,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.847,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "de",
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mohi:batch_mohi_archie_ver01:data:sn93060116:00280779866:1875061701:0174"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4025,
+   "ocr_real_words": 0.761,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.75,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "de",
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mohi:batch_mohi_archie_ver01:data:sn93060116:00280779866:1875061701:0175"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2767,
+   "ocr_real_words": 0.738,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.27,
+   "ocr_q": 0.758,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "de",
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mohi:batch_mohi_archie_ver01:data:sn93060116:00280779866:1875061701:0176"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn93060116_18750617_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.0,
+    0.0,
+    0.56,
+    0.56
+   ],
+   "ocr_hint": "haiku screen: r1c1",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  3
+ ],
+ "source": "bulk OCR",
+ "keyword_screen": {
+  "skipped": "foreign-language paper",
+  "ocr_regions": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.00612,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": true
+ }
+}
