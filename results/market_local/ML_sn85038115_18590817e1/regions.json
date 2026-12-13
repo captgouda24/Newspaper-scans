@@ -1,0 +1,102 @@
+{
+ "issue": "ML_sn85038115_18590817e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6417,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.908,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6753,
+   "ocr_real_words": 0.841,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.825,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6841,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7106,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.114,
+   "ocr_q": 0.91,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18590817_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.166,
+    0.034,
+    0.309,
+    0.197
+   ],
+   "ocr_hint": "Corrected weekly by Sinclair St Baker.\nFlour per barrel, 6,50 Molasses per gal\nWheat per bush- lon... 70\ntl, 1,00 Rio Coffee per lb, 15\nOats per bushel, 40 Java",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00314,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 2,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

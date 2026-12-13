@@ -1,0 +1,102 @@
+{
+ "issue": "ML_sn85038184_18620516e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8440,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.852,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8189,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.857,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7298,
+   "ocr_real_words": 0.837,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.803,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10109,
+   "ocr_real_words": 0.841,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.821,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038184_18620516_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.279,
+    0.023,
+    0.411,
+    0.172
+   ],
+   "ocr_hint": "Corrected Weekly bu Grant 4\" Co., Millers, and\nWheat (White) $1 bush.\nWheat (Red) 90c 1 bash.\nFamily Flour $5.25 $T bbl.\nF.xtra 5.00 \"& bbl.\nSuperfine 4.50 \"\nCo",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00306,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
