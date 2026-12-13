@@ -1,0 +1,94 @@
+{
+ "issue": "ML_unlsn84022825_18740416e1",
+ "pages": [
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6434,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.864,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth03_ver01%2Fdata%2Fsn84022825%2F00000000008%2F1874041601%2F0085.jp2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6610,
+   "ocr_real_words": 0.869,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.839,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth03_ver01%2Fdata%2Fsn84022825%2F00000000008%2F1874041601%2F0088.jp2"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "unlsn84022825_18740416_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.736,
+    0.185,
+    0.924,
+    0.354
+   ],
+   "ocr_hint": "Highest prices paid for rarmer's Produce.\nlLATrsMotx:i, Count v,\nI-ly. Neb.\nJ. PEPPEHHEittt, '\nHit re-o;te:vd his\nCigar Manufactory\nIn I'lattsmouili e:u-e more,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "unl",
+  "host": "nebnewspapers.unl.edu",
+  "title_id": "unlsn84022825",
+  "source_title_id": "sn84022825",
+  "source_title": "Nebraska herald",
+  "town": "Plattsmouth",
+  "state": "Nebraska",
+  "source_issue": "ML_sn84022825_18740416e1",
+  "source_shard": "s20261212-035103_00000",
+  "pages": [
+   2
+  ],
+  "page_urls": {
+   "2": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth03_ver01%2Fdata%2Fsn84022825%2F00000000008%2F1874041601%2F0085.jp2/full/pct:75/0/default.jpg"
+  }
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "unlsn84022825_18740416_e1_s02",
+    "box": [
+     0.505,
+     0.108,
+     0.636,
+     0.266
+    ],
+    "ocr_hint": "LATEST NEW YORK MARKETS.\nMoney 3Ht4 per cent\nUokl ?l n\nLATEST CHICAGO MARKETS.\nFlour\nWheat....\nCom\nOats\nRye\nr.arley....\n1 loirs\nCattle\nNebraska Intelligence Age",
+    "distant_cities": [
+     "chicago",
+     "new york"
+    ]
+   }
+  ]
+ }
+}

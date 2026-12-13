@@ -1,0 +1,108 @@
+{
+ "issue": "ML_unlsn84022825_18780411e1",
+ "pages": [
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 5918,
+   "ocr_real_words": 0.861,
+   "ocr_clean": 0.932,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.819,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2Fsn84022825%2F00000000009%2F1878041101%2F0299.jp2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7986,
+   "ocr_real_words": 0.845,
+   "ocr_clean": 0.925,
+   "ocr_digits": 0.073,
+   "ocr_q": 0.798,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2Fsn84022825%2F00000000009%2F1878041101%2F0300.jp2"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "unlsn84022825_18780411_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.511,
+    0.051,
+    0.637,
+    0.239
+   ],
+   "ocr_hint": "for grain and cattle dealers. 46tf\nif 3-ou want a square meal for 23 cents\ngo to John Leach's Restaurant one\ndoor east of Fitgerald's Block. 52tf\nGeo. II. Shafe",
+   "distant_hint": false
+  },
+  {
+   "page_id": "unlsn84022825_18780411_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.73,
+    0.858,
+    0.855,
+    0.944
+   ],
+   "ocr_hint": "COUNTRY PRODUCE",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "unl",
+  "host": "nebnewspapers.unl.edu",
+  "title_id": "unlsn84022825",
+  "source_title_id": "sn84022825",
+  "source_title": "Nebraska herald",
+  "town": "Plattsmouth",
+  "state": "Nebraska",
+  "source_issue": "ML_sn84022825_18780411e1",
+  "source_shard": "s20261212-081410_00010",
+  "pages": [
+   2,
+   3
+  ],
+  "page_urls": {
+   "2": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2Fsn84022825%2F00000000009%2F1878041101%2F0299.jp2/full/pct:75/0/default.jpg",
+   "3": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2Fsn84022825%2F00000000009%2F1878041101%2F0300.jp2/full/pct:75/0/default.jpg"
+  }
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "unlsn84022825_18780411_e1_s02",
+    "box": [
+     0.392,
+     0.025,
+     0.52,
+     0.231
+    ],
+    "ocr_hint": "Wheat, Xo. 2\n\" rejected\nCorn, fliellftl. (dcw) ... .KXS23\nCorn, ear l.V17\nOats IS' 17 latest new yoi:k markets\nMoney,\nGold,... 101'a\nLATEST CHICAGO MARKETS.\nFlo",
+    "distant_cities": [
+     "chicago",
+     "new york"
+    ]
+   }
+  ]
+ }
+}
