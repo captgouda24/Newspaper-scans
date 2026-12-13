@@ -134,6 +134,9 @@ finished issue again, whatever else moves.
   in two days). Set the repository variable QUEUE_COMPACT_CHAIN=0, or disable the workflow, to stop it. On an owner
   machine instead: `QUEUE_WORKTREE=~/queue-compact python3 scripts/queue_compact.py --apply` every hour. Use a
   folder of its own, so it doesn't hold the reading run's queue lock.
+  From 2026-12-10 to 12-13 the keepalive was skipped in every run: its condition `vars.QUEUE_COMPACT_CHAIN != '0'`
+  is false while the variable is unset (null and '0' both compare as the number 0). It now reads
+  `format('{0}', vars.QUEUE_COMPACT_CHAIN) != '0'`; scripts/tests/test_queue_compact_keepalive.py checks it.
 - **Readers.** scripts/queue_view.py (QPath) reads through to the archive, in full and in sparse folders. A path
   that is neither a file nor (sparse) in git's index, but is archived, exists, reads, globs and lists as before.
   - A live file always wins.
