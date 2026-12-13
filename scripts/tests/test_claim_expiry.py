@@ -1,4 +1,5 @@
-"""Tests of claim expiry and the per-person claim cap (owner, 2026-12-11: "I agree with those two changes"):
+"""Tests of claim expiry and the claim cap (owner, 2026-12-11: "I agree with those two changes"; per machine and
+person since 2026-12-13: test_claim_cap_machines.py):
 queue.py claim_state (12 h for a claim never heartbeated, 48 h after a heartbeat), claim_cap / capped_batch /
 open_claims_of, cmd_heartbeat; feeder.py hb_due / heartbeat_round / note_claimed. Fake worktree, no network.
 
@@ -19,6 +20,8 @@ from types import SimpleNamespace
 
 ROOT = Path(__file__).resolve().parents[2]
 os.environ["QUEUE_NO_LIMITS"] = "1"
+# CLAIM CAP hits (queue.note_cap_hit) go to a scratch file, not this checkout's work/claim_cap_hits.json
+os.environ["QUEUE_CAP_HITS_FILE"] = os.path.join(tempfile.mkdtemp(), "cap_hits.json")
 
 
 def load_queue(wt):

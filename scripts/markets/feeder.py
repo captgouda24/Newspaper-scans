@@ -1545,7 +1545,8 @@ def claim_tasks(who, d, chunk):
     # such machines claimed them and released every one at once ("prelocate failed", 2026-12-12)
     npo = () if portal_ok(d) else ("--no-portal",)
     st = load(d) or {}
-    lanes = lanes_width(d) or st.get("width")          # the queue caps open claims at max(50, 4 x lanes)
+    lanes = lanes_width(d) or st.get("width")          # the queue caps this machine's open claims at max(50, 4 x lanes)
+    # (and the person's at the sum of their active machines' caps: queue.py capped_batch, person_cap)
     if lanes and not st.get("solo"):
         # room in that cap for the read-ahead (read_ahead: the pre-locate pool, not only 2 x lanes) and as much again
         # being read or waiting to be submitted

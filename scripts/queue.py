@@ -61,8 +61,12 @@ BRANCH = "queue-state"
 STALE_HOURS = 48            # a claim whose heartbeat (checkpoint, resume, `heartbeat`) is older than this can be taken again
 STALE_UNWORKED_HOURS = 12   # ... and a claim never heartbeated, this long after it was claimed (owner, 2026-12-11: feeder
 # claims of a machine that lost its state sat blocked for 48 h; feeders now heartbeat what they prepare and read)
-CLAIM_CAP_DEFAULT = 200     # open market_local claims one person may hold (claim --lanes N: max(CLAIM_CAP_MIN, 4 N))
+CLAIM_CAP_DEFAULT = 200     # open market_local claims one MACHINE may hold (claim --lanes N: max(CLAIM_CAP_MIN, 4 N))
 CLAIM_CAP_MIN = 50
+# ... and one PERSON: the sum of the caps of their machines active in the last CLAIM_ACTIVE_MIN minutes, at most
+# CLAIM_CAP_PERSON_MAX (capped_batch; 2026-12-13: a person's 4 small-lane machines shared one machine's ~60)
+CLAIM_CAP_PERSON_MAX = int(os.environ.get("QUEUE_CLAIM_CAP_PERSON", "256"))
+CLAIM_ACTIVE_MIN = float(os.environ.get("QUEUE_CLAIM_ACTIVE_MIN", "30"))
 ROOT = Path(__file__).resolve().parent.parent
 def _writable(d):
     try:
@@ -1897,40 +1901,129 @@ def claim_state(c):
 
 
 def claim_cap(a):
-    """The most open market_local claims one person may hold (claim --lanes N: max(CLAIM_CAP_MIN, 4 N), else
-    CLAIM_CAP_DEFAULT; QUEUE_CLAIM_CAP overrides). Owner, 2026-12-11: one person held 7,000+ open claims."""
+    """The most open market_local claims one MACHINE may hold (claim --lanes N: max(CLAIM_CAP_MIN, 4 N), else
+    CLAIM_CAP_DEFAULT; QUEUE_CLAIM_CAP overrides). Owner, 2026-12-11: one person held 7,000+ open claims.
+    The person's own limit (person_cap) is the sum of this over their active machines."""
     if os.environ.get("QUEUE_CLAIM_CAP"):
         return int(os.environ["QUEUE_CLAIM_CAP"])
     lanes = getattr(a, "lanes", None)
     return max(CLAIM_CAP_MIN, 4 * int(lanes)) if lanes else CLAIM_CAP_DEFAULT
 
 
+def claim_machine(c):
+    """The machine a claim record belongs to: its "machine" (machine_id(), recorded by claim and heartbeat since
+    2026-12-13), else, for older records, "s:<session>" (one pseudo-machine per session id)."""
+    return c.get("machine") or "s:" + str(c.get("session") or "unknown")
+
+
+def open_claims_by_machine(who, type_="market_local"):
+    """{machine: {"n": open claims, "last": latest claim or heartbeat (datetime), "cap": the cap it claimed with}}
+    of this person's open (not finished, not stale) claims of this type."""
+    ps = [p for p in (WT / "claims").glob("*.json") if not (WT / "done" / p.name).exists()] \
+        if (WT / "claims").is_dir() else []
+    out = {}
+    for c in read_jsons(ps):
+        if not (isinstance(c, dict) and c.get("type") == type_ and slug(c.get("who", "")) == slug(who)):
+            continue
+        try:
+            if claim_state(c) != "claimed":
+                continue
+            t = max(dt.datetime.fromisoformat(x) for x in (c.get("claimed_at"), c.get("heartbeat")) if x)
+        except (KeyError, ValueError, TypeError):
+            continue
+        m = out.setdefault(claim_machine(c), {"n": 0, "last": t, "cap": 0})
+        m["n"] += 1
+        m["last"] = max(m["last"], t)
+        try:
+            m["cap"] = max(m["cap"], int(c.get("cap") or 0))
+        except (TypeError, ValueError):
+            pass
+    return out
+
+
+def person_cap(own_cap, by_machine, me):
+    """The person's cap: this machine's own cap plus that of each other machine of theirs that claimed or heartbeated
+    in the last CLAIM_ACTIVE_MIN minutes (its recorded cap, else CLAIM_CAP_MIN), at most CLAIM_CAP_PERSON_MAX.
+    Claims of machines gone quiet (a lost state, a stopped feeder) still count against it: that is the hoarding the
+    cap is for (2026-12-11). A person with one machine gets exactly the machine's cap, as before 2026-12-13."""
+    cut = now() - dt.timedelta(minutes=CLAIM_ACTIVE_MIN)
+    others = sum(x["cap"] or CLAIM_CAP_MIN for m, x in by_machine.items() if m != me and x["last"] >= cut)
+    return min(CLAIM_CAP_PERSON_MAX, own_cap + others)
+
+
 def capped_batch(a, n):
-    """claim: n cut to what the person's open-claim cap (claim_cap) leaves, for market_local; 0 (with a CLAIM CAP line
-    and an empty task list printed) when the cap is reached."""
+    """claim: n cut to what the open-claim caps leave, for market_local: this machine's (claim_cap; its own open
+    claims) and the person's (person_cap; all their open claims). 0 (with a CLAIM CAP line and an empty task list
+    printed, and the hit counted for the next done record: note_cap_hit) when either is reached.
+    Before 2026-12-13 one machine's cap was the PERSON's: a volunteer's four x6/x10 machines shared ~60 open claims
+    (~15 each) while each feeder's read-ahead wants 30-34, starving the small-lane machines."""
     if a.type != "market_local" or getattr(a, "pilot", False):
         return n
-    cap, held = claim_cap(a), open_claims_of(a.who)
-    if held >= cap:
-        print(f"CLAIM CAP: {a.who} already holds {held} open market_local claims (cap {cap}); finish or release some "
-              f"first (claims never worked on expire after {STALE_UNWORKED_HOURS} hours)")
-        print(json.dumps({"tasks": [], "n": 0, "cap": cap, "held": held}))
+    me, cap = machine_id(), claim_cap(a)
+    by = open_claims_by_machine(a.who)
+    mine, held = by.get(me, {}).get("n", 0), sum(x["n"] for x in by.values())
+    pcap = person_cap(cap, by, me)
+    a.claim_cap_m = cap                 # recorded in the claim records ("cap"): other machines' person_cap reads it
+    if mine >= cap or held >= pcap:
+        what = (f"this machine holds {mine} open market_local claims (machine cap {cap})" if mine >= cap else
+                f"{a.who} holds {held} open market_local claims on {len(by)} machine(s) (person cap {pcap})")
+        print(f"CLAIM CAP: {what}; finish or release some first (claims never worked on expire after "
+              f"{STALE_UNWORKED_HOURS} hours)")
+        print(json.dumps({"tasks": [], "n": 0, "cap": cap, "held": mine, "person_cap": pcap, "person_held": held}))
+        note_cap_hit("machine" if mine >= cap else "person", cap, mine, pcap, held)
         return 0
-    return min(n, cap - held)
+    return min(n, cap - mine, pcap - held)
+
+
+# CLAIM CAP hits are counted on the machine (CAP_HITS_FILE, no commit of their own) and recorded with its next
+# finished task: done record field "claim_cap" {"hits", "since", "last", "scope", "cap", "held", "person_cap",
+# "person_held"}; status.json activity people[].claim_cap_hits_24h sums them (2026-12-13: hits were only in each
+# machine's feeder log).
+CAP_HITS_FILE = Path(os.environ.get("QUEUE_CAP_HITS_FILE") or ROOT / "work" / "claim_cap_hits.json")
+
+
+def note_cap_hit(scope, cap, held, pcap, pheld):
+    try:
+        h = json.loads(CAP_HITS_FILE.read_text(encoding="utf-8")) if CAP_HITS_FILE.exists() else {}
+    except (OSError, ValueError):
+        h = {}
+    t = now().isoformat()
+    h = {"hits": int(h.get("hits") or 0) + 1, "since": h.get("since") or t, "last": t, "scope": scope, "cap": cap,
+         "held": held, "person_cap": pcap, "person_held": pheld}
+    try:
+        CAP_HITS_FILE.parent.mkdir(parents=True, exist_ok=True)
+        CAP_HITS_FILE.write_text(json.dumps(h), encoding="utf-8")
+    except OSError:
+        pass
+
+
+def pending_cap_hits():
+    """The CLAIM CAP hits not yet recorded in a done record (note_cap_hit), or None."""
+    try:
+        h = json.loads(CAP_HITS_FILE.read_text(encoding="utf-8"))
+        return h if isinstance(h, dict) and int(h.get("hits") or 0) > 0 else None
+    except (OSError, ValueError, TypeError):
+        return None
+
+
+def clear_cap_hits(h):
+    """After the done record holding h was pushed: keep only hits counted since (a claim in another lane)."""
+    if not h:
+        return
+    cur = pending_cap_hits()
+    try:
+        if not cur or int(cur["hits"]) <= int(h["hits"]):
+            CAP_HITS_FILE.unlink()
+        else:
+            CAP_HITS_FILE.write_text(json.dumps({**cur, "hits": int(cur["hits"]) - int(h["hits"]),
+                                                 "since": h.get("last") or cur.get("since")}), encoding="utf-8")
+    except (OSError, ValueError, KeyError):
+        pass
 
 
 def open_claims_of(who, type_="market_local"):
     """How many open (not finished, not stale) claims of this type this person holds."""
-    ps = [p for p in (WT / "claims").glob("*.json") if not (WT / "done" / p.name).exists()] \
-        if (WT / "claims").is_dir() else []
-    n = 0
-    for c in read_jsons(ps):
-        if isinstance(c, dict) and c.get("type") == type_ and slug(c.get("who", "")) == slug(who):
-            try:
-                n += claim_state(c) == "claimed"
-            except (KeyError, ValueError):
-                pass
-    return n
+    return sum(x["n"] for x in open_claims_by_machine(who, type_).values())
 
 
 def _age_h(ts):
@@ -2608,7 +2701,11 @@ def activity(done, claims, states, by_type, local):
                        "open": len(x["open"]), "open_by_type": dict(open_by), "oldest_claim": min((c.get("claimed_at", "") for c in x["open"]), default=""),
                        "last": last.isoformat() if last else "", "done_1h": d1, "done_24h": d24, "done_7d": len(recent),
                        "hours_7d": round(hrs, 2), "per_hour_7d": round(len(recent) / hrs, 1) if hrs > 0.05 else None,
-                       "machines_7d": len({machine_of(d) for _, _, _, d in recent})})
+                       "machines_7d": len({machine_of(d) for _, _, _, d in recent}),
+                       # CLAIM CAP hits recorded with the finished tasks of the last 24 h (capped_batch, note_cap_hit)
+                       "claim_cap_hits_24h": sum(int((d.get("claim_cap") or {}).get("hits") or 0)
+                                                 for _, b, _, d in x["done"] if b and b >= day),
+                       "open_machines": len({claim_machine(c) for c in x["open"]})})
         # per type: session time per machine (a machine rarely works two types at once)
         for ty in {ty for _, _, ty, _ in recent}:
             r = [(a, b, machine_of(d)) for a, b, tt, d in recent if tt == ty]
@@ -3281,6 +3378,39 @@ def portal_later(open_, sources):
             and b.get(t["task_id"], (0, ()))[0] >= PORTAL_BOUNCE_MAX}
 
 
+# Papers read strictly last (owner, 2026-12-13): the UNL student papers of the portal source (Hesperian student, The
+# Nebraskan, The daily Nebraskan; .github/scripts/portal_titles_fix.py STUDENT_LCCNS moves their rows to the end of
+# index_markets_portal). Their place in the index was not enough: a batch claim picks at random from a 2,000-wide
+# window of the queue's front, and with fewer than 2,000 portal issues left the window reached them (live queue,
+# 2026-12-13: 39% of their issues claimed vs 74% of the other portal issues). hold_last keeps them out of every claim
+# (candidates and released open tasks) while any other portal or preferred (--prefer) work is in the pool. A source
+# may name more such papers: "last_lccns": [...].
+HOLD_LAST_LCCNS = frozenset({"unlsn96080316", "unlsn96080313", "unlsn96080312"})
+
+
+def _lccn_of(tid):
+    """The paper of a task id (<PREFIX>_<lccn>_<date>e<ed>[_pNN][_R...])."""
+    p = tid.split("_")
+    return p[1] if len(p) > 2 else ""
+
+
+def hold_last(pool, sources):
+    """The claim pool (_claim_pool, claim_one) without the tasks of HOLD_LAST_LCCNS (and the sources' "last_lccns")
+    while any other portal task or preferred candidate is in it (deprioritised "later" ones aside); the whole pool
+    once none is left."""
+    last = set(HOLD_LAST_LCCNS).union(*(s.get("last_lccns") or () for _, s in sources))
+    tid = lambda x: x[1]["task_id"] if x[1] else x[2][2][0]
+    held = [x for x in pool if _lccn_of(tid(x)) in last]
+    if not held:
+        return pool
+    portal = {n for n, s in sources if s.get("portal")}
+    rest = [x for x in pool if _lccn_of(tid(x)) not in last]
+    if any(x[0][0] < LATER_PRIORITY - 100 and ((x[1].get("source") if x[1] else x[2][0]) in portal
+                                               or (x[2] is not None and x[0][3] < 0)) for x in rest):
+        return rest
+    return pool
+
+
 def _claim_pool(a, n, wide):
     """Every candidate a batch claim may pick from, sorted: open tasks, then each source's first `wide` candidates."""
     tasks = [t for t in load_tasks() if (not a.type or t["type"] == a.type)]
@@ -3316,6 +3446,7 @@ def _claim_pool(a, n, wide):
                          c[0] in _LATER), None, (name, src, c))
              for i, (name, src, c, p) in enumerate(cands)]
     pool.sort(key=lambda x: x[0])
+    pool = hold_last(pool, sources)     # the student papers only once no other portal or preferred work is left
     # deprioritised tasks (a decade whose sample and runs showed no local market) only once fewer than n open ones
     # are left: the batch picks spread over a window of the pool, which must not reach them while open work remains
     if sum(1 for x in pool if x[0][0] < LATER_PRIORITY - 100) >= n:
@@ -3374,6 +3505,12 @@ def _claim_picks(pool, n, window=None, share=None, take=None):
     return sorted(first + _front_sample(pw, kp) + _front_sample(rest, kr), key=lambda x: x[0])
 
 
+def claim_where(a):
+    """The claiming machine (machine_id) and its cap (claim_cap) for a claim record: open_claims_by_machine counts
+    claims per machine, and person_cap adds up the caps of a person's active machines (2026-12-13)."""
+    return {"machine": machine_id(), "cap": getattr(a, "claim_cap_m", None) or claim_cap(a)}
+
+
 def claim_many(a, n):
     """Claim up to n tasks in ONE commit and push (claiming one at a time costs a push, about 5 s, per task).
     Returns the claimed task dicts, possibly fewer than n; [] when nothing is open."""
@@ -3405,7 +3542,8 @@ def claim_many(a, n):
             if f.exists():
                 f.unlink()
             f.write_text(json.dumps({"task_id": tid, "type": t["type"], "who": a.who, "claimed_at": now().isoformat(),
-                                     "session": session_id(), "main_commit": main_commit()}, indent=1))
+                                     "session": session_id(), "main_commit": main_commit(), **claim_where(a)},
+                                    indent=1))
             recs.append((t, tid))
         if not getattr(a, "no_status", False):      # --no-status: the feeder's own `status` loop keeps it fresh
             write_status(max_age=ACTION_STATUS_EVERY)
@@ -3472,6 +3610,7 @@ def claim_one(a, quiet_empty=False):
         pool += [(_later_key((int(src.get("priority", 5)), 1, "", i), c[0] in _LATER), None, (name, src, c))
                  for i, (name, src, c) in enumerate(cands)]
         pool.sort(key=lambda x: x[0])
+        pool = hold_last(pool, sources)
         top = [x for x in pool if x[0][0] <= -2]
         now_ = [x for x in pool if x[0][0] < LATER_PRIORITY - 100] or pool   # deprioritised only when nothing else
         _, t, cand = top[0] if top else random.choice(now_[:20])  # spread simultaneous claimers over different tasks
@@ -3484,7 +3623,7 @@ def claim_one(a, quiet_empty=False):
             (WT / "claims" / f"{tid}.json").unlink()
             sh("git", "commit", "--quiet", "-am", f"queue: drop stale claim {tid}" + TRAILER)
         rec = {"task_id": tid, "type": t["type"], "who": a.who, "claimed_at": now().isoformat(),
-               "session": session_id(), "main_commit": main_commit()}
+               "session": session_id(), "main_commit": main_commit(), **claim_where(a)}
         (WT / "claims" / f"{tid}.json").write_text(json.dumps(rec, indent=1))
         if not getattr(a, "no_status", False):
             write_status(max_age=ACTION_STATUS_EVERY)
@@ -3559,6 +3698,9 @@ def cmd_done(a):
            "items": a.items,
            "tokens": a.tokens, "notes": a.notes,
            "limits": (other_probe(a.who) if non_claude(a.who) else None) or limits_probe()}
+    hits = pending_cap_hits()
+    if hits:
+        rec["claim_cap"] = hits     # this machine's CLAIM CAP hits since its last finished task (note_cap_hit)
     (WT / "done").mkdir(exist_ok=True)
     (WT / "done" / f"{a.id}.json").write_text(json.dumps(rec, indent=1))
     paths = done_paths(a.id, c["type"]) + trial_check(a.id, c["type"], a.who)
@@ -3571,6 +3713,7 @@ def cmd_done(a):
         (WT / "done" / f"{a.id}.json").write_text(json.dumps(rec, indent=1))
         if not push_change(done_paths(a.id, c["type"]), f"queue: {a.who} finished {a.id}"):
             sys.exit("Push failed twice; results are still in your local directory. Retry `done` in a minute.")
+    clear_cap_hits(hits)
     print(f"DONE {a.id}: results pushed to branch {BRANCH} at results/{c['type']}/{a.id}")
     update_main(); owner_notice()
 
@@ -3586,6 +3729,7 @@ def cmd_done_many(a):
     cc = code_changes()
     lim = (other_probe(a.who) if non_claude(a.who) else None) or limits_probe()
     done, already, failed, paths = [], [], [], []
+    hits = pending_cap_hits()      # this machine's CLAIM CAP hits, recorded with the first record of the batch
     for e in entries:
         tid = e["id"]
         prev = read_json(WT / "done" / f"{tid}.json")
@@ -3609,6 +3753,8 @@ def cmd_done_many(a):
                "session": session_id(), "machine": machine_id(), "main_commit": main_commit(), "code_changes": cc,
                "items": int(e.get("items", 0)),
                "tokens": int(e.get("tokens", 0)), "notes": e.get("notes", ""), "limits": lim}
+        if hits and not done:
+            rec["claim_cap"] = hits
         (WT / "done").mkdir(exist_ok=True)
         (WT / "done" / f"{tid}.json").write_text(json.dumps(rec, indent=1))
         paths += done_paths(tid, c["type"]) + trial_check(tid, c["type"], a.who)
@@ -3618,6 +3764,8 @@ def cmd_done_many(a):
     if done and not push_change(paths,
                                 f"queue: {a.who} finished {len(done)} tasks"):
         sys.exit("Push failed; results are still in your local directories. Retry done-many in a minute.")
+    if done:
+        clear_cap_hits(hits)
     print(f"DONE {len(done)} tasks: " + " ".join(done))
     if already:
         print(f"ALREADY {len(already)} tasks (finished before): " + " ".join(already))
@@ -3641,6 +3789,7 @@ def cmd_heartbeat(a):
                 lost.append(tid)
                 continue
             c["heartbeat"] = now().isoformat()
+            c["machine"] = machine_id()     # the machine that holds it now (claims made before 2026-12-13 had none)
             f.write_text(json.dumps(c, indent=1))
             beat.append(tid)
         for t in lost:
@@ -3864,7 +4013,8 @@ if __name__ == "__main__":
                            help="claim no portal issues (sources marked \"portal\"): the feeder asks for this while it "
                                 "cannot read their page images from Hugging Face")
             q.add_argument("--lanes", type=int, default=None,
-                           help="the caller's lane count: caps this person's open market_local claims at max(50, 4 x lanes)")
+                           help="the caller's lane count: caps this machine's open market_local claims at max(50, 4 x lanes) "
+                                "(the person's: the sum over their active machines, at most 256)")
             q.add_argument("--unattended", action="store_true",
                            help="scheduled run: resume your own unfinished claim first; stop (exit 6) if another session of yours is active")
         if name == "done":
