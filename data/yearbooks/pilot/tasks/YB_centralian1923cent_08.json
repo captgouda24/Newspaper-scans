@@ -1,0 +1,382 @@
+{
+ "task_type": "yearbook_seniors",
+ "instructions_version": "draft-v1",
+ "task_id": "YB_centralian1923cent_08",
+ "book_id": "centralian1923cent",
+ "school": "Central High School",
+ "town": "Kansas City",
+ "state": "MO",
+ "year": "1923",
+ "source_url": "https://archive.org/details/centralian1923cent",
+ "hf_repo": "captgouda24/newspaper-ads-data",
+ "hf_tar": "yearbooks/pilot/crops/centralian1923cent.tar",
+ "prompt": "prompts/yearbooks/yearbook_senior_v1.md",
+ "schema": "prompts/yearbooks/yearbook_senior_v1.schema.json",
+ "pages": [
+  {
+   "leaf": 189,
+   "printed_page": "177",
+   "layout": "grid_side",
+   "n_faces": 3,
+   "page_image": "page/centralian1923cent_L0189.jpg"
+  },
+  {
+   "leaf": 190,
+   "printed_page": "178",
+   "layout": "row_bio",
+   "n_faces": 3,
+   "page_image": "page/centralian1923cent_L0190.jpg"
+  },
+  {
+   "leaf": 203,
+   "printed_page": "191",
+   "layout": "name_block",
+   "n_faces": 5,
+   "page_image": "page/centralian1923cent_L0203.jpg"
+  },
+  {
+   "leaf": 224,
+   "printed_page": "212",
+   "layout": "ovals_below",
+   "n_faces": 4,
+   "page_image": "page/centralian1923cent_L0224.jpg"
+  }
+ ],
+ "units": [
+  {
+   "unit_id": "centralian1923cent_L0189_U01",
+   "leaf": 189,
+   "face_number": 1,
+   "printed_page": "177",
+   "layout": "grid_side",
+   "face_bbox": [
+    1323,
+    492,
+    1462,
+    687
+   ],
+   "caption_box": [
+    781,
+    1299,
+    1158,
+    1389
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/centralian1923cent_L0189_U01.jpg",
+   "page_image": "page/centralian1923cent_L0189.jpg",
+   "ocr_hint": "BENJAMIN KRUG\n\"C\" Man"
+  },
+  {
+   "unit_id": "centralian1923cent_L0189_U02",
+   "leaf": 189,
+   "face_number": 2,
+   "printed_page": "177",
+   "layout": "grid_side",
+   "face_bbox": [
+    381,
+    1116,
+    527,
+    1317
+   ],
+   "caption_box": [
+    189,
+    575,
+    569,
+    665
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/centralian1923cent_L0189_U02.jpg",
+   "page_image": "page/centralian1923cent_L0189.jpg",
+   "ocr_hint": "LELAND FOWLER\n\"C\" Man"
+  },
+  {
+   "unit_id": "centralian1923cent_L0189_U03",
+   "leaf": 189,
+   "face_number": 3,
+   "printed_page": "177",
+   "layout": "grid_side",
+   "face_bbox": [
+    1312,
+    1817,
+    1450,
+    2028
+   ],
+   "caption_box": [
+    186,
+    2005,
+    1079,
+    2239
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/centralian1923cent_L0189_U03.jpg",
+   "page_image": "page/centralian1923cent_L0189.jpg",
+   "ocr_hint": "ROBERT BYARS\n\"C\" Man\n\"C\" man track, Age years.\n'23. 15\nHeight\n5 feet 10 inches. Weight\n165 lbs.\n\"A comer in athletics.\""
+  },
+  {
+   "unit_id": "centralian1923cent_L0190_U01",
+   "leaf": 190,
+   "face_number": 1,
+   "printed_page": "178",
+   "layout": "row_bio",
+   "face_bbox": [
+    469,
+    507,
+    597,
+    691
+   ],
+   "caption_box": [
+    885,
+    650,
+    1777,
+    926
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/centralian1923cent_L0190_U01.jpg",
+   "page_image": "page/centralian1923cent_L0190.jpg",
+   "ocr_hint": "LEWIS MANLEY\n\"C\" Man\n\"C\" man\ntrack, '23. Age 17 years.\nHeight 5 feet 11 inches.\nWeight 140 lbs.\n\"A consistent\nperformer in the pole\nvault.\""
+  },
+  {
+   "unit_id": "centralian1923cent_L0190_U02",
+   "leaf": 190,
+   "face_number": 2,
+   "printed_page": "178",
+   "layout": "row_bio",
+   "face_bbox": [
+    1423,
+    1177,
+    1562,
+    1379
+   ],
+   "caption_box": [
+    884,
+    2006,
+    1776,
+    2240
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/centralian1923cent_L0190_U02.jpg",
+   "page_image": "page/centralian1923cent_L0190.jpg",
+   "ocr_hint": "LAWRENCE THOMASON\n\"C\" Man\n\"C\" man track, Age years.\n'23. 18\nHeight 5 feet 10 inches. Weight\n135 lbs.\n\"A fine hurdler.\""
+  },
+  {
+   "unit_id": "centralian1923cent_L0190_U03",
+   "leaf": 190,
+   "face_number": 3,
+   "printed_page": "178",
+   "layout": "row_bio",
+   "face_bbox": [
+    463,
+    1851,
+    605,
+    2049
+   ],
+   "caption_box": [
+    290,
+    1347,
+    1177,
+    1578
+   ],
+   "pipeline_link": "high",
+   "unit_image": "unit/centralian1923cent_L0190_U03.jpg",
+   "page_image": "page/centralian1923cent_L0190.jpg",
+   "ocr_hint": "RUSSELL KNIGHT\n\"C\" Man\n\"C\" man\ntrack, '23. Age 17 years.\nHeight 6 feet.\nWeight 173 lbs.\n\"A\nconscientious track man.\""
+  },
+  {
+   "unit_id": "centralian1923cent_L0203_U01",
+   "leaf": 203,
+   "face_number": 1,
+   "printed_page": "191",
+   "layout": "name_block",
+   "face_bbox": [
+    1273,
+    555,
+    1348,
+    661
+   ],
+   "caption_box": null,
+   "pipeline_link": "page_level",
+   "unit_image": "unit/centralian1923cent_L0203_U01.jpg",
+   "page_image": "page/centralian1923cent_L0203.jpg",
+   "ocr_hint": null
+  },
+  {
+   "unit_id": "centralian1923cent_L0203_U02",
+   "leaf": 203,
+   "face_number": 2,
+   "printed_page": "191",
+   "layout": "name_block",
+   "face_bbox": [
+    466,
+    714,
+    687,
+    1007
+   ],
+   "caption_box": null,
+   "pipeline_link": "page_level",
+   "unit_image": "unit/centralian1923cent_L0203_U02.jpg",
+   "page_image": "page/centralian1923cent_L0203.jpg",
+   "ocr_hint": null
+  },
+  {
+   "unit_id": "centralian1923cent_L0203_U03",
+   "leaf": 203,
+   "face_number": 3,
+   "printed_page": "191",
+   "layout": "name_block",
+   "face_bbox": [
+    473,
+    1513,
+    546,
+    1614
+   ],
+   "caption_box": [
+    608,
+    2546,
+    1231,
+    2579
+   ],
+   "pipeline_link": "page_level",
+   "unit_image": "unit/centralian1923cent_L0203_U03.jpg",
+   "page_image": "page/centralian1923cent_L0203.jpg",
+   "ocr_hint": "Doris Gwynne, Sponsor Major"
+  },
+  {
+   "unit_id": "centralian1923cent_L0203_U04",
+   "leaf": 203,
+   "face_number": 4,
+   "printed_page": "191",
+   "layout": "name_block",
+   "face_bbox": [
+    877,
+    1532,
+    951,
+    1619
+   ],
+   "caption_box": [
+    833,
+    2796,
+    1030,
+    2835
+   ],
+   "pipeline_link": "page_level",
+   "unit_image": "unit/centralian1923cent_L0203_U04.jpg",
+   "page_image": "page/centralian1923cent_L0203.jpg",
+   "ocr_hint": "[ 191 ]"
+  },
+  {
+   "unit_id": "centralian1923cent_L0203_U05",
+   "leaf": 203,
+   "face_number": 5,
+   "printed_page": "191",
+   "layout": "name_block",
+   "face_bbox": [
+    1347,
+    1520,
+    1422,
+    1617
+   ],
+   "caption_box": [
+    874,
+    2547,
+    988,
+    2573
+   ],
+   "pipeline_link": "page_level",
+   "unit_image": "unit/centralian1923cent_L0203_U05.jpg",
+   "page_image": "page/centralian1923cent_L0203.jpg",
+   "ocr_hint": "Cadet"
+  },
+  {
+   "unit_id": "centralian1923cent_L0224_U01",
+   "leaf": 224,
+   "face_number": 1,
+   "printed_page": "212",
+   "layout": "ovals_below",
+   "face_bbox": [
+    495,
+    1495,
+    626,
+    1676
+   ],
+   "caption_box": [
+    425,
+    1853,
+    613,
+    1911
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/centralian1923cent_L0224_U01.jpg",
+   "page_image": "page/centralian1923cent_L0224.jpg",
+   "ocr_hint": "tranl^P"
+  },
+  {
+   "unit_id": "centralian1923cent_L0224_U02",
+   "leaf": 224,
+   "face_number": 2,
+   "printed_page": "212",
+   "layout": "ovals_below",
+   "face_bbox": [
+    849,
+    1417,
+    968,
+    1581
+   ],
+   "caption_box": [
+    655,
+    1280,
+    951,
+    1313
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/centralian1923cent_L0224_U02.jpg",
+   "page_image": "page/centralian1923cent_L0224.jpg",
+   "ocr_hint": "I -lUN'MMM1 l-t'HM^m"
+  },
+  {
+   "unit_id": "centralian1923cent_L0224_U03",
+   "leaf": 224,
+   "face_number": 3,
+   "printed_page": "212",
+   "layout": "ovals_below",
+   "face_bbox": [
+    1206,
+    1431,
+    1336,
+    1599
+   ],
+   "caption_box": [
+    814,
+    2057,
+    1363,
+    2083
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/centralian1923cent_L0224_U03.jpg",
+   "page_image": "page/centralian1923cent_L0224.jpg",
+   "ocr_hint": "OFFICERS OF CLASS OF 1924"
+  },
+  {
+   "unit_id": "centralian1923cent_L0224_U04",
+   "leaf": 224,
+   "face_number": 4,
+   "printed_page": "212",
+   "layout": "ovals_below",
+   "face_bbox": [
+    1554,
+    1468,
+    1695,
+    1658
+   ],
+   "caption_box": [
+    1462,
+    1848,
+    1780,
+    1905
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/centralian1923cent_L0224_U04.jpg",
+   "page_image": "page/centralian1923cent_L0224.jpg",
+   "ocr_hint": "Robert ItVOteW"
+  }
+ ]
+}

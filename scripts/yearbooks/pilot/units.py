@@ -170,6 +170,35 @@ def match(fboxes, ents, fh):
     return out, res, off.tolist()
 
 
+def merge_unassigned(ents, m, mh, fboxes, off, fh):
+    """Pages without detectable name lines: a write-up broken by wide gaps becomes several entries. Give every
+    unassigned entry to the face whose expected caption position (face centre + dominant offset) is nearest
+    (within 2.5 face heights) and merge it into that face's caption; entries farther away stay unassigned."""
+    if off is None:
+        return ents, m
+    fc = np.array([[(b[0] + b[2]) / 2, (b[1] + b[3]) / 2] for b in fboxes]) + np.array(off)
+    used = {j for j in m if j is not None}
+    for j in sorted(set(range(len(ents))) - used, key=lambda j: ents[j]["y0"]):
+        e = ents[j]
+        ec = np.array([(e["x0"] + e["x1"]) / 2, (e["y0"] + e["y1"]) / 2])
+        d = np.sqrt((((fc - ec) / fh) ** 2).sum(1))
+        i = int(np.argmin(d))
+        if d[i] > 2.5:
+            continue
+        if m[i] is None:
+            m[i] = j; continue
+        h = ents[m[i]]
+        h["lines"] = sorted(h["lines"] + e["lines"], key=lambda L: (round(L["cy"] / mh), L["x0"]))
+        h["x0"] = min(h["x0"], e["x0"]); h["x1"] = max(h["x1"], e["x1"])
+        h["y0"] = min(h["y0"], e["y0"]); h["y1"] = max(h["y1"], e["y1"])
+        h["box"] = [h["x0"], h["y0"], h["x1"], h["y1"]]
+        h["text"] = "\n".join(L["text"] for L in h["lines"])
+        e["merged"] = True
+    keep = [k for k, e in enumerate(ents) if not e.get("merged")]
+    remap = {k: n for n, k in enumerate(keep)}
+    return [ents[k] for k in keep], [remap[j] if j is not None else None for j in m]
+
+
 def crop(im, box, s):
     return im.crop([round(v * s) for v in box])
 
@@ -203,6 +232,8 @@ def main():
         ents, by_names = entries_of(lines, mh, pboxes, W, H)
         layout = ((p.get("vlm") or {}).get("senior_layout")) or "unknown"
         m, res, off = match([f["bbox"] for f in fs], ents, fh)
+        if not by_names and ents:
+            ents, m = merge_unassigned(ents, m, mh, [f["bbox"] for f in fs], off, fh)
         n_f, n_e = len(fs), len(ents)
         im, _, _ = load(z, names[leaf])
         s = im.size[0] / W

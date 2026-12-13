@@ -44,11 +44,20 @@ def leaf_names(z):
 
 
 def load(z, name):
-    im = Image.open(io.BytesIO(z.read(name)))
-    W, H = im.size
-    if max(W, H) > 3000:
-        im.reduce = 2 if max(W, H) > 6000 else 1
-    return im.convert("RGB"), W, H
+    """decode a page at reduced resolution; some IA jp2 files fail at one reduce level ("broken data stream"),
+    so try the others before giving up (OSError propagates if none works)"""
+    data = z.read(name)
+    W, H = Image.open(io.BytesIO(data)).size
+    first = (2 if max(W, H) > 6000 else 1) if max(W, H) > 3000 else 0
+    err = None
+    for red in dict.fromkeys([first, 1, 0, 2]):
+        im = Image.open(io.BytesIO(data))
+        im.reduce = red
+        try:
+            return im.convert("RGB"), W, H
+        except OSError as e:
+            err = e
+    raise err
 
 
 _det = None
@@ -119,7 +128,12 @@ def main():
         p = done.get(leaf)
         if p and (p.get("vlm") or not use_vlm):
             continue
-        im, W, H = load(z, names[leaf])
+        try:
+            im, W, H = load(z, names[leaf])
+        except OSError as e:
+            print(f"UNREADABLE {book} leaf {leaf}: {e}", flush=True)
+            done[leaf] = {"leaf": leaf, "unreadable": str(e), "faces": [], "rule_type": "unreadable"}
+            continue
         if not p:
             t1 = time.time()
             fc = faces(im, W)

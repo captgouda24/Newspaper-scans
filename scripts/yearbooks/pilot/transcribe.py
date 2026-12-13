@@ -43,7 +43,7 @@ by position/order). Copy names exactly as printed. Return ONLY a JSON object:
  "names_without_face": [names printed on the page that belong to no numbered box]}}"""
 
 
-def run(book, workers=6, limit=None):
+def run(book, workers=6, limit=None, redo=False):
     U = json.loads((CACHE / "units" / book / "units.json").read_text())
     meta = json.loads((CACHE / "ia_meta" / f"{book}.json").read_text())["metadata"] if (CACHE / "ia_meta" / f"{book}.json").exists() else {}
     import csv
@@ -57,7 +57,8 @@ def run(book, workers=6, limit=None):
     pool = ThreadPoolExecutor(workers)
     fu = {}
     for u in units:
-        if u["unit_id"] in ures and "error" not in ures[u["unit_id"]]:
+        old = ures.get(u["unit_id"])
+        if old and "error" not in old and not (redo and old.get("_hint") != u["ocr_hint"]):
             continue
         p = UNIT_PROMPT.format(year=info.get("year", ""), school=info.get("school", ""), town=info.get("town", ""),
                                state=info.get("state", ""), ocr=(u["ocr_hint"] or "(none)")[:1500])
@@ -69,9 +70,14 @@ def run(book, workers=6, limit=None):
             continue
         fu[("p", pi)] = pool.submit(vlm.call, PAGE_PROMPT.format(year=info.get("year", "")), [Image.open(CACHE / pi)],
                                     vlm.UNIT_MODEL, f"page_read:{pi}", 6000, 4, 2000, EFFORT)
+    if redo and uf.exists():  # keep the earlier readings
+        (od / "units.prev.json").write_text(uf.read_text())
+    hints = {u["unit_id"]: u["ocr_hint"] for u in units}
     for (k, key), f in fu.items():
         res, rec = f.result()
         res["_cost"] = rec.get("cost"); res["_seconds"] = rec.get("seconds")
+        if k == "u":
+            res["_hint"] = hints[key]
         (ures if k == "u" else pres)[key] = res
     uf.write_text(json.dumps(ures, indent=0)); pf.write_text(json.dumps(pres, indent=0))
     cost = sum((r.get("_cost") or 0) for r in list(ures.values()) + list(pres.values()))
@@ -81,4 +87,4 @@ def run(book, workers=6, limit=None):
 if __name__ == "__main__":
     a = sys.argv
     run(a[1], int(a[a.index("--workers") + 1]) if "--workers" in a else 6,
-        int(a[a.index("--limit") + 1]) if "--limit" in a else None)
+        int(a[a.index("--limit") + 1]) if "--limit" in a else None, "--redo" in a)

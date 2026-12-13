@@ -1,0 +1,521 @@
+{
+ "task_type": "yearbook_seniors",
+ "instructions_version": "draft-v1",
+ "task_id": "YB_flicker1932glou_05",
+ "book_id": "flicker1932glou",
+ "school": "Gloucester High School",
+ "town": "Gloucester",
+ "state": "MA",
+ "year": "1932",
+ "source_url": "https://archive.org/details/flicker1932glou",
+ "hf_repo": "captgouda24/newspaper-ads-data",
+ "hf_tar": "yearbooks/pilot/crops/flicker1932glou.tar",
+ "prompt": "prompts/yearbooks/yearbook_senior_v1.md",
+ "schema": "prompts/yearbooks/yearbook_senior_v1.schema.json",
+ "pages": [
+  {
+   "leaf": 54,
+   "printed_page": "52",
+   "layout": "row_bio",
+   "n_faces": 3,
+   "page_image": "page/flicker1932glou_L0054.jpg"
+  },
+  {
+   "leaf": 57,
+   "printed_page": "55",
+   "layout": "name_block",
+   "n_faces": 23,
+   "page_image": "page/flicker1932glou_L0057.jpg"
+  }
+ ],
+ "units": [
+  {
+   "unit_id": "flicker1932glou_L0054_U01",
+   "leaf": 54,
+   "face_number": 1,
+   "printed_page": "52",
+   "layout": "row_bio",
+   "face_bbox": [
+    518,
+    599,
+    779,
+    994
+   ],
+   "caption_box": [
+    1227,
+    395,
+    2528,
+    1058
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/flicker1932glou_L0054_U01.jpg",
+   "page_image": "page/flicker1932glou_L0054.jpg",
+   "ocr_hint": "NAME\u2014 MILDRED E. WONSON\nAddress \u2014 12 Marble\nRoad\nCourse \u2014 General\nNickname \u2014 \u201cMillie\u201d\nMost Distinctive Characteristic \u2014 Day dreaming J\npaint a picture good\nenough to f\nhang in the\nMuseum of Fine Arts in Boston .\nHonors \u2014 Flicker Staff Artist 4 ;\nPerfect Attendance ;\n1, 2, 3. 4.\nbusy with the crowded hours\nTo fear, love,\nto\nto die.\u201d\nAUTOGRAPH"
+  },
+  {
+   "unit_id": "flicker1932glou_L0054_U02",
+   "leaf": 54,
+   "face_number": 2,
+   "printed_page": "52",
+   "layout": "row_bio",
+   "face_bbox": [
+    521,
+    1427,
+    818,
+    1847
+   ],
+   "caption_box": [
+    1215,
+    1317,
+    2470,
+    1968
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/flicker1932glou_L0054_U02.jpg",
+   "page_image": "page/flicker1932glou_L0054.jpg",
+   "ocr_hint": "NAME\u2014 DONALD PRESTON\nAddress\u2014 4 Wise Place\nCourse\u2014 General\nNicknames \u2014 \u201cDon\u201d\n\u201cWisey\u201d \u201cD\u201d\nMost Distinctive\nCharacteristic \u2014 That Flashy\nRed\nCar\nAmbition \u2014 Radio Engineer\nArtist\n3 ; Beacon Cover De-\nsign 3; R.O.T.C. 1st Lieutenant\nCompany A 4;\nDramatic Class 3, 4 ;\nDramatic\nClub Vice-Pi\u2019es-\nident 4; Serwice\nClub 2,\n1, 3, Sawyer Medal\n4;\n3.\n\u201cThe devil dares not enter\nwhere laughter pre-\nvails.\u201d\nAUTOGRAPH"
+  },
+  {
+   "unit_id": "flicker1932glou_L0054_U03",
+   "leaf": 54,
+   "face_number": 3,
+   "printed_page": "52",
+   "layout": "row_bio",
+   "face_bbox": [
+    538,
+    2364,
+    817,
+    2739
+   ],
+   "caption_box": [
+    1202,
+    2225,
+    2454,
+    2841
+   ],
+   "pipeline_link": "low",
+   "unit_image": "unit/flicker1932glou_L0054_U03.jpg",
+   "page_image": "page/flicker1932glou_L0054.jpg",
+   "ocr_hint": "NAME\u2014 MIRIAM W. YOUNG\nAddress \u2014 43 High\nStreet\nCourse \u2014 General\nNickname \u2014 \u201cMiri\u201d\nMost Distinctive Characteristic \u2014 I wonder????\nAmbition \u2014 To be able to understand the problems\nof Physics\nHonors \u2014 Roosevelt Club 4.\n\u201cShe that was ever fair and never\nproud.\nHad tongue\nat will and yet was\nnever loud.\u201d\nAUTOGRAPH"
+  },
+  {
+   "unit_id": "flicker1932glou_L0057_U01",
+   "leaf": 57,
+   "face_number": 1,
+   "printed_page": "55",
+   "layout": "name_block",
+   "face_bbox": [
+    337,
+    632,
+    573,
+    935
+   ],
+   "caption_box": null,
+   "pipeline_link": "page_level",
+   "unit_image": "unit/flicker1932glou_L0057_U01.jpg",
+   "page_image": "page/flicker1932glou_L0057.jpg",
+   "ocr_hint": null
+  },
+  {
+   "unit_id": "flicker1932glou_L0057_U02",
+   "leaf": 57,
+   "face_number": 2,
+   "printed_page": "55",
+   "layout": "name_block",
+   "face_bbox": [
+    891,
+    614,
+    1147,
+    938
+   ],
+   "caption_box": null,
+   "pipeline_link": "page_level",
+   "unit_image": "unit/flicker1932glou_L0057_U02.jpg",
+   "page_image": "page/flicker1932glou_L0057.jpg",
+   "ocr_hint": null
+  },
+  {
+   "unit_id": "flicker1932glou_L0057_U03",
+   "leaf": 57,
+   "face_number": 3,
+   "printed_page": "55",
+   "layout": "name_block",
+   "face_bbox": [
+    1326,
+    560,
+    1661,
+    962
+   ],
+   "caption_box": null,
+   "pipeline_link": "page_level",
+   "unit_image": "unit/flicker1932glou_L0057_U03.jpg",
+   "page_image": "page/flicker1932glou_L0057.jpg",
+   "ocr_hint": null
+  },
+  {
+   "unit_id": "flicker1932glou_L0057_U04",
+   "leaf": 57,
+   "face_number": 4,
+   "printed_page": "55",
+   "layout": "name_block",
+   "face_bbox": [
+    388,
+    1257,
+    597,
+    1502
+   ],
+   "caption_box": null,
+   "pipeline_link": "page_level",
+   "unit_image": "unit/flicker1932glou_L0057_U04.jpg",
+   "page_image": "page/flicker1932glou_L0057.jpg",
+   "ocr_hint": null
+  },
+  {
+   "unit_id": "flicker1932glou_L0057_U05",
+   "leaf": 57,
+   "face_number": 5,
+   "printed_page": "55",
+   "layout": "name_block",
+   "face_bbox": [
+    900,
+    1270,
+    1092,
+    1516
+   ],
+   "caption_box": null,
+   "pipeline_link": "page_level",
+   "unit_image": "unit/flicker1932glou_L0057_U05.jpg",
+   "page_image": "page/flicker1932glou_L0057.jpg",
+   "ocr_hint": null
+  },
+  {
+   "unit_id": "flicker1932glou_L0057_U06",
+   "leaf": 57,
+   "face_number": 6,
+   "printed_page": "55",
+   "layout": "name_block",
+   "face_bbox": [
+    1333,
+    1225,
+    1564,
+    1538
+   ],
+   "caption_box": null,
+   "pipeline_link": "page_level",
+   "unit_image": "unit/flicker1932glou_L0057_U06.jpg",
+   "page_image": "page/flicker1932glou_L0057.jpg",
+   "ocr_hint": null
+  },
+  {
+   "unit_id": "flicker1932glou_L0057_U07",
+   "leaf": 57,
+   "face_number": 7,
+   "printed_page": "55",
+   "layout": "name_block",
+   "face_bbox": [
+    1893,
+    1186,
+    2162,
+    1496
+   ],
+   "caption_box": null,
+   "pipeline_link": "page_level",
+   "unit_image": "unit/flicker1932glou_L0057_U07.jpg",
+   "page_image": "page/flicker1932glou_L0057.jpg",
+   "ocr_hint": null
+  },
+  {
+   "unit_id": "flicker1932glou_L0057_U08",
+   "leaf": 57,
+   "face_number": 8,
+   "printed_page": "55",
+   "layout": "name_block",
+   "face_bbox": [
+    383,
+    1803,
+    597,
+    2087
+   ],
+   "caption_box": null,
+   "pipeline_link": "page_level",
+   "unit_image": "unit/flicker1932glou_L0057_U08.jpg",
+   "page_image": "page/flicker1932glou_L0057.jpg",
+   "ocr_hint": null
+  },
+  {
+   "unit_id": "flicker1932glou_L0057_U09",
+   "leaf": 57,
+   "face_number": 9,
+   "printed_page": "55",
+   "layout": "name_block",
+   "face_bbox": [
+    897,
+    1848,
+    1062,
+    2064
+   ],
+   "caption_box": null,
+   "pipeline_link": "page_level",
+   "unit_image": "unit/flicker1932glou_L0057_U09.jpg",
+   "page_image": "page/flicker1932glou_L0057.jpg",
+   "ocr_hint": null
+  },
+  {
+   "unit_id": "flicker1932glou_L0057_U10",
+   "leaf": 57,
+   "face_number": 10,
+   "printed_page": "55",
+   "layout": "name_block",
+   "face_bbox": [
+    1330,
+    1871,
+    1599,
+    2162
+   ],
+   "caption_box": null,
+   "pipeline_link": "page_level",
+   "unit_image": "unit/flicker1932glou_L0057_U10.jpg",
+   "page_image": "page/flicker1932glou_L0057.jpg",
+   "ocr_hint": null
+  },
+  {
+   "unit_id": "flicker1932glou_L0057_U11",
+   "leaf": 57,
+   "face_number": 11,
+   "printed_page": "55",
+   "layout": "name_block",
+   "face_bbox": [
+    1854,
+    1870,
+    2081,
+    2124
+   ],
+   "caption_box": null,
+   "pipeline_link": "page_level",
+   "unit_image": "unit/flicker1932glou_L0057_U11.jpg",
+   "page_image": "page/flicker1932glou_L0057.jpg",
+   "ocr_hint": null
+  },
+  {
+   "unit_id": "flicker1932glou_L0057_U12",
+   "leaf": 57,
+   "face_number": 12,
+   "printed_page": "55",
+   "layout": "name_block",
+   "face_bbox": [
+    381,
+    2480,
+    570,
+    2715
+   ],
+   "caption_box": null,
+   "pipeline_link": "page_level",
+   "unit_image": "unit/flicker1932glou_L0057_U12.jpg",
+   "page_image": "page/flicker1932glou_L0057.jpg",
+   "ocr_hint": null
+  },
+  {
+   "unit_id": "flicker1932glou_L0057_U13",
+   "leaf": 57,
+   "face_number": 13,
+   "printed_page": "55",
+   "layout": "name_block",
+   "face_bbox": [
+    858,
+    2434,
+    1085,
+    2702
+   ],
+   "caption_box": [
+    823,
+    317,
+    1635,
+    399
+   ],
+   "pipeline_link": "page_level",
+   "unit_image": "unit/flicker1932glou_L0057_U13.jpg",
+   "page_image": "page/flicker1932glou_L0057.jpg",
+   "ocr_hint": "AS YOU WERE"
+  },
+  {
+   "unit_id": "flicker1932glou_L0057_U14",
+   "leaf": 57,
+   "face_number": 14,
+   "printed_page": "55",
+   "layout": "name_block",
+   "face_bbox": [
+    1397,
+    2411,
+    1576,
+    2639
+   ],
+   "caption_box": null,
+   "pipeline_link": "page_level",
+   "unit_image": "unit/flicker1932glou_L0057_U14.jpg",
+   "page_image": "page/flicker1932glou_L0057.jpg",
+   "ocr_hint": null
+  },
+  {
+   "unit_id": "flicker1932glou_L0057_U15",
+   "leaf": 57,
+   "face_number": 15,
+   "printed_page": "55",
+   "layout": "name_block",
+   "face_bbox": [
+    1871,
+    2416,
+    2117,
+    2738
+   ],
+   "caption_box": null,
+   "pipeline_link": "page_level",
+   "unit_image": "unit/flicker1932glou_L0057_U15.jpg",
+   "page_image": "page/flicker1932glou_L0057.jpg",
+   "ocr_hint": null
+  },
+  {
+   "unit_id": "flicker1932glou_L0057_U16",
+   "leaf": 57,
+   "face_number": 16,
+   "printed_page": "55",
+   "layout": "name_block",
+   "face_bbox": [
+    304,
+    2999,
+    615,
+    3368
+   ],
+   "caption_box": null,
+   "pipeline_link": "page_level",
+   "unit_image": "unit/flicker1932glou_L0057_U16.jpg",
+   "page_image": "page/flicker1932glou_L0057.jpg",
+   "ocr_hint": null
+  },
+  {
+   "unit_id": "flicker1932glou_L0057_U17",
+   "leaf": 57,
+   "face_number": 17,
+   "printed_page": "55",
+   "layout": "name_block",
+   "face_bbox": [
+    916,
+    3053,
+    1158,
+    3373
+   ],
+   "caption_box": null,
+   "pipeline_link": "page_level",
+   "unit_image": "unit/flicker1932glou_L0057_U17.jpg",
+   "page_image": "page/flicker1932glou_L0057.jpg",
+   "ocr_hint": null
+  },
+  {
+   "unit_id": "flicker1932glou_L0057_U18",
+   "leaf": 57,
+   "face_number": 18,
+   "printed_page": "55",
+   "layout": "name_block",
+   "face_bbox": [
+    1361,
+    3049,
+    1649,
+    3382
+   ],
+   "caption_box": null,
+   "pipeline_link": "page_level",
+   "unit_image": "unit/flicker1932glou_L0057_U18.jpg",
+   "page_image": "page/flicker1932glou_L0057.jpg",
+   "ocr_hint": null
+  },
+  {
+   "unit_id": "flicker1932glou_L0057_U19",
+   "leaf": 57,
+   "face_number": 19,
+   "printed_page": "55",
+   "layout": "name_block",
+   "face_bbox": [
+    1862,
+    3029,
+    2095,
+    3336
+   ],
+   "caption_box": null,
+   "pipeline_link": "page_level",
+   "unit_image": "unit/flicker1932glou_L0057_U19.jpg",
+   "page_image": "page/flicker1932glou_L0057.jpg",
+   "ocr_hint": null
+  },
+  {
+   "unit_id": "flicker1932glou_L0057_U20",
+   "leaf": 57,
+   "face_number": 20,
+   "printed_page": "55",
+   "layout": "name_block",
+   "face_bbox": [
+    371,
+    3658,
+    586,
+    3924
+   ],
+   "caption_box": null,
+   "pipeline_link": "page_level",
+   "unit_image": "unit/flicker1932glou_L0057_U20.jpg",
+   "page_image": "page/flicker1932glou_L0057.jpg",
+   "ocr_hint": null
+  },
+  {
+   "unit_id": "flicker1932glou_L0057_U21",
+   "leaf": 57,
+   "face_number": 21,
+   "printed_page": "55",
+   "layout": "name_block",
+   "face_bbox": [
+    872,
+    3637,
+    1115,
+    3892
+   ],
+   "caption_box": null,
+   "pipeline_link": "page_level",
+   "unit_image": "unit/flicker1932glou_L0057_U21.jpg",
+   "page_image": "page/flicker1932glou_L0057.jpg",
+   "ocr_hint": null
+  },
+  {
+   "unit_id": "flicker1932glou_L0057_U22",
+   "leaf": 57,
+   "face_number": 22,
+   "printed_page": "55",
+   "layout": "name_block",
+   "face_bbox": [
+    1347,
+    3600,
+    1586,
+    3891
+   ],
+   "caption_box": null,
+   "pipeline_link": "page_level",
+   "unit_image": "unit/flicker1932glou_L0057_U22.jpg",
+   "page_image": "page/flicker1932glou_L0057.jpg",
+   "ocr_hint": null
+  },
+  {
+   "unit_id": "flicker1932glou_L0057_U23",
+   "leaf": 57,
+   "face_number": 23,
+   "printed_page": "55",
+   "layout": "name_block",
+   "face_bbox": [
+    1846,
+    3614,
+    2099,
+    3935
+   ],
+   "caption_box": null,
+   "pipeline_link": "page_level",
+   "unit_image": "unit/flicker1932glou_L0057_U23.jpg",
+   "page_image": "page/flicker1932glou_L0057.jpg",
+   "ocr_hint": null
+  }
+ ]
+}

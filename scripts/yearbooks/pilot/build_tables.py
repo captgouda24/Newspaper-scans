@@ -39,6 +39,20 @@ def similar(a, b):
     return r
 
 
+def later_class(heading, book_year):
+    """a section heading naming a graduating class later than the book's (e.g. "JUNE 1938" in a 1937 book) marks an
+    underclass grid; a January class of the next year may still be this book's mid-year seniors"""
+    try:
+        y0 = int(book_year)
+    except (TypeError, ValueError):
+        return False
+    for m in re.finditer(r"\b(19[1-5]\d)\b", heading or ""):
+        y = int(m.group(1))
+        if y > y0 + 1 or (y == y0 + 1 and "JAN" not in heading.upper()):
+            return True
+    return False
+
+
 def main():
     books = list(csv.DictReader(open(DATA / "pilot_books.csv")))
     prow, frow = [], []
@@ -66,8 +80,9 @@ def main():
                          "vlm_printed_page": v.get("printed_page_number"), "rule_type": p["rule_type"],
                          "page_type": v.get("page_type"), "senior_layout": v.get("senior_layout"),
                          "vlm_n_portraits": v.get("n_individual_portraits"), "section_heading": v.get("section_heading"),
-                         "n_faces_detected": p["n_faces"], "n_words": p["n_words"], "n_units": nunits.get(p["leaf"], 0),
-                         "ocr_engine": q.get("engine"), "width": p["w"], "height": p["h"]})
+                         "n_faces_detected": p.get("n_faces"), "n_words": p.get("n_words"), "n_units": nunits.get(p["leaf"], 0),
+                         "ocr_engine": q.get("engine"), "width": p.get("w"), "height": p.get("h")})
+        heads = {p["leaf"]: (p.get("vlm") or {}).get("section_heading") for p in pages}
         for u in U["units"]:
             t = TU.get(u["unit_id"]) or {}
             pr = next((f for f in (TP.get(u["page_image"]) or {}).get("faces", []) if f.get("n") == u["face_number"]), {})
@@ -96,6 +111,7 @@ def main():
                 "nicknames": j(fields.get("nicknames")), "activities": j(fields.get("activities")),
                 "quote": fields.get("quote"), "plans": fields.get("plans"), "course": fields.get("course"),
                 "other_text": j(fields.get("other_text")), "person_kind": fields.get("person_kind"),
+                "page_heading": heads.get(u["leaf"]), "later_class_heading": later_class(heads.get(u["leaf"]), b["year"]),
                 "sex_guess": fields.get("sex") if fields else None, "sex_basis": fields.get("sex_basis"),
                 "layout_type": u["layout"], "unit_id": u["unit_id"], "unit_kind": u["unit_kind"],
                 "pipeline_link": u["match_conf"], "link_residual": u["residual"],
