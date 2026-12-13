@@ -358,6 +358,10 @@ def validate(rows, towns):
         rep["vs_atack"][r["vs_atack"]] = rep["vs_atack"].get(r["vs_atack"], 0) + 1
     rep["wikipedia"] = compare(rows, ws, "Wikipedia years (output/rail_arrival, 110 towns)")
     rep["pilot"] = compare(rows, ps, "Poor's pilot (data/rail_dates/pilot_poors.csv)")
+    used = [r for r in rows if r.get("use", 1) == 1]          # what rail_window.py and rail_event/prep.py take
+    rep["used"] = len(used)
+    rep["wikipedia_used"] = compare(used, ws, "Wikipedia years, rows with use = 1")
+    rep["pilot_used"] = compare(used, ps, "Poor's pilot, rows with use = 1")
     return rep
 
 
