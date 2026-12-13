@@ -19,7 +19,10 @@ Writes into OUT:
   towns.parquet    town key -> rail arrival bracket [L, U] (papers.rail_first_year_lower/upper; the lower year is
                    treated as inclusive, map lag: output/rail_arrival/README.md), replaced by the hand-read Wikipedia
                    year where one exists (output/rail_arrival/pilot_wiki_years.csv narrowed_year: L = U = year);
-                   second railroad bracket; state, sources (ca / portal)
+                   second railroad bracket; state, sources (ca / portal). Where data/rail_dates/town_rail_dates.csv
+                   has the town (Poor's Manual / Railroad Gazette, scripts/rail_dates/match_segments.py), its year
+                   replaces both (L = U = year; date_source poors_gazette, rail_date and rail_precision kept);
+                   RAIL_EXACT_DATES=0 turns that off.
 """
 import os, sys, re, numpy as np, pandas as pd
 from pathlib import Path
@@ -142,6 +145,22 @@ hit = gi.isin(wy.index)
 tw.loc[hit, "L"] = gi[hit].map(wy).astype(float).values
 tw.loc[hit, "U"] = tw.loc[hit, "L"]
 tw.loc[hit, "date_source"] = "wikipedia"
+# exact dates from Poor's Manual / the Railroad Gazette (data/rail_dates/town_rail_dates.csv, scripts/rail_dates/
+# match_segments.py) win over the Atack bracket and the Wikipedia year where present: L = U = that year; the date and
+# its precision are kept (rail_date, rail_precision) for timing finer than a year
+tw["rail_date"], tw["rail_precision"] = None, None
+RD = ROOT / "data/rail_dates/town_rail_dates.csv"
+if RD.exists() and os.environ.get("RAIL_EXACT_DATES", "1") != "0":
+    rd = pd.read_csv(RD, dtype={"gnis_id": str, "town_key": str})
+    rd = rd.dropna(subset=["rail_year"]).drop_duplicates("gnis_id").set_index("gnis_id")
+    gs = tw.gnis.astype(str).str.replace(r"\.0$", "", regex=True)
+    ex = gs.isin(rd.index)
+    tw.loc[ex, "L"] = gs[ex].map(rd.rail_year).astype(float).values
+    tw.loc[ex, "U"] = tw.loc[ex, "L"]
+    tw.loc[ex, "rail_date"] = gs[ex].map(rd.rail_date).values
+    tw.loc[ex, "rail_precision"] = gs[ex].map(rd.precision).values
+    tw.loc[ex, "date_source"] = "poors_gazette"
+    print("towns with an exact Poor's / Gazette date", int(ex.sum()))
 tw["exact"] = tw.exact.astype(str)
 tw["gnis"] = tw.gnis.astype(str)
 tw.to_parquet(out / "towns.parquet", index=False)

@@ -48,8 +48,16 @@ def http(url, rng=None, tries=4, timeout=120):
         if rng:
             h["Range"] = f"bytes={rng[0]}-{rng[1]}"
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers=h), timeout=timeout) as r:
-                return r.read()
+            t_end = time.time() + 3 * timeout       # a whole-request deadline: a trickling answer is given up
+            with urllib.request.urlopen(urllib.request.Request(url, headers=h), timeout=min(timeout, 60)) as r:
+                buf = io.BytesIO()
+                while True:
+                    b = r.read(1 << 16)
+                    if not b:
+                        return buf.getvalue()
+                    buf.write(b)
+                    if time.time() > t_end:
+                        raise OSError("download too slow")
         except urllib.error.HTTPError as e:
             if e.code in (403, 404, 410):
                 raise
@@ -166,27 +174,29 @@ def record_pages(d, issues, min_rows=8):
     return uniq
 
 
-POORS_TABLE = re.compile(r"(railroad\s+construction\s+in\s+the\s+united\s+states|new\s+(railroad\s+)?mileage\s+(built|constructed)"
-                         r"|railroads?\s+(built|constructed|opened)\s+(in|during)\s+(the\s+year\s+)?18\d\d)", re.I)
+POORS_TABLE = re.compile(r"(miles\s+of\s+railroad\s+constructed\s+in\s+the\s+united\s+states|railroad\s+construction\.?"
+                         r"\s+statement\s+showing|termini\s+o[fp]\s+line)", re.I)
+POORS_ROW = re.compile(r"\bto\b[^\d\n]{2,60}?\d{1,4}\.\d\d\b")
 
 
 def poors_table_pages(d, min_rows=10):
-    """Poor's construction tables (the year's new road by state and company; 1884-85 editions pp. xc-xcvi)."""
+    """Poor's yearly construction statement ("Statement showing the number of miles of railroad constructed in the
+    United States during the year ...": state, railroad, termini, miles; e.g. 1885 edition pp. xxiii-xxvi)"""
     out = []
     for ident, yr in VOLS.items():
         x = load(d, ident)
         if not x or yr < 1869:
             continue
         t, st, _ = x
-        for lf in sorted({leaf_of(st, m.start()) for m in POORS_TABLE.finditer(t)}):
-            for k in range(lf, min(lf + 8, len(st))):
+        heads = sorted({leaf_of(st, m.start()) for m in POORS_TABLE.finditer(t)})
+        for lf in heads:
+            for k in range(lf, min(lf + 12, len(st))):
                 seg = t[st[k]: st[k + 1] if k + 1 < len(st) else len(t)]
-                rows = len(REC_ROW.findall(seg))
-                if rows < min_rows:
-                    if k != lf:
-                        break
-                    continue
-                out.append({"year": yr - 1, "date": str(yr), "ident": ident, "leaf": k, "rows": rows})
+                if len(POORS_ROW.findall(seg)) < min_rows:
+                    if k == lf:
+                        continue
+                    break
+                out.append({"year": yr - 1, "date": str(yr), "ident": ident, "leaf": k, "rows": len(POORS_ROW.findall(seg))})
     seen, uniq = set(), []
     for r in out:
         if (r["ident"], r["leaf"]) not in seen:
@@ -270,17 +280,48 @@ def crop_box(size, words, pars, idx, min_h=0.10, max_h=0.30, above=0.06):
 
 
 def text_in(words, box, size):
+    """the words inside a crop box, in reading order (lines by their vertical centre, then left to right)"""
     W, H = size
     x0, y0, x1, y1 = box[0] * W, box[1] * H, box[2] * W, box[3] * H
     keep = [w for w in words if w[0] >= x0 - 5 and w[2] <= x1 + 5 and w[1] >= y0 - 5 and w[3] <= y1 + 5]
-    lines, cur, last = [], [], None
+    if not keep:
+        return ""
+    hs = sorted(w[3] - w[1] for w in keep)
+    lh = max(8, hs[len(hs) // 2])
+    keep.sort(key=lambda w: ((w[1] + w[3]) / 2, w[0]))
+    lines, cur, cy = [], [], None
     for w in keep:
-        if last is not None and (w[1] > last[3] or w[0] < last[0] - 200):
-            lines.append(" ".join(cur)); cur = []
-        cur.append(w[4]); last = w
+        y = (w[1] + w[3]) / 2
+        if cy is not None and y - cy > 0.6 * lh:
+            lines.append(" ".join(x[4] for x in sorted(cur, key=lambda x: x[0]))); cur = []
+        if not cur:
+            cy = y
+        cur.append(w)
     if cur:
-        lines.append(" ".join(cur))
+        lines.append(" ".join(x[4] for x in sorted(cur, key=lambda x: x[0])))
     return "\n".join(lines)
+
+
+def column_box(size, words, idx, half_w=0.125, up=0.07, down=0.05):
+    """a crop for a many-column newspaper page (the Gazette): the hit's column (half_w of the page each side of the
+    hit, cut at the nearest gutter) from `up` above to `down` below the hit; page fractions"""
+    W, H = size
+    wx0, wy0 = min(words[i][0] for i in idx), min(words[i][1] for i in idx)
+    wx1, wy1 = max(words[i][2] for i in idx), max(words[i][3] for i in idx)
+    cx = (wx0 + wx1) / 2
+    near = [w for w in words if abs((w[1] + w[3]) / 2 - (wy0 + wy1) / 2) < up * H]
+    # the column's edges: the nearest x where no nearby word spans, left and right of the hit
+    cover = bytearray(W + 1)
+    for w in near:
+        for x in range(max(0, w[0]), min(W, w[2]) + 1):
+            cover[x] = 1
+    a = int(wx0)
+    while a > max(0, cx - half_w * W) and not all(cover[max(0, a - k)] == 0 for k in range(int(0.006 * W))):
+        a -= 1
+    b = int(wx1)
+    while b < min(W, cx + half_w * W) and not all(cover[min(W, b + k)] == 0 for k in range(int(0.006 * W))):
+        b += 1
+    return (max(0.0, a / W - 0.005), max(0.0, wy0 / H - up), min(1.0, b / W + 0.005), min(1.0, wy1 / H + down))
 
 
 def page_image(ident, leaf, cache_dir):

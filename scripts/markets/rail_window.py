@@ -10,7 +10,7 @@ before 1870).
 Rail window of a paper: [rail_lo - BEFORE, rail_hi + AFTER] years, rail_lo..rail_hi its town's first-railroad
 bracket (Atack railroad GIS / Donaldson-Hornbeck 1920 via data/national/town_rail_arrival.csv.gz, matched to the
 paper's town as the dataset build does, scripts/dataset/build.py rail_match; towns it cannot match by place, by name
-and state; replaced by the hand-read Wikipedia year where one exists, output/rail_arrival/pilot_wiki_years.csv, as
+and state; replaced by an exact Poor's / Railroad Gazette date (data/rail_dates/town_rail_dates.csv) or else the hand-read Wikipedia year where one exists, output/rail_arrival/pilot_wiki_years.csv, as
 scripts/rail_event/prep.py does). Every Chronicling America paper with such a date, every state.
 
 In a paper's window, the issues of the monthly sample (screen samples and month_rank 0) get a `rail` value, sampled
@@ -64,7 +64,8 @@ def tkey(town, st):
 
 def dates(out):
     """One row per CA paper whose town has a first-railroad date: lccn, state, town, town_key, gnis_id, rail_lo,
-    rail_hi, date_source (atack_exact | atack_bracket | dh1920 | wikipedia)."""
+    rail_hi, date_source (atack_exact | atack_bracket | dh1920 | wikipedia | poors_gazette: an exact date from
+    data/rail_dates/town_rail_dates.csv, preferred over every other source)."""
     import importlib.util
     import pandas as pd
     spec = importlib.util.spec_from_file_location("dataset_build", ROOT / "scripts" / "dataset" / "build.py")
@@ -89,12 +90,16 @@ def dates(out):
                        usecols=["gnis_id", "source"]).drop_duplicates("gnis_id").set_index("gnis_id").source
     w = pd.read_csv(ROOT / "output/rail_arrival/pilot_wiki_years.csv", dtype={"gnis_id": str})
     wy = w.dropna(subset=["narrowed_year"]).drop_duplicates("gnis_id").set_index("gnis_id").narrowed_year
+    ex = exact_dates()
     rows = []
     for r in p.itertuples():
         g = str(r.rail_gnis_id) if isinstance(r.rail_gnis_id, str) or pd.notna(r.rail_gnis_id) else ""
         g = g[:-2] if g.endswith(".0") else g
         lo, hi = r.rail_first_year_lower, r.rail_first_year_upper
-        if g in wy.index:
+        if g in ex:             # Poor's Manual / Railroad Gazette date: wins over the Wikipedia year and Atack
+            lo = hi = ex[g]
+            how = "poors_gazette"
+        elif g in wy.index:
             lo = hi = float(wy[g])
             how = "wikipedia"
         elif pd.notna(hi):
@@ -113,6 +118,16 @@ def dates(out):
         wr.writerows(rows)
     c = collections.Counter(x["date_source"] for x in rows)
     print(f"{len(rows):,} CA papers with a rail date ({dict(c)}) -> {out}")
+
+
+def exact_dates():
+    """gnis_id -> first-railroad year from data/rail_dates/town_rail_dates.csv (Poor's Manual / Railroad Gazette,
+    scripts/rail_dates/match_segments.py); {} if the file is absent"""
+    f = ROOT / "data" / "rail_dates" / "town_rail_dates.csv"
+    if not f.exists():
+        return {}
+    with open(f, encoding="utf-8") as fh:
+        return {r["gnis_id"]: int(r["rail_year"]) for r in csv.DictReader(fh) if r.get("rail_year") and r.get("gnis_id")}
 
 
 # ------------------------------------------------------------------ apply

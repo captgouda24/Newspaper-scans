@@ -36,8 +36,12 @@ ROOT = Path(__file__).resolve().parents[2]
 HF_REPO = "captgouda24/newspaper-ads-data"
 HF_PREFIX = "rail_sources"
 MAX_CROPS = 8
-MAX_PAGES = 10          # pages whose hOCR is fetched per town (the best by search-text score)
+MAX_PAGES = 8          # pages whose hOCR is fetched per town (the best by search-text score)
 MIN_SCORE = 5
+# The Gazette's IA hOCR (sim_railway-age scans) has unusable word boxes (overlapping columns, doubled words: crops
+# land on the wrong text), so town crops come from Poor's only; the Gazette's construction records reach the towns
+# through the rail_segment pages (whole pages cut by column) and match_segments.py.
+GAZETTE_IN_TOWNS = False
 
 STATE_ABBR = {
     "Alabama": ["Ala"], "Arizona": ["Ariz", "A. T", "Arizona Territory"], "Arkansas": ["Ark"],
@@ -68,6 +72,10 @@ OPEN = re.compile(r"\b(opened|completed|finished|track\s+(was\s+)?laid|reached|e
                   r"|began\s+running|first\s+train)", re.I)
 BUILD = re.compile(r"\b(built|constructed|construction|extension|graded|located|track)\b", re.I)
 YEAR = re.compile(r"\b1[89]\d\d\b")
+OFFICER = re.compile(r"(President|Secretary|Treasurer|Superintendent|Director|Auditor|Agent|Engineer|Counsel|"
+                     r"Manager|Master|Clerk|OFFICE|Office|ADDRESS)", re.I)
+COMPANY = re.compile(r"^(\s*,\s*[A-Z][\w.' -]{2,25}?)?\s*(and|&)\s+[A-Z][\w.' -]{2,30}?\s*(R\.\s*R|Railroad|Railway|RR|Ry|"
+                     r"Rail\s*road)\b")
 
 
 def norm_key(s):
@@ -133,6 +141,11 @@ def score_context(ctx, name_end, state, lo, hi, need_state=False):
         sc += 1
     if state_re(state).search(ctx):
         sc += 2
+    before = ctx[max(0, name_end - 90):name_end]
+    if OFFICER.search(before) and not OPEN.search(ctx[max(0, name_end - 250):name_end + 250]):
+        sc -= 4            # an officer's address ("President ... Toledo, Iowa"), not a line
+    if COMPANY.match(ctx[name_end:name_end + 60]):
+        sc -= 3            # the name inside a company's name ("Toledo, Peoria and Western RR")
     after = ctx[name_end:name_end + 14]
     m = re.match(r"\s*,\s*([A-Z][A-Za-z. ]{1,10})", after)
     if m:
@@ -188,6 +201,8 @@ def search_town(d_poors, d_gaz, gaz_issues, rec_pages, t, names):
         y = VOLS[ident]
         scan(d_poors, ident, "Poor's History of the Railroads and Canals (1860)" if y == 1860
              else f"Poor's Manual of the Railroads, {y} edition", "poors")
+    if not GAZETTE_IN_TOWNS:
+        return sorted(best.values(), key=lambda x: (-x[0], x[3]))
     recs = {(r["ident"], r["leaf"]) for r in rec_pages}
     for date, ident in gaz_issues:
         ry = rs.record_year(date)
@@ -218,7 +233,7 @@ def town_crops(t, names, cands, img_dir, cache):
         hits = []
         for n in names:
             for idx in rs.find_words(words, n):
-                box = rs.crop_box(size, words, pars, idx)
+                box = rs.column_box(size, words, idx) if src == "gazette" else rs.crop_box(size, words, pars, idx)
                 txt = rs.text_in(words, box, size)
                 i = txt.find(words[idx[0]][4])
                 sc = score_context(txt, (i + len(n)) if i >= 0 else 0, state, lo, hi,
@@ -279,7 +294,7 @@ def cmd_towns(a):
              "pages": str(ia / "pages")}
     for k in ("hocr", "pages"):
         os.makedirs(cache[k], exist_ok=True)
-    rows = town_order(list(csv.DictReader(open(ROOT / "data/rail_dates/window_towns.csv", encoding="utf-8"))))
+    rows = town_order(list(csv.DictReader(open(a.towns_csv or ROOT / "data/rail_dates/window_towns.csv", encoding="utf-8"))))
     if a.only == "both":
         rows = [r for r in rows if r["both_sided"] == "1"]
     elif a.only == "rest":
@@ -292,11 +307,22 @@ def cmd_towns(a):
     gaz = rs.gazette_issues(cache["gazette"])
     rec = rs.record_pages(cache["gazette"], gaz)
     (out / "params").mkdir(parents=True, exist_ok=True)
-    for n, t in enumerate(rows, 1):
+    for ident in VOLS:          # load the search texts once, before the threads
+        rs.load(cache["poors"], ident)
+    ambiguous("x")
+    import concurrent.futures
+    # several towns at once: archive.org takes seconds to answer each request; rail_sources.http still starts at
+    # most one request per PACE seconds over all threads
+    with concurrent.futures.ThreadPoolExecutor(a.workers) as ex:
+        list(ex.map(lambda x: one_town(a, out, cache, variants, gaz, rec, len(rows), *x), enumerate(rows, 1)))
+
+
+def one_town(a, out, cache, variants, gaz, rec, total, n, t):
+    if True:
         tid = town_tid(t["town_key"])
         pf = out / "params" / f"{tid}.json"
         if pf.exists() and not a.force:
-            continue
+            return
         names = name_variants(t["town"], t["gnis_id"], variants)
         cands = search_town(cache["poors"], cache["gazette"], gaz, rec, t, names)
         img_dir = out / "img" / "rail_town" / t["town_key"]
@@ -309,7 +335,7 @@ def cmd_towns(a):
              "hf_repo": HF_REPO, "hf_dir": f"{HF_PREFIX}/rail_town/{t['town_key']}",
              "candidates": len(cands), "crops": crops}
         json.dump(P, open(pf, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
-        print(f"[{n}/{len(rows)}] {tid}: {len(cands)} candidate pages, {len(crops)} crops", flush=True)
+        print(f"[{n}/{total}] {tid}: {len(cands)} candidate pages, {len(crops)} crops", flush=True)
 
 
 def columns(im, min_gap=0.006):
@@ -449,7 +475,8 @@ def main():
     sp = ap.add_subparsers(dest="cmd", required=True)
     t = sp.add_parser("towns"); t.add_argument("ia_dir"); t.add_argument("out")
     t.add_argument("--only", choices=["both", "rest", "all"], default="all"); t.add_argument("--limit", type=int)
-    t.add_argument("--keys"); t.add_argument("--force", action="store_true")
+    t.add_argument("--keys"); t.add_argument("--force", action="store_true"); t.add_argument("--workers", type=int, default=4)
+    t.add_argument("--towns-csv", help="towns to build (default data/rail_dates/window_towns.csv)")
     s = sp.add_parser("segments"); s.add_argument("ia_dir"); s.add_argument("out"); s.add_argument("--limit", type=int)
     s.add_argument("--force", action="store_true")
     g = sp.add_parser("stage"); g.add_argument("out"); g.add_argument("--kind", default="rail_town")
