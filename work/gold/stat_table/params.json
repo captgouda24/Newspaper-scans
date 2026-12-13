@@ -1,0 +1,57 @@
+{
+ "calibration_for": "stat_table",
+ "tasks": [
+  {
+   "task_id": "ST_quarterlyreporto00unse_n0010",
+   "type": "stat_table",
+   "instructions_version": "v1",
+   "source": "calibration",
+   "source_id": "gold",
+   "family": "crop_county",
+   "state": "",
+   "years": "",
+   "title": "Kansas State Board of Agriculture, quarterly report 1879",
+   "archive_id": "quarterlyreporto00unse",
+   "leaf": 10,
+   "image_url": "https://archive.org/download/quarterlyreporto00unse/page/n10_w2400.jpg",
+   "image_alt": "",
+   "ocr_url": "https://archive.org/details/quarterlyreporto00unse/page/n10",
+   "hint": "County crop table: one row per county (or township under its county) x crop columns (acres, bushels, yield, value; year in the heading). About 30% of these pages are not county crop tables: close them not_a_table / not_target_table. Rotate sideways pages."
+  },
+  {
+   "task_id": "ST_annualreportbur00inspgoog_n0025",
+   "type": "stat_table",
+   "instructions_version": "v1",
+   "source": "calibration",
+   "source_id": "gold",
+   "family": "surplus_mo_block",
+   "state": "",
+   "years": "",
+   "title": "Missouri BLS 26th Annual Report (1904)",
+   "archive_id": "annualreportbur00inspgoog",
+   "leaf": 25,
+   "image_url": "https://archive.org/download/annualreportbur00inspgoog/page/n25_w2400.jpg",
+   "image_alt": "",
+   "ocr_url": "https://archive.org/details/annualreportbur00inspgoog/page/n25",
+   "hint": "County blocks 'Surplus products shipped': two-column list commodity/unit/quantity (left column then right), then the county's total value. row_group=county, row_label=commodity as printed, unit from the label, one column c1 'quantity'; total value = a row with unit dollars, is_total 0. Ignore the county descriptions (text). Close the task if no block is on the leaf."
+  },
+  {
+   "task_id": "ST_censusofiowaasre00iowa_0_n0150",
+   "type": "stat_table",
+   "instructions_version": "v1",
+   "source": "calibration",
+   "source_id": "gold",
+   "family": "stations_by_railroad",
+   "state": "",
+   "years": "",
+   "title": "Census of Iowa 1869",
+   "archive_id": "censusofiowaasre00iowa_0",
+   "leaf": 150,
+   "image_url": "https://archive.org/download/censusofiowaasre00iowa_0/page/n150_w2400.jpg",
+   "image_alt": "",
+   "ocr_url": "https://archive.org/details/censusofiowaasre00iowa_0/page/n150",
+   "hint": "Station shipments table (commodities shipped / freight forwarded from each station): row_group=railroad or division from the table head, row_label=station, one column per commodity or measure (direction eastward/westward in the heading). Skip other tables on the page (business and revenue, employees). Close not_target_table if the leaf holds none."
+  }
+ ],
+ "how": "Read each task as a real stat_table task (work/types/stat_table.md) into <results>/<task_id>/ (page.json + cells.csv), then run queue.py calibrate-score with --results <results>."
+}

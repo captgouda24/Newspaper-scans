@@ -1744,6 +1744,8 @@ def source_candidates(src, taken, done_ids, k, checks=frozenset(), allow_r=True,
     (default: the whole index). Rows the screen deprioritises (screen_state "later") come after every other row;
     their task ids are added to _LATER. Rows of a read-all focus state in a decade that is not open (screen_state
     "focus") wait until the walk leaves the focus states' rows (the first row of another state), then come first."""
+    if src.get("kind") == "pages":
+        return page_candidates(src, taken, done_ids, k, allow_r, who, rows)
     out, n, every = [], int(src.get("pages_per_task", 2)), int(src.get("replicate_every", 0))
     ra = read_all_states(src)
     focus_wait = []           # screen_state "focus" rows, offered once the focus states' rows are passed
@@ -1802,6 +1804,88 @@ def _row_cands(src, r, taken, done_ids, checks, allow_r, who, n, every, out, k):
             if len(out) >= k:
                 return True
     return False
+
+
+# ---- "pages" sources (printed tables and trade-journal pages: stat_table, news_items; notes/table_queue.md) ----
+# A source with "kind": "pages" lists its tasks one per index row (scripts/stat_tables/build_tasks.py TASK_COLUMNS:
+# task_id, tier, archive_id, leaf, image URLs, hint ...), not one per newspaper issue. Tiers are strict: candidates
+# come from the first tier that still has an open task (and the next ones only to fill k), so a batch claim's wide
+# random window never reaches a later tier while an earlier one has open work (owner's priority order).
+def page_candidates(src, taken, done_ids, k, allow_r=True, who=None, rows=None):
+    """The first k open tasks of a "pages" source, in index order, tier by tier: the candidate list stops at the end
+    of a tier once it holds any task. Replicates (<id>_R) of every replicate_every-th finished task are offered in
+    place, to someone other than the first reader."""
+    out, every, tier = [], int(src.get("replicate_every", 0)), None
+    for r in (_source_rows(src) if rows is None else rows):
+        t = str(r.get("tier", ""))
+        if out and t != tier:
+            break
+        tier = t
+        tid = r["task_id"]
+        cand = None
+        if tid not in taken:
+            cand = tid
+        elif allow_r and every and tid in done_ids and tid + "_R" not in taken and \
+                int(__import__("hashlib").md5(tid.encode()).hexdigest(), 16) % every == 0:
+            cand = tid + "_R"
+            if who and slug((read_json(WT / "done" / f"{tid}.json") or {}).get("who", "")) == slug(who):
+                cand = None
+        if cand:
+            out.append((cand, r, None))
+            if len(out) >= k:
+                break
+    return out
+
+
+PAGE_PARAM_KEYS = ("source_id", "family", "state", "years", "title", "archive_id", "image_url", "image_alt", "ocr_url",
+                   "hint")
+
+
+def materialize_page(name, src, cand):
+    """materialize() for a "pages" source: the params come from the index row itself."""
+    tid, r, _ = cand
+    P = {"task_id": tid, "type": src["type"], "instructions_version": src.get("instructions_version", "v1"),
+         "replicate_of": tid[:-2] if tid.endswith("_R") else None, "source": name,
+         **{k: r.get(k, "") for k in PAGE_PARAM_KEYS}, "leaf": int(r["leaf"]), "tier": int(r.get("tier") or 0)}
+    if r.get("states"):
+        P["states"] = [x for x in r["states"].split(";") if x]
+    (WT / "tasks" / "params").mkdir(parents=True, exist_ok=True)
+    (WT / "tasks" / "virtual").mkdir(parents=True, exist_ok=True)
+    pf = f"tasks/params/{tid}.json"
+    (WT / pf).write_text(json.dumps(P, indent=1))
+    row = {"task_id": tid, "type": src["type"], "status": "ready", "priority": str(src.get("priority", 7)),
+           "est_minutes": str(r.get("est_minutes") or src.get("est_minutes_per_page", 30)),
+           "params": json.dumps({"file": pf}), "source": name}
+    (WT / "tasks" / "virtual" / f"{tid}.json").write_text(json.dumps(row, indent=1))
+    return row
+
+
+_TABLE_VALIDATOR = []
+
+
+def table_validator():
+    """scripts/stat_tables/validate.py (the stat_table / news_items checks), loaded by path once."""
+    if not _TABLE_VALIDATOR:
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("stat_tables_validate",
+                                                      ROOT / "scripts" / "stat_tables" / "validate.py")
+        m = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(m)
+        _TABLE_VALIDATOR.append(m)
+    return _TABLE_VALIDATOR[0]
+
+
+TABLE_TYPES = ("stat_table", "news_items")
+
+
+def table_check(ttype, tid, results):
+    """[] if the results of a stat_table / news_items task pass the validator (or the type has none), else the
+    problems to print. The task's own params (tasks/params/<id>.json) give the leaf and states to check."""
+    if ttype not in TABLE_TYPES:
+        return []
+    params = read_json(WT / "tasks" / "params" / f"{tid}.json") or {"task_id": tid}
+    errs, _, _ = table_validator().validate(ttype, results, params)
+    return errs
 
 
 # ---- portal issues (newspaper sites outside Chronicling America; tasks/sources/markets_portal.json) ----
@@ -1895,6 +1979,8 @@ def _prefer_rows(src, batches, first=frozenset()):
 
 def materialize(name, src, cand):
     """Write the task's params and its row (tasks/virtual/<id>.json) so the rest of the queue treats it like any task."""
+    if src.get("kind") == "pages":
+        return materialize_page(name, src, cand)
     tid, r, pages = cand
     ti = titles_of(src).get(r["lccn"], {})
     date = r["date"]
@@ -3847,7 +3933,10 @@ def claim_one(a, quiet_empty=False):
                                               source_candidates(src, taken, done_ids, 20, chk, not nc, a.who)]))
             cands = merge_after(parts)
         if not a.pilot:
-            blocked = sorted({t["type"] for t in open_ if not calibrated(a.who, t["type"])})
+            blocked = sorted({t["type"] for t in open_ if not calibrated(a.who, t["type"])} |
+                             {s["type"] for _, s in sources if s.get("kind") == "pages"     # a table source: say why
+                              and s.get("status", "ready") == "ready" and (not a.type or s["type"] == a.type)
+                              and not calibrated(a.who, s["type"])})
             open_ = [t for t in open_ if t["type"] not in blocked]
             if blocked and not open_ and not cands:
                 if quiet_empty:
@@ -3945,6 +4034,12 @@ def cmd_done(a):
     big = [p for p in src.rglob("*") if p.is_file() and p.stat().st_size > 20 * 1024 * 1024]
     if big:
         sys.exit(f"Refusing files over 20 MB in results (keep images out): {big[:3]}")
+    bad = table_check(c["type"], a.id, src)
+    if bad:     # stat_table / news_items: the same checks as scripts/stat_tables/validate.py
+        print(f"FIX NEEDED {a.id} (nothing was pushed; fix the files, then run `done` again):")
+        for e in bad[:40]:
+            print(" -", e)
+        sys.exit(6)
     dst = WT / "results" / c["type"] / a.id
     if dst.exists():
         QV.rmtree(dst)
@@ -4008,6 +4103,10 @@ def cmd_done_many(a):
         src = Path(e["results"]).resolve()
         if not src.is_dir():
             failed.append((tid, f"results directory not found: {src}"))
+            continue
+        bad = table_check(c["type"], tid, src)
+        if bad:
+            failed.append((tid, "FIX NEEDED: " + "; ".join(bad[:5])))
             continue
         dst = WT / "results" / c["type"] / tid
         if dst.exists():

@@ -1,0 +1,27 @@
+{
+ "task_id": "ST_annualreportbur00inspgoog_n0025",
+ "leaf_read": 25,
+ "extra_leaves": [],
+ "printed_page": "17",
+ "rotation": 0,
+ "is_table": true,
+ "close_reason": "",
+ "tables": [
+  {
+   "table_id": "t1",
+   "title": "Surplus products shipped in 1903",
+   "period": "1903",
+   "row_dim": "commodity",
+   "group_dim": "county",
+   "columns": [
+    {
+     "col_id": "c1",
+     "heading": "quantity",
+     "unit": "",
+     "kind": "num"
+    }
+   ]
+  }
+ ],
+ "notes": "pilot (claude/entry-surplus data/surplus/pilot_missouri_1903.csv)"
+}
