@@ -1,7 +1,7 @@
 {
  "type": "market_local",
  "portal": true,
- "description": "Local market prices from newspaper sites outside Chronicling America (Nebraska: Advantage Archives' county sites, UNL Nebraska Newspapers titles not on CA): issues whose page OCR (the site's own) shows a local market region, the pages with that region only, images staged on Hugging Face (scripts/portal/reading_stage.py). Read right after Chronicling America's Nebraska rows (owner, 2026-12-12).",
+ "description": "Local market prices from newspaper sites outside Chronicling America (Nebraska: Advantage Archives' county sites, UNL Nebraska Newspapers titles not on CA; Iowa: Advantage Archives' county and town sites): issues whose page OCR (the site's own) shows a local market region, the pages with that region only, images staged on Hugging Face (scripts/portal/reading_stage.py). Read right after Chronicling America's Nebraska rows (owner, 2026-12-12): Nebraska's portal issues first, then Iowa's (2026-12-13).",
  "index": "tasks/sources/index_markets_portal.tsv.gz",
  "titles": "tasks/sources/titles/portal_titles.json",
  "id_prefix": "ML",
@@ -18,12 +18,12 @@
    "Nebraska"
   ]
  },
- "n_tasks": 6449,
- "n_issues": 6449,
- "n_pages": 8408,
+ "n_tasks": 7171,
+ "n_issues": 7171,
+ "n_pages": 9347,
  "n_papers": 100,
  "sites": {
-  "adv": 4914,
+  "adv": 5636,
   "unl": 1535
  }
 }

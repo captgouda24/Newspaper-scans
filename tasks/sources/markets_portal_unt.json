@@ -1,0 +1,39 @@
+{
+ "type": "market_local",
+ "portal": true,
+ "description": "Local market prices from UNT's state newspaper portals (The Portal to Texas History, The Gateway to Oklahoma History) and two other open state portals (UF's Florida Digital Newspaper Library, Historic Newspapers of South Carolina); papers not on Chronicling America: issues whose page OCR (the portal's own) shows a local market region, the pages with that region only, images staged on Hugging Face (scripts/portal/reading_stage.py). Read right after Chronicling America's rows of the focus states (Nebraska, Kansas, Iowa, Ohio, Michigan), before every other state. Weekly fill only in paper-decades whose monthly issues show a strong local region (dead decades: monthly only).",
+ "index": "tasks/sources/index_markets_portal_unt.tsv.gz",
+ "titles": "tasks/sources/titles/portal_unt_titles.json",
+ "id_prefix": "ML",
+ "pages_per_task": 0,
+ "est_minutes_per_page": 1,
+ "priority": -1,
+ "status": "ready",
+ "replicate_every": 20,
+ "instructions_version": "v1",
+ "screen": false,
+ "after": {
+  "source": "markets_local",
+  "states": [
+   "Nebraska",
+   "Kansas",
+   "Iowa",
+   "Ohio",
+   "Michigan"
+  ]
+ },
+ "n_tasks": 4079,
+ "n_issues": 4079,
+ "n_pages": 5033,
+ "n_papers": 1329,
+ "sites": {
+  "tx": 2190,
+  "ok": 1889
+ },
+ "left_out": {
+  "on_ca": 0,
+  "market_city": 261,
+  "out_of_period": 0,
+  "dead_decade_weekly": 0
+ }
+}
