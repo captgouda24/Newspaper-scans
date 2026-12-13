@@ -1,0 +1,96 @@
+{
+ "issue": "ML_sn83035101_18490516e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6728,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7169,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7340,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.88,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8248,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.905,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035101_18490516_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.044,
+    0.212,
+    0.189,
+    0.448
+   ],
+   "ocr_hint": "Wheat Bushel, 90c,\nCorn, do 37c.\nRye, do S7c.\nOats, ' v do 22c.\nBarley, do 31c.\nBuckwheat do 31c '\nWhite Beans, do , 62c. a 1,00\nFlax Seed, do 87 Jc.\nClover See",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.006,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
