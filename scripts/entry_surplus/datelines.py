@@ -16,6 +16,6 @@ for f in sorted(glob.glob(os.path.join(d,"*_hocr_searchtext.txt.gz"))+glob.glob(
         for n,p in kw.items():
             if re.search(p,m.group(3),re.I): k[(s,n)]+=1
     pub="GDJ" if iid.startswith("grain-feed") else "AEGT"
-    date=re.search(r"_(\d{4}-\d{2}-\d{2})_",iid).group(1)
+    m_=re.search(r"_(\d{4}-\d{2}-\d{2})",iid); date=m_.group(1) if m_ else ""
     for s,n in c.items(): rows.append([pub,iid,date,s,n,k[(s,"build")],k[(s,"buy")],k[(s,"exit")],k[(s,"coop")]])
 w=csv.writer(open(out,"w",newline=""));w.writerow(["pub","ia_id","date","state","dateline_items","kw_build","kw_buy_sell","kw_exit","kw_farmers"]);w.writerows(rows)

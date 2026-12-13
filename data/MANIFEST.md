@@ -390,3 +390,4 @@ Hugging Face `captgouda24/newspaper-ads-data` (public; every item is a pre-1923 
 | `surplus/terminal/annualreportoftr1187unse.pdf` | 12.1 MB | `48f2aa2a9b4b6666` |
 | `surplus/terminal/eleventhannualre00omahrich.pdf` | 9.7 MB | `f8a2e49aba7490b9` |
 | `surplus/terminal/annualreportofmi00cham.pdf` | 23.3 MB | `fa22cd5e6b0f711d` |
+| `entry/journals_ocr/{ia_id}_hocr_searchtext.txt.gz` + `_hocr_pageindex.json.gz` (2,104 files, 1,052 issues) | 168 MB | per-file (IA-served); *Grain Dealers' Journal* 1898-1922 (IA `grain-feed-journals_*`) and *American Elevator and Grain Trade* 1882-1922 (IA `american-elevator-and-grain-trade_*`), UIC scans, pre-1923 public domain; `scripts/entry_surplus/dljournals.py`, retrieved 2026-12-13 |
