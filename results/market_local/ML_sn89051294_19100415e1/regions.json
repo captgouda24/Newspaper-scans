@@ -1,0 +1,141 @@
+{
+ "issue": "ML_sn89051294_19100415e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5462,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.922,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:arhi:batch_arhi_devo_ver01:data:sn89051294:00393342857:1910041501:0090"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5525,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.936,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:arhi:batch_arhi_devo_ver01:data:sn89051294:00393342857:1910041501:0091"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5087,
+   "ocr_real_words": 0.95,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.007,
+   "ocr_q": 0.958,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:arhi:batch_arhi_devo_ver01:data:sn89051294:00393342857:1910041501:0092"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5304,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.006,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:arhi:batch_arhi_devo_ver01:data:sn89051294:00393342857:1910041501:0093"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4964,
+   "ocr_real_words": 0.955,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.965,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:arhi:batch_arhi_devo_ver01:data:sn89051294:00393342857:1910041501:0094"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5097,
+   "ocr_real_words": 0.943,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.95,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:arhi:batch_arhi_devo_ver01:data:sn89051294:00393342857:1910041501:0095"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn89051294_19100415_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.397,
+    0.821,
+    0.545,
+    0.942
+   ],
+   "ocr_hint": "Geese full feathered _ 4c. lb.\nDucks _ _ 11c. lb.\nGuineas _ _ 10c. lb.\nOld Turkeys - _ 15c. lb.\nButter... _ 15c. lb.\nTallow_ _ 3c. lb.\nGreen Hides HidesDry - _ ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "failed": [],
+  "local_pages": [
+   5
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00604,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

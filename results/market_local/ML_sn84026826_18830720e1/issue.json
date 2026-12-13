@@ -1,0 +1,104 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84026826_18830720e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.56,
+    0.48,
+    0.68,
+    0.55
+   ],
+   "distant": true,
+   "heading": "BALTIMORE CATTLE MARKET",
+   "market_place": "Baltimore",
+   "date_text": "July 1883",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Baltimore",
+    "state": "MD",
+    "lat": 39.2903848,
+    "lon": -76.6121893,
+    "miles": 114.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.17,
+    0.59,
+    0.3,
+    0.68
+   ],
+   "distant": false,
+   "heading": "Our wheat is turning out well (ruling prices of grain at the depot)",
+   "market_place": "Winchester",
+   "date_text": "July 13",
+   "source_text": null,
+   "note": "Winchester Times, July 13",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "new",
+     "price_text": "$1.03 to $1.04",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": null,
+     "price_text": "50 cents",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": "35 cents",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Rye",
+     "grade_text": null,
+     "price_text": "45 to 50 cents",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Winchester",
+    "state": "MD",
+    "lat": 39.6306435,
+    "lon": -78.8372431,
+    "miles": 20.4,
+    "tier": "nearby",
+    "terminal": false,
+    "cls": "nearby"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Baltimore cattle item runs past the bottom of image 2; the quoted Winchester grain prices are from the Winchester Times, reprinted in the Romney paper."
+}
