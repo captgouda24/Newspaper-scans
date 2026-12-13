@@ -1,0 +1,114 @@
+{
+ "issue": "ML_sn85038115_18540816e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7371,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.91,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7560,
+   "ocr_real_words": 0.853,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.846,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8716,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.886,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8530,
+   "ocr_real_words": 0.812,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.799,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18540816_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.178,
+    0.696,
+    0.317,
+    0.813
+   ],
+   "ocr_hint": "Flour, per bbl . . . .... . . . . . .97 60\nOats, per bus...... ...... 33 a 37\nBacon Hams, per lb.. .... 9 a\n, \" .. 5 Shoulders.. ....... 7 a 8\n\" : Sides 7 a 8\nM",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18540816_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.678,
+    0.264,
+    0.819,
+    0.374
+   ],
+   "ocr_hint": "Best crop of wheat not less than S acree $4 ;\n2d best .-do - ?\nBest crop of corn not less than 3 acre : 4 -2d\nbest -. ? '- 2\nBest crop of oats not less than 3 a",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.0043,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
