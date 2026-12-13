@@ -1,0 +1,95 @@
+{
+ "issue": "ML_unlsn84022825_18810512e1",
+ "pages": [
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6887,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2Fsn84022825%2F00000000010%2F1881051201%2F0332.jp2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7941,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2Fsn84022825%2F00000000010%2F1881051201%2F0333.jp2"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "unlsn84022825_18810512_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.59,
+    0.772,
+    0.822,
+    0.986
+   ],
+   "ocr_hint": "Barley . 1 03\nHot;\". Khipoing $5 8oT(,\" 20\nCattle. \" 5 40; c no\nSheep 4 734ft 5 10 THE MARKETS. PltllilS\nHOME MARKETS.\nGRAIN AND PRODUCE.\nWednesday, May 11. 18H",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "unl",
+  "host": "nebnewspapers.unl.edu",
+  "title_id": "unlsn84022825",
+  "source_title_id": "sn84022825",
+  "source_title": "Nebraska herald",
+  "town": "Plattsmouth",
+  "state": "Nebraska",
+  "source_issue": "ML_sn84022825_18810512e1",
+  "source_shard": "s20261212-085142_00011",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2Fsn84022825%2F00000000010%2F1881051201%2F0333.jp2/full/pct:75/0/default.jpg"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00171,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
