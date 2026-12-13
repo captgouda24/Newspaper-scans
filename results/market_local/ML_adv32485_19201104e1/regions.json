@@ -1,0 +1,184 @@
+{
+ "issue": "ML_adv32485_19201104e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 2754,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.88,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54158940"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4380,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.005,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54158941"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3375,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54158942"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 1850,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.876,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54158943"
+  },
+  {
+   "page_seq": 5,
+   "ocr": false,
+   "note": "no text layer",
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54158944"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 25,
+   "ocr_real_words": 0.0,
+   "ocr_clean": 1.0,
+   "ocr_digits": 0.0,
+   "ocr_q": 0.0,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54158945"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 60,
+   "ocr_real_words": 0.0,
+   "ocr_clean": 1.0,
+   "ocr_digits": 0.0,
+   "ocr_q": 0.0,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54158946"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 21,
+   "ocr_real_words": 0.0,
+   "ocr_clean": 1.0,
+   "ocr_digits": 0.0,
+   "ocr_q": 0.0,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54158947"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv32485_19201104_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.373,
+    0.248,
+    0.458,
+    0.339
+   ],
+   "ocr_hint": "Shelby Markets.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "polkcountyne.advantage-preservation.com",
+  "title_id": "adv32485",
+  "source_title_id": "32485",
+  "source_title": "Shelby Sun",
+  "town": "Shelby",
+  "state": "Nebraska",
+  "source_issue": "Padv_polkcountyne_32485_192011_19201104",
+  "source_shard": "20261212-195659_00172",
+  "pages": [
+   1,
+   4
+  ],
+  "page_urls": {
+   "1": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54158940",
+   "4": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54158943"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00368,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

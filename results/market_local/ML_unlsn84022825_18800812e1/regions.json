@@ -1,0 +1,97 @@
+{
+ "issue": "ML_unlsn84022825_18800812e1",
+ "pages": [
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6623,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.908,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2Fsn84022825%2F00000000010%2F1880081201%2F0171.jp2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7351,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.851,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2Fsn84022825%2F00000000010%2F1880081201%2F0172.jp2"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "unlsn84022825_18800812_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.601,
+    0.084,
+    0.729,
+    0.223
+   ],
+   "ocr_hint": "Money $1. 03(2-51 01\nWheat .... .. $ i ok (fit 09\n\"ye. 91\nCorn 43 & 48\nOats 38 i5 47\nFlour $ 4 ao (aa oo\nWheat.. 9S'\nCorn 36\nOat . . . 22?4\nI lye ... m\nBarley 6",
+   "distant_hint": false
+  },
+  {
+   "page_id": "unlsn84022825_18800812_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.823,
+    0.862,
+    0.938,
+    0.956
+   ],
+   "ocr_hint": "Other Produce!",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "unl",
+  "host": "nebnewspapers.unl.edu",
+  "title_id": "unlsn84022825",
+  "source_title_id": "sn84022825",
+  "source_title": "Nebraska herald",
+  "town": "Plattsmouth",
+  "state": "Nebraska",
+  "source_issue": "ML_sn84022825_18800812e1",
+  "source_shard": "s20261212-085142_00011",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2Fsn84022825%2F00000000010%2F1880081201%2F0172.jp2/full/pct:75/0/default.jpg"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00167,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
