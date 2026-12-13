@@ -14,7 +14,7 @@ committed to branch claude/wayne-archive after every batch; a new run skips what
   python3 -I .github/scripts/wayne_collect.py inventory          # walk the listings (only folders that can hold 1870-1922)
   python3 -I .github/scripts/wayne_collect.py fetch --hours 5     # download, extract text, upload, record
 """
-import argparse, csv, hashlib, html, os, re, shutil, subprocess, sys, time, urllib.parse
+import argparse, csv, hashlib, html, os, re, shutil, signal, subprocess, sys, time, urllib.parse
 
 import requests
 
@@ -40,6 +40,17 @@ class Refused(Exception):
     pass
 
 
+class FileTimeout(Exception):
+    pass
+
+
+FILE_SECS = 420     # wall-clock limit for one file's request + download (run 2 hung on a trickling download)
+
+
+def _alarm(signum, frame):
+    raise FileTimeout("no complete answer in %d s" % FILE_SECS)
+
+
 def log(*a):
     msg = time.strftime("%H:%M:%S ") + " ".join(str(x) for x in a)
     print(msg, flush=True)
@@ -54,7 +65,7 @@ def get(url, stream=False):
     if wait > 0:
         time.sleep(wait)
     try:
-        r = s.get(url, timeout=(30, 300), stream=stream)
+        r = s.get(url, timeout=(30, 60), stream=stream)
     except requests.RequestException as e:
         _last[0] = time.time()
         log("ERR", url, type(e).__name__, str(e)[:200])
@@ -223,23 +234,35 @@ def fetch(hours, batch):
             rel = "%s/%s/%s" % (sl, year, re.sub(r"[^A-Za-z0-9._-]+", "_", r["name"]))
             dst = os.path.join(stage, rel)
             os.makedirs(os.path.dirname(dst), exist_ok=True)
-            resp = get(url, stream=True)
-            if resp is None:
-                with open(ERRS, "a") as f:
-                    f.write("%s\t%s\t%s\n" % (url, time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "no 200"))
-                continue
-            h, n = hashlib.sha256(), 0
+            signal.signal(signal.SIGALRM, _alarm)
+            signal.alarm(FILE_SECS)
+            resp = None
             try:
+                resp = get(url, stream=True)
+                if resp is None:
+                    with open(ERRS, "a") as f:
+                        f.write("%s\t%s\t%s\n" % (url, time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "no 200"))
+                    continue
+                h, n = hashlib.sha256(), 0
                 with open(dst, "wb") as f:
                     for chunk in resp.iter_content(1 << 16):
                         f.write(chunk); h.update(chunk); n += len(chunk)
-            except requests.RequestException as e:
+            except (requests.RequestException, FileTimeout) as e:
+                signal.alarm(0)
                 _last[0] = time.time()
-                log("download error", url, e)
-                os.remove(dst)
+                log("download error", url, type(e).__name__, e)
+                if resp is not None:
+                    resp.close()
+                if os.path.exists(dst):
+                    os.remove(dst)
                 with open(ERRS, "a") as f:
-                    f.write("%s\t%s\t%s\n" % (url, time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "read error"))
+                    f.write("%s\t%s\t%s\n" % (url, time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), type(e).__name__))
+                _refusals[0] += 1
+                if _refusals[0] >= 3:
+                    raise Refused("3 failed downloads in a row")
                 continue
+            finally:
+                signal.alarm(0)
             _last[0] = time.time()
             ct = resp.headers.get("content-type", "")
             with open(dst, "rb") as f:
