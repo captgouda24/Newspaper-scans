@@ -136,10 +136,12 @@ The OCR, not the site, limited GA (one 4-CPU runner: ~1,000-1,400 issues a day).
   limits: one OCR job does ~1,200 issues a day, so 20 jobs could do ~24,000. The fetch is now the limit, and on
   Actions it is slower than the site's pace suggests: the first image-only job (run 49098432877, 2026-12-13
   13:47-14:28 UTC) took **~52 s an issue at 5.0 requests an issue, ~10 s a request** (the 2.6 MB images arrive slowly
-  from Azure; the same requests from another network: manifest 0.4 s, image 2.9 s, ~10 s an issue). At the site's pace
+  from Azure; the SAME first 20 issues fetched from another network at 15:00 UTC: 7.0 s an issue, 1.4 s a request in
+  transfer, shipped as raw shard `20261213-150147_00003`). At the site's pace
   alone (2 s JSON, 1 s images, ~6.4 requests) an issue would take ~8-13 s (~6,500-10,000 a day). So on Actions GA now
   runs at **~1,650 issues a day** (vs ~1,000-1,400), the sample in ~27 days instead of 32-44, and only ~2 OCR jobs
-  are busy on average; from a faster network the same code would do ~8,000 a day (~6 days). The progress line now
+  are busy on average; from a faster network the same code would do ~10,000 a day (~4-5 days), so running the ga
+  fetch (and only it: one client) on a non-Azure machine is the next lever. The progress line now
   logs the seconds a request spends in transfer, to tell server time from bandwidth. That job also hit a manifest
   canvas without an image (KeyError, the job ended after 45 issues); fixed in a673e535147 (such pages are recorded as
   "image not served", and any per-issue error now skips the issue instead of ending the job).
