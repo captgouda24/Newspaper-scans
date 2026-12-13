@@ -85,7 +85,7 @@ are never fetched). `data/portal/<site>/sample.tsv.gz`.
 
 | site | sample issues | papers | layer 1 / 2 / 3 | before 1870 | time at the measured pace |
 |---|---:|---:|---|---:|---|
-| ga | 44,318 | 837 | 4,957 / 10,314 / 29,047 | 8,218 | ~1 week since the fetch / OCR split (fetch-bound; was ~5-6 weeks OCR-bound) |
+| ga | 44,318 | 837 | 4,957 / 10,314 / 29,047 | 8,218 | ~4 weeks on Actions since the fetch / OCR split (fetch-bound, ~52 s an issue; was ~5-6 weeks) |
 | ma | 4,507 | 27 | 401 / 1,111 / 2,995 | 1,048 | ~26 hours (20.6 s an issue) |
 | nj | 5,934 | 42 | 548 / 1,441 / 3,945 | 238 | ~12 hours (7.2 s an issue) |
 
@@ -132,13 +132,17 @@ The OCR, not the site, limited GA (one 4-CPU runner: ~1,000-1,400 issues a day).
   nothing was pending; a 3-hourly cron is a backstop). Stop: repository variable `GA_OCR=0` (and `SCRAPE_GA=0`).
 - **Staging** is unchanged: `reading_stage.py stage --sites ga` (portal_queue.yml every ~40 min, and the ga scrape
   job) stages shards with a `regions/` file and an image manifest, i.e. only shards the OCR has finished.
-- **Throughput**: before, ~1,000-1,400 issues a day (OCR-bound; the sample in ~5-6 weeks). After: the fetch is the
-  limit, 6.4 requests an issue at the site's pace: ~2 s (manifest) + ~5.4 pages x ~1.5-2.1 s (1 s pace + the transfer
-  of a ~2.6 MB image) = ~10-13 s an issue, **~6,500-8,500 issues a day** (measured locally: 9.7 s an issue at 4.7
-  requests an issue). OCR capacity: ~1,200 issues a day a job, so ~6-7 jobs keep up and 20 give ~24,000 a day of
-  headroom. The 44,318-issue sample takes **~5-7 days** instead of 5-6 weeks. Caveat: the account runs ~20 Actions
-  jobs at once across all workflows; when other matrices (e.g. a 40-job OCR run) hold the slots, both the ga fetch
-  and the ga OCR wait in the queue.
+- **Throughput**: before, ~1,000-1,400 issues a day (80 s an issue; the sample in ~5-6 weeks). The OCR no longer
+  limits: one OCR job does ~1,200 issues a day, so 20 jobs could do ~24,000. The fetch is now the limit, and on
+  Actions it is slower than the site's pace suggests: the first image-only job (run 49098432877, 2026-12-13
+  13:47-14:28 UTC) took **~52 s an issue at 5.0 requests an issue, ~10 s a request** (the 2.6 MB images arrive slowly
+  from Azure; the same requests from another network: manifest 0.4 s, image 2.9 s, ~10 s an issue). At the site's pace
+  alone (2 s JSON, 1 s images, ~6.4 requests) an issue would take ~8-13 s (~6,500-10,000 a day). So on Actions GA now
+  runs at **~1,650 issues a day** (vs ~1,000-1,400), the sample in ~27 days instead of 32-44, and only ~2 OCR jobs
+  are busy on average; from a faster network the same code would do ~8,000 a day (~6 days). The progress line now
+  logs the seconds a request spends in transfer, to tell server time from bandwidth. That job also hit a manifest
+  canvas without an image (KeyError, the job ended after 45 issues); fixed in a673e535147 (such pages are recorded as
+  "image not served", and any per-issue error now skips the issue instead of ending the job).
 - Test (2026-12-13): 6 issues fetched image-only into two raw shards (`20261213-103418_00001`,
   `20261213-103451_00002`), OCR'd with `ocr` into the normal layout (raw files deleted in the same commit; their LFS blobs purged by `ocr-purge`), seen by
   `reading_stage.py`'s `source_shards`; `scripts/tests/test_portal_open.py` tests 8.
