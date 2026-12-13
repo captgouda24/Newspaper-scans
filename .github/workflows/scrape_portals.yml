@@ -5,6 +5,13 @@
 #   tx  = Portal to Texas History (texashistory.unt.edu), robots Crawl-delay 3
 #   ok  = Gateway to Oklahoma History (gateway.okhistory.org), robots Crawl-delay 3
 #   adv = Advantage Archives' older Nebraska sites (*.advantage-preservation.com), 3 s between requests
+#   ga  = Georgia Historic Newspapers (gahistoricnewspapers.galileo.usg.edu JSON 2 s, IIIF images 1 s; our own tesseract
+#         OCR: the site's OCR is Turnstile-gated / robots-disallowed and never requested)
+#   ma  = Digital Commonwealth (www.digitalcommonwealth.org, robots Crawl-delay 5): screen only (IIIF search-within);
+#         its image server's robots.txt disallows everything, so no page images
+#   nj  = DigiFind-It (www.digifind-it.com, 3 s): issue PDFs; outputs to the PRIVATE dataset ("Copyright Digifind-IT")
+#   ga/ma/nj code and samples are on main (scripts/portal/open_scrape.py, data/portal/<site>/; notes/portal_open.md);
+#   ga's new shards are staged for the reading queue by reading_stage.py from that checkout; ma/nj are not stageable.
 # Every job then stages its site's new shards for the market_local reading queue (scripts/portal/stage_new.sh; tx/ok
 # since they got their own queue source, markets_portal_unt: scripts/portal/reading_stage.py).
 # The code and the claim-ordered samples live on branch claude/nebraska-sources (scripts/portal/, data/portal/); see
@@ -26,8 +33,8 @@ on:
   workflow_dispatch:
     inputs:
       sites:
-        description: "Comma-separated sites to run: tx, ok, adv, unl"
-        default: "tx,ok,adv,unl"
+        description: "Comma-separated sites to run: tx, ok, adv, unl, ga, ma, nj"
+        default: "tx,ok,adv,unl,ga,ma,nj"
       hours:
         description: "Time budget per job in hours (at most 5.3)"
         default: "5.3"
@@ -36,7 +43,7 @@ permissions:
   contents: write
   actions: write
 
-# One queue per site: a run serves exactly one site (inputs.sites = tx | ok | adv | unl), so each host sees one client.
+# One queue per site: a run serves exactly one site (inputs.sites = tx | ok | adv | unl | ga | ma | nj), so each host sees one client.
 # Scheduled runs and multi-site dispatches only fan out single-site runs (the schedule only when none is running).
 concurrency:
   group: scrape-${{ (github.event_name == 'workflow_dispatch' && !contains(inputs.sites, ',')) && inputs.sites || format('fanout-{0}', github.run_id) }}
@@ -44,12 +51,12 @@ concurrency:
 
 jobs:
   fanout:
-    if: github.event_name == 'schedule' || contains(inputs.sites || 'tx,ok,adv,unl', ',')
+    if: github.event_name == 'schedule' || contains(inputs.sites || 'tx,ok,adv,unl,ga,ma,nj', ',')
     runs-on: ubuntu-latest
     timeout-minutes: 5
     env:
       GH_TOKEN: ${{ github.token }}
-      SITES: ${{ inputs.sites || 'tx,ok,adv,unl' }}
+      SITES: ${{ inputs.sites || 'tx,ok,adv,unl,ga,ma,nj' }}
     steps:
       - run: |
           if [ "${{ github.event_name }}" = schedule ]; then
@@ -67,7 +74,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        site: [tx, ok, adv, unl]
+        site: [tx, ok, adv, unl, ga, ma, nj]
     if: format('{0}', vars.SCRAPE_PORTALS) != '0' && github.event_name == 'workflow_dispatch' && !contains(inputs.sites, ',')
     runs-on: ubuntu-latest
     timeout-minutes: 345
@@ -75,10 +82,10 @@ jobs:
       HF_TOKEN: ${{ secrets.HF_TOKEN }}
       HF_HUB_DISABLE_PROGRESS_BARS: "1"
       SITE: ${{ matrix.site }}
-      SITES: ${{ inputs.sites || 'tx,ok,adv,unl' }}
+      SITES: ${{ inputs.sites || 'tx,ok,adv,unl,ga,ma,nj' }}
       GH_TOKEN: ${{ github.token }}
       HOURS: ${{ inputs.hours || '5.3' }}
-      OFF: ${{ (matrix.site == 'tx' && vars.SCRAPE_TX) || (matrix.site == 'ok' && vars.SCRAPE_OK) || (matrix.site == 'adv' && vars.SCRAPE_ADV) || (matrix.site == 'unl' && vars.SCRAPE_UNL) || '' }}
+      OFF: ${{ (matrix.site == 'tx' && vars.SCRAPE_TX) || (matrix.site == 'ok' && vars.SCRAPE_OK) || (matrix.site == 'adv' && vars.SCRAPE_ADV) || (matrix.site == 'unl' && vars.SCRAPE_UNL) || (matrix.site == 'ga' && vars.SCRAPE_GA) || (matrix.site == 'ma' && vars.SCRAPE_MA) || (matrix.site == 'nj' && vars.SCRAPE_NJ) || '' }}
     steps:
       - id: go
         run: |
@@ -89,7 +96,7 @@ jobs:
       - if: steps.go.outputs.run == '1'
         uses: actions/checkout@v4
         with:
-          ref: claude/nebraska-sources
+          ref: ${{ (matrix.site == 'ga' || matrix.site == 'ma' || matrix.site == 'nj') && 'main' || 'claude/nebraska-sources' }}
           fetch-depth: 1
       - if: steps.go.outputs.run == '1'
         uses: actions/setup-python@v5
@@ -97,21 +104,23 @@ jobs:
           python-version: "3.12"
       - if: steps.go.outputs.run == '1'
         run: |
-          pip install -q huggingface_hub
+          pip install -q huggingface_hub pillow
           sudo apt-get install -y -q poppler-utils > /dev/null
+          case "$SITE" in ga|nj) sudo apt-get install -y -q tesseract-ocr tesseract-ocr-eng > /dev/null ;; esac
       - if: steps.go.outputs.run == '1'
         id: work
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           # adv: 0.4 h less, tx/ok 0.2 h less, for the staging step after this one (job limit 345 min)
-          H=$(python3 -c "print(min({'adv': 4.9, 'tx': 5.1, 'ok': 5.1}.get('$SITE', 5.3), float('$HOURS')))")
+          H=$(python3 -c "print(min({'adv': 4.9, 'tx': 5.1, 'ok': 5.1, 'ga': 4.9}.get('$SITE', 5.3), float('$HOURS')))")
           left() { python3 -c "print(max(0.0, $H - $SECONDS/3600))"; }
           set +e
           rc=0
           case "$SITE" in
             unl) timeout 19800 scripts/nebraska/unl_gha.sh; rc=$? ;;
             adv) python3 -I scripts/portal/adv_scrape.py fetch --hours "$(left)"; rc=$? ;;
+            ga|ma|nj) python3 -I scripts/portal/open_scrape.py fetch --site $SITE --hours "$(left)"; rc=$? ;;
             tx|ok)
               f=data/portal/$SITE/sample.tsv.gz
               if [ ! -f "$f" ]; then
@@ -141,7 +150,12 @@ jobs:
         run: |
           left=$(( 345 * 60 - 300 - ($(date +%s) - ${JOB_T0:-$(date +%s)}) ))
           [ $left -gt 1400 ] && left=1400
-          scripts/portal/stage_new.sh "$left" "$SITE"
+          case "$SITE" in
+            ga) [ $left -ge 120 ] && timeout "$left" nice -n 19 python3 -I scripts/portal/reading_stage.py stage --sites ga \
+                  --upload --work "$RUNNER_TEMP/stage" --repo-regions '' || echo "::warning::ga staging stopped (the next job goes on)" ;;
+            ma|nj) echo "$SITE: not stageable (notes/portal_open.md)" ;;
+            *) scripts/portal/stage_new.sh "$left" "$SITE" ;;
+          esac
       - name: keepalive (dispatch this site's next run)
         if: always() && steps.go.outputs.run == '1' && steps.work.outputs.done != '1' && format('{0}', vars.SCRAPE_PORTALS) != '0' && env.OFF != '0'
         run: |

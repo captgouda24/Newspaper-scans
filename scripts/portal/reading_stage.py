@@ -36,6 +36,12 @@ Images: Advantage pages are 1-bit JBIG2 PDFs (300 ppi) -> lossless 1-bit PNG at 
 PDF, a grey JPEG would be 5-10x); UNL pages are already JPEGs (IIIF pct:75) and UNT pages (tx, ok) JPEGs (IIIF full/max,
 ~2000 px wide), copied as they are.
 
+Georgia (site ga: scripts/portal/open_scrape.py on main, HF portal/ga/; Georgia Historic Newspapers' IIIF images
+with our own tesseract OCR, issues 1830-1922) is handled exactly like tx/ok below and goes into the same queue source
+(markets_portal_unt); its titles' title and language come from data/portal/open_titles.tsv. Sites ma (Digital
+Commonwealth: screen only, no page images) and nj (DigiFind-It: images in the private dataset) are NOT stageable
+(NOT_STAGEABLE); see notes/portal_open.md.
+
 Texas and Oklahoma (sites tx, ok: scripts/portal/unt_scrape.py on claude/nebraska-sources, HF portal/<site>/) go into a
 queue source of their own, markets_portal_unt (index_markets_portal_unt.tsv.gz, titles/portal_unt_titles.json), placed
 by queue.py merge_after right after Chronicling America's rows of UNT_AFTER_STATES (the CA source's focus states), i.e.
@@ -84,14 +90,26 @@ SITES = {
             "nebnewspapers.unl.edu"),
     "tx": ("portal/tx/regions/", ".jsonl.gz", "portal/tx/page_images/", ".manifest.jsonl", ".tar", "texashistory.unt.edu"),
     "ok": ("portal/ok/regions/", ".jsonl.gz", "portal/ok/page_images/", ".manifest.jsonl", ".tar", "gateway.okhistory.org"),
+    # Georgia Historic Newspapers (scripts/portal/open_scrape.py; images from its IIIF server, OCR ours)
+    "ga": ("portal/ga/regions/", ".jsonl.gz", "portal/ga/page_images/", ".manifest.jsonl", ".tar",
+           "gahistoricnewspapers.galileo.usg.edu"),
+}
+# Fetched by scripts/portal/open_scrape.py but NOT stageable (notes/portal_open.md): never staged, never queued.
+NOT_STAGEABLE = {
+    "ma": "Digital Commonwealth: full-size page images are only on iiif.digitalcommonwealth.org, whose robots.txt "
+          "disallows everything; the ma shards are a screen (search-within hits), with no page images",
+    "nj": "DigiFind-It: pages carry \"Copyright Digifind-IT\" and no reuse terms; its images are kept in the private "
+          "dataset (captgouda24/newspaper-scans-data), which volunteers cannot read, until that is resolved",
 }
 # UNT's two portals: their own queue source (markets_portal_unt), after CA's focus states (see the docstring)
-UNT_SITES = ("tx", "ok")
-UNT_STATE = {"tx": "Texas", "ok": "Oklahoma"}
+UNT_SITES = ("tx", "ok", "ga")       # state-portal sites (UNT's two, then open_scrape.py's ga): one queue source
+UNT_ONLY = ("tx", "ok")              # UNT's portals proper (unt_titles.tsv from their samples)
+UNT_STATE = {"tx": "Texas", "ok": "Oklahoma", "ga": "Georgia"}
 UNT_SOURCE = "markets_portal_unt"
 UNT_AFTER_STATES = ["Nebraska", "Kansas", "Iowa", "Ohio", "Michigan"]   # queue-state markets_local.json focus.states
 WEEKLY_LAYERS = ("4", "5")             # unt_scrape.py / weekly.py weekly fill (queue.py WEEK_FILL_LAYERS)
 UNT_TITLES = ROOT / "data" / "portal" / "unt_titles.tsv"
+OPEN_TITLES = ROOT / "data" / "portal" / "open_titles.tsv"     # ga (open_scrape.py titles), same columns
 CA_TITLES = ROOT / "data" / "raw" / "ca_titles.csv"
 LANGS = {"eng": "English", "ger": "German", "spa": "Spanish", "cze": "Czech", "ita": "Italian", "swe": "Swedish",
          "fre": "French", "pol": "Polish", "nor": "Norwegian", "dan": "Danish", "chi": "Chinese", "heb": "Hebrew"}
@@ -242,7 +260,7 @@ def convert(site, man, rec, shard, src_files):
               "source_shard": shard, "pages": kept,
               "page_urls": {str(p["page_seq"]): p.get("src_url", "") for p in man["pages"]}}
     if site in UNT_SITES:       # the paper's LCCN (CA check), county (gazetteer) and UNT's item ark (credit line)
-        portal.update(lccn=man.get("lccn") or "", county=man.get("county") or "", ark=man.get("ark") or "",
+        portal.update(lccn=man.get("lccn") or "", county=man.get("county") or "", ark=man.get("ark") or "", item_url=man.get("item_url") or "",
                       in_ca=int(man.get("in_ca") or 0))
     brec = {"issue": new_iss, "pages": rp, "regions": regs,
             "pages_without_ocr": [k for k in rec.get("pages_without_ocr") or [] if k in kept], "portal": portal}
@@ -418,6 +436,9 @@ def cmd_stage(a):
         done = {Path(p).name.removesuffix(".jsonl.gz") for p in list_dir(STAGE_REGIONS) if p.endswith(".jsonl.gz")}
     limits = {k: getattr(a, f"limit_{k}", None) for k in SITES}
     for site in a.sites:
+        if site in NOT_STAGEABLE:       # (argparse already refuses them; kept for callers that build `a` themselves)
+            log(f"{site}: not stageable: {NOT_STAGEABLE[site]}")
+            continue
         left = limits.get(site)
         shards = a.shards or source_shards(site)
         for sh in shards:
@@ -493,9 +514,10 @@ def unt_titles():
     tx / ok samples; `unt-titles`). Empty without the file."""
     if "t" not in _UNT:
         _UNT["t"] = {}
-        if UNT_TITLES.exists():
-            with open(UNT_TITLES, encoding="utf-8") as fh:
-                _UNT["t"] = {r["title_id"]: r for r in csv.DictReader(fh, delimiter="\t")}
+        for f in (UNT_TITLES, OPEN_TITLES):
+            if f.exists():
+                with open(f, encoding="utf-8") as fh:
+                    _UNT["t"].update({r["title_id"]: r for r in csv.DictReader(fh, delimiter="\t")})
     return _UNT["t"]
 
 
@@ -586,6 +608,8 @@ def market_city(state, town):
 
 
 UNT_YEAR_MIN, UNT_YEAR_MAX = 1870, 1922  # the project's period; the portals also serve 1850s-60s and post-1922 issues
+# per-site first year: the sites added on 2026-12-13 (pre-railroad "before" periods wanted) from 1830
+SITE_YEAR_MIN = {"ga": 1830}
 
 
 def unt_queue(staged):
@@ -597,7 +621,7 @@ def unt_queue(staged):
     keep, n_ca, n_mc, n_yr = [], 0, 0, 0
     for x in staged:
         p = x[2]["portal"]
-        if not (UNT_YEAR_MIN <= int(x[1]["date"][:4]) <= UNT_YEAR_MAX):
+        if not (SITE_YEAR_MIN.get(p["site"], UNT_YEAR_MIN) <= int(x[1]["date"][:4]) <= UNT_YEAR_MAX):
             n_yr += 1
         elif on_ca(p["site"], p.get("lccn"), p.get("in_ca")):
             n_ca += 1
@@ -715,9 +739,9 @@ def cmd_queue_files(a):
         (out / "titles" / "portal_unt_titles.json").write_text(json.dumps(title_json(utitles), ensure_ascii=False,
                                                                           indent=0))
         usrc = {"type": "market_local", "portal": True,
-                "description": "Local market prices from UNT's state newspaper portals (The Portal to Texas History, "
-                               "The Gateway to Oklahoma History; papers not on Chronicling America): issues whose "
-                               "page OCR (the portal's own) shows a local market region, the pages with that region "
+                "description": "Local market prices from state newspaper portals (UNT's Portal to Texas History "
+                               "and Gateway to Oklahoma History; Georgia Historic Newspapers, from 1830; papers not on "
+                               "Chronicling America): issues whose page OCR (the portal's own; ours for Georgia) shows a local market region, the pages with that region "
                                "only, images staged on Hugging Face (scripts/portal/reading_stage.py). Read right "
                                "after Chronicling America's rows of the focus states (" + ", ".join(UNT_AFTER_STATES)
                                + "), before every other state. Weekly fill only in paper-decades whose monthly issues "
@@ -792,7 +816,7 @@ def cmd_unt_titles(a):
     claude/nebraska-sources): title id, LCCN, the most frequent title, town, county, state and language of its issues."""
     cols = ["title_id", "site", "lccn", "title", "town", "county", "state", "language", "issues", "in_ca"]
     out = []
-    for site in UNT_SITES:
+    for site in UNT_ONLY:
         f = Path(a.sample_dir) / site / "sample.tsv.gz"
         by = collections.defaultdict(list)
         with gzip.open(f, "rt", encoding="utf-8") as fh:
@@ -882,6 +906,7 @@ def main():
     s.add_argument("--limit-unl", type=int)
     s.add_argument("--limit-tx", type=int)
     s.add_argument("--limit-ok", type=int)
+    s.add_argument("--limit-ga", type=int)
     s.add_argument("--strong", action="store_true", help="only issues with a strong region")
     s.add_argument("--upload", action="store_true")
     s.add_argument("--force", action="store_true", help="also shards already staged")
