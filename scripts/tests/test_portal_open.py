@@ -245,7 +245,7 @@ def ga_rec(issue="Pga_sn89053197e1_18580107"):
 def test_reading_stage_ga():
     assert "ga" in RS.SITES and "ga" in RS.UNT_SITES and RS.UNT_STATE["ga"] == "Georgia"
     assert "ma" not in RS.SITES and "nj" not in RS.SITES and set(RS.NOT_STAGEABLE) == {"ma", "nj"}
-    assert RS.UNT_ONLY == ("tx", "ok")
+    assert RS.UNT_SAMPLE_SITES == ("tx", "ok") and {"tx", "ok", "fl", "sc", "ga"} == set(RS.UNT_SITES)
     mline, brec, files = RS.convert("ga", ga_man(), ga_rec(), "s0", None)
     assert mline["issue"] == "ML_gasn89053197_18580107e1" and files == {
         "gasn89053197_18580107_e1_s03.jpg": "Pga_sn89053197e1_18580107_s03.jpg"}
@@ -255,21 +255,21 @@ def test_reading_stage_ga():
     try:
         st = []
         for k, (date, lccn, in_ca, town) in enumerate([("1858-01-07", "sn1", 0, "Abbeville"),   # pre-1870: kept for ga
-                                                       ("1829-05-01", "sn2", 0, "Abbeville"),   # before 1830
+                                                       ("1829-05-01", "sn2", 0, "Abbeville"),   # (the scrape samples from 1830)
                                                        ("1880-05-01", "sn99999999", 0, "Macon"),  # CA paper
                                                        ("1880-05-01", "sn3", 1, "Macon"),         # in_ca flag
                                                        ("1880-05-01", "sn4", 0, "Savannah")]):    # market city
             iss = f"Pga_{lccn}e1_{date.replace('-', '')}"
             mline, brec, _ = RS.convert("ga", ga_man(iss, lccn, date, in_ca, town), ga_rec(iss), "s0", None)
             st.append(("portal/ga-s0", mline, brec))
-        # a tx issue of 1858 stays out (tx/ok keep 1870-1922)
-        iss = "Ptx_m1_18580107"
-        m = dict(ga_man(iss, "sn5"), state="Texas")
-        mline, brec, _ = RS.convert("tx", m, ga_rec(iss), "s0", None)
-        st.append(("portal/tx-s0", mline, brec))
+        # the study's years (scripts/markets/years.py) apply to every state-portal site: a 1923 issue stays out
+        iss = "Pga_sn6e1_19230107"
+        mline, brec, _ = RS.convert("ga", ga_man(iss, "sn6", "1923-01-07"), ga_rec(iss), "s0", None)
+        st.append(("portal/ga-s0", mline, brec))
         rows, titles, left = RS.unt_queue(st)
-        assert [r["lccn"] for r in rows] == ["gasn1"], rows
-        assert left == {"on_ca": 2, "market_city": 1, "out_of_period": 2, "dead_decade_weekly": 0}, left
+        pre1830 = RS.UNT_YEAR_MIN <= 1829         # main's lower bound (1690 since 2026-12-13) keeps the 1829 issue
+        assert sorted(r["lccn"] for r in rows) == (["gasn1", "gasn2"] if pre1830 else ["gasn1"]), rows
+        assert left == {"on_ca": 2, "market_city": 1, "out_of_period": 1 if pre1830 else 2, "dead_decade_weekly": 0}, left
         town_of = RS.place_titles(titles)
         assert titles["gasn1"]["state"] == "Georgia" and town_of["gasn1"][1].get("state") == "GA"
     finally:
@@ -285,8 +285,10 @@ def test_workflow():
     ref = next(s for s in job["steps"] if s.get("uses", "").startswith("actions/checkout"))["with"]["ref"]
     assert "'main'" in ref and "matrix.site == 'ga'" in ref
     txt = (ROOT / ".github" / "workflows" / "scrape_portals.yml").read_text()
-    assert "open_scrape.py fetch --site $SITE" in txt and "stage --sites ga" in txt
-    assert "stage --sites ma" not in txt and "stage --sites nj" not in txt
+    assert "open_scrape.py fetch --site $SITE" in txt
+    # staging: ma / nj are caught before the branch that runs reading_stage.py stage; ga goes through it
+    i_skip, i_stage = txt.index('[ "$SITE" = ma ] || [ "$SITE" = nj ]'), txt.index('[ "$SITE" = ga ]; then')
+    assert i_skip < i_stage < txt.index("reading_stage.py stage --sites")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,56 @@
+# Every 30 minutes: copy volunteers' Advantage (adv_fetch) shards from their own Hugging Face datasets into
+# captgouda24/newspaper-ads-data portal/adv/ (scripts/portal/adv_mirror.py), so volunteers never need the project's
+# write token. Each shard file's sha256 is checked against the task's done record (queue-state adv_fetch/pending/);
+# the record then moves to adv_fetch/mirrored/. Copied shards are staged for the reading queue right after
+# (scripts/portal/stage_new.sh adv; the adv scrape job would stage them too).
+# Run by hand: Actions -> adv_mirror -> Run workflow (dry_run: download and verify only).
+# Stop: disable the workflow, or set the repository variable ADV_MIRROR=0.
+name: adv_mirror
+
+on:
+  schedule:
+    - cron: "7,37 * * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Download and verify only: no upload, no queue change"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: adv-mirror
+  cancel-in-progress: false
+
+jobs:
+  mirror:
+    if: format('{0}', vars.ADV_MIRROR) != '0'
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    env:
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+      HF_HUB_DISABLE_PROGRESS_BARS: "1"
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          pip install -q huggingface_hub pillow
+          sudo apt-get install -y -q poppler-utils > /dev/null
+      - id: mirror
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          QUEUE_REPO_URL="https://x-access-token:${GH_TOKEN}@github.com/$GITHUB_REPOSITORY.git" \
+            python3 scripts/portal/adv_mirror.py --who "GitHub Actions (adv_mirror)" \
+            ${{ inputs.dry_run && '--dry-run' || '' }}
+      - name: stage the copied shards for the reading queue
+        if: steps.mirror.outputs.mirrored != '' && steps.mirror.outputs.mirrored != '0'
+        run: scripts/portal/stage_new.sh 1500 adv

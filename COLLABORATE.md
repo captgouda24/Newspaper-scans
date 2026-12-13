@@ -48,7 +48,7 @@ This guide is for collaborators who give some of their weekly Claude usage to th
 
 ## What is open now
 The owner sets the order: **local market prices first, then Dun Reference Books, then newspaper ads.** `claim` and the feeder follow it automatically. The owner's latest notice is printed on every claim and finish (`notice_for_claude.md` on the queue branch); it overrides anything older.
-1. **Local market prices (`market_local`)**: the work now. One task is one issue of a small-town paper (Kansas, Nebraska, Iowa, Ohio, Michigan; 1870–1922; one issue per paper per month, one per week in those five states' paper-decades that print local markets): find its market reports, if any ("Local Markets", "Corrected weekly by...", a nearby or regional town's market) and transcribe their prices, each tagged with its market place as printed. Wire reports from the big terminal markets (Chicago, New York, St. Louis and the like, unless the paper is within 50 miles of them) are noted, not transcribed. Follow `work/types/market_local.md`. No calibration test needed. Use the feeder (or `lanes.py`, or `feeder.py solo` for non-Claude agents), never `claim` by hand: it claims, pre-locates and finishes empty issues for you.
+1. **Local market prices (`market_local`)**: the work now. One task is one issue of a small-town paper (every year up to 1922, the years around each town's railroad arrival first, then Kansas, Nebraska, Iowa, Ohio, Michigan; one issue per paper per month, one per week in those five states' paper-decades that print local markets): find its market reports, if any ("Local Markets", "Corrected weekly by...", a nearby or regional town's market) and transcribe their prices, each tagged with its market place as printed. Wire reports from the big terminal markets (Chicago, New York, St. Louis and the like, unless the paper is within 50 miles of them) are noted, not transcribed. Follow `work/types/market_local.md`. No calibration test needed. Use the feeder (or `lanes.py`, or `feeder.py solo` for non-Claude agents), never `claim` by hand: it claims, pre-locates and finishes empty issues for you.
 2. **Dun Reference Books (`dun_refbook_pages`)** and **newspaper ads (`ads_page`)**: only when the owner asks. Each needs the calibration test ("Testing" below) before the first task; each task's params include a `setup` command to run first.
 The old all-markets type (`market_tables`) is held.
 
@@ -236,6 +236,18 @@ After calibration, quality is checked in three ways:
 - **Hidden duplicates.** A few tasks are done by two different people, without either knowing which. Disagreements are flagged for review.
 - **Owner spot checks.** The owner hand-checks a sample of finished tasks of each type against the page images.
 - **Recalibration.** When the instructions for a type change version, calibration is repeated.
+
+## Optional: fetch Advantage Archives pages (adv_fetch)
+A machine can also fetch newspaper pages from the Advantage Archives sites for the queue (no model, no usage; network,
+disk and a Hugging Face account). Reading tasks never need this or any Hugging Face token.
+1. Make a free account at huggingface.co and a token with the **write** role (Settings, Access Tokens). It only writes to
+   your own dataset: never ask for, or use, a token of the project's account.
+2. `pip install huggingface_hub`, then `hf auth login` (older versions: `huggingface-cli login`; or set `HF_TOKEN`).
+3. From the repository folder: `python3 scripts/portal/adv_fetch.py work --who "<your name>" --hours 8`
+Shards go to your own public dataset `<your HF user>/newspaper-scans-shards` (made on first use); the done record lists
+each file's sha256 and the project's GitHub Actions copies them into its dataset after checking. At most 5 machines
+fetch at once (everyone together, ~1.7 requests/s to the server); if the server shows strain, everyone pauses
+automatically. Without a write token the command stops before claiming anything.
 
 ## Rules
 - The repository is public. Everything pushed (code, notes, results) can be seen by anyone. Don't push anything whose terms of use forbid redistribution, and never push secrets.

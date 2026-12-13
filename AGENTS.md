@@ -65,5 +65,11 @@ The queue reads Codex's own session log (`~/.codex/sessions/`) for the tokens ea
 3. Stop when the human's budget (a number of issues, or a time) is reached, your usage runs low, or Codex says its usage limit is reached. Then run `python3 scripts/markets/feeder.py stop --who "<who>"`, which releases the issues you claimed but didn't read.
 4. To save context, open only the zooms you need. If your tool doesn't compact its context, start a fresh session about every 15 issues (`solo` resumes where you left off).
 
+## Optional: Advantage page fetching (adv_fetch)
+Reading needs no Hugging Face token. To also fetch Advantage Archives pages, a human makes their own free Hugging Face
+token with the write role, runs `hf auth login` (or sets `HF_TOKEN`), then `python3 scripts/portal/adv_fetch.py work --who "<name>"`
+(details: COLLABORATE.md, "Optional: fetch Advantage Archives pages"). Shards go to their own dataset; never use a
+token of the project's account.
+
 ## Rules
 Never push to `main`. Pushes to `queue-state` go only through `scripts/queue.py`. Don't edit instruction files, prompts or schemas. Transcribe exactly what is printed and never infer. Use no paid APIs.

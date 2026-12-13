@@ -11,6 +11,7 @@ Rewrites the queue's market_local index (on the queue-state branch) in place:
 and sets n_tasks / sample fields in tasks/sources/markets_local.json.
 
   python3 scripts/markets/month_sample.py [--wt ~/.newspaper-queue]       (idempotent: run again after rebuilding the index)
+Then run scope_order.py and rail_window.py apply again (they set layer, rail and the order from month_rank).
 """
 import argparse, collections, gzip, json, os
 from pathlib import Path

@@ -6,9 +6,10 @@ claim-ordered monthly sample -> fetch shards (OCR -> the project's region finder
 -> Hugging Face `portal/<site>/` -> the reading queue. Period now **1830-1922** (railroad "before" periods wanted).
 Code: `scripts/portal/open_scrape.py` (on main once merged; the scrape jobs check out main for these three sites),
 `scripts/portal/reading_stage.py` (site `ga` added), `.github/workflows/scrape_portals.yml` (sites `ga`, `ma`, `nj`),
-tests `scripts/tests/test_portal_open.py`. Branch `claude/open-portals-2`. Florida / South Carolina and the Advantage
-hosts of all states are being added by other branches (`claude/fl-sc-portals`, `claude/adv-all-states`) and are not
-touched here.
+tests `scripts/tests/test_portal_open.py`. Branch `claude/open-portals-2`. Florida / South Carolina (`state_scrape.py`) and the Advantage
+hosts of all states were added by other branches (now on main) and are not touched here; this branch is merged with
+main (2026-12-13) so ga sits next to fl/sc in `reading_stage.py`, the workflow and `.github/scripts/portal_queue.sh`
+(whose staging step now also stages ga).
 
 ## Access rules kept
 
@@ -145,7 +146,7 @@ Local-market hit rates from 30 issues are rough (+-15 points); the tx/ok monthly
 - **ga** is a state-portal site in `reading_stage.py` (with tx/ok: `UNT_SITES`): title ids `ga<lccn>`, issues
   `ML_ga<lccn>_<YYYYMMDD>e<ed>`, same selection (a kept page with a non-distant candidate region), same exclusions
   (paper on CA, excluded market city), the same queue source `markets_portal_unt` (after CA's focus states), but
-  issues from **1830** (tx/ok stay 1870-1922: `SITE_YEAR_MIN`). Titles' language from `data/portal/open_titles.tsv`
+  within the study's years (`scripts/markets/years.py`, shared by every portal site since 2026-12-13; the ga sample starts in 1830). Titles' language from `data/portal/open_titles.tsv`
   (`open_scrape.py titles`). The scrape jobs stage new ga shards with `reading_stage.py stage --sites ga --upload`
   from the main checkout; `.github/workflows/portal_queue.yml` (main) then puts them in the queue as for tx/ok.
 - **ma** and **nj** are not stageable (`NOT_STAGEABLE`; `stage --sites ma` is refused).

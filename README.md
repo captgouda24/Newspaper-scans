@@ -1,6 +1,6 @@
 # Newspaper-scans: local market prices from historical newspapers
 
-**The work right now: local market prices (`market_local`).** Small-town newspapers (1870–1922) printed what local dealers paid for wheat, corn, oats, hogs, butter, eggs and the like ("Local Markets", "Corrected weekly by..."). We transcribe those prices from one issue per paper per month in Chronicling America (about 288,000 issues), starting with Kansas, Nebraska, Iowa, Ohio and Michigan. Everything else in this repository (Dun Reference Books, newspaper ads) comes after.
+**The work right now: local market prices (`market_local`).** Small-town newspapers (up to 1922; 1870–1922 until 2026-12-13, now back to the earliest issues, for a before-the-railroad period) printed what local dealers paid for wheat, corn, oats, hogs, butter, eggs and the like ("Local Markets", "Corrected weekly by..."). We transcribe those prices from one issue per paper per month in Chronicling America (about 288,000 issues), starting with Kansas, Nebraska, Iowa, Ohio and Michigan. Everything else in this repository (Dun Reference Books, newspaper ads) comes after.
 
 ## Start here
 

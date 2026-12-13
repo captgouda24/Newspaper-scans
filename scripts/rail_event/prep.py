@@ -21,6 +21,8 @@ import sys, re, numpy as np, pandas as pd
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "scripts" / "markets"))
+from years import MARKET_YEAR_MIN as YEAR_MIN, MARKET_YEAR_MAX as YEAR_MAX  # noqa: E402  (1870-1922 until 2026-12-13)
 bdir, out = Path(sys.argv[1]), Path(sys.argv[2])
 out.mkdir(parents=True, exist_ok=True)
 
@@ -51,7 +53,7 @@ s = p[(p.place_tier == "home") & p["product"].isin(list(STD9)) & (p.analysis_def
 s = s[s.unit_std == s["product"].map(STD9)]
 s = s[~((s["product"] == "hogs_live") & (s.form.fillna("").astype(str) == "dressed"))]
 s = s[(s.price_check == "ok") & s.price_flag.isin(["ok", "inferred", "guessed"]) & (s.price_std_best > 0)]
-s = s[(s.year >= 1870) & (s.year <= 1922) & s.state.notna()]
+s = s[(s.year >= YEAR_MIN) & (s.year <= YEAR_MAX) & s.state.notna()]
 s["usd_std"] = s.price_std_best.astype(float)
 s["dec"] = s.date.astype(str).str[:3]
 med = s.groupby(["product", "dec"]).usd_std.transform("median")
@@ -74,7 +76,7 @@ c = c[(c.read == 1) | (c.read == True)].copy()  # noqa: E712
 c = c.merge(papers[["lccn", "town_key"]], on="lccn", how="left")
 c["date"] = c.date.astype(str).str[:10]
 c["year"] = c.date.str[:4].astype(int)
-c = c[(c.year >= 1870) & (c.year <= 1922)]
+c = c[(c.year >= YEAR_MIN) & (c.year <= YEAR_MAX)]
 home = p[(p.place_tier == "home") & p["product"].isin(list(STD9))]
 npr = home.groupby("issue_id")["product"].nunique()
 c["n_products"] = c.issue_id.map(npr).fillna(0).astype(int)

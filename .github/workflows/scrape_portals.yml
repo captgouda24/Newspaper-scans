@@ -4,21 +4,34 @@
 # (captgouda24/newspaper-ads-data, portal/<site>/); the next scheduled run resumes from the done/ lists there.
 #   tx  = Portal to Texas History (texashistory.unt.edu), robots Crawl-delay 3
 #   ok  = Gateway to Oklahoma History (gateway.okhistory.org), robots Crawl-delay 3
-#   adv = Advantage Archives' older Nebraska sites (*.advantage-preservation.com), 3 s between requests
+#   adv = Advantage Archives' older-platform sites (*.advantage-preservation.com), every state: Nebraska first, then
+#         Iowa, then the other states by expected yield (data/portal/adv/sample.tsv.gz "group"); all hosts are one
+#         server. Since 2026-12-13 this job is one client of the shared adv_fetch queue (scripts/portal/adv_fetch.py
+#         work): volunteers' machines claim blocks too, at most queue.py ADV_FETCH_CAP = 5 clients at once, one per
+#         host, a fixed 3 s between requests each (~1.7 requests/s in all; this job too, no adaptive speed-up);
+#         a 429/503/slow answer/403/challenge pauses every client (queue-state adv_fetch/)
+# Every job then stages its site's new shards for the market_local reading queue (scripts/portal/stage_new.sh; tx/ok
+# since they got their own queue source, markets_portal_unt: scripts/portal/reading_stage.py).
+# The code and the claim-ordered samples of tx, ok and unl live on branch claude/nebraska-sources (scripts/portal/,
+# data/portal/); see notes/portal_unt.md and notes/nebraska_sources.md there. adv runs main's scripts/portal/
+# adv_scrape.py and data/portal/adv/ (every state since 2026-12-13; notes/advantage_all_states.md). This file only
+# schedules them.
+# Run by hand: Actions -> scrape_portals -> Run workflow (choose sites). Stop: disable the workflow, or set the
+# repository variable SCRAPE_PORTALS=0 (all) or SCRAPE_<SITE>=0 (one site, e.g. SCRAPE_ADV=0).
+#   unl = UNL Nebraska Newspapers pilot (Plattsmouth, Hemingford), one title per run
+#   fl  = UF Digital Collections' Florida Digital Newspaper Library (api.patron.uflib.ufl.edu + ufdcimages.uflib.ufl.edu;
+#         one issue PDF per issue: page images + word text layer), 3.2 s between requests
+#   sc  = Historic Newspapers of South Carolina (historicnewspapers.sc.edu, Open ONI), robots Crawl-delay 3 (3.2 s)
+# fl/sc: code (scripts/portal/state_scrape.py) and samples (data/portal/<site>/sample.tsv.gz, built once from the
+# inventories, 1830-1922) are on main, so these jobs check out main, not claude/nebraska-sources; notes/portal_fl_sc.md.
+# Stop one with SCRAPE_FL=0 / SCRAPE_SC=0.
 #   ga  = Georgia Historic Newspapers (gahistoricnewspapers.galileo.usg.edu JSON 2 s, IIIF images 1 s; our own tesseract
 #         OCR: the site's OCR is Turnstile-gated / robots-disallowed and never requested)
 #   ma  = Digital Commonwealth (www.digitalcommonwealth.org, robots Crawl-delay 5): screen only (IIIF search-within);
 #         its image server's robots.txt disallows everything, so no page images
 #   nj  = DigiFind-It (www.digifind-it.com, 3 s): issue PDFs; outputs to the PRIVATE dataset ("Copyright Digifind-IT")
-#   ga/ma/nj code and samples are on main (scripts/portal/open_scrape.py, data/portal/<site>/; notes/portal_open.md);
-#   ga's new shards are staged for the reading queue by reading_stage.py from that checkout; ma/nj are not stageable.
-# Every job then stages its site's new shards for the market_local reading queue (scripts/portal/stage_new.sh; tx/ok
-# since they got their own queue source, markets_portal_unt: scripts/portal/reading_stage.py).
-# The code and the claim-ordered samples live on branch claude/nebraska-sources (scripts/portal/, data/portal/); see
-# notes/portal_unt.md and notes/nebraska_sources.md there. This file only schedules them.
-# Run by hand: Actions -> scrape_portals -> Run workflow (choose sites). Stop: disable the workflow, or set the
-# repository variable SCRAPE_PORTALS=0 (all) or SCRAPE_<SITE>=0 (one site, e.g. SCRAPE_ADV=0).
-#   unl = UNL Nebraska Newspapers pilot (Plattsmouth, Hemingford), one title per run
+# ga/ma/nj: code (scripts/portal/open_scrape.py) and samples on main, like fl/sc; notes/portal_open.md. ga's new shards
+# are staged for the reading queue like fl/sc; ma/nj are not stageable. Stop one with SCRAPE_GA=0 / _MA / _NJ.
 # tx/ok: while data/portal/<site>/sample.tsv.gz is not on the branch, the job continues the OAI inventory (checkpoint on
 # HF portal/<site>/_inventory/), and when it completes builds the sample and commits both to the branch, then fetches.
 # Keepalive: each job dispatches the next run for its own site when it ends (GitHub's hourly schedule is not reliable);
@@ -33,8 +46,8 @@ on:
   workflow_dispatch:
     inputs:
       sites:
-        description: "Comma-separated sites to run: tx, ok, adv, unl, ga, ma, nj"
-        default: "tx,ok,adv,unl,ga,ma,nj"
+        description: "Comma-separated sites to run: tx, ok, adv, unl, fl, sc, ga, ma, nj"
+        default: "tx,ok,adv,unl,fl,sc,ga,ma,nj"
       hours:
         description: "Time budget per job in hours (at most 5.3)"
         default: "5.3"
@@ -43,7 +56,7 @@ permissions:
   contents: write
   actions: write
 
-# One queue per site: a run serves exactly one site (inputs.sites = tx | ok | adv | unl | ga | ma | nj), so each host sees one client.
+# One queue per site: a run serves exactly one site (inputs.sites = tx | ok | adv | unl | fl | sc | ga | ma | nj), so each host sees one client.
 # Scheduled runs and multi-site dispatches only fan out single-site runs (the schedule only when none is running).
 concurrency:
   group: scrape-${{ (github.event_name == 'workflow_dispatch' && !contains(inputs.sites, ',')) && inputs.sites || format('fanout-{0}', github.run_id) }}
@@ -51,12 +64,12 @@ concurrency:
 
 jobs:
   fanout:
-    if: github.event_name == 'schedule' || contains(inputs.sites || 'tx,ok,adv,unl,ga,ma,nj', ',')
+    if: github.event_name == 'schedule' || contains(inputs.sites || 'tx,ok,adv,unl,fl,sc,ga,ma,nj', ',')
     runs-on: ubuntu-latest
     timeout-minutes: 5
     env:
       GH_TOKEN: ${{ github.token }}
-      SITES: ${{ inputs.sites || 'tx,ok,adv,unl,ga,ma,nj' }}
+      SITES: ${{ inputs.sites || 'tx,ok,adv,unl,fl,sc,ga,ma,nj' }}
     steps:
       - run: |
           if [ "${{ github.event_name }}" = schedule ]; then
@@ -74,7 +87,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        site: [tx, ok, adv, unl, ga, ma, nj]
+        site: [tx, ok, adv, unl, fl, sc, ga, ma, nj]
     if: format('{0}', vars.SCRAPE_PORTALS) != '0' && github.event_name == 'workflow_dispatch' && !contains(inputs.sites, ',')
     runs-on: ubuntu-latest
     timeout-minutes: 345
@@ -82,10 +95,10 @@ jobs:
       HF_TOKEN: ${{ secrets.HF_TOKEN }}
       HF_HUB_DISABLE_PROGRESS_BARS: "1"
       SITE: ${{ matrix.site }}
-      SITES: ${{ inputs.sites || 'tx,ok,adv,unl,ga,ma,nj' }}
+      SITES: ${{ inputs.sites || 'tx,ok,adv,unl,fl,sc,ga,ma,nj' }}
       GH_TOKEN: ${{ github.token }}
       HOURS: ${{ inputs.hours || '5.3' }}
-      OFF: ${{ (matrix.site == 'tx' && vars.SCRAPE_TX) || (matrix.site == 'ok' && vars.SCRAPE_OK) || (matrix.site == 'adv' && vars.SCRAPE_ADV) || (matrix.site == 'unl' && vars.SCRAPE_UNL) || (matrix.site == 'ga' && vars.SCRAPE_GA) || (matrix.site == 'ma' && vars.SCRAPE_MA) || (matrix.site == 'nj' && vars.SCRAPE_NJ) || '' }}
+      OFF: ${{ (matrix.site == 'tx' && vars.SCRAPE_TX) || (matrix.site == 'ok' && vars.SCRAPE_OK) || (matrix.site == 'adv' && vars.SCRAPE_ADV) || (matrix.site == 'unl' && vars.SCRAPE_UNL) || (matrix.site == 'fl' && vars.SCRAPE_FL) || (matrix.site == 'sc' && vars.SCRAPE_SC) || (matrix.site == 'ga' && vars.SCRAPE_GA) || (matrix.site == 'ma' && vars.SCRAPE_MA) || (matrix.site == 'nj' && vars.SCRAPE_NJ) || '' }}
     steps:
       - id: go
         run: |
@@ -96,7 +109,7 @@ jobs:
       - if: steps.go.outputs.run == '1'
         uses: actions/checkout@v4
         with:
-          ref: ${{ (matrix.site == 'ga' || matrix.site == 'ma' || matrix.site == 'nj') && 'main' || 'claude/nebraska-sources' }}
+          ref: ${{ (matrix.site == 'adv' || matrix.site == 'fl' || matrix.site == 'sc' || matrix.site == 'ga' || matrix.site == 'ma' || matrix.site == 'nj') && 'main' || 'claude/nebraska-sources' }}
           fetch-depth: 1
       - if: steps.go.outputs.run == '1'
         uses: actions/setup-python@v5
@@ -113,14 +126,27 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           # adv: 0.4 h less, tx/ok 0.2 h less, for the staging step after this one (job limit 345 min)
-          H=$(python3 -c "print(min({'adv': 4.9, 'tx': 5.1, 'ok': 5.1, 'ga': 4.9}.get('$SITE', 5.3), float('$HOURS')))")
+          H=$(python3 -c "print(min({'adv': 4.9, 'tx': 5.1, 'ok': 5.1, 'fl': 5.1, 'sc': 5.1, 'ga': 4.9}.get('$SITE', 5.3), float('$HOURS')))")
           left() { python3 -c "print(max(0.0, $H - $SECONDS/3600))"; }
           set +e
           rc=0
           case "$SITE" in
             unl) timeout 19800 scripts/nebraska/unl_gha.sh; rc=$? ;;
-            adv) python3 -I scripts/portal/adv_scrape.py fetch --hours "$(left)"; rc=$? ;;
-            ga|ma|nj) python3 -I scripts/portal/open_scrape.py fetch --site $SITE --hours "$(left)"; rc=$? ;;
+            ga|ma|nj)
+              if [ -f data/portal/$SITE/sample.tsv.gz ]; then
+                nice -n 19 python3 -I scripts/portal/open_scrape.py fetch --site $SITE --hours "$(left)"; rc=$?
+              else echo "::warning::data/portal/$SITE/sample.tsv.gz not on main"; rc=1; fi ;;
+            fl|sc)
+              if [ -f data/portal/$SITE/sample.tsv.gz ]; then
+                nice -n 19 python3 -I scripts/portal/state_scrape.py fetch --site $SITE --hours "$(left)"; rc=$?
+              else echo "::warning::data/portal/$SITE/sample.tsv.gz not on main"; rc=1; fi ;;
+            adv)  # 3 adv_fetch clients (3 of the global cap of 5; scripts/portal/adv_fetch.py), Nebraska blocks first:
+              # with no volunteer the job alone keeps ~1 request/s (the old pace), so Nebraska never waits on volunteers
+              # the project's token: shards straight to the project's dataset (volunteers': their own, then adv_mirror)
+              QUEUE_REPO_URL="https://x-access-token:${GH_TOKEN}@github.com/$GITHUB_REPOSITORY.git" \
+                ADV_SHIP_REPO=captgouda24/newspaper-ads-data \
+                python3 scripts/portal/adv_fetch.py work --who "GitHub Actions (adv_fetch)" --publish --parallel 3 \
+                --hours "$(left)"; rc=$? ;;
             tx|ok)
               f=data/portal/$SITE/sample.tsv.gz
               if [ ! -f "$f" ]; then
@@ -150,12 +176,26 @@ jobs:
         run: |
           left=$(( 345 * 60 - 300 - ($(date +%s) - ${JOB_T0:-$(date +%s)}) ))
           [ $left -gt 1400 ] && left=1400
-          case "$SITE" in
-            ga) [ $left -ge 120 ] && timeout "$left" nice -n 19 python3 -I scripts/portal/reading_stage.py stage --sites ga \
-                  --upload --work "$RUNNER_TEMP/stage" --repo-regions '' || echo "::warning::ga staging stopped (the next job goes on)" ;;
-            ma|nj) echo "$SITE: not stageable (notes/portal_open.md)" ;;
-            *) scripts/portal/stage_new.sh "$left" "$SITE" ;;
-          esac
+          if [ "$SITE" = ma ] || [ "$SITE" = nj ]; then
+            echo "$SITE: not stageable (notes/portal_open.md)"
+          elif [ "$SITE" = fl ] || [ "$SITE" = sc ] || [ "$SITE" = ga ]; then
+            # main checked out: reading_stage.py is here (stage_new.sh is on claude/nebraska-sources only)
+            if [ "${{ vars.STAGE_PORTAL }}" = 0 ] || [ $left -lt 120 ]; then echo "staging skipped"; exit 0; fi
+            timeout "$left" nice -n 19 python3 -I scripts/portal/reading_stage.py stage --sites "$SITE" --upload \
+              --work "$RUNNER_TEMP/stage" --repo-regions '' || echo "::warning::staging $SITE exited $? (scrape not affected)"
+          else
+            scripts/portal/stage_new.sh "$left" "$SITE"
+          fi
+      - name: Nebraska portal guard (adv / unl)
+        if: always() && steps.go.outputs.run == '1' && (matrix.site == 'adv' || matrix.site == 'unl')
+        timeout-minutes: 10
+        run: |
+          # unl checks out claude/nebraska-sources: take the guard (and what it reads) from main
+          if [ ! -f scripts/portal/nebraska_guard.py ]; then
+            git fetch -q --depth 1 origin main && mkdir -p "$RUNNER_TEMP/g" && \
+              git archive FETCH_HEAD scripts data/portal/adv/sample.tsv.gz | tar -x -C "$RUNNER_TEMP/g" && cd "$RUNNER_TEMP/g"
+          fi
+          python3 scripts/portal/nebraska_guard.py || true
       - name: keepalive (dispatch this site's next run)
         if: always() && steps.go.outputs.run == '1' && steps.work.outputs.done != '1' && format('{0}', vars.SCRAPE_PORTALS) != '0' && env.OFF != '0'
         run: |

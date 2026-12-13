@@ -204,3 +204,68 @@ def test_duplicate_report_flag():
     rep("A", 5, 4, [("Wheat", "60c"), ("Corn", "22c"), ("Oats", "18c")])  # 3 rows, all in the first copy
     d = B.duplicate_reports(pd.DataFrame(rows))
     assert {(i, r): o for i, r, o in zip(d.issue, d.report, d.duplicate_of_report)} == {("A", 2): 0, ("A", 4): 0}
+
+
+# ---------------------------------------------------------------- the Ord Quiz (own source, notes/ord_quiz.md)
+
+_ORD_COLS = ["crop_path", "issue_date", "file", "page", "report", "heading", "market_place", "date_text", "row",
+             "section", "commodity_text", "grade_text", "price_text", "per_text", "side", "legible", "note",
+             "issue_date_final", "date_fix_note", "flag_same_as_prev", "same_as_prev_crop", "duplicate_scan_of"]
+
+
+def _ord_csv(path, rows):
+    pd.DataFrame([{c: r.get(c, "") for c in _ORD_COLS} for r in rows]).to_csv(path, index=False)
+
+
+def _ord_row(crop, date, row, com, price, final="", legible="1", dup="", page="4"):
+    return {"crop_path": f"ord_quiz/market_crops/{crop}.png", "issue_date": date, "file": "1907_01", "page": page,
+            "report": "1", "heading": "Ord Market", "market_place": "Ord", "row": str(row), "commodity_text": com,
+            "price_text": price, "side": "unspecified", "legible": legible, "issue_date_final": final,
+            "duplicate_scan_of": dup}
+
+
+def test_ord_quiz_rows(tmp_path):
+    p = tmp_path / "quotes.csv"
+    _ord_csv(p, [_ord_row("a", "1907-01-04", 1, "Wheat", "60c", final="1907-01-03"),
+                 _ord_row("a", "1907-01-04", 2, "Hogs", "$5.[2]0", final="1907-01-03", legible="0"),
+                 _ord_row("b", "1907-01-04", 1, "Corn", "35c", final="1907-01-03", page="9"),   # second list, same day
+                 _ord_row("c", "1907-01-04", 1, "Corn", "35c", final="1907-01-03", dup="ord_quiz/market_crops/b.png"),
+                 _ord_row("d", "", 1, "Oats", "30c")])                                          # undated: left out
+    rows, facts = B.ord_issue_rows(C, p)
+    assert len(rows) == 3 and set(facts) == {"ML_ordquiz_19070103e1"}
+    assert facts["ML_ordquiz_19070103e1"] == ("ord_quiz", 2, 2, 3, False)
+    assert {r["date"] for r in rows} == {"1907-01-03"}                  # issue_date_final wins over issue_date
+    assert [r["report"] for r in rows] == [0, 0, 1]
+    w = rows[0]
+    assert w["lccn"] == "ordquiz" and w["product"] == "wheat" and w["schema"] == "ord_quiz"
+    assert w["place_key"].startswith("Ord") and w["legible"] is True and rows[1]["legible"] is False
+    for r in rows:
+        C.standardize(r)                                                 # the same parser as every other source
+    assert abs(rows[0]["usd"] - 0.60) < 1e-9
+
+
+def test_ord_quiz_paper_and_quotes_file():
+    r = B.ord_paper_row()
+    assert r["lccn"] == "ordquiz" and r["source"] == "ord_quiz" and r["title"] == "The Ord Quiz"
+    assert abs(float(r["lat"]) - 41.60) < 0.05 and abs(float(r["lon"]) + 98.93) < 0.05
+    assert B.load_papers().set_index("lccn").at["ordquiz", "source"] == "ord_quiz"
+    q = B.ord_quotes()
+    assert (q.date != "").all()                                          # every crop dated after the date review
+    import datetime as dt
+    for d in set(q.date):                                                # Friday paper to 1900, Thursday from 1907
+        x = dt.date.fromisoformat(d)                                     # (Tue/Fri semi-weekly Apr-May 1907)
+        if x.year <= 1900:
+            assert x.weekday() == 4, d
+        elif dt.date(1907, 4, 2) <= x <= dt.date(1907, 5, 28):
+            assert x.weekday() in (1, 4), d
+        else:
+            assert x.weekday() == 3, d
+    assert q.flag_same_as_prev.isin(["0", "1"]).all()
+
+
+def test_ord_quiz_coverage_moves_1907_fridays():
+    oc = B.ord_coverage("ord_quiz")
+    d = set(oc.date)
+    assert "1907-01-03" in d and "1907-01-04" not in d                   # weekly Thursday
+    assert "1907-04-05" in d                                             # semi-weekly Friday kept
+    assert oc.in_scope.all() and set(oc.lccn) == {"ordquiz"}

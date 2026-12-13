@@ -390,6 +390,9 @@ row per price.
 - Transcribe exactly what is printed; never invent rows or prices. Write your best reading of EVERY digit: if a \
 digit is faint, smudged or broken, put your reading of it in square brackets ("4[0]", "1.[0]0", "12[½]"). Use ? only \
 for a digit you cannot read at all, and legible: false only if the row is mostly unreadable.
+- Older issues (the study has no lower year bound): a "Prices Current" or "Price Current" list is a market report. \
+Prices in shillings and pence ("4s 6d", "3/9", "York shillings"), in fractions ("37½") or "in gold" / "currency" go \
+in price_text and per_text exactly as printed, with their marks: never convert them to dollars.
 - One row per printed price. "Wheat ... 60@65" is one row with a range; buying and selling columns are two rows \
 (side buying / selling; unspecified if not said). Repeat the commodity on every grade line ("Hogs", grade "heavy"; \
 "Hogs", grade "light").

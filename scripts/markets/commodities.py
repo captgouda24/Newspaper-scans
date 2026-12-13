@@ -214,6 +214,11 @@ def parse_unit(per_text, grade=None, price_text=None, product=None):
 
 SEP = re.compile(r"\s*(?:@|\bto\b|(?<=[\dF])to(?=[\s$\d.])|(?<=[\d½¼¾c.])\s*a\s*(?=[$\d.½]|$)|^a\s+|—|–|(?<=\d)\s*-\s*(?=[$\d.]))\s*")
 NOPRICE = re.compile(r"\b(none|no sale|nominal|not quoted|wanted|dull|no market|scarce)\b")
+# A price in shillings and pence ("4s 6d", "1s 4½d", "10s", "5 1-32d", "£2"): pre-1860s local markets (York shillings;
+# the study has no lower year bound since 2026-12-13, scripts/markets/years.py) and Liverpool wire reports. The
+# shilling's dollar value differed by state and decade, so such a price is not converted: flag "shillings". (Read as
+# dollars before: "4s 6d" -> $4.) In the readings of 2026-12-13 only 28 of ~217,000 price texts matched, all sterling.
+STERLING = re.compile(r"£|(?<![\w.])\d+(?:\.\d+)?(?:\s*[½¼¾⅛⅜⅝⅞]|\s+\d{1,2}-\d{1,2})?\s*(?:s|d)\b\.?")
 
 
 def _fracs(s):
@@ -305,7 +310,8 @@ def parse_price(text, typical=None):
     """Price text -> (lo, hi, flag), dollars. flag: 'ok' (unit marked or decimal), 'inferred' (a bare number read as
     cents or dollars by nearness to the other side of the range, else to `typical`; or two numbers without a
     separator read as a range by `typical`), 'guessed' (a digit in [brackets]: the reader's best reading of a faint
-    digit), 'no_price', 'illegible', 'unparsed'. Bare numbers with no typical price stay unparsed."""
+    digit), 'no_price', 'illegible', 'unparsed', 'shillings' (shillings and pence, not converted: STERLING). Bare
+    numbers with no typical price stay unparsed."""
     return _parse(text, typical)[:3]
 
 
@@ -322,6 +328,8 @@ def _parse(text, typical=None, pairs=True):
     low = t.lower()
     if NOPRICE.search(low) and not re.search(r"\d", low):
         return None, None, "no_price", set()
+    if STERLING.search(low):
+        return None, None, "shillings", set()
     m = re.match(r"^\s*(\d+)\s+for\s+(.+)$", low)            # "3 for 25c": price of one
     if m and int(m.group(1)) > 1:
         lo, hi, flag, k = _parse(m.group(2), typical * int(m.group(1)) if typical else None)

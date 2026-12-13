@@ -104,7 +104,8 @@ def test_out_of_period_left_out():
           for k, d in enumerate(["18651011", "18700107", "19221228", "19230104"])]
     staged = [staged_of(m, tx_rec(m["issue"])) for m in ms]
     rows, titles, left = RS.unt_queue(staged)
-    assert sorted(r["dateed"][:4] for r in rows) == ["1870", "1922"] and left["out_of_period"] == 2
+    # the study's years have no lower bound since 2026-12-13 (scripts/markets/years.py): 1865 is in, 1923 is out
+    assert sorted(r["dateed"][:4] for r in rows) == ["1865", "1870", "1922"] and left["out_of_period"] == 1
 
 
 def test_dead_decade_weekly_held():

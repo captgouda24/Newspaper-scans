@@ -1,5 +1,6 @@
 """Scope before thickness: reorder the market_local index so the queue first builds a THIN panel over the whole
-1870-1922 span for the focus state(s), then thickens it.
+span of the study's years (scripts/markets/years.py) for the focus state(s), then thickens it. Run
+scripts/markets/rail_window.py apply afterwards: it puts the rail-window rows back at the front.
 
 The queue hands out market_local issues in index order (scripts/queue.py source_candidates; the paper-decade screen
 and the monthly sample decide WHICH issues are read, the order decides WHEN). Until now the order was every first-group

@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Build the canonical market_local dataset: three versioned tables (Parquet + gzipped CSV) from the raw sources.
 
-  coverage   one row per Chronicling America issue 1870-1922 (in the market_local scope or left out as a market-city
+  coverage   one row per Chronicling America issue in the study's years (YEARS, scripts/markets/years.py: 1870-1922
+             until 2026-12-13, no lower bound since; market-city papers' issues only from 1850, the all-CA index's
+             first year) (in the market_local scope or left out as a market-city
              paper): held pages, sample layer, decade screen state, read or not (first reading, re-reads, reader model,
              date read), local market report found, number of quotes; plus every issue of the portal (county
              archive) index, source = portal
@@ -9,7 +11,7 @@
              re-read that replaced it): paper and place, commodity (normalized), grade text, price as printed and as a
              number, printed and standard units, buy/sell side, market place tier, quality flags (incl. reprinted
              'years ago' reports and reports transcribed twice in an issue), reader model
-  papers     one row per paper (lccn) with an issue 1870-1922 (CA) or in the portal index: title, town, county,
+  papers     one row per paper (lccn) with an issue in YEARS (CA) or in the portal index: title, town, county,
              state, coordinates (with data/ref/ca_title_coord_fixes.csv; portal papers from
              data/portal/reading_titles.csv), language, non-commercial and market-city flags, years held, railroad
              arrival of its town (Atack/DH bracket from data/national/town_rail_arrival.csv.gz)
@@ -42,7 +44,8 @@ import pandas as pd  # noqa: E402
 HF_REPO = "captgouda24/newspaper-ads-data"
 HF_PREFIX = "market_local/dataset"
 CHICAGO = ROOT / "data" / "ref" / "chicago_benchmarks.csv"
-YEARS = (1870, 1922)
+import years as YRS  # noqa: E402  (scripts/markets/years.py)
+YEARS = (YRS.MARKET_YEAR_MIN, YRS.MARKET_YEAR_MAX)     # 1870-1922 until 2026-12-13; no lower bound since
 STALE_DAYS, STALE_SHARE, STALE_MIN = 35, 0.9, 3
 SPIKE, SPIKE_NB, SPIKE_DAYS = 0.20, 0.05, 42
 SWAPS = (("3", "8"), ("6", "9"))
@@ -292,12 +295,140 @@ def portal_titles(queue=None):
     return t[cols]
 
 
+# ------------------------------------------------------------------ the Ord Quiz (its own source, notes/ord_quiz.md)
+# A single title read outside the queue: the Ord Market lists were located from tesseract OCR of the Ord Township
+# Library's scans, cropped (private dataset) and transcribed by eye into data/portal/ord_quiz/quotes.csv. No LCCN was
+# found for the Quiz in data/raw/ca_titles.csv or the portal title lists, so it has the stable id "ordquiz".
+ORD_QUOTES = ROOT / "data/portal/ord_quiz/quotes.csv"
+ORD_ISSUES = ROOT / "data/portal/ord_quiz/issues_v2.csv"
+ORD_LCCN, ORD_SOURCE, ORD_TITLE = "ordquiz", "ord_quiz", "The Ord Quiz"
+ORD_READER = ("ord_quiz crop transcription (Claude, by eye from crops)", "ord_quiz quotes.csv; notes/ord_quiz.md")
+GAZ = ROOT / "data/national/gazetteer_gnis_us.csv.gz"
+
+
+def ord_place():
+    """Ord, Valley County, NE from the GNIS gazetteer the market-place lookup uses: (lat, lon), or (None, None)."""
+    try:
+        g = pd.read_csv(GAZ, dtype=str, usecols=["name", "state", "county", "lat", "lon"])
+        g = g[(g.name == "Ord") & (g.state == "NE") & (g.county == "Valley")]
+        if len(g):
+            return float(g.lat.iloc[0]), float(g.lon.iloc[0])
+    except (OSError, ValueError, KeyError):
+        pass
+    return None, None
+
+
+def ord_paper_row():
+    """The Quiz in ca_titles.csv's columns (plus source)."""
+    la, lo = ord_place()
+    q = ord_quotes()
+    d = sorted(x for x in q.date if x) if len(q) else []
+    return {"lccn": ORD_LCCN, "title": ORD_TITLE, "state": "Nebraska", "city": "ord", "county": "valley",
+            "lat": "" if la is None else str(la), "lon": "" if lo is None else str(lo), "language": "English",
+            "first_issue": d[0] if d else "", "last_issue": d[-1] if d else "", "source": ORD_SOURCE}
+
+
+def ord_quotes(path=None):
+    """quotes.csv with the date in use (issue_date_final, else issue_date; '' when undated) as `date`."""
+    path = Path(path or ORD_QUOTES)
+    if not path.exists():
+        return pd.DataFrame(columns=["crop_path", "date"])
+    q = pd.read_csv(path, dtype=str, keep_default_na=False)
+    fin = q["issue_date_final"] if "issue_date_final" in q else pd.Series("", index=q.index)
+    q["date"] = fin.where(fin != "", q.issue_date)
+    q.loc[~q.date.str.match(r"^\d{4}-\d{2}-\d{2}$"), "date"] = ""
+    return q
+
+
+def ord_register_paper(MPL=None):
+    """Make the market-place lookup know the Quiz (town Ord, NE), so 'Ord' resolves to the paper's own town."""
+    if MPL is None:
+        import market_place_lookup as MPL
+    la, lo = ord_place()
+    if la is None:
+        return
+    if MPL._LOOKUP is None:
+        MPL._LOOKUP = MPL.Lookup()
+    MPL._LOOKUP.papers[ORD_LCCN] = dict(town="ord", state="NE", ll=(la, lo), county="valley")
+    MPL.paper_ll("")                      # fill the cache first, then add the Quiz
+    MPL._PAPERS[ORD_LCCN] = ("ord", "Nebraska", (la, lo))
+
+
+def ord_issue_rows(C, path=None):
+    """The Quiz's transcribed lists as flattened rows (the fields of commodities.iter_rows, before standardize): one
+    report per crop, issue ML_ordquiz_<date>e1 (date = issue_date_final); a second crop of the same date is report 1.
+    Re-scans of a page already transcribed (duplicate_scan_of set) and undated crops are left out. -> (rows, {task id:
+    (schema, reports, reports with rows, rows, False)})"""
+    import price_side
+    q = ord_quotes(path)
+    q = q[(q.date != "") & (q["duplicate_scan_of"] == "" if "duplicate_scan_of" in q else True)]
+    if not len(q):
+        return [], {}
+    try:
+        ord_register_paper()
+    except Exception as e:      # the rows keep an unplaced 'home' key
+        log("ord_quiz: market-place lookup not available:", e)
+    out, facts = [], {}
+    nrep = collections.Counter()
+    for crop, g in q.groupby("crop_path", sort=False):
+        date = g.date.iloc[0]
+        tid = issue_id(ORD_LCCN, date.replace("-", "") + "01")
+        ri = nrep[tid]
+        nrep[tid] += 1
+        heading = g.heading.iloc[0]
+        rep = {"heading": heading, "market_place": "Ord", "date_text": g.date_text.iloc[0], "rows": []}
+        pl = C.place_of("Ord", ORD_LCCN, heading)
+        where = {"schema": ORD_SOURCE, "place_key": C.place_key(pl, "Ord", ORD_LCCN), "place_tier": pl.get("tier", ""),
+                 "place_miles": pl.get("miles"), "place_lat": pl.get("lat"), "place_lon": pl.get("lon"),
+                 "place_terminal": pl.get("terminal")}
+        rows, prev = [], None
+        for k, (_, w) in enumerate(g.sort_values("row", key=lambda s: pd.to_numeric(s, errors="coerce")).iterrows()):
+            if not w.commodity_text.strip():      # 'no Ord market list in crop'
+                continue
+            c = C.classify_name(w.commodity_text, w.section)
+            if c["matched_by"] == "ditto" and prev:
+                c = {**{f: prev[f] for f in C.FIELDS}, "matched_by": "ditto"}
+            if c["product"]:
+                prev = c
+            leg = w.legible.strip()
+            rows.append({"task_id": tid, "issue": tid, "reading": "first", "lccn": ORD_LCCN, "date": date,
+                         "page_seq": int(w.page) if str(w.page).isdigit() else None, "report": ri, "row": len(rows),
+                         "heading": heading, "market_place": "Ord", "section": w.section,
+                         "commodity_text": w.commodity_text, "grade_text": w.grade_text, "price_text": w.price_text,
+                         "per_text": w.per_text, "side": w.side, "legible": (leg == "1") if leg in ("0", "1") else None,
+                         **where, **c})
+        rep["rows"] = rows
+        price_side.assign_report(rep, rows)
+        out += rows
+        f = facts.get(tid, (ORD_SOURCE, 0, 0, 0, False))
+        facts[tid] = (ORD_SOURCE, f[1] + 1, f[2] + bool(rows), f[3] + len(rows), False)
+    return out, facts
+
+
+def ord_coverage(cov_cols_src):
+    """One coverage row per Ord issue: the issues of issues_v2.csv (their dates on the publication weekday of the year:
+    1907 was a Thursday paper, Tuesdays and Fridays in April-May 1907) plus the dates of the transcribed lists."""
+    dates = set()
+    if ORD_ISSUES.exists():
+        iv = pd.read_csv(ORD_ISSUES, dtype=str, keep_default_na=False)
+        for d in iv.issue_date[iv.issue_date != ""]:
+            x = dt.date.fromisoformat(d)
+            if x.year == 1907 and not (dt.date(1907, 4, 2) <= x <= dt.date(1907, 5, 28)) and x.weekday() == 4:
+                x -= dt.timedelta(days=1)
+            dates.add(x.isoformat())
+    q = ord_quotes()
+    dates |= set(q.date[q.date != ""])
+    return pd.DataFrame({"date": sorted(dates), "lccn": ORD_LCCN, "edition": "1", "n_pages": "", "batch": "",
+                         "dateed": [d.replace("-", "") + "01" for d in sorted(dates)], "era": "", "screen": "",
+                         "month_rank": "", "layer": "", "in_scope": True, "source": cov_cols_src})
+
+
 def load_papers(queue=None):
     import market_place_lookup as MPL
     t = pd.read_csv(ROOT / "data/raw/ca_titles.csv", dtype=str, keep_default_na=False).assign(source="ca")
     pt = portal_titles(queue)
-    t = pd.concat([t, pt.assign(source=pt.site.where(pt.site != "", "portal")).drop(columns="site")],
-                  ignore_index=True).fillna("")
+    t = pd.concat([t, pt.assign(source=pt.site.where(pt.site != "", "portal")).drop(columns="site"),
+                   pd.DataFrame([ord_paper_row()])], ignore_index=True).fillna("")
     t = t.assign(lccn=t.lccn.str.lower()).drop_duplicates("lccn")      # LCCNs are case-insensitive (SN85034438)
     fx = pd.read_csv(ROOT / "data/ref/ca_title_coord_fixes.csv", dtype=str, keep_default_na=False)
     fx = fx.assign(lccn=fx.lccn.str.lower())
@@ -376,7 +507,7 @@ def issue_facts(queue, C):
 
 # ------------------------------------------------------------------ the price rows
 
-def flatten(queue, path, C):
+def flatten(queue, path, C, ord_rows=None):
     n = collections.Counter()
     with gzip.open(path, "wt", newline="", encoding="utf-8") as f:
         import csv
@@ -386,6 +517,10 @@ def flatten(queue, path, C):
             C.standardize(r)
             w.writerow(r)
             n[r["reading"]] += 1
+        for r in ord_rows or []:          # the Ord Quiz (own source): same standardize
+            C.standardize(r)
+            w.writerow(r)
+            n["first_ord_quiz"] += 1
     return dict(n)
 
 
@@ -485,6 +620,7 @@ def build_prices(flat, C, papers, done):
     p["flag_guessed_digit"] = p.price_flag.eq("guessed")
     p["flag_illegible"] = p.price_flag.eq("illegible") | p.repair_type.isin(["illegible", "illegible_digit"])
     p["flag_missing_print"] = p.repair_type.eq("missing_print")
+    p["flag_legible_0"] = p.legible.astype(str).str.strip().str.lower().isin(["false", "0"])
     p["in_band"] = p.in_band.fillna(False).astype(bool)
     p["flag_out_of_band"] = p.ref_ext.notna() & p.v.notna() & ~p.in_band
     rep_ok = p.repaired_std.notna()
@@ -524,15 +660,16 @@ def build_prices(flat, C, papers, done):
 def attach_paper(p, papers):
     """paper_title/state/town/county/lat/lon of each row's lccn (CA and portal papers alike)."""
     pp = papers.set_index("lccn")
-    for a, b in (("paper_title", "title"), ("paper_state", "state"), ("paper_town", "town"), ("paper_county", "county"),
-                 ("paper_lat", "lat"), ("paper_lon", "lon")):
+    for a, b in (("source", "source"), ("paper_title", "title"), ("paper_state", "state"), ("paper_town", "town"),
+                 ("paper_county", "county"), ("paper_lat", "lat"), ("paper_lon", "lon")):
         p[a] = p.lccn.str.lower().map(pp[b])
     return p
 
 
 PRICE_COLS = [
     ("quote_id", "issue_id:report:row, unique"), ("issue_id", ""), ("task_id", ""), ("reading", ""), ("schema", ""),
-    ("lccn", ""), ("paper_title", ""), ("paper_town", ""), ("paper_county", ""), ("paper_state", ""),
+    ("lccn", ""), ("source", "ca, portal site (adv, unl, ...) or ord_quiz (papers.source)"), ("paper_title", ""),
+    ("paper_town", ""), ("paper_county", ""), ("paper_state", ""),
     ("paper_lat", ""), ("paper_lon", ""), ("date", ""), ("year", ""), ("decade", ""), ("page_seq", ""), ("report", ""),
     ("row", ""), ("heading", ""), ("market_place", ""), ("place_key", ""), ("place_tier", ""), ("place_miles", ""),
     ("place_lat", ""), ("place_lon", ""), ("place_terminal", ""), ("section", ""), ("commodity_text", ""),
@@ -546,7 +683,8 @@ PRICE_COLS = [
     ("price_std_best_source", ""), ("good_class", ""), ("price_side", ""), ("price_side_source", ""),
     ("price_side_conf", ""), ("price_side_level", ""), ("price_side_cue", ""), ("price_side_flag", ""),
     ("side_labelled", ""), ("analysis_default", ""), ("flag_guessed_digit", ""), ("flag_illegible", ""),
-    ("flag_missing_print", ""), ("flag_out_of_band", ""), ("flag_repaired_factor10", ""), ("flag_repaired_unit", ""),
+    ("flag_legible_0", "the reader marked the line not fully legible (legible = 0)"), ("flag_missing_print", ""),
+    ("flag_out_of_band", ""), ("flag_repaired_factor10", ""), ("flag_repaired_unit", ""),
     ("flag_repaired_other", ""), ("flag_flour_sack_suspect", ""), ("flag_spike", ""), ("flag_digit_swap_suspect", ""),
     ("flag_stale_reprint", ""), ("stale_share", ""), ("prev_issue", ""), ("flag_years_ago_reprint", ""),
     ("flag_duplicate_report", ""), ("duplicate_of_report", ""), ("has_check_reading", ""),
@@ -590,11 +728,14 @@ def build_coverage(queue, eras, stuck, done, facts, sup, prices, papers):
         po = po.drop_duplicates(["lccn", "dateed"])
         po = po[~po.lccn.isin(set(cov.lccn))]
         cov = pd.concat([cov, po.assign(in_scope=True, source="portal")], ignore_index=True)
+    oc = ord_coverage(ORD_SOURCE)
+    if len(oc):
+        cov = pd.concat([cov, oc[~oc.lccn.isin(set(cov.lccn))]], ignore_index=True)
     cov["in_scope"] = cov.in_scope.fillna(False).astype(bool)
     cov["issue_id"] = [issue_id(l, d, e if isinstance(e, str) and e else None)
                        for l, d, e in zip(cov.lccn, cov.dateed, cov.edition)]
     cov["date"] = cov.date.fillna(cov.dateed.str[:4] + "-" + cov.dateed.str[4:6] + "-" + cov.dateed.str[6:8])
-    scope_lccn = set(ml.lccn) | set(cov.lccn[cov.source == "portal"])
+    scope_lccn = set(ml.lccn) | set(cov.lccn[cov.source.isin(["portal", ORD_SOURCE])])
     cov["market_city_paper"] = ~cov.lccn.isin(scope_lccn)
     nc = pd.read_csv(ROOT / "data/markets/noncommercial_papers.csv", dtype=str)
     cov["noncommercial"] = cov.lccn.str.lower().isin(set(nc.lccn.str.lower()))
@@ -615,6 +756,7 @@ def build_coverage(queue, eras, stuck, done, facts, sup, prices, papers):
     cov["decade_screen_state"] = era.map(eras).where(cov.in_scope, "out_of_scope").fillna("pending")
     cov.loc[era.isin(stuck) & cov.in_scope, "decade_screen_state"] = "deprioritised"
     cov.loc[cov.source == "portal", "decade_screen_state"] = "no screen (portal source)"
+    cov.loc[cov.source == ORD_SOURCE, "decade_screen_state"] = "no screen (ord_quiz source: OCR keyword locate)"
     # reads
     log("coverage: reads ...")
     first_done = {k for k in done if not k.endswith("_R")}
@@ -728,7 +870,7 @@ def validate(cov, prices, flat_counts, status, ver, panel_path=None):
         why = collections.Counter()
         for i in dropped:
             if i not in cu.index:
-                why["not in the CA 1870-1922 index"] += 1
+                why["not in the CA index (YEARS)"] += 1
             elif cu.at[i, "reading_used"] == "rescue_reread":
                 why["rescue re-read replaced the first reading and has no local rows"] += 1
             elif not cu.at[i, "read"]:
@@ -823,8 +965,13 @@ def extract(queue, work):
     except Exception as e:      # never fail the dataset on the queue's bookkeeping
         log("era_status failed:", e)
         eras, stuck = {}, set()
+    ord_rows, ord_facts = ord_issue_rows(C)
+    log(len(ord_rows), "Ord Quiz rows in", len(ord_facts), "issues (source ord_quiz)")
+    facts.update(ord_facts)
+    for tid in ord_facts:
+        done[tid] = ("", *ORD_READER)
     log("flatten: iter_rows + standardize (main's parser) ...")
-    counts = flatten(queue, Path(work) / "rows_all.csv.gz", C)
+    counts = flatten(queue, Path(work) / "rows_all.csv.gz", C, ord_rows)
     log("flattened", counts)
     with open(Path(work) / "extract.pkl", "wb") as f:
         pickle.dump({"done": done, "facts": facts, "sup": sup, "eras": eras, "stuck": stuck, "counts": counts}, f)

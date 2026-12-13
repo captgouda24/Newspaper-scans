@@ -37,7 +37,7 @@ PDF, a grey JPEG would be 5-10x); UNL pages are already JPEGs (IIIF pct:75) and 
 ~2000 px wide), copied as they are.
 
 Georgia (site ga: scripts/portal/open_scrape.py on main, HF portal/ga/; Georgia Historic Newspapers' IIIF images
-with our own tesseract OCR, issues 1830-1922) is handled exactly like tx/ok below and goes into the same queue source
+with our own tesseract OCR; sampled from 1830) is handled exactly like tx/ok below and goes into the same queue source
 (markets_portal_unt); its titles' title and language come from data/portal/open_titles.tsv. Sites ma (Digital
 Commonwealth: screen only, no page images) and nj (DigiFind-It: images in the private dataset) are NOT stageable
 (NOT_STAGEABLE); see notes/portal_open.md.
@@ -54,6 +54,11 @@ selection above, a UNT issue is queued only if
     strong region in a monthly issue (layers 1-3) of the same paper: the queue's dead-decades rule (monthly only until
     the decade shows a local market; queue.py DEAD_DECADE_MONTHLY_ONLY), with the strict screen of notes/portal_unt.md
     standing in for a read local report, since the portal source has no paper-decade screen of its own.
+Florida and South Carolina (sites fl, sc: scripts/portal/state_scrape.py, HF portal/<site>/, same shard format) join
+this source under the same rules (CA papers left out, by LCCN or the scrape's in_ca flag -- Florida's titles have no
+LCCNs, so in_ca is a title + town match against CA's Florida titles; Charleston is an excluded market city); their
+titles come from data/portal/fl_titles.tsv / sc_titles.tsv (state_scrape.py inventory). The period's lower bound is
+UNT_YEAR_MIN for all four sites (the scrapes sample from 1830 for fl / sc).
 Their titles' town, county and coordinates come from the scrape (town, county, state of the paper's issues) and the GNIS
 gazetteer of that state; title and language from data/portal/unt_titles.tsv (`unt-titles`, from the samples).
 
@@ -90,6 +95,9 @@ SITES = {
             "nebnewspapers.unl.edu"),
     "tx": ("portal/tx/regions/", ".jsonl.gz", "portal/tx/page_images/", ".manifest.jsonl", ".tar", "texashistory.unt.edu"),
     "ok": ("portal/ok/regions/", ".jsonl.gz", "portal/ok/page_images/", ".manifest.jsonl", ".tar", "gateway.okhistory.org"),
+    "fl": ("portal/fl/regions/", ".jsonl.gz", "portal/fl/page_images/", ".manifest.jsonl", ".tar", "ufdc.ufl.edu"),
+    "sc": ("portal/sc/regions/", ".jsonl.gz", "portal/sc/page_images/", ".manifest.jsonl", ".tar",
+           "historicnewspapers.sc.edu"),
     # Georgia Historic Newspapers (scripts/portal/open_scrape.py; images from its IIIF server, OCR ours)
     "ga": ("portal/ga/regions/", ".jsonl.gz", "portal/ga/page_images/", ".manifest.jsonl", ".tar",
            "gahistoricnewspapers.galileo.usg.edu"),
@@ -102,13 +110,24 @@ NOT_STAGEABLE = {
           "dataset (captgouda24/newspaper-scans-data), which volunteers cannot read, until that is resolved",
 }
 # UNT's two portals: their own queue source (markets_portal_unt), after CA's focus states (see the docstring)
-UNT_SITES = ("tx", "ok", "ga")       # state-portal sites (UNT's two, then open_scrape.py's ga): one queue source
-UNT_ONLY = ("tx", "ok")              # UNT's portals proper (unt_titles.tsv from their samples)
-UNT_STATE = {"tx": "Texas", "ok": "Oklahoma", "ga": "Georgia"}
+# Florida (UF Digital Collections' Florida Digital Newspaper Library) and South Carolina (Historic Newspapers of South
+# Carolina): scripts/portal/state_scrape.py, the same shard format and per-paper rules, so they join the UNT source;
+# so does Georgia (Georgia Historic Newspapers: scripts/portal/open_scrape.py)
+UNT_SITES = ("tx", "ok", "fl", "sc", "ga")
+UNT_STATE = {"tx": "Texas", "ok": "Oklahoma", "fl": "Florida", "sc": "South Carolina", "ga": "Georgia"}
+UNT_SAMPLE_SITES = ("tx", "ok")        # `unt-titles` (from unt_scrape.py's samples); fl / sc: STATE_TITLES; ga: OPEN_TITLES
 UNT_SOURCE = "markets_portal_unt"
 UNT_AFTER_STATES = ["Nebraska", "Kansas", "Iowa", "Ohio", "Michigan"]   # queue-state markets_local.json focus.states
 WEEKLY_LAYERS = ("4", "5")             # unt_scrape.py / weekly.py weekly fill (queue.py WEEK_FILL_LAYERS)
 UNT_TITLES = ROOT / "data" / "portal" / "unt_titles.tsv"
+# Advantage Archives outside Nebraska and Iowa (adv_scrape.py: every state's older-platform hosts): their own queue
+# source, placed like the UNT one (after CA's focus states). Nebraska's and Iowa's Advantage issues are in
+# markets_portal (right after CA's Nebraska rows): Nebraska's portal rows first, then Iowa's (PORTAL_STATE_RANK)
+ADV_SOURCE = "markets_portal_adv"
+ADV_TITLES = ROOT / "data" / "portal" / "adv" / "titles_all.tsv"     # adv_inventory.py build: town, county, lat, lon
+PORTAL_STATES = ("Nebraska", "Iowa")       # the states of markets_portal, in this order (owner, 2026-12-13)
+PORTAL_STATE_RANK = {s: i for i, s in enumerate(PORTAL_STATES)}
+STATE_TITLES = [ROOT / "data" / "portal" / f"{s}_titles.tsv" for s in ("fl", "sc")]   # state_scrape.py inventory
 OPEN_TITLES = ROOT / "data" / "portal" / "open_titles.tsv"     # ga (open_scrape.py titles), same columns
 CA_TITLES = ROOT / "data" / "raw" / "ca_titles.csv"
 LANGS = {"eng": "English", "ger": "German", "spa": "Spanish", "cze": "Czech", "ita": "Italian", "swe": "Swedish",
@@ -259,6 +278,8 @@ def convert(site, man, rec, shard, src_files):
               "town": town, "state": state or UNT_STATE.get(site, "Nebraska"), "source_issue": man["issue"],
               "source_shard": shard, "pages": kept,
               "page_urls": {str(p["page_seq"]): p.get("src_url", "") for p in man["pages"]}}
+    if site == "adv":           # every state now (adv_scrape.py): the paper's county and CA name-match flag
+        portal.update(county=man.get("county") or "", in_ca=int(man.get("in_ca") or 0))
     if site in UNT_SITES:       # the paper's LCCN (CA check), county (gazetteer) and UNT's item ark (credit line)
         portal.update(lccn=man.get("lccn") or "", county=man.get("county") or "", ark=man.get("ark") or "", item_url=man.get("item_url") or "",
                       in_ca=int(man.get("in_ca") or 0))
@@ -514,7 +535,10 @@ def unt_titles():
     tx / ok samples; `unt-titles`). Empty without the file."""
     if "t" not in _UNT:
         _UNT["t"] = {}
-        for f in (UNT_TITLES, OPEN_TITLES):
+        if UNT_TITLES.exists():
+            with open(UNT_TITLES, encoding="utf-8") as fh:
+                _UNT["t"] = {r["title_id"]: r for r in csv.DictReader(fh, delimiter="\t")}
+        for f in STATE_TITLES + [OPEN_TITLES]:
             if f.exists():
                 with open(f, encoding="utf-8") as fh:
                     _UNT["t"].update({r["title_id"]: r for r in csv.DictReader(fh, delimiter="\t")})
@@ -533,8 +557,9 @@ TITLE_NOT_TOWN = {"western", "eastern", "northern", "southern", "central", "repu
                   "eagle", "news", "journal", "times", "call", "record", "banner", "observer", "herald", "enterprise",
                   "leader", "echo", "press", "weekly", "daily", "nebraska", "loyalist", "rustler", "phonograph", "the",
                   "independent", "advocate", "gazette", "tribune", "sun", "chief", "register", "reporter", "review"}
-# Advantage host prefixes that name the town once these words are dropped (kimballpublicne -> kimball)
-HOST_NOISE = re.compile(r"(county|public|library|memorial|lied|ne)$|^lied")
+# Advantage host prefixes that name the town once these words are dropped (kimballpublicne -> kimball; and the paper's
+# state's two-letter code or name at the end: manchesteria -> manchester, maynardiowa -> maynard)
+HOST_NOISE = re.compile(r"(county|public|publiclibrary|library|memorial|lied|pl|historicalsociety|heritagesociety)$|^lied")
 
 
 def paper_town(v, gz):
@@ -547,17 +572,23 @@ def paper_town(v, gz):
         c = gz.get(gkey(town), [])
         return town, (c[0] if c else {})
     words = re.findall(r"[A-Za-z.]+", v.get("source_title") or v.get("title") or "")
+    state = v.get("state") or "Nebraska"
+    not_town = TITLE_NOT_TOWN | set(state.lower().split())
     for n in range(min(3, len(words)), 0, -1):
         for i in range(len(words) - n + 1):
             ws = words[i:i + n]
-            if all(w.lower().strip(".") in TITLE_NOT_TOWN for w in ws):
+            if all(w.lower().strip(".") in not_town for w in ws):
                 continue
             c = gz.get(gkey(" ".join(ws)), [])
             if c:
                 return c[0]["name"], c[0]
     h = (v.get("host") or "").split(".")[0]
+    suf = (STATE_ABBR.get(state, "").lower(), re.sub(r"[^a-z]", "", state.lower()))
     while True:
         h2 = HOST_NOISE.sub("", h)
+        for x in suf:
+            if x and h2.endswith(x) and len(h2) > len(x) + 2:
+                h2 = h2[:-len(x)]
         if h2 == h:
             break
         h = h2
@@ -586,7 +617,8 @@ def queue_rows(staged_lines):
                                     "places": collections.Counter()})
         t["dates"].append(m["date"])
         t["places"][(p["town"], p.get("county", ""), p["state"])] += 1
-    rows.sort(key=lambda r: (int(r["layer"]), r["date"], r["lccn"]))
+    srank = {tid: PORTAL_STATE_RANK.get(t["state"], len(PORTAL_STATES)) for tid, t in titles.items()}
+    rows.sort(key=lambda r: (srank[r["lccn"]], int(r["layer"]), r["date"], r["lccn"]))   # Nebraska, Iowa, others
     return rows, titles
 
 
@@ -607,21 +639,57 @@ def market_city(state, town):
     return (state, t) in _MC["s"]
 
 
-UNT_YEAR_MIN, UNT_YEAR_MAX = 1870, 1922  # the project's period; the portals also serve 1850s-60s and post-1922 issues
-# per-site first year: the sites added on 2026-12-13 (pre-railroad "before" periods wanted) from 1830
-SITE_YEAR_MIN = {"ga": 1830}
+def _study_years():
+    """(MARKET_YEAR_MIN, MARKET_YEAR_MAX) of scripts/markets/years.py, loaded by path (this script runs with -I)."""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("market_years", ROOT / "scripts" / "markets" / "years.py")
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    return m.MARKET_YEAR_MIN, m.MARKET_YEAR_MAX
 
 
-def unt_queue(staged):
+# the study's years (scripts/markets/years.py; 1870-1922 until 2026-12-13, then no lower bound: "We need a before
+# period"). The portals also serve 1850s-60s issues (now inside) and post-1922 ones (still left out).
+UNT_YEAR_MIN, UNT_YEAR_MAX = _study_years()
+
+
+def adv_other(x):
+    """True for a staged Advantage issue outside Nebraska and Iowa (its own source, markets_portal_adv)."""
+    p = x[2]["portal"]
+    return p["site"] == "adv" and (p.get("state") or "Nebraska") not in PORTAL_STATES
+
+
+_ADVT = {}
+
+
+def adv_titles():
+    """{pub_id: row} of data/portal/adv/titles_all.tsv (adv_inventory.py build: the paper's town, county, state and
+    GNIS coordinates); empty without the file (stage_new.sh's code copy)."""
+    if "t" not in _ADVT:
+        _ADVT["t"] = {}
+        if ADV_TITLES.exists():
+            with open(ADV_TITLES, encoding="utf-8") as fh:
+                for r in csv.DictReader(fh, delimiter="\t"):
+                    _ADVT["t"][(r["host"], r["pub_id"])] = r
+    return _ADVT["t"]
+
+
+def adv_title(v):
+    """The inventory row of an Advantage title (by host and pub id: pub ids repeat across hosts), or {}."""
+    return adv_titles().get((v.get("host") or "", v.get("source_title_id") or "")) or {}
+
+
+def unt_queue(staged, years=(UNT_YEAR_MIN, UNT_YEAR_MAX)):
     """The UNT (tx, ok) part of the queue from staged manifest lines [(batch, line, regions record)]: (index rows,
     titles, {"on_ca", "market_city", "dead_decade_weekly": issues} left out). Leaves out the issues of papers
     Chronicling America has (on_ca: CA's source reads them), of papers in an excluded market city (market_city, the
-    CA source's exclusion), and the weekly-fill rows (layers 4-5) of a paper-decade with no strong region in a monthly
+    CA source's exclusion), issues outside `years` (None: none; Advantage outside Nebraska keeps 1830-1869, the
+    railroad study's before-periods), and the weekly-fill rows (layers 4-5) of a paper-decade with no strong region in a monthly
     issue (layers 1-3) of the same paper (dead decades: monthly only; see the docstring)."""
     keep, n_ca, n_mc, n_yr = [], 0, 0, 0
     for x in staged:
         p = x[2]["portal"]
-        if not (SITE_YEAR_MIN.get(p["site"], UNT_YEAR_MIN) <= int(x[1]["date"][:4]) <= UNT_YEAR_MAX):
+        if years and not (years[0] <= int(x[1]["date"][:4]) <= years[1]):
             n_yr += 1
         elif on_ca(p["site"], p.get("lccn"), p.get("in_ca")):
             n_ca += 1
@@ -645,6 +713,9 @@ def title_rows(titles, town_of, gz=None):
         town, g = town_of[k]
         ds = sorted(v["dates"])
         lang = "Czech" if k in CZECH else "English"
+        if v["site"] == "adv":
+            al = (adv_title(v).get("language") or "").split(";")[0]
+            lang = al.capitalize() if al and al != "english" else lang
         county = (g.get("county") or "").lower()
         title = v["title"]
         if v["site"] in UNT_SITES:
@@ -664,16 +735,24 @@ def title_rows(titles, town_of, gz=None):
 
 def place_titles(titles):
     """{id: (town, GNIS row)} of the titles, and their "city" (the PAPER line's place) and "state" set from it: Advantage /
-    UNL papers by paper_town (Nebraska), UNT papers by unt_place (their most frequent town, county and state)."""
+    UNL papers by paper_town (in the paper's state's gazetteer), UNT papers by unt_place (their most frequent town,
+    county and state); an Advantage paper of the inventory (data/portal/adv/titles_all.tsv, with coordinates) takes its
+    town, county and coordinates from there."""
     gz, town_of = None, {}
     for k, v in titles.items():
         if v["site"] in UNT_SITES:
             (town, county, state), _ = v["places"].most_common(1)[0]
             v["state"] = state or UNT_STATE[v["site"]]
             town_of[k] = unt_place(town, county, v["state"])
+        elif v["site"] == "adv" and adv_title(v).get("lat") and adv_title(v).get("town"):
+            # the inventory's town (page file names) and GNIS place; a row without a town (placed by its host or the
+            # county mean only, e.g. Hooper Sentinel on the Scribner host) falls to paper_town (title words first)
+            t = adv_title(v)
+            v["state"] = t.get("state") or v["state"]
+            town_of[k] = (t["town"], {"name": t["town"], "county": t["county"], "lat": t["lat"], "lon": t["lon"]})
         else:
-            gz = gz if gz is not None else gazetteer()
-            town_of[k] = paper_town(v, gz)
+            st = STATE_ABBR.get(v.get("state") or "Nebraska", "NE")
+            town_of[k] = paper_town(v, gazetteer(st))
         v["city"] = town_of[k][0]       # also the PAPER line's place (queue.materialize reads "city")
     return town_of
 
@@ -711,16 +790,19 @@ def cmd_queue_files(a):
                 staged.append(("portal/" + nm, m, brecs[m["issue"]]))
     shutil.rmtree(cache, ignore_errors=True)
     unt = [x for x in staged if x[2]["portal"]["site"] in UNT_SITES]
-    rows, titles = queue_rows([x for x in staged if x[2]["portal"]["site"] not in UNT_SITES])
+    advo = [x for x in staged if adv_other(x)]
+    rows, titles = queue_rows([x for x in staged if x[2]["portal"]["site"] not in UNT_SITES and not adv_other(x)])
     write_index(out / "index_markets_portal.tsv.gz", rows)
     town_of = place_titles(titles)
     (out / "titles" / "portal_titles.json").write_text(json.dumps(title_json(titles), ensure_ascii=False, indent=0))
     src = {"type": "market_local", "portal": True,
            "description": "Local market prices from newspaper sites outside Chronicling America (Nebraska: Advantage "
-                          "Archives' county sites, UNL Nebraska Newspapers titles not on CA): issues whose page OCR "
+                          "Archives' county sites, UNL Nebraska Newspapers titles not on CA; Iowa: Advantage "
+                          "Archives' county and town sites): issues whose page OCR "
                           "(the site's own) shows a local market region, the pages with that region only, images "
                           "staged on Hugging Face (scripts/portal/reading_stage.py). Read right after Chronicling "
-                          "America's Nebraska rows (owner, 2026-12-12).",
+                          "America's Nebraska rows (owner, 2026-12-12): Nebraska's portal issues first, then "
+                          "Iowa's (2026-12-13).",
            "index": "tasks/sources/index_markets_portal.tsv.gz", "titles": "tasks/sources/titles/portal_titles.json",
            "id_prefix": "ML", "pages_per_task": 0, "est_minutes_per_page": 1, "priority": -1, "status": "ready",
            "replicate_every": 20, "instructions_version": "v1", "screen": False,
@@ -739,9 +821,11 @@ def cmd_queue_files(a):
         (out / "titles" / "portal_unt_titles.json").write_text(json.dumps(title_json(utitles), ensure_ascii=False,
                                                                           indent=0))
         usrc = {"type": "market_local", "portal": True,
-                "description": "Local market prices from state newspaper portals (UNT's Portal to Texas History "
-                               "and Gateway to Oklahoma History; Georgia Historic Newspapers, from 1830; papers not on "
-                               "Chronicling America): issues whose page OCR (the portal's own; ours for Georgia) shows a local market region, the pages with that region "
+                "description": "Local market prices from UNT's state newspaper portals (The Portal to Texas History, "
+                               "The Gateway to Oklahoma History) and other open state portals (UF's Florida "
+                               "Digital Newspaper Library, Historic Newspapers of South Carolina, Georgia Historic "
+                               "Newspapers); papers not on Chronicling America: issues whose "
+                               "page OCR (the portal's own; ours for Georgia) shows a local market region, the pages with that region "
                                "only, images staged on Hugging Face (scripts/portal/reading_stage.py). Read right "
                                "after Chronicling America's rows of the focus states (" + ", ".join(UNT_AFTER_STATES)
                                + "), before every other state. Weekly fill only in paper-decades whose monthly issues "
@@ -758,6 +842,37 @@ def cmd_queue_files(a):
         trows += title_rows(utitles, utown)
         summary["unt"] = {"tasks": len(urows), "papers": len(utitles), "sites": usrc["sites"],
                           "strong": sum(r["strong"] == "1" for r in urows), "left_out": left}
+    # Advantage Archives outside Nebraska and Iowa: their own source, written once any of their issues is staged
+    if advo:
+        arows, atitles, left = unt_queue(advo)
+        write_index(out / f"index_{ADV_SOURCE}.tsv.gz", arows)
+        atown = place_titles(atitles)
+        (out / "titles" / "portal_adv_titles.json").write_text(json.dumps(title_json(atitles), ensure_ascii=False,
+                                                                          indent=0))
+        states = collections.Counter(atitles[r["lccn"]]["state"] for r in arows)
+        asrc = {"type": "market_local", "portal": True,
+                "description": "Local market prices from Advantage Archives' county and town sites outside Nebraska "
+                               "and Iowa "
+                               "(older platform, *.advantage-preservation.com; scripts/portal/adv_scrape.py): issues "
+                               "whose page OCR (the site's own) shows a local market region, the pages with that "
+                               "region only, images staged on Hugging Face (scripts/portal/reading_stage.py). Read "
+                               "right after Chronicling America's rows of the focus states (" +
+                               ", ".join(UNT_AFTER_STATES) + "), before every other state. Weekly fill only in "
+                               "paper-decades whose monthly issues show a strong local region; the study's years "
+                               "(scripts/markets/years.py).",
+                "index": f"tasks/sources/index_{ADV_SOURCE}.tsv.gz",
+                "titles": "tasks/sources/titles/portal_adv_titles.json",
+                "id_prefix": "ML", "pages_per_task": 0, "est_minutes_per_page": 1, "priority": -1, "status": "ready",
+                "replicate_every": 20, "instructions_version": "v1", "screen": False,
+                "after": {"source": "markets_local", "states": list(UNT_AFTER_STATES)},
+                "n_tasks": len(arows), "n_issues": len(arows),
+                "n_pages": sum(len(r["pages"].split(",")) for r in arows), "n_papers": len(atitles),
+                "sites": dict(collections.Counter(r["site"] for r in arows)), "states": dict(states),
+                "left_out": left}
+        (out / f"{ADV_SOURCE}.json").write_text(json.dumps(asrc, indent=1, ensure_ascii=False) + "\n")
+        trows += title_rows(atitles, atown)
+        summary["adv_other_states"] = {"tasks": len(arows), "papers": len(atitles), "states": dict(states),
+                                       "strong": sum(r["strong"] == "1" for r in arows), "left_out": left}
     # data/portal/reading_titles.csv (main): ca_titles.csv columns, for market_place_lookup / ocr_quality
     trows.sort(key=lambda r: r["lccn"])
     tp = Path(a.titles_csv) if a.titles_csv else out / "reading_titles.csv"
@@ -789,7 +904,12 @@ def cmd_plan(a):
                 staged.append((f"portal/{site}-{sh}", mline, brec))
     unt = [x for x in staged if x[2]["portal"]["site"] in UNT_SITES]
     rows, titles, left = (unt_queue(unt) if unt else ([], {}, {}))
-    rows_n, titles_n = queue_rows([x for x in staged if x[2]["portal"]["site"] not in UNT_SITES])
+    advo = [x for x in staged if adv_other(x)]
+    if advo:
+        ar, at, al = unt_queue(advo)
+        rows += ar; titles.update(at); left = {k: left.get(k, 0) + v for k, v in al.items()}
+    rows_n, titles_n = queue_rows([x for x in staged if x[2]["portal"]["site"] not in UNT_SITES
+                                   and not adv_other(x)])
     rows += rows_n
     titles.update(titles_n)
     town_of = place_titles(titles)
@@ -816,7 +936,7 @@ def cmd_unt_titles(a):
     claude/nebraska-sources): title id, LCCN, the most frequent title, town, county, state and language of its issues."""
     cols = ["title_id", "site", "lccn", "title", "town", "county", "state", "language", "issues", "in_ca"]
     out = []
-    for site in UNT_ONLY:
+    for site in UNT_SAMPLE_SITES:
         f = Path(a.sample_dir) / site / "sample.tsv.gz"
         by = collections.defaultdict(list)
         with gzip.open(f, "rt", encoding="utf-8") as fh:
@@ -852,7 +972,7 @@ def cmd_dryrun(a):
     spec = importlib.util.spec_from_file_location("queue_dry", ROOT / "scripts" / "queue.py")
     q = importlib.util.module_from_spec(spec); spec.loader.exec_module(q); q.WT = wt
     import feeder, prefetch_zooms
-    srcs = {k: v for k, v in q.load_sources() if k in ("markets_portal", UNT_SOURCE)}
+    srcs = {k: v for k, v in q.load_sources() if k in ("markets_portal", UNT_SOURCE, ADV_SOURCE)}
     by_site = collections.defaultdict(list)
     for name, src in srcs.items():
         for c in q.source_candidates(src, set(), set(), 10 ** 6):
@@ -906,6 +1026,8 @@ def main():
     s.add_argument("--limit-unl", type=int)
     s.add_argument("--limit-tx", type=int)
     s.add_argument("--limit-ok", type=int)
+    s.add_argument("--limit-fl", type=int)
+    s.add_argument("--limit-sc", type=int)
     s.add_argument("--limit-ga", type=int)
     s.add_argument("--strong", action="store_true", help="only issues with a strong region")
     s.add_argument("--upload", action="store_true")
