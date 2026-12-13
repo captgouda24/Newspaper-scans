@@ -1,0 +1,120 @@
+{
+ "issue": "ML_sn85026193_18630916e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8452,
+   "ocr_real_words": 0.865,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.85,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8297,
+   "ocr_real_words": 0.74,
+   "ocr_clean": 0.915,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.692,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7977,
+   "ocr_real_words": 0.827,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.072,
+   "ocr_q": 0.797,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8592,
+   "ocr_real_words": 0.668,
+   "ocr_clean": 0.902,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.615,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026193_18630916_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.558,
+    0.374,
+    0.707,
+    0.495
+   ],
+   "ocr_hint": "PERRYSBURG MARKET. CORRECTED WEEKLY BY F. R. MILLER & CO.\nWheat f bn..95(Rl 10 Flour )brl-$0 5 O'tii. T 00\nTallow lli.. 8e312o Hams V Ml lOxi l-.\",c\nUreVhu 40o ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026193_18630916_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.44,
+    0.0,
+    1.0,
+    0.56
+   ],
+   "ocr_hint": "haiku screen: r1c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  4
+ ],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3,
+   4
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.00519,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
