@@ -456,6 +456,8 @@ def page_candidates(d):
     W, H = d["W"], d["H"]
     L = sorted(d["lines"], key=lambda l: (l[1], l[0]))
     cands = []
+    hs = sorted(l[3] - l[1] for l in L) or [1]
+    mh = hs[len(hs) // 2]                       # median line height on the page
 
     def column_after(x0, x1, y, maxh=0.25):
         out, lasty, miss = [], y, 0
@@ -519,7 +521,7 @@ def page_candidates(d):
             box = [x0, l[1], x1, min(H, l[3] + 0.12 * H)]
         score = (6 if strong else 2) + len(coms) + min(3, sum(1 for r in rows if NUM_RE.search(r[6])) // 2)
         cands.append(dict(bbox=[int(v) for v in box], header_text=l[6][:80].strip(), score=score, ncom=len(coms),
-                          strong=strong))
+                          strong=strong, hratio=round((l[3] - l[1]) / max(1, mh), 2)))
     used = set()
     for i, l in enumerate(L):            # header-less clusters of commodity-price lines in one column
         if i in used or not com_line(l):
@@ -584,7 +586,11 @@ def accept(best, year):
     h = re.sub(r"[^A-Za-z ]", "", best["header_text"]).strip()
     if best["strong"] and best["ncom"] >= 1:
         return "heading"
-    if best["strong"] and len(h) <= 34 and ROWLESS.search(best["header_text"]) and re.search(r"[A-Z]{2}|^\W*[A-Z]", h):
+    # a heading with no list read under it: only the usual forms; a bare "Wayne Market" in upper and lower case is the
+    # name of a meat market in its advertisements (Democrat 1913-14, spot check 1913-10-16)
+    if best["strong"] and len(h) <= 34 and ROWLESS.search(best["header_text"]) and re.search(r"[A-Z]{2}|^\W*[A-Z]", h) \
+            and not (re.fullmatch(r"\W*(the\s+)?wayne\s+market\W*", best["header_text"], re.I)
+                     and not re.search(r"WAYNE\s+MARKET", best["header_text"])):
         return "heading, rows not read"      # the heading alone on its line ("WAYNE MARKET REPORT"), rows not read
     if best["header_text"] and best["ncom"] >= 3:
         return "weak heading + commodities"
@@ -596,6 +602,32 @@ def accept(best, year):
 MIN_CLUSTER = 5
 ROWLESS = re.compile(r"^\W{0,8}(the\s+)?(wa[yv]ne|local|home)\W{0,3}\s*mark[eéc][tf]s?(\W{0,3}\s*reports?)?\W*$|"
                      r"^\W{0,8}(wa[yv]ne\s+)?mark[eéc][tf]s?[,.]?\s+(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)", re.I)
+
+
+def usual_place(pages, a, b):
+    """Nebraska Democrat 1912-22: "WAYNE MARKET REPORT" stood on the editorial page directly under the masthead box
+    with the subscription rates ("One Year ... $1.50 / Six Months ... .75"). The OCR often misses the heading and the
+    dotted price lines; when nothing else was found, take the column under the subscription rates (17% of the page)."""
+    for p in range(a + 1, b + 1):           # never the front page
+        d = pages.get(p)
+        if not d:
+            continue
+        W, H = d["W"], d["H"]
+        for l in d["lines"]:
+            if l[1] < 0.3 * H and l[0] < 0.3 * W and re.search(r"six\s+m[o0]nths|one\s+year\W", l[6], re.I) \
+                    and re.search(r"\d", l[6]):
+                below = [x for x in d["lines"] if l[3] < x[1] < l[3] + 0.03 * H and abs(x[0] - l[0]) < 0.05 * W]
+                if any(re.search(r"m[o0]nths|single|cop", x[6], re.I) for x in below):
+                    continue          # the first of the two rate lines: use the second
+                x0 = max(0, l[0] - 0.01 * W)
+                box = [x0, l[3], x0 + 0.21 * W, l[3] + 0.17 * H]
+                txt = " ".join(x[6] for x in d["lines"] if box[1] < x[1] < box[3] and box[0] - 5 < x[0] < box[2])
+                if not re.search(r"follow|quoted|going\s+to|press|\b(" + COMS + r")\b", txt, re.I) or \
+                        len(re.findall(r"\bfund\b|salary|\broad\b|claims?\b|warrant|teachers?|district|county", txt, re.I)) >= 2:
+                    continue          # rates in a legal notice or a school report, not the masthead box
+                return dict(bbox=[int(x0), int(l[3] + 0.003 * H), int(min(W, x0 + 0.21 * W)), int(min(H, l[3] + 0.17 * H))],
+                            header_text="", score=0, ncom=0, strong=False, page=p)
+    return None
 
 
 def cmd_locate(a):
@@ -615,9 +647,11 @@ def cmd_locate(a):
                     c = dict(c, page=p)
                     if best is None or c["score"] > best["score"]:
                         best = c
-            if not best:
-                continue
-            why = accept(best, int(o["file"].split("/")[1]))
+            why = accept(best, int(o["file"].split("/")[1])) if best else None
+            if not why and o["file"].startswith("nebraska_democrat/") and int(o["file"].split("/")[1]) >= 1912:
+                u = usual_place(pages, int(o["first_page"]), int(o["last_page"]))
+                if u:
+                    best, why = u, "usual place"
             if not why:
                 continue
             if o["file"].startswith("wayne_herald/") and int(o["file"].split("/")[1]) >= 1911 and \
@@ -629,7 +663,7 @@ def cmd_locate(a):
             if hy and int(hy.group(1)) < iy - 1:
                 continue             # "Markets, July 26, 1896" in a 1921 issue: a reprint from the files
             d = pages[best["page"]]; W, H = d["W"], d["H"]
-            b = best["bbox"]; e = extend_box(d, b)
+            b = best["bbox"]; e = b if why == "usual place" else extend_box(d, b)
             f = lambda bb: " ".join(f"{v:.4f}" for v in (bb[0] / W, bb[1] / H, bb[2] / W, bb[3] / H))
             out.append(dict(title=o["title"], issue_date=o["issue_date"], file=o["file"], page=best["page"], bbox=f(b),
                             ext_bbox=f(e), header_text=best["header_text"], score=best["score"],
