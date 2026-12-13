@@ -50,12 +50,18 @@ def http(url, rng=None, tries=4, timeout=120):
         try:
             t_end = time.time() + 3 * timeout       # a whole-request deadline: a trickling answer is given up
             with urllib.request.urlopen(urllib.request.Request(url, headers=h), timeout=min(timeout, 60)) as r:
+                if rng and r.status != 206:
+                    # some archive.org data nodes ignore Range and send the whole file (tens of MB of hOCR): never
+                    # take it as the range; ask again
+                    raise OSError(f"range ignored (HTTP {r.status})")
                 buf = io.BytesIO()
                 while True:
                     b = r.read(1 << 16)
                     if not b:
                         return buf.getvalue()
                     buf.write(b)
+                    if rng and buf.tell() > rng[1] - rng[0] + 1:
+                        raise OSError("range answer longer than asked")
                     if time.time() > t_end:
                         raise OSError("download too slow")
         except urllib.error.HTTPError as e:
@@ -214,11 +220,12 @@ PAGE = re.compile(r'class=.ocr_page.[^>]*bbox (\d+) (\d+) (\d+) (\d+)')
 def page_hocr(ident, row, cache_dir=None):
     """the hOCR of one page (byte range of the item's _hocr.html given by its page index row)"""
     f = os.path.join(cache_dir, f"{ident}_{row[2]}.hocr") if cache_dir else None
-    if f and os.path.exists(f):
+    if f and os.path.exists(f) and os.path.getsize(f) <= row[3] - row[2]:
         return open(f, encoding="utf-8").read()
     b = http(f"https://archive.org/download/{ident}/{ident}_hocr.html", rng=(row[2], row[3] - 1)).decode("utf-8", "replace")
     if f:
-        open(f, "w", encoding="utf-8").write(b)
+        open(f + ".part", "w", encoding="utf-8").write(b)
+        os.replace(f + ".part", f)
     return b
 
 
@@ -324,9 +331,17 @@ def column_box(size, words, idx, half_w=0.125, up=0.07, down=0.05):
     return (max(0.0, a / W - 0.005), max(0.0, wy0 / H - up), min(1.0, b / W + 0.005), min(1.0, wy1 / H + down))
 
 
-def page_image(ident, leaf, cache_dir):
-    f = os.path.join(cache_dir, f"{ident}_n{leaf}.jpg")
-    return save(f"https://archive.org/download/{ident}/page/n{leaf}.jpg", f)
+JP2 = re.compile(r"""ocr_page[^>]*title=["'][^"']*?image &quot;[^&]*/([^/&]+_jp2)/([^/&]+\.jp2)&quot;""")
+
+
+def page_image(ident, leaf, cache_dir, hocr=None):
+    """the full-resolution page image of leaf LEAF (the scan file the OCR was made from, named in the page's hOCR).
+    Not /page/n<leaf>.jpg: the viewer's page numbers skip leaves some items hide, so for those items (e.g. the 1873
+    Poor's) n<leaf> is the next page."""
+    f = os.path.join(cache_dir, f"{ident}_L{leaf}.jpg")
+    m = JP2.search(hocr or "")
+    folder, name = (m.group(1), m.group(2)) if m else (f"{ident}_jp2", f"{ident}_{leaf:04d}.jp2")
+    return save(f"https://archive.org/download/{ident}/{folder}.zip/{folder}%2F{name}&ext=jpg&reduce=0", f)
 
 
 def cut(img_path, box, out, max_side=1800):

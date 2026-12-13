@@ -252,7 +252,7 @@ def town_crops(t, names, cands, img_dir, cache):
         if not kept:
             continue
         try:
-            page = rs.page_image(ident, leaf, cache["pages"])
+            page = rs.page_image(ident, leaf, cache["pages"], hocr)
         except Exception as e:
             print(f"  image {ident} n{leaf}: {e}", file=sys.stderr)
             continue
@@ -412,7 +412,9 @@ def cmd_segments(a):
         if pf.exists() and not a.force:
             continue
         try:
-            page = rs.page_image(r["ident"], r["leaf"], str(pages_dir))
+            src_dir = str(ia / ("gazette" if r["source"] == "gazette" else "poors"))
+            hocr = rs.page_hocr(r["ident"], rs.load(src_dir, r["ident"])[2][r["leaf"]], str(ia / "hocr"))
+            page = rs.page_image(r["ident"], r["leaf"], str(pages_dir), hocr)
         except Exception as e:
             print(f"  image {key}: {e}", file=sys.stderr)
             continue
