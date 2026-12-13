@@ -1,0 +1,50 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn87076863_18561120e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.136,
+    0.392,
+    0.326,
+    0.735
+   ],
+   "distant": false,
+   "heading": "Upper Sandusky Market Prices.",
+   "market_place": "Upper Sandusky",
+   "date_text": "Corrected Weekly",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": "Tallow",
+     "commodity_text": "in demand",
+     "grade_text": null,
+     "price_text": "12½",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Upper Sandusky",
+    "state": "OH",
+    "lat": 40.827514,
+    "lon": -83.281373,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": []
+ },
+ "notes": "A partial market report (grain, whisky, meats, butter, coffee) is visible at the extreme left edge of image 2, belonging to a column outside the provided image crop; not transcribed as it falls outside the given bbox."
+}
