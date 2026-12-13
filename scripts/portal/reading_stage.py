@@ -48,6 +48,11 @@ selection above, a UNT issue is queued only if
     strong region in a monthly issue (layers 1-3) of the same paper: the queue's dead-decades rule (monthly only until
     the decade shows a local market; queue.py DEAD_DECADE_MONTHLY_ONLY), with the strict screen of notes/portal_unt.md
     standing in for a read local report, since the portal source has no paper-decade screen of its own.
+Florida and South Carolina (sites fl, sc: scripts/portal/state_scrape.py, HF portal/<site>/, same shard format) join
+this source under the same rules (CA papers left out, by LCCN or the scrape's in_ca flag -- Florida's titles have no
+LCCNs, so in_ca is a title + town match against CA's Florida titles; Charleston is an excluded market city); their
+titles come from data/portal/fl_titles.tsv / sc_titles.tsv (state_scrape.py inventory). The period's lower bound is
+UNT_YEAR_MIN for all four sites (the scrapes sample from 1830 for fl / sc).
 Their titles' town, county and coordinates come from the scrape (town, county, state of the paper's issues) and the GNIS
 gazetteer of that state; title and language from data/portal/unt_titles.tsv (`unt-titles`, from the samples).
 
@@ -84,14 +89,21 @@ SITES = {
             "nebnewspapers.unl.edu"),
     "tx": ("portal/tx/regions/", ".jsonl.gz", "portal/tx/page_images/", ".manifest.jsonl", ".tar", "texashistory.unt.edu"),
     "ok": ("portal/ok/regions/", ".jsonl.gz", "portal/ok/page_images/", ".manifest.jsonl", ".tar", "gateway.okhistory.org"),
+    "fl": ("portal/fl/regions/", ".jsonl.gz", "portal/fl/page_images/", ".manifest.jsonl", ".tar", "ufdc.ufl.edu"),
+    "sc": ("portal/sc/regions/", ".jsonl.gz", "portal/sc/page_images/", ".manifest.jsonl", ".tar",
+           "historicnewspapers.sc.edu"),
 }
 # UNT's two portals: their own queue source (markets_portal_unt), after CA's focus states (see the docstring)
-UNT_SITES = ("tx", "ok")
-UNT_STATE = {"tx": "Texas", "ok": "Oklahoma"}
+# Florida (UF Digital Collections' Florida Digital Newspaper Library) and South Carolina (Historic Newspapers of South
+# Carolina): scripts/portal/state_scrape.py, the same shard format and per-paper rules, so they join the UNT source
+UNT_SITES = ("tx", "ok", "fl", "sc")
+UNT_STATE = {"tx": "Texas", "ok": "Oklahoma", "fl": "Florida", "sc": "South Carolina"}
+UNT_SAMPLE_SITES = ("tx", "ok")        # `unt-titles` (from unt_scrape.py's samples); fl / sc: STATE_TITLES
 UNT_SOURCE = "markets_portal_unt"
 UNT_AFTER_STATES = ["Nebraska", "Kansas", "Iowa", "Ohio", "Michigan"]   # queue-state markets_local.json focus.states
 WEEKLY_LAYERS = ("4", "5")             # unt_scrape.py / weekly.py weekly fill (queue.py WEEK_FILL_LAYERS)
 UNT_TITLES = ROOT / "data" / "portal" / "unt_titles.tsv"
+STATE_TITLES = [ROOT / "data" / "portal" / f"{s}_titles.tsv" for s in ("fl", "sc")]   # state_scrape.py inventory
 CA_TITLES = ROOT / "data" / "raw" / "ca_titles.csv"
 LANGS = {"eng": "English", "ger": "German", "spa": "Spanish", "cze": "Czech", "ita": "Italian", "swe": "Swedish",
          "fre": "French", "pol": "Polish", "nor": "Norwegian", "dan": "Danish", "chi": "Chinese", "heb": "Hebrew"}
@@ -496,6 +508,10 @@ def unt_titles():
         if UNT_TITLES.exists():
             with open(UNT_TITLES, encoding="utf-8") as fh:
                 _UNT["t"] = {r["title_id"]: r for r in csv.DictReader(fh, delimiter="\t")}
+        for f in STATE_TITLES:
+            if f.exists():
+                with open(f, encoding="utf-8") as fh:
+                    _UNT["t"].update({r["title_id"]: r for r in csv.DictReader(fh, delimiter="\t")})
     return _UNT["t"]
 
 
@@ -716,7 +732,9 @@ def cmd_queue_files(a):
                                                                           indent=0))
         usrc = {"type": "market_local", "portal": True,
                 "description": "Local market prices from UNT's state newspaper portals (The Portal to Texas History, "
-                               "The Gateway to Oklahoma History; papers not on Chronicling America): issues whose "
+                               "The Gateway to Oklahoma History) and two other open state portals (UF's Florida "
+                               "Digital Newspaper Library, Historic Newspapers of South Carolina); papers not on "
+                               "Chronicling America: issues whose "
                                "page OCR (the portal's own) shows a local market region, the pages with that region "
                                "only, images staged on Hugging Face (scripts/portal/reading_stage.py). Read right "
                                "after Chronicling America's rows of the focus states (" + ", ".join(UNT_AFTER_STATES)
@@ -792,7 +810,7 @@ def cmd_unt_titles(a):
     claude/nebraska-sources): title id, LCCN, the most frequent title, town, county, state and language of its issues."""
     cols = ["title_id", "site", "lccn", "title", "town", "county", "state", "language", "issues", "in_ca"]
     out = []
-    for site in UNT_SITES:
+    for site in UNT_SAMPLE_SITES:
         f = Path(a.sample_dir) / site / "sample.tsv.gz"
         by = collections.defaultdict(list)
         with gzip.open(f, "rt", encoding="utf-8") as fh:
@@ -882,6 +900,8 @@ def main():
     s.add_argument("--limit-unl", type=int)
     s.add_argument("--limit-tx", type=int)
     s.add_argument("--limit-ok", type=int)
+    s.add_argument("--limit-fl", type=int)
+    s.add_argument("--limit-sc", type=int)
     s.add_argument("--strong", action="store_true", help="only issues with a strong region")
     s.add_argument("--upload", action="store_true")
     s.add_argument("--force", action="store_true", help="also shards already staged")

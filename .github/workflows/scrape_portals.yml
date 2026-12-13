@@ -12,6 +12,12 @@
 # Run by hand: Actions -> scrape_portals -> Run workflow (choose sites). Stop: disable the workflow, or set the
 # repository variable SCRAPE_PORTALS=0 (all) or SCRAPE_<SITE>=0 (one site, e.g. SCRAPE_ADV=0).
 #   unl = UNL Nebraska Newspapers pilot (Plattsmouth, Hemingford), one title per run
+#   fl  = UF Digital Collections' Florida Digital Newspaper Library (api.patron.uflib.ufl.edu + ufdcimages.uflib.ufl.edu;
+#         one issue PDF per issue: page images + word text layer), 3.2 s between requests
+#   sc  = Historic Newspapers of South Carolina (historicnewspapers.sc.edu, Open ONI), robots Crawl-delay 3 (3.2 s)
+# fl/sc: code (scripts/portal/state_scrape.py) and samples (data/portal/<site>/sample.tsv.gz, built once from the
+# inventories, 1830-1922) are on main, so these jobs check out main, not claude/nebraska-sources; notes/portal_fl_sc.md.
+# Stop one with SCRAPE_FL=0 / SCRAPE_SC=0.
 # tx/ok: while data/portal/<site>/sample.tsv.gz is not on the branch, the job continues the OAI inventory (checkpoint on
 # HF portal/<site>/_inventory/), and when it completes builds the sample and commits both to the branch, then fetches.
 # Keepalive: each job dispatches the next run for its own site when it ends (GitHub's hourly schedule is not reliable);
@@ -26,8 +32,8 @@ on:
   workflow_dispatch:
     inputs:
       sites:
-        description: "Comma-separated sites to run: tx, ok, adv, unl"
-        default: "tx,ok,adv,unl"
+        description: "Comma-separated sites to run: tx, ok, adv, unl, fl, sc"
+        default: "tx,ok,adv,unl,fl,sc"
       hours:
         description: "Time budget per job in hours (at most 5.3)"
         default: "5.3"
@@ -36,7 +42,7 @@ permissions:
   contents: write
   actions: write
 
-# One queue per site: a run serves exactly one site (inputs.sites = tx | ok | adv | unl), so each host sees one client.
+# One queue per site: a run serves exactly one site (inputs.sites = tx | ok | adv | unl | fl | sc), so each host sees one client.
 # Scheduled runs and multi-site dispatches only fan out single-site runs (the schedule only when none is running).
 concurrency:
   group: scrape-${{ (github.event_name == 'workflow_dispatch' && !contains(inputs.sites, ',')) && inputs.sites || format('fanout-{0}', github.run_id) }}
@@ -44,12 +50,12 @@ concurrency:
 
 jobs:
   fanout:
-    if: github.event_name == 'schedule' || contains(inputs.sites || 'tx,ok,adv,unl', ',')
+    if: github.event_name == 'schedule' || contains(inputs.sites || 'tx,ok,adv,unl,fl,sc', ',')
     runs-on: ubuntu-latest
     timeout-minutes: 5
     env:
       GH_TOKEN: ${{ github.token }}
-      SITES: ${{ inputs.sites || 'tx,ok,adv,unl' }}
+      SITES: ${{ inputs.sites || 'tx,ok,adv,unl,fl,sc' }}
     steps:
       - run: |
           if [ "${{ github.event_name }}" = schedule ]; then
@@ -67,7 +73,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        site: [tx, ok, adv, unl]
+        site: [tx, ok, adv, unl, fl, sc]
     if: format('{0}', vars.SCRAPE_PORTALS) != '0' && github.event_name == 'workflow_dispatch' && !contains(inputs.sites, ',')
     runs-on: ubuntu-latest
     timeout-minutes: 345
@@ -75,10 +81,10 @@ jobs:
       HF_TOKEN: ${{ secrets.HF_TOKEN }}
       HF_HUB_DISABLE_PROGRESS_BARS: "1"
       SITE: ${{ matrix.site }}
-      SITES: ${{ inputs.sites || 'tx,ok,adv,unl' }}
+      SITES: ${{ inputs.sites || 'tx,ok,adv,unl,fl,sc' }}
       GH_TOKEN: ${{ github.token }}
       HOURS: ${{ inputs.hours || '5.3' }}
-      OFF: ${{ (matrix.site == 'tx' && vars.SCRAPE_TX) || (matrix.site == 'ok' && vars.SCRAPE_OK) || (matrix.site == 'adv' && vars.SCRAPE_ADV) || (matrix.site == 'unl' && vars.SCRAPE_UNL) || '' }}
+      OFF: ${{ (matrix.site == 'tx' && vars.SCRAPE_TX) || (matrix.site == 'ok' && vars.SCRAPE_OK) || (matrix.site == 'adv' && vars.SCRAPE_ADV) || (matrix.site == 'unl' && vars.SCRAPE_UNL) || (matrix.site == 'fl' && vars.SCRAPE_FL) || (matrix.site == 'sc' && vars.SCRAPE_SC) || '' }}
     steps:
       - id: go
         run: |
@@ -89,7 +95,7 @@ jobs:
       - if: steps.go.outputs.run == '1'
         uses: actions/checkout@v4
         with:
-          ref: claude/nebraska-sources
+          ref: ${{ (matrix.site == 'fl' || matrix.site == 'sc') && 'main' || 'claude/nebraska-sources' }}
           fetch-depth: 1
       - if: steps.go.outputs.run == '1'
         uses: actions/setup-python@v5
@@ -97,7 +103,7 @@ jobs:
           python-version: "3.12"
       - if: steps.go.outputs.run == '1'
         run: |
-          pip install -q huggingface_hub
+          pip install -q huggingface_hub pillow
           sudo apt-get install -y -q poppler-utils > /dev/null
       - if: steps.go.outputs.run == '1'
         id: work
@@ -105,12 +111,16 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           # adv: 0.4 h less, tx/ok 0.2 h less, for the staging step after this one (job limit 345 min)
-          H=$(python3 -c "print(min({'adv': 4.9, 'tx': 5.1, 'ok': 5.1}.get('$SITE', 5.3), float('$HOURS')))")
+          H=$(python3 -c "print(min({'adv': 4.9, 'tx': 5.1, 'ok': 5.1, 'fl': 5.1, 'sc': 5.1}.get('$SITE', 5.3), float('$HOURS')))")
           left() { python3 -c "print(max(0.0, $H - $SECONDS/3600))"; }
           set +e
           rc=0
           case "$SITE" in
             unl) timeout 19800 scripts/nebraska/unl_gha.sh; rc=$? ;;
+            fl|sc)
+              if [ -f data/portal/$SITE/sample.tsv.gz ]; then
+                nice -n 19 python3 -I scripts/portal/state_scrape.py fetch --site $SITE --hours "$(left)"; rc=$?
+              else echo "::warning::data/portal/$SITE/sample.tsv.gz not on main"; rc=1; fi ;;
             adv) python3 -I scripts/portal/adv_scrape.py fetch --hours "$(left)"; rc=$? ;;
             tx|ok)
               f=data/portal/$SITE/sample.tsv.gz
@@ -141,7 +151,14 @@ jobs:
         run: |
           left=$(( 345 * 60 - 300 - ($(date +%s) - ${JOB_T0:-$(date +%s)}) ))
           [ $left -gt 1400 ] && left=1400
-          scripts/portal/stage_new.sh "$left" "$SITE"
+          if [ "$SITE" = fl ] || [ "$SITE" = sc ]; then
+            # main checked out: reading_stage.py is here (stage_new.sh is on claude/nebraska-sources only)
+            if [ "${{ vars.STAGE_PORTAL }}" = 0 ] || [ $left -lt 120 ]; then echo "staging skipped"; exit 0; fi
+            timeout "$left" nice -n 19 python3 -I scripts/portal/reading_stage.py stage --sites "$SITE" --upload \
+              --work "$RUNNER_TEMP/stage" --repo-regions '' || echo "::warning::staging $SITE exited $? (scrape not affected)"
+          else
+            scripts/portal/stage_new.sh "$left" "$SITE"
+          fi
       - name: keepalive (dispatch this site's next run)
         if: always() && steps.go.outputs.run == '1' && steps.work.outputs.done != '1' && format('{0}', vars.SCRAPE_PORTALS) != '0' && env.OFF != '0'
         run: |
