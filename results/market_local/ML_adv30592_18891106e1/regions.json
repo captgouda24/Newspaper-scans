@@ -1,0 +1,131 @@
+{
+ "issue": "ML_adv30592_18891106e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6569,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.863,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36276731"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3665,
+   "ocr_real_words": 0.792,
+   "ocr_clean": 0.917,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.742,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36276732"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3616,
+   "ocr_real_words": 0.765,
+   "ocr_clean": 0.925,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.722,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36276733"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7158,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.843,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36276734"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv30592_18891106_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.01,
+    0.298,
+    0.44,
+    0.462
+   ],
+   "ocr_hint": "Farmers have the entire field.\nThe latest uews from the county is William M. Untbank, Mrs. Un\nfield by 300. The only donatio! office Jennie Adams Geo. I Adams E",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "neligh.advantage-preservation.com",
+  "title_id": "adv30592",
+  "source_title_id": "30592",
+  "source_title": "Antelope Tribune",
+  "town": "Neligh",
+  "state": "Nebraska",
+  "source_issue": "Padv_neligh_30592_188911_18891106",
+  "source_shard": "20261211-063328_00101",
+  "pages": [
+   1,
+   2,
+   3
+  ],
+  "page_urls": {
+   "1": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36276731",
+   "2": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36276732",
+   "3": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36276733"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 2,
+  "regions_added": 0,
+  "cost_usd": 0.00537,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   5
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
