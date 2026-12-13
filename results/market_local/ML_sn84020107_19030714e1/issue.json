@@ -1,0 +1,210 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84020107_19030714e1",
+ "pages_checked": [
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.425,
+    0.598,
+    0.548,
+    0.716
+   ],
+   "distant": true,
+   "heading": "CHICAGO DAILY MARKET.",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": "This daily market report is furnished by T. P. Lowrey, commission merchant, 109 North Fifth street.",
+   "note": "Followed by Chicago Car Lots, N. W. Receipts and Estimated Car Loads Tomorrow (receipt counts, no prices).",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 486.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.425,
+    0.766,
+    0.548,
+    0.786
+   ],
+   "distant": true,
+   "heading": "Liverpool Closing Cables.",
+   "market_place": "Liverpool",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Liverpool",
+    "state": null,
+    "lat": null,
+    "lon": null,
+    "miles": null,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.425,
+    0.811,
+    0.548,
+    0.905
+   ],
+   "distant": true,
+   "heading": "KANSAS CITY MARKET.",
+   "market_place": "Kansas City",
+   "date_text": "July 13 Close, July 14 Open, July 11 Close",
+   "source_text": "This Kansas City market report is furnished by C. T. Peavy.",
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 138.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.425,
+    0.906,
+    0.548,
+    0.993
+   ],
+   "distant": false,
+   "heading": "Local Grain Markets.",
+   "market_place": "",
+   "date_text": "The market quotations for this locality at 5 p. m. today are:",
+   "source_text": null,
+   "note": "Wheat 'Old' line shows no price; 62 printed on the No 2 line.",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "No 2",
+     "price_text": "62",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "No. 3",
+     "price_text": "54-56",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "No. 4",
+     "price_text": "51-53",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "Rejected",
+     "price_text": "45-48",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": "White",
+     "price_text": "42",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": "Yellow",
+     "price_text": "41",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": "Mixed",
+     "price_text": "41",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": "Ear",
+     "price_text": "42",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": "30-31",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Rye",
+     "grade_text": null,
+     "price_text": "42",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Beatrice",
+    "state": "NE",
+    "lat": 40.267947,
+    "lon": -96.746795,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Chicago car lots/receipts/estimated car loads are counts, not prices; included in Chicago report note."
+}
