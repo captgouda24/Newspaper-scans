@@ -38,6 +38,9 @@ info = api.get_paths_info(repo, [path], repo_type="dataset")[0]
 ok = info.size == size and info.lfs is not None and info.lfs.sha256 == sha
 out = {"roll": roll, "tar": path, "frames": len(frames), "bytes": size, "sha256": sha, "verified": ok}
 print(json.dumps(out))
+D = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "data", "passports", "rolls")
+with open(os.path.join(D, f"{roll}_rawtar.json"), "w") as fh:
+    fh.write(json.dumps(out) + "\n")
 if ok and "--remove-local-tar" in sys.argv:
     os.remove(tpath)
 sys.exit(0 if ok else 1)
