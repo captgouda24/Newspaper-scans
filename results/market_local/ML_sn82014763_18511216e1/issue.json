@@ -1,0 +1,16 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn82014763_18511216e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "notes": "NOT READ IN THIS RUN: all 4 pages have no OCR and no regions (regions.json: loc.gov issue lookup failed), so rule 4 requires fetching page overviews, but the Bash permission to run fetch_page_tiles.py was denied and no pre-fetched images were found in pages/. No page was examined; reports=[] here means unchecked, not 'no market'. Needs a re-read once overviews can be fetched. Earlier note in this file (from a previous reader, not verified by me): 'No OCR for any page; the overviews of all 4 pages were fetched (after loc.gov 503 retries) and read. No market heading or price table found. P1 is Kossuth's speech; p2 is editorials, with a Telegraphic column (x~0.85-1.0) that has New South Wales gold news mentioning bread prices in Sydney (news, not a market report); p3 is Kossuth and Baltimore delegation, a theatre bill, lottery schemes and ads; p4 is the Congress report and ads.'"
+}
