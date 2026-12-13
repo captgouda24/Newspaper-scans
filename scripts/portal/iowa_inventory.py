@@ -17,6 +17,7 @@ Classification of a probe (older platform, tested 2026-12-13):
   200                                  live: an older-platform archive (its home page lists its titles)
   302 -> /Error/WebsiteNotFound         no such archive on the older platform
   301 -> <name>.historyarchives.online  moved to the newer platform (Community History Archive, Cloudflare-protected)
+  401 / 403                             an archive exists on the older platform but is closed (login / IIS forbidden)
 Candidate names: the earlier list; the owner's browser copy of the Iowa directory (hosts, map-marker
 institution names -> <name>, <town>, <town>ia, <town>publiclibrary, <town>library, <town>historicalsociety); (branch claude/state-archives, data/sources/advantage_archives_iowa.csv), Iowa's
 99 counties (<c>, <c>county, <c>countyia, <c>countyiowa, <c>co), Census 2020 incorporated places (<t>, <t>ia, <t>iowa,
@@ -44,8 +45,13 @@ class Stop(Exception):
     pass
 
 
-def req(url, data=None, tries=3):
-    """(status, location, body) of one request, paced; redirects are not followed."""
+_403 = [0]
+
+
+def req(url, data=None, tries=3, probe=False):
+    """(status, location, body) of one request, paced; redirects are not followed. In the probe a 403 is one host's
+    answer (IIS "403 - Forbidden" for a disabled site, e.g. warren, 2026-12-13): recorded, and the run stops only after
+    3 in a row; elsewhere a 403 or 429 stops the run."""
     for k in range(tries):
         wait = _last[0] + PACE - time.time()
         if wait > 0:
@@ -54,8 +60,14 @@ def req(url, data=None, tries=3):
         r = urllib.request.Request(url, data=data, headers={"User-Agent": UA})
         try:
             with OPENER.open(r, timeout=60) as f:
+                _403[0] = 0
                 return f.status, f.headers.get("Location", ""), f.read()
         except urllib.error.HTTPError as e:
+            if e.code == 403 and probe:
+                _403[0] += 1
+                if _403[0] >= 3:
+                    raise Stop(f"3 x 403 in a row, last {url}")
+                return 403, "", b""
             if e.code in (403, 429):
                 raise Stop(f"{e.code} on {url}")
             if e.code >= 500 and k < tries - 1:
@@ -145,6 +157,8 @@ def classify(code, loc):
         return "moved_newer"
     if code == 302 and "WebsiteNotFound" in loc:
         return "not_found"
+    if code in (401, 403):
+        return "restricted"
     return "other"
 
 
@@ -164,7 +178,7 @@ def probe(out):
             f.write("name\tsource\tstatus\tlocation\tclass\tsite_title\tprobed\n")
         for i, r in enumerate(todo):
             n = r["name"]
-            code, loc, body = req(f"https://{n}.advantage-preservation.com/")
+            code, loc, body = req(f"https://{n}.advantage-preservation.com/", probe=True)
             cls = classify(code, loc)
             t = ""
             if code == 200:

@@ -79,6 +79,9 @@ def main():
 
     # ------------------------------------------------ hosts
     probe = rd(run / "probe.tsv", delimiter="\t")
+    for r in probe:
+        if r["status"] in ("401", "403"):
+            r["class"] = "restricted"
     N["probed_names"] = len(probe)
     N["probe_classes"] = dict(collections.Counter(r["class"] for r in probe))
     titles = rd(run / "titles.tsv", delimiter="\t")
@@ -100,7 +103,8 @@ def main():
         st = host_state(h) if r["class"] == "live" else ""
         hrows.append(dict(name=r["name"], host=h, found_by=r["source"], http_status=r["status"], platform={
             "live": "older (advantage-preservation.com, no Cloudflare)", "moved_newer":
-            "newer only (historyarchives.online, Cloudflare)"}.get(r["class"], r["class"]),
+            "newer only (historyarchives.online, Cloudflare)", "restricted":
+            "older, closed (401 login / 403 forbidden)"}.get(r["class"], r["class"]),
             klass=r["class"], redirect=r["location"], archive_name=r["site_title"], state_from_pages=st,
             n_titles=sum(1 for t in titles if t["host"] == h),
             n_titles_1870_1922=sum(1 for t in titles if t["host"] == h and t["in_period"] == "1"),
