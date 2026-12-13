@@ -29,7 +29,7 @@ concurrency:
 
 jobs:
   queue:
-    if: vars.PORTAL_QUEUE != '0'
+    if: format('{0}', vars.PORTAL_QUEUE) != '0'     # (an unset variable is null, and null != '0' is false)
     runs-on: ubuntu-latest
     timeout-minutes: 60
     env:
