@@ -1,0 +1,104 @@
+{
+ "issue": "ML_sn85038121_18681126e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 5597,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.889,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8439,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.934,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4135,
+   "ocr_real_words": 0.74,
+   "ocr_clean": 0.898,
+   "ocr_digits": 0.066,
+   "ocr_q": 0.679,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5510,
+   "ocr_real_words": 0.825,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.803,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038121_18681126_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.828,
+    0.013,
+    0.963,
+    0.384
+   ],
+   "ocr_hint": "Wholesale Market. Corrected Weekly by HENKING ALLEMONG & Co.\nWheat, per bnthel. Red 1 70 to 1 75\nWheat, ' \" White 1 80 to 1 90\nFlour, \" barrel. S 700 to 10 50\nA",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 3,
+  "regions_added": 0,
+  "cost_usd": 0.05358,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
