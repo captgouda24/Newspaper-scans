@@ -103,6 +103,21 @@ def load_pages(work):
     return P
 
 
+def iter_files(work):
+    """(file key, {page: record}) one OCR file at a time (the cache is written file by file), so the whole archive is
+    never held in memory"""
+    key, cur = None, {}
+    for l in gzip.open(Path(work) / "lines.jsonl.gz", "rt"):
+        d = json.loads(l)
+        if d["file"] != key:
+            if key is not None:
+                yield key, cur
+            key, cur = d["file"], {}
+        cur[d["page"]] = d
+    if key is not None:
+        yield key, cur
+
+
 def file_rows():
     return list(csv.DictReader(open(FILES_CSV)))
 
@@ -309,15 +324,25 @@ def issue_bundle(r, pages, wd, month=None, typical=8):
 
 
 def cmd_issues(a):
-    P = load_pages(a.work)
     rows = file_rows()
     wds = pub_weekdays(rows)
     out = []
-    for r in rows:
+    byk = {key_of(r["hf_path"]): r for r in rows}
+    seen_keys = set()
+
+    def todo():
+        for key, pages in iter_files(a.work):
+            if key in byk and key not in seen_keys:
+                seen_keys.add(key)
+                yield byk[key], pages
+        for key, r in byk.items():
+            if key not in seen_keys:
+                yield r, {}
+
+    for r, pages in todo():
         key = key_of(r["hf_path"]); stem = Path(r["hf_path"]).stem
         year = int(Path(r["hf_path"]).parts[2])
         wd = wds.get((r["title"], year), wds.get((r["title"], year - 1), 3))
-        pages = P.get(key, {})
         m = re.fullmatch(r"(\d{4})-(\d{2})", stem)
         m2 = re.fullmatch(r"(\d{1,2})-(\d{4})", stem)
         if m and not name_date(r["hf_path"]):       # monthly bundle (Wayne Republican 1903)
@@ -358,7 +383,7 @@ def cmd_issues(a):
 
 # ---------------------------------------------------------------------------------------------------- locate
 STRONG = re.compile(r"\bWa[yv]n[eo]\s*[-.,]?\s*Mark[eéc][tf]s?\b|^\W{0,3}Mark[eéc][tf]s?[,.]?\s+(Jan|Feb|Mar|Apr|May|Jun|Jul|"
-                    r"Aug|Sep|Oct|Nov|Dec)[a-z]*\.?\s*\d|\bmark[eéc][tf]s?\s*(are\s+)?to-?day\b|\b(local|home)\s+mark[ec][tf]s?\b|"
+                    r"Aug|Sep|Oct|Nov|Dec)[a-z]*\.?\s*\d|\bmark[eéc][tf]s?\s*(are\s+|for\s+)?to-?day\b|\b(local|home)\s+mark[ec][tf]s?\b|"
                     r"\bmark[ec][tf]s?\s+(at|in)\s+Wa[yv]ne\b|\bWa[yv]ne\s+(prices|quotations)\b", re.I)
 HEADER = re.compile(STRONG.pattern + r"|^\W{0,3}(the\s+)?mark[ec][tf]s?\W{0,3}$|\bmark[ec]ts?\s+corrected\b|"
                     r"\bproduce\s+mark[ec]t\b|\bmark[ec]t\s+report\b|\bprices\s+paid\b|\bgrain\s+(and|&)\s+(live\s*)?stock\b",
@@ -395,6 +420,16 @@ STATS = re.compile(r"per\s*cent|advanced|bushels\s+per|acres|production|\bcrop\s
                    r"protection|prices\s+under|\b1896\b.{0,20}\b1900\b", re.I)
 ADS = re.compile(r"\bcwt\b|tankage|oil\s*meal|\bshorts\b|\bbran\b|screenings|cash\s+for|bring\s+us|delivered|"
                  r"\bfeed\b|we\s+pay|will\s+pay|highest\s+market", re.I)
+
+
+RETRO_LINE = re.compile(r"^\W*([A-Za-z]+[\s-]+){0,3}years\s+ag[o0]\W*$|"
+                        r"fr[o0]m\W{0,3}(th[eo]\W{0,3})?(files\b|[\"“']?wa[yv][a-z]{1,3}\W{0,3}(h[ea]{1,2}r?l?a?l?d|dem[o0]crat|republican)"
+                        r"\W{0,4}\s*(of\s+)?[A-Za-z]{3,10}\b)", re.I)
+
+
+def retro_above(L, y, x0, x1, H):
+    """a "Twenty years ago" / "From the Wayne Herald, <date>" column above (these reprint old market reports)"""
+    return any(RETRO_LINE.search(x[6]) for x in L if y - 0.35 * H < x[1] <= y and min(x[2], x1) - max(x[0], x0) > 0)
 
 
 def heading_ok(l, m, merged=False):
@@ -455,9 +490,8 @@ def page_candidates(d):
             continue                 # the words end a sentence that runs from the line above ("... put on the / Wayne Market.")
         near = [x for x in L if abs(x[1] - l[1]) < 0.012 * H and min(x[2], x1) - max(x[0], x0) > 0.5 * (x[2] - x[0])]
         ntxt = " ".join(x[6] for x in near)
-        above = " ".join(x[6] for x in L if l[1] - 0.04 * H < x[1] < l[1] and min(x[2], x1) - max(x[0], x0) > 0)
-        if re.search(r"years\s+ag[o0]|fr[o0]m\s+th[eo]\W*\s*(wa[yv]n[eo]\s+)?(herald|dem[o0]crat|republican|files)", above + " " + l[6], re.I):
-            continue                 # "Twenty years ago" columns reprint old market reports
+        if retro_above(L, l[1], x0, x1, H):
+            continue                 # "Twenty years ago" / "From the Wayne Herald, <old date>" columns reprint old reports
         if DIST.search(ntxt) or OTHER_TOWN.search(l[6]) or re.search(r"quote\s+you|we\s+pay|will\s+pay", l[6], re.I):
             continue
         below = " ".join(x[6] for x in column_lines(L, x0, x1, l[3], H, 0.05))
@@ -474,6 +508,10 @@ def page_candidates(d):
             coms |= {re.sub(r"[^a-z]", "", c.lower()) for c in re.findall(r"\b(" + COMS + r")\b", para, re.I)}
             rows = rows or [x for x in column_lines(L, l[0], l[2], l[3], H, 0.03)[:4]]
         strong = bool(STRONG.search(l[6]))
+        if not strong:   # "THE MARKETS. / Following are the markets quotations at Wayne today:" (Republican 1902)
+            intro = " ".join(x[6] for x in column_lines(L, x0, x1, l[3], H, 0.03)[:3])
+            strong = bool(re.search(r"\b(at|in)\s+Wa[yv]n[eo]\b|Wa[yv]n[eo]\s+to-?day|our\s+(local\s+)?(merchants|dealers)",
+                                    intro, re.I))
         if rows:
             box = [min([hx0] + [r[0] for r in rows]), l[1],
                    max([hx1] + [min(r[2], x1 + 0.3 * cw) for r in rows]), max(r[3] for r in rows)]
@@ -503,7 +541,7 @@ def page_candidates(d):
         ctx = " ".join(x[6] for x in L if y0 - 0.06 * H < x[1] < rows[-1][3] + 0.03 * H
                        and min(x[2], cx1) - max(x[0], cx0) > 0)
         if DIST.search(ctx) or len(GROCERY.findall(ctx)) >= 2 or STATS.search(ctx) or OTHER_TOWN.search(ctx) \
-                or ADS.search(ctx):
+                or ADS.search(ctx) or retro_above(L, y0, cx0, cx1, H):
             continue
         box = [cx0, y0, cx1, max(r[3] for r in rows)]
         cands.append(dict(bbox=box, header_text="", score=len(coms), ncom=len(coms), strong=False))
@@ -561,31 +599,41 @@ ROWLESS = re.compile(r"^\W{0,8}(the\s+)?(wa[yv]ne|local|home)\W{0,3}\s*mark[eéc
 
 
 def cmd_locate(a):
-    P = load_pages(a.work)
     iss = list(csv.DictReader(open(OUT / "issues.csv")))
-    out = []
+    byf = collections.defaultdict(list)
     for o in iss:
-        pages = P.get(o["file"], {})
-        best = None
-        for p in range(int(o["first_page"]), int(o["last_page"]) + 1):
-            if p not in pages:
+        byf[o["file"]].append(o)
+    out = []
+    for key, pages in iter_files(a.work):
+        for o in byf.get(key, []):
+            best = None
+            for p in range(int(o["first_page"]), int(o["last_page"]) + 1):
+                if p not in pages:
+                    continue
+                d = pages[p]
+                for c in page_candidates(d):
+                    c = dict(c, page=p)
+                    if best is None or c["score"] > best["score"]:
+                        best = c
+            if not best:
                 continue
-            d = pages[p]
-            for c in page_candidates(d):
-                c = dict(c, page=p)
-                if best is None or c["score"] > best["score"]:
-                    best = c
-        if not best:
-            continue
-        why = accept(best, int(o["file"].split("/")[1]))
-        if not why:
-            continue
-        d = pages[best["page"]]; W, H = d["W"], d["H"]
-        b = best["bbox"]; e = extend_box(d, b)
-        f = lambda bb: " ".join(f"{v:.4f}" for v in (bb[0] / W, bb[1] / H, bb[2] / W, bb[3] / H))
-        out.append(dict(title=o["title"], issue_date=o["issue_date"], file=o["file"], page=best["page"], bbox=f(b),
-                        ext_bbox=f(e), header_text=best["header_text"], score=best["score"],
-                        n_commodities=best["ncom"], rule=why, date_confidence=o["date_confidence"]))
+            why = accept(best, int(o["file"].split("/")[1]))
+            if not why:
+                continue
+            if o["file"].startswith("wayne_herald/") and int(o["file"].split("/")[1]) >= 1911 and \
+                    re.match(r"\W{0,3}local\s+market\s*[:;!]", best["header_text"], re.I):
+                continue             # Herald 1911-15: "Local market: Wheat, 48 cents; ..." in prose is the reprint column
+                                     # "From the Wayne Herald, <1890s date>" (spot checks 1913-09-25, 1914-03-12)
+            hy = re.search(r"\b(1[89]\d\d)\b", best["header_text"])
+            iy = int((o["issue_date"] or o["file"].split("/")[1])[:4])
+            if hy and int(hy.group(1)) < iy - 1:
+                continue             # "Markets, July 26, 1896" in a 1921 issue: a reprint from the files
+            d = pages[best["page"]]; W, H = d["W"], d["H"]
+            b = best["bbox"]; e = extend_box(d, b)
+            f = lambda bb: " ".join(f"{v:.4f}" for v in (bb[0] / W, bb[1] / H, bb[2] / W, bb[3] / H))
+            out.append(dict(title=o["title"], issue_date=o["issue_date"], file=o["file"], page=best["page"], bbox=f(b),
+                            ext_bbox=f(e), header_text=best["header_text"], score=best["score"],
+                            n_commodities=best["ncom"], rule=why, date_confidence=o["date_confidence"]))
     cols = ["title", "issue_date", "file", "page", "bbox", "ext_bbox", "header_text", "score", "n_commodities", "rule",
             "date_confidence"]
     with open(OUT / "market_locs.csv", "w", newline="") as fh:
