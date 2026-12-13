@@ -680,7 +680,7 @@ def cmd_locate(a):
 
 
 # ---------------------------------------------------------------------------------------------------- crops
-MARGIN = (0.03, 0.02, 0.03, 0.03)     # left, top, right, bottom (page fractions), added to the extended box
+MARGIN = (0.03, 0.02, 0.03, 0.05)     # left, top, right, bottom (page fractions), added to the extended box
 
 
 def crop_box(bbox, header=True):
