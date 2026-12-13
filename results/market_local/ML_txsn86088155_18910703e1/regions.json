@@ -1,0 +1,117 @@
+{
+ "issue": "ML_txsn86088155_18910703e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3438,
+   "ocr_real_words": 0.468,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.072,
+   "ocr_q": 0.453,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1584148/m1/1"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5413,
+   "ocr_real_words": 0.668,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.666,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1584148/m1/2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4060,
+   "ocr_real_words": 0.622,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.605,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1584148/m1/3"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4993,
+   "ocr_real_words": 0.33,
+   "ocr_clean": 0.922,
+   "ocr_digits": 0.098,
+   "ocr_q": 0.311,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1584148/m1/4"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "txsn86088155_18910703_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.656,
+    0.639,
+    0.871,
+    0.737
+   ],
+   "ocr_hint": "COUNTRY PRODUCE\nI",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "tx",
+  "host": "texashistory.unt.edu",
+  "title_id": "txsn86088155",
+  "source_title_id": "sn86088155",
+  "source_title": "The Anvil",
+  "town": "Castroville",
+  "state": "Texas",
+  "source_issue": "Ptx_metapth1584148_18910703",
+  "source_shard": "20261212-030549_00041",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1584148/m1/3/full/max/0/default.jpg"
+  },
+  "lccn": "sn86088155",
+  "county": "Medina County",
+  "ark": "metapth1584148",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00164,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
