@@ -1,0 +1,105 @@
+{
+ "issue": "ML_sn84038628_18701115e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6468,
+   "ocr_real_words": 0.729,
+   "ocr_clean": 0.923,
+   "ocr_digits": 0.062,
+   "ocr_q": 0.688,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iune:batch_iune_broadsheet_ver01:data:sn84038628:0029587997A:1870111501:0467"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9055,
+   "ocr_real_words": 0.746,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.722,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iune:batch_iune_broadsheet_ver01:data:sn84038628:0029587997A:1870111501:0468"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5546,
+   "ocr_real_words": 0.706,
+   "ocr_clean": 0.915,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.66,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iune:batch_iune_broadsheet_ver01:data:sn84038628:0029587997A:1870111501:0469"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8281,
+   "ocr_real_words": 0.79,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.768,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iune:batch_iune_broadsheet_ver01:data:sn84038628:0029587997A:1870111501:0470"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84038628_18701115_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.377,
+    0.844,
+    0.5,
+    0.944
+   ],
+   "ocr_hint": "Wheat $1 0.1, to f I 04.\nGate Quiet; at 39aA9,o.\nRye Quiet at 68,a70o for No 2.\nBarley Bleher: closing at K3a for No. 3.\nPork Firm at (21 T6a32 00 cash; $19 00 ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00196,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
