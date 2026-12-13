@@ -8,7 +8,7 @@
 KCHistory's own images are not used (its viewer images need per-asset tokens; not used). KC-area schools are
 audited through their Internet Archive copies (stratum kc_ia).
 """
-import csv, random, sys, io
+import csv, json, os, random, sys, io
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 from common import CACHE, DATA, INVENTORY, get, thumb_url
@@ -44,12 +44,41 @@ def sample():
     print(len(out), "books")
 
 
+CANDIDATES = """memoirsofouralma1938newb flicker1932glou northandoverhigh1935nort beverlega1939unse brownieyearbook1932unse
+cathedralhighsch1939unse bluewhiteyearboo1934cent pennantannual1924elkh enem1925nort tropaeum1930butl pennantannual1937elkh
+LWHS1932 JHS1934 EMHS1928Images warwick1927morr chainthe1928lane handlianthehand_2 aurora14brid warwick1939morr
+souvenir1922reid cattales19301930newh hillife19371937chap chsiteserial12cary NewarkCentral192908 NewarkBarringer193301
+NewarkWeequahic193806 centralian1923cent LHSAnnual1925 LHSAnnual1935 noreaster1938kans
+classmates-yearbook-31523-1924-commerce-high-school classmates-yearbook-60254-1930-morton-high-school
+classmates-yearbook-53217-1938-durham-high-school""".split()
+
+
+def candidates():
+    """Pilot candidates (drawn by state with seed 7 in a one-off listing, plus the Kansas City IA copies), audited
+    with the same thumbnails as the random sample -> data/yearbooks/pilot/pilot_candidates.csv"""
+    inv = {x["id"]: x for x in csv.DictReader(open(INVENTORY))}
+    out = []
+    for i in CANDIDATES:
+        x = inv[i]
+        out.append({"stratum": "candidate", "pool_size": "", **{k: x[k] for k in
+                    ("source", "id", "url", "title", "school", "town", "state", "year", "page_count", "classmates", "collection")}})
+    with open(DATA / "pilot_candidates.csv", "w", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=list(out[0])); w.writeheader(); w.writerows(out)
+    print(len(out))
+
+
 def fetch():
     from PIL import Image, ImageDraw
-    rows = list(csv.DictReader(open(DATA / "audit_sample.csv")))
-    sheets = CACHE / "audit" / "sheets"; sheets.mkdir(parents=True, exist_ok=True)
+    src = os.environ.get("AUDIT_CSV", "audit_sample.csv")
+    rows = list(csv.DictReader(open(DATA / src)))
+    sheets = CACHE / "audit" / ("sheets" if src == "audit_sample.csv" else "cand_sheets")
+    sheets.mkdir(parents=True, exist_ok=True)
+    k, s = (int(sys.argv[2]), int(sys.argv[3])) if len(sys.argv) > 3 else (1, 0)   # shard: books i % k == s
     for i, x in enumerate(rows):
-        n = int(x["page_count"] or 104)
+        if i % k != s:
+            continue
+        n = int(x["page_count"] or 0) or int(json.loads(get(f"https://archive.org/metadata/{x['id']}",
+                 CACHE / "ia_meta" / f"{x['id']}.json")).get("metadata", {}).get("imagecount") or 104)
         ims = []
         for fr in FRACS:
             leaf = max(1, int(n * fr))
@@ -64,13 +93,13 @@ def fetch():
         h = 420
         sheet = Image.new("RGB", (4 * 310, h + 20), "white")
         d = ImageDraw.Draw(sheet)
-        for k, (leaf, im) in enumerate(ims):
+        for c, (leaf, im) in enumerate(ims):
             im.thumbnail((300, h))
-            sheet.paste(im, (k * 310, 20))
-            d.text((k * 310 + 2, 2), f"leaf {leaf}/{n}", fill="black")
+            sheet.paste(im, (c * 310, 20))
+            d.text((c * 310 + 2, 2), f"leaf {leaf}/{n}", fill="black")
         sheet.save(sheets / f"{i:03d}_{x['id']}.jpg", quality=80)
         print(i, x["id"], len(ims), flush=True)
 
 
 if __name__ == "__main__":
-    {"sample": sample, "fetch": fetch}[sys.argv[1]]()
+    {"sample": sample, "fetch": fetch, "candidates": candidates}[sys.argv[1]]()
