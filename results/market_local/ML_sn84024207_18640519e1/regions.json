@@ -1,0 +1,94 @@
+{
+ "issue": "ML_sn84024207_18640519e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7457,
+   "ocr_real_words": 0.784,
+   "ocr_clean": 0.931,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.746,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6581,
+   "ocr_real_words": 0.745,
+   "ocr_clean": 0.925,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.704,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6688,
+   "ocr_real_words": 0.678,
+   "ocr_clean": 0.907,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.629,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7102,
+   "ocr_real_words": 0.74,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.708,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84024207_18640519_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.418,
+    0.408,
+    0.562,
+    0.525
+   ],
+   "ocr_hint": "Country Produce taken in exchange\nfor Goods.\nCIIEERING NEWS\nFOR THE LADIES.\nStock of SPltlJiQ AND SUMMER",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.05736,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
