@@ -236,8 +236,23 @@ def pages(f):
     return ""
 
 
+def norm(s):
+    s = s.lower().replace("saint ", "st. ").replace("mount ", "mt. ")
+    return re.sub(r"[^a-z0-9]", "", s)
+
+
+def gnis_counties(state="TX"):
+    idx = {}
+    with gzip.open(os.path.join(REPO, "data/national/gazetteer_gnis_us.csv.gz"), "rt") as fh:
+        for r in csv.DictReader(fh):
+            if r["state"] == state and r["county"]:
+                idx.setdefault(norm(r["name"]), set()).add(r["county"])
+    return idx
+
+
 def build():
     allsets = sets()
+    gaz = gnis_counties("TX")
     src = os.path.join(CACHE, "yearbooks.jsonl")
     seen, rows = set(), []
     for line in open(src):
@@ -257,6 +272,21 @@ def build():
             notes.append("school_from_" + school_src)
         partners = [allsets.get(s, s) for s in f["_sets"] if s.startswith("partner:")]
         colls = [allsets.get(s, s) for s in f["_sets"] if s.startswith("collection:")]
+        if not town:
+            for c in [school] + f.get("creator", []) + f.get("publisher", []) + [title]:
+                m = re.search(r"\(([A-Z][A-Za-z .'-]+?),\s*Tex(?:as|\.)?\)", c) or \
+                    re.search(r",\s*([A-Z][A-Za-z .'-]+?),\s*Texas\b", c)
+                if m:
+                    town = m.group(1).strip()
+                    notes.append("town_from_name")
+                    break
+        if town and not county and st == "TX":
+            cs = gaz.get(norm(town), set())
+            if len(cs) == 1:
+                county = next(iter(cs))
+                notes.append("county_from_gnis")
+            elif len(cs) > 1:
+                notes.append("county_ambiguous:" + "|".join(sorted(cs)))
         if st != "TX":
             notes.append("non_texas_coverage")
         if not town:
