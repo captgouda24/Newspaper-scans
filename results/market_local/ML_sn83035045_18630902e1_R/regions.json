@@ -1,0 +1,114 @@
+{
+ "issue": "ML_sn83035045_18630902e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10334,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9405,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.884,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7297,
+   "ocr_real_words": 0.851,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.827,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7428,
+   "ocr_real_words": 0.789,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.76,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035045_18630902_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.713,
+    0.867,
+    0.838,
+    0.982
+   ],
+   "ocr_hint": "COUNTRY PRODUCE,\nMost kinds of Country Produce (eleeptrcheeit) raat\ned, in exchange for foods, at cash prices, at\nB E A T T m\nRAVENNA, JUNK I, 1",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83035045_18630902_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.815,
+    0.041,
+    0.944,
+    0.179
+   ],
+   "ocr_hint": "(ls 40a45e Pork, at retail ine\nnueKwhcs , a85c! HUes, ETieo - n6\nBarley 75.80 Hides, dry 14aI5o\nFlax Seed 1.75 fair Skins, free n, 75ai. Si\nBeans, white.... !.5",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00312,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
