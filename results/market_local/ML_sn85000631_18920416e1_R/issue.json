@@ -1,0 +1,169 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85000631_18920416e1_R",
+ "pages_checked": [
+  3,
+  3,
+  3,
+  3,
+  4,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.07,
+    0.09,
+    0.22,
+    0.263
+   ],
+   "distant": true,
+   "heading": "GENERAL MARKETS. NEW YORK",
+   "market_place": "New York",
+   "date_text": "April 12",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 1409.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.07,
+    0.263,
+    0.22,
+    0.443
+   ],
+   "distant": true,
+   "heading": "Chicago.",
+   "market_place": "Chicago",
+   "date_text": "April 12",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 757.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.07,
+    0.443,
+    0.22,
+    0.488
+   ],
+   "distant": true,
+   "heading": "Duluth.",
+   "market_place": "Duluth",
+   "date_text": "April 12",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Duluth",
+    "state": "MN",
+    "lat": 46.7832731,
+    "lon": -92.1065787,
+    "miles": 421.8,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.07,
+    0.488,
+    0.22,
+    0.546
+   ],
+   "distant": true,
+   "heading": "Minneapolis.",
+   "market_place": "Minneapolis",
+   "date_text": "April 12",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Minneapolis",
+    "state": "MN",
+    "lat": 44.9799654,
+    "lon": -93.2638361,
+    "miles": 405.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.07,
+    0.546,
+    0.22,
+    0.577
+   ],
+   "distant": false,
+   "heading": "FARGO MARKETS.",
+   "market_place": "Fargo",
+   "date_text": "April 12",
+   "source_text": "furnished by the Fargo Roller Mill",
+   "note": "opening quotations for Wednesday morning",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "No. 1 hard",
+     "grade_text": null,
+     "price_text": "67c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "No. 1 northern",
+     "grade_text": null,
+     "price_text": "66c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Fargo",
+    "state": "ND",
+    "lat": 46.8771863,
+    "lon": -96.7898034,
+    "miles": 201.9,
+    "tier": "regional",
+    "terminal": false,
+    "cls": "distant"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 4,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Fargo prices are wheat grades (word \"wheat\" not printed). Page 4 images are ads only."
+}
