@@ -10,7 +10,8 @@ Writes into OUT:
                    plus the Chicago/NY benchmark (data/ref/chicago_benchmarks.csv; NBER Macrohistory via FRED) and the gap.
                    Rows flagged flag_years_ago_reprint or flag_duplicate_report are dropped first.
   issues.parquet   every READ issue (coverage, read == 1): has a local report, number of local quotes, number of the
-                   nine products quoted (home tier, any side), town key
+                   nine products quoted (home tier, any side), home-market quotes and those on the farm buy side
+                   (analysis_default == 1): has_buy, buy_share (issues with a home quote); town key
   towns.parquet    town key -> rail arrival bracket [L, U] (papers.rail_first_year_lower/upper; the lower year is
                    treated as inclusive, map lag: output/rail_arrival/README.md), replaced by the hand-read Wikipedia
                    year where one exists (output/rail_arrival/pilot_wiki_years.csv narrowed_year: L = U = year);
@@ -77,9 +78,16 @@ c = c[(c.year >= 1870) & (c.year <= 1922)]
 home = p[(p.place_tier == "home") & p["product"].isin(list(STD9))]
 npr = home.groupby("issue_id")["product"].nunique()
 c["n_products"] = c.issue_id.map(npr).fillna(0).astype(int)
+# side of the market printed: home-market quotes of any good, and those on the farm BUY side (analysis_default)
+hq = p[p.place_tier == "home"]
+c["n_home"] = c.issue_id.map(hq.groupby("issue_id").size()).fillna(0).astype(int)
+c["n_buy"] = c.issue_id.map(hq[hq.analysis_default == 1].groupby("issue_id").size()).fillna(0).astype(int)
+c["has_buy"] = (c.n_buy > 0).astype(int)
+c["buy_share"] = np.where(c.n_home > 0, c.n_buy / c.n_home.clip(lower=1), np.nan)
 c["has_local"] = c.has_local_report.fillna(False).astype(bool).astype(int)
 c["n_quotes"] = c.n_quotes.fillna(0)
-c[["issue_id", "lccn", "source", "date", "year", "town_key", "has_local", "n_quotes", "n_products"]
+c[["issue_id", "lccn", "source", "date", "year", "town_key", "has_local", "n_quotes", "n_products",
+   "n_home", "n_buy", "has_buy", "buy_share"]
   ].to_parquet(out / "issues.parquet", index=False)
 print("read issues", len(c), "with town", int(c.town_key.notna().sum()), "has local", int(c.has_local.sum()))
 

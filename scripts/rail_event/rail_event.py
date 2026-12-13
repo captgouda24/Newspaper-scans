@@ -23,7 +23,8 @@ Outcomes (each pooled over products with product-specific fixed effects; also by
   amp      seasonal amplitude: max - min of the town's monthly log price within a calendar year (4+ months observed)
   ampgap   same for the gap series
   passthrough  dlp on dlchi x post (switchers only, monthly changes, town x product FE)
-  newspaper side, per read issue: has_local (a local market report with rows), n_products (of nine), n_quotes
+  newspaper side, per read issue: has_local (a local market report with rows), n_products (of nine), has_buy (any
+           home-market quote on the farm buy side), buy_share (buy-side share of home quotes, issues with a home quote)
 FE: town x product + product x year-month (prices), town x product + product x year (amp), paper + year-month
 (newspaper side). SE clustered by town; wild cluster bootstrap p (Rademacher, 999) for the pooled post coefficients.
 Samples: all, ne (Nebraska), ne_ca, ne_portal, not_ne.
@@ -264,7 +265,7 @@ for sname in ["all", "ne", "ne_ca", "ne_portal", "not_ne"]:
         did(aa, "amp", "tp + py", "amp", sname, "pooled", w=w)
         did(aa, "ampgap", "tp + py", "ampgap", sname, "pooled", w=w)
         ii = prepare(iss[subsets(iss)[sname]], w)
-        for y in ("has_local", "n_products"):
+        for y in ("has_local", "n_products", "has_buy", "buy_share"):
             did(ii, y, "lccn + year", y, sname, "read issues; paper + year FE", w=w, unit="lccn")
         # pass-through: switchers, monthly changes
         s2 = mm[(mm.role == "switcher")].dropna(subset=["dlp", "dlchi"])
@@ -298,6 +299,8 @@ for sname in ["all", "ne", "ne_ca", "ne_portal", "not_ne"]:
             event(aa, "amp", "tp + py", "amp", sname)
             event(ii, "has_local", "lccn + year", "has_local", sname)
             event(ii, "n_products", "lccn + year", "n_products", sname)
+            event(ii, "has_buy", "lccn + year", "has_buy", sname)
+            event(ii, "buy_share", "lccn + year", "buy_share", sname)
 
 res = pd.DataFrame(RES)
 ev = pd.DataFrame(EVS)
@@ -323,9 +326,10 @@ ev.to_csv(f"{OUT}/event_coefs.csv", index=False, float_format="%.5g")
 
 
 # ------------------------------------------------------------------ figures
-def style(ax):
+def style(ax, vline=True):
     ax.axhline(0, color=GREY, lw=0.8)
-    ax.axvline(0, color=GREY, lw=0.8, ls=":")
+    if vline:
+        ax.axvline(0, color=GREY, lw=0.8, ls=":")
     ax.grid(axis="y", color=GRID, lw=0.6)
     for s in ("top", "right"):
         ax.spines[s].set_visible(False)
@@ -338,6 +342,9 @@ def evplot(outcome, ylabel, fname, title, samples=(("all", BLUE, "all states"), 
     for k, (s, col, lab) in enumerate(samples):
         r = ev[(ev.outcome == outcome) & (ev["sample"] == s)].sort_values("mid")
         if r.empty:
+            continue
+        if r.towns.max() < 3:  # one or two switching towns: clustered SEs meaningless, not drawn
+            ann.append(f"{lab}: not shown (only {int(r.towns.max())} switching towns)")
             continue
         x = r.mid + (k - (len(samples) - 1) / 2) * 0.3
         ax.errorbar(x, r.est * scale, yerr=1.96 * r.se * scale, fmt="o", color=col, ms=5, lw=1.4, capsize=0,
@@ -374,31 +381,35 @@ evplot("has_local", "share of read issues with a local market report (pp)", "fig
        "Newspaper side: does the paper print a local market report? (paper + year FE)")
 evplot("n_products", "products quoted per read issue (of nine)", "fig_event_n_products.png",
        "Newspaper side: how many farm products the paper quotes (paper + year FE)", scale=1)
-evplot("lp_rel", "log points x100", "fig_event_price_gap_ne_sources.png",
-       "Nebraska: county archives vs Chronicling America (local price vs elsewhere)",
+evplot("has_buy", "share of read issues with farm buying prices (pp)", "fig_event_buy_side.png",
+       "Newspaper side: does the paper print prices paid to farmers (buy side)? (paper + year FE)")
+evplot("buy_share", "buy-side share of home-market quotes (pp)", "fig_event_buy_share.png",
+       "Newspaper side: share of the local quotes that are farm buying prices, not store prices (paper + year FE)")
+# Nebraska county archives vs Chronicling America: the price event study has 0 (CA) and 2 (archives) switching towns,
+# so only the newspaper-side outcome is drawn by source
+evplot("has_buy", "pp", "fig_event_buy_side_ne_sources.png",
+       "Nebraska: farm buying prices printed, county archives vs Chronicling America (paper + year FE)",
        samples=(("ne_ca", BLUE, "Nebraska, Chronicling America"), ("ne_portal", ORANGE, "Nebraska, county archives")))
 evplot("lp_rel_second_rr", "log points x100", "fig_event_second_rr.png",
        "Second railroad (towns already on a line): local price vs elsewhere")
 
 # DiD coefficient chart by product
 fig, ax = plt.subplots(figsize=(7, 3.6))
-for k, (s, col, lab) in enumerate((("all", BLUE, "all states"), ("ne", ORANGE, "Nebraska"))):
+for k, (s, col, lab) in enumerate((("all", BLUE, "all states"),)):  # Nebraska: 2 switching towns, not shown
     r = res[(res.outcome == "lp_rel") & (res["sample"] == s) & (res.window == 10) & res.spec.isin(PRODS)]
     r = r.set_index("spec").reindex(PRODS)
-    x = np.arange(len(PRODS)) + (k - 0.5) * 0.25
+    x = np.arange(len(PRODS)) + 0.0
     ax.errorbar(x, r.est * 100, yerr=1.96 * r.se * 100, fmt="o", color=col, ms=5, lw=1.4, label=lab)
     for xi, (_, rr) in zip(x, r.iterrows()):
         if pd.notna(rr.switchers):
             ax.text(xi, -0.5 + ax.get_ylim()[0] if False else (rr.est - 1.96 * rr.se) * 100 - 3, f"{int(rr.switchers)}",
                     ha="center", fontsize=6.5, color=GREY)
-style(ax)
-ax.axvline(0, lw=0)
+style(ax, vline=False)
 ax.set_xticks(range(len(PRODS)))
 ax.set_xticklabels(["wheat", "corn", "oats", "hogs", "butter", "eggs"], fontsize=8)
 ax.set_ylabel("after - before rail (log points x100)", fontsize=8)
 ax.set_title("Change in local price relative to same-month prices elsewhere, +-10 years around first rail\n"
-             "(number under each point = switching towns)", fontsize=9, loc="left")
-ax.legend(frameon=False, fontsize=8)
+             "all states (Nebraska has 2 switching towns: see results.csv); number under each point = switching towns", fontsize=9, loc="left")
 fig.tight_layout()
 fig.savefig(f"{OUT}/fig_did_by_product.png", dpi=150)
 plt.close(fig)
@@ -437,8 +448,7 @@ for ax, pr in zip(axs, ["wheat", "corn", "hogs_live"]):
     ax.axvspan(1873.5, 1876.5, color=GRID, zorder=0)
     ax.axvline(1890, color=GREY, lw=0.6, ls=":")
     ax.axvline(1894, color=GREY, lw=0.6, ls=":")
-    style(ax)
-    ax.axvline(0, lw=0)
+    style(ax, vline=False)
     ax.set_xlim(1869, 1901)
     ax.set_title(pr.replace("_live", ""), fontsize=9, loc="left")
 for ax in axs:

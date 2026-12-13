@@ -20,6 +20,8 @@ amp,all,pooled,5,0.085889,0.086033,0.32147,1499,104,5,39,57,0.44351,0.62462,
 ampgap,all,pooled,5,0.05265,0.046442,0.26069,1375,103,5,29,52,0.36196,0.41842,
 has_local,all,read issues; paper + year FE,5,0.066618,0.069806,0.3403,68266,638,60,2023,2726,0.25161,0.45245,1143
 n_products,all,read issues; paper + year FE,5,0.83603,0.48336,0.084211,68266,638,60,2023,2726,0.9481,0.18619,1143
+has_buy,all,read issues; paper + year FE,5,0.164,0.060064,0.0065113,68266,638,60,2023,2726,0.1216,0.015015,1143
+buy_share,all,read issues; paper + year FE,5,0.33739,0.19343,0.082153,28354,344,42,364,973,0.30241,0.27528,505
 passthrough,all,dlp on dlchi; coef = dlchi x post,5,0.071751,0.20461,0.73311,900,14,14,219,688,0.37728,,
 comove_levels,all,lp on lchi within town-product-year; coef = lchi x post,5,0.26583,0.19403,0.19386,1180,15,15,,,0.67053,,
 lp_rel,all,pooled 6 products,10,-0.079567,0.031435,0.012057,81017,263,17,745,3362,-0.95065,0.087087,
@@ -43,6 +45,8 @@ amp,all,pooled,10,0.06364,0.069387,0.36168,2133,117,6,47,99,0.42127,0.69369,
 ampgap,all,pooled,10,0.037736,0.030616,0.22118,1977,116,6,35,94,0.34312,0.27728,
 has_local,all,read issues; paper + year FE,10,0.042891,0.062376,0.49193,89750,715,77,2896,4731,0.24309,0.54655,1302
 n_products,all,read issues; paper + year FE,10,0.58071,0.47437,0.22132,89750,715,77,2896,4731,0.85532,0.33634,1302
+has_buy,all,read issues; paper + year FE,10,0.14147,0.043665,0.0012543,89750,715,77,2896,4731,0.10186,0.01001,1302
+buy_share,all,read issues; paper + year FE,10,0.32203,0.19188,0.094276,36427,377,50,465,1362,0.26843,0.22322,555
 passthrough,all,dlp on dlchi; coef = dlchi x post,10,0.11971,0.14563,0.43022,1473,15,15,235,1246,0.36266,,
 comove_levels,all,lp on lchi within town-product-year; coef = lchi x post,10,0.22757,0.17237,0.20794,1925,17,17,,,0.67009,,
 lp_rel,ne,pooled 6 products,5,0.065467,0.017719,0.0060894,1495,11,2,23,252,-0.95701,0.3984,
@@ -60,6 +64,7 @@ lp_rel,ne,eggs,5,0.30753,0.00035407,3.8414e-14,211,8,2,2,41,-1.7533,,
 gap_raw_switchers,ne,switchers only,5,-0.018537,0.12552,0.90666,259,2,2,13,246,-0.3567,0.5025,
 has_local,ne,read issues; paper + year FE,5,0.80037,0.15459,0.00014029,2602,16,6,129,797,0.45736,0.44645,22
 n_products,ne,read issues; paper + year FE,5,2.5778,1.4992,0.10755,2602,16,6,129,797,0.86047,0.18118,22
+has_buy,ne,read issues; paper + year FE,5,0.35584,0.17854,0.066122,2602,16,6,129,797,0.046512,0.18218,22
 comove_levels,ne,lp on lchi within town-product-year; coef = lchi x post,5,-2.226,0.97687,0.26327,252,2,2,,,3.193,,
 lp_rel,ne,pooled 6 products,10,0.056302,0.016784,0.0047224,3938,20,2,23,569,-0.95701,0.46547,
 gap,ne,pooled (benchmark months),10,-0.049432,0.0069334,5.0951e-06,3906,20,2,13,557,-0.3567,0.70871,
@@ -76,11 +81,14 @@ lp_rel,ne,eggs,10,0.33249,0.0025416,0,521,17,2,2,93,-1.7533,,
 gap_raw_switchers,ne,switchers only,10,-0.060554,0.056586,0.47844,570,2,2,13,557,-0.3567,0,
 has_local,ne,read issues; paper + year FE,10,0.72811,0.27809,0.014797,4798,27,6,129,1405,0.45736,0.51451,38
 n_products,ne,read issues; paper + year FE,10,1.8007,0.83209,0.040217,4798,27,6,129,1405,0.86047,0.21722,38
+has_buy,ne,read issues; paper + year FE,10,0.28122,0.11225,0.01911,4798,27,6,129,1405,0.046512,0.24525,38
 comove_levels,ne,lp on lchi within town-product-year; coef = lchi x post,10,-2.1833,0.97557,0.26752,534,2,2,,,3.193,,
 has_local,ne_ca,read issues; paper + year FE,5,0.80432,0.15981,0.0015084,3246,8,3,115,740,0.43478,0.46647,20
 n_products,ne_ca,read issues; paper + year FE,5,2.5332,1.5023,0.13563,3246,8,3,115,740,0.64348,0.15816,20
+has_buy,ne_ca,read issues; paper + year FE,5,0.34419,0.17934,0.096438,3246,8,3,115,740,0,0.16817,20
 has_local,ne_ca,read issues; paper + year FE,10,0.72818,0.28242,0.025663,5970,13,3,115,1279,0.43478,0.46046,29
 n_products,ne_ca,read issues; paper + year FE,10,1.7332,0.80174,0.053539,5970,13,3,115,1279,0.64348,0.2022,29
+has_buy,ne_ca,read issues; paper + year FE,10,0.26774,0.10963,0.032694,5970,13,3,115,1279,0,0.21722,29
 gap_raw_switchers,ne_portal,switchers only,5,-0.018537,0.12552,0.90666,259,2,2,13,246,-0.3567,0.5025,
 comove_levels,ne_portal,lp on lchi within town-product-year; coef = lchi x post,5,-2.226,0.97687,0.26327,252,2,2,,,3.193,,
 gap_raw_switchers,ne_portal,switchers only,10,-0.060554,0.056586,0.47844,570,2,2,13,557,-0.3567,0,
@@ -94,6 +102,8 @@ amp,not_ne,pooled,5,0.075632,0.086066,0.3835,1119,77,5,39,57,0.44351,0.67568,
 ampgap,not_ne,pooled,5,0.044364,0.048672,0.36617,1007,76,5,29,52,0.36196,0.46547,
 has_local,not_ne,read issues; paper + year FE,5,0.067433,0.073842,0.36153,57520,602,54,1894,1929,0.23759,0.45946,1094
 n_products,not_ne,read issues; paper + year FE,5,0.63078,0.47221,0.18215,57520,602,54,1894,1929,0.95407,0.32032,1094
+has_buy,not_ne,read issues; paper + year FE,5,0.12149,0.043357,0.0052523,57520,602,54,1894,1929,0.12672,0.015015,1094
+buy_share,not_ne,read issues; paper + year FE,5,0.19123,0.17186,0.26684,22899,311,37,320,463,0.33655,0.56456,464
 passthrough,not_ne,dlp on dlchi; coef = dlchi x post,5,0.22011,0.21051,0.32301,746,12,12,217,534,0.37721,,
 comove_levels,not_ne,lp on lchi within town-product-year; coef = lchi x post,5,0.26477,0.23086,0.27575,928,13,13,,,0.65389,,
 lp_rel,not_ne,pooled 6 products,10,-0.060859,0.034254,0.077325,51747,213,15,722,2793,-0.95045,0.13413,
@@ -105,6 +115,8 @@ amp,not_ne,pooled,10,0.050257,0.070816,0.4806,1594,90,6,47,99,0.42127,0.7027,
 ampgap,not_ne,pooled,10,0.019069,0.032972,0.56515,1452,89,6,35,94,0.34312,0.57057,
 has_local,not_ne,read issues; paper + year FE,10,0.050349,0.065737,0.44401,73054,676,71,2767,3326,0.2331,0.54054,1245
 n_products,not_ne,read issues; paper + year FE,10,0.42142,0.47734,0.37765,73054,676,71,2767,3326,0.85508,0.46446,1245
+has_buy,not_ne,read issues; paper + year FE,10,0.11414,0.032917,0.00056082,73054,676,71,2767,3326,0.10445,0.004004,1245
+buy_share,not_ne,read issues; paper + year FE,10,0.22853,0.17206,0.18518,28108,341,45,421,703,0.29084,0.31331,508
 passthrough,not_ne,dlp on dlchi; coef = dlchi x post,10,0.1644,0.17654,0.37604,1103,13,13,233,876,0.36269,,
 comove_levels,not_ne,lp on lchi within town-product-year; coef = lchi x post,10,0.16314,0.17605,0.37236,1391,15,15,,,0.65391,,
 lp_rel_second_rr,all,rail towns; event = second line,5,-0.039109,0.045766,0.39404,41197,190,16,1950,2239,-0.84018,0.46847,
