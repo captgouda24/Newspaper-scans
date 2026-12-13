@@ -1,0 +1,117 @@
+{
+ "issue": "ML_sn85026051_18500615e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7845,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8126,
+   "ocr_real_words": 0.945,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.957,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8202,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9354,
+   "ocr_real_words": 0.814,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.064,
+   "ocr_q": 0.814,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026051_18500615_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.56,
+    0.71,
+    0.708,
+    0.822
+   ],
+   "ocr_hint": "jC Wheat has been selling in this market\nduring the past week at $1 00 a $1 03 per\nbushel. ;\nCorn at 40o a 44c per bushel.\nWool at 20c a 30c per lb., according ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026051_18500615_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.177,
+    0.382,
+    0.314,
+    0.564
+   ],
+   "ocr_hint": "CORRECTED WEEKLY.\nWheat per bushel 100\nFloor per barrel 5 OH\nCorn per bushel. . ...-.. ... .40\nOats per basliel.. ................... ....35\nButler per pound 9\n",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2,
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00504,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
