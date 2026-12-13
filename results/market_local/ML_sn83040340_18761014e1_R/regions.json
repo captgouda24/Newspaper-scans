@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn83040340_18761014e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 5585,
+   "ocr_real_words": 0.842,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.072,
+   "ocr_q": 0.808,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data:sn83040340:00237283144:1876101401:0114"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8334,
+   "ocr_real_words": 0.811,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.787,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data:sn83040340:00237283144:1876101401:0115"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3197,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data:sn83040340:00237283144:1876101401:0116"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4691,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data:sn83040340:00237283144:1876101401:0117"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83040340_18761014_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.799,
+    0.666,
+    0.942,
+    0.93
+   ],
+   "ocr_hint": "SHEEP Common to Choice. .W a a-5'\nCOTTON-MiddllB? a . \"Hi\nFLOUR-Good to Choice... 5.45 S S\nWHEAT-No. 2 Chicago New 1.M .1.JS\nCORN Western MizedT. 55 9 4S\nOATS W",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn83040340_18761014_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.178,
+    0.859,
+    0.319,
+    0.994
+   ],
+   "ocr_hint": "13 young mules, $175 2,100\n16 work O' en, $50 SO0\n7 milch cows, $50 359\nII yearlings, $10 110\n;8 young cows, $25 70a\n20) sheep, $3 600\n310 hogs, $12....... 3,72",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00592,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
