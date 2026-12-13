@@ -1,0 +1,102 @@
+{
+ "issue": "ML_sn83035101_18471215e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7397,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7793,
+   "ocr_real_words": 0.956,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.97,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7253,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.884,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8268,
+   "ocr_real_words": 0.843,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.828,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035101_18471215_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.444,
+    0.235,
+    0.588,
+    0.434
+   ],
+   "ocr_hint": "Wheat Bushel, 95c. a 1,00.\nCorn, do 31c.\nRye,:; do 37c.\nOats, do 1G a 18c.\nBarley, do-. : 31c.\nBuckwheat do 31c.\nWhite Beans, do U2c a 75c.\nFlaxSeed, do 82c a 8",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0032,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

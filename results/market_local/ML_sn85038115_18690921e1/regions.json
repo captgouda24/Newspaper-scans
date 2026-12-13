@@ -1,0 +1,167 @@
+{
+ "issue": "ML_sn85038115_18690921e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 7929,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.062,
+   "ocr_q": 0.905,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7135,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.101,
+   "ocr_q": 0.876,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 7,
+   "ocr_words": 8274,
+   "ocr_real_words": 0.861,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.099,
+   "ocr_q": 0.828,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6121,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.87,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18690921_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.376,
+    0.035,
+    0.62,
+    0.385
+   ],
+   "ocr_hint": "WOODSFIELD PKODUCM MARKET\n. CORRECTKn WKKKLT\nSaturday-, September IS, 1869.\nWheat per bu.ihe! 81\nJf lour per barrel ...v. 6,008,00\nFlour per hundred...... 8,00l",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18690921_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.377,
+    0.371,
+    0.506,
+    0.47
+   ],
+   "ocr_hint": "OATS Quiet ; No. 2 at 50a55c and\nNo 1 at 52a53c.\nRYE Quiet at 98cal 00.\nBARLEY In demand at .1 60al 65",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18690921_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.377,
+    0.837,
+    0.506,
+    0.976
+   ],
+   "ocr_hint": "ing closing at. 44a44c cash; rejected sold at 42 j\na42f o. ,\nRYE No. 1 and rejected are fairly\nactive; No. 2 quiet; eales of No. 1 at 92a\n93c; No. 2 at 90a9He; ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18690921_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.0,
+    0.44,
+    0.56,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c1",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  2
+ ],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85038115_18690921_e1_s03",
+    "box": [
+     0.376,
+     0.53,
+     0.506,
+     0.687
+    ],
+    "ocr_hint": "Cincinnati Live Stock Market.\nBKKF CATTLE We quote common\n3 25a3 75; fair 4a4&0; good 4 75a5 and\nprime 5 25a5 75. per cental gross. Ship Shipping -\nping Shippin",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2,
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.003,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 4,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
