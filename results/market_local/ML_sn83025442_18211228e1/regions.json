@@ -1,0 +1,108 @@
+{
+ "issue": "ML_sn83025442_18211228e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4274,
+   "ocr_real_words": 0.837,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.823,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5123,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4160,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.111,
+   "ocr_q": 0.864,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4305,
+   "ocr_real_words": 0.84,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.821,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83025442_18211228_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.223,
+    0.047,
+    0.41,
+    0.162
+   ],
+   "ocr_hint": "Beef, 2to 8 cts. Flab, 4 Io 6ct\nv esl. 4 8 Butter, 18 25\nPork, 4 6 Cheese, .5\nMutton, 2 6 Potatoes, 33\nPoultry, 7 Meal, 31\nEgg, 20 25 Apples, 1",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83025442_18211228_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.784,
+    0.401,
+    0.891,
+    0.509
+   ],
+   "ocr_hint": "Corn, northern 75\nSouthern 72\nRye - - 85\nBarley . . 60\nOats ... 42",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00632,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
