@@ -1,0 +1,102 @@
+{
+ "issue": "ML_sn88077265_18610321e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6022,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.845,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5266,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.861,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4212,
+   "ocr_real_words": 0.869,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.851,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7113,
+   "ocr_real_words": 0.801,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.78,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077265_18610321_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.157,
+    0.042,
+    0.303,
+    0.237
+   ],
+   "ocr_hint": "Hams 16\nLard 12\nOats 20\nPotatoes 20\nPeaches dried 10$12\nWheat red 90 CORRECTED WEEKLY FOR THE PRESS.\nApples 4045\ndo MUtfi I..' ?5\nBarley GO\nBkef per 100 lbs '..",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00332,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
