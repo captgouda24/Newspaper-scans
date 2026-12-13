@@ -1,0 +1,104 @@
+{
+ "issue": "ML_sn85038121_18680917e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 5585,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7209,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.865,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6963,
+   "ocr_real_words": 0.836,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.805,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6318,
+   "ocr_real_words": 0.76,
+   "ocr_clean": 0.935,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.726,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038121_18680917_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.723,
+    0.003,
+    0.857,
+    0.294
+   ],
+   "ocr_hint": "Wholesale Market. Corrected Weekly by HENKING, ALLEMONG & Co.\nWhtVrrbuhel,ReU. 4 J.S0to.U90\nFlonr, barrel. 8 00 to 12 00\nApplra, ' \" Green 3 00 to 3 50\nSuqar-cu",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 2,
+  "regions_added": 0,
+  "cost_usd": 0.00531,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

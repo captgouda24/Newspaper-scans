@@ -1,0 +1,112 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84028889_18441219e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.77,
+    0.13,
+    0.95,
+    0.151
+   ],
+   "distant": false,
+   "heading": "MARKETS.",
+   "market_place": "New Philadelphia",
+   "date_text": "December 19",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "66 cts",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "New Philadelphia",
+    "state": "OH",
+    "lat": 40.489626,
+    "lon": -81.445585,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.77,
+    0.13,
+    0.95,
+    0.151
+   ],
+   "distant": false,
+   "heading": "MARKETS.",
+   "market_place": "Canal Dover",
+   "date_text": "December 18",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "66 cts",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "New Philadelphia",
+    "state": "OH",
+    "lat": 40.489626,
+    "lon": -81.445585,
+    "miles": 2.6,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.77,
+    0.151,
+    0.95,
+    0.177
+   ],
+   "distant": true,
+   "heading": "MARKETS.",
+   "market_place": "New York",
+   "date_text": "Dec. 13",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 390.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": []
+ },
+ "notes": "The New York item sits under the MARKETS heading. It covers flour, wheat and pork, and is noted only. The New Philadelphia and Canal Dover lines share one block, so I gave them the same bbox."
+}
