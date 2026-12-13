@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn84027352_18690318e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7955,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8287,
+   "ocr_real_words": 0.86,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.831,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6745,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.796,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7054,
+   "ocr_real_words": 0.823,
+   "ocr_clean": 0.924,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.777,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027352_18690318_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.766,
+    0.706,
+    0.876,
+    0.856
+   ],
+   "ocr_hint": "Hides, Produce &c., &o,\nFLOUR FLOURltuck - |B,:)O@4,60\nltuck FLOURltuck wheat Flour 0.UO\ni y e\nCORN\u2014 .!/. New 40\nOATS\u2014 42a4o\nDry Hides 18al8 Hides, Produce &c.,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.08436,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
