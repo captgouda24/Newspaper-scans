@@ -1,0 +1,107 @@
+{
+ "issue": "ML_sn82015737_18620515e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8092,
+   "ocr_real_words": 0.812,
+   "ocr_clean": 0.924,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.766,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_gastly_ver01:data:sn82015737:00279529133:1862051501:0168"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6199,
+   "ocr_real_words": 0.834,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.807,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_gastly_ver01:data:sn82015737:00279529133:1862051501:0169"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7254,
+   "ocr_real_words": 0.77,
+   "ocr_clean": 0.909,
+   "ocr_digits": 0.069,
+   "ocr_q": 0.715,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_gastly_ver01:data:sn82015737:00279529133:1862051501:0170"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7170,
+   "ocr_real_words": 0.778,
+   "ocr_clean": 0.899,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.715,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_gastly_ver01:data:sn82015737:00279529133:1862051501:0171"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82015737_18620515_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.668,
+    0.091,
+    0.902,
+    0.249
+   ],
+   "ocr_hint": "THE MARKETS. CLAIRVOYANCE.\nDavenport Market .\u2014Dally Report.\nThere 1* little doing iu the produce market to tod$y. -\nd$y. tod$y. Farmers are bnsy and the roals a",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.04188,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

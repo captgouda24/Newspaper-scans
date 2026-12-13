@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn84027352_18671121e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5244,
+   "ocr_real_words": 0.851,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.826,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 6270,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.847,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6016,
+   "ocr_real_words": 0.711,
+   "ocr_clean": 0.871,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.632,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5813,
+   "ocr_real_words": 0.782,
+   "ocr_clean": 0.93,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.743,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn84027352_18671121_e1_s02",
+    "box": [
+     0.842,
+     0.212,
+     0.99,
+     0.403
+    ],
+    "ocr_hint": "Flour quiet- nt 9 40@10 15.\n2 ,25a2 27 spring, 1 30ul 3&\nRye quiet ai.d firm.\nCorn a Bhade better at 1 3Cpl 38J\nOats stead v at 80a82.\nPork 20 85a23 U'J.\nLard 1",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.04552,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
