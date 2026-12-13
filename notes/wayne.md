@@ -267,3 +267,22 @@ Nothing goes to the public `newspaper-ads-data`.
      `11-1934.pdf`, the 1903 Republican overlaps).
 5. Append the rows to `data/portal/wayne/quotes_<batch>.csv` with the same header as `quotes_pilot.csv`.
 
+
+## 6. Transcription results (2026-12-13)
+
+- `data/portal/wayne/quotes.csv`: all 546 crops (10 pilot + 536 read by six parallel workers, by eye), 4,540 rows,
+  4,523 with a commodity, 276 with `legible` = 0. Checked: every crop has rows, none outside its batch, no duplicate
+  (crop, report, row) keys.
+- Year-ago comparison lists (Herald 1920-21 print the same week of the previous year under the current list) carry
+  the note `reprint of <date>: year-ago comparison list`; some workers transcribed their prices, others left one
+  placeholder row. Drop them for current prices.
+- **Place: 55 Herald crops (1919-1923, 481 rows) are probably Wakefield, not Wayne.** From mid-1919 the Herald prints
+  two kinds of unlabelled "Markets, <date>" list: one on the front page (or p4-5) dated the issue's Thursday, and one
+  on back pages (10-18) dated the Monday or Tuesday before, inside the Wakefield news column and in a different
+  commodity order with different prices (e.g. 1921-03-03 p1 vs 1921-03-10 p14). The back-page ones are tagged
+  `PLACE UNCERTAIN (probably Wakefield)` in `note`; `market_place` is left as transcribed.
+- Nebraska Democrat 1912-02-01 wheat corrected from the pilot's `8[3]c` to `93c` (standing type, clear on 1912-01-25).
+- `flag_same_as_prev` set where a title's report-1 list (3+ rows) equals the previous issue's (10 crops).
+- The 1923-04-12 issue (`PDFsam_merge.pdf`) rows are noted `OUT OF PERIOD`.
+- Date fixes by workers: Herald `1917-07-30` file is 1914-07-30; Herald 1920-02-25 -> 02-26, 1922-02-15 -> 02-16,
+  1922-02-22 -> 02-23 (front-page read dates; the lists are dated the market day before).
