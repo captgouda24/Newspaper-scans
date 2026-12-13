@@ -1,0 +1,280 @@
+"""The Advantage Archives fetch shared among volunteers' machines (owner, 2026-12-13: one client needed 16 days for
+Iowa alone). A queue task type, adv_fetch, claimed through scripts/queue.py like readings: one task = one host and a
+block of title-months of data/portal/adv/sample.tsv.gz, in the fetch order of adv_scrape.py (Nebraska, Iowa, then
+the other states by expected yield; within a state the town-decade screen's tiers A, B, W, C).
+
+  python3 scripts/portal/adv_fetch.py work --who "<name>" [--hours 4]     # a volunteer's machine (or the Actions job)
+  python3 scripts/portal/adv_fetch.py blocks --out blocks.jsonl.gz [--max-blocks 400]
+  python3 scripts/portal/adv_fetch.py publish --who "<name>"              # blocks, then queue.py adv-publish
+
+The rules the server sees (all hosts are one server, 20.9.56.175), wherever a client runs:
+  * at most queue.py ADV_FETCH_CAP clients at once across everyone (3; claims beyond it are refused: CLAIM CAP), one
+    per host; GitHub Actions' adv job is one of them;
+  * each client: one request at a time, BLOCK_PACE (3 s) apart, User-Agent "newspaper-scans research collector
+    (https://github.com/captgouda24/Newspaper-scans)" (adv_scrape.py fetch-block);
+  * any 429, 503, answer slower than BLOCK_SLOW (10 s), no answer, 403, challenge page or redirect off the platform:
+    the client ships what it has, releases its claim and pauses every client (queue.py adv-signal: 15 min, doubling
+    per further signal within 6 h, at most 6 h); running clients see the pause at their next heartbeat (every
+    HEARTBEAT_S) and stop too.
+Shards go to Hugging Face exactly as the Actions job's (portal/adv/{pages,ocr,regions,done}/<shard>, shard name
+<time>_<n>_<task hash>); the task's done record on queue-state carries their names ("shards"). Uploading needs a
+Hugging Face write token for captgouda24/newspaper-ads-data (HF_TOKEN or `huggingface-cli login`): `work` checks for it
+first and stops if there is none (ADV_SHIP_DIR=<folder> writes the shards to a local folder instead, for tests).
+"""
+import argparse, collections, csv, gzip, hashlib, json, os, subprocess, sys, time
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parents[1]
+PY = sys.executable or "python3"
+QUEUE = ROOT / "scripts" / "queue.py"
+SCRAPE = HERE / "adv_scrape.py"
+WORK = ROOT / "work" / "portal" / "adv" / "af"
+
+EST_REQ = {"A": 12, "B": 12, "C": 12, "M": 12, "W": 36}  # requests per unit (2026-12-13: 11.9 per issue; a rest-of-
+                                                         # month unit is ~3 more issues)
+BLOCK_REQ = 480          # requests per block: ~24 min at 3 s, well inside the 45-minute claim expiry between heartbeats
+MAX_BLOCKS = 400         # blocks published at once (~4 days of work at cap 3); republished when few are left
+REPUBLISH_OPEN = 50      # republish when fewer open blocks than this remain, or the list is older than REPUBLISH_H
+REPUBLISH_H = 12
+HEARTBEAT_S = 300        # the worker heartbeats its claim, and checks for a pause, this often
+
+
+def _q():
+    """scripts/queue.py as a module (for its paths and readers; every change goes through its commands)."""
+    import importlib.util
+    name = "adv_fetch_queue"
+    if name not in sys.modules:
+        spec = importlib.util.spec_from_file_location(name, QUEUE)
+        m = importlib.util.module_from_spec(spec)
+        sys.modules[name] = m
+        spec.loader.exec_module(m)
+    return sys.modules[name]
+
+
+def _scrape():
+    sys.path.insert(0, str(HERE))
+    import adv_scrape
+    return adv_scrape
+
+
+def block_id(host, units):
+    h = hashlib.sha1("\n".join(u if isinstance(u, str) else u["unit"] for u in units).encode()).hexdigest()[:10]
+    return f"AF_{host.split('.')[0]}_{h}"
+
+
+def make_blocks(todo, max_blocks=MAX_BLOCKS, budget=BLOCK_REQ):
+    """[(tier, unit)] in fetch order -> blocks: per host, consecutive units up to `budget` estimated requests, ordered
+    by their first unit's place in the fetch order (so the queue keeps the state and tier order)."""
+    open_, out = {}, []
+    for pos, (tier, u) in enumerate(todo):
+        b = open_.get(u["host"])
+        if b is None:
+            b = open_[u["host"]] = {"pos": pos, "host": u["host"], "group": int(u.get("group") or 0),
+                                    "state": u.get("state") or "Nebraska", "tiers": collections.Counter(),
+                                    "units": [], "req": 0}
+        b["units"].append(u["unit"] if tier != "W" else
+                          {"unit": u["unit"], "first_issue": u["first_issue"], "usual_pages": u.get("usual_pages", "")})
+        b["tiers"][tier] += 1
+        b["req"] += EST_REQ.get(tier, 12)
+        if b["req"] >= budget:
+            out.append(open_.pop(u["host"]))
+    out += open_.values()
+    out.sort(key=lambda b: b["pos"])
+    return [{"task_id": block_id(b["host"], b["units"]), "host": b["host"], "group": b["group"], "state": b["state"],
+             "tier": "".join(sorted(b["tiers"])), "est_requests": b["req"], "units": b["units"]}
+            for b in out[:max_blocks]]
+
+
+def build_blocks(out, max_blocks=MAX_BLOCKS, sample_path=None):
+    """Plan as adv_scrape.py fetch (HF done lists, town-decade screen) and write the first blocks to `out`."""
+    S = _scrape()
+    import weekly as WK
+    done, n = S.hf_done()
+    with gzip.open(sample_path or S.D / "sample.tsv.gz", "rt") as f:
+        units = list(csv.DictReader(f, delimiter="\t"))
+    todo, st = S.weekly_plan(units, done, WK.load_results("adv"))
+    todo = S.group_order(todo)
+    blocks = make_blocks(todo, max_blocks)
+    meta = {"meta": {"published_at": time.strftime("%Y-%m-%dT%H:%M:%S+00:00", time.gmtime()), "units_done": len(done),
+                     "units_to_go": len(todo), "blocks": len(blocks),
+                     "tiers": dict(collections.Counter(t for t, _ in todo))}}
+    with gzip.open(out, "wt") as f:
+        f.write(json.dumps(meta) + "\n")
+        for b in blocks:
+            f.write(json.dumps(b) + "\n")
+    print(f"blocks: {len(blocks)} written to {out} ({len(todo)} units to go, {len(done)} done, {n} shards on HF)")
+    return blocks
+
+
+def queue(*args, check=False):
+    r = subprocess.run([PY, str(QUEUE), *args], capture_output=True, text=True)
+    sys.stderr.write(r.stderr[-2000:])
+    return r
+
+
+def last_json(text):
+    """The last JSON object printed (queue.py prints a note line before it)."""
+    i = text.rfind("\n{")
+    i = 0 if i < 0 and text.lstrip().startswith("{") else i + 1 if i >= 0 else -1
+    try:
+        return json.loads(text[i:]) if i >= 0 else {}
+    except ValueError:
+        return {}
+
+
+def published_meta():
+    q = _q()
+    f = q.WT / q.ADV_DIR / "blocks.jsonl.gz"
+    if not f.exists():
+        return None
+    try:
+        return json.loads(gzip.decompress(f.read_bytes()).decode().split("\n", 1)[0]).get("meta")
+    except (ValueError, OSError):
+        return None
+
+
+def open_blocks():
+    q = _q()
+    return sum(1 for b in q.adv_blocks() if not (q.WT / "done" / f"{b['task_id']}.json").exists())
+
+
+def maybe_publish(who, force=False):
+    q = _q()
+    meta = published_meta()
+    age_h = 1e9
+    if meta:
+        try:
+            age_h = (q.now() - q.dt.datetime.fromisoformat(meta["published_at"])).total_seconds() / 3600
+        except (KeyError, ValueError):
+            pass
+    if not force and meta and age_h < REPUBLISH_H and open_blocks() >= REPUBLISH_OPEN:
+        return False
+    WORK.mkdir(parents=True, exist_ok=True)
+    out = WORK / "blocks.jsonl.gz"
+    build_blocks(out)
+    r = queue("adv-publish", "--who", who, "--file", str(out))
+    print(r.stdout.strip())
+    return r.returncode == 0
+
+
+def has_hf_write():
+    if os.environ.get("ADV_SHIP_DIR"):
+        return True
+    try:
+        from huggingface_hub import HfApi
+        HfApi().whoami()
+        return True
+    except Exception:
+        return False
+
+
+def run_block(who, c, log=print):
+    """Fetch one claimed block in a child process; heartbeat it and watch for a pause meanwhile. Returns the
+    child's exit code after finishing, signalling or releasing the claim on queue-state."""
+    q = _q()
+    tid = c["claimed"]
+    d = WORK / tid
+    res = d / "results"
+    d.mkdir(parents=True, exist_ok=True)
+    (d / "block.json").write_text(json.dumps({"task_id": tid, **c["params"]}))
+    child = subprocess.Popen([PY, "-I", str(SCRAPE), "fetch-block", "--block", str(d / "block.json"),
+                              "--results", str(res)])
+    last_hb = time.time()
+    while child.poll() is None:
+        time.sleep(5)
+        if time.time() - last_hb >= HEARTBEAT_S and child.poll() is None:
+            last_hb = time.time()
+            r = queue("heartbeat", "--who", who, "--id", tid)
+            if "LOST" in r.stdout:
+                log(f"{tid}: claim lost (expired and taken?); stopping the fetch")
+                child.terminate()
+            elif q.adv_pause():
+                log(f"{tid}: another client signalled the server; stopping for the pause")
+                child.terminate()
+    rc = child.wait()
+    summ = q.read_json(res / "summary.json") or {}
+    if rc == 0:
+        r = queue("done", "--who", who, "--id", tid, "--results", str(res), "--items", str(summ.get("issues", 0)),
+                  "--notes", "shards: " + ",".join(summ.get("shards", [])))
+        log(r.stdout.strip())
+    elif rc == 75:
+        s = q.read_json(res / "signal.json") or {}
+        r = queue("adv-signal", "--who", who, "--id", tid, "--code", str(s.get("code", "error")),
+                  "--seconds", str(s.get("seconds", 0)), "--url", str(s.get("url", "")),
+                  "--retry-after", str(s.get("retry_after", 0)))
+        log(r.stdout.strip())
+    else:
+        why = {76: "paused by another client's signal"}.get(rc, f"fetch-block exit {rc}")
+        r = queue("release", "--who", who, "--id", tid, "--notes", f"adv_fetch: {why}; shipped "
+                  + (",".join(summ.get("shards", [])) or "nothing"))
+        log(r.stdout.strip())
+    return rc
+
+
+def work(who, hours, max_blocks=0, publish=False):
+    log = lambda m: print(f"{time.strftime('%H:%M:%S')} {m}", flush=True)
+    if not has_hf_write():
+        sys.exit("adv_fetch needs a Hugging Face write token for captgouda24/newspaper-ads-data (HF_TOKEN, or "
+                 "`huggingface-cli login`); ask the owner for one. Nothing was claimed.")
+    q = _q()
+    t_end = time.time() + hours * 3600 if hours else float("inf")
+    n = 0
+    if publish:
+        q.ensure_worktree()
+        maybe_publish(who)
+    while time.time() < t_end - 600 and (not max_blocks or n < max_blocks):
+        r = queue("claim", "--who", who, "--type", "adv_fetch", "--no-status")
+        out = last_json(r.stdout)
+        if r.returncode not in (0,):
+            log(f"claim failed (exit {r.returncode}): {r.stdout.strip()[-400:]}")
+            return r.returncode
+        if out.get("claimed"):
+            n += 1
+            log(f"claimed {out['claimed']} ({out['params']['host']}, {len(out['params']['units'])} units, slot "
+                f"{out.get('slot')} of {out.get('cap')})")
+            run_block(who, out, log)
+            continue
+        if out.get("paused_until"):
+            wait = (q.dt.datetime.fromisoformat(out["paused_until"]) - q.now()).total_seconds() + 30
+            log(f"paused for everyone until {out['paused_until']}; waiting")
+            time.sleep(max(60, min(wait, t_end - time.time())))
+            continue
+        if "cap" in out:
+            log(f"all {out['cap']} adv_fetch slots are taken; waiting 10 minutes")
+            time.sleep(600)
+            continue
+        if maybe_publish(who, force=True) and open_blocks():
+            continue
+        log("no adv_fetch work open")
+        if not open_blocks():
+            (ROOT / "work" / "portal" / "adv").mkdir(parents=True, exist_ok=True)
+            (ROOT / "work" / "portal" / "adv" / "ALL_DONE").touch()
+        return 0
+    return 0
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("cmd", choices=["work", "blocks", "publish"])
+    ap.add_argument("--who", default="")
+    ap.add_argument("--hours", type=float, default=0)
+    ap.add_argument("--max-blocks", type=int, default=0, help="work: stop after this many blocks; blocks: list size")
+    ap.add_argument("--publish", action="store_true", help="work: republish the block list first if it is old")
+    ap.add_argument("--out", default="")
+    a = ap.parse_args()
+    if a.cmd == "blocks":
+        build_blocks(a.out or str(WORK / "blocks.jsonl.gz"), a.max_blocks or MAX_BLOCKS)
+    elif a.cmd == "publish":
+        if not a.who:
+            sys.exit("--who is required")
+        _q().ensure_worktree()
+        sys.exit(0 if maybe_publish(a.who, force=True) else 1)
+    else:
+        if not a.who:
+            sys.exit("--who is required")
+        sys.exit(work(a.who, a.hours, a.max_blocks, a.publish))
+
+
+if __name__ == "__main__":
+    main()

@@ -4,11 +4,17 @@
 # (captgouda24/newspaper-ads-data, portal/<site>/); the next scheduled run resumes from the done/ lists there.
 #   tx  = Portal to Texas History (texashistory.unt.edu), robots Crawl-delay 3
 #   ok  = Gateway to Oklahoma History (gateway.okhistory.org), robots Crawl-delay 3
-#   adv = Advantage Archives' older Nebraska sites (*.advantage-preservation.com), 3 s between requests
+#   adv = Advantage Archives' older-platform sites (*.advantage-preservation.com), every state: Nebraska first, then
+#         Iowa, then the other states by expected yield (data/portal/adv/sample.tsv.gz "group"); all hosts are one
+#         server. Since 2026-12-13 this job is one client of the shared adv_fetch queue (scripts/portal/adv_fetch.py
+#         work): volunteers' machines claim blocks too, at most queue.py ADV_FETCH_CAP clients at once (3), one per
+#         host, 3 s between requests each; a 429/503/slow answer pauses every client (queue-state adv_fetch/)
 # Every job then stages its site's new shards for the market_local reading queue (scripts/portal/stage_new.sh; tx/ok
 # since they got their own queue source, markets_portal_unt: scripts/portal/reading_stage.py).
-# The code and the claim-ordered samples live on branch claude/nebraska-sources (scripts/portal/, data/portal/); see
-# notes/portal_unt.md and notes/nebraska_sources.md there. This file only schedules them.
+# The code and the claim-ordered samples of tx, ok and unl live on branch claude/nebraska-sources (scripts/portal/,
+# data/portal/); see notes/portal_unt.md and notes/nebraska_sources.md there. adv runs main's scripts/portal/
+# adv_scrape.py and data/portal/adv/ (every state since 2026-12-13; notes/advantage_all_states.md). This file only
+# schedules them.
 # Run by hand: Actions -> scrape_portals -> Run workflow (choose sites). Stop: disable the workflow, or set the
 # repository variable SCRAPE_PORTALS=0 (all) or SCRAPE_<SITE>=0 (one site, e.g. SCRAPE_ADV=0).
 #   unl = UNL Nebraska Newspapers pilot (Plattsmouth, Hemingford), one title per run
@@ -89,7 +95,7 @@ jobs:
       - if: steps.go.outputs.run == '1'
         uses: actions/checkout@v4
         with:
-          ref: claude/nebraska-sources
+          ref: ${{ matrix.site == 'adv' && 'main' || 'claude/nebraska-sources' }}
           fetch-depth: 1
       - if: steps.go.outputs.run == '1'
         uses: actions/setup-python@v5
@@ -111,7 +117,10 @@ jobs:
           rc=0
           case "$SITE" in
             unl) timeout 19800 scripts/nebraska/unl_gha.sh; rc=$? ;;
-            adv) python3 -I scripts/portal/adv_scrape.py fetch --hours "$(left)"; rc=$? ;;
+            adv)  # one more adv_fetch client under the queue's global cap (scripts/portal/adv_fetch.py)
+              QUEUE_REPO_URL="https://x-access-token:${GH_TOKEN}@github.com/$GITHUB_REPOSITORY.git" \
+                python3 scripts/portal/adv_fetch.py work --who "GitHub Actions (adv_fetch)" --publish \
+                --hours "$(left)"; rc=$? ;;
             tx|ok)
               f=data/portal/$SITE/sample.tsv.gz
               if [ ! -f "$f" ]; then
