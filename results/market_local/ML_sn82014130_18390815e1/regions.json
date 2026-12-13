@@ -1,0 +1,143 @@
+{
+ "issue": "ML_sn82014130_18390815e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4890,
+   "ocr_real_words": 0.962,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.965,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_abra_ver01:data:sn82014130:00415668843:1839081501:0043"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5094,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_abra_ver01:data:sn82014130:00415668843:1839081501:0044"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 5296,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.062,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_abra_ver01:data:sn82014130:00415668843:1839081501:0045"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6032,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_abra_ver01:data:sn82014130:00415668843:1839081501:0046"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82014130_18390815_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.455,
+    0.198,
+    0.718,
+    0.356
+   ],
+   "ocr_hint": "BURLINGTON MARKET.\nWHOLESAL PRICES CURRENT.\nin any part of the United States\nRKV1SED AMD CORRECTED WEEKLY BY MESSRS\nBRIDGMAN AND PARTRIDGE.\nTHURSDAY, August 15,",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn82014130_18390815_e1_s03",
+    "box": [
+     0.453,
+     0.182,
+     0.668,
+     0.486
+    ],
+    "ocr_hint": "market.\nFLOUR\u2014Ohio and St. Louis, Superfine 8,50\nIllinois7 a 8,00\nFRUIT\u2014None in market of any kind.\nFURS & PELTRIES\u2014Deer Skins long gray 20c\nRed and Blue 30, do",
+    "distant_cities": [
+     "st louis"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.455,
+     0.198,
+     0.718,
+     0.356
+    ],
+    "ocr_hint": "BURLINGTON MARKET.\nWHOLESAL PRICES CURRENT.\nin any part of the United States\nRKV1SED AMD CORRECTED WEEKLY BY MESSRS\nBRIDGMAN AND PARTRIDGE.\nTHURSDAY, August 15,"
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.01273,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

@@ -1,0 +1,94 @@
+{
+ "issue": "ML_sn84024746_18311117e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4958,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.007,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5404,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.855,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5375,
+   "ocr_real_words": 0.842,
+   "ocr_clean": 0.933,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.802,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5245,
+   "ocr_real_words": 0.83,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.8,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84024746_18311117_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.454,
+    0.581,
+    0.611,
+    0.764
+   ],
+   "ocr_hint": "Country produce taken in exchange,\u2014\nBolivar, Nov 17, 1331 \u2014tf\nFall and Winter Goods.\nCloths,\nMedium black, blue, and fancy colored\nCassimeres and Caasinets,\nPla",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.05648,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
