@@ -1,0 +1,133 @@
+{
+ "issue": "ML_adv30366_18970902e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3229,
+   "ocr_real_words": 0.743,
+   "ocr_clean": 0.914,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.694,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://dixoncounty.advantage-preservation.com/viewer/GetPdfFile?34352199"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 7284,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.856,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://dixoncounty.advantage-preservation.com/viewer/GetPdfFile?34352200"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6458,
+   "ocr_real_words": 0.851,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.828,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://dixoncounty.advantage-preservation.com/viewer/GetPdfFile?34352201"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4288,
+   "ocr_real_words": 0.784,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.754,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://dixoncounty.advantage-preservation.com/viewer/GetPdfFile?34352202"
+  },
+  {
+   "page_seq": 5,
+   "ocr": false,
+   "note": "no text layer",
+   "src_url": "https://dixoncounty.advantage-preservation.com/viewer/GetPdfFile?34352203"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv30366_18970902_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.712,
+    0.367,
+    0.89,
+    0.457
+   ],
+   "ocr_hint": "PRODUCE T O US",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "dixoncounty.advantage-preservation.com",
+  "title_id": "adv30366",
+  "source_title_id": "30366",
+  "source_title": "Newcastle Times",
+  "town": "Newcastle",
+  "state": "Nebraska",
+  "source_issue": "Padv_dixoncounty_30366_189709_18970902",
+  "source_shard": "20261211-135203_00114",
+  "pages": [
+   1,
+   2
+  ],
+  "page_urls": {
+   "1": "https://dixoncounty.advantage-preservation.com/viewer/GetPdfFile?34352199",
+   "2": "https://dixoncounty.advantage-preservation.com/viewer/GetPdfFile?34352200"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 2,
+  "regions_added": 0,
+  "cost_usd": 0.0037,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
