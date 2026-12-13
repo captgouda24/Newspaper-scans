@@ -201,12 +201,20 @@ def main():
             ty_rows.append(dict(host=t["host"], pub_id=t["pub_id"], year=y, pages=p,
                                 ca_issues_in_town=ca_ty.get((slug(town), y), 0)))
 
+    for h in hrows:          # hosts whose page files carry no state: the state given to their titles above
+        if h["klass"] == "live" and not h["state_from_pages"]:
+            c = collections.Counter(r["state"] for r in trows if r["host"] == h["host"] and r["state"])
+            if c:
+                h["state_from_pages"] = c.most_common(1)[0][0]
+    N["live_hosts_by_state"] = dict(collections.Counter(h["state_from_pages"] or "unknown" for h in hrows
+                                                        if h["klass"] == "live"))
+
     # ------------------------------------------------ scope: Iowa newspapers with 1870-1922 pages
     mc = {slug(r["city"]) for r in rd(ROOT / "data/market_cities.csv") if r["state"] == "Iowa" and r["exclude"] == "1"}
     for r in trows:
         r["market_city"] = int(r["state"] == "iowa" and slug(r["town"]) in mc)
     N["market_city_titles_left_out"] = sum(1 for r in trows if r["market_city"] and r["pages_1870_1922"] > 0)
-    # scope: Iowa newspapers with pages 1870-1922, outside the market cities the CA reading also leaves out
+    # Iowa newspapers with pages 1870-1922, outside the market cities the CA reading also leaves out
     # (data/market_cities.csv exclude=1: Sioux City)
     use = [r for r in trows if r["state"] == "iowa" and r["kind"] != "not newspaper" and r["pages_1870_1922"] > 0
            and not r["market_city"]]
@@ -315,6 +323,10 @@ def main():
                 c = [n for k, v in archive_of.items() if town and len(town) > 3 and town in k for n in v]
                 if c:
                     hit, how = c, "town in archive name"
+            if not hit:      # one word of the name is an (Iowa) host: "Cord Memorial Library in Danbury" -> danbury
+                c = [slug(w) for w in re.findall(r"[A-Za-z]+", m) if len(w) >= 5 and slug(w) in live_names]
+                if c:
+                    hit, how = c[:1], "a word of the name is a host name"
             cls = ";".join(sorted({live_names[h]["klass"] for h in hit})) if hit else ""
             drows.append(dict(marker=m, matched_hosts=";".join(f"{h}.advantage-preservation.com" for h in hit),
                               how=how, platform=cls or "unmatched",
