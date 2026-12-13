@@ -89,7 +89,17 @@ frame count, so I did not need to probe for the last frame. Watch out: a frame n
 
 ## 3. Results per roll
 
-ROLL_TABLE
+| roll | frames | applications | apps with ≥1 applicant face | multi-face apps | applicant faces | raw GB | pages MB | crops MB | VLM calls | VLM $ | $/app | mean dl s/frame | mean local proc s/frame |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1200 | 764 | 370 | 358 (97%) | 66 | 449 | 4.89 | 833 | 39.0 | 1676 | 1.06 | 0.0029 | 0.34 | 0.76 |
+| 1975 | 715 | 334 | 326 (98%) | 76 | 436 | 5.15 | 838 | 49.2 | 1410 | 0.91 | 0.0027 | 0.42 | 1.16 |
+| 2540 | 823 | 376 | 368 (98%) | 96 | 502 | 5.66 | 909 | 45.6 | 1620 | 1.04 | 0.0028 | 0.39 | 1.64 |
+| 330 | 1087 | 491 | 476 (97%) | 43 | 537 | 7.12 | 1198 | 48.1 | 2017 | 1.23 | 0.0025 | 0.34 | 1.09 |
+| 540 | 782 | 299 | 289 (97%) | 18 | 327 | 4.82 | 807 | 31.1 | 1542 | 0.97 | 0.0033 | 0.33 | 1.41 |
+
+Totals: 4171 frames, 1870 applications, raw 27.6 GB, pages 4.58 GB, crops 213 MB, VLM 8265 calls $5.22 ($0.0028/application, $0.0013/frame).
+
+Local processing time is wall time per frame at nice 19, sharing the CPU with the reading run and the yearbooks pilot.
 
 The CSV `n_faces` counts applicant faces. `pilot_faces.csv` also lists repeat views and earlier applicants'
 photos, with their `role`.
@@ -214,13 +224,13 @@ Summary by form type: native 93%, naturalized 96%, derivative 86%. The derivativ
 
 - **VLM:** google/gemini-3.1-flash-lite, about 1,550 input and 160–250 output tokens per half-page.
   - Each call is about $0.0006–0.0008, with about 2 s latency (8 parallel calls).
-  - The pilot used 8,302 calls (including re-runs after prompt fixes) for $5.27, which is **about $0.0028 an
+  - The pilot used 8,265 calls (including re-runs after prompt fixes) for $5.22, which is **about $0.0028 an
     application** and $0.0013 a frame.
   - `google/gemini-2.5-flash-lite` costs about ¼ as much (about $0.00016 a call) with similar output on the test
     pages. It was not hand-checked.
 - **Time:**
   - Download cycle is 1.64 s a frame (polite gap; the transfer itself is 0.33–0.42 s).
-  - Local processing is 0.8–1.4 s a frame on 2 cores at nice 19 (multi-scale detection about 1 s, the rest is
+  - Local processing is 0.8–1.6 s a frame on 2 cores at nice 19 (multi-scale detection about 1 s, the rest is
     JPEG decode and resize). Tesseract would add 4–10 s a frame.
   - Processing keeps up with the download, so a roll takes about 25 minutes per downloader.
 - **Storage per roll:**
@@ -228,7 +238,17 @@ Summary by form type: native 93%, naturalized 96%, derivative 86%. The derivativ
   - half-page JPEGs 0.8–1.2 GB (about 545 KB each)
   - face crops 31–49 MB
 
-EXTRAPOLATION
+**Extrapolation** (from `pilot_stats.py`; ~2.1M frames is the approximate size of M1490 for 1915–Mar 1925):
+
+
+- applications ≈ 941,501 (at 0.45 per frame)
+- download time with 1 polite downloader(s) at 1.64 s/request: 40 days
+- download time with 3 polite downloader(s) at 1.64 s/request: 13 days
+- raw bytes passing through: 13.9 TB (the size of keeping raw tars)
+- HF storage: half-page images 2.31 TB, face crops 107 GB
+- VLM cost (this model, every non-blank half-page): $2,629
+- local CPU per frame 1.21 s -> 29 core-days
+
 
 ## 6. Recommendation for the full run
 
