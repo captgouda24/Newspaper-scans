@@ -238,7 +238,7 @@ each other for every product except cattle and potatoes (thin cells). See `seaso
      include "Twenty-four Years Ago", "TWENTY-ONE YEARS AGO THIS WEEK", "Ravenna 43 Years Ago", "Markets of the day
      (Twenty-four Years Ago)", and sections "one year ago".
    - Example: `ML_adv32486_19121003e1` prints 1888 prices (corn 22¢, wheat 60¢) under a 1912 date.
-   - They are all `place_tier == home` and nothing flags them. Prep drops them (`_build/prep/dropped_years_ago.csv`
+   - They are all `place_tier == home` and nothing flags them. Prep drops them (`output/descriptive_regs/dropped_years_ago.csv`
      lists them). The build should flag them, ideally by shifting their date.
 3. **Duplicated reports within an issue.**
    - In the same-day nightly build, 541 reports in 238 issues are printed or transcribed twice in the same issue: at
