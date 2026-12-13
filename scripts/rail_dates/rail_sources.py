@@ -32,6 +32,7 @@ UA = "newspaper-scans research collector (https://github.com/captgouda24/Newspap
 PACE = float(os.environ.get("RAIL_IA_PACE", "1.0"))     # seconds between archive.org requests (one at a time)
 _last = [0.0]
 _lock = threading.Lock()
+_list_lock = threading.Lock()
 
 GAZ_FIRST, GAZ_LAST = 1872, 1917        # record years 1871-1916 appear in issues Dec 15 (Y) - Feb (Y+1)
 
@@ -331,17 +332,30 @@ def column_box(size, words, idx, half_w=0.125, up=0.07, down=0.05):
     return (max(0.0, a / W - 0.005), max(0.0, wy0 / H - up), min(1.0, b / W + 0.005), min(1.0, wy1 / H + down))
 
 
-JP2 = re.compile(r"""ocr_page[^>]*title=["'][^"']*?image &quot;[^&]*/([^/&]+_jp2)/([^/&]+\.jp2)&quot;""")
+def leaf_files(ident, cache_dir):
+    """the item's scan files in leaf order (the OCR page index counts the same leaves): the listing of its
+    _jp2.zip, fetched once and cached as JSON"""
+    f = os.path.join(cache_dir, f"{ident}_jp2_files.json")
+    with _list_lock:
+        if not os.path.exists(f):
+            lst = http(f"https://archive.org/download/{ident}/{ident}_jp2.zip/").decode("utf-8", "replace")
+            names = sorted(set(re.findall(r'href="[^"]*?/([^/"]+_jp2)%2F([^"/]+\.jp2)"', lst)), key=lambda x: x[1])
+            json.dump(names, open(f + ".part", "w"))
+            os.replace(f + ".part", f)
+    return [tuple(x) for x in json.load(open(f))]
 
 
-def page_image(ident, leaf, cache_dir, hocr=None):
-    """the full-resolution page image of leaf LEAF (the scan file the OCR was made from, named in the page's hOCR).
-    Not /page/n<leaf>.jpg: the viewer's page numbers skip leaves some items hide, so for those items (e.g. the 1873
-    Poor's) n<leaf> is the next page."""
-    f = os.path.join(cache_dir, f"{ident}_L{leaf}.jpg")
-    m = JP2.search(hocr or "")
-    folder, name = (m.group(1), m.group(2)) if m else (f"{ident}_jp2", f"{ident}_{leaf:04d}.jp2")
-    return save(f"https://archive.org/download/{ident}/{folder}.zip/{folder}%2F{name}&ext=jpg&reduce=0", f)
+def page_image(ident, leaf, cache_dir, n_leaves=None):
+    """the full-resolution scan of leaf LEAF, by its file in the item's _jp2.zip. Not /page/n<leaf>.jpg (the viewer's
+    numbers skip leaves some items hide) and not <ident>_<leaf>.jp2 (some items number their scans from 0001)."""
+    out = os.path.join(cache_dir, f"{ident}_L{leaf}.jpg")
+    if os.path.exists(out):
+        return out
+    files = leaf_files(ident, cache_dir)
+    if n_leaves is not None and len(files) != n_leaves:
+        raise OSError(f"{ident}: {len(files)} scan files but {n_leaves} OCR pages")
+    folder, name = files[leaf]
+    return save(f"https://archive.org/download/{ident}/{folder}.zip/{folder}%2F{name}&ext=jpg&reduce=0", out)
 
 
 def cut(img_path, box, out, max_side=1800):
