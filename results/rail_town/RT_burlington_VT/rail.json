@@ -1,0 +1,61 @@
+{
+ "schema": "rail_town/v1",
+ "task_id": "RT_burlington_VT",
+ "type": "rail_town",
+ "town_key": "burlington_VT",
+ "gnis_id": "1456663",
+ "town": "Burlington",
+ "state": "Vermont",
+ "none_found": false,
+ "notes": "Images 1 and 6 give only the company's 1849 opening date alongside the Windsor-Burlington line of road, which is ambiguous as to when Burlington was reached. Image 4 says the Rutland and Burlington was extended to Lake Champlain in 1850; it does not name Burlington and does not state the route, so reaches_town is false. Images 3 and 5 (Rutland Railroad, opened 1849) and image 8 give no route or no date for Burlington and are omitted.",
+ "rows": [
+  {
+   "image": 1,
+   "road": "Vermont Central Railroad",
+   "from": "Windsor, Vt.",
+   "to": "Burlington, Vt.",
+   "town_named": true,
+   "reaches_town": true,
+   "event": "opened",
+   "date": "1849",
+   "quote": "(Opened for business, 1849.) Line of Road.—Windsor, Vt., to Burlington, Vt.",
+   "edition": "Poor's Manual of the Railroads, 1873 edition",
+   "ia_identifier": "poorsmanualofrai00unse",
+   "page_leaf": 251,
+   "page_url": "https://archive.org/details/poorsmanualofrai00unse/page/n251",
+   "quote_ocr": 1.0
+  },
+  {
+   "image": 6,
+   "road": "Central Vermont Railroad (reorganization of the Vermont Central R. R. Co.)",
+   "from": "Windsor, Vt.",
+   "to": "Burlington, Vt.",
+   "town_named": true,
+   "reaches_town": true,
+   "event": "opened",
+   "date": "1849",
+   "quote": "(Reorganization of the Vermont Central R. R. Co.; opened for business 1849.) Line of Road.—Windsor, Vt., to Burlington, Vt",
+   "edition": "Poor's Manual of the Railroads, 1874 edition",
+   "ia_identifier": "poorsmanu1874a1875newyuoft",
+   "page_leaf": 822,
+   "page_url": "https://archive.org/details/poorsmanu1874a1875newyuoft/page/n822",
+   "quote_ocr": 0.92
+  },
+  {
+   "image": 4,
+   "road": "Rutland and Burlington",
+   "from": "",
+   "to": "Lake Champlain",
+   "town_named": false,
+   "reaches_town": false,
+   "event": "extended",
+   "date": "1850",
+   "quote": "The latter road was extended to Lake Champlain in 1850.",
+   "edition": "Poor's History of the Railroads and Canals (1860)",
+   "ia_identifier": "historyrailroad00poorgoog",
+   "page_leaf": 73,
+   "page_url": "https://archive.org/details/historyrailroad00poorgoog/page/n73",
+   "quote_ocr": 1.0
+  }
+ ]
+}
