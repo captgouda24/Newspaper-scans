@@ -1,0 +1,71 @@
+{
+ "issue": "ML_sn84026784_18370216e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": false,
+   "note": "issue lookup on loc.gov failed, so the page image could not be identified; wait a few minutes and fetch again (do not guess the image address)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": false,
+   "note": "issue lookup on loc.gov failed, so the page image could not be identified; wait a few minutes and fetch again (do not guess the image address)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": false,
+   "note": "issue lookup on loc.gov failed, so the page image could not be identified; wait a few minutes and fetch again (do not guess the image address)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7741,
+   "ocr_real_words": 0.75,
+   "ocr_clean": 0.907,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.695,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84026784_18370216_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.702,
+    0.354,
+    0.847,
+    0.521
+   ],
+   "ocr_hint": "Produce and other co in modi-,\ntics, to bef.irwatded to Baltimore or George Georgetown. -\ntown. Georgetown.\nCash to be p.tid for transportation, on the\ndelivery",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [
+  1,
+  2,
+  3
+ ],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00596,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
