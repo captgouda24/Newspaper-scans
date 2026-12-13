@@ -1,0 +1,189 @@
+{
+ "issue": "ML_adv30506_19190207e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4446,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.934,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://oaklandne.advantage-preservation.com/viewer/GetPdfFile?35634167"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1983,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.071,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://oaklandne.advantage-preservation.com/viewer/GetPdfFile?35634168"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 410,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.146,
+   "ocr_q": 0.347,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://oaklandne.advantage-preservation.com/viewer/GetPdfFile?35634169"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1320,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.872,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://oaklandne.advantage-preservation.com/viewer/GetPdfFile?35634170"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 2322,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://oaklandne.advantage-preservation.com/viewer/GetPdfFile?35634171"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2054,
+   "ocr_real_words": 0.849,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.837,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://oaklandne.advantage-preservation.com/viewer/GetPdfFile?35634172"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2249,
+   "ocr_real_words": 0.837,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.084,
+   "ocr_q": 0.805,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://oaklandne.advantage-preservation.com/viewer/GetPdfFile?35634173"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2636,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://oaklandne.advantage-preservation.com/viewer/GetPdfFile?35634174"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv30506_19190207_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.006,
+    0,
+    0.327,
+    0.102
+   ],
+   "ocr_hint": "\"Wheat, peV bushel $ 2.00 sends regards to all his friends.\nefern, per bushel 1.30\nOats, per bushel 51\nHogs, per cwt 16.26 OAKLAND MARKETS.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "oaklandne.advantage-preservation.com",
+  "title_id": "adv30506",
+  "source_title_id": "30506",
+  "source_title": "Oakland Independent and Republican",
+  "town": "Oakland",
+  "state": "Nebraska",
+  "source_issue": "Padv_oaklandne_30506_191902_19190207",
+  "source_shard": "20261212-185607_00169",
+  "pages": [
+   5
+  ],
+  "page_urls": {
+   "5": "https://oaklandne.advantage-preservation.com/viewer/GetPdfFile?35634171"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   5
+  ],
+  "failed": [],
+  "local_pages": [
+   5
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00171,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

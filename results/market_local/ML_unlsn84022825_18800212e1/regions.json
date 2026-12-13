@@ -1,0 +1,107 @@
+{
+ "issue": "ML_unlsn84022825_18800212e1",
+ "pages": [
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5631,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.901,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2Fsn84022825%2F00000000010%2F1880021201%2F0063.jp2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8614,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2Fsn84022825%2F00000000010%2F1880021201%2F0064.jp2"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "unlsn84022825_18800212_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.712,
+    0.146,
+    0.839,
+    0.268
+   ],
+   "ocr_hint": "Wheat Ci 1 r\nCorn iOSi'H 4i;i\nOat 51 Vi\nRy. 75\nBarley G5 81\nPol k 11 40 (411 42'i\nLard .... .. 7 B K7 12'-i\nBulk Meats.. 6 3-\nButter 28 31 CHJCAGD MARKETS.\nL'll",
+   "distant_hint": false
+  },
+  {
+   "page_id": "unlsn84022825_18800212_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.735,
+    0.008,
+    0.819,
+    0.093
+   ],
+   "ocr_hint": "THE MARKETS.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "unl",
+  "host": "nebnewspapers.unl.edu",
+  "title_id": "unlsn84022825",
+  "source_title_id": "sn84022825",
+  "source_title": "Nebraska herald",
+  "town": "Plattsmouth",
+  "state": "Nebraska",
+  "source_issue": "ML_sn84022825_18800212e1",
+  "source_shard": "s20261212-085142_00011",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2Fsn84022825%2F00000000010%2F1880021201%2F0064.jp2/full/pct:75/0/default.jpg"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00269,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

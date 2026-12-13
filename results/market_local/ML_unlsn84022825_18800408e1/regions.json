@@ -1,0 +1,107 @@
+{
+ "issue": "ML_unlsn84022825_18800408e1",
+ "pages": [
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7140,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.917,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2Fsn84022825%2F00000000010%2F1880040801%2F0095.jp2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7639,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.908,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2Fsn84022825%2F00000000010%2F1880040801%2F0096.jp2"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "unlsn84022825_18800408_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.15,
+    0.668,
+    0.277,
+    0.839
+   ],
+   "ocr_hint": "Country produce taken in exchange.\n32tf Great Red Store.\nWe have neglected to mention be before -\nfore before that Wm. L. Wells had sold his\nhouse and lot, on t",
+   "distant_hint": false
+  },
+  {
+   "page_id": "unlsn84022825_18800408_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.489,
+    0.001,
+    0.728,
+    0.217
+   ],
+   "ocr_hint": "Wheat S O 1 39\nRye 94\nCorn 55\nOats 40 48\nFlour ami\nWheat. 1 13\nCoru 31\nOats .27 Estray Notice.\nRye 69\nBarley 57 Taken tip by the subscriber, on bis enclosed\nHop",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "unl",
+  "host": "nebnewspapers.unl.edu",
+  "title_id": "unlsn84022825",
+  "source_title_id": "sn84022825",
+  "source_title": "Nebraska herald",
+  "town": "Plattsmouth",
+  "state": "Nebraska",
+  "source_issue": "ML_sn84022825_18800408e1",
+  "source_shard": "s20261212-085142_00011",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2Fsn84022825%2F00000000010%2F1880040801%2F0096.jp2/full/pct:75/0/default.jpg"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00164,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
