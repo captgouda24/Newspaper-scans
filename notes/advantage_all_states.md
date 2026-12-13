@@ -167,8 +167,9 @@ past the owner's 2026-12-12 limit of 1 request/s to this server; 3 clients at 3 
      `titles_all.tsv` from the home pages only, `meta` = `home`): ~1.5 h of requests;
    - facets before 1870 for Iowa-run titles (`extra_titles`; 86 Iowa titles start before 1870);
    - 12,764 candidate names not probed (1,743 counties, 11,021 places, all states but Iowa): ~11 h at 3 s.
-   Resume: `python3 -I scripts/portal/adv_inventory.py run --out <the run folder> --hours H --iowa-runs <iowa run>`,
-   then `build` and `adv_scrape.py sample`.
+   The run folders were scratch and are gone; to go on: `adv_inventory.py iowa-run` (the Iowa branch's files as a
+   run), `candidates --out DIR --skip-probe <iowa run>/probe.tsv`, `run --out DIR --hours H --iowa-runs <iowa run>`
+   (re-probes this run's 321 names first, ~16 min), then `build --runs <iowa run> DIR` and `adv_scrape.py sample`.
 2. 47 titles (44 in Iowa) have `scan_<dates>_<n>` page files with no town or date: excluded from the sample until
    they are dated another way.
 3. Volunteers need a Hugging Face write token to upload shards; without one `work` stops before claiming.
