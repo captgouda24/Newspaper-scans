@@ -13,7 +13,7 @@
 Coordinates: bbox = x0,y0,x1,y1 as fractions of the page (the scans are 5400 x 6600 px at 300 ppi).
   nice -n 19 python3 scripts/portal/ord_quiz_build.py cache|issues|locate|crops --work DIR
 """
-import argparse, calendar, collections, csv, datetime as dt, gzip, html, io, json, os, re, shutil, subprocess, sys, \
+import argparse, time, calendar, collections, csv, datetime as dt, gzip, html, io, json, os, re, shutil, subprocess, sys, \
     tarfile
 from pathlib import Path
 
@@ -103,7 +103,8 @@ MONTHS = "JANUARY FEBRUARY MARCH APRIL MAY JUNE JULY AUGUST SEPTEMBER OCTOBER NO
 MON_RE = r"(JAN|FEB|MAR|APR|MAY|JUN|JUL|AUG|SEP|OCT|NOV|DEC)[A-Z]{0,7}"
 DATE_RE = re.compile(MON_RE + r"\.?[\s.,]{0,3}(\d{1,2}|[\dIlOo]{1,2})[\s.,]{1,4}(1[89][\dOoIl]{2})", re.I)
 WDAY_RE = re.compile(r"(MON|TUES|WEDNES|THURS|FRI|SATUR|SUN)[A-Z]{0,2}DAY", re.I)
-MASTHEAD = re.compile(r"[EK]s[a-z]{0,3}bl[a-z]{0,3}shed\s+(A[a-z]{1,4}\.?\s*\d,?\s*)?[1i]8[8S]", re.I)
+MASTHEAD = re.compile(r"[EK]s[a-z]{0,3}bl[a-z]{0,3}shed\s+(A\w{1,4}\W{0,4}\d{1,2}\W{0,3})?[1il]8[8S]|"
+                      r"\bOrd,?\s+Valley\W{0,3}\s*Cou", re.I)
 TITLE = re.compile(r"[O0Q]RD\s*QU[I1l]Z", re.I)
 VOLNO = re.compile(r"\bVOL(?:UME)?\.?\s*([\dIVXLl]{1,6})\b[\s.,]{0,4}N[Oo0][.,]?\s*(\d{1,3})\b", re.I)
 SECTION = re.compile(r"SECTION\s+(ONE|TWO|THREE)", re.I)
@@ -176,7 +177,8 @@ def page_signals(d, year):
     big = max((l[3] - l[1] for l in top), default=0)
     # the title in display type (masthead) vs. the small running head "THE ORD QUIZ, FRIDAY, ..." of inside pages
     bigtitle = any(TITLE.search(l[6]) and (l[3] - l[1]) > 0.025 * H for l in top)
-    dateline = bool(re.search(r"\bORD,?\s*N\s?E\s?B\s?R\s?A\s?S\s?K\s?A[,;.]?\s*[\"'“]?\w{0,3}(DAY|IDAY|RIDAY|URSDAY)", ttxt, re.I))
+    dateline = bool(re.search(r"\b(ORD|COUNTY|C[o0]unty),?\s*.?\s*N\s?E\s?B\s?R\s?A\s?S\s?K\s?A[,;.]?\s*\W{0,2}\w{0,3}"
+                              r"(DAY|IDAY|RIDAY|URSDAY)", ttxt, re.I))
     s = dict(masthead=bool(MASTHEAD.search(ttxt)) or bigtitle, dateline=dateline, volno="", section="", dates=[],
              big=big, top=ttxt[:300])
     m = VOLNO.search(ttxt)
@@ -213,7 +215,9 @@ def split_file(rec, pages):
     year, month, stem = int(rec["year"]), rec["month"], Path(rec["hf_path"]).stem
     n = int(rec["pages"])
     exp = pub_dates(year, month)
-    expset = set(exp)
+    # a monthly file may also hold the first issue of the next month (1920_11 ends with the Dec. 2 issue) or the last of
+    # the previous one: running-head dates up to 6 days outside the month are accepted
+    expset = set(exp) | ({exp[0] - dt.timedelta(days=7), exp[-1] + dt.timedelta(days=7)} if exp else set())
     sig = {}
     for k in range(1, n + 1):
         d = pages.get(k)
@@ -224,7 +228,7 @@ def split_file(rec, pages):
         best = None
         for dd, hasw in s["dates"]:
             sd, exact = snap(dd, year)
-            if sd not in expset:
+            if sd not in expset or (sd not in exp and not exact):      # outside the month: exact dates only
                 continue
             q = 2 if exact else 1
             if best is None or q > best[1]:
@@ -235,6 +239,8 @@ def split_file(rec, pages):
     nominal = n / max(1, len(exp))
     typical = 8 if year <= 1912 else (12 if year == 1919 else 16)
     per = max(4, min(typical, round(nominal))) if nominal >= 4 else max(1, round(nominal))
+    if month == "year":          # whole-year files may be partial (1895): the usual issue length, not pages / 52
+        per, nominal = typical, typical
     # walk the pages
     starts, cur_start, cur_date, last_dated = [1], 1, None, None
     for k in range(1, n + 1):
@@ -287,7 +293,8 @@ def split_file(rec, pages):
     i = 0
     while i + 1 < len(res):
         x, y = res[i], res[i + 1]
-        if x["date"] and x["date"] == y["date"] and x["first_page"] in front and y["first_page"] in front:
+        if x["date"] and x["date"] == y["date"] and x["first_page"] in front and y["first_page"] in front \
+                and year < 1913:        # 1919-21: two sections, each with its own masthead -> merged below
             weak = x if x["votes"][x["date"]] < y["votes"][y["date"]] else y
             weak["ev"].append(f"date {weak['date']} also read for the next/previous issue: dropped")
             weak["date"], weak["conf"] = None, None
@@ -321,10 +328,11 @@ def split_file(rec, pages):
         free = [d for d in exp if d not in used and (dlo is None or d > dlo) and (dhi is None or d < dhi)]
         if dlo and dhi and dhi < dlo:
             free = []
-        if len(free) == len(gap) and (dlo or dhi):
+        if len(free) == len(gap) and (dlo or dhi or all(res[i]["first_page"] in front for i in gap)):
             for i, d in zip(gap, free):
                 res[i]["date"], res[i]["conf"] = d, "medium"
-                res[i]["ev"].append("between dated issues, count matches")
+                res[i]["ev"].append("between dated issues, count matches" if (dlo or dhi) else
+                                    "every issue starts at a front page and the count matches the month's dates")
         else:
             pick = (free[:len(gap)] if (dlo is not None or dhi is None) else free[-len(gap):])
             if len(pick) < len(gap) and (dlo or dhi):      # out-of-order pages: weekly steps from the nearer anchor
@@ -337,6 +345,19 @@ def split_file(rec, pages):
                 res[i]["date"], res[i]["conf"] = d, ("low" if d else "none")
                 res[i]["ev"].append(f"calendar order ({len(gap)} issues for {len(free)} free dates)")
         used |= {res[i]["date"] for i in gap if res[i]["date"]}
+    # undated leftovers (no free publication date) that are short or do not start at a front page: pages of the
+    # previous issue (a false front, a second section, a stray page), merged into it
+    out = []
+    for o in res:
+        if o["conf"] == "none" and out and (o["first_page"] not in front
+                                            or o["last_page"] - o["first_page"] + 1 < 0.6 * per
+                                            or year >= 1913 and o["last_page"] - out[-1]["first_page"] + 1 <= 20):
+            q = out[-1]
+            q["last_page"] = o["last_page"]
+            q["ev"].append(f"p{o['first_page']}-{o['last_page']} undated, merged")
+            continue
+        out.append(o)
+    res = out
     rows = []
     for o in res:
         e = list(o["ev"]) + (["split evenly from a long undated run"] if o["split"] else [])
@@ -375,7 +396,7 @@ COMS = (r"wheat|whea|corn|c[o0]rn|popcorn|pop\s*corn|oats|[o0]ats|rye|barley|hog
         r"cockerels|turkeys|ducks|geese|beans|onions|apples|lard|hides|shorts|bran")
 COM_RE = re.compile(r"^\W{0,3}(" + COMS + r")\b", re.I)
 NUM_RE = re.compile(r"\d")
-DIST = re.compile(r"chicago|kansas\s+city|[o0]maha|st\.?\s+l[o0]uis|new\s+y[o0]rk|minneap|duluth|liverp[o0]ol|"
+DIST = re.compile(r"\bsept\b|\bdec\.|cash\s+quotations|closing\s+prices|chicago|kansas\s+city|[o0]maha|st\.?\s+l[o0]uis|new\s+y[o0]rk|minneap|duluth|liverp[o0]ol|"
                   r"receipts|s[o0]uth\s+[o0]maha|sioux\s+city|denver|live\s*stock\s+market|board\s+of\s+trade", re.I)
 
 
@@ -475,7 +496,9 @@ def cmd_locate(a):
                 c = dict(c, page=p, W=d["W"], H=d["H"])
                 if best is None or c["score"] > best["score"]:
                     best = c
-        if best and (best["strong"] or (best["header_text"] and best["ncom"] >= 3) or best["ncom"] >= 5):
+        merged = best and len(best["header_text"]) > 34      # a header read inside a line merged across columns
+        if best and ((best["strong"] and (best["ncom"] >= 1 or not merged)) or (best["header_text"] and best["ncom"] >= 3)
+                     or best["ncom"] >= 5 and int(o["file"][:4]) >= 1897):   # no local list before late 1897
             W, H = best["W"], best["H"]
             b = best["bbox"]
             out.append(dict(issue_date=o["issue_date"], file=o["file"], page=best["page"],
@@ -516,15 +539,16 @@ def render_crop(pdf, page, box, out_png, dpi=300):
 
 
 def cmd_crops(a):
+    """render every located column (300 dpi, grey PNG) into WORK/crops/ord_quiz/market_crops/ (local scratch), then
+    upload the folder to the PRIVATE dataset in one commit (HF allows 128 commits/hour per repo). Crops whose file is
+    no longer in the manifest are deleted from HF in the same commit."""
     import hashlib
     from huggingface_hub import HfApi, hf_hub_download
     api = HfApi()
-    work = Path(a.work); cd = work / "crops"; cd.mkdir(parents=True, exist_ok=True)
+    work = Path(a.work); cd = work / "crops"; sub = cd / "ord_quiz/market_crops"; sub.mkdir(parents=True, exist_ok=True)
     locs = list(csv.DictReader(open(OUT / "market_locs.csv")))
     hf = {Path(r["hf_path"]).stem: r["hf_path"] for r in file_rows()}
-    man_p = OUT / "market_crops.csv"
-    have = {r["crop_path"]: r for r in csv.DictReader(open(man_p))} if man_p.exists() else {}
-    remote = {f for f in api.list_repo_files(REPO, repo_type="dataset") if f.startswith("ord_quiz/market_crops/")}
+    names = collections.Counter(f"{r['issue_date']}_p{int(r['page'])}" for r in locs if r["issue_date"])
     byf = collections.defaultdict(list)
     for r in locs:
         byf[r["file"]].append(r)
@@ -532,36 +556,53 @@ def cmd_crops(a):
     for stem in sorted(byf):
         todo = []
         for r in byf[stem]:
-            name = f"{r['issue_date'] or stem + '_undated'}_p{int(r['page'])}.png"
-            path = f"ord_quiz/market_crops/{name}"
-            box = crop_box(r["bbox"])
-            if path in remote and path in have:
-                rows.append(have[path]); continue
-            todo.append((r, path, box))
-        if not todo:
-            continue
-        pdf = Path(hf_hub_download(REPO, hf[stem], repo_type="dataset", local_dir=str(work / "dl")))
-        up = work / "up"; shutil.rmtree(up, ignore_errors=True); (up / "ord_quiz/market_crops").mkdir(parents=True)
+            key = f"{r['issue_date']}_p{int(r['page'])}"
+            name = (key if r["issue_date"] and names[key] == 1 else
+                    f"{r['issue_date'] or 'undated'}_{stem}_p{int(r['page'])}") + ".png"
+            todo.append((r, f"ord_quiz/market_crops/{name}", crop_box(r["bbox"])))
+        pdf = None
         for r, path, box in todo:
-            png = up / path
-            w, h = render_crop(pdf, int(r["page"]), box, png)
+            png = cd / path
+            if not png.exists():
+                if pdf is None:
+                    pdf = Path(hf_hub_download(REPO, hf[stem], repo_type="dataset", local_dir=str(work / "dl")))
+                render_crop(pdf, int(r["page"]), box, png)
+            from PIL import Image
+            w, h = Image.open(png).size
             b = png.read_bytes()
             rows.append(dict(issue_date=r["issue_date"], file=stem, page=r["page"], loc_bbox=r["bbox"],
                              crop_bbox=" ".join(f"{v:.4f}" for v in box), width_px=w, height_px=h, dpi=300,
                              bytes=len(b), sha256=hashlib.sha256(b).hexdigest(), crop_path=path,
-                             date_confidence=r.get("date_confidence", "")))
-        api.upload_folder(folder_path=str(up), repo_id=REPO, repo_type="dataset",
-                          commit_message=f"ord_quiz market crops {stem}")
-        shutil.rmtree(up, ignore_errors=True)
-        pdf.unlink()
-        print(f"{stem}: {len(todo)} crops", flush=True)
-    rows.sort(key=lambda r: (r["issue_date"], r["file"], int(r["page"])))
-    with open(man_p, "w", newline="") as fh:
+                             header_text=r["header_text"], date_confidence=r.get("date_confidence", "")))
+        if pdf is not None:
+            pdf.unlink()
+            print(f"{stem}: {len(todo)} crops", flush=True)
+    keep = {r["crop_path"] for r in rows}
+    for f in sub.iterdir():
+        if f"ord_quiz/market_crops/{f.name}" not in keep:
+            f.unlink()
+    rows.sort(key=lambda r: (r["issue_date"] or "9999", r["file"], int(r["page"])))
+    with open(OUT / "market_crops.csv", "w", newline="") as fh:
         w = csv.DictWriter(fh, ["issue_date", "file", "page", "loc_bbox", "crop_bbox", "width_px", "height_px", "dpi",
-                                "bytes", "sha256", "crop_path", "date_confidence"])
+                                "bytes", "sha256", "crop_path", "header_text", "date_confidence"])
         w.writeheader(); w.writerows(rows)
     shutil.rmtree(work / "dl", ignore_errors=True)
-    print(f"{len(rows)} crops in the manifest")
+    if not a.no_upload:
+        remote = {f for f in api.list_repo_files(REPO, repo_type="dataset") if f.startswith("ord_quiz/market_crops/")}
+        stale = sorted(remote - keep)
+        for k in range(8):
+            try:
+                api.upload_folder(folder_path=str(cd), repo_id=REPO, repo_type="dataset",
+                                  allow_patterns=["ord_quiz/market_crops/*.png"], delete_patterns=None,
+                                  commit_message=f"ord_quiz market crops ({len(rows)})")
+                if stale:
+                    from huggingface_hub import CommitOperationDelete
+                    api.create_commit(REPO, repo_type="dataset", operations=[CommitOperationDelete(p) for p in stale],
+                                      commit_message="ord_quiz market crops: remove stale")
+                break
+            except Exception as e:
+                print(f"upload retry {k}: {str(e)[:200]}", flush=True); time.sleep(min(600, 30 * 2 ** k))
+    print(f"{len(rows)} crops in the manifest; {sum(r['bytes'] for r in rows) / 1e6:.1f} MB")
 
 
 def cmd_view(a):
@@ -585,6 +626,7 @@ def main():
     ap.add_argument("cmd", choices=["cache", "issues", "locate", "crops", "view"])
     ap.add_argument("--work", required=True)
     ap.add_argument("--issue", nargs="*")
+    ap.add_argument("--no-upload", action="store_true")
     ap.add_argument("--file"); ap.add_argument("--page"); ap.add_argument("--bbox"); ap.add_argument("--dpi", type=int, default=150)
     a = ap.parse_args()
     dict(cache=cmd_cache, issues=cmd_issues, locate=cmd_locate, crops=cmd_crops, view=cmd_view)[a.cmd](a)
