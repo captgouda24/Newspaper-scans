@@ -1,0 +1,51 @@
+# Ord Quiz (Ord, NE) OCR on GitHub's runners: tesseract on every page of the 123 PDFs in the PRIVATE Hugging Face
+# dataset captgouda24/newspaper-scans-data (ord_quiz/), hOCR + text per page written back to the same PRIVATE dataset
+# under ord_quiz/ocr/. Page images exist only inside the runner and are never uploaded or committed (the library states
+# no reuse terms). Code: scripts/portal/ord_quiz_ocr.py on branch claude/ord-quiz; see notes/ord_quiz.md.
+# Start or resume: push a commit to claude/ord-quiz that changes .github/ord_ocr_trigger (chunks already on HF are
+# skipped). Needs the repository secret HF_TOKEN (read/write to newspaper-scans-data).
+name: ord_quiz_ocr
+
+on:
+  push:
+    branches: [claude/ord-quiz]
+    paths: [.github/ord_ocr_trigger]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ord-quiz-ocr
+  cancel-in-progress: false
+
+jobs:
+  ocr:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    env:
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+      HF_HUB_DISABLE_PROGRESS_BARS: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: claude/ord-quiz
+          fetch-depth: 1
+          sparse-checkout: |
+            scripts/portal/ord_quiz_ocr.py
+            data/sources/ord_quiz_files.csv
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          if [ -z "$HF_TOKEN" ]; then echo "::error::HF_TOKEN secret missing"; exit 1; fi
+          pip install -q huggingface_hub
+          sudo apt-get update -q > /dev/null
+          sudo apt-get install -y -q tesseract-ocr tesseract-ocr-eng poppler-utils > /dev/null
+          tesseract --version | head -1; nproc
+      - name: ocr
+        run: python3 -I scripts/portal/ord_quiz_ocr.py --shard ${{ matrix.shard }} --nshards 20 --workers $(nproc) --hours 5.0
