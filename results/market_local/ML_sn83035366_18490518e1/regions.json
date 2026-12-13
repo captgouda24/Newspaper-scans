@@ -1,0 +1,114 @@
+{
+ "issue": "ML_sn83035366_18490518e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7449,
+   "ocr_real_words": 0.794,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.786,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7990,
+   "ocr_real_words": 0.798,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.791,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 6503,
+   "ocr_real_words": 0.822,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.808,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7843,
+   "ocr_real_words": 0.777,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.766,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035366_18490518_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.237,
+    0.58,
+    0.303,
+    0.665
+   ],
+   "ocr_hint": "The Markets.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83035366_18490518_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.63,
+    0.115,
+    0.797,
+    0.284
+   ],
+   "ocr_hint": ", tarrolltt)! Markets.\nCufcRKCTES WEETLT FOR THE FrER PrES\nvl'-:a per bush, 33 62 Efurs, per doZc-o, ,C\nCorn, Flour, per cwt.\nSjJJ1 \" 75 25 Butler, do. 10 5\nIjJ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0034,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
