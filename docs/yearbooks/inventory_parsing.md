@@ -260,3 +260,41 @@ inventory (dedupe on IA identifier = our `id`).
   2 unknown); 154,091 pages. Graduation years 1910–1945: 278 items, of which 222 are high-school
   yearbooks (20,814 pages). All are in Newark except Bloomfield Tech (34), Irvington Tech (5) and
   Rutgers New Brunswick (3); 10 rows have no town in the metadata.
+
+## Portal to Texas History — `raw/texas_portal.csv`
+
+Script: `scripts/yearbooks/inventory/texas_portal_inventory.py` (`harvest`, `build`; cache
+`/home/user/yb_cache/texas_portal/`).
+
+**Access (tested 2026-12-13).** The Portal's search and browse pages (`/search/?…fq=dc_type:text_yearbook`,
+`/explore/…`) redirect to `/dam/`, an ALTCHA proof-of-work bot challenge; not used, not circumvented. The OAI-PMH
+endpoint `https://texashistory.unt.edu/oai/` is open, but its sets are only `partner:*`, `collection:*` and
+`access_rights:*` (no set by resource type), so the script harvests the whole repository with
+`ListRecords&metadataPrefix=oai_dc` (1000 records/page, 1.2 s between requests, gzipped raw pages + resumption-token
+state cached, resumable): 2,465 pages, 2,464,384 records, ~2 h 50 min. Kept: records with `<dc:type>Yearbook</dc:type>`
+(UNTL resourceType `text_yearbook`): **1,718**. Partner and collection come from the header setSpecs, named by
+`ListSets`. A scan of the cache for "yearbook" in title/subject of other types found 839 photographs (mostly of
+yearbook pages or class photos), ~60 texts/books (club/church/association year books, WASP and Avenger Field books,
+West Texas Historical Association Year Book, one "[Norman High School Yearbook, 1936]"); these are not in the CSV.
+
+**Fields.**
+- town/county/state: `dc:coverage` "United States - Texas - X County - Town" (`state_source=coverage`); town 85.1%,
+  county 89.2% (some coverage names a county only); fallback town from "(Town, Tex.)" in the creator (1 row); county
+  from GNIS when coverage lacks it. One row is California coverage (`non_texas_coverage`).
+- school: first `dc:creator`/`dc:publisher` that looks like an institution (school/college/academy/ISD/…); else
+  "Yearbook of X" in the title; else the first creator (`school_from_creator_first`, 40) .
+- year: graduation year = end of the `dc:coverage` date range ("2009/2010" → 2010; 1,599 rows), else a single coverage
+  year (88), `dc:date` (19), none 12. The Portal's titles ("…, Yearbook of X High School, 1936") agree.
+- page_count: "155 p." in `dc:format`/description; 72.5% present (1,246 rows, 245,900 pages, mean 197). Non-college:
+  520 of 722 rows have it, 94,863 pages; for the rest use the mean of the same level/decade (or the IIIF manifest
+  `…/ark:/67531/<id>/manifest/`, one request per book, not fetched).
+- contributor: partner name (51 partners); collection: collection names.
+- level: as DigitalNC (college keyword in the school name, incl. institute/normal; junior high/junior school/middle
+  school; "high school"/"High schools" subject; elementary). Counts: college 996, high_school 655, unknown 48,
+  junior_high 19. `doc_type`: yearbook 1,673; military_training_yearbook 39 (WWII army air fields, Avenger Field
+  WASP classes, flying schools); organization_yearbook 6 (clubs, missionary society, fire department).
+- Non-college rows by decade: 1900s 4, 1910s 21, 1920s 45, 1930s 28, 1940s 85, 1950s 112, 1960s 116, 1970s 74,
+  1980s 75, 1990s 65, 2000s 48, 2010s+ 37, no year 12. Non-college `doc_type=yearbook` 1910–1945: 115 (113 high
+  school), 67 with page counts (7,900 pages, mean 118). The Portal's yearbooks are mainly college runs (Abilene
+  Christian, Hardin-Simmons, McMurry, Austin College, Daniel Baker) and a few public-library high-school runs
+  (Denton, Port Arthur, Mineral Wells, Baytown, Abilene).
