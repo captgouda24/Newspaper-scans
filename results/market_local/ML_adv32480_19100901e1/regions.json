@@ -1,0 +1,127 @@
+{
+ "issue": "ML_adv32480_19100901e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2079,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.905,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54102178"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3243,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54102179"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3288,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54102180"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2127,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.933,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54102181"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv32480_19100901_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.076,
+    0.13,
+    0.233,
+    0.217
+   ],
+   "ocr_hint": "Markets Friday.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "polkcountyne.advantage-preservation.com",
+  "title_id": "adv32480",
+  "source_title_id": "32480",
+  "source_title": "Polk Progress",
+  "town": "Polk",
+  "state": "Nebraska",
+  "source_issue": "Padv_polkcountyne_32480_191009_19100901",
+  "source_shard": "20261212-104710_00147",
+  "pages": [
+   3,
+   4
+  ],
+  "page_urls": {
+   "3": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54102180",
+   "4": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54102181"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00177,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   4,
+   5,
+   7,
+   12
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
