@@ -1,0 +1,107 @@
+{
+ "issue": "ML_sn82015737_18630915e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6082,
+   "ocr_real_words": 0.702,
+   "ocr_clean": 0.886,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.635,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_gastly_ver01:data:sn82015737:00279529157:1863091501:0023"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6718,
+   "ocr_real_words": 0.705,
+   "ocr_clean": 0.906,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.652,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_gastly_ver01:data:sn82015737:00279529157:1863091501:0024"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7277,
+   "ocr_real_words": 0.646,
+   "ocr_clean": 0.862,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.569,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_gastly_ver01:data:sn82015737:00279529157:1863091501:0025"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9004,
+   "ocr_real_words": 0.726,
+   "ocr_clean": 0.914,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.678,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_gastly_ver01:data:sn82015737:00279529157:1863091501:0026"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82015737_18630915_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.539,
+    0.232,
+    0.793,
+    0.391
+   ],
+   "ocr_hint": "Tbe market is somewhat excited and pricei an\nsteady.\nFLOUR\u2014Wbolefale, t4.40@4 80 retail, $4 80\n@6 2u. Shipments 28l bbls.\nWHEAT -8^s0g. Receipt',2/48 bbsb.\nBARL",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00346,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
