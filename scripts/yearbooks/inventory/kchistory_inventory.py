@@ -70,7 +70,7 @@ SCHOOLS = {
     "independence high school": ("Independence", "Jackson", "MO", "high_school", ""),
     "j. c. harmon high school": ("Kansas City", "Wyandotte", "KS", "high_school", ""),
     "kansas city high school": ("Kansas City", "Wyandotte", "KS", "high_school",
-                                "assumed Kansas City, KS (predecessor of Wyandotte HS); check"),
+                                "Kansas City, KS (Local Subject: Kansas City, Kansas Public Schools)"),
     "lawrence high school": ("Lawrence", "Douglas", "KS", "high_school", ""),
     "lee's summit high school": ("Lee's Summit", "Jackson", "MO", "high_school", ""),
     "liberty high school": ("Liberty", "Clay", "MO", "high_school", ""),
@@ -265,7 +265,8 @@ def main():
     for u, did, meta, items, colls in recs:
         title = meta.get("Title") or ""
         school = "; ".join(as_list(meta.get("Local Subject")))
-        sch_key = school.split(";")[0].strip().lower()
+        keys = [k.strip().lower() for k in as_list(meta.get("Local Subject"))]
+        sch_key = next((k for k in keys if k in SCHOOLS), keys[0] if keys else "")
         town, county, state, level, snote = SCHOOLS.get(sch_key, ("", "", "", "unknown", "school not in lookup"))
         if not state:
             if re.search(r"kansas city, kansas|\bKS\b", title + school):
@@ -273,8 +274,11 @@ def main():
         year, ysrc = grad_year(meta, title)
         notes = [n for n in [snote] if n]
         imgs = [it for it in items if (it.get("fileTypeValue") or "") == "image"]
-        page_count = len(imgs) if imgs else len(items)
-        if len(items) != len(imgs):
+        page_count = len(imgs)
+        if not imgs and items and all((it.get("mimeType") or "") == "application/pdf" for it in items):
+            page_count = ""
+            notes.append("single PDF without page images; page count unknown")
+        elif len(items) != len(imgs):
             notes.append(f"viewer items {len(items)} (images {len(imgs)})")
         if meta.get("Identifier"):
             notes.append(f"identifier {meta['Identifier']}")
