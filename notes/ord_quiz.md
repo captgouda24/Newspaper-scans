@@ -306,3 +306,122 @@ Everything below keeps the page images private. Page images and crops live only 
 4. Copy `issue_date`, `file` and `page` from the manifest. If the crop shows the issue's date (1919–21 crops often show
    the running head), check it against `issue_date` and record any difference in `note`.
 5. Append the rows to `data/portal/ord_quiz/quotes_<batch>.csv` with the same header as `quotes_pilot.csv`.
+
+
+## Re-crops, date review and dataset integration (2026-12-13, third pass)
+
+### 6. Cut-off lists re-cropped (`market_crops_v2`)
+The 42 crops whose rows carried the note "cut off" were cut again from the page with a box extended (down, and
+sideways where needed) using the hOCR lines of `ord_quiz/ocr/`: 42 PNGs (7.7 MB) in the **private** dataset
+`captgouda24/newspaper-scans-data` under `ord_quiz/market_crops_v2/`, manifest
+`data/portal/ord_quiz/market_crops_v2.csv` (v1 path, page box, size, sha256). Every re-crop was looked at.
+- **7 crops changed: 10 rows fixed, 7 rows added.** 1900-06-08_p30 (now dated 1900-06-22): crop widened to the right,
+  all 8 prices read (they were `2?`, `3?`, `4 5?` ...). 1910-12-01_p3: Oats 28c and Rye 60c now clear, Barley 40c added.
+  Last Hogs lines added for 1920-01-29_p66, 1920-03-25_p43, 1920-09-09_p15 and 1921-03-03_p6 (two lines); 1909-07-22_p1
+  gains a partly visible Wheat 1 08 (legible 0). Changed and added rows say `recrop v2` in `note`; the original rows
+  are kept.
+- **30 crops: no change possible.** The list runs off the bottom edge of the page scan itself (the 300 ppi image ends
+  there), so nothing more can be read. Note `recrop v2 checked: ...` on their first row.
+- 5 crops (1900-07-20_p22, 1919-02-06_p15, 1919-05-08_p13, 1919-10-09_p25, 1921-01-20_p31) were complete already
+  (note `recrop v2: ... no change`).
+
+### 7. Date review (`quotes.csv`: `issue_date_final`, `date_fix_note`, `flag_same_as_prev`, `same_as_prev_crop`, `duplicate_scan_of`)
+`issue_date` is kept as it was; `issue_date_final` is the date to use, `date_fix_note` says why it differs. Dates were
+checked against front-page datelines, running heads and volume/number in the hOCR and in strips of the page tops.
+- **The publication weekday is not one rule.** The Quiz was a Friday paper in 1897-1900, but **1907 was a Thursday
+  paper** (datelines Jan 3, Feb 7 ... Dec 5, 1907), **semi-weekly (Tuesday and Friday) from April 5 to May 24, 1907**,
+  and weekly on Thursday again from May 30, 1907; Thursday in 1908-1921. issues_v2.csv snapped every 1907 issue to a
+  Friday; those dates are moved to the Thursday (rule applied to the remaining 1907 crops after spot checks of every
+  month).
+- **73 of 268 crops have a new date**, the 12 undated crops included (all 268 now dated). Besides the 1907 weekday
+  shift: 1900_06 and 1900_08 were shifted one week by issues_v2 (pages before the front page of the next issue);
+  1907_02/03, 1907_05 (semi-weekly), 1907_10/12, 1908_01 (one week off), 1909_03 (one week off), 1910_07 (07-14 ->
+  07-07, "06-30" -> 07-14), 1912_07 (one week off) and these flagged cases:
+  1897-11-19_p474 -> 1897-10-22 (re-scan); 1898-09-30_p8 -> 1898-09-23; 1907-02-15_p28 -> 1907-03-07;
+  1907-05-03_p40 -> 1907-05-24 (re-scan of the May 24 issue misfiled in 1907_04); 1910-06-30_p11 -> 1910-07-14;
+  1912-02-29_p5 -> 1912-03-07; 1919-04-10_p22 -> 1919-04-17; 1919-08-07_p15 -> 1919-08-14 and 1921-09-22_p51 ->
+  1921-09-29 (running heads); 1908-02-13_p16 -> 1908-02-20 (news of Feb 19 on the page).
+- **Re-scans:** 6 crops are second scans of a page already transcribed (`duplicate_scan_of`): 1897 p474 and p462,
+  1907_04 p47, p64, p102 (misfiled May 30 - July 11, 1907 pages) and 1909_07 p26. They stay in quotes.csv but are left
+  out of the dataset.
+- **`flag_same_as_prev` = 1 for 26 crops** whose list (commodity, grade, price) is identical to the previous issue's
+  (<= 21 days before), e.g. 1908-10-22 = 10-15, 1910-01-27 = 01-20 and five more 1910 pairs; kept, not dropped. The dataset's
+  own stale-reprint flag marks them too.
+- Unverified: 1912_01 (no dateline OCR) keeps the issues_v2 dates.
+
+### 8. In the dataset (`scripts/dataset/build.py`, source `ord_quiz`)
+The Quiz is its own source: `lccn` = `ordquiz` (no LCCN found in ca_titles.csv or the portal title lists), title
+"The Ord Quiz", town Ord, Valley County, NE (41.6033, -98.9262 from the GNIS gazetteer). Each crop is a report of issue
+`ML_ordquiz_<issue_date_final>e1`, rows go through the same `iter_rows` fields and `standardize` (price and unit
+parser), `price_side` and `price_repair` as every other source; `legible` = 0 rows are kept with the new flag
+`flag_legible_0`; prices gain a `source` column (ca, portal site, ord_quiz). Coverage gets one row per Ord issue
+(issues_v2 dates with the 1907 Thursday shift, plus the list dates). Tests: `scripts/tests/test_dataset.py`
+(`test_ord_quiz_*`).
+A restricted build (empty queue folder, so only the Quiz) ran end to end: 2,628 price rows in 262 issues (2,592 with
+product and price; 24 flag_legible_0; analysis_default 2,205), 612 coverage rows, papers row `ordquiz`. 1900's
+"$ 45" wheat (dollar sign on the first line only) is read as $45 by the parser and repaired to 0.45 by price_repair
+(`price_std_best`).
+
+### 9. Sanity check: Ord vs the dataset's Nebraska median
+Median `price_std_best` per year, `analysis_default` rows, Ord (restricted build) vs all Nebraska papers in the
+published dataset `market_local/dataset/latest` (2026-12-12). Ord, at the end of a branch line in the Loup valley, runs mostly 5-15%
+below the state median, which is what a remote railhead town should show; the few large gaps are thin cells (1898:
+4 lists, Sep-Oct; Nebraska butter 1919-20: 5-10 quotes).
+
+| product (unit) | year | Ord median | n | Nebraska median (dataset) | n | Ord / NE |
+|---|---|---|---|---|---|---|
+| butter (lb) | 1897 | 0.125 | 16 | 0.115 | 103 | 1.09 |
+| butter (lb) | 1898 | 0.150 | 4 | 0.120 | 139 | 1.25 |
+| butter (lb) | 1900 | 0.120 | 17 | 0.150 | 162 | 0.80 |
+| butter (lb) | 1907 | 0.170 | 44 | 0.190 | 90 | 0.89 |
+| butter (lb) | 1908 | 0.150 | 39 | 0.200 | 165 | 0.75 |
+| butter (lb) | 1909 | 0.200 | 30 | 0.220 | 354 | 0.91 |
+| butter (lb) | 1910 | 0.230 | 42 | 0.250 | 316 | 0.92 |
+| butter (lb) | 1912 | 0.250 | 29 | 0.230 | 450 | 1.09 |
+| butter (lb) | 1919 | 0.500 | 18 | 0.650 | 10 | 0.77 |
+| butter (lb) | 1920 | 0.500 | 11 | 0.250 | 5 | 2.00 |
+| butter (lb) | 1921 | 0.325 | 6 | 0.300 | 17 | 1.08 |
+| corn (bu) | 1897 | 0.150 | 16 | 0.150 | 270 | 1.00 |
+| corn (bu) | 1898 | 0.250 | 4 | 0.220 | 262 | 1.14 |
+| corn (bu) | 1900 | 0.350 | 17 | 0.340 | 334 | 1.03 |
+| corn (bu) | 1907 | 0.335 | 44 | 0.430 | 961 | 0.78 |
+| corn (bu) | 1908 | 0.570 | 37 | 0.620 | 1282 | 0.92 |
+| corn (bu) | 1909 | 0.510 | 22 | 0.580 | 1467 | 0.88 |
+| corn (bu) | 1910 | 0.450 | 41 | 0.520 | 1370 | 0.87 |
+| corn (bu) | 1912 | 0.640 | 29 | 0.630 | 972 | 1.02 |
+| corn (bu) | 1919 | 1.325 | 18 | 1.425 | 725 | 0.93 |
+| corn (bu) | 1920 | 1.170 | 11 | 1.400 | 519 | 0.84 |
+| corn (bu) | 1921 | 0.280 | 9 | 0.370 | 477 | 0.76 |
+| eggs (doz) | 1897 | 0.100 | 16 | 0.100 | 101 | 1.00 |
+| eggs (doz) | 1898 | 0.110 | 4 | 0.090 | 139 | 1.22 |
+| eggs (doz) | 1900 | 0.070 | 17 | 0.100 | 127 | 0.70 |
+| eggs (doz) | 1907 | 0.120 | 44 | 0.160 | 89 | 0.75 |
+| eggs (doz) | 1908 | 0.120 | 39 | 0.140 | 160 | 0.86 |
+| eggs (doz) | 1909 | 0.165 | 30 | 0.185 | 341 | 0.89 |
+| eggs (doz) | 1910 | 0.160 | 42 | 0.180 | 360 | 0.89 |
+| eggs (doz) | 1912 | 0.150 | 29 | 0.190 | 450 | 0.79 |
+| eggs (doz) | 1919 | 0.355 | 18 | 0.415 | 30 | 0.86 |
+| eggs (doz) | 1920 | 0.420 | 11 | 0.500 | 113 | 0.84 |
+| eggs (doz) | 1921 | 0.240 | 9 | 0.230 | 328 | 1.04 |
+| hogs_live (cwt) | 1897 | 3.050 | 16 | 3.150 | 141 | 0.97 |
+| hogs_live (cwt) | 1898 | 3.250 | 4 | 3.300 | 155 | 0.98 |
+| hogs_live (cwt) | 1900 | 4.650 | 17 | 4.450 | 175 | 1.04 |
+| hogs_live (cwt) | 1907 | 5.775 | 38 | 5.713 | 302 | 1.01 |
+| hogs_live (cwt) | 1908 | 5.000 | 39 | 5.150 | 265 | 0.97 |
+| hogs_live (cwt) | 1909 | 6.550 | 30 | 6.825 | 221 | 0.96 |
+| hogs_live (cwt) | 1910 | 7.825 | 41 | 8.650 | 1027 | 0.90 |
+| hogs_live (cwt) | 1912 | 6.600 | 29 | 7.600 | 844 | 0.87 |
+| hogs_live (cwt) | 1919 | 15.000 | 21 | 18.738 | 60 | 0.80 |
+| hogs_live (cwt) | 1920 | 13.450 | 22 | 14.900 | 270 | 0.90 |
+| hogs_live (cwt) | 1921 | 6.625 | 18 | 8.150 | 555 | 0.81 |
+| wheat (bu) | 1897 | 0.650 | 16 | 0.660 | 139 | 0.98 |
+| wheat (bu) | 1898 | 0.400 | 4 | 0.636 | 176 | 0.63 |
+| wheat (bu) | 1900 | 0.500 | 17 | 0.550 | 242 | 0.91 |
+| wheat (bu) | 1907 | 0.700 | 82 | 0.760 | 385 | 0.92 |
+| wheat (bu) | 1908 | 0.810 | 35 | 0.860 | 693 | 0.94 |
+| wheat (bu) | 1909 | 0.960 | 15 | 0.980 | 652 | 0.98 |
+| wheat (bu) | 1910 | 0.830 | 42 | 0.910 | 452 | 0.91 |
+| wheat (bu) | 1912 | 0.850 | 29 | 0.930 | 331 | 0.91 |
+| wheat (bu) | 1919 | 1.970 | 19 | 2.150 | 321 | 0.92 |
+| wheat (bu) | 1920 | 2.200 | 11 | 2.350 | 305 | 0.94 |
+| wheat (bu) | 1921 | 0.900 | 9 | 1.040 | 456 | 0.87 |

@@ -55,6 +55,9 @@ No personal data: volunteer names are not included (only the reading model).
   after CA's Nebraska rows). `coverage` holds every issue of that index (1865–1922; issues with a local market region
   in the site's OCR only, so not comparable with CA's sample layers). Their title, town, county and coordinates come
   from `data/portal/reading_titles.csv` (the reading stage's `paper_town()` and the GNIS gazetteer).
+- **The Ord Quiz** (`source = ord_quiz`, lccn `ordquiz`, ids `ML_ordquiz_<date>e1`; Ord, Valley County, NE): read
+  outside the queue, from crops of the Ord Township Library scans transcribed into `data/portal/ord_quiz/quotes.csv`
+  (1897–1921, one report per located 'Ord Market' list; re-scans left out; `notes/ord_quiz.md`). Same parser.
 - **So the read issues are not a random sample of CA issues**: they are weighted toward the five focus states, toward
   decades whose papers print local markets, and toward one issue per month. Weight by `coverage` (e.g. issues read /
   issues in scope per paper-decade) where that matters.
@@ -70,7 +73,7 @@ reports; v2: every report except big-exchange wire reports, each placed by `mark
 | `quote_id` | `issue_id:report:row` (unique) |
 | `issue_id`, `task_id`, `reading` | issue `ML_<lccn>_<YYYYMMDD>e<edition>`; the task read (`_R` = the re-read in use); `first` |
 | `schema` | `market_local/v1` (local reports only) or `/v2` (all reports placed afterwards) |
-| `lccn`, `paper_title`, `paper_town`, `paper_county`, `paper_state`, `paper_lat`, `paper_lon` | the paper (see `papers`) |
+| `lccn`, `source`, `paper_title`, `paper_town`, `paper_county`, `paper_state`, `paper_lat`, `paper_lon` | the paper (see `papers`); `source` = `papers.source` |
 | `date`, `year`, `decade`, `page_seq`, `report`, `row` | issue date; page; report and row number within the reading |
 | `heading`, `market_place`, `section` | as printed: report heading, market town named, section label |
 | `place_key`, `place_tier`, `place_miles`, `place_lat`, `place_lon`, `place_terminal` | resolved market place; tier `home` (the paper's town or none named), `nearby` (≤ ~50 mi), `regional`, `terminal` (a terminal market, `data/market_cities.csv` tier A, or foreign), `unknown`; miles from the paper |
@@ -90,6 +93,7 @@ reports; v2: every report except big-exchange wire reports, each placed by `mark
 | `analysis_default` | 1 = default analysis sample: farm or dual goods on the BUY side at high/medium confidence, plus butter, eggs, potatoes of unlabelled farm lists. Labelled-only robustness: `analysis_default == 1 & (side_labelled | good_class == 'farm')` |
 | `flag_guessed_digit` | a bracketed digit ("4[0]") |
 | `flag_illegible`, `flag_missing_print` | a '?' digit; a lone printed 0 (a digit that failed to print) |
+| `flag_legible_0` | the reader marked the line not fully legible (`legible` = 0); the row is kept |
 | `flag_out_of_band` | as parsed, outside the reference band (`|dev_log10| > tol_log10`) |
 | `flag_repaired_factor10`, `flag_repaired_unit`, `flag_repaired_other` | a repair was found (any confidence): ×10/×100 (dropped decimal, cents/dollars, decimal shift); unit mix-up; fraction/range/'?'/unparsed |
 | `flag_flour_sack_suspect` | flour with no printed unit (barrel assumed) at 0.15–0.65 of the barrel reference: probably a sack price |
@@ -105,7 +109,7 @@ reports; v2: every report except big-exchange wire reports, each placed by `mark
 
 | column | meaning |
 |---|---|
-| `issue_id`, `lccn`, `source`, `date`, `year`, `decade`, `edition`, `state`, `town` | the issue; `ca` (Chronicling America) or `portal` (county archives) |
+| `issue_id`, `lccn`, `source`, `date`, `year`, `decade`, `edition`, `state`, `town` | the issue; `ca` (Chronicling America), `portal` (county archives) or `ord_quiz` |
 | `n_pages`, `batch` | pages held by Chronicling America; LoC batch |
 | `in_scope`, `market_city_paper`, `noncommercial` | in the market_local index; paper left out as a market-city paper; non-commercial paper (`data/markets/noncommercial_papers.csv`: religious, African-American, labour, ... press) |
 | `sample_layer`, `sample_layer_label`, `screen_sample`, `month_rank` | sample design (above) |
@@ -121,7 +125,7 @@ screen found no market region: `reader_model = none (screen: no market region)`)
 
 ## Table `papers` (one row per paper with an issue 1870–1922)
 
-`lccn`, `title`, `source` (`ca`, or the portal site `adv` / `unl`), `town`, `county`, `state`, `state_abbr`, `lat`, `lon` (LoC place of publication, with
+`lccn`, `title`, `source` (`ca`, the portal site `adv` / `unl`, or `ord_quiz`), `town`, `county`, `state`, `state_abbr`, `lat`, `lon` (LoC place of publication, with
 `data/ref/ca_title_coord_fixes.csv` applied where LoC's coordinates were wrong: `coord_fixed`, `coord_fix_source`;
 the LoC values in `town_loc`, `county_loc`, `lat_loc`, `lon_loc`; the county is the LoC/fix county name, not
 boundary-harmonized), `language`, `noncommercial`, `noncommercial_kind`, `market_city_paper`, `loc_first_issue`,
