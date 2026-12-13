@@ -1,0 +1,135 @@
+{
+ "issue": "ML_sn85033781_18580611e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5677,
+   "ocr_real_words": 0.863,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.839,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5835,
+   "ocr_real_words": 0.861,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.827,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3918,
+   "ocr_real_words": 0.751,
+   "ocr_clean": 0.902,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.692,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7877,
+   "ocr_real_words": 0.659,
+   "ocr_clean": 0.856,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.576,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85033781_18580611_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.616,
+    0.057,
+    0.775,
+    0.211
+   ],
+   "ocr_hint": "Corrected nnd Kevised for Till Tltl'lJ\nFlour, per bhl, 8 1,2. 0,5,00\nCorn meal, ewt, pun\nWheat \"f bushel, Cl6v7.\nAj'pleu, lry, \" 1,L'5C 1 ,60 Corrected nnd Kevi",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn85033781_18580611_e1_s02",
+    "box": [
+     0.787,
+     0.383,
+     0.946,
+     0.564
+    ],
+    "ocr_hint": "Liverpool Markets. Uread: tuffs\nMessrs llichardson & Co., state that the\nweather continued favorable for the crops\nand the supply was liberal.\nFlour was dull.\nW",
+    "distant_cities": [
+     "liverpool"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0066,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
