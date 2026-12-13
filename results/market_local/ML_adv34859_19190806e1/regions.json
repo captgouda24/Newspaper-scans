@@ -1,0 +1,128 @@
+{
+ "issue": "ML_adv34859_19190806e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9524,
+   "ocr_real_words": 0.789,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.799,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://creteheritagesocietyne.advantage-preservation.com/viewer/GetPdfFile?77086356"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8459,
+   "ocr_real_words": 0.766,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.773,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://creteheritagesocietyne.advantage-preservation.com/viewer/GetPdfFile?77086357"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6148,
+   "ocr_real_words": 0.783,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.784,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://creteheritagesocietyne.advantage-preservation.com/viewer/GetPdfFile?77086358"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6253,
+   "ocr_real_words": 0.841,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.846,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://creteheritagesocietyne.advantage-preservation.com/viewer/GetPdfFile?77086359"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "creteheritagesocietyne.advantage-preservation.com",
+  "title_id": "adv34859",
+  "source_title_id": "34859",
+  "source_title": "Crete Democrat",
+  "town": "Crete",
+  "state": "Nebraska",
+  "source_issue": "Padv_creteheritagesocietyne_34859_191908_19190806",
+  "source_shard": "20261212-183720_00168",
+  "pages": [
+   2,
+   3
+  ],
+  "page_urls": {
+   "2": "https://creteheritagesocietyne.advantage-preservation.com/viewer/GetPdfFile?77086357",
+   "3": "https://creteheritagesocietyne.advantage-preservation.com/viewer/GetPdfFile?77086358"
+  }
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "adv34859_19190806_e1_s03",
+    "box": [
+     0.736,
+     0.735,
+     0.996,
+     0.969
+    ],
+    "ocr_hint": "Low er. ish, the market: Monday was slow and\nUnion Stock Yards, South Omaha, week. -Bulk of sales was made at\nNeb., August 0, 1919.\u2014Ca ttle receipts $20.50@21.0",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00324,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
