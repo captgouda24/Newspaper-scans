@@ -312,6 +312,30 @@ def work(who, hours, max_blocks=0, publish=False):
     return 0
 
 
+def work_parallel(who, hours, n, publish=False, stagger=45):
+    """n `work` loops at once (child processes), each holding at most one claim: n slots of the global cap. The block
+    list is (re)published once first. Children start `stagger` s apart so their claims do not race each other."""
+    repo, why = hf_target()
+    if not repo:
+        return work(who, hours)         # prints the reason and exits
+    if publish:
+        _q().ensure_worktree()
+        maybe_publish(who)
+    t_end = time.time() + hours * 3600 if hours else 0
+    kids = []
+    for i in range(n):
+        if i:
+            time.sleep(stagger)
+        left = max(0.0, (t_end - time.time()) / 3600) if t_end else 0
+        if t_end and left * 3600 < 900:
+            break
+        kids.append(subprocess.Popen([PY, str(Path(__file__).resolve()), "work", "--who", who, "--hours",
+                                      f"{left:.3f}"]))
+    rcs = [k.wait() for k in kids]
+    print(f"work --parallel {n}: workers exited {rcs}")
+    return max(rcs) if rcs else 0
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("cmd", choices=["work", "blocks", "publish"])
@@ -320,6 +344,10 @@ def main():
     ap.add_argument("--max-blocks", type=int, default=0, help="work: stop after this many blocks; blocks: list size")
     ap.add_argument("--publish", action="store_true", help="work: republish the block list first if it is old")
     ap.add_argument("--out", default="")
+    ap.add_argument("--parallel", type=int, default=1,
+                    help="work: run this many workers (claims) at once from this machine, each its own capped claim "
+                         "at the fixed 3 s pace; the GitHub Actions job runs 3 so Nebraska keeps its old pace (~1 "
+                         "request/s) with no volunteer, inside the global cap")
     a = ap.parse_args()
     if a.cmd == "blocks":
         build_blocks(a.out or str(WORK / "blocks.jsonl.gz"), a.max_blocks or MAX_BLOCKS)
@@ -331,6 +359,8 @@ def main():
     else:
         if not a.who:
             sys.exit("--who is required")
+        if a.parallel > 1:
+            sys.exit(work_parallel(a.who, a.hours, a.parallel, a.publish))
         sys.exit(work(a.who, a.hours, a.max_blocks, a.publish))
 
 

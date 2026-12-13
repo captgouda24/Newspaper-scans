@@ -3114,7 +3114,9 @@ def write_status(force=False, max_age=None):
                               claimed_at=d.get("claimed_at"), done_at=d.get("done_at"), items=d.get("items"), tokens=d.get("tokens"),
                               usage=_usage(d.get("notes")), notes=(d.get("notes") or "")[:400])
                          for d in sorted(done, key=lambda d: d.get("done_at", ""), reverse=True)[:50]],
-         "released": [dict(at=r[0], task_id=r[1], who=r[2], why=(r[3] if len(r) > 3 else "")[:400]) for r in reversed(rel_rows)]}
+         "released": [dict(at=r[0], task_id=r[1], who=r[2], why=(r[3] if len(r) > 3 else "")[:400]) for r in reversed(rel_rows)],
+         # Nebraska portal backlog (scripts/portal/nebraska_guard.py, written by portal_queue): alarm when low
+         "portal_guard": read_json(WT / "portal_guard.json")}
     w = ((J["local_markets"] or {}).get("skip_screen") or {}).get("warning")
     if w:
         print(f"SKIP-SCREEN WARNING: {w}", file=sys.stderr)

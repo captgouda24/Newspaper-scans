@@ -128,11 +128,12 @@ jobs:
               if [ -f data/portal/$SITE/sample.tsv.gz ]; then
                 nice -n 19 python3 -I scripts/portal/state_scrape.py fetch --site $SITE --hours "$(left)"; rc=$?
               else echo "::warning::data/portal/$SITE/sample.tsv.gz not on main"; rc=1; fi ;;
-            adv)  # one more adv_fetch client under the queue's global cap (scripts/portal/adv_fetch.py)
+            adv)  # 3 adv_fetch clients (3 of the global cap of 5; scripts/portal/adv_fetch.py), Nebraska blocks first:
+              # with no volunteer the job alone keeps ~1 request/s (the old pace), so Nebraska never waits on volunteers
               # the project's token: shards straight to the project's dataset (volunteers': their own, then adv_mirror)
               QUEUE_REPO_URL="https://x-access-token:${GH_TOKEN}@github.com/$GITHUB_REPOSITORY.git" \
                 ADV_SHIP_REPO=captgouda24/newspaper-ads-data \
-                python3 scripts/portal/adv_fetch.py work --who "GitHub Actions (adv_fetch)" --publish \
+                python3 scripts/portal/adv_fetch.py work --who "GitHub Actions (adv_fetch)" --publish --parallel 3 \
                 --hours "$(left)"; rc=$? ;;
             tx|ok)
               f=data/portal/$SITE/sample.tsv.gz
@@ -171,6 +172,16 @@ jobs:
           else
             scripts/portal/stage_new.sh "$left" "$SITE"
           fi
+      - name: Nebraska portal guard (adv / unl)
+        if: always() && steps.go.outputs.run == '1' && (matrix.site == 'adv' || matrix.site == 'unl')
+        timeout-minutes: 10
+        run: |
+          # unl checks out claude/nebraska-sources: take the guard (and what it reads) from main
+          if [ ! -f scripts/portal/nebraska_guard.py ]; then
+            git fetch -q --depth 1 origin main && mkdir -p "$RUNNER_TEMP/g" && \
+              git archive FETCH_HEAD scripts data/portal/adv/sample.tsv.gz | tar -x -C "$RUNNER_TEMP/g" && cd "$RUNNER_TEMP/g"
+          fi
+          python3 scripts/portal/nebraska_guard.py || true
       - name: keepalive (dispatch this site's next run)
         if: always() && steps.go.outputs.run == '1' && steps.work.outputs.done != '1' && format('{0}', vars.SCRAPE_PORTALS) != '0' && env.OFF != '0'
         run: |

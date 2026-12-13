@@ -152,8 +152,14 @@ A queue task type claimed through `scripts/queue.py` like readings. A task is on
   `portal/adv/` (never overwriting a different file), moves the record to `adv_fetch/mirrored/<id>.json`
   (`mirrored` or `rejected` with the reason; files not there yet wait up to 12 runs) and stages the copied shards.
   New block lists (`adv_fetch.py publish`) count units in pending volunteer shards as done.
-- GitHub Actions' adv job runs the same worker (`--who "GitHub Actions (adv_fetch)" --publish`), so it is one of
-  the capped clients at the same fixed 3 s (the old adaptive pace from 1 s is gone from Actions); it uploads
+- GitHub Actions' adv job runs the same worker (`--who "GitHub Actions (adv_fetch)" --publish --parallel 3`): three
+  capped clients (3 of the 5 slots; volunteers share the other 2, or more when the job is between runs), so with no
+  volunteer at all the job keeps ~1 request/s on Nebraska's blocks, which come first (owner, 2026-12-13: Nebraska
+  issues must never stop flowing). `scripts/portal/nebraska_guard.py` (portal_queue and every adv/unl scrape job)
+  raises a loud `::error::` when markets_portal has < 500 unclaimed Nebraska issues while Nebraska work is unfetched
+  or unstaged, and portal_queue writes it to queue-state `portal_guard.json` (status.json `portal_guard`);
+  portal_queue also stages adv/unl (then tx/ok/fl/sc) shards itself before building the index. Each client runs at
+  the same fixed 3 s (the old adaptive pace from 1 s is gone from Actions); it uploads
   straight to the project's dataset (`ADV_SHIP_REPO`) and pushes to queue-state with the job's token
   (`QUEUE_REPO_URL`).
 
