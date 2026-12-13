@@ -1,0 +1,110 @@
+#!/usr/bin/env python3
+"""Inputs of the rail-arrival event study (notes/rail_event_2026-12-13.md), from a canonical build.
+
+  python3 scripts/rail_event/prep.py <build_dir with prices/coverage/papers.parquet> <out_dir>
+
+Writes into OUT:
+  obs.parquet      issue x product: median log price of the issue's rows (scripts/descriptive_regs/prep.py
+                   build_ma_panel rules: home tier, analysis_default == 1 (buy side), standard unit, price_check ok,
+                   price_flag ok/inferred/guessed, > 4x from the product-decade median dropped, dressed hogs dropped),
+                   plus the Chicago/NY benchmark (data/ref/chicago_benchmarks.csv; NBER Macrohistory via FRED) and the gap.
+                   Rows flagged flag_years_ago_reprint or flag_duplicate_report are dropped first.
+  issues.parquet   every READ issue (coverage, read == 1): has a local report, number of local quotes, number of the
+                   nine products quoted (home tier, any side), town key
+  towns.parquet    town key -> rail arrival bracket [L, U] (papers.rail_first_year_lower/upper; the lower year is
+                   treated as inclusive, map lag: output/rail_arrival/README.md), replaced by the hand-read Wikipedia
+                   year where one exists (output/rail_arrival/pilot_wiki_years.csv narrowed_year: L = U = year);
+                   second railroad bracket; state, sources (ca / portal)
+"""
+import sys, re, numpy as np, pandas as pd
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+bdir, out = Path(sys.argv[1]), Path(sys.argv[2])
+out.mkdir(parents=True, exist_ok=True)
+
+STD9 = {"wheat": "bu", "corn": "bu", "oats": "bu", "potatoes": "bu", "hogs_live": "cwt", "cattle": "cwt",
+        "butter": "lb", "eggs": "doz", "hay": "ton"}
+
+
+def tkey(town, st):
+    return town.fillna("").str.lower().str.replace(r"[^a-z]", "", regex=True) + "_" + st.fillna("")
+
+
+papers = pd.read_parquet(bdir / "papers.parquet")
+papers["town_key"] = tkey(papers.town, papers.state_abbr)
+abbr = papers.dropna(subset=["state", "state_abbr"]).drop_duplicates("state").set_index("state").state_abbr
+
+p = pd.read_parquet(bdir / "prices.parquet")
+n0 = len(p)
+drop = (p.flag_years_ago_reprint.fillna(False).astype(bool) | p.flag_duplicate_report.fillna(False).astype(bool))
+p = p[~drop].copy()
+print("prices", n0, "dropped flagged (years-ago reprint / duplicate report)", int(drop.sum()))
+p["source"] = np.where(p.lccn.str.match(r"^(adv|unl)"), "portal", "ca")
+p["state"] = p.paper_state.map(abbr)
+p["town_key"] = tkey(p.paper_town, p.state)
+
+# ---- issue x product price panel
+s = p[(p.place_tier == "home") & p["product"].isin(list(STD9)) & (p.analysis_default == 1)].copy()
+s = s[s.unit_std == s["product"].map(STD9)]
+s = s[~((s["product"] == "hogs_live") & (s.form.fillna("").astype(str) == "dressed"))]
+s = s[(s.price_check == "ok") & s.price_flag.isin(["ok", "inferred", "guessed"]) & (s.price_std_best > 0)]
+s = s[(s.year >= 1870) & (s.year <= 1922) & s.state.notna()]
+s["usd_std"] = s.price_std_best.astype(float)
+s["dec"] = s.date.astype(str).str[:3]
+med = s.groupby(["product", "dec"]).usd_std.transform("median")
+s = s[(s.usd_std / med).between(0.25, 4)]
+s["date"] = s.date.astype(str).str[:10]
+g = (s.groupby(["issue_id", "lccn", "date", "product", "town_key", "state", "source"])
+      .agg(lp=("usd_std", lambda v: float(np.median(np.log(v)))), n_rows=("usd_std", "size")).reset_index())
+bm = pd.read_csv(ROOT / "data/ref/chicago_benchmarks.csv")
+bm["lchi"] = np.log(bm.usd)
+g["ym"] = g.date.str[:7]
+g["year"] = g.date.str[:4].astype(int)
+g = g.merge(bm[["product", "ym", "lchi"]], on=["product", "ym"], how="left")
+g["gap"] = g.lp - g.lchi
+g.to_parquet(out / "obs.parquet", index=False)
+print("obs", len(g), "issues", g.issue_id.nunique(), "towns", g.town_key.nunique(), "with benchmark", int(g.gap.notna().sum()))
+
+# ---- read issues (newspaper side)
+c = pd.read_parquet(bdir / "coverage.parquet")
+c = c[(c.read == 1) | (c.read == True)].copy()  # noqa: E712
+c = c.merge(papers[["lccn", "town_key"]], on="lccn", how="left")
+c["date"] = c.date.astype(str).str[:10]
+c["year"] = c.date.str[:4].astype(int)
+c = c[(c.year >= 1870) & (c.year <= 1922)]
+home = p[(p.place_tier == "home") & p["product"].isin(list(STD9))]
+npr = home.groupby("issue_id")["product"].nunique()
+c["n_products"] = c.issue_id.map(npr).fillna(0).astype(int)
+c["has_local"] = c.has_local_report.fillna(False).astype(bool).astype(int)
+c["n_quotes"] = c.n_quotes.fillna(0)
+c[["issue_id", "lccn", "source", "date", "year", "town_key", "has_local", "n_quotes", "n_products"]
+  ].to_parquet(out / "issues.parquet", index=False)
+print("read issues", len(c), "with town", int(c.town_key.notna().sum()), "has local", int(c.has_local.sum()))
+
+# ---- towns: rail bracket
+pp = papers.dropna(subset=["town_key"])
+pp = pp[pp.town_key.isin(set(g.town_key) | set(c.town_key.dropna()))]
+w = pd.read_csv(ROOT / "output/rail_arrival/pilot_wiki_years.csv", dtype={"gnis_id": "Int64"})
+wy = w.dropna(subset=["narrowed_year"]).drop_duplicates("gnis_id").set_index("gnis_id").narrowed_year
+
+
+def first(x):
+    x = x.dropna()
+    return x.mode().iloc[0] if len(x) else np.nan
+
+
+tw = pp.groupby("town_key").agg(town=("town", "first"), state=("state_abbr", "first"),
+                                gnis=("rail_gnis_id", first), L=("rail_first_year_lower", first),
+                                U=("rail_first_year_upper", first), exact=("rail_first_exact", first),
+                                L2=("rail_second_year_lower", first), U2=("rail_second_year_upper", first),
+                                sources=("source", lambda v: ",".join(sorted(set(v)))),
+                                n_papers=("lccn", "nunique")).reset_index()
+tw["date_source"] = np.where(tw.U.notna(), np.where(tw.exact == True, "atack_exact", "atack_bracket"), "none")  # noqa: E712
+gi = pd.to_numeric(tw.gnis, errors="coerce").astype("Int64")
+hit = gi.isin(wy.index)
+tw.loc[hit, "L"] = gi[hit].map(wy).astype(float).values
+tw.loc[hit, "U"] = tw.loc[hit, "L"]
+tw.loc[hit, "date_source"] = "wikipedia"
+tw.to_parquet(out / "towns.parquet", index=False)
+print("towns", len(tw), tw.date_source.value_counts().to_dict())
