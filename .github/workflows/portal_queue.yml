@@ -1,4 +1,4 @@
-# Every 2 hours: put the portal shards that the scrape jobs staged on Hugging Face (scrape_portals.yml ->
+# About every 40 minutes (each run dispatches the next; the 2-hourly cron is a backstop): put the portal shards that the scrape jobs staged on Hugging Face (scrape_portals.yml ->
 # scripts/portal/stage_new.sh) into the reading queue, so newly scraped Advantage / UNL Nebraska issues never wait for a
 # session to run reading_stage.py queue-files by hand (before this, the portal index stalled at 165 of 222 shards).
 # .github/scripts/portal_queue.sh runs main's scripts/portal/reading_stage.py queue-files and commits, when changed:
@@ -23,6 +23,7 @@ on:
 
 permissions:
   contents: write
+  actions: write          # keepalive: each run dispatches the next (GitHub's cron skipped 02:23-08:23 on 2026-12-13)
 
 concurrency:
   group: portal-queue
@@ -32,7 +33,7 @@ jobs:
   queue:
     if: format('{0}', vars.PORTAL_QUEUE) != '0'     # (an unset variable is null, and null != '0' is false)
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 80
     env:
       HF_TOKEN: ${{ secrets.HF_TOKEN }}
       HF_HUB_DISABLE_PROGRESS_BARS: "1"
@@ -59,3 +60,16 @@ jobs:
       - run: sudo apt-get install -y -q poppler-utils > /dev/null
       - name: Queue the staged portal shards
         run: bash .github/scripts/portal_queue.sh ${{ inputs.dry_run && '--dry-run' || '' }}
+      - name: keepalive (dispatch the next run about 40 minutes after this one started)
+        if: ${{ always() && !inputs.dry_run && format('{0}', vars.PORTAL_QUEUE) != '0' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          start=$(date -d "$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" --jq .run_started_at)" +%s)
+          wait=$(( start + 2400 - $(date +%s) ))
+          if [ "$wait" -gt 0 ]; then sleep "$wait"; fi
+          # one chain only: skip when another portal_queue run is already queued or running
+          others=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/portal_queue.yml/runs?per_page=20" \
+            --jq "[.workflow_runs[] | select(.id != $GITHUB_RUN_ID and (.status == \"queued\" or .status == \"in_progress\" or .status == \"pending\" or .status == \"waiting\"))] | length")
+          if [ "$others" -gt 0 ]; then echo "another run is queued or running ($others): not dispatching"; exit 0; fi
+          gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/portal_queue.yml/dispatches" -f ref=main && echo dispatched
