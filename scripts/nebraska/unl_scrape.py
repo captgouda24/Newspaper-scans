@@ -19,7 +19,7 @@ Monthly sample = first issue (lowest edition) of every title-month 1850-1922. We
 rules: in each open town-decade (1870-1922), one issue per town per ISO week without a monthly issue, from the town's
 paper with the best hit rate, with page targeting (usual pages first).
 Fetch order: A monthly issues of undecided town-decades, B open ones' monthly, W weekly fill, C empty ones' monthly;
-student papers' monthly issues last.
+student papers' monthly issues last; then R, every other inventory issue (open town-decades first; see rest_plan).
 
 Per issue (as the pilot): issue manifest, every page's ALTO -> the project's region finder (+ Czech screen for the
 Czech titles), page text; JPEG (IIIF pct:75) of pages with a candidate region, else of pages without OCR.
@@ -155,11 +155,35 @@ def fetch_plan(results, done):
         r["issue"] = r["ark"]
     p = [(t, r) for t, r in WK.plan(smp, rows, status, done)]
     p = [x for x in p if x[1].get("student") != "1"] + [("S", r) for t, r in p if r.get("student") == "1"]
+    p += rest_plan(inv, smp, results, status, done | {r["issue"] for _, r in p})
     c = collections.Counter(s["status"] for s in status.values())
     log(f"plan: town-decades {dict(c)}; to fetch by tier {dict(collections.Counter(t for t, _ in p))} (A screening, "
-        f"B open monthly, W weekly fill, C empty monthly, S student papers' monthly); weekly rows with usual pages "
+        f"B open monthly, W weekly fill, C empty monthly, S student papers' monthly, R rest of the inventory); "
+        f"weekly rows with usual pages "
         f"{sum(1 for r in rows if r['usual_pages'])} of {len(rows)}")
     return p
+
+
+def rest_plan(inv, smp, results, status, done):
+    """Tier R: every inventory issue (1850-1922, not on CA) that the monthly sample and the weekly fill leave out, so
+    Nebraska issues keep flowing to the reading queue once tiers A-S are done (owner 2026-12-13: they must never stop;
+    the job wrote ALL_DONE on 2026-12-12 with 5,500 inventory issues unfetched). Order: town-decades open (ads found)
+    first, then pending, then empty; student papers last; within each, date order. Open town-decades' issues get the
+    paper's usual hit pages (page targeting, as the weekly fill); layer 6 (after the weekly fill's 4-5 in the queue)."""
+    import weekly as WK
+    table = WK.usual_table(smp, results)
+    rank = {"open": 0, "pending": 1, "empty": 2}
+    out = []
+    for r in inv:
+        if r["issue"] in done or not (str(Y0) <= r["date"][:4] <= str(Y1)):
+            continue
+        k = (WK.town_key(r), int(r["date"][:4]) // 10 * 10)
+        st = status.get(k, {}).get("status", "pending")
+        up = WK.usual_pages(table, r["paper"], int(r["date"][:4])) if st == "open" else []
+        out.append((r.get("student") == "1", rank.get(st, 1), r["date"], r["issue"],
+                    dict(r, layer="6", usual_pages=",".join(map(str, up)))))
+    out.sort(key=lambda x: x[:4])
+    return [("R", x[4]) for x in out]
 
 
 # ---------------------------------------------------------------- fetch
@@ -346,14 +370,14 @@ def fetch(hours, shard_size, max_issues, min_pace=MIN_PACE):
         if n % 50 == 0:
             log("server: " + U.ADAPT.report())
             log("requests per issue so far: " + ", ".join(
-                f"{t} {stats[t + '_req'] / stats[t + '_n']:.2f} ({stats[t + '_n']})" for t in "ABWCS" if stats[t + "_n"]))
+                f"{t} {stats[t + '_req'] / stats[t + '_n']:.2f} ({stats[t + '_n']})" for t in "ABWCSR" if stats[t + "_n"]))
         if sum(1 for _ in open(pend)) >= shard_size:
             n_shards = ship(n_shards)
     ship(n_shards, final=True)
     (W / "page.xml").unlink(missing_ok=True)
     log("server: " + U.ADAPT.report())
     log(f"fetch: stopped after {n} issues this run; requests per issue: " + ", ".join(
-        f"{t} {stats[t + '_req'] / stats[t + '_n']:.2f} ({stats[t + '_n']})" for t in "ABWCS" if stats[t + "_n"]))
+        f"{t} {stats[t + '_req'] / stats[t + '_n']:.2f} ({stats[t + '_n']})" for t in "ABWCSR" if stats[t + "_n"]))
 
 
 def main():

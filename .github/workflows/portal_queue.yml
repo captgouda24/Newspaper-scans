@@ -59,6 +59,10 @@ jobs:
       - run: python3 -m pip install --quiet huggingface_hub pillow && python3 -I -c "import huggingface_hub, PIL"
       - run: sudo apt-get install -y -q poppler-utils > /dev/null
       - name: Queue the staged portal shards
+        env:
+          # staging budget (portal_queue.sh step 0): 900 s staged only ~11 shards a run (2026-12-13: 15-16 Advantage
+          # shards waited while the volunteers' adv_fetch ships several an hour); 2700 s fits the 80-min job limit
+          PORTAL_QUEUE_STAGE_BUDGET: "2700"
         run: bash .github/scripts/portal_queue.sh ${{ inputs.dry_run && '--dry-run' || '' }}
       - name: Nebraska portal guard (loud error when fewer than 500 unclaimed Nebraska issues while work remains)
         if: ${{ always() && !inputs.dry_run }}

@@ -16,7 +16,9 @@
 # reading_stage.py stage --sites ga, which stages every shard that has regions/ + page_images/ manifest, i.e. only
 # shards this workflow finished.
 # Note: the account runs at most ~20 Actions jobs at once across all workflows; the plan sizes the matrix to the
-# backlog (ceil(pending / per_job)), so in steady state it uses only the few jobs the fetch rate needs.
+# backlog (ceil(pending / per_job)), so in steady state it uses only the few jobs the fetch rate needs. Capped at
+# MAX_OCR_JOBS = 6 whatever max_jobs says (2026-12-13: a 20-job ga_ocr matrix plus other matrices held every runner and
+# the Nebraska jobs, portal_queue and scrape_portals unl/adv, waited up to 4 h for one; Nebraska must never starve).
 # Run by hand: Actions -> ga_ocr -> Run workflow. Stop: disable the workflow, or set the repository variable GA_OCR=0.
 # Needs the repository secret HF_TOKEN (already used by scrape_portals).
 name: ga_ocr
@@ -27,8 +29,8 @@ on:
   workflow_dispatch:
     inputs:
       max_jobs:
-        description: "At most this many parallel OCR jobs"
-        default: "20"
+        description: "At most this many parallel OCR jobs (capped at 6)"
+        default: "6"
       per_job:
         description: "Raw shards per job (100 issues each, ~2 h of OCR)"
         default: "2"
@@ -73,7 +75,10 @@ jobs:
             fi
           fi
           python3 -I scripts/portal/open_scrape.py ocr-purge --site ga || echo "::warning::ocr-purge failed (not fatal)"
-          m=$(python3 -I scripts/portal/open_scrape.py ocr-plan --site ga --max-jobs "${{ inputs.max_jobs || '20' }}" \
+          mj="${{ inputs.max_jobs || '6' }}"
+          case "$mj" in ''|*[!0-9]*) mj=6;; esac
+          if [ "$mj" -gt 6 ]; then echo "max_jobs $mj capped at 6 (leave runners for the Nebraska jobs)"; mj=6; fi
+          m=$(python3 -I scripts/portal/open_scrape.py ocr-plan --site ga --max-jobs "$mj" \
               --per-job "${{ inputs.per_job || '2' }}")
           echo "$m"
           n=$(python3 -c "import json,sys; print(len(json.loads(sys.argv[1])['include']))" "$m")
@@ -123,5 +128,5 @@ jobs:
             --jq "[.workflow_runs[] | select(.id != $GITHUB_RUN_ID and (.status == \"queued\" or .status == \"in_progress\" or .status == \"pending\" or .status == \"waiting\"))] | length")
           if [ "$others" -gt 0 ]; then echo "another ga_ocr run is queued or running ($others): not dispatching"; exit 0; fi
           gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/ga_ocr.yml/dispatches" -f ref=main \
-            -f "inputs[max_jobs]=${{ inputs.max_jobs || '20' }}" -f "inputs[per_job]=${{ inputs.per_job || '2' }}" \
+            -f "inputs[max_jobs]=${{ inputs.max_jobs || '6' }}" -f "inputs[per_job]=${{ inputs.per_job || '2' }}" \
             -f "inputs[hours]=${{ inputs.hours || '5.0' }}" && echo "dispatched the next ga_ocr run"
