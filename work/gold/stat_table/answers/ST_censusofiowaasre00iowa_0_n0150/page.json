@@ -1,0 +1,93 @@
+{
+ "task_id": "ST_censusofiowaasre00iowa_0_n0150",
+ "leaf_read": 150,
+ "extra_leaves": [],
+ "printed_page": "153",
+ "rotation": 90,
+ "is_table": true,
+ "close_reason": "",
+ "tables": [
+  {
+   "table_id": "t1",
+   "title": "Statement of Agricultural Products carried eastward from the several stations on the Iowa Division of the Illinois Central Railroad for the year ending April 30th, 1869",
+   "period": "1868-05-01/1869-04-30",
+   "row_dim": "station",
+   "group_dim": "railroad",
+   "columns": [
+    {
+     "col_id": "c1",
+     "heading": "horses",
+     "unit": "head",
+     "kind": "num"
+    },
+    {
+     "col_id": "c2",
+     "heading": "cattle",
+     "unit": "head",
+     "kind": "num"
+    },
+    {
+     "col_id": "c3",
+     "heading": "hogs",
+     "unit": "head",
+     "kind": "num"
+    },
+    {
+     "col_id": "c4",
+     "heading": "sheep",
+     "unit": "head",
+     "kind": "num"
+    },
+    {
+     "col_id": "c5",
+     "heading": "dressed_hogs",
+     "unit": "lb",
+     "kind": "num"
+    },
+    {
+     "col_id": "c6",
+     "heading": "lard_pork",
+     "unit": "bbl",
+     "kind": "num"
+    },
+    {
+     "col_id": "c7",
+     "heading": "wool",
+     "unit": "lb",
+     "kind": "num"
+    },
+    {
+     "col_id": "c8",
+     "heading": "wheat",
+     "unit": "bu",
+     "kind": "num"
+    },
+    {
+     "col_id": "c9",
+     "heading": "corn",
+     "unit": "bu",
+     "kind": "num"
+    },
+    {
+     "col_id": "c10",
+     "heading": "other_grain",
+     "unit": "bu",
+     "kind": "num"
+    },
+    {
+     "col_id": "c11",
+     "heading": "flour_other_ag_products",
+     "unit": "bbl",
+     "kind": "num"
+    },
+    {
+     "col_id": "c12",
+     "heading": "hides_animal_products_nes",
+     "unit": "lb",
+     "kind": "num"
+    }
+   ]
+  }
+ ],
+ "notes": "pilot (claude/shipments data/shipments/pilot.csv)"
+}

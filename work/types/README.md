@@ -13,3 +13,5 @@ Each task type has a pinned instruction file here: `<type>.md`. The file gives t
 | `freight_tables` | Transcribe one rate table (state × rate period) | Held: being designed on branch `claude/freight-rates` |
 | `dun_refbook_pages` | Transcribe a block of 10–20 pages of one Dun Reference Book edition | Held: being designed on branch `claude/dun` |
 | `sanborn_sheets` | Extract buildings from one Sanborn town-edition or a block of about 10 sheets | Held: being designed on branch `claude/sanborn` |
+| `stat_table` | Transcribe one printed statistical table page (county surplus shipments, station shipments, CBOT receipts by railroad, county crop tables, dealer directories, terminal prices) into long-format cells checked against the printed totals (`work/types/stat_table.md`) | Held: sources to be seeded on queue-state after merge (`notes/table_queue.md`); calibration set `work/gold/stat_table/` |
+| `news_items` | Transcribe the dateline news items (elevator built, bought, sold, burned ...) of one Grain Dealers' Journal page, Iowa, Kansas and Nebraska first (`work/types/news_items.md`) | Held: as `stat_table` |
