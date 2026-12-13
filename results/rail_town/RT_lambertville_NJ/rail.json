@@ -1,0 +1,45 @@
+{
+ "schema": "rail_town/v1",
+ "task_id": "RT_lambertville_NJ",
+ "type": "rail_town",
+ "town_key": "lambertville_NJ",
+ "gnis_id": "877654",
+ "town": "Lambertville",
+ "state": "New Jersey",
+ "none_found": false,
+ "notes": "The company heading is cropped out of images 1 and 2, so the road name is supplied from outside the crops (the Belvidere Delaware Railroad, which the Trenton to Manunka Chunk line and the Lambertville to Flemington branch belong to). The crops show only Lambertville as the start of the Flemington branch, with no station list, so I could not confirm that the 1854 date marks arrival at Lambertville; reaches_town is false. Images 3 and 4 name Lambertville only as an officer's address.",
+ "rows": [
+  {
+   "image": 1,
+   "road": "Belvidere Delaware Railroad",
+   "from": "Trenton, N. J.",
+   "to": "Manunka Chunk, N. J.",
+   "town_named": false,
+   "reaches_town": false,
+   "event": "opened",
+   "date": "1854",
+   "quote": "(Opened in 1854. Leased to and operated by the Pennsylvania Railroad Company.)",
+   "edition": "Poor's Manual of the Railroads, 1873 edition",
+   "ia_identifier": "poorsmanualofrai00unse",
+   "page_leaf": 206,
+   "page_url": "https://archive.org/details/poorsmanualofrai00unse/page/n206",
+   "quote_ocr": 1.0
+  },
+  {
+   "image": 2,
+   "road": "Belvidere Delaware Railroad",
+   "from": "Trenton, N. J.",
+   "to": "Manunka Chunk, N. J.",
+   "town_named": false,
+   "reaches_town": false,
+   "event": "opened",
+   "date": "1854",
+   "quote": "(Opened in 1854. Leased to and operated by the Pennsylvania Railroad",
+   "edition": "Poor's Manual of the Railroads, 1874 edition",
+   "ia_identifier": "poorsmanu1874a1875newyuoft",
+   "page_leaf": 337,
+   "page_url": "https://archive.org/details/poorsmanu1874a1875newyuoft/page/n337",
+   "quote_ocr": 1.0
+  }
+ ]
+}
