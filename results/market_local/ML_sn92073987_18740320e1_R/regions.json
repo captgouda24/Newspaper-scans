@@ -1,0 +1,117 @@
+{
+ "issue": "ML_sn92073987_18740320e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7180,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.851,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ncu:batch_ncu_dan_ver01:data:sn92073987:00296023152:1874032001:0048"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5469,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ncu:batch_ncu_dan_ver01:data:sn92073987:00296023152:1874032001:0049"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7684,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.922,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ncu:batch_ncu_dan_ver01:data:sn92073987:00296023152:1874032001:0050"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7394,
+   "ocr_real_words": 0.725,
+   "ocr_clean": 0.881,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.653,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ncu:batch_ncu_dan_ver01:data:sn92073987:00296023152:1874032001:0051"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn92073987_18740320_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.574,
+    0.27,
+    0.704,
+    0.478
+   ],
+   "ocr_hint": "Baltimore Markets.\nBaltimore, March 20. 6 P. M.\nCotton firm; middlings 16; low middl'ngs\n151-8; good ordinary 14.\nNorfolk Markets.\nNorfolk, March 20. 6 P. M.\nCo",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn92073987_18740320_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.576,
+    0.077,
+    0.704,
+    0.222
+   ],
+   "ocr_hint": "corrected weekly HI\nO. C. PARR A.R & Co.,Grocers\nTARBORO', T. C.\nHome production are onntpA m ih I. ..;\nprice, and all others at the selling price from\nstores.\n",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00183,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
