@@ -1,0 +1,117 @@
+{
+ "issue": "ML_txsn86088280_18560721e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3664,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth181794/m1/1"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3725,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.944,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth181794/m1/2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4527,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth181794/m1/3"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4578,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.889,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth181794/m1/4"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "txsn86088280_18560721_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.827,
+    0.308,
+    0.941,
+    0.404
+   ],
+   "ocr_hint": "Produce sent to our address\nje23 Jy",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "tx",
+  "host": "texashistory.unt.edu",
+  "title_id": "txsn86088280",
+  "source_title_id": "sn86088280",
+  "source_title": "Tri-Weekly State Times",
+  "town": "Austin",
+  "state": "Texas",
+  "source_issue": "Ptx_metapth181794_18560721",
+  "source_shard": "20261211-192910_00034",
+  "pages": [
+   4
+  ],
+  "page_urls": {
+   "4": "https://texashistory.unt.edu/iiif/ark:/67531/metapth181794/m1/4/full/max/0/default.jpg"
+  },
+  "lccn": "sn86088280",
+  "county": "Travis County",
+  "ark": "metapth181794",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00176,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
