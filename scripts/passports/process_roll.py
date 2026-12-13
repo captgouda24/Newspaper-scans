@@ -16,7 +16,7 @@ import numpy as np
 from PIL import Image
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from pages import gutter_x, shrink  # noqa: E402
+from pages import detect_multiscale, gutter_x, shrink  # noqa: E402
 import vlm  # noqa: E402
 
 roll, n, raw, out = int(sys.argv[1]), int(sys.argv[2]), sys.argv[3], sys.argv[4]
@@ -26,7 +26,9 @@ for d in ("pages", "faces"):
 
 from insightface.app import FaceAnalysis  # noqa: E402
 det = FaceAnalysis(name="buffalo_l", allowed_modules=["detection"], providers=["CPUExecutionProvider"])
-det.prepare(ctx_id=-1, det_size=(1280, 1280))
+det.prepare(ctx_id=-1, det_size=(1280, 1280), det_thresh=0.5)
+det_small = FaceAnalysis(name="buffalo_l", allowed_modules=["detection"], providers=["CPUExecutionProvider"])
+det_small.prepare(ctx_id=-1, det_size=(640, 640), det_thresh=0.5)
 
 done = set()
 hp = os.path.join(out, "halves.jsonl")
@@ -108,15 +110,15 @@ for f in range(1, n + 1):
     gx = gutter_x(im)
     spread = W > H * 1.05
     halves = [("L", (0, 0, gx, H)), ("R", (gx, 0, W, H))] if spread else [("F", (0, 0, W, H))]
-    # faces
-    sm = shrink(im, 2048)
-    sc = W / sm.size[0]
-    arr = cv2.cvtColor(np.asarray(sm.convert("RGB")), cv2.COLOR_RGB2BGR)
-    faces = det.get(arr)
+    # faces: multi-scale over the whole frame and each half-page
+    jobs = [(det, (0, 0, W, H), 2048), (det_small, (0, 0, W, H), 1024)]
+    if spread:
+        jobs += [(det_small, b, 1024) for _, b in halves]
+    dets = detect_multiscale(jobs, im)
     t_det = time.time()
     frecs = []
-    for i, fc in enumerate(sorted(faces, key=lambda x: (x.bbox[0], x.bbox[1]))):
-        x1, y1, x2, y2 = (float(v) * sc for v in fc.bbox)
+    for i, (bb, score) in enumerate(sorted(dets, key=lambda t: (t[0][0], t[0][1]))):
+        x1, y1, x2, y2 = bb
         bw, bh = x2 - x1, y2 - y1
         cx = (x1 + x2) / 2
         side = ("L" if cx < gx else "R") if spread else "F"
@@ -127,7 +129,7 @@ for f in range(1, n + 1):
         name = f"M1490-{roll:04d}-{f:04d}_{side}_f{i}.jpg"
         crop.save(os.path.join(out, "faces", name), quality=90)
         frecs.append({"roll": roll, "frame": f, "side": side, "face_idx": i,
-                      "bbox": [round(x1), round(y1), round(x2), round(y2)], "det_score": round(float(fc.det_score), 4),
+                      "bbox": [round(x1), round(y1), round(x2), round(y2)], "det_score": round(score, 4),
                       "face_px": round(max(bw, bh)), "crop": name})
     # halves
     recs, futs = [], []

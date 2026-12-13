@@ -34,3 +34,35 @@ def shrink(im, longside):
     im = im.copy()
     im.thumbnail((longside, longside), Image.LANCZOS)
     return im
+
+
+def iou(a, b):
+    ix = max(0, min(a[2], b[2]) - max(a[0], b[0]))
+    iy = max(0, min(a[3], b[3]) - max(a[1], b[1]))
+    inter = ix * iy
+    u = (a[2] - a[0]) * (a[3] - a[1]) + (b[2] - b[0]) * (b[3] - b[1]) - inter
+    return inter / u if u > 0 else 0.0
+
+
+def detect_multiscale(jobs, im):
+    """Run face detection jobs [(detector, (x0, y0, x1, y1), long_side), ...] on a greyscale PIL image and merge
+    the boxes (NMS, IoU>0.3). Microfilm halftone noise makes RetinaFace miss some faces at one scale but not
+    another (on a 1920 roll ~5% of photos were missed at a single 2048 px scale), so several crops/scales are tried.
+    Returns list of (bbox in im coords, score)."""
+    import cv2
+    found = []
+    for det, box, L in jobs:
+        sub = im.crop(box)
+        sm = sub.copy()
+        sm.thumbnail((L, L))
+        sc = sub.size[0] / sm.size[0]
+        arr = cv2.cvtColor(np.asarray(sm.convert("RGB")), cv2.COLOR_RGB2BGR)
+        for fc in det.get(arr):
+            b = [box[0] + float(v) * sc if i % 2 == 0 else box[1] + float(v) * sc for i, v in enumerate(fc.bbox)]
+            found.append((b, float(fc.det_score)))
+    found.sort(key=lambda t: -t[1])
+    keep = []
+    for b, s in found:
+        if all(iou(b, k[0]) <= 0.3 for k in keep):
+            keep.append((b, s))
+    return keep

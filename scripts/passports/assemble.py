@@ -27,7 +27,7 @@ def norm(s):
 
 
 def sval(v):
-    if v is None:
+    if v is None or (isinstance(v, str) and v.strip().lower() in ("null", "none", "n/a", "null feet, null inches")):
         return ""
     if isinstance(v, list):
         return "; ".join(str(x) for x in v)
@@ -128,6 +128,10 @@ def assemble(roll):
                "certificate_no": sval(pv.get("certificate_no")), "form_type": sval(pv.get("form_type"))}
         for k in APP_FIELDS:
             row[k] = sval(pv.get(k))
+        rel = sval(pv.get("relative_type")).lower()
+        if not rel:
+            rel = "husband?" if row["form_type"] == "derivative" else ""
+        row["relative_type"] = rel  # father_name/father_birthplace hold the husband when this is "husband"
         for k in DESC_FIELDS:
             row[k] = sval(dv.get(k))
         row.update({"name_on_desc_page": sval(dv.get("name_on_page")),
@@ -142,7 +146,7 @@ def assemble(roll):
         for h in span:
             for f in faces_by.get((h["frame"], h["side"]), []):
                 role = "applicant" if h is prim else "duplicate_view_or_other"
-                fl = []
+                fl = ["rescued_lowres"] if f.get("rescued_lowres") else []
                 if role == "applicant" and len(pf) > 1:
                     fl.append("multi_face")
                 if role == "applicant" and "photo_not_on_description_page" in flags:
