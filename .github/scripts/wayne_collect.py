@@ -231,6 +231,9 @@ def fetch(hours, batch):
                 break
             url = BASE + urllib.parse.quote(r["href"])
             sl, year = slug(r["title"]), r["year"]
+            folder = r["href"].strip("/").split("/")[-2]
+            if re.fullmatch(r"1[89]\d\d", folder):
+                year = folder    # the archive's own year folder (one 1910 issue is filed as 1905-05-12.pdf)
             rel = "%s/%s/%s" % (sl, year, re.sub(r"[^A-Za-z0-9._-]+", "_", r["name"]))
             dst = os.path.join(stage, rel)
             os.makedirs(os.path.dirname(dst), exist_ok=True)
