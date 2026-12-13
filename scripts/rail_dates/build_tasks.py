@@ -47,7 +47,7 @@ STATE_ABBR = {
     "Alabama": ["Ala"], "Arizona": ["Ariz", "A. T", "Arizona Territory"], "Arkansas": ["Ark"],
     "California": ["Cal", "Calif"], "Colorado": ["Col", "Colo"], "Connecticut": ["Conn"], "Delaware": ["Del"],
     "District of Columbia": ["D. C"], "Florida": ["Fla"], "Georgia": ["Ga"], "Idaho": ["Ida", "I. T"],
-    "Illinois": ["Ill"], "Indiana": ["Ind"], "Iowa": ["Ia"], "Kansas": ["Kan", "Kans"], "Kentucky": ["Ky"],
+    "Illinois": ["Ill"], "Indiana": ["Ind"], "Iowa": ["Ia", "la"],  # "la." is the usual OCR of "Ia." "Kansas": ["Kan", "Kans"], "Kentucky": ["Ky"],
     "Louisiana": ["La"], "Maine": ["Me"], "Maryland": ["Md"], "Massachusetts": ["Mass"], "Michigan": ["Mich"],
     "Minnesota": ["Minn"], "Mississippi": ["Miss"], "Missouri": ["Mo"], "Montana": ["Mont", "M. T"],
     "Nebraska": ["Neb", "Nebr"], "Nevada": ["Nev"], "New Hampshire": ["N. H"], "New Jersey": ["N. J"],
@@ -83,7 +83,9 @@ def norm_key(s):
 
 
 def name_variants(town, gnis_id, variants):
-    """the town's name, its St./Saint, Ft./Fort, Mt./Mount forms, and GNIS variant names (4+ letters)"""
+    """the town's name, its St./Saint, Ft./Fort, Mt./Mount forms, and GNIS variant names (4+ letters). A LoC place
+    list ("Columbia;Union;Orangeburg") is the paper's towns: the first is this town."""
+    town = town.split(";")[0].strip()
     out = [town]
     swaps = [(r"^Saint\b", "St."), (r"^St\.?\s", "Saint "), (r"^Fort\b", "Ft."), (r"^Ft\.?\s", "Fort "),
              (r"^Mount\b", "Mt."), (r"^Mt\.?\s", "Mount ")]
@@ -142,10 +144,10 @@ def score_context(ctx, name_end, state, lo, hi, need_state=False):
     if state_re(state).search(ctx):
         sc += 2
     before = ctx[max(0, name_end - 90):name_end]
-    if OFFICER.search(before) and not OPEN.search(ctx[max(0, name_end - 250):name_end + 250]):
+    if OFFICER.search(before) and not OPEN.search(ctx[name_end:name_end + 80]):
         sc -= 4            # an officer's address ("President ... Toledo, Iowa"), not a line
-    if COMPANY.match(ctx[name_end:name_end + 60]):
-        sc -= 3            # the name inside a company's name ("Toledo, Peoria and Western RR")
+    if COMPANY.match(ctx[name_end:name_end + 60]) and need_state and not state_re(state).search(ctx[name_end:name_end + 120]):
+        sc -= 3            # the name inside another company's name ("Toledo, Peoria and Western RR")
     after = ctx[name_end:name_end + 14]
     m = re.match(r"\s*,\s*([A-Z][A-Za-z. ]{1,10})", after)
     if m:
@@ -245,7 +247,7 @@ def town_crops(t, names, cands, img_dir, cache):
             if sc < MIN_SCORE - 1 or any(_overlap(box, k[1]) > 0.3 for k in kept):
                 continue
             kept.append((sc, box, txt))
-            if len(kept) >= 2:
+            if len(kept) >= 3:
                 break
         if not kept:
             continue
@@ -329,7 +331,7 @@ def one_town(a, out, cache, variants, gaz, rec, total, n, t):
         img_dir.mkdir(parents=True, exist_ok=True)
         crops = town_crops(t, names, cands, img_dir, cache)
         P = {"task_id": tid, "type": "rail_town", "schema": "rail_town/v1", "town_key": t["town_key"],
-             "town": t["town"], "state": t["state"], "state_abbr": POSTAL.get(t["state"], ""), "gnis_id": t["gnis_id"],
+             "town": t["town"].split(";")[0].strip(), "state": t["state"], "state_abbr": POSTAL.get(t["state"], ""), "gnis_id": t["gnis_id"],
              "names_searched": names, "lat": t["lat"], "lon": t["lon"], "rail_lo": int(t["rail_lo"]),
              "rail_hi": int(t["rail_hi"]), "both_sided": t["both_sided"] == "1",
              "hf_repo": HF_REPO, "hf_dir": f"{HF_PREFIX}/rail_town/{t['town_key']}",
