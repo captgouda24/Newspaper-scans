@@ -2,7 +2,8 @@
 
 Read-only. Reads the queue branch (queue-state) straight from git objects (git ls-tree / cat-file, no checkout
 needed), the Hugging Face dataset captgouda24/newspaper-ads-data (download markers and staged page images of the
-Advantage and UNL archives) and the sample plans on branch claude/nebraska-sources. Imports nothing from scripts/.
+Advantage and UNL archives) and the sample plans on main (copied from branch claude/nebraska-sources
+2026-12-13). Imports nothing from scripts/.
 
   python3 .github/scripts/nebraska_progress.py --queue PATH_TO_QUEUE_CLONE [--ref queue-state] --out docs/nebraska_progress.json
 
@@ -23,7 +24,7 @@ import argparse, collections, datetime as dt, gzip, io, json, re, subprocess, sy
 HF_REPO = "captgouda24/newspaper-ads-data"
 HF_API = f"https://huggingface.co/api/datasets/{HF_REPO}/tree/main/"
 HF_RAW = f"https://huggingface.co/datasets/{HF_REPO}/resolve/main/"
-SRC_RAW = "https://raw.githubusercontent.com/captgouda24/Newspaper-scans/claude/nebraska-sources/"
+SRC_RAW = "https://raw.githubusercontent.com/captgouda24/Newspaper-scans/main/"
 STATE = "Nebraska"
 TID = re.compile(r"^ML_(\w+?)_(\d{8})e(\d+)((?:_R)*)$")
 STAGES = [  # (key, plan layers, plain label, plain explanation)
@@ -239,7 +240,8 @@ def main():
              "prepared": len(portal), "read": sum(p_read.values())}
     if not a.no_hf:
         try:
-            adv_plan = {r["unit"] for r in tsv(get(SRC_RAW + "data/portal/adv/sample.tsv.gz"))}
+            # main's plan covers every state since 2026-12-13 (column st); count Nebraska's units only
+            adv_plan = {r["unit"] for r in tsv(get(SRC_RAW + "data/portal/adv/sample.tsv.gz")) if r.get("st", "NE") == "NE"}
             # UNL: every issue of its titles that are not on Chronicling America (inventory), plus the pilot sample
             unl_rows = tsv(get(SRC_RAW + "data/nebraska/unl/sample.tsv.gz"))
             unl_inv = tsv(get(SRC_RAW + "data/nebraska/unl/inventory.tsv.gz"))
@@ -298,7 +300,7 @@ def main():
            "queue_commit": subprocess.run(["git", "-C", a.queue, "rev-parse", a.ref], capture_output=True,
                                           text=True).stdout.strip()[:12],
            "ca": ca, "rereads": rereads, "other": other, "found": found,
-           "unavailable": [   # notes/nebraska_sources.md on branch claude/nebraska-sources
+           "unavailable": [   # notes/nebraska_sources.md
                {"name": "Community History Archive (about 38 county papers)",
                 "status": "Waiting for permission: the site blocks automated downloads behind a bot check."},
                {"name": "Ord Township Library (Ord Quiz)",

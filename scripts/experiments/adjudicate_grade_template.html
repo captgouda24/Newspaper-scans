@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grade disputed market prices</title>
+<style>
+  :root { --bg:#f6f5f2; --card:#fff; --ink:#1d1d1f; --mute:#6b6b70; --line:#dcdad5; --acc:#2557a7; --ok:#1d7a3a; --bad:#b3261e; --sel:#e8eefb; }
+  * { box-sizing: border-box; }
+  html, body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  header { position:sticky; top:0; z-index:5; background:var(--bg); border-bottom:1px solid var(--line); padding:8px 12px; display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
+  header h1 { font-size:16px; margin:0; flex:1 1 auto; }
+  .prog { font-variant-numeric: tabular-nums; color:var(--mute); font-size:14px; }
+  .bar { height:4px; background:var(--line); width:100%; flex-basis:100%; border-radius:2px; overflow:hidden; }
+  .bar > div { height:100%; background:var(--acc); width:0; transition:width .2s; }
+  main { max-width:980px; margin:0 auto; padding:12px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px; }
+  .meta { color:var(--mute); font-size:13px; display:flex; justify-content:space-between; gap:8px; flex-wrap:wrap; }
+  .label { font-size:20px; font-weight:600; margin:6px 0 2px; overflow-wrap:anywhere; }
+  .market { color:var(--mute); font-size:14px; margin-bottom:8px; }
+  .crop { width:100%; background:#eee; border:1px solid var(--line); border-radius:6px; overflow:auto; }
+  .crop img { display:block; width:100%; height:auto; cursor:zoom-in; }
+  .crop.zoom img { width:220%; max-width:none; cursor:zoom-out; }
+  .wider { font-size:14px; margin:6px 0 10px; }
+  .wider a { color:var(--acc); }
+  .widebox img { max-width:100%; display:block; border:1px solid var(--line); border-radius:6px; margin-top:6px; }
+  .cands { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin:10px 0; }
+  .cand { border:1px solid var(--line); border-radius:8px; padding:10px; text-align:center; }
+  .cand .k { font-size:13px; color:var(--mute); }
+  .cand .v { font-size:24px; font-weight:600; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; overflow-wrap:anywhere; }
+  .cand .v.absent { font-size:15px; font-weight:400; font-style:italic; font-family:inherit; }
+  .btns { display:grid; grid-template-columns:repeat(5, 1fr); gap:8px; }
+  .btns button { font:inherit; font-size:15px; padding:12px 6px; border-radius:8px; border:1px solid var(--line); background:#fff; cursor:pointer; min-height:48px; }
+  .btns button kbd { display:block; font-size:11px; color:var(--mute); }
+  .btns button.on { background:var(--sel); border-color:var(--acc); outline:2px solid var(--acc); }
+  .note { margin-top:10px; display:none; }
+  .note.show { display:block; }
+  .note input { width:100%; font:inherit; padding:10px; border:1px solid var(--line); border-radius:8px; }
+  .nav { display:flex; gap:8px; margin-top:12px; justify-content:space-between; }
+  .nav button, .tools button { font:inherit; padding:10px 14px; border-radius:8px; border:1px solid var(--line); background:#fff; cursor:pointer; }
+  .tools { display:flex; gap:8px; flex-wrap:wrap; }
+  .dots { display:flex; flex-wrap:wrap; gap:4px; margin:12px 0; }
+  .dots span { width:18px; height:18px; border-radius:4px; background:var(--line); cursor:pointer; font-size:0; }
+  .dots span.done { background:#9db6e3; }
+  .dots span.cur { outline:2px solid var(--ink); }
+  .reveal { margin-top:18px; }
+  .reveal table { border-collapse:collapse; width:100%; font-size:13px; background:#fff; }
+  .reveal th, .reveal td { border:1px solid var(--line); padding:4px 6px; text-align:left; vertical-align:top; }
+  .agree { color:var(--ok); font-weight:600; } .disagree { color:var(--bad); font-weight:600; }
+  .scores { display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:10px; margin:10px 0; }
+  .scores div { background:#fff; border:1px solid var(--line); border-radius:8px; padding:10px; }
+  .scores b { font-size:22px; }
+  .help { font-size:13px; color:var(--mute); margin-top:10px; }
+  .tablewrap { overflow-x:auto; }
+  @media (max-width:640px) {
+    main { padding:8px; }
+    .card { padding:10px; }
+    .label { font-size:18px; }
+    .btns { grid-template-columns:1fr 1fr; }
+    .btns button:nth-child(5) { grid-column: span 2; }
+    .cand .v { font-size:20px; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Which reading is printed?</h1>
+  <span class="prog" id="prog"></span>
+  <div class="tools">
+    <button id="dl" title="Download your answers as CSV">Download CSV</button>
+    <button id="rv" title="Unblind: show which reader wrote X and Y">Reveal</button>
+  </div>
+  <div class="bar"><div id="barfill"></div></div>
+</header>
+<main>
+  <div class="card" id="card">
+    <div class="meta"><span id="num"></span><span id="iid"></span></div>
+    <div class="label" id="label"></div>
+    <div class="market" id="market"></div>
+    <div class="crop"><img id="img" alt="crop of the printed line"></div>
+    <div class="wider"><span class="tz">Tap the image to zoom &middot; </span><a id="widelink" href="#" target="_blank" rel="noopener">wider</a> (more context; opens the larger crop) &middot; <a id="wideinline" href="#">show it here</a></div>
+    <div class="widebox" id="widebox"></div>
+    <div class="cands">
+      <div class="cand"><div class="k">X</div><div class="v" id="vx"></div></div>
+      <div class="cand"><div class="k">Y</div><div class="v" id="vy"></div></div>
+    </div>
+    <div class="btns" id="btns">
+      <button data-c="X">X right<kbd>1</kbd></button>
+      <button data-c="Y">Y right<kbd>2</kbd></button>
+      <button data-c="both_wrong">Both wrong<kbd>3</kbd></button>
+      <button data-c="not_price">Not a price<kbd>4</kbd></button>
+      <button data-c="cant_tell">Can't tell<kbd>5</kbd></button>
+    </div>
+    <div class="note" id="notebox"><input id="note" placeholder="Correct reading as printed (e.g. 1.10@1.15)"></div>
+    <div class="nav"><button id="prev">&larr; Previous</button><button id="next">Next &rarr;</button></div>
+  </div>
+  <div class="dots" id="dots"></div>
+  <div class="help">Keys: 1-5 choose, &larr; &rarr; move, Enter in the text box saves and moves on. Answers stay in this browser (localStorage). Spacing, commas vs periods, "@" vs "to" and "c" do not matter; judge the digits and fractions. "?" in a reading claims the digit cannot be read. The price asked about is the one for the commodity named above, in the market column named (for tables with several towns).</div>
+  <div class="reveal" id="reveal" hidden></div>
+</main>
+<script>
+const DATA = /*@@DATA@@*/null;
+const ITEMS = DATA.items, KEY = DATA.key, BASE = DATA.base;
+const LS = "grade-cheap-adjudication-v1";
+let ans = {}; try { ans = JSON.parse(localStorage.getItem(LS) || "{}"); } catch (e) { ans = {}; }
+let cur = 0; try { cur = Math.min(ITEMS.length - 1, +(localStorage.getItem(LS + "-cur") || 0)); } catch (e) {}
+const $ = id => document.getElementById(id);
+const ABS = "(no price printed for this item here)";
+function save() { localStorage.setItem(LS, JSON.stringify(ans)); localStorage.setItem(LS + "-cur", cur); }
+function setv(el, v) { el.textContent = v === ABS ? "not printed / absent" : v; el.className = "v" + (v === ABS ? " absent" : ""); }
+function render() {
+  const it = ITEMS[cur], a = ans[it.id] || {};
+  $("num").textContent = `Item ${cur + 1} of ${ITEMS.length}`;
+  $("iid").textContent = it.id;
+  $("label").textContent = it.label;
+  $("market").textContent = (it.market ? it.market + " market, " : "") + it.issue.replace(/^ML_/, "") + ", page " + it.page;
+  $("img").src = "crops/" + it.id + ".jpg"; $("img").parentNode.classList.remove("zoom");
+  $("widelink").href = "crops/" + it.id + "_wide.jpg";
+  $("widebox").innerHTML = "";
+  setv($("vx"), it.x); setv($("vy"), it.y);
+  document.querySelectorAll("#btns button").forEach(b => b.classList.toggle("on", b.dataset.c === a.choice));
+  $("notebox").classList.toggle("show", a.choice === "both_wrong" || !!a.note);
+  $("note").value = a.note || "";
+  const n = ITEMS.filter(i => ans[i.id] && ans[i.id].choice).length;
+  $("prog").textContent = `${n} / ${ITEMS.length} graded`;
+  $("barfill").style.width = (100 * n / ITEMS.length) + "%";
+  const dots = $("dots"); dots.innerHTML = "";
+  ITEMS.forEach((i, k) => { const s = document.createElement("span"); s.title = `item ${k + 1}`;
+    if (ans[i.id] && ans[i.id].choice) s.classList.add("done"); if (k === cur) s.classList.add("cur");
+    s.onclick = () => { cur = k; save(); render(); }; dots.appendChild(s); });
+  $("prev").disabled = cur === 0; $("next").textContent = cur === ITEMS.length - 1 ? "Done" : "Next →";
+  if (!$("reveal").hidden) renderReveal();
+}
+function choose(c) {
+  const it = ITEMS[cur]; const a = ans[it.id] || {};
+  a.choice = c; a.t = new Date().toISOString(); ans[it.id] = a; save();
+  if (c === "both_wrong") { render(); $("note").focus(); return; }
+  render(); setTimeout(() => move(1), 150);
+}
+function move(d) { cur = Math.max(0, Math.min(ITEMS.length - 1, cur + d)); save(); render(); window.scrollTo(0, 0); }
+document.querySelectorAll("#btns button").forEach(b => b.onclick = () => choose(b.dataset.c));
+$("prev").onclick = () => move(-1);
+$("next").onclick = () => { if (cur === ITEMS.length - 1) { $("rv").scrollIntoView(); } else move(1); };
+$("note").addEventListener("input", e => { const it = ITEMS[cur]; const a = ans[it.id] || {}; a.note = e.target.value; ans[it.id] = a; save(); });
+$("note").addEventListener("keydown", e => { if (e.key === "Enter") { e.preventDefault(); move(1); } e.stopPropagation(); });
+$("img").onclick = () => { const c = $("img").parentNode; c.classList.toggle("zoom");
+  if (c.classList.contains("zoom")) c.scrollLeft = c.scrollWidth; };
+$("wideinline").onclick = e => { e.preventDefault(); const b = $("widebox");
+  b.innerHTML = b.innerHTML ? "" : `<img src="crops/${ITEMS[cur].id}_wide.jpg" alt="wider context">`; };
+document.addEventListener("keydown", e => {
+  if (e.target.tagName === "INPUT" || e.metaKey || e.ctrlKey || e.altKey) return;
+  const m = {"1": "X", "2": "Y", "3": "both_wrong", "4": "not_price", "5": "cant_tell"};
+  if (m[e.key]) { e.preventDefault(); choose(m[e.key]); }
+  else if (e.key === "ArrowRight") { e.preventDefault(); move(1); }
+  else if (e.key === "ArrowLeft") { e.preventDefault(); move(-1); }
+});
+function csvq(s) { s = String(s == null ? "" : s); return /[",\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s; }
+$("dl").onclick = () => {
+  const rows = [["item_id", "choice", "note"]];
+  ITEMS.forEach(i => { const a = ans[i.id] || {}; rows.push([i.id, a.choice || "", a.note || ""]); });
+  const blob = new Blob([rows.map(r => r.map(csvq).join(",")).join("\n") + "\n"], {type: "text/csv"});
+  const u = URL.createObjectURL(blob); const l = document.createElement("a");
+  l.href = u; l.download = "grades_cheap_adjudication.csv"; document.body.appendChild(l); l.click(); l.remove();
+  setTimeout(() => URL.revokeObjectURL(u), 1000);
+};
+const OUT = {X: "X", Y: "Y", both_wrong: "both_wrong", not_price: "neither_present", cant_tell: "illegible"};
+const NICE = {X: "X right", Y: "Y right", both_wrong: "both wrong", neither_present: "not printed", not_price: "not a price", illegible: "can't tell", cant_tell: "can't tell"};
+function implied(useAdj) {
+  let den = BASE.den, s = BASE.sonnet, o = BASE.opus, used = 0;
+  ITEMS.forEach(i => {
+    const a = ans[i.id]; let oc = a && a.choice ? OUT[a.choice] : null;
+    if (oc) used++; else if (useAdj && i.adj && i.outc[i.adj]) oc = i.adj;
+    if (!oc) oc = "illegible";
+    const c = i.outc[oc]; den += c[0]; s += c[1]; o += c[2];
+  });
+  return {den, s, o, used};
+}
+function renderReveal() {
+  const r = $("reveal");
+  let agree = 0, both = 0;
+  const rows = ITEMS.map((i, k) => {
+    const a = ans[i.id] || {}; const mine = a.choice ? OUT[a.choice] : null;
+    let ag = "";
+    if (mine && i.adj) { both++; if (mine === i.adj) { agree++; ag = '<span class="agree">agree</span>'; } else ag = '<span class="disagree">differ</span>'; }
+    const kx = KEY[i.id];
+    return `<tr><td>${k + 1}</td><td>${i.id}</td><td>${esc(i.label)}</td><td>X = ${esc(i.x === ABS ? "absent" : i.x)}<br><small>${esc(kx.X)}</small></td><td>Y = ${esc(i.y === ABS ? "absent" : i.y)}<br><small>${esc(kx.Y)}</small></td><td>${mine ? NICE[a.choice] : "-"}${a.note ? "<br><small>" + esc(a.note) + "</small>" : ""}</td><td>${i.adj ? NICE[i.adj] : "-"}${i.adj_reading ? "<br><small>" + esc(i.adj_reading) + "</small>" : ""}<br><small>${esc(i.adj_why)}</small></td><td>${ag}</td></tr>`;
+  }).join("");
+  const m = implied(false), mx = implied(true);
+  r.innerHTML = `<h2>Unblinded</h2>
+  <p>You agree with the Opus adjudicator on <b>${agree}</b> of the <b>${both}</b> items you graded.</p>
+  <div class="scores">
+    <div>Sonnet single-shot<br><b>${m.s}/${m.den}</b><br><small>your verdicts only (${m.used} graded; ungraded rows left out); label splits counted right. Scorer vs one Opus reading: ${BASE.orig_sonnet}/225. Label splits counted wrong: ${m.s - BASE.lab_sonnet}/${m.den}.</small></div>
+    <div>Opus lean (production run)<br><b>${m.o}/${m.den}</b><br><small>your verdicts only; label splits counted right. Scorer: ${BASE.orig_opus}/225. Label splits counted wrong: ${m.o - BASE.lab_opus}/${m.den}.</small></div>
+    <div>With the adjudicator filling your ungraded items<br>Sonnet <b>${mx.s}/${mx.den}</b>, Opus lean <b>${mx.o}/${mx.den}</b></div>
+  </div>
+  <p class="help">Rows nobody disputed (${BASE.den}) count as right for both readers. A disputed row counts in the denominator only if it is a printed price (X or Y or both wrong); "not a price" and "can't tell" drop it. ${BASE.lab_sonnet} Sonnet rows and ${BASE.lab_opus} Opus rows had the right price under a differently split label (not shown as cards). The lumber, shingle, lath and picket cards (22, all Sonnet's) are one Tama City lumber dealer's price list that the reference left out: answer "not a price" on them if you think such a list is out of scope for local market prices.</p>
+  <div class="tablewrap"><table><tr><th>#</th><th>id</th><th>row</th><th>X</th><th>Y</th><th>you</th><th>Opus adjudicator</th><th></th></tr>${rows}</table></div>`;
+}
+function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c])); }
+$("rv").onclick = () => {
+  const r = $("reveal");
+  if (r.hidden) {
+    const n = ITEMS.filter(i => ans[i.id] && ans[i.id].choice).length;
+    if (n < ITEMS.length && !confirm(`You have graded ${n} of ${ITEMS.length}. Reveal now? (You can hide it again, but you will have seen the answers.)`)) return;
+    r.hidden = false; $("rv").textContent = "Hide reveal"; renderReveal(); r.scrollIntoView();
+  } else { r.hidden = true; $("rv").textContent = "Reveal"; }
+};
+render();
+</script>
+</body>
+</html>

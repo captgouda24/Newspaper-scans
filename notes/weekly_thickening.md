@@ -134,3 +134,57 @@ states, plus Missouri at 23%, have more than 10% of their monthly sample read.
   split by paper-decade (open, undecided = pending or extend, empty), plus `others` (the other states' monthly sample)
   and `issues_done_in_scope`; the dashboard (`docs/index.html`) shows it as the "focus states" panel.
 - Era status in the five-state table is an approximation of `queue.py era_status` (see the script's docstring).
+
+## National fill: thicker panels for every other state (2026-12-11; built, NOT yet applied to the queue)
+
+Owner, 2026-12-11: "I endorse just doing thicker panels for the states we already have if we're not doing anything
+else." Built on branch `claude/national-fill`; the queue-state index is not rewritten until the owner settles the
+order (the coordinator put the order on hold the same day).
+
+- `scripts/markets/scope_order.py --weekly --fill-others` draws the same weekly fill (`week_fill`) for every non-focus
+  paper and puts it at the very end of the index: **all other states' layer 4 (twice a month), then all their layer 5
+  (weekly), each by date across states** (no state ahead of another; Illinois/Indiana/Minnesota/North Dakota get no
+  priority). The five focus states and every other state's monthly sample keep their order exactly
+  (`scripts/tests/test_national_fill.py`). `queue.py` reads the fill, as for the focus states, only in open
+  paper-decades (`WEEK_FILL_LAYERS`); empty decades' monthly issues still come after everything (`LATER_PRIORITY`),
+  their fill is never read. `defer_noncommercial` keeps the national fill after the non-commercial papers' rows, so
+  their monthly sample is not delayed either.
+- Illinois/Indiana: the IL/IN staging list (`ilin_stage.py`, `data/markets/ilin_staging/`) is the same `week_fill`
+  computation, so its `.fill4/.fill5` shards are exactly the IL/IN fill issues the queue would hand out; loc_prep
+  skips shards already on HF.
+- status.json `local_markets.focus.national` (`queue.py focus_progress`): per other state and in total, monthly /
+  twice-monthly / weekly done and left (open, pending, empty decades). The dashboard shows it below the focus-states
+  panel ("Then every other state", with a per-state table).
+- Image staging (`loc_prep.py`): other states' twice-monthly shards are staged after every monthly-sample shard with
+  open issues (median queue position), at the images job's usual LoC pace; their weekly layer is not staged
+  (`LOC_PREP_NATIONAL_FILL`, default `4`); readers fetch those from LoC.
+
+### Counts (queue-state of 2026-12-10 10:12 UTC; per state in `notes/national_fill.tsv`)
+
+Other 49 states (the five focus states excluded). Open = the paper-decade printed a local market; pending = its sample
+or extra runs are still being read (nearly every non-focus decade so far); empty = sample and runs found none.
+
+| layer | issues | done | left, open decades | left, pending | left, empty (fill: never read) | days @41k/day (left open + pending) | cost @$0.037 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| monthly sample (layers 0-3) | 269,188 | 8,414 | 10,681 | 249,809 | 284 | 6.4 | $9,600 |
+| twice a month (layer 4) | 246,769 | 279 | 13,385 | 232,899 | 206 | 6.0 | $9,100 |
+| weekly (layer 5) | 537,452 | 3,764 | 25,213 | 508,024 | 451 | 13.0 | $19,700 |
+
+The fill numbers are upper bounds: pending decades that turn out empty drop out (in decided decades so far about 70%
+open). Expected fill ≈ 0.7 × 780k ≈ 550k issues, about 13 days and $20k; all of it at most 19 days and $29k after the
+~6.4 days of monthly sample left. The focus states at the same snapshot: monthly 1,123 left open, twice-monthly 1,777,
+weekly 26,729.
+
+Speed (same machine, warm cache, nice 19, real queue-state checkout, before → after the rewrite): batch-claim pool
+(`_claim_pool`, 24 picks) 25.0 / 24.6 s → 26.0 / 25.3 s; status `local_market_progress` 23.4 → 24.7 s;
+`scope_order.py --fill-others` itself 45 s; index 36.0 → 34.5 MB.
+
+Staging sizes (4.5 MB a staged page, ~1 market page an issue): open twice-monthly fill now ~13k issues ≈ 60 GB; all
+twice-monthly fill if every pending decade opened ≈ 1.1 TB; the weekly layer (not staged) would be ≈ 2.4 TB.
+
+### Open point: fall-backs
+
+As for the focus states, a week whose only unread issue is a month's fall-back (month_rank 1-2) takes that fall-back
+into the fill layer, which now sits at the end of the queue. In an open decade a fall-back that is due (the month's
+issue had no local report) is then read with the fill rather than right after its month. At the snapshot: 20,611
+fall-backs in open decades moved, 232 of them due now (28 in layer 4, 204 in layer 5).

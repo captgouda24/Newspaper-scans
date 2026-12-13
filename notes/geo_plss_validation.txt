@@ -1,0 +1,30 @@
+1. initial points
+   6th PM: T1N R1E SW corner 40.00174,-97.36924  vs initial point -> 0.20 km
+   Michigan Meridian: T1N R1E SW corner 42.42467,-84.36481  vs initial point -> 0.03 km
+2. Freeman homestead
+   sec 26 T4N R5E 6th PM -> (40.284713, -96.831873, 'section', 0); 0.83 km from the park's coordinates
+3. section numbering
+   KS: 2222 townships with secs 1, 6, 36; 0 not numbered in the standard boustrophedon order
+   NE: 2076 townships with secs 1, 6, 36; 0 not numbered in the standard boustrophedon order
+   IA: 1483 townships with secs 1, 6, 36; 0 not numbered in the standard boustrophedon order
+   OH: 584 townships with secs 1, 6, 36; 141 not numbered in the standard boustrophedon order
+   MI: 1465 townships with secs 1, 6, 36; 0 not numbered in the standard boustrophedon order
+4. section centroids inside their state / county (TIGER 2020 county subdivisions)
+   KS: 82447 sections, 82443 (100.00%) inside the state's county subdivisions
+   NE: 78134 sections, 77876 (99.67%) inside the state's county subdivisions
+   IA: 56716 sections, 56697 (99.97%) inside the state's county subdivisions
+   OH: 26439 sections, 26436 (99.99%) inside the state's county subdivisions
+   MI: 59879 sections, 59876 (99.99%) inside the state's county subdivisions
+5. share of each state's land area covered by CadNSDI sections; counties under 50% (not geolocatable by PLSS)
+   (land share = covered area / (county polygon area x ALAND/(ALAND+AWATER)); TIGER polygons include Great Lakes water)
+   KS: 100.0% of land covered; low counties (FIPS:share) 
+   NE: 100.0% of land covered; low counties (FIPS:share) 
+   IA: 100.0% of land covered; low counties (FIPS:share) 
+   OH: 70.2% of land covered; low counties (FIPS:share) 001:0.00 007:0.00 015:0.00 025:0.00 027:0.00 035:0.00 043:0.01 047:0.00 055:0.00 057:0.33 071:0.00 077:0.00 085:0.00 091:0.42 093:0.00 097:0.00 099:0.42 103:0.00 129:0.44 131:0.36 133:0.00 141:0.30 145:0.45 153:0.16 155:0.00 159:0.00
+   MI: 99.5% of land covered; low counties (FIPS:share) 
+6. aliquots: share of 2,000 random sections per state resolved below section level, and NENE/SWSW orientation
+   KS: NENE -> {'section': 1983, 'aliquot': 17}; NENE north-east and SWSW south-west of the section centroid in 14/14
+   NE: NENE -> {'section': 1952, 'aliquot': 48}; NENE north-east and SWSW south-west of the section centroid in 36/36
+   IA: NENE -> {'aliquot': 1931, 'section': 69}; NENE north-east and SWSW south-west of the section centroid in 1910/1910
+   OH: NENE -> {'section': 1824, 'aliquot': 176}; NENE north-east and SWSW south-west of the section centroid in 168/174
+   MI: NENE -> {'aliquot': 1771, 'section': 229}; NENE north-east and SWSW south-west of the section centroid in 1644/1645

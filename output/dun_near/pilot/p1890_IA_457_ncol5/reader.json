@@ -1,0 +1,54 @@
+{
+ "reader": "sonnet-5.5 single-shot + opus fix",
+ "model": "sonnet",
+ "fix_model": "opus",
+ "effort": "low",
+ "served_read": [
+  "claude-sonnet-5-5"
+ ],
+ "served_fix": [
+  "claude-opus-5-5"
+ ],
+ "key_id": "k1890",
+ "edition": "1890-07",
+ "loc_id": "00078734103",
+ "images": [
+  457
+ ],
+ "crops_written": 15,
+ "lines": 636,
+ "flagged": 15,
+ "fixed": 15,
+ "format_repaired": 0,
+ "kept_with_note": 0,
+ "cost_read_usd": 0.2603,
+ "cost_fix_usd": 0.185,
+ "cost_usd": 0.4453,
+ "per_side": {
+  "0457_L": {
+   "lines": 636,
+   "flagged": 15,
+   "fixed": 15,
+   "format_repaired": 0,
+   "kept_with_note": 0,
+   "reasons": {
+    "7 fields instead of 6": 1,
+    "credit code not in the allowed list": 1,
+    "5 fields instead of 6": 10,
+    "field shift: a rating code in the notes field": 3
+   }
+  }
+ },
+ "confidence": {
+  "0457_L": "C|unsure|Town heading not visible (assumed Sioux City from pop. 40,000 and content); some margin symbols uncertain; Sioux City Bridge Co. and Sioux City Land Co. credits partly guessed from layout."
+ },
+ "missing_first_pass": {},
+ "meter": [
+  {
+   "rateLimitType": "five_hour",
+   "utilization": null,
+   "status": "allowed"
+  }
+ ],
+ "errors": []
+}

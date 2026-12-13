@@ -4,6 +4,8 @@
 # the record then moves to adv_fetch/mirrored/. Copied shards are staged for the reading queue right after
 # (scripts/portal/stage_new.sh adv; the adv scrape job would stage them too).
 # Run by hand: Actions -> adv_mirror -> Run workflow (dry_run: download and verify only).
+# GitHub often skips cron runs, so each run also dispatches the next one about 30 minutes after it started
+# (one chain only; the cron stays as a fallback).
 # Stop: disable the workflow, or set the repository variable ADV_MIRROR=0.
 name: adv_mirror
 
@@ -19,6 +21,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: adv-mirror
@@ -54,3 +57,14 @@ jobs:
       - name: stage the copied shards for the reading queue
         if: steps.mirror.outputs.mirrored != '' && steps.mirror.outputs.mirrored != '0'
         run: scripts/portal/stage_new.sh 1500 adv
+      - name: keepalive (dispatch the next run about 30 minutes after this one started)
+        if: ${{ always() && !inputs.dry_run }}
+        run: |
+          start=$(date -d "$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" --jq .run_started_at)" +%s)
+          wait=$(( start + 1800 - $(date +%s) ))
+          if [ "$wait" -gt 0 ]; then sleep "$wait"; fi
+          # one chain only: skip when another adv_mirror run is already queued or running
+          others=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/adv_mirror.yml/runs?per_page=20" \
+            --jq "[.workflow_runs[] | select(.id != $GITHUB_RUN_ID and (.status == \"queued\" or .status == \"in_progress\" or .status == \"pending\" or .status == \"waiting\"))] | length")
+          if [ "$others" -gt 0 ]; then echo "another run is queued or running ($others): not dispatching"; exit 0; fi
+          gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/adv_mirror.yml/dispatches" -f ref=main && echo dispatched

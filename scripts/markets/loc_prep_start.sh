@@ -13,7 +13,7 @@
 cd "$(dirname "$0")/../.." || exit 1
 ROOT=$(pwd); W=$ROOT/work/loc_prep; mkdir -p "$W"
 # one LoC limiter file for every process on this machine (scripts/loc_rate.py); the readers' checkout uses this one
-export LOC_RATE_FILE=${LOC_RATE_FILE:-/home/user/ns-main/work/loc-rate.json}
+export LOC_RATE_FILE=${LOC_RATE_FILE:-$ROOT/work/loc-rate.json}
 PIDF=$W/supervisor.pid; LOCK=$W/supervisor.lock
 
 running() { [ -f "$PIDF" ] && kill -0 "$(cat "$PIDF")" 2>/dev/null; }

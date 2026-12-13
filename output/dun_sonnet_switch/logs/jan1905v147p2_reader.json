@@ -1,0 +1,49 @@
+{
+ "reader": "sonnet-5.5 single-shot + opus fix",
+ "model": "sonnet",
+ "fix_model": "opus",
+ "effort": "low",
+ "served_read": [
+  "claude-sonnet-5-5"
+ ],
+ "served_fix": [
+  "claude-opus-5-5"
+ ],
+ "key_id": "k1905",
+ "edition": "1905-01",
+ "loc_id": "jan1905v147p2",
+ "images": [
+  171
+ ],
+ "crops_written": 15,
+ "lines": 724,
+ "flagged": 1,
+ "fixed": 1,
+ "kept_with_note": 0,
+ "cost_read_usd": 0.3159,
+ "cost_fix_usd": 0.028,
+ "cost_usd": 0.344,
+ "per_side": {
+  "0171_L": {
+   "lines": 724,
+   "flagged": 1,
+   "fixed": 1,
+   "kept_with_note": 0,
+   "reasons": {
+    "5 fields instead of 6": 1
+   }
+  }
+ },
+ "confidence": {
+  "0171_L": "C|unsure|Town heading for c1_s1 inferred as KENTON (running head shows only Ker—OHIO). KILLBUCK-to-Kimbolton and Kipton lines overlapped; the Kinsman and Knoxdale readings (Pauling for Paulding) are unverified; some margin symbols are uncertain."
+ },
+ "missing_first_pass": {},
+ "meter": [
+  {
+   "rateLimitType": "seven_day",
+   "utilization": 0.96,
+   "status": "allowed_warning"
+  }
+ ],
+ "errors": []
+}

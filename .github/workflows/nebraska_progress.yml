@@ -1,6 +1,7 @@
 # Hourly Nebraska progress for the dashboard (docs/index.html, section "Nebraska"): .github/scripts/nebraska_progress.py
-# reads queue-state (git objects only), the Hugging Face dataset's download markers and the sample plans on branch
-# claude/nebraska-sources, and writes docs/nebraska_progress.json on main. Commits only when a number changed
+# reads queue-state (git objects only), the Hugging Face dataset's download markers and the sample plans on main
+# (data/portal/adv/, data/nebraska/unl/; on branch claude/nebraska-sources until 2026-12-13), and writes
+# docs/nebraska_progress.json on main. Commits only when a number changed
 # (the time stamp alone does not count), with [skip ci]. Reads everything else; changes nothing but that one file.
 # Run by hand: Actions -> nebraska_progress -> Run workflow.
 name: nebraska_progress
