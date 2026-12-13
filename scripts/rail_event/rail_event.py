@@ -44,6 +44,10 @@ BLUE, ORANGE, GREY, INK, GRID = "#257de0", "#f47230", "#888888", "#333333", "#e6
 obs = pd.read_parquet(f"{P}/obs.parquet")
 iss = pd.read_parquet(f"{P}/issues.parquet")
 tw = pd.read_parquet(f"{P}/towns.parquet").set_index("town_key")
+TIMING = os.environ.get("TIMING", "bracket")
+if TIMING == "mid":  # robustness: arrival = bracket midpoint (rounded down); a year then counts as before or after
+    tw["L"] = tw["U"] = np.floor((tw.L + tw.U) / 2)
+    tw["L2"] = tw["U2"] = np.floor((tw.L2 + tw.U2) / 2)
 obs = obs[obs["product"].isin(PRODS)]
 for d in (obs, iss):
     d["L"] = d.town_key.map(tw.L)
@@ -84,6 +88,11 @@ def prepare(d, w=W):
     d["role"] = d.town_key.map(t.role)
     d = d[d.role.isin(["switcher", "control"])]
     d = d[(d.role == "control") | ((d.e != 0) & (d.e.abs() <= w))].copy()
+    # control observations only matter in the time cells (product x month / product x year / year) where a switcher is
+    # observed; dropping the rest keeps the panel small (they would only shift the control towns. fixed effects slightly)
+    cell = ["product", "ym"] if "ym" in d and "product" in d else (["product", "year"] if "product" in d else ["year"])
+    ck = d[cell].astype(str).agg("|".join, axis=1)
+    d = d[ck.isin(set(ck[d.role == "switcher"]))].copy()
     d["post"] = ((d.role == "switcher") & (d.e > 0)).astype(int)
     d["bin"] = np.where(d.role == "switcher", d.e.map(lambda v: binlab(v) if pd.notna(v) else None), None)
     for a, b in BINS:
@@ -98,6 +107,39 @@ RES, EVS = [], []
 def bterms(d):
     cols = [c for c in d.columns if c.startswith("b_") and d.loc[d.role == "switcher", c].sum() > 0]
     return cols
+
+
+def wild_p(d, y, fe, cl="town_key", reps=999, seed=1, chunk=100):
+    """Wild cluster bootstrap p-value (restricted, H0: post = 0; Rademacher weights by cluster) for the single regressor
+    `post` with the fixed effects in `fe`, via Frisch-Waugh: y and post demeaned by the FE, bootstrap outcomes
+    demean(u_r * w_g) with u_r the restricted residual (= demeaned y). t uses CRV1 without small-sample factors
+    (they cancel in the comparison). pyfixest's own wildboottest builds the dense FE design and runs out of memory."""
+    from pyfixest.core.demean import demean
+    fl = np.column_stack([pd.factorize(d[c])[0] for c in [x.strip() for x in fe.split("+")]]).astype(np.uint64)
+    wts = np.ones(len(d))
+    Z, _ = demean(np.column_stack([d[y].to_numpy(float), d["post"].to_numpy(float)]), fl, wts)
+    yd, xd = Z[:, 0], Z[:, 1]
+    g = pd.factorize(d[cl])[0]
+    G = g.max() + 1
+    sxx = xd @ xd
+
+    def tstat(Y):  # Y: N x B
+        b = (xd @ Y) / sxx
+        e = Y - np.outer(xd, b)
+        sc = np.zeros((G, Y.shape[1]))
+        np.add.at(sc, g, xd[:, None] * e)
+        return b / (np.sqrt((sc ** 2).sum(0)) / sxx)
+
+    t0 = tstat(yd[:, None])[0]
+    rng = np.random.default_rng(seed)
+    ts = []
+    for k in range(0, reps, chunk):
+        B = min(chunk, reps - k)
+        w = rng.choice([-1.0, 1.0], size=(G, B))
+        Ys, _ = demean(yd[:, None] * w[g], fl, wts)
+        ts.append(tstat(Ys))
+    ts = np.concatenate(ts)
+    return float(np.mean(np.abs(ts) >= abs(t0)))
 
 
 def fit(fml, d, cl="town_key"):
@@ -122,9 +164,9 @@ def did(d, y, fe, outcome, sample, extra="", boot=True, w=W, unit="town_key"):
         r["units"] = d[unit].nunique()
     if boot:
         try:
-            b = f.wildboottest(param="post", reps=999, seed=1)
-            r["p_wild"] = float(b["Pr(>|t|)"])
+            r["p_wild"] = wild_p(d, y, fe)
         except Exception as ex:
+            print("wild bootstrap failed", outcome, sample, ex)
             r["p_wild"] = np.nan
     RES.append(r)
     return r
@@ -183,21 +225,24 @@ def subsets(d, col_src="source"):
 
 obs["tp"] = obs.town_key + "|" + obs["product"]
 obs["absgap"] = obs.gap.abs()
+obs["pym"] = obs["product"] + "|" + obs.ym
 m = monthly(obs)
 m["source"] = np.where(m.src.str.contains("portal"), "portal", "ca")
 m["tp"] = m.town_key + "|" + m["product"]
+m["pym"] = m["product"] + "|" + m.ym
 for d in (m,):
     d["L"] = d.town_key.map(tw.L)
     d["U"] = d.town_key.map(tw.U)
 a = annual(m)
 a["tp"] = a.town_key + "|" + a["product"]
+a["py"] = a["product"] + "|" + a.year.astype(str)
 a["source"] = a.town_key.map(m.groupby("town_key").source.agg(lambda v: "portal" if (v == "portal").all() else "ca"))
 a["L"] = a.town_key.map(tw.L)
 a["U"] = a.town_key.map(tw.U)
 iss["state"] = iss.town_key.map(tw.state)
 iss = iss.dropna(subset=["town_key"])
 
-FE_P = "tp + product^ym"
+FE_P = "tp + pym"
 for sname in ["all", "ne", "ne_ca", "ne_portal", "not_ne"]:
     print("sample", sname, flush=True)
     for w in (5, 10):
@@ -211,13 +256,13 @@ for sname in ["all", "ne", "ne_ca", "ne_portal", "not_ne"]:
                 did(o[o["product"] == pr], "absgap", "town_key + ym", "absgap", sname, pr, boot=False, w=w)
         # switchers only, no control towns: raw within-town change of the gap (product x calendar month FE)
         sw = o[o.role == "switcher"].copy()
-        sw["cm"] = sw.ym.str[5:7]
-        did(sw, "gap", "tp + product^cm", "gap_raw_switchers", sname, "switchers only", w=w)
+        sw["pcm"] = sw["product"] + "|" + sw.ym.str[5:7]
+        did(sw, "gap", "tp + pcm", "gap_raw_switchers", sname, "switchers only", w=w)
         mm = prepare(m[subsets(m)[sname]], w)
         did(mm, "vol", FE_P, "vol", sname, "pooled", w=w)
         aa = prepare(a[subsets(a)[sname]], w)
-        did(aa, "amp", "tp + product^year", "amp", sname, "pooled", w=w)
-        did(aa, "ampgap", "tp + product^year", "ampgap", sname, "pooled", w=w)
+        did(aa, "amp", "tp + py", "amp", sname, "pooled", w=w)
+        did(aa, "ampgap", "tp + py", "ampgap", sname, "pooled", w=w)
         ii = prepare(iss[subsets(iss)[sname]], w)
         for y in ("has_local", "n_products"):
             did(ii, y, "lccn + year", y, sname, "read issues; paper + year FE", w=w, unit="lccn")
@@ -248,9 +293,9 @@ for sname in ["all", "ne", "ne_ca", "ne_portal", "not_ne"]:
         if w == 10:
             event(o, "lp", FE_P, "lp_rel", sname)
             event(o, "absgap", FE_P, "absgap", sname)
-            event(sw, "gap", "tp + product^cm", "gap_raw_switchers", sname)
+            event(sw, "gap", "tp + pcm", "gap_raw_switchers", sname)
             event(mm, "vol", FE_P, "vol", sname)
-            event(aa, "amp", "tp + product^year", "amp", sname)
+            event(aa, "amp", "tp + py", "amp", sname)
             event(ii, "has_local", "lccn + year", "has_local", sname)
             event(ii, "n_products", "lccn + year", "n_products", sname)
 
@@ -305,8 +350,9 @@ def evplot(outcome, ylabel, fname, title, samples=(("all", BLUE, "all states"), 
     ax.set_xlabel("years before the earliest possible / after the latest possible rail-arrival year "
                   "(bracket years dropped; ref. -2..-1)", fontsize=8, color=INK)
     ax.set_ylabel(ylabel, fontsize=8, color=INK)
-    ax.set_title(title, fontsize=9, color=INK, loc="left")
-    ax.legend(frameon=False, fontsize=8, loc="upper left")
+    import textwrap
+    ax.set_title("\n".join(textwrap.fill(t, 100) for t in title.split("\n")), fontsize=8.5, color=INK, loc="left")
+    ax.legend(frameon=False, fontsize=8, loc="best")
     fig.text(0.01, 0.01, "\n".join(ann) + "\n95% CI, SE clustered by town", fontsize=6.5, color=GREY)
     fig.tight_layout(rect=(0, 0.08, 1, 1))
     fig.savefig(f"{OUT}/{fname}", dpi=150)
@@ -314,8 +360,8 @@ def evplot(outcome, ylabel, fname, title, samples=(("all", BLUE, "all states"), 
 
 
 evplot("lp_rel", "local price vs same-month prices elsewhere (log points x100)", "fig_event_price_gap.png",
-       "Local farm prices around the town's first railroad\n(wheat, corn, oats, hogs, butter, eggs; town x product and "
-       "product x month FE = gap to Chicago where a benchmark exists)")
+       "Local farm prices around the town's first railroad (wheat, corn, oats, hogs, butter, eggs)\n"
+       "town x product and product x month FE: same as the gap to Chicago where a benchmark exists")
 evplot("absgap", "|log local - log Chicago/NY| (x100)", "fig_event_absgap.png",
        "Absolute price gap to Chicago/NY around the first railroad")
 evplot("gap_raw_switchers", "log local - log Chicago/NY (x100), within town", "fig_event_gap_raw.png",
@@ -359,19 +405,21 @@ plt.close(fig)
 
 # ------------------------------------------------------------------ extras: Nebraska/Kansas gap to Chicago by year
 ex = obs[obs.state.isin(["NE", "KS"]) & obs["product"].isin(["wheat", "corn", "hogs_live"]) & obs.gap.notna()]
-ex = ex[(ex.year >= 1870) & (ex.year <= 1900)]
-yr = ex.groupby(["state", "product", "year"]).agg(gap=("gap", "mean"), towns=("town_key", "nunique"), n=("gap", "size")).reset_index()
+# crop year (August-July): a harvest failure shows in prices from the harvest on
+ex = ex.assign(cy=np.where(ex.ym.str[5:7].astype(int) >= 8, ex.year, ex.year - 1))
+ex = ex[(ex.cy >= 1870) & (ex.cy <= 1900)]
+yr = ex.groupby(["state", "product", "cy"]).agg(gap=("gap", "mean"), towns=("town_key", "nunique"), n=("gap", "size")).reset_index()
 yr.to_csv(f"{OUT}/ne_ks_gap_by_year.csv", index=False, float_format="%.4g")
 # relative to other years, within town x product x calendar month
 ex = ex.assign(cm=ex.ym.str[5:7], tp=ex.town_key + "|" + ex["product"])
-ex["hopper"] = ex.year.between(1874, 1876).astype(int)
-ex["drought"] = ex.year.isin([1890, 1894]).astype(int)
+ex["hopper"] = ex.cy.between(1874, 1876).astype(int)   # grasshopper crop years 1874/75-1876/77
+ex["drought"] = ex.cy.isin([1890, 1894]).astype(int)    # drought crop years 1890/91, 1894/95
 XR = []
 for st in ("NE", "KS"):
     for pr in ("wheat", "corn", "hogs_live"):
         d = ex[(ex.state == st) & (ex["product"] == pr)]
         for v, yrs in (("hopper", (1870, 1882)), ("drought", (1885, 1900))):
-            dd = d[d.year.between(*yrs)]
+            dd = d[d.cy.between(*yrs)]
             if dd[v].sum() < 5 or dd.town_key.nunique() < 2:
                 continue
             try:
@@ -385,7 +433,7 @@ fig, axs = plt.subplots(1, 3, figsize=(10, 3.4), sharey=True)
 for ax, pr in zip(axs, ["wheat", "corn", "hogs_live"]):
     for st, col in (("NE", ORANGE), ("KS", BLUE)):
         r = yr[(yr.state == st) & (yr["product"] == pr) & (yr.towns >= 2)]
-        ax.plot(r.year, r.gap * 100, color=col, marker="o", ms=3, lw=1.4, label=st)
+        ax.plot(r.cy, r.gap * 100, color=col, marker="o", ms=3, lw=1.4, label=st)
     ax.axvspan(1873.5, 1876.5, color=GRID, zorder=0)
     ax.axvline(1890, color=GREY, lw=0.6, ls=":")
     ax.axvline(1894, color=GREY, lw=0.6, ls=":")
@@ -393,11 +441,41 @@ for ax, pr in zip(axs, ["wheat", "corn", "hogs_live"]):
     ax.axvline(0, lw=0)
     ax.set_xlim(1869, 1901)
     ax.set_title(pr.replace("_live", ""), fontsize=9, loc="left")
+for ax in axs:
+    ax.set_xlabel("crop year starting August", fontsize=7.5)
 axs[0].set_ylabel("mean log(local / Chicago) x100", fontsize=8)
 axs[0].legend(frameon=False, fontsize=8)
-fig.suptitle("Gap to Chicago by year, Nebraska and Kansas (years with 2+ towns); shaded: grasshopper years 1874-76; "
-             "dotted: drought years 1890, 1894", fontsize=8.5, x=0.01, ha="left")
+fig.suptitle("Local price relative to Chicago by crop year (Aug-Jul), Nebraska and Kansas, crop years with 2+ towns. "
+             "Shaded: grasshopper crop years 1874-76; dotted: drought crop years 1890, 1894.\nTown mix changes from year "
+             "to year; grasshopper_drought.csv compares the same towns (town x product x calendar-month FE)", fontsize=8.5, x=0.01, ha="left")
 fig.tight_layout()
 fig.savefig(f"{OUT}/fig_ne_ks_gap_by_year.png", dpi=150)
 plt.close(fig)
+
+# ------------------------------------------------------------------ leave one switching town out (pooled price, +-10)
+o = prepare(obs, 10)
+LOO = []
+for t_ in sorted(o.loc[o.role == "switcher", "town_key"].unique()):
+    f = fit("lp ~ post | tp + pym", o[o.town_key != t_])
+    LOO.append(dict(dropped=t_, est=f.coef()["post"], se=f.se()["post"],
+                    n_obs_dropped=int((o.town_key == t_).sum())))
+pd.DataFrame(LOO).to_csv(f"{OUT}/leave_one_out_price.csv", index=False, float_format="%.4g")
+print("leave-one-out range", min(r["est"] for r in LOO), max(r["est"] for r in LOO))
+
+# ------------------------------------------------------------------ rail age (cross-section of towns; no town FE)
+AGE = [(1, 4), (5, 9), (10, 19), (20, 29), (30, 99)]
+AR = []
+for sname in ("all", "ne"):
+    d = obs[subsets(obs)[sname] & obs.U.notna()].copy()
+    d["age"] = d.year - d.U
+    d = d[d.age >= 1]
+    d["ab"] = pd.cut(d.age, [0, 4, 9, 19, 29, 99], labels=[f"{a}-{b}" for a, b in AGE]).astype(str)
+    f = fit("lp ~ i(ab, ref='30-99') | pym", d)
+    for k, v in f.coef().items():
+        lab = k.split("::")[1].rstrip("]")
+        AR.append(dict(sample=sname, rail_age=lab, est=v, se=f.se()[k], towns=d.loc[d.ab == lab, "town_key"].nunique(),
+                       n=int((d.ab == lab).sum())))
+    AR.append(dict(sample=sname, rail_age="30-99", est=0.0, se=0.0, towns=d.loc[d.ab == "30-99", "town_key"].nunique(),
+                   n=int((d.ab == "30-99").sum())))
+pd.DataFrame(AR).to_csv(f"{OUT}/rail_age_cross_section.csv", index=False, float_format="%.4g")
 print("done", len(res), "results", len(ev), "event coefs")

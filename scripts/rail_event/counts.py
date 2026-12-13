@@ -17,6 +17,8 @@ os.makedirs(OUT, exist_ok=True)
 obs = pd.read_parquet(f"{P}/obs.parquet")
 iss = pd.read_parquet(f"{P}/issues.parquet").dropna(subset=["town_key"])
 tw = pd.read_parquet(f"{P}/towns.parquet")
+if os.environ.get("TIMING") == "mid":
+    tw["L"] = tw["U"] = np.floor((tw.L + tw.U) / 2)
 tw = tw[tw.town_key.isin(set(obs.town_key) | set(iss.town_key))].copy()
 
 

@@ -28,7 +28,8 @@ STD9 = {"wheat": "bu", "corn": "bu", "oats": "bu", "potatoes": "bu", "hogs_live"
 
 
 def tkey(town, st):
-    return town.fillna("").str.lower().str.replace(r"[^a-z]", "", regex=True) + "_" + st.fillna("")
+    k = town.fillna("").str.split(";").str[0].str.lower().str.replace(r"[^a-z]", "", regex=True)
+    return (k + "_" + st.fillna("")).where((k != "") & st.notna())
 
 
 papers = pd.read_parquet(bdir / "papers.parquet")
@@ -100,11 +101,26 @@ tw = pp.groupby("town_key").agg(town=("town", "first"), state=("state_abbr", "fi
                                 L2=("rail_second_year_lower", first), U2=("rail_second_year_upper", first),
                                 sources=("source", lambda v: ",".join(sorted(set(v)))),
                                 n_papers=("lccn", "nunique")).reset_index()
-tw["date_source"] = np.where(tw.U.notna(), np.where(tw.exact == True, "atack_exact", "atack_bracket"), "none")  # noqa: E712
+# towns the build could not match to GNIS (multi-town LoC places such as "O'Neill;O'Neill City"): first name, same state
+nr = pd.read_csv(ROOT / "data/national/town_rail_arrival.csv.gz",
+                 usecols=["gnis_id", "name", "state", "earliest_year_lower", "earliest_year_upper", "exact",
+                          "second_rr_year_lower", "second_rr_year_upper"])
+nr["town_key"] = tkey(nr.name, nr.state)
+nr = nr.drop_duplicates("town_key", keep=False).set_index("town_key")
+tw["gnis"] = pd.to_numeric(tw.gnis, errors="coerce").astype(object)
+miss = tw.gnis.isna() & tw.town_key.isin(nr.index)
+for a, b in [("gnis", "gnis_id"), ("L", "earliest_year_lower"), ("U", "earliest_year_upper"), ("exact", "exact"),
+             ("L2", "second_rr_year_lower"), ("U2", "second_rr_year_upper")]:
+    tw[a] = tw[a].astype(object)
+    tw.loc[miss, a] = tw.loc[miss, "town_key"].map(nr[b]).values
+print("towns matched to GNIS here by name + state", int(miss.sum()))
+tw["date_source"] = np.where(tw.U.notna(), np.where(tw.exact.astype(str).isin(["True", "true", "1", "1.0"]), "atack_exact", "atack_bracket"), "none")  # noqa: E712
 gi = pd.to_numeric(tw.gnis, errors="coerce").astype("Int64")
 hit = gi.isin(wy.index)
 tw.loc[hit, "L"] = gi[hit].map(wy).astype(float).values
 tw.loc[hit, "U"] = tw.loc[hit, "L"]
 tw.loc[hit, "date_source"] = "wikipedia"
+tw["exact"] = tw.exact.astype(str)
+tw["gnis"] = tw.gnis.astype(str)
 tw.to_parquet(out / "towns.parquet", index=False)
 print("towns", len(tw), tw.date_source.value_counts().to_dict())
