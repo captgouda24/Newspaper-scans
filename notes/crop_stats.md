@@ -136,6 +136,9 @@ printed totals, read from the 2,581 x 4,154 page images in three crops each.
   (flagged). Two county-crops (Elk, Wilson spring wheat: blank in print) missing in the OCR output as expected.
   So word-box OCR is ~99.3% cell-accurate on clean portrait tables, but leaves silent errors that only a column-sum
   check (or a second read) catches.
+- Board vs 1880 census (ICPSR 35206 DS0006, same 1879 crop), 69 matched counties: log county acres correlate 0.98
+  (corn) and 0.98 (wheat, winter + spring); Board totals / census = 0.88 corn acres, 1.03 corn bushels, 1.06 wheat
+  acres, 1.20 wheat bushels (the Board's assessor acreage and estimated yields; cf. Malin 1942).
 - Kansas is otherwise covered by ICPSR 7594 if the owner can download it, so no Kansas volunteer tasks are proposed
   now (coordinator's instruction).
 
