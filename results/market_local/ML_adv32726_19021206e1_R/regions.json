@@ -1,0 +1,176 @@
+{
+ "issue": "ML_adv32726_19021206e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3193,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.92,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://sidneypl.advantage-preservation.com/viewer/GetPdfFile?55187239"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4113,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.943,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://sidneypl.advantage-preservation.com/viewer/GetPdfFile?55187240"
+  },
+  {
+   "page_seq": 3,
+   "ocr": false,
+   "note": "no text layer",
+   "src_url": "https://sidneypl.advantage-preservation.com/viewer/GetPdfFile?55187241"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3510,
+   "ocr_real_words": 0.669,
+   "ocr_clean": 0.882,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.602,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://sidneypl.advantage-preservation.com/viewer/GetPdfFile?55187242"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3991,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.868,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://sidneypl.advantage-preservation.com/viewer/GetPdfFile?55187243"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6362,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.928,
+   "ocr_digits": 0.383,
+   "ocr_q": 0.866,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://sidneypl.advantage-preservation.com/viewer/GetPdfFile?55187244"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5293,
+   "ocr_real_words": 0.821,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.823,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://sidneypl.advantage-preservation.com/viewer/GetPdfFile?55187245"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5509,
+   "ocr_real_words": 0.815,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.806,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://sidneypl.advantage-preservation.com/viewer/GetPdfFile?55187246"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "sidneypl.advantage-preservation.com",
+  "title_id": "adv32726",
+  "source_title_id": "32726",
+  "source_title": "Sidney Telegraph",
+  "town": "Sidney",
+  "state": "Nebraska",
+  "source_issue": "Padv_sidneypl_32726_190212_19021206",
+  "source_shard": "20261212-002818_00128",
+  "pages": [
+   7
+  ],
+  "page_urls": {
+   "7": "https://sidneypl.advantage-preservation.com/viewer/GetPdfFile?55187245"
+  }
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 7,
+    "page_id": "adv32726_19021206_e1_s07",
+    "box": [
+     0.337,
+     0,
+     0.514,
+     0.162
+    ],
+    "ocr_hint": "THE LIVE STOCK MARKET.\nLatest Quotations from South Omaha\nC A T T L E - T h e n w t r. only a few b u n c h \u00ad\nes of <ornfeil \u00a1.leers on sal. uti 1 p a c k e rs\n",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   7
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00176,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
