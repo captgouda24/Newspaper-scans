@@ -4,7 +4,7 @@ Branch `claude/greenback` (not merged: it changes `scripts/`).
 
 **Problem.** From January 1862 to specie resumption (1 January 1879) prices in the loyal states were quoted in
 greenbacks, which traded below gold: $100 in gold cost 113 greenback dollars on average in 1862, 203 in 1864 (258.1 in
-July 1864, the monthly peak; the daily high was 285 on 11 July), 157 in 1865, 133–140 in 1866–69, 111–115 in 1870–76,
+July 1864, the monthly peak; the daily high was 285), 157 in 1865, 133–140 in 1866–69, 111–115 in 1870–76,
 105 in 1877, 101 in 1878. The Pacific coast stayed on gold coin; the Confederacy used Confederate notes.
 
 **Series** (`data/ref/greenback_gold_monthly.csv`, `scripts/dataset/greenback_series.py`): E. B. Elliott's monthly
