@@ -233,7 +233,9 @@ to a half of the window towns dated from `rail_town`; segments add some.
 - Queue results: `python3 scripts/rail_dates/match_segments.py --git-ref origin/queue-state --results
   data/rail_dates/validation_readings.jsonl.gz` rewrites `town_rail_dates.csv` and `validation.json` once the
   tasks are read.
-- REMAINING_COUNTS
+- Built: 679 town tasks, 427 with crops (168 of the 221 both-sided towns, 259 of the other 458; 2,064 crops, 299 MB
+  on HF) and 52 segment pages (160 strips). The 252 towns with no candidate page are not queued; 69 of them have
+  `rail_hi` > 1903 (only 12 of the 81 such towns got crops).
 - Towns with `rail_hi` > 1903 (81 window towns) and the missing editions (1868, 1870–72, 1875, 1879, 1883, 1886,
   1888, 1890, 1904–24) need HathiTrust (a dataset request: its site answers scripts with a Cloudflare challenge) or the
   Railroad Gazette records alone.
