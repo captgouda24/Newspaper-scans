@@ -1,0 +1,123 @@
+{
+ "issue": "ML_sn83045110_18310915e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8159,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.826,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_naturals_ver01:data:sn83045110:00414184339:1831091501:0306"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8446,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_naturals_ver01:data:sn83045110:00414184339:1831091501:0307"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9563,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.876,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_naturals_ver01:data:sn83045110:00414184339:1831091501:0308"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8009,
+   "ocr_real_words": 0.782,
+   "ocr_clean": 0.9,
+   "ocr_digits": 0.081,
+   "ocr_q": 0.719,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_naturals_ver01:data:sn83045110:00414184339:1831091501:0309"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83045110_18310915_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.021,
+    0.288,
+    0.193,
+    0.402
+   ],
+   "ocr_hint": "RICHMOND MARKETS\u2014September 15, 1331.\nWHEAT\u2014prime qualities\u2014103 a 108 ccnis.\nCOUNTRY FLOUR\u2014in good demand at ;**;5\nCORN\u2014\\\\ iiite Corn, best quality, (clj cents.\n",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83045110_18310915_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.022,
+    0.617,
+    0.195,
+    0.802
+   ],
+   "ocr_hint": "ISacon, new, 12 a 134 Shirtings, 3 4,yd. 7 a 10\nCheese, 7 a 9\nCandles, tailow, mould, 1 lal 2 bleached, 1-2 a 15\nsperm. 28a 50\n'Coffee, \\V. I. green, 12a 134 it",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00624,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
