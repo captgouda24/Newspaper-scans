@@ -94,7 +94,9 @@ ST_annualreportbur00inspgoog_n0025,t1,2,ADAIR,Hogs,c1,quantity,head,13249,0,unce
   county as printed, `row_label` = commodity ("Cattle"), unit from the label ("head"), one column `c1` "quantity";
   the total value line is a row with unit dollars and `is_total` 0. County descriptions (text) are ignored. A block
   cut by the page break: transcribe the part on this leaf and flag its rows `continued`. Commodity names vary between
-  counties: copy them as printed.
+  counties: copy them as printed. In some volumes (1897) the county heading and description come before
+  the table, so a block at the top of a leaf belongs to the county named on the previous leaf: open leaf n-1 for
+  the name; `row_group` is never blank.
 - `surplus_mo_1915` (1915-16): three columns per page grouped by class ("Live Stock", "Farm Crops" ...): same rows;
   the class goes in `note` of its first row.
 - `surplus_mo_1890` (car-load lots 1890): layout not yet checked; county or railroad rows, commodity columns.

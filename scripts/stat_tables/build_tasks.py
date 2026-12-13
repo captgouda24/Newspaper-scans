@@ -31,7 +31,10 @@ HINTS = {
     "surplus_mo_block": "County blocks 'Surplus products shipped': two-column list commodity/unit/quantity (left "
                         "column then right), then the county's total value. row_group=county, row_label=commodity as "
                         "printed, unit from the label, one column c1 'quantity'; total value = a row with unit dollars, "
-                        "is_total 0. Ignore the county descriptions (text). Close the task if no block is on the leaf.",
+                        "is_total 0. Ignore the county descriptions (text). In some volumes (e.g. 1897) the county heading and "
+                        "description come BEFORE the table, so a block at the top of the leaf belongs to the county named "
+                        "on the previous leaf (n-1): look there for the county name, never leave row_group blank. Close "
+                        "the task if no block is on the leaf.",
     "surplus_mo_1915": "Surplus Products, Missouri Counties 1915/1916: three columns per page, about 3 counties, "
                        "grouped by class (Live Stock, Farm Crops ...). row_group=county, row_label=commodity, unit from "
                        "the label, column c1 'quantity'; the class name in the note of its first row.",
