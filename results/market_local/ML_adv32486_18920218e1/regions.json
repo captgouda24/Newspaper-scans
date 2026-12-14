@@ -1,0 +1,103 @@
+{
+ "issue": "ML_adv32486_18920218e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6276,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.92,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54176323"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3368,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54176325"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv32486_18920218_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.008,
+    0.403,
+    0.438,
+    0.528
+   ],
+   "ocr_hint": "Corn, ear. 25 \\1Rye, 60 some mares and horses, big,' little and\nCorn, shelled., 26 I Hog$, 4.00\nOats, 23 \\ Flax, 68 medium, 12 in all.\nWheat, 50 1 Barley, 30 Wo",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "polkcountyne.advantage-preservation.com",
+  "title_id": "adv32486",
+  "source_title_id": "32486",
+  "source_title": "Headlight",
+  "town": "Stromsburg",
+  "state": "Nebraska",
+  "source_issue": "Padv_polkcountyne_32486_189202_rest_18920218",
+  "source_shard": "20261214-031808_00322_37b1c852d1",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54176325"
+  },
+  "county": "Polk",
+  "in_ca": 0,
+  "gapfill": ""
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00178,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   7,
+   8,
+   9,
+   10
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
