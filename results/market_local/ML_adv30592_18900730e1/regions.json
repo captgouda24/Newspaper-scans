@@ -1,0 +1,97 @@
+{
+ "issue": "ML_adv30592_18900730e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7032,
+   "ocr_real_words": 0.86,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.838,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36276883"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3802,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.85,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36276885"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv30592_18900730_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.007,
+    0.419,
+    0.721,
+    0.585
+   ],
+   "ocr_hint": "give a free ontortainment at the is oflered at prices which when qual\u00ad\nOpera liuusc. ity is considered, defy competition. allowed A. J. Goff as assessed by gran",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "neligh.advantage-preservation.com",
+  "title_id": "adv30592",
+  "source_title_id": "30592",
+  "source_title": "Antelope Tribune",
+  "town": "Neligh",
+  "state": "Nebraska",
+  "source_issue": "Padv_neligh_30592_189007_rest_18900730",
+  "source_shard": "20261214-020424_00310_49db94048d",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36276885"
+  },
+  "county": "Antelope",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00208,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   5
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

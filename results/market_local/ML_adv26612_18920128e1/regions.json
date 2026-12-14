@@ -1,0 +1,119 @@
+{
+ "issue": "ML_adv26612_18920128e1",
+ "pages": [
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4371,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://saintpaulne.advantage-preservation.com/viewer/GetPdfFile?11825599"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3619,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://saintpaulne.advantage-preservation.com/viewer/GetPdfFile?11825602"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv26612_18920128_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.008,
+    0.03,
+    0.345,
+    0.166
+   ],
+   "ocr_hint": "Wheat 66 cigarette smoking.\nBye eoaoe\nCorn $s28\nOata 36\nBarley J6\u00a940 Kotik & Jorgensens.\nPotatoes 26 Hogs 3 60 There are some interesting debates\nBeef Cattle 3 ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "adv26612_18920128_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.01,
+    0.075,
+    0.67,
+    0.181
+   ],
+   "ocr_hint": "Oats aXfc.22\nFlax (ifi<\u00a7;70\nBarley atx&tf) II. B. Freeman has shipped several hundred\nHo$s.... fa.V.Vffl3.io ca-s of baled hay from here in the last ty-nine i'2",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "saintpaulne.advantage-preservation.com",
+  "title_id": "adv26612",
+  "source_title_id": "26612",
+  "source_title": "St. Paul Phonograph",
+  "town": "St. Paul",
+  "state": "Nebraska",
+  "source_issue": "Padv_saintpaulne_26612_189201_rest_18920128",
+  "source_shard": "20261214-024948_00318_d1e7e3277b",
+  "pages": [
+   5,
+   8
+  ],
+  "page_urls": {
+   "5": "https://saintpaulne.advantage-preservation.com/viewer/GetPdfFile?11825599",
+   "8": "https://saintpaulne.advantage-preservation.com/viewer/GetPdfFile?11825602"
+  },
+  "county": "Howard",
+  "in_ca": 0,
+  "gapfill": ""
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   5,
+   8
+  ],
+  "failed": [],
+  "local_pages": [
+   5,
+   8
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00336,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   10
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
