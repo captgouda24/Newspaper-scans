@@ -1,0 +1,177 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_txsn86072012_19211001e1",
+ "pages_checked": [
+  6
+ ],
+ "reports": [
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.33,
+    0.32,
+    0.44,
+    0.4
+   ],
+   "distant": false,
+   "heading": "LOCAL PRODUCE",
+   "market_place": "Gainesville",
+   "date_text": null,
+   "source_text": "Prices paid by Produce companies",
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Hens and pullets",
+     "grade_text": null,
+     "price_text": "14c",
+     "per_text": "per lb",
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Turkeys",
+     "grade_text": null,
+     "price_text": "15c",
+     "per_text": "per lb",
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cocks",
+     "grade_text": null,
+     "price_text": "0[5]c",
+     "per_text": "per pound",
+     "side": "buying",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Springs",
+     "grade_text": "2 1/2 lbs",
+     "price_text": "15c",
+     "per_text": null,
+     "side": "buying",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Springs",
+     "grade_text": "over 2 1/2 lbs",
+     "price_text": "14c",
+     "per_text": "per pound",
+     "side": "buying",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Turkeys",
+     "grade_text": null,
+     "price_text": "15c",
+     "per_text": "per pound",
+     "side": "buying",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Gainesville",
+    "state": "TX",
+    "lat": 33.6259414,
+    "lon": -97.1333453,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.33,
+    0.4,
+    0.44,
+    0.5
+   ],
+   "distant": false,
+   "heading": "Stock Yards, Fort Worth",
+   "market_place": "Fort Worth, Texas",
+   "date_text": "Oct. 1",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cattle",
+     "grade_text": "receipts",
+     "price_text": "1,000",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Fort Worth",
+    "state": "TX",
+    "lat": 32.725409,
+    "lon": -97.3208496,
+    "miles": 63.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.33,
+    0.505,
+    0.44,
+    0.535
+   ],
+   "distant": false,
+   "heading": "LOCAL COTTON",
+   "market_place": "Gainesville",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "middling basis",
+     "price_text": "18c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Cottonseed",
+     "grade_text": null,
+     "price_text": "$26",
+     "per_text": "per ton",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Gainesville",
+    "state": "TX",
+    "lat": 33.6259414,
+    "lon": -97.1333453,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 3,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Fort Worth stock yards text and some produce prices were very faint; most rows left out as unreadable."
+}

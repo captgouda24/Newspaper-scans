@@ -1,0 +1,120 @@
+{
+ "issue": "ML_gasn82015296_18501003e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7671,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.91,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9881,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.886,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7652,
+   "ocr_real_words": 0.826,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.826,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8138,
+   "ocr_real_words": 0.789,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.792,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn82015296_18501003_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.418,
+    0.107,
+    0.565,
+    0.192
+   ],
+   "ocr_hint": "Columbus Prices Current.\nhad",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn82015296",
+  "source_title_id": "sn82015296",
+  "source_title": "The Southern sentinel.",
+  "town": "Columbus",
+  "state": "Georgia",
+  "source_issue": "Pga_sn82015296e1_18501003",
+  "source_shard": "20261213-171013_00007",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gua_colsouthernsent_ver01%2Fdata%2Fsn82015296%2F11004506%2F1850100301%2F0156.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn82015296",
+  "county": "Muscogee",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn82015296/1850-10-03/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00192,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
