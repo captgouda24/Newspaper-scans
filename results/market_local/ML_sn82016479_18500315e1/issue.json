@@ -1,0 +1,112 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn82016479_18500315e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.7,
+    0.26,
+    0.82,
+    0.47
+   ],
+   "distant": true,
+   "heading": "NEW ORLEANS PRICES CURRENT",
+   "market_place": "New Orleans",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New Orleans",
+    "state": "LA",
+    "lat": 29.9546482,
+    "lon": -90.075072,
+    "miles": 355.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.7,
+    0.47,
+    0.82,
+    0.54
+   ],
+   "distant": false,
+   "heading": "Lafayette Cattle Market.",
+   "market_place": "Lafayette",
+   "date_text": "Tuesday Morning, March 5",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Beef cattle",
+     "grade_text": null,
+     "price_text": "5¼a6¼c",
+     "per_text": "per lb. net",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hogs",
+     "grade_text": null,
+     "price_text": "4c",
+     "per_text": "per lb.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Sheep",
+     "grade_text": null,
+     "price_text": "$1 75a$3 75",
+     "per_text": "per head",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Milch cows",
+     "grade_text": null,
+     "price_text": "$20a$50",
+     "per_text": "per head",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Calves",
+     "grade_text": null,
+     "price_text": "5½a6¼c",
+     "per_text": "per lb.",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Lafayette",
+    "state": "OK",
+    "lat": 35.1739862,
+    "lon": -95.1035723,
+    "miles": 162.8,
+    "tier": "regional",
+    "terminal": false,
+    "cls": "distant"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": []
+ },
+ "notes": "New Orleans report begins in the column left of image 2's edge (heading near overview x 0.58-0.72, y 0.27); bbox approximate."
+}
