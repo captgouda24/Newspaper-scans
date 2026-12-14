@@ -1,0 +1,428 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1914_v_4_n0215",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1914_v_4",
+ "title": "Official Automobile Blue Book 1914, vol. 4",
+ "year": 1914,
+ "volume": "4",
+ "region": "Middle West: IL, IN, WI, OH, MI, KY (IA extension routes only)",
+ "leaves": [
+  215,
+  216,
+  217,
+  218,
+  219,
+  220,
+  221,
+  222
+ ],
+ "extra_leaves": [
+  223,
+  224,
+  225
+ ],
+ "none_found": false,
+ "notes": "Muscatine total in Route 160R was cut off (9.3), rebuilt as 29.3. Route 158 continues via Route 146R beyond Monmouth (not on given pages). Routes 161 and 162 have headers only on extra pages and are excluded.",
+ "routes": [
+  {
+   "route": "157",
+   "origin": "Ft. Madison, Ia.",
+   "destination": "Peoria, Ill.",
+   "total_mi": 101.8,
+   "reverse_route": "137",
+   "surface": "Via La Harpe, Bushnell and Farmington over a section of the Waubonsie Trail, poles being marked with white bands. Good dirt practically all the way, which will be bad in wet weather.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Fort Madison",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 215,
+     "printed_page": null
+    },
+    {
+     "name": "Niota",
+     "mi": 1.7,
+     "page": 1,
+     "leaf": 215,
+     "printed_page": null
+    },
+    {
+     "name": "La Harpe",
+     "mi": 20.9,
+     "page": 1,
+     "leaf": 215,
+     "printed_page": null
+    },
+    {
+     "name": "Blandinsville",
+     "mi": 27.8,
+     "page": 2,
+     "leaf": 216,
+     "printed_page": null
+    },
+    {
+     "name": "Good Hope",
+     "mi": 38.0,
+     "page": 2,
+     "leaf": 216,
+     "printed_page": null
+    },
+    {
+     "name": "Bushnell",
+     "mi": 47.5,
+     "page": 2,
+     "leaf": 216,
+     "printed_page": null
+    },
+    {
+     "name": "Prairie City",
+     "mi": 54.4,
+     "page": 2,
+     "leaf": 216,
+     "printed_page": null
+    },
+    {
+     "name": "Ellisville",
+     "mi": 62.5,
+     "page": 2,
+     "leaf": 216,
+     "printed_page": null
+    },
+    {
+     "name": "Fairview",
+     "mi": 70.0,
+     "page": 2,
+     "leaf": 216,
+     "printed_page": null
+    },
+    {
+     "name": "Farmington",
+     "mi": 79.8,
+     "page": 2,
+     "leaf": 216,
+     "printed_page": null
+    },
+    {
+     "name": "Trivoli",
+     "mi": 85.7,
+     "page": 2,
+     "leaf": 216,
+     "printed_page": null
+    },
+    {
+     "name": "Hanna",
+     "mi": 90.6,
+     "page": 2,
+     "leaf": 216,
+     "printed_page": null
+    },
+    {
+     "name": "Peoria",
+     "mi": 101.8,
+     "page": 2,
+     "leaf": 216,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "158",
+   "origin": "Keokuk, Ia.",
+   "destination": "Galesburg, Ill.",
+   "total_mi": 89.8,
+   "reverse_route": "147",
+   "surface": "Via Carthage, La Harpe and Monmouth. Fair dirt road all the way which will be bad in wet weather.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Keokuk",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 216,
+     "printed_page": null
+    },
+    {
+     "name": "Hamilton",
+     "mi": 2.3,
+     "page": 3,
+     "leaf": 217,
+     "printed_page": null
+    },
+    {
+     "name": "Elvaston",
+     "mi": 7.7,
+     "page": 3,
+     "leaf": 217,
+     "printed_page": null
+    },
+    {
+     "name": "Carthage",
+     "mi": 13.7,
+     "page": 3,
+     "leaf": 217,
+     "printed_page": null
+    },
+    {
+     "name": "Burnside",
+     "mi": 21.6,
+     "page": 3,
+     "leaf": 217,
+     "printed_page": null
+    },
+    {
+     "name": "La Harpe",
+     "mi": 33.9,
+     "page": 3,
+     "leaf": 217,
+     "printed_page": null
+    },
+    {
+     "name": "Terre Haute",
+     "mi": 39.9,
+     "page": 3,
+     "leaf": 217,
+     "printed_page": null
+    },
+    {
+     "name": "Raritan",
+     "mi": 49.8,
+     "page": 3,
+     "leaf": 217,
+     "printed_page": null
+    },
+    {
+     "name": "Roseville",
+     "mi": 60.8,
+     "page": 3,
+     "leaf": 217,
+     "printed_page": null
+    },
+    {
+     "name": "Larchland",
+     "mi": 67.0,
+     "page": 3,
+     "leaf": 217,
+     "printed_page": null
+    },
+    {
+     "name": "Monmouth",
+     "mi": 73.4,
+     "page": 3,
+     "leaf": 217,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "159",
+   "origin": "Bushnell",
+   "destination": "Farmington, Ill.",
+   "total_mi": 38.2,
+   "reverse_route": "137A",
+   "surface": "Via Canton on natural dirt roads.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Bushnell",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 218,
+     "printed_page": null
+    },
+    {
+     "name": "Manley",
+     "mi": 6.0,
+     "page": 4,
+     "leaf": 218,
+     "printed_page": null
+    },
+    {
+     "name": "Canton",
+     "mi": 28.0,
+     "page": 4,
+     "leaf": 218,
+     "printed_page": null
+    },
+    {
+     "name": "Norris",
+     "mi": 32.7,
+     "page": 4,
+     "leaf": 218,
+     "printed_page": null
+    },
+    {
+     "name": "Farmington",
+     "mi": 38.2,
+     "page": 4,
+     "leaf": 218,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "160",
+   "origin": "Burlington",
+   "destination": "Davenport, Ia.",
+   "total_mi": 80.6,
+   "reverse_route": "160R",
+   "surface": "Via Muscatine over natural dirt roads. The last half of the way from Grand View is over the Great White Way which is kept up by dragging and in the dry season is an excellent dirt road.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Burlington",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 218,
+     "printed_page": null
+    },
+    {
+     "name": "Mediapolis",
+     "mi": 15.8,
+     "page": 4,
+     "leaf": 218,
+     "printed_page": null
+    },
+    {
+     "name": "Newport",
+     "mi": 21.6,
+     "page": 4,
+     "leaf": 218,
+     "printed_page": null
+    },
+    {
+     "name": "Wapello",
+     "mi": 28.2,
+     "page": 4,
+     "leaf": 218,
+     "printed_page": null
+    },
+    {
+     "name": "Grand View",
+     "mi": 36.7,
+     "page": 5,
+     "leaf": 219,
+     "printed_page": null
+    },
+    {
+     "name": "Muscatine",
+     "mi": 51.3,
+     "page": 5,
+     "leaf": 219,
+     "printed_page": null
+    },
+    {
+     "name": "Sweetland Center",
+     "mi": 58.3,
+     "page": 5,
+     "leaf": 219,
+     "printed_page": null
+    },
+    {
+     "name": "Pleasant Prairie",
+     "mi": 64.3,
+     "page": 5,
+     "leaf": 219,
+     "printed_page": null
+    },
+    {
+     "name": "Blue Grass",
+     "mi": 70.5,
+     "page": 5,
+     "leaf": 219,
+     "printed_page": null
+    },
+    {
+     "name": "Davenport",
+     "mi": 80.6,
+     "page": 5,
+     "leaf": 219,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "160R",
+   "origin": "Davenport",
+   "destination": "Burlington, Ia.",
+   "total_mi": 80.6,
+   "reverse_route": "160",
+   "surface": "Via Muscatine over natural dirt roads. The first half of the way to Grand View is over the Great White Way which is kept up by dragging and in the dry season is an excellent dirt road.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Davenport",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 219,
+     "printed_page": null
+    },
+    {
+     "name": "Blue Grass",
+     "mi": 10.1,
+     "page": 6,
+     "leaf": 220,
+     "printed_page": null
+    },
+    {
+     "name": "Pleasant Prairie",
+     "mi": 16.3,
+     "page": 6,
+     "leaf": 220,
+     "printed_page": null
+    },
+    {
+     "name": "Sweetland Center",
+     "mi": 22.3,
+     "page": 6,
+     "leaf": 220,
+     "printed_page": null
+    },
+    {
+     "name": "Muscatine",
+     "mi": 29.3,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 220,
+     "printed_page": null
+    },
+    {
+     "name": "Grand View",
+     "mi": 43.9,
+     "page": 6,
+     "leaf": 220,
+     "printed_page": null
+    },
+    {
+     "name": "Wapello",
+     "mi": 52.4,
+     "page": 6,
+     "leaf": 220,
+     "printed_page": null
+    },
+    {
+     "name": "Newport",
+     "mi": 59.0,
+     "page": 6,
+     "leaf": 220,
+     "printed_page": null
+    },
+    {
+     "name": "Mediapolis",
+     "mi": null,
+     "page": 6,
+     "leaf": 220,
+     "printed_page": null
+    },
+    {
+     "name": "Burlington",
+     "mi": 80.6,
+     "page": 6,
+     "leaf": 220,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
