@@ -1,0 +1,16 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn93053981_18491222e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "notes": "NOT READ: no page images available. regions.json says the loc.gov issue lookup failed for all 4 pages (no OCR, no flagged regions, haiku screen failed: page image not fetched). No zooms or overviews were pre-fetched, and the rule-4 overview fetch was denied (Bash permission denied in don't-ask mode). No page was checked, so 'no reports' is not a finding; re-queue this issue once the images can be fetched."
+}

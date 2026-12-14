@@ -1,0 +1,392 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1914_v_4_n0914",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1914_v_4",
+ "title": "Official Automobile Blue Book 1914, vol. 4",
+ "year": 1914,
+ "volume": "4",
+ "region": "Middle West: IL, IN, WI, OH, MI, KY (IA extension routes only)",
+ "leaves": [
+  914,
+  915,
+  916,
+  917,
+  918
+ ],
+ "extra_leaves": [
+  919,
+  920,
+  921
+ ],
+ "none_found": false,
+ "notes": "Route 706 ends at Napoleon 106.3 with 'Turn right on Washington St., picking up Route 558 for directions to Fort Wayne', so the book prints no running directions to Fort Wayne and complete is false. Azalia (46.2, Route 705A) is named only as a place a side road leads to, so it is left out. Routes 710, 710A and 711 have their headers on the EXTRA pages, so they are not listed.",
+ "routes": [
+  {
+   "route": "705",
+   "origin": "Detroit, Mich.",
+   "destination": "Toledo, O.",
+   "total_mi": 58.4,
+   "reverse_route": "567",
+   "surface": "Via Monroe. First 20 miles practically all pavement. From there on to state line a mixture of clay, dirt and a few sandy spots. Clay liable to be very bad in wet weather, although considerable improvements are planned for this route which should put it in much better shape for summer of 1914.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Detroit",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 914,
+     "printed_page": null
+    },
+    {
+     "name": "Ecorse",
+     "mi": 9.0,
+     "page": 1,
+     "leaf": 914,
+     "printed_page": null
+    },
+    {
+     "name": "Wyandotte",
+     "mi": 11.8,
+     "page": 1,
+     "leaf": 914,
+     "printed_page": null
+    },
+    {
+     "name": "Sibley",
+     "mi": 14.5,
+     "page": 1,
+     "leaf": 914,
+     "printed_page": null
+    },
+    {
+     "name": "Trenton",
+     "mi": 16.0,
+     "page": 1,
+     "leaf": 914,
+     "printed_page": null
+    },
+    {
+     "name": "Old Port",
+     "mi": 28.5,
+     "page": 1,
+     "leaf": 914,
+     "printed_page": null
+    },
+    {
+     "name": "Monroe",
+     "mi": 37.7,
+     "page": 2,
+     "leaf": 915,
+     "printed_page": null
+    },
+    {
+     "name": "La Salle",
+     "mi": 42.2,
+     "page": 2,
+     "leaf": 915,
+     "printed_page": null
+    },
+    {
+     "name": "Erie, Mich.",
+     "mi": 47.7,
+     "page": 2,
+     "leaf": 915,
+     "printed_page": null
+    },
+    {
+     "name": "Toledo",
+     "mi": 58.4,
+     "page": 2,
+     "leaf": 915,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "705A",
+   "origin": "Detroit, Mich.",
+   "destination": "Toledo, O.",
+   "total_mi": 76.3,
+   "reverse_route": "567A",
+   "surface": "Via Ypsilanti. This is much longer than the preceding route through Monroe, but in wet weather, unless improvements are made during the early summer of 1913 on the short route, this is liable to be better on account of the sandy nature of the soil. Pavement first 25 miles out of Detroit and last 17 miles into Toledo.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Detroit",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 915,
+     "printed_page": null
+    },
+    {
+     "name": "Ypsilanti",
+     "mi": 29.4,
+     "page": 2,
+     "leaf": 915,
+     "printed_page": null
+    },
+    {
+     "name": "Stonycreek",
+     "mi": 36.0,
+     "page": 2,
+     "leaf": 915,
+     "printed_page": null
+    },
+    {
+     "name": "Milan",
+     "mi": 41.3,
+     "page": 2,
+     "leaf": 915,
+     "printed_page": null
+    },
+    {
+     "name": "Dundee",
+     "mi": 50.9,
+     "page": 2,
+     "leaf": 915,
+     "printed_page": null
+    },
+    {
+     "name": "Toledo",
+     "mi": 76.3,
+     "page": 2,
+     "leaf": 915,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "706",
+   "origin": "Detroit, Mich.",
+   "destination": "Fort Wayne, Ind.",
+   "total_mi": 171.7,
+   "reverse_route": "478",
+   "surface": "Via Adrian and Napoleon. Good gravel practically all the way, with the exception of a stretch of clay road between Adrian and Seward, which, although excellent in dry weather, is very bad even after a slight rain.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Detroit",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 916,
+     "printed_page": null
+    },
+    {
+     "name": "Clinton",
+     "mi": 51.3,
+     "page": 3,
+     "leaf": 916,
+     "printed_page": null
+    },
+    {
+     "name": "Tecumseh",
+     "mi": 56.3,
+     "page": 3,
+     "leaf": 916,
+     "printed_page": null
+    },
+    {
+     "name": "Birdsell",
+     "mi": 63.2,
+     "page": 3,
+     "leaf": 916,
+     "printed_page": null
+    },
+    {
+     "name": "Adrian",
+     "mi": 66.8,
+     "page": 3,
+     "leaf": 916,
+     "printed_page": null
+    },
+    {
+     "name": "Madison",
+     "mi": 69.7,
+     "page": 3,
+     "leaf": 916,
+     "printed_page": null
+    },
+    {
+     "name": "Fairfield",
+     "mi": 72.7,
+     "page": 3,
+     "leaf": 916,
+     "printed_page": null
+    },
+    {
+     "name": "Jasper",
+     "mi": 74.0,
+     "page": 3,
+     "leaf": 916,
+     "printed_page": null
+    },
+    {
+     "name": "Seward",
+     "mi": 80.1,
+     "page": 3,
+     "leaf": 916,
+     "printed_page": null
+    },
+    {
+     "name": "Lyons",
+     "mi": 81.8,
+     "page": 3,
+     "leaf": 916,
+     "printed_page": null
+    },
+    {
+     "name": "Wauseon",
+     "mi": 95.2,
+     "page": 3,
+     "leaf": 916,
+     "printed_page": null
+    },
+    {
+     "name": "Napoleon",
+     "mi": 106.3,
+     "page": 3,
+     "leaf": 916,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "708",
+   "origin": "Detroit, Mich.",
+   "destination": "Grand Rapids, Mich.",
+   "total_mi": 148.7,
+   "reverse_route": "751",
+   "surface": "Via Lansing on straight road almost all the way, practically all gravel; good under ordinary conditions.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Detroit",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 917,
+     "printed_page": null
+    },
+    {
+     "name": "Farmington",
+     "mi": 18.7,
+     "page": 4,
+     "leaf": 917,
+     "printed_page": null
+    },
+    {
+     "name": "Novi",
+     "mi": 23.8,
+     "page": 4,
+     "leaf": 917,
+     "printed_page": null
+    },
+    {
+     "name": "New Hudson",
+     "mi": 31.0,
+     "page": 4,
+     "leaf": 917,
+     "printed_page": null
+    },
+    {
+     "name": "Brighton",
+     "mi": 39.4,
+     "page": 4,
+     "leaf": 917,
+     "printed_page": null
+    },
+    {
+     "name": "Howell",
+     "mi": 49.4,
+     "page": 4,
+     "leaf": 917,
+     "printed_page": null
+    },
+    {
+     "name": "Fleming",
+     "mi": 54.2,
+     "page": 4,
+     "leaf": 917,
+     "printed_page": null
+    },
+    {
+     "name": "Fowlerville",
+     "mi": 57.7,
+     "page": 4,
+     "leaf": 917,
+     "printed_page": null
+    },
+    {
+     "name": "Webberville",
+     "mi": 62.8,
+     "page": 4,
+     "leaf": 917,
+     "printed_page": null
+    },
+    {
+     "name": "Williamston",
+     "mi": 68.5,
+     "page": 4,
+     "leaf": 917,
+     "printed_page": null
+    },
+    {
+     "name": "Okemos",
+     "mi": 76.2,
+     "page": 4,
+     "leaf": 917,
+     "printed_page": null
+    },
+    {
+     "name": "Lansing",
+     "mi": 82.6,
+     "page": 4,
+     "leaf": 917,
+     "printed_page": null
+    },
+    {
+     "name": "Grand Ledge",
+     "mi": 93.3,
+     "page": 4,
+     "leaf": 917,
+     "printed_page": null
+    },
+    {
+     "name": "Mulliken",
+     "mi": 100.9,
+     "page": 4,
+     "leaf": 917,
+     "printed_page": null
+    },
+    {
+     "name": "Sunfield",
+     "mi": 105.7,
+     "page": 4,
+     "leaf": 917,
+     "printed_page": null
+    },
+    {
+     "name": "Lake Odessa",
+     "mi": 114.7,
+     "page": 5,
+     "leaf": 918,
+     "printed_page": null
+    },
+    {
+     "name": "Cascade",
+     "mi": 139.0,
+     "page": 5,
+     "leaf": 918,
+     "printed_page": null
+    },
+    {
+     "name": "Grand Rapids",
+     "mi": 148.7,
+     "page": 5,
+     "leaf": 918,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

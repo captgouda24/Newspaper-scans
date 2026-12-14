@@ -1,0 +1,481 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv_1024_a92_1915_v_4_n0954",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv_1024_a92_1915_v_4",
+ "title": "Official Automobile Blue Book 1915, vol. 4",
+ "year": 1915,
+ "volume": "4",
+ "region": "Middle West: IL, IN, OH, WI, MI, KY (IA extension routes only)",
+ "leaves": [
+  954,
+  955,
+  956,
+  957,
+  958,
+  959
+ ],
+ "extra_leaves": [
+  960,
+  961,
+  962
+ ],
+ "none_found": false,
+ "notes": "Page numbering: route texts occur on pages 6-9 of the set. Route 651A and 652 place pages and mileages partly inferred from page splits; Pisgah and Glendale have no own figure. Route 653 continues onto later pages (see Route 621 for balance).",
+ "routes": [
+  {
+   "route": "651",
+   "origin": "Cincinnati",
+   "destination": "Columbus, O.",
+   "total_mi": 120.3,
+   "reverse_route": "628",
+   "surface": "Via Lebanon, Dayton and Springfield. On good pike road practically all the way. A better connection to Dayton will be found in Route 651A or Route 652.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cincinnati",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 959,
+     "printed_page": null
+    },
+    {
+     "name": "Avondale",
+     "mi": 2.1,
+     "page": 6,
+     "leaf": 959,
+     "printed_page": null
+    },
+    {
+     "name": "Reading",
+     "mi": 9.6,
+     "page": 6,
+     "leaf": 959,
+     "printed_page": null
+    },
+    {
+     "name": "Sharon",
+     "mi": 13.3,
+     "page": 6,
+     "leaf": 959,
+     "printed_page": null
+    },
+    {
+     "name": "Pisgah",
+     "mi": null,
+     "page": 6,
+     "leaf": 959,
+     "printed_page": null
+    },
+    {
+     "name": "Mason",
+     "mi": 21.3,
+     "page": 6,
+     "leaf": 959,
+     "printed_page": null
+    },
+    {
+     "name": "Lebanon",
+     "mi": 29.0,
+     "page": 6,
+     "leaf": 959,
+     "printed_page": null
+    },
+    {
+     "name": "Ridgeville",
+     "mi": 36.2,
+     "page": 6,
+     "leaf": 959,
+     "printed_page": null
+    },
+    {
+     "name": "Centerville",
+     "mi": 42.8,
+     "page": 6,
+     "leaf": 959,
+     "printed_page": null
+    },
+    {
+     "name": "Oakwood Loop",
+     "mi": 50.1,
+     "page": 6,
+     "leaf": 959,
+     "printed_page": null
+    },
+    {
+     "name": "Dayton",
+     "mi": 52.5,
+     "page": 6,
+     "leaf": 959,
+     "printed_page": null
+    },
+    {
+     "name": "Columbus",
+     "mi": 120.3,
+     "page": 6,
+     "leaf": 959,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "651A",
+   "origin": "Cincinnati",
+   "destination": "Springfield, O.",
+   "total_mi": 75.2,
+   "reverse_route": "629A",
+   "surface": "Via Dayton. Good pike and gravel road all the way. Much better connection for Dayton than Route 651.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cincinnati",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 959,
+     "printed_page": null
+    },
+    {
+     "name": "Avondale",
+     "mi": 2.1,
+     "page": 6,
+     "leaf": 959,
+     "printed_page": null
+    },
+    {
+     "name": "Reading",
+     "mi": 9.6,
+     "page": 7,
+     "leaf": 960,
+     "printed_page": null
+    },
+    {
+     "name": "Sharon",
+     "mi": 13.3,
+     "page": 7,
+     "leaf": 960,
+     "printed_page": null
+    },
+    {
+     "name": "Pisgah",
+     "mi": null,
+     "page": 7,
+     "leaf": 960,
+     "printed_page": null
+    },
+    {
+     "name": "Mason",
+     "mi": 21.3,
+     "page": 7,
+     "leaf": 960,
+     "printed_page": null
+    },
+    {
+     "name": "Red Lion",
+     "mi": 31.4,
+     "page": 7,
+     "leaf": 960,
+     "printed_page": null
+    },
+    {
+     "name": "Springboro",
+     "mi": 35.9,
+     "page": 7,
+     "leaf": 960,
+     "printed_page": null
+    },
+    {
+     "name": "Dayton",
+     "mi": 50.8,
+     "page": 7,
+     "leaf": 960,
+     "printed_page": null
+    },
+    {
+     "name": "Harshman",
+     "mi": 54.9,
+     "page": 7,
+     "leaf": 960,
+     "printed_page": null
+    },
+    {
+     "name": "Fairfield",
+     "mi": 61.2,
+     "page": 7,
+     "leaf": 960,
+     "printed_page": null
+    },
+    {
+     "name": "Enon",
+     "mi": 67.4,
+     "page": 7,
+     "leaf": 960,
+     "printed_page": null
+    },
+    {
+     "name": "Springfield",
+     "mi": 75.2,
+     "page": 7,
+     "leaf": 960,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "652",
+   "origin": "Cincinnati",
+   "destination": "Dayton, O.",
+   "total_mi": 56.1,
+   "reverse_route": "629",
+   "surface": "Via Middletown & Miamisburg. Good stone or macadam road practically all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cincinnati",
+     "mi": 0.0,
+     "page": 7,
+     "leaf": 960,
+     "printed_page": null
+    },
+    {
+     "name": "Avondale",
+     "mi": 3.7,
+     "page": 7,
+     "leaf": 960,
+     "printed_page": null
+    },
+    {
+     "name": "Glendale",
+     "mi": null,
+     "page": 8,
+     "leaf": 961,
+     "printed_page": null
+    },
+    {
+     "name": "Princeton",
+     "mi": 22.8,
+     "page": 8,
+     "leaf": 961,
+     "printed_page": null
+    },
+    {
+     "name": "Le Sourdsville",
+     "mi": null,
+     "page": 8,
+     "leaf": 961,
+     "printed_page": null
+    },
+    {
+     "name": "Excello",
+     "mi": 30.1,
+     "page": 8,
+     "leaf": 961,
+     "printed_page": null
+    },
+    {
+     "name": "Middletown",
+     "mi": 33.0,
+     "page": 8,
+     "leaf": 961,
+     "printed_page": null
+    },
+    {
+     "name": "Franklin",
+     "mi": 39.5,
+     "page": 8,
+     "leaf": 961,
+     "printed_page": null
+    },
+    {
+     "name": "Miamisburg",
+     "mi": 45.3,
+     "page": 8,
+     "leaf": 961,
+     "printed_page": null
+    },
+    {
+     "name": "West Carrollton",
+     "mi": 48.2,
+     "page": 8,
+     "leaf": 961,
+     "printed_page": null
+    },
+    {
+     "name": "Alexanderville",
+     "mi": 49.0,
+     "page": 8,
+     "leaf": 961,
+     "printed_page": null
+    },
+    {
+     "name": "Dayton",
+     "mi": 56.1,
+     "page": 8,
+     "leaf": 961,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "652A",
+   "origin": "Cincinnati",
+   "destination": "Springfield, O.",
+   "total_mi": 70.6,
+   "reverse_route": "628A",
+   "surface": "Via Lebanon and Xenia. On fine gravel all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cincinnati",
+     "mi": 0.0,
+     "page": 8,
+     "leaf": 961,
+     "printed_page": null
+    },
+    {
+     "name": "Lebanon",
+     "mi": 29.0,
+     "page": 8,
+     "leaf": 961,
+     "printed_page": null
+    },
+    {
+     "name": "Waynesville",
+     "mi": 38.3,
+     "page": 8,
+     "leaf": 961,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Holly",
+     "mi": 42.5,
+     "page": 8,
+     "leaf": 961,
+     "printed_page": null
+    },
+    {
+     "name": "Spring Valley",
+     "mi": 45.5,
+     "page": 8,
+     "leaf": 961,
+     "printed_page": null
+    },
+    {
+     "name": "Xenia",
+     "mi": 52.3,
+     "page": 8,
+     "leaf": 961,
+     "printed_page": null
+    },
+    {
+     "name": "Old Town",
+     "mi": 55.3,
+     "page": 8,
+     "leaf": 961,
+     "printed_page": null
+    },
+    {
+     "name": "Yellow Springs",
+     "mi": 61.2,
+     "page": 8,
+     "leaf": 961,
+     "printed_page": null
+    },
+    {
+     "name": "Emery Chapel",
+     "mi": 66.6,
+     "page": 9,
+     "leaf": 962,
+     "printed_page": null
+    },
+    {
+     "name": "Springfield",
+     "mi": 70.6,
+     "page": 9,
+     "leaf": 962,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "653",
+   "origin": "Springfield",
+   "destination": "Bellevue, O.",
+   "total_mi": 116.2,
+   "reverse_route": "592",
+   "surface": "Via Marysville, Marion and Bucyrus. A direct connection over fine gravel roads for points in Northeastern and Northwestern Ohio.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Springfield",
+     "mi": 0.0,
+     "page": 9,
+     "leaf": 962,
+     "printed_page": null
+    },
+    {
+     "name": "New Moorefield",
+     "mi": 7.5,
+     "page": 9,
+     "leaf": 962,
+     "printed_page": null
+    },
+    {
+     "name": "Mechanicsburg",
+     "mi": 18.0,
+     "page": 9,
+     "leaf": 962,
+     "printed_page": null
+    },
+    {
+     "name": "Irwin",
+     "mi": 23.4,
+     "page": 9,
+     "leaf": 962,
+     "printed_page": null
+    },
+    {
+     "name": "Milford Center",
+     "mi": 28.3,
+     "page": 9,
+     "leaf": 962,
+     "printed_page": null
+    },
+    {
+     "name": "Marysville",
+     "mi": 33.8,
+     "page": 9,
+     "leaf": 962,
+     "printed_page": null
+    },
+    {
+     "name": "Pharisburg",
+     "mi": 42.1,
+     "page": 9,
+     "leaf": 962,
+     "printed_page": null
+    },
+    {
+     "name": "Prospect",
+     "mi": 52.3,
+     "page": 9,
+     "leaf": 962,
+     "printed_page": null
+    },
+    {
+     "name": "Marion",
+     "mi": 62.7,
+     "page": 9,
+     "leaf": 962,
+     "printed_page": null
+    },
+    {
+     "name": "Bucyrus",
+     "mi": 80.3,
+     "page": 9,
+     "leaf": 962,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
