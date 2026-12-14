@@ -1,0 +1,429 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1917_vol_5_n0850",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1917_vol_5",
+ "title": "Official Automobile Blue Book 1917, vol. 5",
+ "year": 1917,
+ "volume": "5",
+ "region": "IL, WI, MN, IA, MO with extensions (incl. NE, KS)",
+ "leaves": [
+  850,
+  851,
+  852,
+  853,
+  854,
+  855
+ ],
+ "extra_leaves": [
+  856,
+  857,
+  858
+ ],
+ "none_found": false,
+ "notes": "Left mileage column cut off on pages 1 and 5 (rebuilt/reset figures); Route 798 surface paragraph cut off at right edge; Route 792 note listed as 792a.",
+ "routes": [
+  {
+   "route": "792a",
+   "origin": "Reedsburg, Wis.",
+   "destination": "Kilbourn, Wis.",
+   "total_mi": 19.2,
+   "reverse_route": "",
+   "surface": "Sandy dirt to Delton; balance good gravel. This note offers a popular short cut from Reedsburg to Kilbourn for those going from La Crosse to The Dells and not desiring to go into Baraboo.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Reedsburg",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 850,
+     "printed_page": null
+    },
+    {
+     "name": "Delton",
+     "mi": 15.6,
+     "page": 1,
+     "note": "rebuilt",
+     "leaf": 850,
+     "printed_page": null
+    },
+    {
+     "name": "Kilbourn",
+     "mi": 19.2,
+     "page": 1,
+     "note": "rebuilt",
+     "leaf": 850,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "793",
+   "origin": "LaCrosse, Wis.",
+   "destination": "Madison, Wis.",
+   "total_mi": 150.4,
+   "reverse_route": "586",
+   "surface": "Via Sparta, Kendall, Reedsburg, Baraboo and Sauk City. Mostly all poor dirt except several miles of macadam near Sparta and some hard road between Baraboo and Madison. See Route 792 for road conditions in detail, also for options to Kendall.",
+   "complete": true,
+   "places": [
+    {
+     "name": "La Crosse",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 850,
+     "printed_page": null
+    },
+    {
+     "name": "West Salem",
+     "mi": 12.8,
+     "page": 1,
+     "leaf": 850,
+     "printed_page": null
+    },
+    {
+     "name": "Sparta",
+     "mi": 27.9,
+     "page": 1,
+     "leaf": 850,
+     "printed_page": null
+    },
+    {
+     "name": "Ridgeville",
+     "mi": 41.7,
+     "page": 2,
+     "leaf": 851,
+     "printed_page": null
+    },
+    {
+     "name": "Kendall",
+     "mi": 56.3,
+     "page": 2,
+     "leaf": 851,
+     "printed_page": null
+    },
+    {
+     "name": "Madison",
+     "mi": 150.4,
+     "page": 2,
+     "leaf": 851,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "795",
+   "origin": "LaCrosse, Wis.",
+   "destination": "Dubuque, Ia.",
+   "total_mi": 174.4,
+   "reverse_route": "488",
+   "surface": "Via Caledonia, Decorah, Castalia, Postville, Froelich, Garnavillo, Colesburg and Dyersville. Dirt roads all the way. This route connects at mileage 103.9 with Route 923 to Prairie du Chien.",
+   "complete": true,
+   "places": [
+    {
+     "name": "La Crosse",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 851,
+     "printed_page": null
+    },
+    {
+     "name": "Hokah",
+     "mi": 10.1,
+     "page": 2,
+     "leaf": 851,
+     "printed_page": null
+    },
+    {
+     "name": "Caledonia",
+     "mi": 24.9,
+     "page": 2,
+     "leaf": 851,
+     "printed_page": null
+    },
+    {
+     "name": "Spring Grove",
+     "mi": 35.5,
+     "page": 3,
+     "leaf": 852,
+     "printed_page": null
+    },
+    {
+     "name": "Mabel",
+     "mi": 44.7,
+     "page": 3,
+     "leaf": 852,
+     "printed_page": null
+    },
+    {
+     "name": "Hesper",
+     "mi": 47.7,
+     "page": 3,
+     "leaf": 852,
+     "printed_page": null
+    },
+    {
+     "name": "Decorah",
+     "mi": 62.2,
+     "page": 3,
+     "leaf": 852,
+     "printed_page": null
+    },
+    {
+     "name": "Ossian",
+     "mi": 75.9,
+     "page": 3,
+     "leaf": 852,
+     "printed_page": null
+    },
+    {
+     "name": "Castalia",
+     "mi": 81.0,
+     "page": 3,
+     "leaf": 852,
+     "printed_page": null
+    },
+    {
+     "name": "Postville",
+     "mi": 87.2,
+     "page": 3,
+     "leaf": 852,
+     "printed_page": null
+    },
+    {
+     "name": "Luana",
+     "mi": 93.9,
+     "page": 3,
+     "leaf": 852,
+     "printed_page": null
+    },
+    {
+     "name": "Monona",
+     "mi": 97.4,
+     "page": 3,
+     "leaf": 852,
+     "printed_page": null
+    },
+    {
+     "name": "Froelich",
+     "mi": 102.8,
+     "page": 4,
+     "leaf": 853,
+     "printed_page": null
+    },
+    {
+     "name": "National",
+     "mi": 108.3,
+     "page": 4,
+     "leaf": 853,
+     "printed_page": null
+    },
+    {
+     "name": "Garnavillo",
+     "mi": 114.6,
+     "page": 4,
+     "leaf": 853,
+     "printed_page": null
+    },
+    {
+     "name": "Osterdock",
+     "mi": 125.6,
+     "page": 4,
+     "leaf": 853,
+     "printed_page": null
+    },
+    {
+     "name": "Colesburg",
+     "mi": 132.8,
+     "page": 4,
+     "leaf": 853,
+     "printed_page": null
+    },
+    {
+     "name": "Petersburg",
+     "mi": 139.9,
+     "page": 4,
+     "leaf": 853,
+     "printed_page": null
+    },
+    {
+     "name": "Dyersville",
+     "mi": 148.7,
+     "page": 4,
+     "leaf": 853,
+     "printed_page": null
+    },
+    {
+     "name": "Dubuque",
+     "mi": 174.4,
+     "page": 4,
+     "leaf": 853,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "797",
+   "origin": "LaCrosse, Wis.",
+   "destination": "Mankato, Minn.",
+   "total_mi": 170.0,
+   "reverse_route": "854",
+   "surface": "Via Lewiston, Rochester, Owatonna and Waseca. Gravel and dirt to Rochester; sandy dirt Rochester to Owatonna, balance gravel with some stretches of dirt.",
+   "complete": true,
+   "places": [
+    {
+     "name": "La Crosse",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 853,
+     "printed_page": null
+    },
+    {
+     "name": "Rochester",
+     "mi": 76.4,
+     "page": 4,
+     "printed_mi": 0.0,
+     "note": "reset",
+     "leaf": 853,
+     "printed_page": null
+    },
+    {
+     "name": "Byron",
+     "mi": 86.9,
+     "page": 4,
+     "printed_mi": 10.5,
+     "note": "reset",
+     "leaf": 853,
+     "printed_page": null
+    },
+    {
+     "name": "Kasson",
+     "mi": 92.4,
+     "page": 5,
+     "printed_mi": 16.0,
+     "note": "reset",
+     "leaf": 854,
+     "printed_page": null
+    },
+    {
+     "name": "Dodge Center",
+     "mi": 97.7,
+     "page": 5,
+     "printed_mi": 21.3,
+     "note": "reset",
+     "leaf": 854,
+     "printed_page": null
+    },
+    {
+     "name": "Owatonna",
+     "mi": 131.4,
+     "page": 5,
+     "printed_mi": 55.0,
+     "note": "reset",
+     "leaf": 854,
+     "printed_page": null
+    },
+    {
+     "name": "Waseca",
+     "mi": 137.6,
+     "page": 5,
+     "printed_mi": 61.2,
+     "note": "reset",
+     "leaf": 854,
+     "printed_page": null
+    },
+    {
+     "name": "Janesville",
+     "mi": 150.3,
+     "page": 5,
+     "printed_mi": 73.9,
+     "note": "reset",
+     "leaf": 854,
+     "printed_page": null
+    },
+    {
+     "name": "Mankato",
+     "mi": 170.0,
+     "page": 5,
+     "printed_mi": 93.6,
+     "note": "reset",
+     "leaf": 854,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "798",
+   "origin": "LaCrosse, Wis.",
+   "destination": "Albert Lea, Minn.",
+   "total_mi": 135.4,
+   "reverse_route": "909",
+   "surface": "Via Wyatville, Chatfield, Racine and Austin. Dirt practically all of the way wi",
+   "complete": true,
+   "places": [
+    {
+     "name": "La Crosse",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 855,
+     "printed_page": null
+    },
+    {
+     "name": "Wyatville",
+     "mi": 35.5,
+     "page": 6,
+     "leaf": 855,
+     "printed_page": null
+    },
+    {
+     "name": "Fremont",
+     "mi": 46.2,
+     "page": 6,
+     "leaf": 855,
+     "printed_page": null
+    },
+    {
+     "name": "Troy",
+     "mi": 55.4,
+     "page": 6,
+     "leaf": 855,
+     "printed_page": null
+    },
+    {
+     "name": "Chatfield",
+     "mi": 62.5,
+     "page": 6,
+     "leaf": 855,
+     "printed_page": null
+    },
+    {
+     "name": "Racine",
+     "mi": 81.7,
+     "page": 6,
+     "leaf": 855,
+     "printed_page": null
+    },
+    {
+     "name": "Grand Meadow",
+     "mi": 90.9,
+     "page": 6,
+     "leaf": 855,
+     "printed_page": null
+    },
+    {
+     "name": "Austin",
+     "mi": 113.5,
+     "page": 6,
+     "leaf": 855,
+     "printed_page": null
+    },
+    {
+     "name": "Albert Lea",
+     "mi": 135.4,
+     "page": 7,
+     "leaf": 856,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

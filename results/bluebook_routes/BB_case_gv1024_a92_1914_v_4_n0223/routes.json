@@ -1,0 +1,280 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1914_v_4_n0223",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1914_v_4",
+ "title": "Official Automobile Blue Book 1914, vol. 4",
+ "year": 1914,
+ "volume": "4",
+ "region": "Middle West: IL, IN, WI, OH, MI, KY (IA extension routes only)",
+ "leaves": [
+  223,
+  224,
+  225,
+  226,
+  227
+ ],
+ "extra_leaves": [
+  228,
+  229,
+  230
+ ],
+ "none_found": false,
+ "notes": "Route 164 header is on page 6 (extra), so not listed. Route 162A ends at Newman (95.6) with a referral to Route 177; Indianapolis not reached on the pages given.",
+ "routes": [
+  {
+   "route": "161",
+   "origin": "Springfield, Ill.",
+   "destination": "Bloomington, Ill.",
+   "total_mi": 76.5,
+   "reverse_route": "127",
+   "surface": "Via Williamsville and Lincoln. Good natural dirt roads in dry weather. For descriptive outline, see route 127.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Springfield",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 223,
+     "printed_page": null
+    },
+    {
+     "name": "Williamsville",
+     "mi": 15.1,
+     "page": 1,
+     "leaf": 223,
+     "printed_page": null
+    },
+    {
+     "name": "Elkhart",
+     "mi": 23.0,
+     "page": 1,
+     "leaf": 223,
+     "printed_page": null
+    },
+    {
+     "name": "Lincoln",
+     "mi": 37.5,
+     "page": 1,
+     "leaf": 223,
+     "printed_page": null
+    },
+    {
+     "name": "McLean",
+     "mi": 58.4,
+     "page": 2,
+     "leaf": 224,
+     "printed_page": null
+    },
+    {
+     "name": "Bloomington",
+     "mi": 76.5,
+     "page": 2,
+     "leaf": 224,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "162",
+   "origin": "Springfield, Ill.",
+   "destination": "Champaign, Ill.",
+   "total_mi": 96.9,
+   "reverse_route": "172",
+   "surface": "Via Decatur and Monticello. Mostly good natural roads with several miles of gravel entering and leaving Decatur.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Springfield",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 224,
+     "printed_page": null
+    },
+    {
+     "name": "New Buffalo",
+     "mi": 14.7,
+     "page": 2,
+     "leaf": 224,
+     "printed_page": null
+    },
+    {
+     "name": "Niantic",
+     "mi": 23.3,
+     "page": 2,
+     "leaf": 224,
+     "printed_page": null
+    },
+    {
+     "name": "Decatur",
+     "mi": 39.9,
+     "page": 3,
+     "leaf": 225,
+     "printed_page": null
+    },
+    {
+     "name": "Maroa",
+     "mi": 52.9,
+     "page": 3,
+     "leaf": 225,
+     "printed_page": null
+    },
+    {
+     "name": "Monticello",
+     "mi": 73.9,
+     "page": 4,
+     "leaf": 226,
+     "printed_page": null
+    },
+    {
+     "name": "Savoy",
+     "mi": 92.2,
+     "page": 4,
+     "leaf": 226,
+     "printed_page": null
+    },
+    {
+     "name": "Champaign",
+     "mi": 96.9,
+     "page": 4,
+     "leaf": 226,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "162A",
+   "origin": "Springfield, Ill.",
+   "destination": "Indianapolis, Ind.",
+   "total_mi": 197.4,
+   "reverse_route": "447A",
+   "surface": "Via Decatur and Newman. Mostly good dirt in dry weather as far as Newman; from there on mostly good gravel.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Springfield",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 226,
+     "printed_page": null
+    },
+    {
+     "name": "Decatur",
+     "mi": 39.9,
+     "page": 4,
+     "leaf": 226,
+     "printed_page": null
+    },
+    {
+     "name": "Hammond",
+     "mi": 61.4,
+     "page": 4,
+     "leaf": 226,
+     "printed_page": null
+    },
+    {
+     "name": "Rockwood",
+     "mi": 68.9,
+     "page": 4,
+     "leaf": 226,
+     "printed_page": null
+    },
+    {
+     "name": "Tuscola",
+     "mi": 78.4,
+     "page": 4,
+     "leaf": 226,
+     "printed_page": null
+    },
+    {
+     "name": "Cemargo",
+     "mi": 85.2,
+     "page": 5,
+     "leaf": 227,
+     "printed_page": null
+    },
+    {
+     "name": "Murdock",
+     "mi": 89.8,
+     "page": 5,
+     "leaf": 227,
+     "printed_page": null
+    },
+    {
+     "name": "Newman",
+     "mi": 95.6,
+     "page": 5,
+     "leaf": 227,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "163",
+   "origin": "Springfield, Ill.",
+   "destination": "Peoria, Ill.",
+   "total_mi": 69.4,
+   "reverse_route": "135",
+   "surface": "Via Middletown and Delavan. Over fairly good natural dirt roads.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Springfield",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 227,
+     "printed_page": null
+    },
+    {
+     "name": "Middletown",
+     "mi": 23.0,
+     "page": 5,
+     "leaf": 227,
+     "printed_page": null
+    },
+    {
+     "name": "New Holland",
+     "mi": 29.1,
+     "page": 5,
+     "leaf": 227,
+     "printed_page": null
+    },
+    {
+     "name": "Delavan",
+     "mi": 44.0,
+     "page": 5,
+     "leaf": 227,
+     "printed_page": null
+    },
+    {
+     "name": "Dillon",
+     "mi": 52.8,
+     "page": 5,
+     "leaf": 227,
+     "printed_page": null
+    },
+    {
+     "name": "Groveland",
+     "mi": 61.0,
+     "page": 5,
+     "leaf": 227,
+     "printed_page": null
+    },
+    {
+     "name": "E. Peoria",
+     "mi": null,
+     "page": 5,
+     "leaf": 227,
+     "printed_page": null
+    },
+    {
+     "name": "Peoria",
+     "mi": 69.4,
+     "page": 5,
+     "leaf": 227,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
