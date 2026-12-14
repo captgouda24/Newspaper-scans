@@ -1,0 +1,123 @@
+{
+ "issue": "ML_gasn89053370_18801005e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4736,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.949,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 2067,
+   "ocr_real_words": 0.81,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.819,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2897,
+   "ocr_real_words": 0.803,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.804,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5423,
+   "ocr_real_words": 0.869,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.876,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn89053370_18801005_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.508,
+    0.071,
+    0.63,
+    0.162
+   ],
+   "ocr_hint": "CORRECTED BY\nBERRIEN & COMPANY.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn89053370",
+  "source_title_id": "sn89053370",
+  "source_title": "The Sylvania telephone.",
+  "town": "Sylvania",
+  "state": "Georgia",
+  "source_issue": "Pga_sn89053370e1_18801005",
+  "source_shard": "20261213-222127_00021",
+  "pages": [
+   2,
+   3
+  ],
+  "page_urls": {
+   "2": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gu_sylvaniatelephone01_ver01%2Fdata%2Fsn89053370%2F11010354%2F1880100501%2F0038.jp2/full/2600,/0/default.jpg",
+   "3": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gu_sylvaniatelephone01_ver01%2Fdata%2Fsn89053370%2F11010354%2F1880100501%2F0039.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn89053370",
+  "county": "Screven",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn89053370/1880-10-05/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 2,
+  "regions_added": 0,
+  "cost_usd": 0.00352,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
