@@ -1,0 +1,168 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1914_v_4_n0902",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1914_v_4",
+ "title": "Official Automobile Blue Book 1914, vol. 4",
+ "year": 1914,
+ "volume": "4",
+ "region": "Middle West: IL, IN, WI, OH, MI, KY (IA extension routes only)",
+ "leaves": [
+  902,
+  903,
+  904,
+  905,
+  906,
+  907
+ ],
+ "extra_leaves": [
+  908,
+  909,
+  910
+ ],
+ "none_found": false,
+ "notes": "Route 701 continues past the last page given (last entry at 126.2); Ypsilanti entry (29.5) follows an entry ending 'center of' at 28.6.",
+ "routes": [
+  {
+   "route": "699A",
+   "origin": "New Castle, Pa.",
+   "destination": "Warren, O.",
+   "total_mi": 34.0,
+   "reverse_route": "578A",
+   "surface": "Via New Bedford. Mostly clay road, which will be very bad in wet weather.",
+   "complete": true,
+   "places": [
+    {
+     "name": "New Castle",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 902,
+     "printed_page": null
+    },
+    {
+     "name": "New Bedford",
+     "mi": 11.9,
+     "page": 1,
+     "leaf": 902,
+     "printed_page": null
+    },
+    {
+     "name": "Hubbard",
+     "mi": 18.5,
+     "page": 1,
+     "leaf": 902,
+     "printed_page": null
+    },
+    {
+     "name": "Warren",
+     "mi": 34.0,
+     "page": 1,
+     "leaf": 902,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "701",
+   "origin": "Detroit, Mich.",
+   "destination": "South Bend, Ind.",
+   "total_mi": 207.8,
+   "reverse_route": "388",
+   "surface": "The most popular route to South Bend via Jackson, Battle Creek and Kalamazoo. Mostly fair to good gravel, liable to be pretty soft in wet weather, with some sandy spots.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Detroit",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 907,
+     "printed_page": null
+    },
+    {
+     "name": "Dearborn",
+     "mi": 10.1,
+     "page": 6,
+     "leaf": 907,
+     "printed_page": null
+    },
+    {
+     "name": "Wayne",
+     "mi": 17.3,
+     "page": 6,
+     "leaf": 907,
+     "printed_page": null
+    },
+    {
+     "name": "Ypsilanti",
+     "mi": 29.5,
+     "page": 7,
+     "leaf": 908,
+     "printed_page": null
+    },
+    {
+     "name": "Ann Arbor",
+     "mi": 37.9,
+     "page": 7,
+     "leaf": 908,
+     "printed_page": null
+    },
+    {
+     "name": "Lima Center",
+     "mi": 48.5,
+     "page": 8,
+     "leaf": 909,
+     "printed_page": null
+    },
+    {
+     "name": "Chelsea",
+     "mi": 52.6,
+     "page": 8,
+     "leaf": 909,
+     "printed_page": null
+    },
+    {
+     "name": "Grass Lake",
+     "mi": 63.8,
+     "page": 8,
+     "leaf": 909,
+     "printed_page": null
+    },
+    {
+     "name": "Jackson",
+     "mi": 73.9,
+     "page": 8,
+     "leaf": 909,
+     "printed_page": null
+    },
+    {
+     "name": "Parma",
+     "mi": 84.1,
+     "page": 8,
+     "leaf": 909,
+     "printed_page": null
+    },
+    {
+     "name": "Albion",
+     "mi": 92.1,
+     "page": 8,
+     "leaf": 909,
+     "printed_page": null
+    },
+    {
+     "name": "Marshall",
+     "mi": 103.4,
+     "page": 8,
+     "leaf": 909,
+     "printed_page": null
+    },
+    {
+     "name": "Battle Creek",
+     "mi": 115.4,
+     "page": 8,
+     "leaf": 909,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

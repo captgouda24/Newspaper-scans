@@ -1,0 +1,382 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1913_v_4_n0036",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1913_v_4",
+ "title": "Official Automobile Blue Book 1913, vol. 4",
+ "year": 1913,
+ "volume": "4",
+ "region": "Middle West: IL, WI, OH, IN, MI, KY (IA extension routes only)",
+ "leaves": [
+  36,
+  37,
+  38,
+  39,
+  40
+ ],
+ "extra_leaves": [
+  41,
+  42,
+  43
+ ],
+ "none_found": false,
+ "notes": "Route 10 ends at Winamac 42.8 with the instruction to pick up Route 9 for the remaining directions to Logansport, so its own entries stop there and are marked incomplete. Wanatah (Route 8) and Kouts (Route 9) have no figure of their own, so mi is null.",
+ "routes": [
+  {
+   "route": "8",
+   "origin": "Chicago, Ill.",
+   "destination": "Fort Wayne, Ind.",
+   "total_mi": 166.1,
+   "reverse_route": "473",
+   "surface": "Direct route via Valparaiso and Plymouth, but has the objection of about 20 miles of rather poor road with some sand just after leaving the South Bend route beyond Valparaiso.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Chicago",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 36,
+     "printed_page": null
+    },
+    {
+     "name": "Valparaiso",
+     "mi": 50.9,
+     "page": 1,
+     "leaf": 36,
+     "printed_page": null
+    },
+    {
+     "name": "Wanatah",
+     "mi": null,
+     "page": 2,
+     "leaf": 37,
+     "printed_page": null
+    },
+    {
+     "name": "Hanna",
+     "mi": 68.5,
+     "printed_mi": 17.6,
+     "note": "reset",
+     "page": 2,
+     "leaf": 37,
+     "printed_page": null
+    },
+    {
+     "name": "Hamlet",
+     "mi": 80.3,
+     "printed_mi": 29.4,
+     "note": "reset",
+     "page": 2,
+     "leaf": 37,
+     "printed_page": null
+    },
+    {
+     "name": "Donaldson",
+     "mi": 88.6,
+     "printed_mi": 37.7,
+     "note": "reset",
+     "page": 2,
+     "leaf": 37,
+     "printed_page": null
+    },
+    {
+     "name": "Plymouth",
+     "mi": 96.0,
+     "printed_mi": 45.1,
+     "note": "reset",
+     "page": 2,
+     "leaf": 37,
+     "printed_page": null
+    },
+    {
+     "name": "Bourbon",
+     "mi": 107.5,
+     "printed_mi": 56.6,
+     "note": "reset",
+     "page": 2,
+     "leaf": 37,
+     "printed_page": null
+    },
+    {
+     "name": "Etna Green",
+     "mi": 112.2,
+     "printed_mi": 61.3,
+     "note": "reset",
+     "page": 2,
+     "leaf": 37,
+     "printed_page": null
+    },
+    {
+     "name": "Atwood",
+     "mi": 116.9,
+     "printed_mi": 66.0,
+     "note": "reset",
+     "page": 2,
+     "leaf": 37,
+     "printed_page": null
+    },
+    {
+     "name": "Warsaw",
+     "mi": 124.3,
+     "printed_mi": 73.4,
+     "note": "reset",
+     "page": 2,
+     "leaf": 37,
+     "printed_page": null
+    },
+    {
+     "name": "Pierceton",
+     "mi": 133.4,
+     "printed_mi": 82.5,
+     "note": "reset",
+     "page": 3,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Larwell",
+     "mi": 138.6,
+     "printed_mi": 87.7,
+     "note": "reset",
+     "page": 3,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Columbia City",
+     "mi": 146.1,
+     "printed_mi": 95.2,
+     "note": "reset",
+     "page": 3,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Fort Wayne",
+     "mi": 166.1,
+     "printed_mi": 115.2,
+     "note": "reset",
+     "page": 3,
+     "leaf": 38,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "9",
+   "origin": "Chicago, Ill.",
+   "destination": "Logansport, Ind.",
+   "total_mi": 134.4,
+   "reverse_route": "404",
+   "surface": "Via Valparaiso, No. Judson and Winamac. Good gravel or macadam all the way with the exception of 2 miles just north of the Kankakee River, which are only bad in the spring or after exceptionally heavy rains.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Chicago",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Valparaiso",
+     "mi": 50.9,
+     "page": 3,
+     "leaf": 38,
+     "printed_page": null
+    },
+    {
+     "name": "Malden",
+     "mi": 58.5,
+     "printed_mi": 7.6,
+     "note": "reset",
+     "page": 4,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Kouts",
+     "mi": null,
+     "page": 4,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Dunns Crossing",
+     "mi": 72.1,
+     "printed_mi": 21.2,
+     "note": "reset",
+     "page": 4,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Tefft",
+     "mi": 73.9,
+     "printed_mi": 23.0,
+     "note": "reset",
+     "page": 4,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "San Pierre",
+     "mi": 79.1,
+     "printed_mi": 28.2,
+     "note": "reset",
+     "page": 4,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "No. Judson",
+     "mi": 86.1,
+     "printed_mi": 35.2,
+     "note": "reset",
+     "page": 4,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Bass Lake",
+     "mi": 94.8,
+     "printed_mi": 43.9,
+     "note": "reset",
+     "page": 4,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Bass Lake Jct.",
+     "mi": 97.3,
+     "printed_mi": 46.4,
+     "note": "reset",
+     "page": 4,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Beardstown",
+     "mi": 100.5,
+     "printed_mi": 49.6,
+     "note": "reset",
+     "page": 4,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Winamac",
+     "mi": 106.3,
+     "printed_mi": 55.4,
+     "note": "reset",
+     "page": 4,
+     "leaf": 39,
+     "printed_page": null
+    },
+    {
+     "name": "Star City",
+     "mi": 114.7,
+     "printed_mi": 63.8,
+     "note": "reset",
+     "page": 5,
+     "leaf": 40,
+     "printed_page": null
+    },
+    {
+     "name": "Oak",
+     "mi": 118.9,
+     "printed_mi": 68.0,
+     "note": "reset",
+     "page": 5,
+     "leaf": 40,
+     "printed_page": null
+    },
+    {
+     "name": "Royal Center",
+     "mi": 123.7,
+     "printed_mi": 72.8,
+     "note": "reset",
+     "page": 5,
+     "leaf": 40,
+     "printed_page": null
+    },
+    {
+     "name": "Logansport",
+     "mi": 134.4,
+     "printed_mi": 83.5,
+     "note": "reset",
+     "page": 5,
+     "leaf": 40,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "10",
+   "origin": "Laporte",
+   "destination": "Logansport, Ind.",
+   "total_mi": 70.9,
+   "reverse_route": "404A",
+   "surface": "Via Knox and Winamac. Good gravel and excellent macadam all the way.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Laporte",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 40,
+     "printed_page": null
+    },
+    {
+     "name": "Kingsbury",
+     "mi": 6.1,
+     "page": 5,
+     "leaf": 40,
+     "printed_page": null
+    },
+    {
+     "name": "Tracy",
+     "mi": 9.6,
+     "page": 5,
+     "leaf": 40,
+     "printed_page": null
+    },
+    {
+     "name": "Union Center",
+     "mi": 11.8,
+     "page": 5,
+     "leaf": 40,
+     "printed_page": null
+    },
+    {
+     "name": "Knox",
+     "mi": 25.2,
+     "page": 5,
+     "leaf": 40,
+     "printed_page": null
+    },
+    {
+     "name": "Bass Lake",
+     "mi": 31.3,
+     "page": 5,
+     "leaf": 40,
+     "printed_page": null
+    },
+    {
+     "name": "Bass Lake Jct.",
+     "mi": 33.8,
+     "page": 6,
+     "leaf": 41,
+     "printed_page": null
+    },
+    {
+     "name": "Winamac",
+     "mi": 42.8,
+     "page": 6,
+     "leaf": 41,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
