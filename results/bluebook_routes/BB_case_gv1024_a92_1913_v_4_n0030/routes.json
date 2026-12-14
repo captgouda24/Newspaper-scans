@@ -1,0 +1,320 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1913_v_4_n0030",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1913_v_4",
+ "title": "Official Automobile Blue Book 1913, vol. 4",
+ "year": 1913,
+ "volume": "4",
+ "region": "Middle West: IL, WI, OH, IN, MI, KY (IA extension routes only)",
+ "leaves": [
+  30,
+  31,
+  32,
+  33,
+  34,
+  35
+ ],
+ "extra_leaves": [
+  36,
+  37,
+  38
+ ],
+ "none_found": false,
+ "notes": "Route 3A's directions end at 51.0 (East Gary 37.9) with 'see Route 3 at mileage 54.7 for complete running directions rest of the way to Michigan City and South Bend', so South Bend is not reached in its own entries (complete false). Places passed with no figure of their own (Porter, New Carlisle and Glendora on 6, Hudson Lake on 6A) have mi null.",
+ "routes": [
+  {
+   "route": "3",
+   "origin": "Chicago",
+   "destination": "South Bend, Ind.",
+   "total_mi": 102.0,
+   "reverse_route": "373",
+   "surface": "Via Hobart and Michigan City. On macadam or gravel for nearly 30 miles. The rest of the way gravelly dirt, soft in very dry weather or after heavy rains. Due to the many improvements between Chicago and Hobart this is given in preference to the slightly shorter route through Gary, which has three miles of very rough road.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Chicago",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 30,
+     "printed_page": null
+    },
+    {
+     "name": "Porter",
+     "mi": null,
+     "page": 1,
+     "leaf": 30,
+     "printed_page": null
+    },
+    {
+     "name": "Michigan City",
+     "mi": 67.4,
+     "page": 2,
+     "leaf": 31,
+     "printed_page": null
+    },
+    {
+     "name": "Rolling Prairie",
+     "mi": 82.2,
+     "page": 3,
+     "leaf": 32,
+     "printed_page": null
+    },
+    {
+     "name": "New Carlisle",
+     "mi": 88.2,
+     "page": 3,
+     "leaf": 32,
+     "printed_page": null
+    },
+    {
+     "name": "South Bend",
+     "mi": 102.0,
+     "page": 3,
+     "leaf": 32,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "3A",
+   "origin": "Chicago",
+   "destination": "South Bend, Ind.",
+   "total_mi": 98.4,
+   "reverse_route": "373A",
+   "surface": "Via Gary and Michigan City. On hard road, most of it very good, for about 75 miles. Rest of the way gravelly dirt, soft in very dry weather or after heavy rains. Although this is the shortest route to South Bend there is one stretch of 3 miles before reaching Gary that is very rough",
+   "complete": false,
+   "places": [
+    {
+     "name": "Chicago",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 32,
+     "printed_page": null
+    },
+    {
+     "name": "East Chicago",
+     "mi": 21.0,
+     "page": 3,
+     "leaf": 32,
+     "printed_page": null
+    },
+    {
+     "name": "Calumet",
+     "mi": 22.0,
+     "page": 3,
+     "leaf": 32,
+     "printed_page": null
+    },
+    {
+     "name": "Gibson",
+     "mi": 23.7,
+     "page": 3,
+     "leaf": 32,
+     "printed_page": null
+    },
+    {
+     "name": "Gary",
+     "mi": 30.7,
+     "page": 3,
+     "leaf": 32,
+     "printed_page": null
+    },
+    {
+     "name": "East Gary",
+     "mi": 37.9,
+     "page": 4,
+     "leaf": 33,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "4",
+   "origin": "Michigan City, Ind.",
+   "destination": "St. Joseph, Mich.",
+   "total_mi": 40.8,
+   "reverse_route": "767",
+   "surface": "Via New Buffalo and Lakeside. Not highly recommended, particularly in very dry weather, on account of the sand coming into and going out of New Buffalo. Some other soft spots beyond but not so bad.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Michigan City",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 33,
+     "printed_page": null
+    },
+    {
+     "name": "New Buffalo",
+     "mi": 10.0,
+     "page": 5,
+     "leaf": 34,
+     "printed_page": null
+    },
+    {
+     "name": "Lakeside",
+     "mi": 16.0,
+     "page": 5,
+     "leaf": 34,
+     "printed_page": null
+    },
+    {
+     "name": "Sawyer",
+     "mi": 21.0,
+     "page": 5,
+     "leaf": 34,
+     "printed_page": null
+    },
+    {
+     "name": "Bridgman",
+     "mi": 27.1,
+     "page": 5,
+     "leaf": 34,
+     "printed_page": null
+    },
+    {
+     "name": "Stevensville",
+     "mi": 33.7,
+     "page": 5,
+     "leaf": 34,
+     "printed_page": null
+    },
+    {
+     "name": "St. Joseph",
+     "mi": 40.8,
+     "page": 5,
+     "leaf": 34,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "6",
+   "origin": "Chicago, Ill.",
+   "destination": "St. Joseph, Mich.",
+   "total_mi": 119.5,
+   "reverse_route": "766",
+   "surface": "This route is identical with the South Bend routes with over 80 miles of macadam or gravel. West of there a mixture of gravel with about 12 miles of soft sandy road from Galien to Stevensville. However, we believe it to be the best route under ordinary conditions.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Chicago",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 34,
+     "printed_page": null
+    },
+    {
+     "name": "Hudson Lake",
+     "mi": 87.2,
+     "page": 6,
+     "leaf": 35,
+     "printed_page": null
+    },
+    {
+     "name": "New Carlisle",
+     "mi": null,
+     "page": 6,
+     "leaf": 35,
+     "printed_page": null
+    },
+    {
+     "name": "Galien",
+     "mi": 95.0,
+     "page": 6,
+     "leaf": 35,
+     "printed_page": null
+    },
+    {
+     "name": "Glendora",
+     "mi": null,
+     "page": 6,
+     "leaf": 35,
+     "printed_page": null
+    },
+    {
+     "name": "Hill's Corners",
+     "mi": 101.8,
+     "page": 6,
+     "leaf": 35,
+     "printed_page": null
+    },
+    {
+     "name": "Baroda",
+     "mi": 107.9,
+     "page": 6,
+     "leaf": 35,
+     "printed_page": null
+    },
+    {
+     "name": "Stevensville",
+     "mi": 112.3,
+     "page": 6,
+     "leaf": 35,
+     "printed_page": null
+    },
+    {
+     "name": "St. Joseph",
+     "mi": 119.5,
+     "page": 6,
+     "leaf": 35,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "6A",
+   "origin": "Chicago, Ill.",
+   "destination": "St. Joseph, Mich.",
+   "total_mi": 123.0,
+   "reverse_route": "766A",
+   "surface": "Via Hudson Lake and Buchanan. Very sandy from Buchanan to within six miles of St. Joe.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Chicago",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 35,
+     "printed_page": null
+    },
+    {
+     "name": "Hudson Lake",
+     "mi": null,
+     "page": 6,
+     "leaf": 35,
+     "printed_page": null
+    },
+    {
+     "name": "Warwick",
+     "mi": 91.9,
+     "page": 6,
+     "leaf": 35,
+     "printed_page": null
+    },
+    {
+     "name": "Buchanan",
+     "mi": 101.2,
+     "page": 7,
+     "leaf": 36,
+     "printed_page": null
+    },
+    {
+     "name": "Arden",
+     "mi": 112.9,
+     "page": 7,
+     "leaf": 36,
+     "printed_page": null
+    },
+    {
+     "name": "St. Joseph",
+     "mi": 123.0,
+     "page": 7,
+     "leaf": 36,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
