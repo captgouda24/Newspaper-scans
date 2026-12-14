@@ -1,0 +1,72 @@
+{
+ "issue": "ML_adv1663_18900322e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3022,
+   "ocr_real_words": 0.778,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.756,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://scribner.advantage-preservation.com/viewer/GetPdfFile?4275014"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10664,
+   "ocr_real_words": 0.72,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.714,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://scribner.advantage-preservation.com/viewer/GetPdfFile?4275016"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "scribner.advantage-preservation.com",
+  "title_id": "adv1663",
+  "source_title_id": "1663",
+  "source_title": "Scribner Weekly News",
+  "town": "Scribner",
+  "state": "Nebraska",
+  "source_issue": "Padv_scribner_1663_189003_rest_18900322",
+  "source_shard": "20261214-003619_00295_c6df019173",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://scribner.advantage-preservation.com/viewer/GetPdfFile?4275016"
+  },
+  "county": "Dodge",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00173,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
