@@ -1,0 +1,31 @@
+{
+ "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+ "type": "news_items",
+ "scored_at": "2026-12-14T07:49:52.454289+00:00",
+ "session": "unknown",
+ "main_commit": "bfae1510e4db2760c332f13fd1a7680b274cf1fc",
+ "pass": true,
+ "summary": {
+  "pass": true,
+  "valid": true,
+  "item_recall": 1.0,
+  "item_precision": 1.0,
+  "events_agree": 0.983,
+  "capacity_ok": 1.0,
+  "thresholds": {
+   "item_recall": 0.9,
+   "item_precision": 0.9,
+   "events_agree": 0.75,
+   "capacity_ok": 0.85
+  },
+  "counts": {
+   "gold": 59,
+   "read": 59,
+   "matched": 59,
+   "ev_n": 59,
+   "ev_ok": 58,
+   "cap_n": 4,
+   "cap_ok": 4
+  }
+ }
+}
