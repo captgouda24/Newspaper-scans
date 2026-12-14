@@ -867,3 +867,12 @@ Owner decision 2026-12-13 (terms on https://www.cityofwayne.org/629/Newspapers a
 | `data/price_sources/kansas_farmer_local_snippets_1870_1879.csv` | 11868 bytes | `0203c3c1964b5240` | Kansas Farmer 1870-1879 (360 issues, K-REx OCR text) county-name snippets near price tokens; partial pass, stopped (low yield). Retrieved 2026-12-14, User-Agent "newspaper-scans research collector" | branch `claude/price-sources` |
 | `data/price_sources/farm_paper_density_sample.txt` | 1566 bytes | `81f3f5c3437c6cb6` | Hand-checked density sample of farm papers (Kansas Farmer, Wallaces', Michigan Farmer, American Agriculturist). Retrieved 2026-12-14, User-Agent "newspaper-scans research collector" | branch `claude/price-sources` |
 | `data/price_sources/state_report_price_value_pages_partial.csv` | 28614 bytes | `6a46999a8e3baee5` | Per-leaf survey (county names, price tokens, price/value heading) of IA state agricultural reports; partial (62 of 287 volumes). Retrieved 2026-12-14, User-Agent "newspaper-scans research collector" | branch `claude/price-sources` |
+
+## ICPSR 7594: Kansas county agricultural series, 1874-1936 (PRIVATE, ICPSR terms)
+
+| File | Source | Size | Location |
+|---|---|---|---|
+| ICPSR_07594-V1.zip (DS0001 raw 67 series, DS0002 derived 49 series, codebook) | ICPSR 7594 (Parker, DeCanio, Trojanowski; KANATICS v2), obtained 2026-12-14; data-file MD5s match the ICPSR manifest | 3.9 MB zip | HF private `captgouda24/newspaper-scans-data` `icpsr/ICPSR_07594-V1.zip` |
+| ks7594_file2_county_year.parquet | DS0002 parsed: 105 counties x 1874-1936, 49 series wide (crop price per bushel = value / bushels, checked to 1e-10; -1 set to missing) | 6,615 rows | HF private `captgouda24/newspaper-scans-data` `icpsr/ks7594_file2_county_year.parquet` |
+
+Not redistributable (ICPSR terms): never copy to git or the public HF dataset. Crop prices vary by county (rounded to 1-5c); livestock prices are state averages in most years (codebook). Outliers to clean: 1874 and 1890 corn.
