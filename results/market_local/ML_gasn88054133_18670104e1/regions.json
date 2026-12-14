@@ -1,0 +1,145 @@
+{
+ "issue": "ML_gasn88054133_18670104e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3572,
+   "ocr_real_words": 0.665,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.661,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4946,
+   "ocr_real_words": 0.776,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.783,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3209,
+   "ocr_real_words": 0.749,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.751,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2606,
+   "ocr_real_words": 0.694,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.696,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn88054133_18670104_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.53,
+    0.74,
+    0.774,
+    0.876
+   ],
+   "ocr_hint": "PRODUCE ON\npW other the celebrated BRINTLEY STEEL! AXES\n|! WASHING MACHINES, at Factory i i Bolting Cloths\n{ ireignts adel. |\nprices,\nOn hand Parlout . Lave aud",
+   "distant_hint": false
+  },
+  {
+   "page_id": "gasn88054133_18670104_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.672,
+    0.063,
+    0.893,
+    0.187
+   ],
+   "ocr_hint": "PRODUCE AND GROCERIES, iA : BUGARCOATED,\nAad wholesale: Dealess in.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "gasn88054133_18670104_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.856,
+    0.839,
+    0.943,
+    0.935
+   ],
+   "ocr_hint": "WESTERN PRODUCE,\nthe\nwite attention o",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn88054133",
+  "source_title_id": "sn88054133",
+  "source_title": "The Weekly Cartersville express.",
+  "town": "Cartersville",
+  "state": "Georgia",
+  "source_issue": "Pga_sn88054133e1_18670104",
+  "source_shard": "20261214-142346_00070",
+  "pages": [
+   3,
+   4
+  ],
+  "page_urls": {
+   "3": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gu_cartweeklyexpress02_ver01%2Fdata%2Fsn88054133%2F11003969%2F1867010401%2F0003.jp2/full/2600,/0/default.jpg",
+   "4": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gu_cartweeklyexpress02_ver01%2Fdata%2Fsn88054133%2F11003969%2F1867010401%2F0004.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn88054133",
+  "county": "Bartow",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn88054133/1867-01-04/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0034,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
