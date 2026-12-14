@@ -1,0 +1,97 @@
+{
+ "issue": "ML_sn82014073_18480302e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": false,
+   "note": "issue lookup on loc.gov failed, so the page image could not be identified; wait a few minutes and fetch again (do not guess the image address)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4836,
+   "ocr_real_words": 0.824,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.793,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5388,
+   "ocr_real_words": 0.724,
+   "ocr_clean": 0.895,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.662,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5458,
+   "ocr_real_words": 0.701,
+   "ocr_clean": 0.899,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.644,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82014073_18480302_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.187,
+    0.115,
+    0.354,
+    0.243
+   ],
+   "ocr_hint": "Cotton hud udvanccd 1-Sd. per lb. The\nquotntiom are. for bowed, 4|J.j Mobile,\ni I Orlenns, 1 ?-8d. per lb.\nWheat, 8 }l-ll)y. per 70 lbs.\nCorn, t$ la3'is. per qu",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.007,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
