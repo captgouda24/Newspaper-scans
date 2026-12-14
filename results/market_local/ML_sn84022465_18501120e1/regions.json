@@ -1,0 +1,72 @@
+{
+ "issue": "ML_sn84022465_18501120e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": false,
+   "note": "issue lookup on loc.gov failed, so the page image could not be identified; wait a few minutes and fetch again (do not guess the image address)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6312,
+   "ocr_real_words": 0.954,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.968,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6895,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.85,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6068,
+   "ocr_real_words": 0.781,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.759,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00596,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
