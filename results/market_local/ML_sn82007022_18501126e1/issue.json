@@ -1,0 +1,14 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn82007022_18501126e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2
+  ]
+ },
+ "notes": "NOT READ: pages 1 and 2 have no OCR and no regions. Under rule 4 I tried to fetch their overviews, but loc.gov kept returning HTTP 503. For page 1 the issue lookup failed after 5 retries. The page 2 fetch was stopped at the 10-minute background limit while still retrying. No image was seen, so the empty reports list does not mean the issue has no market report. Release this issue and fetch it again later."
+}
