@@ -1,0 +1,114 @@
+{
+ "issue": "ML_sn85059862_18590621e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6337,
+   "ocr_real_words": 0.827,
+   "ocr_clean": 0.933,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.788,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5575,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.859,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5546,
+   "ocr_real_words": 0.815,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.782,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7354,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.852,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85059862_18590621_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.417,
+    0.049,
+    0.543,
+    0.146
+   ],
+   "ocr_hint": "AND PRODUCE DEA\nPORTSMOUTH OHIO. _",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85059862_18590621_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.67,
+    0.565,
+    0.818,
+    0.75
+   ],
+   "ocr_hint": "Produce. JAB- B NOYES,\nNor. B, 185S, v3nti7ty\nTooth Brushes, Scrubbing Brushes,\nPaint do., White Wash do.,\nVarnish do., Shoo 1 I\u2019 do.,\nNail do., Horse ': j, | \u2022",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0033,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
