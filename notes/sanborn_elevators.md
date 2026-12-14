@@ -186,5 +186,5 @@ When an edition's railroad corridor is mapped, the drawn elevators match GDJ wel
 
 **Order.**
 - Start with the 16 Nebraska towns that have market_local newspapers.
-- Then do every town with 2+ editions in 1885–1920, about 100 towns.
+- Then do every town with 2+ editions in 1885–1920 (104 towns).
 - Then add GDJ-only town-years where Sanborn does not map the tracks.
