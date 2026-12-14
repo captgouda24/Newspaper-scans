@@ -1,0 +1,75 @@
+{
+ "issue": "ML_adv38606_18900724e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8493,
+   "ocr_real_words": 0.857,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.857,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://kimballpublicne.advantage-preservation.com/viewer/GetPdfFile?98848029"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4643,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://kimballpublicne.advantage-preservation.com/viewer/GetPdfFile?98848030"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "kimballpublicne.advantage-preservation.com",
+  "title_id": "adv38606",
+  "source_title_id": "38606",
+  "source_title": "The Western Nebraska Observer",
+  "town": "",
+  "state": "Nebraska",
+  "source_issue": "Padv_kimballpublicne_38606_189007_rest_18900724",
+  "source_shard": "20261214-004142_00298_a61c6e7dea",
+  "pages": [
+   1,
+   2
+  ],
+  "page_urls": {
+   "1": "https://kimballpublicne.advantage-preservation.com/viewer/GetPdfFile?98848029",
+   "2": "https://kimballpublicne.advantage-preservation.com/viewer/GetPdfFile?98848030"
+  },
+  "county": "Kimball",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 2,
+  "regions_added": 0,
+  "cost_usd": 0.00326,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
