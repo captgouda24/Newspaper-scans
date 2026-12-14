@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn97067613_18820216e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9030,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.007,
+   "ocr_q": 0.948,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vtu:batch_vtu_jay_ver01:data:sn97067613:00202197474:1882021601:0017"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8330,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vtu:batch_vtu_jay_ver01:data:sn97067613:00202197474:1882021601:0018"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8607,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vtu:batch_vtu_jay_ver01:data:sn97067613:00202197474:1882021601:0019"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 12158,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.895,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vtu:batch_vtu_jay_ver01:data:sn97067613:00202197474:1882021601:0020"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn97067613_18820216_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.553,
+    0.866,
+    0.667,
+    0.993
+   ],
+   "ocr_hint": "liiiTALO Cattle, good quality, f 5..30\n45.6'\"'; hog, fair to good, $0.857.00: beet.\n7 15.\nEast Liiiertt. PKNN.-Beat cattle, $6.95S\nfcli.'S ;m dittm to good, $5.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn97067613_18820216_e1_s04",
+    "box": [
+     0.555,
+     0.695,
+     0.668,
+     0.825
+    ],
+    "ocr_hint": "Jhe Wholesale New York market quotations\nhow :\niiKAXS Prime, 3.45Si3.S5; fair to good.\nS3.15ca s 3.35 per tmhi.l.\nIJutixr -Kew York sold at 4042c. foi\nchrice in",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
