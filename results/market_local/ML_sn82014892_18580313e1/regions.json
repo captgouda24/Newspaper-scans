@@ -1,0 +1,133 @@
+{
+ "issue": "ML_sn82014892_18580313e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7947,
+   "ocr_real_words": 0.953,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.963,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6207,
+   "ocr_real_words": 0.957,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.961,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 6355,
+   "ocr_real_words": 0.939,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.929,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5780,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82014892_18580313_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.273,
+    0.03,
+    0.418,
+    0.296
+   ],
+   "ocr_hint": "Flour\u2014Superfine, bbl HD 5t>\nCork Meal\u2014per bushel 75 90\nPork\u2014 Bulk.p lb 8 10\nHams. 8 10\nShoulders. 7 9\nButter\u2014Country... 25 30\nCheese\u2014W. Res\u2019ve 12J 15\nMolasses.p",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82014892_18580313_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.67,
+    0.677,
+    0.818,
+    0.833
+   ],
+   "ocr_hint": "PRODUCE <$\u2022 GROCERIES,\nwhich they will sell at the very lowest cash\nrate. They will act as general\nCOKililS^OS M i. si la A a s,\nand give special attention to R",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn82014892_18580313_e1_s03",
+    "box": [
+     0.011,
+     0.451,
+     0.157,
+     0.605
+    ],
+    "ocr_hint": "Telegraphic Markets.\nCincinnati, March 9.\u2014Flour $3 70@3 75.\nWhisky IGlc. Provisions tame. Mess Pork\n$15. Linseed Oil 58c, prices buoyant. Su Sugar -\ngar Sugar a",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00724,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

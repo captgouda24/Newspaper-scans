@@ -1,0 +1,120 @@
+{
+ "issue": "ML_sn84038367_18580525e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": false,
+   "note": "issue lookup on loc.gov failed, so the page image could not be identified; wait a few minutes and fetch again (do not guess the image address)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 10522,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9874,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.931,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.829,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11653,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.855,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84038367_18580525_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.852,
+    0.587,
+    0.982,
+    0.745
+   ],
+   "ocr_hint": "The Markets.\nFlour\u2014Is held at |1 50 at the mills. ,\nW hk at\u2014Winter, none offering; spring, 45(^50o.\nCorn\u201420(<^25c V*bushel.\nRye\u201460(g)65c.\nOats\u201420c bushel.\nHarle",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn84038367_18580525_e1_s02",
+    "box": [
+     0.846,
+     0.789,
+     0.98,
+     1
+    ],
+    "ocr_hint": "Strain\u2014Wheat in demand and market firuur firuursales -\nsales firuursales 40,000 bushels at 82(y,84e for Chiongo spring,\n90c for Milwaukee club: Site for damaged",
+    "distant_cities": [
+     "milwaukee"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00519,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
