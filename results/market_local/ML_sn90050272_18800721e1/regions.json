@@ -1,0 +1,99 @@
+{
+ "issue": "ML_sn90050272_18800721e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5691,
+   "ocr_real_words": 0.957,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.969,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:arhi:batch_arhi_jupiter_ver01:data:sn90050272:00513688787:1880072101:0716"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4650,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.917,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:arhi:batch_arhi_jupiter_ver01:data:sn90050272:00513688787:1880072101:0717"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3705,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.864,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:arhi:batch_arhi_jupiter_ver01:data:sn90050272:00513688787:1880072101:0718"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 6907,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.847,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:arhi:batch_arhi_jupiter_ver01:data:sn90050272:00513688787:1880072101:0719"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn90050272_18800721_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.179,
+    0.878,
+    0.321,
+    0.994
+   ],
+   "ocr_hint": "Country Produce\nTaken In exchange for goods and wares.\nGive me a call when you come to town, and\nMe If I don\u2019t offer better bargain, than else,\nwhere.\nW Store a",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00624,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
