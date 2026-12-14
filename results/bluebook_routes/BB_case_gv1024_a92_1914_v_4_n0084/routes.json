@@ -1,0 +1,383 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1914_v_4_n0084",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1914_v_4",
+ "title": "Official Automobile Blue Book 1914, vol. 4",
+ "year": 1914,
+ "volume": "4",
+ "region": "Middle West: IL, IN, WI, OH, MI, KY (IA extension routes only)",
+ "leaves": [
+  84,
+  85,
+  86,
+  87,
+  88
+ ],
+ "extra_leaves": [
+  89,
+  90,
+  91
+ ],
+ "none_found": false,
+ "notes": "Route 32's margin note 'Note (a)' (Addison to St. Charles) is transcribed as route '32a'; it resets odometer to zero at Addison, so no figures needed rebasing. 'Maywood' is mentioned twice in Routes 32/43 without its own mileage figure (the attached figure belongs to an RR crossing), so mi is null. Route 42's running directions end at McHenry (50.7) with the instruction 'Keep ahead, picking up Route 41 for running directions to Lake Geneva' -- no new mileage column resumes and no reset to 0.0 occurs, so no further figures are printed under Route 42 itself; marked complete:false since the header total (72.1) is never reached by a printed figure in this route's own directions. Routes 43 and 44, whose headers appear only on EXTRA pages, were excluded per instructions.",
+ "routes": [
+  {
+   "route": "32",
+   "origin": "Chicago",
+   "destination": "Rockford, Ill.",
+   "total_mi": 88.4,
+   "reverse_route": "91",
+   "surface": "Via Elgin and Belvidere. Gravel or stone roads all the way. On account of the exceedingly heavy travel over this route, especially to Elgin, some sections are badly in need of repair. A full option to Elgin is offered via Route 66, and 32A is a full option between Elgin and Rockford.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Chicago",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 84,
+     "printed_page": null
+    },
+    {
+     "name": "Oak Park",
+     "mi": 9.5,
+     "page": 1,
+     "leaf": 84,
+     "printed_page": null
+    },
+    {
+     "name": "Maywood",
+     "mi": null,
+     "page": 1,
+     "leaf": 84,
+     "printed_page": null
+    },
+    {
+     "name": "Addison",
+     "mi": 20.2,
+     "page": 1,
+     "leaf": 84,
+     "printed_page": null
+    },
+    {
+     "name": "Bloomingdale",
+     "mi": 25.4,
+     "page": 1,
+     "leaf": 84,
+     "printed_page": null
+    },
+    {
+     "name": "Ontarioville",
+     "mi": 29.7,
+     "page": 1,
+     "leaf": 84,
+     "printed_page": null
+    },
+    {
+     "name": "Elgin",
+     "mi": 37.7,
+     "page": 2,
+     "leaf": 85,
+     "printed_page": null
+    },
+    {
+     "name": "McQueens",
+     "mi": 43.2,
+     "page": 2,
+     "leaf": 85,
+     "printed_page": null
+    },
+    {
+     "name": "Harmony",
+     "mi": 53.9,
+     "page": 2,
+     "leaf": 85,
+     "printed_page": null
+    },
+    {
+     "name": "Coral",
+     "mi": 58.3,
+     "page": 2,
+     "leaf": 85,
+     "printed_page": null
+    },
+    {
+     "name": "Marengo",
+     "mi": 61.6,
+     "page": 3,
+     "leaf": 86,
+     "printed_page": null
+    },
+    {
+     "name": "Garden Prairie",
+     "mi": 67.5,
+     "page": 3,
+     "leaf": 86,
+     "printed_page": null
+    },
+    {
+     "name": "Belvidere",
+     "mi": 73.7,
+     "page": 3,
+     "leaf": 86,
+     "printed_page": null
+    },
+    {
+     "name": "Cherry Valley",
+     "mi": 80.5,
+     "page": 3,
+     "leaf": 86,
+     "printed_page": null
+    },
+    {
+     "name": "Rockford",
+     "mi": 88.4,
+     "page": 3,
+     "leaf": 86,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "32a",
+   "origin": "Addison",
+   "destination": "St. Charles",
+   "total_mi": 17.2,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Addison",
+     "mi": 0.0,
+     "page": 3,
+     "note": "start point",
+     "leaf": 86,
+     "printed_page": null
+    },
+    {
+     "name": "Cloverdale",
+     "mi": 6.8,
+     "page": 3,
+     "leaf": 86,
+     "printed_page": null
+    },
+    {
+     "name": "St. Charles",
+     "mi": 17.2,
+     "page": 3,
+     "leaf": 86,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "32A",
+   "origin": "Elgin",
+   "destination": "Rockford, Ill.",
+   "total_mi": 48.6,
+   "reverse_route": "91A",
+   "surface": "Via Genoa. This may be used as an option to Route 32. Good gravel road over rolling country practically all the way with many views of prosperous farms, running through one of the greatest dairy districts in Illinois.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Elgin",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 86,
+     "printed_page": null
+    },
+    {
+     "name": "Pingree Grove",
+     "mi": 8.2,
+     "page": 4,
+     "leaf": 87,
+     "printed_page": null
+    },
+    {
+     "name": "Genoa",
+     "mi": 22.5,
+     "page": 4,
+     "leaf": 87,
+     "printed_page": null
+    },
+    {
+     "name": "Herbert",
+     "mi": 28.4,
+     "page": 4,
+     "leaf": 87,
+     "printed_page": null
+    },
+    {
+     "name": "Cherry Valley",
+     "mi": 41.1,
+     "page": 4,
+     "leaf": 87,
+     "printed_page": null
+    },
+    {
+     "name": "Rockford",
+     "mi": 48.6,
+     "page": 4,
+     "leaf": 87,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "41",
+   "origin": "Chicago, Ill.",
+   "destination": "Lake Geneva, Wis.",
+   "total_mi": 75.6,
+   "reverse_route": "221",
+   "surface": "Via Highland Park and McHenry. Fairly good macadam to Highland Park, gravel rest of the way except for about six miles after passing Diamond Lake.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Chicago",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 87,
+     "printed_page": null
+    },
+    {
+     "name": "Highland Park",
+     "mi": 25.5,
+     "page": 4,
+     "leaf": 87,
+     "printed_page": null
+    },
+    {
+     "name": "Highwood",
+     "mi": null,
+     "page": 4,
+     "leaf": 87,
+     "printed_page": null
+    },
+    {
+     "name": "Half Day",
+     "mi": 33.1,
+     "page": 4,
+     "leaf": 87,
+     "printed_page": null
+    },
+    {
+     "name": "Diamond Lake",
+     "mi": 38.0,
+     "page": 4,
+     "leaf": 87,
+     "printed_page": null
+    },
+    {
+     "name": "Ivanhoe",
+     "mi": 41.0,
+     "page": 4,
+     "leaf": 87,
+     "printed_page": null
+    },
+    {
+     "name": "Volo",
+     "mi": 48.9,
+     "page": 4,
+     "leaf": 87,
+     "printed_page": null
+    },
+    {
+     "name": "McHenry",
+     "mi": 54.2,
+     "page": 5,
+     "leaf": 88,
+     "printed_page": null
+    },
+    {
+     "name": "Richmond, Ill.",
+     "mi": 64.0,
+     "page": 5,
+     "leaf": 88,
+     "printed_page": null
+    },
+    {
+     "name": "Genoa Jct., Wis.",
+     "mi": 66.6,
+     "page": 5,
+     "leaf": 88,
+     "printed_page": null
+    },
+    {
+     "name": "Lake Geneva",
+     "mi": 75.6,
+     "page": 5,
+     "leaf": 88,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "42",
+   "origin": "Chicago, Ill.",
+   "destination": "Lake Geneva, Wis.",
+   "total_mi": 72.1,
+   "reverse_route": "221A",
+   "surface": "Via Milwaukee Ave., Wheeling and McHenry. Road conditions are mostly gravel with a few stretches of dirt between Wheeling and Wauconda.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Chicago",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 88,
+     "printed_page": null
+    },
+    {
+     "name": "Jefferson Park",
+     "mi": 11.8,
+     "page": 6,
+     "leaf": 89,
+     "printed_page": null
+    },
+    {
+     "name": "Niles",
+     "mi": 15.5,
+     "page": 6,
+     "leaf": 89,
+     "printed_page": null
+    },
+    {
+     "name": "Wheeling",
+     "mi": 25.7,
+     "page": 6,
+     "leaf": 89,
+     "printed_page": null
+    },
+    {
+     "name": "Long Grove",
+     "mi": 31.5,
+     "page": 6,
+     "leaf": 89,
+     "printed_page": null
+    },
+    {
+     "name": "Lakes Corners",
+     "mi": 39.0,
+     "page": 6,
+     "leaf": 89,
+     "printed_page": null
+    },
+    {
+     "name": "Wauconda",
+     "mi": 41.1,
+     "page": 6,
+     "leaf": 89,
+     "printed_page": null
+    },
+    {
+     "name": "McHenry",
+     "mi": 50.7,
+     "page": 6,
+     "leaf": 89,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
