@@ -1,0 +1,103 @@
+{
+ "issue": "ML_adv26612_18930428e1",
+ "pages": [
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2964,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://saintpaulne.advantage-preservation.com/viewer/GetPdfFile?11832673"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4720,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://saintpaulne.advantage-preservation.com/viewer/GetPdfFile?11832700"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv26612_18930428_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.011,
+    0.076,
+    0.492,
+    0.205
+   ],
+   "ocr_hint": "ELBA MARKET REPORT.\nWheat , 48 the erection of a residence opposite the\noats , 25 livery barn. A brick layer from St.\nCorn\nRye 30 Paul does the work. Verily Elb",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "saintpaulne.advantage-preservation.com",
+  "title_id": "adv26612",
+  "source_title_id": "26612",
+  "source_title": "St. Paul Phonograph",
+  "town": "St. Paul",
+  "state": "Nebraska",
+  "source_issue": "Padv_saintpaulne_26612_189304_rest_18930428",
+  "source_shard": "20261214-063306_00336_9b848ffc8e",
+  "pages": [
+   8
+  ],
+  "page_urls": {
+   "8": "https://saintpaulne.advantage-preservation.com/viewer/GetPdfFile?11832700"
+  },
+  "county": "Howard",
+  "in_ca": 0,
+  "gapfill": ""
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   8
+  ],
+  "failed": [],
+  "local_pages": [
+   8
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00176,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   10
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
