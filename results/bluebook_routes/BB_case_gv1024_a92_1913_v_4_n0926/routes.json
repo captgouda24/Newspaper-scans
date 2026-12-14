@@ -1,0 +1,471 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1913_v_4_n0926",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1913_v_4",
+ "title": "Official Automobile Blue Book 1913, vol. 4",
+ "year": 1913,
+ "volume": "4",
+ "region": "Middle West: IL, WI, OH, IN, MI, KY (IA extension routes only)",
+ "leaves": [
+  926,
+  927,
+  928,
+  929,
+  930,
+  931
+ ],
+ "extra_leaves": [
+  932,
+  933,
+  934
+ ],
+ "none_found": false,
+ "notes": "Pages 1-2 have no route headers (map; continuation of Route 691). Page 9 (Route 695 header) treated as EXTRA per the page list, so Route 695 is omitted. Several total-column digits were cut off at the page edge and rebuilt. Elm Grove (a station) and Rayland, Pataskala (no mileage) left out.",
+ "routes": [
+  {
+   "route": "691R",
+   "origin": "Pittsburgh, Pa.",
+   "destination": "Wheeling, W. Va.",
+   "total_mi": 61.9,
+   "reverse_route": "691",
+   "surface": "Via Washington, Pa., and National Road. Hilly winding road, mostly dirt and rough pike with some short stretches of macadam. While a good wet-weather trip, it compares favorably with most of the routes in Allegheny district.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Pittsburgh",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 928,
+     "printed_page": null
+    },
+    {
+     "name": "Carnegie",
+     "mi": 6.9,
+     "page": 3,
+     "note": "rebuilt",
+     "leaf": 928,
+     "printed_page": null
+    },
+    {
+     "name": "Bridgeville",
+     "mi": 11.0,
+     "page": 3,
+     "leaf": 928,
+     "printed_page": null
+    },
+    {
+     "name": "Canonsburg",
+     "mi": 20.4,
+     "page": 3,
+     "note": "rebuilt",
+     "leaf": 928,
+     "printed_page": null
+    },
+    {
+     "name": "Washington, Pa.",
+     "mi": 29.7,
+     "page": 3,
+     "note": "rebuilt",
+     "leaf": 928,
+     "printed_page": null
+    },
+    {
+     "name": "Claysville",
+     "mi": 39.2,
+     "page": 3,
+     "leaf": 928,
+     "printed_page": null
+    },
+    {
+     "name": "W. Alexander, Pa.",
+     "mi": 45.2,
+     "page": 3,
+     "leaf": 928,
+     "printed_page": null
+    },
+    {
+     "name": "Wheeling, W. Va.",
+     "mi": 61.9,
+     "page": 4,
+     "leaf": 929,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "692",
+   "origin": "Wheeling, W. Va.",
+   "destination": "Columbus, O.",
+   "total_mi": 128.1,
+   "reverse_route": "624",
+   "surface": "Via Zanesville. Over National Road practically all the way. For Descriptive Outline, see Route 624.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Wheeling",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 929,
+     "printed_page": null
+    },
+    {
+     "name": "Bridgeport",
+     "mi": 1.2,
+     "page": 4,
+     "leaf": 929,
+     "printed_page": null
+    },
+    {
+     "name": "St. Clairsville",
+     "mi": 10.9,
+     "page": 4,
+     "leaf": 929,
+     "printed_page": null
+    },
+    {
+     "name": "Loydsville",
+     "mi": 16.1,
+     "page": 4,
+     "leaf": 929,
+     "printed_page": null
+    },
+    {
+     "name": "Morristown",
+     "mi": 19.9,
+     "page": 4,
+     "leaf": 929,
+     "printed_page": null
+    },
+    {
+     "name": "Hendrysburg",
+     "mi": 25.6,
+     "page": 4,
+     "leaf": 929,
+     "printed_page": null
+    },
+    {
+     "name": "Fairview",
+     "mi": 29.0,
+     "page": 4,
+     "leaf": 929,
+     "printed_page": null
+    },
+    {
+     "name": "Elizabethtown",
+     "mi": 34.6,
+     "page": 5,
+     "leaf": 930,
+     "printed_page": null
+    },
+    {
+     "name": "Washington",
+     "mi": 40.6,
+     "page": 5,
+     "leaf": 930,
+     "printed_page": null
+    },
+    {
+     "name": "Cambridge",
+     "mi": 49.0,
+     "page": 5,
+     "note": "rebuilt",
+     "leaf": 930,
+     "printed_page": null
+    },
+    {
+     "name": "New Concord",
+     "mi": 57.3,
+     "page": 5,
+     "leaf": 930,
+     "printed_page": null
+    },
+    {
+     "name": "Norwich",
+     "mi": 60.5,
+     "page": 5,
+     "leaf": 930,
+     "printed_page": null
+    },
+    {
+     "name": "Zanesville",
+     "mi": 72.4,
+     "page": 5,
+     "note": "rebuilt",
+     "leaf": 930,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Sterling",
+     "mi": 80.5,
+     "page": 5,
+     "leaf": 930,
+     "printed_page": null
+    },
+    {
+     "name": "Hopewell",
+     "mi": 81.5,
+     "page": 5,
+     "leaf": 930,
+     "printed_page": null
+    },
+    {
+     "name": "Gratiot",
+     "mi": 84.0,
+     "page": 5,
+     "leaf": 930,
+     "printed_page": null
+    },
+    {
+     "name": "Brownsville",
+     "mi": 86.3,
+     "page": 5,
+     "leaf": 930,
+     "printed_page": null
+    },
+    {
+     "name": "Linnville",
+     "mi": 91.0,
+     "page": 5,
+     "leaf": 930,
+     "printed_page": null
+    },
+    {
+     "name": "Jacktown",
+     "mi": 95.0,
+     "page": 5,
+     "leaf": 930,
+     "printed_page": null
+    },
+    {
+     "name": "Hebron",
+     "mi": 99.0,
+     "page": 5,
+     "leaf": 930,
+     "printed_page": null
+    },
+    {
+     "name": "Kirksville",
+     "mi": 105.0,
+     "page": 5,
+     "leaf": 930,
+     "printed_page": null
+    },
+    {
+     "name": "Etna",
+     "mi": 111.6,
+     "page": 5,
+     "leaf": 930,
+     "printed_page": null
+    },
+    {
+     "name": "Reynoldsville",
+     "mi": 116.0,
+     "page": 5,
+     "note": "rebuilt",
+     "leaf": 930,
+     "printed_page": null
+    },
+    {
+     "name": "Columbus",
+     "mi": 128.1,
+     "page": 5,
+     "note": "rebuilt",
+     "leaf": 930,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "692A",
+   "origin": "Zanesville",
+   "destination": "Columbus, O.",
+   "total_mi": 60.2,
+   "reverse_route": "624A",
+   "surface": "Via Newark. On gravel or macadam practically all the way. For Descriptive Outline, see Route 624 A.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Zanesville",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 931,
+     "printed_page": null
+    },
+    {
+     "name": "Irville",
+     "mi": 11.2,
+     "page": 6,
+     "leaf": 931,
+     "printed_page": null
+    },
+    {
+     "name": "Nashport",
+     "mi": 12.1,
+     "page": 6,
+     "leaf": 931,
+     "printed_page": null
+    },
+    {
+     "name": "Hanover",
+     "mi": 18.5,
+     "page": 6,
+     "leaf": 931,
+     "printed_page": null
+    },
+    {
+     "name": "Newark",
+     "mi": 26.5,
+     "page": 6,
+     "leaf": 931,
+     "printed_page": null
+    },
+    {
+     "name": "Granville",
+     "mi": 33.4,
+     "page": 6,
+     "leaf": 931,
+     "printed_page": null
+    },
+    {
+     "name": "Columbia Center",
+     "mi": 44.1,
+     "page": 6,
+     "leaf": 931,
+     "printed_page": null
+    },
+    {
+     "name": "Columbus",
+     "mi": 60.2,
+     "page": 6,
+     "leaf": 931,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "694",
+   "origin": "Wheeling, W. Va.",
+   "destination": "Canton, O.",
+   "total_mi": 85.8,
+   "reverse_route": "686",
+   "surface": "Via Steubenville, Ohio. Through hilly country with beautiful scenery on good macadam road with stretches of good natural road swinging down along the bank of the river from Wheeling to Steubenville; a poor wet weather road.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Wheeling",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 931,
+     "printed_page": null
+    },
+    {
+     "name": "Bridgeport",
+     "mi": 1.2,
+     "page": 7,
+     "leaf": 932,
+     "printed_page": null
+    },
+    {
+     "name": "Warrenton",
+     "mi": 11.3,
+     "page": 7,
+     "leaf": 932,
+     "printed_page": null
+    },
+    {
+     "name": "Brilliant",
+     "mi": 18.2,
+     "page": 7,
+     "leaf": 932,
+     "printed_page": null
+    },
+    {
+     "name": "Steubenville",
+     "mi": 24.9,
+     "page": 7,
+     "note": "rebuilt",
+     "leaf": 932,
+     "printed_page": null
+    },
+    {
+     "name": "Wintersville",
+     "mi": 30.6,
+     "page": 7,
+     "leaf": 932,
+     "printed_page": null
+    },
+    {
+     "name": "Richmond",
+     "mi": 37.0,
+     "page": 8,
+     "leaf": 933,
+     "printed_page": null
+    },
+    {
+     "name": "East Springfield",
+     "mi": 41.8,
+     "page": 8,
+     "leaf": 933,
+     "printed_page": null
+    },
+    {
+     "name": "Amsterdam",
+     "mi": 46.2,
+     "page": 8,
+     "leaf": 933,
+     "printed_page": null
+    },
+    {
+     "name": "Harlem",
+     "mi": 51.9,
+     "page": 8,
+     "leaf": 933,
+     "printed_page": null
+    },
+    {
+     "name": "Carrolton",
+     "mi": 58.3,
+     "page": 8,
+     "leaf": 933,
+     "printed_page": null
+    },
+    {
+     "name": "New Harrisburg",
+     "mi": 64.2,
+     "page": 8,
+     "leaf": 933,
+     "printed_page": null
+    },
+    {
+     "name": "Morges Corners",
+     "mi": 69.6,
+     "page": 8,
+     "leaf": 933,
+     "printed_page": null
+    },
+    {
+     "name": "Magnolia",
+     "mi": 72.6,
+     "page": 8,
+     "leaf": 933,
+     "printed_page": null
+    },
+    {
+     "name": "Industry",
+     "mi": 81.4,
+     "page": 8,
+     "leaf": 933,
+     "printed_page": null
+    },
+    {
+     "name": "Canton",
+     "mi": 85.8,
+     "page": 8,
+     "leaf": 933,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
