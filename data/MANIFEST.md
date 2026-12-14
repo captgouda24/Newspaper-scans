@@ -876,3 +876,6 @@ Owner decision 2026-12-13 (terms on https://www.cityofwayne.org/629/Newspapers a
 | ks7594_file2_county_year.parquet | DS0002 parsed: 105 counties x 1874-1936, 49 series wide (crop price per bushel = value / bushels, checked to 1e-10; -1 set to missing) | 6,615 rows | HF private `captgouda24/newspaper-scans-data` `icpsr/ks7594_file2_county_year.parquet` |
 
 Not redistributable (ICPSR terms): never copy to git or the public HF dataset. Crop prices vary by county (rounded to 1-5c); livestock prices are state averages in most years (codebook). Outliers to clean: 1874 and 1890 corn.
+
+## Kansas price dispersion (added 2026-12-14, branch claude/ks-dispersion)
+| `output/ks_dispersion/` (`board_*.csv`, `news_*.csv`, `county_*.csv`, `ks_dispersion.png`, `code/`) | <1 MB | n/a (regenerated) | Aggregates only (yearly/era cross-county statistics and coefficients) of the Kansas State Board of Agriculture county prices (ICPSR 7594, private: county values never committed) and of market_local newspaper prices (HF `market_local/dataset/latest`, build 2026-12-13); see `notes/ks_price_dispersion.md` | claude/ks-dispersion |
