@@ -1,0 +1,126 @@
+{
+ "issue": "ML_gasn82015884_18670402e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3948,
+   "ocr_real_words": 0.826,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.82,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4442,
+   "ocr_real_words": 0.856,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.85,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5171,
+   "ocr_real_words": 0.855,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.848,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5691,
+   "ocr_real_words": 0.846,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.847,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn82015884_18670402_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.349,
+    0.4,
+    0.535,
+    0.503
+   ],
+   "ocr_hint": "Superfine Flour $10. Corn, shelled,\n%\u00e9; ear 70c., Mess Pork ; Green, Lizzic (col)\n124al2}e. Lard, in tiorces, 12}c.; Garwood, Martha\nkegs 134, Cotton 26}c, Raw ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn82015884",
+  "source_title_id": "sn82015884",
+  "source_title": "Daily press.",
+  "town": "Augusta",
+  "state": "Georgia",
+  "source_issue": "Pga_sn82015884e1_18670402",
+  "source_shard": "20261213-183928_00012",
+  "pages": [
+   1,
+   2,
+   3
+  ],
+  "page_urls": {
+   "1": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gu_augdailypress_ver02%2Fdata%2Fsn82015884%2F19996737%2F1867040201%2F0301.jp2/full/2600,/0/default.jpg",
+   "2": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gu_augdailypress_ver02%2Fdata%2Fsn82015884%2F19996737%2F1867040201%2F0302.jp2/full/2600,/0/default.jpg",
+   "3": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gu_augdailypress_ver02%2Fdata%2Fsn82015884%2F19996737%2F1867040201%2F0303.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn82015884",
+  "county": "Richmond",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn82015884/1867-04-02/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 2,
+  "regions_added": 0,
+  "cost_usd": 0.0054,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

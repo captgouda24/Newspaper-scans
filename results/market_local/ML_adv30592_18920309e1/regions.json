@@ -1,0 +1,111 @@
+{
+ "issue": "ML_adv30592_18920309e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8398,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36277221"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4348,
+   "ocr_real_words": 0.821,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.784,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36277223"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv30592_18920309_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.01,
+    0.376,
+    0.44,
+    0.498
+   ],
+   "ocr_hint": "Hogs, $4.00 @ $415; Fat Cows his family to Lincolu where he will wedding.\nand IIoilers, $1.60 @ $1.75; Wheat. 65 engage in canvassing for tho Inde\u00ad\n\u00ae\n; Oats, 22",
+   "distant_hint": false
+  },
+  {
+   "page_id": "adv30592_18920309_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.016,
+    0.789,
+    0.444,
+    0.914
+   ],
+   "ocr_hint": "MONDAY'S PRICES. Saturday. They are well and bekrty '\nPrime steers, 1,350 to 1,600, $3 40@4 50 doesn't like the idea of having all the ter the interests of Hitc",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "neligh.advantage-preservation.com",
+  "title_id": "adv30592",
+  "source_title_id": "30592",
+  "source_title": "Antelope Tribune",
+  "town": "Neligh",
+  "state": "Nebraska",
+  "source_issue": "Padv_neligh_30592_189203_rest_18920309",
+  "source_shard": "20261214-030631_00321_4c590992b4",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36277223"
+  },
+  "county": "Antelope",
+  "in_ca": 0,
+  "gapfill": ""
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00193,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
