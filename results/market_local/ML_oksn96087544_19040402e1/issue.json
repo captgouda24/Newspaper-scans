@@ -1,0 +1,114 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_oksn96087544_19040402e1",
+ "pages_checked": [
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.223,
+    0.1,
+    0.431,
+    0.14
+   ],
+   "distant": false,
+   "heading": "LOCAL PRODUCE",
+   "market_place": "Anadarko",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "Seed Cotton",
+     "price_text": "about $3.70",
+     "per_text": "u",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "Lint",
+     "price_text": "$12.00 up to $15",
+     "per_text": "u",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": null,
+     "price_text": "From 50 to 55 cents",
+     "per_text": "u",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "About 75 cents",
+     "per_text": "u",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hogs",
+     "grade_text": null,
+     "price_text": "15",
+     "per_text": "u",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": "25 cents",
+     "per_text": "u",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hay",
+     "grade_text": "Loose",
+     "price_text": "$5 50",
+     "per_text": "u",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hay",
+     "grade_text": "Baled",
+     "price_text": "$7.00",
+     "per_text": "u",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Anadarko",
+    "state": "OK",
+    "lat": 35.072562,
+    "lon": -98.2436626,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The first line, \"...ed Cotton about $3.70; Lint\", is cut off at the left edge: the Seed Cotton label is partly guessed. The Lint price is shown as \"OTTON: From $12.00 up to $15\" with the lint label inferred. Hogs \"15\" is printed \"Hogs: 15, and Butter, 25 cents\" (unit and grade not printed)."
+}
