@@ -1,0 +1,16 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84023914_18441121e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "notes": "NOT READ: no flagged regions, and none of the 4 pages had OCR or a page image (the loc.gov issue lookup failed in prelocate). There were no images in pages/. Rule 4 says to fetch overviews, but the fetch command (fetch_page_tiles.py --overview-only) was denied, because this session runs in don't-ask mode. So no page was examined. The empty reports list does not mean the issue has no markets. Re-queue once loc.gov resolves."
+}
