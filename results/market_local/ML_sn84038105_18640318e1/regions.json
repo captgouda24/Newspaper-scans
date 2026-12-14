@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn84038105_18640318e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6970,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.907,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6398,
+   "ocr_real_words": 0.866,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.857,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6466,
+   "ocr_real_words": 0.862,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.848,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7267,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.889,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84038105_18640318_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.279,
+    0.733,
+    0.42,
+    0.86
+   ],
+   "ocr_hint": "Wheat, vhite, $1 7C$ Butter, (com.) lt> $0 ; 0 0\n\" red, 1 Lard, \"15\nCorn, white, i h Baccn, !..\n** yellow, 1 00 Tallow, i:\nFlax scod, bush. 2 75 Eggs, *j\u00e0 dozen",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00177,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "issue": "ML_adv34918_18920324e1",
+ "pages": [
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3719,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.856,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://creteheritagesocietyne.advantage-preservation.com/viewer/GetPdfFile?77461658"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6013,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://creteheritagesocietyne.advantage-preservation.com/viewer/GetPdfFile?77461659"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv34918_18920324_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.014,
+    0.005,
+    0.673,
+    0.176
+   ],
+   "ocr_hint": "CRETE MARKETS. at Baltzley's.\nCorrttted at BOOB on M e h prsM day,\nFuraithad by McKee * W.rn.r. \u2014Applicants for saloon licenses are Held, bli't not without much",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "creteheritagesocietyne.advantage-preservation.com",
+  "title_id": "adv34918",
+  "source_title_id": "34918",
+  "source_title": "Crete Vidette",
+  "town": "Crete",
+  "state": "Nebraska",
+  "source_issue": "Padv_creteheritagesocietyne_34918_189203_rest_18920324",
+  "source_shard": "20261214-055604_00332_994f44e584",
+  "pages": [
+   5
+  ],
+  "page_urls": {
+   "5": "https://creteheritagesocietyne.advantage-preservation.com/viewer/GetPdfFile?77461658"
+  },
+  "county": "Saline",
+  "in_ca": 0,
+  "gapfill": ""
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   5
+  ],
+  "failed": [],
+  "local_pages": [
+   5
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00177,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
