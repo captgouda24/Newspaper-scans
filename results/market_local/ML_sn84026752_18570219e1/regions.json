@@ -1,0 +1,127 @@
+{
+ "issue": "ML_sn84026752_18570219e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11824,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11071,
+   "ocr_real_words": 0.945,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.948,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 11464,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13155,
+   "ocr_real_words": 0.939,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.943,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84026752_18570219_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.652,
+    0.9,
+    0.7,
+    0.985
+   ],
+   "ocr_hint": "MARKETS",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84026752_18570219_e1_s03",
+    "box": [
+     0.851,
+     0.203,
+     0.992,
+     0.375
+    ],
+    "ocr_hint": "HEW YORK MARKET.\nCarefully prepared to Tuesday, February 17,1.-S7.\nFlour, State brands .... $6.16 f4 C.60\nFlour, State brands, extra 6.60 (4 6.80\nFlour, Western",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00332,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
