@@ -1,0 +1,134 @@
+{
+ "issue": "ML_oksn92072421_19090702e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3188,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc496939/m1/1"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2269,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.936,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc496939/m1/2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 1688,
+   "ocr_real_words": 0.966,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.975,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc496939/m1/3"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 1923,
+   "ocr_real_words": 0.959,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.97,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc496939/m1/4"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "oksn92072421_19090702_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.382,
+    0.012,
+    0.841,
+    0.159
+   ],
+   "ocr_hint": "THE LOCAL MARKET\nFat hog3 per ewt ..........................fo 00 FREE FREE\nWheat per tu No 2....................... 1 00\nCorn per hu......... ............ 68\nP",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ok",
+  "host": "gateway.okhistory.org",
+  "title_id": "oksn92072421",
+  "source_title_id": "sn92072421",
+  "source_title": "The Manchester Journal",
+  "town": "Manchester",
+  "state": "Oklahoma",
+  "source_issue": "Pok_metadc496939_19090702",
+  "source_shard": "20261214-040526_00072",
+  "pages": [
+   3,
+   4
+  ],
+  "page_urls": {
+   "3": "https://gateway.okhistory.org/iiif/ark:/67531/metadc496939/m1/3/full/max/0/default.jpg",
+   "4": "https://gateway.okhistory.org/iiif/ark:/67531/metadc496939/m1/4/full/max/0/default.jpg"
+  },
+  "lccn": "sn92072421",
+  "county": "Grant County",
+  "ark": "metadc496939",
+  "item_url": "",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.0035,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   3,
+   4,
+   5,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
