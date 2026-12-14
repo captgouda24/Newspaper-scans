@@ -1,0 +1,346 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_automobilebluebo1912unse_n0818",
+ "type": "bluebook_routes",
+ "archive_id": "automobilebluebo1912unse",
+ "title": "Official Automobile Blue Book 1912, vol. 4",
+ "year": 1912,
+ "volume": "4",
+ "region": "Central States: IL, IN, KY, MI, OH, WI",
+ "leaves": [
+  818,
+  819,
+  820,
+  821,
+  822,
+  823
+ ],
+ "extra_leaves": [
+  824,
+  825,
+  826
+ ],
+ "none_found": false,
+ "notes": "Route 718 ends at Owosso with a reference to Route 721 for the rest of the way to Lansing. Route 724's last entry (Flint) is printed at 77.6 in the book, while its header total is 74.2; kept as printed.",
+ "routes": [
+  {
+   "route": "718",
+   "origin": "Saginaw",
+   "destination": "Lansing, Mich.",
+   "total_mi": 82.5,
+   "reverse_route": "727",
+   "surface": "This route is given for tourists wishing to go to Saginaw and Bay City without going into Flint. It has good stone and gravel road for the most part, but the six miles due south of Saginaw was very rough natural road the summer of 1910.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Saginaw",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 818,
+     "printed_page": null
+    },
+    {
+     "name": "Layton Corners",
+     "mi": 20.5,
+     "page": 1,
+     "leaf": 818,
+     "printed_page": null
+    },
+    {
+     "name": "New Haven",
+     "mi": 34.4,
+     "page": 1,
+     "leaf": 818,
+     "printed_page": null
+    },
+    {
+     "name": "Owosso",
+     "mi": 40.9,
+     "page": 1,
+     "leaf": 818,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "720",
+   "origin": "Flint",
+   "destination": "Port Huron, Mich.",
+   "total_mi": 74.2,
+   "reverse_route": "724",
+   "surface": "Via Lapeer and Imlay City. Part of this route not entirely covered by Blue Book car. Although directions on last few miles are rather indefinite, no trouble should be found in following the proper route.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Flint",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 819,
+     "printed_page": null
+    },
+    {
+     "name": "Lapeer",
+     "mi": 20.6,
+     "page": 2,
+     "leaf": 819,
+     "printed_page": null
+    },
+    {
+     "name": "Attica",
+     "mi": 29.4,
+     "page": 2,
+     "leaf": 819,
+     "printed_page": null
+    },
+    {
+     "name": "Imlay City",
+     "mi": 34.6,
+     "page": 2,
+     "leaf": 819,
+     "printed_page": null
+    },
+    {
+     "name": "Capac",
+     "mi": 42.6,
+     "page": 2,
+     "leaf": 819,
+     "printed_page": null
+    },
+    {
+     "name": "Baird's Mills",
+     "mi": null,
+     "page": 3,
+     "leaf": 820,
+     "printed_page": null
+    },
+    {
+     "name": "Port Huron",
+     "mi": 74.2,
+     "page": 3,
+     "leaf": 820,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "721",
+   "origin": "Flint",
+   "destination": "Lansing, Mich.",
+   "total_mi": 66.6,
+   "reverse_route": "726",
+   "surface": "Via Owosso on gravel most of the way, with a few stretches of natural dirt.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Flint",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 820,
+     "printed_page": null
+    },
+    {
+     "name": "Owosso",
+     "mi": 25.0,
+     "page": 3,
+     "leaf": 820,
+     "printed_page": null
+    },
+    {
+     "name": "Ovid",
+     "mi": 35.9,
+     "page": 3,
+     "leaf": 820,
+     "printed_page": null
+    },
+    {
+     "name": "St. Johns",
+     "mi": 45.9,
+     "page": 4,
+     "leaf": 821,
+     "printed_page": null
+    },
+    {
+     "name": "DeWitt",
+     "mi": 58.4,
+     "page": 4,
+     "leaf": 821,
+     "printed_page": null
+    },
+    {
+     "name": "Lansing",
+     "mi": 66.6,
+     "page": 4,
+     "leaf": 821,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "723",
+   "origin": "Port Huron",
+   "destination": "Detroit, Mich.",
+   "total_mi": 60.6,
+   "reverse_route": "715",
+   "surface": "Via Mt. Clemens. Good gravel road practically all the way. For Descriptive Outline, see Route 715.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Port Huron",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 821,
+     "printed_page": null
+    },
+    {
+     "name": "St. Clair",
+     "mi": 11.3,
+     "page": 5,
+     "leaf": 822,
+     "printed_page": null
+    },
+    {
+     "name": "Muttonville",
+     "mi": 24.6,
+     "page": 5,
+     "leaf": 822,
+     "printed_page": null
+    },
+    {
+     "name": "Mount Clemens",
+     "mi": 39.8,
+     "page": 5,
+     "leaf": 822,
+     "printed_page": null
+    },
+    {
+     "name": "Roseville",
+     "mi": 48.4,
+     "page": 5,
+     "leaf": 822,
+     "printed_page": null
+    },
+    {
+     "name": "Detroit",
+     "mi": 60.6,
+     "page": 5,
+     "leaf": 822,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "724",
+   "origin": "Port Huron",
+   "destination": "Flint, Mich.",
+   "total_mi": 74.2,
+   "reverse_route": "720",
+   "surface": "Via Imlay City and Lapeer. Part of this route not entirely covered by Blue Book car. Although directions on first few miles are rather indefinite, no trouble should be found in following the proper route.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Port Huron",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 822,
+     "printed_page": null
+    },
+    {
+     "name": "Brockway",
+     "mi": 21.4,
+     "page": 6,
+     "leaf": 823,
+     "printed_page": null
+    },
+    {
+     "name": "Capac",
+     "mi": 25.4,
+     "page": 6,
+     "leaf": 823,
+     "printed_page": null
+    },
+    {
+     "name": "Imlay City",
+     "mi": 35.0,
+     "page": 6,
+     "leaf": 823,
+     "printed_page": null
+    },
+    {
+     "name": "Attica",
+     "mi": 45.6,
+     "page": 6,
+     "leaf": 823,
+     "printed_page": null
+    },
+    {
+     "name": "Lapeer",
+     "mi": 57.3,
+     "page": 6,
+     "leaf": 823,
+     "printed_page": null
+    },
+    {
+     "name": "Flint",
+     "mi": 77.6,
+     "page": 6,
+     "note": "printed as 77.6; header total is 74.2",
+     "leaf": 823,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "726",
+   "origin": "Lansing",
+   "destination": "Flint, Mich.",
+   "total_mi": 66.6,
+   "reverse_route": "721",
+   "surface": "Via Owosso on gravel most of the way, with a few stretches of natural dirt.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Lansing",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 823,
+     "printed_page": null
+    },
+    {
+     "name": "DeWitt",
+     "mi": 8.2,
+     "page": 6,
+     "leaf": 823,
+     "printed_page": null
+    },
+    {
+     "name": "St. Johns",
+     "mi": 20.7,
+     "page": 7,
+     "leaf": 824,
+     "printed_page": null
+    },
+    {
+     "name": "Ovid",
+     "mi": 30.7,
+     "page": 7,
+     "leaf": 824,
+     "printed_page": null
+    },
+    {
+     "name": "Owosso",
+     "mi": 41.6,
+     "page": 7,
+     "leaf": 824,
+     "printed_page": null
+    },
+    {
+     "name": "Flint",
+     "mi": 66.6,
+     "page": 7,
+     "leaf": 824,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
