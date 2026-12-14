@@ -1,0 +1,184 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2018270201_18920211e1_R",
+ "pages_checked": [
+  1
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.0,
+    0.2,
+    0.11,
+    0.285
+   ],
+   "distant": false,
+   "heading": "...SON MARKET.",
+   "market_place": "Harrison",
+   "date_text": "...ed every Thursday.",
+   "source_text": null,
+   "note": "Left edge of the page is cut off in the scan; commodity names are entirely lost (commodity_text \"?\"). The visible word endings are all unit words (per hundred lb, bushel, per m. ft.) and are kept in per_text with \"?\" for lost letters.",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "?",
+     "grade_text": null,
+     "price_text": "55",
+     "per_text": "?l",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "?",
+     "grade_text": null,
+     "price_text": "25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "?",
+     "grade_text": null,
+     "price_text": "40",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "?",
+     "grade_text": null,
+     "price_text": "1 25",
+     "per_text": "?red lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "?",
+     "grade_text": null,
+     "price_text": "1 00",
+     "per_text": "?d lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "?",
+     "grade_text": null,
+     "price_text": "1 15",
+     "per_text": "?er hundred lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "?",
+     "grade_text": null,
+     "price_text": "25",
+     "per_text": "?hel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "?",
+     "grade_text": null,
+     "price_text": "20",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "?",
+     "grade_text": null,
+     "price_text": "20",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "?",
+     "grade_text": null,
+     "price_text": "2 50@3 00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "?",
+     "grade_text": null,
+     "price_text": "3",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "?",
+     "grade_text": null,
+     "price_text": "4",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "?",
+     "grade_text": null,
+     "price_text": "4 50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "?",
+     "grade_text": null,
+     "price_text": "3 50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "?",
+     "grade_text": null,
+     "price_text": "15 00",
+     "per_text": "?per m. ft.",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Harrison",
+    "state": "NE",
+    "lat": 42.39459,
+    "lon": -103.8318,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "Only page 1 images given. The market report (heading '...SON MARKET.', presumably Harrison Market, the paper's own) sits at the cropped left margin of the scan, so every commodity name is cut off; prices are fully legible. No commodity letters are visible on any row, so commodity_text is \"?\"; visible unit fragments are in per_text. The last row ('per m. ft.') is probably lumber."
+}
