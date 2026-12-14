@@ -1,0 +1,617 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1917_vol_5_n0167",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1917_vol_5",
+ "title": "Official Automobile Blue Book 1917, vol. 5",
+ "year": 1917,
+ "volume": "5",
+ "region": "IL, WI, MN, IA, MO with extensions (incl. NE, KS)",
+ "leaves": [
+  167,
+  168,
+  169,
+  170,
+  171
+ ],
+ "extra_leaves": [
+  172,
+  173,
+  174
+ ],
+ "none_found": false,
+ "notes": "Route 77a (Note a) starts at mileage 4.9 of Route 77 and is rebased (Sherman Corners printed 7.2). Route 88 left-hand total column is cut off at the top of page 6; Wilton Center to Plainfield totals rebuilt from the previous total plus intermediate distances. Left-hand totals partly obscured on page 7 (Frankfort 13.3 in Route 93; Route 94 Frankfort and Richton positions taken from page 8).",
+ "routes": [
+  {
+   "route": "77a",
+   "origin": "West of Gurnee",
+   "destination": "Sherman Corners",
+   "total_mi": 2.3,
+   "reverse_route": "540",
+   "surface": "Gravel all the way. This is a connection from a point west of Gurnee on Route 77 over to Sherman Corners on Route 76 for those going out of Waukegan on Grand Ave., and wishing to go to Fox Lake via Grays Lake, or desiring to go to McHenry.",
+   "complete": true,
+   "places": [
+    {
+     "name": "West of Gurnee",
+     "mi": 0.0,
+     "page": 1,
+     "note": "start point",
+     "leaf": 167,
+     "printed_page": null
+    },
+    {
+     "name": "Sherman Corners",
+     "mi": 2.3,
+     "printed_mi": 7.2,
+     "page": 1,
+     "note": "rebased",
+     "leaf": 167,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "80",
+   "origin": "Kenosha",
+   "destination": "Lake Geneva, Wis.",
+   "total_mi": 34.4,
+   "reverse_route": "535",
+   "surface": "Via Truesdell and New Munster. Gravel practically all of the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Kenosha",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 167,
+     "printed_page": null
+    },
+    {
+     "name": "Paddock Lake",
+     "mi": 15.5,
+     "page": 1,
+     "leaf": 167,
+     "printed_page": null
+    },
+    {
+     "name": "New Munster",
+     "mi": 22.1,
+     "page": 1,
+     "leaf": 167,
+     "printed_page": null
+    },
+    {
+     "name": "Slades Corners",
+     "mi": 25.8,
+     "page": 1,
+     "leaf": 167,
+     "printed_page": null
+    },
+    {
+     "name": "North Bloomfield",
+     "mi": 29.6,
+     "page": 1,
+     "leaf": 167,
+     "printed_page": null
+    },
+    {
+     "name": "Lake Geneva",
+     "mi": 34.4,
+     "page": 1,
+     "leaf": 167,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "82",
+   "origin": "Racine",
+   "destination": "Lake Geneva, Wis.",
+   "total_mi": 42.2,
+   "reverse_route": "534",
+   "surface": "Via Rochester and Burlington. On gravel or good dirt all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Racine",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 168,
+     "printed_page": null
+    },
+    {
+     "name": "Yorkville",
+     "mi": 14.3,
+     "page": 2,
+     "leaf": 168,
+     "printed_page": null
+    },
+    {
+     "name": "Rochester",
+     "mi": 25.2,
+     "page": 2,
+     "leaf": 168,
+     "printed_page": null
+    },
+    {
+     "name": "Burlington",
+     "mi": 29.9,
+     "page": 2,
+     "leaf": 168,
+     "printed_page": null
+    },
+    {
+     "name": "Springfield",
+     "mi": 38.3,
+     "page": 2,
+     "leaf": 168,
+     "printed_page": null
+    },
+    {
+     "name": "Lake Geneva",
+     "mi": 42.2,
+     "page": 2,
+     "leaf": 168,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "84",
+   "origin": "Elgin",
+   "destination": "Aurora, Ill.",
+   "total_mi": 23.4,
+   "reverse_route": "85",
+   "surface": "Via St. Charles and Geneva. Down east side of the Fox River to St. Charles, then on the west side to Aurora. A beautiful trip on gravel or stone all the way. Several miles of concrete.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Elgin",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 168,
+     "printed_page": null
+    },
+    {
+     "name": "St. Charles",
+     "mi": 11.6,
+     "page": 3,
+     "leaf": 169,
+     "printed_page": null
+    },
+    {
+     "name": "Geneva",
+     "mi": 13.5,
+     "page": 3,
+     "leaf": 169,
+     "printed_page": null
+    },
+    {
+     "name": "Batavia",
+     "mi": 16.4,
+     "page": 3,
+     "leaf": 169,
+     "printed_page": null
+    },
+    {
+     "name": "Aurora",
+     "mi": 23.4,
+     "page": 3,
+     "leaf": 169,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "85",
+   "origin": "Aurora",
+   "destination": "Elgin, Ill.",
+   "total_mi": 23.4,
+   "reverse_route": "84",
+   "surface": "Via Geneva and St. Charles, following the west side of the Fox River to St. Charles, then the east side to Elgin. A beautiful trip on stone or gravel all the way. Several miles of concrete.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Aurora",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 170,
+     "printed_page": null
+    },
+    {
+     "name": "Batavia",
+     "mi": 7.0,
+     "page": 4,
+     "leaf": 170,
+     "printed_page": null
+    },
+    {
+     "name": "Geneva",
+     "mi": 9.9,
+     "page": 4,
+     "leaf": 170,
+     "printed_page": null
+    },
+    {
+     "name": "St. Charles",
+     "mi": 11.8,
+     "page": 4,
+     "leaf": 170,
+     "printed_page": null
+    },
+    {
+     "name": "Elgin",
+     "mi": 23.4,
+     "page": 4,
+     "leaf": 170,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "87",
+   "origin": "Aurora",
+   "destination": "Kankakee, Ill.",
+   "total_mi": 60.6,
+   "reverse_route": "88",
+   "surface": "Via Plainfield, Joliet and Wilton Center. Gravel to Wilton Center, dirt balance of the way. Several miles concrete between Plainfield and Joliet.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Aurora",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 170,
+     "printed_page": null
+    },
+    {
+     "name": "Plainfield",
+     "mi": 15.1,
+     "page": 4,
+     "leaf": 170,
+     "printed_page": null
+    },
+    {
+     "name": "Joliet",
+     "mi": 24.2,
+     "page": 5,
+     "leaf": 171,
+     "printed_page": null
+    },
+    {
+     "name": "Manhattan",
+     "mi": 33.9,
+     "page": 5,
+     "leaf": 171,
+     "printed_page": null
+    },
+    {
+     "name": "Wilton Center",
+     "mi": 39.4,
+     "page": 5,
+     "leaf": 171,
+     "printed_page": null
+    },
+    {
+     "name": "Bourbonnais",
+     "mi": 57.5,
+     "page": 5,
+     "leaf": 171,
+     "printed_page": null
+    },
+    {
+     "name": "Kankakee",
+     "mi": 60.6,
+     "page": 5,
+     "leaf": 171,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "88",
+   "origin": "Kankakee",
+   "destination": "Aurora, Ill.",
+   "total_mi": 60.6,
+   "reverse_route": "87",
+   "surface": "Via Wilton Center, Joliet and Plainfield. Dirt to Wilton Center and gravel balance of way. Several miles of concrete between Joliet and Plainfield.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Kankakee",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 171,
+     "printed_page": null
+    },
+    {
+     "name": "Bourbonnais",
+     "mi": 3.1,
+     "page": 5,
+     "leaf": 171,
+     "printed_page": null
+    },
+    {
+     "name": "Wilton Center",
+     "mi": 21.2,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 172,
+     "printed_page": null
+    },
+    {
+     "name": "Manhattan",
+     "mi": 26.7,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 172,
+     "printed_page": null
+    },
+    {
+     "name": "Joliet",
+     "mi": 36.4,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 172,
+     "printed_page": null
+    },
+    {
+     "name": "Plainfield",
+     "mi": 45.5,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 172,
+     "printed_page": null
+    },
+    {
+     "name": "Aurora",
+     "mi": 60.6,
+     "page": 6,
+     "leaf": 172,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "93",
+   "origin": "Joliet, Ill.",
+   "destination": "Valparaiso, Ind.",
+   "total_mi": 55.8,
+   "reverse_route": "94",
+   "surface": "Via Frankfort, Dyer, Shererville and Merrillville. Practically all stone and gravel. This follows the Lincoln Highway most of the way. Two miles concrete between Joliet and New Lenox.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Joliet",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 172,
+     "printed_page": null
+    },
+    {
+     "name": "New Lenox",
+     "mi": 6.6,
+     "page": 6,
+     "leaf": 172,
+     "printed_page": null
+    },
+    {
+     "name": "Frankfort, Ill.",
+     "mi": 13.3,
+     "page": 7,
+     "note": "rebuilt",
+     "leaf": 173,
+     "printed_page": null
+    },
+    {
+     "name": "Richton Sta.",
+     "mi": 20.8,
+     "page": 7,
+     "leaf": 173,
+     "printed_page": null
+    },
+    {
+     "name": "Dyer, Ind.",
+     "mi": 31.0,
+     "page": 7,
+     "leaf": 173,
+     "printed_page": null
+    },
+    {
+     "name": "Shererville",
+     "mi": 34.9,
+     "page": 7,
+     "leaf": 173,
+     "printed_page": null
+    },
+    {
+     "name": "Merrillville",
+     "mi": 40.7,
+     "page": 7,
+     "leaf": 173,
+     "printed_page": null
+    },
+    {
+     "name": "Ainsworth",
+     "mi": 44.6,
+     "page": 7,
+     "leaf": 173,
+     "printed_page": null
+    },
+    {
+     "name": "Deep River",
+     "mi": 46.9,
+     "page": 7,
+     "leaf": 173,
+     "printed_page": null
+    },
+    {
+     "name": "Valparaiso",
+     "mi": 55.8,
+     "page": 7,
+     "leaf": 173,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "94",
+   "origin": "Valparaiso, Ind.",
+   "destination": "Joliet, Ill.",
+   "total_mi": 55.8,
+   "reverse_route": "93",
+   "surface": "Via Merrillville, Shererville, Dyer and Frankfort. Practically all stone and gravel. This follows the Lincoln Highway most of the way. This route used in connection with Route 181 forms an excellent route to Chicago. Two miles concrete between New Lenox and Valparaiso.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Valparaiso",
+     "mi": 0.0,
+     "page": 7,
+     "leaf": 173,
+     "printed_page": null
+    },
+    {
+     "name": "Deep River",
+     "mi": 8.8,
+     "page": 7,
+     "leaf": 173,
+     "printed_page": null
+    },
+    {
+     "name": "Ainsworth",
+     "mi": 10.7,
+     "page": 7,
+     "leaf": 173,
+     "printed_page": null
+    },
+    {
+     "name": "Merrillville",
+     "mi": 15.1,
+     "page": 7,
+     "leaf": 173,
+     "printed_page": null
+    },
+    {
+     "name": "Schererville",
+     "mi": 20.9,
+     "page": 7,
+     "leaf": 173,
+     "printed_page": null
+    },
+    {
+     "name": "Dyer, Ind.",
+     "mi": 24.8,
+     "page": 7,
+     "leaf": 173,
+     "printed_page": null
+    },
+    {
+     "name": "Richton Sta.",
+     "mi": 35.0,
+     "page": 8,
+     "leaf": 174,
+     "printed_page": null
+    },
+    {
+     "name": "Frankfort, Ill.",
+     "mi": 42.5,
+     "page": 8,
+     "leaf": 174,
+     "printed_page": null
+    },
+    {
+     "name": "New Lenox",
+     "mi": 49.2,
+     "page": 8,
+     "leaf": 174,
+     "printed_page": null
+    },
+    {
+     "name": "Joliet",
+     "mi": 55.8,
+     "page": 8,
+     "leaf": 174,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "95",
+   "origin": "Oak Park",
+   "destination": "Wheeling, Ill.",
+   "total_mi": 20.1,
+   "reverse_route": "96",
+   "surface": "Via Maywood and Desplaines. Short stretch of dirt north of Maywood, balance gravel, with some concrete.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Oak Park",
+     "mi": 0.0,
+     "page": 8,
+     "leaf": 174,
+     "printed_page": null
+    },
+    {
+     "name": "Maywood",
+     "mi": 2.2,
+     "page": 8,
+     "leaf": 174,
+     "printed_page": null
+    },
+    {
+     "name": "Desplaines",
+     "mi": 13.0,
+     "page": 8,
+     "leaf": 174,
+     "printed_page": null
+    },
+    {
+     "name": "Wheeling",
+     "mi": 20.1,
+     "page": 8,
+     "leaf": 174,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "96",
+   "origin": "Wheeling",
+   "destination": "Oak Park, Ill.",
+   "total_mi": 20.1,
+   "reverse_route": "95",
+   "surface": "Via Desplaines and Maywood. Gravel practically all the way except a short stretch of dirt just north of Maywood. This is an excellent connection for those coming from Lake Geneva, Fox Lake or north shore points desiring to go into Oak Park or vicinity.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Wheeling",
+     "mi": 0.0,
+     "page": 8,
+     "leaf": 174,
+     "printed_page": null
+    },
+    {
+     "name": "Desplaines",
+     "mi": 7.1,
+     "page": 8,
+     "leaf": 174,
+     "printed_page": null
+    },
+    {
+     "name": "Maywood",
+     "mi": 17.8,
+     "page": 8,
+     "leaf": 174,
+     "printed_page": null
+    },
+    {
+     "name": "Oak Park",
+     "mi": 20.1,
+     "page": 8,
+     "leaf": 174,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
