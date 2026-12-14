@@ -1,0 +1,268 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_baskes_gv1024_a92_1910_vol_3_n0611",
+ "type": "bluebook_routes",
+ "archive_id": "baskes_gv1024_a92_1910_vol_3",
+ "title": "Official Automobile Blue Book 1910, vol. 3",
+ "year": 1910,
+ "volume": "3",
+ "region": "NJ, PA, DE, MD and the South (minor OH extension routes)",
+ "leaves": [
+  611,
+  612,
+  613,
+  614,
+  615,
+  616
+ ],
+ "extra_leaves": [
+  617,
+  618,
+  619
+ ],
+ "none_found": false,
+ "notes": "Routes 463 and 464 continue via route 462 after Darlington and Beaver Falls; set complete false. Route 463 text says set odometer at 96.9 at Darlington (462's Darlington figure is 88.7).",
+ "routes": [
+  {
+   "route": "463",
+   "origin": "Cleveland, Ohio",
+   "destination": "Pittsburgh, Pa.",
+   "total_mi": 135.4,
+   "reverse_route": "458",
+   "surface": "Via Chagrin Falls, Auburn, Troy, Parkman, WARREN, Girard and YOUNGSTOWN, Ohio, to Darlington and BEAVER FALLS, Pa. Thence along the Beaver River to Rochester, where the Ohio River is reached and followed to and across the Allegheny River into Pittsburgh.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Cleveland",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 612,
+     "printed_page": null
+    },
+    {
+     "name": "Randall",
+     "mi": 10.8,
+     "page": 3,
+     "leaf": 613,
+     "printed_page": null
+    },
+    {
+     "name": "Chagrin Falls",
+     "mi": 18.9,
+     "page": 3,
+     "leaf": 613,
+     "printed_page": null
+    },
+    {
+     "name": "Auburn Center",
+     "mi": 27.2,
+     "page": 3,
+     "leaf": 613,
+     "printed_page": null
+    },
+    {
+     "name": "Auburn Corners",
+     "mi": 28.8,
+     "page": 3,
+     "leaf": 613,
+     "printed_page": null
+    },
+    {
+     "name": "Troy (Welshfield)",
+     "mi": 32.8,
+     "page": 3,
+     "leaf": 613,
+     "printed_page": null
+    },
+    {
+     "name": "Parkman",
+     "mi": 37.0,
+     "page": 3,
+     "leaf": 613,
+     "printed_page": null
+    },
+    {
+     "name": "Southington",
+     "mi": 44.6,
+     "page": 3,
+     "leaf": 613,
+     "printed_page": null
+    },
+    {
+     "name": "Warren",
+     "mi": 53.7,
+     "page": 3,
+     "leaf": 613,
+     "printed_page": null
+    },
+    {
+     "name": "Tibbetts Corner",
+     "mi": 60.6,
+     "page": 4,
+     "leaf": 614,
+     "printed_page": null
+    },
+    {
+     "name": "Girard",
+     "mi": 62.7,
+     "page": 4,
+     "leaf": 614,
+     "printed_page": null
+    },
+    {
+     "name": "Youngstown",
+     "mi": 67.7,
+     "page": 4,
+     "leaf": 614,
+     "printed_page": null
+    },
+    {
+     "name": "Boardman",
+     "mi": null,
+     "page": 5,
+     "leaf": 615,
+     "printed_page": null
+    },
+    {
+     "name": "Poland",
+     "mi": 75.7,
+     "page": 5,
+     "leaf": 615,
+     "printed_page": null
+    },
+    {
+     "name": "New Middletown",
+     "mi": 80.9,
+     "page": 5,
+     "leaf": 615,
+     "printed_page": null
+    },
+    {
+     "name": "Petersburg",
+     "mi": 84.7,
+     "page": 5,
+     "leaf": 615,
+     "printed_page": null
+    },
+    {
+     "name": "Enon Valley",
+     "mi": 90.7,
+     "page": 5,
+     "leaf": 615,
+     "printed_page": null
+    },
+    {
+     "name": "Darlington, Pa.",
+     "mi": 95.1,
+     "page": 5,
+     "leaf": 615,
+     "printed_page": null
+    }
+   ],
+   "note": "Own directions end at Darlington (95.1); book refers the balance to Pittsburgh (total 135.4) to route 462 (pages 604-605), not repeated here."
+  },
+  {
+   "route": "464",
+   "origin": "Cleveland, Ohio",
+   "destination": "Pittsburgh, Pa.",
+   "total_mi": 141.6,
+   "reverse_route": "",
+   "surface": "Leaving the Cleveland-Youngstown-Pittsburgh line (already given) just above Girard, thence nearly west to NEWCASTLE, where a southward turn is made to Beaver Falls, merging with the Cleveland-Ravenna-Salem-Darlington-Beaver Falls-Pittsburgh route. See map, page 594.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Cleveland",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 615,
+     "printed_page": null
+    },
+    {
+     "name": "Chagrin Falls",
+     "mi": 18.9,
+     "page": 5,
+     "leaf": 615,
+     "printed_page": null
+    },
+    {
+     "name": "Parkman",
+     "mi": 37.0,
+     "page": 5,
+     "leaf": 615,
+     "printed_page": null
+    },
+    {
+     "name": "Warren",
+     "mi": 53.7,
+     "page": 5,
+     "leaf": 615,
+     "printed_page": null
+    },
+    {
+     "name": "Churchill",
+     "mi": 64.2,
+     "page": 5,
+     "leaf": 615,
+     "printed_page": null
+    },
+    {
+     "name": "Hubbard",
+     "mi": 69.2,
+     "page": 6,
+     "leaf": 616,
+     "printed_page": null
+    },
+    {
+     "name": "New Bedford",
+     "mi": 75.8,
+     "page": 6,
+     "leaf": 616,
+     "printed_page": null
+    },
+    {
+     "name": "Marr",
+     "mi": 78.8,
+     "page": 6,
+     "leaf": 616,
+     "printed_page": null
+    },
+    {
+     "name": "Newcastle",
+     "mi": 87.7,
+     "page": 6,
+     "leaf": 616,
+     "printed_page": null
+    },
+    {
+     "name": "Mahonington",
+     "mi": null,
+     "page": 6,
+     "leaf": 616,
+     "printed_page": null
+    },
+    {
+     "name": "Moravia",
+     "mi": 95.2,
+     "page": 6,
+     "leaf": 616,
+     "printed_page": null
+    },
+    {
+     "name": "Wampum",
+     "mi": 98.7,
+     "page": 6,
+     "leaf": 616,
+     "printed_page": null
+    },
+    {
+     "name": "Beaver Falls",
+     "mi": 109.5,
+     "page": 7,
+     "leaf": 617,
+     "printed_page": null
+    }
+   ],
+   "note": "Own directions end at Beaver Falls (109.5); book refers the balance to Pittsburgh (total 141.6) to route 462 (pages 604-605), not repeated here."
+  }
+ ]
+}
