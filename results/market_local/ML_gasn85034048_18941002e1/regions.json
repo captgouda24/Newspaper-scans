@@ -1,0 +1,205 @@
+{
+ "issue": "ML_gasn85034048_18941002e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5835,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.007,
+   "ocr_q": 0.931,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4184,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5839,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4109,
+   "ocr_real_words": 0.853,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.861,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3667,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.934,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7152,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6501,
+   "ocr_real_words": 0.816,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.816,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5166,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.933,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn85034048_18941002_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.453,
+    0.609,
+    0.539,
+    0.711
+   ],
+   "ocr_hint": "CORRECTED WEEKLY.\nrocert\nit. \u00a7",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn85034048",
+  "source_title_id": "sn85034048",
+  "source_title": "The Monroe advertiser.",
+  "town": "Forsyth",
+  "state": "Georgia",
+  "source_issue": "Pga_sn85034048e1_18941002",
+  "source_shard": "20261214-013219_00031",
+  "pages": [
+   2
+  ],
+  "page_urls": {
+   "2": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gu_monadvertiser02_ver01%2Fdata%2Fsn85034048%2F11006395%2F1894100201%2F0146.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn85034048",
+  "county": "Monroe",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn85034048/1894-10-02/ed-1.json",
+  "in_ca": 0
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "gasn85034048_18941002_e1_s02",
+    "box": [
+     0.49,
+     0.824,
+     0.933,
+     0.947
+    ],
+    "ocr_hint": "Produce.\nLive poul\n425\nIb; _ hens\npotatoes | JEWELER Job Printing--This Office.\n18820c\nnew,",
+    "distant_cities": [
+     "liverpool"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00197,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
