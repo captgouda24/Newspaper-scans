@@ -1,0 +1,516 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1920_v_4_n0241",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1920_v_4",
+ "title": "Official Automobile Blue Book 1920, vol. 4",
+ "year": 1920,
+ "volume": "4",
+ "region": "IN, KY, MI, OH",
+ "leaves": [
+  241,
+  242,
+  243,
+  244,
+  245
+ ],
+ "extra_leaves": [
+  246,
+  247,
+  248
+ ],
+ "none_found": false,
+ "notes": "Route 204: 'Spencerville' entry (152.4) is lower than preceding total 153.2, a printed misprint; kept as printed with mi null. Routes 210 and 212 use an odometer reset at Frankfort per text instructions ('reset odometer to 0.0'); mileage from route origin reconstructed by adding the reset point's stated distance (24.4 mi) to subsequent printed figures. Route 212's header is on a CORE page (5) but its directions continue onto EXTRA page 6, which was followed per instructions; Route 215, whose header is only on EXTRA page 6, was excluded.",
+ "routes": [
+  {
+   "route": "204",
+   "origin": "La Fayette, Ind.",
+   "destination": "Lima, Ohio",
+   "total_mi": 167.9,
+   "reverse_route": "778",
+   "surface": "Via Middlefork, Burlington, Kokomo, Marion, Petroleum and Mercer. Gravel the entire distance except a few stretches of pavement entering and leaving the larger towns. This route, combined with Route 761 to Toledo and Route 490 to Detroit, forms one of the best connections between central Indiana, Toledo and Detroit.",
+   "complete": true,
+   "places": [
+    {
+     "name": "La Fayette, Ind.",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 241,
+     "printed_page": null
+    },
+    {
+     "name": "Monitor",
+     "mi": 7.2,
+     "page": 1,
+     "leaf": 241,
+     "printed_page": null
+    },
+    {
+     "name": "Petit",
+     "mi": 9.9,
+     "page": 1,
+     "leaf": 241,
+     "printed_page": null
+    },
+    {
+     "name": "Edna Mills",
+     "mi": 12.1,
+     "page": 1,
+     "leaf": 241,
+     "printed_page": null
+    },
+    {
+     "name": "Rossville",
+     "mi": 15.9,
+     "page": 1,
+     "leaf": 241,
+     "printed_page": null
+    },
+    {
+     "name": "Sedalia",
+     "mi": 19.8,
+     "page": 1,
+     "leaf": 241,
+     "printed_page": null
+    },
+    {
+     "name": "Geetingsville",
+     "mi": 22.4,
+     "page": 1,
+     "leaf": 241,
+     "printed_page": null
+    },
+    {
+     "name": "Middlefork",
+     "mi": 26.3,
+     "page": 1,
+     "leaf": 241,
+     "printed_page": null
+    },
+    {
+     "name": "Burlington",
+     "mi": 30.8,
+     "page": 1,
+     "leaf": 241,
+     "printed_page": null
+    },
+    {
+     "name": "Kokomo",
+     "mi": 45.4,
+     "page": 1,
+     "leaf": 241,
+     "printed_page": null
+    },
+    {
+     "name": "Marion",
+     "mi": 74.0,
+     "page": 2,
+     "leaf": 242,
+     "printed_page": null
+    },
+    {
+     "name": "Roll",
+     "mi": 88.3,
+     "page": 2,
+     "leaf": 242,
+     "printed_page": null
+    },
+    {
+     "name": "Montpelier",
+     "mi": 94.4,
+     "page": 2,
+     "leaf": 242,
+     "printed_page": null
+    },
+    {
+     "name": "Keystone",
+     "mi": 98.2,
+     "page": 2,
+     "leaf": 242,
+     "printed_page": null
+    },
+    {
+     "name": "Petroleum",
+     "mi": 104.9,
+     "page": 2,
+     "leaf": 242,
+     "printed_page": null
+    },
+    {
+     "name": "Domestic",
+     "mi": 108.2,
+     "page": 2,
+     "leaf": 242,
+     "printed_page": null
+    },
+    {
+     "name": "Berne, Ind.",
+     "mi": 118.5,
+     "page": 2,
+     "leaf": 242,
+     "printed_page": null
+    },
+    {
+     "name": "Mercer, Ohio",
+     "mi": 137.8,
+     "page": 2,
+     "leaf": 242,
+     "printed_page": null
+    },
+    {
+     "name": "Mendon",
+     "mi": 142.6,
+     "page": 2,
+     "leaf": 242,
+     "printed_page": null
+    },
+    {
+     "name": "Spencerville",
+     "mi": null,
+     "printed_mi": 152.4,
+     "page": 2,
+     "note": "misprint",
+     "leaf": 242,
+     "printed_page": null
+    },
+    {
+     "name": "Lima, Ohio",
+     "mi": 167.9,
+     "page": 3,
+     "leaf": 243,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "205",
+   "origin": "Marion, Ind.",
+   "destination": "Celina, O.",
+   "total_mi": 57.5,
+   "reverse_route": "776",
+   "surface": "Via Montpelier, Balbec, Dick and Wabash. Gravel all the way. This route used in conjunction with Route 244 forms an excellent option to Route 204 between Marion and Lima.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Marion",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 243,
+     "printed_page": null
+    },
+    {
+     "name": "Montpelier",
+     "mi": 20.0,
+     "page": 3,
+     "leaf": 243,
+     "printed_page": null
+    },
+    {
+     "name": "Balbec",
+     "mi": 27.0,
+     "page": 3,
+     "leaf": 243,
+     "printed_page": null
+    },
+    {
+     "name": "Polington",
+     "mi": 31.9,
+     "page": 3,
+     "leaf": 243,
+     "printed_page": null
+    },
+    {
+     "name": "Briant",
+     "mi": 36.6,
+     "page": 3,
+     "leaf": 243,
+     "printed_page": null
+    },
+    {
+     "name": "Dick, Ind.",
+     "mi": 43.2,
+     "page": 3,
+     "leaf": 243,
+     "printed_page": null
+    },
+    {
+     "name": "Wabash, Ohio",
+     "mi": 48.1,
+     "page": 3,
+     "leaf": 243,
+     "printed_page": null
+    },
+    {
+     "name": "Celina",
+     "mi": 57.5,
+     "page": 3,
+     "leaf": 243,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "206",
+   "origin": "Marion, Ind.",
+   "destination": "Van Wert, Ohio",
+   "total_mi": 73.2,
+   "reverse_route": "782",
+   "surface": "Via Warren, Bluffton and Decatur. Macadam and gravel the entire distance, except a few short brick stretches thru the larger towns. This is a good connection from central Indiana to the Lincoln highway; also a good connection to northern Ohio cities.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Marion",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 243,
+     "printed_page": null
+    },
+    {
+     "name": "Warren",
+     "mi": 18.7,
+     "page": 4,
+     "leaf": 244,
+     "printed_page": null
+    },
+    {
+     "name": "Bluffton",
+     "mi": 34.7,
+     "page": 4,
+     "leaf": 244,
+     "printed_page": null
+    },
+    {
+     "name": "Honduras",
+     "mi": 42.9,
+     "page": 4,
+     "leaf": 244,
+     "printed_page": null
+    },
+    {
+     "name": "Decatur",
+     "mi": 53.4,
+     "page": 4,
+     "leaf": 244,
+     "printed_page": null
+    },
+    {
+     "name": "Middleberry, Ohio",
+     "mi": 64.2,
+     "page": 4,
+     "leaf": 244,
+     "printed_page": null
+    },
+    {
+     "name": "Van Wert",
+     "mi": 73.2,
+     "page": 4,
+     "leaf": 244,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "210",
+   "origin": "La Fayette",
+   "destination": "Muncie, Ind.",
+   "total_mi": 89.2,
+   "reverse_route": "235",
+   "surface": "Via Frankfort, Tipton, Elwood and Alexandria. Gravel road the entire distance.",
+   "complete": true,
+   "places": [
+    {
+     "name": "LAFAYETTE",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 244,
+     "printed_page": null
+    },
+    {
+     "name": "Frankfort",
+     "mi": 24.4,
+     "printed_mi": 0.0,
+     "page": 4,
+     "note": "reset",
+     "leaf": 244,
+     "printed_page": null
+    },
+    {
+     "name": "Boyleston",
+     "mi": 31.1,
+     "printed_mi": 6.7,
+     "page": 4,
+     "note": "reset",
+     "leaf": 244,
+     "printed_page": null
+    },
+    {
+     "name": "Hillsburg",
+     "mi": 34.4,
+     "printed_mi": 10.0,
+     "page": 4,
+     "note": "reset",
+     "leaf": 244,
+     "printed_page": null
+    },
+    {
+     "name": "Scircleville",
+     "mi": 36.5,
+     "printed_mi": 12.1,
+     "page": 4,
+     "note": "reset",
+     "leaf": 244,
+     "printed_page": null
+    },
+    {
+     "name": "Kempton",
+     "mi": 39.7,
+     "printed_mi": 15.3,
+     "page": 5,
+     "note": "reset",
+     "leaf": 245,
+     "printed_page": null
+    },
+    {
+     "name": "Tipton",
+     "mi": 52.1,
+     "printed_mi": 27.7,
+     "page": 5,
+     "note": "reset",
+     "leaf": 245,
+     "printed_page": null
+    },
+    {
+     "name": "Elwood",
+     "mi": 63.0,
+     "printed_mi": 38.6,
+     "page": 5,
+     "note": "reset",
+     "leaf": 245,
+     "printed_page": null
+    },
+    {
+     "name": "Alexandria",
+     "mi": 72.7,
+     "printed_mi": 48.3,
+     "page": 5,
+     "note": "reset",
+     "leaf": 245,
+     "printed_page": null
+    },
+    {
+     "name": "Bethel",
+     "mi": 80.3,
+     "printed_mi": 55.9,
+     "page": 5,
+     "note": "reset",
+     "leaf": 245,
+     "printed_page": null
+    },
+    {
+     "name": "MUNCIE",
+     "mi": 89.2,
+     "printed_mi": 64.8,
+     "page": 5,
+     "note": "reset",
+     "leaf": 245,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "212",
+   "origin": "La Fayette",
+   "destination": "Indianapolis, Ind.",
+   "total_mi": 68.6,
+   "reverse_route": "261",
+   "surface": "Via Mulberry, Frankfort, Lebanon and Flackville. Gravel to outskirts of Indianapolis; balance pavement. Thru level farming country. This is a section of the Jackson highway.",
+   "complete": true,
+   "places": [
+    {
+     "name": "LA FAYETTE",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 245,
+     "printed_page": null
+    },
+    {
+     "name": "Dayton",
+     "mi": 7.8,
+     "page": 5,
+     "leaf": 245,
+     "printed_page": null
+    },
+    {
+     "name": "Mulberry",
+     "mi": 13.6,
+     "page": 5,
+     "leaf": 245,
+     "printed_page": null
+    },
+    {
+     "name": "Hamilton",
+     "mi": 16.1,
+     "page": 5,
+     "leaf": 245,
+     "printed_page": null
+    },
+    {
+     "name": "Frankfort",
+     "mi": 24.4,
+     "page": 6,
+     "leaf": 246,
+     "printed_page": null
+    },
+    {
+     "name": "Antioch",
+     "mi": 28.1,
+     "page": 6,
+     "leaf": 246,
+     "printed_page": null
+    },
+    {
+     "name": "Mechanicsburg",
+     "mi": 33.5,
+     "page": 6,
+     "leaf": 246,
+     "printed_page": null
+    },
+    {
+     "name": "Lebanon",
+     "mi": 41.0,
+     "page": 6,
+     "leaf": 246,
+     "printed_page": null
+    },
+    {
+     "name": "Royalton",
+     "mi": 51.9,
+     "page": 6,
+     "leaf": 246,
+     "printed_page": null
+    },
+    {
+     "name": "Traders Point",
+     "mi": 55.5,
+     "page": 6,
+     "leaf": 246,
+     "printed_page": null
+    },
+    {
+     "name": "Flackville",
+     "mi": 62.4,
+     "page": 6,
+     "leaf": 246,
+     "printed_page": null
+    },
+    {
+     "name": "INDIANAPOLIS",
+     "mi": 68.6,
+     "page": 6,
+     "leaf": 246,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

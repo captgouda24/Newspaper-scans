@@ -1,0 +1,323 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1920_v_7_n0661",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1920_v_7",
+ "title": "Official Automobile Blue Book 1920, vol. 7",
+ "year": 1920,
+ "volume": "7",
+ "region": "CO, NE, KS, TX, NM, AZ, OK, AR, LA",
+ "leaves": [
+  661,
+  662,
+  663,
+  664,
+  665,
+  666
+ ],
+ "extra_leaves": [
+  667,
+  668,
+  669
+ ],
+ "none_found": false,
+ "notes": "Route 778's header is on core page 5 but its running directions continue onto extra page 7, where it reaches Austin (116.8 m); that completion was transcribed per instructions.",
+ "routes": [
+  {
+   "route": "773",
+   "origin": "San Angelo, Tex.",
+   "destination": "Ozona, Tex.",
+   "total_mi": 85.1,
+   "reverse_route": "590",
+   "surface": "Via Sherwood, Mertzon and Barnhart. Natural dirt roads over rolling country.",
+   "complete": true,
+   "places": [
+    {
+     "name": "San Angelo",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 661,
+     "printed_page": null
+    },
+    {
+     "name": "Sherwood",
+     "mi": 26.2,
+     "page": 1,
+     "leaf": 661,
+     "printed_page": null
+    },
+    {
+     "name": "Mertzon",
+     "mi": 28.9,
+     "page": 1,
+     "leaf": 661,
+     "printed_page": null
+    },
+    {
+     "name": "Barnhart",
+     "mi": 54.7,
+     "page": 1,
+     "leaf": 661,
+     "printed_page": null
+    },
+    {
+     "name": "Ozona",
+     "mi": 85.1,
+     "page": 1,
+     "leaf": 661,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "776",
+   "origin": "Ft. Worth",
+   "destination": "Waco, Tex.",
+   "total_mi": 93.4,
+   "reverse_route": "858",
+   "surface": "Via Burleson, Alvorado, Grand View, Itasca and Hillsboro. Macadam to Burleson; dirt with some gravel to Hillsboro; dirt, gravel and stone to within 20 miles of Waco; balance macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Ft. Worth",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 661,
+     "printed_page": null
+    },
+    {
+     "name": "Burleson",
+     "mi": 15.5,
+     "page": 2,
+     "leaf": 662,
+     "printed_page": null
+    },
+    {
+     "name": "Alvorado",
+     "mi": 28.5,
+     "page": 2,
+     "leaf": 662,
+     "printed_page": null
+    },
+    {
+     "name": "Grand View",
+     "mi": 38.9,
+     "page": 2,
+     "leaf": 662,
+     "printed_page": null
+    },
+    {
+     "name": "Itasca",
+     "mi": 48.1,
+     "page": 2,
+     "leaf": 662,
+     "printed_page": null
+    },
+    {
+     "name": "Lovelace",
+     "mi": 53.3,
+     "page": 2,
+     "leaf": 662,
+     "printed_page": null
+    },
+    {
+     "name": "Hillsboro",
+     "mi": 60.0,
+     "page": 2,
+     "leaf": 662,
+     "printed_page": null
+    },
+    {
+     "name": "Abbott",
+     "mi": 70.2,
+     "page": 2,
+     "leaf": 662,
+     "printed_page": null
+    },
+    {
+     "name": "West",
+     "mi": 76.3,
+     "page": 4,
+     "leaf": 664,
+     "printed_page": null
+    },
+    {
+     "name": "Elm Mott",
+     "mi": 90.0,
+     "page": 4,
+     "leaf": 664,
+     "printed_page": null
+    },
+    {
+     "name": "Waco",
+     "mi": 93.4,
+     "page": 4,
+     "leaf": 664,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "777",
+   "origin": "Ft. Worth",
+   "destination": "Hillsboro, Tex.",
+   "total_mi": 64.4,
+   "reverse_route": "859",
+   "surface": "Via Cleburne. Dirt road all the way. From Cleburne this route follows the newly designated Meridian highway. Route 776 offers a shorter option.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Ft. Worth",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 664,
+     "printed_page": null
+    },
+    {
+     "name": "Cleburne",
+     "mi": 34.4,
+     "page": 5,
+     "leaf": 665,
+     "printed_page": null
+    },
+    {
+     "name": "Parker",
+     "mi": 44.8,
+     "page": 5,
+     "leaf": 665,
+     "printed_page": null
+    },
+    {
+     "name": "Covington",
+     "mi": 49.5,
+     "page": 5,
+     "leaf": 665,
+     "printed_page": null
+    },
+    {
+     "name": "Osceola",
+     "mi": 53.2,
+     "page": 5,
+     "leaf": 665,
+     "printed_page": null
+    },
+    {
+     "name": "Hillsboro",
+     "mi": 64.4,
+     "page": 5,
+     "leaf": 665,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "778",
+   "origin": "Waco, Tex.",
+   "destination": "Austin, Tex.",
+   "total_mi": 116.8,
+   "reverse_route": "812",
+   "surface": "Via Lorena, Bruceville, Eddy, Troy, Temple, Bartlett, Granger, Georgetown and Round Rock. 15 miles macadam; balance mixed gravel and dirt, with a few miles of macadam into Austin. Most of the road has been gravelled but heavy rains have washed the lowlands leaving several dirt stretches which become mires in wet weather.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Waco",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 665,
+     "printed_page": null
+    },
+    {
+     "name": "Lorena",
+     "mi": 13.9,
+     "page": 6,
+     "leaf": 666,
+     "printed_page": null
+    },
+    {
+     "name": "Bruceville",
+     "mi": 19.0,
+     "page": 6,
+     "leaf": 666,
+     "printed_page": null
+    },
+    {
+     "name": "Eddy",
+     "mi": 21.5,
+     "page": 6,
+     "leaf": 666,
+     "printed_page": null
+    },
+    {
+     "name": "Troy",
+     "mi": 29.1,
+     "page": 6,
+     "leaf": 666,
+     "printed_page": null
+    },
+    {
+     "name": "Temple",
+     "mi": 37.4,
+     "page": 6,
+     "leaf": 666,
+     "printed_page": null
+    },
+    {
+     "name": "Little Rivers",
+     "mi": 45.5,
+     "page": 6,
+     "leaf": 666,
+     "printed_page": null
+    },
+    {
+     "name": "Holland",
+     "mi": 55.3,
+     "page": 6,
+     "leaf": 666,
+     "printed_page": null
+    },
+    {
+     "name": "Bartlett",
+     "mi": 61.8,
+     "page": 6,
+     "leaf": 666,
+     "printed_page": null
+    },
+    {
+     "name": "Granger",
+     "mi": 67.3,
+     "page": 6,
+     "leaf": 666,
+     "printed_page": null
+    },
+    {
+     "name": "Jonah",
+     "mi": 80.1,
+     "page": 6,
+     "leaf": 666,
+     "printed_page": null
+    },
+    {
+     "name": "Georgetown",
+     "mi": 88.4,
+     "page": 6,
+     "leaf": 666,
+     "printed_page": null
+    },
+    {
+     "name": "Round Rock",
+     "mi": 97.8,
+     "page": 6,
+     "leaf": 666,
+     "printed_page": null
+    },
+    {
+     "name": "Austin",
+     "mi": 116.8,
+     "page": 7,
+     "leaf": 667,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
