@@ -1,0 +1,135 @@
+{
+ "issue": "ML_gasn84024798_18771106e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6612,
+   "ocr_real_words": 0.86,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.864,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5482,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3931,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.889,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6640,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.076,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn84024798_18771106_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.695,
+    0.783,
+    0.851,
+    0.888
+   ],
+   "ocr_hint": "Quotations\u201c\nCINCINNATI.\nMERCHANTS.",
+   "distant_hint": true
+  },
+  {
+   "page_id": "gasn84024798_18771106_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.831,
+    0.252,
+    0.98,
+    0.363
+   ],
+   "ocr_hint": "$1 06\nReceipts \u2014 Flour, 11,000 bushels; wheat,\n110,000 bushels; corn, 158,000 bushels; oats;\n62,800 bushels; ' rye, 6,000 bushels; barley\u2019\n58,000 bushels.\nShipm",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn84024798",
+  "source_title_id": "sn84024798",
+  "source_title": "Columbus daily enquirer-sun.",
+  "town": "Columbus",
+  "state": "Georgia",
+  "source_issue": "Pga_sn84024798e1_18771106",
+  "source_shard": "20261213-205947_00019",
+  "pages": [
+   3,
+   4
+  ],
+  "page_urls": {
+   "3": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gua_cde1877_ver01%2Fdata%2Fcde1877_1877-11-06_1%2F0003.jp2/full/2600,/0/default.jpg",
+   "4": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gua_cde1877_ver01%2Fdata%2Fcde1877_1877-11-06_1%2F0004.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn84024798",
+  "county": "Muscogee",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn84024798/1877-11-06/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00332,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

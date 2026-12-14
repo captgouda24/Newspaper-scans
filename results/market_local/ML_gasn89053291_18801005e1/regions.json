@@ -1,0 +1,130 @@
+{
+ "issue": "ML_gasn89053291_18801005e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5929,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4070,
+   "ocr_real_words": 0.772,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.76,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3547,
+   "ocr_real_words": 0.848,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.856,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5914,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn89053291",
+  "source_title_id": "sn89053291",
+  "source_title": "The Mercury.",
+  "town": "Sandersville",
+  "state": "Georgia",
+  "source_issue": "Pga_sn89053291e1_18801005",
+  "source_shard": "20261213-222127_00021",
+  "pages": [
+   4
+  ],
+  "page_urls": {
+   "4": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gua_mcy1880_ver01%2Fdata%2Fmcy1880_1880-10-05_1%2F0004.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn89053291",
+  "county": "Washington",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn89053291/1880-10-05/ed-1.json",
+  "in_ca": 0
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "gasn89053291_18801005_e1_s04",
+    "box": [
+     0.62,
+     0.603,
+     0.699,
+     0.691
+    ],
+    "ocr_hint": "THE MARKETS,\nEW YORK,",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00173,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

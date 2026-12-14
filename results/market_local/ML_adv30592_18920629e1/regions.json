@@ -1,0 +1,99 @@
+{
+ "issue": "ML_adv30592_18920629e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6506,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.848,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36277285"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4616,
+   "ocr_real_words": 0.865,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.839,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36277287"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv30592_18920629_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.008,
+    0.305,
+    0.442,
+    0.421
+   ],
+   "ocr_hint": "and Heifers, $1.60 @ $1.75; Wheat, \u20ac5 Misa^essie HoMy of Plainvlew re poses that a $2,000 gymnasium shall\n@ ; Oats, 25; Corn, 3U; Rye, ceived thc^aecond-highest",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "neligh.advantage-preservation.com",
+  "title_id": "adv30592",
+  "source_title_id": "30592",
+  "source_title": "Antelope Tribune",
+  "town": "Neligh",
+  "state": "Nebraska",
+  "source_issue": "Padv_neligh_30592_189206_rest_18920629",
+  "source_shard": "20261214-030631_00321_4c590992b4",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36277287"
+  },
+  "county": "Antelope",
+  "in_ca": 0,
+  "gapfill": ""
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00181,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
