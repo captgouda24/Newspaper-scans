@@ -1,0 +1,187 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1913_v_4_n0759",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1913_v_4",
+ "title": "Official Automobile Blue Book 1913, vol. 4",
+ "year": 1913,
+ "volume": "4",
+ "region": "Middle West: IL, WI, OH, IN, MI, KY (IA extension routes only)",
+ "leaves": [
+  759,
+  760,
+  761,
+  762,
+  763
+ ],
+ "extra_leaves": [
+  764,
+  765,
+  766
+ ],
+ "none_found": false,
+ "notes": "Route 571A's running directions appear on pages 2-4 but its header is not printed on any core page, so it is excluded. Route 573's header is on core page 5 but its directions continue onto extra page 6, where it ends at its printed total of 89.6; those entries were followed per instructions. Routes 572 and 572R each print a header total of 21.6 m. but their running mileage columns sum to 26.4 at the destination; this discrepancy is in the source.",
+ "routes": [
+  {
+   "route": "572",
+   "origin": "Buffalo",
+   "destination": "Niagara Falls, N. Y.",
+   "total_mi": 21.6,
+   "reverse_route": "572R",
+   "surface": "A new boulevard. All macadam and brick.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Buffalo",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 762,
+     "printed_page": null
+    },
+    {
+     "name": "St. Johnsburg",
+     "mi": 16.5,
+     "page": 4,
+     "leaf": 762,
+     "printed_page": null
+    },
+    {
+     "name": "Niagara Falls",
+     "mi": 26.4,
+     "page": 4,
+     "leaf": 762,
+     "printed_page": null
+    }
+   ],
+   "notes": "Header prints total 21.6 m. but the running mileage column sums to 26.4 at the destination; this discrepancy is printed in the source."
+  },
+  {
+   "route": "572R",
+   "origin": "Niagara Falls",
+   "destination": "Buffalo, N. Y.",
+   "total_mi": 21.6,
+   "reverse_route": "572",
+   "surface": "A new boulevard. All macadam and brick.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Niagara Falls",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 763,
+     "printed_page": null
+    },
+    {
+     "name": "St. Johnsburg",
+     "mi": 9.9,
+     "page": 5,
+     "leaf": 763,
+     "printed_page": null
+    },
+    {
+     "name": "Buffalo",
+     "mi": 26.4,
+     "page": 5,
+     "leaf": 763,
+     "printed_page": null
+    }
+   ],
+   "notes": "Header prints total 21.6 m. but the running mileage column sums to 26.4 at the destination; this discrepancy is printed in the source."
+  },
+  {
+   "route": "573",
+   "origin": "Buffalo, N. Y.",
+   "destination": "Erie, Pa.",
+   "total_mi": 89.6,
+   "reverse_route": "571A",
+   "surface": "Via Fredonia and Westfield. Good natural gravel roads with the exception of a few short stretches between Evans and Silver Creek, usually very good except in early spring.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Buffalo",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 763,
+     "printed_page": null
+    },
+    {
+     "name": "Evans",
+     "mi": 21.2,
+     "page": 5,
+     "leaf": 763,
+     "printed_page": null
+    },
+    {
+     "name": "Irving",
+     "mi": 28.8,
+     "page": 6,
+     "leaf": 764,
+     "printed_page": null
+    },
+    {
+     "name": "Silver Creek",
+     "mi": 32.2,
+     "page": 6,
+     "leaf": 764,
+     "printed_page": null
+    },
+    {
+     "name": "Fredonia",
+     "mi": 43.9,
+     "page": 6,
+     "leaf": 764,
+     "printed_page": null
+    },
+    {
+     "name": "Brocton",
+     "mi": 50.7,
+     "page": 6,
+     "leaf": 764,
+     "printed_page": null
+    },
+    {
+     "name": "Westfield",
+     "mi": 59.1,
+     "page": 6,
+     "leaf": 764,
+     "printed_page": null
+    },
+    {
+     "name": "Ripley, N. Y.",
+     "mi": 66.9,
+     "page": 6,
+     "leaf": 764,
+     "printed_page": null
+    },
+    {
+     "name": "State Line",
+     "mi": 69.8,
+     "page": 6,
+     "leaf": 764,
+     "printed_page": null
+    },
+    {
+     "name": "North East, Pa.",
+     "mi": 74.4,
+     "page": 6,
+     "leaf": 764,
+     "printed_page": null
+    },
+    {
+     "name": "Harbor Creek",
+     "mi": 81.4,
+     "page": 6,
+     "leaf": 764,
+     "printed_page": null
+    },
+    {
+     "name": "Erie",
+     "mi": 89.6,
+     "page": 6,
+     "leaf": 764,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
