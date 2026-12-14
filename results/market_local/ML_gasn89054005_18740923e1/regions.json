@@ -1,0 +1,123 @@
+{
+ "issue": "ML_gasn89054005_18740923e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7559,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.898,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7268,
+   "ocr_real_words": 0.857,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.864,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6093,
+   "ocr_real_words": 0.854,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.861,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5339,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn89054005_18740923_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.733,
+    0.35,
+    0.807,
+    0.433
+   ],
+   "ocr_hint": "UNTAY PRODUCE",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn89054005",
+  "source_title_id": "sn89054005",
+  "source_title": "The weekly commercial.",
+  "town": "Rome",
+  "state": "Georgia",
+  "source_issue": "Pga_sn89054005e1_18740923",
+  "source_shard": "20261213-200358_00016",
+  "pages": [
+   2,
+   3
+  ],
+  "page_urls": {
+   "2": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gu_romeweeklycom_ver01%2Fdata%2Fsn89054005%2F11009344%2F1874092301%2F0002.jp2/full/2600,/0/default.jpg",
+   "3": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gu_romeweeklycom_ver01%2Fdata%2Fsn89054005%2F11009344%2F1874092301%2F0003.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn89054005",
+  "county": "Floyd",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn89054005/1874-09-23/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00364,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
