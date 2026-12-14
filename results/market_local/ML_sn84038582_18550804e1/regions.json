@@ -1,0 +1,128 @@
+{
+ "issue": "ML_sn84038582_18550804e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10696,
+   "ocr_real_words": 0.808,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.791,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10401,
+   "ocr_real_words": 0.795,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.783,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10620,
+   "ocr_real_words": 0.715,
+   "ocr_clean": 0.935,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.683,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11134,
+   "ocr_real_words": 0.601,
+   "ocr_clean": 0.89,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.546,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84038582_18550804_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.158,
+    0.115,
+    0.28,
+    0.241
+   ],
+   "ocr_hint": "Receipts of produce light, and prices con continue -\ntinue continue to droop.\nWheat Spring, 1.08til.12 ; Winter, $1. $1.-lctotl.iiO. -\nlctotl.iiO. $1.-lctotl.ii",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84038582_18550804_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.44,
+    0.0,
+    1.0,
+    0.56
+   ],
+   "ocr_hint": "haiku screen: r1c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  1
+ ],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   1,
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.0058,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
