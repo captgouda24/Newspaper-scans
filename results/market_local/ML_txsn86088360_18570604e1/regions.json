@@ -1,0 +1,118 @@
+{
+ "issue": "ML_txsn86088360_18570604e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3544,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.997,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth180524/m1/1"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5085,
+   "ocr_real_words": 0.796,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.793,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth180524/m1/2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5185,
+   "ocr_real_words": 0.802,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.789,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth180524/m1/3"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4994,
+   "ocr_real_words": 0.773,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.766,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth180524/m1/4"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "txsn86088360_18570604_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.625,
+    0.286,
+    0.773,
+    0.373
+   ],
+   "ocr_hint": "Country Produce taken in exchange",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "tx",
+  "host": "texashistory.unt.edu",
+  "title_id": "txsn86088360",
+  "source_title_id": "sn86088360",
+  "source_title": "The Weekly Independent",
+  "town": "Belton",
+  "state": "Texas",
+  "source_issue": "Ptx_metapth180524_18570604",
+  "source_shard": "20261214-201621_00084",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://texashistory.unt.edu/iiif/ark:/67531/metapth180524/m1/3/full/max/0/default.jpg"
+  },
+  "lccn": "sn86088360",
+  "county": "Bell County",
+  "ark": "metapth180524",
+  "item_url": "",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00182,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
