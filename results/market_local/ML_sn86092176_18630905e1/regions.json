@@ -1,0 +1,121 @@
+{
+ "issue": "ML_sn86092176_18630905e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5174,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5219,
+   "ocr_real_words": 0.948,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.96,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 5175,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.927,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7227,
+   "ocr_real_words": 0.826,
+   "ocr_clean": 0.916,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.773,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn86092176_18630905_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.47,
+    0.056,
+    0.794,
+    0.216
+   ],
+   "ocr_hint": "' WHEAT, per bushel SI. 00 mi HIMUY, ME & CO!\nCORN, \" \" ST\n! RYE. :: \" tiO\nI BUCK WHEAT, per bushel 75\ni OATS. f! '? 40 to 50\ni BLUE VA. JEANS, per vJ Si to 1 .",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn86092176_18630905_e1_s03",
+    "box": [
+     0.771,
+     0.602,
+     0.946,
+     0.785
+    ],
+    "ocr_hint": "PRODUCE and COMMISSION MER MERCHANTS -\nBUTTER. CHEESE, LARD. EGGS.\nPOULTRY. BEANS, DRIED FRUITS,\nFLOUR. GRAIN. SEEDS, A COUNTRY\nPRODUCE GENERALLY.\nNo. 310, Wash",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00688,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
