@@ -1,0 +1,502 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_automobilebluebo1912unse_n0719",
+ "type": "bluebook_routes",
+ "archive_id": "automobilebluebo1912unse",
+ "title": "Official Automobile Blue Book 1912, vol. 4",
+ "year": 1912,
+ "volume": "4",
+ "region": "Central States: IL, IN, KY, MI, OH, WI",
+ "leaves": [
+  719,
+  720,
+  721,
+  722,
+  723,
+  724,
+  725,
+  726
+ ],
+ "extra_leaves": [
+  727,
+  728,
+  729
+ ],
+ "none_found": false,
+ "notes": "Route 637R: the book prints 44.6 at Columbus while its header total is 42.6 (kept as printed, no restart at 0.0). Route 634 ends at Findlay with a pointer to Route 601 for the rest of the way to Toledo. Lovell (633) has no figure of its own.",
+ "routes": [
+  {
+   "route": "633",
+   "origin": "Columbus",
+   "destination": "Toledo, O.",
+   "total_mi": 132.7,
+   "reverse_route": "562",
+   "surface": "Via Marion and Fostoria. Good gravel or stone all the way. For Descriptive Outline, see Route 562.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Columbus",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 719,
+     "printed_page": null
+    },
+    {
+     "name": "Marion",
+     "mi": 44.9,
+     "page": 1,
+     "leaf": 719,
+     "printed_page": null
+    },
+    {
+     "name": "Little Sandusky",
+     "mi": 56.9,
+     "page": 1,
+     "leaf": 719,
+     "printed_page": null
+    },
+    {
+     "name": "Upper Sandusky",
+     "mi": 64.2,
+     "page": 1,
+     "leaf": 719,
+     "printed_page": null
+    },
+    {
+     "name": "Lovell",
+     "mi": null,
+     "page": 2,
+     "leaf": 720,
+     "printed_page": null
+    },
+    {
+     "name": "Crawford",
+     "mi": 71.7,
+     "page": 2,
+     "leaf": 720,
+     "printed_page": null
+    },
+    {
+     "name": "Carey",
+     "mi": 75.5,
+     "page": 2,
+     "leaf": 720,
+     "printed_page": null
+    },
+    {
+     "name": "Alveda",
+     "mi": 82.8,
+     "page": 2,
+     "leaf": 720,
+     "printed_page": null
+    },
+    {
+     "name": "Fostoria",
+     "mi": 90.5,
+     "page": 3,
+     "leaf": 721,
+     "printed_page": null
+    },
+    {
+     "name": "Mill Grove",
+     "mi": 98.1,
+     "page": 3,
+     "leaf": 721,
+     "printed_page": null
+    },
+    {
+     "name": "Bradner",
+     "mi": 105.5,
+     "page": 3,
+     "leaf": 721,
+     "printed_page": null
+    },
+    {
+     "name": "Pemberville",
+     "mi": 112.3,
+     "page": 3,
+     "leaf": 721,
+     "printed_page": null
+    },
+    {
+     "name": "Lucky",
+     "mi": 117.3,
+     "page": 3,
+     "leaf": 721,
+     "printed_page": null
+    },
+    {
+     "name": "Stony Ridge",
+     "mi": 121.9,
+     "page": 3,
+     "leaf": 721,
+     "printed_page": null
+    },
+    {
+     "name": "Toledo",
+     "mi": 132.7,
+     "page": 3,
+     "leaf": 721,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "634",
+   "origin": "Columbus",
+   "destination": "Toledo, O.",
+   "total_mi": 142.0,
+   "reverse_route": "563",
+   "surface": "Via Marysville and Findlay. Good macadam or gravel all the way.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Columbus",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 722,
+     "printed_page": null
+    },
+    {
+     "name": "Dublin",
+     "mi": 13.9,
+     "page": 4,
+     "leaf": 722,
+     "printed_page": null
+    },
+    {
+     "name": "New California",
+     "mi": 22.1,
+     "page": 4,
+     "leaf": 722,
+     "printed_page": null
+    },
+    {
+     "name": "Marysville",
+     "mi": 31.3,
+     "page": 4,
+     "leaf": 722,
+     "printed_page": null
+    },
+    {
+     "name": "Somerville",
+     "mi": 43.1,
+     "page": 4,
+     "leaf": 722,
+     "printed_page": null
+    },
+    {
+     "name": "Byhalia",
+     "mi": 47.5,
+     "page": 4,
+     "leaf": 722,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Victory",
+     "mi": 54.1,
+     "page": 4,
+     "leaf": 722,
+     "printed_page": null
+    },
+    {
+     "name": "Kenton",
+     "mi": 63.4,
+     "page": 4,
+     "leaf": 722,
+     "printed_page": null
+    },
+    {
+     "name": "Dunkirk",
+     "mi": 73.5,
+     "page": 4,
+     "leaf": 722,
+     "printed_page": null
+    },
+    {
+     "name": "Williamstown",
+     "mi": 76.6,
+     "page": 4,
+     "leaf": 722,
+     "printed_page": null
+    },
+    {
+     "name": "Arlington",
+     "mi": 81.0,
+     "page": 4,
+     "leaf": 722,
+     "printed_page": null
+    },
+    {
+     "name": "Findlay",
+     "mi": 90.9,
+     "page": 4,
+     "leaf": 722,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "635",
+   "origin": "Columbus",
+   "destination": "Lima, O.",
+   "total_mi": 89.4,
+   "reverse_route": "608",
+   "surface": "Via Marysville and Bellefontaine on good gravel or macadam all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Columbus",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 723,
+     "printed_page": null
+    },
+    {
+     "name": "Dublin",
+     "mi": 13.9,
+     "page": 5,
+     "leaf": 723,
+     "printed_page": null
+    },
+    {
+     "name": "New California",
+     "mi": 22.1,
+     "page": 5,
+     "leaf": 723,
+     "printed_page": null
+    },
+    {
+     "name": "Marysville",
+     "mi": 31.3,
+     "page": 5,
+     "leaf": 723,
+     "printed_page": null
+    },
+    {
+     "name": "Middleburg",
+     "mi": 44.1,
+     "page": 5,
+     "leaf": 723,
+     "printed_page": null
+    },
+    {
+     "name": "Zanesville",
+     "mi": 50.1,
+     "page": 5,
+     "leaf": 723,
+     "printed_page": null
+    },
+    {
+     "name": "Bellefontaine",
+     "mi": 55.1,
+     "page": 5,
+     "leaf": 723,
+     "printed_page": null
+    },
+    {
+     "name": "Huntsville",
+     "mi": 61.6,
+     "page": 5,
+     "leaf": 723,
+     "printed_page": null
+    },
+    {
+     "name": "Roundhead",
+     "mi": 69.9,
+     "page": 6,
+     "leaf": 724,
+     "printed_page": null
+    },
+    {
+     "name": "Holden",
+     "mi": 73.8,
+     "page": 6,
+     "leaf": 724,
+     "printed_page": null
+    },
+    {
+     "name": "Westminster",
+     "mi": 82.0,
+     "page": 6,
+     "leaf": 724,
+     "printed_page": null
+    },
+    {
+     "name": "Lima",
+     "mi": 89.4,
+     "page": 6,
+     "leaf": 724,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "637",
+   "origin": "Columbus",
+   "destination": "Chillicothe, O.",
+   "total_mi": 44.6,
+   "reverse_route": "637R",
+   "surface": "Via Circleville. Fine gravel road all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Columbus",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 724,
+     "printed_page": null
+    },
+    {
+     "name": "Chadville",
+     "mi": 8.8,
+     "page": 6,
+     "leaf": 724,
+     "printed_page": null
+    },
+    {
+     "name": "Bloomfield",
+     "mi": 16.9,
+     "page": 6,
+     "leaf": 724,
+     "printed_page": null
+    },
+    {
+     "name": "Circleville",
+     "mi": 25.6,
+     "page": 6,
+     "leaf": 724,
+     "printed_page": null
+    },
+    {
+     "name": "Hopetown",
+     "mi": 41.2,
+     "page": 6,
+     "leaf": 724,
+     "printed_page": null
+    },
+    {
+     "name": "Chillicothe",
+     "mi": 44.6,
+     "page": 6,
+     "leaf": 724,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "637R",
+   "origin": "Chillicothe",
+   "destination": "Columbus, O.",
+   "total_mi": 42.6,
+   "reverse_route": "637",
+   "surface": "Via Circleville. Good gravel road all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Chillicothe",
+     "mi": 0.0,
+     "page": 7,
+     "leaf": 725,
+     "printed_page": null
+    },
+    {
+     "name": "Hopetown",
+     "mi": 3.4,
+     "page": 7,
+     "leaf": 725,
+     "printed_page": null
+    },
+    {
+     "name": "Circleville",
+     "mi": 19.0,
+     "page": 8,
+     "leaf": 726,
+     "printed_page": null
+    },
+    {
+     "name": "Bloomfield",
+     "mi": 27.7,
+     "page": 8,
+     "leaf": 726,
+     "printed_page": null
+    },
+    {
+     "name": "Chadville",
+     "mi": 35.8,
+     "page": 8,
+     "leaf": 726,
+     "printed_page": null
+    },
+    {
+     "name": "Columbus",
+     "mi": 44.6,
+     "page": 8,
+     "note": "book prints 44.6 at destination although header says 42.6",
+     "leaf": 726,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "638",
+   "origin": "Portsmouth",
+   "destination": "Chillicothe, O.",
+   "total_mi": 44.9,
+   "reverse_route": "638R",
+   "surface": "Via Piketon and Waverly. Good stone road.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Portsmouth",
+     "mi": 0.0,
+     "page": 8,
+     "leaf": 726,
+     "printed_page": null
+    },
+    {
+     "name": "Lucasville",
+     "mi": 10.5,
+     "page": 8,
+     "leaf": 726,
+     "printed_page": null
+    },
+    {
+     "name": "Wakefield",
+     "mi": 17.8,
+     "page": 8,
+     "leaf": 726,
+     "printed_page": null
+    },
+    {
+     "name": "Piketon",
+     "mi": 24.5,
+     "page": 8,
+     "leaf": 726,
+     "printed_page": null
+    },
+    {
+     "name": "Waverly",
+     "mi": 29.3,
+     "page": 8,
+     "leaf": 726,
+     "printed_page": null
+    },
+    {
+     "name": "Massieville",
+     "mi": 39.7,
+     "page": 8,
+     "leaf": 726,
+     "printed_page": null
+    },
+    {
+     "name": "Chillicothe",
+     "mi": 44.9,
+     "page": 9,
+     "leaf": 727,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

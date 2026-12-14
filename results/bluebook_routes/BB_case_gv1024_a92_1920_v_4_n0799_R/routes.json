@@ -1,0 +1,450 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1920_v_4_n0799_R",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1920_v_4",
+ "title": "Official Automobile Blue Book 1920, vol. 4",
+ "year": 1920,
+ "volume": "4",
+ "region": "IN, KY, MI, OH",
+ "leaves": [
+  799,
+  800,
+  801,
+  802,
+  803,
+  804
+ ],
+ "extra_leaves": [
+  805,
+  806,
+  807
+ ],
+ "none_found": false,
+ "notes": "Route 765 header is at the bottom of page 1 and the route continues onto pages 2-3. Route 770 continues onto extra page 7. Sidney total on route 768 read as 33.2 (the OCR-like print looks like 83.2).",
+ "routes": [
+  {
+   "route": "765",
+   "origin": "Lima",
+   "destination": "Canton, Ohio",
+   "total_mi": 161.7,
+   "reverse_route": "559",
+   "surface": "Via the Lincoln highway thru Upper Sandusky, Bucyrus, Galion, Mansfield, Ashland, Wooster and Massillon. Brick, macadam and stone practically all the way. For option via Marion combine Route 766 to Marion and 746 to Canton.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Lima",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 799,
+     "printed_page": null
+    },
+    {
+     "name": "Ada",
+     "mi": 16.7,
+     "page": 1,
+     "leaf": 799,
+     "printed_page": null
+    },
+    {
+     "name": "Dola",
+     "mi": 24.2,
+     "page": 1,
+     "leaf": 799,
+     "printed_page": null
+    },
+    {
+     "name": "Dunkirk",
+     "mi": 27.3,
+     "page": 1,
+     "leaf": 799,
+     "printed_page": null
+    },
+    {
+     "name": "Patterson",
+     "mi": 33.4,
+     "page": 1,
+     "leaf": 799,
+     "printed_page": null
+    },
+    {
+     "name": "Forest",
+     "mi": 35.1,
+     "page": 1,
+     "leaf": 799,
+     "printed_page": null
+    },
+    {
+     "name": "Upper Sandusky",
+     "mi": 49.0,
+     "page": 2,
+     "leaf": 800,
+     "printed_page": null
+    },
+    {
+     "name": "Nevada",
+     "mi": 57.4,
+     "page": 2,
+     "leaf": 800,
+     "printed_page": null
+    },
+    {
+     "name": "Bucyrus",
+     "mi": 66.6,
+     "page": 2,
+     "leaf": 800,
+     "printed_page": null
+    },
+    {
+     "name": "Galion",
+     "mi": 77.7,
+     "page": 3,
+     "leaf": 801,
+     "printed_page": null
+    },
+    {
+     "name": "Canton",
+     "mi": 161.7,
+     "page": 3,
+     "leaf": 801,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "766",
+   "origin": "Lima",
+   "destination": "Marion, Ohio",
+   "total_mi": 54.9,
+   "reverse_route": "758",
+   "surface": "Via Kenton and Meeker. Stone and gravel practically all the way, with a few short stretches of brick and macadam. This route used in conjunction with Route 746 furnishes a Lima-Canton connection.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Lima",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 801,
+     "printed_page": null
+    },
+    {
+     "name": "Kenton",
+     "mi": 28.2,
+     "page": 3,
+     "leaf": 801,
+     "printed_page": null
+    },
+    {
+     "name": "Meeker",
+     "mi": 44.2,
+     "page": 3,
+     "leaf": 801,
+     "printed_page": null
+    },
+    {
+     "name": "Big Island",
+     "mi": 49.9,
+     "page": 3,
+     "leaf": 801,
+     "printed_page": null
+    },
+    {
+     "name": "Marion",
+     "mi": 54.9,
+     "page": 3,
+     "leaf": 801,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "767",
+   "origin": "Lima",
+   "destination": "Columbus, Ohio",
+   "total_mi": 88.6,
+   "reverse_route": "629",
+   "surface": "Via Roundhead, Bellefontaine and Marysville. Gravel and macadam roads. An option may be formed by combining Route 766 to Kenton with 472 to Columbus.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Lima",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 801,
+     "printed_page": null
+    },
+    {
+     "name": "Westminster",
+     "mi": 7.4,
+     "page": 3,
+     "leaf": 801,
+     "printed_page": null
+    },
+    {
+     "name": "Holden",
+     "mi": 15.6,
+     "page": 3,
+     "leaf": 801,
+     "printed_page": null
+    },
+    {
+     "name": "Roundhead",
+     "mi": 19.5,
+     "page": 3,
+     "leaf": 801,
+     "printed_page": null
+    },
+    {
+     "name": "Huntsville",
+     "mi": 27.8,
+     "page": 3,
+     "leaf": 801,
+     "printed_page": null
+    },
+    {
+     "name": "Bellefontaine",
+     "mi": 34.3,
+     "page": 4,
+     "leaf": 802,
+     "printed_page": null
+    },
+    {
+     "name": "Zanesfield",
+     "mi": 39.2,
+     "page": 4,
+     "leaf": 802,
+     "printed_page": null
+    },
+    {
+     "name": "Middleburg",
+     "mi": 45.2,
+     "page": 4,
+     "leaf": 802,
+     "printed_page": null
+    },
+    {
+     "name": "Marysville",
+     "mi": 58.1,
+     "page": 4,
+     "leaf": 802,
+     "printed_page": null
+    },
+    {
+     "name": "Columbus",
+     "mi": 88.6,
+     "page": 4,
+     "leaf": 802,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "768",
+   "origin": "Lima",
+   "destination": "Dayton, Ohio",
+   "total_mi": 74.3,
+   "reverse_route": "711",
+   "surface": "Via Wapakoneta, Sidney and Piqua. Brick, macadam and concrete, with a few stretches of gravel. Thru alternating rolling and flat farming country, following the Miami river from Piqua to Troy.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Lima",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 802,
+     "printed_page": null
+    },
+    {
+     "name": "Wapakoneta",
+     "mi": 13.7,
+     "page": 5,
+     "leaf": 803,
+     "printed_page": null
+    },
+    {
+     "name": "Botkins",
+     "mi": 20.6,
+     "page": 5,
+     "leaf": 803,
+     "printed_page": null
+    },
+    {
+     "name": "Anna",
+     "mi": 25.6,
+     "page": 5,
+     "leaf": 803,
+     "printed_page": null
+    },
+    {
+     "name": "Sidney",
+     "mi": 33.2,
+     "page": 5,
+     "leaf": 803,
+     "printed_page": null
+    },
+    {
+     "name": "Piqua",
+     "mi": 45.9,
+     "page": 5,
+     "leaf": 803,
+     "printed_page": null
+    },
+    {
+     "name": "Troy",
+     "mi": 54.0,
+     "page": 5,
+     "leaf": 803,
+     "printed_page": null
+    },
+    {
+     "name": "Ginghamsburg",
+     "mi": 61.6,
+     "page": 5,
+     "leaf": 803,
+     "printed_page": null
+    },
+    {
+     "name": "Vandalia",
+     "mi": 64.5,
+     "page": 5,
+     "leaf": 803,
+     "printed_page": null
+    },
+    {
+     "name": "Dayton",
+     "mi": 74.3,
+     "page": 5,
+     "leaf": 803,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "769",
+   "origin": "Wapakoneta",
+   "destination": "Columbus, Ohio",
+   "total_mi": 86.7,
+   "reverse_route": "630",
+   "surface": "Via Bellefontaine and Marysville Gravel and macadam roads. This route runs thru flat farming and in places wooded country, offering pleasing scenery.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Wapakoneta",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 804,
+     "printed_page": null
+    },
+    {
+     "name": "St. Johns",
+     "mi": 6.0,
+     "page": 6,
+     "leaf": 804,
+     "printed_page": null
+    },
+    {
+     "name": "New Hampshire",
+     "mi": 13.0,
+     "page": 6,
+     "leaf": 804,
+     "printed_page": null
+    },
+    {
+     "name": "Lakeview",
+     "mi": 18.3,
+     "page": 6,
+     "leaf": 804,
+     "printed_page": null
+    },
+    {
+     "name": "Lewistown",
+     "mi": 23.8,
+     "page": 6,
+     "leaf": 804,
+     "printed_page": null
+    },
+    {
+     "name": "Bellefontaine",
+     "mi": 32.4,
+     "page": 6,
+     "leaf": 804,
+     "printed_page": null
+    },
+    {
+     "name": "Zanesfield",
+     "mi": 37.3,
+     "page": 6,
+     "leaf": 804,
+     "printed_page": null
+    },
+    {
+     "name": "Middleburg",
+     "mi": 43.3,
+     "page": 6,
+     "leaf": 804,
+     "printed_page": null
+    },
+    {
+     "name": "Marysville",
+     "mi": 56.2,
+     "page": 6,
+     "leaf": 804,
+     "printed_page": null
+    },
+    {
+     "name": "Columbus",
+     "mi": 86.7,
+     "page": 6,
+     "leaf": 804,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "770",
+   "origin": "Piqua",
+   "destination": "Springfield, Ohio",
+   "total_mi": 32.5,
+   "reverse_route": "731",
+   "surface": "Via Troy and North Hampton. Concrete to Troy; balance gravel and stone.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Piqua",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 804,
+     "printed_page": null
+    },
+    {
+     "name": "Troy",
+     "mi": 8.1,
+     "page": 6,
+     "leaf": 804,
+     "printed_page": null
+    },
+    {
+     "name": "Alcony",
+     "mi": 16.5,
+     "page": 7,
+     "leaf": 805,
+     "printed_page": null
+    },
+    {
+     "name": "North Hampton",
+     "mi": 23.1,
+     "page": 7,
+     "leaf": 805,
+     "printed_page": null
+    },
+    {
+     "name": "Springfield",
+     "mi": 32.5,
+     "page": 7,
+     "leaf": 805,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
