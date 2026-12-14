@@ -1,0 +1,103 @@
+{
+ "issue": "ML_adv32486_18920728e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6380,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54176415"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4392,
+   "ocr_real_words": 0.847,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.84,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54176417"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv32486_18920728_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.005,
+    0.152,
+    0.578,
+    0.266
+   ],
+   "ocr_hint": "Corn, ear, Si 1Ryt% 45 and all other goods ay cheap as any berlain\u2019s Colic, Cholera and Diarrhoea friend* and patron*. \u2018I used it myaelf\nCorn, $helled, S2 J Hog",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "polkcountyne.advantage-preservation.com",
+  "title_id": "adv32486",
+  "source_title_id": "32486",
+  "source_title": "Headlight",
+  "town": "Stromsburg",
+  "state": "Nebraska",
+  "source_issue": "Padv_polkcountyne_32486_189207_rest_18920728",
+  "source_shard": "20261214-031808_00322_37b1c852d1",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54176417"
+  },
+  "county": "Polk",
+  "in_ca": 0,
+  "gapfill": ""
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00175,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   7,
+   8,
+   9,
+   10
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
