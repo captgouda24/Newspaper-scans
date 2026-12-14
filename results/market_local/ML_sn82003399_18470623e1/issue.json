@@ -1,0 +1,20 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn82003399_18470623e1",
+ "pages_checked": [
+  2,
+  3,
+  4
+ ],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "notes": "No flagged regions on pages 2-4 (OCR good). Page 1 has no OCR and its overview could not be fetched: loc.gov returned HTTP 503 on 5 retries ('issue lookup on loc.gov failed'), so page 1 is NOT checked and needs a re-fetch later. The distant filter dropped one page 3 box [0.33,0.446,0.664,0.608] (OCR: 'heavy and prices inclined downward', Cincinnati). It was not flagged, so I did not view it."
+}
