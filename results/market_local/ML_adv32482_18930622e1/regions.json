@@ -1,0 +1,133 @@
+{
+ "issue": "ML_adv32482_18930622e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 300,
+   "ocr_real_words": 0.786,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.234,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54115449"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12253,
+   "ocr_real_words": 0.76,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.74,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54115450"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 454,
+   "ocr_real_words": 0.643,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.279,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54115451"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5447,
+   "ocr_real_words": 0.781,
+   "ocr_clean": 0.932,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.744,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54115452"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv32482_18930622_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.008,
+    0.127,
+    0.242,
+    0.229
+   ],
+   "ocr_hint": "Corn, thelltrd \u2022 \u2022 J4\n(lata. \u2022 * \u2022 \u2022 s .20 Itw a p a p tr L aw i\nlire, \u2022 * \u2022 \u2022 .37\nCattle, \u2022 X @ 400\nHogs, \u2022 t \u2022 \u2022 5.00",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "polkcountyne.advantage-preservation.com",
+  "title_id": "adv32482",
+  "source_title_id": "32482",
+  "source_title": "Osceola Record",
+  "town": "Osceola",
+  "state": "Nebraska",
+  "source_issue": "Padv_polkcountyne_32482_189306_rest_18930622",
+  "source_shard": "20261214-065845_00342_907f394983",
+  "pages": [
+   4
+  ],
+  "page_urls": {
+   "4": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54115452"
+  },
+  "county": "Polk",
+  "in_ca": 0,
+  "gapfill": ""
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00171,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
