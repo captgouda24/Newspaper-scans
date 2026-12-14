@@ -1,0 +1,130 @@
+{
+ "issue": "ML_txsn86071151_18510221e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6555,
+   "ocr_real_words": 0.83,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.819,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth48617/m1/1"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6535,
+   "ocr_real_words": 0.86,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.847,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth48617/m1/2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7218,
+   "ocr_real_words": 0.774,
+   "ocr_clean": 0.931,
+   "ocr_digits": 0.077,
+   "ocr_q": 0.736,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth48617/m1/3"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8461,
+   "ocr_real_words": 0.711,
+   "ocr_clean": 0.889,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.645,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth48617/m1/4"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "txsn86071151_18510221_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.663,
+    0.364,
+    0.736,
+    0.448
+   ],
+   "ocr_hint": "Foreign Markets.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "txsn86071151_18510221_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.665,
+    0.926,
+    0.777,
+    1
+   ],
+   "ocr_hint": "Foreign Markets.\nLetters hv Jfe- -..",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "tx",
+  "host": "texashistory.unt.edu",
+  "title_id": "txsn86071151",
+  "source_title_id": "sn86071151",
+  "source_title": "Democratic Telegraph and Texas Register",
+  "town": "Houston",
+  "state": "Texas",
+  "source_issue": "Ptx_metapth48617_18510221",
+  "source_shard": "20261214-180037_00081",
+  "pages": [
+   1
+  ],
+  "page_urls": {
+   "1": "https://texashistory.unt.edu/iiif/ark:/67531/metapth48617/m1/1/full/max/0/default.jpg"
+  },
+  "lccn": "sn86071151",
+  "county": "Harris County",
+  "ark": "metapth48617",
+  "item_url": "",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00175,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

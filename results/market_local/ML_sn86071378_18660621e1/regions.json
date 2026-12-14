@@ -1,0 +1,93 @@
+{
+ "issue": "ML_sn86071378_18660621e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5023,
+   "ocr_real_words": 0.952,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.956,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4937,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.876,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4277,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn86071378_18660621_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.838,
+    0.316,
+    0.995,
+    0.473
+   ],
+   "ocr_hint": "Provisions Prices continue verr fa. n:.\nbut the demand is limited. Small --a! $\nare making at 831 and 31,50 per 1 1 1.\nfor new Mess Pork ; 20 and 25c p r i:j\nfo",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn86071378_18660621_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.84,
+    0.536,
+    0.995,
+    0.687
+   ],
+   "ocr_hint": "market is extracted from the J.t of ibe\n19th instant.\nFlour, 812, 812 50, $12 75 an i\nper barrel ; Spring Wheat Flour, 'l0\nand 8H; Cheese, 1G, 17, IS, 22 ar.\n23",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00514,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
