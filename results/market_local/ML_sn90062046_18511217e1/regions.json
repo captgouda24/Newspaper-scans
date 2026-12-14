@@ -1,0 +1,137 @@
+{
+ "issue": "ML_sn90062046_18511217e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": false,
+   "note": "issue lookup on loc.gov failed, so the page image could not be identified; wait a few minutes and fetch again (do not guess the image address)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": false,
+   "note": "issue lookup on loc.gov failed, so the page image could not be identified; wait a few minutes and fetch again (do not guess the image address)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": false,
+   "note": "issue lookup on loc.gov failed, so the page image could not be identified; wait a few minutes and fetch again (do not guess the image address)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": false,
+   "note": "issue lookup on loc.gov failed, so the page image could not be identified; wait a few minutes and fetch again (do not guess the image address)"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3269,
+   "ocr_real_words": 0.972,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.985,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2559,
+   "ocr_real_words": 0.966,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.98,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3733,
+   "ocr_real_words": 0.956,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.077,
+   "ocr_q": 0.962,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3384,
+   "ocr_real_words": 0.965,
+   "ocr_clean": 0.997,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.983,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn90062046_18511217_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.251,
+    0.16,
+    0.486,
+    0.366
+   ],
+   "ocr_hint": "Corrected Weekly, by C. S. Fisher.\nApples, per bbl., - - # - - 2,00 @ 2,25\nBeef, per Ib., ------ 4@ 5%\nBeans, per bush., ... - 1,50 @ 2,00\nButter, per Jb., - - ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn90062046_18511217_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.252,
+    0.42,
+    0.486,
+    0.7
+   ],
+   "ocr_hint": "BRIGHTON CATTLE MARKET,\nAt market 750 Beef Cattle, 800 Stores, 21 pairs\nWorking Oxen, 47 Cows and Calves, 3000 Sheep and\nLambs, and 900 Swine.\nTraces \u2014Beef Catt",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "failed": [],
+  "local_pages": [
+   7
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.01216,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

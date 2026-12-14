@@ -1,0 +1,197 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1920_v_4_n1018",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1920_v_4",
+ "title": "Official Automobile Blue Book 1920, vol. 4",
+ "year": 1920,
+ "volume": "4",
+ "region": "IN, KY, MI, OH",
+ "leaves": [
+  1018,
+  1019,
+  1020,
+  1021,
+  1022,
+  1023
+ ],
+ "extra_leaves": [
+  1024,
+  1025,
+  1026
+ ],
+ "none_found": false,
+ "notes": "Lovell's on Route 993 is named without its own figure. Pages 7-9 are itinerary lists and contain no route continuations.",
+ "routes": [
+  {
+   "route": "993",
+   "origin": "Gaylord",
+   "destination": "Bay City, Mich.",
+   "total_mi": 142.1,
+   "reverse_route": "939",
+   "surface": "Via Rose City, Standish and Pinconning. Sand, across stumpland, to Prescott; balance gravel and stone. This is one of the main connections from the Traverse bay district to the Saginaw bay region, but is not so good as the routes via Cadillac.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Gaylord",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 1018,
+     "printed_page": null
+    },
+    {
+     "name": "Lovell's",
+     "mi": null,
+     "page": 1,
+     "leaf": 1018,
+     "printed_page": null
+    },
+    {
+     "name": "Luzerne",
+     "mi": 44.7,
+     "page": 2,
+     "leaf": 1019,
+     "printed_page": null
+    },
+    {
+     "name": "Rose City",
+     "mi": 62.5,
+     "page": 2,
+     "leaf": 1019,
+     "printed_page": null
+    },
+    {
+     "name": "Selkirk",
+     "mi": 72.1,
+     "page": 2,
+     "leaf": 1019,
+     "printed_page": null
+    },
+    {
+     "name": "Prescott",
+     "mi": 87.4,
+     "page": 2,
+     "leaf": 1019,
+     "printed_page": null
+    },
+    {
+     "name": "Maple Ridge",
+     "mi": 91.2,
+     "page": 2,
+     "leaf": 1019,
+     "printed_page": null
+    },
+    {
+     "name": "Sterling",
+     "mi": 103.7,
+     "page": 2,
+     "leaf": 1019,
+     "printed_page": null
+    },
+    {
+     "name": "Standish",
+     "mi": 108.5,
+     "page": 2,
+     "leaf": 1019,
+     "printed_page": null
+    },
+    {
+     "name": "Bay City",
+     "mi": 142.1,
+     "page": 2,
+     "leaf": 1019,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "997",
+   "origin": "Petoskey",
+   "destination": "Gaylord, Mich.",
+   "total_mi": 38.1,
+   "reverse_route": "942",
+   "surface": "Via Spring Vale and Vanderbilt. Mixed dirt and gravel roads, with some stretches of sand.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Petoskey",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 1020,
+     "printed_page": null
+    },
+    {
+     "name": "Spring Vale",
+     "mi": 15.7,
+     "page": 3,
+     "leaf": 1020,
+     "printed_page": null
+    },
+    {
+     "name": "Vanderbilt",
+     "mi": 29.7,
+     "page": 3,
+     "leaf": 1020,
+     "printed_page": null
+    },
+    {
+     "name": "Gaylord",
+     "mi": 38.1,
+     "page": 3,
+     "leaf": 1020,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "998",
+   "origin": "St. Ignace",
+   "destination": "Sault Ste. Marie, Mich.",
+   "total_mi": 62.0,
+   "reverse_route": "999",
+   "surface": "Via Pickford. Principally stone and gravel road, with a few miles of sand.",
+   "complete": true,
+   "places": [
+    {
+     "name": "St. Ignace",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 1021,
+     "printed_page": null
+    },
+    {
+     "name": "Sault Ste. Marie",
+     "mi": 62.0,
+     "page": 4,
+     "leaf": 1021,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "999",
+   "origin": "Sault Ste. Marie",
+   "destination": "St. Ignace, Mich.",
+   "total_mi": 62.0,
+   "reverse_route": "998",
+   "surface": "Via Pickford. Principally stone and gravel road, with a few miles of sand.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Sault Ste. Marie",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 1022,
+     "printed_page": null
+    },
+    {
+     "name": "St. Ignace",
+     "mi": 62.0,
+     "page": 5,
+     "leaf": 1022,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

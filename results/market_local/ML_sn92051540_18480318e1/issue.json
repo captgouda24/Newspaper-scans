@@ -1,0 +1,95 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn92051540_18480318e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.5,
+    0.896,
+    0.65,
+    0.953
+   ],
+   "distant": true,
+   "heading": "New York Market--March 15, 1848.",
+   "market_place": "New York",
+   "date_text": "March 15, 1848",
+   "source_text": "CORRECTED WEEKLY FROM THE TRIBUNE",
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 100.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.5,
+    0.956,
+    0.65,
+    0.975
+   ],
+   "distant": false,
+   "heading": "BRIGHTON MARKET—MARCH 13.",
+   "market_place": "Brighton",
+   "date_text": "March 13",
+   "source_text": null,
+   "note": "Report continues beyond the bottom of the image; only the first lines are visible.",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Beef Cattle",
+     "grade_text": "Extra",
+     "price_text": "$6.75",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Beef Cattle",
+     "grade_text": "1st quality",
+     "price_text": "$6 to $6,62",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Beef Cattle",
+     "grade_text": "2d and 3d quality",
+     "price_text": "5.00 to $5,50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Boston",
+    "state": "MA",
+    "lat": 42.3584308,
+    "lon": -71.0597732,
+    "miles": 92.3,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The Brighton report is cut off at the bottom of the page and probably continues in the next column."
+}
