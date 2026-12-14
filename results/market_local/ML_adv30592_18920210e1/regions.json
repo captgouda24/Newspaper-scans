@@ -1,0 +1,102 @@
+{
+ "issue": "ML_adv30592_18920210e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 7623,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36277205"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5500,
+   "ocr_real_words": 0.757,
+   "ocr_clean": 0.932,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.72,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36277207"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv30592_18920210_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.008,
+    0.477,
+    0.661,
+    0.584
+   ],
+   "ocr_hint": "and Heifers, <[l.50 @ if 1.75; Wheat. 05\n65; Buckwheat , 50 ; Hay, $3 : proteased conversion.\nPotatoes. 20: Kg|gs, 20; Butter. Ucv. Tin ner went to Lincoln Mon\u00ad",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "neligh.advantage-preservation.com",
+  "title_id": "adv30592",
+  "source_title_id": "30592",
+  "source_title": "Antelope Tribune",
+  "town": "Neligh",
+  "state": "Nebraska",
+  "source_issue": "Padv_neligh_30592_189202_rest_18920210",
+  "source_shard": "20261214-030631_00321_4c590992b4",
+  "pages": [
+   1,
+   3
+  ],
+  "page_urls": {
+   "1": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36277205",
+   "3": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36277207"
+  },
+  "county": "Antelope",
+  "in_ca": 0,
+  "gapfill": ""
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00328,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
