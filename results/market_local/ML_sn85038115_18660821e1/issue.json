@@ -1,0 +1,16 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85038115_18660821e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "notes": "NOT READ: all 4 pages lack OCR and no images were available (regions.json: loc.gov issue lookup failed). Fetching page overviews (rule 4) was blocked because Bash permission was denied, so no page was examined. Empty reports does NOT mean the issue has no market report; re-queue this issue after the images can be fetched."
+}
