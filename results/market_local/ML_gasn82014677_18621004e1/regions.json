@@ -1,0 +1,123 @@
+{
+ "issue": "ML_gasn82014677_18621004e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5258,
+   "ocr_real_words": 0.782,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.777,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6235,
+   "ocr_real_words": 0.848,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.855,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5744,
+   "ocr_real_words": 0.837,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.833,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4563,
+   "ocr_real_words": 0.777,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.773,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn82014677_18621004_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.335,
+    0.07,
+    0.525,
+    0.166
+   ],
+   "ocr_hint": "PRODUCE,\nMARIETYA STREET, - - - ATLANTA. GA. their",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn82014677",
+  "source_title_id": "sn82014677",
+  "source_title": "Southern confederacy.",
+  "town": "Macon",
+  "state": "Georgia",
+  "source_issue": "Pga_sn82014677e1_18621004",
+  "source_shard": "20261213-181827_00011",
+  "pages": [
+   3,
+   4
+  ],
+  "page_urls": {
+   "3": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gua_asc1862_ver02%2Fdata%2Fasc1862_1862-10-04_1%2F0003.jp2/full/2600,/0/default.jpg",
+   "4": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gua_asc1862_ver02%2Fdata%2Fasc1862_1862-10-04_1%2F0004.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn82014677",
+  "county": "Bibb",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn82014677/1862-10-04/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00394,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
