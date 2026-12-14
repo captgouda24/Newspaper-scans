@@ -1,0 +1,325 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_baskes_gv1024_a92_1911_v_4_n0949",
+ "type": "bluebook_routes",
+ "archive_id": "baskes_gv1024_a92_1911_v_4",
+ "title": "Official Automobile Blue Book 1911, vol. 4",
+ "year": 1911,
+ "volume": "4",
+ "region": "Middle West: OH, MI, IN, IL, WI, IA, MN, MO, NE (Mississippi valley and west)",
+ "leaves": [
+  949,
+  950,
+  951,
+  952,
+  953,
+  954,
+  955,
+  956
+ ],
+ "extra_leaves": [
+  957,
+  958,
+  959
+ ],
+ "none_found": false,
+ "notes": "Routes 561 and 564 stop partway (Charles City 30.7; Owatonna 73.0) with the book referring to other routes (No. 194, No. 550A) for the rest of the way, so they are marked incomplete. Route 556 page 2 has out-of-order left-column mileages (54.8, 55.3 before 38.2). Cedar Falls is given as 'edge of Cedar Falls' at 73.3.",
+ "routes": [
+  {
+   "route": "556",
+   "origin": "Fort Dodge",
+   "destination": "Spirit Lake, Ia.",
+   "total_mi": 113.9,
+   "reverse_route": "591",
+   "surface": "Via Gilmore and Sioux Rapids; fairly good dirt roads over level country most of the way. Last 35 miles well traveled and good.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Fort Dodge",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 949,
+     "printed_page": null
+    },
+    {
+     "name": "Gilmore",
+     "mi": 27.6,
+     "page": 2,
+     "leaf": 950,
+     "printed_page": null
+    },
+    {
+     "name": "Rolfe",
+     "mi": 37.5,
+     "page": 2,
+     "leaf": 950,
+     "printed_page": null
+    },
+    {
+     "name": "Havelock",
+     "mi": 47.6,
+     "page": 2,
+     "leaf": 950,
+     "printed_page": null
+    },
+    {
+     "name": "Laurens",
+     "mi": 56.3,
+     "page": 2,
+     "leaf": 950,
+     "printed_page": null
+    },
+    {
+     "name": "Marathon",
+     "mi": 63.6,
+     "page": 2,
+     "leaf": 950,
+     "printed_page": null
+    },
+    {
+     "name": "Sioux Rapids",
+     "mi": 74.1,
+     "page": 3,
+     "leaf": 951,
+     "printed_page": null
+    },
+    {
+     "name": "Spencer",
+     "mi": 91.8,
+     "page": 3,
+     "leaf": 951,
+     "printed_page": null
+    },
+    {
+     "name": "Fostoria",
+     "mi": 98.9,
+     "page": 3,
+     "leaf": 951,
+     "printed_page": null
+    },
+    {
+     "name": "Milford",
+     "mi": 105.3,
+     "page": 3,
+     "leaf": 951,
+     "printed_page": null
+    },
+    {
+     "name": "Arnolds Park",
+     "mi": 108.9,
+     "page": 3,
+     "leaf": 951,
+     "printed_page": null
+    },
+    {
+     "name": "Okoboji",
+     "mi": 109.7,
+     "page": 3,
+     "leaf": 951,
+     "printed_page": null
+    },
+    {
+     "name": "Spirit Lake",
+     "mi": 113.9,
+     "page": 3,
+     "leaf": 951,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "561",
+   "origin": "Mason City",
+   "destination": "Waterloo",
+   "total_mi": 81.7,
+   "reverse_route": "548",
+   "surface": "Via Charles City; good dirt road in dry weather over mostly level country.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Mason City",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 952,
+     "printed_page": null
+    },
+    {
+     "name": "Nora Springs",
+     "mi": 10.5,
+     "page": 5,
+     "leaf": 953,
+     "printed_page": null
+    },
+    {
+     "name": "Rudd",
+     "mi": 16.9,
+     "page": 5,
+     "leaf": 953,
+     "printed_page": null
+    },
+    {
+     "name": "Floyd",
+     "mi": 25.5,
+     "page": 5,
+     "leaf": 953,
+     "printed_page": null
+    },
+    {
+     "name": "Charles City",
+     "mi": 30.7,
+     "page": 5,
+     "leaf": 953,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "562",
+   "origin": "Mason City",
+   "destination": "Waterloo, Iowa",
+   "total_mi": 81.2,
+   "reverse_route": "549",
+   "surface": "Via Rockford, Greene, Clarksville and Janesville. On fairly good dirt roads in settled weather. This is a full option to the route via Charles City, and it is said to be better in wet weather because of a more sandy soil.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Mason City",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 953,
+     "printed_page": null
+    },
+    {
+     "name": "Rockford",
+     "mi": 17.0,
+     "page": 5,
+     "leaf": 953,
+     "printed_page": null
+    },
+    {
+     "name": "Marble Rock",
+     "mi": 27.5,
+     "page": 6,
+     "leaf": 954,
+     "printed_page": null
+    },
+    {
+     "name": "Greene",
+     "mi": 34.0,
+     "page": 6,
+     "leaf": 954,
+     "printed_page": null
+    },
+    {
+     "name": "Packard",
+     "mi": 39.3,
+     "page": 6,
+     "leaf": 954,
+     "printed_page": null
+    },
+    {
+     "name": "Clarksville",
+     "mi": 46.5,
+     "page": 6,
+     "leaf": 954,
+     "printed_page": null
+    },
+    {
+     "name": "Shell Rock",
+     "mi": 54.8,
+     "page": 6,
+     "leaf": 954,
+     "printed_page": null
+    },
+    {
+     "name": "Janesville",
+     "mi": 65.3,
+     "page": 6,
+     "leaf": 954,
+     "printed_page": null
+    },
+    {
+     "name": "Cedar Falls",
+     "mi": 73.3,
+     "page": 7,
+     "leaf": 955,
+     "printed_page": null
+    },
+    {
+     "name": "Waterloo",
+     "mi": 81.2,
+     "page": 7,
+     "leaf": 955,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "564",
+   "origin": "Mason City",
+   "destination": "St. Paul-Minneapolis",
+   "total_mi": 142.4,
+   "reverse_route": "195",
+   "surface": "Via Albert Lea and Owatonna. Fair dirt roads to Albert Lea and mostly gravel the rest of the way.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Mason City",
+     "mi": 0.0,
+     "page": 7,
+     "leaf": 955,
+     "printed_page": null
+    },
+    {
+     "name": "Manly",
+     "mi": 10.5,
+     "page": 7,
+     "leaf": 955,
+     "printed_page": null
+    },
+    {
+     "name": "Kensett",
+     "mi": 15.2,
+     "page": 8,
+     "leaf": 956,
+     "printed_page": null
+    },
+    {
+     "name": "Northwood",
+     "mi": 21.5,
+     "page": 8,
+     "leaf": 956,
+     "printed_page": null
+    },
+    {
+     "name": "Glenville",
+     "mi": 32.6,
+     "page": 8,
+     "leaf": 956,
+     "printed_page": null
+    },
+    {
+     "name": "Albert Lea",
+     "mi": 40.5,
+     "page": 8,
+     "leaf": 956,
+     "printed_page": null
+    },
+    {
+     "name": "Geneva",
+     "mi": 54.5,
+     "page": 9,
+     "leaf": 957,
+     "printed_page": null
+    },
+    {
+     "name": "Owatonna",
+     "mi": 73.0,
+     "page": 9,
+     "leaf": 957,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

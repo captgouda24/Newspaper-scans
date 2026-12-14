@@ -1,0 +1,417 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1913_v_4_n1035",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1913_v_4",
+ "title": "Official Automobile Blue Book 1913, vol. 4",
+ "year": 1913,
+ "volume": "4",
+ "region": "Middle West: IL, WI, OH, IN, MI, KY (IA extension routes only)",
+ "leaves": [
+  1035,
+  1036,
+  1037,
+  1038,
+  1039,
+  1040,
+  1041,
+  1042
+ ],
+ "extra_leaves": [
+  1043,
+  1044,
+  1045
+ ],
+ "none_found": false,
+ "notes": "Route 782 ends its printed directions at Rockford 91.8 with 'See Route 781 for complete running directions rest of the way to Grand Rapids'; the destination Grand Rapids (107.4) is not printed as an entry, so complete is false.",
+ "routes": [
+  {
+   "route": "777",
+   "origin": "Kalamazoo, Mich.",
+   "destination": "Holland, Mich.",
+   "total_mi": 48.4,
+   "reverse_route": "777R",
+   "surface": "Via Plainwell and Allegan on good dirt or gravel all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Kalamazoo",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 1035,
+     "printed_page": null
+    },
+    {
+     "name": "Cooper's Corners",
+     "mi": 6.9,
+     "page": 1,
+     "leaf": 1035,
+     "printed_page": null
+    },
+    {
+     "name": "Plainwell",
+     "mi": 11.9,
+     "page": 1,
+     "leaf": 1035,
+     "printed_page": null
+    },
+    {
+     "name": "Otsego",
+     "mi": 15.1,
+     "page": 1,
+     "leaf": 1035,
+     "printed_page": null
+    },
+    {
+     "name": "Allegan",
+     "mi": 24.9,
+     "page": 1,
+     "leaf": 1035,
+     "printed_page": null
+    },
+    {
+     "name": "Hamilton",
+     "mi": 38.2,
+     "page": 1,
+     "leaf": 1035,
+     "printed_page": null
+    },
+    {
+     "name": "Holland",
+     "mi": 48.4,
+     "page": 1,
+     "leaf": 1035,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "777R",
+   "origin": "Holland, Mich.",
+   "destination": "Kalamazoo, Mich.",
+   "total_mi": 48.4,
+   "reverse_route": "777",
+   "surface": "Via Allegan and Plainwell on good dirt or gravel all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Holland",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 1035,
+     "printed_page": null
+    },
+    {
+     "name": "Hamilton",
+     "mi": 10.2,
+     "page": 2,
+     "leaf": 1036,
+     "printed_page": null
+    },
+    {
+     "name": "Allegan",
+     "mi": 23.5,
+     "page": 2,
+     "leaf": 1036,
+     "printed_page": null
+    },
+    {
+     "name": "Otsego",
+     "mi": 33.3,
+     "page": 2,
+     "leaf": 1036,
+     "printed_page": null
+    },
+    {
+     "name": "Plainwell",
+     "mi": 36.5,
+     "page": 2,
+     "leaf": 1036,
+     "printed_page": null
+    },
+    {
+     "name": "Cooper's Corners",
+     "mi": 41.5,
+     "page": 2,
+     "leaf": 1036,
+     "printed_page": null
+    },
+    {
+     "name": "Kalamazoo",
+     "mi": 48.4,
+     "page": 2,
+     "leaf": 1036,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "779",
+   "origin": "Paw Paw, Mich.",
+   "destination": "South Haven, Mich.",
+   "total_mi": 28.6,
+   "reverse_route": "779R",
+   "surface": "Via Lawrence and Bangor. On mixture of sand and soft gravelly dirt.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Paw Paw",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 1036,
+     "printed_page": null
+    },
+    {
+     "name": "Lawrence",
+     "mi": 8.7,
+     "page": 3,
+     "leaf": 1037,
+     "printed_page": null
+    },
+    {
+     "name": "Bangor",
+     "mi": 17.7,
+     "page": 3,
+     "leaf": 1037,
+     "printed_page": null
+    },
+    {
+     "name": "South Haven",
+     "mi": 28.6,
+     "page": 3,
+     "leaf": 1037,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "779R",
+   "origin": "South Haven, Mich.",
+   "destination": "Paw Paw, Mich.",
+   "total_mi": 28.6,
+   "reverse_route": "779",
+   "surface": "Via Bangor and Lawrence. On mixture of sand and soft gravelly dirt. Not revised for 1912.",
+   "complete": true,
+   "places": [
+    {
+     "name": "South Haven",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 1037,
+     "printed_page": null
+    },
+    {
+     "name": "Bangor",
+     "mi": 10.9,
+     "page": 3,
+     "leaf": 1037,
+     "printed_page": null
+    },
+    {
+     "name": "Lawrence",
+     "mi": 19.9,
+     "page": 3,
+     "leaf": 1037,
+     "printed_page": null
+    },
+    {
+     "name": "Paw Paw",
+     "mi": 28.6,
+     "page": 3,
+     "leaf": 1037,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "781",
+   "origin": "Cadillac, Mich.",
+   "destination": "Grand Rapids, Mich.",
+   "total_mi": 128.9,
+   "reverse_route": "756",
+   "surface": "Via Remus, Lakeview, Greenville and Rockford. Very good gravel practically all the way. Although longer than Route 782, this is preferable on account of the better conditions.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cadillac",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 1039,
+     "printed_page": null
+    },
+    {
+     "name": "Lucas",
+     "mi": 8.1,
+     "page": 5,
+     "leaf": 1039,
+     "printed_page": null
+    },
+    {
+     "name": "Avondale",
+     "mi": 24.4,
+     "page": 5,
+     "leaf": 1039,
+     "printed_page": null
+    },
+    {
+     "name": "Evart",
+     "mi": 33.1,
+     "page": 5,
+     "leaf": 1039,
+     "printed_page": null
+    },
+    {
+     "name": "Sears",
+     "mi": 36.7,
+     "page": 5,
+     "leaf": 1039,
+     "printed_page": null
+    },
+    {
+     "name": "Barryton",
+     "mi": 48.7,
+     "page": 5,
+     "leaf": 1039,
+     "printed_page": null
+    },
+    {
+     "name": "Remus",
+     "mi": 59.0,
+     "page": 5,
+     "leaf": 1039,
+     "printed_page": null
+    },
+    {
+     "name": "Lakeview",
+     "mi": 76.0,
+     "page": 6,
+     "leaf": 1040,
+     "printed_page": null
+    },
+    {
+     "name": "Lancaster",
+     "mi": 85.6,
+     "page": 6,
+     "leaf": 1040,
+     "printed_page": null
+    },
+    {
+     "name": "Greenville",
+     "mi": 94.9,
+     "page": 6,
+     "leaf": 1040,
+     "printed_page": null
+    },
+    {
+     "name": "Rockford",
+     "mi": 113.3,
+     "page": 6,
+     "leaf": 1040,
+     "printed_page": null
+    },
+    {
+     "name": "Grand Rapids",
+     "mi": 128.9,
+     "page": 6,
+     "leaf": 1040,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "782",
+   "origin": "Cadillac, Mich.",
+   "destination": "Grand Rapids, Mich.",
+   "total_mi": 107.4,
+   "reverse_route": "757",
+   "surface": "Via Reed City, Big Rapids and Rockford. Slightly shorter, but not as good as Route 781. Roads for a short distance out of Cadillac are fine gravel. Balance of the way to Big Rapids rather poor rough sand. Rest of the way fair to good gravel.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Cadillac",
+     "mi": 0.0,
+     "page": 7,
+     "leaf": 1041,
+     "printed_page": null
+    },
+    {
+     "name": "Tustin",
+     "mi": 14.1,
+     "page": 7,
+     "leaf": 1041,
+     "printed_page": null
+    },
+    {
+     "name": "Ashton",
+     "mi": 25.1,
+     "page": 7,
+     "leaf": 1041,
+     "printed_page": null
+    },
+    {
+     "name": "Reed City",
+     "mi": 31.9,
+     "page": 7,
+     "leaf": 1041,
+     "printed_page": null
+    },
+    {
+     "name": "Paris",
+     "mi": 39.3,
+     "page": 7,
+     "leaf": 1041,
+     "printed_page": null
+    },
+    {
+     "name": "Big Rapids",
+     "mi": 45.1,
+     "page": 7,
+     "leaf": 1041,
+     "printed_page": null
+    },
+    {
+     "name": "Stanwood",
+     "mi": 54.6,
+     "page": 8,
+     "leaf": 1042,
+     "printed_page": null
+    },
+    {
+     "name": "Morley",
+     "mi": 60.7,
+     "page": 8,
+     "leaf": 1042,
+     "printed_page": null
+    },
+    {
+     "name": "Howard City",
+     "mi": 68.1,
+     "page": 8,
+     "leaf": 1042,
+     "printed_page": null
+    },
+    {
+     "name": "Pierson",
+     "mi": 74.7,
+     "page": 8,
+     "leaf": 1042,
+     "printed_page": null
+    },
+    {
+     "name": "Sand Lake",
+     "mi": 77.3,
+     "page": 8,
+     "leaf": 1042,
+     "printed_page": null
+    },
+    {
+     "name": "Rockford",
+     "mi": 91.8,
+     "page": 8,
+     "leaf": 1042,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
