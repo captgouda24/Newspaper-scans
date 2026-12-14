@@ -1,0 +1,319 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv_1024_a92_1915_v_4_n0332",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv_1024_a92_1915_v_4",
+ "title": "Official Automobile Blue Book 1915, vol. 4",
+ "year": 1915,
+ "volume": "4",
+ "region": "Middle West: IL, IN, OH, WI, MI, KY (IA extension routes only)",
+ "leaves": [
+  332,
+  333,
+  334,
+  335,
+  336,
+  337
+ ],
+ "extra_leaves": [
+  338,
+  339,
+  340
+ ],
+ "none_found": false,
+ "notes": "Route 166 ends at Medora 59.5, where the book says to keep ahead picking up Route 164 for running directions to St. Louis, so the destination is not on the given pages (complete false). Route 168 header is on page 7 (extra page), so it was not transcribed.",
+ "routes": [
+  {
+   "route": "166",
+   "origin": "Jacksonville, Ill.",
+   "destination": "St. Louis, Mo.",
+   "total_mi": 109.7,
+   "reverse_route": "193",
+   "surface": "Via Whitehall and Alton. This is a section of the Burlington Way. Poles are painted white, orange and white. Road is good dirt, kept up by dragging.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Jacksonville",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 332,
+     "printed_page": null
+    },
+    {
+     "name": "Woodson",
+     "mi": 7.6,
+     "page": 1,
+     "leaf": 332,
+     "printed_page": null
+    },
+    {
+     "name": "Irland",
+     "mi": 9.3,
+     "page": 1,
+     "leaf": 332,
+     "printed_page": null
+    },
+    {
+     "name": "Murrayville",
+     "mi": 12.1,
+     "page": 1,
+     "leaf": 332,
+     "printed_page": null
+    },
+    {
+     "name": "Manchester",
+     "mi": 19.0,
+     "page": 1,
+     "leaf": 332,
+     "printed_page": null
+    },
+    {
+     "name": "Roodhouse",
+     "mi": 23.7,
+     "page": 1,
+     "leaf": 332,
+     "printed_page": null
+    },
+    {
+     "name": "White Hall",
+     "mi": 27.3,
+     "page": 1,
+     "leaf": 332,
+     "printed_page": null
+    },
+    {
+     "name": "Belltown",
+     "mi": 31.2,
+     "page": 1,
+     "leaf": 332,
+     "printed_page": null
+    },
+    {
+     "name": "Greenfield",
+     "mi": 45.0,
+     "page": 2,
+     "leaf": 333,
+     "printed_page": null
+    },
+    {
+     "name": "Rockbridge",
+     "mi": 50.1,
+     "page": 2,
+     "leaf": 333,
+     "printed_page": null
+    },
+    {
+     "name": "Medora",
+     "mi": 59.5,
+     "page": 2,
+     "leaf": 333,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "167",
+   "origin": "Springfield, Ill.",
+   "destination": "Hannibal, Mo.",
+   "total_mi": 106.5,
+   "reverse_route": "167R",
+   "surface": "Via Jacksonville. This is a section of the Pike's Peak Ocean-to-Ocean Highway. Poles are marked with red and white bands all the way. Good dirt road the entire distance, which makes this route very desirable as a trans-continental road, when used in connection with other east and west routes. This route matter furnished thru the courtesy of Frank G. Richards.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Springfield",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 333,
+     "printed_page": null
+    },
+    {
+     "name": "Berlin",
+     "mi": 15.1,
+     "page": 2,
+     "leaf": 333,
+     "printed_page": null
+    },
+    {
+     "name": "Jacksonville",
+     "mi": 32.6,
+     "page": 2,
+     "leaf": 333,
+     "printed_page": null
+    },
+    {
+     "name": "Chapin",
+     "mi": 42.7,
+     "page": 3,
+     "leaf": 334,
+     "printed_page": null
+    },
+    {
+     "name": "Bethel",
+     "mi": 44.4,
+     "page": 3,
+     "leaf": 334,
+     "printed_page": null
+    },
+    {
+     "name": "Valley City",
+     "mi": 60.7,
+     "page": 3,
+     "leaf": 334,
+     "printed_page": null
+    },
+    {
+     "name": "Griggsville",
+     "mi": 64.7,
+     "page": 3,
+     "leaf": 334,
+     "printed_page": null
+    },
+    {
+     "name": "Maysville",
+     "mi": 68.6,
+     "page": 3,
+     "leaf": 334,
+     "printed_page": null
+    },
+    {
+     "name": "New Salem",
+     "mi": 71.2,
+     "page": 3,
+     "leaf": 334,
+     "printed_page": null
+    },
+    {
+     "name": "Baylis",
+     "mi": 75.5,
+     "page": 4,
+     "leaf": 335,
+     "printed_page": null
+    },
+    {
+     "name": "Barry",
+     "mi": 84.8,
+     "page": 4,
+     "leaf": 335,
+     "printed_page": null
+    },
+    {
+     "name": "Kinderhook",
+     "mi": 92.1,
+     "page": 5,
+     "leaf": 336,
+     "printed_page": null
+    },
+    {
+     "name": "Hannibal",
+     "mi": 106.5,
+     "page": 5,
+     "leaf": 336,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "167R",
+   "origin": "Hannibal, Mo.",
+   "destination": "Springfield, Ill.",
+   "total_mi": 106.5,
+   "reverse_route": "167",
+   "surface": "Via Jacksonville. This is a section of the Pike's Peak Ocean-to-Ocean Highway. Poles are marked with red and white bands all the way. Good dirt road the entire distance, which makes this route very desirable as a trans-continental road, when used in connection with other east and west routes. This route matter furnished thru the courtesy of Frank G. Richards.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Hannibal",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 336,
+     "printed_page": null
+    },
+    {
+     "name": "Kinderhook",
+     "mi": 14.2,
+     "page": 5,
+     "leaf": 336,
+     "printed_page": null
+    },
+    {
+     "name": "Barry",
+     "mi": 21.6,
+     "page": 5,
+     "leaf": 336,
+     "printed_page": null
+    },
+    {
+     "name": "Baylis",
+     "mi": 30.9,
+     "page": 6,
+     "leaf": 337,
+     "printed_page": null
+    },
+    {
+     "name": "New Salem",
+     "mi": 35.2,
+     "page": 6,
+     "leaf": 337,
+     "printed_page": null
+    },
+    {
+     "name": "Maysville",
+     "mi": 37.9,
+     "page": 6,
+     "leaf": 337,
+     "printed_page": null
+    },
+    {
+     "name": "Griggsville",
+     "mi": 41.7,
+     "page": 6,
+     "leaf": 337,
+     "printed_page": null
+    },
+    {
+     "name": "Valley City",
+     "mi": 45.7,
+     "page": 6,
+     "leaf": 337,
+     "printed_page": null
+    },
+    {
+     "name": "Bethel",
+     "mi": 62.1,
+     "page": 6,
+     "leaf": 337,
+     "printed_page": null
+    },
+    {
+     "name": "Chapin",
+     "mi": 63.8,
+     "page": 6,
+     "leaf": 337,
+     "printed_page": null
+    },
+    {
+     "name": "Jacksonville",
+     "mi": 73.9,
+     "page": 6,
+     "leaf": 337,
+     "printed_page": null
+    },
+    {
+     "name": "Berlin",
+     "mi": 91.3,
+     "page": 6,
+     "leaf": 337,
+     "printed_page": null
+    },
+    {
+     "name": "Springfield",
+     "mi": 106.5,
+     "page": 6,
+     "leaf": 337,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
