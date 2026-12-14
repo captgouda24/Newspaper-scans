@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn87096040_18970917e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3675,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ndhi:batch_ndhi_argon_ver01:data:sn87096040:0019991795A:1897091701:0359"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6962,
+   "ocr_real_words": 0.939,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.941,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ndhi:batch_ndhi_argon_ver01:data:sn87096040:0019991795A:1897091701:0360"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6055,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ndhi:batch_ndhi_argon_ver01:data:sn87096040:0019991795A:1897091701:0361"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4090,
+   "ocr_real_words": 0.735,
+   "ocr_clean": 0.892,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.67,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ndhi:batch_ndhi_argon_ver01:data:sn87096040:0019991795A:1897091701:0362"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87096040_18970917_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.31,
+    0.205,
+    0.454,
+    0.317
+   ],
+   "ocr_hint": "40,000 000 bushels of wheat. .$ 85 000,000\n4 600 000 bushels of flax 4,600000\n9,000.000 bushels of barley,,. 3,000,000\n28,000,000 bushels of oats.... 7,600.000\n",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn87096040_18970917_e1_s02",
+    "box": [
+     0.811,
+     0.523,
+     0.997,
+     0.838
+    ],
+    "ocr_hint": "Latest Quotations From Grata and \u20229.E\n1,1 ve Stoclc Centers.\nChicago, Aug. 14. Wheat No. 2\nred. 85\u00a988c: No. S red, 82@85c No. 2\nspring, 84@84 l-2c No. 3 spring,",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
