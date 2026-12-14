@@ -1,0 +1,67 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2010270501_19210527e1_R",
+ "pages_checked": [
+  9
+ ],
+ "reports": [
+  {
+   "page_seq": 9,
+   "bbox": [
+    0.19,
+    0.28,
+    0.37,
+    0.8
+   ],
+   "distant": true,
+   "heading": "THE LIVESTOCK MARKET",
+   "market_place": "Omaha, Neb.",
+   "date_text": null,
+   "source_text": null,
+   "note": "Omaha stock yards wire report (cattle, hogs, sheep)",
+   "rows": [],
+   "place": {
+    "place": "Omaha",
+    "state": "NE",
+    "lat": 41.2586096,
+    "lon": -95.937792,
+    "miles": 362.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 9,
+   "bbox": [
+    0.19,
+    0.28,
+    0.47,
+    0.95
+   ],
+   "distant": true,
+   "heading": "OMAHA GRAIN MARKET",
+   "market_place": "Omaha, Neb.",
+   "date_text": null,
+   "source_text": null,
+   "note": "Starts at foot of left column (y 0.76-0.95) and continues at top of next column (x 0.37-0.47, y 0.28-0.50); bbox is the union",
+   "rows": [],
+   "place": {
+    "place": "Omaha",
+    "state": "NE",
+    "lat": 41.2586096,
+    "lon": -95.937792,
+    "miles": 362.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Both reports are Omaha wire reports, noted only. O'Bannon and Neuswanger 'Wanted to buy both your fat and stock hogs' ad has no prices; skipped."
+}
