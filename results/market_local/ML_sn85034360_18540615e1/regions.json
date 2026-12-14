@@ -1,0 +1,109 @@
+{
+ "issue": "ML_sn85034360_18540615e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7514,
+   "ocr_real_words": 0.828,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.792,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_exmoor_ver01:data:sn85034360:0039334796A:1854061501:1056"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8796,
+   "ocr_real_words": 0.834,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.8,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_exmoor_ver01:data:sn85034360:0039334796A:1854061501:1057"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8069,
+   "ocr_real_words": 0.812,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.783,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_exmoor_ver01:data:sn85034360:0039334796A:1854061501:1058"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8692,
+   "ocr_real_words": 0.783,
+   "ocr_clean": 0.926,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.741,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_exmoor_ver01:data:sn85034360:0039334796A:1854061501:1059"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85034360_18540615_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.669,
+    0.42,
+    0.84,
+    0.563
+   ],
+   "ocr_hint": "RICHMOND MARKETS\u2014June 12\nThe fol \"\\ving quotation* ore wholesale. For\n-mull ordn* higher pin e* will he charged :\nBacon ity cured Hud Smiildield hog round. 8.4 ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00621,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
