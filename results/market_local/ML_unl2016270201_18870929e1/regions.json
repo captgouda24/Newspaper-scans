@@ -1,0 +1,70 @@
+{
+ "issue": "ML_unl2016270201_18870929e1",
+ "pages": [
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4818,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.917,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2F2016270201%2F00000000015%2F1887092901%2F0235.jp2"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3296,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.08,
+   "ocr_q": 0.866,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2F2016270201%2F00000000015%2F1887092901%2F0237.jp2"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "unl",
+  "host": "nebnewspapers.unl.edu",
+  "title_id": "unl2016270201",
+  "source_title_id": "2016270201",
+  "source_title": "The Plattsmouth daily herald",
+  "town": "Plattsmouth",
+  "state": "Nebraska",
+  "source_issue": "ML_2016270201_18870929e1",
+  "source_shard": "s20261213-231542_00038",
+  "pages": [
+   4
+  ],
+  "page_urls": {
+   "4": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2F2016270201%2F00000000015%2F1887092901%2F0237.jp2/full/pct:75/0/default.jpg"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00159,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,120 @@
+{
+ "issue": "ML_gasn88054001_18711006e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6816,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4127,
+   "ocr_real_words": 0.844,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.838,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5585,
+   "ocr_real_words": 0.822,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.827,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5215,
+   "ocr_real_words": 0.7,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.696,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn88054001_18711006_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.015,
+    0.029,
+    0.139,
+    0.116
+   ],
+   "ocr_hint": "Cuthbert Prices Current.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn88054001",
+  "source_title_id": "sn88054001",
+  "source_title": "Cuthbert weekly appeal.",
+  "town": "Cuthbert",
+  "state": "Georgia",
+  "source_issue": "Pga_sn88054001e1_18711006",
+  "source_shard": "20261213-194546_00015",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gu_cuthweeklyappeal_ver01%2Fdata%2Fsn88054001%2F11005012%2F1871100601%2F0360.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn88054001",
+  "county": "Randolph",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn88054001/1871-10-06/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00173,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
