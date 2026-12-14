@@ -1,0 +1,113 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn83025799_18720508e1_R",
+ "pages_checked": [
+  2
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.7,
+    0.857,
+    0.835,
+    0.875
+   ],
+   "distant": false,
+   "heading": "GREENVILLE, May 8.",
+   "market_place": "Greenville, S. C.",
+   "date_text": "May 8",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": null,
+     "price_text": "20@20[¼]",
+     "per_text": "cents",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Greenville",
+    "state": "SC",
+    "lat": 34.850746,
+    "lon": -82.398964,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.7,
+    0.879,
+    0.835,
+    0.896
+   ],
+   "distant": true,
+   "heading": "NEW YORK, May 6.",
+   "market_place": "New York",
+   "date_text": "May 6",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 611.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.7,
+    0.9,
+    0.835,
+    0.916
+   ],
+   "distant": false,
+   "heading": "CHARLESTON, May 6.",
+   "market_place": "Charleston",
+   "date_text": "May 6",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "middling",
+     "price_text": "22½",
+     "per_text": "cents",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Charleston",
+    "state": "SC",
+    "lat": 32.7765656,
+    "lon": -79.9309216,
+    "miles": 201.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Each cotton item is a short telegraphic line; the Greenville price is partly faint (\"20@20¼ cen\"). The Charleston line also gives receipts 827 bales, sales 200 and stock 14,153, which are not prices and are left out. The New York item (cotton, gold 12½@14) is noted as distant."
+}
