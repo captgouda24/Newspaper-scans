@@ -1,0 +1,571 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1920_v_4_n0721",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1920_v_4",
+ "title": "Official Automobile Blue Book 1920, vol. 4",
+ "year": 1920,
+ "volume": "4",
+ "region": "IN, KY, MI, OH",
+ "leaves": [
+  721,
+  722,
+  723,
+  724,
+  725,
+  726
+ ],
+ "extra_leaves": [
+  727,
+  728,
+  729
+ ],
+ "none_found": false,
+ "notes": "Route 677 follows Route 674 to Hillsboro (53.7) and then resets to 0.0; later figures rebased by adding 53.7. Station names (Farmers Sta., Mt. Martins Sta.) omitted.",
+ "routes": [
+  {
+   "route": "671",
+   "origin": "Washington Court House",
+   "destination": "Columbus, Ohio",
+   "total_mi": 38.1,
+   "reverse_route": "622",
+   "surface": "Via Mt. Sterling and Harrisburg. Macadam, concrete and gravel all the way. A section of the Jackson highway. This route may be closed until early summer, 1920, between Washington Court House and Mt. Sterling. Inquire for detour at Washington Court House.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Washington Court House",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 721,
+     "printed_page": null
+    },
+    {
+     "name": "Madison Mills",
+     "mi": 9.5,
+     "page": 1,
+     "leaf": 721,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Sterling",
+     "mi": 15.4,
+     "page": 1,
+     "leaf": 721,
+     "printed_page": null
+    },
+    {
+     "name": "Era",
+     "mi": 17.4,
+     "page": 1,
+     "leaf": 721,
+     "printed_page": null
+    },
+    {
+     "name": "Harrisburg",
+     "mi": 23.4,
+     "page": 1,
+     "leaf": 721,
+     "printed_page": null
+    },
+    {
+     "name": "Pleasant Corners",
+     "mi": 26.9,
+     "page": 1,
+     "leaf": 721,
+     "printed_page": null
+    },
+    {
+     "name": "Grove City",
+     "mi": 30.0,
+     "page": 1,
+     "leaf": 721,
+     "printed_page": null
+    },
+    {
+     "name": "Briggsdale",
+     "mi": 33.2,
+     "page": 1,
+     "leaf": 721,
+     "printed_page": null
+    },
+    {
+     "name": "Columbus",
+     "mi": 38.1,
+     "page": 1,
+     "leaf": 721,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "673",
+   "origin": "Cincinnati",
+   "destination": "Chillicothe, Ohio",
+   "total_mi": 90.0,
+   "reverse_route": "651",
+   "surface": "Via Milford, Highland and Greenfield. All macadam, stone and gravel, excepting for city pavements. This is a very beautiful trip, especially the latter part from Greenfield to Chillicothe. It traverses a very rolling country, crossing one ridge after another. A better option to Route 674, over what is known as the \"College road.\"",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cincinnati",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 721,
+     "printed_page": null
+    },
+    {
+     "name": "Red Bank",
+     "mi": 8.2,
+     "page": 1,
+     "leaf": 721,
+     "printed_page": null
+    },
+    {
+     "name": "Plainville",
+     "mi": 10.8,
+     "page": 1,
+     "leaf": 721,
+     "printed_page": null
+    },
+    {
+     "name": "Terrace Park",
+     "mi": 14.5,
+     "page": 1,
+     "leaf": 721,
+     "printed_page": null
+    },
+    {
+     "name": "Milford",
+     "mi": 15.4,
+     "page": 1,
+     "leaf": 721,
+     "printed_page": null
+    },
+    {
+     "name": "Mulberry",
+     "mi": 18.5,
+     "page": 1,
+     "leaf": 721,
+     "printed_page": null
+    },
+    {
+     "name": "Goshen",
+     "mi": 24.0,
+     "page": 2,
+     "leaf": 722,
+     "printed_page": null
+    },
+    {
+     "name": "Blanchester",
+     "mi": 33.9,
+     "page": 2,
+     "leaf": 722,
+     "printed_page": null
+    },
+    {
+     "name": "Martinsville",
+     "mi": 43.4,
+     "page": 2,
+     "leaf": 722,
+     "printed_page": null
+    },
+    {
+     "name": "New Vienna",
+     "mi": 49.8,
+     "page": 2,
+     "leaf": 722,
+     "printed_page": null
+    },
+    {
+     "name": "Highland",
+     "mi": 55.1,
+     "page": 2,
+     "leaf": 722,
+     "printed_page": null
+    },
+    {
+     "name": "Leesburg",
+     "mi": 57.5,
+     "page": 2,
+     "leaf": 722,
+     "printed_page": null
+    },
+    {
+     "name": "East Monroe",
+     "mi": 62.3,
+     "page": 2,
+     "leaf": 722,
+     "printed_page": null
+    },
+    {
+     "name": "Greenfield",
+     "mi": 67.5,
+     "page": 2,
+     "leaf": 722,
+     "printed_page": null
+    },
+    {
+     "name": "Lyndon",
+     "mi": 71.5,
+     "page": 2,
+     "leaf": 722,
+     "printed_page": null
+    },
+    {
+     "name": "Lattisville",
+     "mi": 77.1,
+     "page": 2,
+     "leaf": 722,
+     "printed_page": null
+    },
+    {
+     "name": "Chillicothe",
+     "mi": 90.0,
+     "page": 2,
+     "leaf": 722,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "674",
+   "origin": "Cincinnati",
+   "destination": "Chillicothe, Ohio",
+   "total_mi": 91.6,
+   "reverse_route": "652",
+   "surface": "Via Hillsboro. Old state pike with alternating stretches of macadam and gravel. A pretty trip thru rolling country.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cincinnati",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 723,
+     "printed_page": null
+    },
+    {
+     "name": "Oakley",
+     "mi": 6.4,
+     "page": 3,
+     "leaf": 723,
+     "printed_page": null
+    },
+    {
+     "name": "Madisonville",
+     "mi": 8.3,
+     "page": 3,
+     "leaf": 723,
+     "printed_page": null
+    },
+    {
+     "name": "Milford",
+     "mi": 14.0,
+     "page": 3,
+     "leaf": 723,
+     "printed_page": null
+    },
+    {
+     "name": "Owensville",
+     "mi": 24.2,
+     "page": 3,
+     "leaf": 723,
+     "printed_page": null
+    },
+    {
+     "name": "Monterey",
+     "mi": 27.2,
+     "page": 3,
+     "leaf": 723,
+     "printed_page": null
+    },
+    {
+     "name": "Marathon",
+     "mi": 31.2,
+     "page": 3,
+     "leaf": 723,
+     "printed_page": null
+    },
+    {
+     "name": "Fayetteville",
+     "mi": 35.1,
+     "page": 3,
+     "leaf": 723,
+     "printed_page": null
+    },
+    {
+     "name": "Springtown",
+     "mi": 40.2,
+     "page": 3,
+     "leaf": 723,
+     "printed_page": null
+    },
+    {
+     "name": "Dodsonville",
+     "mi": 42.2,
+     "page": 3,
+     "leaf": 723,
+     "printed_page": null
+    },
+    {
+     "name": "Salem",
+     "mi": 44.8,
+     "page": 3,
+     "leaf": 723,
+     "printed_page": null
+    },
+    {
+     "name": "Hillsboro",
+     "mi": 53.7,
+     "page": 3,
+     "leaf": 723,
+     "printed_page": null
+    },
+    {
+     "name": "New Boston",
+     "mi": 59.2,
+     "page": 3,
+     "leaf": 723,
+     "printed_page": null
+    },
+    {
+     "name": "Rainsboro",
+     "mi": 64.0,
+     "page": 3,
+     "leaf": 723,
+     "printed_page": null
+    },
+    {
+     "name": "Bainbridge",
+     "mi": 72.4,
+     "page": 4,
+     "leaf": 724,
+     "printed_page": null
+    },
+    {
+     "name": "Bourneville",
+     "mi": 79.5,
+     "page": 4,
+     "leaf": 724,
+     "printed_page": null
+    },
+    {
+     "name": "Chillicothe",
+     "mi": 91.6,
+     "page": 4,
+     "leaf": 724,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "677",
+   "origin": "Cincinnati",
+   "destination": "Portsmouth, Ohio",
+   "total_mi": 117.7,
+   "reverse_route": "653",
+   "surface": "Via Hillsboro, Sinking Springs and Piketon. Old state pike to Hillsboro with alternating stretches of gravel and macadam, some of which is rather worn, then 8 miles macadam, 4 miles stone, 5 miles gravelly dirt to Sinking Springs, 1 mile macadam, 17 miles gravelly dirt, some clay (bad when wet)",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cincinnati",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 724,
+     "printed_page": null
+    },
+    {
+     "name": "Hillsboro",
+     "mi": 53.7,
+     "page": 4,
+     "printed_mi": 0.0,
+     "note": "reset",
+     "leaf": 724,
+     "printed_page": null
+    },
+    {
+     "name": "Marshall",
+     "mi": 61.5,
+     "page": 4,
+     "printed_mi": 7.8,
+     "note": "reset",
+     "leaf": 724,
+     "printed_page": null
+    },
+    {
+     "name": "Sinking Springs",
+     "mi": 70.9,
+     "page": 5,
+     "printed_mi": 17.2,
+     "note": "reset",
+     "leaf": 725,
+     "printed_page": null
+    },
+    {
+     "name": "Byington",
+     "mi": 76.4,
+     "page": 5,
+     "printed_mi": 22.7,
+     "note": "reset",
+     "leaf": 725,
+     "printed_page": null
+    },
+    {
+     "name": "Latham",
+     "mi": 79.7,
+     "page": 5,
+     "printed_mi": 26.0,
+     "note": "reset",
+     "leaf": 725,
+     "printed_page": null
+    },
+    {
+     "name": "Idaho",
+     "mi": 85.7,
+     "page": 5,
+     "printed_mi": 32.0,
+     "note": "reset",
+     "leaf": 725,
+     "printed_page": null
+    },
+    {
+     "name": "Jasper",
+     "mi": 91.8,
+     "page": 5,
+     "printed_mi": 38.1,
+     "note": "reset",
+     "leaf": 725,
+     "printed_page": null
+    },
+    {
+     "name": "Wakefield",
+     "mi": 101.1,
+     "page": 5,
+     "printed_mi": 47.4,
+     "note": "reset",
+     "leaf": 725,
+     "printed_page": null
+    },
+    {
+     "name": "Lucasville",
+     "mi": 107.5,
+     "page": 5,
+     "printed_mi": 53.8,
+     "note": "reset",
+     "leaf": 725,
+     "printed_page": null
+    },
+    {
+     "name": "Portsmouth",
+     "mi": 117.7,
+     "page": 5,
+     "printed_mi": 64.0,
+     "note": "reset",
+     "leaf": 725,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "678",
+   "origin": "Cincinnati, Ohio",
+   "destination": "Maysville, Ky.",
+   "total_mi": 72.6,
+   "reverse_route": "657",
+   "surface": "Via Batavia, Georgetown and Ripley, on the Ohio side. Stone road all the way. This is the best connection between these two points. Toll 50c across Ohio River at Maysville. Routes 679 and 680 offer less preferable options.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cincinnati",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 725,
+     "printed_page": null
+    },
+    {
+     "name": "Newtown",
+     "mi": 10.5,
+     "page": 5,
+     "leaf": 725,
+     "printed_page": null
+    },
+    {
+     "name": "Summerside",
+     "mi": 15.4,
+     "page": 5,
+     "leaf": 725,
+     "printed_page": null
+    },
+    {
+     "name": "Olive Branch",
+     "mi": 19.4,
+     "page": 6,
+     "leaf": 726,
+     "printed_page": null
+    },
+    {
+     "name": "Batavia",
+     "mi": 22.4,
+     "page": 6,
+     "leaf": 726,
+     "printed_page": null
+    },
+    {
+     "name": "Williamsburg",
+     "mi": 29.9,
+     "page": 6,
+     "leaf": 726,
+     "printed_page": null
+    },
+    {
+     "name": "New Harmony",
+     "mi": 34.2,
+     "page": 6,
+     "leaf": 726,
+     "printed_page": null
+    },
+    {
+     "name": "Locust Ridge",
+     "mi": 36.4,
+     "page": 6,
+     "leaf": 726,
+     "printed_page": null
+    },
+    {
+     "name": "Hamersville",
+     "mi": 42.7,
+     "page": 6,
+     "leaf": 726,
+     "printed_page": null
+    },
+    {
+     "name": "Georgetown",
+     "mi": 49.4,
+     "page": 6,
+     "leaf": 726,
+     "printed_page": null
+    },
+    {
+     "name": "Ripley",
+     "mi": 60.6,
+     "page": 6,
+     "leaf": 726,
+     "printed_page": null
+    },
+    {
+     "name": "Aberdeen",
+     "mi": 72.4,
+     "page": 6,
+     "leaf": 726,
+     "printed_page": null
+    },
+    {
+     "name": "Maysville",
+     "mi": 72.6,
+     "page": 6,
+     "leaf": 726,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
