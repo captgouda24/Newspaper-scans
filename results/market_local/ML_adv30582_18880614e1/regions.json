@@ -1,0 +1,97 @@
+{
+ "issue": "ML_adv30582_18880614e1",
+ "pages": [
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8753,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.005,
+   "ocr_q": 0.936,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://northloup.advantage-preservation.com/viewer/GetPdfFile?36249423"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 2371,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://northloup.advantage-preservation.com/viewer/GetPdfFile?36249425"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv30582_18880614_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.021,
+    0.05,
+    0.665,
+    0.262
+   ],
+   "ocr_hint": "North Loup Markets.\nButter 10 @ 12 visit to Edgar, Nebraska.\nEggs 10 \u2014The child of Mr. W. G. Roy,\nPotatoes 00 @ 00 which has been sick for several\nOnions 00 @ 0",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "northloup.advantage-preservation.com",
+  "title_id": "adv30582",
+  "source_title_id": "30582",
+  "source_title": "The Loyalist",
+  "town": "",
+  "state": "Nebraska",
+  "source_issue": "Padv_northloup_30582_188806_rest_18880614",
+  "source_shard": "20261213-225248_00279_7353b6be03",
+  "pages": [
+   4
+  ],
+  "page_urls": {
+   "4": "https://northloup.advantage-preservation.com/viewer/GetPdfFile?36249425"
+  },
+  "county": "Valley",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0018,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
