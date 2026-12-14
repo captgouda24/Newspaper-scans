@@ -1,0 +1,224 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1917_vol_5_n1123",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1917_vol_5",
+ "title": "Official Automobile Blue Book 1917, vol. 5",
+ "year": 1917,
+ "volume": "5",
+ "region": "IL, WI, MN, IA, MO with extensions (incl. NE, KS)",
+ "leaves": [
+  1123,
+  1124,
+  1125,
+  1126,
+  1127,
+  1128
+ ],
+ "extra_leaves": [
+  1129,
+  1130,
+  1131
+ ],
+ "none_found": false,
+ "notes": "Route 1061 header is on page 7, listed as an EXTRA page, so it is omitted. Route 1054 starts at Omaha and follows Route 1031 to Missouri Valley (27.3); its later figures are rebased by adding 27.3.",
+ "routes": [
+  {
+   "route": "1054",
+   "origin": "Omaha, Neb.",
+   "destination": "Sioux City, Ia.",
+   "total_mi": 110.6,
+   "reverse_route": "1021",
+   "surface": "Via Missouri Valley and Whiting. Dirt practically all of the way. Route 1055 offers an option of the Nebraska side of the river.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Omaha",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 1123,
+     "printed_page": null
+    },
+    {
+     "name": "Missouri Valley",
+     "mi": 27.3,
+     "page": 1,
+     "printed_mi": 0.0,
+     "note": "reset",
+     "leaf": 1123,
+     "printed_page": null
+    },
+    {
+     "name": "River Sioux",
+     "mi": 50.5,
+     "page": 1,
+     "printed_mi": 23.2,
+     "note": "reset",
+     "leaf": 1123,
+     "printed_page": null
+    },
+    {
+     "name": "Onawa",
+     "mi": 67.2,
+     "page": 1,
+     "printed_mi": 39.9,
+     "note": "reset",
+     "leaf": 1123,
+     "printed_page": null
+    },
+    {
+     "name": "Whiting",
+     "mi": 75.5,
+     "page": 1,
+     "printed_mi": 48.2,
+     "note": "reset",
+     "leaf": 1123,
+     "printed_page": null
+    },
+    {
+     "name": "Sloan",
+     "mi": 85.7,
+     "page": 1,
+     "printed_mi": 58.4,
+     "note": "reset",
+     "leaf": 1123,
+     "printed_page": null
+    },
+    {
+     "name": "Salix",
+     "mi": 93.6,
+     "page": 1,
+     "printed_mi": 66.3,
+     "note": "reset",
+     "leaf": 1123,
+     "printed_page": null
+    },
+    {
+     "name": "Sioux City",
+     "mi": 110.6,
+     "page": 2,
+     "printed_mi": 83.3,
+     "note": "reset",
+     "leaf": 1124,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "1055",
+   "origin": "Omaha, Neb.",
+   "destination": "Sioux City, Ia.",
+   "total_mi": 112.5,
+   "reverse_route": "1022",
+   "surface": "Via Blair, Oakland and Lyons on Nebraska side. Dirt practically all the way. This furnishes a good option to Route 1054.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Omaha",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 1124,
+     "printed_page": null
+    },
+    {
+     "name": "Florence",
+     "mi": 6.3,
+     "page": 2,
+     "leaf": 1124,
+     "printed_page": null
+    },
+    {
+     "name": "Calhoun",
+     "mi": 15.9,
+     "page": 2,
+     "leaf": 1124,
+     "printed_page": null
+    },
+    {
+     "name": "Blair",
+     "mi": 25.0,
+     "page": 2,
+     "leaf": 1124,
+     "printed_page": null
+    },
+    {
+     "name": "Herman",
+     "mi": 35.6,
+     "page": 2,
+     "leaf": 1124,
+     "printed_page": null
+    },
+    {
+     "name": "Tekamah",
+     "mi": 43.9,
+     "page": 3,
+     "leaf": 1125,
+     "printed_page": null
+    },
+    {
+     "name": "Craig",
+     "mi": 52.7,
+     "page": 3,
+     "leaf": 1125,
+     "printed_page": null
+    },
+    {
+     "name": "Oakland",
+     "mi": 61.0,
+     "page": 3,
+     "leaf": 1125,
+     "printed_page": null
+    },
+    {
+     "name": "Lyons",
+     "mi": 68.2,
+     "page": 3,
+     "leaf": 1125,
+     "printed_page": null
+    },
+    {
+     "name": "Walthill",
+     "mi": 84.0,
+     "page": 4,
+     "leaf": 1126,
+     "printed_page": null
+    },
+    {
+     "name": "Winnebago",
+     "mi": 90.3,
+     "page": 4,
+     "leaf": 1126,
+     "printed_page": null
+    },
+    {
+     "name": "Homer",
+     "mi": 95.7,
+     "page": 4,
+     "leaf": 1126,
+     "printed_page": null
+    },
+    {
+     "name": "Dakota City",
+     "mi": 106.6,
+     "page": 4,
+     "leaf": 1126,
+     "printed_page": null
+    },
+    {
+     "name": "South Sioux City, Neb.",
+     "mi": 110.5,
+     "page": 4,
+     "leaf": 1126,
+     "printed_page": null
+    },
+    {
+     "name": "Sioux City",
+     "mi": 112.5,
+     "page": 4,
+     "leaf": 1126,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

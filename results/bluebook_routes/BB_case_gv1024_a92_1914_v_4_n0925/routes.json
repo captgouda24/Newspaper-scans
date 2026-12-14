@@ -1,0 +1,636 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1914_v_4_n0925",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1914_v_4",
+ "title": "Official Automobile Blue Book 1914, vol. 4",
+ "year": 1914,
+ "volume": "4",
+ "region": "Middle West: IL, IN, WI, OH, MI, KY (IA extension routes only)",
+ "leaves": [
+  925,
+  926,
+  927,
+  928,
+  929,
+  930
+ ],
+ "extra_leaves": [
+  931,
+  932,
+  933
+ ],
+ "none_found": false,
+ "notes": "Note (a) under Route 716 included as route 716a (header has no total). Capac, Goodells, Brockway, Sarnia and West London are named with no figure of their own.",
+ "routes": [
+  {
+   "route": "716",
+   "origin": "Port Huron",
+   "destination": "Detroit, Mich.",
+   "total_mi": 63.7,
+   "reverse_route": "712",
+   "surface": "Via Marine City and Mt. Clemens. Part to Marine City follows shore of St. Clair River on fair gravel road, with short stretches of sand. Fair sand and dirt to Mt. Clemens, then macadam into Detroit.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Port Huron",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 925,
+     "printed_page": null
+    },
+    {
+     "name": "St. Clair",
+     "mi": 11.4,
+     "page": 1,
+     "leaf": 925,
+     "printed_page": null
+    },
+    {
+     "name": "Marine City",
+     "mi": 18.8,
+     "page": 1,
+     "leaf": 925,
+     "printed_page": null
+    },
+    {
+     "name": "Anchorville",
+     "mi": 29.1,
+     "page": 1,
+     "leaf": 925,
+     "printed_page": null
+    },
+    {
+     "name": "New Baltimore",
+     "mi": 33.3,
+     "page": 1,
+     "leaf": 925,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Clemens",
+     "mi": 43.9,
+     "page": 1,
+     "leaf": 925,
+     "printed_page": null
+    },
+    {
+     "name": "Roseville",
+     "mi": 52.0,
+     "page": 1,
+     "leaf": 925,
+     "printed_page": null
+    },
+    {
+     "name": "Detroit",
+     "mi": 63.7,
+     "page": 1,
+     "leaf": 925,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "716a",
+   "origin": "St. Clair",
+   "destination": "Mt. Clemens, Mich.",
+   "total_mi": null,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "St. Clair",
+     "mi": 0.0,
+     "page": 1,
+     "note": "start point",
+     "printed_mi": 11.4,
+     "leaf": 925,
+     "printed_page": null
+    },
+    {
+     "name": "Muttonville",
+     "mi": 13.2,
+     "page": 1,
+     "printed_mi": 24.6,
+     "note": "rebased",
+     "leaf": 925,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Clemens",
+     "mi": 28.5,
+     "page": 1,
+     "printed_mi": 39.9,
+     "note": "rebased",
+     "leaf": 925,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "717",
+   "origin": "Port Huron",
+   "destination": "Flint, Mich.",
+   "total_mi": 75.4,
+   "reverse_route": "736",
+   "surface": "Via Imlay City and Lapeer. Fair to good dirt or gravel.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Port Huron",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 926,
+     "printed_page": null
+    },
+    {
+     "name": "Capac",
+     "mi": null,
+     "page": 2,
+     "leaf": 926,
+     "printed_page": null
+    },
+    {
+     "name": "Imlay City",
+     "mi": 40.8,
+     "page": 2,
+     "leaf": 926,
+     "printed_page": null
+    },
+    {
+     "name": "Attica",
+     "mi": 43.4,
+     "page": 2,
+     "leaf": 926,
+     "printed_page": null
+    },
+    {
+     "name": "Lapeer",
+     "mi": 55.1,
+     "page": 2,
+     "leaf": 926,
+     "printed_page": null
+    },
+    {
+     "name": "Flint",
+     "mi": 75.4,
+     "page": 2,
+     "leaf": 926,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "718",
+   "origin": "Port Huron, Mich.",
+   "destination": "London, Ont.",
+   "total_mi": 63.0,
+   "reverse_route": "730",
+   "surface": "Via Warwick. Very direct, with gravel most of the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Port Huron",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 926,
+     "printed_page": null
+    },
+    {
+     "name": "Sarnia",
+     "mi": null,
+     "page": 2,
+     "leaf": 926,
+     "printed_page": null
+    },
+    {
+     "name": "Kertch",
+     "mi": 18.4,
+     "page": 2,
+     "leaf": 926,
+     "printed_page": null
+    },
+    {
+     "name": "Warwick",
+     "mi": 25.2,
+     "page": 3,
+     "leaf": 927,
+     "printed_page": null
+    },
+    {
+     "name": "Adelaide",
+     "mi": 36.9,
+     "page": 3,
+     "leaf": 927,
+     "printed_page": null
+    },
+    {
+     "name": "Lobo",
+     "mi": 51.8,
+     "page": 3,
+     "leaf": 927,
+     "printed_page": null
+    },
+    {
+     "name": "Hyde Park",
+     "mi": 57.0,
+     "page": 3,
+     "leaf": 927,
+     "printed_page": null
+    },
+    {
+     "name": "West London",
+     "mi": null,
+     "page": 3,
+     "leaf": 927,
+     "printed_page": null
+    },
+    {
+     "name": "London",
+     "mi": 63.0,
+     "page": 3,
+     "leaf": 927,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "719",
+   "origin": "Port Huron",
+   "destination": "Bay City, Mich.",
+   "total_mi": 104.1,
+   "reverse_route": "731",
+   "surface": "Via Yale and Vassar. Fair clay and sand road most of the way, which is liable to be bad in wet weather.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Port Huron",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 927,
+     "printed_page": null
+    },
+    {
+     "name": "Thornton",
+     "mi": 10.6,
+     "page": 3,
+     "leaf": 927,
+     "printed_page": null
+    },
+    {
+     "name": "Goodells",
+     "mi": null,
+     "page": 3,
+     "leaf": 927,
+     "printed_page": null
+    },
+    {
+     "name": "Brockway",
+     "mi": null,
+     "page": 3,
+     "leaf": 927,
+     "printed_page": null
+    },
+    {
+     "name": "Yale",
+     "mi": 30.4,
+     "page": 3,
+     "leaf": 927,
+     "printed_page": null
+    },
+    {
+     "name": "Melvin",
+     "mi": 37.6,
+     "page": 3,
+     "leaf": 927,
+     "printed_page": null
+    },
+    {
+     "name": "Valley Center",
+     "mi": 40.2,
+     "page": 3,
+     "leaf": 927,
+     "printed_page": null
+    },
+    {
+     "name": "Brown City",
+     "mi": 45.6,
+     "page": 3,
+     "leaf": 927,
+     "printed_page": null
+    },
+    {
+     "name": "Burnside",
+     "mi": 49.9,
+     "page": 4,
+     "leaf": 928,
+     "printed_page": null
+    },
+    {
+     "name": "Clifford",
+     "mi": 60.4,
+     "page": 4,
+     "leaf": 928,
+     "printed_page": null
+    },
+    {
+     "name": "Silverwood",
+     "mi": 63.9,
+     "page": 4,
+     "leaf": 928,
+     "printed_page": null
+    },
+    {
+     "name": "Mayville",
+     "mi": 69.4,
+     "page": 4,
+     "leaf": 928,
+     "printed_page": null
+    },
+    {
+     "name": "Juniata",
+     "mi": 74.9,
+     "page": 4,
+     "leaf": 928,
+     "printed_page": null
+    },
+    {
+     "name": "Vassar",
+     "mi": 81.2,
+     "page": 4,
+     "leaf": 928,
+     "printed_page": null
+    },
+    {
+     "name": "Richville",
+     "mi": 86.6,
+     "page": 4,
+     "leaf": 928,
+     "printed_page": null
+    },
+    {
+     "name": "Blumfield Corners",
+     "mi": 88.6,
+     "page": 4,
+     "leaf": 928,
+     "printed_page": null
+    },
+    {
+     "name": "Bay City",
+     "mi": 104.1,
+     "page": 4,
+     "leaf": 928,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "719A",
+   "origin": "Port Huron",
+   "destination": "Saginaw, Mich.",
+   "total_mi": 100.3,
+   "reverse_route": "731A",
+   "surface": "Via Yale and Vassar. For road description, see Route 719.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Port Huron",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 928,
+     "printed_page": null
+    },
+    {
+     "name": "Saginaw",
+     "mi": 100.3,
+     "page": 4,
+     "leaf": 928,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "722",
+   "origin": "Lansing",
+   "destination": "Saginaw, Mich.",
+   "total_mi": 82.5,
+   "reverse_route": "734",
+   "surface": "This route is given for tourists wishing to go to Bay City and Saginaw without going into Flint. It has good stone and gravel road for the most part, but the six miles due south of Saginaw was very rough natural road the summer of 1913.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Lansing",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 929,
+     "printed_page": null
+    },
+    {
+     "name": "Owosso",
+     "mi": 41.6,
+     "page": 5,
+     "leaf": 929,
+     "printed_page": null
+    },
+    {
+     "name": "New Haven",
+     "mi": 48.1,
+     "page": 5,
+     "leaf": 929,
+     "printed_page": null
+    },
+    {
+     "name": "Layton Corners",
+     "mi": 62.0,
+     "page": 5,
+     "leaf": 929,
+     "printed_page": null
+    },
+    {
+     "name": "Saginaw",
+     "mi": 82.5,
+     "page": 5,
+     "leaf": 929,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "723",
+   "origin": "Lansing, Mich.",
+   "destination": "Toledo, O.",
+   "total_mi": 107.7,
+   "reverse_route": "570",
+   "surface": "Via Jackson, Mich. Fair to good gravelly dirt roads, with one or two short stretches of sand.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Lansing",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 929,
+     "printed_page": null
+    },
+    {
+     "name": "Holt",
+     "mi": 7.2,
+     "page": 5,
+     "leaf": 929,
+     "printed_page": null
+    },
+    {
+     "name": "Mason",
+     "mi": 14.4,
+     "page": 5,
+     "leaf": 929,
+     "printed_page": null
+    },
+    {
+     "name": "Leslie",
+     "mi": 22.0,
+     "page": 5,
+     "leaf": 929,
+     "printed_page": null
+    },
+    {
+     "name": "Jackson",
+     "mi": 37.9,
+     "page": 6,
+     "leaf": 930,
+     "printed_page": null
+    },
+    {
+     "name": "Napoleon",
+     "mi": 48.2,
+     "page": 6,
+     "leaf": 930,
+     "printed_page": null
+    },
+    {
+     "name": "Brooklyn",
+     "mi": 52.1,
+     "page": 6,
+     "leaf": 930,
+     "printed_page": null
+    },
+    {
+     "name": "Springville",
+     "mi": 59.1,
+     "page": 6,
+     "leaf": 930,
+     "printed_page": null
+    },
+    {
+     "name": "Tipton",
+     "mi": 64.7,
+     "page": 6,
+     "leaf": 930,
+     "printed_page": null
+    },
+    {
+     "name": "Tecumseh",
+     "mi": 70.7,
+     "page": 6,
+     "leaf": 930,
+     "printed_page": null
+    },
+    {
+     "name": "Holloway",
+     "mi": 77.0,
+     "page": 6,
+     "leaf": 930,
+     "printed_page": null
+    },
+    {
+     "name": "Wellsville",
+     "mi": 81.6,
+     "page": 6,
+     "leaf": 930,
+     "printed_page": null
+    },
+    {
+     "name": "Blissfield",
+     "mi": 85.8,
+     "page": 6,
+     "leaf": 930,
+     "printed_page": null
+    },
+    {
+     "name": "Riga",
+     "mi": 88.5,
+     "page": 6,
+     "leaf": 930,
+     "printed_page": null
+    },
+    {
+     "name": "Ottawa Lake",
+     "mi": 93.8,
+     "page": 6,
+     "leaf": 930,
+     "printed_page": null
+    },
+    {
+     "name": "Sylvania",
+     "mi": 97.9,
+     "page": 6,
+     "leaf": 930,
+     "printed_page": null
+    },
+    {
+     "name": "Toledo",
+     "mi": 107.7,
+     "page": 6,
+     "leaf": 930,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "724",
+   "origin": "Lansing",
+   "destination": "Battle Creek, Mich.",
+   "total_mi": 47.2,
+   "reverse_route": "388A",
+   "surface": "Fair to good gravel or macadam, with a few stretches of sand.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Lansing",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 930,
+     "printed_page": null
+    },
+    {
+     "name": "Sevastapole",
+     "mi": 8.8,
+     "page": 7,
+     "leaf": 931,
+     "printed_page": null
+    },
+    {
+     "name": "Charlotte",
+     "mi": 17.6,
+     "page": 7,
+     "leaf": 931,
+     "printed_page": null
+    },
+    {
+     "name": "Bellevue",
+     "mi": 32.2,
+     "page": 7,
+     "leaf": 931,
+     "printed_page": null
+    },
+    {
+     "name": "Battle Creek",
+     "mi": 47.2,
+     "page": 7,
+     "leaf": 931,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
