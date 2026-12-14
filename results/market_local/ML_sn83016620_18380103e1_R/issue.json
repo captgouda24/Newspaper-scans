@@ -1,0 +1,18 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn83016620_18380103e1_R",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "notes": "NOT READ: no page images available. regions.json has no regions; all 6 pages are in pages_without_ocr because the loc.gov issue lookup failed (image fetch failed on Hugging Face and loc.gov too). The rule-4 overview fetch could not be run because Bash permission was denied in this session. Empty reports does NOT mean the issue has no market report; it needs to be read again once the page images can be fetched."
+}
