@@ -75,8 +75,10 @@ gazetteer of that state; title and language from data/portal/unt_titles.tsv (`un
   python3 -I scripts/portal/reading_stage.py unt-titles [--sample-dir D]       # data/portal/unt_titles.tsv from
                                                                                 data/portal/{tx,ok}/sample.tsv.gz
 
-Order of the portal index: layer (1 one issue per paper-year, 2 quarterly, 3 monthly, 4-5 weekly fill: the scrape's
-own claim order), then date. queue.py puts the whole portal source right after CA's Nebraska rows (merge_after,
+Order of the portal index: state (Nebraska, Iowa, others), then the Nebraska gap-fill issues (index column gapfill:
+scripts/portal/adv_gapfill.py's units for county-years without a local price, by priority, layer, date; owner
+2026-12-14), then layer (1 one issue per paper-year, 2 quarterly, 3 monthly, 4-5 weekly fill: the scrape's own claim
+order), then date. queue.py puts the whole portal source right after CA's Nebraska rows (merge_after,
 "after" in markets_portal.json). Needs: huggingface_hub, Pillow, pdftoppm (poppler) for Advantage pages.
 """
 import argparse, collections, csv, gzip, hashlib, io, json, os, re, shutil, subprocess, sys, tarfile, tempfile, time
@@ -124,6 +126,7 @@ UNT_TITLES = ROOT / "data" / "portal" / "unt_titles.tsv"
 # source, placed like the UNT one (after CA's focus states). Nebraska's and Iowa's Advantage issues are in
 # markets_portal (right after CA's Nebraska rows): Nebraska's portal rows first, then Iowa's (PORTAL_STATE_RANK)
 ADV_SOURCE = "markets_portal_adv"
+ADV_SAMPLE = ROOT / "data" / "portal" / "adv" / "sample.tsv.gz"      # adv_gapfill.py: column gapfill
 ADV_TITLES = ROOT / "data" / "portal" / "adv" / "titles_all.tsv"     # adv_inventory.py build: town, county, lat, lon
 PORTAL_STATES = ("Nebraska", "Iowa")       # the states of markets_portal, in this order (owner, 2026-12-13)
 PORTAL_STATE_RANK = {s: i for i, s in enumerate(PORTAL_STATES)}
@@ -143,7 +146,10 @@ STATE_ABBR = {"Alabama": "AL", "Alaska": "AK", "Arizona": "AZ", "Arkansas": "AR"
               "Tennessee": "TN", "Texas": "TX", "Utah": "UT", "Vermont": "VT", "Virginia": "VA", "Washington": "WA",
               "West Virginia": "WV", "Wisconsin": "WI", "Wyoming": "WY"}
 INDEX_COLS = ["date", "lccn", "edition", "n_pages", "batch", "reel", "dateed", "era", "screen", "month_rank", "layer",
-              "pages", "page_src", "site", "strong"]
+              "pages", "page_src", "site", "strong", "gapfill"]
+# gapfill: the priority (1 first) of a Nebraska gap-fill unit's issue (scripts/portal/adv_gapfill.py: a few
+# title-months for a county-year without a local price; sample.tsv.gz column gapfill), else empty. queue_rows puts these
+# issues first within their state, before every other layer (owner, 2026-12-14: gap-fill issues are read first)
 TITLE_COLS = ["lccn", "title", "state", "city", "county", "lat", "lon", "language", "first_issue", "last_issue",
               "issue_count", "site", "host", "source_title_id", "source_title"]
 COM = re.compile(r"\b(wheat|corn|oats|cotton|butter|eggs|hogs|cattle|potatoes|lard|flour|hay|chickens|hens|bacon|"
@@ -279,7 +285,8 @@ def convert(site, man, rec, shard, src_files):
               "source_shard": shard, "pages": kept,
               "page_urls": {str(p["page_seq"]): p.get("src_url", "") for p in man["pages"]}}
     if site == "adv":           # every state now (adv_scrape.py): the paper's county and CA name-match flag
-        portal.update(county=man.get("county") or "", in_ca=int(man.get("in_ca") or 0))
+        portal.update(county=man.get("county") or "", in_ca=int(man.get("in_ca") or 0),
+                      gapfill=gapfill_of(site, man["issue"], man.get("gapfill")))
     if site in UNT_SITES:       # the paper's LCCN (CA check), county (gazetteer) and UNT's item ark (credit line)
         portal.update(lccn=man.get("lccn") or "", county=man.get("county") or "", ark=man.get("ark") or "", item_url=man.get("item_url") or "",
                       in_ca=int(man.get("in_ca") or 0))
@@ -596,6 +603,32 @@ def paper_town(v, gz):
     return (c[0]["name"], c[0]) if c else ("", {})
 
 
+_GAP = {}
+
+
+def gapfill_units():
+    """{unit: gap-fill priority} of data/portal/adv/sample.tsv.gz (adv_gapfill.py); empty without the file (the
+    temporary code copy of scripts/portal/stage_new.sh: then only the manifest's own gapfill field counts)."""
+    if "u" not in _GAP:
+        _GAP["u"] = {}
+        if ADV_SAMPLE.exists():
+            with gzip.open(ADV_SAMPLE, "rt", encoding="utf-8") as fh:
+                for r in csv.DictReader(fh, delimiter="\t"):
+                    if (r.get("gapfill") or "").strip():
+                        _GAP["u"][r["unit"]] = r["gapfill"].strip()
+    return _GAP["u"]
+
+
+def gapfill_of(site, source_issue, own=""):
+    """The gap-fill priority ("1".."3") of an Advantage issue, or "": the scrape manifest's gapfill field (adv_scrape.py
+    since 2026-12-14), else the sample row of its unit (source issue "<unit>_<YYYYMMDD>")."""
+    if site != "adv":
+        return ""
+    if str(own or "").strip():
+        return str(own).strip()
+    return gapfill_units().get((source_issue or "").rsplit("_", 1)[0], "")
+
+
 def queue_rows(staged_lines):
     """Index rows (claim order) and titles from staged manifest lines [(batch, line)] and their regions records."""
     rows, titles = [], {}
@@ -610,7 +643,8 @@ def queue_rows(staged_lines):
                      "era": f"{tid}:{int(m['date'][:4]) // 10 * 10}", "screen": "0", "month_rank": "",
                      "layer": str(m.get("rank") or 9), "pages": ",".join(map(str, pages)),
                      "page_src": "|".join(x.get("src_url", "") for x in m["pages"]), "site": p["site"],
-                     "strong": "1" if st else "0"})
+                     "strong": "1" if st else "0",
+                     "gapfill": gapfill_of(p["site"], p.get("source_issue"), p.get("gapfill"))})
         t = titles.setdefault(tid, {"title": p["source_title"], "city": p["town"], "state": p["state"],
                                     "site": p["site"], "host": p["host"], "source_title": p["source_title"],
                                     "source_title_id": p["source_title_id"], "dates": [],
@@ -618,7 +652,8 @@ def queue_rows(staged_lines):
         t["dates"].append(m["date"])
         t["places"][(p["town"], p.get("county", ""), p["state"])] += 1
     srank = {tid: PORTAL_STATE_RANK.get(t["state"], len(PORTAL_STATES)) for tid, t in titles.items()}
-    rows.sort(key=lambda r: (srank[r["lccn"]], int(r["layer"]), r["date"], r["lccn"]))   # Nebraska, Iowa, others
+    # Nebraska, Iowa, others; within a state gap-fill issues first (priority, layer, date), then by layer and date
+    rows.sort(key=lambda r: (srank[r["lccn"]], int(r["gapfill"] or 9), int(r["layer"]), r["date"], r["lccn"]))
     return rows, titles
 
 

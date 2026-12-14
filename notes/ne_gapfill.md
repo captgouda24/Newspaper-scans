@@ -162,12 +162,51 @@ county-years of the 49 counties are on History Nebraska film and nowhere online.
 
 NebraskAccess lists no other local PDF site, and no new site with "personal research" terms turned up.
 
+## Follow-up, 2026-12-14 (later): browse metadata, read order, places
+
+**Browse metadata.** `adv_inventory.py browse --states NE` (one client, 3 s pace, project User-Agent, robots.txt
+read per host, adv_fetch's stop rules; reads queue-state `adv_fetch/pause.json` and slots before each host and every
+5 minutes, stops on a pause and waits while 5 other clients are open) read, per Nebraska host, the site's full title
+list (the advanced-search form's own state -> town -> title lists, and `GetDateByPublicationId` for a title the home
+page does not list) and the browse metadata (first browse page + year facets) of every window title known only from
+its home page. Run 00:22-02:47 UTC: stopped once by a pause another client signalled (00:47-01:17) and by the
+session's 2-hour limit at host 39 of 58.
+- Done: 38 hosts complete (northplatte included), 573 titles read: 522 home-page titles and **51 titles missing from
+  their home page** (45 in the window; North Platte 23 of them: Lincoln County Tribune 1885-90, Western Nebraskian
+  1874-84, Independent Era 1891-1904, North Platte Tribune, Republican, Daily Telegraph...); 4,669 title-year page
+  counts (2,369 in 1855-1922).
+- **Not done: 20 hosts** (oaklandne in part, omahajewishpress, otoecountyne, perkinscounty, plainviewne, polkcountyne,
+  ponca, saintpaulne, sargentleaderne, scotiapublic, scribner, seward, **sidneypl**, stanton, tekamah, thereader,
+  tildennewspapersne, verdigrepublic, wakefieldrepublicanne, weepingwaterne): 74 home-only window titles and their
+  full title lists. Resume with the same command and `--out` folder (it skips what is done), then `update`.
+- `adv_inventory.py update --runs DIR` merged the run into `titles_all.tsv` (522 rows replaced, 51 added; Nebraska:
+  592 `browse`, 219 `home` (mostly outside the window), 6 `list`), `title_years.tsv.gz` (20,421 title-years) and
+  `hosts.csv` (title counts). Places: 566 Nebraska titles now placed by their own page files (`gnis`), 200 by
+  NebraskAccess.
+- `adv_scrape.py sample`: Nebraska 42,360 units (was 30,712): the newly read titles get their monthly sample (group 0,
+  after the gap-fill tier); 960 Iowa and Kansas units from the 2026-12-14 newspaper-filter fix, which had not been
+  sampled yet. A title with only gap-fill rows now gets its regular rows too.
+- `adv_gapfill.py plan --merge --done done.json` (HF done lists, 22,235 units): title-years tried = those with a fetched
+  regular unit; the earlier picks rank first for their targets; a planned unit that is already a regular row is marked
+  (column `gapfill`), not added. **New gap-fill: 941 target county-years (499 / 364 / 78 by priority 1 / 2 / 3), 292
+  titles, 9,820 units (1,429 layer 1)**, was 905 / 257 / 9,376. 48 county-years are new (Lincoln 18: North Platte's
+  list-only titles; Brown 8, Dixon 5, Garfield 3...); 12 dropped (Box Butte 1891-1901, Dakota 1866: their title's
+  own page files place it elsewhere). None of the earlier 9,376 units had been fetched, so the 192 units no longer in
+  the plan were dropped from the sample.
+
+**Read order.** `reading_stage.py`: the portal index has a column `gapfill` (the unit's priority: the scrape
+manifest's new `gapfill` field, else the unit's row in `sample.tsv.gz`), and `queue_rows` sorts gap-fill issues first
+within their state, by priority, layer and date, ahead of every other Nebraska issue (layer 1 included). The queue
+reads the index in order, so they are read first once staged and `queue-files` is re-run.
+
+**Places kept.** `adv_inventory.py build` (and `update`) apply the NebraskAccess places (`adv_gapfill.fix_rows`) to
+Nebraska titles not placed by their own page files (place_src host, title, title_county, county, none), and mark the
+titles the list names as newspapers; `--nebraskaccess` names the list (default
+`output/analysis_panel/nebraska/nebraska_digitized_newspapers.csv`; without it, as before).
+
+Tests: `scripts/tests/test_ne_browse.py`.
+
 ## Not done (needs the owner, or a free adv_fetch slot)
 
 - Community History Archive: 120 county-years (Merrick 47) only there. Needs Advantage Archives' permission.
-- Browse metadata (facets and full title lists) for the Nebraska hosts, as one of the capped `adv_fetch` clients:
-  would find titles missing from home pages (North Platte's Lincoln County Tribune, Western Nebraskian, Independent
-  Era; Sidney's Plaindealer Telegraph, Peoples Poniard) and real year coverage.
-- The reading queue orders the portal index by layer and date only; gap-fill issues read in their layer (1-3), not
-  ahead of other Nebraska layer-1 issues.
-- `adv_inventory.py build` re-run would recompute places by host again: it should take the NebraskAccess places too.
+- The 20 Nebraska hosts the browse run did not reach (above), Sidney's missing titles among them.

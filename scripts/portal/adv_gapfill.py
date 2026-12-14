@@ -25,6 +25,12 @@ Unit ids are the sample's own (Padv_<host>_<pub_id>_<YYYYMM>), so the done lists
 rows join sample.tsv.gz as Nebraska group-0 rows, which adv_scrape.py sample keeps when it rebuilds the sample.
 
   python3 scripts/portal/adv_gapfill.py plan --county-year CSV [--targets OUT.csv] [--merge] [--fix-titles]
+                                             [--done done.json]
+
+Re-runs (2026-12-14, after adv_inventory.py browse read the Nebraska hosts' facets and full title lists): a title-year
+counts as tried only if it has a regular (not gap-fill) unit, fetched (--done: the HF done lists) or, without --done,
+in the sample; the titles of the earlier plan (--targets as it stands) rank first for their targets, so their picks
+stay; merge marks a planned unit that is already a regular sample row (gapfill set) instead of adding it again.
 
 Places: 692 of the 731 Nebraska titles of titles_all.tsv are placed by their host's name only (place_src "host"),
 wrong for libraries that hold other towns' papers (casscountyne holds stray issues from Valentine to Nebraska City).
@@ -110,7 +116,7 @@ def place_titles(titles, places, n_counties):
     out, c = [], collections.Counter()
     for t in titles:
         p = places.get((t["host"], tnorm(t["title"])))
-        if p:
+        if p and t.get("place_src") != "gnis":     # the paper's own page files name its town: kept
             t = dict(t, **{k: str(v) for k, v in p.items()}, place_src="nebraskaccess"); c["nebraskaccess"] += 1
         elif t.get("place_src") == "host" and n_counties.get(t["host"], 1) > 1:
             c["dropped: host spans counties"] += 1; continue
@@ -185,8 +191,11 @@ def targets_from(rows):
     return out
 
 
-def plan(titles, county, targets, sampled, max_titles=MAX_TITLES):
-    """(units, picks): sample rows to add and one record per (target, chosen title)."""
+def plan(titles, county, targets, sampled, max_titles=MAX_TITLES, prior=None):
+    """(units, picks): sample rows to add and one record per (target, chosen title). prior: {(county, year): {(host,
+    pub_id)}} of an earlier plan (gapfill_targets.csv); those titles rank first, so a re-run keeps its picks and only
+    adds picks where it finds new titles (no unit of an earlier plan is dropped or doubled)."""
+    prior = prior or {}
     cand = collections.defaultdict(list)
     for t in titles:
         for y in range(max(t["y0"], Y0), min(t["y1"], Y1) + 1):
@@ -196,7 +205,9 @@ def plan(titles, county, targets, sampled, max_titles=MAX_TITLES):
             cand[(c, y)].append(t)
     units, picks = [], []
     for (c, y), ts in sorted(cand.items(), key=lambda kv: (targets[kv[0]], kv[0][1], kv[0][0])):
-        ts = sorted(ts, key=lambda t: (-t["ppy"], t["host"], t["pub_id"]))[:max_titles]
+        pr = prior.get((c, y), set())
+        ts = sorted(ts, key=lambda t: ((t["host"], t["pub_id"]) not in pr, -t["ppy"], t["host"], t["pub_id"]))
+        ts = ts[:max_titles]
         for t in ts:
             thin = t["ppy"] < THIN_PAGES or t["y0"] == t["y1"]
             months = THIN_MONTHS if thin else MONTHS
@@ -216,42 +227,77 @@ def plan(titles, county, targets, sampled, max_titles=MAX_TITLES):
 
 
 def merge(sample_path, units):
-    """Add the units to the sample (gap-fill rows first, in plan order); existing unit ids are kept as they are.
-    Returns the number of rows added."""
+    """Add the units to the sample (gap-fill rows first, in plan order); a unit id already in the sample (a regular
+    row of a title whose facets were read since) keeps its row and gets the gapfill priority, unless it has one.
+    Returns the number of rows added or marked."""
     cols = sample_cols()
     with gzip.open(sample_path, "rt", encoding="utf-8") as f:
         old = list(csv.DictReader(f, delimiter="\t"))
+    pr = {u["unit"]: u["gapfill"] for u in units if str(u.get("gapfill") or "").strip()}
+    marked = 0
+    for r in old:
+        if r["unit"] in pr and not str(r.get("gapfill") or "").strip():
+            r["gapfill"] = pr[r["unit"]]; marked += 1
     have = {r["unit"] for r in old}
     new = [u for u in units if u["unit"] not in have]
     with gzip.open(sample_path, "wt", encoding="utf-8") as f:
         w = csv.DictWriter(f, cols, delimiter="\t", lineterminator="\n", extrasaction="ignore")
         w.writeheader(); w.writerows(new); w.writerows(old)
-    return len(new)
+    return len(new) + marked
 
 
-def fix_titles(path, places):
-    """Write the NebraskAccess place into titles_all.tsv for Nebraska titles placed only by their host's name, so the
-    reading stage places their issues in the paper's town (reading_stage.py reads town, county, lat, lon from it), and
-    recompute the newspaper flag with adv_places.is_newspaper (as adv_inventory.py build does; its filter took North
-    Platte, Plattsmouth and "... Index" papers for plat books and indexes until 2026-12-14); a title the NebraskAccess
-    list names is a newspaper. Returns the number of rows changed."""
+OWN_PLACE = ("gnis", "nebraskaccess")      # place_src values fix_rows keeps: the paper's own page files / the list
+
+
+def fix_rows(rows, places):
+    """In place: Nebraska titles_all rows not placed by their own page files (place_src host, title, title_county,
+    county or none) take the NebraskAccess place where the list names the title on that library's site
+    (place_src "nebraskaccess"), so the reading stage places their issues in the paper's town (reading_stage.py reads
+    town, county, lat, lon from titles_all.tsv); the newspaper flag is recomputed with adv_places.is_newspaper (its
+    filter took North Platte, Plattsmouth and "... Index" papers for plat books and indexes until 2026-12-14), and a
+    title the NebraskAccess list names is a newspaper. Used by fix_titles and by adv_inventory.py build / update.
+    Returns the number of rows changed."""
     import adv_places as AP
-    with open(path, encoding="utf-8") as f:
-        rd = csv.DictReader(f, delimiter="\t")
-        cols, rows = rd.fieldnames, list(rd)
     n = 0
     for t in rows:
-        old = dict(t)
+        old = {k: str(v) for k, v in t.items()}
         p = places.get((t["host"], tnorm(t["title"]))) if t.get("st") == "NE" else None
-        if p and t.get("place_src") == "host" and (t.get("town"), t.get("county")) != (p["town"], p["county"]):
+        if p and t.get("place_src") not in OWN_PLACE and (t.get("town"), t.get("county")) != (p["town"], p["county"]):
             t.update(town=p["town"], county=p["county"], lat=f"{p['lat']:.7f}", lon=f"{p['lon']:.7f}",
                      place_src="nebraskaccess")
         t["newspaper"] = "1" if p or AP.is_newspaper(t["title"]) else "0"
-        n += t != old
+        n += {k: str(v) for k, v in t.items()} != old
+    return n
+
+
+def fix_titles(path, places):
+    """fix_rows on titles_all.tsv (rewritten in place). Returns the number of rows changed."""
+    with open(path, encoding="utf-8") as f:
+        rd = csv.DictReader(f, delimiter="\t")
+        cols, rows = rd.fieldnames, list(rd)
+    n = fix_rows(rows, places)
     with open(path, "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, cols, delimiter="\t", lineterminator="\n")
         w.writeheader(); w.writerows(rows)
     return n
+
+
+def tried(rows, done=None):
+    """{(host, pub_id, year)} of the title-years already tried month by month: with the done lists (done: {unit: what},
+    HF portal/adv/done), those with a fetched regular (not gap-fill) unit; without them, every regular sample row (the
+    2026-12-14 rule: then the sample's Nebraska rows were all but done). Gap-fill rows never count, so a re-run plans
+    the same picks again (merge keeps them once)."""
+    return {(r["host"], r["pub_id"], int(r["year"])) for r in rows
+            if not str(r.get("gapfill") or "").strip() and (done is None or r["unit"] in done)}
+
+
+def read_done(p):
+    """{unit: what} from a JSON file of adv_scrape.hf_done()'s dict, or a TSV of done-list lines (unit \t what)."""
+    txt = Path(p).read_text()
+    if txt.lstrip().startswith("{"):
+        import json
+        return json.loads(txt)
+    return dict((l.split("\t") + [""])[:2] for l in txt.splitlines() if l.strip())
 
 
 def read_tsv(p):
@@ -271,9 +317,12 @@ def main():
     ap.add_argument("--nebraskaccess", default=str(ROOT / "output/analysis_panel/nebraska/nebraska_digitized_newspapers.csv"),
                     help="places of titles the NebraskAccess list names (most titles_all places are the host's)")
     ap.add_argument("--max-titles", type=int, default=MAX_TITLES)
+    ap.add_argument("--done", help="done lists (JSON {unit: what} of adv_scrape.hf_done(), or unit<TAB>what lines): "
+                                   "title-years tried = those with a fetched regular unit (default: every regular row)")
     ap.add_argument("--merge", action="store_true", help="add the units to --sample")
     ap.add_argument("--fix-titles", action="store_true",
-                    help="write the NebraskAccess places of host-placed Nebraska titles into --titles")
+                    help="write the NebraskAccess places of Nebraska titles not placed by their own page files "
+                         "into --titles (adv_inventory.py build / update do the same)")
     a = ap.parse_args()
     with open(a.hosts) as f:
         hosts = list(csv.DictReader(f))
@@ -288,9 +337,14 @@ def main():
     titles = eligible_titles(titles, hosts, excluded_cities())
     with open(a.county_year) as f:
         targets = targets_from(csv.DictReader(f))
-    sampled = {(r["host"], r["pub_id"], int(r["year"])) for r in read_tsv(a.sample)}
+    sampled = tried(read_tsv(a.sample), read_done(a.done) if a.done else None)
+    prior = {}
+    if Path(a.targets).exists():
+        with open(a.targets) as f:
+            for r in csv.DictReader(f):
+                prior.setdefault((r["county"], int(r["year"])), set()).add((r["host"], r["pub_id"]))
     county = county_of(titles)
-    units, picks = plan(titles, county, targets, sampled, a.max_titles)
+    units, picks = plan(titles, county, targets, sampled, a.max_titles, prior)
     cy = {(p["county"], p["year"]) for p in picks}
     pr = collections.Counter(targets[k] for k in cy)
     print(f"eligible titles {len(titles)}; target county-years {len(targets)} "

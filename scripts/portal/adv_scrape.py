@@ -195,7 +195,8 @@ def sample(titles_path=None, years_path=None, out=None):
     for r in old:           # Nebraska's first sample: unit ids already in the done lists; town as it was
         t = tinfo.get((r["host"], r["pub_id"]), {})
         r.update(state="Nebraska", st="NE", county=r.get("county") or t.get("county", ""), in_ca=r.get("in_ca") or "0")
-        keep.add((r["host"], r["pub_id"]))
+        if not str(r.get("gapfill") or "").strip():     # a title with only gap-fill rows still gets its sample
+            keep.add((r["host"], r["pub_id"]))
     yp = collections.defaultdict(dict)
     with gzip.open(years_path, "rt", encoding="utf-8") as f:
         for r in csv.DictReader(f, delimiter="\t"):
@@ -377,7 +378,7 @@ def fetch_issue(u, date, pages, prelocate, usual=()):
             "manifest": {"issue": issue, "unit": u["unit"], "rank": int(u["layer"]), "host": u["host"],
                          "pub_id": u["pub_id"], "title": u["title"], "town": u["town"],
                          "state": u.get("state") or "Nebraska", "county": u.get("county", ""),
-                         "in_ca": int(u.get("in_ca") or 0),
+                         "in_ca": int(u.get("in_ca") or 0), "gapfill": str(u.get("gapfill") or "").strip(),
                          "date": f"{date[:4]}-{date[4:6]}-{date[6:]}", "n_pages": len(pages), "gap": int(u["gap"]),
                          "source": f"https://{u['host']}", "note": "" if regs else "no candidate region",
                          "pages_skipped": sorted(skipped), "pages": files}}
