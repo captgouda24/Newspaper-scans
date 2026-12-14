@@ -1,0 +1,526 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_automobilebluebo1912unse_n0669",
+ "type": "bluebook_routes",
+ "archive_id": "automobilebluebo1912unse",
+ "title": "Official Automobile Blue Book 1912, vol. 4",
+ "year": 1912,
+ "volume": "4",
+ "region": "Central States: IL, IN, KY, MI, OH, WI",
+ "leaves": [
+  669,
+  670,
+  671,
+  672,
+  673,
+  674,
+  675
+ ],
+ "extra_leaves": [
+  676,
+  677,
+  678
+ ],
+ "none_found": false,
+ "notes": "Route 585's heading on page 1 is only a running page-header repeating a prior route's number (no new origin/destination line), so it was treated as continuation text belonging to the previous task and skipped. Route 586 and 588 both hand off their final running directions to other routes (559 and 560 respectively) before reaching their stated destinations, so they are marked incomplete. Routes 586 and 588 contain odometer-reset points matching the 'follow Route X ... reset' pattern; later figures are rebased with printed_mi/note. Route 595A's header appears only on an EXTRA page (page 10) and was excluded per instructions.",
+ "routes": [
+  {
+   "route": "586",
+   "origin": "Cleveland, O.",
+   "destination": "Fort Wayne, Ind.",
+   "total_mi": 215.4,
+   "reverse_route": "476",
+   "surface": "Via Norwalk, Bowling Green and Napoleon. On good gravel or macadam practically all the way with a few stretches of dirt after leaving the Toledo route.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Cleveland",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 670,
+     "printed_page": null
+    },
+    {
+     "name": "Woodville",
+     "mi": 101.7,
+     "page": 2,
+     "leaf": 670,
+     "printed_page": null
+    },
+    {
+     "name": "Napoleon",
+     "mi": 150.5,
+     "printed_mi": 48.8,
+     "note": "reset",
+     "page": 2,
+     "leaf": 670,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "588",
+   "origin": "Cleveland",
+   "destination": "Lima, O.",
+   "total_mi": 160.9,
+   "reverse_route": "603",
+   "surface": "Via Norwalk, Fostoria and Findlay. Macadam or gravel all the way.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Cleveland",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 670,
+     "printed_page": null
+    },
+    {
+     "name": "Clyde",
+     "mi": 79.2,
+     "page": 2,
+     "leaf": 670,
+     "printed_page": null
+    },
+    {
+     "name": "Green Springs",
+     "mi": 85.5,
+     "printed_mi": 6.3,
+     "note": "reset",
+     "page": 2,
+     "leaf": 670,
+     "printed_page": null
+    },
+    {
+     "name": "Tiffin",
+     "mi": 98.1,
+     "printed_mi": 18.9,
+     "note": "reset",
+     "page": 3,
+     "leaf": 671,
+     "printed_page": null
+    },
+    {
+     "name": "Bascom",
+     "mi": null,
+     "page": 3,
+     "leaf": 671,
+     "printed_page": null
+    },
+    {
+     "name": "Fostoria",
+     "mi": 112.1,
+     "printed_mi": 32.9,
+     "note": "reset",
+     "page": 3,
+     "leaf": 671,
+     "printed_page": null
+    },
+    {
+     "name": "Arcadia",
+     "mi": 118.3,
+     "printed_mi": 39.1,
+     "note": "reset",
+     "page": 3,
+     "leaf": 671,
+     "printed_page": null
+    },
+    {
+     "name": "Findlay",
+     "mi": 127.1,
+     "printed_mi": 47.9,
+     "note": "reset",
+     "page": 3,
+     "leaf": 671,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "590",
+   "origin": "Cleveland",
+   "destination": "Columbus, O.",
+   "total_mi": 171.5,
+   "reverse_route": "621",
+   "surface": "Via Bellevue, Bucyrus and Marion. Over level country on gravel or macadam practically all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cleveland",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 671,
+     "printed_page": null
+    },
+    {
+     "name": "Bellevue",
+     "mi": 72.0,
+     "page": 3,
+     "leaf": 671,
+     "printed_page": null
+    },
+    {
+     "name": "Bloomville",
+     "mi": 90.9,
+     "page": 4,
+     "leaf": 672,
+     "printed_page": null
+    },
+    {
+     "name": "Lykens",
+     "mi": 96.8,
+     "page": 4,
+     "leaf": 672,
+     "printed_page": null
+    },
+    {
+     "name": "Brokensward",
+     "mi": 101.1,
+     "page": 4,
+     "leaf": 672,
+     "printed_page": null
+    },
+    {
+     "name": "Bucyrus",
+     "mi": 108.6,
+     "page": 4,
+     "leaf": 672,
+     "printed_page": null
+    },
+    {
+     "name": "Marion",
+     "mi": 126.6,
+     "page": 4,
+     "leaf": 672,
+     "printed_page": null
+    },
+    {
+     "name": "Norton",
+     "mi": 127.8,
+     "page": 4,
+     "leaf": 672,
+     "printed_page": null
+    },
+    {
+     "name": "Waldo",
+     "mi": 129.6,
+     "page": 4,
+     "leaf": 672,
+     "printed_page": null
+    },
+    {
+     "name": "Delaware",
+     "mi": 147.2,
+     "page": 4,
+     "leaf": 672,
+     "printed_page": null
+    },
+    {
+     "name": "Lewis Center",
+     "mi": 154.8,
+     "page": 5,
+     "leaf": 673,
+     "printed_page": null
+    },
+    {
+     "name": "Worthington",
+     "mi": 161.8,
+     "page": 5,
+     "leaf": 673,
+     "printed_page": null
+    },
+    {
+     "name": "Columbus",
+     "mi": 171.5,
+     "page": 5,
+     "leaf": 673,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "591",
+   "origin": "Cleveland",
+   "destination": "Columbus, O.",
+   "total_mi": 157.7,
+   "reverse_route": "622",
+   "surface": "Via Oberlin, Ashland and Mansfield. Although shorter than the preceding route there is considerable dirt between Oberlin and Mansfield, which is its chief objection, particularly in wet weather.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cleveland",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 673,
+     "printed_page": null
+    },
+    {
+     "name": "Oberlin",
+     "mi": 35.1,
+     "page": 5,
+     "leaf": 673,
+     "printed_page": null
+    },
+    {
+     "name": "Wellington",
+     "mi": 43.2,
+     "page": 5,
+     "leaf": 673,
+     "printed_page": null
+    },
+    {
+     "name": "Huntington",
+     "mi": 47.8,
+     "page": 5,
+     "leaf": 673,
+     "printed_page": null
+    },
+    {
+     "name": "Sullivan",
+     "mi": 52.7,
+     "page": 5,
+     "leaf": 673,
+     "printed_page": null
+    },
+    {
+     "name": "Polk",
+     "mi": 58.4,
+     "page": 5,
+     "leaf": 673,
+     "printed_page": null
+    },
+    {
+     "name": "Mankin",
+     "mi": 63.2,
+     "page": 5,
+     "leaf": 673,
+     "printed_page": null
+    },
+    {
+     "name": "Ashland",
+     "mi": 67.7,
+     "page": 6,
+     "leaf": 674,
+     "printed_page": null
+    },
+    {
+     "name": "Mansfield",
+     "mi": 81.2,
+     "page": 6,
+     "leaf": 674,
+     "printed_page": null
+    },
+    {
+     "name": "Ontario",
+     "mi": null,
+     "page": 6,
+     "leaf": 674,
+     "printed_page": null
+    },
+    {
+     "name": "Galion",
+     "mi": 96.1,
+     "page": 6,
+     "leaf": 674,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Gilead",
+     "mi": 109.4,
+     "page": 6,
+     "leaf": 674,
+     "printed_page": null
+    },
+    {
+     "name": "Cardington",
+     "mi": 114.9,
+     "page": 6,
+     "leaf": 674,
+     "printed_page": null
+    },
+    {
+     "name": "Westfield",
+     "mi": 122.0,
+     "page": 6,
+     "leaf": 674,
+     "printed_page": null
+    },
+    {
+     "name": "Delaware",
+     "mi": 133.5,
+     "page": 6,
+     "leaf": 674,
+     "printed_page": null
+    },
+    {
+     "name": "Lewis Center",
+     "mi": 141.1,
+     "page": 6,
+     "leaf": 674,
+     "printed_page": null
+    },
+    {
+     "name": "Worthington",
+     "mi": 148.1,
+     "page": 6,
+     "leaf": 674,
+     "printed_page": null
+    },
+    {
+     "name": "Columbus",
+     "mi": 157.7,
+     "page": 6,
+     "leaf": 674,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "592",
+   "origin": "Marion",
+   "destination": "Springfield, O.",
+   "total_mi": 63.0,
+   "reverse_route": "642",
+   "surface": "Via Marysville on good gravel or stone all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Marion",
+     "mi": 0.0,
+     "page": 7,
+     "leaf": 675,
+     "printed_page": null
+    },
+    {
+     "name": "Prospect",
+     "mi": 10.6,
+     "page": 7,
+     "leaf": 675,
+     "printed_page": null
+    },
+    {
+     "name": "Pharisburg",
+     "mi": 20.7,
+     "page": 7,
+     "leaf": 675,
+     "printed_page": null
+    },
+    {
+     "name": "Marysville",
+     "mi": 29.0,
+     "page": 7,
+     "leaf": 675,
+     "printed_page": null
+    },
+    {
+     "name": "Milford Center",
+     "mi": 34.3,
+     "page": 7,
+     "leaf": 675,
+     "printed_page": null
+    },
+    {
+     "name": "Mechanicsburg",
+     "mi": 45.1,
+     "page": 7,
+     "leaf": 675,
+     "printed_page": null
+    },
+    {
+     "name": "New Moorefield",
+     "mi": 55.3,
+     "page": 7,
+     "leaf": 675,
+     "printed_page": null
+    },
+    {
+     "name": "Springfield",
+     "mi": 63.0,
+     "page": 7,
+     "leaf": 675,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "595",
+   "origin": "Cleveland",
+   "destination": "Canton, O.",
+   "total_mi": 57.8,
+   "reverse_route": "661",
+   "surface": "Via Brecksville and Akron. Over slightly rolling country on brick first 15 miles then over gravelly dirt with some macadam rest of the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cleveland",
+     "mi": 0.0,
+     "page": 7,
+     "leaf": 675,
+     "printed_page": null
+    },
+    {
+     "name": "Independence",
+     "mi": 10.1,
+     "page": 10,
+     "leaf": 678,
+     "printed_page": null
+    },
+    {
+     "name": "Brecksville",
+     "mi": 14.7,
+     "page": 10,
+     "leaf": 678,
+     "printed_page": null
+    },
+    {
+     "name": "Ghent",
+     "mi": 26.0,
+     "page": 10,
+     "leaf": 678,
+     "printed_page": null
+    },
+    {
+     "name": "Akron",
+     "mi": 34.7,
+     "page": 10,
+     "leaf": 678,
+     "printed_page": null
+    },
+    {
+     "name": "Springville",
+     "mi": 40.0,
+     "page": 10,
+     "leaf": 678,
+     "printed_page": null
+    },
+    {
+     "name": "Uniontown",
+     "mi": 45.3,
+     "page": 10,
+     "leaf": 678,
+     "printed_page": null
+    },
+    {
+     "name": "Greentown",
+     "mi": 48.7,
+     "page": 10,
+     "leaf": 678,
+     "printed_page": null
+    },
+    {
+     "name": "New Berlin",
+     "mi": 52.3,
+     "page": 10,
+     "leaf": 678,
+     "printed_page": null
+    },
+    {
+     "name": "Canton",
+     "mi": 57.8,
+     "page": 10,
+     "leaf": 678,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

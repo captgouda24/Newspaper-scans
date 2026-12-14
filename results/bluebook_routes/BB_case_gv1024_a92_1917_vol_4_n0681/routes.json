@@ -1,0 +1,451 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1917_vol_4_n0681",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1917_vol_4",
+ "title": "Official Automobile Blue Book 1917, vol. 4",
+ "year": 1917,
+ "volume": "4",
+ "region": "OH, MI, IN, KY with extensions into NY, PA, TN, IL",
+ "leaves": [
+  681,
+  682,
+  683,
+  684,
+  685
+ ],
+ "extra_leaves": [
+  686,
+  687,
+  688
+ ],
+ "none_found": false,
+ "notes": "Route 583: Brownsville's mileage figure was cut off by page tear/trim; left as illegible. Route 588: several total-column mileages (Wooster, Seville, Medina, Brunswick, Keene) were cut off at the page edge and were reconstructed from the running intermediate figures. Note (a) to Route 591 (Cambridge to Newcomerstown) and Routes 592/593 have their headers only on the EXTRA pages (6-8) and were excluded per task rules.",
+ "routes": [
+  {
+   "route": "583",
+   "origin": "Zanesville",
+   "destination": "Columbus, O.",
+   "total_mi": 62.9,
+   "reverse_route": "615",
+   "surface": "Via Newark. Macadam or gravel with increasing stretches of brick and concrete. An option to Newark may be had by using Note (a) to Hanover and then picking up Route 556 to Columbus. The National Road between Jacksontown and Columbus will be closed in places; this is the best route for 1917.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Zanesville",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 681,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Sterling",
+     "mi": 8.1,
+     "page": 1,
+     "leaf": 681,
+     "printed_page": null
+    },
+    {
+     "name": "Hopewell",
+     "mi": 9.1,
+     "page": 1,
+     "leaf": 681,
+     "printed_page": null
+    },
+    {
+     "name": "Gratiot",
+     "mi": 11.6,
+     "page": 1,
+     "leaf": 681,
+     "printed_page": null
+    },
+    {
+     "name": "Brownsville",
+     "mi": null,
+     "page": 1,
+     "note": "illegible",
+     "leaf": 681,
+     "printed_page": null
+    },
+    {
+     "name": "Linnville",
+     "mi": 18.6,
+     "page": 1,
+     "leaf": 681,
+     "printed_page": null
+    },
+    {
+     "name": "Jacksontown",
+     "mi": 22.5,
+     "page": 1,
+     "leaf": 681,
+     "printed_page": null
+    },
+    {
+     "name": "Newark",
+     "mi": 29.4,
+     "page": 1,
+     "leaf": 681,
+     "printed_page": null
+    },
+    {
+     "name": "Granville",
+     "mi": 36.2,
+     "page": 1,
+     "leaf": 681,
+     "printed_page": null
+    },
+    {
+     "name": "Pataskala",
+     "mi": null,
+     "page": 1,
+     "leaf": 681,
+     "printed_page": null
+    },
+    {
+     "name": "Columbus",
+     "mi": 62.9,
+     "page": 1,
+     "leaf": 681,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "583a",
+   "origin": "Zanesville",
+   "destination": "Hanover, O.",
+   "total_mi": 18.5,
+   "reverse_route": "612",
+   "surface": "Macadam and gravel all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Zanesville",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 681,
+     "printed_page": null
+    },
+    {
+     "name": "Irville",
+     "mi": 11.2,
+     "page": 1,
+     "leaf": 681,
+     "printed_page": null
+    },
+    {
+     "name": "Nashport",
+     "mi": 12.1,
+     "page": 1,
+     "leaf": 681,
+     "printed_page": null
+    },
+    {
+     "name": "Hanover",
+     "mi": 18.5,
+     "page": 1,
+     "leaf": 681,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "585",
+   "origin": "Newark",
+   "destination": "Mansfield, O.",
+   "total_mi": 53.7,
+   "reverse_route": "526",
+   "surface": "Via Mt. Vernon. Dirt all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Newark",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 682,
+     "printed_page": null
+    },
+    {
+     "name": "St. Louisville",
+     "mi": 8.5,
+     "page": 2,
+     "leaf": 682,
+     "printed_page": null
+    },
+    {
+     "name": "Utica",
+     "mi": 13.3,
+     "page": 2,
+     "leaf": 682,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Vernon",
+     "mi": 24.9,
+     "page": 2,
+     "leaf": 682,
+     "printed_page": null
+    },
+    {
+     "name": "Fredericktown",
+     "mi": 32.4,
+     "page": 2,
+     "leaf": 682,
+     "printed_page": null
+    },
+    {
+     "name": "Lexington",
+     "mi": 46.7,
+     "page": 2,
+     "leaf": 682,
+     "printed_page": null
+    },
+    {
+     "name": "Mansfield",
+     "mi": 53.7,
+     "page": 2,
+     "leaf": 682,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "588",
+   "origin": "Zanesville",
+   "destination": "Cleveland, O.",
+   "total_mi": 123.8,
+   "reverse_route": "524",
+   "surface": "Via Coshocton, Wooster and Medina. Dirt with stretches of gravel and macadam to Medina, balance pavement. A better wet weather option is Route 612 from Dresden to Canton then 541 to Cleveland. This is a section of the Jackson Highway from Wooster.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Zanesville",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 683,
+     "printed_page": null
+    },
+    {
+     "name": "Dresden",
+     "mi": 16.3,
+     "page": 3,
+     "leaf": 683,
+     "printed_page": null
+    },
+    {
+     "name": "Coshocton",
+     "mi": 31.5,
+     "page": 3,
+     "leaf": 683,
+     "printed_page": null
+    },
+    {
+     "name": "Keene",
+     "mi": 37.4,
+     "page": 3,
+     "note": "rebuilt",
+     "leaf": 683,
+     "printed_page": null
+    },
+    {
+     "name": "Bloomfield",
+     "mi": 45.6,
+     "page": 3,
+     "leaf": 683,
+     "printed_page": null
+    },
+    {
+     "name": "Millersburg",
+     "mi": 53.8,
+     "page": 3,
+     "leaf": 683,
+     "printed_page": null
+    },
+    {
+     "name": "Holmesville",
+     "mi": 59.3,
+     "page": 3,
+     "leaf": 683,
+     "printed_page": null
+    },
+    {
+     "name": "Moorland",
+     "mi": 65.4,
+     "page": 4,
+     "leaf": 684,
+     "printed_page": null
+    },
+    {
+     "name": "Wooster",
+     "mi": 71.6,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 684,
+     "printed_page": null
+    },
+    {
+     "name": "Madisonburg",
+     "mi": 75.7,
+     "page": 4,
+     "leaf": 684,
+     "printed_page": null
+    },
+    {
+     "name": "North Jackson",
+     "mi": 82.7,
+     "page": 4,
+     "leaf": 684,
+     "printed_page": null
+    },
+    {
+     "name": "Creston",
+     "mi": 84.4,
+     "page": 4,
+     "leaf": 684,
+     "printed_page": null
+    },
+    {
+     "name": "Seville",
+     "mi": 102.2,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 684,
+     "printed_page": null
+    },
+    {
+     "name": "Medina",
+     "mi": 110.9,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 684,
+     "printed_page": null
+    },
+    {
+     "name": "Brunswick",
+     "mi": 117.9,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 684,
+     "printed_page": null
+    },
+    {
+     "name": "Brooklyn",
+     "mi": 120.0,
+     "page": 4,
+     "leaf": 684,
+     "printed_page": null
+    },
+    {
+     "name": "Cleveland",
+     "mi": 123.8,
+     "page": 4,
+     "leaf": 684,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "591",
+   "origin": "Zanesville, O.",
+   "destination": "Wheeling, W. Va.",
+   "total_mi": 72.4,
+   "reverse_route": "578",
+   "surface": "Via National Road. All pike road, constantly being improved. See Note (a) for connection between Cambridge and Newcomerstown.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Zanesville",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 684,
+     "printed_page": null
+    },
+    {
+     "name": "Norwich",
+     "mi": 11.9,
+     "page": 4,
+     "leaf": 684,
+     "printed_page": null
+    },
+    {
+     "name": "New Concord",
+     "mi": 16.1,
+     "page": 4,
+     "leaf": 684,
+     "printed_page": null
+    },
+    {
+     "name": "Cambridge",
+     "mi": 23.4,
+     "page": 5,
+     "leaf": 685,
+     "printed_page": null
+    },
+    {
+     "name": "Washington",
+     "mi": 31.8,
+     "page": 5,
+     "leaf": 685,
+     "printed_page": null
+    },
+    {
+     "name": "Elizabethtown",
+     "mi": 37.8,
+     "page": 5,
+     "leaf": 685,
+     "printed_page": null
+    },
+    {
+     "name": "Fairview",
+     "mi": 43.4,
+     "page": 5,
+     "leaf": 685,
+     "printed_page": null
+    },
+    {
+     "name": "Hendrysburg",
+     "mi": 46.8,
+     "page": 5,
+     "leaf": 685,
+     "printed_page": null
+    },
+    {
+     "name": "Morristown",
+     "mi": 52.5,
+     "page": 6,
+     "leaf": 686,
+     "printed_page": null
+    },
+    {
+     "name": "Lloydsville",
+     "mi": 56.3,
+     "page": 6,
+     "leaf": 686,
+     "printed_page": null
+    },
+    {
+     "name": "St. Clairsville",
+     "mi": 61.5,
+     "page": 6,
+     "leaf": 686,
+     "printed_page": null
+    },
+    {
+     "name": "Bridgeport",
+     "mi": 71.2,
+     "page": 6,
+     "leaf": 686,
+     "printed_page": null
+    },
+    {
+     "name": "Wheeling",
+     "mi": 72.4,
+     "page": 6,
+     "leaf": 686,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

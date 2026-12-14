@@ -1,0 +1,216 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_automobilebluebo1912unse_n0616",
+ "type": "bluebook_routes",
+ "archive_id": "automobilebluebo1912unse",
+ "title": "Official Automobile Blue Book 1912, vol. 4",
+ "year": 1912,
+ "volume": "4",
+ "region": "Central States: IL, IN, KY, MI, OH, WI",
+ "leaves": [
+  616,
+  617,
+  618,
+  619,
+  620
+ ],
+ "extra_leaves": [
+  621,
+  622,
+  623
+ ],
+ "none_found": false,
+ "notes": "Route 554's running directions appear on core page 3, but its full header (with origin/destination/mileage) was not printed on any of the given core pages, so it is omitted per instructions. Route 557 continues past page 8 (the last EXTRA page provided) and does not reach its destination, South Bend, within the given pages, so it is marked incomplete.",
+ "routes": [
+  {
+   "route": "555",
+   "origin": "Fremont",
+   "destination": "Bucyrus, O.",
+   "total_mi": 45.5,
+   "reverse_route": "621A",
+   "surface": "This is a short connection through Tiffin. Mostly all good macadam road.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Fremont",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 619,
+     "printed_page": null
+    },
+    {
+     "name": "Newton",
+     "mi": 8.6,
+     "page": 5,
+     "leaf": 620,
+     "printed_page": null
+    },
+    {
+     "name": "Fort Seneca",
+     "mi": 11.4,
+     "page": 5,
+     "leaf": 620,
+     "printed_page": null
+    },
+    {
+     "name": "Tiffin",
+     "mi": 18.5,
+     "page": 5,
+     "leaf": 620,
+     "printed_page": null
+    },
+    {
+     "name": "Melmore",
+     "mi": 25.8,
+     "page": 5,
+     "leaf": 620,
+     "printed_page": null
+    },
+    {
+     "name": "Bucyrus",
+     "mi": 45.5,
+     "page": 5,
+     "leaf": 620,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "557",
+   "origin": "Toledo, O.",
+   "destination": "South Bend, Ind.",
+   "total_mi": 164.0,
+   "reverse_route": "410",
+   "surface": "Via Bryan, Ligonier and Goshen. Macadam or gravel practically all the way. For Descriptive Outline, see Route 410.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Toledo",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 620,
+     "printed_page": null
+    },
+    {
+     "name": "Crissey",
+     "mi": 12.9,
+     "page": 6,
+     "leaf": 621,
+     "printed_page": null
+    },
+    {
+     "name": "Swanton",
+     "mi": 23.0,
+     "page": 6,
+     "leaf": 621,
+     "printed_page": null
+    },
+    {
+     "name": "Delta",
+     "mi": 29.3,
+     "page": 6,
+     "leaf": 621,
+     "printed_page": null
+    },
+    {
+     "name": "Wauseon",
+     "mi": 37.9,
+     "page": 6,
+     "leaf": 621,
+     "printed_page": null
+    },
+    {
+     "name": "Archbold",
+     "mi": 48.4,
+     "page": 6,
+     "leaf": 621,
+     "printed_page": null
+    },
+    {
+     "name": "Stryker",
+     "mi": 54.9,
+     "page": 6,
+     "leaf": 621,
+     "printed_page": null
+    },
+    {
+     "name": "Bryan",
+     "mi": 63.3,
+     "page": 6,
+     "leaf": 621,
+     "printed_page": null
+    },
+    {
+     "name": "Edgerton",
+     "mi": 75.1,
+     "page": 7,
+     "leaf": 622,
+     "printed_page": null
+    },
+    {
+     "name": "Butler",
+     "mi": 82.0,
+     "page": 7,
+     "leaf": 622,
+     "printed_page": null
+    },
+    {
+     "name": "Waterloo",
+     "mi": 89.7,
+     "page": 7,
+     "leaf": 622,
+     "printed_page": null
+    },
+    {
+     "name": "Kendallville",
+     "mi": 103.8,
+     "page": 7,
+     "leaf": 622,
+     "printed_page": null
+    },
+    {
+     "name": "Wawaka",
+     "mi": 116.0,
+     "page": 7,
+     "leaf": 622,
+     "printed_page": null
+    },
+    {
+     "name": "Ligonier",
+     "mi": 122.4,
+     "page": 8,
+     "leaf": 623,
+     "printed_page": null
+    },
+    {
+     "name": "Benton",
+     "mi": 133.2,
+     "page": 8,
+     "leaf": 623,
+     "printed_page": null
+    },
+    {
+     "name": "Goshen",
+     "mi": 140.2,
+     "page": 8,
+     "leaf": 623,
+     "printed_page": null
+    },
+    {
+     "name": "Osceola",
+     "mi": 154.0,
+     "page": 8,
+     "leaf": 623,
+     "printed_page": null
+    },
+    {
+     "name": "Mishawaka",
+     "mi": 159.8,
+     "page": 8,
+     "leaf": 623,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

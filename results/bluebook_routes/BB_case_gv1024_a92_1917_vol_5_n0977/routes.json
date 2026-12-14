@@ -1,0 +1,463 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1917_vol_5_n0977",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1917_vol_5",
+ "title": "Official Automobile Blue Book 1917, vol. 5",
+ "year": 1917,
+ "volume": "5",
+ "region": "IL, WI, MN, IA, MO with extensions (incl. NE, KS)",
+ "leaves": [
+  977,
+  978,
+  979,
+  980,
+  981,
+  982
+ ],
+ "extra_leaves": [
+  983,
+  984,
+  985
+ ],
+ "none_found": false,
+ "notes": "Route 913's surface line is cropped at the page gutter ('Fi...gravel all the way'), read as 'Fine gravel all the way.' On Route 915, directions explicitly reset the odometer to 0.0 at Canton (reached via Route 918, 23.4 m.), so later mileages are the printed local figures plus 23.4 (printed_mi given, note 'reset'). On Route 918 the total column for Canton is cut off; its total (23.4) was rebuilt by summing the intermediate increments from the previous full total, consistent with the cross-reference on Route 915.",
+ "routes": [
+  {
+   "route": "913",
+   "origin": "Brookings, S.D.",
+   "destination": "Mankato, Minn.",
+   "total_mi": 163.7,
+   "reverse_route": "862",
+   "surface": "Via Lake Benton, Tracy, Lamberton, Springfield, Sleepy Eye and New Ulm. Fine gravel all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Brookings",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 977,
+     "printed_page": null
+    },
+    {
+     "name": "Lake Benton",
+     "mi": 31.8,
+     "page": 1,
+     "leaf": 977,
+     "printed_page": null
+    },
+    {
+     "name": "Tyler",
+     "mi": 40.0,
+     "page": 1,
+     "leaf": 977,
+     "printed_page": null
+    },
+    {
+     "name": "Balaton",
+     "mi": 55.1,
+     "page": 1,
+     "leaf": 977,
+     "printed_page": null
+    },
+    {
+     "name": "Tracy",
+     "mi": 69.5,
+     "page": 2,
+     "leaf": 978,
+     "printed_page": null
+    },
+    {
+     "name": "Walnut Grove",
+     "mi": 77.6,
+     "page": 2,
+     "leaf": 978,
+     "printed_page": null
+    },
+    {
+     "name": "Revere",
+     "mi": 83.0,
+     "page": 2,
+     "leaf": 978,
+     "printed_page": null
+    },
+    {
+     "name": "Lamberton",
+     "mi": 88.5,
+     "page": 2,
+     "leaf": 978,
+     "printed_page": null
+    },
+    {
+     "name": "Springfield",
+     "mi": 103.8,
+     "page": 2,
+     "leaf": 978,
+     "printed_page": null
+    },
+    {
+     "name": "Cobden",
+     "mi": 113.1,
+     "page": 2,
+     "leaf": 978,
+     "printed_page": null
+    },
+    {
+     "name": "Sleepy Eye",
+     "mi": 120.2,
+     "page": 2,
+     "leaf": 978,
+     "printed_page": null
+    },
+    {
+     "name": "New Ulm",
+     "mi": 134.9,
+     "page": 3,
+     "leaf": 979,
+     "printed_page": null
+    },
+    {
+     "name": "Mankato",
+     "mi": 163.7,
+     "page": 3,
+     "leaf": 979,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "915",
+   "origin": "Sioux Falls, S.D.",
+   "destination": "Spencer, Ia.",
+   "total_mi": 108.1,
+   "reverse_route": "936",
+   "surface": "Via Canton, Rock Valley and Sheldon. Good dirt road all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Sioux Falls",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 979,
+     "printed_page": null
+    },
+    {
+     "name": "Canton",
+     "mi": 23.4,
+     "page": 3,
+     "note": "reset",
+     "leaf": 979,
+     "printed_page": null
+    },
+    {
+     "name": "Rock Valley",
+     "mi": 45.5,
+     "printed_mi": 22.1,
+     "page": 4,
+     "note": "reset",
+     "leaf": 980,
+     "printed_page": null
+    },
+    {
+     "name": "Hartley",
+     "mi": 88.6,
+     "printed_mi": 65.2,
+     "page": 4,
+     "note": "reset",
+     "leaf": 980,
+     "printed_page": null
+    },
+    {
+     "name": "Everly",
+     "mi": 97.0,
+     "printed_mi": 73.6,
+     "page": 4,
+     "note": "reset",
+     "leaf": 980,
+     "printed_page": null
+    },
+    {
+     "name": "Spencer",
+     "mi": 108.1,
+     "printed_mi": 84.7,
+     "page": 4,
+     "note": "reset",
+     "leaf": 980,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "916",
+   "origin": "Spencer",
+   "destination": "Mason City, Ia.",
+   "total_mi": 106.9,
+   "reverse_route": "934",
+   "surface": "Via Emmetsburg, Algona, Britt and Clear Lake. Good dirt or gravel road all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Spencer",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 980,
+     "printed_page": null
+    },
+    {
+     "name": "Dickens",
+     "mi": 6.6,
+     "page": 4,
+     "leaf": 980,
+     "printed_page": null
+    },
+    {
+     "name": "Ruthven",
+     "mi": 13.3,
+     "page": 4,
+     "leaf": 980,
+     "printed_page": null
+    },
+    {
+     "name": "Emmetsburg",
+     "mi": 25.3,
+     "page": 5,
+     "leaf": 981,
+     "printed_page": null
+    },
+    {
+     "name": "Cylinder",
+     "mi": 33.3,
+     "page": 5,
+     "leaf": 981,
+     "printed_page": null
+    },
+    {
+     "name": "Whittemore",
+     "mi": 40.8,
+     "page": 5,
+     "leaf": 981,
+     "printed_page": null
+    },
+    {
+     "name": "Algona",
+     "mi": 50.4,
+     "page": 5,
+     "leaf": 981,
+     "printed_page": null
+    },
+    {
+     "name": "Sexton",
+     "mi": 58.6,
+     "page": 5,
+     "leaf": 981,
+     "printed_page": null
+    },
+    {
+     "name": "Wesley",
+     "mi": 63.7,
+     "page": 5,
+     "leaf": 981,
+     "printed_page": null
+    },
+    {
+     "name": "Britt",
+     "mi": 74.1,
+     "page": 5,
+     "leaf": 981,
+     "printed_page": null
+    },
+    {
+     "name": "Duncan",
+     "mi": 79.0,
+     "page": 5,
+     "leaf": 981,
+     "printed_page": null
+    },
+    {
+     "name": "Garner",
+     "mi": 84.5,
+     "page": 5,
+     "leaf": 981,
+     "printed_page": null
+    },
+    {
+     "name": "Ventura",
+     "mi": 92.1,
+     "page": 6,
+     "leaf": 982,
+     "printed_page": null
+    },
+    {
+     "name": "Clear Lake",
+     "mi": 97.4,
+     "page": 6,
+     "leaf": 982,
+     "printed_page": null
+    },
+    {
+     "name": "Mason City",
+     "mi": 106.9,
+     "page": 6,
+     "leaf": 982,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "918",
+   "origin": "Sioux Falls, S.D.",
+   "destination": "Sioux City, Ia.",
+   "total_mi": 95.1,
+   "reverse_route": "1011",
+   "surface": "Via Canton and Hawarden. Good dirt most of the way, crossing state line between Iowa and South Dakota several times. Route 919 offers an option via Worthing and Beresford.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Sioux Falls",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 982,
+     "printed_page": null
+    },
+    {
+     "name": "Harrisburg",
+     "mi": 9.5,
+     "page": 6,
+     "leaf": 982,
+     "printed_page": null
+    },
+    {
+     "name": "Canton",
+     "mi": 23.4,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 982,
+     "printed_page": null
+    },
+    {
+     "name": "Beloit",
+     "mi": 25.5,
+     "page": 7,
+     "leaf": 983,
+     "printed_page": null
+    },
+    {
+     "name": "Fairview",
+     "mi": 32.8,
+     "page": 7,
+     "leaf": 983,
+     "printed_page": null
+    },
+    {
+     "name": "Hudson",
+     "mi": 40.7,
+     "page": 7,
+     "leaf": 983,
+     "printed_page": null
+    },
+    {
+     "name": "Hawarden",
+     "mi": 51.9,
+     "page": 7,
+     "leaf": 983,
+     "printed_page": null
+    },
+    {
+     "name": "Chatsworth",
+     "mi": 58.4,
+     "page": 7,
+     "leaf": 983,
+     "printed_page": null
+    },
+    {
+     "name": "Akron",
+     "mi": 65.5,
+     "page": 7,
+     "leaf": 983,
+     "printed_page": null
+    },
+    {
+     "name": "Westfield",
+     "mi": 70.9,
+     "page": 7,
+     "leaf": 983,
+     "printed_page": null
+    },
+    {
+     "name": "Sioux City",
+     "mi": 95.1,
+     "page": 8,
+     "leaf": 984,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "919",
+   "origin": "Sioux Falls, S.D.",
+   "destination": "Sioux City, Ia.",
+   "total_mi": 86.4,
+   "reverse_route": "1012",
+   "surface": "Via Beresford and Elk Point. Good dirt practically all the way, which will be bad in wet weather. This is an option to Route 918. It is approximately 10 miles shorter and will probably be the best road in dry weather.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Sioux Falls",
+     "mi": 0.0,
+     "page": 8,
+     "leaf": 984,
+     "printed_page": null
+    },
+    {
+     "name": "Worthing",
+     "mi": 16.7,
+     "page": 8,
+     "leaf": 984,
+     "printed_page": null
+    },
+    {
+     "name": "Beresford",
+     "mi": 34.1,
+     "page": 8,
+     "leaf": 984,
+     "printed_page": null
+    },
+    {
+     "name": "Spink",
+     "mi": 52.2,
+     "page": 8,
+     "leaf": 984,
+     "printed_page": null
+    },
+    {
+     "name": "Elk Point",
+     "mi": 66.2,
+     "page": 8,
+     "leaf": 984,
+     "printed_page": null
+    },
+    {
+     "name": "Jefferson",
+     "mi": 74.8,
+     "page": 8,
+     "leaf": 984,
+     "printed_page": null
+    },
+    {
+     "name": "North Riverside",
+     "mi": 81.7,
+     "page": 9,
+     "leaf": 985,
+     "printed_page": null
+    },
+    {
+     "name": "Sioux City",
+     "mi": 86.4,
+     "page": 9,
+     "leaf": 985,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

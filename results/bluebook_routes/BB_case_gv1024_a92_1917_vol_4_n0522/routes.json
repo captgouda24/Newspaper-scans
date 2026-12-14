@@ -1,0 +1,437 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1917_vol_4_n0522",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1917_vol_4",
+ "title": "Official Automobile Blue Book 1917, vol. 4",
+ "year": 1917,
+ "volume": "4",
+ "region": "OH, MI, IN, KY with extensions into NY, PA, TN, IL",
+ "leaves": [
+  522,
+  523,
+  524,
+  525,
+  526,
+  527
+ ],
+ "extra_leaves": [
+  528,
+  529,
+  530
+ ],
+ "none_found": false,
+ "notes": "Routes 469 and 472 reset the odometer to 0.0 at Findlay (45.4 mi from Toledo); later places carry the printed local-scale figure in printed_mi with note 'reset', and mi = printed_mi + 45.4. Route 475 runs past the last core page (page 9) without reaching Ft. Wayne, so complete is false.",
+ "routes": [
+  {
+   "route": "466",
+   "origin": "Bowling Green",
+   "destination": "Ottawa, O.",
+   "total_mi": 43.2,
+   "reverse_route": "788",
+   "surface": "Via No. Baltimore and Leipsic. Stone to No. Baltimore; stone and gravel balance the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Bowling Green",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 522,
+     "printed_page": null
+    },
+    {
+     "name": "Portage",
+     "mi": 4.2,
+     "page": 1,
+     "leaf": 522,
+     "printed_page": null
+    },
+    {
+     "name": "No. Baltimore",
+     "mi": 15.5,
+     "page": 1,
+     "leaf": 522,
+     "printed_page": null
+    },
+    {
+     "name": "McComb",
+     "mi": 24.7,
+     "page": 1,
+     "leaf": 522,
+     "printed_page": null
+    },
+    {
+     "name": "Leipsic",
+     "mi": 35.5,
+     "page": 1,
+     "leaf": 522,
+     "printed_page": null
+    },
+    {
+     "name": "Ottawa",
+     "mi": 43.2,
+     "page": 1,
+     "leaf": 522,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "469",
+   "origin": "Toledo",
+   "destination": "Springfield, Ohio",
+   "total_mi": 126.7,
+   "reverse_route": "716",
+   "surface": "Via Kenton, Bellefontaine and Urbana. Gravel or stone practically all the way. An important route; can be used with various connections to reach most of western and central Ohio.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Toledo",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 522,
+     "printed_page": null
+    },
+    {
+     "name": "Findlay",
+     "mi": 45.4,
+     "page": 1,
+     "leaf": 522,
+     "printed_page": null
+    },
+    {
+     "name": "Arlington",
+     "mi": 55.3,
+     "printed_mi": 9.9,
+     "note": "reset",
+     "page": 1,
+     "leaf": 522,
+     "printed_page": null
+    },
+    {
+     "name": "Williamstown",
+     "mi": 59.7,
+     "printed_mi": 14.3,
+     "note": "reset",
+     "page": 1,
+     "leaf": 522,
+     "printed_page": null
+    },
+    {
+     "name": "Dunkirk",
+     "mi": 62.8,
+     "printed_mi": 17.4,
+     "note": "reset",
+     "page": 1,
+     "leaf": 522,
+     "printed_page": null
+    },
+    {
+     "name": "Kenton",
+     "mi": 72.8,
+     "printed_mi": 27.4,
+     "note": "reset",
+     "page": 1,
+     "leaf": 522,
+     "printed_page": null
+    },
+    {
+     "name": "Northwood",
+     "mi": 87.1,
+     "printed_mi": 41.7,
+     "note": "reset",
+     "page": 2,
+     "leaf": 523,
+     "printed_page": null
+    },
+    {
+     "name": "Bellefontaine",
+     "mi": 95.2,
+     "printed_mi": 49.8,
+     "note": "reset",
+     "page": 2,
+     "leaf": 523,
+     "printed_page": null
+    },
+    {
+     "name": "West Liberty",
+     "mi": 102.9,
+     "printed_mi": 57.5,
+     "note": "reset",
+     "page": 2,
+     "leaf": 523,
+     "printed_page": null
+    },
+    {
+     "name": "Urbana",
+     "mi": 113.2,
+     "printed_mi": 67.8,
+     "note": "reset",
+     "page": 2,
+     "leaf": 523,
+     "printed_page": null
+    },
+    {
+     "name": "Springfield",
+     "mi": 126.7,
+     "printed_mi": 81.3,
+     "note": "reset",
+     "page": 2,
+     "leaf": 523,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "472",
+   "origin": "Toledo",
+   "destination": "Columbus, O.",
+   "total_mi": 135.8,
+   "reverse_route": "601",
+   "surface": "Via Findlay and Marysville. Stone and gravel all the way. An excellent option but not as short or popular as Routes 460 and 751.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Toledo",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 524,
+     "printed_page": null
+    },
+    {
+     "name": "Findlay",
+     "mi": 45.4,
+     "page": 3,
+     "leaf": 524,
+     "printed_page": null
+    },
+    {
+     "name": "Arlington",
+     "mi": 55.3,
+     "printed_mi": 9.9,
+     "note": "reset",
+     "page": 3,
+     "leaf": 524,
+     "printed_page": null
+    },
+    {
+     "name": "Williamstown",
+     "mi": 59.7,
+     "printed_mi": 14.3,
+     "note": "reset",
+     "page": 3,
+     "leaf": 524,
+     "printed_page": null
+    },
+    {
+     "name": "Dunkirk",
+     "mi": 62.8,
+     "printed_mi": 17.4,
+     "note": "reset",
+     "page": 3,
+     "leaf": 524,
+     "printed_page": null
+    },
+    {
+     "name": "Kenton",
+     "mi": 72.8,
+     "printed_mi": 27.4,
+     "note": "reset",
+     "page": 3,
+     "leaf": 524,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Victory",
+     "mi": 82.2,
+     "printed_mi": 36.8,
+     "note": "reset",
+     "page": 3,
+     "leaf": 524,
+     "printed_page": null
+    },
+    {
+     "name": "Byhalia",
+     "mi": 88.8,
+     "printed_mi": 43.4,
+     "note": "reset",
+     "page": 3,
+     "leaf": 524,
+     "printed_page": null
+    },
+    {
+     "name": "Somerville",
+     "mi": 93.2,
+     "printed_mi": 47.8,
+     "note": "reset",
+     "page": 3,
+     "leaf": 524,
+     "printed_page": null
+    },
+    {
+     "name": "Marysville",
+     "mi": 105.0,
+     "printed_mi": 59.6,
+     "note": "reset",
+     "page": 3,
+     "leaf": 524,
+     "printed_page": null
+    },
+    {
+     "name": "New California",
+     "mi": 114.0,
+     "printed_mi": 68.6,
+     "note": "reset",
+     "page": 4,
+     "leaf": 525,
+     "printed_page": null
+    },
+    {
+     "name": "Dublin",
+     "mi": 122.2,
+     "printed_mi": 76.8,
+     "note": "reset",
+     "page": 4,
+     "leaf": 525,
+     "printed_page": null
+    },
+    {
+     "name": "Columbus",
+     "mi": 135.8,
+     "printed_mi": 90.4,
+     "note": "reset",
+     "page": 4,
+     "leaf": 525,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "474",
+   "origin": "Kenton",
+   "destination": "Sidney, Ohio",
+   "total_mi": 46.3,
+   "reverse_route": "712",
+   "surface": "Via Belle Center, New Richmond, Indian Lake, Jackson Center and Port Jefferson. Nearly all good gravel, some of it being a trifle worn. Indian Lake is a very popular summer resort for tourists from this section of Ohio and eastern Indiana.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Kenton",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 525,
+     "printed_page": null
+    },
+    {
+     "name": "Belle Center",
+     "mi": 13.5,
+     "page": 4,
+     "leaf": 525,
+     "printed_page": null
+    },
+    {
+     "name": "New Richland",
+     "mi": 15.4,
+     "page": 4,
+     "leaf": 525,
+     "printed_page": null
+    },
+    {
+     "name": "Jackson Center",
+     "mi": 32.0,
+     "page": 4,
+     "leaf": 525,
+     "printed_page": null
+    },
+    {
+     "name": "Port Jefferson",
+     "mi": 41.3,
+     "page": 7,
+     "leaf": 528,
+     "printed_page": null
+    },
+    {
+     "name": "Sidney",
+     "mi": 46.3,
+     "page": 7,
+     "leaf": 528,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "475",
+   "origin": "Toledo, Ohio",
+   "destination": "Ft. Wayne, Ind.",
+   "total_mi": 111.2,
+   "reverse_route": "150",
+   "surface": "Via Maumee, Napoleon, Defiance and New Haven. Gravel and macadam to New Haven; concrete balance of way to Ft. Wayne. An excellent option is to use Note (a) to Hicksville, then Route 796 to Ft. Wayne. Part of the road between Hicksville and Ft. Wayne will be under construction, the Hicksville route will not be as desirable as the following.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Toledo",
+     "mi": 0.0,
+     "page": 7,
+     "leaf": 528,
+     "printed_page": null
+    },
+    {
+     "name": "Maumee",
+     "mi": 8.2,
+     "page": 7,
+     "leaf": 528,
+     "printed_page": null
+    },
+    {
+     "name": "Waterville",
+     "mi": 14.0,
+     "page": 7,
+     "leaf": 528,
+     "printed_page": null
+    },
+    {
+     "name": "Neapolis",
+     "mi": 23.0,
+     "page": 8,
+     "leaf": 529,
+     "printed_page": null
+    },
+    {
+     "name": "Liberty Center",
+     "mi": 33.2,
+     "page": 8,
+     "leaf": 529,
+     "printed_page": null
+    },
+    {
+     "name": "Napoleon",
+     "mi": 42.3,
+     "page": 8,
+     "leaf": 529,
+     "printed_page": null
+    },
+    {
+     "name": "Florida",
+     "mi": 50.1,
+     "page": 8,
+     "leaf": 529,
+     "printed_page": null
+    },
+    {
+     "name": "Defiance",
+     "mi": 59.9,
+     "page": 9,
+     "leaf": 530,
+     "printed_page": null
+    },
+    {
+     "name": "Junction",
+     "mi": 68.6,
+     "page": 9,
+     "leaf": 530,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

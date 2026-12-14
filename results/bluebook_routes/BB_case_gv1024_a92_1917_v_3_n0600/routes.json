@@ -1,0 +1,591 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1917_v_3_n0600",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1917_v_3",
+ "title": "Official Automobile Blue Book 1917, vol. 3",
+ "year": 1917,
+ "volume": "3",
+ "region": "NJ, PA, MD, DE, northern VA, WV",
+ "leaves": [
+  600,
+  601,
+  602,
+  603,
+  604,
+  605
+ ],
+ "extra_leaves": [
+  606,
+  607,
+  608
+ ],
+ "none_found": false,
+ "notes": "Route 558's header is on page 5 (CORE) but its running directions continue through page 6 and complete on page 7 (EXTRA); followed per instructions. Routes 561, 561R, 562, and 562R, whose headers first appear on page 7 (EXTRA), were excluded as belonging to the next task.",
+ "routes": [
+  {
+   "route": "552",
+   "origin": "Youngstown",
+   "destination": "Cleveland, O.",
+   "total_mi": 71.8,
+   "reverse_route": "552R",
+   "surface": "Via Austintown, Edinburgh and Ravenna. The best route between the two cities. Practically all brick.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Youngstown",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 600,
+     "printed_page": null
+    },
+    {
+     "name": "Austintown",
+     "mi": 5.8,
+     "page": 1,
+     "leaf": 600,
+     "printed_page": null
+    },
+    {
+     "name": "W. Austintown",
+     "mi": 7.2,
+     "page": 1,
+     "leaf": 600,
+     "printed_page": null
+    },
+    {
+     "name": "Jackson",
+     "mi": 10.6,
+     "page": 1,
+     "leaf": 600,
+     "printed_page": null
+    },
+    {
+     "name": "North Jackson",
+     "mi": 11.3,
+     "page": 1,
+     "leaf": 600,
+     "printed_page": null
+    },
+    {
+     "name": "Palmyra",
+     "mi": 20.8,
+     "page": 1,
+     "leaf": 600,
+     "printed_page": null
+    },
+    {
+     "name": "Edinburgh",
+     "mi": 25.7,
+     "page": 1,
+     "leaf": 600,
+     "printed_page": null
+    },
+    {
+     "name": "Ravenna",
+     "mi": 32.3,
+     "page": 1,
+     "leaf": 600,
+     "printed_page": null
+    },
+    {
+     "name": "Kent",
+     "mi": 38.3,
+     "page": 1,
+     "leaf": 600,
+     "printed_page": null
+    },
+    {
+     "name": "Cleveland",
+     "mi": 71.8,
+     "page": 1,
+     "leaf": 600,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "552R",
+   "origin": "Cleveland",
+   "destination": "Youngstown, O.",
+   "total_mi": 71.8,
+   "reverse_route": "552",
+   "surface": "The best route between the two cities. Via Ravenna, Edinburgh and Austintown. Brick practically all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cleveland",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 600,
+     "printed_page": null
+    },
+    {
+     "name": "Ravenna",
+     "mi": 39.4,
+     "page": 1,
+     "leaf": 600,
+     "printed_page": null
+    },
+    {
+     "name": "Edinburgh",
+     "mi": 46.0,
+     "page": 1,
+     "leaf": 600,
+     "printed_page": null
+    },
+    {
+     "name": "Palmyra",
+     "mi": 50.9,
+     "page": 1,
+     "leaf": 600,
+     "printed_page": null
+    },
+    {
+     "name": "No. Jackson",
+     "mi": 60.5,
+     "page": 1,
+     "leaf": 600,
+     "printed_page": null
+    },
+    {
+     "name": "Jackson",
+     "mi": 61.2,
+     "page": 1,
+     "leaf": 600,
+     "printed_page": null
+    },
+    {
+     "name": "W. Austintown",
+     "mi": 64.5,
+     "page": 1,
+     "leaf": 600,
+     "printed_page": null
+    },
+    {
+     "name": "Austintown",
+     "mi": 66.0,
+     "page": 1,
+     "leaf": 600,
+     "printed_page": null
+    },
+    {
+     "name": "Youngstown",
+     "mi": 71.8,
+     "page": 1,
+     "leaf": 600,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "554",
+   "origin": "Youngstown, O.",
+   "destination": "Beaver Falls, Pa.",
+   "total_mi": 36.4,
+   "reverse_route": "551A",
+   "surface": "Via New Springfield, Unity and Darlington. Macadam and brick, with some dirt.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Youngstown",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 601,
+     "printed_page": null
+    },
+    {
+     "name": "Boardman",
+     "mi": 5.5,
+     "page": 2,
+     "leaf": 601,
+     "printed_page": null
+    },
+    {
+     "name": "North Lima",
+     "mi": 10.8,
+     "page": 2,
+     "leaf": 601,
+     "printed_page": null
+    },
+    {
+     "name": "New Springfield",
+     "mi": 14.9,
+     "page": 2,
+     "leaf": 601,
+     "printed_page": null
+    },
+    {
+     "name": "Unity, O.",
+     "mi": 19.5,
+     "page": 2,
+     "leaf": 601,
+     "printed_page": null
+    },
+    {
+     "name": "Darlington, Pa.",
+     "mi": 28.2,
+     "page": 2,
+     "leaf": 601,
+     "printed_page": null
+    },
+    {
+     "name": "Beaver Falls",
+     "mi": 36.4,
+     "page": 2,
+     "leaf": 601,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "555",
+   "origin": "Warren, O.",
+   "destination": "Beaver Falls, Pa.",
+   "total_mi": 54.4,
+   "reverse_route": "551B",
+   "surface": "Via Hubbard, New Bedford, New Castle, Mahoningtown and Homewood. Macadam, clay and dirt road. Rolling country.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Warren",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 601,
+     "printed_page": null
+    },
+    {
+     "name": "Churchill",
+     "mi": 10.5,
+     "page": 2,
+     "leaf": 601,
+     "printed_page": null
+    },
+    {
+     "name": "Hubbard, O.",
+     "mi": 15.5,
+     "page": 2,
+     "leaf": 601,
+     "printed_page": null
+    },
+    {
+     "name": "New Bedford, Pa.",
+     "mi": 22.1,
+     "page": 3,
+     "leaf": 602,
+     "printed_page": null
+    },
+    {
+     "name": "Marr",
+     "mi": 25.1,
+     "page": 3,
+     "leaf": 602,
+     "printed_page": null
+    },
+    {
+     "name": "New Castle",
+     "mi": 34.0,
+     "page": 3,
+     "leaf": 602,
+     "printed_page": null
+    },
+    {
+     "name": "Mahoningtown",
+     "mi": 36.6,
+     "page": 3,
+     "leaf": 602,
+     "printed_page": null
+    },
+    {
+     "name": "Moravia",
+     "mi": 40.9,
+     "page": 3,
+     "leaf": 602,
+     "printed_page": null
+    },
+    {
+     "name": "Newport",
+     "mi": 42.7,
+     "page": 3,
+     "leaf": 602,
+     "printed_page": null
+    },
+    {
+     "name": "Wampum",
+     "mi": 44.2,
+     "page": 3,
+     "leaf": 602,
+     "printed_page": null
+    },
+    {
+     "name": "Homewood",
+     "mi": 49.5,
+     "page": 3,
+     "leaf": 602,
+     "printed_page": null
+    },
+    {
+     "name": "Beaver Falls",
+     "mi": 54.4,
+     "page": 3,
+     "leaf": 602,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "556",
+   "origin": "New Castle, Pa.",
+   "destination": "Conneaut, O.",
+   "total_mi": 76.0,
+   "reverse_route": "583",
+   "surface": "Via New Wilmington, Sharon, Hartford, Kinsman and Pierpont. Dirt roads, with some gravel and macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "New Castle",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 602,
+     "printed_page": null
+    },
+    {
+     "name": "New Wilmington",
+     "mi": 8.8,
+     "page": 4,
+     "leaf": 603,
+     "printed_page": null
+    },
+    {
+     "name": "New Bethel",
+     "mi": 14.8,
+     "page": 4,
+     "leaf": 603,
+     "printed_page": null
+    },
+    {
+     "name": "Sharon, Pa.",
+     "mi": 22.6,
+     "page": 4,
+     "leaf": 603,
+     "printed_page": null
+    },
+    {
+     "name": "Hartford, O.",
+     "mi": 31.2,
+     "page": 4,
+     "leaf": 603,
+     "printed_page": null
+    },
+    {
+     "name": "Burghill",
+     "mi": 34.4,
+     "page": 4,
+     "leaf": 603,
+     "printed_page": null
+    },
+    {
+     "name": "Vernon",
+     "mi": 36.4,
+     "page": 4,
+     "leaf": 603,
+     "printed_page": null
+    },
+    {
+     "name": "Kinsman",
+     "mi": 40.7,
+     "page": 4,
+     "leaf": 603,
+     "printed_page": null
+    },
+    {
+     "name": "Williamsfield",
+     "mi": 47.1,
+     "page": 4,
+     "leaf": 603,
+     "printed_page": null
+    },
+    {
+     "name": "Andover",
+     "mi": 52.2,
+     "page": 4,
+     "leaf": 603,
+     "printed_page": null
+    },
+    {
+     "name": "Pierpont",
+     "mi": 62.2,
+     "page": 4,
+     "leaf": 603,
+     "printed_page": null
+    },
+    {
+     "name": "Conneaut",
+     "mi": 76.0,
+     "page": 4,
+     "leaf": 603,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "557",
+   "origin": "Youngstown, O.",
+   "destination": "Sharon, Pa.",
+   "total_mi": 15.3,
+   "reverse_route": "557R",
+   "surface": "Via Hubbard. Dirt road a good part of the way which is likely to be poor in wet weather.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Youngstown",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 603,
+     "printed_page": null
+    },
+    {
+     "name": "Hubbard",
+     "mi": 7.1,
+     "page": 4,
+     "leaf": 603,
+     "printed_page": null
+    },
+    {
+     "name": "Brookfield, O.",
+     "mi": 12.3,
+     "page": 4,
+     "leaf": 603,
+     "printed_page": null
+    },
+    {
+     "name": "Sharon, Pa.",
+     "mi": 15.3,
+     "page": 4,
+     "leaf": 603,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "557R",
+   "origin": "Sharon, Pa.",
+   "destination": "Youngstown, O.",
+   "total_mi": 15.3,
+   "reverse_route": "557",
+   "surface": "Via Hubbard. Dirt road a good part of the way which is likely to be poor in wet weather.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Sharon",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 604,
+     "printed_page": null
+    },
+    {
+     "name": "Brookfield, O.",
+     "mi": 3.0,
+     "page": 5,
+     "leaf": 604,
+     "printed_page": null
+    },
+    {
+     "name": "Hubbard",
+     "mi": 8.2,
+     "page": 5,
+     "leaf": 604,
+     "printed_page": null
+    },
+    {
+     "name": "Youngstown",
+     "mi": 15.3,
+     "page": 5,
+     "leaf": 604,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "558",
+   "origin": "Pittsburgh",
+   "destination": "Sharon, Pa.",
+   "total_mi": 90.2,
+   "reverse_route": "584",
+   "surface": "Via Undercliff, Butler and Mercer. First 30 and last 15 miles macadam; balance dirt, hilly with some clay stretches.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Pittsburgh",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 604,
+     "printed_page": null
+    },
+    {
+     "name": "Sharpsburg",
+     "mi": 9.2,
+     "page": 5,
+     "leaf": 604,
+     "printed_page": null
+    },
+    {
+     "name": "Undercliff",
+     "mi": 10.7,
+     "page": 5,
+     "leaf": 604,
+     "printed_page": null
+    },
+    {
+     "name": "Saxonburg",
+     "mi": 31.2,
+     "page": 6,
+     "leaf": 605,
+     "printed_page": null
+    },
+    {
+     "name": "Hannastown",
+     "mi": 33.2,
+     "page": 6,
+     "leaf": 605,
+     "printed_page": null
+    },
+    {
+     "name": "Butler",
+     "mi": 42.3,
+     "page": 6,
+     "leaf": 605,
+     "printed_page": null
+    },
+    {
+     "name": "Slippery Rock",
+     "mi": 59.7,
+     "page": 6,
+     "leaf": 605,
+     "printed_page": null
+    },
+    {
+     "name": "Blackstown",
+     "mi": 69.2,
+     "page": 6,
+     "leaf": 605,
+     "printed_page": null
+    },
+    {
+     "name": "Mercer",
+     "mi": 74.7,
+     "page": 6,
+     "leaf": 605,
+     "printed_page": null
+    },
+    {
+     "name": "Sharon",
+     "mi": 90.2,
+     "page": 7,
+     "leaf": 606,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

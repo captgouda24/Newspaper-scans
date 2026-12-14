@@ -1,0 +1,175 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1913_v_4_n0993",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1913_v_4",
+ "title": "Official Automobile Blue Book 1913, vol. 4",
+ "year": 1913,
+ "volume": "4",
+ "region": "Middle West: IL, WI, OH, IN, MI, KY (IA extension routes only)",
+ "leaves": [
+  993,
+  994,
+  995,
+  996,
+  997,
+  998,
+  999,
+  1000
+ ],
+ "extra_leaves": [
+  1001,
+  1002,
+  1003
+ ],
+ "none_found": false,
+ "notes": "Route 738 ends by merging into Route 705A before reaching Toledo, so it is marked incomplete. Pages 4, 6, 7, and 8 (List of Routes index, Grand Rapids city/index maps, and an ad) contain no route running directions and were skipped. Page 5's text duplicates page 3's Route 740 content (same entries), so no new places were added from it. Note (a) at the bottom of page 3 describes an alternate branch (Ionia to Saranac) rejoining Route 740 at mileage 81.0; it is listed separately as Route 740a since it carries its own mileage column. Route headers for Routes 751, 752, and 753 appear only on pages 9-11, which are marked EXTRA, so they were excluded per instructions.",
+ "routes": [
+  {
+   "route": "738",
+   "origin": "Ann Arbor, Mich.",
+   "destination": "Toledo, O.",
+   "total_mi": 52.9,
+   "reverse_route": "568",
+   "surface": "Via Milan. Fair sand and gravel.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Ann Arbor",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 993,
+     "printed_page": null
+    },
+    {
+     "name": "Saline",
+     "mi": 8.9,
+     "page": 1,
+     "leaf": 993,
+     "printed_page": null
+    },
+    {
+     "name": "Milan",
+     "mi": 17.9,
+     "page": 1,
+     "leaf": 993,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "740",
+   "origin": "Flint",
+   "destination": "Grand Rapids, Mich.",
+   "total_mi": 105.4,
+   "reverse_route": "759",
+   "surface": "Via Owosso, St. Johns and Ionia. Very good dirt and gravel road.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Flint",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 993,
+     "printed_page": null
+    },
+    {
+     "name": "Owosso",
+     "mi": 24.9,
+     "page": 2,
+     "leaf": 994,
+     "printed_page": null
+    },
+    {
+     "name": "Ovid",
+     "mi": 35.6,
+     "page": 2,
+     "leaf": 994,
+     "printed_page": null
+    },
+    {
+     "name": "St. Johns",
+     "mi": 45.7,
+     "page": 2,
+     "leaf": 994,
+     "printed_page": null
+    },
+    {
+     "name": "Fowler",
+     "mi": 54.6,
+     "page": 2,
+     "leaf": 994,
+     "printed_page": null
+    },
+    {
+     "name": "Pewamo",
+     "mi": 59.9,
+     "page": 2,
+     "leaf": 994,
+     "printed_page": null
+    },
+    {
+     "name": "Lyons",
+     "mi": 65.9,
+     "page": 2,
+     "leaf": 994,
+     "printed_page": null
+    },
+    {
+     "name": "Ionia",
+     "mi": 73.0,
+     "page": 2,
+     "leaf": 994,
+     "printed_page": null
+    },
+    {
+     "name": "Lowell",
+     "mi": 87.3,
+     "page": 3,
+     "leaf": 995,
+     "printed_page": null
+    },
+    {
+     "name": "Ada",
+     "mi": 95.9,
+     "page": 3,
+     "leaf": 995,
+     "printed_page": null
+    },
+    {
+     "name": "Grand Rapids",
+     "mi": 105.4,
+     "page": 3,
+     "leaf": 995,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "740a",
+   "origin": "Ionia, Mich.",
+   "destination": "Saranac, Mich.",
+   "total_mi": null,
+   "reverse_route": "",
+   "surface": "Note (a)—Ionia to Saranac: alternate road rejoining Route 740 at mileage 81.0, passing a poor farm on right at 4.2.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Ionia",
+     "mi": 0.0,
+     "page": 3,
+     "note": "start point",
+     "leaf": 995,
+     "printed_page": null
+    },
+    {
+     "name": "Saranac",
+     "mi": 8.9,
+     "page": 3,
+     "leaf": 995,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

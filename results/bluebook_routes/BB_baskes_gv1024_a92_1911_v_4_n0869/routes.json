@@ -1,0 +1,231 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_baskes_gv1024_a92_1911_v_4_n0869",
+ "type": "bluebook_routes",
+ "archive_id": "baskes_gv1024_a92_1911_v_4",
+ "title": "Official Automobile Blue Book 1911, vol. 4",
+ "year": 1911,
+ "volume": "4",
+ "region": "Middle West: OH, MI, IN, IL, WI, IA, MN, MO, NE (Mississippi valley and west)",
+ "leaves": [
+  869,
+  870,
+  871,
+  872,
+  873,
+  874
+ ],
+ "extra_leaves": [
+  875,
+  876,
+  877
+ ],
+ "none_found": false,
+ "notes": "Route 501 continues past core pages onto EXTRA pages 7-9 and is followed to its end there, per instructions. Emerson (page 5) is named in prose without its own mileage figure (the 25.9 m figure attaches to the iron bridge, not explicitly to Emerson), so mi is null. Route 503's header appears only on EXTRA page 9 and is excluded from this task's output. Union Grove is printed only as a railroad station and is excluded.",
+ "routes": [
+  {
+   "route": "499",
+   "origin": "London, Ont.",
+   "destination": "Port Huron, Mich.",
+   "total_mi": 63.0,
+   "reverse_route": "498",
+   "surface": "Direct route through Warwick, without confusing turns except in first 6 miles. Mostly well-kept gravel roads; good time can usually be made, but care is frequently necessary in passing horse-drawn vehicles.",
+   "complete": true,
+   "places": [
+    {
+     "name": "London",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 869,
+     "printed_page": null
+    },
+    {
+     "name": "Hyde Park",
+     "mi": 6.0,
+     "page": 2,
+     "leaf": 870,
+     "printed_page": null
+    },
+    {
+     "name": "Lobo",
+     "mi": 11.2,
+     "page": 2,
+     "leaf": 870,
+     "printed_page": null
+    },
+    {
+     "name": "Adelaide",
+     "mi": 26.1,
+     "page": 2,
+     "leaf": 870,
+     "printed_page": null
+    },
+    {
+     "name": "Warwick Village",
+     "mi": 37.8,
+     "page": 2,
+     "leaf": 870,
+     "printed_page": null
+    },
+    {
+     "name": "Kertch P.O.",
+     "mi": 44.6,
+     "page": 2,
+     "leaf": 870,
+     "printed_page": null
+    },
+    {
+     "name": "Sarnia",
+     "mi": 63.0,
+     "page": 2,
+     "leaf": 870,
+     "printed_page": null
+    },
+    {
+     "name": "Port Huron",
+     "mi": 63.0,
+     "page": 2,
+     "leaf": 870,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "501",
+   "origin": "Clinton, Ia.",
+   "destination": "Chicago, Ill.",
+   "total_mi": 147.6,
+   "reverse_route": "17",
+   "surface": "Via Sterling, Dixon and DeKalb. Good gravel and stone roads practically all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Clinton",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 873,
+     "printed_page": null
+    },
+    {
+     "name": "Lyons",
+     "mi": 2.3,
+     "page": 5,
+     "leaf": 873,
+     "printed_page": null
+    },
+    {
+     "name": "Fulton",
+     "mi": 3.3,
+     "page": 5,
+     "leaf": 873,
+     "printed_page": null
+    },
+    {
+     "name": "Morrison",
+     "mi": 15.1,
+     "page": 5,
+     "leaf": 873,
+     "printed_page": null
+    },
+    {
+     "name": "Round Grove",
+     "mi": 20.1,
+     "page": 5,
+     "leaf": 873,
+     "printed_page": null
+    },
+    {
+     "name": "Emerson",
+     "mi": null,
+     "page": 5,
+     "leaf": 873,
+     "printed_page": null
+    },
+    {
+     "name": "Sterling",
+     "mi": 29.9,
+     "page": 6,
+     "leaf": 874,
+     "printed_page": null
+    },
+    {
+     "name": "Dixon",
+     "mi": 43.3,
+     "page": 6,
+     "leaf": 874,
+     "printed_page": null
+    },
+    {
+     "name": "Franklin Grove",
+     "mi": 53.3,
+     "page": 7,
+     "leaf": 875,
+     "printed_page": null
+    },
+    {
+     "name": "Ashton",
+     "mi": 58.0,
+     "page": 7,
+     "leaf": 875,
+     "printed_page": null
+    },
+    {
+     "name": "Rochelle",
+     "mi": 69.4,
+     "page": 7,
+     "leaf": 875,
+     "printed_page": null
+    },
+    {
+     "name": "De Kalb",
+     "mi": 87.1,
+     "page": 7,
+     "leaf": 875,
+     "printed_page": null
+    },
+    {
+     "name": "Geneva",
+     "mi": 111.2,
+     "page": 8,
+     "leaf": 876,
+     "printed_page": null
+    },
+    {
+     "name": "West Chicago",
+     "mi": 116.7,
+     "page": 8,
+     "leaf": 876,
+     "printed_page": null
+    },
+    {
+     "name": "Lombard",
+     "mi": 126.4,
+     "page": 8,
+     "leaf": 876,
+     "printed_page": null
+    },
+    {
+     "name": "Maywood",
+     "mi": 135.7,
+     "page": 8,
+     "leaf": 876,
+     "printed_page": null
+    },
+    {
+     "name": "Oak Park",
+     "mi": 138.2,
+     "page": 8,
+     "leaf": 876,
+     "printed_page": null
+    },
+    {
+     "name": "Chicago",
+     "mi": 147.6,
+     "page": 9,
+     "leaf": 877,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
