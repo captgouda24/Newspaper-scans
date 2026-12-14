@@ -1,0 +1,159 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84020422_19160105e1_R",
+ "pages_checked": [
+  5
+ ],
+ "reports": [
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.05,
+    0.13,
+    0.18,
+    0.27
+   ],
+   "distant": false,
+   "heading": "LOCAL MARKETS.",
+   "market_place": "Smyrna",
+   "date_text": "Wednesday, January 5, 1916",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": "Grain",
+     "commodity_text": "Smyrna (wheat)",
+     "grade_text": null,
+     "price_text": "1.18",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Grain",
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "70",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Grain",
+     "commodity_text": "New Corn",
+     "grade_text": null,
+     "price_text": "65",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Grain",
+     "commodity_text": "Cob Corn",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Produce",
+     "commodity_text": "Eggs, per dozen",
+     "grade_text": null,
+     "price_text": "28 30",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Produce",
+     "commodity_text": "Chickens",
+     "grade_text": null,
+     "price_text": "14 12",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Produce",
+     "commodity_text": "Turkey",
+     "grade_text": null,
+     "price_text": "22 25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Produce",
+     "commodity_text": "Ducks",
+     "grade_text": null,
+     "price_text": "12 15",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Produce",
+     "commodity_text": "Butter (country)",
+     "grade_text": null,
+     "price_text": "30 35",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Produce",
+     "commodity_text": "Potatoes, white, per basket",
+     "grade_text": null,
+     "price_text": "25 30",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Produce",
+     "commodity_text": "Country Lard",
+     "grade_text": null,
+     "price_text": "10",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Live Stock",
+     "commodity_text": "Calves, per pound",
+     "grade_text": null,
+     "price_text": "9¼ 10",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Live Stock",
+     "commodity_text": "Beef, dressed",
+     "grade_text": null,
+     "price_text": "11 11¼",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Smyrna",
+    "state": "DE",
+    "lat": 39.299498,
+    "lon": -75.608088,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Grain table layout is ambiguous: the printed lines \"Smyrna\" (heading), Wheat 70, New Corn 65, Cob Corn (price not clear), with 1.18 at top likely the wheat price. Produce and live stock rows show two figure columns without column labels, so they are transcribed as printed in price_text."
+}
