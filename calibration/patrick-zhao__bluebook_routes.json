@@ -1,0 +1,35 @@
+{
+ "who": "Patrick Zhao",
+ "type": "bluebook_routes",
+ "scored_at": "2026-12-14T07:29:45.160545+00:00",
+ "session": "cf10c65b-771f-5327-a7ce-0908c3ae2567",
+ "main_commit": "6c11371b9bcfc865ff61bea0ddd780ee6db33900",
+ "pass": true,
+ "summary": {
+  "pass": true,
+  "valid": true,
+  "route_recall": 1.0,
+  "total_ok": 1.0,
+  "place_recall": 1.0,
+  "place_precision": 1.0,
+  "miles_ok": 1.0,
+  "thresholds": {
+   "route_recall": 0.95,
+   "total_ok": 0.95,
+   "place_recall": 0.85,
+   "place_precision": 0.85,
+   "miles_ok": 0.9
+  },
+  "counts": {
+   "routes_gold": 9,
+   "routes_read": 9,
+   "routes_matched": 9,
+   "totals_ok": 9,
+   "places_gold": 93,
+   "places_read": 93,
+   "places_matched": 93,
+   "miles_gold": 92,
+   "miles_ok": 92
+  }
+ }
+}
