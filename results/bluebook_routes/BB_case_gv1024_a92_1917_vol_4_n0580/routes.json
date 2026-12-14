@@ -1,0 +1,428 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1917_vol_4_n0580",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1917_vol_4",
+ "title": "Official Automobile Blue Book 1917, vol. 4",
+ "year": 1917,
+ "volume": "4",
+ "region": "OH, MI, IN, KY with extensions into NY, PA, TN, IL",
+ "leaves": [
+  580,
+  581,
+  582,
+  583,
+  584,
+  585
+ ],
+ "extra_leaves": [
+  586,
+  587,
+  588
+ ],
+ "none_found": false,
+ "notes": "Left total column cut off on several pages (rebuilt from intermediate distances). Route 498 mileages rebased by +41.6 (Cleveland to Ravenna). Parkman figure cut off at right edge of page 6.",
+ "routes": [
+  {
+   "route": "496a",
+   "origin": "Ravenna",
+   "destination": "Salem, O.",
+   "total_mi": 28.2,
+   "reverse_route": "564",
+   "surface": "Via Edinburg. Concrete to Edinburg, then dirt or clay roads, which will be bad in wet weather. Not as good as Route 496.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Ravenna",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 580,
+     "printed_page": null
+    },
+    {
+     "name": "Edinburg",
+     "mi": 6.8,
+     "page": 1,
+     "leaf": 580,
+     "printed_page": null
+    },
+    {
+     "name": "Deerfield",
+     "mi": 14.3,
+     "page": 1,
+     "leaf": 580,
+     "printed_page": null
+    },
+    {
+     "name": "N. Benton",
+     "mi": 17.9,
+     "page": 1,
+     "note": "rebuilt",
+     "leaf": 580,
+     "printed_page": null
+    },
+    {
+     "name": "Salem",
+     "mi": 28.2,
+     "page": 1,
+     "note": "rebuilt",
+     "leaf": 580,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "496b",
+   "origin": "Cleveland",
+   "destination": "Bedford, O.",
+   "total_mi": 15.3,
+   "reverse_route": "564",
+   "surface": "Via North Randall. Brick all the way. An optional exit out of city, better but longer than regular route.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cleveland",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 580,
+     "printed_page": null
+    },
+    {
+     "name": "Warrensville",
+     "mi": 10.3,
+     "page": 1,
+     "leaf": 580,
+     "printed_page": null
+    },
+    {
+     "name": "North Randall",
+     "mi": 12.7,
+     "page": 1,
+     "note": "rebuilt",
+     "leaf": 580,
+     "printed_page": null
+    },
+    {
+     "name": "Bedford",
+     "mi": 15.3,
+     "page": 1,
+     "note": "rebuilt",
+     "leaf": 580,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "498",
+   "origin": "Cleveland, Ohio",
+   "destination": "Pittsburgh, Pa.",
+   "total_mi": 146.2,
+   "reverse_route": "566",
+   "surface": "Via Ravenna, Edinburg, Youngstown and Beaver Falls. Brick and macadam practically all the way. This route coincides with Route 496 to Ravenna and from Unity to Pittsburgh and forms an excellent option to it, though not quite so popular is about equal mileage and road conditions.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cleveland",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 582,
+     "printed_page": null
+    },
+    {
+     "name": "Ravenna",
+     "mi": 41.6,
+     "page": 3,
+     "printed_mi": 0.0,
+     "note": "reset",
+     "leaf": 582,
+     "printed_page": null
+    },
+    {
+     "name": "Edinburg",
+     "mi": 48.2,
+     "page": 3,
+     "printed_mi": 6.6,
+     "note": "reset",
+     "leaf": 582,
+     "printed_page": null
+    },
+    {
+     "name": "Palmyra",
+     "mi": 53.3,
+     "page": 3,
+     "printed_mi": 11.7,
+     "note": "reset",
+     "leaf": 582,
+     "printed_page": null
+    },
+    {
+     "name": "N. Jackson",
+     "mi": 63.6,
+     "page": 3,
+     "printed_mi": 22.0,
+     "note": "reset",
+     "leaf": 582,
+     "printed_page": null
+    },
+    {
+     "name": "Austintown",
+     "mi": 68.6,
+     "page": 3,
+     "printed_mi": 27.0,
+     "note": "reset",
+     "leaf": 582,
+     "printed_page": null
+    },
+    {
+     "name": "Youngstown",
+     "mi": 74.6,
+     "page": 3,
+     "printed_mi": 33.0,
+     "note": "reset",
+     "leaf": 582,
+     "printed_page": null
+    },
+    {
+     "name": "Boardman",
+     "mi": 80.1,
+     "page": 3,
+     "printed_mi": 38.5,
+     "note": "reset",
+     "leaf": 582,
+     "printed_page": null
+    },
+    {
+     "name": "North Lima",
+     "mi": 85.4,
+     "page": 3,
+     "printed_mi": 43.8,
+     "note": "reset",
+     "leaf": 582,
+     "printed_page": null
+    },
+    {
+     "name": "New Springfield",
+     "mi": 89.5,
+     "page": 3,
+     "printed_mi": 47.9,
+     "note": "reset",
+     "leaf": 582,
+     "printed_page": null
+    },
+    {
+     "name": "Unity",
+     "mi": 94.1,
+     "page": 3,
+     "printed_mi": 52.5,
+     "note": "reset",
+     "leaf": 582,
+     "printed_page": null
+    },
+    {
+     "name": "Darlington",
+     "mi": 102.8,
+     "page": 3,
+     "printed_mi": 61.2,
+     "note": "reset",
+     "leaf": 582,
+     "printed_page": null
+    },
+    {
+     "name": "Beaver Falls",
+     "mi": 111.0,
+     "page": 4,
+     "printed_mi": 69.4,
+     "note": "reset",
+     "leaf": 583,
+     "printed_page": null
+    },
+    {
+     "name": "Pittsburgh",
+     "mi": 146.2,
+     "page": 4,
+     "printed_mi": 104.6,
+     "note": "reset",
+     "leaf": 583,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "500",
+   "origin": "Ravenna",
+   "destination": "Conneaut, Ohio",
+   "total_mi": 82.1,
+   "reverse_route": "534",
+   "surface": "Via Warren, Kinsman and Pierpont. Brick and macadam to Warren. Balance road dirt with stretches of macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Ravenna",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 583,
+     "printed_page": null
+    },
+    {
+     "name": "Drakesburg",
+     "mi": 8.5,
+     "page": 5,
+     "note": "rebuilt",
+     "leaf": 584,
+     "printed_page": null
+    },
+    {
+     "name": "Windham",
+     "mi": 13.1,
+     "page": 5,
+     "note": "rebuilt",
+     "leaf": 584,
+     "printed_page": null
+    },
+    {
+     "name": "Braceville",
+     "mi": 18.1,
+     "page": 5,
+     "note": "rebuilt",
+     "leaf": 584,
+     "printed_page": null
+    },
+    {
+     "name": "Leavittsburg",
+     "mi": 22.4,
+     "page": 5,
+     "note": "rebuilt",
+     "leaf": 584,
+     "printed_page": null
+    },
+    {
+     "name": "Warren",
+     "mi": 25.8,
+     "page": 5,
+     "note": "rebuilt",
+     "leaf": 584,
+     "printed_page": null
+    },
+    {
+     "name": "Cortland",
+     "mi": 34.5,
+     "page": 5,
+     "leaf": 584,
+     "printed_page": null
+    },
+    {
+     "name": "Johnsonville",
+     "mi": 39.9,
+     "page": 5,
+     "leaf": 584,
+     "printed_page": null
+    },
+    {
+     "name": "Kinsman",
+     "mi": 46.8,
+     "page": 5,
+     "note": "rebuilt",
+     "leaf": 584,
+     "printed_page": null
+    },
+    {
+     "name": "Conneaut",
+     "mi": 82.1,
+     "page": 5,
+     "note": "rebuilt",
+     "leaf": 584,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "502",
+   "origin": "Cleveland",
+   "destination": "Youngstown, O.",
+   "total_mi": 66.9,
+   "reverse_route": "567",
+   "surface": "Via Warren. First part out of Cleveland excellent brick; balance of the way to Youngstown natural dirt, with some stretches of poor sand and rough clay. This is to be compared with Route 498, which is practically all pavement or macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cleveland",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 584,
+     "printed_page": null
+    },
+    {
+     "name": "Randall",
+     "mi": 10.5,
+     "page": 5,
+     "leaf": 584,
+     "printed_page": null
+    },
+    {
+     "name": "Chagrin Falls",
+     "mi": 18.3,
+     "page": 5,
+     "note": "rebuilt",
+     "leaf": 584,
+     "printed_page": null
+    },
+    {
+     "name": "Auburn Center",
+     "mi": 26.4,
+     "page": 6,
+     "leaf": 585,
+     "printed_page": null
+    },
+    {
+     "name": "Auburn Corners",
+     "mi": 27.9,
+     "page": 6,
+     "leaf": 585,
+     "printed_page": null
+    },
+    {
+     "name": "Welshfield",
+     "mi": 31.7,
+     "page": 6,
+     "leaf": 585,
+     "printed_page": null
+    },
+    {
+     "name": "Parkman",
+     "mi": null,
+     "page": 6,
+     "leaf": 585,
+     "printed_page": null
+    },
+    {
+     "name": "Southington",
+     "mi": 43.3,
+     "page": 6,
+     "leaf": 585,
+     "printed_page": null
+    },
+    {
+     "name": "Warren",
+     "mi": 52.2,
+     "page": 6,
+     "leaf": 585,
+     "printed_page": null
+    },
+    {
+     "name": "Girard",
+     "mi": 62.1,
+     "page": 6,
+     "leaf": 585,
+     "printed_page": null
+    },
+    {
+     "name": "Youngstown",
+     "mi": 66.9,
+     "page": 6,
+     "leaf": 585,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

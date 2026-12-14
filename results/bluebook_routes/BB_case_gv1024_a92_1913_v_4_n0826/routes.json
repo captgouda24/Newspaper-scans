@@ -1,0 +1,409 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1913_v_4_n0826",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1913_v_4",
+ "title": "Official Automobile Blue Book 1913, vol. 4",
+ "year": 1913,
+ "volume": "4",
+ "region": "Middle West: IL, WI, OH, IN, MI, KY (IA extension routes only)",
+ "leaves": [
+  826,
+  827,
+  828,
+  829,
+  830,
+  831
+ ],
+ "extra_leaves": [
+  832,
+  833,
+  834
+ ],
+ "none_found": false,
+ "notes": "Route 625 stops at Dresden (58.0): the book says to pick up Route 644 at mileage 16.9 for the rest of the way to Canton, so the route is incomplete here. St. Clairsville in Route 624 is printed 170.2 (misprint). Note (a) Cambridge to New Comerstown has no route number or total mileage and was not listed. Headers for Routes 628A (page 7) and 629 (page 8) are on EXTRA pages and were left out.",
+ "routes": [
+  {
+   "route": "624",
+   "origin": "Columbus, O.",
+   "destination": "Wheeling, W. Va.",
+   "total_mi": 128.1,
+   "reverse_route": "692",
+   "surface": "Via Zanesville and National Road practically all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Columbus",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 827,
+     "printed_page": null
+    },
+    {
+     "name": "Reynoldsville",
+     "mi": 12.1,
+     "page": 2,
+     "leaf": 827,
+     "printed_page": null
+    },
+    {
+     "name": "Etna",
+     "mi": 16.5,
+     "page": 2,
+     "leaf": 827,
+     "printed_page": null
+    },
+    {
+     "name": "Kirkville",
+     "mi": 23.1,
+     "page": 2,
+     "leaf": 827,
+     "printed_page": null
+    },
+    {
+     "name": "Hebron",
+     "mi": 29.1,
+     "page": 2,
+     "leaf": 827,
+     "printed_page": null
+    },
+    {
+     "name": "Jacktown",
+     "mi": 33.1,
+     "page": 2,
+     "leaf": 827,
+     "printed_page": null
+    },
+    {
+     "name": "Linnville",
+     "mi": 37.1,
+     "page": 2,
+     "leaf": 827,
+     "printed_page": null
+    },
+    {
+     "name": "Brownsville",
+     "mi": 41.8,
+     "page": 2,
+     "leaf": 827,
+     "printed_page": null
+    },
+    {
+     "name": "Gratiot",
+     "mi": 44.1,
+     "page": 2,
+     "leaf": 827,
+     "printed_page": null
+    },
+    {
+     "name": "Hopewell",
+     "mi": 46.6,
+     "page": 2,
+     "leaf": 827,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Sterling",
+     "mi": 47.6,
+     "page": 2,
+     "leaf": 827,
+     "printed_page": null
+    },
+    {
+     "name": "Zanesville",
+     "mi": 55.7,
+     "page": 3,
+     "leaf": 828,
+     "printed_page": null
+    },
+    {
+     "name": "Norwich",
+     "mi": 67.6,
+     "page": 3,
+     "leaf": 828,
+     "printed_page": null
+    },
+    {
+     "name": "New Concord",
+     "mi": 70.8,
+     "page": 3,
+     "leaf": 828,
+     "printed_page": null
+    },
+    {
+     "name": "Cambridge",
+     "mi": 79.1,
+     "page": 4,
+     "leaf": 829,
+     "printed_page": null
+    },
+    {
+     "name": "Washington",
+     "mi": 87.5,
+     "page": 4,
+     "leaf": 829,
+     "printed_page": null
+    },
+    {
+     "name": "Elizabethtown",
+     "mi": 93.5,
+     "page": 4,
+     "leaf": 829,
+     "printed_page": null
+    },
+    {
+     "name": "Fairview",
+     "mi": 99.1,
+     "page": 4,
+     "leaf": 829,
+     "printed_page": null
+    },
+    {
+     "name": "Hendricksburg",
+     "mi": 102.5,
+     "page": 4,
+     "leaf": 829,
+     "printed_page": null
+    },
+    {
+     "name": "Morristown",
+     "mi": 108.2,
+     "page": 4,
+     "leaf": 829,
+     "printed_page": null
+    },
+    {
+     "name": "Loydsville",
+     "mi": 112.0,
+     "page": 4,
+     "leaf": 829,
+     "printed_page": null
+    },
+    {
+     "name": "St. Clairsville",
+     "mi": null,
+     "printed_mi": 170.2,
+     "note": "misprint",
+     "page": 4,
+     "leaf": 829,
+     "printed_page": null
+    },
+    {
+     "name": "Bridgeport",
+     "mi": 126.9,
+     "page": 4,
+     "leaf": 829,
+     "printed_page": null
+    },
+    {
+     "name": "Wheeling",
+     "mi": 128.1,
+     "page": 4,
+     "leaf": 829,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "624A",
+   "origin": "Columbus",
+   "destination": "Zanesville, O.",
+   "total_mi": 60.2,
+   "reverse_route": "692A",
+   "surface": "Via Newark. On gravel and macadam practically all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Columbus",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 830,
+     "printed_page": null
+    },
+    {
+     "name": "Columbia Center",
+     "mi": 16.1,
+     "page": 5,
+     "leaf": 830,
+     "printed_page": null
+    },
+    {
+     "name": "Pataskala",
+     "mi": 17.0,
+     "page": 5,
+     "leaf": 830,
+     "printed_page": null
+    },
+    {
+     "name": "Granville",
+     "mi": null,
+     "page": 5,
+     "leaf": 830,
+     "printed_page": null
+    },
+    {
+     "name": "Newark",
+     "mi": 33.6,
+     "page": 5,
+     "leaf": 830,
+     "printed_page": null
+    },
+    {
+     "name": "Hanover",
+     "mi": 41.7,
+     "page": 6,
+     "leaf": 831,
+     "printed_page": null
+    },
+    {
+     "name": "Nashport",
+     "mi": 48.1,
+     "page": 6,
+     "leaf": 831,
+     "printed_page": null
+    },
+    {
+     "name": "Irville",
+     "mi": 49.0,
+     "page": 6,
+     "leaf": 831,
+     "printed_page": null
+    },
+    {
+     "name": "Zanesville",
+     "mi": 60.2,
+     "page": 6,
+     "leaf": 831,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "625",
+   "origin": "Columbus",
+   "destination": "Canton, O.",
+   "total_mi": 146.5,
+   "reverse_route": "689A",
+   "surface": "Via Newark and Coshocton. Gravel most of the way although some parts are rather soft and worn, particularly in wet weather.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Columbus",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 831,
+     "printed_page": null
+    },
+    {
+     "name": "Irville",
+     "mi": 49.0,
+     "page": 6,
+     "leaf": 831,
+     "printed_page": null
+    },
+    {
+     "name": "Shannon",
+     "mi": 52.3,
+     "page": 6,
+     "leaf": 831,
+     "printed_page": null
+    },
+    {
+     "name": "Dresden",
+     "mi": 58.0,
+     "page": 6,
+     "leaf": 831,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "628",
+   "origin": "Columbus",
+   "destination": "Cincinnati, O.",
+   "total_mi": 120.3,
+   "reverse_route": "651",
+   "surface": "Via Springfield, Dayton and Lebanon on good pike practically all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Columbus",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 831,
+     "printed_page": null
+    },
+    {
+     "name": "Dayton",
+     "mi": 67.8,
+     "page": 6,
+     "leaf": 831,
+     "printed_page": null
+    },
+    {
+     "name": "Centerville",
+     "mi": 77.2,
+     "page": 7,
+     "leaf": 832,
+     "printed_page": null
+    },
+    {
+     "name": "Ridgeville",
+     "mi": 84.1,
+     "page": 7,
+     "leaf": 832,
+     "printed_page": null
+    },
+    {
+     "name": "Lebanon",
+     "mi": 91.0,
+     "page": 7,
+     "leaf": 832,
+     "printed_page": null
+    },
+    {
+     "name": "Mason",
+     "mi": 98.8,
+     "page": 7,
+     "leaf": 832,
+     "printed_page": null
+    },
+    {
+     "name": "Pisgah",
+     "mi": 103.0,
+     "page": 7,
+     "leaf": 832,
+     "printed_page": null
+    },
+    {
+     "name": "Sharon",
+     "mi": 107.0,
+     "page": 7,
+     "leaf": 832,
+     "printed_page": null
+    },
+    {
+     "name": "Reading",
+     "mi": 110.7,
+     "page": 7,
+     "leaf": 832,
+     "printed_page": null
+    },
+    {
+     "name": "Avondale",
+     "mi": null,
+     "page": 7,
+     "leaf": 832,
+     "printed_page": null
+    },
+    {
+     "name": "Cincinnati",
+     "mi": 120.3,
+     "page": 7,
+     "leaf": 832,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
