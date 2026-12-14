@@ -1,0 +1,124 @@
+{
+ "issue": "ML_unl2016270201_18830310e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 1700,
+   "ocr_real_words": 0.759,
+   "ocr_clean": 0.911,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.706,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2F2016270201%2F00000000014%2F1883031001%2F0006.jp2"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2596,
+   "ocr_real_words": 0.74,
+   "ocr_clean": 0.902,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.682,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2F2016270201%2F00000000014%2F1883031001%2F0007.jp2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5601,
+   "ocr_real_words": 0.781,
+   "ocr_clean": 0.911,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.727,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2F2016270201%2F00000000014%2F1883031001%2F0008.jp2"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2372,
+   "ocr_real_words": 0.795,
+   "ocr_clean": 0.908,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.737,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2F2016270201%2F00000000014%2F1883031001%2F0009.jp2"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "unl2016270201_18830310_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.854,
+    0.237,
+    0.995,
+    0.463
+   ],
+   "ocr_hint": "The markets today, as compam\nwith yesterday, don't vary much.\nlMatUmoutli City .Market.\nPHOVIIIOMH, FHLIT, MIKU AO. (HKTA1I.)\nl(i Mrtd by M. II. Murphy Ac Co,\nK",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "unl",
+  "host": "nebnewspapers.unl.edu",
+  "title_id": "unl2016270201",
+  "source_title_id": "2016270201",
+  "source_title": "The Plattsmouth daily herald",
+  "town": "Plattsmouth",
+  "state": "Nebraska",
+  "source_issue": "ML_2016270201_18830310e1",
+  "source_shard": "s20261213-225623_00036",
+  "pages": [
+   1
+  ],
+  "page_urls": {
+   "1": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2F2016270201%2F00000000014%2F1883031001%2F0006.jp2/full/pct:75/0/default.jpg"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0016,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
