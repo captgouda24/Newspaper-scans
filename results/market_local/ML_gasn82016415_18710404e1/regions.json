@@ -1,0 +1,120 @@
+{
+ "issue": "ML_gasn82016415_18710404e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4140,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.885,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4528,
+   "ocr_real_words": 0.829,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.84,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3595,
+   "ocr_real_words": 0.765,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.761,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5759,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.889,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn82016415_18710404_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.274,
+    0.468,
+    0.409,
+    0.556
+   ],
+   "ocr_hint": "Latest Markets by Telegraph.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn82016415",
+  "source_title_id": "sn82016415",
+  "source_title": "Southern recorder.",
+  "town": "Milledgeville",
+  "state": "Georgia",
+  "source_issue": "Pga_sn82016415e1_18710404",
+  "source_shard": "20261214-151423_00074",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gua_srw1871_ver01%2Fdata%2Fsrw1871_1871-04-04_1%2F0003.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn82016415",
+  "county": "Baldwin",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn82016415/1871-04-04/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00293,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
