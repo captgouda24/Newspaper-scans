@@ -1,0 +1,88 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_adv32798_19220901e1",
+ "pages_checked": [
+  1,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.84,
+    0.95,
+    0.98,
+    1.0
+   ],
+   "distant": false,
+   "heading": "MARKETS",
+   "market_place": null,
+   "date_text": null,
+   "source_text": null,
+   "note": "Print is faint and broken at the right side",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": "20c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Eggs",
+     "grade_text": null,
+     "price_text": "15c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Butterfat",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Hens",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Springs",
+     "grade_text": null,
+     "price_text": "1?c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Ainsworth",
+    "state": "NE",
+    "lat": 42.5499993,
+    "lon": -99.8626236,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 4 \"Lard, 15 cents per pound. Hall & Son.\" is a retail store notice and was skipped."
+}
