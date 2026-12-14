@@ -1,0 +1,16 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85042147_18391218e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "notes": "NOT READ: no page images available. regions.json says the loc.gov issue lookup failed for all 4 pages (no OCR, haiku screen failed), and no images were pre-fetched. The overview fetch under rule 4 was denied (Bash permission). The issue should be re-queued and read once the images can be fetched; it is not a confirmed 'no market report'."
+}
