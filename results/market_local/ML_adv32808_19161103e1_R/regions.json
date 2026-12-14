@@ -1,0 +1,162 @@
+{
+ "issue": "ML_adv32808_19161103e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3313,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.936,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://ainsworthbrowncounty.advantage-preservation.com/viewer/GetPdfFile?56133699"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2786,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.924,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://ainsworthbrowncounty.advantage-preservation.com/viewer/GetPdfFile?56133700"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2610,
+   "ocr_real_words": 0.853,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.839,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://ainsworthbrowncounty.advantage-preservation.com/viewer/GetPdfFile?56133701"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3192,
+   "ocr_real_words": 0.858,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.844,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://ainsworthbrowncounty.advantage-preservation.com/viewer/GetPdfFile?56133702"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2170,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.914,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://ainsworthbrowncounty.advantage-preservation.com/viewer/GetPdfFile?56133703"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2521,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://ainsworthbrowncounty.advantage-preservation.com/viewer/GetPdfFile?56133704"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv32808_19161103_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.831,
+    0.062,
+    0.995,
+    0.149
+   ],
+   "ocr_hint": "Ainsworth markets as quoted",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "ainsworthbrowncounty.advantage-preservation.com",
+  "title_id": "adv32808",
+  "source_title_id": "32808",
+  "source_title": "Ainsworth Star Journal",
+  "town": "Ainsworth",
+  "state": "Nebraska",
+  "source_issue": "Padv_ainsworthbrowncounty_32808_191611_19161103",
+  "source_shard": "20261213-225322_00278_55eb9c2c6c",
+  "pages": [
+   1
+  ],
+  "page_urls": {
+   "1": "https://ainsworthbrowncounty.advantage-preservation.com/viewer/GetPdfFile?56133699"
+  },
+  "county": "Brown",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0019,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   14
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
