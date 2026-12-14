@@ -1,0 +1,192 @@
+{
+ "issue": "ML_adv27653_19081202e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4445,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.949,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://albion.advantage-preservation.com/viewer/GetPdfFile?21611416"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2318,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.087,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://albion.advantage-preservation.com/viewer/GetPdfFile?21611417"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1029,
+   "ocr_real_words": 0.955,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.079,
+   "ocr_q": 0.957,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://albion.advantage-preservation.com/viewer/GetPdfFile?21611418"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3465,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.102,
+   "ocr_q": 0.874,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://albion.advantage-preservation.com/viewer/GetPdfFile?21611419"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2736,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.884,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://albion.advantage-preservation.com/viewer/GetPdfFile?21611420"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 843,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.268,
+   "ocr_q": 0.76,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://albion.advantage-preservation.com/viewer/GetPdfFile?21611421"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5930,
+   "ocr_real_words": 0.834,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.819,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://albion.advantage-preservation.com/viewer/GetPdfFile?21611422"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3510,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.934,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://albion.advantage-preservation.com/viewer/GetPdfFile?21611423"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv27653_19081202_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.011,
+    0,
+    0.154,
+    0.121
+   ],
+   "ocr_hint": "ALBION MARKETS.\nWheat\nOats\nCorn\nButter Fat\nButter\nEggs\nChickens\nFat Hogs",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "albion.advantage-preservation.com",
+  "title_id": "adv27653",
+  "source_title_id": "27653",
+  "source_title": "Albion Weekly News",
+  "town": "Albion",
+  "state": "Nebraska",
+  "source_issue": "Padv_albion_27653_190812_19081202",
+  "source_shard": "20261213-195440_00258_d7ab97e8d0",
+  "pages": [
+   5
+  ],
+  "page_urls": {
+   "5": "https://albion.advantage-preservation.com/viewer/GetPdfFile?21611420"
+  },
+  "county": "Boone",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   5
+  ],
+  "failed": [],
+  "local_pages": [
+   5
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00201,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
