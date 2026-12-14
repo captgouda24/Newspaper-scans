@@ -1,0 +1,493 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1917_vol_4_n0803",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1917_vol_4",
+ "title": "Official Automobile Blue Book 1917, vol. 4",
+ "year": 1917,
+ "volume": "4",
+ "region": "OH, MI, IN, KY with extensions into NY, PA, TN, IL",
+ "leaves": [
+  803,
+  804,
+  805,
+  806,
+  807,
+  808
+ ],
+ "extra_leaves": [
+  809,
+  810,
+  811
+ ],
+ "none_found": false,
+ "notes": "Total column cut off at gutter on pages 2, 4 and 6: totals rebuilt from intermediate column. Route 700 'Belmont 27.4' is a misprint (about 58-60). Route 701 Camden figure and part of the option note cut off. Route 708 (header on extra page 7) left for the next task.",
+ "routes": [
+  {
+   "route": "700",
+   "origin": "Greensburg",
+   "destination": "Bloomington, Ind.",
+   "total_mi": 70.1,
+   "reverse_route": "327",
+   "surface": "Via Columbus. Stone and gravel.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Greensburg",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 803,
+     "printed_page": null
+    },
+    {
+     "name": "Burney",
+     "mi": 9.4,
+     "page": 1,
+     "leaf": 803,
+     "printed_page": null
+    },
+    {
+     "name": "Hope",
+     "mi": 17.3,
+     "page": 1,
+     "leaf": 803,
+     "printed_page": null
+    },
+    {
+     "name": "Nortonburg",
+     "mi": 22.4,
+     "page": 2,
+     "leaf": 804,
+     "printed_page": null
+    },
+    {
+     "name": "Columbus",
+     "mi": 31.7,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 804,
+     "printed_page": null
+    },
+    {
+     "name": "Nashville",
+     "mi": 50.5,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 804,
+     "printed_page": null
+    },
+    {
+     "name": "Belmont",
+     "mi": null,
+     "printed_mi": 27.4,
+     "page": 2,
+     "note": "misprint",
+     "leaf": 804,
+     "printed_page": null
+    },
+    {
+     "name": "Bloomington",
+     "mi": 70.1,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 804,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "701",
+   "origin": "Cincinnati, O.",
+   "destination": "Richmond, Ind.",
+   "total_mi": 65.4,
+   "reverse_route": "285",
+   "surface": "Via Mt. Healthy Pike, Hamilton and Eaton. Macadam all the way. For option to Hamilton via Carthage Pike, see Route 708. For option via [cut off] see Route 705.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cincinnati",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 805,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Healthy",
+     "mi": 9.9,
+     "page": 3,
+     "leaf": 805,
+     "printed_page": null
+    },
+    {
+     "name": "New Burlington",
+     "mi": 11.9,
+     "page": 3,
+     "leaf": 805,
+     "printed_page": null
+    },
+    {
+     "name": "Hamilton",
+     "mi": 21.7,
+     "page": 3,
+     "leaf": 805,
+     "printed_page": null
+    },
+    {
+     "name": "Seven Mile",
+     "mi": 28.2,
+     "page": 3,
+     "leaf": 805,
+     "printed_page": null
+    },
+    {
+     "name": "Collinsville",
+     "mi": 32.2,
+     "page": 3,
+     "leaf": 805,
+     "printed_page": null
+    },
+    {
+     "name": "Somerville",
+     "mi": 36.1,
+     "page": 3,
+     "leaf": 805,
+     "printed_page": null
+    },
+    {
+     "name": "Camden",
+     "mi": null,
+     "page": 3,
+     "leaf": 805,
+     "printed_page": null
+    },
+    {
+     "name": "Eaton, Ohio",
+     "mi": 49.6,
+     "page": 3,
+     "leaf": 805,
+     "printed_page": null
+    },
+    {
+     "name": "New Hope",
+     "mi": 52.1,
+     "page": 4,
+     "leaf": 806,
+     "printed_page": null
+    },
+    {
+     "name": "Westville",
+     "mi": 59.9,
+     "page": 4,
+     "leaf": 806,
+     "printed_page": null
+    },
+    {
+     "name": "Richmond, Ind.",
+     "mi": 65.4,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 806,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "703",
+   "origin": "Hamilton",
+   "destination": "Dayton, O.",
+   "total_mi": 36.8,
+   "reverse_route": "728",
+   "surface": "Via Middletown and Miamisburg. Macadam all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Hamilton",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 806,
+     "printed_page": null
+    },
+    {
+     "name": "Le Sourdsville",
+     "mi": 7.3,
+     "page": 4,
+     "leaf": 806,
+     "printed_page": null
+    },
+    {
+     "name": "Excello",
+     "mi": 9.9,
+     "page": 4,
+     "leaf": 806,
+     "printed_page": null
+    },
+    {
+     "name": "Middletown",
+     "mi": 13.3,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 806,
+     "printed_page": null
+    },
+    {
+     "name": "Dayton",
+     "mi": 36.8,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 806,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "705",
+   "origin": "Cincinnati, O.",
+   "destination": "Richmond, Ind.",
+   "total_mi": 59.1,
+   "reverse_route": "286",
+   "surface": "Via Oxford and Boston. All gravel and macadam. A beautiful trip. For option via Hamilton, see Route 701.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cincinnati",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 806,
+     "printed_page": null
+    },
+    {
+     "name": "Knowlton Corners",
+     "mi": 4.7,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 806,
+     "printed_page": null
+    },
+    {
+     "name": "Cumminsville",
+     "mi": 4.9,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 806,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Airy",
+     "mi": 7.8,
+     "page": 4,
+     "leaf": 806,
+     "printed_page": null
+    },
+    {
+     "name": "Groesbeck",
+     "mi": 10.0,
+     "page": 4,
+     "leaf": 806,
+     "printed_page": null
+    },
+    {
+     "name": "Dunlap",
+     "mi": 15.2,
+     "page": 4,
+     "leaf": 806,
+     "printed_page": null
+    },
+    {
+     "name": "Venice",
+     "mi": 17.8,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 806,
+     "printed_page": null
+    },
+    {
+     "name": "Millville",
+     "mi": 24.0,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 806,
+     "printed_page": null
+    },
+    {
+     "name": "Oxford",
+     "mi": 34.2,
+     "page": 5,
+     "leaf": 807,
+     "printed_page": null
+    },
+    {
+     "name": "College Corner",
+     "mi": 39.7,
+     "page": 5,
+     "leaf": 807,
+     "printed_page": null
+    },
+    {
+     "name": "Boston, O.",
+     "mi": 52.3,
+     "page": 5,
+     "leaf": 807,
+     "printed_page": null
+    },
+    {
+     "name": "Richmond, Ind.",
+     "mi": 59.1,
+     "page": 5,
+     "leaf": 807,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "706",
+   "origin": "Hamilton, O.",
+   "destination": "Martinsville, Ind.",
+   "total_mi": 115.3,
+   "reverse_route": "368",
+   "surface": "Via Connersville, Rushville and Franklin. Good gravel all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Hamilton, Ohio",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 807,
+     "printed_page": null
+    },
+    {
+     "name": "Darrtown",
+     "mi": 8.3,
+     "page": 5,
+     "leaf": 807,
+     "printed_page": null
+    },
+    {
+     "name": "Oxford, O.",
+     "mi": 13.3,
+     "page": 5,
+     "leaf": 807,
+     "printed_page": null
+    },
+    {
+     "name": "College Corners, Ind.",
+     "mi": 18.8,
+     "page": 5,
+     "leaf": 807,
+     "printed_page": null
+    },
+    {
+     "name": "Liberty",
+     "mi": 26.4,
+     "page": 5,
+     "leaf": 807,
+     "printed_page": null
+    },
+    {
+     "name": "Brownsville",
+     "mi": 30.9,
+     "page": 5,
+     "leaf": 807,
+     "printed_page": null
+    },
+    {
+     "name": "Springersville",
+     "mi": 33.5,
+     "page": 5,
+     "leaf": 807,
+     "printed_page": null
+    },
+    {
+     "name": "Connersville",
+     "mi": 38.7,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 808,
+     "printed_page": null
+    },
+    {
+     "name": "Glenwood",
+     "mi": 47.3,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 808,
+     "printed_page": null
+    },
+    {
+     "name": "Rushville",
+     "mi": 54.8,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 808,
+     "printed_page": null
+    },
+    {
+     "name": "Homer",
+     "mi": 63.1,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 808,
+     "printed_page": null
+    },
+    {
+     "name": "Manilla",
+     "mi": 65.5,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 808,
+     "printed_page": null
+    },
+    {
+     "name": "Ray's Crossing",
+     "mi": 69.3,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 808,
+     "printed_page": null
+    },
+    {
+     "name": "Shelbyville",
+     "mi": 76.3,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 808,
+     "printed_page": null
+    },
+    {
+     "name": "Franklin",
+     "mi": 93.6,
+     "page": 7,
+     "leaf": 809,
+     "printed_page": null
+    },
+    {
+     "name": "Bud",
+     "mi": 101.0,
+     "page": 7,
+     "leaf": 809,
+     "printed_page": null
+    },
+    {
+     "name": "Morningside",
+     "mi": 104.4,
+     "page": 7,
+     "leaf": 809,
+     "printed_page": null
+    },
+    {
+     "name": "Cope",
+     "mi": 109.0,
+     "page": 7,
+     "leaf": 809,
+     "printed_page": null
+    },
+    {
+     "name": "MARTINSVILLE",
+     "mi": 115.3,
+     "page": 7,
+     "leaf": 809,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
