@@ -1,0 +1,80 @@
+{
+ "issue": "ML_sn85040303_18440820e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": false,
+   "note": "issue lookup on loc.gov failed, so the page image could not be identified; wait a few minutes and fetch again (do not guess the image address)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": false,
+   "note": "issue lookup on loc.gov failed, so the page image could not be identified; wait a few minutes and fetch again (do not guess the image address)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7051,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8000,
+   "ocr_real_words": 0.852,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.839,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85040303_18440820_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.175,
+    0.345,
+    0.306,
+    0.5
+   ],
+   "ocr_hint": "SOUTHPORT PRICES.\nBee', per 00 ... .2 00 a 2 50\ndo Bartel 6 00 a 8 00\nPork, prime per bbl.. . . 8 00 a 9 CO\ndo Mess du ....1000 all 50\nLard per lb 7 a 8\nClreese",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [
+  1,
+  2
+ ],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
