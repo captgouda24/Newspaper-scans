@@ -1,0 +1,103 @@
+{
+ "issue": "ML_adv30592_18920420e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8749,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36277245"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5691,
+   "ocr_real_words": 0.847,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.836,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36277247"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv30592_18920420_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.572,
+    0.645,
+    0.997,
+    0.864
+   ],
+   "ocr_hint": "llofja\u2014Llfirht. S $ . 4 0 3 H 5 , ailscri, S l ^ . prices.\nCattle\u2014bteers, 1,100 to 1,300 pounds, try, but naturally its prowsions, if river, repealing the act o",
+   "distant_hint": false
+  },
+  {
+   "page_id": "adv30592_18920420_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.01,
+    0.442,
+    0.303,
+    0.56
+   ],
+   "ocr_hint": "Bogs, $3.85 @ $ ; Fat Covre\n@ 22; Oorn, 22; Rye, Mr. Fockler who was hurt pretty\n; Oats,\nPotatoes, 25r'' Eggf*, tD\\ Butler, step-ladder is getting around pretty",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "neligh.advantage-preservation.com",
+  "title_id": "adv30592",
+  "source_title_id": "30592",
+  "source_title": "Antelope Tribune",
+  "town": "Neligh",
+  "state": "Nebraska",
+  "source_issue": "Padv_neligh_30592_189204_rest_18920420",
+  "source_shard": "20261214-030631_00321_4c590992b4",
+  "pages": [
+   1,
+   3
+  ],
+  "page_urls": {
+   "1": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36277245",
+   "3": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36277247"
+  },
+  "county": "Antelope",
+  "in_ca": 0,
+  "gapfill": ""
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00356,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
