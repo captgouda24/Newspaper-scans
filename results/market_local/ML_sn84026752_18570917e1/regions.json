@@ -1,0 +1,102 @@
+{
+ "issue": "ML_sn84026752_18570917e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12224,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11519,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11398,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12853,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84026752_18570917_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.718,
+    0.13,
+    0.856,
+    0.346
+   ],
+   "ocr_hint": "Pork, Prime 21.50 (<$22.00\nBeef, Mesa 18.00 (<$21.00\nLard, in barrel* 15 (ca 15)\nLard, in kegs 16 16)\nWool, Unwashed 25 (<fl 27*\nWool, Washed 33 36\nWool, Pulled",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00336,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
