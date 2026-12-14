@@ -1,0 +1,482 @@
+{
+ "task_id": "BB_goodrichrouteboo00nati_n0124",
+ "reader": "opus",
+ "model": "opus",
+ "effort": "high",
+ "valid": true,
+ "errors": [],
+ "calls": 1,
+ "cost_usd": 0.3977516,
+ "usage": {
+  "in": 78014,
+  "cache_read": 1778,
+  "cache_write": 0,
+  "out": 4267,
+  "think": 1536
+ },
+ "reading": {
+  "routes": [
+   {
+    "route": "127",
+    "origin": "Montreal",
+    "destination": "Malone, N. Y.",
+    "total_mi": null,
+    "reverse_route": "",
+    "surface": "",
+    "complete": true,
+    "places": [
+     {
+      "name": "Montreal",
+      "mi": 0.0,
+      "page": 1
+     },
+     {
+      "name": "Laprairie",
+      "mi": 9.0,
+      "page": 1
+     },
+     {
+      "name": "St. Constant",
+      "mi": 15.7,
+      "page": 1
+     },
+     {
+      "name": "St. Isidore",
+      "mi": 24.1,
+      "page": 1
+     },
+     {
+      "name": "St. Philomene",
+      "mi": 27.8,
+      "page": 1
+     },
+     {
+      "name": "St. Martin",
+      "mi": 33.3,
+      "page": 1
+     },
+     {
+      "name": "Howick",
+      "mi": 38.6,
+      "page": 1
+     },
+     {
+      "name": "Ormstown",
+      "mi": 47.9,
+      "page": 1
+     },
+     {
+      "name": "Dewittsville",
+      "mi": 52.9,
+      "page": 1
+     },
+     {
+      "name": "Huntington",
+      "mi": 57.5,
+      "page": 1
+     },
+     {
+      "name": "Kensington",
+      "mi": 66.6,
+      "page": 1
+     },
+     {
+      "name": "Trout River, N. Y.",
+      "mi": 68.9,
+      "page": 1
+     },
+     {
+      "name": "Westville",
+      "mi": 73.6,
+      "page": 1
+     },
+     {
+      "name": "Malone",
+      "mi": 85.5,
+      "page": 1
+     }
+    ]
+   },
+   {
+    "route": "128",
+    "origin": "Malone, N. Y.",
+    "destination": "Montreal",
+    "total_mi": null,
+    "reverse_route": "",
+    "surface": "",
+    "complete": true,
+    "places": [
+     {
+      "name": "Malone",
+      "mi": 0.0,
+      "page": 2
+     },
+     {
+      "name": "Westville",
+      "mi": 10.9,
+      "page": 2
+     },
+     {
+      "name": "Trout River, N. Y.",
+      "mi": 16.6,
+      "page": 2
+     },
+     {
+      "name": "Kensington",
+      "mi": 18.9,
+      "page": 2
+     },
+     {
+      "name": "Huntington",
+      "mi": 28.0,
+      "page": 2
+     },
+     {
+      "name": "Dewittsville",
+      "mi": 32.6,
+      "page": 2
+     },
+     {
+      "name": "Ormstown",
+      "mi": 37.6,
+      "page": 2
+     },
+     {
+      "name": "Howick",
+      "mi": 46.9,
+      "page": 2
+     },
+     {
+      "name": "St. Martin",
+      "mi": 52.2,
+      "page": 2
+     },
+     {
+      "name": "St. Philomene",
+      "mi": 57.7,
+      "page": 2
+     },
+     {
+      "name": "St. Isidore",
+      "mi": 61.3,
+      "page": 2
+     },
+     {
+      "name": "St. Constant",
+      "mi": 69.8,
+      "page": 2
+     },
+     {
+      "name": "Laprairie",
+      "mi": 76.5,
+      "page": 2
+     },
+     {
+      "name": "Montreal",
+      "mi": 85.5,
+      "page": 2
+     }
+    ]
+   },
+   {
+    "route": "129",
+    "origin": "Plattsburg, N. Y.",
+    "destination": "Burlington",
+    "total_mi": null,
+    "reverse_route": "",
+    "surface": "Macadam and gravel.",
+    "complete": true,
+    "places": [
+     {
+      "name": "Plattsburg",
+      "mi": 0.0,
+      "page": 3
+     },
+     {
+      "name": "East Beekmantown",
+      "mi": 4.6,
+      "page": 3
+     },
+     {
+      "name": "Beekmantown",
+      "mi": 6.5,
+      "page": 3
+     },
+     {
+      "name": "W. Chazy",
+      "mi": 10.3,
+      "page": 3
+     },
+     {
+      "name": "Chazy",
+      "mi": 16.6,
+      "page": 3
+     },
+     {
+      "name": "Isle La Motte",
+      "mi": 20.7,
+      "page": 3
+     },
+     {
+      "name": "North Hero",
+      "mi": 32.5,
+      "page": 3
+     },
+     {
+      "name": "Grand Isle, Vt.",
+      "mi": 39.1,
+      "page": 3
+     },
+     {
+      "name": "South Hero",
+      "mi": 45.5,
+      "page": 3
+     },
+     {
+      "name": "Burlington",
+      "mi": 68.7,
+      "page": 3
+     }
+    ]
+   },
+   {
+    "route": "130",
+    "origin": "Burlington",
+    "destination": "Plattsburg, N. Y.",
+    "total_mi": null,
+    "reverse_route": "",
+    "surface": "",
+    "complete": true,
+    "places": [
+     {
+      "name": "Burlington",
+      "mi": 0.0,
+      "page": 4
+     },
+     {
+      "name": "South Hero",
+      "mi": 23.2,
+      "page": 4
+     },
+     {
+      "name": "Grand Isle, Vt.",
+      "mi": 29.6,
+      "page": 4
+     },
+     {
+      "name": "North Hero",
+      "mi": null,
+      "page": 4
+     },
+     {
+      "name": "Isle La Motte",
+      "mi": 48.0,
+      "page": 4
+     },
+     {
+      "name": "Chazy, N. Y.",
+      "mi": 52.1,
+      "page": 4
+     },
+     {
+      "name": "West Chazy",
+      "mi": 58.4,
+      "page": 4
+     },
+     {
+      "name": "Beekmantown",
+      "mi": 62.2,
+      "page": 4
+     },
+     {
+      "name": "East Beekmantown",
+      "mi": 64.1,
+      "page": 4
+     },
+     {
+      "name": "Plattsburg",
+      "mi": 68.7,
+      "page": 4
+     }
+    ]
+   },
+   {
+    "route": "131",
+    "origin": "Plattsburg",
+    "destination": "Saranac Lake",
+    "total_mi": 60.9,
+    "reverse_route": "",
+    "surface": "Via Keeseville, Jay and Lake Placid. All good macadam.",
+    "complete": true,
+    "places": [
+     {
+      "name": "Plattsburg",
+      "mi": 0.0,
+      "page": 5
+     },
+     {
+      "name": "Peru",
+      "mi": 9.6,
+      "page": 5
+     },
+     {
+      "name": "Keeseville",
+      "mi": 15.3,
+      "page": 5
+     },
+     {
+      "name": "Clintonville",
+      "mi": 21.3,
+      "page": 5
+     },
+     {
+      "name": "Ausable Forks",
+      "mi": 27.2,
+      "page": 5
+     },
+     {
+      "name": "Jay",
+      "mi": 33.2,
+      "page": 5
+     },
+     {
+      "name": "Wilmington",
+      "mi": 38.0,
+      "page": 5
+     },
+     {
+      "name": "Lake Placid",
+      "mi": 51.4,
+      "page": 5
+     },
+     {
+      "name": "Saranac Lake",
+      "mi": 60.9,
+      "page": 5
+     }
+    ]
+   },
+   {
+    "route": "131",
+    "origin": "Saranac Lake",
+    "destination": "Plattsburg",
+    "total_mi": 60.9,
+    "reverse_route": "",
+    "surface": "Via Lake Placid, Jay, Keeseville and Peru. All good macadam.",
+    "complete": true,
+    "places": [
+     {
+      "name": "Saranac Lake",
+      "mi": 0.0,
+      "page": 5
+     },
+     {
+      "name": "Lake Placid",
+      "mi": 9.5,
+      "page": 5
+     },
+     {
+      "name": "Wilmington",
+      "mi": 22.9,
+      "page": 5
+     },
+     {
+      "name": "Jay",
+      "mi": 27.7,
+      "page": 5
+     },
+     {
+      "name": "Ausable Forks",
+      "mi": 33.7,
+      "page": 5
+     },
+     {
+      "name": "Clintonville",
+      "mi": 39.7,
+      "page": 5
+     },
+     {
+      "name": "Keeseville",
+      "mi": 45.6,
+      "page": 5
+     },
+     {
+      "name": "Peru",
+      "mi": 51.3,
+      "page": 5
+     },
+     {
+      "name": "Plattsburg",
+      "mi": 60.9,
+      "page": 5
+     }
+    ]
+   },
+   {
+    "route": "132",
+    "origin": "Suffern",
+    "destination": "Middletown",
+    "total_mi": null,
+    "reverse_route": "",
+    "surface": "Macadam.",
+    "complete": true,
+    "places": [
+     {
+      "name": "Suffern",
+      "mi": 0.0,
+      "page": 5
+     },
+     {
+      "name": "Goshen",
+      "mi": 27.6,
+      "page": 5
+     },
+     {
+      "name": "Denton",
+      "mi": 29.4,
+      "page": 5
+     },
+     {
+      "name": "Middletown",
+      "mi": 35.8,
+      "page": 5
+     }
+    ]
+   },
+   {
+    "route": "132",
+    "origin": "Middletown",
+    "destination": "Suffern",
+    "total_mi": null,
+    "reverse_route": "",
+    "surface": "Macadam.",
+    "complete": true,
+    "places": [
+     {
+      "name": "Middletown",
+      "mi": 0.0,
+      "page": 5
+     },
+     {
+      "name": "Denton",
+      "mi": 2.2,
+      "page": 5
+     },
+     {
+      "name": "Goshen",
+      "mi": 8.2,
+      "page": 5
+     },
+     {
+      "name": "Suffern",
+      "mi": 35.8,
+      "page": 5
+     }
+    ]
+   }
+  ],
+  "none_found": false,
+  "notes": "Routes 131 and 132 are printed as two-column pairs (each direction listed separately). Route 130: North Hero P.O. is passed within the 32.2 entry with no mileage printed (mi null). Routes 133-135 have headers only on extra pages and are omitted."
+ },
+ "raw_last": null
+}

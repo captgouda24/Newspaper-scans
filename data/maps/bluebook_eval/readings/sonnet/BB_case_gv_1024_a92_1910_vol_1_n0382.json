@@ -1,0 +1,216 @@
+{
+ "task_id": "BB_case_gv_1024_a92_1910_vol_1_n0382",
+ "reader": "sonnet",
+ "model": "sonnet",
+ "effort": "medium",
+ "valid": true,
+ "errors": [],
+ "calls": 1,
+ "cost_usd": 0.205826,
+ "usage": {
+  "in": 96919,
+  "cache_read": 1780,
+  "cache_write": 0,
+  "out": 1181,
+  "think": 0
+ },
+ "reading": {
+  "routes": [
+   {
+    "route": "186",
+    "origin": "Kingston, N. Y.",
+    "destination": "Utica, N. Y.",
+    "total_mi": 153.1,
+    "reverse_route": "253",
+    "surface": "Mostly fair to poor dirt road after leaving Saugerties; one very steep ascent up the Catskill Mountains beyond Palenville; not recommended, except for very high-powered cars.",
+    "complete": true,
+    "places": [
+     {
+      "name": "Kingston",
+      "mi": 0.0,
+      "page": 1
+     },
+     {
+      "name": "Saugerties",
+      "mi": 11.3,
+      "page": 1
+     },
+     {
+      "name": "Quarryville",
+      "mi": 16.0,
+      "page": 1
+     },
+     {
+      "name": "Palenville",
+      "mi": 21.5,
+      "page": 1
+     },
+     {
+      "name": "Haines Falls",
+      "mi": 25.2,
+      "page": 1
+     },
+     {
+      "name": "Tannersville",
+      "mi": 27.3,
+      "page": 1
+     },
+     {
+      "name": "Hunter",
+      "mi": 32.2,
+      "page": 1
+     },
+     {
+      "name": "Lexington",
+      "mi": 42.8,
+      "page": 2
+     },
+     {
+      "name": "Prattsville",
+      "mi": 48.1,
+      "page": 2
+     },
+     {
+      "name": "Gilboa",
+      "mi": 54.6,
+      "page": 2
+     },
+     {
+      "name": "Blenheim",
+      "mi": 62.3,
+      "page": 2
+     },
+     {
+      "name": "Breakabeen",
+      "mi": 67.6,
+      "page": 2
+     },
+     {
+      "name": "Fultonham",
+      "mi": 71.4,
+      "page": 2
+     },
+     {
+      "name": "Middleburg",
+      "mi": 75.8,
+      "page": 2
+     },
+     {
+      "name": "East Cobleskill",
+      "mi": 81.8,
+      "page": 3
+     },
+     {
+      "name": "Cobleskill",
+      "mi": 87.4,
+      "page": 3
+     },
+     {
+      "name": "Lawyersville",
+      "mi": 89.6,
+      "page": 3
+     },
+     {
+      "name": "Sharon Hills",
+      "mi": 94.8,
+      "page": 3
+     },
+     {
+      "name": "Sharon",
+      "mi": 97.9,
+      "page": 3
+     },
+     {
+      "name": "Sharon Springs",
+      "mi": 100.3,
+      "page": 3
+     },
+     {
+      "name": "Ames",
+      "mi": 104.0,
+      "page": 3
+     },
+     {
+      "name": "Canajoharie",
+      "mi": 110.5,
+      "page": 3
+     },
+     {
+      "name": "Palatine Bridge",
+      "mi": 111.0,
+      "page": 3
+     },
+     {
+      "name": "Utica",
+      "mi": 153.1,
+      "page": 3
+     }
+    ]
+   },
+   {
+    "route": "188",
+    "origin": "Kingston",
+    "destination": "Binghamton, N. Y.",
+    "total_mi": 140.9,
+    "reverse_route": "351",
+    "surface": "One of the two main trunk lines across the Catskills, usually known as the \"Southern route,\" via Phoenicia, Pine Hill, Delhi and Unadilla. Hilly, with fair dirt roads and several stretches of macadam.",
+    "complete": true,
+    "places": [
+     {
+      "name": "Kingston",
+      "mi": 0.0,
+      "page": 4
+     },
+     {
+      "name": "West Hurley",
+      "mi": 7.2,
+      "page": 4
+     },
+     {
+      "name": "Pine Hill",
+      "mi": 36.6,
+      "page": 4
+     },
+     {
+      "name": "Margaretville",
+      "mi": 46.6,
+      "page": 5
+     },
+     {
+      "name": "Delhi",
+      "mi": 70.5,
+      "page": 6
+     },
+     {
+      "name": "Unadilla",
+      "mi": 97.4,
+      "page": 6
+     },
+     {
+      "name": "Bainbridge",
+      "mi": 107.6,
+      "page": 6
+     },
+     {
+      "name": "Harpursville",
+      "mi": 120.5,
+      "page": 6
+     },
+     {
+      "name": "Port Crane",
+      "mi": 133.6,
+      "page": 7
+     },
+     {
+      "name": "Binghamton",
+      "mi": 140.9,
+      "page": 7
+     }
+    ]
+   }
+  ],
+  "none_found": false,
+  "notes": "Route 189 (Saugerties to Phoenicia) header is on page 7 but it is a prose description without running mileage entries, so it is omitted. Route 188 header lacks a state after Kingston. Route 186 first column on page 1 shows the Kingston mileage as printed."
+ },
+ "raw_last": null
+}

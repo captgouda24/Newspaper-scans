@@ -1,0 +1,201 @@
+{
+ "task_id": "BB_cua_000459_n0012",
+ "reader": "sonnet",
+ "model": "sonnet",
+ "effort": "medium",
+ "valid": true,
+ "errors": [],
+ "calls": 1,
+ "cost_usd": 0.12354,
+ "usage": {
+  "in": 51261,
+  "cache_read": 1780,
+  "cache_write": 0,
+  "out": 2084,
+  "think": 1004
+ },
+ "reading": {
+  "routes": [
+   {
+    "route": "8",
+    "origin": "Marysville, Cal.",
+    "destination": "Sacramento, Cal.",
+    "total_mi": null,
+    "reverse_route": "",
+    "surface": "",
+    "complete": true,
+    "places": [
+     {
+      "name": "Marysville",
+      "mi": 0.0,
+      "page": 1
+     },
+     {
+      "name": "Pleasant Grove",
+      "mi": 26.8,
+      "page": 1
+     },
+     {
+      "name": "Riego",
+      "mi": 32.4,
+      "page": 1
+     },
+     {
+      "name": "Sacramento",
+      "mi": 47.7,
+      "page": 1
+     }
+    ]
+   },
+   {
+    "route": "9",
+    "origin": "Marysville",
+    "destination": "Oroville",
+    "total_mi": null,
+    "reverse_route": "",
+    "surface": "",
+    "complete": true,
+    "places": [
+     {
+      "name": "Marysville",
+      "mi": 0.0,
+      "page": 2
+     },
+     {
+      "name": "Oroville",
+      "mi": 28.7,
+      "page": 2
+     }
+    ]
+   },
+   {
+    "route": "9",
+    "origin": "Oroville",
+    "destination": "Marysville",
+    "total_mi": null,
+    "reverse_route": "",
+    "surface": "",
+    "complete": true,
+    "places": [
+     {
+      "name": "Oroville",
+      "mi": 0.0,
+      "page": 2
+     },
+     {
+      "name": "Marysville",
+      "mi": 28.7,
+      "page": 3
+     }
+    ]
+   },
+   {
+    "route": "10",
+    "origin": "Marysville",
+    "destination": "Gridley",
+    "total_mi": null,
+    "reverse_route": "",
+    "surface": "",
+    "complete": true,
+    "places": [
+     {
+      "name": "Marysville",
+      "mi": 0.0,
+      "page": 3
+     },
+     {
+      "name": "Yuba City",
+      "mi": 1.2,
+      "page": 3
+     },
+     {
+      "name": "Live Oak",
+      "mi": 12.9,
+      "page": 3
+     },
+     {
+      "name": "Gridley",
+      "mi": 21.1,
+      "page": 3
+     }
+    ]
+   },
+   {
+    "route": "10",
+    "origin": "Gridley",
+    "destination": "Marysville, Cal.",
+    "total_mi": null,
+    "reverse_route": "",
+    "surface": "",
+    "complete": true,
+    "places": [
+     {
+      "name": "Gridley",
+      "mi": 0.0,
+      "page": 3
+     },
+     {
+      "name": "Live Oak",
+      "mi": 8.2,
+      "page": 3
+     },
+     {
+      "name": "Yuba City",
+      "mi": 19.3,
+      "page": 3
+     },
+     {
+      "name": "Marysville",
+      "mi": 21.1,
+      "page": 3
+     }
+    ]
+   },
+   {
+    "route": "11",
+    "origin": "Gridley",
+    "destination": "Chico",
+    "total_mi": null,
+    "reverse_route": "",
+    "surface": "",
+    "complete": true,
+    "places": [
+     {
+      "name": "Gridley",
+      "mi": 0.0,
+      "page": 4
+     },
+     {
+      "name": "Chico",
+      "mi": 31.5,
+      "page": 4
+     }
+    ]
+   },
+   {
+    "route": "12",
+    "origin": "Chico",
+    "destination": "Gridley, Cal.",
+    "total_mi": null,
+    "reverse_route": "",
+    "surface": "",
+    "complete": true,
+    "places": [
+     {
+      "name": "Chico",
+      "mi": 0.0,
+      "page": 4
+     },
+     {
+      "name": "Gridley",
+      "mi": 31.5,
+      "page": 5
+     }
+    ]
+   }
+  ],
+  "none_found": false,
+  "notes": "No total miles or road-surface paragraphs are printed. Route 9 and Route 10 each give both directions under one route number, so each direction is listed separately. Route 7 is only continued on page 1 (its header is not on the core pages), so it is left out."
+ },
+ "raw_last": null
+}

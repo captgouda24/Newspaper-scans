@@ -1,0 +1,273 @@
+{
+ "task_id": "BB_case_gv1024_a92_1920_vol_8_n0647",
+ "reader": "sonnet_fixrules",
+ "model": "sonnet",
+ "effort": "medium",
+ "valid": true,
+ "errors": [],
+ "calls": 1,
+ "cost_usd": 0.22523849999999998,
+ "usage": {
+  "in": 87598,
+  "cache_read": 2525,
+  "cache_write": 0,
+  "out": 4979,
+  "think": 2782
+ },
+ "reading": {
+  "routes": [
+   {
+    "route": "632a",
+    "origin": "Mileage 48.8",
+    "destination": "Flagstaff, Ariz.",
+    "total_mi": 18.2,
+    "reverse_route": "",
+    "surface": "The following note is an option between mileage 48.8 and Flagstaff via the Cliff Dwellings in Walnut canyon. Fair to good dirt road.",
+    "complete": true,
+    "places": [
+     {
+      "name": "Mileage 48.8",
+      "mi": 0.0,
+      "page": 1,
+      "note": "start point"
+     },
+     {
+      "name": "Flagstaff",
+      "mi": 18.2,
+      "printed_mi": 67.0,
+      "note": "rebased",
+      "page": 1
+     }
+    ]
+   },
+   {
+    "route": "635",
+    "origin": "El Paso, Tex.",
+    "destination": "Hot Springs, N. M.",
+    "total_mi": 124.3,
+    "reverse_route": "626",
+    "surface": "Via Mesilla Park, Las Cruces, Detroit Ranch, Rincon, Salem and Las Palomas. The road is concrete to state line at Anthony, N. M.; gravel to Mesquite; concrete to Las Cruces and gravel balance of way, with some stretches of sandy gravel. Summary: 93.0 miles gravel; 31.0 miles concrete.",
+    "complete": true,
+    "places": [
+     {
+      "name": "El Paso",
+      "mi": 0.0,
+      "page": 1
+     },
+     {
+      "name": "Canutillo",
+      "mi": 13.4,
+      "page": 2
+     },
+     {
+      "name": "Vinton",
+      "mi": 16.0,
+      "page": 2
+     },
+     {
+      "name": "Anthony",
+      "mi": null,
+      "page": 2
+     },
+     {
+      "name": "Berino",
+      "mi": 24.2,
+      "page": 2
+     },
+     {
+      "name": "Mesquite",
+      "mi": 31.4,
+      "page": 2
+     },
+     {
+      "name": "Mesilla Park",
+      "mi": 40.1,
+      "page": 2
+     },
+     {
+      "name": "Las Cruces",
+      "mi": 42.8,
+      "page": 2
+     },
+     {
+      "name": "Dona Ana",
+      "mi": 48.5,
+      "page": 2
+     },
+     {
+      "name": "Hill",
+      "mi": 51.8,
+      "page": 2
+     },
+     {
+      "name": "Detroit Ranch",
+      "mi": 69.5,
+      "page": 2
+     },
+     {
+      "name": "Rincon",
+      "mi": 77.2,
+      "page": 2
+     },
+     {
+      "name": "Salem",
+      "mi": 87.3,
+      "page": 2
+     },
+     {
+      "name": "Garfield",
+      "mi": 92.7,
+      "page": 2
+     },
+     {
+      "name": "Derry",
+      "mi": 95.3,
+      "page": 2
+     },
+     {
+      "name": "Las Palomas",
+      "mi": 117.0,
+      "page": 2
+     },
+     {
+      "name": "Hot Springs",
+      "mi": 124.3,
+      "page": 2
+     }
+    ]
+   },
+   {
+    "route": "636",
+    "origin": "Hot Springs",
+    "destination": "Magdalena, N. M.",
+    "total_mi": 94.4,
+    "reverse_route": "625",
+    "surface": "Via Nogal canyon. Alternate stretches of good natural gravel with some poor sand, combined with rocky stretches. It follows valley and mesa and passes thru a great number of washes, which retard speedy traveling. This is a fair road only at its best, though entirely passable.",
+    "complete": true,
+    "places": [
+     {
+      "name": "Hot Springs",
+      "mi": 0.0,
+      "page": 3
+     },
+     {
+      "name": "Magdalena",
+      "mi": 94.4,
+      "page": 3
+     }
+    ]
+   },
+   {
+    "route": "637",
+    "origin": "Globe",
+    "destination": "Tucson, Ariz.",
+    "total_mi": 117.4,
+    "reverse_route": "647",
+    "surface": "Via Winkelman, Mammoth and Oracle. Mostly graded and improved road to Mammoth, natural desert road to Oracle, fine gravel highway to Tucson. Summary: 53.2 miles gravel; 49.8 miles graded gravelly dirt; 14.0 miles natural desert.",
+    "complete": true,
+    "places": [
+     {
+      "name": "Globe",
+      "mi": 0.0,
+      "page": 4
+     },
+     {
+      "name": "Winkelman",
+      "mi": 44.6,
+      "page": 4
+     },
+     {
+      "name": "Mammoth",
+      "mi": 66.2,
+      "page": 4
+     },
+     {
+      "name": "Oracle",
+      "mi": 80.4,
+      "page": 4
+     },
+     {
+      "name": "Tucson",
+      "mi": 117.4,
+      "page": 4
+     }
+    ]
+   },
+   {
+    "route": "638",
+    "origin": "Springerville",
+    "destination": "Globe, Ariz.",
+    "total_mi": 146.4,
+    "reverse_route": "641",
+    "surface": "Via Fort Apache, crossing the Apache Indian Reservation and Forest Reserve. A very scenic trip, offering exceptional opportunities for hunting and fishing. Those desiring to either fish or hunt should be sure to make inquiry at Becker's store relative to regulations in forest service.",
+    "complete": true,
+    "places": [
+     {
+      "name": "Springerville",
+      "mi": 0.0,
+      "page": 4
+     },
+     {
+      "name": "White River Indian School",
+      "mi": 59.5,
+      "page": 6
+     },
+     {
+      "name": "Rice",
+      "mi": 124.2,
+      "page": 6
+     },
+     {
+      "name": "Globe",
+      "mi": 146.4,
+      "page": 6
+     }
+    ]
+   },
+   {
+    "route": "639",
+    "origin": "Globe",
+    "destination": "Phoenix, Ariz.",
+    "total_mi": 114.7,
+    "reverse_route": "640",
+    "surface": "Via Roosevelt Dam, Mesa and Tempe. First 4 miles concrete, then good graded gravelly dirt to Roosevelt Dam, fair road to Fish Creek Sta., followed by 20 miles of very poor, rocky road thru mountains, good graded dirt and gravel to Tempe; balance concrete and macadam. Summary: 13 miles pavement; 65 miles good graded gravel and dirt; 17 miles fair",
+    "complete": true,
+    "places": [
+     {
+      "name": "Globe",
+      "mi": 0.0,
+      "page": 6
+     },
+     {
+      "name": "Roosevelt",
+      "mi": 34.0,
+      "page": 7
+     },
+     {
+      "name": "Tortilla Flat",
+      "mi": 64.1,
+      "page": 7
+     },
+     {
+      "name": "Mesa",
+      "mi": 98.5,
+      "page": 7
+     },
+     {
+      "name": "Tempe",
+      "mi": 105.4,
+      "page": 7
+     },
+     {
+      "name": "Phoenix",
+      "mi": 114.7,
+      "page": 7
+     }
+    ]
+   }
+  ],
+  "none_found": false,
+  "notes": "Route 638 header is at the bottom of page 4 and its entries continue on pages 5 and 6. Route 639 header is on page 6 and ends on page 7. Page 1's lettered note route (Note (a) Route 632) is numbered '632a' here. Its reverse note refers to Route 620 only as a note, so reverse_route is left empty."
+ },
+ "raw_last": null
+}

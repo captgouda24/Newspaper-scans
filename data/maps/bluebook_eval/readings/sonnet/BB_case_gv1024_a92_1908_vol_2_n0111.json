@@ -1,0 +1,198 @@
+{
+ "task_id": "BB_case_gv1024_a92_1908_vol_2_n0111",
+ "reader": "sonnet",
+ "model": "sonnet",
+ "effort": "medium",
+ "valid": true,
+ "errors": [],
+ "calls": 1,
+ "cost_usd": 0.20370200000000002,
+ "usage": {
+  "in": 87482,
+  "cache_read": 1780,
+  "cache_write": 0,
+  "out": 2856,
+  "think": 1560
+ },
+ "reading": {
+  "routes": [
+   {
+    "route": "12",
+    "origin": "Hudson, N. Y.",
+    "destination": "Great Barrington, Mass.",
+    "total_mi": 28,
+    "reverse_route": "",
+    "surface": "Connecting the upper Hudson River with the Berkshire Hills, either by (1) Claverack, Hillsdale and South Egremont, or by (2) Old Chatham, Canaan, State Line and Stockbridge. Route map page 114.",
+    "complete": true,
+    "places": [
+     {
+      "name": "Hudson",
+      "mi": 0.0,
+      "page": 2
+     },
+     {
+      "name": "Claverack",
+      "mi": 4.0,
+      "page": 2
+     },
+     {
+      "name": "Martindale",
+      "mi": 10.0,
+      "page": 2
+     },
+     {
+      "name": "Hillsdale",
+      "mi": 18.0,
+      "page": 2
+     },
+     {
+      "name": "South Egremont",
+      "mi": 24.0,
+      "page": 2
+     },
+     {
+      "name": "Great Barrington",
+      "mi": 28.0,
+      "page": 2
+     }
+    ]
+   },
+   {
+    "route": "12",
+    "origin": "Hudson, N. Y.",
+    "destination": "Pittsfield, Mass.",
+    "total_mi": null,
+    "reverse_route": "",
+    "surface": "Connecting the upper Hudson River with the Berkshire Hills, either by (1) Claverack, Hillsdale and South Egremont, or by (2) Old Chatham, Canaan, State Line and Stockbridge. Route map page 114.",
+    "complete": true,
+    "places": [
+     {
+      "name": "Hudson",
+      "mi": 0.0,
+      "page": 2
+     },
+     {
+      "name": "Claverack",
+      "mi": 4.0,
+      "page": 3
+     },
+     {
+      "name": "Mellenville",
+      "mi": 9.5,
+      "page": 3
+     },
+     {
+      "name": "Ghent",
+      "mi": 15.0,
+      "page": 3
+     },
+     {
+      "name": "Chatham",
+      "mi": 17.0,
+      "page": 3
+     },
+     {
+      "name": "New Concord",
+      "mi": 21.0,
+      "page": 3
+     },
+     {
+      "name": "West Stockbridge",
+      "mi": 31.0,
+      "page": 3
+     },
+     {
+      "name": "Stockbridge",
+      "mi": 34.0,
+      "page": 3
+     },
+     {
+      "name": "Pittsfield",
+      "mi": 46.0,
+      "page": 3
+     }
+    ]
+   },
+   {
+    "route": "13",
+    "origin": "Albany",
+    "destination": "Pittsfield, Mass.",
+    "total_mi": 52.5,
+    "reverse_route": "",
+    "surface": "\"Long Route\" via Schodack Center, Valatie, Chatham, Canaan, State Line, West Stockbridge and Lenox, connecting at either West Stockbridge or Lenox with Berkshire Hills points south and southeast of Pittsfield.",
+    "complete": true,
+    "places": [
+     {
+      "name": "Albany",
+      "mi": 0.0,
+      "page": 3
+     },
+     {
+      "name": "Schodack Center",
+      "mi": 7.0,
+      "page": 4
+     },
+     {
+      "name": "Valatie",
+      "mi": 19.8,
+      "page": 4
+     },
+     {
+      "name": "Chatham",
+      "mi": 24.0,
+      "page": 4
+     },
+     {
+      "name": "Lenox",
+      "mi": 46.0,
+      "page": 4
+     },
+     {
+      "name": "Pittsfield",
+      "mi": 52.5,
+      "page": 5
+     }
+    ]
+   },
+   {
+    "route": "13A",
+    "origin": "Albany",
+    "destination": "Pittsfield, Mass.",
+    "total_mi": 40,
+    "reverse_route": "",
+    "surface": "\"Short route\" via Lebanon Springs, N. Y., across Tatonic Mountains and through Shaker Village to the Berkshire Hills. State macadam gradually extending on the New York end, but improvements incomplete fall-winter 1907.",
+    "complete": true,
+    "places": [
+     {
+      "name": "Albany",
+      "mi": 0.0,
+      "page": 5
+     },
+     {
+      "name": "Schodack Center",
+      "mi": 7.0,
+      "page": 5
+     },
+     {
+      "name": "Nassau",
+      "mi": 13.0,
+      "page": 5
+     },
+     {
+      "name": "Lebanon Springs",
+      "mi": 30.0,
+      "page": 6
+     },
+     {
+      "name": "Pittsfield",
+      "mi": 40.0,
+      "page": 6
+     }
+    ]
+   }
+  ],
+  "none_found": false,
+  "notes": "Route 12 header covers two alternative routes (Hudson to Pittsfield, two routes); split into two entries, no header total for the second. Route 13 places Valatie (19.8) taken from a general-description paragraph; no total column for it."
+ },
+ "raw_last": null
+}

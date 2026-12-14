@@ -1,0 +1,237 @@
+{
+ "task_id": "BB_baskes_gv1024_a92_1910_vol_3_n0560",
+ "reader": "opus",
+ "model": "opus",
+ "effort": "high",
+ "valid": true,
+ "errors": [],
+ "calls": 1,
+ "cost_usd": 0.41968999999999995,
+ "usage": {
+  "in": 87360,
+  "cache_read": 0,
+  "cache_write": 1778,
+  "out": 3068,
+  "think": 1498
+ },
+ "reading": {
+  "routes": [
+   {
+    "route": "421",
+    "origin": "Gettysburg",
+    "destination": "Philadelphia, Pa.",
+    "total_mi": 121.3,
+    "reverse_route": "234",
+    "surface": "Main route via New Oxford, Abbottstown, YORK, COLUMBIA, LANCASTER, Coatesville, Downington, Bryn Mawr and Ardmore, where the Lancaster Pike is left for a longer but better way into Philadelphia by Montgomery Ave. and Fairmount Park. Toll-road practically all the way, conditions varying from very good to very bad.",
+    "complete": true,
+    "places": [
+     {
+      "name": "Gettysburg",
+      "mi": 0.0,
+      "page": 1
+     },
+     {
+      "name": "New Oxford",
+      "mi": 9.9,
+      "page": 1
+     },
+     {
+      "name": "Abbottstown",
+      "mi": 14.1,
+      "page": 2
+     },
+     {
+      "name": "Thomasville",
+      "mi": 21.8,
+      "page": 2
+     },
+     {
+      "name": "York",
+      "mi": 28.9,
+      "page": 2
+     },
+     {
+      "name": "Hellam",
+      "mi": 36.1,
+      "page": 2
+     },
+     {
+      "name": "Columbia",
+      "mi": 42.1,
+      "page": 2
+     },
+     {
+      "name": "Mountville",
+      "mi": 46.2,
+      "page": 2
+     },
+     {
+      "name": "Lancaster",
+      "mi": 52.9,
+      "page": 2
+     },
+     {
+      "name": "Paradise",
+      "mi": 62.7,
+      "page": 3
+     },
+     {
+      "name": "Leaman Place P. O.",
+      "mi": 63.4,
+      "page": 3
+     },
+     {
+      "name": "Strasburg",
+      "mi": 65.4,
+      "page": 3
+     },
+     {
+      "name": "Sadsburyville",
+      "mi": 75.6,
+      "page": 3
+     },
+     {
+      "name": "Coatesville",
+      "mi": 79.5,
+      "page": 3
+     },
+     {
+      "name": "Downingtown",
+      "mi": 86.2,
+      "page": 4
+     },
+     {
+      "name": "Whitford",
+      "mi": 89.5,
+      "page": 4
+     },
+     {
+      "name": "Paoli",
+      "mi": 98.4,
+      "page": 4
+     },
+     {
+      "name": "Berwyn",
+      "mi": 100.7,
+      "page": 4
+     },
+     {
+      "name": "Devon",
+      "mi": 102.3,
+      "page": 4
+     },
+     {
+      "name": "Wayne",
+      "mi": 103.8,
+      "page": 4
+     },
+     {
+      "name": "Rosemont",
+      "mi": 107.5,
+      "page": 4
+     },
+     {
+      "name": "Bryn Mawr",
+      "mi": 107.7,
+      "page": 4
+     },
+     {
+      "name": "Ardmore",
+      "mi": 109.6,
+      "page": 4
+     },
+     {
+      "name": "Philadelphia",
+      "mi": 121.3,
+      "page": 5
+     }
+    ]
+   },
+   {
+    "route": "421A",
+    "origin": "Gettysburg",
+    "destination": "Abbottstown",
+    "total_mi": 23.2,
+    "reverse_route": "",
+    "surface": "9.1 miles longer than by the direct pike through New Oxford, but roads average better, and scenery much more interesting.",
+    "complete": true,
+    "places": [
+     {
+      "name": "Gettysburg",
+      "mi": 0.0,
+      "page": 5
+     },
+     {
+      "name": "Littlestown",
+      "mi": 10.2,
+      "page": 5
+     },
+     {
+      "name": "Hanover",
+      "mi": 17.2,
+      "page": 6
+     },
+     {
+      "name": "Abbottstown",
+      "mi": 23.2,
+      "page": 6
+     }
+    ]
+   },
+   {
+    "route": "423",
+    "origin": "Gettysburg",
+    "destination": "Harrisburg, Pa.",
+    "total_mi": 38.0,
+    "reverse_route": "358",
+    "surface": "Out Carlisle St. and Lincoln Ave. into the Harrisburg Road, through Heidlersburg, York Springs, DILLSBURG and Shepperdstown into the Chambersburg Pike, which is followed through the suburban village of Camp Hill, crossing the Susquehanna River into Harrisburg.",
+    "complete": true,
+    "places": [
+     {
+      "name": "Gettysburg",
+      "mi": 0.0,
+      "page": 6
+     },
+     {
+      "name": "Heidlersburg",
+      "mi": 10.0,
+      "page": 6
+     },
+     {
+      "name": "York Springs",
+      "mi": 14.6,
+      "page": 6
+     },
+     {
+      "name": "Clear Spring",
+      "mi": 20.0,
+      "page": 6
+     },
+     {
+      "name": "Dillsburg",
+      "mi": 23.4,
+      "page": 6
+     },
+     {
+      "name": "Shepperdstown",
+      "mi": 28.9,
+      "page": 6
+     },
+     {
+      "name": "Camp Hill",
+      "mi": 35.1,
+      "page": 7
+     },
+     {
+      "name": "Harrisburg",
+      "mi": 38.0,
+      "page": 7
+     }
+    ]
+   }
+  ],
+  "none_found": false,
+  "notes": "Route 421 surface prints 'Downington' (running directions: Downingtown). Route 421A continues on page 6 under the running head 'Route 423'. Route 425 header is only on extra page 7, so it is omitted."
+ },
+ "raw_last": null
+}

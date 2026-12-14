@@ -1,0 +1,233 @@
+{
+ "task_id": "BB_baskes_gv1024_a92_1920b_vol_1_n0191",
+ "reader": "opus",
+ "model": "opus",
+ "effort": "high",
+ "valid": true,
+ "errors": [],
+ "calls": 1,
+ "cost_usd": 0.41415159999999995,
+ "usage": {
+  "in": 87569,
+  "cache_read": 1778,
+  "cache_write": 0,
+  "out": 3176,
+  "think": 1517
+ },
+ "reading": {
+  "routes": [
+   {
+    "route": "23",
+    "origin": "Danbury",
+    "destination": "Waterbury, Conn.",
+    "total_mi": 32.0,
+    "reverse_route": "24",
+    "surface": "Via Newtown, Sandy Hook, Southbury, Woodbury and Middlebury. Alternate stretches of macadam and state gravel. This is one of the attractive trips of southern New England, winding thru the Housatonic hills. Principally farming country.",
+    "complete": true,
+    "places": [
+     {
+      "name": "Danbury",
+      "mi": 0.0,
+      "page": 2
+     },
+     {
+      "name": "Newtown",
+      "mi": 9.2,
+      "page": 2
+     },
+     {
+      "name": "Sandy Hook",
+      "mi": 10.8,
+      "page": 2
+     },
+     {
+      "name": "Southbury",
+      "mi": 17.2,
+      "page": 3
+     },
+     {
+      "name": "Woodbury",
+      "mi": 20.4,
+      "page": 3
+     },
+     {
+      "name": "Middlebury",
+      "mi": 26.3,
+      "page": 3
+     },
+     {
+      "name": "Waterbury",
+      "mi": 32.0,
+      "page": 3
+     }
+    ]
+   },
+   {
+    "route": "24",
+    "origin": "Waterbury",
+    "destination": "Danbury, Conn.",
+    "total_mi": 32.0,
+    "reverse_route": "23",
+    "surface": "Via Middlebury, Woodbury, Southbury, Sandy Hook and Newtown. Alternating stretches of macadam and state gravel. This is one of the attractive trips of southern New England, traversing the Housatonic hills thru a fine farming section. This route, used in conjunction with Route 26, forms the best connection between Waterbury and New York City.",
+    "complete": true,
+    "places": [
+     {
+      "name": "Waterbury",
+      "mi": 0.0,
+      "page": 3
+     },
+     {
+      "name": "Middlebury",
+      "mi": 5.6,
+      "page": 3
+     },
+     {
+      "name": "Woodbury",
+      "mi": 11.6,
+      "page": 3
+     },
+     {
+      "name": "Southbury",
+      "mi": 14.7,
+      "page": 3
+     },
+     {
+      "name": "Sandy Hook",
+      "mi": 21.2,
+      "page": 3
+     },
+     {
+      "name": "Newtown",
+      "mi": 22.8,
+      "page": 3
+     },
+     {
+      "name": "Danbury",
+      "mi": 32.0,
+      "page": 5
+     }
+    ]
+   },
+   {
+    "route": "25",
+    "origin": "Waterbury",
+    "destination": "Bridgeport, Conn.",
+    "total_mi": 32.4,
+    "reverse_route": "7",
+    "surface": "Via Naugatuck, Beacon Falls, Seymour, Derby, Shelton and Stratford. Asphalt, macadam, concrete and gravel roads. Thru a hilly country, following the Naugatuck river valley nearly all the way. A very pretty trip.",
+    "complete": true,
+    "places": [
+     {
+      "name": "Waterbury",
+      "mi": 0.0,
+      "page": 5
+     },
+     {
+      "name": "Naugatuck",
+      "mi": 4.9,
+      "page": 5
+     },
+     {
+      "name": "Beacon Falls",
+      "mi": 8.8,
+      "page": 5
+     },
+     {
+      "name": "Seymour",
+      "mi": 12.6,
+      "page": 5
+     },
+     {
+      "name": "Derby",
+      "mi": 18.2,
+      "page": 5
+     },
+     {
+      "name": "Shelton",
+      "mi": 18.5,
+      "page": 5
+     },
+     {
+      "name": "Stratford",
+      "mi": 28.8,
+      "page": 5
+     },
+     {
+      "name": "Bridgeport",
+      "mi": 32.4,
+      "page": 5
+     }
+    ]
+   },
+   {
+    "route": "26",
+    "origin": "Danbury, Conn.",
+    "destination": "New York, N. Y.",
+    "total_mi": 63.0,
+    "reverse_route": "22",
+    "surface": "Via Ridgefield, South Salem, Bedford, Armonk, White Plains and Central Ave. Practically all macadam. This route runs thru a hilly farming country, passing several reservoirs of the New York City water works system. From White Plains it follows Central Ave. thru the outskirts of Scarsdale, Hartsdale and Bronxville.",
+    "complete": true,
+    "places": [
+     {
+      "name": "Danbury",
+      "mi": 0.0,
+      "page": 6
+     },
+     {
+      "name": "Ridgefield",
+      "mi": 9.6,
+      "page": 6
+     },
+     {
+      "name": "So. Salem",
+      "mi": 13.9,
+      "page": 6
+     },
+     {
+      "name": "Cross River",
+      "mi": 17.8,
+      "page": 6
+     },
+     {
+      "name": "Bedford",
+      "mi": 22.6,
+      "page": 6
+     },
+     {
+      "name": "Armonk",
+      "mi": 30.8,
+      "page": 6
+     },
+     {
+      "name": "White Plains",
+      "mi": 38.8,
+      "page": 6
+     },
+     {
+      "name": "Harts Corners",
+      "mi": 41.4,
+      "page": 7
+     },
+     {
+      "name": "Scarsdale",
+      "mi": 43.5,
+      "page": 7
+     },
+     {
+      "name": "Bronxville",
+      "mi": 47.8,
+      "page": 7
+     },
+     {
+      "name": "New York City",
+      "mi": 63.0,
+      "page": 7
+     }
+    ]
+   }
+  ],
+  "none_found": false,
+  "notes": "Page 1 (Danbury city map) and page 4 (Waterbury city map) have no route text; page 2 opens with the end of a route begun before the core pages."
+ },
+ "raw_last": null
+}

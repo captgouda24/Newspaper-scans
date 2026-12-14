@@ -1,0 +1,577 @@
+{
+ "task_id": "BB_case_gv1024_a92_1921_vol_1_n0528",
+ "reader": "sonnet",
+ "model": "sonnet",
+ "effort": "medium",
+ "valid": true,
+ "errors": [],
+ "calls": 1,
+ "cost_usd": 0.190752,
+ "usage": {
+  "in": 77652,
+  "cache_read": 1780,
+  "cache_write": 0,
+  "out": 3527,
+  "think": 0
+ },
+ "reading": {
+  "routes": [
+   {
+    "route": "643",
+    "origin": "Owego",
+    "destination": "Ithaca, N. Y.",
+    "total_mi": 43.0,
+    "reverse_route": "",
+    "surface": "Via Newark Valley, Richford and Dryden. Macadam road all the way. Thru a hilly farming country following a valley most of the way. Connects at Dryden with Route 681 to Cortland.",
+    "complete": true,
+    "places": [
+     {
+      "name": "Owego",
+      "mi": 0.0,
+      "page": 1
+     },
+     {
+      "name": "Flemingsville",
+      "mi": 4.6,
+      "page": 1
+     },
+     {
+      "name": "Newark Valley",
+      "mi": 10.0,
+      "page": 1
+     },
+     {
+      "name": "Berkshire",
+      "mi": 15.6,
+      "page": 1
+     },
+     {
+      "name": "Richford",
+      "mi": 19.5,
+      "page": 1
+     },
+     {
+      "name": "Harford",
+      "mi": 25.1,
+      "page": 1
+     },
+     {
+      "name": "Dryden",
+      "mi": 31.3,
+      "page": 1
+     },
+     {
+      "name": "Varna",
+      "mi": 38.9,
+      "page": 1
+     },
+     {
+      "name": "Ithaca",
+      "mi": 43.0,
+      "page": 1
+     }
+    ]
+   },
+   {
+    "route": "647",
+    "origin": "Binghamton",
+    "destination": "Cortland, N. Y.",
+    "total_mi": 42.2,
+    "reverse_route": "",
+    "surface": "Via Castle Creek, Whitney Point and Marathon. First 10 miles macadam; then 7 miles of dirt; 3 miles macadam; balance dirt and gravel with two short stretches of macadam. Some parts of this road will be under construction during 1921. Thru a hilly farming country following a valley most of the way.",
+    "complete": true,
+    "places": [
+     {
+      "name": "Binghamton",
+      "mi": 0.0,
+      "page": 1
+     },
+     {
+      "name": "Glen Castle",
+      "mi": 6.4,
+      "page": 1
+     },
+     {
+      "name": "Castle Creek",
+      "mi": 10.2,
+      "page": 1
+     },
+     {
+      "name": "Whitney Point",
+      "mi": 18.3,
+      "page": 1
+     },
+     {
+      "name": "Lisle",
+      "mi": 20.6,
+      "page": 1
+     },
+     {
+      "name": "Killawog",
+      "mi": 24.5,
+      "page": 1
+     },
+     {
+      "name": "Marathon",
+      "mi": 27.4,
+      "page": 1
+     },
+     {
+      "name": "Blodgett Mills",
+      "mi": 37.7,
+      "page": 1
+     },
+     {
+      "name": "Cortland",
+      "mi": 42.2,
+      "page": 2
+     }
+    ]
+   },
+   {
+    "route": "649",
+    "origin": "Binghamton",
+    "destination": "Utica, N. Y.",
+    "total_mi": 94.6,
+    "reverse_route": "",
+    "surface": "Via Chenango Forks, Greene, Oxford, Norwich, Sherburne, Hamilton, Bouckville, Madison, Oriskany Falls and Clinton. Macadam to Green; then 13 miles of dirt (to avoid construction during 1920); 27 miles macadam to Earlville under construction to Hamilton (6.5 miles); balance (28.9 miles) macadam. Summary: 75 miles macadam; 20 miles of dirt (under construction during 1921).",
+    "complete": true,
+    "places": [
+     {
+      "name": "Binghamton",
+      "mi": 0.0,
+      "page": 2
+     },
+     {
+      "name": "Kattelville",
+      "mi": 8.5,
+      "page": 2
+     },
+     {
+      "name": "Chenango Forks",
+      "mi": 11.4,
+      "page": 2
+     },
+     {
+      "name": "Greene",
+      "mi": 19.1,
+      "page": 2
+     },
+     {
+      "name": "Oxford",
+      "mi": 34.0,
+      "page": 2
+     },
+     {
+      "name": "Norwich",
+      "mi": 41.9,
+      "page": 2
+     },
+     {
+      "name": "No. Norwich",
+      "mi": 48.2,
+      "page": 2
+     },
+     {
+      "name": "Sherburne",
+      "mi": 53.8,
+      "page": 2
+     },
+     {
+      "name": "Earlville",
+      "mi": 59.2,
+      "page": 2
+     },
+     {
+      "name": "Hamilton",
+      "mi": 65.7,
+      "page": 2
+     },
+     {
+      "name": "Bouckville",
+      "mi": 70.5,
+      "page": 2
+     },
+     {
+      "name": "Madison",
+      "mi": 72.6,
+      "page": 2
+     },
+     {
+      "name": "Oriskany Falls",
+      "mi": 76.9,
+      "page": 3
+     },
+     {
+      "name": "Deansboro",
+      "mi": 81.0,
+      "page": 3
+     },
+     {
+      "name": "Franklin Springs",
+      "mi": 84.8,
+      "page": 3
+     },
+     {
+      "name": "Clinton",
+      "mi": 86.0,
+      "page": 3
+     },
+     {
+      "name": "New Hartford",
+      "mi": 91.2,
+      "page": 3
+     },
+     {
+      "name": "Utica",
+      "mi": 94.6,
+      "page": 3
+     }
+    ]
+   },
+   {
+    "route": "650",
+    "origin": "Oriskany Falls",
+    "destination": "Rome, N. Y.",
+    "total_mi": 21.5,
+    "reverse_route": "",
+    "surface": "Via Augusta and Vernon Center. Macadam road all the way. Thru a hilly farming section.",
+    "complete": true,
+    "places": [
+     {
+      "name": "Oriskany Falls",
+      "mi": 0.0,
+      "page": 3
+     },
+     {
+      "name": "Augusta",
+      "mi": 3.7,
+      "page": 3
+     },
+     {
+      "name": "Vernon Center",
+      "mi": 9.5,
+      "page": 3
+     },
+     {
+      "name": "Lowell",
+      "mi": 15.5,
+      "page": 3
+     },
+     {
+      "name": "Rome",
+      "mi": 21.5,
+      "page": 3
+     }
+    ]
+   },
+   {
+    "route": "652",
+    "origin": "Binghamton",
+    "destination": "Oneonta, N. Y.",
+    "total_mi": 62.1,
+    "reverse_route": "",
+    "surface": "Via Bainbridge and Unadilla. All macadam with the exception of a stretch of concrete between Harpursville and Afton.",
+    "complete": true,
+    "places": [
+     {
+      "name": "Binghamton",
+      "mi": 0.0,
+      "page": 3
+     },
+     {
+      "name": "Port Crane",
+      "mi": 7.2,
+      "page": 3
+     },
+     {
+      "name": "Sanitaria Springs",
+      "mi": 10.6,
+      "page": 3
+     },
+     {
+      "name": "Belden",
+      "mi": 16.7,
+      "page": 3
+     },
+     {
+      "name": "Harpursville",
+      "mi": 20.3,
+      "page": 3
+     },
+     {
+      "name": "Nineveh",
+      "mi": 22.0,
+      "page": 3
+     },
+     {
+      "name": "Afton",
+      "mi": 27.4,
+      "page": 4
+     },
+     {
+      "name": "Bainbridge",
+      "mi": 33.2,
+      "page": 4
+     },
+     {
+      "name": "Sidney",
+      "mi": 39.5,
+      "page": 4
+     },
+     {
+      "name": "Unadilla",
+      "mi": 43.9,
+      "page": 4
+     },
+     {
+      "name": "Wells Bridge",
+      "mi": 49.4,
+      "page": 4
+     },
+     {
+      "name": "Otego",
+      "mi": 53.8,
+      "page": 4
+     },
+     {
+      "name": "Oneonta",
+      "mi": 62.1,
+      "page": 4
+     }
+    ]
+   },
+   {
+    "route": "653",
+    "origin": "Unadilla",
+    "destination": "Utica, N. Y.",
+    "total_mi": 75.6,
+    "reverse_route": "",
+    "surface": "Via Mt. Upton, South New Berlin, New Berlin, Edmeston, West Burlington, West Winfield and Bridgewater. First 16.5 miles macadam; 8.1 miles dirt; 4.4 macadam; 8.6 dirt; last 30 miles macadam. Summary: 59 miles macadam; 17 miles dirt, some of which will be under construction during 1921.",
+    "complete": true,
+    "places": [
+     {
+      "name": "Unadilla",
+      "mi": 0.0,
+      "page": 4
+     },
+     {
+      "name": "Sydney",
+      "mi": 4.0,
+      "page": 4
+     },
+     {
+      "name": "Rockdale",
+      "mi": 9.3,
+      "page": 4
+     },
+     {
+      "name": "Mt. Upton",
+      "mi": 13.3,
+      "page": 4
+     },
+     {
+      "name": "Rockwells Mills",
+      "mi": 15.2,
+      "page": 4
+     },
+     {
+      "name": "Holmesville",
+      "mi": 19.6,
+      "page": 4
+     },
+     {
+      "name": "So. New Berlin",
+      "mi": 21.2,
+      "page": 4
+     },
+     {
+      "name": "New Berlin",
+      "mi": 29.0,
+      "page": 4
+     },
+     {
+      "name": "Pittsfield",
+      "mi": 31.9,
+      "page": 4
+     },
+     {
+      "name": "Edmeston",
+      "mi": 37.1,
+      "page": 4
+     },
+     {
+      "name": "West Burlington",
+      "mi": 39.9,
+      "page": 4
+     },
+     {
+      "name": "Burlington Flats",
+      "mi": 43.2,
+      "page": 4
+     },
+     {
+      "name": "West Exeter",
+      "mi": 47.6,
+      "page": 4
+     },
+     {
+      "name": "West Winfield",
+      "mi": 55.2,
+      "page": 4
+     },
+     {
+      "name": "Bridgewater",
+      "mi": 58.2,
+      "page": 4
+     },
+     {
+      "name": "No. Bridgewater",
+      "mi": 61.4,
+      "page": 4
+     },
+     {
+      "name": "Cassville",
+      "mi": 63.0,
+      "page": 4
+     },
+     {
+      "name": "Clayville",
+      "mi": 65.6,
+      "page": 4
+     },
+     {
+      "name": "Sauquoit",
+      "mi": 67.8,
+      "page": 4
+     },
+     {
+      "name": "Washington Mills",
+      "mi": 69.3,
+      "page": 4
+     },
+     {
+      "name": "Utica",
+      "mi": 75.6,
+      "page": 5
+     }
+    ]
+   },
+   {
+    "route": "654",
+    "origin": "Unadilla",
+    "destination": "Ilion, N. Y.",
+    "total_mi": 66.8,
+    "reverse_route": "",
+    "surface": "Via Mt. Upton, Gilbertsville, Burlington, West Winfield and the Ilion Gorge. First 13 miles of Macadam, 16 miles dirt road, 12 miles Macadam, 5 miles gravel and dirt; last 8 miles Macadam. Thru a hilly farming country following a valley most of way. Route 653 offers a better option to W. Winfield.",
+    "complete": true,
+    "places": [
+     {
+      "name": "Unadilla",
+      "mi": 0.0,
+      "page": 5
+     },
+     {
+      "name": "Mt. Upton",
+      "mi": 13.3,
+      "page": 5
+     },
+     {
+      "name": "Gilbertsville",
+      "mi": 18.3,
+      "page": 5
+     },
+     {
+      "name": "Morris",
+      "mi": 25.3,
+      "page": 5
+     },
+     {
+      "name": "Garrattsville",
+      "mi": 33.7,
+      "page": 5
+     },
+     {
+      "name": "W. Burlington",
+      "mi": 38.0,
+      "page": 5
+     },
+     {
+      "name": "Burlington Flats",
+      "mi": 41.2,
+      "page": 5
+     },
+     {
+      "name": "West Exeter",
+      "mi": 45.6,
+      "page": 5
+     },
+     {
+      "name": "West Winfield",
+      "mi": 53.2,
+      "page": 5
+     },
+     {
+      "name": "Cedarville",
+      "mi": 58.8,
+      "page": 5
+     },
+     {
+      "name": "Ilion",
+      "mi": 66.8,
+      "page": 5
+     }
+    ]
+   },
+   {
+    "route": "656",
+    "origin": "Unadilla",
+    "destination": "Margaretville, N. Y.",
+    "total_mi": 50.9,
+    "reverse_route": "",
+    "surface": "Via Franklin, Delhi and Andre. First 26.8 miles dirt road; then 13.6 miles macadam; balance (10.5 miles) stony dirt and gravel. Thru a hilly wooded farming section.",
+    "complete": true,
+    "places": [
+     {
+      "name": "Unadilla",
+      "mi": 0.0,
+      "page": 5
+     },
+     {
+      "name": "Franklin",
+      "mi": 9.3,
+      "page": 5
+     },
+     {
+      "name": "Treadwell",
+      "mi": 16.3,
+      "page": 5
+     },
+     {
+      "name": "Delhi",
+      "mi": 26.8,
+      "page": 5
+     },
+     {
+      "name": "Andes",
+      "mi": 39.5,
+      "page": 6
+     },
+     {
+      "name": "Dunraven",
+      "mi": 47.3,
+      "page": 6
+     },
+     {
+      "name": "Margaretville",
+      "mi": 50.9,
+      "page": 6
+     }
+    ]
+   }
+  ],
+  "none_found": false,
+  "notes": "Route 647 'Cortland' is at 42.2 on page 2; Route 643 origin printed 'Owego' with N. Y. on destination only. Route 656 'Andre' named in paragraph only; Andes is the printed stop."
+ },
+ "raw_last": null
+}

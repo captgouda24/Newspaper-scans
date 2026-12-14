@@ -1,0 +1,294 @@
+{
+ "task_id": "BB_case_gv1024_a92_1908_vol_2_n0111",
+ "reader": "opus",
+ "model": "opus",
+ "effort": "high",
+ "valid": true,
+ "errors": [],
+ "calls": 1,
+ "cost_usd": 0.4312876,
+ "usage": {
+  "in": 87478,
+  "cache_read": 1778,
+  "cache_write": 0,
+  "out": 4051,
+  "think": 2042
+ },
+ "reading": {
+  "routes": [
+   {
+    "route": "12",
+    "origin": "Hudson, N. Y.",
+    "destination": "Great Barrington, Mass.",
+    "total_mi": 28,
+    "reverse_route": "",
+    "surface": "Connecting the upper Hudson River with the Berkshire Hills, either by (1) Claverack, Hillsdale and South Egremont, or by (2) Old Chatham, Canaan, State Line and Stockbridge. Route map page 114.",
+    "complete": true,
+    "places": [
+     {
+      "name": "Hudson",
+      "mi": 0.0,
+      "page": 2
+     },
+     {
+      "name": "Claverack",
+      "mi": 4,
+      "page": 2
+     },
+     {
+      "name": "Hollowville",
+      "mi": null,
+      "page": 2
+     },
+     {
+      "name": "Martindale",
+      "mi": 10,
+      "page": 2
+     },
+     {
+      "name": "Craryville",
+      "mi": null,
+      "page": 2
+     },
+     {
+      "name": "Hillsdale",
+      "mi": 18,
+      "page": 2
+     },
+     {
+      "name": "South Egremont",
+      "mi": 24,
+      "page": 2
+     },
+     {
+      "name": "Great Barrington",
+      "mi": 28,
+      "page": 2
+     }
+    ]
+   },
+   {
+    "route": "12",
+    "origin": "Hudson, N. Y.",
+    "destination": "Lenox",
+    "total_mi": null,
+    "reverse_route": "",
+    "surface": "Connecting the upper Hudson River with the Berkshire Hills, either by (1) Claverack, Hillsdale and South Egremont, or by (2) Old Chatham, Canaan, State Line and Stockbridge. Route map page 114.",
+    "complete": true,
+    "places": [
+     {
+      "name": "Hudson",
+      "mi": 0.0,
+      "page": 3
+     },
+     {
+      "name": "Claverack",
+      "mi": 4,
+      "page": 3
+     },
+     {
+      "name": "Mellenville",
+      "mi": 9.5,
+      "page": 3
+     },
+     {
+      "name": "Ghent",
+      "mi": 15,
+      "page": 3
+     },
+     {
+      "name": "Chatham",
+      "mi": 17,
+      "page": 3
+     },
+     {
+      "name": "New Concord",
+      "mi": 21,
+      "page": 3
+     },
+     {
+      "name": "State Line",
+      "mi": 28.5,
+      "page": 3
+     },
+     {
+      "name": "West Stockbridge",
+      "mi": 31,
+      "page": 3
+     },
+     {
+      "name": "Stockbridge",
+      "mi": 34,
+      "page": 3
+     },
+     {
+      "name": "Pittsfield",
+      "mi": 46,
+      "page": 3
+     }
+    ]
+   },
+   {
+    "route": "13",
+    "origin": "Albany",
+    "destination": "Pittsfield, Mass.",
+    "total_mi": 52.5,
+    "reverse_route": "",
+    "surface": "\"Long Route\" via Schodack Center, Valatie, Chatham, Canaan, State Line, West Stockbridge and Lenox, connecting at either West Stockbridge or Lenox with Berkshire Hills points south and southeast of Pittsfield.",
+    "complete": true,
+    "places": [
+     {
+      "name": "Albany",
+      "mi": 0.0,
+      "page": 3
+     },
+     {
+      "name": "Rensselaer",
+      "mi": 1.0,
+      "page": 3
+     },
+     {
+      "name": "East Greenbush",
+      "mi": 5.4,
+      "page": 4
+     },
+     {
+      "name": "Schodack Center",
+      "mi": 7.0,
+      "page": 4,
+      "note": "rebuilt"
+     },
+     {
+      "name": "Valatie",
+      "mi": 19.8,
+      "page": 4
+     },
+     {
+      "name": "Chatham",
+      "mi": 24,
+      "page": 4
+     },
+     {
+      "name": "New Concord",
+      "mi": 28,
+      "page": 4
+     },
+     {
+      "name": "Canaan",
+      "mi": null,
+      "page": 4
+     },
+     {
+      "name": "Canaan Center",
+      "mi": null,
+      "page": 4
+     },
+     {
+      "name": "State Line",
+      "mi": 35.5,
+      "page": 4
+     },
+     {
+      "name": "West Stockbridge",
+      "mi": 38,
+      "page": 4
+     },
+     {
+      "name": "Interlaken",
+      "mi": 42,
+      "page": 4
+     },
+     {
+      "name": "Lenox",
+      "mi": 46,
+      "page": 4
+     },
+     {
+      "name": "Pittsfield",
+      "mi": 52.5,
+      "page": 5
+     }
+    ]
+   },
+   {
+    "route": "13A",
+    "origin": "Albany",
+    "destination": "Pittsfield, Mass.",
+    "total_mi": 40,
+    "reverse_route": "",
+    "surface": "\"Short route\" via Lebanon Springs, N. Y., across Tatonic Mountains and through Shaker Village to the Berkshire Hills. State macadam gradually extending on the New York end, but improvements incomplete fall-winter 1907.",
+    "complete": true,
+    "places": [
+     {
+      "name": "Albany",
+      "mi": 0.0,
+      "page": 5
+     },
+     {
+      "name": "Rensselaer",
+      "mi": 1.0,
+      "page": 5
+     },
+     {
+      "name": "East Greenbush",
+      "mi": 5.4,
+      "page": 5
+     },
+     {
+      "name": "Schodack Center",
+      "mi": 7,
+      "page": 5
+     },
+     {
+      "name": "Nassau",
+      "mi": 13,
+      "page": 5
+     },
+     {
+      "name": "Malden Bridge",
+      "mi": 17,
+      "page": 5
+     },
+     {
+      "name": "Riders Mills",
+      "mi": 20,
+      "page": 5
+     },
+     {
+      "name": "West Lebanon",
+      "mi": null,
+      "page": 6
+     },
+     {
+      "name": "New Lebanon Center",
+      "mi": null,
+      "page": 6
+     },
+     {
+      "name": "New Lebanon",
+      "mi": null,
+      "page": 6
+     },
+     {
+      "name": "Lebanon Springs",
+      "mi": 30,
+      "page": 6
+     },
+     {
+      "name": "Shaker Village",
+      "mi": null,
+      "page": 6
+     },
+     {
+      "name": "Pittsfield",
+      "mi": 40,
+      "page": 6
+     }
+    ]
+   }
+  ],
+  "none_found": false,
+  "notes": "Page 1 is the continuation of Route 11 plus a map, so it has no route header. Route 12 (header 'Hudson, N. Y., to Pittsfield, Mass.—Two Routes') is given as two entries for its two sub-routes. The second sub-route's heading says 'To Lenox', but its text ends at Pittsfield (46 miles); its mileages are the narrative 'miles from Hudson' figures. In Route 13 the total column at Schodack Center prints only a dash; 7 is rebuilt from the intermediate figure. Lenox in Route 13 is on page 4 and Pittsfield on page 5."
+ },
+ "raw_last": null
+}

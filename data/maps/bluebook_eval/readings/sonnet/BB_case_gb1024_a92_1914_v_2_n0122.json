@@ -1,0 +1,304 @@
+{
+ "task_id": "BB_case_gb1024_a92_1914_v_2_n0122",
+ "reader": "sonnet",
+ "model": "sonnet",
+ "effort": "medium",
+ "valid": true,
+ "errors": [],
+ "calls": 1,
+ "cost_usd": 0.207082,
+ "usage": {
+  "in": 87347,
+  "cache_read": 1780,
+  "cache_write": 0,
+  "out": 3221,
+  "think": 1511
+ },
+ "reading": {
+  "routes": [
+   {
+    "route": "61",
+    "origin": "Albany, N. Y.",
+    "destination": "Pittsfield, Mass.",
+    "total_mi": 36.7,
+    "reverse_route": "337",
+    "surface": "Direct route over Taconic Mountain; macadam all the way.",
+    "complete": true,
+    "places": [
+     {
+      "name": "Albany",
+      "mi": 0.0,
+      "page": 1
+     },
+     {
+      "name": "Rensselaer",
+      "mi": 1.0,
+      "page": 1
+     },
+     {
+      "name": "East Greenbush",
+      "mi": 5.5,
+      "page": 1
+     },
+     {
+      "name": "Schodack Center",
+      "mi": 7.2,
+      "page": 1
+     },
+     {
+      "name": "Nassau",
+      "mi": 12.8,
+      "page": 1
+     },
+     {
+      "name": "W. Lebanon",
+      "mi": 19.1,
+      "page": 1
+     },
+     {
+      "name": "New Lebanon Center",
+      "mi": 24.3,
+      "page": 1
+     },
+     {
+      "name": "New Lebanon",
+      "mi": 26.0,
+      "page": 1
+     },
+     {
+      "name": "Shaker Village",
+      "mi": 32.0,
+      "page": 1
+     },
+     {
+      "name": "Pittsfield",
+      "mi": 36.7,
+      "page": 2
+     }
+    ]
+   },
+   {
+    "route": "62",
+    "origin": "Albany, N. Y.",
+    "destination": "Stockbridge, Mass.",
+    "total_mi": 45.0,
+    "reverse_route": "338",
+    "surface": "A circuitous alternate route via Chatham.",
+    "complete": true,
+    "places": [
+     {
+      "name": "Albany",
+      "mi": 0.0,
+      "page": 2
+     },
+     {
+      "name": "Valatie",
+      "mi": 18.1,
+      "page": 2
+     },
+     {
+      "name": "Chatham",
+      "mi": 24.7,
+      "page": 2
+     },
+     {
+      "name": "New Concord",
+      "mi": 29.6,
+      "page": 2
+     },
+     {
+      "name": "W. Stockbridge",
+      "mi": 39.9,
+      "page": 2
+     },
+     {
+      "name": "Stockbridge",
+      "mi": 45.0,
+      "page": 2
+     }
+    ]
+   },
+   {
+    "route": "63",
+    "origin": "Albany, N. Y.",
+    "destination": "Great Barrington, Mass.",
+    "total_mi": 46.3,
+    "reverse_route": "342A",
+    "surface": "Via Chatham. All good dirt and macadam.",
+    "complete": true,
+    "places": [
+     {
+      "name": "Albany",
+      "mi": 0.0,
+      "page": 2
+     },
+     {
+      "name": "Valatie",
+      "mi": 18.1,
+      "page": 2
+     },
+     {
+      "name": "Chatham",
+      "mi": 24.7,
+      "page": 3
+     },
+     {
+      "name": "Spencertown",
+      "mi": 29.0,
+      "page": 3
+     },
+     {
+      "name": "Austerlitz",
+      "mi": 33.2,
+      "page": 3
+     },
+     {
+      "name": "Green River",
+      "mi": 36.7,
+      "page": 3
+     },
+     {
+      "name": "N. Egremont",
+      "mi": 41.5,
+      "page": 3
+     },
+     {
+      "name": "Great Barrington",
+      "mi": 46.3,
+      "page": 3
+     }
+    ]
+   },
+   {
+    "route": "64",
+    "origin": "Troy, N. Y.",
+    "destination": "Pittsfield, Mass.",
+    "total_mi": 39.5,
+    "reverse_route": "336",
+    "surface": "Via East Nassau and the Lebanons, with picturesque variant via the Lebanons and \"The Alps\"—Note (a). All State macadam.",
+    "complete": true,
+    "places": [
+     {
+      "name": "Troy",
+      "mi": 0.0,
+      "page": 3
+     },
+     {
+      "name": "Sand Lake",
+      "mi": 8.3,
+      "page": 3
+     },
+     {
+      "name": "Averill Park",
+      "mi": 10.1,
+      "page": 3
+     },
+     {
+      "name": "Sand Lake",
+      "mi": 11.0,
+      "page": 3
+     },
+     {
+      "name": "Glass House",
+      "mi": 11.4,
+      "page": 6
+     },
+     {
+      "name": "East Nassau",
+      "mi": 20.8,
+      "page": 6
+     },
+     {
+      "name": "West Lebanon",
+      "mi": 21.9,
+      "page": 6
+     },
+     {
+      "name": "New Lebanon Center",
+      "mi": 27.1,
+      "page": 6
+     },
+     {
+      "name": "Shaker Village",
+      "mi": 34.8,
+      "page": 6
+     },
+     {
+      "name": "Pittsfield",
+      "mi": 39.5,
+      "page": 6
+     }
+    ]
+   },
+   {
+    "route": "65",
+    "origin": "Troy, N. Y.",
+    "destination": "Williamstown, Mass.",
+    "total_mi": 41.9,
+    "reverse_route": "360",
+    "surface": "Via The Alps, Stephentown, Lebanon Springs, Hancock and South Williamstown. The best and shortest way. State macadam and excellent gravel. A beautiful trip.",
+    "complete": true,
+    "places": [
+     {
+      "name": "Troy",
+      "mi": 0.0,
+      "page": 6
+     },
+     {
+      "name": "Sand Lake",
+      "mi": 8.3,
+      "page": 7
+     },
+     {
+      "name": "Averill Park",
+      "mi": 10.1,
+      "page": 7
+     },
+     {
+      "name": "Sand Lake",
+      "mi": 11.0,
+      "page": 7
+     },
+     {
+      "name": "Glass House",
+      "mi": 11.4,
+      "page": 7
+     },
+     {
+      "name": "The Alps",
+      "mi": 14.6,
+      "page": 7
+     },
+     {
+      "name": "Dunham's Hollow",
+      "mi": 16.2,
+      "page": 7
+     },
+     {
+      "name": "West Stephentown",
+      "mi": 18.5,
+      "page": 7
+     },
+     {
+      "name": "Stephentown Center",
+      "mi": 20.7,
+      "page": 7
+     },
+     {
+      "name": "Stephentown",
+      "mi": 23.0,
+      "page": 7
+     },
+     {
+      "name": "Williamstown",
+      "mi": 41.9,
+      "page": 7
+     }
+    ]
+   }
+  ],
+  "none_found": false,
+  "notes": "Route 64 continues on page 6 beneath a 'Route 65' running head; Note (a) variant places omitted. Route 65's total jumps from 24.8 to 41.9 after 'Reset odometer at 31.2 and follow Route 69A', as printed. Route 61's Troy and Route 78 mentions are branch references, not places passed."
+ },
+ "raw_last": null
+}

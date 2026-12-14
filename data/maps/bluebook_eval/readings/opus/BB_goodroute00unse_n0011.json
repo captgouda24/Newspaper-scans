@@ -1,0 +1,210 @@
+{
+ "task_id": "BB_goodroute00unse_n0011",
+ "reader": "opus",
+ "model": "opus",
+ "effort": "high",
+ "valid": true,
+ "errors": [],
+ "calls": 1,
+ "cost_usd": 0.1908196,
+ "usage": {
+  "in": 37381,
+  "cache_read": 1778,
+  "cache_write": 0,
+  "out": 2047,
+  "think": 916
+ },
+ "reading": {
+  "routes": [
+   {
+    "route": "3",
+    "origin": "Livermore",
+    "destination": "Stockton",
+    "total_mi": null,
+    "reverse_route": "",
+    "surface": "",
+    "complete": true,
+    "places": [
+     {
+      "name": "Livermore",
+      "mi": 0.0,
+      "page": 1
+     },
+     {
+      "name": "Altamont",
+      "mi": 8.1,
+      "page": 1
+     },
+     {
+      "name": "Banta",
+      "mi": 26.1,
+      "page": 1
+     },
+     {
+      "name": "French Camp",
+      "mi": 38.2,
+      "page": 1
+     },
+     {
+      "name": "Stockton",
+      "mi": 43.6,
+      "page": 1
+     }
+    ]
+   },
+   {
+    "route": "4",
+    "origin": "Stockton",
+    "destination": "Livermore",
+    "total_mi": null,
+    "reverse_route": "",
+    "surface": "",
+    "complete": true,
+    "places": [
+     {
+      "name": "Stockton",
+      "mi": 0.0,
+      "page": 2
+     },
+     {
+      "name": "French Camp",
+      "mi": 5.4,
+      "page": 2
+     },
+     {
+      "name": "Banta",
+      "mi": 17.5,
+      "page": 2
+     },
+     {
+      "name": "Altamont",
+      "mi": 35.5,
+      "page": 2
+     },
+     {
+      "name": "Livermore",
+      "mi": 43.6,
+      "page": 2
+     }
+    ]
+   },
+   {
+    "route": "5",
+    "origin": "Sacramento",
+    "destination": "Stockton, California",
+    "total_mi": null,
+    "reverse_route": "",
+    "surface": "Via Sacramento Boulevard.",
+    "complete": true,
+    "places": [
+     {
+      "name": "Sacramento",
+      "mi": 0.0,
+      "page": 3
+     },
+     {
+      "name": "Woodbridge",
+      "mi": 35.8,
+      "page": 3
+     },
+     {
+      "name": "Stockton",
+      "mi": 51.4,
+      "page": 4
+     }
+    ]
+   },
+   {
+    "route": "6",
+    "origin": "Stockton",
+    "destination": "Sacramento",
+    "total_mi": null,
+    "reverse_route": "",
+    "surface": "Via Sacramento Boulevard.",
+    "complete": true,
+    "places": [
+     {
+      "name": "Stockton",
+      "mi": 0.0,
+      "page": 4
+     },
+     {
+      "name": "Woodbridge",
+      "mi": 15.6,
+      "page": 4
+     },
+     {
+      "name": "Sacramento",
+      "mi": 51.4,
+      "page": 4
+     }
+    ]
+   },
+   {
+    "route": "7",
+    "origin": "Sacramento",
+    "destination": "Marysville",
+    "total_mi": null,
+    "reverse_route": "",
+    "surface": "",
+    "complete": true,
+    "places": [
+     {
+      "name": "Sacramento",
+      "mi": 0.0,
+      "page": 5
+     },
+     {
+      "name": "Riego",
+      "mi": 15.3,
+      "page": 5
+     },
+     {
+      "name": "Pleasant Grove",
+      "mi": 20.9,
+      "page": 5
+     },
+     {
+      "name": "Marysville",
+      "mi": 47.7,
+      "page": 6
+     }
+    ]
+   },
+   {
+    "route": "8",
+    "origin": "Marysville",
+    "destination": "Sacramento",
+    "total_mi": null,
+    "reverse_route": "",
+    "surface": "",
+    "complete": true,
+    "places": [
+     {
+      "name": "Marysville",
+      "mi": 0.0,
+      "page": 6
+     },
+     {
+      "name": "Pleasant Grove",
+      "mi": 26.8,
+      "page": 6
+     },
+     {
+      "name": "Riego",
+      "mi": 32.4,
+      "page": 6
+     },
+     {
+      "name": "Sacramento",
+      "mi": 47.7,
+      "page": 6
+     }
+    ]
+   }
+  ],
+  "none_found": false,
+  "notes": "Goodrich headers print no total mileage. Route 8 prints 47.3 twice (Twelfth St. and K St.). Stations such as Robla Station, McConnell Station and Arno Sta. are left out."
+ },
+ "raw_last": null
+}
