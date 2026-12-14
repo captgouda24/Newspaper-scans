@@ -1,0 +1,16 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85059526_18300318e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "notes": "NOT READ: no flagged regions; all 4 pages lack OCR and the loc.gov issue lookup had failed (regions.json). Page 1 overview fetch hung past the 120 s timeout with no output (a batch fetch of all 4 overviews was denied by permissions), so no page image was seen. Empty reports does not mean no market report; re-queue once the page images can be fetched."
+}
