@@ -1,0 +1,192 @@
+{
+ "issue": "ML_adv27501_19190404e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3312,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.901,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://stanton.advantage-preservation.com/viewer/GetPdfFile?19206480"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2444,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://stanton.advantage-preservation.com/viewer/GetPdfFile?19206481"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2379,
+   "ocr_real_words": 0.843,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.833,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://stanton.advantage-preservation.com/viewer/GetPdfFile?19206482"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1925,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.91,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://stanton.advantage-preservation.com/viewer/GetPdfFile?19206483"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2790,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.917,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://stanton.advantage-preservation.com/viewer/GetPdfFile?19206484"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1717,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://stanton.advantage-preservation.com/viewer/GetPdfFile?19206485"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4702,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.007,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://stanton.advantage-preservation.com/viewer/GetPdfFile?19206486"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2052,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.931,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.834,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://stanton.advantage-preservation.com/viewer/GetPdfFile?19206487"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv27501_19190404_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.823,
+    0.519,
+    0.995,
+    0.683
+   ],
+   "ocr_hint": "STANTON MARKETS\nChicken Spring -.20\nOld Hens \u2022. .-^8\nHay 33.00",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "stanton.advantage-preservation.com",
+  "title_id": "adv27501",
+  "source_title_id": "27501",
+  "source_title": "Stanton Register",
+  "town": "Stanton",
+  "state": "Nebraska",
+  "source_issue": "Padv_stanton_27501_191904_19190404",
+  "source_shard": "20261213-171644_00236_927098eedf",
+  "pages": [
+   1
+  ],
+  "page_urls": {
+   "1": "https://stanton.advantage-preservation.com/viewer/GetPdfFile?19206480"
+  },
+  "county": "Stanton",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00186,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   10
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

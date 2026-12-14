@@ -1,0 +1,190 @@
+{
+ "issue": "ML_adv32808_19170302e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3248,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://ainsworthbrowncounty.advantage-preservation.com/viewer/GetPdfFile?56133801"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4100,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.844,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://ainsworthbrowncounty.advantage-preservation.com/viewer/GetPdfFile?56133802"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 293,
+   "ocr_real_words": 0.768,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.224,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://ainsworthbrowncounty.advantage-preservation.com/viewer/GetPdfFile?56133803"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2273,
+   "ocr_real_words": 0.955,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.968,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://ainsworthbrowncounty.advantage-preservation.com/viewer/GetPdfFile?56133804"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3047,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://ainsworthbrowncounty.advantage-preservation.com/viewer/GetPdfFile?56133805"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 1975,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://ainsworthbrowncounty.advantage-preservation.com/viewer/GetPdfFile?56133806"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv32808_19170302_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.824,
+    0.051,
+    1,
+    0.208
+   ],
+   "ocr_hint": "AINSWORTH MARKETS\nby local firms Thursday after\u00ad\nnoon each week:\u2014 \" .\nE ggs ..................................... 25c\nH ens ....................................",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "ainsworthbrowncounty.advantage-preservation.com",
+  "title_id": "adv32808",
+  "source_title_id": "32808",
+  "source_title": "Ainsworth Star Journal",
+  "town": "Ainsworth",
+  "state": "Nebraska",
+  "source_issue": "Padv_ainsworthbrowncounty_32808_191703_19170302",
+  "source_shard": "20261213-225322_00278_55eb9c2c6c",
+  "pages": [
+   1,
+   6
+  ],
+  "page_urls": {
+   "1": "https://ainsworthbrowncounty.advantage-preservation.com/viewer/GetPdfFile?56133801",
+   "6": "https://ainsworthbrowncounty.advantage-preservation.com/viewer/GetPdfFile?56133806"
+  },
+  "county": "Brown",
+  "in_ca": 0
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 6,
+    "page_id": "adv32808_19170302_e1_s06",
+    "box": [
+     0.329,
+     0.624,
+     0.632,
+     0.736
+    ],
+    "ocr_hint": "matism. prices paid. Geo. Tissue\nto Omaha Tuesday night to take\nin the auto show.",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00336,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   14
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

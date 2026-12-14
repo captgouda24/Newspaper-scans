@@ -1,0 +1,144 @@
+{
+ "issue": "ML_oksn86063944_19221002e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3972,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.917,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc1746469/m1/1"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3785,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.895,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc1746469/m1/2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4172,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.922,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc1746469/m1/3"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 2635,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.926,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc1746469/m1/4"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "oksn86063944_19221002_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.364,
+    0.901,
+    0.527,
+    0.996
+   ],
+   "ocr_hint": "FREDERICK PRODUCE COMPANY\nSouth of County Scales",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ok",
+  "host": "gateway.okhistory.org",
+  "title_id": "oksn86063944",
+  "source_title_id": "sn86063944",
+  "source_title": "The Frederick Leader",
+  "town": "Frederick",
+  "state": "Oklahoma",
+  "source_issue": "Pok_metadc1746469_19221002",
+  "source_shard": "20261211-220212_00034",
+  "pages": [
+   4
+  ],
+  "page_urls": {
+   "4": "https://gateway.okhistory.org/iiif/ark:/67531/metadc1746469/m1/4/full/max/0/default.jpg"
+  },
+  "lccn": "sn86063944",
+  "county": "Tillman County",
+  "ark": "metadc1746469",
+  "in_ca": 0
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "oksn86063944_19221002_e1_s04",
+    "box": [
+     0.061,
+     0.172,
+     0.269,
+     0.409
+    ],
+    "ocr_hint": "LIVE STOCK MARKET KANSAS CII'V LIVESTOCK\nUnited Press\nKansas City October 2 \u2014 Cattle\non sale today) 40000 market steady t'ie inarch of death\nsteers $4\nFed to $1",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00187,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

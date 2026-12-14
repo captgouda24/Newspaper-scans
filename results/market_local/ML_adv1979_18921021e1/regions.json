@@ -1,0 +1,72 @@
+{
+ "issue": "ML_adv1979_18921021e1",
+ "pages": [
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7672,
+   "ocr_real_words": 0.862,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.858,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://lyons.advantage-preservation.com/viewer/GetPdfFile?6835358"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9549,
+   "ocr_real_words": 0.756,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.727,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://lyons.advantage-preservation.com/viewer/GetPdfFile?6835361"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "lyons.advantage-preservation.com",
+  "title_id": "adv1979",
+  "source_title_id": "1979",
+  "source_title": "Logan Valley Sun",
+  "town": "Lyons",
+  "state": "Nebraska",
+  "source_issue": "Padv_lyons_1979_189210_rest_18921021",
+  "source_shard": "20261214-022601_00313_131204a7c9",
+  "pages": [
+   5
+  ],
+  "page_urls": {
+   "5": "https://lyons.advantage-preservation.com/viewer/GetPdfFile?6835361"
+  },
+  "county": "Burt",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   5
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00176,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
