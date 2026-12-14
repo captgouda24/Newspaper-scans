@@ -154,6 +154,11 @@ def check(text, tid, P, zooms=None):
         b = r["bbox"]
         if not (len(b) == 4 and all(0 <= v <= 1 for v in b) and b[0] < b[2] and b[1] < b[3]):
             errs.append(f"{w}: bbox must be x0 y0 x1 y1 page fractions with x0 < x1 and y0 < y1")
+        if compact_tsv.is_securities(r):
+            if r["rows"]:
+                errs.append(f"{w}: an S (securities) table gets no rows; if it holds farm produce or other commodity "
+                            f"prices, it is an M report")
+            continue
         if r["distant"] and r["rows"]:
             errs.append(f"{w}: a W (wire) report gets no rows")
         if not r["distant"] and not r["rows"]:
@@ -169,7 +174,7 @@ def to_tsv(d):
     f = lambda v: "" if v is None else str(v).replace("\t", " ").replace("\n", " ")
     out = ["P\t" + " ".join(map(str, d.get("pages_checked") or []))]
     for r in d["reports"]:
-        out.append("\t".join(["R", str(r["page_seq"]), " ".join(f"{v:g}" for v in r["bbox"]), "W" if r["distant"] else "M",
+        out.append("\t".join(["R", str(r["page_seq"]), " ".join(f"{v:g}" for v in r["bbox"]), compact_tsv.kind_letter(r),
                               f(r.get("heading")), f(r.get("market_place")), f(r.get("date_text")),
                               f(r.get("source_text")), f(r.get("note"))]))
         for w in r["rows"]:

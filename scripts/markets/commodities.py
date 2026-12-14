@@ -430,7 +430,8 @@ def rescue_list_ids(rescreen=None):
 
 
 def _local_rows(d):
-    return sum(len(r.get("rows") or []) for r in (d or {}).get("reports") or [] if not r.get("distant"))
+    return sum(len(r.get("rows") or []) for r in (d or {}).get("reports") or []
+               if not r.get("distant") and r.get("report_type") != "securities")
 
 
 def issue_root(tid):
@@ -539,7 +540,7 @@ def iter_rows(results):
         lccn, date = m.group(1), m.group(2)
         ri = 0
         for rep in d.get("reports") or []:
-            if rep.get("distant"):
+            if rep.get("distant") or rep.get("report_type") == "securities":    # noted only: no price rows
                 continue
             pl = place_of(rep.get("market_place"), lccn, rep.get("heading"))
             where = {"schema": d.get("schema") or "", "place_key": place_key(pl, rep.get("market_place"), lccn),

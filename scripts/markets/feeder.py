@@ -1124,7 +1124,8 @@ def _usual_build():
             j = json.loads(txt)
         except Exception:
             continue
-        ps = {r["page_seq"] for r in j.get("reports") or [] if not r.get("distant") and r.get("rows")}
+        ps = {r["page_seq"] for r in j.get("reports") or []
+              if not r.get("distant") and r.get("report_type") != "securities" and r.get("rows")}
         if ps:
             seen[f.parent.name.split("_")[1]].append(ps)
     _USUAL.update(at=time.time(), built=True,
@@ -2573,7 +2574,7 @@ def cmd_finish(a):
         if t1 is not None and t1 >= it["tok0"]:
             a.tokens = t1 - it["tok0"]
     rows = sum(len(r.get("rows") or []) for r in json.load(open(os.path.join(W, "out", "issue.json"), encoding="utf-8")).get("reports", [])
-               if not r.get("distant"))
+               if not r.get("distant") and r.get("report_type") != "securities")
     took = (now() - dt.datetime.fromisoformat(it["at"])).total_seconds() / 60
     extra = []
     try:        # the Haiku screen's outcome for this issue (regions.json), so cost maps can measure it

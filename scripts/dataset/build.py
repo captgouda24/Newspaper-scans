@@ -601,7 +601,7 @@ def issue_facts(queue, C):
     """{task id: (schema, n local reports, n local reports with rows, n local rows, has distant report)}."""
     out = {}
     for tid, d in C.iter_results(Path(queue) / "results" / "market_local"):
-        reps = d.get("reports") or []
+        reps = [r for r in d.get("reports") or [] if r.get("report_type") != "securities"]   # stubs: no market
         loc = [r for r in reps if not r.get("distant")]
         out[tid] = (d.get("schema") or "", len(loc), sum(1 for r in loc if r.get("rows")),
                     sum(len(r.get("rows") or []) for r in loc), any(r.get("distant") for r in reps))

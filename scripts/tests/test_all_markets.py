@@ -104,7 +104,7 @@ def test_rules_name_the_wire_list_and_no_local_call():
         assert c in t
     assert "TRANSCRIBE EVERY MARKET REPORT" in t and "Do not judge whether" in t
     assert "St. Joseph" in t                       # named as a market to transcribe
-    assert "M or W" in compact_tsv.SPEC and "ONE field" in compact_tsv.SPEC
+    assert "M, W or S" in compact_tsv.SPEC and "ONE field" in compact_tsv.SPEC
     assert pz.RULES_VERSION.startswith(compact_tsv.SCHEMA)
 
 

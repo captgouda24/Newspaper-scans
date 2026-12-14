@@ -363,7 +363,8 @@ def prefetch(P, W):
 
 
 RULES_VERSION = ("market_local/v2 (2026-12-09): every market report, wire reports of the big exchanges noted only; "
-                 "columns a headnote defines are rows with side and section")
+                 "columns a headnote defines are rows with side and section; "
+                 "2026-12-14: securities tables noted as stubs")
 # Bump RULES_VERSION and compact_tsv.SCHEMA together whenever the rules below change what a reader transcribes:
 # readings made under different rules are not comparable (compare_checks.py, model clearance, the panel).
 
@@ -383,6 +384,10 @@ Cleveland, Toledo (Ohio), Detroit, Cincinnati, St. Louis, Milwaukee, Minneapolis
 Orleans, Liverpool, London or any other foreign market (their stock yards too). Such a report is noted only: \
 heading, market_place, bbox, no rows ("distant": true). But transcribe it in full when it is a column of a table \
 that also has a column for a town not on this list, or when the ISSUE block lists the city as near this paper.
+- SECURITIES TABLES, noted only, never transcribed: a stock, bond or money table ("Stock Exchange", "Stocks and \
+Bonds", local bank or company stocks, government bonds, bid / asked lists, the gold premium, exchange or discount \
+rates), from any town: heading, market_place, bbox, no rows ("report_type": "securities", "distant": false). Note it \
+only if it is in an image you were given: fetch nothing for it. Grain or provision futures are not securities.
 - NOT market reports (skip; mention in `notes` only if close): most images. Store retail ads, articles, tax \
 valuation lists, prize lists, crop yields, crop statistics, feed-value tables.
 - A report's prices given in running text are part of it too (a paragraph of flour brands with their prices): one \
@@ -413,9 +418,12 @@ OUTPUT_JSON = """OUTPUT: issue.json, exactly this shape (null where not printed)
      "per_text": "per bu", "side": "buying", "legible": true}]},
   {"page_seq": 3, "bbox": [...], "distant": false, "heading": "MARKETS.", "market_place": "St. Joseph", ...,
    "rows": [...]},
-  {"page_seq": 6, "bbox": [...], "distant": true, "heading": "CHICAGO GRAIN", "market_place": "Chicago", "rows": []}],
+  {"page_seq": 6, "bbox": [...], "distant": true, "heading": "CHICAGO GRAIN", "market_place": "Chicago", "rows": []},
+  {"page_seq": 6, "bbox": [...], "distant": false, "report_type": "securities", "heading": "STOCKS AND BONDS",
+   "market_place": "New York", "rows": []}],
  "screen": <copy the SCREEN value given below>, "notes": "anything odd" or null}
-"distant": true only for a wire report of the exceptions above. An issue with no market report gets "reports": []."""
+"distant": true only for a wire report of the exceptions above; "report_type": "securities" only for a securities \
+table (leave the key out on every other report). An issue with no market report gets "reports": []."""
 
 RULES = RULES_BASE + "\n" + OUTPUT_JSON                 # issue.json output (non-Claude readers, scan-worker subagents)
 RULES_TSV = RULES_BASE + "\n" + compact_tsv.SPEC       # compact output (Claude lanes): feeder.py finish converts it
@@ -495,7 +503,7 @@ def _inside(b, z):
 def reader_prompt(tid, P, W, zooms, reply=True, out="json"):
     """The whole compact prompt for one reader (subagent): rules, output shape, images, steps."""
     return (rules(out) + "\n\n" + issue_block(tid, P, W, zooms, out) +
-            ("\nReply with one line: market reports, price rows, wire reports noted." if reply else ""))
+            ("\nReply with one line: market reports, price rows, wire reports noted, securities tables noted." if reply else ""))
 
 
 def main():
