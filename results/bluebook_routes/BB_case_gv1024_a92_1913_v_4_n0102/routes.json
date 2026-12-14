@@ -1,0 +1,341 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1913_v_4_n0102",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1913_v_4",
+ "title": "Official Automobile Blue Book 1913, vol. 4",
+ "year": 1913,
+ "volume": "4",
+ "region": "Middle West: IL, WI, OH, IN, MI, KY (IA extension routes only)",
+ "leaves": [
+  102,
+  103,
+  104,
+  105,
+  106
+ ],
+ "extra_leaves": [
+  107,
+  108,
+  109
+ ],
+ "none_found": false,
+ "notes": "Route 52 Chicago Heights total column cut off (rebuilt from 29.8 intermediate). Route 52R ends at Chicago Heights (32.2) with a reference to Route 171 for the rest of the way into Chicago, so it is not complete on these pages.",
+ "routes": [
+  {
+   "route": "52",
+   "origin": "Chicago, Ill.",
+   "destination": "Valparaiso, Ind.",
+   "total_mi": 62.0,
+   "reverse_route": "52R",
+   "surface": "Via Chicago Heights and Dyer. Good going all the way with the exception of about one mile through Dolton, nevertheless it is, we believe, the best route to Chicago Heights and very useful for local round trips.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Chicago",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 102,
+     "printed_page": null
+    },
+    {
+     "name": "Chicago Heights",
+     "mi": 29.8,
+     "page": 1,
+     "note": "rebuilt",
+     "leaf": 102,
+     "printed_page": null
+    },
+    {
+     "name": "Dyer",
+     "mi": 37.3,
+     "page": 1,
+     "leaf": 102,
+     "printed_page": null
+    },
+    {
+     "name": "Schererville",
+     "mi": 41.0,
+     "page": 1,
+     "leaf": 102,
+     "printed_page": null
+    },
+    {
+     "name": "Merrillville",
+     "mi": 46.8,
+     "page": 1,
+     "leaf": 102,
+     "printed_page": null
+    },
+    {
+     "name": "Deep River",
+     "mi": 53.5,
+     "page": 1,
+     "leaf": 102,
+     "printed_page": null
+    },
+    {
+     "name": "Valparaiso",
+     "mi": 62.0,
+     "page": 1,
+     "leaf": 102,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "52R",
+   "origin": "Valparaiso, Ind.",
+   "destination": "Chicago, Ill.",
+   "total_mi": 62.0,
+   "reverse_route": "52",
+   "surface": "Via Dyer and Chicago Heights. Good going all the way with the exception of about one mile through Dolton, nevertheless, it is, we believe, the best route to Chicago Heights and very useful for local round trips.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Valparaiso",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 102,
+     "printed_page": null
+    },
+    {
+     "name": "Deep River",
+     "mi": 8.5,
+     "page": 1,
+     "leaf": 102,
+     "printed_page": null
+    },
+    {
+     "name": "Merrillville",
+     "mi": 15.2,
+     "page": 2,
+     "leaf": 103,
+     "printed_page": null
+    },
+    {
+     "name": "Schererville",
+     "mi": 21.0,
+     "page": 2,
+     "leaf": 103,
+     "printed_page": null
+    },
+    {
+     "name": "Dyer",
+     "mi": 24.7,
+     "page": 2,
+     "leaf": 103,
+     "printed_page": null
+    },
+    {
+     "name": "Chicago Heights",
+     "mi": 32.2,
+     "page": 2,
+     "leaf": 103,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "54",
+   "origin": "Valparaiso, Ind.",
+   "destination": "Kankakee, Ill.",
+   "total_mi": 62.3,
+   "reverse_route": "171A",
+   "surface": "Via Crown Point, Lowell and Momence. Gravel or macadam most of the way with a few stretches of dirt beyond Lowell.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Valparaiso",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 103,
+     "printed_page": null
+    },
+    {
+     "name": "Deep River",
+     "mi": 8.5,
+     "page": 2,
+     "leaf": 103,
+     "printed_page": null
+    },
+    {
+     "name": "Merrillville",
+     "mi": 15.2,
+     "page": 2,
+     "leaf": 103,
+     "printed_page": null
+    },
+    {
+     "name": "Crown Point",
+     "mi": 20.3,
+     "page": 2,
+     "leaf": 103,
+     "printed_page": null
+    },
+    {
+     "name": "Lowell",
+     "mi": 31.3,
+     "page": 2,
+     "leaf": 103,
+     "printed_page": null
+    },
+    {
+     "name": "Sherburnville",
+     "mi": 40.1,
+     "page": 2,
+     "leaf": 103,
+     "printed_page": null
+    },
+    {
+     "name": "Momence",
+     "mi": 50.4,
+     "page": 3,
+     "leaf": 104,
+     "printed_page": null
+    },
+    {
+     "name": "Kankakee",
+     "mi": 62.3,
+     "page": 3,
+     "leaf": 104,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "57",
+   "origin": "Chicago, Ill.",
+   "destination": "Crown Point, Ind.",
+   "total_mi": 43.0,
+   "reverse_route": "57R",
+   "surface": "Via Hammond and Dyer. Good macadam most of the way except for about 3 miles between old Wolf Lake Clubhouse and Hammond.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Chicago",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 104,
+     "printed_page": null
+    },
+    {
+     "name": "Washington Park",
+     "mi": 6.2,
+     "page": 3,
+     "leaf": 104,
+     "printed_page": null
+    },
+    {
+     "name": "Jackson Park",
+     "mi": null,
+     "page": 3,
+     "leaf": 104,
+     "printed_page": null
+    },
+    {
+     "name": "South Chicago",
+     "mi": null,
+     "page": 3,
+     "leaf": 104,
+     "printed_page": null
+    },
+    {
+     "name": "Hammond",
+     "mi": 21.1,
+     "page": 5,
+     "leaf": 106,
+     "printed_page": null
+    },
+    {
+     "name": "Dyer",
+     "mi": 30.9,
+     "page": 5,
+     "leaf": 106,
+     "printed_page": null
+    },
+    {
+     "name": "St. Johns",
+     "mi": 36.3,
+     "page": 5,
+     "leaf": 106,
+     "printed_page": null
+    },
+    {
+     "name": "Crown Point",
+     "mi": 43.0,
+     "page": 5,
+     "leaf": 106,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "57R",
+   "origin": "Crown Point, Ind.",
+   "destination": "Chicago, Ill.",
+   "total_mi": 43.0,
+   "reverse_route": "57",
+   "surface": "Via Dyer and Hammond. Good macadam practically all the way, with the exception of about 3 miles north of Hammond.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Crown Point",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 106,
+     "printed_page": null
+    },
+    {
+     "name": "St. John",
+     "mi": 6.7,
+     "page": 5,
+     "leaf": 106,
+     "printed_page": null
+    },
+    {
+     "name": "Dyer",
+     "mi": 12.1,
+     "page": 5,
+     "leaf": 106,
+     "printed_page": null
+    },
+    {
+     "name": "Hammond",
+     "mi": 22.0,
+     "page": 6,
+     "leaf": 107,
+     "printed_page": null
+    },
+    {
+     "name": "South Chicago",
+     "mi": 30.4,
+     "page": 6,
+     "leaf": 107,
+     "printed_page": null
+    },
+    {
+     "name": "Jackson Park",
+     "mi": 34.0,
+     "page": 6,
+     "leaf": 107,
+     "printed_page": null
+    },
+    {
+     "name": "Washington Park",
+     "mi": 36.1,
+     "page": 6,
+     "leaf": 107,
+     "printed_page": null
+    },
+    {
+     "name": "Chicago",
+     "mi": 43.0,
+     "page": 6,
+     "leaf": 107,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
