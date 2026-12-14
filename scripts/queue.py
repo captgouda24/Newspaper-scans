@@ -4022,6 +4022,44 @@ def trial_check(tid, ttype, who):
     return []
 
 
+def unscreened_rescue(tid, ttype, who):
+    """A market_local first reading by a non-Claude model (Codex, Gemini) that found NO local report while the Haiku
+    page screen did not see every page (no claude CLI on the lane's machine: an OCR-only close, "0 regions: nothing to
+    read", or a reader that saw only the OCR's regions) is not left as the issue's verdict: <id>_R becomes a ready
+    RESCUE re-read at once ("reread": "rescue", the first reading's priority), offered to Claude only (claim:
+    non-Claude models never get <id>_R). Claude's feeder screens every page and reads what it flags; in the panel the
+    rescue replaces the first reading if it finds rows (commodities.superseding_rereads).
+    Why (notes/codex_audit.md, 2026-12-14): in Claude's blind check re-reads of such closes, Claude found a local report
+    in 14-18% of GPT-6.1 Terra's OCR-only closes of English papers and 62% of foreign-language ones (the OCR keyword
+    locator is English, and only the Haiku screen reads Fraktur pages), against 0.9% of Claude lanes' screened closes.
+    Called after trial_check: an issue it picked for a check already has its Claude re-read. Returns the paths written.
+    QUEUE_UNSCREENED_RESCUE=0 turns it off."""
+    if os.environ.get("QUEUE_UNSCREENED_RESCUE", "1") == "0":
+        return []
+    if ttype not in ON_TRIAL or not non_claude(who) or tid.endswith("_R") or (WT / "checks" / tid).exists():
+        return []
+    res = WT / "results" / ttype / tid
+    if _facts_of(read_json(res / "issue.json"), tid)[2] or _haiku_of(read_json(res / "regions.json")):
+        return []
+    r = tid + "_R"
+    if any((WT / d / f"{r}.json").exists() for d in ("tasks/virtual", "tasks/params", "claims", "done")):
+        return []
+    t0 = read_json(WT / "tasks" / "virtual" / f"{tid}.json") or \
+        next((t for t in load_tasks() if t["task_id"] == tid), None)
+    pf0 = json.loads((t0 or {}).get("params") or "{}").get("file")
+    if not pf0 or not (WT / pf0).exists():
+        return []
+    P = json.loads((WT / pf0).read_text())
+    P.update({"task_id": r, "replicate_of": tid, "reread": "rescue"})
+    (WT / "tasks" / "params").mkdir(parents=True, exist_ok=True)
+    (WT / "tasks" / "virtual").mkdir(parents=True, exist_ok=True)
+    (WT / "tasks" / "params" / f"{r}.json").write_text(json.dumps(P, indent=1))
+    row = {k: v for k, v in t0.items() if k != "skip_screen"}
+    row.update({"task_id": r, "status": "ready", "params": json.dumps({"file": f"tasks/params/{r}.json"})})
+    (WT / "tasks" / "virtual" / f"{r}.json").write_text(json.dumps(row, indent=1))
+    return [f"tasks/params/{r}.json", f"tasks/virtual/{r}.json"]
+
+
 def done_paths(tid, ttype):
     """The files a finish writes, as exact paths: `git add -A results done ...` walks ~40,000 files (0.5 s)."""
     return [f"results/{ttype}/{tid}", f"done/{tid}.json", f"wip/{tid}"]
@@ -4065,6 +4103,7 @@ def cmd_done(a):
     (WT / "done").mkdir(exist_ok=True)
     (WT / "done" / f"{a.id}.json").write_text(json.dumps(rec, indent=1))
     paths = done_paths(a.id, c["type"]) + trial_check(a.id, c["type"], a.who) + adv_pending_paths(a.id, rec)
+    paths += unscreened_rescue(a.id, c["type"], a.who)
     if (WT / "wip" / a.id).exists():
         QV.rmtree(WT / "wip" / a.id)
     if not push_change(paths, f"queue: {a.who} finished {a.id}"):
@@ -4123,6 +4162,7 @@ def cmd_done_many(a):
         (WT / "done").mkdir(exist_ok=True)
         (WT / "done" / f"{tid}.json").write_text(json.dumps(rec, indent=1))
         paths += done_paths(tid, c["type"]) + trial_check(tid, c["type"], a.who)
+        paths += unscreened_rescue(tid, c["type"], a.who)
         if (WT / "wip" / tid).exists():
             QV.rmtree(WT / "wip" / tid)
         done.append(tid)
