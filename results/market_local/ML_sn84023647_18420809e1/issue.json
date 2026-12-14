@@ -1,0 +1,20 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84023647_18420809e1",
+ "pages_checked": [
+  2,
+  3,
+  4
+ ],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "notes": "No flagged regions (OCR found 0 candidates on pages 2-4). Page 1 has no OCR and its overview could not be fetched: the loc.gov issue lookup had already failed during prelocation, and the overview fetch hung and was stopped at its time limit. Page 1 is NOT checked; re-read it once loc.gov responds. regions.json lists only page 1 without OCR, while screen lists 1-4."
+}
