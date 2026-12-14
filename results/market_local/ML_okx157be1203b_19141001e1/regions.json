@@ -1,0 +1,158 @@
+{
+ "issue": "ML_okx157be1203b_19141001e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 5313,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.085,
+   "ocr_q": 0.898,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc1930186/m1/1"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 2372,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.066,
+   "ocr_q": 0.926,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc1930186/m1/2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 1619,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc1930186/m1/3"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3754,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.929,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc1930186/m1/4"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "okx157be1203b_19141001_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.051,
+    0.158,
+    0.322,
+    0.417
+   ],
+   "ocr_hint": "LEADING MARKETS TODAY\nSTEADY WAS THE BEST BASIS\nWHILE SOME POINTS WERE SLOW\nAND WEAK LAST THURSDAY\u2019S good\nRECEIPTS WERE 24400 AND TWO\nWEEKS AUO 2A50 HEAD IT WAS",
+   "distant_hint": false
+  },
+  {
+   "page_id": "okx157be1203b_19141001_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.052,
+    0.4,
+    0.282,
+    0.698
+   ],
+   "ocr_hint": "Sheep \u2014 Receipts 2000 head Market\nsteady\nFORT WORTH Texas Oct I\u2014\nCattlo\u2014 Receipts 3500 head including\n800 calves\nhigher\nHogs\u2014 Receipts 3000 head Market Steers \u2014",
+   "distant_hint": true
+  },
+  {
+   "page_id": "okx157be1203b_19141001_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.053,
+    0.292,
+    0.261,
+    0.575
+   ],
+   "ocr_hint": "(Corrected by the Oklahoma Hide miles or a\nGreen Salt Hides 16 'A\nGreen Hides\nGreen Blue QJdeB 07\nDry Flint Hides 14\nDry Balt Hides\nDry Damaged Hides 10\nTallow ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ok",
+  "host": "gateway.okhistory.org",
+  "title_id": "okx157be1203b",
+  "source_title_id": "",
+  "source_title": "Oklahoma Daily Live Stock News",
+  "town": "Oklahoma City",
+  "state": "Oklahoma",
+  "source_issue": "Pok_metadc1930186_19141001",
+  "source_shard": "20261210-193841_00023",
+  "pages": [
+   1,
+   2,
+   3
+  ],
+  "page_urls": {
+   "1": "https://gateway.okhistory.org/iiif/ark:/67531/metadc1930186/m1/1/full/max/0/default.jpg",
+   "2": "https://gateway.okhistory.org/iiif/ark:/67531/metadc1930186/m1/2/full/max/0/default.jpg",
+   "3": "https://gateway.okhistory.org/iiif/ark:/67531/metadc1930186/m1/3/full/max/0/default.jpg"
+  },
+  "lccn": "",
+  "county": "Oklahoma County",
+  "ark": "metadc1930186",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2
+  ],
+  "failed": [],
+  "local_pages": [
+   1,
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00358,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   4
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
