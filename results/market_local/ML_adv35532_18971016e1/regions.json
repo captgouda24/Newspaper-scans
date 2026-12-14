@@ -1,0 +1,101 @@
+{
+ "issue": "ML_adv35532_18971016e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6930,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.931,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://tildennewspapersne.advantage-preservation.com/viewer/GetPdfFile?81039528"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5077,
+   "ocr_real_words": 0.822,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.803,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://tildennewspapersne.advantage-preservation.com/viewer/GetPdfFile?81039530"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv35532_18971016_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.014,
+    0.358,
+    0.162,
+    0.443
+   ],
+   "ocr_hint": "Corrected every Saturday morning",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "tildennewspapersne.advantage-preservation.com",
+  "title_id": "adv35532",
+  "source_title_id": "35532",
+  "source_title": "Tilden Citizen",
+  "town": "Tilden",
+  "state": "Nebraska",
+  "source_issue": "Padv_tildennewspapersne_35532_189710_rest_18971016",
+  "source_shard": "20261214-065648_00343_4a62ac2a8d",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://tildennewspapersne.advantage-preservation.com/viewer/GetPdfFile?81039530"
+  },
+  "county": "Madison",
+  "in_ca": 0,
+  "gapfill": ""
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00187,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

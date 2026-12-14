@@ -1,0 +1,120 @@
+{
+ "issue": "ML_txsn86089027_18610403e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5560,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.006,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth179290/m1/1"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4990,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.931,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth179290/m1/2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4354,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth179290/m1/3"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4342,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.891,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth179290/m1/4"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "txsn86089027_18610403_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.351,
+    0.87,
+    0.554,
+    0.97
+   ],
+   "ocr_hint": "Country produce dry hides\nin exchange for goods and ihc highest IVrma cash\nmarket prie paid",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "tx",
+  "host": "texashistory.unt.edu",
+  "title_id": "txsn86089027",
+  "source_title_id": "sn86089027",
+  "source_title": "The Navarro Express",
+  "town": "Corsicana",
+  "state": "Texas",
+  "source_issue": "Ptx_metapth179290_18610403",
+  "source_shard": "20261211-202200_00035",
+  "pages": [
+   3,
+   4
+  ],
+  "page_urls": {
+   "3": "https://texashistory.unt.edu/iiif/ark:/67531/metapth179290/m1/3/full/max/0/default.jpg",
+   "4": "https://texashistory.unt.edu/iiif/ark:/67531/metapth179290/m1/4/full/max/0/default.jpg"
+  },
+  "lccn": "sn86089027",
+  "county": "Navarro County",
+  "ark": "metapth179290",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.0032,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
