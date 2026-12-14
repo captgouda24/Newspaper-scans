@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn86092182_18900719e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11014,
+   "ocr_real_words": 0.868,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.191,
+   "ocr_q": 0.869,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wvu:batch_wvu_kite_ver01:data:sn86092182:00514157492:1890071901:0512"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8774,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.943,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wvu:batch_wvu_kite_ver01:data:sn86092182:00514157492:1890071901:0513"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9840,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.946,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wvu:batch_wvu_kite_ver01:data:sn86092182:00514157492:1890071901:0514"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7916,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wvu:batch_wvu_kite_ver01:data:sn86092182:00514157492:1890071901:0515"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn86092182_18900719_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.546,
+    0.745,
+    0.668,
+    0.839
+   ],
+   "ocr_hint": "The value of Kansas cattle in 1889\nwas s|26,076,540: milch cows, $13, $13,023,936; -\n023,936; $13,023,936; swine, #10,607,707; sheep,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn86092182_18900719_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.547,
+    0.556,
+    0.669,
+    0.649
+   ],
+   "ocr_hint": "Corn yields from 40 to 80 bushels\nper acre, rye from 20 to 50, oats from\n35 to 90. ami wheat from 25 to 40.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.006,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

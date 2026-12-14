@@ -1,0 +1,432 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1913_v_4_n0884",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1913_v_4",
+ "title": "Official Automobile Blue Book 1913, vol. 4",
+ "year": 1913,
+ "volume": "4",
+ "region": "Middle West: IL, WI, OH, IN, MI, KY (IA extension routes only)",
+ "leaves": [
+  884,
+  885,
+  886,
+  887,
+  888,
+  889
+ ],
+ "extra_leaves": [
+  890,
+  891,
+  892
+ ],
+ "none_found": false,
+ "notes": "Some first digits of the total column are cut off on page 3 (Route 661), so those totals are rebuilt. Route 664 restarts its mileage at Aurora (reset odometer), so later figures are shifted by 29.3.",
+ "routes": [
+  {
+   "route": "660",
+   "origin": "Cincinnati, O.",
+   "destination": "Fort Wayne, Ind.",
+   "total_mi": 166.8,
+   "reverse_route": "482",
+   "surface": "Via Hamilton, Richmond and Bluffton. Good gravel or stone roads all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cincinnati",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 884,
+     "printed_page": null
+    },
+    {
+     "name": "Richmond, Ind.",
+     "mi": 69.3,
+     "page": 1,
+     "leaf": 884,
+     "printed_page": null
+    },
+    {
+     "name": "Chester",
+     "mi": 73.5,
+     "page": 1,
+     "leaf": 884,
+     "printed_page": null
+    },
+    {
+     "name": "Fountain City",
+     "mi": 78.5,
+     "page": 1,
+     "leaf": 884,
+     "printed_page": null
+    },
+    {
+     "name": "Lynn",
+     "mi": 85.1,
+     "page": 1,
+     "leaf": 884,
+     "printed_page": null
+    },
+    {
+     "name": "Winchester",
+     "mi": 94.6,
+     "page": 1,
+     "leaf": 884,
+     "printed_page": null
+    },
+    {
+     "name": "Ridgeville",
+     "mi": 105.0,
+     "page": 2,
+     "leaf": 885,
+     "printed_page": null
+    },
+    {
+     "name": "Redkey",
+     "mi": 115.3,
+     "page": 2,
+     "leaf": 885,
+     "printed_page": null
+    },
+    {
+     "name": "Penville",
+     "mi": 125.3,
+     "page": 2,
+     "leaf": 885,
+     "printed_page": null
+    },
+    {
+     "name": "Balbec",
+     "mi": 127.8,
+     "page": 2,
+     "leaf": 885,
+     "printed_page": null
+    },
+    {
+     "name": "Fiat",
+     "mi": 129.4,
+     "page": 2,
+     "leaf": 885,
+     "printed_page": null
+    },
+    {
+     "name": "Petroleum",
+     "mi": 133.4,
+     "page": 2,
+     "leaf": 885,
+     "printed_page": null
+    },
+    {
+     "name": "Reefsburg",
+     "mi": 136.4,
+     "page": 2,
+     "leaf": 885,
+     "printed_page": null
+    },
+    {
+     "name": "Bluffton",
+     "mi": 142.4,
+     "page": 2,
+     "leaf": 885,
+     "printed_page": null
+    },
+    {
+     "name": "Ossian",
+     "mi": 152.1,
+     "page": 2,
+     "leaf": 885,
+     "printed_page": null
+    },
+    {
+     "name": "Fort Wayne",
+     "mi": 166.8,
+     "page": 2,
+     "leaf": 885,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "661",
+   "origin": "Cincinnati",
+   "destination": "Lima, O.",
+   "total_mi": 129.7,
+   "reverse_route": "610",
+   "surface": "Via Dayton, Troy and Piqua on good gravel or macadam practically all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cincinnati",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 885,
+     "printed_page": null
+    },
+    {
+     "name": "Dayton",
+     "mi": 52.5,
+     "page": 2,
+     "leaf": 885,
+     "printed_page": null
+    },
+    {
+     "name": "Chambersburg",
+     "mi": 60.2,
+     "page": 2,
+     "leaf": 885,
+     "printed_page": null
+    },
+    {
+     "name": "Vandalia",
+     "mi": 62.5,
+     "page": 2,
+     "leaf": 885,
+     "printed_page": null
+    },
+    {
+     "name": "Eaglesburg",
+     "mi": 65.1,
+     "page": 2,
+     "leaf": 885,
+     "printed_page": null
+    },
+    {
+     "name": "Troy",
+     "mi": 73.0,
+     "page": 3,
+     "leaf": 886,
+     "printed_page": null
+    },
+    {
+     "name": "Piqua",
+     "mi": 81.5,
+     "page": 3,
+     "note": "rebuilt",
+     "leaf": 886,
+     "printed_page": null
+    },
+    {
+     "name": "Sidney",
+     "mi": 94.2,
+     "page": 3,
+     "leaf": 886,
+     "printed_page": null
+    },
+    {
+     "name": "Anna",
+     "mi": 101.9,
+     "page": 3,
+     "leaf": 886,
+     "printed_page": null
+    },
+    {
+     "name": "Botkins",
+     "mi": 106.9,
+     "page": 3,
+     "leaf": 886,
+     "printed_page": null
+    },
+    {
+     "name": "Wapakoneta",
+     "mi": 114.1,
+     "page": 3,
+     "note": "rebuilt",
+     "leaf": 886,
+     "printed_page": null
+    },
+    {
+     "name": "Cridersville",
+     "mi": 122.0,
+     "page": 3,
+     "note": "rebuilt",
+     "leaf": 886,
+     "printed_page": null
+    },
+    {
+     "name": "Snyder",
+     "mi": 124.3,
+     "page": 3,
+     "leaf": 886,
+     "printed_page": null
+    },
+    {
+     "name": "Lima",
+     "mi": 129.7,
+     "page": 3,
+     "note": "rebuilt",
+     "leaf": 886,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "663",
+   "origin": "Cincinnati, O.",
+   "destination": "Seymour, Ind.",
+   "total_mi": 93.3,
+   "reverse_route": "514",
+   "surface": "Via Lawrenceburg and Versailles. Stone or gravel all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cincinnati",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 887,
+     "printed_page": null
+    },
+    {
+     "name": "Mack",
+     "mi": 9.4,
+     "page": 4,
+     "leaf": 887,
+     "printed_page": null
+    },
+    {
+     "name": "Cleves",
+     "mi": 16.1,
+     "page": 4,
+     "leaf": 887,
+     "printed_page": null
+    },
+    {
+     "name": "Homestead",
+     "mi": 23.4,
+     "page": 4,
+     "leaf": 887,
+     "printed_page": null
+    },
+    {
+     "name": "Lawrenceburg",
+     "mi": 25.5,
+     "page": 4,
+     "leaf": 887,
+     "printed_page": null
+    },
+    {
+     "name": "Aurora",
+     "mi": 29.3,
+     "page": 4,
+     "leaf": 887,
+     "printed_page": null
+    },
+    {
+     "name": "Dillsboro",
+     "mi": 39.5,
+     "page": 4,
+     "leaf": 887,
+     "printed_page": null
+    },
+    {
+     "name": "Versailles",
+     "mi": 51.3,
+     "page": 4,
+     "leaf": 887,
+     "printed_page": null
+    },
+    {
+     "name": "Butlerville",
+     "mi": 67.9,
+     "page": 5,
+     "leaf": 888,
+     "printed_page": null
+    },
+    {
+     "name": "Hayden",
+     "mi": 83.8,
+     "page": 5,
+     "leaf": 888,
+     "printed_page": null
+    },
+    {
+     "name": "Seymour",
+     "mi": 93.3,
+     "page": 5,
+     "leaf": 888,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "664",
+   "origin": "Cincinnati, O.",
+   "destination": "Madison, Ind.",
+   "total_mi": 81.5,
+   "reverse_route": "425",
+   "surface": "Via Lawrenceburg and Vevay. Good stone practically all the way, following the Ohio River after leaving Lawrenceburg, with many beautiful views of same.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cincinnati",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 888,
+     "printed_page": null
+    },
+    {
+     "name": "Aurora",
+     "mi": 29.3,
+     "page": 5,
+     "printed_mi": 0.0,
+     "note": "reset",
+     "leaf": 888,
+     "printed_page": null
+    },
+    {
+     "name": "Rising Sun",
+     "mi": 37.7,
+     "page": 6,
+     "printed_mi": 8.4,
+     "note": "reset",
+     "leaf": 889,
+     "printed_page": null
+    },
+    {
+     "name": "Enterprise",
+     "mi": 47.1,
+     "page": 6,
+     "printed_mi": 17.8,
+     "note": "reset",
+     "leaf": 889,
+     "printed_page": null
+    },
+    {
+     "name": "E. Enterprise",
+     "mi": 49.3,
+     "page": 6,
+     "printed_mi": 20.0,
+     "note": "reset",
+     "leaf": 889,
+     "printed_page": null
+    },
+    {
+     "name": "Vevay",
+     "mi": 61.1,
+     "page": 6,
+     "printed_mi": 31.8,
+     "note": "reset",
+     "leaf": 889,
+     "printed_page": null
+    },
+    {
+     "name": "Brooksburg",
+     "mi": 74.0,
+     "page": 6,
+     "printed_mi": 44.7,
+     "note": "reset",
+     "leaf": 889,
+     "printed_page": null
+    },
+    {
+     "name": "Madison",
+     "mi": 81.5,
+     "page": 6,
+     "printed_mi": 52.2,
+     "note": "reset",
+     "leaf": 889,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
