@@ -63,11 +63,23 @@ HINTS = {
     "terminal_prices": "Terminal market price table (St. Louis, Minneapolis): rows = dates, weeks or months as "
                        "printed; columns = grade and low/high (heading as printed); prices as printed (87 1/2). "
                        "Close not_target_table if the leaf holds no grain price table.",
+    "contract_awards": "Indian Office 'Abstract of proposals received and contracts awarded' (annual report of the "
+                       "Commissioner of Indian Affairs): rows = numbered points of delivery (agency, school or town, "
+                       "state), columns = quantity offered, quantity awarded, then one column per bidder (name as "
+                       "printed) holding the bid price (cents per pound / per 100 lb / per barrel as the commodity "
+                       "heading says). row_group = commodity heading (CORN, FLOUR, BEEF, GROSS ...), row_label = point of "
+                       "delivery as printed incl. state. Bids printed in LARGE/bold type are the awarded rates: flag them "
+                       "'awarded'. Footnote letters (a, b, *) go in note. No totals: is_total 0.",
+    "qm_contracts": "Abstract of contracts made by the Quartermaster's Department (House Ex. Doc.), printed sideways: "
+                    "rows = numbered contracts; columns No., Place and date, Parties, Nature of contract, Bond. Copy "
+                    "each cell as printed (kind text for place/parties/nature). The price is inside 'Nature of "
+                    "contract' (e.g. '50,000 pounds of oats, at 1 5/16 c per pound'): copy it verbatim.",
     "gdj_news": "Grain Dealers' Journal news page: one row per dateline item ('Town, St.-') of the task's states.",
 }
 EST = {"crop_county": 45, "cbot_receipts": 40, "stations_by_railroad": 35, "surplus_mo_block": 15,
        "surplus_mo_1915": 30, "surplus_mo_1890": 40, "surplus_ne_matrix": 35, "surplus_ne_block": 20,
-       "dealer_directory": 15, "polk_directory": 30, "terminal_prices": 30, "gdj_news": 25}
+       "dealer_directory": 15, "polk_directory": 30, "terminal_prices": 30, "gdj_news": 25,
+       "contract_awards": 30, "qm_contracts": 25}
 
 
 def leaves_of(spec):
