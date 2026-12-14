@@ -1,0 +1,102 @@
+{
+ "issue": "ML_sn83016209_18590218e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7182,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7665,
+   "ocr_real_words": 0.868,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.855,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6956,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8479,
+   "ocr_real_words": 0.86,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.833,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83016209_18590218_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.513,
+    0.064,
+    0.648,
+    0.198
+   ],
+   "ocr_hint": "i (Irain. \u2014Of wheat 10,000 bushels offered,\nKind white sold at $1.35a1.f>0 for medium to\n! jiood, and $1.G5a1.80 for prime to ehoiec, out outside -\nside outside",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0033,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
