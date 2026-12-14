@@ -1,0 +1,90 @@
+{
+ "issue": "ML_sn83035366_18541228e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": false,
+   "note": "issue has 4 pages on loc.gov"
+  },
+  {
+   "page_seq": 2,
+   "ocr": false,
+   "note": "issue has 4 pages on loc.gov"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 7171,
+   "ocr_real_words": 0.8,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.773,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": false,
+   "note": "issue has 4 pages on loc.gov"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035366_18541228_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.348,
+    0.708,
+    0.516,
+    0.9
+   ],
+   "ocr_hint": "Flour - -Wheat 88,60 Hogs - Si a 04\nButter 16 Peaches 1,60\nBeeswax 26 Eggs - - -Salt 10\nFish -Oats - H - - -Hams 2,37\n-Potatoes 70 - - -Shoulders 05 FLOUR, 8upe",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83035366_18541228_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.353,
+    0.856,
+    0.508,
+    1
+   ],
+   "ocr_hint": "HOGS, per cri, 4,00\nFLOUR, superfine, 8,50\n\" red, \" -CORN, 1,80\nPORK, country mess, per bbl. 1-.70\nII !.. ' I\nBEEF, country mess, \" 10,60\nLARD, \" . .U\nBUTTER, S",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [
+  1,
+  4
+ ],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00348,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
