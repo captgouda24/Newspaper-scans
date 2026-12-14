@@ -1,0 +1,104 @@
+{
+ "issue": "ML_sn85026050_18660810e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7785,
+   "ocr_real_words": 0.753,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.722,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11940,
+   "ocr_real_words": 0.833,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.819,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8171,
+   "ocr_real_words": 0.712,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.68,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7439,
+   "ocr_real_words": 0.797,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.777,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026050_18660810_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.495,
+    0.164,
+    0.628,
+    0.39
+   ],
+   "ocr_hint": "CORRECTED WEEKLY\nWaSAT,..Ko.i,l,T6 Na.,$l, Aa.s, 10\nFioc a, per barrel.... .l'. HMO\nCoajr, per ktiihtl, ......................... 7\nCoBir.ia the Ear.. .........",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00465,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
