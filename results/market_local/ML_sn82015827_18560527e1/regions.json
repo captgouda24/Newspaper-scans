@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn82015827_18560527e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6022,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6202,
+   "ocr_real_words": 0.944,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.952,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6608,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.073,
+   "ocr_q": 0.87,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8696,
+   "ocr_real_words": 0.865,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.075,
+   "ocr_q": 0.853,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82015827_18560527_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.186,
+    0.472,
+    0.325,
+    0.776
+   ],
+   "ocr_hint": "Cheese, 20 35\nDried apples, $2 00\nDried\" peaches ? 3 00\nMackerel, 8 ingle 6 15\nTobacco, P, 18 8q\nCandles, Tallow, 20 25\nStearin, 25\nStar, 40\nHides, green; 4\ndri",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00178,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
