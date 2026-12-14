@@ -1,0 +1,16 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn83016865_18430525e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "notes": "NOT READ: no page images available. regions.json has 0 regions and pages 1-4 without OCR; loc.gov issue lookup failed (pages/_issues.json pages=null, index.json s01 fetch_failed). Rule-4 overview fetch for s01 retried and hung >180s with no output. No page was viewed; issue should be re-queued/refetched, not counted as 'no market report'."
+}
