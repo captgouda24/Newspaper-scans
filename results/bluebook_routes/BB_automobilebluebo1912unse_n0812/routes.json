@@ -1,0 +1,235 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_automobilebluebo1912unse_n0812",
+ "type": "bluebook_routes",
+ "archive_id": "automobilebluebo1912unse",
+ "title": "Official Automobile Blue Book 1912, vol. 4",
+ "year": 1912,
+ "volume": "4",
+ "region": "Central States: IL, IN, KY, MI, OH, WI",
+ "leaves": [
+  812,
+  813,
+  814,
+  815,
+  816,
+  817
+ ],
+ "extra_leaves": [
+  818,
+  819,
+  820
+ ],
+ "none_found": false,
+ "notes": "Page 1 is the end of Route 711 (header before core pages), not listed. Page 5 is advertisements. Route 715 also has a long Descriptive Outline paragraph; surface gives the italic road line. St. Clair (715) printed with no figure of its own.",
+ "routes": [
+  {
+   "route": "713",
+   "origin": "Detroit",
+   "destination": "Bay City, Mich.",
+   "total_mi": 108.4,
+   "reverse_route": "717",
+   "surface": "Via Flint on macadam or gravel practically all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Detroit",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 813,
+     "printed_page": null
+    },
+    {
+     "name": "Birmingham",
+     "mi": 17.3,
+     "page": 2,
+     "leaf": 813,
+     "printed_page": null
+    },
+    {
+     "name": "Pontiac",
+     "mi": 24.9,
+     "page": 2,
+     "leaf": 813,
+     "printed_page": null
+    },
+    {
+     "name": "Waterford",
+     "mi": 32.3,
+     "page": 2,
+     "leaf": 813,
+     "printed_page": null
+    },
+    {
+     "name": "Flint",
+     "mi": 59.7,
+     "page": 2,
+     "leaf": 813,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Morris",
+     "mi": 67.0,
+     "page": 2,
+     "leaf": 813,
+     "printed_page": null
+    },
+    {
+     "name": "Bridgeport",
+     "mi": 85.8,
+     "page": 2,
+     "leaf": 813,
+     "printed_page": null
+    },
+    {
+     "name": "Saginaw",
+     "mi": 92.6,
+     "page": 2,
+     "leaf": 813,
+     "printed_page": null
+    },
+    {
+     "name": "Bay City",
+     "mi": 108.4,
+     "page": 3,
+     "leaf": 814,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "715",
+   "origin": "Detroit",
+   "destination": "Port Huron, Mich.",
+   "total_mi": 60.6,
+   "reverse_route": "723",
+   "surface": "Via Mt. Clemens. Good gravel road practically all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Detroit",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 815,
+     "printed_page": null
+    },
+    {
+     "name": "Roseville",
+     "mi": 12.2,
+     "page": 4,
+     "leaf": 815,
+     "printed_page": null
+    },
+    {
+     "name": "Mount Clemens",
+     "mi": 20.8,
+     "page": 4,
+     "leaf": 815,
+     "printed_page": null
+    },
+    {
+     "name": "Muttonville",
+     "mi": 36.0,
+     "page": 4,
+     "leaf": 815,
+     "printed_page": null
+    },
+    {
+     "name": "St. Clair",
+     "mi": null,
+     "page": 4,
+     "leaf": 815,
+     "printed_page": null
+    },
+    {
+     "name": "Port Huron",
+     "mi": 60.6,
+     "page": 4,
+     "leaf": 815,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "717",
+   "origin": "Bay City",
+   "destination": "Detroit, Mich.",
+   "total_mi": 108.4,
+   "reverse_route": "713",
+   "surface": "Via Flint on macadam or gravel practically all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Bay City",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 817,
+     "printed_page": null
+    },
+    {
+     "name": "Saginaw",
+     "mi": 15.8,
+     "page": 6,
+     "leaf": 817,
+     "printed_page": null
+    },
+    {
+     "name": "Bridgeport",
+     "mi": 22.6,
+     "page": 6,
+     "leaf": 817,
+     "printed_page": null
+    },
+    {
+     "name": "Pine Run",
+     "mi": 37.3,
+     "page": 6,
+     "leaf": 817,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Morris",
+     "mi": 41.4,
+     "page": 6,
+     "leaf": 817,
+     "printed_page": null
+    },
+    {
+     "name": "Flint",
+     "mi": 48.7,
+     "page": 6,
+     "leaf": 817,
+     "printed_page": null
+    },
+    {
+     "name": "Waterford",
+     "mi": 76.1,
+     "page": 7,
+     "leaf": 818,
+     "printed_page": null
+    },
+    {
+     "name": "Pontiac",
+     "mi": 83.5,
+     "page": 7,
+     "leaf": 818,
+     "printed_page": null
+    },
+    {
+     "name": "Birmingham",
+     "mi": 91.1,
+     "page": 7,
+     "leaf": 818,
+     "printed_page": null
+    },
+    {
+     "name": "Detroit",
+     "mi": 108.4,
+     "page": 7,
+     "leaf": 818,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
