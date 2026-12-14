@@ -1,0 +1,67 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_txsn86088888_19180102e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.17,
+    0.55,
+    0.277,
+    0.6
+   ],
+   "distant": true,
+   "heading": "FORT WORTH LIVESTOCK",
+   "market_place": "Fort Worth",
+   "date_text": "Jan 2",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Fort Worth",
+    "state": "TX",
+    "lat": 32.725409,
+    "lon": -97.3208496,
+    "miles": 35.5,
+    "tier": "nearby",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.17,
+    0.4,
+    0.277,
+    0.52
+   ],
+   "distant": true,
+   "heading": "COTTON FUTURE QUOTATIONS",
+   "market_place": "Denton",
+   "date_text": "Jan. 2",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Denton",
+    "state": "TX",
+    "lat": 33.2148412,
+    "lon": -97.1330683,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Cotton futures table (Liverpool, New York, New Orleans, spot) noted as wire; Fort Worth livestock text cut off at right edge of image, and Fort Worth is not in the exclusion list so it should be transcribed if more is visible."
+}
