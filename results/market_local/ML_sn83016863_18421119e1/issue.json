@@ -1,0 +1,72 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn83016863_18421119e1",
+ "pages_checked": [
+  3,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.62,
+    0.07,
+    0.77,
+    0.285
+   ],
+   "distant": true,
+   "heading": "COTTON.",
+   "market_place": "Liverpool",
+   "date_text": "up to 18th ult.",
+   "source_text": null,
+   "note": "Liverpool classification of Louisiana and Mississippi cotton",
+   "rows": [],
+   "place": {
+    "place": "Liverpool",
+    "state": null,
+    "lat": null,
+    "lon": null,
+    "miles": null,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.62,
+    0.07,
+    0.77,
+    0.285
+   ],
+   "distant": true,
+   "heading": "COTTON.",
+   "market_place": "New Orleans",
+   "date_text": "prices up to 12th inst.",
+   "source_text": null,
+   "note": "New Orleans prices of cotton",
+   "rows": [],
+   "place": {
+    "place": "New Orleans",
+    "state": "LA",
+    "lat": 29.9546482,
+    "lon": -90.075072,
+    "miles": 183.8,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "notes": "The New Orleans Money Market bank-note rates and the bank statements on page 4 are not produce prices, so they are skipped."
+}
