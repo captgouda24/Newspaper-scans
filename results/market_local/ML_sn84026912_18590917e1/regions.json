@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn84026912_18590917e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6805,
+   "ocr_real_words": 0.853,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.842,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6136,
+   "ocr_real_words": 0.851,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.835,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6529,
+   "ocr_real_words": 0.797,
+   "ocr_clean": 0.935,
+   "ocr_digits": 0.063,
+   "ocr_q": 0.761,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6671,
+   "ocr_real_words": 0.862,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.846,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84026912_18590917_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.174,
+    0.108,
+    0.506,
+    0.307
+   ],
+   "ocr_hint": "placc. 800 bushels of Wheat, a quantity of Corn\nmill t'oimcr; lot oi ltyo. Uats, ami Ihtrley ; 7\nhead of Horses, amongst which is sonic blooded\nstock ; U Mules,",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0051,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4,
+   5,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
