@@ -1,0 +1,135 @@
+{
+ "issue": "ML_sn90062046_18500226e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": false,
+   "note": "issue lookup on loc.gov failed, so the page image could not be identified; wait a few minutes and fetch again (do not guess the image address)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": false,
+   "note": "issue lookup on loc.gov failed, so the page image could not be identified; wait a few minutes and fetch again (do not guess the image address)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": false,
+   "note": "issue lookup on loc.gov failed, so the page image could not be identified; wait a few minutes and fetch again (do not guess the image address)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": false,
+   "note": "issue lookup on loc.gov failed, so the page image could not be identified; wait a few minutes and fetch again (do not guess the image address)"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2480,
+   "ocr_real_words": 0.972,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.988,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2471,
+   "ocr_real_words": 0.969,
+   "ocr_clean": 0.997,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.987,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 2937,
+   "ocr_real_words": 0.959,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.065,
+   "ocr_q": 0.959,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1848,
+   "ocr_real_words": 0.965,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.001,
+   "ocr_q": 0.982,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn90062046_18500226_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.45,
+    0.761,
+    0.678,
+    0.906
+   ],
+   "ocr_hint": "Cambridge Cattle Market. --Wed.Feb. 13.\nAt market, 390 Cattle \u2014about 320 Beeves, 117 Stores,\nMarket Beef\u2014 Extra,* per cwt., $6,25; first quality\nper cwt., 5,50 ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn90062046_18500226_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.663,
+    0.083,
+    0.895,
+    0.334
+   ],
+   "ocr_hint": "Brighton Cattle Market. \u2014 February 14.\nAt market\u2014ssG*Beef Cattle ; 14 pairs Working Or Oren -\nen Oren , 38 Cews and Calves ; 2000 Sheep ; 800 Swine.\nPrices\u2014 Bee",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.01276,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
