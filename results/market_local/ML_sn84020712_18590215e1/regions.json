@@ -1,0 +1,129 @@
+{
+ "issue": "ML_sn84020712_18590215e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6677,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.905,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7418,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.95,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6726,
+   "ocr_real_words": 0.947,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.957,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7175,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020712_18590215_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.638,
+    0.111,
+    0.969,
+    0.384
+   ],
+   "ocr_hint": "highly gratified. He speaks of Chinese manners Grain Fine \" 2 00 (g 2 25\nand customs from a personal knowledge of them, Wher t 90 1 00\nhaving resided among that",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn84020712_18590215_e1_s04",
+    "box": [
+     0.514,
+     0.498,
+     0.688,
+     0.596
+    ],
+    "ocr_hint": "Produce. WM. 1?. GRANT.\nAll shipments of Produce to T. Colden Murray, New\nYork, will be forwarded free of commission.\nJune 29, 18.r.9 y",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00456,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
