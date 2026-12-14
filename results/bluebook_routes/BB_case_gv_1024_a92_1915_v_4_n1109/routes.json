@@ -1,0 +1,288 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv_1024_a92_1915_v_4_n1109",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv_1024_a92_1915_v_4",
+ "title": "Official Automobile Blue Book 1915, vol. 4",
+ "year": 1915,
+ "volume": "4",
+ "region": "Middle West: IL, IN, OH, WI, MI, KY (IA extension routes only)",
+ "leaves": [
+  1109,
+  1110,
+  1111,
+  1112,
+  1113,
+  1114
+ ],
+ "extra_leaves": [
+  1115,
+  1116,
+  1117
+ ],
+ "none_found": false,
+ "notes": "755A's last step says 'Reset odometer at 37.6 and follow Route 756B to' Traverse City (probably meant 755B); places on that shared stretch are not printed. Left out as stations, sidings or rail crossings: Pleasanton Sta., Carters Siding, Lewis Crossing. Route 755C's side note (a) to Northport Point is on extra page 7 and is not listed.",
+ "routes": [
+  {
+   "route": "755",
+   "origin": "Muskegon",
+   "destination": "Manistee, Mich.",
+   "total_mi": 95.4,
+   "reverse_route": "799",
+   "surface": "Via the West Michigan Pike. Practically all good gravel and macadam except a few miles north of Montague.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Muskegon",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 1109,
+     "printed_page": null
+    },
+    {
+     "name": "North Muskegon",
+     "mi": 3.2,
+     "page": 1,
+     "leaf": 1109,
+     "printed_page": null
+    },
+    {
+     "name": "Whitehall",
+     "mi": 16.8,
+     "page": 1,
+     "leaf": 1109,
+     "printed_page": null
+    },
+    {
+     "name": "Montague",
+     "mi": 17.4,
+     "page": 1,
+     "leaf": 1109,
+     "printed_page": null
+    },
+    {
+     "name": "Shelby",
+     "mi": 36.3,
+     "page": 2,
+     "leaf": 1110,
+     "printed_page": null
+    },
+    {
+     "name": "Hart",
+     "mi": 40.6,
+     "page": 2,
+     "leaf": 1110,
+     "printed_page": null
+    },
+    {
+     "name": "Pentwater",
+     "mi": 49.1,
+     "page": 2,
+     "leaf": 1110,
+     "printed_page": null
+    },
+    {
+     "name": "Ludington",
+     "mi": 65.4,
+     "page": 2,
+     "leaf": 1110,
+     "printed_page": null
+    },
+    {
+     "name": "Scottville",
+     "mi": 73.7,
+     "page": 2,
+     "leaf": 1110,
+     "printed_page": null
+    },
+    {
+     "name": "Manistee",
+     "mi": 95.4,
+     "page": 3,
+     "leaf": 1111,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "755A",
+   "origin": "Manistee",
+   "destination": "Traverse City, Mich.",
+   "total_mi": 72.4,
+   "reverse_route": "802",
+   "surface": "Via Arcadia, Frankfort and Benzonia. Not so good as and longer than Route 756B, but just about as scenic. Mostly good gravel roads.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Manistee",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 1112,
+     "printed_page": null
+    },
+    {
+     "name": "Onekama",
+     "mi": 12.6,
+     "page": 4,
+     "leaf": 1112,
+     "printed_page": null
+    },
+    {
+     "name": "Arcadia",
+     "mi": 22.2,
+     "page": 4,
+     "leaf": 1112,
+     "printed_page": null
+    },
+    {
+     "name": "South Frankfort",
+     "mi": 33.0,
+     "page": 4,
+     "leaf": 1112,
+     "printed_page": null
+    },
+    {
+     "name": "Benzonia",
+     "mi": 39.6,
+     "page": 4,
+     "leaf": 1112,
+     "printed_page": null
+    },
+    {
+     "name": "Traverse City",
+     "mi": 72.4,
+     "page": 4,
+     "leaf": 1112,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "755B",
+   "origin": "Manistee",
+   "destination": "Traverse City, Mich.",
+   "total_mi": 65.5,
+   "reverse_route": "801",
+   "surface": "Via Benzonia. The best connection between these two towns. Mostly all good gravel. A beautiful trip.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Manistee",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 1113,
+     "printed_page": null
+    },
+    {
+     "name": "Norwalk",
+     "mi": 11.9,
+     "page": 5,
+     "leaf": 1113,
+     "printed_page": null
+    },
+    {
+     "name": "Bear Lake",
+     "mi": 18.1,
+     "page": 5,
+     "leaf": 1113,
+     "printed_page": null
+    },
+    {
+     "name": "Benzonia",
+     "mi": 32.2,
+     "page": 5,
+     "leaf": 1113,
+     "printed_page": null
+    },
+    {
+     "name": "Grawn",
+     "mi": 55.9,
+     "page": 5,
+     "leaf": 1113,
+     "printed_page": null
+    },
+    {
+     "name": "Traverse City",
+     "mi": 65.5,
+     "page": 6,
+     "leaf": 1114,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "755C",
+   "origin": "Benzonia",
+   "destination": "Traverse City, Mich.",
+   "total_mi": 86.8,
+   "reverse_route": "803",
+   "surface": "\"Around the Horn.\" A splendid scenic trip thru the Lake Country of Leelanau County. About one-half gravel, balance sandy gravel--not by any means bad. A wonderful trip thru a wild unfrequented country among beautiful lakes and attractive resorts. Note: This may be made a round-trip by returning from Traverse City via Route 801 to Benzonia.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Benzonia",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 1114,
+     "printed_page": null
+    },
+    {
+     "name": "Honor",
+     "mi": 9.7,
+     "page": 6,
+     "leaf": 1114,
+     "printed_page": null
+    },
+    {
+     "name": "Empire",
+     "mi": 21.2,
+     "page": 6,
+     "leaf": 1114,
+     "printed_page": null
+    },
+    {
+     "name": "Glen Arbor",
+     "mi": 29.2,
+     "page": 6,
+     "leaf": 1114,
+     "printed_page": null
+    },
+    {
+     "name": "Leland",
+     "mi": 47.5,
+     "page": 7,
+     "leaf": 1115,
+     "printed_page": null
+    },
+    {
+     "name": "Northport",
+     "mi": 58.5,
+     "page": 7,
+     "leaf": 1115,
+     "printed_page": null
+    },
+    {
+     "name": "Omena",
+     "mi": 63.5,
+     "page": 7,
+     "leaf": 1115,
+     "printed_page": null
+    },
+    {
+     "name": "Suttons Bay",
+     "mi": 70.0,
+     "page": 7,
+     "leaf": 1115,
+     "printed_page": null
+    },
+    {
+     "name": "Traverse City",
+     "mi": 86.8,
+     "page": 7,
+     "leaf": 1115,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
