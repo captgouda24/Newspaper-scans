@@ -1,0 +1,96 @@
+{
+ "issue": "ML_adv31974_18900422e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4760,
+   "ocr_real_words": 0.847,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.85,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://scotiapublic.advantage-preservation.com/viewer/GetPdfFile?47666281"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 14500,
+   "ocr_real_words": 0.826,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.826,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://scotiapublic.advantage-preservation.com/viewer/GetPdfFile?47666282"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv31974_18900422_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.433,
+    0.773,
+    0.719,
+    0.864
+   ],
+   "ocr_hint": "Now wheat 00c; now nats 20c; corn, cough remedy in tho world. The con\u00ad\nsholled, 14}\u00a3c; ear corn, 13c; hogs $3.25. stantly increasing demand fnr this rem\u00ad",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "scotiapublic.advantage-preservation.com",
+  "title_id": "adv31974",
+  "source_title_id": "31974",
+  "source_title": "Scotia Herald",
+  "town": "Scotia",
+  "state": "Nebraska",
+  "source_issue": "Padv_scotiapublic_31974_189004_rest_18900422",
+  "source_shard": "20261214-013150_00305_b0c5b44e44",
+  "pages": [
+   1
+  ],
+  "page_urls": {
+   "1": "https://scotiapublic.advantage-preservation.com/viewer/GetPdfFile?47666281"
+  },
+  "county": "Greeley",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00183,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

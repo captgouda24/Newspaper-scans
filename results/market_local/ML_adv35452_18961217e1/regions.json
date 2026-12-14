@@ -1,0 +1,98 @@
+{
+ "issue": "ML_adv35452_18961217e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2489,
+   "ocr_real_words": 0.868,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.145,
+   "ocr_q": 0.859,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://wakefieldrepublicanne.advantage-preservation.com/viewer/GetPdfFile?80184729"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 8,
+   "ocr_words": 6439,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://wakefieldrepublicanne.advantage-preservation.com/viewer/GetPdfFile?80184730"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "wakefieldrepublicanne.advantage-preservation.com",
+  "title_id": "adv35452",
+  "source_title_id": "35452",
+  "source_title": "Wakefield Republican",
+  "town": "Wakefield",
+  "state": "Nebraska",
+  "source_issue": "Padv_wakefieldrepublicanne_35452_189612_rest_18961217",
+  "source_shard": "20261214-054804_00331_95b19e0b00",
+  "pages": [
+   2
+  ],
+  "page_urls": {
+   "2": "https://wakefieldrepublicanne.advantage-preservation.com/viewer/GetPdfFile?80184730"
+  },
+  "county": "Dixon",
+  "in_ca": 0,
+  "gapfill": ""
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "adv35452_18961217_e1_s02",
+    "box": [
+     0,
+     0.735,
+     1,
+     1
+    ],
+    "ocr_hint": ".,as wasTompldnsvillo during the summer tit New York city made the statement in a Company's entire plant, covering about 23c to 24c.\n.fsaonths. .The maneuvers w",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.0017,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
