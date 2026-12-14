@@ -1,0 +1,577 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1914_v_4_n0133",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1914_v_4",
+ "title": "Official Automobile Blue Book 1914, vol. 4",
+ "year": 1914,
+ "volume": "4",
+ "region": "Middle West: IL, IN, WI, OH, MI, KY (IA extension routes only)",
+ "leaves": [
+  133,
+  134,
+  135,
+  136,
+  137,
+  138,
+  139,
+  140
+ ],
+ "extra_leaves": [
+  141,
+  142,
+  143
+ ],
+ "none_found": false,
+ "notes": "Route 96 directions end at Evansville (50.5) and continue on Route 103A at its mileage 17.1 (not on these pages), so marked incomplete. 99R: Charlotte printed 21.9 is a misprint (next entry 21.1). Note (a) to Route 97 included as 97a.",
+ "routes": [
+  {
+   "route": "95",
+   "origin": "Rockford, Ill.",
+   "destination": "Dubuque, Ia.",
+   "total_mi": 95.0,
+   "reverse_route": "95R",
+   "surface": "Via Freeport. First part to Freeport old macadam badly in need of repair. Mostly good dirt and gravel to Warren, and from there on over very hilly country on clay soil. Extreme caution should always be used for water bars on all grades.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Rockford",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 133,
+     "printed_page": null
+    },
+    {
+     "name": "Freeport",
+     "mi": 27.1,
+     "page": 1,
+     "leaf": 133,
+     "printed_page": null
+    },
+    {
+     "name": "Lena",
+     "mi": 39.4,
+     "page": 1,
+     "leaf": 133,
+     "printed_page": null
+    },
+    {
+     "name": "Nora",
+     "mi": 47.8,
+     "page": 1,
+     "leaf": 133,
+     "printed_page": null
+    },
+    {
+     "name": "Warren",
+     "mi": 51.3,
+     "page": 1,
+     "leaf": 133,
+     "printed_page": null
+    },
+    {
+     "name": "Shullsburg",
+     "mi": 67.0,
+     "page": 2,
+     "leaf": 134,
+     "printed_page": null
+    },
+    {
+     "name": "Leadmine",
+     "mi": 72.8,
+     "page": 2,
+     "leaf": 134,
+     "printed_page": null
+    },
+    {
+     "name": "Benton",
+     "mi": 75.3,
+     "page": 2,
+     "leaf": 134,
+     "printed_page": null
+    },
+    {
+     "name": "Hazel Green",
+     "mi": 80.6,
+     "page": 2,
+     "leaf": 134,
+     "printed_page": null
+    },
+    {
+     "name": "Fairplay",
+     "mi": 87.2,
+     "page": 2,
+     "leaf": 134,
+     "printed_page": null
+    },
+    {
+     "name": "E. Dubuque",
+     "mi": 93.3,
+     "page": 2,
+     "leaf": 134,
+     "printed_page": null
+    },
+    {
+     "name": "Dubuque",
+     "mi": 95.0,
+     "page": 2,
+     "leaf": 134,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "95R",
+   "origin": "Dubuque, Ia.",
+   "destination": "Rockford, Ill.",
+   "total_mi": 95.0,
+   "reverse_route": "95",
+   "surface": "Via Freeport. First part to Warren over very hilly country, where caution should be used for some rough grades with water bars. From there on generally level country with gravel and rather worn macadam. For Descriptive Outline, see Route 95.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Dubuque",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 134,
+     "printed_page": null
+    },
+    {
+     "name": "E. Dubuque",
+     "mi": 1.7,
+     "page": 2,
+     "leaf": 134,
+     "printed_page": null
+    },
+    {
+     "name": "Fairplay",
+     "mi": 7.7,
+     "page": 2,
+     "leaf": 134,
+     "printed_page": null
+    },
+    {
+     "name": "Hazel Green",
+     "mi": 14.4,
+     "page": 2,
+     "leaf": 134,
+     "printed_page": null
+    },
+    {
+     "name": "Benton",
+     "mi": 19.7,
+     "page": 3,
+     "leaf": 135,
+     "printed_page": null
+    },
+    {
+     "name": "Leadmine",
+     "mi": 22.2,
+     "page": 3,
+     "leaf": 135,
+     "printed_page": null
+    },
+    {
+     "name": "Shullsburg",
+     "mi": 28.0,
+     "page": 3,
+     "leaf": 135,
+     "printed_page": null
+    },
+    {
+     "name": "Warren",
+     "mi": 43.7,
+     "page": 3,
+     "leaf": 135,
+     "printed_page": null
+    },
+    {
+     "name": "Nora",
+     "mi": 47.1,
+     "page": 3,
+     "leaf": 135,
+     "printed_page": null
+    },
+    {
+     "name": "Lena",
+     "mi": 55.6,
+     "page": 3,
+     "leaf": 135,
+     "printed_page": null
+    },
+    {
+     "name": "Freeport",
+     "mi": 67.9,
+     "page": 3,
+     "leaf": 135,
+     "printed_page": null
+    },
+    {
+     "name": "Rockford",
+     "mi": 95.0,
+     "page": 3,
+     "leaf": 135,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "96",
+   "origin": "Freeport, Ill.",
+   "destination": "Madison, Wis.",
+   "total_mi": 73.6,
+   "reverse_route": "238",
+   "surface": "Via Monroe and Evansville. First part to Evansville on clay roads good in dry weather, but very sticky and slippery even after a slight rain. Balance of way good gravel or dirt.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Freeport",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 135,
+     "printed_page": null
+    },
+    {
+     "name": "Cedarville",
+     "mi": 6.0,
+     "page": 3,
+     "leaf": 135,
+     "printed_page": null
+    },
+    {
+     "name": "Orangeville",
+     "mi": 12.2,
+     "page": 3,
+     "leaf": 135,
+     "printed_page": null
+    },
+    {
+     "name": "Monroe",
+     "mi": 23.0,
+     "page": 4,
+     "leaf": 136,
+     "printed_page": null
+    },
+    {
+     "name": "Albany",
+     "mi": 39.4,
+     "page": 4,
+     "leaf": 136,
+     "printed_page": null
+    },
+    {
+     "name": "Evansville",
+     "mi": 50.5,
+     "page": 4,
+     "leaf": 136,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "97",
+   "origin": "Freeport, Ill.",
+   "destination": "Clinton, Ia.",
+   "total_mi": 57.8,
+   "reverse_route": "97R",
+   "surface": "Via Mt. Carroll. Fair to good dirt roads in dry weather over rolling country most of the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Freeport",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 137,
+     "printed_page": null
+    },
+    {
+     "name": "Shannon",
+     "mi": 15.9,
+     "page": 5,
+     "leaf": 137,
+     "printed_page": null
+    },
+    {
+     "name": "Lanark",
+     "mi": 25.3,
+     "page": 5,
+     "leaf": 137,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Carroll",
+     "mi": 33.2,
+     "page": 5,
+     "leaf": 137,
+     "printed_page": null
+    },
+    {
+     "name": "Argo",
+     "mi": 39.9,
+     "page": 5,
+     "leaf": 137,
+     "printed_page": null
+    },
+    {
+     "name": "Fulton, Ill.",
+     "mi": 54.3,
+     "page": 5,
+     "leaf": 137,
+     "printed_page": null
+    },
+    {
+     "name": "Lyons, Ia.",
+     "mi": 55.4,
+     "page": 5,
+     "leaf": 137,
+     "printed_page": null
+    },
+    {
+     "name": "Clinton",
+     "mi": 57.8,
+     "page": 5,
+     "leaf": 137,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "97a",
+   "origin": "Mileage 34.5",
+   "destination": "Savanna",
+   "total_mi": null,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Mileage 34.5",
+     "mi": 0.0,
+     "page": 5,
+     "note": "start point",
+     "leaf": 137,
+     "printed_page": null
+    },
+    {
+     "name": "Savanna",
+     "mi": 8.9,
+     "page": 5,
+     "printed_mi": 43.4,
+     "note": "rebased",
+     "leaf": 137,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "97R",
+   "origin": "Clinton, Ia.",
+   "destination": "Freeport, Ill.",
+   "total_mi": 57.8,
+   "reverse_route": "97",
+   "surface": "Via Mt. Carroll. Fair to good dirt roads in dry weather over rolling country.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Clinton",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 138,
+     "printed_page": null
+    },
+    {
+     "name": "Lyons, Ia.",
+     "mi": 2.3,
+     "page": 6,
+     "leaf": 138,
+     "printed_page": null
+    },
+    {
+     "name": "Fulton, Ill.",
+     "mi": 3.5,
+     "page": 6,
+     "leaf": 138,
+     "printed_page": null
+    },
+    {
+     "name": "Argo",
+     "mi": 17.9,
+     "page": 6,
+     "leaf": 138,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Carroll",
+     "mi": 24.6,
+     "page": 6,
+     "leaf": 138,
+     "printed_page": null
+    },
+    {
+     "name": "Lanark",
+     "mi": 32.5,
+     "page": 6,
+     "leaf": 138,
+     "printed_page": null
+    },
+    {
+     "name": "Shannon",
+     "mi": 41.9,
+     "page": 6,
+     "leaf": 138,
+     "printed_page": null
+    },
+    {
+     "name": "Freeport",
+     "mi": 57.8,
+     "page": 6,
+     "leaf": 138,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "99",
+   "origin": "Dubuque",
+   "destination": "Clinton, Ia.",
+   "total_mi": 72.1,
+   "reverse_route": "99R",
+   "surface": "Via Maquoketa and Charlotte. Natural dirt most of the way over winding, rolling country with some steep grades before reaching Maquoketa.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Dubuque",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 138,
+     "printed_page": null
+    },
+    {
+     "name": "Lamotte",
+     "mi": 16.7,
+     "page": 7,
+     "leaf": 139,
+     "printed_page": null
+    },
+    {
+     "name": "Fulton",
+     "mi": 29.4,
+     "page": 7,
+     "leaf": 139,
+     "printed_page": null
+    },
+    {
+     "name": "Maquoketa",
+     "mi": 35.8,
+     "page": 7,
+     "leaf": 139,
+     "printed_page": null
+    },
+    {
+     "name": "Delmar",
+     "mi": null,
+     "page": 7,
+     "leaf": 139,
+     "printed_page": null
+    },
+    {
+     "name": "Charlotte",
+     "mi": 51.1,
+     "page": 7,
+     "leaf": 139,
+     "printed_page": null
+    },
+    {
+     "name": "Lyons",
+     "mi": 69.9,
+     "page": 7,
+     "leaf": 139,
+     "printed_page": null
+    },
+    {
+     "name": "Clinton",
+     "mi": 72.1,
+     "page": 7,
+     "leaf": 139,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "99R",
+   "origin": "Clinton",
+   "destination": "Dubuque, Ia.",
+   "total_mi": 72.1,
+   "reverse_route": "99",
+   "surface": "Via Charlotte and Maquoketa. Natural dirt roads most of the way over winding, rolling country with some steep grades beyond Maquoketa.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Clinton",
+     "mi": 0.0,
+     "page": 7,
+     "leaf": 139,
+     "printed_page": null
+    },
+    {
+     "name": "Lyons",
+     "mi": 2.2,
+     "page": 7,
+     "leaf": 139,
+     "printed_page": null
+    },
+    {
+     "name": "Gooselake",
+     "mi": 16.1,
+     "page": 8,
+     "leaf": 140,
+     "printed_page": null
+    },
+    {
+     "name": "Charlotte",
+     "mi": null,
+     "page": 8,
+     "printed_mi": 21.9,
+     "note": "misprint",
+     "leaf": 140,
+     "printed_page": null
+    },
+    {
+     "name": "Delmar",
+     "mi": null,
+     "page": 8,
+     "leaf": 140,
+     "printed_page": null
+    },
+    {
+     "name": "Maquoketa",
+     "mi": 36.3,
+     "page": 8,
+     "leaf": 140,
+     "printed_page": null
+    },
+    {
+     "name": "Fulton",
+     "mi": 42.7,
+     "page": 8,
+     "leaf": 140,
+     "printed_page": null
+    },
+    {
+     "name": "Lamotte",
+     "mi": 55.4,
+     "page": 8,
+     "leaf": 140,
+     "printed_page": null
+    },
+    {
+     "name": "Dubuque",
+     "mi": 72.1,
+     "page": 8,
+     "leaf": 140,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
