@@ -1,0 +1,117 @@
+{
+ "issue": "ML_txsn86089453_18840119e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6004,
+   "ocr_real_words": 0.931,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.941,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1326681/m1/1"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4694,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1326681/m1/2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3977,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.91,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1326681/m1/3"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7507,
+   "ocr_real_words": 0.861,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.858,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1326681/m1/4"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "txsn86089453_18840119_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.827,
+    0.929,
+    0.902,
+    1
+   ],
+   "ocr_hint": "Produce jfc",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "tx",
+  "host": "texashistory.unt.edu",
+  "title_id": "txsn86089453",
+  "source_title_id": "sn86089453",
+  "source_title": "The Jacksonville Intelligencer",
+  "town": "Jacksonville",
+  "state": "Texas",
+  "source_issue": "Ptx_metapth1326681_18840119",
+  "source_shard": "20261211-232146_00038",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1326681/m1/3/full/max/0/default.jpg"
+  },
+  "lccn": "sn86089453",
+  "county": "Cherokee County",
+  "ark": "metapth1326681",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0018,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

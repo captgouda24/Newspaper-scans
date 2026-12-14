@@ -1,0 +1,205 @@
+{
+ "issue": "ML_gasn85034215_18731001e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5266,
+   "ocr_real_words": 0.812,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.814,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5465,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.874,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4653,
+   "ocr_real_words": 0.827,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.827,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7434,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.931,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 4590,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.083,
+   "ocr_q": 0.864,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6242,
+   "ocr_real_words": 0.787,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.788,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3299,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.885,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6343,
+   "ocr_real_words": 0.836,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.834,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn85034215_18731001_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.223,
+    0.346,
+    0.313,
+    0.432
+   ],
+   "ocr_hint": "Closing Quotations.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn85034215",
+  "source_title_id": "sn85034215",
+  "source_title": "The Atlanta daily herald.",
+  "town": "Atlanta",
+  "state": "Georgia",
+  "source_issue": "Pga_sn85034215e1_18731001",
+  "source_shard": "20261213-200358_00016",
+  "pages": [
+   5
+  ],
+  "page_urls": {
+   "5": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gua_adh1873_ver01%2Fdata%2Fadh1873_1873-10-01_1%2F0005.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn85034215",
+  "county": "Fulton",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn85034215/1873-10-01/ed-1.json",
+  "in_ca": 0
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 5,
+    "page_id": "gasn85034215_18731001_e1_s05",
+    "box": [
+     0.205,
+     0.197,
+     0.503,
+     0.317
+    ],
+    "ocr_hint": "Telegraphic Markets. | Just the Opening Quotations.\nNew Yorx, September 30, 1873. | For fall particulars\nqniet; uplands 18;, Orleans 19; sales | prices, Reserve",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   5
+  ],
+  "failed": [],
+  "local_pages": [
+   5
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00196,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
