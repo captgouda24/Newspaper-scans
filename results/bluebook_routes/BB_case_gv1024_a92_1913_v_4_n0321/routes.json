@@ -1,0 +1,306 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1913_v_4_n0321",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1913_v_4",
+ "title": "Official Automobile Blue Book 1913, vol. 4",
+ "year": 1913,
+ "volume": "4",
+ "region": "Middle West: IL, WI, OH, IN, MI, KY (IA extension routes only)",
+ "leaves": [
+  321,
+  322,
+  323,
+  324,
+  325
+ ],
+ "extra_leaves": [
+  326,
+  327,
+  328
+ ],
+ "none_found": false,
+ "notes": "Route 209's running directions end at 95.2, which does not match the header total of 94.4 m; this discrepancy is printed as-is in the book, so completeness could not be confirmed against the header figure. Routes 210, 210A, and 211 were excluded because their headers appear only on the EXTRA pages (6-8).",
+ "routes": [
+  {
+   "route": "205",
+   "origin": "Milwaukee",
+   "destination": "Madison, Wis.",
+   "total_mi": 84.5,
+   "reverse_route": "231",
+   "surface": "Via Oconomowoc and Watertown. Mostly gravel, although one or two only fair dirt stretches between Oconomowoc and Madison.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Milwaukee",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 321,
+     "printed_page": null
+    },
+    {
+     "name": "Brookfield",
+     "mi": 13.2,
+     "page": 2,
+     "leaf": 322,
+     "printed_page": null
+    },
+    {
+     "name": "Pewaukee",
+     "mi": 19.2,
+     "page": 2,
+     "leaf": 322,
+     "printed_page": null
+    },
+    {
+     "name": "Hartland",
+     "mi": 23.9,
+     "page": 2,
+     "leaf": 322,
+     "printed_page": null
+    },
+    {
+     "name": "Okauchee",
+     "mi": null,
+     "page": 2,
+     "leaf": 322,
+     "printed_page": null
+    },
+    {
+     "name": "Oconomowoc",
+     "mi": 32.5,
+     "page": 2,
+     "leaf": 322,
+     "printed_page": null
+    },
+    {
+     "name": "Ixonia",
+     "mi": 38.0,
+     "page": 2,
+     "leaf": 322,
+     "printed_page": null
+    },
+    {
+     "name": "Watertown",
+     "mi": 45.7,
+     "page": 2,
+     "leaf": 322,
+     "printed_page": null
+    },
+    {
+     "name": "Hubbleton",
+     "mi": 53.6,
+     "page": 2,
+     "leaf": 322,
+     "printed_page": null
+    },
+    {
+     "name": "Portland",
+     "mi": 58.8,
+     "page": 2,
+     "leaf": 322,
+     "printed_page": null
+    },
+    {
+     "name": "Waterloo",
+     "mi": 60.3,
+     "page": 2,
+     "leaf": 322,
+     "printed_page": null
+    },
+    {
+     "name": "Marshall",
+     "mi": 64.7,
+     "page": 3,
+     "leaf": 323,
+     "printed_page": null
+    },
+    {
+     "name": "Sun Prairie",
+     "mi": 72.8,
+     "page": 3,
+     "leaf": 323,
+     "printed_page": null
+    },
+    {
+     "name": "Madison",
+     "mi": 84.5,
+     "page": 3,
+     "leaf": 323,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "206",
+   "origin": "Milwaukee",
+   "destination": "Madison, Wis.",
+   "total_mi": 81.3,
+   "reverse_route": "232",
+   "surface": "Via Waukesha and Johnson Creek. Good gravel most of the way and is practically a full option to preceding route.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Milwaukee",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 323,
+     "printed_page": null
+    },
+    {
+     "name": "Brookfield",
+     "mi": 13.1,
+     "page": 3,
+     "leaf": 323,
+     "printed_page": null
+    },
+    {
+     "name": "Waukesha",
+     "mi": 16.8,
+     "page": 3,
+     "leaf": 323,
+     "printed_page": null
+    },
+    {
+     "name": "Delafield",
+     "mi": 27.5,
+     "page": 4,
+     "leaf": 324,
+     "printed_page": null
+    },
+    {
+     "name": "Concord",
+     "mi": 38.7,
+     "page": 4,
+     "leaf": 324,
+     "printed_page": null
+    },
+    {
+     "name": "Johnson Creek",
+     "mi": 48.1,
+     "page": 4,
+     "leaf": 324,
+     "printed_page": null
+    },
+    {
+     "name": "Aztalan",
+     "mi": 52.3,
+     "page": 4,
+     "leaf": 324,
+     "printed_page": null
+    },
+    {
+     "name": "Lake Mills",
+     "mi": 54.9,
+     "page": 4,
+     "leaf": 324,
+     "printed_page": null
+    },
+    {
+     "name": "Vilas",
+     "mi": 73.0,
+     "page": 4,
+     "leaf": 324,
+     "printed_page": null
+    },
+    {
+     "name": "Madison",
+     "mi": 81.3,
+     "page": 4,
+     "leaf": 324,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "209",
+   "origin": "Milwaukee, Wis.",
+   "destination": "Rockford, Ill.",
+   "total_mi": 94.4,
+   "reverse_route": "106",
+   "surface": "Via Waukesha, Elkhorn and Beloit. On good gravel practically all the way.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Milwaukee",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 325,
+     "printed_page": null
+    },
+    {
+     "name": "East Troy",
+     "mi": 36.6,
+     "page": 5,
+     "leaf": 325,
+     "printed_page": null
+    },
+    {
+     "name": "Troy",
+     "mi": 37.7,
+     "page": 5,
+     "leaf": 325,
+     "printed_page": null
+    },
+    {
+     "name": "Elkhorn",
+     "mi": 48.9,
+     "page": 5,
+     "leaf": 325,
+     "printed_page": null
+    },
+    {
+     "name": "Delavan",
+     "mi": 54.7,
+     "page": 5,
+     "leaf": 325,
+     "printed_page": null
+    },
+    {
+     "name": "Darien",
+     "mi": 58.6,
+     "page": 5,
+     "leaf": 325,
+     "printed_page": null
+    },
+    {
+     "name": "Allen's Grove",
+     "mi": 62.4,
+     "page": 5,
+     "leaf": 325,
+     "printed_page": null
+    },
+    {
+     "name": "Clinton Jct.",
+     "mi": 67.8,
+     "page": 5,
+     "leaf": 325,
+     "printed_page": null
+    },
+    {
+     "name": "Beloit",
+     "mi": 77.5,
+     "page": 5,
+     "leaf": 325,
+     "printed_page": null
+    },
+    {
+     "name": "Roscoe",
+     "mi": 83.6,
+     "page": 5,
+     "leaf": 325,
+     "printed_page": null
+    },
+    {
+     "name": "Rockford",
+     "mi": 95.2,
+     "page": 5,
+     "printed_mi": 95.2,
+     "note": "misprint",
+     "leaf": 325,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

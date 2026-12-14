@@ -1,0 +1,291 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1914_v_4_n0163",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1914_v_4",
+ "title": "Official Automobile Blue Book 1914, vol. 4",
+ "year": 1914,
+ "volume": "4",
+ "region": "Middle West: IL, IN, WI, OH, MI, KY (IA extension routes only)",
+ "leaves": [
+  163,
+  164,
+  165,
+  166,
+  167,
+  168
+ ],
+ "extra_leaves": [
+  169,
+  170,
+  171
+ ],
+ "none_found": false,
+ "notes": "Route headers for Routes 123, 125, and 126 appear only on EXTRA pages (7-9) and are excluded per instructions, though their running directions begin there. Route 122's header is on CORE page 6 and its directions were followed onto EXTRA page 7 to completion. 'Normal' (Route 121) is named in prose with no separate figure, so mi is null. The sequence 51.9 then 49.5 in Route 121's intermediate column (no place name on that line) appears to decrease but does not affect any listed place.",
+ "routes": [
+  {
+   "route": "120",
+   "origin": "Ottawa, Ill.",
+   "destination": "Rockford, Ill.",
+   "total_mi": 86.0,
+   "reverse_route": "102",
+   "surface": "Via Mendota and Rochelle. Natural dirt roads most of the way usually good during summer months.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Ottawa",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 163,
+     "printed_page": null
+    },
+    {
+     "name": "Troy Grove",
+     "mi": 21.6,
+     "page": 2,
+     "leaf": 164,
+     "printed_page": null
+    },
+    {
+     "name": "Mendota",
+     "mi": 29.3,
+     "page": 2,
+     "leaf": 164,
+     "printed_page": null
+    },
+    {
+     "name": "West Brooklyn",
+     "mi": 39.6,
+     "page": 2,
+     "leaf": 164,
+     "printed_page": null
+    },
+    {
+     "name": "Rochelle",
+     "mi": 59.8,
+     "page": 2,
+     "leaf": 164,
+     "printed_page": null
+    },
+    {
+     "name": "Old Milford",
+     "mi": 79.1,
+     "page": 2,
+     "leaf": 164,
+     "printed_page": null
+    },
+    {
+     "name": "Rockford",
+     "mi": 86.0,
+     "page": 2,
+     "leaf": 164,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "121",
+   "origin": "Bloomington, Ill.",
+   "destination": "Chicago, Ill.",
+   "total_mi": 149.5,
+   "reverse_route": "20",
+   "surface": "Via Pontiac, Dwight and Joliet. First part to Morris good dirt roads in dry weather. Rest of the way mostly gravel and macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Bloomington",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 165,
+     "printed_page": null
+    },
+    {
+     "name": "Normal",
+     "mi": null,
+     "page": 3,
+     "leaf": 165,
+     "printed_page": null
+    },
+    {
+     "name": "Towanda",
+     "mi": 8.2,
+     "page": 4,
+     "leaf": 166,
+     "printed_page": null
+    },
+    {
+     "name": "Lexington",
+     "mi": 18.3,
+     "page": 4,
+     "leaf": 166,
+     "printed_page": null
+    },
+    {
+     "name": "Chenoa",
+     "mi": 27.2,
+     "page": 4,
+     "leaf": 166,
+     "printed_page": null
+    },
+    {
+     "name": "Pontiac",
+     "mi": 41.1,
+     "page": 5,
+     "leaf": 167,
+     "printed_page": null
+    },
+    {
+     "name": "Odell",
+     "mi": 51.9,
+     "page": 5,
+     "leaf": 167,
+     "printed_page": null
+    },
+    {
+     "name": "Dwight",
+     "mi": 59.9,
+     "page": 5,
+     "leaf": 167,
+     "printed_page": null
+    },
+    {
+     "name": "Morris",
+     "mi": 79.2,
+     "page": 5,
+     "leaf": 167,
+     "printed_page": null
+    },
+    {
+     "name": "Minooka",
+     "mi": 92.1,
+     "page": 5,
+     "leaf": 167,
+     "printed_page": null
+    },
+    {
+     "name": "Joliet",
+     "mi": 105.8,
+     "page": 5,
+     "leaf": 167,
+     "printed_page": null
+    },
+    {
+     "name": "Lockport",
+     "mi": 110.5,
+     "page": 6,
+     "leaf": 168,
+     "printed_page": null
+    },
+    {
+     "name": "La Grange",
+     "mi": 132.4,
+     "page": 6,
+     "leaf": 168,
+     "printed_page": null
+    },
+    {
+     "name": "Forest Park",
+     "mi": 139.2,
+     "page": 6,
+     "leaf": 168,
+     "printed_page": null
+    },
+    {
+     "name": "Chicago",
+     "mi": 149.5,
+     "page": 6,
+     "leaf": 168,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "122",
+   "origin": "Bloomington, Ill.",
+   "destination": "Ottawa, Ill.",
+   "total_mi": 71.8,
+   "reverse_route": "118",
+   "surface": "Via El Paso, Wenona and Streator. Good dirt to Streator, bad in wet weather; from there on good gravel.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Bloomington",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 168,
+     "printed_page": null
+    },
+    {
+     "name": "Hudson",
+     "mi": 8.6,
+     "page": 6,
+     "leaf": 168,
+     "printed_page": null
+    },
+    {
+     "name": "Kappa",
+     "mi": 13.8,
+     "page": 6,
+     "leaf": 168,
+     "printed_page": null
+    },
+    {
+     "name": "El Paso",
+     "mi": 18.7,
+     "page": 6,
+     "leaf": 168,
+     "printed_page": null
+    },
+    {
+     "name": "Woodford",
+     "mi": 26.4,
+     "page": 7,
+     "leaf": 169,
+     "printed_page": null
+    },
+    {
+     "name": "Minonk",
+     "mi": 30.3,
+     "page": 7,
+     "leaf": 169,
+     "printed_page": null
+    },
+    {
+     "name": "Rutland",
+     "mi": 36.2,
+     "page": 7,
+     "leaf": 169,
+     "printed_page": null
+    },
+    {
+     "name": "Wenona",
+     "mi": 41.1,
+     "page": 7,
+     "leaf": 169,
+     "printed_page": null
+    },
+    {
+     "name": "Streator",
+     "mi": 56.5,
+     "page": 7,
+     "leaf": 169,
+     "printed_page": null
+    },
+    {
+     "name": "So. Ottawa",
+     "mi": 71.0,
+     "page": 7,
+     "leaf": 169,
+     "printed_page": null
+    },
+    {
+     "name": "Ottawa",
+     "mi": 71.8,
+     "page": 7,
+     "leaf": 169,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
