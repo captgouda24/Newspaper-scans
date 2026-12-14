@@ -1,0 +1,619 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1920_v_4_n0291",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1920_v_4",
+ "title": "Official Automobile Blue Book 1920, vol. 4",
+ "year": 1920,
+ "volume": "4",
+ "region": "IN, KY, MI, OH",
+ "leaves": [
+  291,
+  292,
+  293,
+  294,
+  295,
+  296
+ ],
+ "extra_leaves": [
+  297,
+  298,
+  299
+ ],
+ "none_found": false,
+ "notes": "Route 290 and Route 294 both use 'follow/see Route X ... where reset odometer to 0.0' construction; later printed figures were rebased by adding the reset point's mileage, with printed_mi retained and note 'reset'. Page 9 contains only an advertisement/map (French Lick Springs Hotel) with no route headers/text and was skipped. The running header on page 7 top reads 'Route 294' even though the directions printed there continue Route 290 to Madison; this appears to be a page-header quirk in the original book, and the content was assigned to Route 290 based on matching surface description and total mileage (47.8+48.1=95.9).",
+ "routes": [
+  {
+   "route": "286",
+   "origin": "Richmond, Ind.",
+   "destination": "Cincinnati, Ohio",
+   "total_mi": 58.7,
+   "reverse_route": "705",
+   "surface": "Via Boston, Oxford and Venice. This is a hard surfaced road, with several bad stretches which are to be improved during the coming season. Good detours will be maintained. The best connection between Richmond and Cincinnati.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Richmond",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 291,
+     "printed_page": null
+    },
+    {
+     "name": "Boston, Ind.",
+     "mi": 6.7,
+     "page": 1,
+     "leaf": 291,
+     "printed_page": null
+    },
+    {
+     "name": "College Corner, O.",
+     "mi": 19.2,
+     "page": 1,
+     "leaf": 291,
+     "printed_page": null
+    },
+    {
+     "name": "Oxford",
+     "mi": 24.7,
+     "page": 1,
+     "leaf": 291,
+     "printed_page": null
+    },
+    {
+     "name": "Millville",
+     "mi": 34.7,
+     "page": 2,
+     "leaf": 292,
+     "printed_page": null
+    },
+    {
+     "name": "Venice",
+     "mi": 40.9,
+     "page": 2,
+     "leaf": 292,
+     "printed_page": null
+    },
+    {
+     "name": "Dunlap",
+     "mi": 43.5,
+     "page": 2,
+     "leaf": 292,
+     "printed_page": null
+    },
+    {
+     "name": "Groesbeck",
+     "mi": 48.7,
+     "page": 2,
+     "leaf": 292,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Airy",
+     "mi": 50.9,
+     "page": 2,
+     "leaf": 292,
+     "printed_page": null
+    },
+    {
+     "name": "Cincinnati",
+     "mi": 58.7,
+     "page": 2,
+     "leaf": 292,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "288",
+   "origin": "Indianapolis, Ind.",
+   "destination": "Cincinnati, Ohio",
+   "total_mi": 111.9,
+   "reverse_route": "695",
+   "surface": "Via Rushville, Brookville and Harrison. All hard surfaced road, except 11 miles of dirt between Metamora and Brookville. First 53 miles the road goes thru a level farming country and then thru a rolling, very pretty, farming section.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Indianapolis",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 292,
+     "printed_page": null
+    },
+    {
+     "name": "Irvington",
+     "mi": 4.7,
+     "page": 2,
+     "leaf": 292,
+     "printed_page": null
+    },
+    {
+     "name": "Julietta",
+     "mi": 11.7,
+     "page": 2,
+     "leaf": 292,
+     "printed_page": null
+    },
+    {
+     "name": "New Palestine",
+     "mi": 15.6,
+     "page": 2,
+     "leaf": 292,
+     "printed_page": null
+    },
+    {
+     "name": "Carrollton",
+     "mi": 19.1,
+     "page": 2,
+     "leaf": 292,
+     "printed_page": null
+    },
+    {
+     "name": "Fountaintown",
+     "mi": 21.4,
+     "page": 2,
+     "leaf": 292,
+     "printed_page": null
+    },
+    {
+     "name": "Morristown",
+     "mi": 26.0,
+     "page": 2,
+     "leaf": 292,
+     "printed_page": null
+    },
+    {
+     "name": "Gwynnville",
+     "mi": 28.9,
+     "page": 2,
+     "leaf": 292,
+     "printed_page": null
+    },
+    {
+     "name": "Arlington",
+     "mi": 32.9,
+     "page": 2,
+     "leaf": 292,
+     "printed_page": null
+    },
+    {
+     "name": "Rushville",
+     "mi": 40.2,
+     "page": 3,
+     "leaf": 293,
+     "printed_page": null
+    },
+    {
+     "name": "New Salem",
+     "mi": 46.8,
+     "page": 3,
+     "leaf": 293,
+     "printed_page": null
+    },
+    {
+     "name": "Andersonville",
+     "mi": 51.7,
+     "page": 3,
+     "leaf": 293,
+     "printed_page": null
+    },
+    {
+     "name": "Metamora",
+     "mi": 62.8,
+     "page": 3,
+     "leaf": 293,
+     "printed_page": null
+    },
+    {
+     "name": "Brookville",
+     "mi": 71.2,
+     "page": 3,
+     "leaf": 293,
+     "printed_page": null
+    },
+    {
+     "name": "Cedar Grove",
+     "mi": 77.8,
+     "page": 4,
+     "leaf": 294,
+     "printed_page": null
+    },
+    {
+     "name": "New Trenton, Ind.",
+     "mi": 82.4,
+     "page": 4,
+     "leaf": 294,
+     "printed_page": null
+    },
+    {
+     "name": "Harrison",
+     "mi": 88.5,
+     "page": 4,
+     "leaf": 294,
+     "printed_page": null
+    },
+    {
+     "name": "Miami",
+     "mi": 96.0,
+     "page": 4,
+     "leaf": 294,
+     "printed_page": null
+    },
+    {
+     "name": "Dent",
+     "mi": 100.8,
+     "page": 4,
+     "leaf": 294,
+     "printed_page": null
+    },
+    {
+     "name": "Cheviot",
+     "mi": 103.7,
+     "page": 4,
+     "leaf": 294,
+     "printed_page": null
+    },
+    {
+     "name": "Cincinnati",
+     "mi": 111.9,
+     "page": 5,
+     "leaf": 295,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "289",
+   "origin": "Indianapolis, Ind.",
+   "destination": "Cincinnati, Ohio",
+   "total_mi": 115.8,
+   "reverse_route": "697",
+   "surface": "Via Shelbyville, Greensburg, Batesville, Lawrenceburg, Elizabethtown and Cleves. Macadam, concrete, gravel and stone the entire distance with the exception of an 8-mile stretch of dirt between New Point and Morris. Thru rolling farming country to Lawrenceburg, then along the Ohio river bluffs to Cincinnati.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Indianapolis",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 295,
+     "printed_page": null
+    },
+    {
+     "name": "Wanamakers",
+     "mi": 9.1,
+     "page": 5,
+     "leaf": 295,
+     "printed_page": null
+    },
+    {
+     "name": "Pleasant View",
+     "mi": 13.4,
+     "page": 5,
+     "leaf": 295,
+     "printed_page": null
+    },
+    {
+     "name": "Shelbyville",
+     "mi": 26.6,
+     "page": 5,
+     "leaf": 295,
+     "printed_page": null
+    },
+    {
+     "name": "St. Omer",
+     "mi": 38.2,
+     "page": 5,
+     "leaf": 295,
+     "printed_page": null
+    },
+    {
+     "name": "Greensburg",
+     "mi": 47.8,
+     "page": 5,
+     "leaf": 295,
+     "printed_page": null
+    },
+    {
+     "name": "New Point",
+     "mi": 57.1,
+     "page": 6,
+     "leaf": 296,
+     "printed_page": null
+    },
+    {
+     "name": "Batesville",
+     "mi": 63.1,
+     "page": 6,
+     "leaf": 296,
+     "printed_page": null
+    },
+    {
+     "name": "Morris",
+     "mi": 66.0,
+     "page": 6,
+     "leaf": 296,
+     "printed_page": null
+    },
+    {
+     "name": "Sunman",
+     "mi": 72.6,
+     "page": 6,
+     "leaf": 296,
+     "printed_page": null
+    },
+    {
+     "name": "Manchester",
+     "mi": 80.7,
+     "page": 6,
+     "leaf": 296,
+     "printed_page": null
+    },
+    {
+     "name": "Lawrenceburg",
+     "mi": 90.8,
+     "page": 6,
+     "leaf": 296,
+     "printed_page": null
+    },
+    {
+     "name": "Elizabethtown, Ind.",
+     "mi": 96.5,
+     "page": 6,
+     "leaf": 296,
+     "printed_page": null
+    },
+    {
+     "name": "Cleves",
+     "mi": 99.8,
+     "page": 6,
+     "leaf": 296,
+     "printed_page": null
+    },
+    {
+     "name": "North Bend",
+     "mi": 100.4,
+     "page": 6,
+     "leaf": 296,
+     "printed_page": null
+    },
+    {
+     "name": "Cincinnati",
+     "mi": 115.8,
+     "page": 6,
+     "leaf": 296,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "290",
+   "origin": "Indianapolis",
+   "destination": "Madison, Ind.",
+   "total_mi": 95.9,
+   "reverse_route": "390",
+   "surface": "Via Greensburg, Napoleon, Osgood and Dabney. Gravel and stone the entire distance. Thru rolling farming country.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Indianapolis",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 296,
+     "printed_page": null
+    },
+    {
+     "name": "Greensburg",
+     "mi": 47.8,
+     "page": 7,
+     "note": "reset",
+     "leaf": 297,
+     "printed_page": null
+    },
+    {
+     "name": "Napoleon",
+     "mi": 60.4,
+     "printed_mi": 12.6,
+     "page": 7,
+     "note": "reset",
+     "leaf": 297,
+     "printed_page": null
+    },
+    {
+     "name": "Osgood",
+     "mi": 66.0,
+     "printed_mi": 18.2,
+     "page": 7,
+     "note": "reset",
+     "leaf": 297,
+     "printed_page": null
+    },
+    {
+     "name": "Dabney",
+     "mi": 70.7,
+     "printed_mi": 22.9,
+     "page": 7,
+     "note": "reset",
+     "leaf": 297,
+     "printed_page": null
+    },
+    {
+     "name": "New Marion",
+     "mi": 76.4,
+     "printed_mi": 28.6,
+     "page": 7,
+     "note": "reset",
+     "leaf": 297,
+     "printed_page": null
+    },
+    {
+     "name": "Bryantsburg",
+     "mi": 85.2,
+     "printed_mi": 37.4,
+     "page": 7,
+     "note": "reset",
+     "leaf": 297,
+     "printed_page": null
+    },
+    {
+     "name": "Belleview",
+     "mi": 87.0,
+     "printed_mi": 39.2,
+     "page": 7,
+     "note": "reset",
+     "leaf": 297,
+     "printed_page": null
+    },
+    {
+     "name": "Madison",
+     "mi": 95.9,
+     "printed_mi": 48.1,
+     "page": 7,
+     "note": "reset",
+     "leaf": 297,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "294",
+   "origin": "Indianapolis, Ind.",
+   "destination": "Louisville, Ky.",
+   "total_mi": 134.7,
+   "reverse_route": "381",
+   "surface": "Via Franklin, Columbus, Seymour, Vallonia and Salem. Gravel and stone to Pekin, then 13 miles of dirt to Bennettsville; balance stone. A section of the Dixie highway. This is not the shortest way, but it is a good connection between Indianapolis and Louisville. Route 295 offers a shorter and better option.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Indianapolis",
+     "mi": 0.0,
+     "page": 7,
+     "leaf": 297,
+     "printed_page": null
+    },
+    {
+     "name": "Seymour",
+     "mi": 62.9,
+     "page": 7,
+     "note": "reset",
+     "leaf": 297,
+     "printed_page": null
+    },
+    {
+     "name": "Brownstown",
+     "mi": 73.1,
+     "printed_mi": 10.2,
+     "page": 7,
+     "note": "reset",
+     "leaf": 297,
+     "printed_page": null
+    },
+    {
+     "name": "Vallonia",
+     "mi": 77.0,
+     "printed_mi": 14.1,
+     "page": 7,
+     "note": "reset",
+     "leaf": 297,
+     "printed_page": null
+    },
+    {
+     "name": "Kossuth",
+     "mi": 88.8,
+     "printed_mi": 25.9,
+     "page": 8,
+     "note": "reset",
+     "leaf": 298,
+     "printed_page": null
+    },
+    {
+     "name": "Salem",
+     "mi": 95.9,
+     "printed_mi": 33.0,
+     "page": 8,
+     "note": "reset",
+     "leaf": 298,
+     "printed_page": null
+    },
+    {
+     "name": "Pekin",
+     "mi": 105.5,
+     "printed_mi": 42.6,
+     "page": 8,
+     "note": "reset",
+     "leaf": 298,
+     "printed_page": null
+    },
+    {
+     "name": "Old Pekin",
+     "mi": 106.5,
+     "printed_mi": 43.6,
+     "page": 8,
+     "note": "reset",
+     "leaf": 298,
+     "printed_page": null
+    },
+    {
+     "name": "Borden",
+     "mi": 110.4,
+     "printed_mi": 47.5,
+     "page": 8,
+     "note": "reset",
+     "leaf": 298,
+     "printed_page": null
+    },
+    {
+     "name": "St. Joseph",
+     "mi": 121.3,
+     "printed_mi": 58.4,
+     "page": 8,
+     "note": "reset",
+     "leaf": 298,
+     "printed_page": null
+    },
+    {
+     "name": "New Albany, Ind.",
+     "mi": 129.3,
+     "printed_mi": 66.4,
+     "page": 8,
+     "note": "reset",
+     "leaf": 298,
+     "printed_page": null
+    },
+    {
+     "name": "Louisville, Ky.",
+     "mi": 134.7,
+     "printed_mi": 71.8,
+     "page": 8,
+     "note": "reset",
+     "leaf": 298,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "294a",
+   "origin": "Salem",
+   "destination": "Fredericksburg, Ind.",
+   "total_mi": 14.2,
+   "reverse_route": "",
+   "surface": "Practically all gravel. This note forms an excellent connection to Marengo Cave when used in conjunction with Note (a) Route 400.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Salem",
+     "mi": 0.0,
+     "page": 8,
+     "leaf": 298,
+     "printed_page": null
+    },
+    {
+     "name": "Fredericksburg",
+     "mi": 14.2,
+     "page": 8,
+     "leaf": 298,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
