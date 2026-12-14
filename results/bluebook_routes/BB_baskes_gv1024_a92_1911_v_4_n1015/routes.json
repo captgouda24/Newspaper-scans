@@ -1,0 +1,87 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_baskes_gv1024_a92_1911_v_4_n1015",
+ "type": "bluebook_routes",
+ "archive_id": "baskes_gv1024_a92_1911_v_4",
+ "title": "Official Automobile Blue Book 1911, vol. 4",
+ "year": 1911,
+ "volume": "4",
+ "region": "Middle West: OH, MI, IN, IL, WI, IA, MN, MO, NE (Mississippi valley and west)",
+ "leaves": [
+  1015,
+  1016,
+  1017,
+  1018,
+  1019,
+  1020
+ ],
+ "extra_leaves": [
+  1021,
+  1022,
+  1023
+ ],
+ "none_found": false,
+ "notes": "Route 611's header is not printed on the core pages (the core pages begin mid-route at mileage 56.3), so it is excluded per instructions. Route 612's header appears only on the EXTRA page 7, so it and its places belong to the next task and are excluded here. Route 611A, headered on core page 6, continues onto EXTRA page 7 and is followed to its completion there.",
+ "routes": [
+  {
+   "route": "611A",
+   "origin": "Boone",
+   "destination": "Des Moines, Iowa",
+   "total_mi": 42.7,
+   "reverse_route": "578",
+   "surface": "Via Madrid. Over level country on fairly good natural dirt roads.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Boone",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 1020,
+     "printed_page": null
+    },
+    {
+     "name": "Luther",
+     "mi": 9.5,
+     "page": 6,
+     "leaf": 1020,
+     "printed_page": null
+    },
+    {
+     "name": "Madrid",
+     "mi": 16.6,
+     "page": 6,
+     "leaf": 1020,
+     "printed_page": null
+    },
+    {
+     "name": "Polk City",
+     "mi": 27.1,
+     "page": 7,
+     "leaf": 1021,
+     "printed_page": null
+    },
+    {
+     "name": "Saylor",
+     "mi": 36.3,
+     "page": 7,
+     "leaf": 1021,
+     "printed_page": null
+    },
+    {
+     "name": "Highland Park",
+     "mi": 39.8,
+     "page": 7,
+     "leaf": 1021,
+     "printed_page": null
+    },
+    {
+     "name": "Des Moines",
+     "mi": 42.7,
+     "page": 7,
+     "leaf": 1021,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
