@@ -127,16 +127,38 @@ def _get(url, tries=3, timeout=120):
     raise RuntimeError(f"{url}: {err}")
 
 
+HF_URL = "https://huggingface.co/datasets/" + HF_REPO + "/resolve/main/{path}"
+
+
+def _hf_bytes(path, tries=2):
+    """a staged page from the public dataset over plain HTTPS (huggingface.co and its CDN; no local cache to fill the
+    disk: the page goes into the task's work dir, which disk_guard prunes)"""
+    err = None
+    for i in range(tries):
+        try:
+            req = urllib.request.Request(HF_URL.format(path=path), headers={"User-Agent": UA})
+            with urllib.request.urlopen(req, timeout=60) as r:
+                b = r.read()
+            if b[:2] != b"\xff\xd8":
+                raise ValueError(f"not a JPEG ({len(b)} bytes)")
+            return b
+        except Exception as e:
+            err = e
+            if getattr(e, "code", None) == 404:
+                break
+            time.sleep(3 * (i + 1))
+    raise RuntimeError(f"{path}: {err}")
+
+
 def _page_bytes(P, leaf, download=None):
-    """the page image: the Hugging Face copy (P["hf_dir"]/n<leaf>.jpg) if staged, else archive.org"""
+    """the page image: the Hugging Face copy (P["hf_dir"]/n<leaf>.jpg, scripts/maps/bluebook_stage_hf.py) if staged,
+    else archive.org. download(repo path) -> local file (tests)."""
     if P.get("hf_dir"):
         try:
+            path = f"{P['hf_dir']}/n{leaf}.jpg"
             if download is None:
-                from huggingface_hub import hf_hub_download
-
-                def download(path):
-                    return hf_hub_download(HF_REPO, path, repo_type="dataset")
-            with open(download(f"{P['hf_dir']}/n{leaf}.jpg"), "rb") as f:
+                return _hf_bytes(path)
+            with open(download(path), "rb") as f:
                 return f.read()
         except Exception:
             pass

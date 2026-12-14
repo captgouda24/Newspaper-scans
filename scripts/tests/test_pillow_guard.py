@@ -21,6 +21,7 @@ sys.path.insert(0, str(ROOT / "scripts" / "markets"))
 _TMP = tempfile.mkdtemp(prefix="pilguard-")
 os.environ["QUEUE_WORKTREE"] = os.path.join(_TMP, "queue")     # never the real queue
 os.environ["MARKET_FEED_DIR"] = os.path.join(_TMP, "feed")
+os.environ["MARKET_AUTO_CALIBRATE"] = "0"     # never a real calibration run (it would push to the queue)
 os.environ.setdefault("LOC_RATE_FILE", os.path.join(_TMP, "loc-rate.json"))
 import feeder  # noqa: E402
 import haiku_screen  # noqa: E402

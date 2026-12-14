@@ -3461,6 +3461,10 @@ def done_last_24h(who):
 
 # ---------------------------------------------------------------- non-Claude models must pass the accuracy test first
 ON_TRIAL = {"market_local"}   # types a non-Claude model may work on before clearance (checked by Claude re-reads)
+# Page types read from page images (archive.org / Hugging Face, never LoC) that a non-Claude --who may claim once it
+# passed the type's calibration (work/gold/<type>/, calibrate-score: recorded per --who, i.e. per model and setting
+# for a Codex lane). scripts/markets/feeder.py claims them as fallback work while LoC fails (FALLBACK_TYPES).
+CALIBRATED_TYPES = ("bluebook_routes", "news_items", "stat_table")
 CHECK_ALL_FIRST = 40          # every one of a model's first 40 read issues is re-read by Claude, then 1 in CHECK_EVERY
 CHECK_EVERY = 8               # was 4 until 2026-12-09 (owner: check readings half as often; they were 30% of dollars)
 CLAUDE_WORDS = ("claude", "opus", "sonnet", "fable", "haiku")
@@ -3547,6 +3551,8 @@ def model_gate(who, ttype=None):
                 f"1. Switch the model: in Codex type /model, pick GPT-6.1 Terra, reasoning xhigh (lanes.py sets it "
                 f"itself).\n"
                 f"2. Then run one of:\n" + cmds(f'"{name} ({GPT_OK})"'))
+    if ttype in CALIBRATED_TYPES and gold_dir(ttype) and calibrated(who, ttype):
+        return None     # this --who (model and setting) passed the type's calibration on its gold pages
     status, row = model_clearance(who)
     st = (status or "").lower()
     cleared = [t.strip() for t in st.split(":", 1)[1].split(",")] if st.startswith("cleared") and ":" in st else []

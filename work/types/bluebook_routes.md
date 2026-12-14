@@ -12,8 +12,10 @@ You do not need to claim them yourself when you run `scripts/lanes.py`.
 
 ## How a lane reads one (automatic)
 1. The feeder claims it (`queue.py claim --type bluebook_routes`) and prepares it: `scripts/maps/bluebook_tasks.py`
-   `prepare` downloads each page (`https://archive.org/download/<id>/page/n<leaf>_w1600.jpg`, one request a second
-   per machine) and cuts it into a top and a bottom half.
+   `prepare` downloads each page and cuts it into a top and a bottom half. Pages come from the Hugging Face copy
+   when the task's `hf_dir` names one (`maps/bluebook/pages/<archive_id>/n<leaf>.jpg`, staged from the archive.org
+   PDF by `scripts/maps/bluebook_stage_hf.py`), else from archive.org
+   (`https://archive.org/download/<id>/page/n<leaf>_w1600.jpg`, one request a second per machine).
 2. The single-shot reader (`scripts/markets/single_reader.py`, model `pages_model` in `scripts/reader_settings.json`,
    now Sonnet, medium) gets the rules (`bluebook_tasks.RULES`), the page list and every image in ONE message and
    replies with the JSON object below. The reply is validated; a failing reply is sent back once with the problems.
@@ -109,4 +111,6 @@ Cost: about 100k tokens, or $0.24, a task.
 
 ## Model and effort
 Single-shot Sonnet (medium) through the lanes. By hand: any Claude model at default effort after calibration.
-Codex lanes do not take this type until their accuracy on these pages is measured.
+Codex single-shot lanes take it too once their --who (model and setting) passes the calibration: the feeder runs it
+with the lane's own reader (`single_reader.py calibrate --engine codex`) before the first claim, and `queue.py`
+lets a calibrated non-Claude --who claim it (`CALIBRATED_TYPES`). Codex agent lanes are never handed one.

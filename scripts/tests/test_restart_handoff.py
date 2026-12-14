@@ -72,6 +72,7 @@ os._exit(0)          # as lanes.py ending a feeder that does not exit in time, o
 
 def env_for(tmp, args, **kw):
     e = dict(os.environ, ARGS=json.dumps(args), MARKETS=str(ROOT / "scripts" / "markets"), EVENTS=str(tmp / "ev.txt"),
+             MARKET_AUTO_CALIBRATE="0", MARKET_FALLBACK_TYPES="",   # no fallback claims, never a calibration run
              MARKET_FEED_DIR=str(tmp / "feed"), WHO=WHO, MARKET_PRE_POOL="2", MARKET_SCREEN_CALLS="4",
              MARKET_FIRST_CHUNK="8", MARKET_HANDOFF_PREP_WAIT="2", SELF_UPDATE_EVERY="1", MARKET_LOOKAHEAD="0")
     e.pop("SELF_UPDATED_TO", None)

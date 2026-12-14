@@ -25,7 +25,12 @@ def load(name, path):
 
 def load_feeder(feed_dir):
     os.environ["MARKET_FEED_DIR"] = str(feed_dir)
-    return load("feeder_stream_test", ROOT / "scripts" / "markets" / "feeder.py")
+    os.environ["MARKET_AUTO_CALIBRATE"] = "0"     # never a real calibration run (it would push to the queue)
+    m = load("feeder_stream_test", ROOT / "scripts" / "markets" / "feeder.py")
+    real_q, real_fb = m.q, m.claim_fallback
+    # no real fallback claims from tests: claim_fallback runs only once a test has replaced the module's q
+    m.claim_fallback = lambda *a, **k: [] if m.q is real_q else real_fb(*a, **k)
+    return m
 
 
 def state(F, who, **kw):

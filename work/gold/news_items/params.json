@@ -1,0 +1,50 @@
+{
+ "calibration_for": "news_items",
+ "tasks": [
+  {
+   "task_id": "NI_grain-feed-journals_1920-02-25_44_4_n0086",
+   "type": "news_items",
+   "instructions_version": "v1",
+   "source": "calibration",
+   "source_id": "gdj_news",
+   "family": "gdj_news",
+   "state": "IA KS NE",
+   "years": "1920-02-25",
+   "title": "Grain Dealers' Journal 1920-02-25",
+   "archive_id": "grain-feed-journals_1920-02-25_44_4",
+   "leaf": 86,
+   "image_url": "https://archive.org/download/grain-feed-journals_1920-02-25_44_4/page/n86_w2400.jpg",
+   "image_alt": "",
+   "ocr_url": "https://archive.org/details/grain-feed-journals_1920-02-25_44_4/page/n86",
+   "hint": "Grain Dealers' Journal news page: one row per dateline item ('Town, St.-') of the task's states.",
+   "states": [
+    "IA",
+    "KS",
+    "NE"
+   ]
+  },
+  {
+   "task_id": "NI_grain-feed-journals_1920-02-25_44_4_n0087",
+   "type": "news_items",
+   "instructions_version": "v1",
+   "source": "calibration",
+   "source_id": "gdj_news",
+   "family": "gdj_news",
+   "state": "IA KS NE",
+   "years": "1920-02-25",
+   "title": "Grain Dealers' Journal 1920-02-25",
+   "archive_id": "grain-feed-journals_1920-02-25_44_4",
+   "leaf": 87,
+   "image_url": "https://archive.org/download/grain-feed-journals_1920-02-25_44_4/page/n87_w2400.jpg",
+   "image_alt": "",
+   "ocr_url": "https://archive.org/details/grain-feed-journals_1920-02-25_44_4/page/n87",
+   "hint": "Grain Dealers' Journal news page: one row per dateline item ('Town, St.-') of the task's states.",
+   "states": [
+    "IA",
+    "KS",
+    "NE"
+   ]
+  }
+ ],
+ "how": "Read each task as a real news_items task (work/types/news_items.md) into <results>/<task_id>/ (page.json + items.csv), then run queue.py calibrate-score with --results <results>. The gold items were transcribed by hand from the full-resolution page (archive.org n85 and n86 of the 1920-02-25 issue): 32 Iowa and Kansas items and 27 Nebraska items, with Minnesota, Missouri, Montana, Kentucky, Louisiana, Maryland, Michigan and New England items and city letters on the same pages as distractors."
+}

@@ -45,12 +45,15 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "rail_dates"))
 import rail_tasks  # noqa: E402  rail_town / rail_segment tasks: claimed a few at a time ahead of market_local (RAIL_*)
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "maps"))
 import bluebook_tasks  # noqa: E402  bluebook_routes: road-guide pages from archive.org / HF, the fallback when LoC fails
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "stat_tables"))
+import table_tasks  # noqa: E402  stat_table / news_items: printed-table and GDJ news pages from archive.org / HF (fallback)
 sys.path.append(str(Path(__file__).resolve().parent.parent))     # appended: scripts/queue.py must not shadow `queue`
 import loc_rate  # noqa: E402  LoC health (loc_rate.loc_down): the fallback starts while LoC is failing
 # Side tasks: task types handed to the readers among the issues, each with its own module (prepare, rules,
 # task_block, parse_reply, validate, write, check_out, agent_prompt, OUT_NAME): rail tasks (claimed a few at a time
 # ahead of market_local) and the fallback types (FALLBACK_TYPES, claimed while no market_local issue can be prepared).
-SIDE = {**{t: rail_tasks for t in rail_tasks.RAIL_TYPES}, **{t: bluebook_tasks for t in bluebook_tasks.TYPES}}
+SIDE = {**{t: rail_tasks for t in rail_tasks.RAIL_TYPES}, **{t: bluebook_tasks for t in bluebook_tasks.TYPES},
+        **{t: table_tasks for t in table_tasks.TYPES}}
 
 
 def side_mod(kind):
@@ -118,10 +121,19 @@ RAIL_EMPTY_WAIT = 3600      # a rail type with no open task is not asked for aga
 # (a) the queue has no market_local work for this machine, (b) LoC is failing (loc_rate.loc_down: repeated 5xx/52x
 # or no answer), or (c) no market_local issue became ready for FALLBACK_IDLE seconds while readers wait. It holds at
 # most about one fallback task per lane, so when LoC answers again market_local is first again at once (its issues
-# go on the ready list as before; fallback tasks are appended after them). Claude readers only (other engines'
-# accuracy on these pages is not measured). MARKET_FALLBACK_TYPES="" turns it off.
-FALLBACK_TYPES = tuple(t for t in os.environ.get("MARKET_FALLBACK_TYPES", "bluebook_routes").split(",")
+# go on the ready list as before; fallback tasks are appended after them). MARKET_FALLBACK_TYPES="" turns it off.
+# Types, in claim order (owner 2026-12-14): bluebook_routes, news_items (Grain Dealers' Journal pages, source
+# news_items_gdj), stat_table; all read from page images on archive.org / Hugging Face (table_tasks refuses a LoC URL).
+# Who: Claude readers, and Codex single-shot lanes (single_reader.py rail_one: `codex exec` with the images attached)
+# once their --who (the lane's model and setting) passed the type's calibration (calibrate_side: the gold pages read
+# with the lane's own reader, recorded by queue.py calibrate-score; queue.py model_gate lets a calibrated non-Claude
+# --who claim CALIBRATED_TYPES). A Codex agent lane (the fallback when single-shot calls fail) is never handed one
+# (cmd_next: side tasks go only to readers that ask with --tsv, i.e. single_reader.py, or to Claude). Gemini runs only
+# `feeder.py solo` (no lanes engine), where no fallback work is claimed.
+FALLBACK_TYPES = tuple(t.strip() for t in os.environ.get("MARKET_FALLBACK_TYPES",
+                                                         "bluebook_routes,news_items,stat_table").split(",")
                        if t.strip() in SIDE and t.strip() not in rail_tasks.RAIL_TYPES)
+FALLBACK_ENGINES = ("claude", "codex")
 FALLBACK_BATCH = int(os.environ.get("MARKET_FALLBACK_BATCH", "4"))
 FALLBACK_IDLE = float(os.environ.get("MARKET_FALLBACK_IDLE", "300"))
 FALLBACK_EMPTY_WAIT = 1800  # a fallback type with no open task (or a failed calibration) is not asked for for 30 min
@@ -2228,6 +2240,9 @@ def side_held(s, types):
 
 
 _CAL = {}       # type -> thread running its automatic calibration (calibrate_side)
+# MARKET_AUTO_CALIBRATE=0: never start a calibration run (a real model call whose result queue.py calibrate-score
+# pushes to the queue branch); the tests set it, so a test feeder can never record a calibration for its test --who
+AUTO_CALIBRATE = os.environ.get("MARKET_AUTO_CALIBRATE", "1") != "0"
 
 
 def calibrate_side(who, ttype, d):
@@ -2236,6 +2251,8 @@ def calibrate_side(who, ttype, d):
     qm = queue_mod()
     if qm.calibrated(who, ttype):
         return True
+    if not AUTO_CALIBRATE:
+        return False
     th = _CAL.get(ttype)
     if th is not None and th.is_alive():
         return False
@@ -2249,14 +2266,16 @@ def calibrate_side(who, ttype, d):
                f"(see work/lanes/calibrate-{ttype}.log)")
         return False
 
+    eng = "codex" if engine_for(who, qm) == "codex" else "claude"
+
     def run():
         try:
             lp = Path(os.environ.get("LANES_LOG_DIR", str(ROOT / "work" / "lanes")))
             lp.mkdir(parents=True, exist_ok=True)
             with open(lp / f"calibrate-{ttype}.log", "w", encoding="utf-8") as fh:
                 subprocess.run([sys.executable, str(ROOT / "scripts" / "markets" / "single_reader.py"), "calibrate",
-                                "--who", who, "--type", ttype], cwd=ROOT, stdout=fh, stderr=subprocess.STDOUT,
-                               timeout=3600)
+                                "--who", who, "--type", ttype, "--engine", eng], cwd=ROOT, stdout=fh,
+                               stderr=subprocess.STDOUT, timeout=3600)
         except Exception as e:
             log(d, f"{ttype}: calibration run failed: {e!r}")
     th = threading.Thread(target=run, daemon=True)
@@ -2288,7 +2307,7 @@ def claim_fallback(who, d, why):
     if not FALLBACK_TYPES:
         return []
     try:
-        if engine_for(who) != "claude":
+        if engine_for(who) not in FALLBACK_ENGINES:
             return []
     except Exception:
         return []
@@ -2430,6 +2449,17 @@ def reader_text(it, brief=False, out="json"):
     return PROMPT.format(root=ROOT, P=it["params_file"], W=it["workdir"])
 
 
+def side_ok(a):
+    """May this reader get side tasks (rail and fallback page tasks)? Claude readers, and the single-shot reader
+    (single_reader.py asks with --tsv, whatever its engine, and reads them in rail_one). Not a Codex agent lane."""
+    if getattr(a, "tsv", False):
+        return True
+    try:
+        return engine_for(a.who) == "claude"
+    except Exception:
+        return False
+
+
 def cmd_next(a):
     d = sdir(a.who)
     # never past WAIT_CAP from the start of this command (`finish --next` included): see WAIT_CAP
@@ -2472,7 +2502,11 @@ def cmd_next(a):
         s["ready"], stubs = split_readable(s["ready"])
         if stubs:       # released when the feeder stops (or restarts); never handed to a reader
             s["unreleased"] = s.get("unreleased", []) + stubs
-        give, s["ready"] = s["ready"][:k], s["ready"][k:]
+        if side_ok(a):
+            give, s["ready"] = s["ready"][:k], s["ready"][k:]
+        else:       # a non-Claude agent lane: market_local issues only (it cannot be trusted to view page images)
+            give = [x for x in s["ready"] if not side_mod(x.get("kind"))][:k]
+            s["ready"] = [x for x in s["ready"] if not any(x is g for g in give)]
         for it in give:
             s["handed"][it["task_id"]] = {**it, "at": now().isoformat()}
         save(d, s)

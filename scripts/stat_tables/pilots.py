@@ -122,6 +122,8 @@ def dealers_iowa1903(path=FIX / "dealers_pilot_iowa_1903.csv"):
 
 
 def crops_kansas1879(path=FIX / "crops_pilot_kansas_1879.csv"):
+    # leaf 10 prints winter wheat and rye; the rye rows were added later (each column sums to the printed total,
+    # value = 0.40 x bushels in every row), so a reader of the whole page matches the gold
     rs = _rows(path)
     out = {}
     for leaf in sorted({r["ia_leaf_n"] for r in rs}, key=int):

@@ -25,6 +25,7 @@ sys.path.insert(0, str(ROOT / "scripts" / "markets"))
 _TMP = tempfile.mkdtemp(prefix="acctlimit-")
 os.environ["QUEUE_WORKTREE"] = os.path.join(_TMP, "queue")     # never the real queue
 os.environ["MARKET_FEED_DIR"] = os.path.join(_TMP, "feed")
+os.environ["MARKET_AUTO_CALIBRATE"] = "0"     # never a real calibration run (it would push to the queue)
 os.environ.setdefault("LOC_RATE_FILE", os.path.join(_TMP, "loc-rate.json"))
 import feeder  # noqa: E402
 import haiku_screen  # noqa: E402
@@ -101,16 +102,25 @@ def _fill(reason, screened):
     return released, submitted, feeder.load(d), calls, again, d
 
 
+def limit_soon():
+    """LIMIT with a reset hour 1-2 hours from now (UTC): a fixed "resets 5am" is no reset time at all from 05:00 to
+    09:00 UTC (limit_reset_at: an hour that has just passed), so the test failed at those times of day"""
+    h = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=2)).hour
+    return LIMIT.replace("resets 5am", f"resets {h % 12 or 12}{'am' if h < 12 else 'pm'}")
+
+
 def test_usage_limit_releases_and_pauses():
+    lim = limit_soon()
+    assert feeder.limit_reset_at(lim) is not None, lim
     for screened in (False, True):
-        released, submitted, s, calls, again, d = _fill(LIMIT, screened)
+        released, submitted, s, calls, again, d = _fill(lim, screened)
         assert not submitted, submitted                          # nothing closed as EMPTY on the OCR alone
         assert s["ready"] == [], s["ready"]                      # nothing handed to a reader half screened
         assert len(released) == 1 and released[0][0] == feeder.ACCOUNT_RELEASE and len(released[0][1]) == 2, released
         assert not s.get("screen_broken") and not (d / "STOP").exists()      # not a broken machine: it lifts
         assert again == -1 and len(calls) == 1, (again, calls)  # the second round claimed nothing
-        # LIMIT names its reset time ("resets 5am (UTC)"): no claims until a minute after it
-        assert abs(feeder._SCREEN_PAUSE["until"] - (feeder.limit_reset_at(LIMIT) + 60)) < 5, feeder._SCREEN_PAUSE
+        # the message names its reset time ("resets 7am (UTC)"): no claims until a minute after it
+        assert abs(feeder._SCREEN_PAUSE["until"] - (feeder.limit_reset_at(lim) + 60)) < 5, feeder._SCREEN_PAUSE
         assert "STOPPED BY THE ACCOUNT" in (d / "log.txt").read_text()
     feeder.screen_pause_clear()
 

@@ -73,7 +73,7 @@ def test_pilots_round_trip():
                 assert any("160800" in w and "161800" in w and "flagged" in w for w in warns), warns
         assert n["ST_censusofiowaasre00iowa_0_n0150"] == 312 and n["ST_officialdirector1903unse_n0012"] == 28
         assert n["ST_annualreportbur00inspgoog_n0025"] + n["ST_annualreportbur00inspgoog_n0026"] == 180 + 4
-        assert n["ST_quarterlyreporto00unse_n0010"] == 74 * 3     # 73 counties + total, winter wheat x 3 measures
+        assert n["ST_quarterlyreporto00unse_n0010"] == 74 * 6     # 73 counties + total, (winter wheat, rye) x 3 measures
         # the Kansas totals add up exactly (the check ran: an altered county value breaks it)
         k = d["ST_quarterlyreporto00unse_n0010"]
         rewrite_cells(k, lambda rs: [dict(r, value=str(int(r["value"]) + 1)) if r["row"] == "1" and r["col_id"] == "c1"
@@ -85,7 +85,7 @@ def test_pilots_round_trip():
         pages = list(csv.DictReader((out / "pages.csv").read_text().splitlines()))
         cells = list(csv.DictReader((out / "cells.csv").read_text().splitlines()))
         assert len(pages) == 6 and all(p["valid"] == "1" for p in pages)
-        assert len(cells) == 312 + 184 + 28 + 222 + 444
+        assert len(cells) == 312 + 184 + 28 + 444 + 444
         assert {c["value_num"] for c in cells if c["task_id"].endswith("n0010") and c["row_label"] == "Allen"} >= {
             "5256", "78840", "74898"}
     print("ok pilots round trip")

@@ -210,9 +210,13 @@ def test_status_fast(tmp, bare):
 
 def load_feeder(feed_dir):
     os.environ["MARKET_FEED_DIR"] = str(feed_dir)
+    os.environ["MARKET_AUTO_CALIBRATE"] = "0"     # never a real calibration run (it would push to the queue)
     spec = importlib.util.spec_from_file_location("feeder_under_test", ROOT / "scripts" / "markets" / "feeder.py")
     m = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(m)
+    real_q, real_fb = m.q, m.claim_fallback
+    # no real fallback claims from tests: claim_fallback runs only once a test has replaced the module's q
+    m.claim_fallback = lambda *a, **k: [] if m.q is real_q else real_fb(*a, **k)
     return m
 
 

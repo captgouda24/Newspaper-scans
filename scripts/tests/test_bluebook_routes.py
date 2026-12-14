@@ -236,9 +236,12 @@ def test_fallback_claim(tmp):
     s["stopping"] = True; F.save(d, s)
     assert F.claim_fallback("Ann", d, "test") == [] and len(fq.calls) == n          # not while stopping
     s["stopping"] = False; F.save(d, s)
-    F.engine_for = lambda who, qm=None: "codex"
-    assert F.claim_fallback("Ann (GPT)", d, "test") == [] and len(fq.calls) == n    # Claude readers only
-    print("ok   fallback: no work / LoC failing / nothing ready -> bluebook_routes claimed, capped, Claude only")
+    F.engine_for = lambda who, qm=None: "gemini"
+    assert F.claim_fallback("Ann (Gemini 3 Pro, high)", d, "test") == [] and len(fq.calls) == n   # no Gemini lanes
+    F.engine_for = lambda who, qm=None: "codex"                     # Codex single-shot lanes, once calibrated
+    fq.t = {"bluebook_routes": [task]}
+    assert [t["claimed"] for t in F.claim_fallback("Ann (GPT-6.1 Terra, xhigh)", d, "test")] == ["BB_x_n5"]
+    print("ok   fallback: no work / LoC failing / nothing ready -> bluebook_routes claimed, capped; Claude and Codex")
 
 
 def test_claim_into_fallback(tmp):

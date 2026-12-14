@@ -928,3 +928,28 @@ Inventory, coverage and pilot: `notes/bluebook_focus_plan.md`.
 | `maps/bluebook/officialautomobi00unse_0.pdf` | 102M | `a9de51f5957091ec` | Automobile Blue Book 1921 vol. 9 (AB, BC, ID, MB, MT, NE, ND, OR, SK, SD, northern UT, WA, WY); archive.org https://archive.org/details/officialautomobi00unse_0 file `officialautomobi00unse_0.pdf`, md5-verified | 2026-12-14 |
 | `maps/bluebook/scarboroughsoff00assogoog.pdf` | 69M | `3ab0a4169f1b668d` | Scarborough 1916 (IN, OH, MI, IL, WI); archive.org https://archive.org/details/scarboroughsoff00assogoog file `scarboroughsoff00assogoog.pdf`, md5-verified | 2026-12-14 |
 | `maps/bluebook/scarboroughsoff01assogoog.pdf` | 49M | `a52163276de6543e` | Scarborough 1918 (IN, OH, MI, IL, WI); archive.org https://archive.org/details/scarboroughsoff01assogoog file `scarboroughsoff01assogoog.pdf`, md5-verified | 2026-12-14 |
+
+## news_items calibration set (2026-12-14, `work/gold/news_items/`)
+Hand-checked at full resolution from the archive.org page images of the Grain Dealers' Journal, 1920-02-25 issue
+(https://archive.org/details/grain-feed-journals_1920-02-25_44_4, leaves n85 and n86; public domain). Scorer:
+`scripts/stat_tables/table_tasks.py score-news` (items matched by state and town; events; clear capacities).
+| Path | Size | SHA-256 (prefix) | Content | Branch |
+|---|---|---|---|---|
+| `work/gold/news_items/params.json` | 4K | `1a223c6d06d68fd2` | 2 calibration tasks (queue ids NI_..._n0086, NI_..._n0087: hOCR page numbers, archive.org n85/n86) | main |
+| `work/gold/news_items/score_cmd.txt` | 4K | `28ce6c9b1f6c91d4` | `queue.py calibrate-score` runs `table_tasks.py score-news` | main |
+| `work/gold/news_items/answers/NI_grain-feed-journals_1920-02-25_44_4_n0086/items.csv` | 12K | `f7ee6ff783104811` | 32 items (2 Iowa, 30 Kansas); Kentucky, Louisiana, Maryland, Michigan, Minnesota items and two city letters on the page are not items of the task's states | main |
+| `work/gold/news_items/answers/NI_grain-feed-journals_1920-02-25_44_4_n0086/page.json` | 4K | `94fc695d85d3dbba` | page.json (leaf_read 85) | main |
+| `work/gold/news_items/answers/NI_grain-feed-journals_1920-02-25_44_4_n0087/items.csv` | 8K | `40ad5135c4dfb860` | 27 Nebraska items; Minnesota, Missouri, Montana, New England items and four city letters as distractors | main |
+| `work/gold/news_items/answers/NI_grain-feed-journals_1920-02-25_44_4_n0087/page.json` | 4K | `7fc02276e77f2982` | page.json (leaf_read 86) | main |
+
+## stat_table calibration set, page 1 completed (2026-12-14, `work/gold/stat_table/`)
+The Kansas 1879 crop page (archive.org quarterlyreporto00unse n10) prints winter wheat and rye; the gold had only the
+winter-wheat columns, so every correct reader failed precision. Rye rows added to the pilot fixture
+`scripts/tests/fixtures/stat_tables/crops_pilot_kansas_1879.csv` (each rye column sums to the printed Total, value =
+0.40 x bushels in every row, first rows checked on the page image) and the gold regenerated with
+`scripts/stat_tables/pilots.py --gold work/gold/stat_table` (which also picks up the current surplus_mo_block hint).
+| Path | Size | SHA-256 (prefix) | Content | Branch |
+|---|---|---|---|---|
+| `work/gold/stat_table/answers/ST_quarterlyreporto00unse_n0010/cells.csv` | 40K | `2e054a88ac494a55` | 74 rows (73 counties + Total) x 6 columns (winter wheat, rye) | main |
+| `work/gold/stat_table/answers/ST_quarterlyreporto00unse_n0010/page.json` | 4K | `65c4f6b42e7bdf57` | page.json with columns c1-c6 | main |
+| `work/gold/stat_table/params.json` | 4K | `b41f1d9ba47b124e` | 3 calibration tasks | main |

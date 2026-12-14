@@ -268,6 +268,7 @@ def test_feeder_standalone():
 import os, sys, json, time
 sys.argv = ["feeder.py", "run", "--who", "F Test", "--budget", "window", "--no-meter", "--hours", "1"]   # no meter here
 sys.path.insert(0, os.environ["VOL"] + "/scripts/markets")
+os.environ["MARKET_AUTO_CALIBRATE"] = "0"     # never a real calibration run (it would push to the queue)
 import feeder
 feeder.meter = lambda: None
 feeder.pace = lambda s, lim: s.update(pace_note="stub", width=1)

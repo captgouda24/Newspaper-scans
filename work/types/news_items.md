@@ -10,6 +10,8 @@ Nebraska); items of other states on the page are skipped. Background: `notes/tab
 1. `python3 scripts/queue.py claim --who "<who>" --type news_items` (or `--batch 5`); read the task's `params_file`.
 2. `python3 scripts/stat_tables/fetch_page.py --params <params_file> --out <workdir> --strips 4` (or `--vertical
    --strips 3` for the three-column pages). Read the image; the OCR (`ocr_url`) only helps to find the items.
+   The queue's Grain Dealers' Journal leaves are the hOCR page numbers, one more than archive.org's: the page the
+   task counted is almost always leaf n-1 (`--leaf <leaf - 1>`): check that it has items of the task's states.
 3. If the page holds no dateline news (ads, market letters, articles), write `page.json` with `"is_news_page": false`
    and `close_reason` `not_a_news_page` (or `image_unreadable`, `duplicate`). A news page with no item of the task's
    states: `is_news_page` true and an `items.csv` with only the header.
