@@ -1,0 +1,16 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85026050_18610510e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "notes": "NOT READ: zoom fetch of the flagged region (p3 box 0.013,0.414,0.185,0.555) failed twice with HTTP 503 from loc.gov, so no image was seen. The OCR hint shows a real local market report ('CORRECTED WEEKLY.' Wheat red 1,00 / white $1,05, Flour 5,50, Corn 33, Corn in ear 30, Rye 45, Oats ...). Its rows were not transcribed because OCR alone is not an allowed source. Re-queue this issue when the image server responds. Note: the screen block in this file lists pages 1-4 as having no OCR, but regions.json says all 4 pages have good or fair OCR."
+}
