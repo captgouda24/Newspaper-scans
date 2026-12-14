@@ -1,0 +1,421 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_baskes_gv1024_a92_1911_v_4_n0863",
+ "type": "bluebook_routes",
+ "archive_id": "baskes_gv1024_a92_1911_v_4",
+ "title": "Official Automobile Blue Book 1911, vol. 4",
+ "year": 1911,
+ "volume": "4",
+ "region": "Middle West: OH, MI, IN, IL, WI, IA, MN, MO, NE (Mississippi valley and west)",
+ "leaves": [
+  863,
+  864,
+  865,
+  866,
+  867,
+  868
+ ],
+ "extra_leaves": [
+  869,
+  870,
+  871
+ ],
+ "none_found": false,
+ "notes": "Route 495 ends with two London entries (79.5 Dundas & Richmond, 79.7 Richmond & York); London listed once at the final 79.7. Route 498 runs onto page 7 and ends there; Sarnia, Detroit and West London are named without figures of their own, so mi is null.",
+ "routes": [
+  {
+   "route": "494",
+   "origin": "Niagara Falls, Ont.",
+   "destination": "Hamilton, Ont.",
+   "total_mi": 50.5,
+   "reverse_route": "492",
+   "surface": "The mileage for this route is started at \"O\" from the Canadian side of the steel-arch bridge over the Niagara River, where all inbound tourists must stop to pass Customs. It is one main traveled line through St. Davids, St. Catherines and Grimsby, entering Hamilton by King St. East. Good roads and excellent farming and fruit country all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Niagara Falls",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 863,
+     "printed_page": null
+    },
+    {
+     "name": "Stamford P. O.",
+     "mi": 4.8,
+     "page": 1,
+     "leaf": 863,
+     "printed_page": null
+    },
+    {
+     "name": "St. Davids",
+     "mi": 6.9,
+     "page": 2,
+     "leaf": 864,
+     "printed_page": null
+    },
+    {
+     "name": "Homer",
+     "mi": 11.8,
+     "page": 2,
+     "leaf": 864,
+     "printed_page": null
+    },
+    {
+     "name": "St. Catherines",
+     "mi": 15.1,
+     "page": 2,
+     "leaf": 864,
+     "printed_page": null
+    },
+    {
+     "name": "Jordan",
+     "mi": 22.2,
+     "page": 2,
+     "leaf": 864,
+     "printed_page": null
+    },
+    {
+     "name": "Vineland",
+     "mi": 24.0,
+     "page": 2,
+     "leaf": 864,
+     "printed_page": null
+    },
+    {
+     "name": "Beamsville",
+     "mi": 28.2,
+     "page": 2,
+     "leaf": 864,
+     "printed_page": null
+    },
+    {
+     "name": "Grimsby",
+     "mi": 33.1,
+     "page": 2,
+     "leaf": 864,
+     "printed_page": null
+    },
+    {
+     "name": "Winona",
+     "mi": 38.2,
+     "page": 2,
+     "leaf": 864,
+     "printed_page": null
+    },
+    {
+     "name": "Stoney Creek",
+     "mi": 43.8,
+     "page": 2,
+     "leaf": 864,
+     "printed_page": null
+    },
+    {
+     "name": "Hamilton",
+     "mi": 50.5,
+     "page": 3,
+     "leaf": 865,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "495",
+   "origin": "Hamilton, Ont.",
+   "destination": "London, Ont.",
+   "total_mi": 79.7,
+   "reverse_route": "491",
+   "surface": "Main traveled route out King St. West and through Ancaster, BRANTFORD, WOODSTOCK, Ingersoll and Thamesford, entering London by Dundas St. Good roads and excellent farming country practically all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Hamilton",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 865,
+     "printed_page": null
+    },
+    {
+     "name": "Ancaster",
+     "mi": 6.9,
+     "page": 3,
+     "leaf": 865,
+     "printed_page": null
+    },
+    {
+     "name": "Alberton",
+     "mi": 12.7,
+     "page": 3,
+     "leaf": 865,
+     "printed_page": null
+    },
+    {
+     "name": "Brantford",
+     "mi": 23.2,
+     "page": 4,
+     "leaf": 866,
+     "printed_page": null
+    },
+    {
+     "name": "Cathcart",
+     "mi": 37.5,
+     "page": 4,
+     "leaf": 866,
+     "printed_page": null
+    },
+    {
+     "name": "Woodstock",
+     "mi": 49.6,
+     "page": 4,
+     "leaf": 866,
+     "printed_page": null
+    },
+    {
+     "name": "Beachville",
+     "mi": 54.6,
+     "page": 4,
+     "leaf": 866,
+     "printed_page": null
+    },
+    {
+     "name": "Ingersoll",
+     "mi": 59.1,
+     "page": 4,
+     "leaf": 866,
+     "printed_page": null
+    },
+    {
+     "name": "Thamesford",
+     "mi": 65.4,
+     "page": 4,
+     "leaf": 866,
+     "printed_page": null
+    },
+    {
+     "name": "Crumlin",
+     "mi": 73.9,
+     "page": 4,
+     "leaf": 866,
+     "printed_page": null
+    },
+    {
+     "name": "London",
+     "mi": 79.7,
+     "page": 4,
+     "leaf": 866,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "496",
+   "origin": "London, Ont.",
+   "destination": "Detroit (Windsor, Ont.)",
+   "total_mi": 141.7,
+   "reverse_route": "490",
+   "surface": "Main traveled route via Lambeth, Delaware, Wardsville, Ridgetown, Blenheim, Leamington and Essex. Principally good roads—some clay spots heavy in wet weather; no cities en route, but a number of small towns where fair accommodations may be had in emergency. Pleasant farming country all the way; care should be used in passing horse-drawn vehicles.",
+   "complete": true,
+   "places": [
+    {
+     "name": "London",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 867,
+     "printed_page": null
+    },
+    {
+     "name": "Lambeth",
+     "mi": 6.5,
+     "page": 5,
+     "leaf": 867,
+     "printed_page": null
+    },
+    {
+     "name": "Delaware",
+     "mi": 13.1,
+     "page": 5,
+     "leaf": 867,
+     "printed_page": null
+    },
+    {
+     "name": "Strathburn",
+     "mi": 31.8,
+     "page": 5,
+     "leaf": 867,
+     "printed_page": null
+    },
+    {
+     "name": "Wood Green",
+     "mi": 34.8,
+     "page": 5,
+     "leaf": 867,
+     "printed_page": null
+    },
+    {
+     "name": "Wardsville",
+     "mi": 37.9,
+     "page": 5,
+     "leaf": 867,
+     "printed_page": null
+    },
+    {
+     "name": "Clachan",
+     "mi": 45.4,
+     "page": 5,
+     "leaf": 867,
+     "printed_page": null
+    },
+    {
+     "name": "Highgate",
+     "mi": 53.1,
+     "page": 5,
+     "leaf": 867,
+     "printed_page": null
+    },
+    {
+     "name": "Ridgetown",
+     "mi": 59.5,
+     "page": 5,
+     "leaf": 867,
+     "printed_page": null
+    },
+    {
+     "name": "Blenheim",
+     "mi": 69.3,
+     "page": 5,
+     "leaf": 867,
+     "printed_page": null
+    },
+    {
+     "name": "Dealtown",
+     "mi": 79.8,
+     "page": 6,
+     "leaf": 868,
+     "printed_page": null
+    },
+    {
+     "name": "Wheatley",
+     "mi": 100.1,
+     "page": 6,
+     "leaf": 868,
+     "printed_page": null
+    },
+    {
+     "name": "Leamington",
+     "mi": 107.9,
+     "page": 6,
+     "leaf": 868,
+     "printed_page": null
+    },
+    {
+     "name": "Ruthven",
+     "mi": 111.8,
+     "page": 6,
+     "leaf": 868,
+     "printed_page": null
+    },
+    {
+     "name": "Olinda",
+     "mi": 113.9,
+     "page": 6,
+     "leaf": 868,
+     "printed_page": null
+    },
+    {
+     "name": "Essex",
+     "mi": 124.7,
+     "page": 6,
+     "leaf": 868,
+     "printed_page": null
+    },
+    {
+     "name": "Windsor",
+     "mi": 141.7,
+     "page": 6,
+     "leaf": 868,
+     "printed_page": null
+    },
+    {
+     "name": "Detroit",
+     "mi": null,
+     "page": 6,
+     "leaf": 868,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "498",
+   "origin": "Port Huron, Mich.",
+   "destination": "London, Ont.",
+   "total_mi": 63.0,
+   "reverse_route": "499",
+   "surface": "Direct road through Warwick, without confusing turns until near London. Mostly well-kept gravel road; good time can usually be made, but care is frequently necessary in passing horse-drawn vehicles.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Port Huron",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 868,
+     "printed_page": null
+    },
+    {
+     "name": "Sarnia",
+     "mi": null,
+     "page": 6,
+     "leaf": 868,
+     "printed_page": null
+    },
+    {
+     "name": "Kertch P. O.",
+     "mi": 18.4,
+     "page": 7,
+     "leaf": 869,
+     "printed_page": null
+    },
+    {
+     "name": "Warwick",
+     "mi": 25.2,
+     "page": 7,
+     "leaf": 869,
+     "printed_page": null
+    },
+    {
+     "name": "Adelaide",
+     "mi": 36.9,
+     "page": 7,
+     "leaf": 869,
+     "printed_page": null
+    },
+    {
+     "name": "Lobo",
+     "mi": 51.8,
+     "page": 7,
+     "leaf": 869,
+     "printed_page": null
+    },
+    {
+     "name": "Hyde Park",
+     "mi": 57.0,
+     "page": 7,
+     "leaf": 869,
+     "printed_page": null
+    },
+    {
+     "name": "West London",
+     "mi": null,
+     "page": 7,
+     "leaf": 869,
+     "printed_page": null
+    },
+    {
+     "name": "London",
+     "mi": 63.0,
+     "page": 7,
+     "leaf": 869,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

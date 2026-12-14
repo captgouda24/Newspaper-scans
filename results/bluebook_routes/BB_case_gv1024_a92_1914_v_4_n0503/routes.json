@@ -1,0 +1,576 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1914_v_4_n0503",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1914_v_4",
+ "title": "Official Automobile Blue Book 1914, vol. 4",
+ "year": 1914,
+ "volume": "4",
+ "region": "Middle West: IL, IN, WI, OH, MI, KY (IA extension routes only)",
+ "leaves": [
+  503,
+  504,
+  505,
+  506,
+  507,
+  508
+ ],
+ "extra_leaves": [
+  509,
+  510,
+  511
+ ],
+ "none_found": false,
+ "notes": "Route 402 ends at Frankfort (43.5) on the page; it continues via Route 401 to Lafayette. Route 404 ends at Valparaiso (83.5), then refers to Route 371. Bass Lake Jct. on Route 404 treated as a railroad junction and omitted.",
+ "routes": [
+  {
+   "route": "402",
+   "origin": "Indianapolis",
+   "destination": "Lafayette, Ind.",
+   "total_mi": 67.6,
+   "reverse_route": "454A",
+   "surface": "Via Kirklin and Frankfort. Good gravel or macadam all the way, making first part of the direct route to Chicago.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Indianapolis",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 503,
+     "printed_page": null
+    },
+    {
+     "name": "Augusta",
+     "mi": 9.7,
+     "page": 1,
+     "leaf": 503,
+     "printed_page": null
+    },
+    {
+     "name": "Rosston",
+     "mi": 21.1,
+     "page": 1,
+     "leaf": 503,
+     "printed_page": null
+    },
+    {
+     "name": "Kirklin",
+     "mi": 31.5,
+     "page": 1,
+     "leaf": 503,
+     "printed_page": null
+    },
+    {
+     "name": "Cyclone",
+     "mi": 37.0,
+     "page": 1,
+     "leaf": 503,
+     "printed_page": null
+    },
+    {
+     "name": "Frankfort",
+     "mi": 43.5,
+     "page": 1,
+     "leaf": 503,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "403",
+   "origin": "Indianapolis",
+   "destination": "South Bend, Ind.",
+   "total_mi": 135.9,
+   "reverse_route": "376",
+   "surface": "Via Logansport and Plymouth on Michigan Road. The most direct route, with gravel or stone practically all the way to Plymouth. From there on rather poor spots, with some sandy spots. For Descriptive Outline, see Route 406.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Indianapolis",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 503,
+     "printed_page": null
+    },
+    {
+     "name": "Augusta",
+     "mi": 9.7,
+     "page": 1,
+     "leaf": 503,
+     "printed_page": null
+    },
+    {
+     "name": "Rosston",
+     "mi": 21.1,
+     "page": 1,
+     "leaf": 503,
+     "printed_page": null
+    },
+    {
+     "name": "Kirklin",
+     "mi": 31.5,
+     "page": 1,
+     "leaf": 503,
+     "printed_page": null
+    },
+    {
+     "name": "Boyleston",
+     "mi": 38.3,
+     "page": 1,
+     "leaf": 503,
+     "printed_page": null
+    },
+    {
+     "name": "Michigantown",
+     "mi": 40.9,
+     "page": 1,
+     "leaf": 503,
+     "printed_page": null
+    },
+    {
+     "name": "Middlefork",
+     "mi": 46.9,
+     "page": 1,
+     "leaf": 503,
+     "printed_page": null
+    },
+    {
+     "name": "Burlington",
+     "mi": 51.4,
+     "page": 1,
+     "leaf": 503,
+     "printed_page": null
+    },
+    {
+     "name": "Darwin",
+     "mi": 54.0,
+     "page": 1,
+     "leaf": 503,
+     "printed_page": null
+    },
+    {
+     "name": "Carroll",
+     "mi": 57.2,
+     "page": 1,
+     "leaf": 503,
+     "printed_page": null
+    },
+    {
+     "name": "Deer Creek",
+     "mi": 60.4,
+     "page": 1,
+     "leaf": 503,
+     "printed_page": null
+    },
+    {
+     "name": "Logansport",
+     "mi": 70.2,
+     "page": 1,
+     "leaf": 503,
+     "printed_page": null
+    },
+    {
+     "name": "Meta",
+     "mi": 78.9,
+     "page": 2,
+     "leaf": 504,
+     "printed_page": null
+    },
+    {
+     "name": "Fulton",
+     "mi": 84.7,
+     "page": 2,
+     "leaf": 504,
+     "printed_page": null
+    },
+    {
+     "name": "Rochester",
+     "mi": 92.8,
+     "page": 2,
+     "leaf": 504,
+     "printed_page": null
+    },
+    {
+     "name": "Argos",
+     "mi": 107.3,
+     "page": 2,
+     "leaf": 504,
+     "printed_page": null
+    },
+    {
+     "name": "Plymouth",
+     "mi": 112.4,
+     "page": 2,
+     "leaf": 504,
+     "printed_page": null
+    },
+    {
+     "name": "Lapaz",
+     "mi": 120.6,
+     "page": 2,
+     "leaf": 504,
+     "printed_page": null
+    },
+    {
+     "name": "Lakeville",
+     "mi": 125.2,
+     "page": 2,
+     "leaf": 504,
+     "printed_page": null
+    },
+    {
+     "name": "South Bend",
+     "mi": 135.9,
+     "page": 2,
+     "leaf": 504,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "404",
+   "origin": "Logansport, Ind.",
+   "destination": "Chicago, Ill.",
+   "total_mi": 134.4,
+   "reverse_route": "9",
+   "surface": "Via Winamac, North Judson and Valparaiso. Good gravel or macadam all the way with the exception of 2 miles just south of the Kankakee River, which are only bad in the spring or after very heavy rains.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Logansport",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 504,
+     "printed_page": null
+    },
+    {
+     "name": "Royal Center",
+     "mi": 10.7,
+     "page": 3,
+     "leaf": 505,
+     "printed_page": null
+    },
+    {
+     "name": "Oak",
+     "mi": 15.4,
+     "page": 3,
+     "leaf": 505,
+     "printed_page": null
+    },
+    {
+     "name": "Star City",
+     "mi": 19.7,
+     "page": 3,
+     "leaf": 505,
+     "printed_page": null
+    },
+    {
+     "name": "Winamac",
+     "mi": 28.1,
+     "page": 3,
+     "leaf": 505,
+     "printed_page": null
+    },
+    {
+     "name": "Beardstown",
+     "mi": 33.9,
+     "page": 3,
+     "leaf": 505,
+     "printed_page": null
+    },
+    {
+     "name": "No. Judson",
+     "mi": 48.1,
+     "page": 3,
+     "leaf": 505,
+     "printed_page": null
+    },
+    {
+     "name": "San Pierre",
+     "mi": 55.3,
+     "page": 3,
+     "leaf": 505,
+     "printed_page": null
+    },
+    {
+     "name": "Tefft",
+     "mi": 60.5,
+     "page": 3,
+     "leaf": 505,
+     "printed_page": null
+    },
+    {
+     "name": "Dunns Crossing",
+     "mi": 62.3,
+     "page": 3,
+     "leaf": 505,
+     "printed_page": null
+    },
+    {
+     "name": "Kouts",
+     "mi": 71.6,
+     "page": 3,
+     "leaf": 505,
+     "printed_page": null
+    },
+    {
+     "name": "Malden",
+     "mi": 75.9,
+     "page": 3,
+     "leaf": 505,
+     "printed_page": null
+    },
+    {
+     "name": "Valparaiso",
+     "mi": 83.5,
+     "page": 4,
+     "leaf": 506,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "404A",
+   "origin": "Logansport",
+   "destination": "Laporte, Ind.",
+   "total_mi": 70.9,
+   "reverse_route": "10",
+   "surface": "Via Winamac and Knox. Good gravel and excellent macadam all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Logansport",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 506,
+     "printed_page": null
+    },
+    {
+     "name": "Winamac",
+     "mi": 28.1,
+     "page": 4,
+     "leaf": 506,
+     "printed_page": null
+    },
+    {
+     "name": "Beardstown",
+     "mi": 33.9,
+     "page": 4,
+     "leaf": 506,
+     "printed_page": null
+    },
+    {
+     "name": "Bass Lake",
+     "mi": 38.7,
+     "page": 4,
+     "leaf": 506,
+     "printed_page": null
+    },
+    {
+     "name": "Knox",
+     "mi": 45.7,
+     "page": 4,
+     "leaf": 506,
+     "printed_page": null
+    },
+    {
+     "name": "Union Center",
+     "mi": 59.1,
+     "page": 4,
+     "leaf": 506,
+     "printed_page": null
+    },
+    {
+     "name": "Tracy",
+     "mi": 61.3,
+     "page": 4,
+     "leaf": 506,
+     "printed_page": null
+    },
+    {
+     "name": "Kingsbury",
+     "mi": 64.8,
+     "page": 4,
+     "leaf": 506,
+     "printed_page": null
+    },
+    {
+     "name": "Laporte",
+     "mi": 70.9,
+     "page": 4,
+     "leaf": 506,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "405",
+   "origin": "Winamac",
+   "destination": "Rensselaer, Ind.",
+   "total_mi": 36.2,
+   "reverse_route": "453",
+   "surface": "Via Francisville on good gravel all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Winamac",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 507,
+     "printed_page": null
+    },
+    {
+     "name": "Francisville",
+     "mi": 19.0,
+     "page": 5,
+     "leaf": 507,
+     "printed_page": null
+    },
+    {
+     "name": "Pleasant Grove",
+     "mi": 26.0,
+     "page": 5,
+     "leaf": 507,
+     "printed_page": null
+    },
+    {
+     "name": "Rensselaer",
+     "mi": 36.2,
+     "page": 5,
+     "leaf": 507,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "406",
+   "origin": "Indianapolis",
+   "destination": "South Bend, Ind.",
+   "total_mi": 140.7,
+   "reverse_route": "377",
+   "surface": "Via Kokomo, Peru and Plymouth. Mostly good gravel roads to Plymouth, with some worn-out macadam and gravel and a few stretches of sand from there into South Bend. For Descriptive Outline, see Route 377.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Indianapolis",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 507,
+     "printed_page": null
+    },
+    {
+     "name": "Broad Ripple",
+     "mi": 8.3,
+     "page": 5,
+     "leaf": 507,
+     "printed_page": null
+    },
+    {
+     "name": "Carmel",
+     "mi": 16.1,
+     "page": 5,
+     "leaf": 507,
+     "printed_page": null
+    },
+    {
+     "name": "Westfield",
+     "mi": 20.4,
+     "page": 5,
+     "leaf": 507,
+     "printed_page": null
+    },
+    {
+     "name": "Kokomo",
+     "mi": 51.6,
+     "page": 6,
+     "leaf": 508,
+     "printed_page": null
+    },
+    {
+     "name": "Miami",
+     "mi": 62.9,
+     "page": 6,
+     "leaf": 508,
+     "printed_page": null
+    },
+    {
+     "name": "Bunker Hill",
+     "mi": 66.3,
+     "page": 6,
+     "leaf": 508,
+     "printed_page": null
+    },
+    {
+     "name": "Peru",
+     "mi": 74.5,
+     "page": 6,
+     "leaf": 508,
+     "printed_page": null
+    },
+    {
+     "name": "Mexico",
+     "mi": 79.9,
+     "page": 6,
+     "leaf": 508,
+     "printed_page": null
+    },
+    {
+     "name": "Perrysburg",
+     "mi": 85.4,
+     "page": 6,
+     "leaf": 508,
+     "printed_page": null
+    },
+    {
+     "name": "Green Oak",
+     "mi": 92.4,
+     "page": 6,
+     "leaf": 508,
+     "printed_page": null
+    },
+    {
+     "name": "Rochester",
+     "mi": 97.7,
+     "page": 6,
+     "leaf": 508,
+     "printed_page": null
+    },
+    {
+     "name": "Argos",
+     "mi": 109.5,
+     "page": 6,
+     "leaf": 508,
+     "printed_page": null
+    },
+    {
+     "name": "Plymouth",
+     "mi": 117.3,
+     "page": 6,
+     "leaf": 508,
+     "printed_page": null
+    },
+    {
+     "name": "Lapaz",
+     "mi": 125.3,
+     "page": 6,
+     "leaf": 508,
+     "printed_page": null
+    },
+    {
+     "name": "Lakeville",
+     "mi": 129.7,
+     "page": 6,
+     "leaf": 508,
+     "printed_page": null
+    },
+    {
+     "name": "South Bend",
+     "mi": 140.7,
+     "page": 6,
+     "leaf": 508,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

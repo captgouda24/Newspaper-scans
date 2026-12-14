@@ -1,0 +1,221 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1914_v_4_n0644",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1914_v_4",
+ "title": "Official Automobile Blue Book 1914, vol. 4",
+ "year": 1914,
+ "volume": "4",
+ "region": "Middle West: IL, IN, WI, OH, MI, KY (IA extension routes only)",
+ "leaves": [
+  644,
+  645,
+  646,
+  647,
+  648,
+  649
+ ],
+ "extra_leaves": [
+  650,
+  651,
+  652
+ ],
+ "none_found": false,
+ "notes": "Route 501 begins on page 1 and finishes at the top of page 3. Route 448 and Route 505 headers are not on core pages, so they are omitted.",
+ "routes": [
+  {
+   "route": "501",
+   "origin": "Vincennes",
+   "destination": "Terre Haute, Ind.",
+   "total_mi": 63.0,
+   "reverse_route": "499",
+   "surface": "Via Sullivan on good gravel all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Vincennes",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 644,
+     "printed_page": null
+    },
+    {
+     "name": "Bruceville",
+     "mi": 9.2,
+     "page": 1,
+     "leaf": 644,
+     "printed_page": null
+    },
+    {
+     "name": "Oaktown",
+     "mi": 18.0,
+     "page": 1,
+     "leaf": 644,
+     "printed_page": null
+    },
+    {
+     "name": "Carlisle",
+     "mi": 24.7,
+     "page": 1,
+     "leaf": 644,
+     "printed_page": null
+    },
+    {
+     "name": "Paxton",
+     "mi": 28.8,
+     "page": 1,
+     "leaf": 644,
+     "printed_page": null
+    },
+    {
+     "name": "Sullivan",
+     "mi": 34.9,
+     "page": 1,
+     "leaf": 644,
+     "printed_page": null
+    },
+    {
+     "name": "Terre Haute",
+     "mi": 63.0,
+     "page": 3,
+     "leaf": 646,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "503",
+   "origin": "Vincennes",
+   "destination": "Evansville, Ind.",
+   "total_mi": 54.5,
+   "reverse_route": "503R",
+   "surface": "Good gravel or macadam with the exception of one or two short stretches of dirt only bad after heavy rains.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Vincennes",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 646,
+     "printed_page": null
+    },
+    {
+     "name": "St. Thomas",
+     "mi": 7.3,
+     "page": 3,
+     "leaf": 646,
+     "printed_page": null
+    },
+    {
+     "name": "Hazelton",
+     "mi": 14.7,
+     "page": 3,
+     "leaf": 646,
+     "printed_page": null
+    },
+    {
+     "name": "Patoka",
+     "mi": 21.9,
+     "page": 3,
+     "leaf": 646,
+     "printed_page": null
+    },
+    {
+     "name": "Princeton",
+     "mi": 26.1,
+     "page": 3,
+     "leaf": 646,
+     "printed_page": null
+    },
+    {
+     "name": "Warrenton",
+     "mi": 39.1,
+     "page": 3,
+     "leaf": 646,
+     "printed_page": null
+    },
+    {
+     "name": "Stringtown",
+     "mi": 49.3,
+     "page": 3,
+     "leaf": 646,
+     "printed_page": null
+    },
+    {
+     "name": "Evansville",
+     "mi": 54.5,
+     "page": 3,
+     "leaf": 646,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "503R",
+   "origin": "Evansville",
+   "destination": "Vincennes, Ind.",
+   "total_mi": 54.5,
+   "reverse_route": "503",
+   "surface": "Good gravel or macadam with the exception of one or two short stretches of dirt only bad after heavy rains.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Evansville",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 648,
+     "printed_page": null
+    },
+    {
+     "name": "Stringtown",
+     "mi": 5.2,
+     "page": 5,
+     "leaf": 648,
+     "printed_page": null
+    },
+    {
+     "name": "Warrenton",
+     "mi": 15.4,
+     "page": 5,
+     "leaf": 648,
+     "printed_page": null
+    },
+    {
+     "name": "Princeton",
+     "mi": 28.4,
+     "page": 5,
+     "leaf": 648,
+     "printed_page": null
+    },
+    {
+     "name": "Patoka",
+     "mi": 32.6,
+     "page": 5,
+     "leaf": 648,
+     "printed_page": null
+    },
+    {
+     "name": "Hazelton",
+     "mi": 39.5,
+     "page": 5,
+     "leaf": 648,
+     "printed_page": null
+    },
+    {
+     "name": "St. Thomas",
+     "mi": 47.2,
+     "page": 5,
+     "leaf": 648,
+     "printed_page": null
+    },
+    {
+     "name": "Vincennes",
+     "mi": 54.5,
+     "page": 5,
+     "leaf": 648,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
