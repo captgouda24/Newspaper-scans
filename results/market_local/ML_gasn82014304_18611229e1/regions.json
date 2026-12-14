@@ -1,0 +1,108 @@
+{
+ "issue": "ML_gasn82014304_18611229e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2216,
+   "ocr_real_words": 0.817,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.808,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6973,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.914,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5782,
+   "ocr_real_words": 0.852,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.857,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 329,
+   "ocr_real_words": 0.733,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.236,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn82014304",
+  "source_title_id": "sn82014304",
+  "source_title": "The daily intelligencer.",
+  "town": "Macon",
+  "state": "Georgia",
+  "source_issue": "Pga_sn82014304e1_18611229",
+  "source_shard": "20261213-181827_00011",
+  "pages": [
+   2,
+   3
+  ],
+  "page_urls": {
+   "2": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gu_atldailyintelligencer_ver01%2Fdata%2Fsn82014304%2F20184139%2F1861122901%2F0002.jp2/full/2600,/0/default.jpg",
+   "3": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gu_atldailyintelligencer_ver01%2Fdata%2Fsn82014304%2F20184139%2F1861122901%2F0003.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn82014304",
+  "county": "Bibb",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn82014304/1861-12-29/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 2,
+  "regions_added": 0,
+  "cost_usd": 0.00324,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
