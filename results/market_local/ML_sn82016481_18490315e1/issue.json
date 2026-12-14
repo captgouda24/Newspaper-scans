@@ -1,0 +1,48 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn82016481_18490315e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.07,
+    0.9,
+    0.215,
+    0.965
+   ],
+   "distant": true,
+   "heading": "NEW ORLEANS CLASSIFICATION, (Assimilating to that of Liverpool.)",
+   "market_place": "New Orleans",
+   "date_text": "From the New Orleans Price Current of the 7th inst.",
+   "source_text": "New Orleans Price Current",
+   "note": "cotton classification wire report (La. and Miss.; Tenn. and N. Ala. blank)",
+   "rows": [],
+   "place": {
+    "place": "New Orleans",
+    "state": "LA",
+    "lat": 29.9546482,
+    "lon": -90.075072,
+    "miles": 355.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "notes": "No OCR/regions (loc.gov lookup had failed); all 4 page overviews fetched later and checked per rule 4. Only market item: New Orleans cotton classification on p2 (distant). No Little Rock local market report. P3 'CINCINNATI!' at ~0.77,0.44 is a merchant's receipt ad, not prices."
+}

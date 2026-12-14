@@ -1,0 +1,93 @@
+{
+ "issue": "ML_sn82015672_18521218e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7901,
+   "ocr_real_words": 0.744,
+   "ocr_clean": 0.929,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.706,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_harrison_ver01:data:sn82015672:00296021830:1852121801:0375"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6526,
+   "ocr_real_words": 0.841,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.807,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_harrison_ver01:data:sn82015672:00296021830:1852121801:0376"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9263,
+   "ocr_real_words": 0.645,
+   "ocr_clean": 0.869,
+   "ocr_digits": 0.091,
+   "ocr_q": 0.573,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_harrison_ver01:data:sn82015672:00296021830:1852121801:0378"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82015672_18521218_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.035,
+    0.622,
+    0.201,
+    0.733
+   ],
+   "ocr_hint": "Entleld 5 50 do Rye 75 4 25\ndo\nBloslicg,\nTimothy baledv 13 Willi \"1)0 Mad tra 1 25 a3 1 0\ndo loose., t! HO Sherry 1 00 a3 50\nDry Hides 8 do tsargumiy.. r.vi a; ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00346,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
