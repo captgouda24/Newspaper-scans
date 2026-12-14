@@ -1,0 +1,116 @@
+{
+ "issue": "ML_sn84038367_18550920e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7985,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.852,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8416,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.901,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8486,
+   "ocr_real_words": 0.751,
+   "ocr_clean": 0.863,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.662,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8585,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.861,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84038367_18550920_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.835,
+    0.712,
+    0.98,
+    0.847
+   ],
+   "ocr_hint": "Rye\u2014Nominal at 75@80c.\nBarley\u2014In fair demand at 85(o.00e.\nGrass Seeds\u2014Limited sales timothy at $2 25@\n2 50; clover at $5 25(7^5 50.\nBeans\u2014None offering: nominal",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84038367_18550920_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.839,
+    0.493,
+    0.94,
+    0.614
+   ],
+   "ocr_hint": "Oats\u201420c bushel.\nBaim.ky\u2014ft) bushel.\nFi.ax.skki>\u2014$1 25 T1 bushel.\nTimothy Seed\u2014$1 50 bushel.\nl\u2019i>TATOES\u201430e bushel.\nWhite Beans\u2014$1 50 p* bushel.\nHides\u2014Grccu 3Jc",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00588,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
