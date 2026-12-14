@@ -1,0 +1,114 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_adv27653_19030904e1",
+ "pages_checked": [
+  5
+ ],
+ "reports": [
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.015,
+    0.12,
+    0.17,
+    0.178
+   ],
+   "distant": false,
+   "heading": "MARKET REPORT.",
+   "market_place": "",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "62c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": "28c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": null,
+     "price_text": "38c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Rye",
+     "grade_text": null,
+     "price_text": "36c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Potatoes",
+     "grade_text": null,
+     "price_text": "40c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": "11c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Eggs",
+     "grade_text": null,
+     "price_text": "11c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Fat hogs",
+     "grade_text": null,
+     "price_text": "$4.60-$4 75",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Albion",
+    "state": "NE",
+    "lat": 41.6908444,
+    "lon": -98.0036724,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Right-edge column (x>0.36, y~0.35-0.37) is cut off and mentions 'market ... prices' but appears to be a local item/ad, not a price list; not fetched."
+}

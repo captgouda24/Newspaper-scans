@@ -1,0 +1,126 @@
+{
+ "issue": "ML_gasn85034018_18711221e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6320,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.895,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8158,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.886,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6363,
+   "ocr_real_words": 0.836,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.839,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4219,
+   "ocr_real_words": 0.827,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.828,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn85034018_18711221_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.37,
+    0.175,
+    0.609,
+    0.321
+   ],
+   "ocr_hint": "Produce to effect ofa\npathy\u2019. & Dinner Pill, take one or two Pills to The ight land upon way, which road\nAs\npromote digestion and relieve the stomach. levied of",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn85034018",
+  "source_title_id": "sn85034018",
+  "source_title": "The standard and express.",
+  "town": "Cartersville",
+  "state": "Georgia",
+  "source_issue": "Pga_sn85034018e1_18711221",
+  "source_shard": "20261213-194546_00015",
+  "pages": [
+   1,
+   3,
+   4
+  ],
+  "page_urls": {
+   "1": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gu_cartstandardexp_ver01%2Fdata%2Fsn85034018%2F11003971%2F1871122101%2F0001.jp2/full/2600,/0/default.jpg",
+   "3": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gu_cartstandardexp_ver01%2Fdata%2Fsn85034018%2F11003971%2F1871122101%2F0003.jp2/full/2600,/0/default.jpg",
+   "4": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gu_cartstandardexp_ver01%2Fdata%2Fsn85034018%2F11003971%2F1871122101%2F0004.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn85034018",
+  "county": "Bartow",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn85034018/1871-12-21/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 2,
+  "regions_added": 0,
+  "cost_usd": 0.00471,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
