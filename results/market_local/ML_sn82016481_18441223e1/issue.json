@@ -1,0 +1,16 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn82016481_18441223e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "notes": "NOT READ: no regions and all 4 pages lack OCR; the overview fetch (rule 4) got HTTP 503 from loc.gov on every retry and was stopped at the 10-minute background limit. No page image was seen, so this is not evidence of no market report. Release and requeue the issue for a later fetch."
+}
