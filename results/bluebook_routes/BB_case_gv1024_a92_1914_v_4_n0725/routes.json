@@ -1,0 +1,463 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1914_v_4_n0725",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1914_v_4",
+ "title": "Official Automobile Blue Book 1914, vol. 4",
+ "year": 1914,
+ "volume": "4",
+ "region": "Middle West: IL, IN, WI, OH, MI, KY (IA extension routes only)",
+ "leaves": [
+  725,
+  726,
+  727,
+  728,
+  729
+ ],
+ "extra_leaves": [
+  730,
+  731,
+  732
+ ],
+ "none_found": false,
+ "notes": "Route 565 as printed ends at Springfield (127.3) with 'See Route 633 for directions to Dayton and Route 628 from there to Cincinnati', so the destination is not reached in its own directions (complete false). Trenton (Route 567) has no figure of its own, so mi is null. Station names (Marble Cliffs Sta., Bowlusville Sta., Ida Station, Milan Station) are left out.",
+ "routes": [
+  {
+   "route": "563",
+   "origin": "Toledo",
+   "destination": "Columbus, O.",
+   "total_mi": 137.0,
+   "reverse_route": "640",
+   "surface": "Via Findlay and Marysville. Good macadam or gravel all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Toledo",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 725,
+     "printed_page": null
+    },
+    {
+     "name": "Findlay",
+     "mi": 46.1,
+     "page": 1,
+     "leaf": 725,
+     "printed_page": null
+    },
+    {
+     "name": "Arlington",
+     "mi": 56.0,
+     "page": 1,
+     "leaf": 725,
+     "printed_page": null
+    },
+    {
+     "name": "Williamstown",
+     "mi": 60.4,
+     "page": 1,
+     "leaf": 725,
+     "printed_page": null
+    },
+    {
+     "name": "Dunkirk",
+     "mi": 63.5,
+     "page": 1,
+     "leaf": 725,
+     "printed_page": null
+    },
+    {
+     "name": "Kenton",
+     "mi": 73.5,
+     "page": 2,
+     "leaf": 726,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Victory",
+     "mi": 82.9,
+     "page": 2,
+     "leaf": 726,
+     "printed_page": null
+    },
+    {
+     "name": "Byhalia",
+     "mi": 89.5,
+     "page": 2,
+     "leaf": 726,
+     "printed_page": null
+    },
+    {
+     "name": "Somerville",
+     "mi": 93.9,
+     "page": 2,
+     "leaf": 726,
+     "printed_page": null
+    },
+    {
+     "name": "Marysville",
+     "mi": 105.7,
+     "page": 2,
+     "leaf": 726,
+     "printed_page": null
+    },
+    {
+     "name": "New California",
+     "mi": 114.9,
+     "page": 2,
+     "leaf": 726,
+     "printed_page": null
+    },
+    {
+     "name": "Dublin",
+     "mi": 123.1,
+     "page": 2,
+     "leaf": 726,
+     "printed_page": null
+    },
+    {
+     "name": "Columbus",
+     "mi": 137.0,
+     "page": 2,
+     "leaf": 726,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "565",
+   "origin": "Toledo",
+   "destination": "Cincinnati, O.",
+   "total_mi": 204.2,
+   "reverse_route": "658",
+   "surface": "Via Findlay, Springfield and Dayton. Good gravel or stone practically all the way.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Toledo",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 726,
+     "printed_page": null
+    },
+    {
+     "name": "Findlay",
+     "mi": 46.1,
+     "page": 2,
+     "leaf": 726,
+     "printed_page": null
+    },
+    {
+     "name": "Arlington",
+     "mi": 56.0,
+     "page": 2,
+     "leaf": 726,
+     "printed_page": null
+    },
+    {
+     "name": "Williamstown",
+     "mi": 60.4,
+     "page": 2,
+     "leaf": 726,
+     "printed_page": null
+    },
+    {
+     "name": "Dunkirk",
+     "mi": 63.5,
+     "page": 2,
+     "leaf": 726,
+     "printed_page": null
+    },
+    {
+     "name": "Kenton",
+     "mi": 73.5,
+     "page": 2,
+     "leaf": 726,
+     "printed_page": null
+    },
+    {
+     "name": "Northwood",
+     "mi": 87.7,
+     "page": 2,
+     "leaf": 726,
+     "printed_page": null
+    },
+    {
+     "name": "Bellefontaine",
+     "mi": 95.8,
+     "page": 3,
+     "leaf": 727,
+     "printed_page": null
+    },
+    {
+     "name": "West Liberty",
+     "mi": 103.4,
+     "page": 3,
+     "leaf": 727,
+     "printed_page": null
+    },
+    {
+     "name": "Urbana",
+     "mi": 113.8,
+     "page": 3,
+     "leaf": 727,
+     "printed_page": null
+    },
+    {
+     "name": "Springfield",
+     "mi": 127.3,
+     "page": 3,
+     "leaf": 727,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "567",
+   "origin": "Toledo, O.",
+   "destination": "Detroit, Mich.",
+   "total_mi": 58.4,
+   "reverse_route": "705",
+   "surface": "Via Monroe. First six miles macadam, then a few miles of sandy dirt; clay roads to Trenton, with pavement rest of the way to Detroit. Dirt stretches are liable to be very bad in wet weather, although considerable improvements have been planned, which should put it in better shape for summer of 1914.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Toledo",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 727,
+     "printed_page": null
+    },
+    {
+     "name": "Erie, Mich.",
+     "mi": 10.7,
+     "page": 3,
+     "leaf": 727,
+     "printed_page": null
+    },
+    {
+     "name": "La Salle",
+     "mi": 16.2,
+     "page": 3,
+     "leaf": 727,
+     "printed_page": null
+    },
+    {
+     "name": "Monroe",
+     "mi": 20.7,
+     "page": 3,
+     "leaf": 727,
+     "printed_page": null
+    },
+    {
+     "name": "New Port",
+     "mi": 29.9,
+     "page": 3,
+     "leaf": 727,
+     "printed_page": null
+    },
+    {
+     "name": "Trenton",
+     "mi": null,
+     "page": 3,
+     "leaf": 727,
+     "printed_page": null
+    },
+    {
+     "name": "Sibley",
+     "mi": 43.9,
+     "page": 3,
+     "leaf": 727,
+     "printed_page": null
+    },
+    {
+     "name": "Wyandotte",
+     "mi": 46.6,
+     "page": 3,
+     "leaf": 727,
+     "printed_page": null
+    },
+    {
+     "name": "Ecorse",
+     "mi": 49.4,
+     "page": 3,
+     "leaf": 727,
+     "printed_page": null
+    },
+    {
+     "name": "Detroit",
+     "mi": 58.4,
+     "page": 4,
+     "leaf": 728,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "567A",
+   "origin": "Toledo, O.",
+   "destination": "Detroit, Mich.",
+   "total_mi": 76.3,
+   "reverse_route": "705A",
+   "surface": "Via Ypsilanti. This is much longer than the preceding route through Monroe, but in wet weather, unless improvements are made during the early summer of 1913 on the short route, this is liable to be better on account of the sandy nature of the soil; macadam to Ida.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Toledo",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 728,
+     "printed_page": null
+    },
+    {
+     "name": "Dundee",
+     "mi": 25.4,
+     "page": 4,
+     "leaf": 728,
+     "printed_page": null
+    },
+    {
+     "name": "Milan",
+     "mi": 35.0,
+     "page": 4,
+     "leaf": 728,
+     "printed_page": null
+    },
+    {
+     "name": "Stonycreek",
+     "mi": 40.3,
+     "page": 4,
+     "leaf": 728,
+     "printed_page": null
+    },
+    {
+     "name": "Ypsilanti",
+     "mi": 46.9,
+     "page": 4,
+     "leaf": 728,
+     "printed_page": null
+    },
+    {
+     "name": "Wayne",
+     "mi": 59.0,
+     "page": 4,
+     "leaf": 728,
+     "printed_page": null
+    },
+    {
+     "name": "Dearborn",
+     "mi": 66.2,
+     "page": 5,
+     "leaf": 729,
+     "printed_page": null
+    },
+    {
+     "name": "Detroit",
+     "mi": 76.3,
+     "page": 5,
+     "leaf": 729,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "568",
+   "origin": "Toledo, O.",
+   "destination": "Ann Arbor, Mich.",
+   "total_mi": 52.9,
+   "reverse_route": "738",
+   "surface": "Via Milan. Fair sand and gravel.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Toledo",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 729,
+     "printed_page": null
+    },
+    {
+     "name": "Milan",
+     "mi": 35.0,
+     "page": 5,
+     "leaf": 729,
+     "printed_page": null
+    },
+    {
+     "name": "Mooreville",
+     "mi": 38.0,
+     "page": 5,
+     "leaf": 729,
+     "printed_page": null
+    },
+    {
+     "name": "Saline",
+     "mi": 44.0,
+     "page": 5,
+     "leaf": 729,
+     "printed_page": null
+    },
+    {
+     "name": "Ann Arbor",
+     "mi": 52.9,
+     "page": 5,
+     "leaf": 729,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "569",
+   "origin": "Ann Arbor",
+   "destination": "Flint, Mich.",
+   "total_mi": 54.1,
+   "reverse_route": "737",
+   "surface": "Via Brighton and Fenton. Mostly good gravel, with a few stretches of sand.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Ann Arbor",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 729,
+     "printed_page": null
+    },
+    {
+     "name": "Whitmore Lake",
+     "mi": 10.3,
+     "page": 5,
+     "leaf": 729,
+     "printed_page": null
+    },
+    {
+     "name": "Brighton",
+     "mi": 18.3,
+     "page": 5,
+     "leaf": 729,
+     "printed_page": null
+    },
+    {
+     "name": "Hartland",
+     "mi": 28.2,
+     "page": 6,
+     "leaf": 730,
+     "printed_page": null
+    },
+    {
+     "name": "Fenton",
+     "mi": 38.8,
+     "page": 6,
+     "leaf": 730,
+     "printed_page": null
+    },
+    {
+     "name": "Flint",
+     "mi": 54.1,
+     "page": 6,
+     "leaf": 730,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

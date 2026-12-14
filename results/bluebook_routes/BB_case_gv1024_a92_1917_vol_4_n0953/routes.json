@@ -1,0 +1,305 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1917_vol_4_n0953",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1917_vol_4",
+ "title": "Official Automobile Blue Book 1917, vol. 4",
+ "year": 1917,
+ "volume": "4",
+ "region": "OH, MI, IN, KY with extensions into NY, PA, TN, IL",
+ "leaves": [
+  953,
+  954,
+  955,
+  956,
+  957
+ ],
+ "extra_leaves": [
+  958,
+  959,
+  960
+ ],
+ "none_found": false,
+ "notes": "Left column cut off on pages 2, 4 and 6; some totals rebuilt from intermediate distances. Route 873 intermediates sum to Jackson 105.6 although the header says 104.6 m. Freeport is passed twice on Route 873 and listed once.",
+ "routes": [
+  {
+   "route": "862a",
+   "origin": "Ithaca, Mich.",
+   "destination": "St. Louis, Mich.",
+   "total_mi": 8.1,
+   "reverse_route": "931",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Ithaca",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 953,
+     "printed_page": null
+    },
+    {
+     "name": "St. Louis",
+     "mi": 8.1,
+     "page": 1,
+     "leaf": 953,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "864",
+   "origin": "Lansing, Mich.",
+   "destination": "Saginaw, Mich.",
+   "total_mi": 78.7,
+   "reverse_route": "929",
+   "surface": "Via Owosso. Gravel and sand to Owosso. Gravel balance of the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Lansing",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 953,
+     "printed_page": null
+    },
+    {
+     "name": "Laingsburg",
+     "mi": 19.9,
+     "page": 1,
+     "leaf": 953,
+     "printed_page": null
+    },
+    {
+     "name": "Pittsburg",
+     "mi": 26.9,
+     "page": 1,
+     "leaf": 953,
+     "printed_page": null
+    },
+    {
+     "name": "Owosso",
+     "mi": 35.7,
+     "page": 1,
+     "leaf": 953,
+     "printed_page": null
+    },
+    {
+     "name": "Oakley",
+     "mi": 46.1,
+     "page": 1,
+     "leaf": 953,
+     "printed_page": null
+    },
+    {
+     "name": "Chesaning",
+     "mi": 50.8,
+     "page": 1,
+     "leaf": 953,
+     "printed_page": null
+    },
+    {
+     "name": "St. Charles",
+     "mi": 59.7,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 954,
+     "printed_page": null
+    },
+    {
+     "name": "Saginaw",
+     "mi": 78.7,
+     "page": 2,
+     "leaf": 954,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "871",
+   "origin": "Grand Rapids, Mich.",
+   "destination": "Lansing, Mich.",
+   "total_mi": 66.8,
+   "reverse_route": "860",
+   "surface": "Via Lake Odessa. Macadam and gravel. Some of this road was in very poor shape last year, but improvements were under way then. If these have not been completed, a longer but better way would be via Hastings and Charlotte. See Note (a) for connection Mulliken to Charlotte.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Grand Rapids",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 956,
+     "printed_page": null
+    },
+    {
+     "name": "Cascade",
+     "mi": 9.8,
+     "page": 4,
+     "leaf": 956,
+     "printed_page": null
+    },
+    {
+     "name": "McCords",
+     "mi": 14.1,
+     "page": 4,
+     "leaf": 956,
+     "printed_page": null
+    },
+    {
+     "name": "Clarksville",
+     "mi": 26.1,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 956,
+     "printed_page": null
+    },
+    {
+     "name": "Lake Odessa",
+     "mi": 34.4,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 956,
+     "printed_page": null
+    },
+    {
+     "name": "Sunfield",
+     "mi": 43.4,
+     "page": 4,
+     "leaf": 956,
+     "printed_page": null
+    },
+    {
+     "name": "Mulliken",
+     "mi": 48.4,
+     "page": 4,
+     "leaf": 956,
+     "printed_page": null
+    },
+    {
+     "name": "Grand Ledge",
+     "mi": 56.0,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 956,
+     "printed_page": null
+    },
+    {
+     "name": "Lansing",
+     "mi": 66.8,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 956,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "871a",
+   "origin": "Mulliken, Mich.",
+   "destination": "Charlotte, Mich.",
+   "total_mi": 15.8,
+   "reverse_route": "485",
+   "surface": "Gravel all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Mulliken",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 956,
+     "printed_page": null
+    },
+    {
+     "name": "Charlotte",
+     "mi": 15.8,
+     "page": 4,
+     "leaf": 956,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "873",
+   "origin": "Grand Rapids, Mich.",
+   "destination": "Jackson, Mich.",
+   "total_mi": 104.6,
+   "reverse_route": "485",
+   "surface": "Via Hastings, Charlotte and Eaton. Good gravel and stone practically all the way. Used in conjunction with Route 875 as the best road to Toledo.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Grand Rapids",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 956,
+     "printed_page": null
+    },
+    {
+     "name": "Cascade",
+     "mi": 10.1,
+     "page": 5,
+     "leaf": 957,
+     "printed_page": null
+    },
+    {
+     "name": "Alto",
+     "mi": 18.7,
+     "page": 5,
+     "leaf": 957,
+     "printed_page": null
+    },
+    {
+     "name": "Bowne",
+     "mi": 22.2,
+     "page": 5,
+     "leaf": 957,
+     "printed_page": null
+    },
+    {
+     "name": "Freeport",
+     "mi": 28.4,
+     "page": 5,
+     "leaf": 957,
+     "printed_page": null
+    },
+    {
+     "name": "Hastings",
+     "mi": 37.7,
+     "page": 5,
+     "leaf": 957,
+     "printed_page": null
+    },
+    {
+     "name": "Charlotte",
+     "mi": 65.0,
+     "page": 5,
+     "leaf": 957,
+     "printed_page": null
+    },
+    {
+     "name": "Eaton Rapids",
+     "mi": 75.6,
+     "page": 5,
+     "leaf": 957,
+     "printed_page": null
+    },
+    {
+     "name": "Minard",
+     "mi": 94.4,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 958,
+     "printed_page": null
+    },
+    {
+     "name": "Jackson",
+     "mi": 105.6,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 958,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
