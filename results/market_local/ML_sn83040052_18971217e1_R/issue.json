@@ -1,0 +1,78 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn83040052_18971217e1_R",
+ "pages_checked": [
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.65,
+    0.3,
+    0.92,
+    0.45
+   ],
+   "distant": false,
+   "heading": "Prices for the People",
+   "market_place": null,
+   "date_text": null,
+   "source_text": "THE GARNETT ROLLER MILLS ... GARNETT MILLING COMPANY.",
+   "note": "Mill's advertisement of its selling prices for flour and feed",
+   "rows": [
+    {
+     "section": "Wholesale prices",
+     "commodity_text": "Flour",
+     "grade_text": "Best Fancy Patent",
+     "price_text": "$1.10",
+     "per_text": "per sack",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Wholesale prices",
+     "commodity_text": "Corn chop",
+     "grade_text": "Pure",
+     "price_text": "60 cts",
+     "per_text": "per cwt",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Wholesale prices",
+     "commodity_text": "Bran",
+     "grade_text": null,
+     "price_text": "50",
+     "per_text": "per cwt",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Wholesale prices",
+     "commodity_text": "Shorts",
+     "grade_text": null,
+     "price_text": "60 cts",
+     "per_text": "per cwt",
+     "side": "selling",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Garnett",
+    "state": "KS",
+    "lat": 39.050976,
+    "lon": -95.670433,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Only report on p8 is a Garnett Milling Co. ad listing its flour/feed selling prices (Garnett implied, no place printed); no regular local market column found in the flagged region. Read from the screen crop because the zoom fetch was rate-limited (HTTP 429); the bbox is estimated from the overview."
+}
