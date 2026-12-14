@@ -1,0 +1,75 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn87078301_18360516e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.8,
+    0.01,
+    0.99,
+    0.79
+   ],
+   "distant": true,
+   "heading": "New York Wholesale Prices Current.",
+   "market_place": "New York",
+   "date_text": null,
+   "source_text": "Corrected weekly from the New York Observer.",
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 100.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.57,
+    0.565,
+    0.8,
+    0.995
+   ],
+   "distant": false,
+   "report_type": "securities",
+   "heading": "BANK NOTE TABLE.",
+   "market_place": null,
+   "date_text": null,
+   "source_text": null,
+   "note": "Bank note discount table (United States Bank and branches, Connecticut, Maine, etc.)",
+   "rows": [],
+   "place": {
+    "place": "Hartford",
+    "state": "CT",
+    "lat": 41.765775,
+    "lon": -72.673356,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "notes": "Only the New York Wholesale Prices Current (wire, noted only) and a Bank Note Table (discount rates, securities) found on page 4; no local Hartford market report."
+}
