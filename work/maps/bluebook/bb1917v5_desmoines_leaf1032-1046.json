@@ -1,0 +1,930 @@
+{
+ "source": {
+  "ia_id": "case_gv1024_a92_1917_vol_5",
+  "year": 1917,
+  "volume": "Official Automobile Blue Book 1917, vol. 5 (Illinois, Wisconsin, Minnesota, Iowa and Missouri), Des Moines routes",
+  "pages": [
+   1019,
+   1020,
+   1021,
+   1022,
+   1023,
+   1024,
+   1025,
+   1026,
+   1027,
+   1028,
+   1029,
+   1030,
+   1031,
+   1032,
+   1033
+  ],
+  "leaves": [
+   1032,
+   1033,
+   1034,
+   1035,
+   1036,
+   1037,
+   1038,
+   1039,
+   1040,
+   1041,
+   1042,
+   1043,
+   1044,
+   1045,
+   1046
+  ],
+  "leaf_offset": 13,
+  "prompt": "prompts/maps/bluebook_route_v2.md",
+  "extracted_by": "claude-opus-5-5, read from page images (2100x3600 originals)",
+  "notes": "p1019-1033 = leaves 1032-1046 (offset 13). Route 977 and 979 are not printed in this run (numbers skipped). Right-hand pages lose the first digits of the cumulative column in the binding; cumulative figures were rebuilt from the intermediate column and checked against the visible digits."
+ },
+ "routes": [
+  {
+   "route": 971,
+   "origin": "Des Moines",
+   "destination": "Mason City",
+   "total_mi": 128.5,
+   "reverse_route": 930,
+   "surface_text": "Via Nevada and Iowa Falls. This is a section of the Jefferson Highway. Good dirt road all the way, which is kept in shape by dragging after each rain. Route 972 offers a popular option via Ames.",
+   "surface_segments": [
+    [
+     0.0,
+     128.5,
+     "Good dirt road all the way, kept in shape by dragging"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Des Moines",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 1019
+    },
+    {
+     "name": "Marquisville",
+     "cum_mi": 5.8,
+     "kind": "thru",
+     "page": 1019
+    },
+    {
+     "name": "Ankeny",
+     "cum_mi": 10.7,
+     "kind": "thru",
+     "page": 1019,
+     "note": "'passing Ankeny over to left' (adjacent, not entered)"
+    },
+    {
+     "name": "Cambridge",
+     "cum_mi": 25.7,
+     "kind": "step",
+     "page": 1019
+    },
+    {
+     "name": "Nevada",
+     "cum_mi": 37.8,
+     "kind": "step",
+     "page": 1019
+    },
+    {
+     "name": "Colo",
+     "cum_mi": 45.1,
+     "kind": "thru",
+     "page": 1020,
+     "note": "'Colo over to right'"
+    },
+    {
+     "name": "Hubbard",
+     "cum_mi": 65.6,
+     "kind": "step",
+     "page": 1020
+    },
+    {
+     "name": "Iowa Falls",
+     "cum_mi": 81.8,
+     "kind": "step",
+     "page": 1020
+    },
+    {
+     "name": "Hampton",
+     "cum_mi": 99.9,
+     "kind": "step",
+     "page": 1021
+    },
+    {
+     "name": "Rockwell",
+     "cum_mi": 116.8,
+     "kind": "thru",
+     "page": 1021,
+     "note": "'Thru edge of Rockwell'"
+    },
+    {
+     "name": "Mason City",
+     "cum_mi": 128.5,
+     "kind": "step",
+     "page": 1021
+    }
+   ],
+   "notes": "Cumulative column cut off at the binding on right-hand pages; totals reconstructed from intermediate column (each checked against the visible last digit). p1020: 45.3 -> 61.8 printed with intermediate 6.5 (should be 16.5; 'Cross RR 55.0' lies between), misprint in intermediate column, cumulative kept. Sheffield 110.1 is 'avoid road leading into', not on route.",
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 972,
+   "origin": "Des Moines",
+   "destination": "Mason City",
+   "total_mi": 131.6,
+   "reverse_route": 932,
+   "surface_text": "Via Ames and Iowa Falls. Good dragged dirt all the way, with a few stretches of gravel. This is a popular option to Route 971.",
+   "surface_segments": [
+    [
+     0.0,
+     4.3,
+     "concrete (14th St., concrete ends 4.3)"
+    ],
+    [
+     4.3,
+     131.6,
+     "Good dragged dirt, a few stretches of gravel"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Des Moines",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 1021
+    },
+    {
+     "name": "Marquisville",
+     "cum_mi": 5.7,
+     "kind": "thru",
+     "page": 1022
+    },
+    {
+     "name": "Ankeny",
+     "cum_mi": 10.9,
+     "kind": "step",
+     "page": 1022
+    },
+    {
+     "name": "Huxley",
+     "cum_mi": 23.0,
+     "kind": "step",
+     "page": 1022
+    },
+    {
+     "name": "Ames",
+     "cum_mi": 32.3,
+     "kind": "step",
+     "page": 1022
+    },
+    {
+     "name": "Story City",
+     "cum_mi": 45.3,
+     "kind": "step",
+     "page": 1022
+    },
+    {
+     "name": "Iowa Falls",
+     "cum_mi": 84.9,
+     "kind": "step",
+     "page": 1022
+    },
+    {
+     "name": "Mason City",
+     "cum_mi": 131.6,
+     "kind": "step",
+     "page": 1022,
+     "via_other_route": true,
+     "note": "See Route 971 for directions balance of way (46.7 mi, via Hampton, Rockwell)"
+    }
+   ],
+   "notes": "Radcliffe 62.1 and Hubbard 69.x are 'avoid road leading into', not on route.",
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 973,
+   "origin": "Des Moines",
+   "destination": "Davenport",
+   "total_mi": 191.2,
+   "reverse_route": 457,
+   "surface_text": "Via Colfax, Newton, Grinnell, Marengo, Iowa City and West Liberty. Good dragged dirt road thru rich farming country, running onto good stone road a few miles out of Davenport. This is a section of the River-to-River road. Route 976 offers an excellent option.",
+   "surface_segments": [
+    [
+     0.0,
+     184.2,
+     "Good dragged dirt road"
+    ],
+    [
+     184.2,
+     191.2,
+     "macadam ('coming on macadam 184.2')"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Des Moines",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 1023
+    },
+    {
+     "name": "Altoona",
+     "cum_mi": 12.0,
+     "kind": "thru",
+     "page": 1023
+    },
+    {
+     "name": "Mitchellville",
+     "cum_mi": 19.1,
+     "kind": "thru",
+     "page": 1023
+    },
+    {
+     "name": "Colfax",
+     "cum_mi": 25.4,
+     "kind": "step",
+     "page": 1023
+    },
+    {
+     "name": "Newton",
+     "cum_mi": 37.9,
+     "kind": "step",
+     "page": 1023
+    },
+    {
+     "name": "Kellogg",
+     "cum_mi": 46.5,
+     "kind": "step",
+     "page": 1024
+    },
+    {
+     "name": "Grinnell",
+     "cum_mi": 58.7,
+     "kind": "step",
+     "page": 1024
+    },
+    {
+     "name": "Brooklyn",
+     "cum_mi": 74.7,
+     "kind": "step",
+     "page": 1024
+    },
+    {
+     "name": "Carnforth",
+     "cum_mi": 80.6,
+     "kind": "thru",
+     "page": 1024
+    },
+    {
+     "name": "Victor",
+     "cum_mi": 84.5,
+     "kind": "step",
+     "page": 1024
+    },
+    {
+     "name": "Ladora",
+     "cum_mi": 91.8,
+     "kind": "step",
+     "page": 1024
+    },
+    {
+     "name": "Marengo",
+     "cum_mi": 99.6,
+     "kind": "step",
+     "page": 1025
+    },
+    {
+     "name": "South Amana",
+     "cum_mi": 105.4,
+     "kind": "step",
+     "page": 1025
+    },
+    {
+     "name": "Homestead",
+     "cum_mi": 110.9,
+     "kind": "thru",
+     "page": 1025
+    },
+    {
+     "name": "Oxford",
+     "cum_mi": 117.3,
+     "kind": "step",
+     "page": 1025
+    },
+    {
+     "name": "Tiffin",
+     "cum_mi": 124.8,
+     "kind": "thru",
+     "page": 1025
+    },
+    {
+     "name": "Coralville",
+     "cum_mi": 130.6,
+     "kind": "step",
+     "page": 1025
+    },
+    {
+     "name": "Iowa City",
+     "cum_mi": 132.8,
+     "kind": "step",
+     "page": 1025
+    },
+    {
+     "name": "West Liberty",
+     "cum_mi": 149.6,
+     "kind": "step",
+     "page": 1025
+    },
+    {
+     "name": "Atalissa",
+     "cum_mi": 155.2,
+     "kind": "thru",
+     "page": 1025
+    },
+    {
+     "name": "Moscow",
+     "cum_mi": 160.2,
+     "kind": "step",
+     "page": 1025
+    },
+    {
+     "name": "Wilton Junction",
+     "cum_mi": 164.3,
+     "kind": "thru",
+     "page": 1025
+    },
+    {
+     "name": "Durant",
+     "cum_mi": 171.4,
+     "kind": "step",
+     "page": 1025
+    },
+    {
+     "name": "Davenport",
+     "cum_mi": 191.2,
+     "kind": "step",
+     "page": 1026
+    }
+   ],
+   "notes": "p1025 cumulative column cut at binding; reconstructed from intermediates and visible digits.",
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 973,
+   "variant": "a",
+   "origin": "West Liberty",
+   "destination": "Muscatine",
+   "total_mi": 19.6,
+   "reverse_route": 455,
+   "surface_text": "Note (a) Route 973 - West Liberty to Muscatine, Ia. Dirt practically all the way.",
+   "surface_segments": [
+    [
+     0.0,
+     19.6,
+     "Dirt practically all the way"
+    ]
+   ],
+   "places": [
+    {
+     "name": "West Liberty",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 1026
+    },
+    {
+     "name": "Muscatine",
+     "cum_mi": 19.6,
+     "kind": "step",
+     "page": 1026
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 974,
+   "origin": "Des Moines",
+   "destination": "Marshalltown",
+   "total_mi": 69.8,
+   "reverse_route": 964,
+   "surface_text": "Via Colfax and Newton. Dirt all the way. An excellent option may be had following Route 971 to Nevada and then 1031 to Marshalltown.",
+   "surface_segments": [
+    [
+     0.0,
+     69.8,
+     "Dirt all the way"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Des Moines",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 1026
+    },
+    {
+     "name": "Newton",
+     "cum_mi": 37.9,
+     "kind": "step",
+     "page": 1026,
+     "printed_mi": 0.0,
+     "via_other_route": true,
+     "note": "See Route 973 to Newton 37.9, reset odometer"
+    },
+    {
+     "name": "Laurel",
+     "cum_mi": 57.8,
+     "kind": "step",
+     "page": 1026,
+     "printed_mi": 19.9
+    },
+    {
+     "name": "Marshalltown",
+     "cum_mi": 69.8,
+     "kind": "step",
+     "page": 1026,
+     "printed_mi": 31.9
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 975,
+   "origin": "Marengo",
+   "destination": "Cedar Rapids",
+   "total_mi": 34.3,
+   "reverse_route": 958,
+   "surface_text": "Via Amana. This furnishes a direct connection between the River-to-River Road and Lincoln Highway. Good dirt road the entire distance.",
+   "surface_segments": [
+    [
+     0.0,
+     32.6,
+     "Good dirt road"
+    ],
+    [
+     32.6,
+     34.3,
+     "pavement (Johnson Ave., Cedar Rapids)"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Marengo",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 1026
+    },
+    {
+     "name": "West Amana",
+     "cum_mi": 6.2,
+     "kind": "thru",
+     "page": 1026
+    },
+    {
+     "name": "High Amana",
+     "cum_mi": 7.4,
+     "kind": "thru",
+     "page": 1026
+    },
+    {
+     "name": "Middle Amana",
+     "cum_mi": 9.6,
+     "kind": "step",
+     "page": 1027
+    },
+    {
+     "name": "Amana",
+     "cum_mi": 11.5,
+     "kind": "step",
+     "page": 1027
+    },
+    {
+     "name": "Walford",
+     "cum_mi": 18.7,
+     "kind": "thru",
+     "page": 1027
+    },
+    {
+     "name": "Fairfax",
+     "cum_mi": 24.2,
+     "kind": "thru",
+     "page": 1027,
+     "note": "'Pass Fairfax over to right'"
+    },
+    {
+     "name": "Cedar Rapids",
+     "cum_mi": 34.3,
+     "kind": "step",
+     "page": 1027
+    }
+   ],
+   "notes": "p1027 cumulative column cut at binding; reconstructed (last intermediate sums to 34.4 vs printed total 34.3).",
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 976,
+   "origin": "Des Moines",
+   "destination": "Davenport",
+   "total_mi": 193.7,
+   "reverse_route": 455,
+   "surface_text": "Via Oskaloosa, Washington and Muscatine. Dirt roads all the way. This is a section of the Great White Way and the roads are kept in excellent shape during the touring season.",
+   "surface_segments": [
+    [
+     0.0,
+     143.4,
+     "Dirt roads"
+    ],
+    [
+     143.4,
+     143.8,
+     "concrete road (Fredonia)"
+    ],
+    [
+     143.8,
+     193.7,
+     "Dirt roads"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Des Moines",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 1027
+    },
+    {
+     "name": "Prairie City",
+     "cum_mi": 20.6,
+     "kind": "step",
+     "page": 1027
+    },
+    {
+     "name": "Fairmount",
+     "cum_mi": 26.4,
+     "kind": "step",
+     "page": 1028
+    },
+    {
+     "name": "Monroe",
+     "cum_mi": 31.6,
+     "kind": "step",
+     "page": 1028
+    },
+    {
+     "name": "Otley",
+     "cum_mi": 38.5,
+     "kind": "step",
+     "page": 1028
+    },
+    {
+     "name": "Pella",
+     "cum_mi": 46.2,
+     "kind": "step",
+     "page": 1028
+    },
+    {
+     "name": "Oskaloosa",
+     "cum_mi": 63.4,
+     "kind": "step",
+     "page": 1028
+    },
+    {
+     "name": "Rose Hill",
+     "cum_mi": 73.4,
+     "kind": "thru",
+     "page": 1028
+    },
+    {
+     "name": "Springfield",
+     "cum_mi": 79.8,
+     "kind": "step",
+     "page": 1028,
+     "note": "'4-corners known as Springfield'"
+    },
+    {
+     "name": "Delta",
+     "cum_mi": 82.2,
+     "kind": "thru",
+     "page": 1029
+    },
+    {
+     "name": "Sigourney",
+     "cum_mi": 88.9,
+     "kind": "thru",
+     "page": 1029,
+     "note": "'Thru Sigourney, crossing brick paved street 88.9'; position approximate"
+    },
+    {
+     "name": "Harper",
+     "cum_mi": 98.4,
+     "kind": "step",
+     "page": 1029
+    },
+    {
+     "name": "Keota",
+     "cum_mi": 104.0,
+     "kind": "thru",
+     "page": 1029
+    },
+    {
+     "name": "Washington",
+     "cum_mi": 121.4,
+     "kind": "step",
+     "page": 1029
+    },
+    {
+     "name": "Columbus City",
+     "cum_mi": 140.4,
+     "kind": "step",
+     "page": 1029
+    },
+    {
+     "name": "Columbus Junction",
+     "cum_mi": 142.3,
+     "kind": "step",
+     "page": 1029
+    },
+    {
+     "name": "Fredonia",
+     "cum_mi": 143.4,
+     "kind": "thru",
+     "page": 1029
+    },
+    {
+     "name": "Muscatine",
+     "cum_mi": 164.4,
+     "kind": "step",
+     "page": 1030
+    },
+    {
+     "name": "Sweetland Center",
+     "cum_mi": 171.4,
+     "kind": "thru",
+     "page": 1030
+    },
+    {
+     "name": "Pleasant Prairie",
+     "cum_mi": 177.4,
+     "kind": "thru",
+     "page": 1030
+    },
+    {
+     "name": "Blue Grass",
+     "cum_mi": 183.6,
+     "kind": "step",
+     "page": 1030
+    },
+    {
+     "name": "Davenport",
+     "cum_mi": 193.7,
+     "kind": "step",
+     "page": 1030
+    }
+   ],
+   "notes": "Letts passed 1 mile to right (152.4), not on route. p1027/1029 cumulative cut at binding; reconstructed.",
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 978,
+   "origin": "Des Moines",
+   "destination": "Ottumwa",
+   "total_mi": 94.2,
+   "reverse_route": 1121,
+   "surface_text": "Via Oskaloosa. Good dirt all the way. This is a section of the Boone Trail.",
+   "surface_segments": [
+    [
+     0.0,
+     94.2,
+     "Good dirt all the way"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Des Moines",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 1031
+    },
+    {
+     "name": "Oskaloosa",
+     "cum_mi": 63.4,
+     "kind": "step",
+     "page": 1031,
+     "printed_mi": 0.0,
+     "via_other_route": true,
+     "note": "See Route 976 to Oskaloosa 63.4, reset odometer"
+    },
+    {
+     "name": "Cedar",
+     "cum_mi": 75.0,
+     "kind": "thru",
+     "page": 1031,
+     "printed_mi": 11.6
+    },
+    {
+     "name": "Fremont",
+     "cum_mi": 79.7,
+     "kind": "step",
+     "page": 1031,
+     "printed_mi": 16.3
+    },
+    {
+     "name": "Ottumwa",
+     "cum_mi": 94.2,
+     "kind": "step",
+     "page": 1031,
+     "printed_mi": 30.8
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 980,
+   "origin": "Des Moines",
+   "destination": "Chillicothe",
+   "total_mi": 162.3,
+   "reverse_route": 1146,
+   "surface_text": "Via Indianola, Chariton, Corydon, Lineville, Princeton and Trenton. Dirt roads all the way, kept in good shape by dragging. This is a section of the Jefferson Highway in part. The portion of this route between Norwood and Allerton was furnished by Harry W. Graham of Chillicothe.",
+   "surface_segments": [
+    [
+     0.0,
+     2.7,
+     "pavement (city)"
+    ],
+    [
+     2.7,
+     162.3,
+     "Dirt roads kept in good shape by dragging"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Des Moines",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 1031
+    },
+    {
+     "name": "Somerset",
+     "cum_mi": 12.9,
+     "kind": "thru",
+     "page": 1032
+    },
+    {
+     "name": "Indianola",
+     "cum_mi": 19.6,
+     "kind": "step",
+     "page": 1032
+    },
+    {
+     "name": "Liberty Center",
+     "cum_mi": null,
+     "kind": "thru",
+     "page": 1032,
+     "note": "'Thru Liberty Center 33.?' decimal cut at binding; between 27.8 and 36.9"
+    },
+    {
+     "name": "Norwood",
+     "cum_mi": 40.3,
+     "kind": "step",
+     "page": 1032
+    },
+    {
+     "name": "Chariton",
+     "cum_mi": 54.8,
+     "kind": "step",
+     "page": 1032
+    },
+    {
+     "name": "Corydon",
+     "cum_mi": 73.8,
+     "kind": "step",
+     "page": 1032
+    },
+    {
+     "name": "Allerton",
+     "cum_mi": 79.8,
+     "kind": "step",
+     "page": 1032
+    },
+    {
+     "name": "Chillicothe",
+     "cum_mi": 162.3,
+     "kind": "step",
+     "page": 1032,
+     "state": "Mo.",
+     "via_other_route": true,
+     "note": "See Route 1131 balance of the way (82.5 mi; header via Lineville, Princeton, Trenton)"
+    }
+   ],
+   "notes": "Running head on p1032 reads 'Route 981' but the top of the page continues Route 980.",
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 981,
+   "origin": "Des Moines",
+   "destination": "Kansas City",
+   "total_mi": 232.7,
+   "reverse_route": 1090,
+   "surface_text": "Via Osceola, Bethany and Cameron. Dirt road all the way, which is kept in shape by dragging.",
+   "surface_segments": [
+    [
+     0.0,
+     232.7,
+     "Dirt road all the way, kept in shape by dragging"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Des Moines",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 1032
+    },
+    {
+     "name": "Bethany",
+     "cum_mi": 119.3,
+     "kind": "step",
+     "page": 1032,
+     "state": "Mo.",
+     "printed_mi": 0.0,
+     "via_other_route": true,
+     "note": "See Route 982 for directions to Bethany 119.3, reset odometer"
+    },
+    {
+     "name": "Bridgeport",
+     "cum_mi": 129.0,
+     "kind": "step",
+     "page": 1033,
+     "printed_mi": 9.7
+    },
+    {
+     "name": "Pattonsburg",
+     "cum_mi": 140.3,
+     "kind": "step",
+     "page": 1033,
+     "printed_mi": 21.0
+    },
+    {
+     "name": "Winston",
+     "cum_mi": 154.2,
+     "kind": "step",
+     "page": 1033,
+     "printed_mi": 34.9
+    },
+    {
+     "name": "Cameron",
+     "cum_mi": 168.1,
+     "kind": "step",
+     "page": 1033,
+     "printed_mi": 48.8
+    }
+   ],
+   "notes": "Route continues past the last page of this shard (leaf 1046 = p1033).",
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": false,
+    "note": "continues beyond shard"
+   }
+  }
+ ]
+}
