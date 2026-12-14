@@ -1,0 +1,120 @@
+{
+ "issue": "ML_gasn85027037_18781003e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4629,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.843,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3747,
+   "ocr_real_words": 0.791,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.796,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4383,
+   "ocr_real_words": 0.799,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.804,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 1830,
+   "ocr_real_words": 0.771,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.774,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn85027037_18781003_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.56,
+    0.938,
+    0.64,
+    1
+   ],
+   "ocr_hint": "Country Produce",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn85027037",
+  "source_title_id": "sn85027037",
+  "source_title": "The Cedartown express.",
+  "town": "",
+  "state": "Georgia",
+  "source_issue": "Pga_sn85027037e1_18781003",
+  "source_shard": "20261213-205947_00019",
+  "pages": [
+   4
+  ],
+  "page_urls": {
+   "4": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gua_cen1878_ver01%2Fdata%2Fcen1878_1878-10-03_1%2F0004.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn85027037",
+  "county": "Haralson",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn85027037/1878-10-03/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.002,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

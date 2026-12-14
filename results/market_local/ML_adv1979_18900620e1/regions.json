@@ -1,0 +1,98 @@
+{
+ "issue": "ML_adv1979_18900620e1",
+ "pages": [
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5733,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.943,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://lyons.advantage-preservation.com/viewer/GetPdfFile?6834988"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 2740,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.871,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://lyons.advantage-preservation.com/viewer/GetPdfFile?6834991"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv1979_18900620_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.012,
+    0,
+    0.352,
+    0.181
+   ],
+   "ocr_hint": "Butter , 8 .TO pr lb Davis'.\nEggs, \u2022. .09 \" doz.\nPotatoes, 20 ' bu. Davis'.\nApples, 1.25 \"\nOnions,\nB. 01\nCabbage, 21 pcrbu\nCorn, Elegant Bed Lounges cheap at\nS.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "lyons.advantage-preservation.com",
+  "title_id": "adv1979",
+  "source_title_id": "1979",
+  "source_title": "Logan Valley Sun",
+  "town": "Lyons",
+  "state": "Nebraska",
+  "source_issue": "Padv_lyons_1979_189006_rest_18900620",
+  "source_shard": "20261214-004917_00301_2f03a5d948",
+  "pages": [
+   2,
+   5
+  ],
+  "page_urls": {
+   "2": "https://lyons.advantage-preservation.com/viewer/GetPdfFile?6834988",
+   "5": "https://lyons.advantage-preservation.com/viewer/GetPdfFile?6834991"
+  },
+  "county": "Burt",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   5
+  ],
+  "failed": [],
+  "local_pages": [
+   5
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00346,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   5
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
