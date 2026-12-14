@@ -1,0 +1,130 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2010270501_19190123e1_R",
+ "pages_checked": [
+  1
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.64,
+    0.445,
+    0.8,
+    0.83
+   ],
+   "distant": true,
+   "heading": "Chicago Tone Easy",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": "reported by The Packer",
+   "note": "potato market, part of article POTATO PRICES DECLINING ON ALL MARKETS",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 781.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.64,
+    0.83,
+    0.8,
+    0.94
+   ],
+   "distant": true,
+   "heading": "Kansas City Market Advances",
+   "market_place": "Kansas City",
+   "date_text": null,
+   "source_text": "reported by The Packer",
+   "note": "potato market; text runs off the page bottom",
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "KS",
+    "lat": 39.1141708,
+    "lon": -94.627457,
+    "miles": 478.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.79,
+    0.845,
+    0.94,
+    0.925
+   ],
+   "distant": false,
+   "heading": null,
+   "market_place": "Greeley, Colorado",
+   "date_text": null,
+   "source_text": "reported by The Packer",
+   "note": "potato report in running text, part of article POTATO PRICES DECLINING ON ALL MARKETS",
+   "rows": [
+    {
+     "section": "Wagonload sales at trackside and at country loading points",
+     "commodity_text": "Potatoes",
+     "grade_text": "No. 1 round whites",
+     "price_text": "$1.4[0]@1.??",
+     "per_text": "per cwt.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Wagonload sales at trackside and at country loading points",
+     "commodity_text": "Potatoes",
+     "grade_text": "No. 2",
+     "price_text": "$1.[2]0@1.25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Carload sales",
+     "commodity_text": "Potatoes",
+     "grade_text": "No. 1 stock",
+     "price_text": "$1.[6][5]@1.7[0]",
+     "per_text": "per cwt.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Carlots",
+     "commodity_text": "Potatoes",
+     "grade_text": "No. 2 stock",
+     "price_text": "$1.30",
+     "per_text": "per cwt.",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Greeley",
+    "state": "CO",
+    "lat": 40.4233142,
+    "lon": -104.7091322,
+    "miles": 149.9,
+    "tier": "regional",
+    "terminal": false,
+    "cls": "distant"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Potato market article from The Packer on page 1; Chicago and Kansas City sections noted as distant. Greeley section print is faint; upper bound of first wagonload range unreadable."
+}
