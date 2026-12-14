@@ -17,11 +17,14 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 _G, _CA, _CAY = {}, {}, {}
 
-NON_NEWS = re.compile(r"(?i)\b(year ?books?|annuals?|census|director(y|ies)|plat|atlas|cemeter|obituar|minutes|"
-                      r"scrap ?books?|catalog|school board|proceedings|church records|marriage|births?|deaths?|"
+# "plat" and "index" as whole words only, and "biography" not "Biograph": North Platte, Plattsmouth, Platte Valley,
+# the Mitchell / Carroll / Doniphan Index and the Brownville Biograph are newspapers (fixed 2026-12-14)
+NON_NEWS = re.compile(r"(?i)\b(year ?books?|annuals?|census|director(y|ies)|plat( ?books?)?\b|atlas|cemeter|obituar|"
+                      r"minutes|scrap ?books?|catalog|school board|proceedings|church records|marriage|births?|deaths?|"
                       r"photograph|photos?|postcards?|maps?|histor(y|ies) of|history book|abstract|tax list|"
-                      r"index|newsletter|programs?|calendar|journal of the|commencement|school records|"
-                      r"class of|alumni|souvenir|biograph|yearly|board of supervisors|council)")
+                      r"index (of|to)\b|(obituary|centennial|cemetery|burial|marriage|name|subject|slide) index|^index\b|"
+                      r"newsletter|programs?|calendar|journal of the|commencement|school records|"
+                      r"class of|alumni|souvenir|biograph(y|ies|ical)|yearly|board of supervisors|council)")
 COLLEGE = re.compile(r"(?i)college|university|seminary|academy|high school|student|campus|collegian|normal school")
 
 

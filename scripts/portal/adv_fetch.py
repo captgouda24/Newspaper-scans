@@ -38,7 +38,7 @@ QUEUE = ROOT / "scripts" / "queue.py"
 SCRAPE = HERE / "adv_scrape.py"
 WORK = ROOT / "work" / "portal" / "adv" / "af"
 
-EST_REQ = {"A": 12, "B": 12, "C": 12, "M": 12, "W": 36}  # requests per unit (2026-12-13: 11.9 per issue; a rest-of-
+EST_REQ = {"G": 12, "A": 12, "B": 12, "C": 12, "M": 12, "W": 36}  # requests per unit (2026-12-13: 11.9 per issue; a rest-of-
                                                          # month unit is ~3 more issues)
 BLOCK_REQ = 480          # requests per block: ~24 min at 3 s, well inside the 45-minute claim expiry between heartbeats
 MAX_BLOCKS = 400         # blocks published at once (~2.5 days of work at cap 5); republished when few are left
