@@ -6,7 +6,12 @@ import pandas as pd
 sys.path.insert(0, "scripts/maps"); sys.path.insert(0, "scripts")
 from geo import Gazetteer, surface_class
 from common import haversine_mi
-G = Gazetteer(sys.argv[1]); rows = []; places = []; out = sys.argv[2]
+import os
+# BB_CENTRE="lat,lon" moves the default search centre off Harrisburg (e.g. "41.59,-93.62" for Des Moines)
+CEN = tuple(float(x) for x in os.environ.get("BB_CENTRE", "40.2737,-76.8844").split(","))
+G = Gazetteer(sys.argv[1])
+if "dist_center_mi" not in G.g.columns: G.g["dist_center_mi"] = haversine_mi(CEN[0], CEN[1], G.g.lat.values, G.g.lon.values)
+rows = []; places = []; out = sys.argv[2]
 todo = []
 for f in sys.argv[3:]:
     J = json.load(open(f)); todo += [(J["source"], r) for r in J["routes"]]
@@ -46,7 +51,7 @@ for src, r in todo:
             if i == 0 and start is not None:
                 g = start
             else:
-                near = (prev["lat"], prev["lon"]) if prev else (40.2737, -76.8844)
+                near = (prev["lat"], prev["lon"]) if prev else CEN
                 step = (p["cum_mi"] - prev["cum_mi"]) if prev else 0
                 g = G.resolve(p["name"], p.get("state"), near=near, max_mi=(max(5, step * 1.1 + 3) if prev else 320), target_mi=(step if prev else None))
             q = dict(route=rid, name=p["name"], cum_mi=p["cum_mi"], kind=p["kind"], page=p["page"],

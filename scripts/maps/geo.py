@@ -15,6 +15,7 @@ def norm(s):
 
 # Historical names that GNIS files under a later name (extend as found; cite evidence in the comment)
 ALIASES = {"mauchchunk": "jimthorpe",   # renamed 1954 (merger of Mauch Chunk and East Mauch Chunk)
+           "wiltonjunction": "wilton",   # Wilton, Muscatine Co., IA; GNIS variant name "Wilton Junction" (gnis 465185)
            }
 
 class Gazetteer:
