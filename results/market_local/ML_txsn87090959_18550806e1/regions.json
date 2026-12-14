@@ -1,0 +1,128 @@
+{
+ "issue": "ML_txsn87090959_18550806e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4801,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.948,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1879507/m1/1"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4957,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.953,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1879507/m1/2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5384,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.943,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1879507/m1/3"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6006,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1879507/m1/4"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "txsn87090959_18550806_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.813,
+    0.359,
+    0.949,
+    0.598
+   ],
+   "ocr_hint": "LIBERTY PRICES CURRENT\nNo 2 4 kt 3 50 a 4 00\nLinseed boil\u2019dQ9 gl 1 50 a\nOlive........V b\u2019t 9 00\nBacon hams ft\nClear Sides...... ft 14\nLard in barrels it \u2022\nButte",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "tx",
+  "host": "texashistory.unt.edu",
+  "title_id": "txsn87090959",
+  "source_title_id": "sn87090959",
+  "source_title": "The Liberty Gazette",
+  "town": "Liberty",
+  "state": "Texas",
+  "source_issue": "Ptx_metapth1879507_18550806",
+  "source_shard": "20261214-191824_00083",
+  "pages": [
+   2
+  ],
+  "page_urls": {
+   "2": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1879507/m1/2/full/max/0/default.jpg"
+  },
+  "lccn": "sn87090959",
+  "county": "Liberty County",
+  "ark": "metapth1879507",
+  "item_url": "",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0019,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

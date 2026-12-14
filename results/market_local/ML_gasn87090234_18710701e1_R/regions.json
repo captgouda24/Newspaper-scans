@@ -1,0 +1,136 @@
+{
+ "issue": "ML_gasn87090234_18710701e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5958,
+   "ocr_real_words": 0.791,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.791,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7553,
+   "ocr_real_words": 0.84,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.847,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6380,
+   "ocr_real_words": 0.845,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.072,
+   "ocr_q": 0.833,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3307,
+   "ocr_real_words": 0.796,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.801,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn87090234_18710701_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.587,
+    0.857,
+    0.816,
+    0.989
+   ],
+   "ocr_hint": "ory the markets He would be\nhappy to seeany or all Of his Augusta and Sa- 900 bls, FLOUR, different grades\nmake them comfortable,\nHe also three very nice, comfo",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn87090234",
+  "source_title_id": "sn87090234",
+  "source_title": "The daily constitutionalist.",
+  "town": "Augusta",
+  "state": "Georgia",
+  "source_issue": "Pga_sn87090234e1_18710701",
+  "source_shard": "20261214-151423_00074",
+  "pages": [
+   1,
+   3,
+   4
+  ],
+  "page_urls": {
+   "1": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gu_augdailyconst05_ver01%2Fdata%2Fsn87090234%2F11002869%2F1871070101%2F0001.jp2/full/2600,/0/default.jpg",
+   "3": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gu_augdailyconst05_ver01%2Fdata%2Fsn87090234%2F11002869%2F1871070101%2F0003.jp2/full/2600,/0/default.jpg",
+   "4": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gu_augdailyconst05_ver01%2Fdata%2Fsn87090234%2F11002869%2F1871070101%2F0004.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn87090234",
+  "county": "Richmond",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn87090234/1871-07-01/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 2,
+  "regions_added": 0,
+  "cost_usd": 0.00465,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
