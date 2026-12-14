@@ -1,0 +1,399 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1913_v_4_n1043",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1913_v_4",
+ "title": "Official Automobile Blue Book 1913, vol. 4",
+ "year": 1913,
+ "volume": "4",
+ "region": "Middle West: IL, WI, OH, IN, MI, KY (IA extension routes only)",
+ "leaves": [
+  1043,
+  1044,
+  1045,
+  1046,
+  1047
+ ],
+ "extra_leaves": [
+  1048,
+  1049,
+  1050
+ ],
+ "none_found": false,
+ "notes": "Routes 786 and 786R are printed only partway: 786 ends at Yates Corners 38.3 with 'follow Route 799 to Manistee', and 786R ends at Sherman with 'follow Route 800 to Cadillac', so both are marked incomplete. 786R mileages are reset after Route 755 (139.7 to 168.8 = 29.1). The Route 791 header is on an extra page and was omitted.",
+ "routes": [
+  {
+   "route": "783",
+   "origin": "Big Rapids, Mich.",
+   "destination": "Mt. Pleasant, Mich.",
+   "total_mi": 41.3,
+   "reverse_route": "735A",
+   "surface": "Via Mecosta and Remus. First part of Mecosta over rather rough sand. Balance of the way over good clay and gravel road.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Big Rapids",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 1043,
+     "printed_page": null
+    },
+    {
+     "name": "Rodney",
+     "mi": 8.5,
+     "page": 1,
+     "leaf": 1043,
+     "printed_page": null
+    },
+    {
+     "name": "Mecosta",
+     "mi": 16.6,
+     "page": 1,
+     "leaf": 1043,
+     "printed_page": null
+    },
+    {
+     "name": "Remus",
+     "mi": 22.2,
+     "page": 1,
+     "leaf": 1043,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Pleasant",
+     "mi": 41.3,
+     "page": 1,
+     "leaf": 1043,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "784",
+   "origin": "Cadillac, Mich.",
+   "destination": "Traverse City, Mich.",
+   "total_mi": 53.1,
+   "reverse_route": "800",
+   "surface": "Via Manton and Sherman. First part excellent gravel over rather hilly country with some beautiful scenic views. Rest of the way sand and gravel.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cadillac",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 1043,
+     "printed_page": null
+    },
+    {
+     "name": "Manton",
+     "mi": 11.5,
+     "page": 2,
+     "leaf": 1044,
+     "printed_page": null
+    },
+    {
+     "name": "Sherman",
+     "mi": 27.0,
+     "page": 2,
+     "leaf": 1044,
+     "printed_page": null
+    },
+    {
+     "name": "Wexford",
+     "mi": 33.0,
+     "page": 2,
+     "leaf": 1044,
+     "printed_page": null
+    },
+    {
+     "name": "Traverse City",
+     "mi": 53.1,
+     "page": 2,
+     "leaf": 1044,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "786",
+   "origin": "Cadillac, Mich.",
+   "destination": "Manistee, Mich.",
+   "total_mi": 67.4,
+   "reverse_route": "786R",
+   "surface": "Via Sherman. Roads are mostly good gravel with a few stretches of sand between Sherman and Yates Corners.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Cadillac",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 1044,
+     "printed_page": null
+    },
+    {
+     "name": "Sherman",
+     "mi": 27.0,
+     "page": 2,
+     "leaf": 1044,
+     "printed_page": null
+    },
+    {
+     "name": "Bagnall",
+     "mi": 30.3,
+     "page": 2,
+     "leaf": 1044,
+     "printed_page": null
+    },
+    {
+     "name": "Yates Corners",
+     "mi": 38.3,
+     "page": 3,
+     "leaf": 1045,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "786R",
+   "origin": "Manistee, Mich.",
+   "destination": "Cadillac, Mich.",
+   "total_mi": 67.4,
+   "reverse_route": "786",
+   "surface": "Via Sherman. Roads are mostly good gravel with a few stretches of sand between Yates Corners and Sherman.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Manistee",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 1045,
+     "printed_page": null
+    },
+    {
+     "name": "Yates Corners",
+     "mi": 29.1,
+     "printed_mi": 0.0,
+     "note": "reset",
+     "page": 3,
+     "leaf": 1045,
+     "printed_page": null
+    },
+    {
+     "name": "Bagnall",
+     "mi": 37.1,
+     "printed_mi": 8.0,
+     "note": "reset",
+     "page": 3,
+     "leaf": 1045,
+     "printed_page": null
+    },
+    {
+     "name": "Sherman",
+     "mi": 40.4,
+     "printed_mi": 11.3,
+     "note": "reset",
+     "page": 3,
+     "leaf": 1045,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "789",
+   "origin": "Cadillac, Mich.",
+   "destination": "Saginaw, Mich.",
+   "total_mi": 131.5,
+   "reverse_route": "735",
+   "surface": "Via Evart, Mt. Pleasant and St. Louis. Mostly good gravel road over rolling country as far as Mt. Pleasant. From there on good gravel over level country with many long straight stretches.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cadillac",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 1045,
+     "printed_page": null
+    },
+    {
+     "name": "Barryton",
+     "mi": 48.7,
+     "page": 3,
+     "leaf": 1045,
+     "printed_page": null
+    },
+    {
+     "name": "Sherman City",
+     "mi": 53.7,
+     "page": 3,
+     "leaf": 1045,
+     "printed_page": null
+    },
+    {
+     "name": "Weidman",
+     "mi": 61.3,
+     "page": 3,
+     "leaf": 1045,
+     "printed_page": null
+    },
+    {
+     "name": "Beal City",
+     "mi": 65.6,
+     "page": 4,
+     "leaf": 1046,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Pleasant",
+     "mi": 76.4,
+     "page": 4,
+     "leaf": 1046,
+     "printed_page": null
+    },
+    {
+     "name": "Shepherd",
+     "mi": 85.7,
+     "page": 4,
+     "leaf": 1046,
+     "printed_page": null
+    },
+    {
+     "name": "Foresthill",
+     "mi": 92.1,
+     "page": 4,
+     "leaf": 1046,
+     "printed_page": null
+    },
+    {
+     "name": "St. Louis",
+     "mi": 97.9,
+     "page": 4,
+     "leaf": 1046,
+     "printed_page": null
+    },
+    {
+     "name": "Breckenridge",
+     "mi": 104.4,
+     "page": 4,
+     "leaf": 1046,
+     "printed_page": null
+    },
+    {
+     "name": "Wheeler",
+     "mi": 106.3,
+     "page": 4,
+     "leaf": 1046,
+     "printed_page": null
+    },
+    {
+     "name": "Merrill",
+     "mi": 111.6,
+     "page": 4,
+     "leaf": 1046,
+     "printed_page": null
+    },
+    {
+     "name": "Hemlock",
+     "mi": 116.4,
+     "page": 4,
+     "leaf": 1046,
+     "printed_page": null
+    },
+    {
+     "name": "Paines",
+     "mi": 125.2,
+     "page": 4,
+     "leaf": 1046,
+     "printed_page": null
+    },
+    {
+     "name": "Saginaw",
+     "mi": 131.5,
+     "page": 4,
+     "leaf": 1046,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "790",
+   "origin": "Mt. Pleasant, Mich.",
+   "destination": "Lansing, Mich.",
+   "total_mi": 71.9,
+   "reverse_route": "725",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Mt. Pleasant",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 1046,
+     "printed_page": null
+    },
+    {
+     "name": "Shepherd",
+     "mi": 9.3,
+     "page": 5,
+     "leaf": 1047,
+     "printed_page": null
+    },
+    {
+     "name": "Foresthill",
+     "mi": 15.5,
+     "page": 5,
+     "leaf": 1047,
+     "printed_page": null
+    },
+    {
+     "name": "Alma",
+     "mi": 20.7,
+     "page": 5,
+     "leaf": 1047,
+     "printed_page": null
+    },
+    {
+     "name": "Ithaca",
+     "mi": 29.5,
+     "page": 5,
+     "leaf": 1047,
+     "printed_page": null
+    },
+    {
+     "name": "Pompeii",
+     "mi": 36.9,
+     "page": 5,
+     "leaf": 1047,
+     "printed_page": null
+    },
+    {
+     "name": "Bridgeville",
+     "mi": 40.2,
+     "page": 5,
+     "leaf": 1047,
+     "printed_page": null
+    },
+    {
+     "name": "St. Johns",
+     "mi": 51.2,
+     "page": 5,
+     "leaf": 1047,
+     "printed_page": null
+    },
+    {
+     "name": "DeWitt",
+     "mi": 63.7,
+     "page": 5,
+     "leaf": 1047,
+     "printed_page": null
+    },
+    {
+     "name": "Lansing",
+     "mi": 71.9,
+     "page": 5,
+     "leaf": 1047,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

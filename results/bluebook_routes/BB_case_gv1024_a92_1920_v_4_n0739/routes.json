@@ -1,0 +1,611 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1920_v_4_n0739",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1920_v_4",
+ "title": "Official Automobile Blue Book 1920, vol. 4",
+ "year": 1920,
+ "volume": "4",
+ "region": "IN, KY, MI, OH",
+ "leaves": [
+  739,
+  740,
+  741,
+  742,
+  743,
+  744,
+  745
+ ],
+ "extra_leaves": [
+  746,
+  747,
+  748
+ ],
+ "none_found": false,
+ "notes": "Route 696 starts again at 0.0 at Brookville (40.7 on Route 695), so its later figures are rebased. Cedar Grove on Route 695 has no figure of its own. Route 699 continues onto page 8.",
+ "routes": [
+  {
+   "route": "693",
+   "origin": "Madison",
+   "destination": "West Baden and French Lick, Ind.",
+   "total_mi": 85.3,
+   "reverse_route": "372",
+   "surface": "Via Henryville, Salem and Paoli. Stone and gravel the entire distance, with the exception of a 2 mile dirt stretch of New Liberty. This route when used with Route 690 from Cincinnati and Route 378 from Paoli forms the best Cincinnati-Vincennes connection.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Madison",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 739,
+     "printed_page": null
+    },
+    {
+     "name": "Hanover",
+     "mi": 6.6,
+     "page": 2,
+     "leaf": 740,
+     "printed_page": null
+    },
+    {
+     "name": "Lexington",
+     "mi": 17.0,
+     "page": 2,
+     "leaf": 740,
+     "printed_page": null
+    },
+    {
+     "name": "Vienna",
+     "mi": 24.2,
+     "page": 2,
+     "leaf": 740,
+     "printed_page": null
+    },
+    {
+     "name": "Underwood",
+     "mi": 27.6,
+     "page": 2,
+     "leaf": 740,
+     "printed_page": null
+    },
+    {
+     "name": "Henryville",
+     "mi": 33.2,
+     "page": 2,
+     "leaf": 740,
+     "printed_page": null
+    },
+    {
+     "name": "New Liberty",
+     "mi": 39.4,
+     "page": 2,
+     "leaf": 740,
+     "printed_page": null
+    },
+    {
+     "name": "South Boston",
+     "mi": 45.6,
+     "page": 2,
+     "leaf": 740,
+     "printed_page": null
+    },
+    {
+     "name": "Salem",
+     "mi": 53.1,
+     "page": 2,
+     "leaf": 740,
+     "printed_page": null
+    },
+    {
+     "name": "Livonia",
+     "mi": 63.7,
+     "page": 2,
+     "leaf": 740,
+     "printed_page": null
+    },
+    {
+     "name": "Millersburg",
+     "mi": 66.8,
+     "page": 2,
+     "leaf": 740,
+     "printed_page": null
+    },
+    {
+     "name": "Paoli",
+     "mi": 74.2,
+     "page": 2,
+     "leaf": 740,
+     "printed_page": null
+    },
+    {
+     "name": "Prospect Corners",
+     "mi": 83.4,
+     "page": 2,
+     "leaf": 740,
+     "printed_page": null
+    },
+    {
+     "name": "West Baden",
+     "mi": 84.1,
+     "page": 2,
+     "leaf": 740,
+     "printed_page": null
+    },
+    {
+     "name": "French Lick",
+     "mi": 85.3,
+     "page": 2,
+     "leaf": 740,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "695",
+   "origin": "Cincinnati, Ohio",
+   "destination": "Indianapolis, Ind.",
+   "total_mi": 111.9,
+   "reverse_route": "288",
+   "surface": "Via Harrison, Brookville, Metamora, Rushville, Arlington, New Palestine and Irvington. Hard surfaced roads the entire distance except 11 miles of dirt between Brookville and Metamora. The roads run thru a hilly farming country first 59 miles; balance very level.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cincinnati",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 740,
+     "printed_page": null
+    },
+    {
+     "name": "Cheviot",
+     "mi": 8.2,
+     "page": 3,
+     "leaf": 741,
+     "printed_page": null
+    },
+    {
+     "name": "Dent",
+     "mi": 11.1,
+     "page": 3,
+     "leaf": 741,
+     "printed_page": null
+    },
+    {
+     "name": "Miami",
+     "mi": 15.9,
+     "page": 3,
+     "leaf": 741,
+     "printed_page": null
+    },
+    {
+     "name": "Harrison",
+     "mi": 23.4,
+     "page": 3,
+     "leaf": 741,
+     "printed_page": null
+    },
+    {
+     "name": "New Trenton",
+     "mi": 29.4,
+     "page": 3,
+     "leaf": 741,
+     "printed_page": null
+    },
+    {
+     "name": "Cedar Grove",
+     "mi": null,
+     "page": 3,
+     "leaf": 741,
+     "printed_page": null
+    },
+    {
+     "name": "Brookville",
+     "mi": 40.7,
+     "page": 3,
+     "leaf": 741,
+     "printed_page": null
+    },
+    {
+     "name": "Metamora",
+     "mi": 49.1,
+     "page": 3,
+     "leaf": 741,
+     "printed_page": null
+    },
+    {
+     "name": "Andersonville",
+     "mi": 61.2,
+     "page": 3,
+     "leaf": 741,
+     "printed_page": null
+    },
+    {
+     "name": "New Salem",
+     "mi": 65.1,
+     "page": 3,
+     "leaf": 741,
+     "printed_page": null
+    },
+    {
+     "name": "Rushville",
+     "mi": 71.7,
+     "page": 4,
+     "leaf": 742,
+     "printed_page": null
+    },
+    {
+     "name": "Arlington",
+     "mi": 79.0,
+     "page": 4,
+     "leaf": 742,
+     "printed_page": null
+    },
+    {
+     "name": "Gwynnsville",
+     "mi": 83.0,
+     "page": 4,
+     "leaf": 742,
+     "printed_page": null
+    },
+    {
+     "name": "Morristown",
+     "mi": 85.9,
+     "page": 4,
+     "leaf": 742,
+     "printed_page": null
+    },
+    {
+     "name": "Fountaintown",
+     "mi": 90.5,
+     "page": 4,
+     "leaf": 742,
+     "printed_page": null
+    },
+    {
+     "name": "Carrollton",
+     "mi": 92.8,
+     "page": 4,
+     "leaf": 742,
+     "printed_page": null
+    },
+    {
+     "name": "New Palestine",
+     "mi": 96.3,
+     "page": 4,
+     "leaf": 742,
+     "printed_page": null
+    },
+    {
+     "name": "Julietta",
+     "mi": 100.2,
+     "page": 4,
+     "leaf": 742,
+     "printed_page": null
+    },
+    {
+     "name": "Irvington",
+     "mi": 107.2,
+     "page": 4,
+     "leaf": 742,
+     "printed_page": null
+    },
+    {
+     "name": "Indianapolis",
+     "mi": 111.9,
+     "page": 4,
+     "leaf": 742,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "696",
+   "origin": "Cincinnati, Ohio",
+   "destination": "Muncie, Ind.",
+   "total_mi": 106.6,
+   "reverse_route": "256",
+   "surface": "Via Harrison, Brookville and Newcastle. Gravel all the way. An option to Newcastle may be formed by combining Routes 705 and 736.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cincinnati",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 742,
+     "printed_page": null
+    },
+    {
+     "name": "Brookville",
+     "mi": 40.7,
+     "page": 4,
+     "printed_mi": 0.0,
+     "note": "reset",
+     "leaf": 742,
+     "printed_page": null
+    },
+    {
+     "name": "Blooming Grove",
+     "mi": 47.5,
+     "page": 4,
+     "printed_mi": 6.8,
+     "note": "reset",
+     "leaf": 742,
+     "printed_page": null
+    },
+    {
+     "name": "Everton",
+     "mi": 52.3,
+     "page": 4,
+     "printed_mi": 11.6,
+     "note": "reset",
+     "leaf": 742,
+     "printed_page": null
+    },
+    {
+     "name": "Connersville",
+     "mi": 59.1,
+     "page": 4,
+     "printed_mi": 18.4,
+     "note": "reset",
+     "leaf": 742,
+     "printed_page": null
+    },
+    {
+     "name": "Milton",
+     "mi": 69.4,
+     "page": 4,
+     "printed_mi": 28.7,
+     "note": "reset",
+     "leaf": 742,
+     "printed_page": null
+    },
+    {
+     "name": "Cambridge City",
+     "mi": 71.5,
+     "page": 5,
+     "printed_mi": 30.8,
+     "note": "reset",
+     "leaf": 743,
+     "printed_page": null
+    },
+    {
+     "name": "Dublin",
+     "mi": 73.6,
+     "page": 5,
+     "printed_mi": 32.9,
+     "note": "reset",
+     "leaf": 743,
+     "printed_page": null
+    },
+    {
+     "name": "New Lisbon",
+     "mi": 78.3,
+     "page": 5,
+     "printed_mi": 37.6,
+     "note": "reset",
+     "leaf": 743,
+     "printed_page": null
+    },
+    {
+     "name": "Newcastle",
+     "mi": 86.1,
+     "page": 5,
+     "printed_mi": 45.4,
+     "note": "reset",
+     "leaf": 743,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Summit",
+     "mi": 91.7,
+     "page": 5,
+     "printed_mi": 51.0,
+     "note": "reset",
+     "leaf": 743,
+     "printed_page": null
+    },
+    {
+     "name": "Springport",
+     "mi": 94.9,
+     "page": 5,
+     "printed_mi": 54.2,
+     "note": "reset",
+     "leaf": 743,
+     "printed_page": null
+    },
+    {
+     "name": "Muncie",
+     "mi": 106.6,
+     "page": 5,
+     "printed_mi": 65.9,
+     "note": "reset",
+     "leaf": 743,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "697",
+   "origin": "Cincinnati, Ohio",
+   "destination": "Indianapolis, Ind.",
+   "total_mi": 115.8,
+   "reverse_route": "289",
+   "surface": "Via Cleves, Elizabethtown, Lawrenceburg, Batesville, Greensburg and Shelbyville. Macadam and concrete the entire distance, except an 8-mile stretch of dirt between Morris and New Point. The road follows the Ohio river valley, running along the bluff, to Lawrenceburg; balance rolling farming country. Route 695 offers a shorter and better option.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cincinnati",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 743,
+     "printed_page": null
+    },
+    {
+     "name": "North Bend",
+     "mi": 15.4,
+     "page": 5,
+     "leaf": 743,
+     "printed_page": null
+    },
+    {
+     "name": "Cleves",
+     "mi": 16.0,
+     "page": 6,
+     "leaf": 744,
+     "printed_page": null
+    },
+    {
+     "name": "Elizabethtown",
+     "mi": 19.3,
+     "page": 6,
+     "leaf": 744,
+     "printed_page": null
+    },
+    {
+     "name": "Lawrenceburg",
+     "mi": 25.0,
+     "page": 6,
+     "leaf": 744,
+     "printed_page": null
+    },
+    {
+     "name": "Manchester",
+     "mi": 35.1,
+     "page": 6,
+     "leaf": 744,
+     "printed_page": null
+    },
+    {
+     "name": "Sunman",
+     "mi": 43.2,
+     "page": 6,
+     "leaf": 744,
+     "printed_page": null
+    },
+    {
+     "name": "Morris",
+     "mi": 49.8,
+     "page": 6,
+     "leaf": 744,
+     "printed_page": null
+    },
+    {
+     "name": "Batesville",
+     "mi": 52.7,
+     "page": 6,
+     "leaf": 744,
+     "printed_page": null
+    },
+    {
+     "name": "New Point",
+     "mi": 58.7,
+     "page": 6,
+     "leaf": 744,
+     "printed_page": null
+    },
+    {
+     "name": "Greensburg",
+     "mi": 68.0,
+     "page": 6,
+     "leaf": 744,
+     "printed_page": null
+    },
+    {
+     "name": "St. Omer",
+     "mi": 77.6,
+     "page": 6,
+     "leaf": 744,
+     "printed_page": null
+    },
+    {
+     "name": "Shelbyville",
+     "mi": 89.2,
+     "page": 7,
+     "leaf": 745,
+     "printed_page": null
+    },
+    {
+     "name": "Pleasant View",
+     "mi": 102.4,
+     "page": 7,
+     "leaf": 745,
+     "printed_page": null
+    },
+    {
+     "name": "Wanamakers",
+     "mi": 106.7,
+     "page": 7,
+     "leaf": 745,
+     "printed_page": null
+    },
+    {
+     "name": "Indianapolis",
+     "mi": 115.8,
+     "page": 7,
+     "leaf": 745,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "699",
+   "origin": "Greensburg",
+   "destination": "Muncie, Ind.",
+   "total_mi": 66.4,
+   "reverse_route": "257",
+   "surface": "Via Rushville and Newcastle. Gravel roads all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Greensburg",
+     "mi": 0.0,
+     "page": 7,
+     "leaf": 745,
+     "printed_page": null
+    },
+    {
+     "name": "Sandusky",
+     "mi": 5.9,
+     "page": 7,
+     "leaf": 745,
+     "printed_page": null
+    },
+    {
+     "name": "Rushville",
+     "mi": 20.8,
+     "page": 7,
+     "leaf": 745,
+     "printed_page": null
+    },
+    {
+     "name": "Dunreith",
+     "mi": 35.6,
+     "page": 7,
+     "leaf": 745,
+     "printed_page": null
+    },
+    {
+     "name": "Spiceland",
+     "mi": 38.1,
+     "page": 8,
+     "leaf": 746,
+     "printed_page": null
+    },
+    {
+     "name": "Newcastle",
+     "mi": 45.9,
+     "page": 8,
+     "leaf": 746,
+     "printed_page": null
+    },
+    {
+     "name": "Muncie",
+     "mi": 66.4,
+     "page": 8,
+     "leaf": 746,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

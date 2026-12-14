@@ -1,0 +1,74 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85038115_18540607e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.4,
+    0.97,
+    0.58,
+    0.99
+   ],
+   "distant": true,
+   "heading": "New York, June 2.—Flour",
+   "market_place": "New York",
+   "date_text": "June 2",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 380.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.3,
+    0.35,
+    0.4,
+    0.39
+   ],
+   "distant": true,
+   "heading": "Liverpool, June 1",
+   "market_place": "Liverpool",
+   "date_text": "June 1",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Liverpool",
+    "state": null,
+    "lat": null,
+    "lon": null,
+    "miles": null,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "notes": "Both wire reports are small telegraph items on page 3. The Liverpool bbox is approximate, and its heading and contents are hard to read in the overview."
+}
