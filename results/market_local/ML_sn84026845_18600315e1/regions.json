@@ -1,0 +1,105 @@
+{
+ "issue": "ML_sn84026845_18600315e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6659,
+   "ocr_real_words": 0.86,
+   "ocr_clean": 0.93,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.817,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wvu:batch_wvu_austria_ver01:data:sn84026845:00202190650:1860031501:0251"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8603,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.935,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.834,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wvu:batch_wvu_austria_ver01:data:sn84026845:00202190650:1860031501:0252"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7343,
+   "ocr_real_words": 0.833,
+   "ocr_clean": 0.91,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.774,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wvu:batch_wvu_austria_ver01:data:sn84026845:00202190650:1860031501:0253"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9781,
+   "ocr_real_words": 0.788,
+   "ocr_clean": 0.881,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.709,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wvu:batch_wvu_austria_ver01:data:sn84026845:00202190650:1860031501:0254"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84026845_18600315_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.136,
+    0.441,
+    0.573,
+    0.625
+   ],
+   "ocr_hint": "Trussed and supporter, Elastic Stock Stockings, - nt llVijC. Butter ll(^14c for Ohio and 14(y>20c furi\napplied at either of our stores when it is @11; receipts ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00196,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
