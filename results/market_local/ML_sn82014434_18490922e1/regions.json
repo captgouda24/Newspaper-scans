@@ -1,0 +1,144 @@
+{
+ "issue": "ML_sn82014434_18490922e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9063,
+   "ocr_real_words": 0.853,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.08,
+   "ocr_q": 0.84,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_dragon_ver01:data:sn82014434:00415661368:1849092201:0365"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12616,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_dragon_ver01:data:sn82014434:00415661368:1849092201:0366"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 10354,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_dragon_ver01:data:sn82014434:00415661368:1849092201:0367"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9839,
+   "ocr_real_words": 0.861,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.839,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_dragon_ver01:data:sn82014434:00415661368:1849092201:0368"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82014434_18490922_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.549,
+    0.04,
+    0.712,
+    0.141
+   ],
+   "ocr_hint": "The foreign news has had no effect on our market.\nFlour is held at ft 5.\nHales of Red Wheat at 100 a 104 cts. White\ncom 66 a cts. Yellow tiO eta. Oats 30 cts.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82014434_18490922_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.55,
+    0.208,
+    0.709,
+    0.339
+   ],
+   "ocr_hint": "had no especial effect on the market. Prices of\nall articles continue about the sume.\nStocks are slightly recovering from the depression\nnoised hv the recent ne",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn82014434_18490922_e1_s03",
+    "box": [
+     0.29,
+     0.657,
+     0.446,
+     0.794
+    ],
+    "ocr_hint": "The Markets.\nLivrspool Cotton Maikets, September H.?\nmarket, yielding rattier in favor of buyers of\nchange in the la-tter grades, which have been\nto operate, an",
+    "distant_cities": [
+     "liverpool"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00348,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
