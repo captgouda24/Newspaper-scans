@@ -1,0 +1,103 @@
+{
+ "issue": "ML_adv32486_18920630e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6283,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.946,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54176399"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4332,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.908,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54176401"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv32486_18920630_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.006,
+    0.063,
+    0.302,
+    0.178
+   ],
+   "ocr_hint": "Corn, Mr, 30 1Rye, 60 The Ella June Meade entertainment\nCom, shelled, 30 j M\u00f6ge, 4.80 was most excellent and had a fair bouse.\nOats, 22 J Fiase, 77\nWheat, 55 1B",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "polkcountyne.advantage-preservation.com",
+  "title_id": "adv32486",
+  "source_title_id": "32486",
+  "source_title": "Headlight",
+  "town": "Stromsburg",
+  "state": "Nebraska",
+  "source_issue": "Padv_polkcountyne_32486_189206_rest_18920630",
+  "source_shard": "20261214-031808_00322_37b1c852d1",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54176401"
+  },
+  "county": "Polk",
+  "in_ca": 0,
+  "gapfill": ""
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00167,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   7,
+   8,
+   9,
+   10
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
