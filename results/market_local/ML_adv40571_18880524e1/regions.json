@@ -1,0 +1,100 @@
+{
+ "issue": "ML_adv40571_18880524e1",
+ "pages": [
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4160,
+   "ocr_real_words": 0.835,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.837,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://dvoracekmemorialne.advantage-preservation.com/viewer/GetPdfFile?115280340"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4292,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://dvoracekmemorialne.advantage-preservation.com/viewer/GetPdfFile?115280342"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv40571_18880524_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.573,
+    0.013,
+    0.948,
+    0.198
+   ],
+   "ocr_hint": "\u2014Following are the Wilber markets|\n\u2018 . :\nthis morning: Butter, 10cts; Eggs, 13cts;|\nPotatoes, 40cts; Apples, $2.00; Onions,|fession through life. She was one of",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "dvoracekmemorialne.advantage-preservation.com",
+  "title_id": "adv40571",
+  "source_title_id": "40571",
+  "source_title": "The Wilber Republican",
+  "town": "",
+  "state": "Nebraska",
+  "source_issue": "Padv_dvoracekmemorialne_40571_188805_rest_18880524",
+  "source_shard": "20261213-235815_00289_6d5580f630",
+  "pages": [
+   5
+  ],
+  "page_urls": {
+   "5": "https://dvoracekmemorialne.advantage-preservation.com/viewer/GetPdfFile?115280342"
+  },
+  "county": "Saline",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   5
+  ],
+  "failed": [],
+  "local_pages": [
+   5
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00209,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   9
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
