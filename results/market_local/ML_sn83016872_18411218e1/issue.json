@@ -1,0 +1,20 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn83016872_18411218e1",
+ "pages_checked": [
+  2,
+  3,
+  4
+ ],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "notes": "No flagged regions; pages 2-4 have OCR with 0 market candidates. Page 1 (no OCR) NOT checked: the overview fetch failed (loc.gov HTTP 525, issue lookup failed) and was stopped at the 10-minute background limit. Page 1 needs re-reading when loc.gov is reachable."
+}
