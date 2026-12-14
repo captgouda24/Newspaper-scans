@@ -1,0 +1,30 @@
+{
+ "schema": "rail_town/v1",
+ "task_id": "RT_aberdeen_WA",
+ "type": "rail_town",
+ "town_key": "aberdeen_WA",
+ "gnis_id": "1511950",
+ "town": "Aberdeen",
+ "state": "Washington",
+ "none_found": false,
+ "notes": "Image 5 does not print the road name in the crop; the Northern Pacific attribution is inferred from context (Clealum RR., Northern Pacific Coal Co.). Image 4 says the Aberdeen-to-Hoquiam extension was completed before the close of 1898 but dates the Aberdeen Branch extension only to that year, and it ends at Hoquiam, not reaching Aberdeen. Images 2 and 3 concern Aberdeen, Ohio. Image 6 lists the Aberdeen branch as projected.",
+ "rows": [
+  {
+   "image": 5,
+   "road": "Northern Pacific",
+   "from": "Aberdeen Junction",
+   "to": "Aberdeen",
+   "town_named": true,
+   "reaches_town": true,
+   "event": "extended",
+   "date": "1895-04",
+   "quote": "The mileage in Washington was increased during the year by the addition of 2.61 miles between Aberdeen Junction and Aberdeen, April, 1895",
+   "_note": "road name inferred",
+   "edition": "Poor's Manual of the Railroads, 1896 edition",
+   "ia_identifier": "poorsmanualofrai29newyuoft",
+   "page_leaf": 931,
+   "page_url": "https://archive.org/details/poorsmanualofrai29newyuoft/page/n931",
+   "quote_ocr": 1.0
+  }
+ ]
+}
