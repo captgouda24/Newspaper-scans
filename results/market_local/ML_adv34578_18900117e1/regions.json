@@ -1,0 +1,184 @@
+{
+ "issue": "ML_adv34578_18900117e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2747,
+   "ocr_real_words": 0.841,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.838,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://humphreylibraryne.advantage-preservation.com/viewer/GetPdfFile?73144654"
+  },
+  {
+   "page_seq": 2,
+   "ocr": false,
+   "note": "no text layer",
+   "src_url": "https://humphreylibraryne.advantage-preservation.com/viewer/GetPdfFile?73144655"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6601,
+   "ocr_real_words": 0.801,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.794,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://humphreylibraryne.advantage-preservation.com/viewer/GetPdfFile?73144656"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 150,
+   "ocr_real_words": 0.768,
+   "ocr_clean": 0.92,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.108,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://humphreylibraryne.advantage-preservation.com/viewer/GetPdfFile?73144657"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4895,
+   "ocr_real_words": 0.828,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.805,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://humphreylibraryne.advantage-preservation.com/viewer/GetPdfFile?73144658"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1473,
+   "ocr_real_words": 0.783,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.766,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://humphreylibraryne.advantage-preservation.com/viewer/GetPdfFile?73144659"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6117,
+   "ocr_real_words": 0.717,
+   "ocr_clean": 0.932,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.682,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://humphreylibraryne.advantage-preservation.com/viewer/GetPdfFile?73144660"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1872,
+   "ocr_real_words": 0.729,
+   "ocr_clean": 0.886,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.66,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://humphreylibraryne.advantage-preservation.com/viewer/GetPdfFile?73144661"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv34578_18900117_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.012,
+    0,
+    0.338,
+    0.136
+   ],
+   "ocr_hint": "HUMPHREY MARKETS\nCorrected eveiy Friday and is the a shipper\nButter, - 10 \u2014The Blair Courier says, \u201cThere is\nCorn, 12\nOats, - 12 only\n-\nIlogs....... es.io's io ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "humphreylibraryne.advantage-preservation.com",
+  "title_id": "adv34578",
+  "source_title_id": "34578",
+  "source_title": "Humphrey Democrat",
+  "town": "Humphrey",
+  "state": "Nebraska",
+  "source_issue": "Padv_humphreylibraryne_34578_189001_rest_18900117",
+  "source_shard": "20261214-004502_00297_5d081173d2",
+  "pages": [
+   5
+  ],
+  "page_urls": {
+   "5": "https://humphreylibraryne.advantage-preservation.com/viewer/GetPdfFile?73144658"
+  },
+  "county": "Platte",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   5
+  ],
+  "failed": [],
+  "local_pages": [
+   5
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0018,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   13
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
