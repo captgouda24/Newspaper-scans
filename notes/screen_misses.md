@@ -371,6 +371,33 @@ the 21% headline (failed screens). That gives about 11% overall, roughly 2,700 i
 **Commits.** queue-state: ten pushes, one per tier and state, 32a7b3d8e50 (tier 1 Iowa) through 148d6f93ae5 (tier 2
 Missouri).
 
+### Addendum: partial screens queued too (2026-12-14)
+
+The 1,247 partial-screen issues left out above are now queued the same way, with the same exclusions; the push-time
+check skipped none. A partial screen means the Haiku screen covered only some of the issue's pages. The 78 notes
+that could not be classified are still not queued.
+
+| state | tier 1 | tier 2 | queued |
+|---|---|---|---|
+| Iowa | 437 | 0 | 437 |
+| Ohio | 290 | 0 | 290 |
+| Michigan | 357 | 0 | 357 |
+| Missouri | 162 | 1 | 163 |
+| **total** | **1,246** | **1** | **1,247** |
+
+- **Pages and cost:** 8,732 pages. Screen about $16, reads about $19, so about **$35**.
+- **Expected yield: uncertain.**
+  - Earlier partial-screen rescues in these four states found 0 local reports in 29 (Iowa 0/11, Ohio 0/5,
+    Michigan 0/8, Missouri 0/5).
+  - In Kansas they found 62 in 663 (9%).
+  - In the Nebraska audit (section 1) they found 46 in 66, but that set was selected by re-read lists.
+  - At about 10%, the gain is about **125 issues** with a local price; the plausible range is about 30–400.
+- **Rows:** appended to `data/markets/rescreen/requeue_unscreened_5states.txt` with class `partial_screen`.
+- **queue-state commits:** e6bcb39e784 (Iowa), 20af226e21a (Ohio), 1eee9fe575a (Michigan), 71419a00ae8 (Missouri
+  tier 1), 0f1bc4af611 (Missouri tier 2).
+  - The last four commit subjects print a literal "(tier {tier}: ...)" because of a formatting slip; the tier is
+    given by the "known to print" / "other paper-decades" wording after it.
+
 ## Files
 
 - `data/markets/rescreen/screen_miss_sample.csv`: the 150 sampled issues, with class, note, pages screened and
