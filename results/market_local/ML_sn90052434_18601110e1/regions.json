@@ -1,0 +1,104 @@
+{
+ "issue": "ML_sn90052434_18601110e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4035,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3963,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.862,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2926,
+   "ocr_real_words": 0.834,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.816,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3804,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.922,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn90052434_18601110_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.69,
+    0.602,
+    0.93,
+    0.807
+   ],
+   "ocr_hint": "WUmimjton Market, Nov. 7.\nTurpentine vellow dip, 82 25 ;\nCorn (cargo price,) 55 a G( cents\nBacon hocr round. 13 a 13 rpl.\nand hams 15 a 151. cents\nLard 18 a 14 ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00513,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
