@@ -1,0 +1,109 @@
+{
+ "issue": "ML_sn84024735_18441217e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10765,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.908,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_blass_ver01:data:sn84024735:00415664278:1844121701:0654"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12287,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_blass_ver01:data:sn84024735:00415664278:1844121701:0655"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11271,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.063,
+   "ocr_q": 0.856,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_blass_ver01:data:sn84024735:00415664278:1844121701:0656"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11877,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_blass_ver01:data:sn84024735:00415664278:1844121701:0657"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84024735_18441217_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.002,
+    0.003,
+    0.295,
+    0.111
+   ],
+   "ocr_hint": "f RICHMOND MARKETS?Dccembkr 17. For the Sale of Tobacco, Flour, Wheat, Corn\n3 4. tv>rstcmming and common manufacturing pur puriyv.es, - THE subscribers have ent",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00516,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

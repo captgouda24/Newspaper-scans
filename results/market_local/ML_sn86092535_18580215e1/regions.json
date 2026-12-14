@@ -1,0 +1,107 @@
+{
+ "issue": "ML_sn86092535_18580215e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5102,
+   "ocr_real_words": 0.632,
+   "ocr_clean": 0.817,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.528,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wvu:batch_wvu_canada_ver01:data:sn86092535:00202190613:1858021501:0155"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6500,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.856,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wvu:batch_wvu_canada_ver01:data:sn86092535:00202190613:1858021501:0156"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7733,
+   "ocr_real_words": 0.823,
+   "ocr_clean": 0.918,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.772,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wvu:batch_wvu_canada_ver01:data:sn86092535:00202190613:1858021501:0157"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6736,
+   "ocr_real_words": 0.557,
+   "ocr_clean": 0.78,
+   "ocr_digits": 0.07,
+   "ocr_q": 0.444,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wvu:batch_wvu_canada_ver01:data:sn86092535:00202190613:1858021501:0158"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn86092535_18580215_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.313,
+    0.228,
+    0.979,
+    0.462
+   ],
+   "ocr_hint": "Super, p bbl 8,2533,50 Beef Cattle, on hoof. which a Missourian applied for authority to\nDried Apples, p bu I.lVgl) 5 Shoulder* take a negro named Archy, who ca",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00354,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

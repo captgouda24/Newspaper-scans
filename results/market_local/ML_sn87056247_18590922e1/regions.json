@@ -1,0 +1,114 @@
+{
+ "issue": "ML_sn87056247_18590922e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7167,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6945,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.889,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7581,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.849,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5211,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.881,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87056247_18590922_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.167,
+    0.15,
+    0.314,
+    0.326
+   ],
+   "ocr_hint": "Produce and Commission Merchants,\nWHEAT Red, bu $ P5\nCORN V bu Go\nOATS f) bu 525\nPOTATOES f? bu 25\nAPPLES, Green 40\nFLOUR cwt 2 50\nMEAL corn ? bu 75\nEGGS doz: 1",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87056247_18590922_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.58,
+    0.609,
+    0.703,
+    0.741
+   ],
+   "ocr_hint": "COUNTRY PRODUCE, than any other\nestablishment in town.\nhall Mar-hall county to call and cxamino our\nGOODS\nP R l\"c E:.S\nsubmitted to the community at large.\nWOOD",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00358,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
