@@ -1,0 +1,506 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1917_vol_4_n0435",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1917_vol_4",
+ "title": "Official Automobile Blue Book 1917, vol. 4",
+ "year": 1917,
+ "volume": "4",
+ "region": "OH, MI, IN, KY with extensions into NY, PA, TN, IL",
+ "leaves": [
+  435,
+  436,
+  437,
+  438,
+  439,
+  440
+ ],
+ "extra_leaves": [
+  441,
+  442,
+  443
+ ],
+ "none_found": false,
+ "notes": "Route 396 figures after Bardstown are reset (+39.2). Route 396A left column partly cut off, rebuilt from intermediate distances. Atoka has no figure of its own.",
+ "routes": [
+  {
+   "route": "395a",
+   "origin": "Bear Wallow, Ky.",
+   "destination": "Good Night, Ky.",
+   "total_mi": 4.5,
+   "reverse_route": "",
+   "surface": "This is a short cut from Route 395 to Route 399 for travel from Louisville and Hodgenville.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Bear Wallow",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 435,
+     "printed_page": null
+    },
+    {
+     "name": "Good Night",
+     "mi": 4.5,
+     "page": 1,
+     "leaf": 435,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "396",
+   "origin": "Louisville, Ky.",
+   "destination": "Danville, Ky.",
+   "total_mi": 85.4,
+   "reverse_route": "429",
+   "surface": "Via Bardstown and Springfield. Macadam or gravel practically all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Louisville",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 435,
+     "printed_page": null
+    },
+    {
+     "name": "Bardstown",
+     "mi": 39.2,
+     "page": 1,
+     "leaf": 435,
+     "printed_page": null
+    },
+    {
+     "name": "Botland",
+     "mi": 45.3,
+     "page": 1,
+     "printed_mi": 6.1,
+     "note": "reset",
+     "leaf": 435,
+     "printed_page": null
+    },
+    {
+     "name": "Fredericktown",
+     "mi": 48.5,
+     "page": 1,
+     "printed_mi": 9.3,
+     "note": "reset",
+     "leaf": 435,
+     "printed_page": null
+    },
+    {
+     "name": "Springfield",
+     "mi": 58.2,
+     "page": 1,
+     "printed_mi": 19.0,
+     "note": "reset",
+     "leaf": 435,
+     "printed_page": null
+    },
+    {
+     "name": "Texas",
+     "mi": 65.9,
+     "page": 1,
+     "printed_mi": 26.7,
+     "note": "reset",
+     "leaf": 435,
+     "printed_page": null
+    },
+    {
+     "name": "Jenson",
+     "mi": 68.7,
+     "page": 1,
+     "printed_mi": 29.5,
+     "note": "reset",
+     "leaf": 435,
+     "printed_page": null
+    },
+    {
+     "name": "Perryville",
+     "mi": 75.4,
+     "page": 1,
+     "printed_mi": 36.2,
+     "note": "reset",
+     "leaf": 435,
+     "printed_page": null
+    },
+    {
+     "name": "Atoka",
+     "mi": null,
+     "page": 2,
+     "leaf": 436,
+     "printed_page": null
+    },
+    {
+     "name": "Danville",
+     "mi": 85.4,
+     "page": 2,
+     "printed_mi": 46.2,
+     "note": "reset",
+     "leaf": 436,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "396A",
+   "origin": "Louisville, Ky.",
+   "destination": "Danville, Ky.",
+   "total_mi": 88.8,
+   "reverse_route": "430",
+   "surface": "Via Elk Creek, Taylorsville, Bloomfield, Springfield and Perryville. Good macadam stone roads all the way. An excellent option to Route 396. Another and better option via Shelbyville and Lawrenceburg is found in Routes 388, 388 Note (a) and 422.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Louisville",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 436,
+     "printed_page": null
+    },
+    {
+     "name": "Hikes Point",
+     "mi": 7.7,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 436,
+     "printed_page": null
+    },
+    {
+     "name": "Jeffersontown",
+     "mi": 11.8,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 436,
+     "printed_page": null
+    },
+    {
+     "name": "Fisherville",
+     "mi": 17.9,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 436,
+     "printed_page": null
+    },
+    {
+     "name": "Wilsonville",
+     "mi": 24.1,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 436,
+     "printed_page": null
+    },
+    {
+     "name": "Elk Creek",
+     "mi": 26.9,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 436,
+     "printed_page": null
+    },
+    {
+     "name": "Taylorsville",
+     "mi": 33.2,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 436,
+     "printed_page": null
+    },
+    {
+     "name": "Wakefield",
+     "mi": 38.9,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 436,
+     "printed_page": null
+    },
+    {
+     "name": "Bloomfield",
+     "mi": 43.0,
+     "page": 3,
+     "leaf": 437,
+     "printed_page": null
+    },
+    {
+     "name": "Maud",
+     "mi": 49.7,
+     "page": 3,
+     "leaf": 437,
+     "printed_page": null
+    },
+    {
+     "name": "Mooresville",
+     "mi": 52.3,
+     "page": 3,
+     "leaf": 437,
+     "printed_page": null
+    },
+    {
+     "name": "Springfield",
+     "mi": 61.6,
+     "page": 3,
+     "leaf": 437,
+     "printed_page": null
+    },
+    {
+     "name": "Danville",
+     "mi": 88.8,
+     "page": 3,
+     "leaf": 437,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "397",
+   "origin": "Louisville, Ky.",
+   "destination": "Mammoth Cave, Ky.",
+   "total_mi": 99.3,
+   "reverse_route": "438",
+   "surface": "Via West Point, Elizabethtown and Munfordville. Over the New Dixie Highway. An excellent option to Mammoth Cave via Bardstown may be had by using Route over the Jackson Highway.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Louisville",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 437,
+     "printed_page": null
+    },
+    {
+     "name": "Shively",
+     "mi": 5.1,
+     "page": 3,
+     "leaf": 437,
+     "printed_page": null
+    },
+    {
+     "name": "Orel",
+     "mi": 14.1,
+     "page": 3,
+     "leaf": 437,
+     "printed_page": null
+    },
+    {
+     "name": "Meadowlawn",
+     "mi": 15.1,
+     "page": 3,
+     "leaf": 437,
+     "printed_page": null
+    },
+    {
+     "name": "West Point",
+     "mi": 20.8,
+     "page": 3,
+     "leaf": 437,
+     "printed_page": null
+    },
+    {
+     "name": "Elizabethtown",
+     "mi": 45.3,
+     "page": 3,
+     "leaf": 437,
+     "printed_page": null
+    },
+    {
+     "name": "Upton",
+     "mi": 62.4,
+     "page": 4,
+     "leaf": 438,
+     "printed_page": null
+    },
+    {
+     "name": "Bonnieville",
+     "mi": 69.0,
+     "page": 4,
+     "leaf": 438,
+     "printed_page": null
+    },
+    {
+     "name": "Munfordville",
+     "mi": 76.6,
+     "page": 4,
+     "leaf": 438,
+     "printed_page": null
+    },
+    {
+     "name": "Woodsonville",
+     "mi": 77.5,
+     "page": 5,
+     "leaf": 439,
+     "printed_page": null
+    },
+    {
+     "name": "Rowletts",
+     "mi": 79.0,
+     "page": 5,
+     "leaf": 439,
+     "printed_page": null
+    },
+    {
+     "name": "Horse Cave",
+     "mi": 84.8,
+     "page": 5,
+     "leaf": 439,
+     "printed_page": null
+    },
+    {
+     "name": "Cave City",
+     "mi": 88.8,
+     "page": 5,
+     "leaf": 439,
+     "printed_page": null
+    },
+    {
+     "name": "Mammoth Cave",
+     "mi": 99.3,
+     "page": 5,
+     "leaf": 439,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "397a",
+   "origin": "Elizabethtown, Ky.",
+   "destination": "Lincoln Farm, Ky.",
+   "total_mi": 14.7,
+   "reverse_route": "",
+   "surface": "Stone road all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Elizabethtown",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 439,
+     "printed_page": null
+    },
+    {
+     "name": "Hodgenville",
+     "mi": 11.6,
+     "page": 5,
+     "leaf": 439,
+     "printed_page": null
+    },
+    {
+     "name": "Lincoln Farm",
+     "mi": 14.7,
+     "page": 5,
+     "leaf": 439,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "398",
+   "origin": "Mammoth Cave, Ky.",
+   "destination": "Nashville, Tenn.",
+   "total_mi": 125.7,
+   "reverse_route": "431",
+   "surface": "Via Glasgow Junction, Bowling Green, Russellville and Springfield. The line of the new Dixie Highway. Stone road to Cave City; balance macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Mammoth Cave",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 440,
+     "printed_page": null
+    },
+    {
+     "name": "Cave City",
+     "mi": 10.5,
+     "page": 6,
+     "leaf": 440,
+     "printed_page": null
+    },
+    {
+     "name": "Glasgow Junction",
+     "mi": 17.0,
+     "page": 6,
+     "leaf": 440,
+     "printed_page": null
+    },
+    {
+     "name": "Bowling Green",
+     "mi": 41.2,
+     "page": 7,
+     "leaf": 441,
+     "printed_page": null
+    },
+    {
+     "name": "Shakertown",
+     "mi": 55.5,
+     "page": 7,
+     "leaf": 441,
+     "printed_page": null
+    },
+    {
+     "name": "Auburn",
+     "mi": 59.6,
+     "page": 7,
+     "leaf": 441,
+     "printed_page": null
+    },
+    {
+     "name": "Russellville",
+     "mi": 70.4,
+     "page": 7,
+     "leaf": 441,
+     "printed_page": null
+    },
+    {
+     "name": "Adairville",
+     "mi": 83.7,
+     "page": 7,
+     "leaf": 441,
+     "printed_page": null
+    },
+    {
+     "name": "Springfield",
+     "mi": 95.8,
+     "page": 7,
+     "leaf": 441,
+     "printed_page": null
+    },
+    {
+     "name": "Green Brier",
+     "mi": 103.7,
+     "page": 7,
+     "leaf": 441,
+     "printed_page": null
+    },
+    {
+     "name": "Goodlettsville",
+     "mi": 113.0,
+     "page": 7,
+     "leaf": 441,
+     "printed_page": null
+    },
+    {
+     "name": "Edenwold",
+     "mi": 115.1,
+     "page": 7,
+     "leaf": 441,
+     "printed_page": null
+    },
+    {
+     "name": "Madison",
+     "mi": 117.9,
+     "page": 9,
+     "leaf": 443,
+     "printed_page": null
+    },
+    {
+     "name": "Nashville",
+     "mi": 125.7,
+     "page": 9,
+     "leaf": 443,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
