@@ -1,0 +1,11 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85033395_18570219e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": []
+ },
+ "notes": "NOT READ: every image fetch failed (loc.gov HTTP 429 Too Many Requests, 5 retries each, tried twice): page 3 zoom 0.419,0.58,0.589,0.904 and page 4 overview. The page 3 region's OCR hint shows a local price list (Apples dried $1.50-2.00, Bacon hams 11-12, shoulders 9-10, Butter country 20-25, Cotton 11-12, Corn...), so this issue very likely has a local market report. The empty reports list does NOT mean no market: the issue needs to be read again once loc.gov allows fetches."
+}
