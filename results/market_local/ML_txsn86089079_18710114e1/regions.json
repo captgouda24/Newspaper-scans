@@ -1,0 +1,117 @@
+{
+ "issue": "ML_txsn86089079_18710114e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2460,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth235853/m1/1"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2717,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.889,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth235853/m1/2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2365,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.873,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth235853/m1/3"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2281,
+   "ocr_real_words": 0.779,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.756,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth235853/m1/4"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "txsn86089079_18710114_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.499,
+    0.89,
+    0.693,
+    0.978
+   ],
+   "ocr_hint": "Country Produce Cotton and Hides",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "tx",
+  "host": "texashistory.unt.edu",
+  "title_id": "txsn86089079",
+  "source_title_id": "sn86089079",
+  "source_title": "Georgetown Watchman",
+  "town": "Georgetown",
+  "state": "Texas",
+  "source_issue": "Ptx_metapth235853_18710114",
+  "source_shard": "20261211-213005_00036",
+  "pages": [
+   4
+  ],
+  "page_urls": {
+   "4": "https://texashistory.unt.edu/iiif/ark:/67531/metapth235853/m1/4/full/max/0/default.jpg"
+  },
+  "lccn": "sn86089079",
+  "county": "Williamson County",
+  "ark": "metapth235853",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00176,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
