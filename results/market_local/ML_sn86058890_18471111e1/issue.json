@@ -1,0 +1,16 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn86058890_18471111e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "notes": "NOT READ: no regions and all 4 pages are in pages_without_ocr (the loc.gov issue lookup failed and no page image was fetched). Rule 4 requires the page overviews, but the fetch command (fetch_page_tiles.py --overview-only) was denied permission in this session, so no page was examined. Empty reports does NOT mean the issue has no market report; re-queue once images can be fetched."
+}
