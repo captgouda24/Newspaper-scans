@@ -1,0 +1,535 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv_1024_a92_1915_v_4_n0900",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv_1024_a92_1915_v_4",
+ "title": "Official Automobile Blue Book 1915, vol. 4",
+ "year": 1915,
+ "volume": "4",
+ "region": "Middle West: IL, IN, OH, WI, MI, KY (IA extension routes only)",
+ "leaves": [
+  900,
+  901,
+  902,
+  903,
+  904,
+  905
+ ],
+ "extra_leaves": [
+  906,
+  907,
+  908
+ ],
+ "none_found": false,
+ "notes": "Route 624: St. Clairsville printed as 170.2 (misprint). Route 622A continues past the last core page to Cleveland via Route 551.",
+ "routes": [
+  {
+   "route": "621A",
+   "origin": "Bucyrus",
+   "destination": "Fremont, O.",
+   "total_mi": 45.5,
+   "reverse_route": "555",
+   "surface": "This is a short connection through Tiffin. Mostly all good macadam road.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Bucyrus",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 900,
+     "printed_page": null
+    },
+    {
+     "name": "Osceola",
+     "mi": 6.6,
+     "page": 1,
+     "leaf": 900,
+     "printed_page": null
+    },
+    {
+     "name": "Lemeret",
+     "mi": 10.0,
+     "page": 1,
+     "leaf": 900,
+     "printed_page": null
+    },
+    {
+     "name": "Plankton",
+     "mi": 14.5,
+     "page": 1,
+     "leaf": 900,
+     "printed_page": null
+    },
+    {
+     "name": "Milmore",
+     "mi": 19.7,
+     "page": 1,
+     "leaf": 900,
+     "printed_page": null
+    },
+    {
+     "name": "Tiffin",
+     "mi": 27.0,
+     "page": 1,
+     "leaf": 900,
+     "printed_page": null
+    },
+    {
+     "name": "Fort Seneca",
+     "mi": null,
+     "page": 1,
+     "leaf": 900,
+     "printed_page": null
+    },
+    {
+     "name": "Newton",
+     "mi": 36.9,
+     "page": 2,
+     "leaf": 901,
+     "printed_page": null
+    },
+    {
+     "name": "Fremont",
+     "mi": 45.5,
+     "page": 2,
+     "leaf": 901,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "622",
+   "origin": "Columbus",
+   "destination": "Cleveland, O.",
+   "total_mi": 153.1,
+   "reverse_route": "591",
+   "surface": "The most direct route. Via Delaware, Galion, Mansfield, Ashland and Medina. Good gravel and macadam to Ashland; fair-to-good dirt to Medina; balance, asphalt, macadam and brick.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Columbus",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 901,
+     "printed_page": null
+    },
+    {
+     "name": "Worthington",
+     "mi": 8.7,
+     "page": 2,
+     "leaf": 901,
+     "printed_page": null
+    },
+    {
+     "name": "Glenmary Park",
+     "mi": 11.6,
+     "page": 2,
+     "leaf": 901,
+     "printed_page": null
+    },
+    {
+     "name": "Delaware",
+     "mi": 24.2,
+     "page": 2,
+     "leaf": 901,
+     "printed_page": null
+    },
+    {
+     "name": "Westfield",
+     "mi": 35.7,
+     "page": 2,
+     "leaf": 901,
+     "printed_page": null
+    },
+    {
+     "name": "Cardington",
+     "mi": 42.4,
+     "page": 2,
+     "leaf": 901,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Gilead",
+     "mi": 48.3,
+     "page": 2,
+     "leaf": 901,
+     "printed_page": null
+    },
+    {
+     "name": "West Point",
+     "mi": 56.3,
+     "page": 2,
+     "leaf": 901,
+     "printed_page": null
+    },
+    {
+     "name": "Galion",
+     "mi": 62.5,
+     "page": 2,
+     "leaf": 901,
+     "printed_page": null
+    },
+    {
+     "name": "Ontario",
+     "mi": 70.4,
+     "page": 3,
+     "leaf": 902,
+     "printed_page": null
+    },
+    {
+     "name": "Mansfield",
+     "mi": 77.0,
+     "page": 3,
+     "leaf": 902,
+     "printed_page": null
+    },
+    {
+     "name": "Epworth",
+     "mi": 84.3,
+     "page": 3,
+     "leaf": 902,
+     "printed_page": null
+    },
+    {
+     "name": "Olivesburg",
+     "mi": 88.0,
+     "page": 3,
+     "leaf": 902,
+     "printed_page": null
+    },
+    {
+     "name": "Ashland",
+     "mi": 94.0,
+     "page": 3,
+     "leaf": 902,
+     "printed_page": null
+    },
+    {
+     "name": "West Salem",
+     "mi": 107.4,
+     "page": 3,
+     "leaf": 902,
+     "printed_page": null
+    },
+    {
+     "name": "Lodi",
+     "mi": 113.8,
+     "page": 3,
+     "leaf": 902,
+     "printed_page": null
+    },
+    {
+     "name": "Whittlesey",
+     "mi": 119.9,
+     "page": 3,
+     "leaf": 902,
+     "printed_page": null
+    },
+    {
+     "name": "Medina",
+     "mi": 124.7,
+     "page": 3,
+     "leaf": 902,
+     "printed_page": null
+    },
+    {
+     "name": "Brunswick",
+     "mi": 131.8,
+     "page": 3,
+     "leaf": 902,
+     "printed_page": null
+    },
+    {
+     "name": "Strongsville",
+     "mi": 137.1,
+     "page": 4,
+     "leaf": 903,
+     "printed_page": null
+    },
+    {
+     "name": "Brooklyn",
+     "mi": 148.4,
+     "page": 4,
+     "leaf": 903,
+     "printed_page": null
+    },
+    {
+     "name": "Cleveland",
+     "mi": 153.1,
+     "page": 4,
+     "leaf": 903,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "622A",
+   "origin": "Mansfield",
+   "destination": "Cleveland, Ohio",
+   "total_mi": 83.3,
+   "reverse_route": "591A",
+   "surface": "Via New London, Oberlin and Elyria. Good macadam or stone most of the way to Oberlin. Brick or concrete from there in. For 1915 this will be the best route between these two points and may be used in connection with Route 622 for Cleveland travel.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Mansfield",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 903,
+     "printed_page": null
+    },
+    {
+     "name": "Epworth",
+     "mi": 7.3,
+     "page": 4,
+     "leaf": 903,
+     "printed_page": null
+    },
+    {
+     "name": "Olivesburg",
+     "mi": 11.0,
+     "page": 4,
+     "leaf": 903,
+     "printed_page": null
+    },
+    {
+     "name": "Savannah",
+     "mi": 17.3,
+     "page": 4,
+     "leaf": 903,
+     "printed_page": null
+    },
+    {
+     "name": "Ruggles",
+     "mi": 22.0,
+     "page": 4,
+     "leaf": 903,
+     "printed_page": null
+    },
+    {
+     "name": "Herford",
+     "mi": 24.1,
+     "page": 4,
+     "leaf": 903,
+     "printed_page": null
+    },
+    {
+     "name": "New London",
+     "mi": 25.9,
+     "page": 4,
+     "leaf": 903,
+     "printed_page": null
+    },
+    {
+     "name": "Rochester",
+     "mi": 31.5,
+     "page": 4,
+     "leaf": 903,
+     "printed_page": null
+    },
+    {
+     "name": "Brighton",
+     "mi": 36.2,
+     "page": 4,
+     "leaf": 903,
+     "printed_page": null
+    },
+    {
+     "name": "Wellington",
+     "mi": 41.0,
+     "page": 4,
+     "leaf": 903,
+     "printed_page": null
+    },
+    {
+     "name": "Oberlin",
+     "mi": 49.2,
+     "page": 4,
+     "leaf": 903,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "624",
+   "origin": "Columbus, O.",
+   "destination": "Wheeling, W. Va.",
+   "total_mi": 128.1,
+   "reverse_route": "692",
+   "surface": "Via Zanesville and National Road practically all the way. During the winter of 1913-14 contracts were either entered into or were authorized for the building of a sixteen foot brick roadway along the National Road from the Ohio River on the east to Columbus, a distance of about 140 miles.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Columbus",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 904,
+     "printed_page": null
+    },
+    {
+     "name": "Reynoldsburg",
+     "mi": 12.1,
+     "page": 5,
+     "leaf": 904,
+     "printed_page": null
+    },
+    {
+     "name": "Etna",
+     "mi": 16.5,
+     "page": 5,
+     "leaf": 904,
+     "printed_page": null
+    },
+    {
+     "name": "Kirkersville",
+     "mi": 23.1,
+     "page": 5,
+     "leaf": 904,
+     "printed_page": null
+    },
+    {
+     "name": "Hebron",
+     "mi": 29.1,
+     "page": 5,
+     "leaf": 904,
+     "printed_page": null
+    },
+    {
+     "name": "Jacksontown",
+     "mi": 33.1,
+     "page": 5,
+     "leaf": 904,
+     "printed_page": null
+    },
+    {
+     "name": "Linnville",
+     "mi": 37.1,
+     "page": 5,
+     "leaf": 904,
+     "printed_page": null
+    },
+    {
+     "name": "Brownsville",
+     "mi": 41.8,
+     "page": 5,
+     "leaf": 904,
+     "printed_page": null
+    },
+    {
+     "name": "Gratiot",
+     "mi": 44.1,
+     "page": 5,
+     "leaf": 904,
+     "printed_page": null
+    },
+    {
+     "name": "Hopewell",
+     "mi": 46.6,
+     "page": 5,
+     "leaf": 904,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Sterling",
+     "mi": 47.6,
+     "page": 5,
+     "leaf": 904,
+     "printed_page": null
+    },
+    {
+     "name": "Zanesville",
+     "mi": 55.7,
+     "page": 5,
+     "leaf": 904,
+     "printed_page": null
+    },
+    {
+     "name": "Norwich",
+     "mi": 67.6,
+     "page": 5,
+     "leaf": 904,
+     "printed_page": null
+    },
+    {
+     "name": "New Concord",
+     "mi": 70.8,
+     "page": 5,
+     "leaf": 904,
+     "printed_page": null
+    },
+    {
+     "name": "Cambridge",
+     "mi": 79.1,
+     "page": 6,
+     "leaf": 905,
+     "printed_page": null
+    },
+    {
+     "name": "Washington",
+     "mi": 87.5,
+     "page": 6,
+     "leaf": 905,
+     "printed_page": null
+    },
+    {
+     "name": "Elizabethtown",
+     "mi": 93.5,
+     "page": 6,
+     "leaf": 905,
+     "printed_page": null
+    },
+    {
+     "name": "Fairview",
+     "mi": 99.1,
+     "page": 6,
+     "leaf": 905,
+     "printed_page": null
+    },
+    {
+     "name": "Hendrysburg",
+     "mi": 102.5,
+     "page": 6,
+     "leaf": 905,
+     "printed_page": null
+    },
+    {
+     "name": "Morristown",
+     "mi": 108.2,
+     "page": 6,
+     "leaf": 905,
+     "printed_page": null
+    },
+    {
+     "name": "Loydsville",
+     "mi": 112.0,
+     "page": 6,
+     "leaf": 905,
+     "printed_page": null
+    },
+    {
+     "name": "St. Clairsville",
+     "mi": null,
+     "printed_mi": 170.2,
+     "note": "misprint",
+     "page": 6,
+     "leaf": 905,
+     "printed_page": null
+    },
+    {
+     "name": "Bridgeport, Ohio",
+     "mi": 126.9,
+     "page": 6,
+     "leaf": 905,
+     "printed_page": null
+    },
+    {
+     "name": "Wheeling, W. Va.",
+     "mi": 128.1,
+     "page": 6,
+     "leaf": 905,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
