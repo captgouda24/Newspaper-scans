@@ -1,0 +1,131 @@
+{
+ "issue": "ML_oksn92072421_19011004e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3299,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.934,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc497153/m1/1"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6534,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.926,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc497153/m1/2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4331,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc497153/m1/3"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 4617,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.914,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc497153/m1/4"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "oksn92072421_19011004_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.084,
+    0.571,
+    0.326,
+    0.749
+   ],
+   "ocr_hint": "Fat hogs....................................... fC 20\nWheat No 2................................ 54C\nCorn shelled Der bushel.............. GOc\nButter per pound.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "oksn92072421_19011004_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.824,
+    0.185,
+    0.927,
+    0.27
+   ],
+   "ocr_hint": "the prices paid elsewhere",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ok",
+  "host": "gateway.okhistory.org",
+  "title_id": "oksn92072421",
+  "source_title_id": "sn92072421",
+  "source_title": "The Manchester Journal",
+  "town": "Manchester",
+  "state": "Oklahoma",
+  "source_issue": "Pok_metadc497153_19011004",
+  "source_shard": "20261209-165308_00003",
+  "pages": [
+   4
+  ],
+  "page_urls": {
+   "4": "https://gateway.okhistory.org/iiif/ark:/67531/metadc497153/m1/4/full/max/0/default.jpg"
+  },
+  "lccn": "sn92072421",
+  "county": "Grant County",
+  "ark": "metadc497153",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00175,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
