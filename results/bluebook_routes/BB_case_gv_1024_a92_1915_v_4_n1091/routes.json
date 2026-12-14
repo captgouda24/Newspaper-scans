@@ -1,0 +1,486 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv_1024_a92_1915_v_4_n1091",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv_1024_a92_1915_v_4",
+ "title": "Official Automobile Blue Book 1915, vol. 4",
+ "year": 1915,
+ "volume": "4",
+ "region": "Middle West: IL, IN, OH, WI, MI, KY (IA extension routes only)",
+ "leaves": [
+  1091,
+  1092,
+  1093,
+  1094,
+  1095,
+  1096,
+  1097
+ ],
+ "extra_leaves": [
+  1098,
+  1099,
+  1100
+ ],
+ "none_found": false,
+ "notes": "Route 736 directions end at mileage 52.1 (picking up Route 731 at mileage 80.8 for directions to Port Huron) and Route 738 ends at Milan 17.9 (picking up Route 705A for directions to Toledo), so neither reaches its destination in the book and both are marked incomplete. Places named without figures (Capac, Saranac, Linwood, Tawas) have mi null.",
+ "routes": [
+  {
+   "route": "736",
+   "origin": "Flint, Mich.",
+   "destination": "Port Huron, Mich.",
+   "total_mi": 75.4,
+   "reverse_route": "717",
+   "surface": "Via Lapeer and Imlay City. Fair-to-good dirt or gravel.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Flint",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 1091,
+     "printed_page": null
+    },
+    {
+     "name": "Lapeer",
+     "mi": 20.6,
+     "page": 1,
+     "leaf": 1091,
+     "printed_page": null
+    },
+    {
+     "name": "Attica",
+     "mi": 29.4,
+     "page": 1,
+     "leaf": 1091,
+     "printed_page": null
+    },
+    {
+     "name": "Imlay City",
+     "mi": 34.6,
+     "page": 1,
+     "leaf": 1091,
+     "printed_page": null
+    },
+    {
+     "name": "Capac",
+     "mi": null,
+     "page": 1,
+     "leaf": 1091,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "737",
+   "origin": "Flint, Mich.",
+   "destination": "Ann Arbor, Mich.",
+   "total_mi": 54.1,
+   "reverse_route": "569",
+   "surface": "Via Fenton and Brighton. Mostly good gravel with a few stretches of sand.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Flint",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 1092,
+     "printed_page": null
+    },
+    {
+     "name": "Fenton",
+     "mi": 15.3,
+     "page": 2,
+     "leaf": 1092,
+     "printed_page": null
+    },
+    {
+     "name": "Hartland",
+     "mi": 25.9,
+     "page": 2,
+     "leaf": 1092,
+     "printed_page": null
+    },
+    {
+     "name": "Brighton",
+     "mi": 35.8,
+     "page": 2,
+     "leaf": 1092,
+     "printed_page": null
+    },
+    {
+     "name": "Whitmore Lake",
+     "mi": 43.8,
+     "page": 2,
+     "leaf": 1092,
+     "printed_page": null
+    },
+    {
+     "name": "Ann Arbor",
+     "mi": 54.1,
+     "page": 2,
+     "leaf": 1092,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "738",
+   "origin": "Ann Arbor, Mich.",
+   "destination": "Toledo, O.",
+   "total_mi": 52.9,
+   "reverse_route": "568",
+   "surface": "Via Milan. Fair sand and gravel.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Ann Arbor",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 1093,
+     "printed_page": null
+    },
+    {
+     "name": "Saline",
+     "mi": 8.9,
+     "page": 3,
+     "leaf": 1093,
+     "printed_page": null
+    },
+    {
+     "name": "Mooreville",
+     "mi": 14.9,
+     "page": 3,
+     "leaf": 1093,
+     "printed_page": null
+    },
+    {
+     "name": "Milan",
+     "mi": 17.9,
+     "page": 3,
+     "leaf": 1093,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "740",
+   "origin": "Flint, Mich.",
+   "destination": "Grand Rapids, Mich.",
+   "total_mi": 105.4,
+   "reverse_route": "759",
+   "surface": "Via Owosso, St. Johns and Ionia. Very good dirt and gravel road.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Flint",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 1093,
+     "printed_page": null
+    },
+    {
+     "name": "Owosso",
+     "mi": 24.9,
+     "page": 3,
+     "leaf": 1093,
+     "printed_page": null
+    },
+    {
+     "name": "Ovid",
+     "mi": 35.6,
+     "page": 3,
+     "leaf": 1093,
+     "printed_page": null
+    },
+    {
+     "name": "St. Johns",
+     "mi": 45.7,
+     "page": 4,
+     "leaf": 1094,
+     "printed_page": null
+    },
+    {
+     "name": "Fowler",
+     "mi": 54.6,
+     "page": 4,
+     "leaf": 1094,
+     "printed_page": null
+    },
+    {
+     "name": "Pewamo",
+     "mi": 59.9,
+     "page": 4,
+     "leaf": 1094,
+     "printed_page": null
+    },
+    {
+     "name": "Lyons",
+     "mi": 65.9,
+     "page": 4,
+     "leaf": 1094,
+     "printed_page": null
+    },
+    {
+     "name": "Ionia",
+     "mi": 73.0,
+     "page": 4,
+     "leaf": 1094,
+     "printed_page": null
+    },
+    {
+     "name": "Saranac",
+     "mi": null,
+     "page": 4,
+     "leaf": 1094,
+     "printed_page": null
+    },
+    {
+     "name": "Lowell",
+     "mi": 87.3,
+     "page": 4,
+     "leaf": 1094,
+     "printed_page": null
+    },
+    {
+     "name": "Ada",
+     "mi": 95.9,
+     "page": 4,
+     "leaf": 1094,
+     "printed_page": null
+    },
+    {
+     "name": "Grand Rapids",
+     "mi": 105.4,
+     "page": 4,
+     "leaf": 1094,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "741",
+   "origin": "Bay City, Mich.",
+   "destination": "Alpena, Mich.",
+   "total_mi": 152.9,
+   "reverse_route": "741R",
+   "surface": "Via Standish, Whittemore, Oscoda and Lincoln. This is a very scenic trip, with some wonderful views of Lake Huron and several of the inland lakes of Eastern Michigan. There are several stretches of very fine gravel and macadam which are connected, with very few exceptions, by good dirt. No bad stretches of sand will be encountered on the whole trip.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Bay City",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 1094,
+     "printed_page": null
+    },
+    {
+     "name": "Kawkawlin",
+     "mi": 5.3,
+     "page": 5,
+     "leaf": 1095,
+     "printed_page": null
+    },
+    {
+     "name": "Linwood",
+     "mi": null,
+     "page": 5,
+     "leaf": 1095,
+     "printed_page": null
+    },
+    {
+     "name": "Standish",
+     "mi": 32.5,
+     "page": 5,
+     "leaf": 1095,
+     "printed_page": null
+    },
+    {
+     "name": "Sterling",
+     "mi": 37.2,
+     "page": 5,
+     "leaf": 1095,
+     "printed_page": null
+    },
+    {
+     "name": "Maple Ridge",
+     "mi": 49.5,
+     "page": 5,
+     "leaf": 1095,
+     "printed_page": null
+    },
+    {
+     "name": "Prescott",
+     "mi": 52.9,
+     "page": 5,
+     "leaf": 1095,
+     "printed_page": null
+    },
+    {
+     "name": "Whittemore",
+     "mi": 61.5,
+     "page": 5,
+     "leaf": 1095,
+     "printed_page": null
+    },
+    {
+     "name": "Tawas",
+     "mi": null,
+     "page": 5,
+     "leaf": 1095,
+     "printed_page": null
+    },
+    {
+     "name": "Oscoda",
+     "mi": 96.9,
+     "page": 6,
+     "leaf": 1096,
+     "printed_page": null
+    },
+    {
+     "name": "Mikado",
+     "mi": 111.1,
+     "page": 6,
+     "leaf": 1096,
+     "printed_page": null
+    },
+    {
+     "name": "Gustin",
+     "mi": 114.1,
+     "page": 6,
+     "leaf": 1096,
+     "printed_page": null
+    },
+    {
+     "name": "Lincoln",
+     "mi": 118.5,
+     "page": 6,
+     "leaf": 1096,
+     "printed_page": null
+    },
+    {
+     "name": "Spruce",
+     "mi": 132.8,
+     "page": 6,
+     "leaf": 1096,
+     "printed_page": null
+    },
+    {
+     "name": "Alpena",
+     "mi": 152.9,
+     "page": 6,
+     "leaf": 1096,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "741R",
+   "origin": "Alpena, Mich.",
+   "destination": "Bay City, Mich.",
+   "total_mi": 152.9,
+   "reverse_route": "741",
+   "surface": "Via Lincoln, Oscoda, Whittemore and Standish. This is a very scenic trip, with some wonderful views of Lake Huron and several of the inland lakes of Eastern Michigan. There are several stretches of very fine gravel and macadam which are connected, with very few exceptions, by good dirt. No bad stretches of sand will be encountered on the whole trip.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Alpena",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 1096,
+     "printed_page": null
+    },
+    {
+     "name": "Spruce",
+     "mi": 20.1,
+     "page": 7,
+     "leaf": 1097,
+     "printed_page": null
+    },
+    {
+     "name": "Lincoln",
+     "mi": 34.4,
+     "page": 7,
+     "leaf": 1097,
+     "printed_page": null
+    },
+    {
+     "name": "Gustin",
+     "mi": 38.8,
+     "page": 7,
+     "leaf": 1097,
+     "printed_page": null
+    },
+    {
+     "name": "Mikado",
+     "mi": 41.8,
+     "page": 7,
+     "leaf": 1097,
+     "printed_page": null
+    },
+    {
+     "name": "Oscoda",
+     "mi": 56.0,
+     "page": 7,
+     "leaf": 1097,
+     "printed_page": null
+    },
+    {
+     "name": "Whittemore",
+     "mi": 91.4,
+     "page": 7,
+     "leaf": 1097,
+     "printed_page": null
+    },
+    {
+     "name": "Prescott",
+     "mi": 100.0,
+     "page": 7,
+     "leaf": 1097,
+     "printed_page": null
+    },
+    {
+     "name": "Maple Ridge",
+     "mi": 103.4,
+     "page": 7,
+     "leaf": 1097,
+     "printed_page": null
+    },
+    {
+     "name": "Sterling",
+     "mi": 115.7,
+     "page": 8,
+     "leaf": 1098,
+     "printed_page": null
+    },
+    {
+     "name": "Standish",
+     "mi": 120.4,
+     "page": 8,
+     "leaf": 1098,
+     "printed_page": null
+    },
+    {
+     "name": "Linwood",
+     "mi": null,
+     "page": 8,
+     "leaf": 1098,
+     "printed_page": null
+    },
+    {
+     "name": "Kawkawlin",
+     "mi": 147.6,
+     "page": 8,
+     "leaf": 1098,
+     "printed_page": null
+    },
+    {
+     "name": "Bay City",
+     "mi": 152.9,
+     "page": 8,
+     "leaf": 1098,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
