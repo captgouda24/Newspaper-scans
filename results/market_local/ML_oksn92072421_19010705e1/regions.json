@@ -1,0 +1,131 @@
+{
+ "issue": "ML_oksn92072421_19010705e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4871,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.952,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc496540/m1/1"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6435,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc496540/m1/2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4669,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc496540/m1/3"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5050,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc496540/m1/4"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "oksn92072421_19010705_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.085,
+    0.741,
+    0.276,
+    0.856
+   ],
+   "ocr_hint": "Fat hogs...................................... J c 4 ory Examine\nWheat No 2................................ 5\nCorn shelled per bushel.............. 33c\nKaffir c",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ok",
+  "host": "gateway.okhistory.org",
+  "title_id": "oksn92072421",
+  "source_title_id": "sn92072421",
+  "source_title": "The Manchester Journal",
+  "town": "Manchester",
+  "state": "Oklahoma",
+  "source_issue": "Pok_metadc496540_19010705",
+  "source_shard": "20261213-035903_00056",
+  "pages": [
+   4
+  ],
+  "page_urls": {
+   "4": "https://gateway.okhistory.org/iiif/ark:/67531/metadc496540/m1/4/full/max/0/default.jpg"
+  },
+  "lccn": "sn92072421",
+  "county": "Grant County",
+  "ark": "metadc496540",
+  "item_url": "",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00173,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   3,
+   4,
+   5,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

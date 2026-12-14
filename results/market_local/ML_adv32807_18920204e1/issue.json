@@ -1,0 +1,177 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_adv32807_18920204e1",
+ "pages_checked": [
+  1
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.0,
+    0.235,
+    0.397,
+    0.3
+   ],
+   "distant": false,
+   "heading": "Ainsworth Market Report.",
+   "market_place": "Ainsworth",
+   "date_text": null,
+   "source_text": "for this week",
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Eggs",
+     "grade_text": null,
+     "price_text": "20¢",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": "16¢",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Rye",
+     "grade_text": null,
+     "price_text": "55¢",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": "20@23¢",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "55@60¢",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": null,
+     "price_text": "22¢",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Flax",
+     "grade_text": null,
+     "price_text": "65¢",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hogs",
+     "grade_text": null,
+     "price_text": "$2,50@$3,00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Steers",
+     "grade_text": null,
+     "price_text": "$2.50@$,275",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Fat cows",
+     "grade_text": null,
+     "price_text": "1@1½¢",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Ainsworth",
+    "state": "NE",
+    "lat": 42.5499993,
+    "lon": -99.8626236,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.0,
+    0.14,
+    0.397,
+    0.32
+   ],
+   "distant": false,
+   "heading": "—Brownlee & Son flour",
+   "market_place": "Ainsworth",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Leader Patent Flour",
+     "grade_text": null,
+     "price_text": "$1.25",
+     "per_text": "per sack",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Standard Flour",
+     "grade_text": null,
+     "price_text": "$1.10",
+     "per_text": "per sack",
+     "side": "selling",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Ainsworth",
+    "state": "NE",
+    "lat": 42.5499993,
+    "lon": -99.8626236,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The second record is the flour item in the news column (x range 0.37-0.50, y about 0.17-0.21 in page coordinates), so its bbox above is wrong. Correct bbox: 0.37 0.17 0.50 0.21 in image 1's right column. Ten-sack lots five cents per sack less."
+}

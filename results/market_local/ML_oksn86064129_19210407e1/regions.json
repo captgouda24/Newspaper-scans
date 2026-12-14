@@ -1,0 +1,162 @@
+{
+ "issue": "ML_oksn86064129_19210407e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5329,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc1076575/m1/1"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 5827,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.074,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc1076575/m1/2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4734,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.872,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc1076575/m1/3"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2512,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.922,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc1076575/m1/4"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2478,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.89,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc1076575/m1/5"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4244,
+   "ocr_real_words": 0.383,
+   "ocr_clean": 0.877,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.343,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc1076575/m1/6"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ok",
+  "host": "gateway.okhistory.org",
+  "title_id": "oksn86064129",
+  "source_title_id": "sn86064129",
+  "source_title": "The Ponca City Courier",
+  "town": "Ponca City",
+  "state": "Oklahoma",
+  "source_issue": "Pok_metadc1076575_19210407",
+  "source_shard": "20261211-202356_00033",
+  "pages": [
+   2,
+   4
+  ],
+  "page_urls": {
+   "2": "https://gateway.okhistory.org/iiif/ark:/67531/metadc1076575/m1/2/full/max/0/default.jpg",
+   "4": "https://gateway.okhistory.org/iiif/ark:/67531/metadc1076575/m1/4/full/max/0/default.jpg"
+  },
+  "lccn": "sn86064129",
+  "county": "Kay County",
+  "ark": "metadc1076575",
+  "in_ca": 0
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "oksn86064129_19210407_e1_s02",
+    "box": [
+     0.732,
+     0.155,
+     0.886,
+     0.619
+    ],
+    "ocr_hint": "Chicago cash market No 2 red winter\nMay 3 mixed corn and No 3 yellow\nNo\nweek Chicago May wheat down 6 I 2c at\n1 34 May corn 4 l 4c at 50 5 Sc\n7 8\nKansas City Mi",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.0032,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

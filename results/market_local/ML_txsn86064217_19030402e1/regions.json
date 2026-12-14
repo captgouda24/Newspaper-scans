@@ -1,0 +1,129 @@
+{
+ "issue": "ML_txsn86064217_19030402e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3531,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.074,
+   "ocr_q": 0.927,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth730693/m1/1"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3575,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth730693/m1/2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4134,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth730693/m1/3"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5233,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth730693/m1/4"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "txsn86064217_19030402_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.697,
+    0.136,
+    0.923,
+    0.226
+   ],
+   "ocr_hint": "Wholesale and retail grain and\nfeed corrected by Mill and Grain was in town shopping Saturday",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "tx",
+  "host": "texashistory.unt.edu",
+  "title_id": "txsn86064217",
+  "source_title_id": "sn86064217",
+  "source_title": "The Jacksboro Gazette",
+  "town": "Jacksboro",
+  "state": "Texas",
+  "source_issue": "Ptx_metapth730693_19030402",
+  "source_shard": "20261212-223811_00056",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://texashistory.unt.edu/iiif/ark:/67531/metapth730693/m1/3/full/max/0/default.jpg"
+  },
+  "lccn": "sn86064217",
+  "county": "Jack County",
+  "ark": "metapth730693",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0019,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   8,
+   10
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
