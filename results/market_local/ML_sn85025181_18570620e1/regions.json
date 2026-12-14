@@ -1,0 +1,102 @@
+{
+ "issue": "ML_sn85025181_18570620e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5789,
+   "ocr_real_words": 0.82,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.804,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8027,
+   "ocr_real_words": 0.638,
+   "ocr_clean": 0.888,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.579,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8741,
+   "ocr_real_words": 0.553,
+   "ocr_clean": 0.872,
+   "ocr_digits": 0.084,
+   "ocr_q": 0.493,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8395,
+   "ocr_real_words": 0.585,
+   "ocr_clean": 0.879,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.526,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85025181_18570620_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.579,
+    0.469,
+    0.727,
+    0.57
+   ],
+   "ocr_hint": "Wheat 8 00 Butter 22\nUye .75 Egirs . . . , ..12\nCorn .eo Tallow. . ...11\nOats .50 Lard . . . ...II",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0037,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
