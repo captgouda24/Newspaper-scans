@@ -1,0 +1,125 @@
+{
+ "issue": "ML_sn84024718_18510319e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7986,
+   "ocr_real_words": 0.945,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.007,
+   "ocr_q": 0.952,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_kernals_ver02:data:sn84024718:00414183736:1851031901:0250"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9342,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_kernals_ver02:data:sn84024718:00414183736:1851031901:0251"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8231,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.88,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_kernals_ver02:data:sn84024718:00414183736:1851031901:0252"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8582,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.871,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_kernals_ver02:data:sn84024718:00414183736:1851031901:0253"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84024718_18510319_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.186,
+    0.054,
+    0.36,
+    0.238
+   ],
+   "ocr_hint": "1 WINCHESTER MARKETS. RICHMOND MARK RTS.\nWsek Ending March 16. Week Ending March 16 .\ni Flour\u2014?) 12 s -S4 14< Flour\u2014$4 87 a $5 00.\nIIbrr.nc*-;^.2\u00ae- 580- JCloybb",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84024718_18510319_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.0,
+    0.44,
+    0.56,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c1",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  1
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   1,
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.00459,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
