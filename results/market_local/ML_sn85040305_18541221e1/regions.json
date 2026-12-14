@@ -1,0 +1,102 @@
+{
+ "issue": "ML_sn85040305_18541221e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8647,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.933,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8428,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9242,
+   "ocr_real_words": 0.845,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.816,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10709,
+   "ocr_real_words": 0.767,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.225,
+   "ocr_q": 0.738,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85040305_18541221_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.737,
+    0.023,
+    0.87,
+    0.439
+   ],
+   "ocr_hint": "Konosha Retail Market.\n'A heat, (best winter) $1 00 a 1 10\nSpring SI 00 a 1 03\nParley fly a 95\nOats 29\nCorn ear bu. 20 a 25 j\nR ye 681\nClover $4 50 a 5 00\nTimot",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00378,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn82016480_18600616e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10541,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 12133,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8666,
+   "ocr_real_words": 0.827,
+   "ocr_clean": 0.92,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.777,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8561,
+   "ocr_real_words": 0.834,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.11,
+   "ocr_q": 0.798,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn82016480_18600616_e1_s01",
+    "box": [
+     0.131,
+     0.206,
+     0.26,
+     0.41
+    ],
+    "ocr_hint": "Produce\ns. 18 PINE STREET. ST. LOUIS, MO.\nDecember 81, 1859. 20*\u2014ly.\nMississippi Foundry,\nCHERRY STREETS,\nSAINT LOUIS, MISSOURI.\nM4NTFACTURKIW OK ALL KINDS OF\nB",
+    "distant_cities": [
+     "st louis"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 3,
+  "regions_added": 0,
+  "cost_usd": 0.00632,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
