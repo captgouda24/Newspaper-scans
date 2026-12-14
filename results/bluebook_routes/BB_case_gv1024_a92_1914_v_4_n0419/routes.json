@@ -1,0 +1,420 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1914_v_4_n0419",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1914_v_4",
+ "title": "Official Automobile Blue Book 1914, vol. 4",
+ "year": 1914,
+ "volume": "4",
+ "region": "Middle West: IL, IN, WI, OH, MI, KY (IA extension routes only)",
+ "leaves": [
+  419,
+  420,
+  421,
+  422,
+  423,
+  424
+ ],
+ "extra_leaves": [
+  425,
+  426,
+  427
+ ],
+ "none_found": false,
+ "notes": "Route 308's first occurrence (ending Shawano area/Green Bay) was already in progress at the top of page 1 with its header on an earlier page, so it was excluded; only the second Route 308 header (Shawano to Oshkosh) on page 1 is included, and its directions hand off to Route 301 at Medina without reaching Oshkosh in these pages. On Route 325, the figure '90.5' printed with Spokeville is out of sequence with the following total (89.9) and is treated as a misprint.",
+ "routes": [
+  {
+   "route": "308",
+   "origin": "Shawano, Wis.",
+   "destination": "Oshkosh, Wis.",
+   "total_mi": 66.3,
+   "reverse_route": "269",
+   "surface": "Via New London and Medina. First part to Medina over fair sandy road with several rough stretches. Rest of the way over excellent gravel.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Shawano",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 419,
+     "printed_page": null
+    },
+    {
+     "name": "Embarrass",
+     "mi": 11.2,
+     "page": 2,
+     "leaf": 420,
+     "printed_page": null
+    },
+    {
+     "name": "Clintonville",
+     "mi": 15.3,
+     "page": 2,
+     "leaf": 420,
+     "printed_page": null
+    },
+    {
+     "name": "Welcome",
+     "mi": 22.4,
+     "page": 2,
+     "leaf": 420,
+     "printed_page": null
+    },
+    {
+     "name": "New London",
+     "mi": 33.1,
+     "page": 2,
+     "leaf": 420,
+     "printed_page": null
+    },
+    {
+     "name": "Hortonville",
+     "mi": 40.1,
+     "page": 2,
+     "leaf": 420,
+     "printed_page": null
+    },
+    {
+     "name": "Medina",
+     "mi": 44.4,
+     "page": 2,
+     "leaf": 420,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "309",
+   "origin": "Wausau, Wis.",
+   "destination": "Abbottsford, Wis.",
+   "total_mi": 40.1,
+   "reverse_route": "326",
+   "surface": "Via Marathon. Fairly good natural dirt roads.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Wausau",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 420,
+     "printed_page": null
+    },
+    {
+     "name": "Marathon",
+     "mi": 12.6,
+     "page": 2,
+     "leaf": 420,
+     "printed_page": null
+    },
+    {
+     "name": "Colby",
+     "mi": 37.6,
+     "page": 3,
+     "leaf": 421,
+     "printed_page": null
+    },
+    {
+     "name": "Abbottsford",
+     "mi": 40.1,
+     "page": 3,
+     "leaf": 421,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "321",
+   "origin": "Eau Claire, Wis.",
+   "destination": "St. Paul, Minn.",
+   "total_mi": 87.0,
+   "reverse_route": "363",
+   "surface": "Via Menomonie and Hudson. Over generally level country, with some rolling sections, on very good natural roads most of the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Eau Claire",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 423,
+     "printed_page": null
+    },
+    {
+     "name": "Menomonie",
+     "mi": 23.7,
+     "page": 5,
+     "leaf": 423,
+     "printed_page": null
+    },
+    {
+     "name": "North Menomonie",
+     "mi": 25.3,
+     "page": 5,
+     "leaf": 423,
+     "printed_page": null
+    },
+    {
+     "name": "Knapp",
+     "mi": 34.7,
+     "page": 5,
+     "leaf": 423,
+     "printed_page": null
+    },
+    {
+     "name": "Wilson",
+     "mi": 39.5,
+     "page": 5,
+     "leaf": 423,
+     "printed_page": null
+    },
+    {
+     "name": "Baldwin",
+     "mi": 49.4,
+     "page": 6,
+     "leaf": 424,
+     "printed_page": null
+    },
+    {
+     "name": "Hammond",
+     "mi": 52.3,
+     "page": 6,
+     "leaf": 424,
+     "printed_page": null
+    },
+    {
+     "name": "Hudson",
+     "mi": 69.1,
+     "page": 6,
+     "leaf": 424,
+     "printed_page": null
+    },
+    {
+     "name": "Lakeland",
+     "mi": 69.6,
+     "page": 6,
+     "leaf": 424,
+     "printed_page": null
+    },
+    {
+     "name": "St. Paul",
+     "mi": 87.0,
+     "page": 6,
+     "leaf": 424,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "323",
+   "origin": "Eau Claire, Wis.",
+   "destination": "LaCrosse, Wis.",
+   "total_mi": 86.0,
+   "reverse_route": "337",
+   "surface": "Via Whitehall and Galesville. Large part of the way over level country, although quite rolling, with several steep grades crossing the ridges, road surface being a mixture of sandy loam with clay on hills. Very fine views from top of ridges.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Eau Claire",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 424,
+     "printed_page": null
+    },
+    {
+     "name": "Brackett",
+     "mi": 10.8,
+     "page": 6,
+     "leaf": 424,
+     "printed_page": null
+    },
+    {
+     "name": "Whitehall",
+     "mi": 37.4,
+     "page": 7,
+     "leaf": 425,
+     "printed_page": null
+    },
+    {
+     "name": "Ettrick",
+     "mi": 54.4,
+     "page": 7,
+     "leaf": 425,
+     "printed_page": null
+    },
+    {
+     "name": "Frenchville",
+     "mi": 57.4,
+     "page": 7,
+     "leaf": 425,
+     "printed_page": null
+    },
+    {
+     "name": "Galesville",
+     "mi": 62.7,
+     "page": 7,
+     "leaf": 425,
+     "printed_page": null
+    },
+    {
+     "name": "Holmen",
+     "mi": 75.0,
+     "page": 7,
+     "leaf": 425,
+     "printed_page": null
+    },
+    {
+     "name": "Midway",
+     "mi": 77.4,
+     "page": 7,
+     "leaf": 425,
+     "printed_page": null
+    },
+    {
+     "name": "Onalaska",
+     "mi": 80.7,
+     "page": 7,
+     "leaf": 425,
+     "printed_page": null
+    },
+    {
+     "name": "La Crosse",
+     "mi": 86.0,
+     "page": 7,
+     "leaf": 425,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "325",
+   "origin": "Eau Claire, Wis.",
+   "destination": "Stevens Point, Wis.",
+   "total_mi": 130.2,
+   "reverse_route": "303",
+   "surface": "Via Chippewa Falls and Marshfield over well-traveled road practically all the way, with one or two short stretches of sand and a few stretches of gravel.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Eau Claire",
+     "mi": 0.0,
+     "page": 7,
+     "leaf": 425,
+     "printed_page": null
+    },
+    {
+     "name": "Chippewa Falls",
+     "mi": 13.2,
+     "page": 8,
+     "leaf": 426,
+     "printed_page": null
+    },
+    {
+     "name": "Anson",
+     "mi": 20.0,
+     "page": 8,
+     "leaf": 426,
+     "printed_page": null
+    },
+    {
+     "name": "Cadott",
+     "mi": 28.7,
+     "page": 8,
+     "leaf": 426,
+     "printed_page": null
+    },
+    {
+     "name": "Stanley",
+     "mi": 40.0,
+     "page": 8,
+     "leaf": 426,
+     "printed_page": null
+    },
+    {
+     "name": "Thorp",
+     "mi": 46.6,
+     "page": 8,
+     "leaf": 426,
+     "printed_page": null
+    },
+    {
+     "name": "Withee",
+     "mi": 56.7,
+     "page": 8,
+     "leaf": 426,
+     "printed_page": null
+    },
+    {
+     "name": "Longwood",
+     "mi": 61.0,
+     "page": 8,
+     "leaf": 426,
+     "printed_page": null
+    },
+    {
+     "name": "Greenwood",
+     "mi": 69.0,
+     "page": 8,
+     "leaf": 426,
+     "printed_page": null
+    },
+    {
+     "name": "Loyal",
+     "mi": 76.1,
+     "page": 9,
+     "leaf": 427,
+     "printed_page": null
+    },
+    {
+     "name": "Spokeville",
+     "mi": null,
+     "printed_mi": 90.5,
+     "page": 9,
+     "note": "misprint",
+     "leaf": 427,
+     "printed_page": null
+    },
+    {
+     "name": "Mannville",
+     "mi": 89.9,
+     "page": 9,
+     "leaf": 427,
+     "printed_page": null
+    },
+    {
+     "name": "Marshfield",
+     "mi": 95.0,
+     "page": 9,
+     "leaf": 427,
+     "printed_page": null
+    },
+    {
+     "name": "Hewitt",
+     "mi": 99.9,
+     "page": 9,
+     "leaf": 427,
+     "printed_page": null
+    },
+    {
+     "name": "Auburndale",
+     "mi": 105.0,
+     "page": 9,
+     "leaf": 427,
+     "printed_page": null
+    },
+    {
+     "name": "Junction City",
+     "mi": 117.8,
+     "page": 9,
+     "leaf": 427,
+     "printed_page": null
+    },
+    {
+     "name": "Stevens Point",
+     "mi": 130.2,
+     "page": 9,
+     "leaf": 427,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

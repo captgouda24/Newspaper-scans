@@ -1,0 +1,437 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1913_v_4_n0201",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1913_v_4",
+ "title": "Official Automobile Blue Book 1913, vol. 4",
+ "year": 1913,
+ "volume": "4",
+ "region": "Middle West: IL, WI, OH, IN, MI, KY (IA extension routes only)",
+ "leaves": [
+  201,
+  202,
+  203,
+  204,
+  205,
+  206
+ ],
+ "extra_leaves": [
+  207,
+  208,
+  209
+ ],
+ "none_found": false,
+ "notes": "Route 141's final total figure before CHICAGO appears to be printed as '91.0' with the leading digit cut off at the page edge; rebuilt as 191.0 from the previous total (186.3) plus the intermediate distance (4.7). Route 145R continues from a CORE page header (page 6) onto EXTRA page 7 to reach its destination, which is included per instructions. Routes 146, 146R, and 147 are excluded because their headers appear only on EXTRA pages (7-9) and belong to a subsequent task.",
+ "routes": [
+  {
+   "route": "141",
+   "origin": "Galesburg, Ill.",
+   "destination": "Chicago, Ill.",
+   "total_mi": 191.0,
+   "reverse_route": "25",
+   "surface": "Via Princeton, Mendota and Aurora. Good dirt with a few stretches of gravel to Princeton, practically all gravel or stone from there on. For Descriptive Outline see Route 25.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Galesburg",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 201,
+     "printed_page": null
+    },
+    {
+     "name": "Watoga",
+     "mi": 7.3,
+     "page": 1,
+     "leaf": 201,
+     "printed_page": null
+    },
+    {
+     "name": "Oneida Sta.",
+     "mi": 11.5,
+     "page": 1,
+     "leaf": 201,
+     "printed_page": null
+    },
+    {
+     "name": "Galva",
+     "mi": 27.4,
+     "page": 1,
+     "leaf": 201,
+     "printed_page": null
+    },
+    {
+     "name": "Kewanee",
+     "mi": 38.6,
+     "page": 1,
+     "leaf": 201,
+     "printed_page": null
+    },
+    {
+     "name": "Neponset",
+     "mi": 46.6,
+     "page": 1,
+     "leaf": 201,
+     "printed_page": null
+    },
+    {
+     "name": "Sheffield",
+     "mi": 53.6,
+     "page": 2,
+     "leaf": 202,
+     "printed_page": null
+    },
+    {
+     "name": "Wyanet",
+     "mi": 62.0,
+     "page": 2,
+     "leaf": 202,
+     "printed_page": null
+    },
+    {
+     "name": "Princeton",
+     "mi": 68.0,
+     "page": 2,
+     "leaf": 202,
+     "printed_page": null
+    },
+    {
+     "name": "Dover",
+     "mi": 74.1,
+     "page": 2,
+     "leaf": 202,
+     "printed_page": null
+    },
+    {
+     "name": "Lamoille",
+     "mi": 83.6,
+     "page": 2,
+     "leaf": 202,
+     "printed_page": null
+    },
+    {
+     "name": "Mendota",
+     "mi": 92.6,
+     "page": 2,
+     "leaf": 202,
+     "printed_page": null
+    },
+    {
+     "name": "Triumph",
+     "mi": 99.6,
+     "page": 2,
+     "leaf": 202,
+     "printed_page": null
+    },
+    {
+     "name": "Earlville",
+     "mi": 110.6,
+     "page": 2,
+     "leaf": 202,
+     "printed_page": null
+    },
+    {
+     "name": "Somonauk",
+     "mi": 125.1,
+     "page": 2,
+     "leaf": 202,
+     "printed_page": null
+    },
+    {
+     "name": "Sandwich",
+     "mi": 129.0,
+     "page": 3,
+     "leaf": 203,
+     "printed_page": null
+    },
+    {
+     "name": "Plano",
+     "mi": 134.3,
+     "page": 3,
+     "leaf": 203,
+     "printed_page": null
+    },
+    {
+     "name": "Bristol Station",
+     "mi": 140.8,
+     "page": 3,
+     "leaf": 203,
+     "printed_page": null
+    },
+    {
+     "name": "Montgomery Sta.",
+     "mi": 147.1,
+     "page": 3,
+     "leaf": 203,
+     "printed_page": null
+    },
+    {
+     "name": "Aurora",
+     "mi": 149.8,
+     "page": 3,
+     "leaf": 203,
+     "printed_page": null
+    },
+    {
+     "name": "Naperville",
+     "mi": 158.6,
+     "page": 3,
+     "leaf": 203,
+     "printed_page": null
+    },
+    {
+     "name": "Downers Grove",
+     "mi": 165.9,
+     "page": 3,
+     "leaf": 203,
+     "printed_page": null
+    },
+    {
+     "name": "Hinsdale",
+     "mi": 170.3,
+     "page": 3,
+     "leaf": 203,
+     "printed_page": null
+    },
+    {
+     "name": "Fullersburg",
+     "mi": 171.2,
+     "page": 3,
+     "leaf": 203,
+     "printed_page": null
+    },
+    {
+     "name": "Proviso",
+     "mi": 174.8,
+     "page": 3,
+     "leaf": 203,
+     "printed_page": null
+    },
+    {
+     "name": "Forest Park",
+     "mi": 180.6,
+     "page": 3,
+     "leaf": 203,
+     "printed_page": null
+    },
+    {
+     "name": "Garfield Park",
+     "mi": 185.6,
+     "page": 3,
+     "leaf": 203,
+     "printed_page": null
+    },
+    {
+     "name": "Chicago",
+     "mi": 191.0,
+     "page": 4,
+     "printed_mi": "91.0",
+     "note": "rebuilt",
+     "leaf": 204,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "143",
+   "origin": "Galesburg, Ill.",
+   "destination": "Peoria, Ill.",
+   "total_mi": 53.6,
+   "reverse_route": "136",
+   "surface": "Via Maquon and Farmington. Mostly good natural dirt roads with a few stretches of gravel or stone.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Galesburg",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 204,
+     "printed_page": null
+    },
+    {
+     "name": "Knoxville",
+     "mi": 5.3,
+     "page": 4,
+     "leaf": 204,
+     "printed_page": null
+    },
+    {
+     "name": "Maquon",
+     "mi": 16.6,
+     "page": 4,
+     "leaf": 204,
+     "printed_page": null
+    },
+    {
+     "name": "Middle Grove",
+     "mi": 25.5,
+     "page": 4,
+     "leaf": 204,
+     "printed_page": null
+    },
+    {
+     "name": "Farmington",
+     "mi": 31.0,
+     "page": 4,
+     "leaf": 204,
+     "printed_page": null
+    },
+    {
+     "name": "Trivoli",
+     "mi": 37.1,
+     "page": 4,
+     "leaf": 204,
+     "printed_page": null
+    },
+    {
+     "name": "Hanna",
+     "mi": 42.4,
+     "page": 4,
+     "leaf": 204,
+     "printed_page": null
+    },
+    {
+     "name": "Peoria",
+     "mi": 53.6,
+     "page": 5,
+     "leaf": 205,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "145",
+   "origin": "Galesburg, Ill.",
+   "destination": "Davenport, Ia.",
+   "total_mi": 48.5,
+   "reverse_route": "145R",
+   "surface": "Via Henderson and Alpha. Fair to good natural dirt roads.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Galesburg",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 205,
+     "printed_page": null
+    },
+    {
+     "name": "Henderson",
+     "mi": 5.8,
+     "page": 5,
+     "leaf": 205,
+     "printed_page": null
+    },
+    {
+     "name": "Alpha",
+     "mi": 17.6,
+     "page": 5,
+     "leaf": 205,
+     "printed_page": null
+    },
+    {
+     "name": "New Windsor",
+     "mi": 21.3,
+     "page": 5,
+     "leaf": 205,
+     "printed_page": null
+    },
+    {
+     "name": "Swedonia",
+     "mi": 26.9,
+     "page": 5,
+     "leaf": 205,
+     "printed_page": null
+    },
+    {
+     "name": "Milan",
+     "mi": 42.0,
+     "page": 6,
+     "leaf": 206,
+     "printed_page": null
+    },
+    {
+     "name": "Rock Island",
+     "mi": 46.9,
+     "page": 6,
+     "leaf": 206,
+     "printed_page": null
+    },
+    {
+     "name": "Davenport",
+     "mi": 48.5,
+     "page": 6,
+     "leaf": 206,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "145R",
+   "origin": "Davenport, Ia.",
+   "destination": "Galesburg, Ill.",
+   "total_mi": 48.5,
+   "reverse_route": "145",
+   "surface": "Via Alpha and Henderson. Fair to good natural dirt roads over rolling country most of the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Davenport",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 206,
+     "printed_page": null
+    },
+    {
+     "name": "Rock Island",
+     "mi": 1.5,
+     "page": 6,
+     "leaf": 206,
+     "printed_page": null
+    },
+    {
+     "name": "Milan",
+     "mi": 6.1,
+     "page": 6,
+     "leaf": 206,
+     "printed_page": null
+    },
+    {
+     "name": "Swedonia",
+     "mi": 21.6,
+     "page": 6,
+     "leaf": 206,
+     "printed_page": null
+    },
+    {
+     "name": "New Windsor",
+     "mi": 27.1,
+     "page": 7,
+     "leaf": 207,
+     "printed_page": null
+    },
+    {
+     "name": "Alpha",
+     "mi": 30.8,
+     "page": 7,
+     "leaf": 207,
+     "printed_page": null
+    },
+    {
+     "name": "Henderson",
+     "mi": 42.5,
+     "page": 7,
+     "leaf": 207,
+     "printed_page": null
+    },
+    {
+     "name": "Galesburg",
+     "mi": 48.5,
+     "page": 7,
+     "leaf": 207,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

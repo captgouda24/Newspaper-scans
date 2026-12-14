@@ -1,0 +1,161 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1917_vol_4_n0561_R",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1917_vol_4",
+ "title": "Official Automobile Blue Book 1917, vol. 4",
+ "year": 1917,
+ "volume": "4",
+ "region": "OH, MI, IN, KY with extensions into NY, PA, TN, IL",
+ "leaves": [
+  561,
+  562,
+  563,
+  564,
+  565,
+  566,
+  567
+ ],
+ "extra_leaves": [
+  568,
+  569,
+  570
+ ],
+ "none_found": false,
+ "notes": "Several left-column totals (Ashtabula 57.0, Conneaut 70.9, Erie 102.0) were printed with the leading digit cut off by the page curl/margin and were rebuilt from the previous total plus the intermediate mileage; the reconstructed Erie total (102.0) matches the route's printed header total exactly, confirming the reconstruction. Note (a) Route 491 (Cleveland to Willoughby) and Route 492 (Erie to Buffalo) have their headers printed only on EXTRA pages (8 and 9) and are therefore excluded per instructions, belonging to the next task.",
+ "routes": [
+  {
+   "route": "491",
+   "origin": "Cleveland, O.",
+   "destination": "Erie, Pa.",
+   "total_mi": 102.0,
+   "reverse_route": "532",
+   "surface": "Via Painesville, Ashtabula and Conneaut. Gravel or stone roads all the way; important trunk line for travel from the west to New York and New England. For excellent option to Willoughby, see Note (a). This is a section of the Jackson Highway.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cleveland",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 561,
+     "printed_page": null
+    },
+    {
+     "name": "Euclid",
+     "mi": 10.4,
+     "page": 3,
+     "leaf": 563,
+     "printed_page": null
+    },
+    {
+     "name": "Wickliffe",
+     "mi": 14.2,
+     "page": 3,
+     "leaf": 563,
+     "printed_page": null
+    },
+    {
+     "name": "Willoughby",
+     "mi": 18.8,
+     "page": 3,
+     "leaf": 563,
+     "printed_page": null
+    },
+    {
+     "name": "Mentor",
+     "mi": 23.4,
+     "page": 3,
+     "leaf": 563,
+     "printed_page": null
+    },
+    {
+     "name": "Painesville",
+     "mi": 29.3,
+     "page": 3,
+     "leaf": 563,
+     "printed_page": null
+    },
+    {
+     "name": "Unionville",
+     "mi": 42.6,
+     "page": 3,
+     "leaf": 563,
+     "printed_page": null
+    },
+    {
+     "name": "Geneva",
+     "mi": 47.0,
+     "page": 3,
+     "leaf": 563,
+     "printed_page": null
+    },
+    {
+     "name": "Saybrook",
+     "mi": 51.3,
+     "page": 3,
+     "leaf": 563,
+     "printed_page": null
+    },
+    {
+     "name": "Ashtabula",
+     "mi": 57.0,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 566,
+     "printed_page": null
+    },
+    {
+     "name": "North Kingsville",
+     "mi": 63.3,
+     "page": 6,
+     "leaf": 566,
+     "printed_page": null
+    },
+    {
+     "name": "Amboy",
+     "mi": 67.4,
+     "page": 6,
+     "leaf": 566,
+     "printed_page": null
+    },
+    {
+     "name": "Conneaut",
+     "mi": 70.9,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 566,
+     "printed_page": null
+    },
+    {
+     "name": "West Springfield",
+     "mi": 75.4,
+     "page": 7,
+     "leaf": 567,
+     "printed_page": null
+    },
+    {
+     "name": "East Springfield",
+     "mi": 79.2,
+     "page": 7,
+     "leaf": 567,
+     "printed_page": null
+    },
+    {
+     "name": "Girard",
+     "mi": 84.6,
+     "page": 7,
+     "leaf": 567,
+     "printed_page": null
+    },
+    {
+     "name": "Erie",
+     "mi": 102.0,
+     "page": 8,
+     "note": "rebuilt",
+     "leaf": 568,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

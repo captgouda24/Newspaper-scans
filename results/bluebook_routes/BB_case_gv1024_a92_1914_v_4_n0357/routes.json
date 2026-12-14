@@ -1,0 +1,294 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1914_v_4_n0357",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1914_v_4",
+ "title": "Official Automobile Blue Book 1914, vol. 4",
+ "year": 1914,
+ "volume": "4",
+ "region": "Middle West: IL, IN, WI, OH, MI, KY (IA extension routes only)",
+ "leaves": [
+  357,
+  358,
+  359,
+  360,
+  361
+ ],
+ "extra_leaves": [
+  362,
+  363,
+  364
+ ],
+ "none_found": false,
+ "notes": "Route 240, entry at 48.7 prints the place figure for Edmund as '506' (no decimal point visible); transcribed as 50.6, matching the running-mileage sequence. Route 240R's printed directions end at mileage 59.6/59.8, handing off to Route 239R for the remainder to Madison, so its destination is not printed within this route's own table (complete=false). Route 243's header appears only on an EXTRA page (page 6) and so is excluded from this task.",
+ "routes": [
+  {
+   "route": "240",
+   "origin": "Madison",
+   "destination": "Prairie du Chien, Wis.",
+   "total_mi": 103.1,
+   "reverse_route": "240R",
+   "surface": "Via Dodgeville on fair to good natural dirt roads over very hilly country most of the way, particularly the last 30 miles. All of this will be bad in wet weather.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Madison",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 357,
+     "printed_page": null
+    },
+    {
+     "name": "Dodgeville",
+     "mi": 43.8,
+     "page": 1,
+     "leaf": 357,
+     "printed_page": null
+    },
+    {
+     "name": "Edmund",
+     "mi": 50.6,
+     "page": 1,
+     "leaf": 357,
+     "printed_page": null
+    },
+    {
+     "name": "Cobb",
+     "mi": 53.9,
+     "page": 1,
+     "leaf": 357,
+     "printed_page": null
+    },
+    {
+     "name": "Montfort",
+     "mi": 59.0,
+     "page": 1,
+     "leaf": 357,
+     "printed_page": null
+    },
+    {
+     "name": "Preston",
+     "mi": 65.1,
+     "page": 1,
+     "leaf": 357,
+     "printed_page": null
+    },
+    {
+     "name": "Fennimore",
+     "mi": 70.9,
+     "page": 1,
+     "leaf": 357,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Ida",
+     "mi": 77.7,
+     "page": 1,
+     "leaf": 357,
+     "printed_page": null
+    },
+    {
+     "name": "Bridgeport",
+     "mi": 96.6,
+     "page": 2,
+     "leaf": 358,
+     "printed_page": null
+    },
+    {
+     "name": "Prairie du Chien",
+     "mi": 103.1,
+     "page": 2,
+     "leaf": 358,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "240R",
+   "origin": "Prairie du Chien",
+   "destination": "Madison, Wis.",
+   "total_mi": 103.1,
+   "reverse_route": "240",
+   "surface": "Via Dodgeville on fair to good natural dirt roads over very hilly country most of the way, particularly the first 30 miles. All of this will be bad in wet weather.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Prairie du Chien",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 358,
+     "printed_page": null
+    },
+    {
+     "name": "Bridgeport",
+     "mi": 6.6,
+     "page": 2,
+     "leaf": 358,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Hope",
+     "mi": 19.9,
+     "page": 2,
+     "leaf": 358,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Ida",
+     "mi": 25.4,
+     "page": 2,
+     "leaf": 358,
+     "printed_page": null
+    },
+    {
+     "name": "Fennimore",
+     "mi": 31.9,
+     "page": 3,
+     "leaf": 359,
+     "printed_page": null
+    },
+    {
+     "name": "Preston",
+     "mi": 38.0,
+     "page": 3,
+     "leaf": 359,
+     "printed_page": null
+    },
+    {
+     "name": "Montfort",
+     "mi": 44.1,
+     "page": 3,
+     "leaf": 359,
+     "printed_page": null
+    },
+    {
+     "name": "Cobb",
+     "mi": 49.2,
+     "page": 3,
+     "leaf": 359,
+     "printed_page": null
+    },
+    {
+     "name": "Edmund",
+     "mi": 52.6,
+     "page": 3,
+     "leaf": 359,
+     "printed_page": null
+    },
+    {
+     "name": "Dodgeville",
+     "mi": 59.3,
+     "page": 3,
+     "leaf": 359,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "241",
+   "origin": "Madison",
+   "destination": "Fond du Lac, Wis.",
+   "total_mi": 72.8,
+   "reverse_route": "255",
+   "surface": "Via Beaver Dam and Waupun. Fair to good gravel, with a few stretches of dirt.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Madison",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 359,
+     "printed_page": null
+    },
+    {
+     "name": "Sun Prairie",
+     "mi": 11.8,
+     "page": 3,
+     "leaf": 359,
+     "printed_page": null
+    },
+    {
+     "name": "Columbus",
+     "mi": 27.3,
+     "page": 3,
+     "leaf": 359,
+     "printed_page": null
+    },
+    {
+     "name": "Beaver Dam",
+     "mi": 39.5,
+     "page": 3,
+     "leaf": 359,
+     "printed_page": null
+    },
+    {
+     "name": "Waupun",
+     "mi": 53.6,
+     "page": 4,
+     "leaf": 360,
+     "printed_page": null
+    },
+    {
+     "name": "Fond du Lac",
+     "mi": 72.8,
+     "page": 4,
+     "leaf": 360,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "241A",
+   "origin": "Madison",
+   "destination": "Oshkosh, Wis.",
+   "total_mi": 94.6,
+   "reverse_route": "264",
+   "surface": "Fair to good gravel and dirt roads all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Madison",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 360,
+     "printed_page": null
+    },
+    {
+     "name": "Waupun",
+     "mi": 53.6,
+     "page": 4,
+     "leaf": 360,
+     "printed_page": null
+    },
+    {
+     "name": "Brandon",
+     "mi": 63.1,
+     "page": 4,
+     "leaf": 360,
+     "printed_page": null
+    },
+    {
+     "name": "Ripon",
+     "mi": 73.6,
+     "page": 5,
+     "leaf": 361,
+     "printed_page": null
+    },
+    {
+     "name": "Pickett",
+     "mi": 81.2,
+     "page": 5,
+     "leaf": 361,
+     "printed_page": null
+    },
+    {
+     "name": "Oshkosh",
+     "mi": 94.6,
+     "page": 6,
+     "leaf": 362,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

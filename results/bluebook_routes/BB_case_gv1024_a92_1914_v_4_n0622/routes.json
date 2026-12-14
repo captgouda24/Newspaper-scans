@@ -1,0 +1,400 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1914_v_4_n0622",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1914_v_4",
+ "title": "Official Automobile Blue Book 1914, vol. 4",
+ "year": 1914,
+ "volume": "4",
+ "region": "Middle West: IL, IN, WI, OH, MI, KY (IA extension routes only)",
+ "leaves": [
+  622,
+  623,
+  624,
+  625,
+  626,
+  627
+ ],
+ "extra_leaves": [
+  628,
+  629,
+  630
+ ],
+ "none_found": false,
+ "notes": "Route 495's running directions end at Danville (58.9 m) with a note referring to Route 446-466 for the remainder to Champaign (98.3 m); destination entry is never printed, so marked incomplete. 'St. Elmo' and 'Troy' are named with no mileage figure of their own. Routes 436 and 439 both continue through page sequences labeled with other route numbers in the page-corner headers before their own full headers reappear; content was matched by continuity of mileage figures.",
+ "routes": [
+  {
+   "route": "495",
+   "origin": "Terre Haute, Ind.",
+   "destination": "Champaign, Ill.",
+   "total_mi": 98.3,
+   "reverse_route": "179",
+   "surface": "Via Clinton, Newport and Danville. Good gravel most of the way, with some stretches of dirt between Danville and Champaign.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Terre Haute",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 622,
+     "printed_page": null
+    },
+    {
+     "name": "Clinton",
+     "mi": 15.4,
+     "page": 3,
+     "leaf": 624,
+     "printed_page": null
+    },
+    {
+     "name": "Highland",
+     "mi": 25.0,
+     "page": 3,
+     "leaf": 624,
+     "printed_page": null
+    },
+    {
+     "name": "Newport",
+     "mi": 31.4,
+     "page": 3,
+     "leaf": 624,
+     "printed_page": null
+    },
+    {
+     "name": "Cayuga",
+     "mi": 38.2,
+     "page": 3,
+     "leaf": 624,
+     "printed_page": null
+    },
+    {
+     "name": "New Jean",
+     "mi": 39.7,
+     "page": 3,
+     "leaf": 624,
+     "printed_page": null
+    },
+    {
+     "name": "Danville, Ill.",
+     "mi": 58.9,
+     "page": 3,
+     "leaf": 624,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "436",
+   "origin": "Columbus",
+   "destination": "Terre Haute, Ind.",
+   "total_mi": 97.4,
+   "reverse_route": "500",
+   "surface": "Via Bloomington and Spencer. First part to Bloomington fair to good gravel and stone. Balance of the way rather poor stone pike over wild, hilly country with beautiful scenery.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Columbus",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 623,
+     "printed_page": null
+    },
+    {
+     "name": "Nashville",
+     "mi": 18.8,
+     "page": 2,
+     "leaf": 623,
+     "printed_page": null
+    },
+    {
+     "name": "Belmont",
+     "mi": 27.4,
+     "page": 4,
+     "leaf": 625,
+     "printed_page": null
+    },
+    {
+     "name": "Bloomington",
+     "mi": 38.5,
+     "page": 4,
+     "leaf": 625,
+     "printed_page": null
+    },
+    {
+     "name": "Elletsville",
+     "mi": 46.0,
+     "page": 4,
+     "leaf": 625,
+     "printed_page": null
+    },
+    {
+     "name": "Spencer",
+     "mi": 56.0,
+     "page": 4,
+     "leaf": 625,
+     "printed_page": null
+    },
+    {
+     "name": "Vandalia",
+     "mi": 63.2,
+     "page": 4,
+     "leaf": 625,
+     "printed_page": null
+    },
+    {
+     "name": "Beamer",
+     "mi": 69.3,
+     "page": 4,
+     "leaf": 625,
+     "printed_page": null
+    },
+    {
+     "name": "Bowling Green",
+     "mi": 74.2,
+     "page": 6,
+     "leaf": 627,
+     "printed_page": null
+    },
+    {
+     "name": "Ashboro",
+     "mi": 79.4,
+     "page": 6,
+     "leaf": 627,
+     "printed_page": null
+    },
+    {
+     "name": "Terre Haute",
+     "mi": 97.4,
+     "page": 6,
+     "leaf": 627,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "496",
+   "origin": "Terre Haute, Ind.",
+   "destination": "St. Louis, Mo.",
+   "total_mi": 173.1,
+   "reverse_route": "194",
+   "surface": "Via Effingham and Vandalia. Gravel a few miles after leaving Indiana, rest of the way mostly natural dirt roads, usually good during summer months. For Descriptive Outline, see Route 194.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Terre Haute",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 624,
+     "printed_page": null
+    },
+    {
+     "name": "Cohn",
+     "mi": 13.8,
+     "page": 3,
+     "leaf": 624,
+     "printed_page": null
+    },
+    {
+     "name": "Marshall, Ill.",
+     "mi": 16.8,
+     "page": 5,
+     "leaf": 626,
+     "printed_page": null
+    },
+    {
+     "name": "Clarks",
+     "mi": 21.8,
+     "page": 5,
+     "leaf": 626,
+     "printed_page": null
+    },
+    {
+     "name": "Martinsville",
+     "mi": 27.6,
+     "page": 5,
+     "leaf": 626,
+     "printed_page": null
+    },
+    {
+     "name": "Casey",
+     "mi": 33.9,
+     "page": 5,
+     "leaf": 626,
+     "printed_page": null
+    },
+    {
+     "name": "Greenup",
+     "mi": 43.7,
+     "page": 5,
+     "leaf": 626,
+     "printed_page": null
+    },
+    {
+     "name": "Teutopolis",
+     "mi": 62.1,
+     "page": 5,
+     "leaf": 626,
+     "printed_page": null
+    },
+    {
+     "name": "Effingham",
+     "mi": 66.0,
+     "page": 5,
+     "leaf": 626,
+     "printed_page": null
+    },
+    {
+     "name": "Altamont",
+     "mi": 80.4,
+     "page": 5,
+     "leaf": 626,
+     "printed_page": null
+    },
+    {
+     "name": "St. Elmo",
+     "mi": null,
+     "page": 5,
+     "leaf": 626,
+     "printed_page": null
+    },
+    {
+     "name": "Bluff City",
+     "mi": 97.5,
+     "page": 5,
+     "leaf": 626,
+     "printed_page": null
+    },
+    {
+     "name": "Vandalia",
+     "mi": 100.2,
+     "page": 5,
+     "leaf": 626,
+     "printed_page": null
+    },
+    {
+     "name": "Hagerstown",
+     "mi": 104.5,
+     "page": 5,
+     "leaf": 626,
+     "printed_page": null
+    },
+    {
+     "name": "Mulberry",
+     "mi": 111.3,
+     "page": 5,
+     "leaf": 626,
+     "printed_page": null
+    },
+    {
+     "name": "Greenville",
+     "mi": 120.0,
+     "page": 7,
+     "leaf": 628,
+     "printed_page": null
+    },
+    {
+     "name": "Pocahontas",
+     "mi": 129.5,
+     "page": 7,
+     "leaf": 628,
+     "printed_page": null
+    },
+    {
+     "name": "Highland",
+     "mi": 139.4,
+     "page": 7,
+     "leaf": 628,
+     "printed_page": null
+    },
+    {
+     "name": "St. Jacobs",
+     "mi": 146.2,
+     "page": 7,
+     "leaf": 628,
+     "printed_page": null
+    },
+    {
+     "name": "Troy",
+     "mi": null,
+     "page": 7,
+     "leaf": 628,
+     "printed_page": null
+    },
+    {
+     "name": "Collinsville",
+     "mi": 160.2,
+     "page": 7,
+     "leaf": 628,
+     "printed_page": null
+    },
+    {
+     "name": "East St. Louis, Ill.",
+     "mi": 171.2,
+     "page": 7,
+     "leaf": 628,
+     "printed_page": null
+    },
+    {
+     "name": "ST. LOUIS",
+     "mi": 173.1,
+     "page": 7,
+     "leaf": 628,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "439",
+   "origin": "Seymour",
+   "destination": "Bedford, Ind.",
+   "total_mi": 39.8,
+   "reverse_route": "512A",
+   "surface": "Via Brownstown and Medora. Mostly good gravel, with one or two short stretches of dirt. Very rolling country after leaving Medora, but with beautiful views of surrounding section.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Seymour",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 627,
+     "printed_page": null
+    },
+    {
+     "name": "Brownstown",
+     "mi": 10.2,
+     "page": 6,
+     "leaf": 627,
+     "printed_page": null
+    },
+    {
+     "name": "Vallonia",
+     "mi": 14.1,
+     "page": 6,
+     "leaf": 627,
+     "printed_page": null
+    },
+    {
+     "name": "Medora",
+     "mi": 19.8,
+     "page": 6,
+     "leaf": 627,
+     "printed_page": null
+    },
+    {
+     "name": "Leesville",
+     "mi": null,
+     "page": 8,
+     "leaf": 629,
+     "printed_page": null
+    },
+    {
+     "name": "BEDFORD",
+     "mi": 39.8,
+     "page": 8,
+     "leaf": 629,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

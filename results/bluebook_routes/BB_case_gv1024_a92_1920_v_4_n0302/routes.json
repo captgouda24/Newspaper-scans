@@ -1,0 +1,343 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1920_v_4_n0302",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1920_v_4",
+ "title": "Official Automobile Blue Book 1920, vol. 4",
+ "year": 1920,
+ "volume": "4",
+ "region": "IN, KY, MI, OH",
+ "leaves": [
+  302,
+  303,
+  304,
+  305,
+  306
+ ],
+ "extra_leaves": [
+  307,
+  308,
+  309
+ ],
+ "none_found": false,
+ "notes": "Route 304 and Route 307 headers appear on EXTRA pages (6 and 8) and are excluded per instructions. Route 296 uses a reset-odometer mechanism (Indianapolis to Columbus via Route 295, reset to 0.0 at Columbus); later printed figures offset by +43.5.",
+ "routes": [
+  {
+   "route": "296",
+   "origin": "Indianapolis, Ind.",
+   "destination": "Shelbyville, Ky.",
+   "total_mi": 132.8,
+   "reverse_route": "389",
+   "surface": "Via Franklin, Columbus, North Vernon, Madison and New Castle. Gravel and stone all the way, except a few short stretches of macadam and concrete. Thru hilly agricultural country. One of the most beautiful views in southern Indiana may be had from the top of the winding hill before entering Madison. This is an excellent connection from the capital of Indiana",
+   "complete": true,
+   "places": [
+    {
+     "name": "Indianapolis",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 302,
+     "printed_page": null
+    },
+    {
+     "name": "Columbus",
+     "mi": 43.5,
+     "note": "reset",
+     "page": 1,
+     "leaf": 302,
+     "printed_page": null
+    },
+    {
+     "name": "North Vernon",
+     "mi": 64.4,
+     "printed_mi": 20.9,
+     "note": "reset",
+     "page": 1,
+     "leaf": 302,
+     "printed_page": null
+    },
+    {
+     "name": "Vernon",
+     "mi": 66.1,
+     "printed_mi": 22.6,
+     "note": "reset",
+     "page": 1,
+     "leaf": 302,
+     "printed_page": null
+    },
+    {
+     "name": "Dupont",
+     "mi": 74.9,
+     "printed_mi": 31.4,
+     "note": "reset",
+     "page": 1,
+     "leaf": 302,
+     "printed_page": null
+    },
+    {
+     "name": "Wirt",
+     "mi": 82.1,
+     "printed_mi": 38.6,
+     "note": "reset",
+     "page": 1,
+     "leaf": 302,
+     "printed_page": null
+    },
+    {
+     "name": "North Madison",
+     "mi": 86.7,
+     "printed_mi": 43.2,
+     "note": "reset",
+     "page": 1,
+     "leaf": 302,
+     "printed_page": null
+    },
+    {
+     "name": "Madison",
+     "mi": 89.2,
+     "printed_mi": 45.7,
+     "note": "reset",
+     "page": 2,
+     "leaf": 303,
+     "printed_page": null
+    },
+    {
+     "name": "Milton, Ky.",
+     "mi": 89.6,
+     "printed_mi": 46.1,
+     "note": "reset",
+     "page": 2,
+     "leaf": 303,
+     "printed_page": null
+    },
+    {
+     "name": "Leeport",
+     "mi": 95.2,
+     "printed_mi": 51.7,
+     "note": "reset",
+     "page": 2,
+     "leaf": 303,
+     "printed_page": null
+    },
+    {
+     "name": "Bedford",
+     "mi": 100.5,
+     "printed_mi": 57.0,
+     "note": "reset",
+     "page": 2,
+     "leaf": 303,
+     "printed_page": null
+    },
+    {
+     "name": "Sulphur",
+     "mi": 108.8,
+     "printed_mi": 65.3,
+     "note": "reset",
+     "page": 2,
+     "leaf": 303,
+     "printed_page": null
+    },
+    {
+     "name": "Newcastle",
+     "mi": 116.7,
+     "printed_mi": 73.2,
+     "note": "reset",
+     "page": 2,
+     "leaf": 303,
+     "printed_page": null
+    },
+    {
+     "name": "Shelbyville",
+     "mi": 132.8,
+     "printed_mi": 89.3,
+     "note": "reset",
+     "page": 3,
+     "leaf": 304,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "299",
+   "origin": "Columbus",
+   "destination": "Bedford, Ind.",
+   "total_mi": 51.8,
+   "reverse_route": "363",
+   "surface": "Via Waymansville and Freetown. All gravel, except a short stretch of concrete adjacent to Columbus. Thru hilly farming country. This route connects at Bedford with Route 301 to French Lick.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Columbus",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 304,
+     "printed_page": null
+    },
+    {
+     "name": "Sweet Ireland",
+     "mi": 8.1,
+     "page": 3,
+     "leaf": 304,
+     "printed_page": null
+    },
+    {
+     "name": "Ogilville",
+     "mi": 8.7,
+     "page": 3,
+     "leaf": 304,
+     "printed_page": null
+    },
+    {
+     "name": "Waymansville",
+     "mi": 13.1,
+     "page": 3,
+     "leaf": 304,
+     "printed_page": null
+    },
+    {
+     "name": "Spraytown",
+     "mi": 17.2,
+     "page": 3,
+     "leaf": 304,
+     "printed_page": null
+    },
+    {
+     "name": "Freetown",
+     "mi": 21.5,
+     "page": 3,
+     "leaf": 304,
+     "printed_page": null
+    },
+    {
+     "name": "Clear Springs",
+     "mi": 28.4,
+     "page": 3,
+     "leaf": 304,
+     "printed_page": null
+    },
+    {
+     "name": "Leesville",
+     "mi": 39.3,
+     "page": 4,
+     "leaf": 305,
+     "printed_page": null
+    },
+    {
+     "name": "Bedford",
+     "mi": 51.8,
+     "page": 4,
+     "leaf": 305,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "301",
+   "origin": "Indianapolis",
+   "destination": "West Baden and French Lick, Ind.",
+   "total_mi": 111.0,
+   "reverse_route": "361",
+   "surface": "Via Martinsville, Bloomington, Bedford, Mitchell and Paoli. Macadam, brick, concrete, stone and gravel the entire distance. This is a section of the Dixie highway and is the best connection between the two terminals.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Indianapolis",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 305,
+     "printed_page": null
+    },
+    {
+     "name": "Waverly",
+     "mi": 17.0,
+     "page": 4,
+     "leaf": 305,
+     "printed_page": null
+    },
+    {
+     "name": "Martinsville",
+     "mi": 30.6,
+     "page": 4,
+     "leaf": 305,
+     "printed_page": null
+    },
+    {
+     "name": "Bloomington",
+     "mi": 52.3,
+     "page": 5,
+     "leaf": 306,
+     "printed_page": null
+    },
+    {
+     "name": "Harrisburg",
+     "mi": 63.6,
+     "page": 5,
+     "leaf": 306,
+     "printed_page": null
+    },
+    {
+     "name": "Needmore",
+     "mi": 69.8,
+     "page": 5,
+     "leaf": 306,
+     "printed_page": null
+    },
+    {
+     "name": "Oolitic",
+     "mi": 71.9,
+     "page": 5,
+     "leaf": 306,
+     "printed_page": null
+    },
+    {
+     "name": "Bedford",
+     "mi": 75.6,
+     "page": 5,
+     "leaf": 306,
+     "printed_page": null
+    },
+    {
+     "name": "Mitchell",
+     "mi": 85.9,
+     "page": 6,
+     "leaf": 307,
+     "printed_page": null
+    },
+    {
+     "name": "Orleans",
+     "mi": 91.1,
+     "page": 6,
+     "leaf": 307,
+     "printed_page": null
+    },
+    {
+     "name": "Paoli",
+     "mi": 98.9,
+     "page": 6,
+     "leaf": 307,
+     "printed_page": null
+    },
+    {
+     "name": "Prospect Corners",
+     "mi": 107.9,
+     "page": 6,
+     "leaf": 307,
+     "printed_page": null
+    },
+    {
+     "name": "West Baden",
+     "mi": 108.8,
+     "page": 6,
+     "leaf": 307,
+     "printed_page": null
+    },
+    {
+     "name": "French Lick",
+     "mi": 111.0,
+     "page": 6,
+     "leaf": 307,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
