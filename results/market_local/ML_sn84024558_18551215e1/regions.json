@@ -1,0 +1,78 @@
+{
+ "issue": "ML_sn84024558_18551215e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": false,
+   "note": "issue has 4 pages on loc.gov"
+  },
+  {
+   "page_seq": 2,
+   "ocr": false,
+   "note": "issue has 4 pages on loc.gov"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8109,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.873,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": false,
+   "note": "issue has 4 pages on loc.gov"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84024558_18551215_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.305,
+    0.043,
+    0.471,
+    0.209
+   ],
+   "ocr_hint": "prices lixed, for the articles in this list\nFlour, (retail price.) tpt bbl $lO 50 @\nPork, do \u2022\u2022 21 00 H 24 00\nWheat y bushel 1 50 (itf 2 00\nItuckwheat, 3S (tfl ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [
+  1,
+  4
+ ],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00362,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
