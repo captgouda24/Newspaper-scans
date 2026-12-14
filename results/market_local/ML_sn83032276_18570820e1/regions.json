@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn83032276_18570820e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5092,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 5721,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.85,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6516,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.873,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6346,
+   "ocr_real_words": 0.544,
+   "ocr_clean": 0.835,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.464,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83032276_18570820_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.691,
+    0.49,
+    0.859,
+    0.652
+   ],
+   "ocr_hint": "THE MARKETS.\nBarley 75\nRye, j 4 bushel, 75\nOats, do. 33 Butter. g o<l, p ft. 15\nEggs, dozen, 12\nM iriss, at the new Steam Mill,\nis paying for White Wheat 1,00a1",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83032276_18570820_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.692,
+    0.678,
+    0.86,
+    0.801
+   ],
+   "ocr_hint": "grazier* at from $2 to 3 each. They will be\nfattened in the above named counties, an J\nbrought to the Philadelphia market in the\ntall. The fat sheep sold readil",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00664,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
