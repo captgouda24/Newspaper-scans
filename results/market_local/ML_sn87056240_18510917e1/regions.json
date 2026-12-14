@@ -1,0 +1,102 @@
+{
+ "issue": "ML_sn87056240_18510917e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5367,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5567,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.881,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5823,
+   "ocr_real_words": 0.849,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.812,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5103,
+   "ocr_real_words": 0.816,
+   "ocr_clean": 0.928,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.774,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87056240_18510917_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.201,
+    0.097,
+    0.506,
+    0.226
+   ],
+   "ocr_hint": "Pears, per bushel, 7-) Hay Tame, 5,00 i\nCicouFr.nj-', 7 Wild, 2,50\nCranberries. SI, 50 Peaches dry,f?,C0\nCorn Meal, 25 Potatoes Irish, 25 500 Watches Spoilt-\nCo",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00364,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
