@@ -1,0 +1,120 @@
+{
+ "issue": "ML_gasn86077235_18581005e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6598,
+   "ocr_real_words": 0.839,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.846,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7730,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.841,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7490,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.88,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7662,
+   "ocr_real_words": 0.662,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.659,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn86077235_18581005_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.46,
+    0.621,
+    0.667,
+    0.713
+   ],
+   "ocr_hint": "MACON PRICES CURRENT. Merchants and\n\u2018CORRECTED WEEKLY BY AYRxS, WINGFIELD & CO\u201d 200 coils Richardson Rope",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn86077235",
+  "source_title_id": "sn86077235",
+  "source_title": "Weekly Georgia telegraph.",
+  "town": "Macon",
+  "state": "Georgia",
+  "source_issue": "Pga_sn86077235e1_18581005",
+  "source_shard": "20261213-174433_00009",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gua_mwt1858b_ver01%2Fdata%2Fmwt1858_1858-10-05_1%2F0003.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn86077235",
+  "county": "Bibb",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn86077235/1858-10-05/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00239,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
