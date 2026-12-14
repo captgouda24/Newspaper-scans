@@ -1,0 +1,111 @@
+{
+ "issue": "ML_unlsn84022825_18680116e1",
+ "pages": [
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5776,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.904,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2Fsn84022825%2F00000000005%2F1868011601%2F0568.jp2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5857,
+   "ocr_real_words": 0.793,
+   "ocr_clean": 0.931,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.754,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2Fsn84022825%2F00000000005%2F1868011601%2F0569.jp2"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "unlsn84022825_18680116_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.828,
+    0.327,
+    0.974,
+    0.48
+   ],
+   "ocr_hint": "PLATTSMOUTH MARKETS.\nCorrected by Simpson, Mickehvait &Co\nWheat N'j change ins tin market. MilJr art\nmaking seme enquii ire foraam.\nCorn Some lots are b -Ing de",
+   "distant_hint": false
+  },
+  {
+   "page_id": "unlsn84022825_18680116_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.418,
+    0.792,
+    0.559,
+    0.939
+   ],
+   "ocr_hint": "COUNTRY PRODUCE\nTaken in exchange for Gocds. Cash paid for\nFEES, HIDES, WHEAT; &c\ncp26 C HEROLD.\nLEGAL. XOTIC12.\nDaniel 7. Beavtr,\nStephen Gilroy.\nStephen Oilro",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "unl",
+  "host": "nebnewspapers.unl.edu",
+  "title_id": "unlsn84022825",
+  "source_title_id": "sn84022825",
+  "source_title": "Nebraska herald",
+  "town": "Plattsmouth",
+  "state": "Nebraska",
+  "source_issue": "ML_sn84022825_18680116e1",
+  "source_shard": "s20261213-225623_00036",
+  "pages": [
+   2,
+   3
+  ],
+  "page_urls": {
+   "2": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2Fsn84022825%2F00000000005%2F1868011601%2F0568.jp2/full/pct:75/0/default.jpg",
+   "3": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2Fsn84022825%2F00000000005%2F1868011601%2F0569.jp2/full/pct:75/0/default.jpg"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00408,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
