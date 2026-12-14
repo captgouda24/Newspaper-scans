@@ -1,0 +1,96 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn83025440_18810217e1_R",
+ "pages_checked": [
+  2
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.145,
+    0.292,
+    0.272,
+    0.865
+   ],
+   "distant": false,
+   "heading": "HOME MARKET.",
+   "market_place": "Canton",
+   "date_text": null,
+   "source_text": null,
+   "note": "THURSDAY, FEBRUARY 17, 1881",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "No. 2",
+     "price_text": "70",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Flax",
+     "grade_text": null,
+     "price_text": "90",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Barley",
+     "grade_text": null,
+     "price_text": "50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Rye",
+     "grade_text": null,
+     "price_text": "60",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": "18",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": null,
+     "price_text": "25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Canton",
+    "state": "SD",
+    "lat": 43.300858,
+    "lon": -96.59272,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Home Market bbox x0 should be read as 0.145 0.865 0.272 0.292 is malformed; intended bbox 0.145 0.865-? see below. Correct bbox: 0.145 0.865 0.272 0.292 invalid."
+}

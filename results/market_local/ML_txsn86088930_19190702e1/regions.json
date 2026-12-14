@@ -1,0 +1,108 @@
+{
+ "issue": "ML_txsn86088930_19190702e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1633,
+   "ocr_real_words": 0.812,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.816,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1414236/m1/1"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1661,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.895,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1414236/m1/2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 1250,
+   "ocr_real_words": 0.777,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.077,
+   "ocr_q": 0.771,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1414236/m1/3"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2163,
+   "ocr_real_words": 0.825,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.828,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1414236/m1/4"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "tx",
+  "host": "texashistory.unt.edu",
+  "title_id": "txsn86088930",
+  "source_title_id": "sn86088930",
+  "source_title": "Gilmer Daily Mirror",
+  "town": "Gilmer",
+  "state": "Texas",
+  "source_issue": "Ptx_metapth1414236_19190702",
+  "source_shard": "20261214-061800_00073",
+  "pages": [
+   3,
+   4
+  ],
+  "page_urls": {
+   "3": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1414236/m1/3/full/max/0/default.jpg",
+   "4": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1414236/m1/4/full/max/0/default.jpg"
+  },
+  "lccn": "sn86088930",
+  "county": "Upshur County",
+  "ark": "metapth1414236",
+  "item_url": "",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 2,
+  "regions_added": 0,
+  "cost_usd": 0.00316,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
