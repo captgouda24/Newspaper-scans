@@ -1,0 +1,135 @@
+{
+ "issue": "ML_adv29246_19120606e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2953,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.855,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://arapahoene.advantage-preservation.com/viewer/GetPdfFile?26239100"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2497,
+   "ocr_real_words": 0.862,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.836,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://arapahoene.advantage-preservation.com/viewer/GetPdfFile?26239101"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3416,
+   "ocr_real_words": 0.79,
+   "ocr_clean": 0.919,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.742,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://arapahoene.advantage-preservation.com/viewer/GetPdfFile?26239102"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3464,
+   "ocr_real_words": 0.57,
+   "ocr_clean": 0.86,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.501,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://arapahoene.advantage-preservation.com/viewer/GetPdfFile?26239103"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv29246_19120606_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.019,
+    0.146,
+    0.186,
+    0.239
+   ],
+   "ocr_hint": "Arapahoe Produce Co.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "arapahoene.advantage-preservation.com",
+  "title_id": "adv29246",
+  "source_title_id": "29246",
+  "source_title": "Public Mirror",
+  "town": "Arapahoe",
+  "state": "Nebraska",
+  "source_issue": "Padv_arapahoene_29246_191206_19120606",
+  "source_shard": "20261213-212713_00266_ef8be805b0",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://arapahoene.advantage-preservation.com/viewer/GetPdfFile?26239102"
+  },
+  "county": "Furnas",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00215,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   12,
+   16
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
