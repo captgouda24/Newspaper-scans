@@ -1,0 +1,602 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv_1024_a92_1915_v_4_n0490",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv_1024_a92_1915_v_4",
+ "title": "Official Automobile Blue Book 1915, vol. 4",
+ "year": 1915,
+ "volume": "4",
+ "region": "Middle West: IL, IN, OH, WI, MI, KY (IA extension routes only)",
+ "leaves": [
+  490,
+  491,
+  492,
+  493,
+  494,
+  495
+ ],
+ "extra_leaves": [
+  496,
+  497,
+  498
+ ],
+ "none_found": false,
+ "notes": "Route 269: Embarrass named without its own figure (mi null). Routes 270 and 270R print only the lake circuit header; their directions end at Menasha/Sherwood with 'See Route ...' references to other routes (no printed restart), so marked incomplete. Route 276 continues past the last page.",
+ "routes": [
+  {
+   "route": "268",
+   "origin": "Oshkosh",
+   "destination": "Stevens Point, Wis.",
+   "total_mi": 79.1,
+   "reverse_route": "301",
+   "surface": "Via Dale, Fremont and Waupaca. First part to Fremont over excellent gravel roads, remainder being a mixture of dirt, with some gravel stretches and quite a few sandy spots, particularly between Amherst and Stevens Point.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Oshkosh",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 490,
+     "printed_page": null
+    },
+    {
+     "name": "Medina",
+     "mi": 21.9,
+     "page": 1,
+     "leaf": 490,
+     "printed_page": null
+    },
+    {
+     "name": "Dale",
+     "mi": 24.2,
+     "page": 1,
+     "leaf": 490,
+     "printed_page": null
+    },
+    {
+     "name": "Redfield",
+     "mi": 28.6,
+     "page": 1,
+     "leaf": 490,
+     "printed_page": null
+    },
+    {
+     "name": "Fremont",
+     "mi": 33.4,
+     "page": 1,
+     "leaf": 490,
+     "printed_page": null
+    },
+    {
+     "name": "Weyauwega",
+     "mi": 40.3,
+     "page": 2,
+     "leaf": 491,
+     "printed_page": null
+    },
+    {
+     "name": "Waupaca",
+     "mi": 49.2,
+     "page": 2,
+     "leaf": 491,
+     "printed_page": null
+    },
+    {
+     "name": "Amherst",
+     "mi": 61.7,
+     "page": 2,
+     "leaf": 491,
+     "printed_page": null
+    },
+    {
+     "name": "Amherst Jct.",
+     "mi": 63.7,
+     "page": 2,
+     "leaf": 491,
+     "printed_page": null
+    },
+    {
+     "name": "Stevens Point",
+     "mi": 79.1,
+     "page": 2,
+     "leaf": 491,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "269",
+   "origin": "Oshkosh",
+   "destination": "Shawano, Wis.",
+   "total_mi": 66.3,
+   "reverse_route": "308",
+   "surface": "Via Medina and New London. First part to Medina over excellent gravel. Rest of the way over sandy road with rough stretches.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Oshkosh",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 491,
+     "printed_page": null
+    },
+    {
+     "name": "Medina",
+     "mi": 21.9,
+     "page": 2,
+     "leaf": 491,
+     "printed_page": null
+    },
+    {
+     "name": "Hortonville",
+     "mi": 26.2,
+     "page": 2,
+     "leaf": 491,
+     "printed_page": null
+    },
+    {
+     "name": "New London",
+     "mi": 33.2,
+     "page": 3,
+     "leaf": 492,
+     "printed_page": null
+    },
+    {
+     "name": "Welcome",
+     "mi": 43.9,
+     "page": 3,
+     "leaf": 492,
+     "printed_page": null
+    },
+    {
+     "name": "Clintonville",
+     "mi": 51.0,
+     "page": 3,
+     "leaf": 492,
+     "printed_page": null
+    },
+    {
+     "name": "Embarrass",
+     "mi": null,
+     "page": 3,
+     "leaf": 492,
+     "printed_page": null
+    },
+    {
+     "name": "Shawano",
+     "mi": 66.3,
+     "page": 3,
+     "leaf": 492,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "270",
+   "origin": "Circuit of Lake Winnebago, Wis.",
+   "destination": "Circuit of Lake Winnebago, Wis.",
+   "total_mi": 76.7,
+   "reverse_route": "270R",
+   "surface": "Via east shore of lake first on good gravel roads all the way, with the exception of a few miles between Sherwood and Menasha.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Fond du Lac",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 492,
+     "printed_page": null
+    },
+    {
+     "name": "Sherwood",
+     "mi": 31.0,
+     "page": 3,
+     "leaf": 492,
+     "printed_page": null
+    },
+    {
+     "name": "Menasha",
+     "mi": 42.3,
+     "page": 3,
+     "leaf": 492,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "270R",
+   "origin": "Circuit of Lake Winnebago, Wis.",
+   "destination": "Circuit of Lake Winnebago, Wis.",
+   "total_mi": 76.7,
+   "reverse_route": "270",
+   "surface": "Via Oshkosh on west side of lake first. Good gravel, with the exception of a few miles between Menasha and Sherwood.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Fond du Lac",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 493,
+     "printed_page": null
+    },
+    {
+     "name": "Oshkosh",
+     "mi": 19.0,
+     "page": 4,
+     "leaf": 493,
+     "printed_page": null
+    },
+    {
+     "name": "Menasha",
+     "mi": 35.4,
+     "page": 4,
+     "leaf": 493,
+     "printed_page": null
+    },
+    {
+     "name": "Sherwood",
+     "mi": 45.7,
+     "page": 4,
+     "leaf": 493,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "271",
+   "origin": "Green Bay",
+   "destination": "Milwaukee, Wis.",
+   "total_mi": 124.6,
+   "reverse_route": "214",
+   "surface": "Via Manitowoc. Sheboygan Falls, and Port Washington. On good gravel roads over rolling country. For Descriptive Outline, see Route 214.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Green Bay",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 495,
+     "printed_page": null
+    },
+    {
+     "name": "Pine Grove",
+     "mi": 9.6,
+     "page": 6,
+     "leaf": 495,
+     "printed_page": null
+    },
+    {
+     "name": "Langes",
+     "mi": 12.1,
+     "page": 6,
+     "leaf": 495,
+     "printed_page": null
+    },
+    {
+     "name": "Denmark",
+     "mi": 15.2,
+     "page": 6,
+     "leaf": 495,
+     "printed_page": null
+    },
+    {
+     "name": "Cooperstown",
+     "mi": 18.7,
+     "page": 6,
+     "leaf": 495,
+     "printed_page": null
+    },
+    {
+     "name": "Francis Creek",
+     "mi": 26.9,
+     "page": 6,
+     "leaf": 495,
+     "printed_page": null
+    },
+    {
+     "name": "Manitowoc",
+     "mi": 37.5,
+     "page": 6,
+     "leaf": 495,
+     "printed_page": null
+    },
+    {
+     "name": "Howards Grove",
+     "mi": 60.1,
+     "page": 6,
+     "leaf": 495,
+     "printed_page": null
+    },
+    {
+     "name": "Sheboygan Falls",
+     "mi": 71.6,
+     "page": 6,
+     "leaf": 495,
+     "printed_page": null
+    },
+    {
+     "name": "Gibbsville",
+     "mi": 77.0,
+     "page": 6,
+     "leaf": 495,
+     "printed_page": null
+    },
+    {
+     "name": "Cedar Grove",
+     "mi": 82.8,
+     "page": 6,
+     "leaf": 495,
+     "printed_page": null
+    },
+    {
+     "name": "Port Washington",
+     "mi": 95.6,
+     "page": 6,
+     "leaf": 495,
+     "printed_page": null
+    },
+    {
+     "name": "Mequon",
+     "mi": 108.5,
+     "page": 7,
+     "leaf": 496,
+     "printed_page": null
+    },
+    {
+     "name": "Milwaukee",
+     "mi": 124.6,
+     "page": 7,
+     "leaf": 496,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "272",
+   "origin": "Plymouth",
+   "destination": "Milwaukee, Wis.",
+   "total_mi": 55.6,
+   "reverse_route": "215",
+   "surface": "Via Saukville and Cedarburg. Good gravel all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Plymouth",
+     "mi": 0.0,
+     "page": 7,
+     "leaf": 496,
+     "printed_page": null
+    },
+    {
+     "name": "Saukville",
+     "mi": 26.9,
+     "page": 7,
+     "leaf": 496,
+     "printed_page": null
+    },
+    {
+     "name": "Grafton",
+     "mi": 31.6,
+     "page": 7,
+     "leaf": 496,
+     "printed_page": null
+    },
+    {
+     "name": "Cedarburg",
+     "mi": 34.1,
+     "page": 8,
+     "leaf": 497,
+     "printed_page": null
+    },
+    {
+     "name": "Thiensville",
+     "mi": 39.7,
+     "page": 8,
+     "leaf": 497,
+     "printed_page": null
+    },
+    {
+     "name": "Mequon",
+     "mi": 42.6,
+     "page": 8,
+     "leaf": 497,
+     "printed_page": null
+    },
+    {
+     "name": "Milwaukee",
+     "mi": 55.6,
+     "page": 8,
+     "leaf": 497,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "273",
+   "origin": "Manitowoc",
+   "destination": "Fond du Lac, Wis.",
+   "total_mi": 57.0,
+   "reverse_route": "257",
+   "surface": "Via Chilton and east shore of Lake Winnebago, on good gravel.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Manitowoc",
+     "mi": 0.0,
+     "page": 8,
+     "leaf": 497,
+     "printed_page": null
+    },
+    {
+     "name": "Valders",
+     "mi": 12.2,
+     "page": 8,
+     "leaf": 497,
+     "printed_page": null
+    },
+    {
+     "name": "Hayton",
+     "mi": 25.4,
+     "page": 8,
+     "leaf": 497,
+     "printed_page": null
+    },
+    {
+     "name": "Chilton",
+     "mi": 28.1,
+     "page": 8,
+     "leaf": 497,
+     "printed_page": null
+    },
+    {
+     "name": "Brotherstown",
+     "mi": 40.2,
+     "page": 8,
+     "leaf": 497,
+     "printed_page": null
+    },
+    {
+     "name": "Calumetville",
+     "mi": 42.5,
+     "page": 8,
+     "leaf": 497,
+     "printed_page": null
+    },
+    {
+     "name": "Calumet Harbor",
+     "mi": 44.0,
+     "page": 8,
+     "leaf": 497,
+     "printed_page": null
+    },
+    {
+     "name": "Fond du Lac",
+     "mi": 57.0,
+     "page": 8,
+     "leaf": 497,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "275",
+   "origin": "Green Bay",
+   "destination": "Fond du Lac, Wis.",
+   "total_mi": 63.5,
+   "reverse_route": "258",
+   "surface": "Via east side of Lake Winnebago. Good gravel roads all the way, with the exception of a few miles beyond E. Wrightstown. One of the most picturesque drives in the whole section, particularly the last part along shore of lake.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Green Bay",
+     "mi": 0.0,
+     "page": 8,
+     "leaf": 497,
+     "printed_page": null
+    },
+    {
+     "name": "De Pere",
+     "mi": 6.1,
+     "page": 9,
+     "leaf": 498,
+     "printed_page": null
+    },
+    {
+     "name": "Greenleaf",
+     "mi": 15.8,
+     "page": 9,
+     "leaf": 498,
+     "printed_page": null
+    },
+    {
+     "name": "E. Wrightstown",
+     "mi": 19.6,
+     "page": 9,
+     "leaf": 498,
+     "printed_page": null
+    },
+    {
+     "name": "Sherwood",
+     "mi": 32.5,
+     "page": 9,
+     "leaf": 498,
+     "printed_page": null
+    },
+    {
+     "name": "Stockbridge",
+     "mi": 40.0,
+     "page": 9,
+     "leaf": 498,
+     "printed_page": null
+    },
+    {
+     "name": "Brotherstown",
+     "mi": 47.0,
+     "page": 9,
+     "leaf": 498,
+     "printed_page": null
+    },
+    {
+     "name": "Calumetville",
+     "mi": 49.3,
+     "page": 9,
+     "leaf": 498,
+     "printed_page": null
+    },
+    {
+     "name": "Fond du Lac",
+     "mi": 63.5,
+     "page": 9,
+     "leaf": 498,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "276",
+   "origin": "Green Bay",
+   "destination": "Oshkosh, Wis.",
+   "total_mi": 55.3,
+   "reverse_route": "266",
+   "surface": "Via Kaukauna and Appleton. Good macadam or gravel most of the way. One or two short stretches of sandy dirt between Wrightstown and Kaukauna. Descriptive outline in Route 266.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Green Bay",
+     "mi": 0.0,
+     "page": 9,
+     "leaf": 498,
+     "printed_page": null
+    },
+    {
+     "name": "De Pere",
+     "mi": 6.1,
+     "page": 9,
+     "leaf": 498,
+     "printed_page": null
+    },
+    {
+     "name": "Greenleaf",
+     "mi": 15.8,
+     "page": 9,
+     "leaf": 498,
+     "printed_page": null
+    },
+    {
+     "name": "E. Wrightstown",
+     "mi": 19.6,
+     "page": 9,
+     "leaf": 498,
+     "printed_page": null
+    },
+    {
+     "name": "Wrightstown",
+     "mi": 20.0,
+     "page": 9,
+     "leaf": 498,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
