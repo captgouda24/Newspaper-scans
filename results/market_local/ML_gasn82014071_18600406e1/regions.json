@@ -1,0 +1,129 @@
+{
+ "issue": "ML_gasn82014071_18600406e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7426,
+   "ocr_real_words": 0.788,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.787,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6669,
+   "ocr_real_words": 0.854,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.861,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6779,
+   "ocr_real_words": 0.804,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.805,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4128,
+   "ocr_real_words": 0.794,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.796,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn82014071_18600406_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.03,
+    0.674,
+    0.2,
+    0.772
+   ],
+   "ocr_hint": "Market,\nwR April 5.\u2014Cotton Ax Turonrant\ncommands, for a good article, 10}\nWheat $1,40@$1,50, Corn 90 cts, mant",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn82014071",
+  "source_title_id": "sn82014071",
+  "source_title": "The Rome weekly courier.",
+  "town": "Rome",
+  "state": "Georgia",
+  "source_issue": "Pga_sn82014071e1_18600406",
+  "source_shard": "20261214-134907_00067",
+  "pages": [
+   2,
+   3
+  ],
+  "page_urls": {
+   "2": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gua_rmc1860_ver01%2Fdata%2Frmc1860_1860-04-06_1%2F0002.jp2/full/2600,/0/default.jpg",
+   "3": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gua_rmc1860_ver01%2Fdata%2Frmc1860_1860-04-06_1%2F0003.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn82014071",
+  "county": "Floyd",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn82014071/1860-04-06/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00175,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
