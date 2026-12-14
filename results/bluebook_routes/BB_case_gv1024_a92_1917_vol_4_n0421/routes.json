@@ -1,0 +1,331 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1917_vol_4_n0421",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1917_vol_4",
+ "title": "Official Automobile Blue Book 1917, vol. 4",
+ "year": 1917,
+ "volume": "4",
+ "region": "OH, MI, IN, KY with extensions into NY, PA, TN, IL",
+ "leaves": [
+  421,
+  422,
+  423,
+  424,
+  425,
+  426
+ ],
+ "extra_leaves": [
+  427,
+  428,
+  429
+ ],
+ "none_found": false,
+ "notes": "Left page margin cuts the leading digit of many total-mileage figures on pages 2, 4 and 6; these were rebuilt from the previous total plus the intermediate distance. Eminence on Route 384 has its figure cut off at the right edge, so mi is null. The Route 388 header is on an EXTRA page and was excluded.",
+ "routes": [
+  {
+   "route": "383",
+   "origin": "Salem, Ind.",
+   "destination": "Bedford, Ind.",
+   "total_mi": 37.9,
+   "reverse_route": "303",
+   "surface": "Via Ft. Ritner. Practically all stone or gravel.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Salem",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 421,
+     "printed_page": null
+    },
+    {
+     "name": "Campbellsburg",
+     "mi": 11.2,
+     "page": 1,
+     "leaf": 421,
+     "printed_page": null
+    },
+    {
+     "name": "Fort Ritner",
+     "mi": 21.8,
+     "page": 1,
+     "leaf": 421,
+     "printed_page": null
+    },
+    {
+     "name": "Bedford",
+     "mi": 37.9,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 422,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "384",
+   "origin": "Louisville, Ky.",
+   "destination": "Cincinnati, O.",
+   "total_mi": 139.3,
+   "reverse_route": "689",
+   "surface": "Via Anchorage, Shelbyville and Vevay. Stone or gravel all the way. For option via Madison see Route 385, which is not as popular as this route.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Louisville",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 422,
+     "printed_page": null
+    },
+    {
+     "name": "St. Matthews",
+     "mi": 6.1,
+     "page": 2,
+     "leaf": 422,
+     "printed_page": null
+    },
+    {
+     "name": "Anchorage",
+     "mi": 14.8,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 422,
+     "printed_page": null
+    },
+    {
+     "name": "Eastwood",
+     "mi": 20.7,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 422,
+     "printed_page": null
+    },
+    {
+     "name": "Simpsonville",
+     "mi": 26.2,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 422,
+     "printed_page": null
+    },
+    {
+     "name": "Shelbyville",
+     "mi": 33.7,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 422,
+     "printed_page": null
+    },
+    {
+     "name": "Eminence",
+     "mi": null,
+     "page": 3,
+     "leaf": 423,
+     "printed_page": null
+    },
+    {
+     "name": "Newcastle",
+     "mi": 49.8,
+     "page": 3,
+     "leaf": 423,
+     "printed_page": null
+    },
+    {
+     "name": "Carrollton",
+     "mi": 69.3,
+     "page": 3,
+     "leaf": 423,
+     "printed_page": null
+    },
+    {
+     "name": "Vevay",
+     "mi": 76.6,
+     "page": 3,
+     "leaf": 423,
+     "printed_page": null
+    },
+    {
+     "name": "Markland",
+     "mi": 82.9,
+     "page": 3,
+     "leaf": 423,
+     "printed_page": null
+    },
+    {
+     "name": "E. Enterprise",
+     "mi": 89.9,
+     "page": 3,
+     "leaf": 423,
+     "printed_page": null
+    },
+    {
+     "name": "Aberdeen",
+     "mi": 92.1,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 424,
+     "printed_page": null
+    },
+    {
+     "name": "Rising Sun",
+     "mi": 101.6,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 424,
+     "printed_page": null
+    },
+    {
+     "name": "Aurora",
+     "mi": 110.0,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 424,
+     "printed_page": null
+    },
+    {
+     "name": "Lawrenceburg",
+     "mi": 113.8,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 424,
+     "printed_page": null
+    },
+    {
+     "name": "Homestead",
+     "mi": 115.9,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 424,
+     "printed_page": null
+    },
+    {
+     "name": "Elizabethtown, Ohio",
+     "mi": 119.6,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 424,
+     "printed_page": null
+    },
+    {
+     "name": "Cleves",
+     "mi": 123.2,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 424,
+     "printed_page": null
+    },
+    {
+     "name": "Mack",
+     "mi": 129.9,
+     "page": 4,
+     "leaf": 424,
+     "printed_page": null
+    },
+    {
+     "name": "Cincinnati",
+     "mi": 139.3,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 424,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "385",
+   "origin": "Louisville, Ky.",
+   "destination": "Cincinnati, O.",
+   "total_mi": 130.5,
+   "reverse_route": "690",
+   "surface": "Via Charleston, Lexington and Madison. Over rolling country most of the but no steep grades. Good macadam to Charleston, then fair to good stone road of the way to Lexington; from there on a few stretches of dirt only bad in weather, with macadam or stone balance of the way. Some beautiful views of River Valley beyond Hanover. Not as popular as Route 384.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Louisville",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 425,
+     "printed_page": null
+    },
+    {
+     "name": "Jeffersonville",
+     "mi": 1.3,
+     "page": 5,
+     "leaf": 425,
+     "printed_page": null
+    },
+    {
+     "name": "Charlestown",
+     "mi": 14.9,
+     "page": 5,
+     "leaf": 425,
+     "printed_page": null
+    },
+    {
+     "name": "Lexington",
+     "mi": 31.6,
+     "page": 5,
+     "leaf": 425,
+     "printed_page": null
+    },
+    {
+     "name": "Swanville",
+     "mi": 36.4,
+     "page": 5,
+     "leaf": 425,
+     "printed_page": null
+    },
+    {
+     "name": "Hanover",
+     "mi": 42.3,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 426,
+     "printed_page": null
+    },
+    {
+     "name": "Madison",
+     "mi": 49.0,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 426,
+     "printed_page": null
+    },
+    {
+     "name": "Brooksburg",
+     "mi": 56.5,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 426,
+     "printed_page": null
+    },
+    {
+     "name": "Lamb",
+     "mi": 61.3,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 426,
+     "printed_page": null
+    },
+    {
+     "name": "Vevay",
+     "mi": 69.4,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 426,
+     "printed_page": null
+    },
+    {
+     "name": "Cincinnati",
+     "mi": 130.5,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 426,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
