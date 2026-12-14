@@ -1,0 +1,245 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_baskes_gv1024_a92_1911_v_4_n0847",
+ "type": "bluebook_routes",
+ "archive_id": "baskes_gv1024_a92_1911_v_4",
+ "title": "Official Automobile Blue Book 1911, vol. 4",
+ "year": 1911,
+ "volume": "4",
+ "region": "Middle West: OH, MI, IN, IL, WI, IA, MN, MO, NE (Mississippi valley and west)",
+ "leaves": [
+  847,
+  848,
+  849,
+  850,
+  851
+ ],
+ "extra_leaves": [
+  852,
+  853,
+  854
+ ],
+ "none_found": false,
+ "notes": "Capac in Route 468 is only 'in sight over to the right' with no figure, so mi is null. Route 469 header is on page 6 (extra) and is excluded.",
+ "routes": [
+  {
+   "route": "466",
+   "origin": "Detroit, Mich.",
+   "destination": "Port Huron, Mich.",
+   "total_mi": 60.6,
+   "reverse_route": "466R",
+   "surface": "Via Mt. Clemens. Good gravel road practically all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Detroit",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 847,
+     "printed_page": null
+    },
+    {
+     "name": "Roseville",
+     "mi": 12.2,
+     "page": 1,
+     "leaf": 847,
+     "printed_page": null
+    },
+    {
+     "name": "Mount Clemens",
+     "mi": 20.8,
+     "page": 2,
+     "leaf": 848,
+     "printed_page": null
+    },
+    {
+     "name": "Muttonville",
+     "mi": 36.0,
+     "page": 2,
+     "leaf": 848,
+     "printed_page": null
+    },
+    {
+     "name": "St. Clair",
+     "mi": 49.3,
+     "page": 2,
+     "leaf": 848,
+     "printed_page": null
+    },
+    {
+     "name": "Port Huron",
+     "mi": 60.6,
+     "page": 2,
+     "leaf": 848,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "466R",
+   "origin": "Port Huron, Mich.",
+   "destination": "Detroit, Mich.",
+   "total_mi": 60.6,
+   "reverse_route": "466",
+   "surface": "Via Mt. Clemens. Good gravel road practically all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Port Huron",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 849,
+     "printed_page": null
+    },
+    {
+     "name": "St. Clair",
+     "mi": 11.3,
+     "page": 3,
+     "leaf": 849,
+     "printed_page": null
+    },
+    {
+     "name": "Muttonville",
+     "mi": 24.6,
+     "page": 3,
+     "leaf": 849,
+     "printed_page": null
+    },
+    {
+     "name": "Mount Clemens",
+     "mi": 39.8,
+     "page": 3,
+     "leaf": 849,
+     "printed_page": null
+    },
+    {
+     "name": "Roseville",
+     "mi": 48.4,
+     "page": 3,
+     "leaf": 849,
+     "printed_page": null
+    },
+    {
+     "name": "Detroit",
+     "mi": 60.6,
+     "page": 3,
+     "leaf": 849,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "468",
+   "origin": "Flint, Mich.",
+   "destination": "Port Huron, Mich.",
+   "total_mi": 74.2,
+   "reverse_route": "468R",
+   "surface": "Via LAPEER, Attica and IMLAY CITY—running directions and distances in the main correct, but not specific to all points.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Flint",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 849,
+     "printed_page": null
+    },
+    {
+     "name": "Lapeer",
+     "mi": 20.6,
+     "page": 4,
+     "leaf": 850,
+     "printed_page": null
+    },
+    {
+     "name": "Attica",
+     "mi": 29.4,
+     "page": 4,
+     "leaf": 850,
+     "printed_page": null
+    },
+    {
+     "name": "Imlay City",
+     "mi": 34.6,
+     "page": 4,
+     "leaf": 850,
+     "printed_page": null
+    },
+    {
+     "name": "Capac",
+     "mi": null,
+     "page": 4,
+     "leaf": 850,
+     "printed_page": null
+    },
+    {
+     "name": "Port Huron",
+     "mi": 74.2,
+     "page": 4,
+     "leaf": 850,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "468R",
+   "origin": "Port Huron, Mich.",
+   "destination": "Flint, Mich.",
+   "total_mi": 77.6,
+   "reverse_route": "468",
+   "surface": "Via Capac, IMLAY CITY, Attica and LAPEER, entering Flint by Saginaw St. A contributed route—not covered entirely by the Blue Book car.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Port Huron",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 851,
+     "printed_page": null
+    },
+    {
+     "name": "Brockway",
+     "mi": 21.4,
+     "page": 5,
+     "leaf": 851,
+     "printed_page": null
+    },
+    {
+     "name": "Capac",
+     "mi": 25.4,
+     "page": 5,
+     "leaf": 851,
+     "printed_page": null
+    },
+    {
+     "name": "Imlay City",
+     "mi": 35.0,
+     "page": 5,
+     "leaf": 851,
+     "printed_page": null
+    },
+    {
+     "name": "Attica",
+     "mi": 45.6,
+     "page": 5,
+     "leaf": 851,
+     "printed_page": null
+    },
+    {
+     "name": "Lapeer",
+     "mi": 57.3,
+     "page": 5,
+     "leaf": 851,
+     "printed_page": null
+    },
+    {
+     "name": "Flint",
+     "mi": 77.6,
+     "page": 5,
+     "leaf": 851,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
