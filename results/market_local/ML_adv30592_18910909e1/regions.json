@@ -1,0 +1,99 @@
+{
+ "issue": "ML_adv30592_18910909e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6701,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.91,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36277117"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4614,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.851,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36277119"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv30592_18910909_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.008,
+    0.795,
+    0.3,
+    0.904
+   ],
+   "ocr_hint": "(82.50; Pat Steers, 13.00 @ $3.30;\nWheat, 70; Oats, 20@ ; Corn, 40 @ ; Turner at the Congregational church\nRye, 65; Buckwheat, 40; Bay, $ : last evening was lar",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "neligh.advantage-preservation.com",
+  "title_id": "adv30592",
+  "source_title_id": "30592",
+  "source_title": "Antelope Tribune",
+  "town": "Neligh",
+  "state": "Nebraska",
+  "source_issue": "Padv_neligh_30592_189109_rest_18910909",
+  "source_shard": "20261214-030631_00321_4c590992b4",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36277119"
+  },
+  "county": "Antelope",
+  "in_ca": 0,
+  "gapfill": ""
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00184,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
