@@ -1,0 +1,16 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn87052123_18460519e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "notes": "NOT READ: no flagged regions; all 4 pages listed in pages_without_ocr (foreign-language German paper, screen failed: page image not fetched). Rule 4 overview fetch (fetch_page_tiles.py --overview-only) was denied permission to run Bash in this session and no pre-fetched images were found, so no page was inspected. Empty reports do not mean the issue has no market report; needs re-read."
+}
