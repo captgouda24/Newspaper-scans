@@ -1,0 +1,787 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1917_vol_4_n0348",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1917_vol_4",
+ "title": "Official Automobile Blue Book 1917, vol. 4",
+ "year": 1917,
+ "volume": "4",
+ "region": "OH, MI, IN, KY with extensions into NY, PA, TN, IL",
+ "leaves": [
+  348,
+  349,
+  350,
+  351,
+  352,
+  353
+ ],
+ "extra_leaves": [
+  354,
+  355,
+  356
+ ],
+ "none_found": false,
+ "notes": "Header total mileage for Route 330 ('213.3 m.') partially cut off at page edge, read as best as legible; the entry naming 'Nashville' on page 6 is illegible for its own mileage figure. Route 330 continues past the core pages onto the extra pages (not followed per task rules), so it is marked incomplete.",
+ "routes": [
+  {
+   "route": "321",
+   "origin": "Terre Haute, Ind.",
+   "destination": "Lafayette, Ind.",
+   "total_mi": 88.3,
+   "reverse_route": "218",
+   "surface": "Via Armiesburg, Kingman and Attica. Good gravel all the way. For excellent option via Crawfordsville see Route 322.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Terre Haute",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 348,
+     "printed_page": null
+    },
+    {
+     "name": "N. Terre Haute",
+     "mi": 5.0,
+     "page": 1,
+     "leaf": 348,
+     "printed_page": null
+    },
+    {
+     "name": "Numa",
+     "mi": 12.0,
+     "page": 1,
+     "leaf": 348,
+     "printed_page": null
+    },
+    {
+     "name": "Lyford",
+     "mi": 13.8,
+     "page": 1,
+     "leaf": 348,
+     "printed_page": null
+    },
+    {
+     "name": "Armiesburg",
+     "mi": 21.3,
+     "page": 1,
+     "leaf": 348,
+     "printed_page": null
+    },
+    {
+     "name": "West Union",
+     "mi": 27.2,
+     "page": 1,
+     "leaf": 348,
+     "printed_page": null
+    },
+    {
+     "name": "Tangier",
+     "mi": 33.8,
+     "page": 1,
+     "leaf": 348,
+     "printed_page": null
+    },
+    {
+     "name": "Kingman",
+     "mi": 39.2,
+     "page": 1,
+     "leaf": 348,
+     "printed_page": null
+    },
+    {
+     "name": "Yeddo",
+     "mi": 42.9,
+     "page": 1,
+     "leaf": 348,
+     "printed_page": null
+    },
+    {
+     "name": "Steam Corners",
+     "mi": 46.2,
+     "page": 1,
+     "leaf": 348,
+     "printed_page": null
+    },
+    {
+     "name": "Veedersburg",
+     "mi": 52.2,
+     "page": 2,
+     "leaf": 349,
+     "printed_page": null
+    },
+    {
+     "name": "Rob Roy",
+     "mi": 61.0,
+     "page": 2,
+     "leaf": 349,
+     "printed_page": null
+    },
+    {
+     "name": "Attica",
+     "mi": 65.6,
+     "page": 2,
+     "leaf": 349,
+     "printed_page": null
+    },
+    {
+     "name": "West Point",
+     "mi": 77.8,
+     "page": 2,
+     "leaf": 349,
+     "printed_page": null
+    },
+    {
+     "name": "Shadeland",
+     "mi": 83.8,
+     "page": 2,
+     "leaf": 349,
+     "printed_page": null
+    },
+    {
+     "name": "Elston",
+     "mi": 86.1,
+     "page": 2,
+     "leaf": 349,
+     "printed_page": null
+    },
+    {
+     "name": "Lafayette",
+     "mi": 88.3,
+     "page": 2,
+     "leaf": 349,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "322",
+   "origin": "Terre Haute, Ind.",
+   "destination": "Lafayette, Ind.",
+   "total_mi": 85.2,
+   "reverse_route": "215",
+   "surface": "Via Rockville and Crawfordsville. Gravel all the way. For excellent option via Attica see Route 321. See Note (a) for connection to The Shades.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Terre Haute",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 349,
+     "printed_page": null
+    },
+    {
+     "name": "Rockville",
+     "mi": 26.0,
+     "page": 2,
+     "leaf": 349,
+     "printed_page": null
+    },
+    {
+     "name": "Marshall",
+     "mi": 33.0,
+     "printed_mi": 7.0,
+     "note": "reset",
+     "page": 2,
+     "leaf": 349,
+     "printed_page": null
+    },
+    {
+     "name": "Guion",
+     "mi": 37.2,
+     "printed_mi": 11.2,
+     "note": "reset",
+     "page": 2,
+     "leaf": 349,
+     "printed_page": null
+    },
+    {
+     "name": "Waveland",
+     "mi": 43.9,
+     "printed_mi": 17.9,
+     "note": "reset",
+     "page": 3,
+     "leaf": 350,
+     "printed_page": null
+    },
+    {
+     "name": "Crawfordsville",
+     "mi": 58.5,
+     "printed_mi": 32.5,
+     "note": "reset",
+     "page": 3,
+     "leaf": 350,
+     "printed_page": null
+    },
+    {
+     "name": "Linden",
+     "mi": 68.9,
+     "printed_mi": 42.9,
+     "note": "reset",
+     "page": 3,
+     "leaf": 350,
+     "printed_page": null
+    },
+    {
+     "name": "Romney",
+     "mi": 73.2,
+     "printed_mi": 47.2,
+     "note": "reset",
+     "page": 3,
+     "leaf": 350,
+     "printed_page": null
+    },
+    {
+     "name": "Elston",
+     "mi": 83.0,
+     "printed_mi": 57.0,
+     "note": "reset",
+     "page": 3,
+     "leaf": 350,
+     "printed_page": null
+    },
+    {
+     "name": "Lafayette",
+     "mi": 85.2,
+     "printed_mi": 59.2,
+     "note": "reset",
+     "page": 3,
+     "leaf": 350,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "322a",
+   "origin": "Marshall",
+   "destination": "The Shades, Ind.",
+   "total_mi": 12.9,
+   "reverse_route": "",
+   "surface": "A Scenic Trip Over Beautiful Rolling Country.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Marshall",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 350,
+     "printed_page": null
+    },
+    {
+     "name": "Byron",
+     "mi": 8.4,
+     "page": 3,
+     "leaf": 350,
+     "printed_page": null
+    },
+    {
+     "name": "The Shades",
+     "mi": 12.9,
+     "page": 3,
+     "leaf": 350,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "324",
+   "origin": "Terre Haute, Ind.",
+   "destination": "Indianapolis, Ind.",
+   "total_mi": 85.0,
+   "reverse_route": "306",
+   "surface": "Via Rockville. Practically all good gravel and stone. Longer but better than Route 325 via National Road.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Terre Haute",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 351,
+     "printed_page": null
+    },
+    {
+     "name": "North Terre Haute",
+     "mi": 5.2,
+     "page": 4,
+     "leaf": 351,
+     "printed_page": null
+    },
+    {
+     "name": "Rosedale",
+     "mi": 14.3,
+     "page": 4,
+     "leaf": 351,
+     "printed_page": null
+    },
+    {
+     "name": "Jessup",
+     "mi": 18.0,
+     "page": 4,
+     "leaf": 351,
+     "printed_page": null
+    },
+    {
+     "name": "Catlin",
+     "mi": 21.1,
+     "page": 4,
+     "leaf": 351,
+     "printed_page": null
+    },
+    {
+     "name": "Rockville",
+     "mi": 26.0,
+     "page": 4,
+     "leaf": 351,
+     "printed_page": null
+    },
+    {
+     "name": "Bellmore",
+     "mi": 32.8,
+     "page": 4,
+     "leaf": 351,
+     "printed_page": null
+    },
+    {
+     "name": "Hollandsburg",
+     "mi": 34.7,
+     "page": 4,
+     "leaf": 351,
+     "printed_page": null
+    },
+    {
+     "name": "Morton",
+     "mi": 42.4,
+     "page": 4,
+     "leaf": 351,
+     "printed_page": null
+    },
+    {
+     "name": "Bainbridge",
+     "mi": 49.1,
+     "page": 4,
+     "leaf": 351,
+     "printed_page": null
+    },
+    {
+     "name": "Groveland",
+     "mi": 54.7,
+     "page": 4,
+     "leaf": 351,
+     "printed_page": null
+    },
+    {
+     "name": "New Winchester",
+     "mi": 58.3,
+     "page": 4,
+     "leaf": 351,
+     "printed_page": null
+    },
+    {
+     "name": "Danville",
+     "mi": 65.1,
+     "page": 4,
+     "leaf": 351,
+     "printed_page": null
+    },
+    {
+     "name": "Avon",
+     "mi": 72.0,
+     "page": 4,
+     "leaf": 351,
+     "printed_page": null
+    },
+    {
+     "name": "Indianapolis",
+     "mi": 85.0,
+     "page": 4,
+     "leaf": 351,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "325",
+   "origin": "Terre Haute, Ind.",
+   "destination": "Indianapolis, Ind.",
+   "total_mi": 70.4,
+   "reverse_route": "307",
+   "surface": "Via National Road. Gravel or stone all the way, but rather poor and worn. For option over longer but better road see Route 324 via Rockville.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Terre Haute",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 352,
+     "printed_page": null
+    },
+    {
+     "name": "Seeleyville",
+     "mi": 7.9,
+     "page": 5,
+     "leaf": 352,
+     "printed_page": null
+    },
+    {
+     "name": "Brazil",
+     "mi": 15.5,
+     "page": 5,
+     "leaf": 352,
+     "printed_page": null
+    },
+    {
+     "name": "Harmony",
+     "mi": 18.6,
+     "page": 5,
+     "leaf": 352,
+     "printed_page": null
+    },
+    {
+     "name": "Reelsville",
+     "mi": 24.5,
+     "page": 5,
+     "leaf": 352,
+     "printed_page": null
+    },
+    {
+     "name": "Manhattan",
+     "mi": 26.9,
+     "page": 5,
+     "leaf": 352,
+     "printed_page": null
+    },
+    {
+     "name": "Putnamville",
+     "mi": 30.4,
+     "page": 5,
+     "leaf": 352,
+     "printed_page": null
+    },
+    {
+     "name": "Mount Meridian",
+     "mi": 36.5,
+     "page": 5,
+     "leaf": 352,
+     "printed_page": null
+    },
+    {
+     "name": "Stilesville",
+     "mi": 43.5,
+     "page": 5,
+     "leaf": 352,
+     "printed_page": null
+    },
+    {
+     "name": "Belleville",
+     "mi": 51.7,
+     "page": 5,
+     "leaf": 352,
+     "printed_page": null
+    },
+    {
+     "name": "Plainfield",
+     "mi": 56.8,
+     "page": 5,
+     "leaf": 352,
+     "printed_page": null
+    },
+    {
+     "name": "Bridgeport",
+     "mi": 61.6,
+     "page": 5,
+     "leaf": 352,
+     "printed_page": null
+    },
+    {
+     "name": "Indianapolis",
+     "mi": 70.4,
+     "page": 5,
+     "leaf": 352,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "326",
+   "origin": "Terre Haute, Ind.",
+   "destination": "Bloomington, Ind.",
+   "total_mi": 63.0,
+   "reverse_route": "367",
+   "surface": "Via Spencer. Stone and gravel road all the way, over rolling country. Connecting Bloomington for points east or south.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Terre Haute",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 352,
+     "printed_page": null
+    },
+    {
+     "name": "Swall's Corners",
+     "mi": 6.9,
+     "page": 5,
+     "leaf": 352,
+     "printed_page": null
+    },
+    {
+     "name": "Center Point",
+     "mi": 21.4,
+     "page": 5,
+     "leaf": 352,
+     "printed_page": null
+    },
+    {
+     "name": "Bowling Green",
+     "mi": 26.6,
+     "page": 5,
+     "leaf": 352,
+     "printed_page": null
+    },
+    {
+     "name": "Vandalia",
+     "mi": 38.8,
+     "page": 6,
+     "leaf": 353,
+     "printed_page": null
+    },
+    {
+     "name": "Spencer",
+     "mi": 45.2,
+     "page": 6,
+     "leaf": 353,
+     "printed_page": null
+    },
+    {
+     "name": "Ellettsville",
+     "mi": 55.3,
+     "page": 6,
+     "leaf": 353,
+     "printed_page": null
+    },
+    {
+     "name": "Bloomington",
+     "mi": 63.0,
+     "page": 6,
+     "leaf": 353,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "327",
+   "origin": "Bloomington, Ind.",
+   "destination": "Greensburg, Ind.",
+   "total_mi": 70.2,
+   "reverse_route": "700",
+   "surface": "Via Columbus. Stone and gravel all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Bloomington",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 353,
+     "printed_page": null
+    },
+    {
+     "name": "Belmont",
+     "mi": 11.1,
+     "page": 6,
+     "leaf": 353,
+     "printed_page": null
+    },
+    {
+     "name": "Nashville",
+     "mi": null,
+     "note": "illegible",
+     "page": 6,
+     "leaf": 353,
+     "printed_page": null
+    },
+    {
+     "name": "Columbus",
+     "mi": 38.5,
+     "page": 7,
+     "leaf": 354,
+     "printed_page": null
+    },
+    {
+     "name": "Nortonburg",
+     "mi": 47.8,
+     "page": 7,
+     "leaf": 354,
+     "printed_page": null
+    },
+    {
+     "name": "Hope",
+     "mi": 52.9,
+     "page": 7,
+     "leaf": 354,
+     "printed_page": null
+    },
+    {
+     "name": "Burney",
+     "mi": 60.8,
+     "page": 7,
+     "leaf": 354,
+     "printed_page": null
+    },
+    {
+     "name": "Greensburg",
+     "mi": 70.2,
+     "page": 7,
+     "leaf": 354,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "329",
+   "origin": "Terre Haute, Ind.",
+   "destination": "Vincennes, Ind.",
+   "total_mi": 62.7,
+   "reverse_route": "341",
+   "surface": "Via Sullivan. All macadam and gravel.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Terre Haute",
+     "mi": 0.0,
+     "page": 7,
+     "leaf": 354,
+     "printed_page": null
+    },
+    {
+     "name": "Shelburn",
+     "mi": 21.0,
+     "page": 8,
+     "leaf": 355,
+     "printed_page": null
+    },
+    {
+     "name": "Sullivan",
+     "mi": 26.9,
+     "page": 8,
+     "leaf": 355,
+     "printed_page": null
+    },
+    {
+     "name": "Paxton",
+     "mi": 33.0,
+     "page": 8,
+     "leaf": 355,
+     "printed_page": null
+    },
+    {
+     "name": "Carlisle",
+     "mi": 37.1,
+     "page": 8,
+     "leaf": 355,
+     "printed_page": null
+    },
+    {
+     "name": "Oaktown",
+     "mi": 44.3,
+     "page": 8,
+     "leaf": 355,
+     "printed_page": null
+    },
+    {
+     "name": "Busseron",
+     "mi": 47.4,
+     "page": 8,
+     "leaf": 355,
+     "printed_page": null
+    },
+    {
+     "name": "Bruceville",
+     "mi": 53.3,
+     "page": 8,
+     "leaf": 355,
+     "printed_page": null
+    },
+    {
+     "name": "Vincennes",
+     "mi": 62.7,
+     "page": 8,
+     "leaf": 355,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "330",
+   "origin": "Terre Haute, Ind.",
+   "destination": "St. Louis, Mo.",
+   "total_mi": 213.3,
+   "reverse_route": "330R",
+   "surface": "Via Paris, Mattoon, Pana, Litchfield and Edwardsville. Good dirt road ... weather. Longer than via The National Road but better road conditions. For option via National Road see Vol. 5.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Terre Haute",
+     "mi": 0.0,
+     "page": 8,
+     "leaf": 355,
+     "printed_page": null
+    },
+    {
+     "name": "Elbridge",
+     "mi": 10.2,
+     "page": 8,
+     "leaf": 355,
+     "printed_page": null
+    },
+    {
+     "name": "Nevins",
+     "mi": 13.9,
+     "page": 9,
+     "leaf": 356,
+     "printed_page": null
+    },
+    {
+     "name": "Paris",
+     "mi": 20.0,
+     "page": 9,
+     "leaf": 356,
+     "printed_page": null
+    },
+    {
+     "name": "Grandview",
+     "mi": 30.0,
+     "page": 9,
+     "leaf": 356,
+     "printed_page": null
+    },
+    {
+     "name": "Ashmore",
+     "mi": 40.0,
+     "page": 9,
+     "leaf": 356,
+     "printed_page": null
+    },
+    {
+     "name": "Charleston",
+     "mi": 50.0,
+     "page": 9,
+     "leaf": 356,
+     "printed_page": null
+    },
+    {
+     "name": "Mattoon",
+     "mi": 62.6,
+     "page": 9,
+     "leaf": 356,
+     "printed_page": null
+    },
+    {
+     "name": "Gays",
+     "mi": 69.5,
+     "page": 9,
+     "leaf": 356,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

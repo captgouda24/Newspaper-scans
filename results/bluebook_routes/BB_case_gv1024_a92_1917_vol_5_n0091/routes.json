@@ -1,0 +1,380 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1917_vol_5_n0091",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1917_vol_5",
+ "title": "Official Automobile Blue Book 1917, vol. 5",
+ "year": 1917,
+ "volume": "5",
+ "region": "IL, WI, MN, IA, MO with extensions (incl. NE, KS)",
+ "leaves": [
+  91,
+  92,
+  93,
+  94,
+  95,
+  96
+ ],
+ "extra_leaves": [
+  97,
+  98,
+  99
+ ],
+ "none_found": false,
+ "notes": "Route 10's mileage column was cut off at the page2 margin and was rebuilt from intermediate figures. Route 12 shows a printed total (23.9/24.4) that would make running mileage decrease from 30.0, flagged as a misprint for the Kreitzburg entry. Route 16 resets its odometer at Goodland (96.8 m from Chicago); later figures are the printed figures plus 96.8. The Note (a) optional route to Attica via Mudlavia (header on page 8) and Route 16R (header on page 9) have headers only on EXTRA pages and were excluded per instructions.",
+ "routes": [
+  {
+   "route": "10",
+   "origin": "Chicago, Ill.",
+   "destination": "Lafayette, Ind.",
+   "total_mi": 131.9,
+   "reverse_route": "181",
+   "surface": "Via East End Ave., Indianapolis Ave., Lake George, Goslin St., East Chicago, Calumet, Hessville, Highland, Schererville, Crown Point, Rensselaer and Wolcott. First 20 miles good pavement; balance good gravel, macadam or stone. An excellent option out of Chicago may be had by using Route 1 to Highland. Route 12 offers an attractive option to Lafayette with just as good road conditions.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Chicago",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 91,
+     "printed_page": null
+    },
+    {
+     "name": "Calumet",
+     "mi": 23.2,
+     "page": 1,
+     "leaf": 91,
+     "printed_page": null
+    },
+    {
+     "name": "Hessville",
+     "mi": 26.0,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 92,
+     "printed_page": null
+    },
+    {
+     "name": "Highland",
+     "mi": 28.2,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 92,
+     "printed_page": null
+    },
+    {
+     "name": "Schererville",
+     "mi": 32.7,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 92,
+     "printed_page": null
+    },
+    {
+     "name": "Crown Point",
+     "mi": 41.8,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 92,
+     "printed_page": null
+    },
+    {
+     "name": "Orchard Grove",
+     "mi": 51.4,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 92,
+     "printed_page": null
+    },
+    {
+     "name": "Thayer",
+     "mi": 59.9,
+     "page": 3,
+     "leaf": 93,
+     "printed_page": null
+    },
+    {
+     "name": "Roselawn",
+     "mi": 62.8,
+     "page": 3,
+     "leaf": 93,
+     "printed_page": null
+    },
+    {
+     "name": "Aix",
+     "mi": 78.2,
+     "page": 3,
+     "leaf": 93,
+     "printed_page": null
+    },
+    {
+     "name": "Rensselaer",
+     "mi": 85.5,
+     "page": 3,
+     "leaf": 93,
+     "printed_page": null
+    },
+    {
+     "name": "Remington",
+     "mi": 97.4,
+     "page": 3,
+     "leaf": 93,
+     "printed_page": null
+    },
+    {
+     "name": "Wolcott",
+     "mi": 103.7,
+     "page": 4,
+     "leaf": 94,
+     "printed_page": null
+    },
+    {
+     "name": "Montmorenci",
+     "mi": 123.6,
+     "page": 4,
+     "leaf": 94,
+     "printed_page": null
+    },
+    {
+     "name": "Lafayette",
+     "mi": 131.9,
+     "page": 4,
+     "leaf": 94,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "10a",
+   "origin": "Thayer",
+   "destination": "Morocco, Ind.",
+   "total_mi": 21.4,
+   "reverse_route": "183",
+   "surface": "Stone road practically all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Thayer",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 94,
+     "printed_page": null
+    },
+    {
+     "name": "Morocco",
+     "mi": 21.4,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 94,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "12",
+   "origin": "Chicago, Ill.",
+   "destination": "Lafayette, Ind.",
+   "total_mi": 138.4,
+   "reverse_route": "183",
+   "surface": "Via Indianapolis Ave., Calumet Ave., Columbia Ave., Greenhouse Corners, Dyer, Morocco, Goodland and Wolcott. First 20 miles pavement, balance good gravel, macadam or stone road. An excellent option out of Chicago may be had by using Route 3 to the 5-corners, mileage 16.8. Route 10 offers excellent option between Chicago and Lafayette with just as good road conditions.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Chicago",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 94,
+     "printed_page": null
+    },
+    {
+     "name": "Dyer",
+     "mi": 30.0,
+     "page": 5,
+     "leaf": 95,
+     "printed_page": null
+    },
+    {
+     "name": "Kreitzburg",
+     "mi": null,
+     "printed_mi": 23.9,
+     "note": "misprint",
+     "page": 5,
+     "leaf": 95,
+     "printed_page": null
+    },
+    {
+     "name": "Brunswick",
+     "mi": 38.6,
+     "page": 5,
+     "leaf": 95,
+     "printed_page": null
+    },
+    {
+     "name": "Hanover Center",
+     "mi": 40.5,
+     "page": 5,
+     "leaf": 95,
+     "printed_page": null
+    },
+    {
+     "name": "Lowell",
+     "mi": 49.4,
+     "page": 5,
+     "leaf": 95,
+     "printed_page": null
+    },
+    {
+     "name": "Schneider",
+     "mi": 57.4,
+     "page": 5,
+     "leaf": 95,
+     "printed_page": null
+    },
+    {
+     "name": "Lake Village",
+     "mi": 60.9,
+     "page": 5,
+     "leaf": 95,
+     "printed_page": null
+    },
+    {
+     "name": "Morocco",
+     "mi": 75.7,
+     "page": 5,
+     "leaf": 95,
+     "printed_page": null
+    },
+    {
+     "name": "Ade",
+     "mi": 81.4,
+     "page": 5,
+     "leaf": 95,
+     "printed_page": null
+    },
+    {
+     "name": "Goodland",
+     "mi": 96.8,
+     "page": 5,
+     "leaf": 95,
+     "printed_page": null
+    },
+    {
+     "name": "Remington",
+     "mi": 103.9,
+     "page": 5,
+     "leaf": 95,
+     "printed_page": null
+    },
+    {
+     "name": "Wolcott",
+     "mi": 110.2,
+     "page": 5,
+     "leaf": 95,
+     "printed_page": null
+    },
+    {
+     "name": "Montmorenci",
+     "mi": 130.1,
+     "page": 6,
+     "leaf": 96,
+     "printed_page": null
+    },
+    {
+     "name": "Lafayette",
+     "mi": 138.4,
+     "page": 6,
+     "leaf": 96,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "16",
+   "origin": "Chicago, Ill.",
+   "destination": "Crawfordsville, Ind.",
+   "total_mi": 162.2,
+   "reverse_route": "16R",
+   "surface": "Via Hammond, Dyer, Lowell, Morocco, Goodland and Attica. Good stone or gravel all the way. This is identical with Route 12 as far as the northern edge of Goodland and, used in connection with Route 18, forms one of the best roads between Chicago and Indianapolis. For option to Attica via Mudlavia see Note (a).",
+   "complete": true,
+   "places": [
+    {
+     "name": "Chicago",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 96,
+     "printed_page": null
+    },
+    {
+     "name": "Goodland",
+     "mi": 96.8,
+     "page": 6,
+     "leaf": 96,
+     "printed_page": null
+    },
+    {
+     "name": "Fowler",
+     "mi": 108.5,
+     "printed_mi": 11.7,
+     "note": "reset",
+     "page": 6,
+     "leaf": 96,
+     "printed_page": null
+    },
+    {
+     "name": "Rainsville",
+     "mi": 122.2,
+     "printed_mi": 25.4,
+     "note": "reset",
+     "page": 6,
+     "leaf": 96,
+     "printed_page": null
+    },
+    {
+     "name": "Attica",
+     "mi": 133.2,
+     "printed_mi": 36.4,
+     "note": "reset",
+     "page": 6,
+     "leaf": 96,
+     "printed_page": null
+    },
+    {
+     "name": "Newtown",
+     "mi": 143.9,
+     "printed_mi": 47.1,
+     "note": "reset",
+     "page": 7,
+     "leaf": 97,
+     "printed_page": null
+    },
+    {
+     "name": "Wingate",
+     "mi": 148.6,
+     "printed_mi": 51.8,
+     "note": "reset",
+     "page": 7,
+     "leaf": 97,
+     "printed_page": null
+    },
+    {
+     "name": "Elmdale",
+     "mi": 152.5,
+     "printed_mi": 55.7,
+     "note": "reset",
+     "page": 7,
+     "leaf": 97,
+     "printed_page": null
+    },
+    {
+     "name": "Crawfordsville",
+     "mi": 162.2,
+     "printed_mi": 65.4,
+     "note": "reset",
+     "page": 7,
+     "leaf": 97,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
