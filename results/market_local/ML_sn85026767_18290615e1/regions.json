@@ -1,0 +1,107 @@
+{
+ "issue": "ML_sn85026767_18290615e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5573,
+   "ocr_real_words": 0.771,
+   "ocr_clean": 0.914,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.72,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_appaloosa_ver01:data:sn85026767:0041418456A:1829061501:0667"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6826,
+   "ocr_real_words": 0.856,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.838,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_appaloosa_ver01:data:sn85026767:0041418456A:1829061501:0668"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5841,
+   "ocr_real_words": 0.807,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.097,
+   "ocr_q": 0.771,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_appaloosa_ver01:data:sn85026767:0041418456A:1829061501:0669"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7401,
+   "ocr_real_words": 0.804,
+   "ocr_clean": 0.933,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.766,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_appaloosa_ver01:data:sn85026767:0041418456A:1829061501:0670"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026767_18290615_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.387,
+    0.202,
+    0.58,
+    0.31
+   ],
+   "ocr_hint": "Flatters, live geese,good, J0a32BOston, Hour, 31*.\nGlass, window, 8x10, 50 feet, coal, 10c\n2 75 10x12, da 3 .Y Tori., Fleur, 25*30\nGunpowder, Dupont\u2019s, 5 50 a G",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00394,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
