@@ -1,0 +1,396 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv_1024_a92_1915_v_4_n0223",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv_1024_a92_1915_v_4",
+ "title": "Official Automobile Blue Book 1915, vol. 4",
+ "year": 1915,
+ "volume": "4",
+ "region": "Middle West: IL, IN, OH, WI, MI, KY (IA extension routes only)",
+ "leaves": [
+  223,
+  224,
+  225,
+  226,
+  227,
+  228
+ ],
+ "extra_leaves": [
+  229,
+  230,
+  231
+ ],
+ "none_found": false,
+ "notes": "Route 99R: Charlotte printed 21.9 is a misprint (next entry 21.1). Delmar has no figure of its own. Note (a) Savanna route on page 2 not listed.",
+ "routes": [
+  {
+   "route": "97",
+   "origin": "Freeport, Ill.",
+   "destination": "Clinton, Ia.",
+   "total_mi": 57.8,
+   "reverse_route": "97R",
+   "surface": "Via Mt. Carroll. Fair to good dirt roads in dry weather over rolling country most of the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Freeport",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 223,
+     "printed_page": null
+    },
+    {
+     "name": "Shannon",
+     "mi": 15.9,
+     "page": 1,
+     "leaf": 223,
+     "printed_page": null
+    },
+    {
+     "name": "Lanark",
+     "mi": 25.3,
+     "page": 2,
+     "leaf": 224,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Carroll",
+     "mi": 33.2,
+     "page": 2,
+     "leaf": 224,
+     "printed_page": null
+    },
+    {
+     "name": "Argo",
+     "mi": 39.9,
+     "page": 2,
+     "leaf": 224,
+     "printed_page": null
+    },
+    {
+     "name": "Fulton, Ill.",
+     "mi": 54.3,
+     "page": 2,
+     "leaf": 224,
+     "printed_page": null
+    },
+    {
+     "name": "Lyons, Ia.",
+     "mi": 55.4,
+     "page": 2,
+     "leaf": 224,
+     "printed_page": null
+    },
+    {
+     "name": "Clinton",
+     "mi": 57.8,
+     "page": 2,
+     "leaf": 224,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "97R",
+   "origin": "Clinton, Ia.",
+   "destination": "Freeport, Ill.",
+   "total_mi": 57.8,
+   "reverse_route": "97",
+   "surface": "Via Mt. Carroll. Fair to good dirt roads in dry weather over rolling country.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Clinton",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 224,
+     "printed_page": null
+    },
+    {
+     "name": "Lyons, Ia.",
+     "mi": 2.3,
+     "page": 2,
+     "leaf": 224,
+     "printed_page": null
+    },
+    {
+     "name": "Fulton, Ill.",
+     "mi": 3.5,
+     "page": 2,
+     "leaf": 224,
+     "printed_page": null
+    },
+    {
+     "name": "Argo",
+     "mi": 17.9,
+     "page": 2,
+     "leaf": 224,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Carroll",
+     "mi": 24.6,
+     "page": 2,
+     "leaf": 224,
+     "printed_page": null
+    },
+    {
+     "name": "Lanark",
+     "mi": 32.5,
+     "page": 3,
+     "leaf": 225,
+     "printed_page": null
+    },
+    {
+     "name": "Shannon",
+     "mi": 41.9,
+     "page": 3,
+     "leaf": 225,
+     "printed_page": null
+    },
+    {
+     "name": "Freeport",
+     "mi": 57.8,
+     "page": 3,
+     "leaf": 225,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "99",
+   "origin": "Dubuque",
+   "destination": "Clinton, Ia.",
+   "total_mi": 72.1,
+   "reverse_route": "99R",
+   "surface": "Via Maquoketa and Charlotte. Natural dirt most of the way over winding, rolling country with some steep grades before reaching Maquoketa.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Dubuque",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 225,
+     "printed_page": null
+    },
+    {
+     "name": "Lamotte",
+     "mi": 16.7,
+     "page": 3,
+     "leaf": 225,
+     "printed_page": null
+    },
+    {
+     "name": "Fulton",
+     "mi": 29.4,
+     "page": 3,
+     "leaf": 225,
+     "printed_page": null
+    },
+    {
+     "name": "Maquoketa",
+     "mi": 35.8,
+     "page": 3,
+     "leaf": 225,
+     "printed_page": null
+    },
+    {
+     "name": "Delmar",
+     "mi": null,
+     "page": 4,
+     "leaf": 226,
+     "printed_page": null
+    },
+    {
+     "name": "Charlotte",
+     "mi": 51.1,
+     "page": 4,
+     "leaf": 226,
+     "printed_page": null
+    },
+    {
+     "name": "Gooselake",
+     "mi": 56.0,
+     "page": 4,
+     "leaf": 226,
+     "printed_page": null
+    },
+    {
+     "name": "Lyons",
+     "mi": 69.9,
+     "page": 4,
+     "leaf": 226,
+     "printed_page": null
+    },
+    {
+     "name": "Clinton",
+     "mi": 72.1,
+     "page": 4,
+     "leaf": 226,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "99R",
+   "origin": "Clinton",
+   "destination": "Dubuque, Ia.",
+   "total_mi": 72.1,
+   "reverse_route": "99",
+   "surface": "Via Charlotte and Maquoketa. Natural dirt roads most of the way over winding, rolling country with some steep grades beyond Maquoketa.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Clinton",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 226,
+     "printed_page": null
+    },
+    {
+     "name": "Lyons",
+     "mi": 2.2,
+     "page": 4,
+     "leaf": 226,
+     "printed_page": null
+    },
+    {
+     "name": "Charlotte",
+     "mi": null,
+     "printed_mi": 21.9,
+     "note": "misprint",
+     "page": 4,
+     "leaf": 226,
+     "printed_page": null
+    },
+    {
+     "name": "Delmar",
+     "mi": null,
+     "page": 4,
+     "leaf": 226,
+     "printed_page": null
+    },
+    {
+     "name": "Maquoketa",
+     "mi": 36.3,
+     "page": 5,
+     "leaf": 227,
+     "printed_page": null
+    },
+    {
+     "name": "Fulton",
+     "mi": 42.7,
+     "page": 5,
+     "leaf": 227,
+     "printed_page": null
+    },
+    {
+     "name": "Lamotte",
+     "mi": 55.4,
+     "page": 5,
+     "leaf": 227,
+     "printed_page": null
+    },
+    {
+     "name": "Dubuque",
+     "mi": 72.1,
+     "page": 5,
+     "leaf": 227,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "100",
+   "origin": "Clinton",
+   "destination": "Davenport, Ia.",
+   "total_mi": 38.3,
+   "reverse_route": "100R",
+   "surface": "Via Princeton on River Road. Mostly all dirt with a few stretches of cinder road, good in dry weather.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Clinton",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 227,
+     "printed_page": null
+    },
+    {
+     "name": "Princeton",
+     "mi": 18.3,
+     "page": 6,
+     "leaf": 228,
+     "printed_page": null
+    },
+    {
+     "name": "Le Claire",
+     "mi": 23.3,
+     "page": 6,
+     "leaf": 228,
+     "printed_page": null
+    },
+    {
+     "name": "Pleasant Valley",
+     "mi": 28.8,
+     "page": 6,
+     "leaf": 228,
+     "printed_page": null
+    },
+    {
+     "name": "Davenport",
+     "mi": 38.3,
+     "page": 6,
+     "leaf": 228,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "100R",
+   "origin": "Davenport",
+   "destination": "Clinton, Ia.",
+   "total_mi": 38.3,
+   "reverse_route": "100",
+   "surface": "Via Princeton on River Road. Mostly dirt with a few stretches of cinder road, good in dry weather.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Davenport",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 228,
+     "printed_page": null
+    },
+    {
+     "name": "Pleasant Valley",
+     "mi": 9.5,
+     "page": 6,
+     "leaf": 228,
+     "printed_page": null
+    },
+    {
+     "name": "Le Claire",
+     "mi": 15.0,
+     "page": 6,
+     "leaf": 228,
+     "printed_page": null
+    },
+    {
+     "name": "Princeton",
+     "mi": 20.0,
+     "page": 6,
+     "leaf": 228,
+     "printed_page": null
+    },
+    {
+     "name": "Clinton",
+     "mi": 38.3,
+     "page": 7,
+     "leaf": 229,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

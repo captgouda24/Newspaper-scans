@@ -1,0 +1,16 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84022465_18421116e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "notes": "NOT READ: no page images available. regions.json says loc.gov issue lookup failed for all 4 pages (no OCR); pages/index.json shows s01 fetch_failed and _issues.json has pages null. Rule 4 overview fetch (fetch_page_tiles.py --overview-only) was attempted but Bash permission was denied in this session. Empty reports do NOT mean the issue has no market report; refetch and read again."
+}

@@ -1,0 +1,626 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1913_v_4_n0877",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1913_v_4",
+ "title": "Official Automobile Blue Book 1913, vol. 4",
+ "year": 1913,
+ "volume": "4",
+ "region": "Middle West: IL, WI, OH, IN, MI, KY (IA extension routes only)",
+ "leaves": [
+  877,
+  878,
+  879,
+  880,
+  881,
+  882,
+  883
+ ],
+ "extra_leaves": [
+  884,
+  885,
+  886
+ ],
+ "none_found": false,
+ "notes": "Routes 655 and 658 end with 'See Route 633' (after Richmond 69.3) and 'See Route 601' (after Findlay 158.2) for the rest of the way, so their directions are not complete in this book (complete false). On route 655 a place name after Eaton is cut off at the binding (Ho..., 55.9) and is omitted; Camden is partly cut.",
+ "routes": [
+  {
+   "route": "652A",
+   "origin": "Cincinnati, O.",
+   "destination": "Springfield, O.",
+   "total_mi": 70.6,
+   "reverse_route": "628A",
+   "surface": "Via Lebanon and Xenia on fine gravel all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cincinnati",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 877,
+     "printed_page": null
+    },
+    {
+     "name": "Lebanon",
+     "mi": 29.0,
+     "page": 1,
+     "leaf": 877,
+     "printed_page": null
+    },
+    {
+     "name": "Waynesville",
+     "mi": 38.3,
+     "page": 1,
+     "leaf": 877,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Holly",
+     "mi": 42.5,
+     "page": 1,
+     "leaf": 877,
+     "printed_page": null
+    },
+    {
+     "name": "Spring Valley",
+     "mi": 45.5,
+     "page": 1,
+     "leaf": 877,
+     "printed_page": null
+    },
+    {
+     "name": "Xenia",
+     "mi": 52.3,
+     "page": 1,
+     "leaf": 877,
+     "printed_page": null
+    },
+    {
+     "name": "Old Town",
+     "mi": 55.3,
+     "page": 1,
+     "leaf": 877,
+     "printed_page": null
+    },
+    {
+     "name": "Yellow Springs",
+     "mi": 61.2,
+     "page": 1,
+     "leaf": 877,
+     "printed_page": null
+    },
+    {
+     "name": "Emery Chapel",
+     "mi": 66.6,
+     "page": 1,
+     "leaf": 877,
+     "printed_page": null
+    },
+    {
+     "name": "Springfield",
+     "mi": 70.6,
+     "page": 1,
+     "leaf": 877,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "653",
+   "origin": "Springfield, O.",
+   "destination": "Marion, O.",
+   "total_mi": 63.0,
+   "reverse_route": "592",
+   "surface": "Via Marysville on good gravel or stone all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Springfield",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 877,
+     "printed_page": null
+    },
+    {
+     "name": "New Moorefield",
+     "mi": 7.6,
+     "page": 1,
+     "leaf": 877,
+     "printed_page": null
+    },
+    {
+     "name": "Mechanicsburg",
+     "mi": 17.8,
+     "page": 2,
+     "leaf": 878,
+     "printed_page": null
+    },
+    {
+     "name": "Milford Center",
+     "mi": 28.5,
+     "page": 2,
+     "leaf": 878,
+     "printed_page": null
+    },
+    {
+     "name": "Marysville",
+     "mi": 33.8,
+     "page": 2,
+     "leaf": 878,
+     "printed_page": null
+    },
+    {
+     "name": "Pharisburg",
+     "mi": 42.2,
+     "page": 2,
+     "leaf": 878,
+     "printed_page": null
+    },
+    {
+     "name": "Prospect",
+     "mi": 52.4,
+     "page": 2,
+     "leaf": 878,
+     "printed_page": null
+    },
+    {
+     "name": "Marion",
+     "mi": 63.0,
+     "page": 2,
+     "leaf": 878,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "655",
+   "origin": "Cincinnati, O.",
+   "destination": "Indianapolis, Ind.",
+   "total_mi": 138.0,
+   "reverse_route": "420",
+   "surface": "Via Hamilton and Richmond. Good pike all the way, slightly rolling country to Eaton. For Descriptive Outline, see Route 420.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Cincinnati",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 878,
+     "printed_page": null
+    },
+    {
+     "name": "Avondale",
+     "mi": 3.7,
+     "page": 2,
+     "leaf": 878,
+     "printed_page": null
+    },
+    {
+     "name": "Hamilton",
+     "mi": 25.5,
+     "page": 3,
+     "leaf": 879,
+     "printed_page": null
+    },
+    {
+     "name": "Seven Mile",
+     "mi": 32.0,
+     "page": 3,
+     "leaf": 879,
+     "printed_page": null
+    },
+    {
+     "name": "Collinsville",
+     "mi": 36.0,
+     "page": 3,
+     "leaf": 879,
+     "printed_page": null
+    },
+    {
+     "name": "Somerville",
+     "mi": 39.9,
+     "page": 3,
+     "leaf": 879,
+     "printed_page": null
+    },
+    {
+     "name": "Camden",
+     "mi": 44.8,
+     "page": 3,
+     "leaf": 879,
+     "printed_page": null
+    },
+    {
+     "name": "Eaton",
+     "mi": 53.4,
+     "page": 3,
+     "leaf": 879,
+     "printed_page": null
+    },
+    {
+     "name": "Westville",
+     "mi": 63.7,
+     "page": 3,
+     "leaf": 879,
+     "printed_page": null
+    },
+    {
+     "name": "Richmond",
+     "mi": 69.3,
+     "page": 3,
+     "leaf": 879,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "656",
+   "origin": "Cincinnati, O.",
+   "destination": "Indianapolis, Ind.",
+   "total_mi": 115.5,
+   "reverse_route": "421",
+   "surface": "Via Harrison, Brookville and Connersville. Macadam or gravel all the way. A very picturesque ride particularly following along the White River Valley. For Descriptive Outline, see Route 421.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cincinnati",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 879,
+     "printed_page": null
+    },
+    {
+     "name": "Cheviot",
+     "mi": 7.8,
+     "page": 4,
+     "leaf": 880,
+     "printed_page": null
+    },
+    {
+     "name": "Dent",
+     "mi": 10.3,
+     "page": 4,
+     "leaf": 880,
+     "printed_page": null
+    },
+    {
+     "name": "Miami",
+     "mi": 14.1,
+     "page": 4,
+     "leaf": 880,
+     "printed_page": null
+    },
+    {
+     "name": "Harrison",
+     "mi": 22.1,
+     "page": 4,
+     "leaf": 880,
+     "printed_page": null
+    },
+    {
+     "name": "New Trenton",
+     "mi": 28.1,
+     "page": 4,
+     "leaf": 880,
+     "printed_page": null
+    },
+    {
+     "name": "Cedar Grove",
+     "mi": 33.1,
+     "page": 4,
+     "leaf": 880,
+     "printed_page": null
+    },
+    {
+     "name": "Brookville",
+     "mi": 39.7,
+     "page": 4,
+     "leaf": 880,
+     "printed_page": null
+    },
+    {
+     "name": "Blooming Grove",
+     "mi": null,
+     "page": 4,
+     "leaf": 880,
+     "printed_page": null
+    },
+    {
+     "name": "Everton",
+     "mi": 51.3,
+     "page": 4,
+     "leaf": 880,
+     "printed_page": null
+    },
+    {
+     "name": "Connersville",
+     "mi": 58.1,
+     "page": 4,
+     "leaf": 880,
+     "printed_page": null
+    },
+    {
+     "name": "Glenwood",
+     "mi": 67.1,
+     "page": 4,
+     "leaf": 880,
+     "printed_page": null
+    },
+    {
+     "name": "Rushville",
+     "mi": 74.9,
+     "page": 4,
+     "leaf": 880,
+     "printed_page": null
+    },
+    {
+     "name": "Arlington",
+     "mi": 82.5,
+     "page": 4,
+     "leaf": 880,
+     "printed_page": null
+    },
+    {
+     "name": "Gwynneville",
+     "mi": 86.6,
+     "page": 4,
+     "leaf": 880,
+     "printed_page": null
+    },
+    {
+     "name": "Morristown",
+     "mi": 89.3,
+     "page": 4,
+     "leaf": 880,
+     "printed_page": null
+    },
+    {
+     "name": "Fountaintown",
+     "mi": 94.1,
+     "page": 4,
+     "leaf": 880,
+     "printed_page": null
+    },
+    {
+     "name": "Carrollton",
+     "mi": 96.3,
+     "page": 4,
+     "leaf": 880,
+     "printed_page": null
+    },
+    {
+     "name": "New Palestine",
+     "mi": 100.1,
+     "page": 4,
+     "leaf": 880,
+     "printed_page": null
+    },
+    {
+     "name": "Indianapolis",
+     "mi": 115.5,
+     "page": 4,
+     "leaf": 880,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "657",
+   "origin": "Cincinnati, O.",
+   "destination": "Indianapolis, Ind.",
+   "total_mi": 113.6,
+   "reverse_route": "422",
+   "surface": "Via Greensburg and Shelbyville. First part of the road to Greensburg good gravel or stone over rather hilly country. Balance of the way follows Michigan Road and with repairs, which were promised for 1913, should be gravel most of the way. Those desiring new route to Indianapolis will find this an excellent way to go.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cincinnati",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 881,
+     "printed_page": null
+    },
+    {
+     "name": "Mack",
+     "mi": 9.4,
+     "page": 5,
+     "leaf": 881,
+     "printed_page": null
+    },
+    {
+     "name": "Cleves",
+     "mi": 16.5,
+     "page": 5,
+     "leaf": 881,
+     "printed_page": null
+    },
+    {
+     "name": "Guilford",
+     "mi": 28.7,
+     "page": 5,
+     "leaf": 881,
+     "printed_page": null
+    },
+    {
+     "name": "Yorkville",
+     "mi": 33.0,
+     "page": 5,
+     "leaf": 881,
+     "printed_page": null
+    },
+    {
+     "name": "New Alsace",
+     "mi": 35.8,
+     "page": 5,
+     "leaf": 881,
+     "printed_page": null
+    },
+    {
+     "name": "Sunman",
+     "mi": 41.0,
+     "page": 6,
+     "leaf": 882,
+     "printed_page": null
+    },
+    {
+     "name": "Morris",
+     "mi": null,
+     "page": 6,
+     "leaf": 882,
+     "printed_page": null
+    },
+    {
+     "name": "Batesville",
+     "mi": 50.3,
+     "page": 6,
+     "leaf": 882,
+     "printed_page": null
+    },
+    {
+     "name": "Newpoint",
+     "mi": 56.4,
+     "page": 6,
+     "leaf": 882,
+     "printed_page": null
+    },
+    {
+     "name": "Greensburg",
+     "mi": 65.8,
+     "page": 6,
+     "leaf": 882,
+     "printed_page": null
+    },
+    {
+     "name": "St. Omer",
+     "mi": 75.3,
+     "page": 6,
+     "leaf": 882,
+     "printed_page": null
+    },
+    {
+     "name": "Middletown",
+     "mi": 78.5,
+     "page": 6,
+     "leaf": 882,
+     "printed_page": null
+    },
+    {
+     "name": "Shelbyville",
+     "mi": 86.9,
+     "page": 6,
+     "leaf": 882,
+     "printed_page": null
+    },
+    {
+     "name": "New Bethel",
+     "mi": 104.5,
+     "page": 7,
+     "leaf": 883,
+     "printed_page": null
+    },
+    {
+     "name": "Indianapolis",
+     "mi": 113.6,
+     "page": 7,
+     "leaf": 883,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "658",
+   "origin": "Cincinnati, O.",
+   "destination": "Toledo, O.",
+   "total_mi": 204.2,
+   "reverse_route": "565",
+   "surface": "Via Dayton, Springfield and Findlay. Good gravel or stone practically all the way.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Cincinnati",
+     "mi": 0.0,
+     "page": 7,
+     "leaf": 883,
+     "printed_page": null
+    },
+    {
+     "name": "Springfield",
+     "mi": 76.9,
+     "page": 7,
+     "leaf": 883,
+     "printed_page": null
+    },
+    {
+     "name": "Bowlusville",
+     "mi": 84.3,
+     "page": 7,
+     "leaf": 883,
+     "printed_page": null
+    },
+    {
+     "name": "Urbana",
+     "mi": 90.4,
+     "page": 7,
+     "leaf": 883,
+     "printed_page": null
+    },
+    {
+     "name": "West Liberty",
+     "mi": 100.8,
+     "page": 7,
+     "leaf": 883,
+     "printed_page": null
+    },
+    {
+     "name": "Bellefontaine",
+     "mi": 108.4,
+     "page": 8,
+     "leaf": 884,
+     "printed_page": null
+    },
+    {
+     "name": "Northwood",
+     "mi": 116.5,
+     "page": 8,
+     "leaf": 884,
+     "printed_page": null
+    },
+    {
+     "name": "Kenton",
+     "mi": 130.7,
+     "page": 8,
+     "leaf": 884,
+     "printed_page": null
+    },
+    {
+     "name": "Dunkirk",
+     "mi": 140.8,
+     "page": 8,
+     "leaf": 884,
+     "printed_page": null
+    },
+    {
+     "name": "Williamstown",
+     "mi": 143.9,
+     "page": 8,
+     "leaf": 884,
+     "printed_page": null
+    },
+    {
+     "name": "Arlington",
+     "mi": 148.3,
+     "page": 8,
+     "leaf": 884,
+     "printed_page": null
+    },
+    {
+     "name": "Findlay",
+     "mi": 158.2,
+     "page": 8,
+     "leaf": 884,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
