@@ -1,0 +1,14 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84020716_18490615e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2
+  ]
+ },
+ "notes": "NOT READ: no page image could be fetched. Pages 1 and 2 have no OCR and no regions. The overview fetch for page 1 failed after 5 retries (HTTP 503; issue lookup on loc.gov failed). The fetch for page 2 was still retrying on 503 when the background time limit stopped it. No pages were checked, so 'no reports' is unverified. Re-queue this issue once loc.gov responds."
+}

@@ -1,0 +1,428 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1914_v_4_n0514",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1914_v_4",
+ "title": "Official Automobile Blue Book 1914, vol. 4",
+ "year": 1914,
+ "volume": "4",
+ "region": "Middle West: IL, IN, WI, OH, MI, KY (IA extension routes only)",
+ "leaves": [
+  514,
+  515,
+  516,
+  517,
+  518
+ ],
+ "extra_leaves": [
+  519,
+  520,
+  521
+ ],
+ "none_found": false,
+ "notes": "Route 412 ends at Goshen (120.0) with 'See Route 556 for directions to South Bend', so the 143.8 m total is not reached in the running directions (marked incomplete). Route 414 restarts at Muncie (reset to 0.0, add 66.3) and continues onto page 6. Claypool is named without its own figure.",
+ "routes": [
+  {
+   "route": "411",
+   "origin": "Indianapolis",
+   "destination": "Fort Wayne, Ind.",
+   "total_mi": 137.1,
+   "reverse_route": "485",
+   "surface": "Via Greenfield, Anderson and Muncie. Good gravel all the way. Route 410 is nearly 5 miles shorter to Anderson but with numerous turns.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Indianapolis",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 514,
+     "printed_page": null
+    },
+    {
+     "name": "Cumberland",
+     "mi": 11.1,
+     "page": 1,
+     "leaf": 514,
+     "printed_page": null
+    },
+    {
+     "name": "Greenfield",
+     "mi": 20.7,
+     "page": 1,
+     "leaf": 514,
+     "printed_page": null
+    },
+    {
+     "name": "Maxwell",
+     "mi": 25.7,
+     "page": 1,
+     "leaf": 514,
+     "printed_page": null
+    },
+    {
+     "name": "Eden",
+     "mi": 29.1,
+     "page": 1,
+     "leaf": 514,
+     "printed_page": null
+    },
+    {
+     "name": "Pendleton",
+     "mi": 35.9,
+     "page": 1,
+     "leaf": 514,
+     "printed_page": null
+    },
+    {
+     "name": "Anderson",
+     "mi": 44.3,
+     "page": 1,
+     "leaf": 514,
+     "printed_page": null
+    },
+    {
+     "name": "Muncie",
+     "mi": 66.3,
+     "page": 2,
+     "leaf": 515,
+     "printed_page": null
+    },
+    {
+     "name": "Albany",
+     "mi": 78.4,
+     "page": 2,
+     "leaf": 515,
+     "printed_page": null
+    },
+    {
+     "name": "Fairview",
+     "mi": 80.7,
+     "page": 2,
+     "leaf": 515,
+     "printed_page": null
+    },
+    {
+     "name": "Redkey",
+     "mi": 86.7,
+     "page": 3,
+     "leaf": 516,
+     "printed_page": null
+    },
+    {
+     "name": "Pennville",
+     "mi": 96.1,
+     "page": 3,
+     "leaf": 516,
+     "printed_page": null
+    },
+    {
+     "name": "Petroleum",
+     "mi": 104.4,
+     "page": 3,
+     "leaf": 516,
+     "printed_page": null
+    },
+    {
+     "name": "Bluffton",
+     "mi": 113.3,
+     "page": 3,
+     "leaf": 516,
+     "printed_page": null
+    },
+    {
+     "name": "Fort Wayne",
+     "mi": 137.1,
+     "page": 3,
+     "leaf": 516,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "412",
+   "origin": "Muncie",
+   "destination": "South Bend, Ind.",
+   "total_mi": 143.8,
+   "reverse_route": "383",
+   "surface": "Via Marion, Wabash and Goshen. Good gravel practically all the way.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Muncie",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 516,
+     "printed_page": null
+    },
+    {
+     "name": "Southport",
+     "mi": 9.4,
+     "page": 3,
+     "leaf": 516,
+     "printed_page": null
+    },
+    {
+     "name": "Wheeling",
+     "mi": 12.3,
+     "page": 3,
+     "leaf": 516,
+     "printed_page": null
+    },
+    {
+     "name": "Marion",
+     "mi": 34.1,
+     "page": 3,
+     "leaf": 516,
+     "printed_page": null
+    },
+    {
+     "name": "Sweetzer",
+     "mi": 40.0,
+     "page": 3,
+     "leaf": 516,
+     "printed_page": null
+    },
+    {
+     "name": "Mier",
+     "mi": 42.9,
+     "page": 4,
+     "leaf": 517,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Vernon",
+     "mi": 49.3,
+     "page": 4,
+     "leaf": 517,
+     "printed_page": null
+    },
+    {
+     "name": "So. Wabash",
+     "mi": 57.2,
+     "page": 4,
+     "leaf": 517,
+     "printed_page": null
+    },
+    {
+     "name": "Wabash",
+     "mi": 58.2,
+     "page": 4,
+     "leaf": 517,
+     "printed_page": null
+    },
+    {
+     "name": "Spikerville",
+     "mi": 62.8,
+     "page": 4,
+     "leaf": 517,
+     "printed_page": null
+    },
+    {
+     "name": "Urbana",
+     "mi": 65.8,
+     "page": 4,
+     "leaf": 517,
+     "printed_page": null
+    },
+    {
+     "name": "No. Manchester",
+     "mi": 72.9,
+     "page": 4,
+     "leaf": 517,
+     "printed_page": null
+    },
+    {
+     "name": "Silver Lake",
+     "mi": 83.5,
+     "page": 4,
+     "leaf": 517,
+     "printed_page": null
+    },
+    {
+     "name": "Claypool",
+     "mi": null,
+     "page": 4,
+     "leaf": 517,
+     "printed_page": null
+    },
+    {
+     "name": "Warsaw",
+     "mi": 95.2,
+     "page": 4,
+     "leaf": 517,
+     "printed_page": null
+    },
+    {
+     "name": "Leesburg",
+     "mi": 101.7,
+     "page": 4,
+     "leaf": 517,
+     "printed_page": null
+    },
+    {
+     "name": "Milford",
+     "mi": 107.4,
+     "page": 4,
+     "leaf": 517,
+     "printed_page": null
+    },
+    {
+     "name": "Milford Jct.",
+     "mi": 108.8,
+     "page": 4,
+     "leaf": 517,
+     "printed_page": null
+    },
+    {
+     "name": "New Paris",
+     "mi": 113.9,
+     "page": 4,
+     "leaf": 517,
+     "printed_page": null
+    },
+    {
+     "name": "Goshen",
+     "mi": 120.0,
+     "page": 4,
+     "leaf": 517,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "414",
+   "origin": "Indianapolis, Ind.",
+   "destination": "Lima, O.",
+   "total_mi": 162.6,
+   "reverse_route": "612",
+   "surface": "Via Muncie, Celina and St. Marys. Good gravel all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Indianapolis",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 518,
+     "printed_page": null
+    },
+    {
+     "name": "Muncie",
+     "mi": 66.3,
+     "page": 5,
+     "printed_mi": 0.0,
+     "note": "reset",
+     "leaf": 518,
+     "printed_page": null
+    },
+    {
+     "name": "Dunkirk",
+     "mi": 84.5,
+     "page": 5,
+     "printed_mi": 18.2,
+     "note": "reset",
+     "leaf": 518,
+     "printed_page": null
+    },
+    {
+     "name": "Green",
+     "mi": 92.2,
+     "page": 5,
+     "printed_mi": 25.9,
+     "note": "reset",
+     "leaf": 518,
+     "printed_page": null
+    },
+    {
+     "name": "Portland",
+     "mi": 99.2,
+     "page": 5,
+     "printed_mi": 32.9,
+     "note": "reset",
+     "leaf": 518,
+     "printed_page": null
+    },
+    {
+     "name": "Macedon",
+     "mi": 114.3,
+     "page": 5,
+     "printed_mi": 48.0,
+     "note": "reset",
+     "leaf": 518,
+     "printed_page": null
+    },
+    {
+     "name": "Coldwater, O.",
+     "mi": 120.5,
+     "page": 5,
+     "printed_mi": 54.2,
+     "note": "reset",
+     "leaf": 518,
+     "printed_page": null
+    },
+    {
+     "name": "Celina",
+     "mi": 127.6,
+     "page": 5,
+     "printed_mi": 61.3,
+     "note": "reset",
+     "leaf": 518,
+     "printed_page": null
+    },
+    {
+     "name": "St. Marys",
+     "mi": 137.4,
+     "page": 5,
+     "printed_mi": 71.1,
+     "note": "reset",
+     "leaf": 518,
+     "printed_page": null
+    },
+    {
+     "name": "Moulton",
+     "mi": 142.1,
+     "page": 6,
+     "printed_mi": 75.8,
+     "note": "reset",
+     "leaf": 519,
+     "printed_page": null
+    },
+    {
+     "name": "Wapakoneta",
+     "mi": 147.6,
+     "page": 6,
+     "printed_mi": 81.3,
+     "note": "reset",
+     "leaf": 519,
+     "printed_page": null
+    },
+    {
+     "name": "Cridersville",
+     "mi": 155.3,
+     "page": 6,
+     "printed_mi": 89.0,
+     "note": "reset",
+     "leaf": 519,
+     "printed_page": null
+    },
+    {
+     "name": "Snydr",
+     "mi": 157.4,
+     "page": 6,
+     "printed_mi": 91.1,
+     "note": "reset",
+     "leaf": 519,
+     "printed_page": null
+    },
+    {
+     "name": "Lima",
+     "mi": 162.6,
+     "page": 6,
+     "printed_mi": 96.3,
+     "note": "reset",
+     "leaf": 519,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
