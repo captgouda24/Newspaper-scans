@@ -1,0 +1,263 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1914_v_4_n0300_R",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1914_v_4",
+ "title": "Official Automobile Blue Book 1914, vol. 4",
+ "year": 1914,
+ "volume": "4",
+ "region": "Middle West: IL, IN, WI, OH, MI, KY (IA extension routes only)",
+ "leaves": [
+  300,
+  301,
+  302,
+  303,
+  304,
+  305
+ ],
+ "extra_leaves": [
+  306,
+  307,
+  308
+ ],
+ "none_found": false,
+ "notes": "Route 202A's printed directions end at Waukegan (51.6) with 'see Route 201 for directions to Chicago'; the remaining miles to Chicago are not printed in this route, so complete is false. Lincoln Park, Glencoe, Kenilworth and Wilmette (no figures in Route 201) handled as noted.",
+ "routes": [
+  {
+   "route": "201",
+   "origin": "Milwaukee, Wis.",
+   "destination": "Chicago, Ill.",
+   "total_mi": 89.4,
+   "reverse_route": "46",
+   "surface": "Via Shore Route, Racine, Kenosha and Waukegan. Macadam or gravel about two-thirds of the way, although many parts are badly in need of repair. Some stretches of sand and dirt between Kenosha and Waukegan. For Descriptive Outline, see Route 46.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Milwaukee",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 301,
+     "printed_page": null
+    },
+    {
+     "name": "So. Milwaukee",
+     "mi": 9.4,
+     "page": 3,
+     "leaf": 302,
+     "printed_page": null
+    },
+    {
+     "name": "Racine",
+     "mi": 23.4,
+     "page": 3,
+     "leaf": 302,
+     "printed_page": null
+    },
+    {
+     "name": "Kenosha",
+     "mi": 34.1,
+     "page": 3,
+     "leaf": 302,
+     "printed_page": null
+    },
+    {
+     "name": "Winthrop Harbor",
+     "mi": 41.3,
+     "page": 3,
+     "leaf": 302,
+     "printed_page": null
+    },
+    {
+     "name": "Zion City",
+     "mi": 43.7,
+     "page": 3,
+     "leaf": 302,
+     "printed_page": null
+    },
+    {
+     "name": "Waukegan",
+     "mi": 49.9,
+     "page": 3,
+     "leaf": 302,
+     "printed_page": null
+    },
+    {
+     "name": "Lake Forest",
+     "mi": 57.5,
+     "page": 3,
+     "leaf": 302,
+     "printed_page": null
+    },
+    {
+     "name": "Ft. Sheridan",
+     "mi": 60.8,
+     "page": 4,
+     "leaf": 303,
+     "printed_page": null
+    },
+    {
+     "name": "Highland Park",
+     "mi": 63.9,
+     "page": 4,
+     "leaf": 303,
+     "printed_page": null
+    },
+    {
+     "name": "Glencoe",
+     "mi": null,
+     "page": 4,
+     "leaf": 303,
+     "printed_page": null
+    },
+    {
+     "name": "Kenilworth",
+     "mi": null,
+     "page": 4,
+     "leaf": 303,
+     "printed_page": null
+    },
+    {
+     "name": "Wilmette",
+     "mi": null,
+     "page": 4,
+     "leaf": 303,
+     "printed_page": null
+    },
+    {
+     "name": "Evanston",
+     "mi": 76.1,
+     "page": 4,
+     "leaf": 303,
+     "printed_page": null
+    },
+    {
+     "name": "Chicago",
+     "mi": 89.4,
+     "page": 5,
+     "leaf": 304,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "202",
+   "origin": "Milwaukee, Wis.",
+   "destination": "Chicago, Ill.",
+   "total_mi": 94.9,
+   "reverse_route": "47",
+   "surface": "One of the most popular inside routes and under ordinary weather conditions probably one of the best for fast trips, as it is through no towns of importance and is over numerous long, straight stretches. For Descriptive Outline, see Route 47.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Milwaukee",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 304,
+     "printed_page": null
+    },
+    {
+     "name": "Kilbournville",
+     "mi": 18.1,
+     "page": 5,
+     "leaf": 304,
+     "printed_page": null
+    },
+    {
+     "name": "Sylvania",
+     "mi": 25.9,
+     "page": 5,
+     "leaf": 304,
+     "printed_page": null
+    },
+    {
+     "name": "Deerfield",
+     "mi": 68.0,
+     "page": 5,
+     "leaf": 304,
+     "printed_page": null
+    },
+    {
+     "name": "Northfield",
+     "mi": 71.0,
+     "page": 5,
+     "leaf": 304,
+     "printed_page": null
+    },
+    {
+     "name": "Grosse Point",
+     "mi": 78.5,
+     "page": 5,
+     "leaf": 304,
+     "printed_page": null
+    },
+    {
+     "name": "Wilmette",
+     "mi": 79.1,
+     "page": 5,
+     "leaf": 304,
+     "printed_page": null
+    },
+    {
+     "name": "Evanston",
+     "mi": 81.6,
+     "page": 5,
+     "leaf": 304,
+     "printed_page": null
+    },
+    {
+     "name": "Chicago",
+     "mi": 94.9,
+     "page": 6,
+     "leaf": 305,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "202A",
+   "origin": "Milwaukee, Wis.",
+   "destination": "Chicago, Ill.",
+   "total_mi": 94.1,
+   "reverse_route": "47A",
+   "surface": "First part on dirt and gravel road through Franksville and Corliss to Waukegan. Rest of the way on macadam via Shore Route.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Milwaukee",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 305,
+     "printed_page": null
+    },
+    {
+     "name": "Rawson",
+     "mi": 9.5,
+     "page": 6,
+     "leaf": 305,
+     "printed_page": null
+    },
+    {
+     "name": "Franksville",
+     "mi": 20.1,
+     "page": 6,
+     "leaf": 305,
+     "printed_page": null
+    },
+    {
+     "name": "Corliss",
+     "mi": 24.8,
+     "page": 6,
+     "leaf": 305,
+     "printed_page": null
+    },
+    {
+     "name": "Waukegan",
+     "mi": 51.6,
+     "page": 7,
+     "leaf": 306,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
