@@ -1,0 +1,102 @@
+{
+ "issue": "ML_adv26612_18910522e1",
+ "pages": [
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4403,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.941,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://saintpaulne.advantage-preservation.com/viewer/GetPdfFile?11825301"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4202,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.914,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://saintpaulne.advantage-preservation.com/viewer/GetPdfFile?11825304"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv26612_18910522_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.575,
+    0.931,
+    0.726,
+    1
+   ],
+   "ocr_hint": "Butter $.15ft>\nHogs S3.60@t4.00\nBeef Cattle \u20228.00@(4.00",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "saintpaulne.advantage-preservation.com",
+  "title_id": "adv26612",
+  "source_title_id": "26612",
+  "source_title": "St. Paul Phonograph",
+  "town": "St. Paul",
+  "state": "Nebraska",
+  "source_issue": "Padv_saintpaulne_26612_189105_rest_18910522",
+  "source_shard": "20261214-015449_00307_db93129b8b",
+  "pages": [
+   5
+  ],
+  "page_urls": {
+   "5": "https://saintpaulne.advantage-preservation.com/viewer/GetPdfFile?11825301"
+  },
+  "county": "Howard",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   5
+  ],
+  "failed": [],
+  "local_pages": [
+   5
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00175,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   10
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
