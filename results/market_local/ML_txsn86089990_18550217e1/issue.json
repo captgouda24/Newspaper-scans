@@ -1,0 +1,182 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_txsn86089990_18550217e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.438,
+    0.325,
+    0.555,
+    0.417
+   ],
+   "distant": true,
+   "heading": "Liverpool Cotton Market.",
+   "market_place": "Liverpool",
+   "date_text": "Feb. 9",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Liverpool",
+    "state": null,
+    "lat": null,
+    "lon": null,
+    "miles": null,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.438,
+    0.447,
+    0.555,
+    0.507
+   ],
+   "distant": true,
+   "heading": "Breadstuffs.",
+   "market_place": "Liverpool",
+   "date_text": "Feb. 9",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Liverpool",
+    "state": null,
+    "lat": null,
+    "lon": null,
+    "miles": null,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.438,
+    0.599,
+    0.554,
+    0.632
+   ],
+   "distant": true,
+   "heading": "Havre Cotton Market.",
+   "market_place": "Havre",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Havre",
+    "state": null,
+    "lat": null,
+    "lon": null,
+    "miles": null,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.559,
+    0.641,
+    0.662,
+    0.675
+   ],
+   "distant": false,
+   "heading": "COMMERCIAL (Galveston paragraph)",
+   "market_place": "Galveston",
+   "date_text": null,
+   "source_text": null,
+   "note": "Prices in running text; last row is Richmond retail",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "all grades",
+     "price_text": "advanced 1/4c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Texas Sugar",
+     "grade_text": "choice",
+     "price_text": "4½@5½c.",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Flour",
+     "grade_text": null,
+     "price_text": "$10 to $10 25",
+     "per_text": "per bbl.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Flour",
+     "grade_text": "Richmond, retailing",
+     "price_text": "$13",
+     "per_text": "per bbl.",
+     "side": "selling",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Galveston",
+    "state": "TX",
+    "lat": 29.3013889,
+    "lon": -94.7977778,
+    "miles": 61.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.559,
+    0.685,
+    0.662,
+    0.739
+   ],
+   "distant": true,
+   "heading": "NEW ORLEANS CATTLE MARKET.",
+   "market_place": "New Orleans",
+   "date_text": "Friday Evening, Feb. 9",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New Orleans",
+    "state": "LA",
+    "lat": 29.9546482,
+    "lon": -90.075072,
+    "miles": 341.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Money Market (London consols) in image 2 skipped as a securities text item."
+}

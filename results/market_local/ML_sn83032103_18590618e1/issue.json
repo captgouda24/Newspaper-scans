@@ -1,0 +1,205 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn83032103_18590618e1",
+ "pages_checked": [
+  2
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.703,
+    0.164,
+    0.828,
+    0.204
+   ],
+   "distant": false,
+   "heading": "Bridgeton Prices Current.",
+   "market_place": "Bridgeton",
+   "date_text": null,
+   "source_text": "Corrected weekly for the Pioneer.",
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "W.",
+     "price_text": "$1 75",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "R.",
+     "price_text": "1 50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": "Old",
+     "price_text": "60",
+     "per_text": "cts.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": "New",
+     "price_text": "60",
+     "per_text": "cts.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Rye",
+     "grade_text": null,
+     "price_text": "100",
+     "per_text": "cts.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": "5[0]",
+     "per_text": "cts.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Potatoes",
+     "grade_text": null,
+     "price_text": "70",
+     "per_text": "cts.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": "18",
+     "per_text": "cts. per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Eggs",
+     "grade_text": null,
+     "price_text": "14",
+     "per_text": "cts. per doz",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hams",
+     "grade_text": null,
+     "price_text": "12½",
+     "per_text": "cts. per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Lard",
+     "grade_text": null,
+     "price_text": "12½",
+     "per_text": "cts. per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Pork",
+     "grade_text": null,
+     "price_text": "10",
+     "per_text": "cts. per lb",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Bridgeton",
+    "state": "NJ",
+    "lat": 39.4269452,
+    "lon": -75.2341019,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.703,
+    0.205,
+    0.828,
+    0.234
+   ],
+   "distant": false,
+   "heading": "PHILADELPHIA GRAIN MARKET.",
+   "market_place": "Philadelphia",
+   "date_text": null,
+   "source_text": null,
+   "note": "Philadelphia is within ~50 miles of Bridgeton, so transcribed in full. Text ends 'Corn is better,' at a rule; no continuation visible.",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "good and prime Pennsylvania and Western Reds",
+     "price_text": "170 a 175c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "White",
+     "price_text": "170 to 180c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Rye",
+     "grade_text": null,
+     "price_text": "90c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Philadelphia",
+    "state": "PA",
+    "lat": 39.952335,
+    "lon": -75.163789,
+    "miles": 36.5,
+    "tier": "nearby",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [
+   1
+  ]
+ },
+ "notes": "Page 1 overview failed: loc.gov lists no image for page 1, so it could not be checked. Philadelphia Grain Market item breaks off mid-sentence ('Corn is better,') with no continuation found in the zoom."
+}
