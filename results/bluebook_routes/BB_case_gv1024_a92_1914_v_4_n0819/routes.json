@@ -1,0 +1,523 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1914_v_4_n0819",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1914_v_4",
+ "title": "Official Automobile Blue Book 1914, vol. 4",
+ "year": 1914,
+ "volume": "4",
+ "region": "Middle West: IL, IN, WI, OH, MI, KY (IA extension routes only)",
+ "leaves": [
+  819,
+  820,
+  821,
+  822,
+  823,
+  824
+ ],
+ "extra_leaves": [
+  825,
+  826,
+  827
+ ],
+ "none_found": false,
+ "notes": "Route 643 odometer reset at Coshocton (31.8); later figures rebased by adding 31.8. Route 640 continues to Toledo via Route 601 (not on these pages).",
+ "routes": [
+  {
+   "route": "637",
+   "origin": "Columbus, O.",
+   "destination": "Lima, O.",
+   "total_mi": 89.4,
+   "reverse_route": "609",
+   "surface": "Via Marysville and Bellefontaine. On good gravel or macadam all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Columbus",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 819,
+     "printed_page": null
+    },
+    {
+     "name": "Dublin",
+     "mi": 13.9,
+     "page": 1,
+     "leaf": 819,
+     "printed_page": null
+    },
+    {
+     "name": "New California",
+     "mi": 22.1,
+     "page": 1,
+     "leaf": 819,
+     "printed_page": null
+    },
+    {
+     "name": "Marysville",
+     "mi": 31.3,
+     "page": 1,
+     "leaf": 819,
+     "printed_page": null
+    },
+    {
+     "name": "Middleburg",
+     "mi": 44.1,
+     "page": 1,
+     "leaf": 819,
+     "printed_page": null
+    },
+    {
+     "name": "Zanesfield",
+     "mi": 50.1,
+     "page": 1,
+     "leaf": 819,
+     "printed_page": null
+    },
+    {
+     "name": "Bellefontaine",
+     "mi": 55.1,
+     "page": 1,
+     "leaf": 819,
+     "printed_page": null
+    },
+    {
+     "name": "Huntsville",
+     "mi": 61.6,
+     "page": 2,
+     "leaf": 820,
+     "printed_page": null
+    },
+    {
+     "name": "Roundhead",
+     "mi": 69.9,
+     "page": 2,
+     "leaf": 820,
+     "printed_page": null
+    },
+    {
+     "name": "Holden",
+     "mi": 73.8,
+     "page": 2,
+     "leaf": 820,
+     "printed_page": null
+    },
+    {
+     "name": "Westminster",
+     "mi": 82.0,
+     "page": 2,
+     "leaf": 820,
+     "printed_page": null
+    },
+    {
+     "name": "Lima",
+     "mi": 89.4,
+     "page": 2,
+     "leaf": 820,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "639",
+   "origin": "Columbus, O.",
+   "destination": "Toledo, O.",
+   "total_mi": 130.5,
+   "reverse_route": "562",
+   "surface": "Via Marion and Fostoria. Good gravel or stone all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Columbus",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 820,
+     "printed_page": null
+    },
+    {
+     "name": "Marion",
+     "mi": 44.9,
+     "page": 2,
+     "leaf": 820,
+     "printed_page": null
+    },
+    {
+     "name": "Little Sandusky",
+     "mi": 56.9,
+     "page": 2,
+     "leaf": 820,
+     "printed_page": null
+    },
+    {
+     "name": "Upper Sandusky",
+     "mi": 64.2,
+     "page": 2,
+     "leaf": 820,
+     "printed_page": null
+    },
+    {
+     "name": "Lovell",
+     "mi": 69.6,
+     "page": 2,
+     "leaf": 820,
+     "printed_page": null
+    },
+    {
+     "name": "Crawford",
+     "mi": 71.7,
+     "page": 2,
+     "leaf": 820,
+     "printed_page": null
+    },
+    {
+     "name": "Carey",
+     "mi": 75.5,
+     "page": 2,
+     "leaf": 820,
+     "printed_page": null
+    },
+    {
+     "name": "Alveda",
+     "mi": 82.8,
+     "page": 2,
+     "leaf": 820,
+     "printed_page": null
+    },
+    {
+     "name": "Fostoria",
+     "mi": 90.5,
+     "page": 3,
+     "leaf": 821,
+     "printed_page": null
+    },
+    {
+     "name": "Bradner",
+     "mi": 104.2,
+     "page": 3,
+     "leaf": 821,
+     "printed_page": null
+    },
+    {
+     "name": "Pemberville",
+     "mi": 111.0,
+     "page": 3,
+     "leaf": 821,
+     "printed_page": null
+    },
+    {
+     "name": "Lucky",
+     "mi": 114.9,
+     "page": 4,
+     "leaf": 822,
+     "printed_page": null
+    },
+    {
+     "name": "Lemoyne",
+     "mi": 117.8,
+     "page": 4,
+     "leaf": 822,
+     "printed_page": null
+    },
+    {
+     "name": "Toledo",
+     "mi": 130.5,
+     "page": 4,
+     "leaf": 822,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "640",
+   "origin": "Columbus, O.",
+   "destination": "Toledo, O.",
+   "total_mi": 137.0,
+   "reverse_route": "563",
+   "surface": "Via Marysville and Findlay. Good macadam or gravel all the way.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Columbus",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 822,
+     "printed_page": null
+    },
+    {
+     "name": "Dublin",
+     "mi": 13.9,
+     "page": 4,
+     "leaf": 822,
+     "printed_page": null
+    },
+    {
+     "name": "New California",
+     "mi": 22.1,
+     "page": 4,
+     "leaf": 822,
+     "printed_page": null
+    },
+    {
+     "name": "Marysville",
+     "mi": 31.3,
+     "page": 4,
+     "leaf": 822,
+     "printed_page": null
+    },
+    {
+     "name": "Somerville",
+     "mi": 43.1,
+     "page": 4,
+     "leaf": 822,
+     "printed_page": null
+    },
+    {
+     "name": "Byhalia",
+     "mi": 47.5,
+     "page": 4,
+     "leaf": 822,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Victory",
+     "mi": 54.1,
+     "page": 4,
+     "leaf": 822,
+     "printed_page": null
+    },
+    {
+     "name": "Kenton",
+     "mi": 63.4,
+     "page": 4,
+     "leaf": 822,
+     "printed_page": null
+    },
+    {
+     "name": "Dunkirk",
+     "mi": 73.5,
+     "page": 4,
+     "leaf": 822,
+     "printed_page": null
+    },
+    {
+     "name": "Williamstown",
+     "mi": 76.6,
+     "page": 5,
+     "leaf": 823,
+     "printed_page": null
+    },
+    {
+     "name": "Arlington",
+     "mi": 81.0,
+     "page": 5,
+     "leaf": 823,
+     "printed_page": null
+    },
+    {
+     "name": "Findlay",
+     "mi": 90.9,
+     "page": 5,
+     "leaf": 823,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "641",
+   "origin": "Marion, O.",
+   "destination": "Lima, O.",
+   "total_mi": 53.1,
+   "reverse_route": "607",
+   "surface": "Via Kenton. Good stone or gravel all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Marion",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 823,
+     "printed_page": null
+    },
+    {
+     "name": "Big Island",
+     "mi": 5.0,
+     "page": 5,
+     "leaf": 823,
+     "printed_page": null
+    },
+    {
+     "name": "Meeker",
+     "mi": 10.4,
+     "page": 5,
+     "leaf": 823,
+     "printed_page": null
+    },
+    {
+     "name": "Kenton",
+     "mi": 25.9,
+     "page": 5,
+     "leaf": 823,
+     "printed_page": null
+    },
+    {
+     "name": "Lima",
+     "mi": 53.1,
+     "page": 5,
+     "leaf": 823,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "643",
+   "origin": "Zanesville, O.",
+   "destination": "Cleveland, O.",
+   "total_mi": 124.2,
+   "reverse_route": "594",
+   "surface": "Via Coshocton, Wooster and Medina. Good dirt or gravel with stretches of fine macadam as far as Medina; balance good pavement.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Zanesville",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 823,
+     "printed_page": null
+    },
+    {
+     "name": "Coshocton",
+     "mi": 31.8,
+     "page": 5,
+     "leaf": 823,
+     "printed_page": null
+    },
+    {
+     "name": "Keene",
+     "mi": 37.7,
+     "printed_mi": 5.9,
+     "note": "reset",
+     "page": 6,
+     "leaf": 824,
+     "printed_page": null
+    },
+    {
+     "name": "Bloomfield",
+     "mi": 46.0,
+     "printed_mi": 14.2,
+     "note": "reset",
+     "page": 6,
+     "leaf": 824,
+     "printed_page": null
+    },
+    {
+     "name": "Millersburg",
+     "mi": 54.2,
+     "printed_mi": 22.4,
+     "note": "reset",
+     "page": 6,
+     "leaf": 824,
+     "printed_page": null
+    },
+    {
+     "name": "Holmesville",
+     "mi": 59.7,
+     "printed_mi": 27.9,
+     "note": "reset",
+     "page": 6,
+     "leaf": 824,
+     "printed_page": null
+    },
+    {
+     "name": "Moorland",
+     "mi": 65.8,
+     "printed_mi": 34.0,
+     "note": "reset",
+     "page": 6,
+     "leaf": 824,
+     "printed_page": null
+    },
+    {
+     "name": "Wooster",
+     "mi": 71.8,
+     "printed_mi": 40.0,
+     "note": "reset",
+     "page": 6,
+     "leaf": 824,
+     "printed_page": null
+    },
+    {
+     "name": "Madisonburg",
+     "mi": 76.1,
+     "printed_mi": 44.3,
+     "note": "reset",
+     "page": 6,
+     "leaf": 824,
+     "printed_page": null
+    },
+    {
+     "name": "North Jackson",
+     "mi": 83.1,
+     "printed_mi": 51.3,
+     "note": "reset",
+     "page": 6,
+     "leaf": 824,
+     "printed_page": null
+    },
+    {
+     "name": "Creston",
+     "mi": 84.8,
+     "printed_mi": 53.0,
+     "note": "reset",
+     "page": 6,
+     "leaf": 824,
+     "printed_page": null
+    },
+    {
+     "name": "Seville",
+     "mi": 87.4,
+     "printed_mi": 55.6,
+     "note": "reset",
+     "page": 6,
+     "leaf": 824,
+     "printed_page": null
+    },
+    {
+     "name": "Medina",
+     "mi": 96.1,
+     "printed_mi": 64.3,
+     "note": "reset",
+     "page": 6,
+     "leaf": 824,
+     "printed_page": null
+    },
+    {
+     "name": "Brunswick",
+     "mi": 103.1,
+     "printed_mi": 71.3,
+     "note": "reset",
+     "page": 7,
+     "leaf": 825,
+     "printed_page": null
+    },
+    {
+     "name": "Brooklyn",
+     "mi": 120.4,
+     "printed_mi": 88.6,
+     "note": "reset",
+     "page": 7,
+     "leaf": 825,
+     "printed_page": null
+    },
+    {
+     "name": "Cleveland",
+     "mi": 124.2,
+     "printed_mi": 92.4,
+     "note": "reset",
+     "page": 7,
+     "leaf": 825,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

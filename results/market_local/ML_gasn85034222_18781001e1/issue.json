@@ -1,0 +1,149 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_gasn85034222_18781001e1",
+ "pages_checked": [
+  7
+ ],
+ "reports": [
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.15,
+    0.751,
+    0.264,
+    0.816
+   ],
+   "distant": true,
+   "heading": "Chicago grain and provisions (Drovers' Journal stock report)",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 660.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.15,
+    0.82,
+    0.264,
+    0.844
+   ],
+   "distant": false,
+   "heading": "NAVAL STORES.",
+   "market_place": "Wilmington",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Spirits turpentine",
+     "grade_text": null,
+     "price_text": "26½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Rosin",
+     "grade_text": "strained",
+     "price_text": "1 25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Crude turpentine",
+     "grade_text": "hard",
+     "price_text": "1 00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Crude turpentine",
+     "grade_text": "yellow dip",
+     "price_text": "1 85",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Crude turpentine",
+     "grade_text": "virgin",
+     "price_text": "1 85",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Tar",
+     "grade_text": null,
+     "price_text": "1 70",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Wilmington",
+    "state": "GA",
+    "lat": 31.9818819,
+    "lon": -80.9970558,
+    "miles": 164.8,
+    "tier": "regional",
+    "terminal": false,
+    "cls": "distant"
+   }
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.15,
+    0.884,
+    0.264,
+    0.988
+   ],
+   "distant": false,
+   "report_type": "securities",
+   "heading": "Stocks and Bonds",
+   "market_place": "Macon",
+   "date_text": "Quotations corrected daily by",
+   "source_text": "L. Ripley, Broker",
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Macon",
+    "state": "GA",
+    "lat": 32.8406946,
+    "lon": -83.6324022,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Chicago grain text is cut off at the top of the image; the Chicago report runs above the image. Rosin price, crude turpentine and virgin prices are read from small print."
+}
