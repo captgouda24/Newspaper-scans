@@ -1,0 +1,93 @@
+{
+ "issue": "ML_sn86063952_18950615e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5484,
+   "ocr_real_words": 0.728,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.703,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:okhi:batch_okhi_ellis_ver01:data:sn86063952:00237281214:1895061501:0045"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6312,
+   "ocr_real_words": 0.738,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.714,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:okhi:batch_okhi_ellis_ver01:data:sn86063952:00237281214:1895061501:0046"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5643,
+   "ocr_real_words": 0.739,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.709,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:okhi:batch_okhi_ellis_ver01:data:sn86063952:00237281214:1895061501:0047"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4605,
+   "ocr_real_words": 0.622,
+   "ocr_clean": 0.909,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.577,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:okhi:batch_okhi_ellis_ver01:data:sn86063952:00237281214:1895061501:0048"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn86063952_18950615_e1_s04",
+    "box": [
+     0.307,
+     0.638,
+     0.452,
+     0.783
+    ],
+    "ocr_hint": "MARKETS Y TKliKUlt.il'II.\nKansas City, Juno 1 1. Cuttle It. lpW.\nS.3M, ouhe. ittl market about steady blp-\nplnit and ttrwuHHl Ixwt ittconi. tl Ulft Tux-\nim und ",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ]
+ }
+}
