@@ -1,0 +1,102 @@
+{
+ "issue": "ML_adv26612_18901219e1",
+ "pages": [
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4038,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.937,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://saintpaulne.advantage-preservation.com/viewer/GetPdfFile?11825125"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3660,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://saintpaulne.advantage-preservation.com/viewer/GetPdfFile?11825128"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv26612_18901219_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.561,
+    0.636,
+    0.714,
+    0.75
+   ],
+   "ocr_hint": "Wheat $ 65\nOats 41(d45\nCows, fat 1 50^2 00",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "saintpaulne.advantage-preservation.com",
+  "title_id": "adv26612",
+  "source_title_id": "26612",
+  "source_title": "St. Paul Phonograph",
+  "town": "St. Paul",
+  "state": "Nebraska",
+  "source_issue": "Padv_saintpaulne_26612_189012_rest_18901219",
+  "source_shard": "20261213-232953_00283_fd839d3397",
+  "pages": [
+   5
+  ],
+  "page_urls": {
+   "5": "https://saintpaulne.advantage-preservation.com/viewer/GetPdfFile?11825125"
+  },
+  "county": "Howard",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   5
+  ],
+  "failed": [],
+  "local_pages": [
+   5
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00229,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   10
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

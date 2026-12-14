@@ -1,0 +1,124 @@
+{
+ "issue": "ML_txsn85033848_18610409e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9424,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.871,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth236139/m1/1"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 12533,
+   "ocr_real_words": 0.834,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.826,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth236139/m1/2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": false,
+   "note": "no OCR on portal",
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth236139/m1/3"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12939,
+   "ocr_real_words": 0.756,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.733,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth236139/m1/4"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "txsn85033848_18610409_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.779,
+    0.281,
+    0.847,
+    0.363
+   ],
+   "ocr_hint": "HOUSTON MARKETS",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "tx",
+  "host": "texashistory.unt.edu",
+  "title_id": "txsn85033848",
+  "source_title_id": "sn85033848",
+  "source_title": "The Weekly Telegraph",
+  "town": "Houston",
+  "state": "Texas",
+  "source_issue": "Ptx_metapth236139_18610409",
+  "source_shard": "20261211-202200_00035",
+  "pages": [
+   2
+  ],
+  "page_urls": {
+   "2": "https://texashistory.unt.edu/iiif/ark:/67531/metapth236139/m1/2/full/max/0/default.jpg"
+  },
+  "lccn": "sn85033848",
+  "county": "Harris County",
+  "ark": "metapth236139",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00247,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   4,
+   5,
+   7,
+   8,
+   10,
+   12
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
