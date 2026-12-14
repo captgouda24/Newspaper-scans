@@ -1,0 +1,58 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn87090127_18490331e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.03,
+    0.42,
+    0.21,
+    0.475
+   ],
+   "distant": false,
+   "heading": "COTTON.",
+   "market_place": "Memphis",
+   "date_text": "on the 20th",
+   "source_text": "The Eagle",
+   "note": "Short news item in running text; also says market declined 1/8 to 1/4 of a cent on Liverpool accounts.",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "Middling",
+     "price_text": "5 to 5?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Memphis",
+    "state": "TN",
+    "lat": 35.1495343,
+    "lon": -90.0489801,
+    "miles": 61.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "notes": "Cotton item on p2 is cut at the column/zoom edge after 'Middling at 5 to 5'; the fraction after the second 5 was not readable (overview too blurry). Pages 3-4 are ads/notices (commission merchants, Mutual Life rate table) - no market reports."
+}
