@@ -1,0 +1,128 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn82014434_18520315e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.28,
+    0.1,
+    0.41,
+    0.125
+   ],
+   "distant": false,
+   "heading": null,
+   "market_place": "Georgetown",
+   "date_text": "on Saturday",
+   "source_text": null,
+   "note": "Local news paragraph in running text",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Flour",
+     "grade_text": null,
+     "price_text": "$4 12½ a $4 20",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "prime red",
+     "price_text": "87 a 88 cents",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "prime white",
+     "price_text": "90 a 95 cents",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Washington",
+    "state": "DC",
+    "lat": 38.8920621,
+    "lon": -77.0199124,
+    "miles": 2.5,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.125,
+    0.187,
+    0.311,
+    0.21
+   ],
+   "distant": false,
+   "heading": "Markets and Ship News.",
+   "market_place": "Charleston",
+   "date_text": "March 12",
+   "source_text": null,
+   "note": "Telegraphic item",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": null,
+     "price_text": "6½ a 8 5-16th cents",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Charleston",
+    "state": "SC",
+    "lat": 32.7765656,
+    "lon": -79.9309216,
+    "miles": 452.8,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.125,
+    0.214,
+    0.311,
+    0.308
+   ],
+   "distant": true,
+   "heading": "New York Markets.",
+   "market_place": "New York",
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 203.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Georgetown flour/wheat sales paragraph found in adjacent column via extra zoom (x 0.30-0.48). New York report also contains Erie/Canton/Reading/Delaware and Hudson stock prices, noted only as part of the distant report."
+}
