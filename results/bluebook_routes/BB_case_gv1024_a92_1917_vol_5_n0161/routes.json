@@ -1,0 +1,165 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1917_vol_5_n0161",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1917_vol_5",
+ "title": "Official Automobile Blue Book 1917, vol. 5",
+ "year": 1917,
+ "volume": "5",
+ "region": "IL, WI, MN, IA, MO with extensions (incl. NE, KS)",
+ "leaves": [
+  161,
+  162,
+  163,
+  164,
+  165,
+  166
+ ],
+ "extra_leaves": [
+  167,
+  168,
+  169
+ ],
+ "none_found": false,
+ "notes": "Page 5 top is the end of Route 70 (header on an earlier page, not listed). Route 80 and Note (a) on Route 77 have headers only on an extra page.",
+ "routes": [
+  {
+   "route": "74",
+   "origin": "Antioch, Ill.",
+   "destination": "Lake Geneva, Wis.",
+   "total_mi": 24.2,
+   "reverse_route": "536",
+   "surface": "Via Wilmot and Powers Lake. Gravel all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Antioch",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 165,
+     "printed_page": null
+    },
+    {
+     "name": "Wilmot",
+     "mi": 7.6,
+     "page": 5,
+     "leaf": 165,
+     "printed_page": null
+    },
+    {
+     "name": "Powers Lake",
+     "mi": 15.5,
+     "page": 5,
+     "leaf": 165,
+     "printed_page": null
+    },
+    {
+     "name": "North Bloomfield",
+     "mi": 19.5,
+     "page": 5,
+     "leaf": 165,
+     "printed_page": null
+    },
+    {
+     "name": "Lake Geneva",
+     "mi": 24.2,
+     "page": 5,
+     "leaf": 165,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "76",
+   "origin": "Waukegan",
+   "destination": "Fox Lake, Ill.",
+   "total_mi": 24.7,
+   "reverse_route": "540",
+   "surface": "Via Grays Lake, Hainesville and Volo. Gravel all the way. This is the best connection between these points altho Route 77 offers a very popular option.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Waukegan",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 166,
+     "printed_page": null
+    },
+    {
+     "name": "Warrenton",
+     "mi": 4.2,
+     "page": 6,
+     "leaf": 166,
+     "printed_page": null
+    },
+    {
+     "name": "Grays Lake",
+     "mi": 11.0,
+     "page": 6,
+     "leaf": 166,
+     "printed_page": null
+    },
+    {
+     "name": "Hainesville",
+     "mi": 12.3,
+     "page": 6,
+     "leaf": 166,
+     "printed_page": null
+    },
+    {
+     "name": "Volo",
+     "mi": 17.8,
+     "page": 6,
+     "leaf": 166,
+     "printed_page": null
+    },
+    {
+     "name": "Ingleside",
+     "mi": 22.7,
+     "page": 6,
+     "leaf": 166,
+     "printed_page": null
+    },
+    {
+     "name": "Fox Lake",
+     "mi": 24.7,
+     "page": 6,
+     "leaf": 166,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "77",
+   "origin": "Waukegan",
+   "destination": "Fox Lake, Ill.",
+   "total_mi": 19.5,
+   "reverse_route": "541",
+   "surface": "Via Lake Villa. Gravel most of the way. Route 76 is a better option. Note (a) offers a good connection to Route 76 via the River Road.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Waukegan",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 166,
+     "printed_page": null
+    },
+    {
+     "name": "Lake Villa",
+     "mi": 13.5,
+     "page": 6,
+     "leaf": 166,
+     "printed_page": null
+    },
+    {
+     "name": "Fox Lake",
+     "mi": 19.5,
+     "page": 6,
+     "leaf": 166,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

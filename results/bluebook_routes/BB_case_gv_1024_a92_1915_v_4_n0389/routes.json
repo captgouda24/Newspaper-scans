@@ -1,0 +1,451 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv_1024_a92_1915_v_4_n0389",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv_1024_a92_1915_v_4",
+ "title": "Official Automobile Blue Book 1915, vol. 4",
+ "year": 1915,
+ "volume": "4",
+ "region": "Middle West: IL, IN, OH, WI, MI, KY (IA extension routes only)",
+ "leaves": [
+  389,
+  390,
+  391,
+  392,
+  393
+ ],
+ "extra_leaves": [
+  394,
+  395,
+  396
+ ],
+ "none_found": false,
+ "notes": "Route 198A ends at Anna 36.7 with the instruction to pick up Route 198 for complete running directions to St. Louis; the remaining directions are not printed under 198A, so complete is false. Lenzburg is named without a figure.",
+ "routes": [
+  {
+   "route": "198",
+   "origin": "Paducah, Ky.",
+   "destination": "St. Louis, Mo.",
+   "total_mi": 193.2,
+   "reverse_route": "196",
+   "surface": "Via Anna, Murphysboro and Pinckneyville. Natural dirt roads which will be very bad in wet weather and are rough in places even in dry weather.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Paducah",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 389,
+     "printed_page": null
+    },
+    {
+     "name": "Brookport",
+     "mi": 0.6,
+     "page": 1,
+     "leaf": 389,
+     "printed_page": null
+    },
+    {
+     "name": "Metropolis",
+     "mi": 10.2,
+     "page": 2,
+     "leaf": 390,
+     "printed_page": null
+    },
+    {
+     "name": "Grinnell",
+     "mi": 23.0,
+     "page": 2,
+     "leaf": 390,
+     "printed_page": null
+    },
+    {
+     "name": "Belknap",
+     "mi": 29.2,
+     "page": 2,
+     "leaf": 390,
+     "printed_page": null
+    },
+    {
+     "name": "Anna",
+     "mi": 52.9,
+     "page": 3,
+     "leaf": 391,
+     "printed_page": null
+    },
+    {
+     "name": "Jonesboro",
+     "mi": 54.3,
+     "page": 3,
+     "leaf": 391,
+     "printed_page": null
+    },
+    {
+     "name": "Ware",
+     "mi": 62.5,
+     "page": 3,
+     "leaf": 391,
+     "printed_page": null
+    },
+    {
+     "name": "Grand Tower",
+     "mi": 79.8,
+     "page": 3,
+     "leaf": 391,
+     "printed_page": null
+    },
+    {
+     "name": "Sand Ridge",
+     "mi": 89.9,
+     "page": 3,
+     "leaf": 391,
+     "printed_page": null
+    },
+    {
+     "name": "Murphysboro",
+     "mi": 99.0,
+     "page": 4,
+     "leaf": 392,
+     "printed_page": null
+    },
+    {
+     "name": "Vergennes",
+     "mi": 110.5,
+     "page": 4,
+     "leaf": 392,
+     "printed_page": null
+    },
+    {
+     "name": "Pinckneyville",
+     "mi": 125.9,
+     "page": 4,
+     "leaf": 392,
+     "printed_page": null
+    },
+    {
+     "name": "Swanwick",
+     "mi": 137.2,
+     "page": 4,
+     "leaf": 392,
+     "printed_page": null
+    },
+    {
+     "name": "Coulterville",
+     "mi": 141.5,
+     "page": 4,
+     "leaf": 392,
+     "printed_page": null
+    },
+    {
+     "name": "Tilden",
+     "mi": 146.2,
+     "page": 4,
+     "leaf": 392,
+     "printed_page": null
+    },
+    {
+     "name": "Marissa",
+     "mi": 151.9,
+     "page": 5,
+     "leaf": 393,
+     "printed_page": null
+    },
+    {
+     "name": "Old Town",
+     "mi": 156.2,
+     "page": 5,
+     "leaf": 393,
+     "printed_page": null
+    },
+    {
+     "name": "Lenzburg",
+     "mi": null,
+     "page": 5,
+     "leaf": 393,
+     "printed_page": null
+    },
+    {
+     "name": "New Athens",
+     "mi": 161.7,
+     "page": 5,
+     "leaf": 393,
+     "printed_page": null
+    },
+    {
+     "name": "Freeburg",
+     "mi": 169.6,
+     "page": 5,
+     "leaf": 393,
+     "printed_page": null
+    },
+    {
+     "name": "Belleville",
+     "mi": 177.6,
+     "page": 5,
+     "leaf": 393,
+     "printed_page": null
+    },
+    {
+     "name": "Edgemont",
+     "mi": 184.8,
+     "page": 5,
+     "leaf": 393,
+     "printed_page": null
+    },
+    {
+     "name": "East St. Louis",
+     "mi": 191.0,
+     "page": 5,
+     "leaf": 393,
+     "printed_page": null
+    },
+    {
+     "name": "St. Louis",
+     "mi": 193.2,
+     "page": 5,
+     "leaf": 393,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "198A",
+   "origin": "Cairo, Ill.",
+   "destination": "St. Louis, Mo.",
+   "total_mi": 177.0,
+   "reverse_route": "196A",
+   "surface": "Via Anna over poor dirt road practically all the way.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Cairo",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 393,
+     "printed_page": null
+    },
+    {
+     "name": "Cache",
+     "mi": 9.4,
+     "page": 6,
+     "leaf": 394,
+     "printed_page": null
+    },
+    {
+     "name": "Unity",
+     "mi": 12.4,
+     "page": 6,
+     "leaf": 394,
+     "printed_page": null
+    },
+    {
+     "name": "Sandusky",
+     "mi": 17.2,
+     "page": 6,
+     "leaf": 394,
+     "printed_page": null
+    },
+    {
+     "name": "Tammes",
+     "mi": 19.2,
+     "page": 6,
+     "leaf": 394,
+     "printed_page": null
+    },
+    {
+     "name": "Elco",
+     "mi": 24.2,
+     "page": 6,
+     "leaf": 394,
+     "printed_page": null
+    },
+    {
+     "name": "Mill Creek",
+     "mi": 27.3,
+     "page": 6,
+     "leaf": 394,
+     "printed_page": null
+    },
+    {
+     "name": "Anna",
+     "mi": 36.7,
+     "page": 6,
+     "leaf": 394,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "200",
+   "origin": "St. Louis, Mo.",
+   "destination": "Quincy, Ill.",
+   "total_mi": 151.4,
+   "reverse_route": "154",
+   "surface": "Via Louisiana and Hannibal. Gravel or rock road most of the way, some stretches in need of repair. However, we believe this route will be in good shape for 1915.",
+   "complete": true,
+   "places": [
+    {
+     "name": "St. Louis",
+     "mi": 0.0,
+     "page": 7,
+     "leaf": 395,
+     "printed_page": null
+    },
+    {
+     "name": "Wellston",
+     "mi": 6.4,
+     "page": 7,
+     "leaf": 395,
+     "printed_page": null
+    },
+    {
+     "name": "Pattonville",
+     "mi": 14.3,
+     "page": 7,
+     "leaf": 395,
+     "printed_page": null
+    },
+    {
+     "name": "St. Charles",
+     "mi": 20.2,
+     "page": 7,
+     "leaf": 395,
+     "printed_page": null
+    },
+    {
+     "name": "Harvester",
+     "mi": 26.6,
+     "page": 7,
+     "leaf": 395,
+     "printed_page": null
+    },
+    {
+     "name": "Cottleville",
+     "mi": 30.8,
+     "page": 7,
+     "leaf": 395,
+     "printed_page": null
+    },
+    {
+     "name": "Dardenne",
+     "mi": 37.0,
+     "page": 7,
+     "leaf": 395,
+     "printed_page": null
+    },
+    {
+     "name": "Wentzville",
+     "mi": 45.1,
+     "page": 7,
+     "leaf": 395,
+     "printed_page": null
+    },
+    {
+     "name": "Flint",
+     "mi": 48.8,
+     "page": 7,
+     "leaf": 395,
+     "printed_page": null
+    },
+    {
+     "name": "Moscow Mills",
+     "mi": 59.1,
+     "page": 7,
+     "leaf": 395,
+     "printed_page": null
+    },
+    {
+     "name": "Troy",
+     "mi": 63.4,
+     "page": 7,
+     "leaf": 395,
+     "printed_page": null
+    },
+    {
+     "name": "Auburn",
+     "mi": 74.4,
+     "page": 7,
+     "leaf": 395,
+     "printed_page": null
+    },
+    {
+     "name": "Eolia",
+     "mi": 82.1,
+     "page": 7,
+     "leaf": 395,
+     "printed_page": null
+    },
+    {
+     "name": "Prairieville",
+     "mi": 82.8,
+     "page": 8,
+     "leaf": 396,
+     "printed_page": null
+    },
+    {
+     "name": "Stark P. O.",
+     "mi": 92.0,
+     "page": 8,
+     "leaf": 396,
+     "printed_page": null
+    },
+    {
+     "name": "Louisiana",
+     "mi": 98.0,
+     "page": 8,
+     "leaf": 396,
+     "printed_page": null
+    },
+    {
+     "name": "Frankford",
+     "mi": 113.9,
+     "page": 8,
+     "leaf": 396,
+     "printed_page": null
+    },
+    {
+     "name": "New London",
+     "mi": 122.4,
+     "page": 8,
+     "leaf": 396,
+     "printed_page": null
+    },
+    {
+     "name": "Oakwood",
+     "mi": 130.0,
+     "page": 8,
+     "leaf": 396,
+     "printed_page": null
+    },
+    {
+     "name": "Hannibal",
+     "mi": 132.7,
+     "page": 8,
+     "leaf": 396,
+     "printed_page": null
+    },
+    {
+     "name": "Shepherd",
+     "mi": 134.9,
+     "page": 8,
+     "leaf": 396,
+     "printed_page": null
+    },
+    {
+     "name": "Marblehead",
+     "mi": 144.5,
+     "page": 8,
+     "leaf": 396,
+     "printed_page": null
+    },
+    {
+     "name": "Quincy",
+     "mi": 151.4,
+     "page": 8,
+     "leaf": 396,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
