@@ -1,0 +1,114 @@
+{
+ "issue": "ML_sn83032103_18540218e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7257,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7673,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.936,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8190,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8456,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.904,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83032103_18540218_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.429,
+    0.858,
+    0.57,
+    0.976
+   ],
+   "ocr_hint": "PHILADELPHIA MARKETS.\nWheat is dull, and 2 a 3,000 bushels sold\nat *1,90 for good Red, and $2 for White.\u2014\nCorn is not much inquired for, and 4 and 5, 5,000 -\n00",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn83032103_18540218_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.555,
+    0,
+    0.698,
+    0.167
+   ],
+   "ocr_hint": "Bridgeton Markets.\u2014Wheat is quoted\nat $1.95 to $2.00. Com 90 cts. Potatoes\n90. Butter 20. Lard 12. Hams 12J and\nPork 8 cts. per pound. Bridgeton Markets.\u2014Wheat ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00346,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 2,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
