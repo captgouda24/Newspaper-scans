@@ -6,13 +6,13 @@
  "priority": 7,
  "status": "ready",
  "replicate_every": 10,
- "instructions_version": "v1",
- "n_tasks": 4802,
+ "instructions_version": "v2",
+ "n_tasks": 5240,
  "description": "Automobile Blue Book / Goodrich route-book pages, 5-8 pages a task: every route's total miles, surface and running miles. Images from archive.org (never LoC): the feeder's fallback work when LoC fails. work/types/bluebook_routes.md; notes/bluebook_focus_plan.md.",
  "tiers": {
   "1": {
    "what": "focus states (IA, NE, KS, OH, MI): shards whose routes mostly start or end there, 1911-1921",
-   "tasks": 553
+   "tasks": 555
   },
   "2": {
    "what": "the other routes of the volumes that cover the focus states",
@@ -20,18 +20,12 @@
   },
   "3": {
    "what": "every other open Blue Book volume, 1910-1923 (East, South, West)",
-   "tasks": 3044
+   "tasks": 3370
   },
   "4": {
    "what": "Goodrich route books (New York 1916, California 1915) and volumes without a per-page OCR index",
-   "tasks": 217
+   "tasks": 327
   }
  },
- "built_from": "data/maps/bluebook_shards.csv (scripts/maps/32_bluebook_shards.py)",
- "held": {
-  "file": "tasks/sources/held_bluebook_routes_1908_1910.tsv.gz",
-  "tasks": 438,
-  "what": "Blue Books of 1908-1910 (1908 vol 2, 1910 vols 1-3): held 2026-12-14 out of the index",
-  "why": "held-out test (notes/bluebook_accuracy.md on main): Sonnet single-shot found 66% of the places on these pages (places named inside running prose with '(10.6 m)' mileages are skipped; one prose-only route dropped), against 99% on 1911-1923 volumes. Put the rows back into the index once work/types/bluebook_routes.md has the prose-format rule (branch claude/bluebook-eval-fixes)."
- }
+ "built_from": "data/maps/bluebook_shards.csv (scripts/maps/32_bluebook_shards.py)"
 }
