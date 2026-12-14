@@ -68,12 +68,33 @@ and `leaves` to the file.
 - Only routes whose **header** is on a core page; follow a route that runs on into the extra pages to its end.
 - Ignore text before the first header of page 1 (the previous task has it).
 - Skip pages with no routes (maps, advertisements, city plans).
-- Leave out forks, corners, bridges, railroad crossings, stations, streets and hotels.
+- **Places inside the text count.** Take every place named in an entry with its own figure, not only the bold
+  marginal entries: "Thru Highland Mills 12.2", "through Skokan (15.4 m)", "passing Cannon (on right—39.4 m)". Its mi
+  is the figure printed with the name, not the line's left-column total ("Cross RR 19.1. Pass W. Lebanon P. O. (on
+  left—21.7.)" gives 21.7).
+  - The 1901–1911 books put most places in long paragraphs between a few marginal entries. Read every paragraph.
+    (Held-out test: Sonnet found 66% of the places on 1908–1910 pages without this rule, 96.5% with it;
+    `notes/bluebook_accuracy.md`.)
+  - A place named with no figure of its own (a ferry landing, "through Canaan and Canaan Center") has mi null.
+- A route printed as "general directions and approximate distance only", with no mileage columns, is still a route.
+- Leave out:
+  - forks, corners, bridges, railroad crossings, streets, hotels and stores;
+  - names printed as a station or siding ("Bryson Sta.", "ROBLA STATION", "McCONNELL Station on right"), unless the
+    same name is also a place of the route;
+  - places off the road given with a distance ("left leads to Ft. Apache one mile", "Pass Letts 1 mile to right").
+- A place passed "over to the right" with no distance is kept.
+- A place named twice in one route is listed once, at the entry where the road reaches it.
+- A lettered note route that starts at a mileage point of another route ("Note (a) Route 632—Mileage 48.8 to
+  Flagstaff"):
+  - its first place is the start point as printed, at 0.0, with `"note": "start point"`;
+  - later figures are rebased (printed minus 48.8), with `printed_mi` and `"note": "rebased"`.
+- A figure that is clearly a misprint (it would make the running miles decrease): mi null, `printed_mi` as printed,
+  `"note": "misprint"`.
 - Record numbers as printed. Never correct or infer.
 - No route header on any core page: `routes []`, `"none_found": true`.
 
 ## Checks (`bluebook_tasks.validate`; done centrally too)
-- Running miles never decrease, and the first place is the origin at 0.0.
+- Running miles never decrease (a place with a note is exempt), and the first place is the origin at 0.0.
 - A complete route ends at its printed total (±0.15 mi), unless the last place carries a note.
 - No route appears twice. Pages are within the task.
 - Every 10th task is read twice (`_R`) for agreement rates.
@@ -84,6 +105,28 @@ and `leaves` to the file.
 `work/gold/bluebook_routes/` holds two shards of the 1917 vol. 5 Des Moines section, from the hand-checked pilot
 (`work/maps/bluebook/bb1917v5_desmoines_leaf1032-1046.json`; 24/24 hand checks). They cover 9 routes and 93 places.
 Scorer: `bluebook_tasks.py score`.
+- Routes are keyed by number and occurrence.
+- Same-name places are matched by the closest miles.
+- Miles are scored only where the gold has a figure; `mi_alt` lists other figures printed with the same name.
+
+The gold was re-checked by Opus against the images on 2026-12-14. It has no transcription errors. Its one extra
+reading is Letts, which is off the road and correctly left out. Its one null figure (Liberty Center) used to count as a
+mileage miss. Sonnet's 98.9% on miles was that artifact: with the current scorer it is 100%.
+
+Held-out test (`notes/bluebook_accuracy.md`, `data/maps/bluebook_eval/`, model-adjudicated, not human-checked): 16
+shards from 1908–1923 and Goodrich. Sonnet single-shot under the v1 rules:
+
+| Measure | Result |
+|---|---|
+| routes found | 97/98 |
+| totals right | 77/77 |
+| place recall | 93.9% |
+| place precision | 98.2% |
+| miles | 99.8% |
+
+- 1911–1923 and Goodrich: recall 99.3%.
+- 1908–1910: recall 66%. These are held on the queue until these rules are live.
+- This calibration set has no early-format page.
 
 Pass thresholds:
 

@@ -43,11 +43,28 @@ TASK: for every route whose HEADER is printed on one of the CORE pages, transcri
 - reverse_route: the number in "Reverse Route, No. 930" if printed, else "".
 - surface: the road paragraph under the header, verbatim (at most 60 words).
 - places: in order, every populated place (city, town, village, "P.O.") named in the running directions with its \
-mileage from the route's start: the bold/capitalised entries ("19.1 0.7 MITCHELLVILLE") and places passed \
-("thru Altoona 12.0"). name as printed (keep "E. Berlin"); mi = the TOTAL (cumulative) column as a number. The \
-first place is the origin at 0.0. Leave out forks, corners, bridges, railroad crossings, stations, streets and \
-hotels. If the total column is cut off or illegible, rebuild it from the previous total plus the intermediate \
-distance and add "note": "rebuilt"; if you cannot, mi null.
+mileage from the route's start: the bold/capitalised entries ("19.1 0.7 MITCHELLVILLE") AND every place named inside \
+the text of an entry with its own figure: "thru Altoona 12.0", "Thru Highland Mills 12.2", "through Skokan (15.4 m)", \
+"passing Cannon (on right-39.4 m)", "Pass W. Lebanon P. O. (on left-21.7.)", "past Leaman Place P. O. (63.4 m)", \
+"Pass Mona Beach ... 3.9". Its mi is the figure printed WITH that name, not the left-column total of the line it is \
+in. Older books (1901-1911) print long paragraphs between few marginal entries, and most of their places are inside \
+that prose with a "(10.6 m)" figure: read every paragraph. A place named with no figure of its own (passed by ferry, \
+"through Canaan and Canaan Center"): mi null. name as printed (keep "E. Berlin"); mi = the TOTAL (cumulative) figure \
+as a number. The first place is the origin at 0.0. Leave out forks, corners, bridges, railroad crossings, streets, \
+hotels and stores; names printed as a railroad station or siding ("Bryson Sta.", "ROBLA STATION", "McCONNELL \
+Station on right", "Agnew Sta.") unless the same name is also a place of this route; and places the road does not \
+pass, those given with a distance off the road ("left leads to Ft. Apache one mile", "Pass Letts 1 mile to right"). \
+A place passed "over to the right" with no distance is included. A place named twice in one route (first "past Sand \
+Lake (over to left)", then "SAND LAKE, P. O. on right") is listed once, at the entry where the road reaches it. If \
+the total column is cut off or illegible, rebuild it from the previous total plus the intermediate distance and add \
+"note": "rebuilt"; if you cannot, mi null. A figure that is clearly a misprint (it would make the running miles \
+decrease): keep it as printed in "printed_mi", set mi null and add "note": "misprint".
+- A route printed as general directions only ("general directions and approximate distance only"), with no mileage \
+columns, is still a route: list its places with the figures named in the text.
+- A lettered note route that starts at a mileage point of another route ("Note (a) Route 632-Mileage 48.8 to \
+Flagstaff, Ariz.-18.2 m.", whose entries continue that route's figures 48.8 ... 67.0): origin as printed; the first \
+place is the start point as printed ("Mileage 48.8") at 0.0 with "note": "start point"; later places get the printed \
+figure minus the start figure (Flagstaff 18.2), with the printed figure in "printed_mi" and "note": "rebased".
 - A route that begins "follow Route 973 to Newton (37.9)" and then starts its directions again at 0.0: list the \
 followed route's places only if printed, give Newton mi 37.9, and add 37.9 to every later printed figure (mi is \
 always from the route's origin; keep the figure as printed in "printed_mi" and add "note": "reset").
@@ -55,7 +72,8 @@ always from the route's origin; keep the figure as printed in "printed_mi" and a
 - complete: true if the route's last running entry (its destination) is on the pages given; false if it runs past \
 the last page.
 A route that CONTINUES onto the EXTRA pages: follow it to its end there. Ignore text before the first route header \
-of the first page (it belongs to the previous task) and routes whose header is only on an EXTRA page. Pages with no \
+of the first page (it belongs to the previous task) and routes whose header is only on an EXTRA page (check the page \
+of every header you list: an EXTRA page's new routes belong to the next task). Pages with no \
 route text (maps, advertisements, city plans, indexes, hotel lists) are skipped.
 Record numbers exactly as printed; never correct a printed figure or infer a place that is not printed. If none of \
 the core pages has a route header: routes [] and "none_found": true."""
@@ -288,7 +306,7 @@ def validate(P, d):
             pg = p.get("page")
             if not isinstance(pg, int) or isinstance(pg, bool) or not 1 <= pg <= npages:
                 errs.append(f"{tag} place {j} ({p['name']}): page must be a number 1-{npages}")
-            if mi is not None and last is not None and mi < last - 0.05:
+            if mi is not None and last is not None and mi < last - 0.05 and not p.get("note"):
                 errs.append(f"{tag} place {j} ({p['name']}): {mi} is less than the previous place's {last} "
                             "(running miles never decrease: check the column, or add a note if printed so)")
             if mi is not None:
@@ -355,13 +373,26 @@ def _rkey(r):
     return re.sub(r"[^0-9a-z]", "", str(r.get("route", "")).lower()) or _norm(r.get("origin")) + ">" + _norm(r.get("destination"))
 
 
+def _keyed(routes):
+    """{(route key, n): route}: n counts earlier routes with the same key (a book can print two routes "12")"""
+    seen, out = {}, {}
+    for r in routes or []:
+        if isinstance(r, dict):
+            k = _rkey(r)
+            out[(k, seen.get(k, 0))] = r
+            seen[k] = seen.get(k, 0) + 1
+    return out
+
+
 def score(gold, got):
     """compare one reading with the gold routes: routes found (with the right total), places found (name match within
-    the route), and their miles within 0.15. Returns a dict of counts."""
-    G = {_rkey(r): r for r in gold.get("routes") or []}
-    R = {_rkey(r): r for r in got.get("routes") or [] if isinstance(r, dict)}
+    the route; of several same-name places the one with the closest miles), and their miles within 0.15 (of mi or any
+    figure in the gold's mi_alt). Places of the gold with mi null count for recall only (miles_gold counts the rest).
+    Returns a dict of counts."""
+    G = _keyed(gold.get("routes"))
+    R = _keyed(got.get("routes"))
     s = dict(routes_gold=len(G), routes_read=len(R), routes_matched=0, totals_ok=0,
-             places_gold=0, places_read=0, places_matched=0, miles_ok=0)
+             places_gold=0, places_read=0, places_matched=0, miles_gold=0, miles_ok=0)
     for k, g in G.items():
         gp = [p for p in g.get("places") or []]
         s["places_gold"] += len(gp)
@@ -374,13 +405,18 @@ def score(gold, got):
         rp = list(r.get("places") or [])
         used = set()
         for p in gp:
-            for j, q in enumerate(rp):
-                if j not in used and isinstance(q, dict) and _norm(q.get("name")) == _norm(p.get("name")):
-                    used.add(j)
-                    s["places_matched"] += 1
-                    if _num(p.get("mi")) and _num(q.get("mi")) and abs(p["mi"] - q["mi"]) <= 0.15:
-                        s["miles_ok"] += 1
-                    break
+            gm = ([p["mi"]] + [x for x in p.get("mi_alt") or [] if _num(x)]) if _num(p.get("mi")) else []
+            cand = [j for j, q in enumerate(rp) if j not in used and isinstance(q, dict)
+                    and _norm(q.get("name")) == _norm(p.get("name"))]
+            if not cand:
+                continue
+            j = min(cand, key=lambda j: min([abs(rp[j]["mi"] - m) if _num(rp[j].get("mi")) else 9e9 for m in gm] or [0]))
+            used.add(j)
+            s["places_matched"] += 1
+            if gm:
+                s["miles_gold"] += 1
+                if _num(rp[j].get("mi")) and min(abs(rp[j]["mi"] - m) for m in gm) <= 0.15:
+                    s["miles_ok"] += 1
     for k, r in R.items():
         if k in G:
             s["places_read"] += len(r.get("places") or [])
@@ -414,7 +450,7 @@ def score_dirs(gold_dir, results_dir):
          "total_ok": tot["totals_ok"] / max(tot["routes_gold"], 1),
          "place_recall": tot["places_matched"] / max(tot["places_gold"], 1),
          "place_precision": tot["places_matched"] / max(tot["places_read"], 1),
-         "miles_ok": tot["miles_ok"] / max(tot["places_matched"], 1)}
+         "miles_ok": tot["miles_ok"] / max(tot["miles_gold"], 1)}
     ok = valid and all(m[k] >= v for k, v in PASS.items())
     for tid, s in per.items():
         print(tid, json.dumps(s))
