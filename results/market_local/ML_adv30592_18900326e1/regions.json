@@ -1,0 +1,98 @@
+{
+ "issue": "ML_adv30592_18900326e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9352,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.874,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36276811"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4823,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36276813"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv30592_18900326_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.011,
+    0.713,
+    0.721,
+    0.828
+   ],
+   "ocr_hint": "Hogs, s3.20 ; Cows, $1.50 of the church made a neat pre\u00ad continue. It is to be hoped that how\u00ad DEWITT\u2014COX\u2014 By Judge Case at copy of the original painting and no",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "neligh.advantage-preservation.com",
+  "title_id": "adv30592",
+  "source_title_id": "30592",
+  "source_title": "Antelope Tribune",
+  "town": "Neligh",
+  "state": "Nebraska",
+  "source_issue": "Padv_neligh_30592_189003_rest_18900326",
+  "source_shard": "20261214-000457_00291_9303ed0b0e",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36276813"
+  },
+  "county": "Antelope",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00182,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

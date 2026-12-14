@@ -1,0 +1,129 @@
+{
+ "issue": "ML_txsn86089835_18980407e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4803,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.904,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth192009/m1/1"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5532,
+   "ocr_real_words": 0.837,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.84,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth192009/m1/2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5574,
+   "ocr_real_words": 0.744,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.745,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth192009/m1/3"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4488,
+   "ocr_real_words": 0.835,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.837,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth192009/m1/4"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "txsn86089835_18980407_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.033,
+    0.015,
+    0.255,
+    0.198
+   ],
+   "ocr_hint": "A Stronjr Fortification s KINNEY MARKETS\nFortify the body against disease Cotton CORRECTED WEEKLY\nby Tutt s Liver Pills an abso- Wheat i r bns\nlute cure for sic",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "tx",
+  "host": "texashistory.unt.edu",
+  "title_id": "txsn86089835",
+  "source_title_id": "sn86089835",
+  "source_title": "The Democrat",
+  "town": "McKinney",
+  "state": "Texas",
+  "source_issue": "Ptx_metapth192009_18980407",
+  "source_shard": "20261212-182831_00053",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://texashistory.unt.edu/iiif/ark:/67531/metapth192009/m1/3/full/max/0/default.jpg"
+  },
+  "lccn": "sn86089835",
+  "county": "Collin County",
+  "ark": "metapth192009",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00172,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   6,
+   7
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
