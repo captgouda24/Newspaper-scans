@@ -233,6 +233,9 @@ def test_fallback_claim(tmp):
     n = len(fq.calls)
     assert F.claim_fallback("Ann", d, "test") == [] and len(fq.calls) == n          # empty: not asked for 30 min
     s = F.load(d); s["fallback_empty"] = {}; F.save(d, s)
+    s["stopping"] = True; F.save(d, s)
+    assert F.claim_fallback("Ann", d, "test") == [] and len(fq.calls) == n          # not while stopping
+    s["stopping"] = False; F.save(d, s)
     F.engine_for = lambda who, qm=None: "codex"
     assert F.claim_fallback("Ann (GPT)", d, "test") == [] and len(fq.calls) == n    # Claude readers only
     print("ok   fallback: no work / LoC failing / nothing ready -> bluebook_routes claimed, capped, Claude only")

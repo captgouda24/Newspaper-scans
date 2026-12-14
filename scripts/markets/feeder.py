@@ -125,6 +125,7 @@ FALLBACK_TYPES = tuple(t for t in os.environ.get("MARKET_FALLBACK_TYPES", "blueb
 FALLBACK_BATCH = int(os.environ.get("MARKET_FALLBACK_BATCH", "4"))
 FALLBACK_IDLE = float(os.environ.get("MARKET_FALLBACK_IDLE", "300"))
 FALLBACK_EMPTY_WAIT = 1800  # a fallback type with no open task (or a failed calibration) is not asked for for 30 min
+MARKET_CLAIMS = os.environ.get("MARKET_LOCAL_CLAIMS", "1") != "0"   # 0: claim only side/fallback work (tests; a long LoC outage)
 
 
 def read_ahead(width):
@@ -2293,7 +2294,7 @@ def claim_fallback(who, d, why):
         return []
     with locked(d):
         s = load(d) or {}
-        if s.get("solo"):
+        if s.get("solo") or s.get("stopping"):
             return []
         held = side_held(s, FALLBACK_TYPES)
         cap = max(2, int(s.get("width") or 2) + 1)
@@ -2340,7 +2341,7 @@ def claim_into(feed, chunk):
         rail = []
     if rail:
         feed.add(rail)
-    tasks = claim_tasks(feed.who, feed.d, chunk)
+    tasks = claim_tasks(feed.who, feed.d, chunk) if MARKET_CLAIMS else 0
     fb = []
     try:
         why = fallback_reason(feed.d, len(tasks) if isinstance(tasks, list) else tasks)
