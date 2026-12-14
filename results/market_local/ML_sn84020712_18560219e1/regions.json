@@ -1,0 +1,114 @@
+{
+ "issue": "ML_sn84020712_18560219e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6560,
+   "ocr_real_words": 0.834,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.815,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6692,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.898,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7109,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7507,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.855,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020712_18560219_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.534,
+    0.013,
+    0.685,
+    0.21
+   ],
+   "ocr_hint": "CORRECTED WEEKLY BY T. M. FARROW.\nCharlotte, Feb. 19, 1856.\nBACON, Hams per lb 11 to 13\nSides, per lb 11 to 12\nHog round 10 to I2\nBagging, cotton, per yard 18 t",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020712_18560219_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.538,
+    0.273,
+    0.685,
+    0.406
+   ],
+   "ocr_hint": "course of the week prices advanced, varying from\n8 to 9fc. BACON prices are receding hog\nround 10 to lie; hams 11 to 12; sides 11 to 12c;\nsides 11 to 12; should",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00314,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
