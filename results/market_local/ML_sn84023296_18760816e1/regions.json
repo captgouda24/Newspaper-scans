@@ -1,0 +1,107 @@
+{
+ "issue": "ML_sn84023296_18760816e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4923,
+   "ocr_real_words": 0.766,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.766,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vtu:batch_vtu_killington_ver02:data:sn84023296:00200296114:1876081601:0655"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5179,
+   "ocr_real_words": 0.578,
+   "ocr_clean": 0.923,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.545,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vtu:batch_vtu_killington_ver02:data:sn84023296:00200296114:1876081601:0656"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5611,
+   "ocr_real_words": 0.634,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.612,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vtu:batch_vtu_killington_ver02:data:sn84023296:00200296114:1876081601:0657"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5231,
+   "ocr_real_words": 0.516,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.499,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vtu:batch_vtu_killington_ver02:data:sn84023296:00200296114:1876081601:0658"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84023296_18760816_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.682,
+    0.707,
+    0.826,
+    0.851
+   ],
+   "ocr_hint": "Flour 5.50al0.00 llecf fialO\nCorn 75 Veal al2\nCornJIcal 1.40 Drv Cod 7al2\nII.vo.Meal 2.50 Oonicdlleef AalO\nUyo 1.00 Muttou 8al6\nOitb 5.5a60 Lamb 15a20\nUoana fl.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00358,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

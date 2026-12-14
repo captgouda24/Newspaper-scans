@@ -1,0 +1,96 @@
+{
+ "issue": "ML_sn85054828_18660321e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6763,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7197,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8844,
+   "ocr_real_words": 0.809,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.782,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6594,
+   "ocr_real_words": 0.698,
+   "ocr_clean": 0.899,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.641,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85054828_18660321_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.17,
+    0.546,
+    0.317,
+    0.673
+   ],
+   "ocr_hint": "CORRECTED 'tVEEH-T rOB TIIE ''DEMOCRAT AMD STAS.\"\nWheat Flour per barrel. Eitra S t fJO\ndo do do Family 50 tl) 9\ndo Rve C.5ii ,\nWheat, White, per bushel 2 SO to",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 2,
+  "regions_added": 0,
+  "cost_usd": 0.0062,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
