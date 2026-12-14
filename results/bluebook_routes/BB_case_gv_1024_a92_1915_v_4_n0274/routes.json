@@ -1,0 +1,496 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv_1024_a92_1915_v_4_n0274",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv_1024_a92_1915_v_4",
+ "title": "Official Automobile Blue Book 1915, vol. 4",
+ "year": 1915,
+ "volume": "4",
+ "region": "Middle West: IL, IN, OH, WI, MI, KY (IA extension routes only)",
+ "leaves": [
+  274,
+  275,
+  276,
+  277,
+  278,
+  279
+ ],
+ "extra_leaves": [
+  280,
+  281,
+  282
+ ],
+ "none_found": false,
+ "notes": "Route 131A's surface paragraph and a few place names (Rome, Magnolia, Mt. Palatine) are on a damaged/torn portion of page 1 and are best-effort reconstructions. Route 132A's running directions end at Wenona (53.0) and state 'See Route 132 for directions to Ottawa'; it does not reach the printed header total of 84.4 within the given directions, so it is marked incomplete. Route 136, 137, and 137A have their headers only on EXTRA pages (7-9) and were excluded. Route 135 continues onto EXTRA page 7 to reach its destination.",
+ "routes": [
+  {
+   "route": "131A",
+   "origin": "Peoria",
+   "destination": "Ottawa, Ill.",
+   "total_mi": 85.7,
+   "reverse_route": "113",
+   "surface": "Via Chillicothe, Henry and La Salle. Fair dirt and gravel to Henry, then fair to good within a few miles of Ottawa; balance good gravel.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Peoria",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 274,
+     "printed_page": null
+    },
+    {
+     "name": "Mossville",
+     "mi": 9.3,
+     "page": 1,
+     "leaf": 274,
+     "printed_page": null
+    },
+    {
+     "name": "Rome",
+     "mi": 16.9,
+     "page": 1,
+     "leaf": 274,
+     "printed_page": null
+    },
+    {
+     "name": "Chillicothe",
+     "mi": 19.8,
+     "page": 1,
+     "leaf": 274,
+     "printed_page": null
+    },
+    {
+     "name": "Henry",
+     "mi": 41.7,
+     "page": 1,
+     "leaf": 274,
+     "printed_page": null
+    },
+    {
+     "name": "Magnolia",
+     "mi": 51.4,
+     "page": 1,
+     "leaf": 274,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Palatine",
+     "mi": 57.6,
+     "page": 1,
+     "leaf": 274,
+     "printed_page": null
+    },
+    {
+     "name": "Peru",
+     "mi": 67.8,
+     "page": 2,
+     "leaf": 275,
+     "printed_page": null
+    },
+    {
+     "name": "La Salle",
+     "mi": 69.5,
+     "page": 2,
+     "leaf": 275,
+     "printed_page": null
+    },
+    {
+     "name": "Ottawa",
+     "mi": 85.7,
+     "page": 2,
+     "leaf": 275,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "131B",
+   "origin": "Peoria",
+   "destination": "Rochelle, Ill.",
+   "total_mi": 124.8,
+   "reverse_route": "102A",
+   "surface": "Via Hollowayville, Peru, La Salle and Mendota. Mostly good dirt, with some stretches of gravel.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Peoria",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 275,
+     "printed_page": null
+    },
+    {
+     "name": "Mossville",
+     "mi": 9.3,
+     "page": 2,
+     "leaf": 275,
+     "printed_page": null
+    },
+    {
+     "name": "Rome Station",
+     "mi": 16.9,
+     "page": 2,
+     "leaf": 275,
+     "printed_page": null
+    },
+    {
+     "name": "Chillicothe",
+     "mi": 19.8,
+     "page": 2,
+     "leaf": 275,
+     "printed_page": null
+    },
+    {
+     "name": "Henry",
+     "mi": 41.5,
+     "page": 3,
+     "leaf": 276,
+     "printed_page": null
+    },
+    {
+     "name": "Putnam",
+     "mi": 48.0,
+     "page": 3,
+     "leaf": 276,
+     "printed_page": null
+    },
+    {
+     "name": "Bureau",
+     "mi": 56.5,
+     "page": 3,
+     "leaf": 276,
+     "printed_page": null
+    },
+    {
+     "name": "Hollowayville",
+     "mi": 65.0,
+     "page": 3,
+     "leaf": 276,
+     "printed_page": null
+    },
+    {
+     "name": "Seatonville",
+     "mi": 66.3,
+     "page": 3,
+     "leaf": 276,
+     "printed_page": null
+    },
+    {
+     "name": "Peru",
+     "mi": 76.1,
+     "page": 3,
+     "leaf": 276,
+     "printed_page": null
+    },
+    {
+     "name": "La Salle",
+     "mi": 78.1,
+     "page": 3,
+     "leaf": 276,
+     "printed_page": null
+    },
+    {
+     "name": "Mendota",
+     "mi": 94.3,
+     "page": 3,
+     "leaf": 276,
+     "printed_page": null
+    },
+    {
+     "name": "West Brooklyn",
+     "mi": 104.6,
+     "page": 4,
+     "leaf": 277,
+     "printed_page": null
+    },
+    {
+     "name": "Rochelle",
+     "mi": 124.8,
+     "page": 4,
+     "leaf": 277,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "132",
+   "origin": "Peoria",
+   "destination": "Ottawa, Ill.",
+   "total_mi": 84.5,
+   "reverse_route": "112",
+   "surface": "Via Washington, Wenona and Streator. Alternating stretches of gravel, macadam and dirt. Not so good as Route 131.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Peoria",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 277,
+     "printed_page": null
+    },
+    {
+     "name": "E. Peoria",
+     "mi": 2.2,
+     "page": 4,
+     "leaf": 277,
+     "printed_page": null
+    },
+    {
+     "name": "Washington",
+     "mi": 12.0,
+     "page": 4,
+     "leaf": 277,
+     "printed_page": null
+    },
+    {
+     "name": "Metamora",
+     "mi": 19.0,
+     "page": 4,
+     "leaf": 277,
+     "printed_page": null
+    },
+    {
+     "name": "Roanoke",
+     "mi": 27.8,
+     "page": 4,
+     "leaf": 277,
+     "printed_page": null
+    },
+    {
+     "name": "Benson",
+     "mi": 35.6,
+     "page": 4,
+     "leaf": 277,
+     "printed_page": null
+    },
+    {
+     "name": "Rutland",
+     "mi": 48.2,
+     "page": 4,
+     "leaf": 277,
+     "printed_page": null
+    },
+    {
+     "name": "Wenona",
+     "mi": 53.1,
+     "page": 4,
+     "leaf": 277,
+     "printed_page": null
+    },
+    {
+     "name": "Streator",
+     "mi": 68.7,
+     "page": 5,
+     "leaf": 278,
+     "printed_page": null
+    },
+    {
+     "name": "Ottawa",
+     "mi": 84.5,
+     "page": 5,
+     "leaf": 278,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "132A",
+   "origin": "Peoria",
+   "destination": "Ottawa, Ill.",
+   "total_mi": 84.4,
+   "reverse_route": "112A",
+   "surface": "Via Lacon, Wenona, and Streator. Gravel to a few miles beyond Chillicothe, rest of the way to Streator mostly dirt.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Peoria",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 278,
+     "printed_page": null
+    },
+    {
+     "name": "Sparland",
+     "mi": 31.1,
+     "page": 5,
+     "leaf": 278,
+     "printed_page": null
+    },
+    {
+     "name": "Lacon",
+     "mi": 32.5,
+     "page": 5,
+     "leaf": 278,
+     "printed_page": null
+    },
+    {
+     "name": "Varna",
+     "mi": 42.0,
+     "page": 5,
+     "leaf": 278,
+     "printed_page": null
+    },
+    {
+     "name": "Wenona",
+     "mi": 53.0,
+     "page": 5,
+     "leaf": 278,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "133",
+   "origin": "Streator",
+   "destination": "Kankakee, Ill.",
+   "total_mi": 52.7,
+   "reverse_route": "18A",
+   "surface": "Via Dwight. Fair to good dirt road with about 2 miles of sand just before reaching Kankakee.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Streator",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 278,
+     "printed_page": null
+    },
+    {
+     "name": "Dwight",
+     "mi": 23.0,
+     "page": 6,
+     "leaf": 279,
+     "printed_page": null
+    },
+    {
+     "name": "Reddick",
+     "mi": 32.0,
+     "page": 6,
+     "leaf": 279,
+     "printed_page": null
+    },
+    {
+     "name": "Kankakee",
+     "mi": 52.7,
+     "page": 6,
+     "leaf": 279,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "134",
+   "origin": "Peoria",
+   "destination": "Bloomington, Ill.",
+   "total_mi": 44.1,
+   "reverse_route": "129",
+   "surface": "Via Groveland. The best connection between these two cities. All good graded dirt.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Peoria",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 279,
+     "printed_page": null
+    },
+    {
+     "name": "E. Peoria",
+     "mi": 2.2,
+     "page": 6,
+     "leaf": 279,
+     "printed_page": null
+    },
+    {
+     "name": "Groveland",
+     "mi": 8.2,
+     "page": 6,
+     "leaf": 279,
+     "printed_page": null
+    },
+    {
+     "name": "Allentown",
+     "mi": 17.7,
+     "page": 6,
+     "leaf": 279,
+     "printed_page": null
+    },
+    {
+     "name": "Mackinaw",
+     "mi": 21.5,
+     "page": 6,
+     "leaf": 279,
+     "printed_page": null
+    },
+    {
+     "name": "Bloomington",
+     "mi": 44.1,
+     "page": 6,
+     "leaf": 279,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "135",
+   "origin": "Peoria",
+   "destination": "Springfield, Ill.",
+   "total_mi": 69.4,
+   "reverse_route": "163",
+   "surface": "Via Delavan and Middletown. Over fairly good natural dirt roads.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Peoria",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 279,
+     "printed_page": null
+    },
+    {
+     "name": "Groveland",
+     "mi": 8.4,
+     "page": 7,
+     "leaf": 280,
+     "printed_page": null
+    },
+    {
+     "name": "Dillon",
+     "mi": 16.5,
+     "page": 7,
+     "leaf": 280,
+     "printed_page": null
+    },
+    {
+     "name": "Delavan",
+     "mi": 25.4,
+     "page": 7,
+     "leaf": 280,
+     "printed_page": null
+    },
+    {
+     "name": "New Holland",
+     "mi": 40.3,
+     "page": 7,
+     "leaf": 280,
+     "printed_page": null
+    },
+    {
+     "name": "Middletown",
+     "mi": 46.2,
+     "page": 7,
+     "leaf": 280,
+     "printed_page": null
+    },
+    {
+     "name": "Springfield",
+     "mi": 69.4,
+     "page": 7,
+     "leaf": 280,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

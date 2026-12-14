@@ -1,0 +1,206 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_baskes_gv1024_a92_1911_v_4_n0534",
+ "type": "bluebook_routes",
+ "archive_id": "baskes_gv1024_a92_1911_v_4",
+ "title": "Official Automobile Blue Book 1911, vol. 4",
+ "year": 1911,
+ "volume": "4",
+ "region": "Middle West: OH, MI, IN, IL, WI, IA, MN, MO, NE (Mississippi valley and west)",
+ "leaves": [
+  534,
+  535,
+  536,
+  537,
+  538
+ ],
+ "extra_leaves": [
+  539,
+  540,
+  541
+ ],
+ "none_found": false,
+ "notes": "Route 247's directions end at Danville (57.5 m), short of the header's 96.5 m total; the text states the route was not completely revised for 1911 and leaves tourists to find their own way to Champaign via two other routes from Danville, so complete is false. Route 254's header is on an EXTRA page (page 6) so it is excluded from this task though its directions begin at the bottom of page 6.",
+ "routes": [
+  {
+   "route": "247",
+   "origin": "Terre Haute, Ind.",
+   "destination": "Champaign, Ill.",
+   "total_mi": 96.5,
+   "reverse_route": "88",
+   "surface": "Via Perrysville and Danville. By far the larger part of the distance on good gravel roads.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Terre Haute",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 534,
+     "printed_page": null
+    },
+    {
+     "name": "Ellsworth",
+     "mi": 4.7,
+     "page": 1,
+     "leaf": 534,
+     "printed_page": null
+    },
+    {
+     "name": "Clinton",
+     "mi": 15.9,
+     "page": 2,
+     "leaf": 535,
+     "printed_page": null
+    },
+    {
+     "name": "Newport",
+     "mi": 31.3,
+     "page": 2,
+     "leaf": 535,
+     "printed_page": null
+    },
+    {
+     "name": "Cayuga",
+     "mi": 37.9,
+     "page": 2,
+     "leaf": 535,
+     "printed_page": null
+    },
+    {
+     "name": "Eugene",
+     "mi": 39.7,
+     "page": 2,
+     "leaf": 535,
+     "printed_page": null
+    },
+    {
+     "name": "Perrysville",
+     "mi": 46.0,
+     "page": 2,
+     "leaf": 535,
+     "printed_page": null
+    },
+    {
+     "name": "Danville, Ill.",
+     "mi": 57.5,
+     "page": 2,
+     "leaf": 535,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "251",
+   "origin": "Vincennes",
+   "destination": "Terre Haute",
+   "total_mi": 63.0,
+   "reverse_route": "244",
+   "surface": "Via SULLIVAN; good gravel road all the way over level country.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Vincennes",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 535,
+     "printed_page": null
+    },
+    {
+     "name": "Bruceville",
+     "mi": 9.2,
+     "page": 3,
+     "leaf": 536,
+     "printed_page": null
+    },
+    {
+     "name": "Carlisle",
+     "mi": 24.8,
+     "page": 3,
+     "leaf": 536,
+     "printed_page": null
+    },
+    {
+     "name": "Paxton",
+     "mi": 28.8,
+     "page": 4,
+     "leaf": 537,
+     "printed_page": null
+    },
+    {
+     "name": "Sullivan",
+     "mi": 34.9,
+     "page": 4,
+     "leaf": 537,
+     "printed_page": null
+    },
+    {
+     "name": "Terre Haute",
+     "mi": 63.0,
+     "page": 4,
+     "leaf": 537,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "252",
+   "origin": "Vincennes",
+   "destination": "French Lick, Ind.",
+   "total_mi": 64.1,
+   "reverse_route": "267",
+   "surface": "Tourists contemplating a trip to French Lick by this route are warned that the hills from Loogootee on are very bad, being dangerous on account of rocky surface. Our advice is to turn north where road is marked, which leads to SHOALS (47.6 m from Vincennes). From SHOALS go to MITCHELL via HURON, and then south to PAOLI.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Vincennes",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 537,
+     "printed_page": null
+    },
+    {
+     "name": "Wheatland",
+     "mi": 13.6,
+     "page": 5,
+     "leaf": 538,
+     "printed_page": null
+    },
+    {
+     "name": "Washington",
+     "mi": 22.7,
+     "page": 5,
+     "leaf": 538,
+     "printed_page": null
+    },
+    {
+     "name": "Montgomery",
+     "mi": 29.6,
+     "page": 5,
+     "leaf": 538,
+     "printed_page": null
+    },
+    {
+     "name": "Loogootee",
+     "mi": 40.1,
+     "page": 5,
+     "leaf": 538,
+     "printed_page": null
+    },
+    {
+     "name": "West Baden",
+     "mi": 62.9,
+     "page": 6,
+     "leaf": 539,
+     "printed_page": null
+    },
+    {
+     "name": "French Lick Springs",
+     "mi": 64.1,
+     "page": 6,
+     "leaf": 539,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

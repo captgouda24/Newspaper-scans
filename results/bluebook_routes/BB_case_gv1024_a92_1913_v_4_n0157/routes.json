@@ -1,0 +1,546 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1913_v_4_n0157",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1913_v_4",
+ "title": "Official Automobile Blue Book 1913, vol. 4",
+ "year": 1913,
+ "volume": "4",
+ "region": "Middle West: IL, WI, OH, IN, MI, KY (IA extension routes only)",
+ "leaves": [
+  157,
+  158,
+  159,
+  160,
+  161,
+  162,
+  163
+ ],
+ "extra_leaves": [
+  164,
+  165,
+  166
+ ],
+ "none_found": false,
+ "notes": "Route 112A's own numbered running directions end at 62.0 (Sparland area); the final entry directs the driver to 'see Route 111 at mileage 72.3 for complete running directions rest of way into PEORIA,' printing no further mileage figure of its own, so Peoria is listed with mi null and the route is marked incomplete despite the printed header total of 83.8 m. Rutland and Benson (Route 112) are passed 'over to left' with no distance of their own and are recorded with mi null.",
+ "routes": [
+  {
+   "route": "111",
+   "origin": "Ottawa",
+   "destination": "Peoria, Ill.",
+   "total_mi": 94.1,
+   "reverse_route": "131",
+   "surface": "Via La Salle and Henry. Gravel most of the way, the principal exception being about 9 miles south of Henry, although there are other short stretches that need resurfacing.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Ottawa",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 157,
+     "printed_page": null
+    },
+    {
+     "name": "La Salle",
+     "mi": 16.0,
+     "page": 2,
+     "leaf": 158,
+     "printed_page": null
+    },
+    {
+     "name": "Peru",
+     "mi": 18.0,
+     "page": 2,
+     "leaf": 158,
+     "printed_page": null
+    },
+    {
+     "name": "Seatonville",
+     "mi": 27.6,
+     "page": 2,
+     "leaf": 158,
+     "printed_page": null
+    },
+    {
+     "name": "Hollowayville",
+     "mi": 29.0,
+     "page": 2,
+     "leaf": 158,
+     "printed_page": null
+    },
+    {
+     "name": "Bureau",
+     "mi": 37.6,
+     "page": 2,
+     "leaf": 158,
+     "printed_page": null
+    },
+    {
+     "name": "Putnam",
+     "mi": 46.0,
+     "page": 2,
+     "leaf": 158,
+     "printed_page": null
+    },
+    {
+     "name": "Henry",
+     "mi": 52.6,
+     "page": 3,
+     "leaf": 159,
+     "printed_page": null
+    },
+    {
+     "name": "Chillicothe",
+     "mi": 74.3,
+     "page": 3,
+     "leaf": 159,
+     "printed_page": null
+    },
+    {
+     "name": "Mossville",
+     "mi": 84.6,
+     "page": 3,
+     "leaf": 159,
+     "printed_page": null
+    },
+    {
+     "name": "Peoria",
+     "mi": 94.1,
+     "page": 3,
+     "leaf": 159,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "112",
+   "origin": "Ottawa, Ill.",
+   "destination": "Peoria, Ill.",
+   "total_mi": 84.5,
+   "reverse_route": "132",
+   "surface": "Via Streator, Wenona and Washington. Gravel almost to Wenona. From there on mostly natural dirt usually good during summer months, but bad in wet weather.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Ottawa",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 159,
+     "printed_page": null
+    },
+    {
+     "name": "Streator",
+     "mi": 15.8,
+     "page": 4,
+     "leaf": 160,
+     "printed_page": null
+    },
+    {
+     "name": "Rutland",
+     "mi": null,
+     "page": 4,
+     "leaf": 160,
+     "printed_page": null
+    },
+    {
+     "name": "Benson",
+     "mi": null,
+     "page": 4,
+     "leaf": 160,
+     "printed_page": null
+    },
+    {
+     "name": "Roanoke",
+     "mi": 56.7,
+     "page": 4,
+     "leaf": 160,
+     "printed_page": null
+    },
+    {
+     "name": "Metamora",
+     "mi": 65.2,
+     "page": 4,
+     "leaf": 160,
+     "printed_page": null
+    },
+    {
+     "name": "Washington",
+     "mi": 72.5,
+     "page": 4,
+     "leaf": 160,
+     "printed_page": null
+    },
+    {
+     "name": "E. Peoria",
+     "mi": 84.0,
+     "page": 4,
+     "leaf": 160,
+     "printed_page": null
+    },
+    {
+     "name": "Peoria",
+     "mi": 84.5,
+     "page": 5,
+     "leaf": 161,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "112A",
+   "origin": "Ottawa, Ill.",
+   "destination": "Peoria, Ill.",
+   "total_mi": 83.8,
+   "reverse_route": "132A",
+   "surface": "Via Streator, Wenona and Lacon. Gravel most of the way to Wenona then dirt almost to Chillicothe and gravel rest of the way.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Ottawa",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 161,
+     "printed_page": null
+    },
+    {
+     "name": "Wenona",
+     "mi": 31.3,
+     "page": 5,
+     "leaf": 161,
+     "printed_page": null
+    },
+    {
+     "name": "Varna",
+     "mi": 41.6,
+     "page": 5,
+     "leaf": 161,
+     "printed_page": null
+    },
+    {
+     "name": "Lacon",
+     "mi": 51.8,
+     "page": 5,
+     "leaf": 161,
+     "printed_page": null
+    },
+    {
+     "name": "Sparland",
+     "mi": 53.2,
+     "page": 5,
+     "leaf": 161,
+     "printed_page": null
+    },
+    {
+     "name": "Peoria",
+     "mi": null,
+     "page": 5,
+     "leaf": 161,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "114",
+   "origin": "Ottawa",
+   "destination": "Chicago, Ill.",
+   "total_mi": 85.0,
+   "reverse_route": "22",
+   "surface": "Via Aurora on good gravel all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Ottawa",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 161,
+     "printed_page": null
+    },
+    {
+     "name": "Danway",
+     "mi": 10.6,
+     "page": 6,
+     "leaf": 162,
+     "printed_page": null
+    },
+    {
+     "name": "Norway",
+     "mi": 13.2,
+     "page": 6,
+     "leaf": 162,
+     "printed_page": null
+    },
+    {
+     "name": "Newark",
+     "mi": 19.7,
+     "page": 6,
+     "leaf": 162,
+     "printed_page": null
+    },
+    {
+     "name": "Milbrook",
+     "mi": 24.7,
+     "page": 6,
+     "leaf": 162,
+     "printed_page": null
+    },
+    {
+     "name": "Yorkville",
+     "mi": 32.3,
+     "page": 6,
+     "leaf": 162,
+     "printed_page": null
+    },
+    {
+     "name": "Oswego",
+     "mi": 38.2,
+     "page": 6,
+     "leaf": 162,
+     "printed_page": null
+    },
+    {
+     "name": "Montgomery",
+     "mi": 41.6,
+     "page": 6,
+     "leaf": 162,
+     "printed_page": null
+    },
+    {
+     "name": "Aurora",
+     "mi": 44.2,
+     "page": 6,
+     "leaf": 162,
+     "printed_page": null
+    },
+    {
+     "name": "Naperville",
+     "mi": 52.9,
+     "page": 7,
+     "leaf": 163,
+     "printed_page": null
+    },
+    {
+     "name": "Downers Grove",
+     "mi": 60.1,
+     "page": 7,
+     "leaf": 163,
+     "printed_page": null
+    },
+    {
+     "name": "Hinsdale",
+     "mi": 64.4,
+     "page": 7,
+     "leaf": 163,
+     "printed_page": null
+    },
+    {
+     "name": "Fullersburg",
+     "mi": 65.4,
+     "page": 7,
+     "leaf": 163,
+     "printed_page": null
+    },
+    {
+     "name": "Proviso",
+     "mi": 68.9,
+     "page": 7,
+     "leaf": 163,
+     "printed_page": null
+    },
+    {
+     "name": "Forest Park",
+     "mi": 74.7,
+     "page": 7,
+     "leaf": 163,
+     "printed_page": null
+    },
+    {
+     "name": "Chicago",
+     "mi": 85.0,
+     "page": 7,
+     "leaf": 163,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "114A",
+   "origin": "Ottawa",
+   "destination": "Chicago, Ill.",
+   "total_mi": 89.4,
+   "reverse_route": "22A",
+   "surface": "On the east side of the Fox River via Sandwich to Aurora. One of the very best of routes, being all gravel or macadam.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Ottawa",
+     "mi": 0.0,
+     "page": 8,
+     "leaf": 164,
+     "printed_page": null
+    },
+    {
+     "name": "Somonauk",
+     "mi": 23.5,
+     "page": 8,
+     "leaf": 164,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "115",
+   "origin": "Ottawa, Ill.",
+   "destination": "Chicago, Ill.",
+   "total_mi": 89.2,
+   "reverse_route": "23",
+   "surface": "Via Morris, Joliet and Archer Ave. Mostly gravel or macadam, although there is one 10-mile stretch of dirt entering Morris and Archer Ave. badly in need of repair.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Ottawa",
+     "mi": 0.0,
+     "page": 8,
+     "leaf": 164,
+     "printed_page": null
+    },
+    {
+     "name": "Marseilles",
+     "mi": 7.7,
+     "page": 8,
+     "leaf": 164,
+     "printed_page": null
+    },
+    {
+     "name": "Morris",
+     "mi": 25.1,
+     "page": 8,
+     "leaf": 164,
+     "printed_page": null
+    },
+    {
+     "name": "Channahon",
+     "mi": 37.7,
+     "page": 9,
+     "leaf": 165,
+     "printed_page": null
+    },
+    {
+     "name": "Joliet",
+     "mi": 48.8,
+     "page": 9,
+     "leaf": 165,
+     "printed_page": null
+    },
+    {
+     "name": "Summit",
+     "mi": 76.0,
+     "page": 9,
+     "leaf": 165,
+     "printed_page": null
+    },
+    {
+     "name": "Chicago",
+     "mi": 89.2,
+     "page": 9,
+     "leaf": 165,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "116",
+   "origin": "Ottawa, Ill.",
+   "destination": "Davenport, Ia.",
+   "total_mi": 107.1,
+   "reverse_route": "116R",
+   "surface": "Via Princeton. Gravel most of the way. A few stretches of sandy road beyond Sheffield.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Ottawa",
+     "mi": 0.0,
+     "page": 9,
+     "leaf": 165,
+     "printed_page": null
+    },
+    {
+     "name": "Hollowayville",
+     "mi": 29.0,
+     "page": 9,
+     "leaf": 165,
+     "printed_page": null
+    },
+    {
+     "name": "Princeton",
+     "mi": 37.9,
+     "page": 10,
+     "leaf": 166,
+     "printed_page": null
+    },
+    {
+     "name": "Wyanet",
+     "mi": 44.5,
+     "page": 10,
+     "leaf": 166,
+     "printed_page": null
+    },
+    {
+     "name": "Sheffield",
+     "mi": 53.4,
+     "page": 10,
+     "leaf": 166,
+     "printed_page": null
+    },
+    {
+     "name": "Mineral",
+     "mi": 58.7,
+     "page": 10,
+     "leaf": 166,
+     "printed_page": null
+    },
+    {
+     "name": "Anawan",
+     "mi": 62.3,
+     "page": 10,
+     "leaf": 166,
+     "printed_page": null
+    },
+    {
+     "name": "Atkinson",
+     "mi": 68.5,
+     "page": 10,
+     "leaf": 166,
+     "printed_page": null
+    },
+    {
+     "name": "Geneseo",
+     "mi": 78.7,
+     "page": 10,
+     "leaf": 166,
+     "printed_page": null
+    },
+    {
+     "name": "Briar Bluff",
+     "mi": 89.8,
+     "page": 10,
+     "leaf": 166,
+     "printed_page": null
+    },
+    {
+     "name": "Moline",
+     "mi": 103.6,
+     "page": 10,
+     "leaf": 166,
+     "printed_page": null
+    },
+    {
+     "name": "Davenport",
+     "mi": 107.1,
+     "page": 10,
+     "leaf": 166,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

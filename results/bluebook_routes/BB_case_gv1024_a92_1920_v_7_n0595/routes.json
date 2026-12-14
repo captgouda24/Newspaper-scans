@@ -1,0 +1,552 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1920_v_7_n0595",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1920_v_7",
+ "title": "Official Automobile Blue Book 1920, vol. 7",
+ "year": 1920,
+ "volume": "7",
+ "region": "CO, NE, KS, TX, NM, AZ, OK, AR, LA",
+ "leaves": [
+  595,
+  596,
+  597,
+  598,
+  599,
+  600
+ ],
+ "extra_leaves": [
+  601,
+  602,
+  603
+ ],
+ "none_found": false,
+ "notes": "Route 703's first entry prints a leftover total of '182.5' (from the end of Route 702) instead of 0.0; this is treated as the origin at mi 0.0 per the standard rule.",
+ "routes": [
+  {
+   "route": "690",
+   "origin": "Alamogordo, N. M.",
+   "destination": "Las Cruces, N. M.",
+   "total_mi": 71.2,
+   "reverse_route": "564",
+   "surface": "Via Organ. Dirt roads, with some heavy sand. This is a section of the Postal highway.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Alamogordo",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 595,
+     "printed_page": null
+    },
+    {
+     "name": "Organ",
+     "mi": 56.1,
+     "page": 1,
+     "leaf": 595,
+     "printed_page": null
+    },
+    {
+     "name": "Las Cruces",
+     "mi": 71.2,
+     "page": 1,
+     "leaf": 595,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "694",
+   "origin": "Roswell, N. M.",
+   "destination": "Santa Fe, N. M.",
+   "total_mi": 195.7,
+   "reverse_route": "527",
+   "surface": "Via Vaughn, Encino, Pankey's ranch and Lamy. First 20 miles thru gypsum formation; balance dirt and natural gravel. Thru open range and rolling prairie to Lamy, then into the pine covered mountains. The route follows a section of the Postal and Abo highways from Vaughn to Encino and the Panhandle-Pacific highway from there on.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Roswell",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 596,
+     "printed_page": null
+    },
+    {
+     "name": "East Vaughn",
+     "mi": 96.8,
+     "page": 2,
+     "leaf": 596,
+     "printed_page": null
+    },
+    {
+     "name": "Vaughn",
+     "mi": 97.8,
+     "page": 2,
+     "leaf": 596,
+     "printed_page": null
+    },
+    {
+     "name": "Encino",
+     "mi": 113.1,
+     "page": 2,
+     "leaf": 596,
+     "printed_page": null
+    },
+    {
+     "name": "Lamy",
+     "mi": 179.1,
+     "page": 3,
+     "leaf": 597,
+     "printed_page": null
+    },
+    {
+     "name": "Santa Fe",
+     "mi": 195.7,
+     "page": 3,
+     "leaf": 597,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "695",
+   "origin": "Roswell, N. M.",
+   "destination": "Albuquerque, N. M.",
+   "total_mi": 205.9,
+   "reverse_route": "530",
+   "surface": "Via Encino and Moriarty. Natural dirt road; over mountainous and hilly country.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Roswell",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 597,
+     "printed_page": null
+    },
+    {
+     "name": "Encino",
+     "mi": 112.5,
+     "printed_mi": "0.0",
+     "note": "reset",
+     "page": 3,
+     "leaf": 597,
+     "printed_page": null
+    },
+    {
+     "name": "Moriarty",
+     "mi": 163.2,
+     "printed_mi": "50.7",
+     "note": "reset",
+     "page": 3,
+     "leaf": 597,
+     "printed_page": null
+    },
+    {
+     "name": "Tijeras",
+     "mi": 189.6,
+     "printed_mi": "77.1",
+     "note": "reset",
+     "page": 3,
+     "leaf": 597,
+     "printed_page": null
+    },
+    {
+     "name": "Albuquerque",
+     "mi": 205.9,
+     "printed_mi": "93.4",
+     "note": "reset",
+     "page": 3,
+     "leaf": 597,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "698",
+   "origin": "Amarillo, Tex.",
+   "destination": "Clovis, N. M.",
+   "total_mi": 111.1,
+   "reverse_route": "567",
+   "surface": "Via Canyon and Texico. Dirt roads the entire distance. This is a section of the Postal highway.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Amarillo",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 598,
+     "printed_page": null
+    },
+    {
+     "name": "Umbarger",
+     "mi": 33.1,
+     "page": 4,
+     "leaf": 598,
+     "printed_page": null
+    },
+    {
+     "name": "Hereford",
+     "mi": 52.6,
+     "page": 4,
+     "leaf": 598,
+     "printed_page": null
+    },
+    {
+     "name": "Bovina",
+     "mi": 87.9,
+     "page": 4,
+     "leaf": 598,
+     "printed_page": null
+    },
+    {
+     "name": "Farwell",
+     "mi": 101.1,
+     "page": 4,
+     "leaf": 598,
+     "printed_page": null
+    },
+    {
+     "name": "Texico",
+     "mi": 101.5,
+     "page": 4,
+     "leaf": 598,
+     "printed_page": null
+    },
+    {
+     "name": "Clovis",
+     "mi": 111.1,
+     "page": 4,
+     "leaf": 598,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "699",
+   "origin": "Clovis, N. M.",
+   "destination": "Roswell, N. M.",
+   "total_mi": 121.6,
+   "reverse_route": "566",
+   "surface": "Via Portales, Kermit, Elida and Kenna. Principally natural dirt roads. About 5 miles of this route, starting at mileage 99.6, is over the gypsum hills, and very rough. Caution should be used for bad chuck holes. This is a section of the Postal highway.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Clovis",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 599,
+     "printed_page": null
+    },
+    {
+     "name": "Portales",
+     "mi": 19.2,
+     "page": 5,
+     "leaf": 599,
+     "printed_page": null
+    },
+    {
+     "name": "Elida",
+     "mi": 45.1,
+     "page": 5,
+     "leaf": 599,
+     "printed_page": null
+    },
+    {
+     "name": "Kenna",
+     "mi": 55.4,
+     "page": 5,
+     "leaf": 599,
+     "printed_page": null
+    },
+    {
+     "name": "Roswell",
+     "mi": 121.6,
+     "page": 5,
+     "leaf": 599,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "700",
+   "origin": "Clovis, N. M.",
+   "destination": "Santa Rosa, N. M.",
+   "total_mi": 115.7,
+   "reverse_route": "524",
+   "surface": "Via House and Puerto de Luna. Dragged dirt roads. This is a section of the Pan Handle Pacific highway.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Clovis",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 599,
+     "printed_page": null
+    },
+    {
+     "name": "House",
+     "mi": 55.6,
+     "page": 6,
+     "leaf": 600,
+     "printed_page": null
+    },
+    {
+     "name": "Puerto de Luna",
+     "mi": 105.6,
+     "page": 6,
+     "leaf": 600,
+     "printed_page": null
+    },
+    {
+     "name": "Santa Rosa",
+     "mi": 115.7,
+     "page": 6,
+     "leaf": 600,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "701",
+   "origin": "Clovis, N. M.",
+   "destination": "Encino, N. M.",
+   "total_mi": 145.7,
+   "reverse_route": "532",
+   "surface": "Via Melrose, Tolar Sta., Taiban, La Lande, Ft. Sumner, Ricardo, Yeso, East Vaughn and Vaughn. Dirt, with a few stretches of sand and natural gravel. The route extends across the great Pecos valley and plains of New Mexico at an altitude reaching 4,000 ft. It covers sections of the Postal and Abo highways.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Clovis",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 600,
+     "printed_page": null
+    },
+    {
+     "name": "Melrose",
+     "mi": 25.8,
+     "page": 6,
+     "leaf": 600,
+     "printed_page": null
+    },
+    {
+     "name": "Taiban",
+     "mi": 50.5,
+     "page": 6,
+     "leaf": 600,
+     "printed_page": null
+    },
+    {
+     "name": "La Lande",
+     "mi": 58.5,
+     "page": 7,
+     "leaf": 601,
+     "printed_page": null
+    },
+    {
+     "name": "Ricardo",
+     "mi": 77.9,
+     "page": 7,
+     "leaf": 601,
+     "printed_page": null
+    },
+    {
+     "name": "Yeso",
+     "mi": 91.3,
+     "page": 7,
+     "leaf": 601,
+     "printed_page": null
+    },
+    {
+     "name": "East Vaughn",
+     "mi": 129.4,
+     "page": 7,
+     "leaf": 601,
+     "printed_page": null
+    },
+    {
+     "name": "Vaughn",
+     "mi": 130.4,
+     "page": 7,
+     "leaf": 601,
+     "printed_page": null
+    },
+    {
+     "name": "Encino",
+     "mi": 145.7,
+     "page": 7,
+     "leaf": 601,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "702",
+   "origin": "Amarillo, Tex.",
+   "destination": "Santa Rosa, N. M.",
+   "total_mi": 182.5,
+   "reverse_route": "522",
+   "surface": "Via Wildorado, Vega, Glenrio, Tucumcari, Montoya, Newkirk and Cuervo. Graded dirt to the state line at Glenrio; natural sandy dirt to within a few miles of Tucumcari, from where a good grade is followed to a point west of Montoya; balance dirt. This is a section of the Ozark trail, leading over plains and rolling prairie.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Amarillo",
+     "mi": 0.0,
+     "page": 7,
+     "leaf": 601,
+     "printed_page": null
+    },
+    {
+     "name": "Wildorado",
+     "mi": 21.7,
+     "page": 7,
+     "leaf": 601,
+     "printed_page": null
+    },
+    {
+     "name": "Vega",
+     "mi": 34.8,
+     "page": 7,
+     "leaf": 601,
+     "printed_page": null
+    },
+    {
+     "name": "Adrian",
+     "mi": 48.4,
+     "page": 7,
+     "leaf": 601,
+     "printed_page": null
+    },
+    {
+     "name": "Glenrio",
+     "mi": 71.5,
+     "page": 7,
+     "leaf": 601,
+     "printed_page": null
+    },
+    {
+     "name": "Endee",
+     "mi": 76.4,
+     "page": 7,
+     "leaf": 601,
+     "printed_page": null
+    },
+    {
+     "name": "San Jon",
+     "mi": 90.0,
+     "page": 8,
+     "leaf": 602,
+     "printed_page": null
+    },
+    {
+     "name": "Tucumcari",
+     "mi": 116.9,
+     "page": 8,
+     "leaf": 602,
+     "printed_page": null
+    },
+    {
+     "name": "Montoya",
+     "mi": 138.4,
+     "page": 8,
+     "leaf": 602,
+     "printed_page": null
+    },
+    {
+     "name": "Newkirk",
+     "mi": 153.1,
+     "page": 8,
+     "leaf": 602,
+     "printed_page": null
+    },
+    {
+     "name": "Cuervo",
+     "mi": 162.3,
+     "page": 8,
+     "leaf": 602,
+     "printed_page": null
+    },
+    {
+     "name": "Santa Rosa",
+     "mi": 182.5,
+     "page": 8,
+     "leaf": 602,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "703",
+   "origin": "Santa Rosa, N. M.",
+   "destination": "Las Vegas, N. M.",
+   "total_mi": 63.2,
+   "reverse_route": "521",
+   "surface": "Via Dilia and Romero, small Mexican settlements. Dirt roads with some natural gravel on the slopes. The route follows more or less of a rolling, open prairie over a section of the Ozark trail and the \"F. F. F.\" highway.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Santa Rosa",
+     "mi": 0.0,
+     "page": 9,
+     "note": "printed total column shows 182.5, carried over from Route 702; treated as origin",
+     "leaf": 603,
+     "printed_page": null
+    },
+    {
+     "name": "Dilia",
+     "mi": 30.6,
+     "page": 9,
+     "leaf": 603,
+     "printed_page": null
+    },
+    {
+     "name": "Romero",
+     "mi": 57.0,
+     "page": 9,
+     "leaf": 603,
+     "printed_page": null
+    },
+    {
+     "name": "Las Vegas",
+     "mi": 63.2,
+     "page": 9,
+     "leaf": 603,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "704",
+   "origin": "Santa Rosa, N. M.",
+   "destination": "Albuquerque, N. M.",
+   "total_mi": 146.8,
+   "reverse_route": "531",
+   "surface": "Via Encino and Moriarty. Natural and graded dirt roads, over hilly country.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Santa Rosa",
+     "mi": 0.0,
+     "page": 9,
+     "leaf": 603,
+     "printed_page": null
+    },
+    {
+     "name": "Encino",
+     "mi": 53.5,
+     "page": 9,
+     "leaf": 603,
+     "printed_page": null
+    },
+    {
+     "name": "Albuquerque",
+     "mi": 146.8,
+     "page": 9,
+     "leaf": 603,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
