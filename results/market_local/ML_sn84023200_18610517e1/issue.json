@@ -1,0 +1,167 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84023200_18610517e1",
+ "pages_checked": [
+  2
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.46,
+    0.283,
+    0.59,
+    0.305
+   ],
+   "distant": false,
+   "heading": "In Savannah butter is 75 cts. per pound",
+   "market_place": "Savannah",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": "75 cts.",
+     "per_text": "per pound",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Ham",
+     "grade_text": null,
+     "price_text": "25 cts.",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Beef",
+     "grade_text": null,
+     "price_text": "30 cts.",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Flour",
+     "grade_text": null,
+     "price_text": "$20",
+     "per_text": "per barrel",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Savannah",
+    "state": "GA",
+    "lat": 32.0835407,
+    "lon": -81.0998342,
+    "miles": 959.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.46,
+    0.283,
+    0.59,
+    0.305
+   ],
+   "distant": false,
+   "heading": "In Montpelier butter is 16 cts.",
+   "market_place": "Montpelier",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": "16 cts.",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Ham",
+     "grade_text": null,
+     "price_text": "10",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Beef",
+     "grade_text": null,
+     "price_text": "8",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Flour",
+     "grade_text": null,
+     "price_text": "$7,00",
+     "per_text": "per barrel",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Montpelier",
+    "state": "VT",
+    "lat": 44.2595456,
+    "lon": -72.5758753,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.46,
+    0.307,
+    0.59,
+    0.354
+   ],
+   "distant": false,
+   "report_type": "securities",
+   "heading": "At the Stock Exchange, Old Dominion bonds",
+   "market_place": "Southern bonds",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Southern bonds",
+    "state": null,
+    "lat": null,
+    "lon": null,
+    "miles": null,
+    "tier": "unknown",
+    "terminal": false,
+    "cls": "unknown"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": []
+ },
+ "notes": "Savannah and Montpelier prices are in one short paragraph (same bbox); the Stock Exchange item is about Southern state bonds."
+}
