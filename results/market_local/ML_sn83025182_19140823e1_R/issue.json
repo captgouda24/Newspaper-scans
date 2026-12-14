@@ -1,0 +1,15 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn83025182_19140823e1_R",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [
+   2,
+   3
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "regions.json has no flagged regions. Pages 2 and 3 have no OCR; their overviews could not be fetched (loc.gov lists no image for pages 2 and 3), so they were not checked and may hold a local market report. The distant filter dropped one region, p10 box [0.571,0.646,0.724,0.99], with OCR 'Chicago Produce. CHICAGO, Aug. 22' (a Chicago wire report). Not opened, since it is not a flagged region."
+}
