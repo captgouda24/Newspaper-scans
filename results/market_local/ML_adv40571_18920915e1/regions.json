@@ -1,0 +1,101 @@
+{
+ "issue": "ML_adv40571_18920915e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 20088,
+   "ocr_real_words": 0.418,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.412,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://dvoracekmemorialne.advantage-preservation.com/viewer/GetPdfFile?115281127"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6762,
+   "ocr_real_words": 0.817,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.816,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://dvoracekmemorialne.advantage-preservation.com/viewer/GetPdfFile?115281129"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv40571_18920915_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.006,
+    0.523,
+    0.442,
+    0.616
+   ],
+   "ocr_hint": "33, oats 20, butter 1215, eggs 14, hogs 450 \u2018aleo probable that a etore will be started, | for\n\u00ae 4.75, rye 40, barley 30 to 35, 35 making a new trading point be",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "dvoracekmemorialne.advantage-preservation.com",
+  "title_id": "adv40571",
+  "source_title_id": "40571",
+  "source_title": "The Wilber Republican",
+  "town": "",
+  "state": "Nebraska",
+  "source_issue": "Padv_dvoracekmemorialne_40571_189209_rest_18920915",
+  "source_shard": "20261214-053754_00329_b91b97e568",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://dvoracekmemorialne.advantage-preservation.com/viewer/GetPdfFile?115281129"
+  },
+  "county": "Saline",
+  "in_ca": 0,
+  "gapfill": ""
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00196,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   9
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
