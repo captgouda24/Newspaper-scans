@@ -1,0 +1,114 @@
+{
+ "issue": "ML_sn84026752_18550816e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12044,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.929,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10702,
+   "ocr_real_words": 0.947,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.955,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 11797,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13396,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84026752_18550816_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.592,
+    0.361,
+    0.737,
+    0.517
+   ],
+   "ocr_hint": "Produce Market: The Broker's circular\nuotes: Pearl ashes, 35.?.; pot ashes, 32.?. G</.\ni\\ 33.?. Naval stores are quiet.\nIsirulon Markets.?Baring Brothers k Co.'",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84026752_18550816_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.829,
+    0.024,
+    0.97,
+    0.21
+   ],
+   "ocr_hint": "Wheat, red 1.70 (tiff 1.80 f\nCoru, white 00 (al 93 ' ?\nCorn, yellow 93 (al 1*4\nltye, Pennsylvania - - 1.12 (al 1.15\nKye, Virginia 1.05 (<$ 1.0H\nOats, Maryland a",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00376,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
