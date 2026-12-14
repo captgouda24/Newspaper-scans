@@ -1,0 +1,95 @@
+{
+ "issue": "ML_adv1979_18910123e1",
+ "pages": [
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5898,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.863,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://lyons.advantage-preservation.com/viewer/GetPdfFile?6835272"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3873,
+   "ocr_real_words": 0.85,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.827,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://lyons.advantage-preservation.com/viewer/GetPdfFile?6835275"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv1979_18910123_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.004,
+    0.126,
+    0.512,
+    0.292
+   ],
+   "ocr_hint": "WHEAT * O.O5@0.70 Monday and will not stop short\nOATS 0.35 of Des moines Iowa\nCORN (in ear) 0 37\nCORN (shelled) 0.37\nF A T STEERS -1 f>0@5 00 tendrd an Odd Fell",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "lyons.advantage-preservation.com",
+  "title_id": "adv1979",
+  "source_title_id": "1979",
+  "source_title": "Logan Valley Sun",
+  "town": "Lyons",
+  "state": "Nebraska",
+  "source_issue": "Padv_lyons_1979_189101_rest_18910123",
+  "source_shard": "20261214-012436_00304_2f03a5d948",
+  "pages": [
+   5
+  ],
+  "page_urls": {
+   "5": "https://lyons.advantage-preservation.com/viewer/GetPdfFile?6835275"
+  },
+  "county": "Burt",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   5
+  ],
+  "failed": [],
+  "local_pages": [
+   5
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00167,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   5
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
