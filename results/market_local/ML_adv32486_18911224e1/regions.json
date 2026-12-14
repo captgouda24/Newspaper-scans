@@ -1,0 +1,102 @@
+{
+ "issue": "ML_adv32486_18911224e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 188,
+   "ocr_real_words": 0.861,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.159,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54176291"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4538,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.886,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54176293"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv32486_18911224_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.007,
+    0.068,
+    0.297,
+    0.177
+   ],
+   "ocr_hint": "Corn, $lulled. 25 Nogs, S.15\nOats, 21 Flax, 66\nWheat, 5b to05 Barley, SO Prof. Crozier\nEggs, per dot. 17\\ Potatoes, 95 ers\u2019 Association at Lincoln, next week.\nR",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "polkcountyne.advantage-preservation.com",
+  "title_id": "adv32486",
+  "source_title_id": "32486",
+  "source_title": "Headlight",
+  "town": "Stromsburg",
+  "state": "Nebraska",
+  "source_issue": "Padv_polkcountyne_32486_189112_rest_18911224",
+  "source_shard": "20261214-021932_00313_c9f6f13c5f",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://polkcountyne.advantage-preservation.com/viewer/GetPdfFile?54176293"
+  },
+  "county": "Polk",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00174,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   7,
+   8,
+   9,
+   10
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
