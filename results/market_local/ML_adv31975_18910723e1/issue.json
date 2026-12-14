@@ -1,0 +1,79 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_adv31975_18910723e1",
+ "pages_checked": [
+  1,
+  1
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.426,
+    0.732,
+    0.561,
+    0.744
+   ],
+   "distant": false,
+   "heading": null,
+   "market_place": "",
+   "date_text": null,
+   "source_text": null,
+   "note": "Short local item in news column",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cattle",
+     "grade_text": null,
+     "price_text": "$3.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hogs",
+     "grade_text": null,
+     "price_text": "$4.40",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "65c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": null,
+     "price_text": "35c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Greeley",
+    "state": "NE",
+    "lat": 41.5486236,
+    "lon": -98.5311848,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Only a one-line local price item in the news column (Cattle, Hogs, Wheat, Corn); the trailing 'HERALD $1.50 a year' subscription price in the same item was left out because it is not a market price. No formal market report table in the images."
+}

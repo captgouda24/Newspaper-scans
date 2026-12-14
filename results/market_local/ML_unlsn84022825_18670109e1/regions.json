@@ -1,0 +1,83 @@
+{
+ "issue": "ML_unlsn84022825_18670109e1",
+ "pages": [
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7446,
+   "ocr_real_words": 0.826,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.797,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2Fsn84022825%2F00000000005%2F1867010901%2F0354.jp2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4258,
+   "ocr_real_words": 0.785,
+   "ocr_clean": 0.905,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.726,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2Fsn84022825%2F00000000005%2F1867010901%2F0355.jp2"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "unlsn84022825_18670109_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.418,
+    0.066,
+    0.562,
+    0.268
+   ],
+   "ocr_hint": "PRODUCE,&C..\nOPPOSITE THE POST-OFFICE\nAH k(n3 of Produce Uken in exchange for goo'ln.\nI keep the very bes J Kwl, and am bout-d to\ns' l! them as e .cup as anjr h",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "unl",
+  "host": "nebnewspapers.unl.edu",
+  "title_id": "unlsn84022825",
+  "source_title_id": "sn84022825",
+  "source_title": "Nebraska herald",
+  "town": "Plattsmouth",
+  "state": "Nebraska",
+  "source_issue": "ML_sn84022825_18670109e1",
+  "source_shard": "s20261213-223215_00035",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2Fsn84022825%2F00000000005%2F1867010901%2F0355.jp2/full/pct:75/0/default.jpg"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00191,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
