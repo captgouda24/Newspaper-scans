@@ -1,0 +1,62 @@
+{
+ "task_id": "AF_humphreylibraryne_5d081173d2",
+ "type": "adv_fetch",
+ "who": "GitHub Actions (adv_fetch)",
+ "claimed_at": "2026-12-14T01:16:09.181313+00:00",
+ "done_at": "2026-12-14T01:18:25.649410+00:00",
+ "session": "unknown",
+ "machine": "m-ae8ab03eddc1",
+ "main_commit": "dda8ab452ac3e475914fd2691adec0f845c3a711",
+ "code_changes": [],
+ "items": 3,
+ "tokens": 0,
+ "notes": "shards: 20261214-011813_00304_5d081173d2",
+ "limits": null,
+ "shards": [
+  "20261214-011813_00304_5d081173d2"
+ ],
+ "host": "humphreylibraryne.advantage-preservation.com",
+ "uploads": [
+  {
+   "repo": "captgouda24/newspaper-ads-data",
+   "path": "portal/adv/pages/20261214-011813_00304_5d081173d2.tar",
+   "sha256": "83d9ff365e5828e0c0e71505c1f8cf09511d07b0a2d01be53a52308b023ab5be",
+   "bytes": 389120
+  },
+  {
+   "repo": "captgouda24/newspaper-ads-data",
+   "path": "portal/adv/pages/20261214-011813_00304_5d081173d2.manifest.jsonl",
+   "sha256": "7cd0fa31832a6b04cebfaefcf8e143304ed86e2e4cdc4aac629d6bca6d53555e",
+   "bytes": 1635
+  },
+  {
+   "repo": "captgouda24/newspaper-ads-data",
+   "path": "portal/adv/ocr/20261214-011813_00304_5d081173d2.jsonl.gz",
+   "sha256": "188d3207016576e63874fd250a91aab85329a27d7825469f9f458f488d66446e",
+   "bytes": 1210567
+  },
+  {
+   "repo": "captgouda24/newspaper-ads-data",
+   "path": "portal/adv/regions/20261214-011813_00304_5d081173d2.jsonl.gz",
+   "sha256": "d96c83acce371c14db97909483a4dbe82d790b06385b51be47ba0a2e9f8fa138",
+   "bytes": 1044
+  },
+  {
+   "repo": "captgouda24/newspaper-ads-data",
+   "path": "portal/adv/done/20261214-011813_00304_5d081173d2.txt",
+   "sha256": "bbc4c1aee5a761fef1aebd71c7f2fcbaceffeac530d3937ef89289879de887cf",
+   "bytes": 273
+  }
+ ],
+ "shard_repo": "captgouda24/newspaper-ads-data",
+ "claim_cap": {
+  "hits": 4,
+  "since": "2026-12-14T00:45:34.263228+00:00",
+  "last": "2026-12-14T00:49:46.817593+00:00",
+  "scope": "adv_pause",
+  "cap": 5,
+  "held": 0,
+  "person_cap": 5,
+  "person_held": 0
+ }
+}
