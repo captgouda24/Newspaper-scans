@@ -1,0 +1,362 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1920_v_4_n0977",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1920_v_4",
+ "title": "Official Automobile Blue Book 1920, vol. 4",
+ "year": 1920,
+ "volume": "4",
+ "region": "IN, KY, MI, OH",
+ "leaves": [
+  977,
+  978,
+  979,
+  980,
+  981,
+  982
+ ],
+ "extra_leaves": [
+  983,
+  984,
+  985
+ ],
+ "none_found": false,
+ "notes": "Several printed totals are hard to read (e.g. Petoskey 38.1 on Route 942 and 45.3 on Route 946 look like 88.1/45.8); matched to header totals. Route 945 first runs via Route 943 to Boyne City then resets.",
+ "routes": [
+  {
+   "route": "941",
+   "origin": "Gaylord, Mich.",
+   "destination": "Cheboygan, Mich.",
+   "total_mi": 52.7,
+   "reverse_route": "992",
+   "surface": "Via Indian River. Gravel and sand roads.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Gaylord",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 977,
+     "printed_page": null
+    },
+    {
+     "name": "Vanderbilt",
+     "mi": 8.4,
+     "page": 1,
+     "leaf": 977,
+     "printed_page": null
+    },
+    {
+     "name": "Wolverine",
+     "mi": 20.5,
+     "page": 1,
+     "leaf": 977,
+     "printed_page": null
+    },
+    {
+     "name": "Rondo",
+     "mi": 23.8,
+     "page": 1,
+     "leaf": 977,
+     "printed_page": null
+    },
+    {
+     "name": "Indian River",
+     "mi": 31.2,
+     "page": 1,
+     "leaf": 977,
+     "printed_page": null
+    },
+    {
+     "name": "Cheboygan",
+     "mi": 52.7,
+     "page": 2,
+     "leaf": 978,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "942",
+   "origin": "Gaylord, Mich.",
+   "destination": "Petoskey, Mich.",
+   "total_mi": 38.1,
+   "reverse_route": "997",
+   "surface": "Via Vanderbilt and Spring Vale. Mixed dirt and gravel roads, with some stretches of sand.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Gaylord",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 978,
+     "printed_page": null
+    },
+    {
+     "name": "Vanderbilt",
+     "mi": 8.4,
+     "page": 2,
+     "leaf": 978,
+     "printed_page": null
+    },
+    {
+     "name": "Spring Vale",
+     "mi": 22.4,
+     "page": 2,
+     "leaf": 978,
+     "printed_page": null
+    },
+    {
+     "name": "Petoskey",
+     "mi": 38.1,
+     "page": 2,
+     "leaf": 978,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "943",
+   "origin": "Gaylord, Mich.",
+   "destination": "Charlevoix, Mich.",
+   "total_mi": 44.7,
+   "reverse_route": "953",
+   "surface": "Via Boyne Falls and Boyne City. Gravel practically all the way, with a few stretches of sand. Route 945 offers an option.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Gaylord",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 978,
+     "printed_page": null
+    },
+    {
+     "name": "Elmira",
+     "mi": 11.5,
+     "page": 3,
+     "leaf": 979,
+     "printed_page": null
+    },
+    {
+     "name": "Boyne Falls",
+     "mi": 21.1,
+     "page": 3,
+     "leaf": 979,
+     "printed_page": null
+    },
+    {
+     "name": "Boyne City",
+     "mi": 27.1,
+     "page": 3,
+     "leaf": 979,
+     "printed_page": null
+    },
+    {
+     "name": "Ironton",
+     "mi": 37.9,
+     "page": 3,
+     "leaf": 979,
+     "printed_page": null
+    },
+    {
+     "name": "Charlevoix",
+     "mi": 44.7,
+     "page": 3,
+     "leaf": 979,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "944",
+   "origin": "Gaylord, Mich.",
+   "destination": "Alpena, Mich.",
+   "total_mi": 70.0,
+   "reverse_route": "940",
+   "surface": "Via Atlanta and Hillman. First 56 miles dirt and sand; balance 14 miles macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Gaylord",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 979,
+     "printed_page": null
+    },
+    {
+     "name": "Vienna",
+     "mi": 18.7,
+     "page": 4,
+     "leaf": 980,
+     "printed_page": null
+    },
+    {
+     "name": "Atlanta",
+     "mi": 32.2,
+     "page": 4,
+     "leaf": 980,
+     "printed_page": null
+    },
+    {
+     "name": "Hillman",
+     "mi": 46.6,
+     "page": 4,
+     "leaf": 980,
+     "printed_page": null
+    },
+    {
+     "name": "Alpena",
+     "mi": 70.0,
+     "page": 4,
+     "leaf": 980,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "945",
+   "origin": "Gaylord, Mich.",
+   "destination": "Charlevoix, Mich.",
+   "total_mi": 45.4,
+   "reverse_route": "952",
+   "surface": "Via Boyne Falls, Boyne City and Horton's Bay. Gravel practically all of the way, with a few stretches of sand. Route 943 offers an option via the south shore of Pine lake.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Gaylord",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 980,
+     "printed_page": null
+    },
+    {
+     "name": "Boyne City",
+     "mi": 27.1,
+     "printed_mi": 0.0,
+     "note": "reset",
+     "page": 4,
+     "leaf": 980,
+     "printed_page": null
+    },
+    {
+     "name": "Horton's Bay",
+     "mi": 33.6,
+     "printed_mi": 6.5,
+     "note": "reset",
+     "page": 4,
+     "leaf": 980,
+     "printed_page": null
+    },
+    {
+     "name": "Charlevoix",
+     "mi": 45.4,
+     "printed_mi": 18.3,
+     "note": "reset",
+     "page": 4,
+     "leaf": 980,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "946",
+   "origin": "Onaway, Mich.",
+   "destination": "Petoskey, Mich.",
+   "total_mi": 45.3,
+   "reverse_route": "989",
+   "surface": "Via Afton, Indian River and Alanson. Alternating stretches of sand, gravel and macadam roads.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Onaway",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 980,
+     "printed_page": null
+    },
+    {
+     "name": "Tower",
+     "mi": 3.8,
+     "page": 5,
+     "leaf": 981,
+     "printed_page": null
+    },
+    {
+     "name": "Afton",
+     "mi": 14.3,
+     "page": 5,
+     "leaf": 981,
+     "printed_page": null
+    },
+    {
+     "name": "Indian River",
+     "mi": 21.7,
+     "page": 5,
+     "leaf": 981,
+     "printed_page": null
+    },
+    {
+     "name": "Alanson",
+     "mi": 34.2,
+     "page": 5,
+     "leaf": 981,
+     "printed_page": null
+    },
+    {
+     "name": "Oden",
+     "mi": 36.8,
+     "page": 5,
+     "leaf": 981,
+     "printed_page": null
+    },
+    {
+     "name": "Conway",
+     "mi": 39.4,
+     "page": 5,
+     "leaf": 981,
+     "printed_page": null
+    },
+    {
+     "name": "Bay View",
+     "mi": 44.0,
+     "page": 5,
+     "leaf": 981,
+     "printed_page": null
+    },
+    {
+     "name": "Petoskey",
+     "mi": 45.3,
+     "page": 5,
+     "leaf": 981,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "948",
+   "origin": "Cheboygan, Mich.",
+   "destination": "Levering, Mich.",
+   "total_mi": 16.8,
+   "reverse_route": "988",
+   "surface": "First 11 miles stone; last 5 miles sandy gravel.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cheboygan",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 981,
+     "printed_page": null
+    },
+    {
+     "name": "Levering",
+     "mi": 16.8,
+     "page": 5,
+     "leaf": 981,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
