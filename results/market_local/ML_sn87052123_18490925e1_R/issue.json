@@ -1,0 +1,16 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn87052123_18490925e1_R",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "notes": "NOT READ - do not count as 'no market report'. The page images could not be fetched: regions.json says the issue lookup on loc.gov failed for all 4 pages, and the zoom fetch for page 2 (region 0.44,0.0,1.0,0.56) got HTTP 429 Too Many Requests on every retry until it was killed at the 10-minute background limit. The flagged regions on pages 2 and 3 (haiku screen r1c2, German-language paper) were never seen. Re-queue this issue once loc.gov stops rate-limiting."
+}
