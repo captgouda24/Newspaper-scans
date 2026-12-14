@@ -1,0 +1,404 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1917_vol_5_n1200",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1917_vol_5",
+ "title": "Official Automobile Blue Book 1917, vol. 5",
+ "year": 1917,
+ "volume": "5",
+ "region": "IL, WI, MN, IA, MO with extensions (incl. NE, KS)",
+ "leaves": [
+  1200,
+  1201,
+  1202,
+  1203,
+  1204
+ ],
+ "extra_leaves": [
+  1205,
+  1206,
+  1207
+ ],
+ "none_found": false,
+ "notes": "Left total column partly cut off on pages 3 and 5; affected totals rebuilt. Some text at right edge of page 2 is cut off (Lockridge, West Burlington partly read; West Burlington has no readable figure). Route 1127 is rebased after the Fairfield reset.",
+ "routes": [
+  {
+   "route": "1124",
+   "origin": "Washington",
+   "destination": "Iowa City, Ia.",
+   "total_mi": 32.6,
+   "reverse_route": "956",
+   "surface": "Via Kalona. Good dragged dirt roads all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Washington",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 1200,
+     "printed_page": null
+    },
+    {
+     "name": "Kalona",
+     "mi": 14.7,
+     "page": 1,
+     "note": "rebuilt",
+     "leaf": 1200,
+     "printed_page": null
+    },
+    {
+     "name": "Sharon Center",
+     "mi": 22.7,
+     "page": 1,
+     "leaf": 1200,
+     "printed_page": null
+    },
+    {
+     "name": "Iowa City",
+     "mi": 32.6,
+     "page": 1,
+     "leaf": 1200,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "1125",
+   "origin": "Ottumwa",
+   "destination": "Burlington, Ia.",
+   "total_mi": 78.0,
+   "reverse_route": "438",
+   "surface": "Via Fairfield and Mt. Pleasant. Natural dirt roads. This is a section of the B[lue] Grass Road.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Ottumwa",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 1201,
+     "printed_page": null
+    },
+    {
+     "name": "Agency",
+     "mi": 5.7,
+     "page": 2,
+     "leaf": 1201,
+     "printed_page": null
+    },
+    {
+     "name": "Batavia",
+     "mi": 13.2,
+     "page": 2,
+     "leaf": 1201,
+     "printed_page": null
+    },
+    {
+     "name": "Fairfield",
+     "mi": 24.7,
+     "page": 2,
+     "leaf": 1201,
+     "printed_page": null
+    },
+    {
+     "name": "Lockridge",
+     "mi": 36.0,
+     "page": 2,
+     "leaf": 1201,
+     "printed_page": null
+    },
+    {
+     "name": "Rome",
+     "mi": 39.9,
+     "page": 2,
+     "leaf": 1201,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Pleasant",
+     "mi": 47.8,
+     "page": 2,
+     "leaf": 1201,
+     "printed_page": null
+    },
+    {
+     "name": "New London",
+     "mi": 58.1,
+     "page": 2,
+     "leaf": 1201,
+     "printed_page": null
+    },
+    {
+     "name": "Danville",
+     "mi": 64.4,
+     "page": 2,
+     "leaf": 1201,
+     "printed_page": null
+    },
+    {
+     "name": "Middletown",
+     "mi": 68.2,
+     "page": 2,
+     "leaf": 1201,
+     "printed_page": null
+    },
+    {
+     "name": "West Burlington",
+     "mi": null,
+     "page": 2,
+     "leaf": 1201,
+     "printed_page": null
+    },
+    {
+     "name": "Burlington",
+     "mi": 78.0,
+     "page": 2,
+     "leaf": 1201,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "1126",
+   "origin": "Mt. Pleasant, Ia.",
+   "destination": "Monmouth, Ill.",
+   "total_mi": 54.8,
+   "reverse_route": "143",
+   "surface": "Via Mediapolis, Kossuth and Oquawka. Dirt roads all the way. This offers an excellent short cut for Ottumwa-Galesburg travel. Good ferry service at Oquawka.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Mt. Pleasant",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 1202,
+     "printed_page": null
+    },
+    {
+     "name": "Mediapolis",
+     "mi": 24.0,
+     "page": 3,
+     "note": "rebuilt",
+     "leaf": 1202,
+     "printed_page": null
+    },
+    {
+     "name": "Kossuth",
+     "mi": 25.8,
+     "page": 3,
+     "note": "rebuilt",
+     "leaf": 1202,
+     "printed_page": null
+    },
+    {
+     "name": "Oquawka",
+     "mi": 38.4,
+     "page": 3,
+     "note": "rebuilt",
+     "leaf": 1202,
+     "printed_page": null
+    },
+    {
+     "name": "Monmouth",
+     "mi": 54.8,
+     "page": 3,
+     "note": "rebuilt",
+     "leaf": 1202,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "1127",
+   "origin": "Ottumwa",
+   "destination": "Ft. Madison, Ia.",
+   "total_mi": 80.7,
+   "reverse_route": "430",
+   "surface": "Via Fairfield and Stockport. On the Ft. Madison branch of the Blue Grass Road. rt practically all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Ottumwa",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 1202,
+     "printed_page": null
+    },
+    {
+     "name": "Fairfield",
+     "mi": 24.7,
+     "page": 3,
+     "printed_mi": 0.0,
+     "note": "reset",
+     "leaf": 1202,
+     "printed_page": null
+    },
+    {
+     "name": "Stockport",
+     "mi": 39.8,
+     "page": 3,
+     "printed_mi": 15.1,
+     "note": "reset",
+     "leaf": 1202,
+     "printed_page": null
+    },
+    {
+     "name": "Hillsboro",
+     "mi": 47.5,
+     "page": 3,
+     "printed_mi": 22.8,
+     "note": "reset",
+     "leaf": 1202,
+     "printed_page": null
+    },
+    {
+     "name": "Houghton",
+     "mi": 56.3,
+     "page": 4,
+     "printed_mi": 31.6,
+     "note": "reset",
+     "leaf": 1203,
+     "printed_page": null
+    },
+    {
+     "name": "Denmark",
+     "mi": 72.2,
+     "page": 4,
+     "printed_mi": 47.5,
+     "note": "reset",
+     "leaf": 1203,
+     "printed_page": null
+    },
+    {
+     "name": "Ft. Madison",
+     "mi": 80.7,
+     "page": 4,
+     "printed_mi": 56.0,
+     "note": "reset",
+     "leaf": 1203,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "1129",
+   "origin": "Ottumwa, Ia.",
+   "destination": "Moberly, Mo.",
+   "total_mi": 132.1,
+   "reverse_route": "404",
+   "surface": "Via Bloomfield, Lancaster, Kirksville, La Plata, Macon and Jacksonville. Dirt the way. This is a section of the Boone Trail.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Ottumwa",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 1203,
+     "printed_page": null
+    },
+    {
+     "name": "Bloomfield",
+     "mi": 21.1,
+     "page": 4,
+     "leaf": 1203,
+     "printed_page": null
+    },
+    {
+     "name": "Mark",
+     "mi": 32.2,
+     "page": 4,
+     "leaf": 1203,
+     "printed_page": null
+    },
+    {
+     "name": "Lancaster",
+     "mi": 43.2,
+     "page": 4,
+     "leaf": 1203,
+     "printed_page": null
+    },
+    {
+     "name": "Queen City",
+     "mi": 52.9,
+     "page": 4,
+     "leaf": 1203,
+     "printed_page": null
+    },
+    {
+     "name": "Greentop",
+     "mi": 57.9,
+     "page": 5,
+     "leaf": 1204,
+     "printed_page": null
+    },
+    {
+     "name": "Kirksville",
+     "mi": 69.7,
+     "page": 5,
+     "leaf": 1204,
+     "printed_page": null
+    },
+    {
+     "name": "Millard",
+     "mi": 77.3,
+     "page": 5,
+     "leaf": 1204,
+     "printed_page": null
+    },
+    {
+     "name": "LaPlata",
+     "mi": 84.8,
+     "page": 5,
+     "note": "rebuilt",
+     "leaf": 1204,
+     "printed_page": null
+    },
+    {
+     "name": "Atlanta",
+     "mi": 94.5,
+     "page": 5,
+     "note": "rebuilt",
+     "leaf": 1204,
+     "printed_page": null
+    },
+    {
+     "name": "Macon",
+     "mi": 107.3,
+     "page": 5,
+     "note": "rebuilt",
+     "leaf": 1204,
+     "printed_page": null
+    },
+    {
+     "name": "Excello",
+     "mi": 114.9,
+     "page": 5,
+     "note": "rebuilt",
+     "leaf": 1204,
+     "printed_page": null
+    },
+    {
+     "name": "Jacksonville",
+     "mi": 118.4,
+     "page": 5,
+     "note": "rebuilt",
+     "leaf": 1204,
+     "printed_page": null
+    },
+    {
+     "name": "Cairo",
+     "mi": 124.4,
+     "page": 6,
+     "leaf": 1205,
+     "printed_page": null
+    },
+    {
+     "name": "Moberly",
+     "mi": 132.1,
+     "page": 6,
+     "leaf": 1205,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
