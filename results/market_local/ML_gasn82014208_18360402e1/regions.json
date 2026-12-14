@@ -1,0 +1,128 @@
+{
+ "issue": "ML_gasn82014208_18360402e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7041,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8061,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.92,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7241,
+   "ocr_real_words": 0.855,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7629,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn82014208_18360402_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.293,
+    0.07,
+    0.477,
+    0.17
+   ],
+   "ocr_hint": "Prices Current, Corrected Weekly.\n| BUPTER . Hams per th. 13.0 18, a 2 00, two ofthem,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn82014208",
+  "source_title_id": "sn82014208",
+  "source_title": "Augusta chronicle.",
+  "town": "Augusta",
+  "state": "Georgia",
+  "source_issue": "Pga_sn82014208e1_18360402",
+  "source_shard": "20261214-112510_00056",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gua_tayloraugusta02_ver03%2Fdata%2Fsn82014208%2F20081174%2F1836040201%2F0459.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn82014208",
+  "county": "Richmond",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn82014208/1836-04-02/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00234,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
