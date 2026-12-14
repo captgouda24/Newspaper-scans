@@ -1,0 +1,615 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv_1024_a92_1915_v_4_n0888",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv_1024_a92_1915_v_4",
+ "title": "Official Automobile Blue Book 1915, vol. 4",
+ "year": 1915,
+ "volume": "4",
+ "region": "Middle West: IL, IN, OH, WI, MI, KY (IA extension routes only)",
+ "leaves": [
+  888,
+  889,
+  890,
+  891,
+  892,
+  893
+ ],
+ "extra_leaves": [
+  894,
+  895,
+  896
+ ],
+ "none_found": false,
+ "notes": "Route 609: the figure printed with 'New California' (57.3) is lower than the running total and would decrease mileage, so it is kept as printed_mi with mi null (misprint). Route 611 begins by following Route 610 to Piqua (47.8) and resets its odometer to zero there; later printed figures were increased by 47.8 per the reset rule. Route 612's running directions stop at Muncie (97.2) with 'See Route 485 for directions to Indianapolis,' so it is marked incomplete though its destination header lists Indianapolis. Pages 8 and 9 contain only index maps with no route text and were skipped.",
+ "routes": [
+  {
+   "route": "609",
+   "origin": "Lima",
+   "destination": "Columbus, O.",
+   "total_mi": 89.4,
+   "reverse_route": "637",
+   "surface": "Via Bellefontaine and Marysville. On good gravel or macadam all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Lima",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 888,
+     "printed_page": null
+    },
+    {
+     "name": "Westminster",
+     "mi": 7.4,
+     "page": 1,
+     "leaf": 888,
+     "printed_page": null
+    },
+    {
+     "name": "Holden",
+     "mi": 15.6,
+     "page": 1,
+     "leaf": 888,
+     "printed_page": null
+    },
+    {
+     "name": "Roundhead",
+     "mi": 19.5,
+     "page": 1,
+     "leaf": 888,
+     "printed_page": null
+    },
+    {
+     "name": "Huntsville",
+     "mi": 27.8,
+     "page": 1,
+     "leaf": 888,
+     "printed_page": null
+    },
+    {
+     "name": "Bellefontaine",
+     "mi": 34.3,
+     "page": 1,
+     "leaf": 888,
+     "printed_page": null
+    },
+    {
+     "name": "Zanesfield",
+     "mi": 39.2,
+     "page": 1,
+     "leaf": 888,
+     "printed_page": null
+    },
+    {
+     "name": "Middleburg",
+     "mi": 45.2,
+     "page": 1,
+     "leaf": 888,
+     "printed_page": null
+    },
+    {
+     "name": "Marysville",
+     "mi": 58.1,
+     "page": 1,
+     "leaf": 888,
+     "printed_page": null
+    },
+    {
+     "name": "New California",
+     "mi": null,
+     "printed_mi": 57.3,
+     "note": "misprint",
+     "page": 1,
+     "leaf": 888,
+     "printed_page": null
+    },
+    {
+     "name": "Dublin",
+     "mi": 75.5,
+     "page": 1,
+     "leaf": 888,
+     "printed_page": null
+    },
+    {
+     "name": "Columbus",
+     "mi": 89.4,
+     "page": 1,
+     "leaf": 888,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "610",
+   "origin": "Lima",
+   "destination": "Dayton, O.",
+   "total_mi": 75.9,
+   "reverse_route": "661",
+   "surface": "Via Wapakoneta and Piqua. Good-to-very-good gravel, with some macadam and concrete.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Lima",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 888,
+     "printed_page": null
+    },
+    {
+     "name": "Snyder",
+     "mi": 5.8,
+     "page": 2,
+     "leaf": 889,
+     "printed_page": null
+    },
+    {
+     "name": "Cridersville",
+     "mi": 9.0,
+     "page": 2,
+     "leaf": 889,
+     "printed_page": null
+    },
+    {
+     "name": "Wapakoneta",
+     "mi": 15.9,
+     "page": 2,
+     "leaf": 889,
+     "printed_page": null
+    },
+    {
+     "name": "Botkins",
+     "mi": 22.8,
+     "page": 2,
+     "leaf": 889,
+     "printed_page": null
+    },
+    {
+     "name": "Anna",
+     "mi": 27.8,
+     "page": 2,
+     "leaf": 889,
+     "printed_page": null
+    },
+    {
+     "name": "Sidney",
+     "mi": 35.4,
+     "page": 2,
+     "leaf": 889,
+     "printed_page": null
+    },
+    {
+     "name": "Piqua",
+     "mi": 47.8,
+     "page": 2,
+     "leaf": 889,
+     "printed_page": null
+    },
+    {
+     "name": "Troy",
+     "mi": 55.8,
+     "page": 3,
+     "leaf": 890,
+     "printed_page": null
+    },
+    {
+     "name": "Vandalia",
+     "mi": 66.1,
+     "page": 3,
+     "leaf": 890,
+     "printed_page": null
+    },
+    {
+     "name": "Chambersburg",
+     "mi": 68.3,
+     "page": 3,
+     "leaf": 890,
+     "printed_page": null
+    },
+    {
+     "name": "Ebenezer",
+     "mi": 71.4,
+     "page": 3,
+     "leaf": 890,
+     "printed_page": null
+    },
+    {
+     "name": "Dayton",
+     "mi": 75.9,
+     "page": 3,
+     "leaf": 890,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "611",
+   "origin": "Lima, O.",
+   "destination": "Richmond, Ind.",
+   "total_mi": 95.8,
+   "reverse_route": "418",
+   "surface": "Via Piqua and Greenville. Good gravel all the way, with some beautiful views over rather wild country from Greenville south.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Lima",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 890,
+     "printed_page": null
+    },
+    {
+     "name": "Piqua",
+     "mi": 47.8,
+     "page": 3,
+     "leaf": 890,
+     "printed_page": null
+    },
+    {
+     "name": "Covington",
+     "mi": 54.4,
+     "printed_mi": 6.6,
+     "note": "reset",
+     "page": 3,
+     "leaf": 890,
+     "printed_page": null
+    },
+    {
+     "name": "Gettysburg",
+     "mi": 62.0,
+     "printed_mi": 14.2,
+     "note": "reset",
+     "page": 3,
+     "leaf": 890,
+     "printed_page": null
+    },
+    {
+     "name": "Greenville",
+     "mi": 69.2,
+     "printed_mi": 21.4,
+     "note": "reset",
+     "page": 3,
+     "leaf": 890,
+     "printed_page": null
+    },
+    {
+     "name": "Fort Jefferson",
+     "mi": 74.6,
+     "printed_mi": 26.8,
+     "note": "reset",
+     "page": 3,
+     "leaf": 890,
+     "printed_page": null
+    },
+    {
+     "name": "New Madison",
+     "mi": 79.8,
+     "printed_mi": 32.0,
+     "note": "reset",
+     "page": 3,
+     "leaf": 890,
+     "printed_page": null
+    },
+    {
+     "name": "Braffetsville",
+     "mi": 84.3,
+     "printed_mi": 36.5,
+     "note": "reset",
+     "page": 3,
+     "leaf": 890,
+     "printed_page": null
+    },
+    {
+     "name": "New Paris",
+     "mi": 89.5,
+     "printed_mi": 41.7,
+     "note": "reset",
+     "page": 4,
+     "leaf": 891,
+     "printed_page": null
+    },
+    {
+     "name": "Richmond",
+     "mi": 95.8,
+     "printed_mi": 48.0,
+     "note": "reset",
+     "page": 4,
+     "leaf": 891,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "612",
+   "origin": "Lima, O.",
+   "destination": "Indianapolis, Ind.",
+   "total_mi": 159.9,
+   "reverse_route": "414",
+   "surface": "Via St. Marys, Celina and Muncie. Good gravel all the way.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Lima",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 891,
+     "printed_page": null
+    },
+    {
+     "name": "Snyder",
+     "mi": 5.8,
+     "page": 4,
+     "leaf": 891,
+     "printed_page": null
+    },
+    {
+     "name": "Cridersville",
+     "mi": 9.0,
+     "page": 4,
+     "leaf": 891,
+     "printed_page": null
+    },
+    {
+     "name": "Wapakoneta",
+     "mi": 15.9,
+     "page": 4,
+     "leaf": 891,
+     "printed_page": null
+    },
+    {
+     "name": "Moulton",
+     "mi": 21.4,
+     "page": 4,
+     "leaf": 891,
+     "printed_page": null
+    },
+    {
+     "name": "St. Marys",
+     "mi": 26.1,
+     "page": 4,
+     "leaf": 891,
+     "printed_page": null
+    },
+    {
+     "name": "Celina",
+     "mi": 36.0,
+     "page": 4,
+     "leaf": 891,
+     "printed_page": null
+    },
+    {
+     "name": "Cold Water",
+     "mi": 43.0,
+     "page": 5,
+     "leaf": 892,
+     "printed_page": null
+    },
+    {
+     "name": "Macedon, Ohio",
+     "mi": 49.2,
+     "page": 5,
+     "leaf": 892,
+     "printed_page": null
+    },
+    {
+     "name": "Portland, Ind.",
+     "mi": 64.3,
+     "page": 5,
+     "leaf": 892,
+     "printed_page": null
+    },
+    {
+     "name": "Dunkirk",
+     "mi": 79.0,
+     "page": 5,
+     "leaf": 892,
+     "printed_page": null
+    },
+    {
+     "name": "Muncie",
+     "mi": 97.2,
+     "page": 5,
+     "leaf": 892,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "613",
+   "origin": "Lima, O.",
+   "destination": "La Fayette, Ind.",
+   "total_mi": 164.9,
+   "reverse_route": "459",
+   "surface": "Via Marion and Kokomo. Good gravel all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Lima",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 892,
+     "printed_page": null
+    },
+    {
+     "name": "Spencerville",
+     "mi": 13.9,
+     "page": 5,
+     "leaf": 892,
+     "printed_page": null
+    },
+    {
+     "name": "Mendon",
+     "mi": 24.4,
+     "page": 5,
+     "leaf": 892,
+     "printed_page": null
+    },
+    {
+     "name": "Mercer, Ohio",
+     "mi": 28.9,
+     "page": 6,
+     "leaf": 893,
+     "printed_page": null
+    },
+    {
+     "name": "Berne, Ind.",
+     "mi": 47.9,
+     "page": 6,
+     "leaf": 893,
+     "printed_page": null
+    },
+    {
+     "name": "Domestic",
+     "mi": 58.0,
+     "page": 6,
+     "leaf": 893,
+     "printed_page": null
+    },
+    {
+     "name": "Petroleum",
+     "mi": 61.2,
+     "page": 6,
+     "leaf": 893,
+     "printed_page": null
+    },
+    {
+     "name": "Keystone",
+     "mi": 66.7,
+     "page": 6,
+     "leaf": 893,
+     "printed_page": null
+    },
+    {
+     "name": "Montpelier",
+     "mi": 71.4,
+     "page": 6,
+     "leaf": 893,
+     "printed_page": null
+    },
+    {
+     "name": "Marion",
+     "mi": 91.4,
+     "page": 6,
+     "leaf": 893,
+     "printed_page": null
+    },
+    {
+     "name": "So. Marion",
+     "mi": 93.2,
+     "page": 6,
+     "leaf": 893,
+     "printed_page": null
+    },
+    {
+     "name": "Swazee",
+     "mi": 102.9,
+     "page": 6,
+     "leaf": 893,
+     "printed_page": null
+    },
+    {
+     "name": "Sycamore",
+     "mi": 108.4,
+     "page": 6,
+     "leaf": 893,
+     "printed_page": null
+    },
+    {
+     "name": "Kokomo",
+     "mi": 119.6,
+     "page": 6,
+     "leaf": 893,
+     "printed_page": null
+    },
+    {
+     "name": "Burlington",
+     "mi": 134.0,
+     "page": 6,
+     "leaf": 893,
+     "printed_page": null
+    },
+    {
+     "name": "Middlefork",
+     "mi": 138.6,
+     "page": 6,
+     "leaf": 893,
+     "printed_page": null
+    },
+    {
+     "name": "Geetingsville",
+     "mi": 142.5,
+     "page": 6,
+     "leaf": 893,
+     "printed_page": null
+    },
+    {
+     "name": "Sedalia",
+     "mi": 144.8,
+     "page": 6,
+     "leaf": 893,
+     "printed_page": null
+    },
+    {
+     "name": "Rossville",
+     "mi": 148.8,
+     "page": 6,
+     "leaf": 893,
+     "printed_page": null
+    },
+    {
+     "name": "La Fayette",
+     "mi": 164.9,
+     "page": 6,
+     "leaf": 893,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "614",
+   "origin": "Lima, O.",
+   "destination": "Fort Wayne, Ind.",
+   "total_mi": 63.3,
+   "reverse_route": "481",
+   "surface": "Via Van Wert. On good gravel or stone nearly all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Lima",
+     "mi": 0.0,
+     "page": 7,
+     "leaf": 894,
+     "printed_page": null
+    },
+    {
+     "name": "Elida",
+     "mi": 6.4,
+     "page": 7,
+     "leaf": 894,
+     "printed_page": null
+    },
+    {
+     "name": "Delphos",
+     "mi": 15.8,
+     "page": 7,
+     "leaf": 894,
+     "printed_page": null
+    },
+    {
+     "name": "Van Wert, Ohio",
+     "mi": 29.0,
+     "page": 7,
+     "leaf": 894,
+     "printed_page": null
+    },
+    {
+     "name": "Fort Wayne",
+     "mi": 63.3,
+     "page": 7,
+     "leaf": 894,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

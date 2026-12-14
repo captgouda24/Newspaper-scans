@@ -1,0 +1,165 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_baskes_gv1024_a92_1911_v_4_n0116",
+ "type": "bluebook_routes",
+ "archive_id": "baskes_gv1024_a92_1911_v_4",
+ "title": "Official Automobile Blue Book 1911, vol. 4",
+ "year": 1911,
+ "volume": "4",
+ "region": "Middle West: OH, MI, IN, IL, WI, IA, MN, MO, NE (Mississippi valley and west)",
+ "leaves": [
+  116,
+  117,
+  118,
+  119,
+  120
+ ],
+ "extra_leaves": [
+  121,
+  122,
+  123
+ ],
+ "none_found": false,
+ "notes": "Route 27's directions tell the driver to follow Route No. 25 to Sterling and 'set odometer at zero' there, but no printed mileage figure for the Chicago-to-Sterling leg is given on these pages (that portion is in Route 25, not reproduced here), so the Sterling-onward figures could not be rebased to the true route origin; they are given as printed with note 'reset' and complete is set false since the final total (172.5) is not reached by the printed figures (55.4 covers only the Sterling-to-Davenport leg). Route 29's header appears only on an EXTRA page (page 6) and was therefore excluded per task instructions. Page 5 (Special Chicago Index Map) contains no route text.",
+ "routes": [
+  {
+   "route": "26",
+   "origin": "Dixon",
+   "destination": "Rockford, Ill.",
+   "total_mi": 42.4,
+   "reverse_route": "93",
+   "surface": "Via what is generally known as the Ridge Road, following the high ground on the east side of the Rock River to Byrun, there crossing to the west side and following the higher and better road to Rockford.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Dixon",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 116,
+     "printed_page": null
+    },
+    {
+     "name": "Byrun",
+     "mi": 27.7,
+     "page": 2,
+     "leaf": 117,
+     "printed_page": null
+    },
+    {
+     "name": "Rockford",
+     "mi": 42.4,
+     "page": 2,
+     "leaf": 117,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "27",
+   "origin": "Chicago",
+   "destination": "Davenport, Ia.",
+   "total_mi": 172.5,
+   "reverse_route": "522",
+   "surface": "Via Dixon, Sterling and Moline. Good stone or gravel road practically all the way to Sterling, with the exception of a short stretch between DeKalb and Dixon which is bad only in wet weather. Sterling to Moline largely over natural road with just enough sand to improve it except after heaviest rains.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Chicago",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 118,
+     "printed_page": null
+    },
+    {
+     "name": "Sterling",
+     "mi": 0.0,
+     "page": 3,
+     "note": "reset",
+     "leaf": 118,
+     "printed_page": null
+    },
+    {
+     "name": "Galt",
+     "mi": 3.4,
+     "page": 3,
+     "printed_mi": 3.4,
+     "note": "reset",
+     "leaf": 118,
+     "printed_page": null
+    },
+    {
+     "name": "Lydon",
+     "mi": 14.0,
+     "page": 3,
+     "printed_mi": 14.0,
+     "note": "reset",
+     "leaf": 118,
+     "printed_page": null
+    },
+    {
+     "name": "Erie",
+     "mi": 23.3,
+     "page": 3,
+     "printed_mi": 23.3,
+     "note": "reset",
+     "leaf": 118,
+     "printed_page": null
+    },
+    {
+     "name": "Hillsdale",
+     "mi": 30.3,
+     "page": 3,
+     "printed_mi": 30.3,
+     "note": "reset",
+     "leaf": 118,
+     "printed_page": null
+    },
+    {
+     "name": "Watertown",
+     "mi": 43.9,
+     "page": 3,
+     "printed_mi": 43.9,
+     "note": "reset",
+     "leaf": 118,
+     "printed_page": null
+    },
+    {
+     "name": "E. Moline",
+     "mi": 47.5,
+     "page": 3,
+     "printed_mi": 47.5,
+     "note": "reset",
+     "leaf": 118,
+     "printed_page": null
+    },
+    {
+     "name": "Moline",
+     "mi": 51.9,
+     "page": 4,
+     "printed_mi": 51.9,
+     "note": "reset",
+     "leaf": 119,
+     "printed_page": null
+    },
+    {
+     "name": "Rock Island",
+     "mi": 52.1,
+     "page": 4,
+     "printed_mi": 52.1,
+     "note": "reset",
+     "leaf": 119,
+     "printed_page": null
+    },
+    {
+     "name": "Davenport",
+     "mi": 55.4,
+     "page": 4,
+     "printed_mi": 55.4,
+     "note": "reset",
+     "leaf": 119,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

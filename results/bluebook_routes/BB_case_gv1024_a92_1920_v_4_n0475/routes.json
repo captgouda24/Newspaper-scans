@@ -1,0 +1,536 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1920_v_4_n0475",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1920_v_4",
+ "title": "Official Automobile Blue Book 1920, vol. 4",
+ "year": 1920,
+ "volume": "4",
+ "region": "IN, KY, MI, OH",
+ "leaves": [
+  475,
+  476,
+  477,
+  478,
+  479,
+  480
+ ],
+ "extra_leaves": [
+  481,
+  482,
+  483
+ ],
+ "none_found": false,
+ "notes": "Routes 469 and 472 reuse Route 464's directions to Findlay (45.4 mi) and restart their own mileage from 0.0 there; later figures were rebased by adding 45.4 to the printed figures. Route 475 continues onto extra page 7 to reach Ft. Wayne. Route 476's header is on the first EXTRA page (7) and is therefore excluded from this task.",
+ "routes": [
+  {
+   "route": "462",
+   "origin": "Port Clinton",
+   "destination": "Fremont, Ohio",
+   "total_mi": 16.0,
+   "reverse_route": "463",
+   "surface": "Macadam roads. This is a direct connection between the above points.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Port Clinton",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 475,
+     "printed_page": null
+    },
+    {
+     "name": "Fremont",
+     "mi": 16.0,
+     "page": 1,
+     "leaf": 475,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "463",
+   "origin": "Fremont",
+   "destination": "Port Clinton, Ohio",
+   "total_mi": 16.0,
+   "reverse_route": "462",
+   "surface": "Macadam roads. This is a direct connection between the above points.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Fremont",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 475,
+     "printed_page": null
+    },
+    {
+     "name": "Port Clinton",
+     "mi": 16.0,
+     "page": 1,
+     "leaf": 475,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "464",
+   "origin": "Toledo",
+   "destination": "Lima, Ohio",
+   "total_mi": 77.7,
+   "reverse_route": "761",
+   "surface": "Via Perrysburg, Bowling Green and Findlay. Alternating stretches of concrete, brick, macadam and stone. Summary: 58 miles of brick, macadam and concrete, 19 miles of stone and gravel, some of which is rough in places.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Toledo",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 475,
+     "printed_page": null
+    },
+    {
+     "name": "Rossford",
+     "mi": 4.5,
+     "page": 1,
+     "leaf": 475,
+     "printed_page": null
+    },
+    {
+     "name": "Perrysburg",
+     "mi": 9.9,
+     "page": 2,
+     "leaf": 476,
+     "printed_page": null
+    },
+    {
+     "name": "Bowling Green",
+     "mi": 22.5,
+     "page": 2,
+     "leaf": 476,
+     "printed_page": null
+    },
+    {
+     "name": "Findlay",
+     "mi": 45.4,
+     "page": 2,
+     "leaf": 476,
+     "printed_page": null
+    },
+    {
+     "name": "Rawson",
+     "mi": 54.7,
+     "page": 3,
+     "leaf": 477,
+     "printed_page": null
+    },
+    {
+     "name": "Bluffton",
+     "mi": 61.9,
+     "page": 3,
+     "leaf": 477,
+     "printed_page": null
+    },
+    {
+     "name": "Beaverdam",
+     "mi": 67.8,
+     "page": 3,
+     "leaf": 477,
+     "printed_page": null
+    },
+    {
+     "name": "Lima",
+     "mi": 77.7,
+     "page": 3,
+     "leaf": 477,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "469",
+   "origin": "Toledo",
+   "destination": "Springfield, Ohio",
+   "total_mi": 125.6,
+   "reverse_route": "716",
+   "surface": "Via Bowling Green, Findlay, Kenton, Bellefontaine and Urbana. Alternating stretches of macadam and stone roads, with some gravel. Summary: 64 miles macadam and brick, 61 miles stone and gravel, rough in places.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Toledo",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 477,
+     "printed_page": null
+    },
+    {
+     "name": "Findlay",
+     "mi": 45.4,
+     "page": 3,
+     "leaf": 477,
+     "printed_page": null
+    },
+    {
+     "name": "Arlington",
+     "mi": 55.3,
+     "printed_mi": 9.9,
+     "note": "reset",
+     "page": 3,
+     "leaf": 477,
+     "printed_page": null
+    },
+    {
+     "name": "Williamstown",
+     "mi": 59.4,
+     "printed_mi": 14.0,
+     "note": "reset",
+     "page": 3,
+     "leaf": 477,
+     "printed_page": null
+    },
+    {
+     "name": "Dunkirk",
+     "mi": 62.5,
+     "printed_mi": 17.1,
+     "note": "reset",
+     "page": 3,
+     "leaf": 477,
+     "printed_page": null
+    },
+    {
+     "name": "Kenton",
+     "mi": 72.6,
+     "printed_mi": 27.2,
+     "note": "reset",
+     "page": 3,
+     "leaf": 477,
+     "printed_page": null
+    },
+    {
+     "name": "Northwood",
+     "mi": 86.5,
+     "printed_mi": 41.1,
+     "note": "reset",
+     "page": 4,
+     "leaf": 478,
+     "printed_page": null
+    },
+    {
+     "name": "Bellefontaine",
+     "mi": 94.5,
+     "printed_mi": 49.1,
+     "note": "reset",
+     "page": 4,
+     "leaf": 478,
+     "printed_page": null
+    },
+    {
+     "name": "West Liberty",
+     "mi": 101.9,
+     "printed_mi": 56.5,
+     "note": "reset",
+     "page": 4,
+     "leaf": 478,
+     "printed_page": null
+    },
+    {
+     "name": "Urbana",
+     "mi": 112.2,
+     "printed_mi": 66.8,
+     "note": "reset",
+     "page": 4,
+     "leaf": 478,
+     "printed_page": null
+    },
+    {
+     "name": "Bowlusville",
+     "mi": 118.3,
+     "printed_mi": 72.9,
+     "note": "reset",
+     "page": 4,
+     "leaf": 478,
+     "printed_page": null
+    },
+    {
+     "name": "Springfield",
+     "mi": 125.6,
+     "printed_mi": 80.2,
+     "note": "reset",
+     "page": 4,
+     "leaf": 478,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "472",
+   "origin": "Toledo",
+   "destination": "Columbus, Ohio",
+   "total_mi": 134.9,
+   "reverse_route": "601",
+   "surface": "Via Findlay, Kenton and Marysville. Macadam and stone roads the entire distance, with the exception of a few stretches of gravel. This route passes thru a rolling farming country principally devoted to corn and wheat. Pretty scenery.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Toledo",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 478,
+     "printed_page": null
+    },
+    {
+     "name": "Findlay",
+     "mi": 45.4,
+     "page": 4,
+     "leaf": 478,
+     "printed_page": null
+    },
+    {
+     "name": "Arlington",
+     "mi": 55.3,
+     "printed_mi": 9.9,
+     "note": "reset",
+     "page": 4,
+     "leaf": 478,
+     "printed_page": null
+    },
+    {
+     "name": "Williamstown",
+     "mi": 59.4,
+     "printed_mi": 14.0,
+     "note": "reset",
+     "page": 4,
+     "leaf": 478,
+     "printed_page": null
+    },
+    {
+     "name": "Dunkirk",
+     "mi": 62.5,
+     "printed_mi": 17.1,
+     "note": "reset",
+     "page": 4,
+     "leaf": 478,
+     "printed_page": null
+    },
+    {
+     "name": "Kenton",
+     "mi": 72.6,
+     "printed_mi": 27.2,
+     "note": "reset",
+     "page": 4,
+     "leaf": 478,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Victory",
+     "mi": 81.8,
+     "printed_mi": 36.4,
+     "note": "reset",
+     "page": 4,
+     "leaf": 478,
+     "printed_page": null
+    },
+    {
+     "name": "Byhalia",
+     "mi": 88.3,
+     "printed_mi": 42.9,
+     "note": "reset",
+     "page": 4,
+     "leaf": 478,
+     "printed_page": null
+    },
+    {
+     "name": "Somerville",
+     "mi": 92.6,
+     "printed_mi": 47.2,
+     "note": "reset",
+     "page": 4,
+     "leaf": 478,
+     "printed_page": null
+    },
+    {
+     "name": "Marysville",
+     "mi": 104.4,
+     "printed_mi": 59.0,
+     "note": "reset",
+     "page": 4,
+     "leaf": 478,
+     "printed_page": null
+    },
+    {
+     "name": "Dublin",
+     "mi": 121.3,
+     "printed_mi": 75.9,
+     "note": "reset",
+     "page": 4,
+     "leaf": 478,
+     "printed_page": null
+    },
+    {
+     "name": "Columbus",
+     "mi": 134.9,
+     "printed_mi": 89.5,
+     "note": "reset",
+     "page": 5,
+     "leaf": 479,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "474",
+   "origin": "Kenton",
+   "destination": "Sidney, Ohio",
+   "total_mi": 46.3,
+   "reverse_route": "712",
+   "surface": "Via Belle Center and Jackson Center. Practically all gravel road. An option may be formed by combining Route 469 to Bellefontaine and Route 756 to Sidney.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Kenton",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 479,
+     "printed_page": null
+    },
+    {
+     "name": "Belle Center",
+     "mi": 13.5,
+     "page": 5,
+     "leaf": 479,
+     "printed_page": null
+    },
+    {
+     "name": "New Richmond",
+     "mi": 15.4,
+     "page": 5,
+     "leaf": 479,
+     "printed_page": null
+    },
+    {
+     "name": "Jackson Center",
+     "mi": 32.0,
+     "page": 5,
+     "leaf": 479,
+     "printed_page": null
+    },
+    {
+     "name": "Port Jefferson",
+     "mi": 41.3,
+     "page": 5,
+     "leaf": 479,
+     "printed_page": null
+    },
+    {
+     "name": "Sidney",
+     "mi": 46.3,
+     "page": 5,
+     "leaf": 479,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "475",
+   "origin": "Toledo, Ohio",
+   "destination": "Ft. Wayne, Ind.",
+   "total_mi": 113.4,
+   "reverse_route": "150",
+   "surface": "Via Maumee, Napoleon, Defiance, Sherwood, Hicksville and Maysville. Improved road all the way. This is the most popular connection between Toledo and Ft. Wayne. Thru alternate stretches of wooded and flat farming country, devoted largely to the cultivation of corn and wheat. Route 489 furnishes a good option.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Toledo",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 479,
+     "printed_page": null
+    },
+    {
+     "name": "Maumee",
+     "mi": 9.3,
+     "page": 6,
+     "leaf": 480,
+     "printed_page": null
+    },
+    {
+     "name": "Montclova",
+     "mi": 13.6,
+     "page": 6,
+     "leaf": 480,
+     "printed_page": null
+    },
+    {
+     "name": "White House",
+     "mi": 19.3,
+     "page": 6,
+     "leaf": 480,
+     "printed_page": null
+    },
+    {
+     "name": "Neapolis",
+     "mi": 24.5,
+     "page": 6,
+     "leaf": 480,
+     "printed_page": null
+    },
+    {
+     "name": "Napoleon",
+     "mi": 45.2,
+     "page": 6,
+     "leaf": 480,
+     "printed_page": null
+    },
+    {
+     "name": "Florida",
+     "mi": 53.2,
+     "page": 6,
+     "leaf": 480,
+     "printed_page": null
+    },
+    {
+     "name": "Defiance",
+     "mi": 62.8,
+     "page": 6,
+     "leaf": 480,
+     "printed_page": null
+    },
+    {
+     "name": "Sherwood",
+     "mi": 75.5,
+     "page": 6,
+     "leaf": 480,
+     "printed_page": null
+    },
+    {
+     "name": "Mark Center",
+     "mi": 80.3,
+     "page": 6,
+     "leaf": 480,
+     "printed_page": null
+    },
+    {
+     "name": "Hicksville",
+     "mi": 87.3,
+     "page": 6,
+     "leaf": 480,
+     "printed_page": null
+    },
+    {
+     "name": "Maysville",
+     "mi": 98.1,
+     "page": 6,
+     "leaf": 480,
+     "printed_page": null
+    },
+    {
+     "name": "Ft. Wayne",
+     "mi": 113.4,
+     "page": 7,
+     "leaf": 481,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

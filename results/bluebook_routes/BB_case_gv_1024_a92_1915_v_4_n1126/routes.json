@@ -1,0 +1,513 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv_1024_a92_1915_v_4_n1126",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv_1024_a92_1915_v_4",
+ "title": "Official Automobile Blue Book 1915, vol. 4",
+ "year": 1915,
+ "volume": "4",
+ "region": "Middle West: IL, IN, OH, WI, MI, KY (IA extension routes only)",
+ "leaves": [
+  1126,
+  1127,
+  1128,
+  1129,
+  1130
+ ],
+ "extra_leaves": [
+  1131,
+  1132,
+  1133
+ ],
+ "none_found": false,
+ "notes": "Routes 766 and 766A end with a fork directing to other routes (371/373) for the remainder of the way to Chicago, so their destinations are not reached in printed text; marked complete: false. Routes 773 and 775 have headers only on EXTRA pages (6 and 8) and so belong to the next task, not this one.",
+ "routes": [
+  {
+   "route": "764R",
+   "origin": "Grand Haven",
+   "destination": "Grand Rapids, Mich.",
+   "total_mi": 31.2,
+   "reverse_route": "764",
+   "surface": "Good natural roads throughout.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Grand Haven",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 1126,
+     "printed_page": null
+    },
+    {
+     "name": "Allendale",
+     "mi": 17.2,
+     "page": 1,
+     "leaf": 1126,
+     "printed_page": null
+    },
+    {
+     "name": "Grand Rapids",
+     "mi": 31.2,
+     "page": 1,
+     "leaf": 1126,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "766",
+   "origin": "St. Joseph, Mich.",
+   "destination": "Chicago, Ill.",
+   "total_mi": 118.1,
+   "reverse_route": "6",
+   "surface": "First 8 miles good macadam or gravel, then soft gravel and sand almost to Glendora. Rest of the way gravel or macadam. The sandy stretches are bad only in very dry weather.",
+   "complete": false,
+   "places": [
+    {
+     "name": "St. Joseph",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 1126,
+     "printed_page": null
+    },
+    {
+     "name": "Stevensville",
+     "mi": 7.2,
+     "page": 1,
+     "leaf": 1126,
+     "printed_page": null
+    },
+    {
+     "name": "Baroda",
+     "mi": 11.7,
+     "page": 2,
+     "leaf": 1127,
+     "printed_page": null
+    },
+    {
+     "name": "Glendora",
+     "mi": 18.2,
+     "page": 2,
+     "leaf": 1127,
+     "printed_page": null
+    },
+    {
+     "name": "Galien",
+     "mi": 24.5,
+     "page": 2,
+     "leaf": 1127,
+     "printed_page": null
+    },
+    {
+     "name": "Hudson Lake",
+     "mi": 32.4,
+     "page": 2,
+     "leaf": 1127,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "766A",
+   "origin": "St. Joseph, Mich.",
+   "destination": "Chicago, Ill.",
+   "total_mi": 122.9,
+   "reverse_route": "6A",
+   "surface": "Via Buchanan and Hudson Lake. First 6 miles macadam, from there quite sandy to Buchanan. Rest of the way gravel or macadam.",
+   "complete": false,
+   "places": [
+    {
+     "name": "St. Joseph",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 1127,
+     "printed_page": null
+    },
+    {
+     "name": "Arden",
+     "mi": 10.1,
+     "page": 2,
+     "leaf": 1127,
+     "printed_page": null
+    },
+    {
+     "name": "Buchanan",
+     "mi": 21.8,
+     "page": 2,
+     "leaf": 1127,
+     "printed_page": null
+    },
+    {
+     "name": "New Carlisle",
+     "mi": 35.2,
+     "page": 2,
+     "leaf": 1127,
+     "printed_page": null
+    },
+    {
+     "name": "Hudson Lake",
+     "mi": 36.0,
+     "page": 2,
+     "leaf": 1127,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "767",
+   "origin": "St. Joseph, Mich.",
+   "destination": "Michigan City, Ind.",
+   "total_mi": 40.3,
+   "reverse_route": "4",
+   "surface": "Via the Shore Line. Much improved stone and gravel, with only one or two soft stretches, none of which is bad.",
+   "complete": true,
+   "places": [
+    {
+     "name": "St. Joseph",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 1128,
+     "printed_page": null
+    },
+    {
+     "name": "Stevensville",
+     "mi": 7.0,
+     "page": 3,
+     "leaf": 1128,
+     "printed_page": null
+    },
+    {
+     "name": "Harbert",
+     "mi": 21.9,
+     "page": 3,
+     "leaf": 1128,
+     "printed_page": null
+    },
+    {
+     "name": "New Buffalo",
+     "mi": 30.4,
+     "page": 3,
+     "leaf": 1128,
+     "printed_page": null
+    },
+    {
+     "name": "Michigan City",
+     "mi": 40.3,
+     "page": 3,
+     "leaf": 1128,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "768",
+   "origin": "St. Joseph, Mich.",
+   "destination": "Michigan City, Ind.",
+   "total_mi": 47.1,
+   "reverse_route": "7",
+   "surface": "Via Glendora, Galien and New Buffalo. First 13 miles macadam, followed by 5 miles of fair-to-good gravelly dirt to Glendora; balance macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "St. Joseph",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 1128,
+     "printed_page": null
+    },
+    {
+     "name": "Stevensville",
+     "mi": 7.0,
+     "page": 3,
+     "leaf": 1128,
+     "printed_page": null
+    },
+    {
+     "name": "Baroda",
+     "mi": 11.4,
+     "page": 3,
+     "leaf": 1128,
+     "printed_page": null
+    },
+    {
+     "name": "Glendora",
+     "mi": 18.2,
+     "page": 4,
+     "leaf": 1129,
+     "printed_page": null
+    },
+    {
+     "name": "Galien",
+     "mi": 24.1,
+     "page": 4,
+     "leaf": 1129,
+     "printed_page": null
+    },
+    {
+     "name": "New Buffalo",
+     "mi": 37.2,
+     "page": 4,
+     "leaf": 1129,
+     "printed_page": null
+    },
+    {
+     "name": "Michigan City",
+     "mi": 47.1,
+     "page": 4,
+     "leaf": 1129,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "769",
+   "origin": "St. Joseph",
+   "destination": "Kalamazoo, Mich.",
+   "total_mi": 52.1,
+   "reverse_route": "769R",
+   "surface": "Connecting route via Paw Paw. All good hard gravel, with some macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "St. Joseph",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 1129,
+     "printed_page": null
+    },
+    {
+     "name": "Benton Harbor",
+     "mi": 1.5,
+     "page": 4,
+     "leaf": 1129,
+     "printed_page": null
+    },
+    {
+     "name": "Riverside",
+     "mi": 7.8,
+     "page": 4,
+     "leaf": 1129,
+     "printed_page": null
+    },
+    {
+     "name": "Coloma",
+     "mi": 11.9,
+     "page": 4,
+     "leaf": 1129,
+     "printed_page": null
+    },
+    {
+     "name": "Watervliet",
+     "mi": 14.2,
+     "page": 4,
+     "leaf": 1129,
+     "printed_page": null
+    },
+    {
+     "name": "Hartford",
+     "mi": 19.2,
+     "page": 4,
+     "leaf": 1129,
+     "printed_page": null
+    },
+    {
+     "name": "Lawrence",
+     "mi": 25.2,
+     "page": 4,
+     "leaf": 1129,
+     "printed_page": null
+    },
+    {
+     "name": "Paw Paw",
+     "mi": 33.7,
+     "page": 4,
+     "leaf": 1129,
+     "printed_page": null
+    },
+    {
+     "name": "Almena",
+     "mi": 39.4,
+     "page": 4,
+     "leaf": 1129,
+     "printed_page": null
+    },
+    {
+     "name": "Kalamazoo",
+     "mi": 52.1,
+     "page": 5,
+     "leaf": 1130,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "769R",
+   "origin": "Kalamazoo",
+   "destination": "St. Joseph, Mich.",
+   "total_mi": 52.1,
+   "reverse_route": "769",
+   "surface": "Connecting route via Paw Paw. All good hard gravel with some macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Kalamazoo",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 1130,
+     "printed_page": null
+    },
+    {
+     "name": "Almena",
+     "mi": 12.7,
+     "page": 5,
+     "leaf": 1130,
+     "printed_page": null
+    },
+    {
+     "name": "Paw Paw",
+     "mi": 18.4,
+     "page": 5,
+     "leaf": 1130,
+     "printed_page": null
+    },
+    {
+     "name": "Lawrence",
+     "mi": 26.9,
+     "page": 5,
+     "leaf": 1130,
+     "printed_page": null
+    },
+    {
+     "name": "Hartford",
+     "mi": 32.9,
+     "page": 5,
+     "leaf": 1130,
+     "printed_page": null
+    },
+    {
+     "name": "Watervliet",
+     "mi": 37.9,
+     "page": 5,
+     "leaf": 1130,
+     "printed_page": null
+    },
+    {
+     "name": "Coloma",
+     "mi": 40.2,
+     "page": 5,
+     "leaf": 1130,
+     "printed_page": null
+    },
+    {
+     "name": "Riverside",
+     "mi": 44.3,
+     "page": 5,
+     "leaf": 1130,
+     "printed_page": null
+    },
+    {
+     "name": "Benton Harbor",
+     "mi": 50.6,
+     "page": 5,
+     "leaf": 1130,
+     "printed_page": null
+    },
+    {
+     "name": "St. Joseph",
+     "mi": 52.1,
+     "page": 5,
+     "leaf": 1130,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "771",
+   "origin": "Kalamazoo, Mich.",
+   "destination": "South Bend, Ind.",
+   "total_mi": 73.6,
+   "reverse_route": "391",
+   "surface": "Via Three Rivers and Elkhart. Longer and less good than Route 701 via Niles. Mostly gravel or gravelly dirt to Elkhart, with some stretches which are rather heavy when dry. Balance from Elkhart good gravel.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Kalamazoo",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 1130,
+     "printed_page": null
+    },
+    {
+     "name": "Schoolcraft",
+     "mi": 13.8,
+     "page": 5,
+     "leaf": 1130,
+     "printed_page": null
+    },
+    {
+     "name": "Moorepark P.O.",
+     "mi": 20.8,
+     "page": 6,
+     "leaf": 1131,
+     "printed_page": null
+    },
+    {
+     "name": "Three Rivers",
+     "mi": 25.6,
+     "page": 6,
+     "leaf": 1131,
+     "printed_page": null
+    },
+    {
+     "name": "White Pigeon",
+     "mi": 36.1,
+     "page": 6,
+     "leaf": 1131,
+     "printed_page": null
+    },
+    {
+     "name": "Mottville",
+     "mi": 41.8,
+     "page": 6,
+     "leaf": 1131,
+     "printed_page": null
+    },
+    {
+     "name": "Bristol",
+     "mi": 48.5,
+     "page": 6,
+     "leaf": 1131,
+     "printed_page": null
+    },
+    {
+     "name": "Elkhart",
+     "mi": 57.1,
+     "page": 6,
+     "leaf": 1131,
+     "printed_page": null
+    },
+    {
+     "name": "Osceola",
+     "mi": 63.7,
+     "page": 6,
+     "leaf": 1131,
+     "printed_page": null
+    },
+    {
+     "name": "Mishawaka",
+     "mi": 69.4,
+     "page": 6,
+     "leaf": 1131,
+     "printed_page": null
+    },
+    {
+     "name": "South Bend",
+     "mi": 73.6,
+     "page": 6,
+     "leaf": 1131,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
