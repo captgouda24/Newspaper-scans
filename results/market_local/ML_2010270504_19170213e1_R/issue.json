@@ -1,0 +1,86 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2010270504_19170213e1_R",
+ "pages_checked": [
+  1
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.21,
+    0.537,
+    0.3,
+    0.574
+   ],
+   "distant": false,
+   "heading": null,
+   "market_place": "North Platte",
+   "date_text": "yesterday",
+   "source_text": null,
+   "note": "Local item: 'The wheat market is extremely feverish these days and the buyer is up against a real game of gambling. Based on Omaha sales yesterday wheat in North Platte is worth $1.60, but buyers are not keen to load up at that price.'",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "$1.60",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "North Platte",
+    "state": "NE",
+    "lat": 41.132507,
+    "lon": -100.763969,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.21,
+    0.668,
+    0.3,
+    0.686
+   ],
+   "distant": true,
+   "heading": null,
+   "market_place": "South Omaha",
+   "date_text": "yesterday",
+   "source_text": null,
+   "note": "Short item: bulk of hogs in the South Omaha market sold from $11.90 to $12.20, five cents higher than Saturday.",
+   "rows": [],
+   "place": {
+    "place": "South Omaha",
+    "state": "NE",
+    "lat": 41.2105544,
+    "lon": -95.9625144,
+    "miles": 249.8,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "Only page 1 (left half zooms) given. W. H. Turpie registered bulls sold $225 to $300 each (news item, not a market report). South Omaha hog item noted as distant stock-yard report."
+}
