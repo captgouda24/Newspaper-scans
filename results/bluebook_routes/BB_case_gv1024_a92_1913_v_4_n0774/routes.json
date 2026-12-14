@@ -1,0 +1,465 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1913_v_4_n0774",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1913_v_4",
+ "title": "Official Automobile Blue Book 1913, vol. 4",
+ "year": 1913,
+ "volume": "4",
+ "region": "Middle West: IL, WI, OH, IN, MI, KY (IA extension routes only)",
+ "leaves": [
+  774,
+  775,
+  776,
+  777,
+  778,
+  779,
+  780
+ ],
+ "extra_leaves": [
+  781,
+  782,
+  783
+ ],
+ "none_found": false,
+ "notes": "Route 578A's printed directions end at Beaver Falls (108.1) with 'picking up Route 578 for complete running directions to Pittsburgh', so Pittsburgh has no figure on these pages and the route is marked incomplete. Ghent, Cuyahoga Falls, Kent and Ravenna mileages were rebuilt where the left column was cut off by the binding.",
+ "routes": [
+  {
+   "route": "578A",
+   "origin": "Cleveland, O.",
+   "destination": "Pittsburgh, Pa.",
+   "total_mi": 142.6,
+   "reverse_route": "698A",
+   "surface": "Via Warren and Newcastle. Over quite rolling country with considerable clay and some macadam.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Cleveland",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 774,
+     "printed_page": null
+    },
+    {
+     "name": "Warren",
+     "mi": 53.7,
+     "page": 1,
+     "leaf": 774,
+     "printed_page": null
+    },
+    {
+     "name": "Churchill",
+     "mi": 64.2,
+     "page": 2,
+     "leaf": 775,
+     "printed_page": null
+    },
+    {
+     "name": "Hubbard",
+     "mi": 69.2,
+     "page": 2,
+     "leaf": 775,
+     "printed_page": null
+    },
+    {
+     "name": "New Bedford",
+     "mi": 75.8,
+     "page": 2,
+     "leaf": 775,
+     "printed_page": null
+    },
+    {
+     "name": "Marr",
+     "mi": 78.8,
+     "page": 2,
+     "leaf": 775,
+     "printed_page": null
+    },
+    {
+     "name": "Newcastle",
+     "mi": 87.7,
+     "page": 2,
+     "leaf": 775,
+     "printed_page": null
+    },
+    {
+     "name": "Mahoningtown",
+     "mi": 90.3,
+     "page": 2,
+     "leaf": 775,
+     "printed_page": null
+    },
+    {
+     "name": "Moravia",
+     "mi": 94.6,
+     "page": 2,
+     "leaf": 775,
+     "printed_page": null
+    },
+    {
+     "name": "Newport",
+     "mi": 96.4,
+     "page": 2,
+     "leaf": 775,
+     "printed_page": null
+    },
+    {
+     "name": "Wampum",
+     "mi": 97.9,
+     "page": 2,
+     "leaf": 775,
+     "printed_page": null
+    },
+    {
+     "name": "Beaver Falls",
+     "mi": 108.1,
+     "page": 3,
+     "leaf": 776,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "579",
+   "origin": "Cleveland",
+   "destination": "Canton, O.",
+   "total_mi": 57.8,
+   "reverse_route": "681",
+   "surface": "Via Brecksville and Akron. Over slightly rolling country on brick first miles then over gravelly dirt with some macadam rest of the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cleveland",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 776,
+     "printed_page": null
+    },
+    {
+     "name": "Independence",
+     "mi": 10.1,
+     "page": 3,
+     "leaf": 776,
+     "printed_page": null
+    },
+    {
+     "name": "Brecksville",
+     "mi": 14.7,
+     "page": 3,
+     "leaf": 776,
+     "printed_page": null
+    },
+    {
+     "name": "Ghent",
+     "mi": 26.0,
+     "page": 3,
+     "note": "rebuilt",
+     "leaf": 776,
+     "printed_page": null
+    },
+    {
+     "name": "Akron",
+     "mi": 34.7,
+     "page": 4,
+     "leaf": 777,
+     "printed_page": null
+    },
+    {
+     "name": "Springville",
+     "mi": 40.0,
+     "page": 4,
+     "leaf": 777,
+     "printed_page": null
+    },
+    {
+     "name": "Uniontown",
+     "mi": 45.3,
+     "page": 4,
+     "leaf": 777,
+     "printed_page": null
+    },
+    {
+     "name": "Greentown",
+     "mi": 48.7,
+     "page": 4,
+     "leaf": 777,
+     "printed_page": null
+    },
+    {
+     "name": "New Berlin",
+     "mi": 52.3,
+     "page": 4,
+     "leaf": 777,
+     "printed_page": null
+    },
+    {
+     "name": "Canton",
+     "mi": 57.8,
+     "page": 4,
+     "leaf": 777,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "579A",
+   "origin": "Cleveland",
+   "destination": "Akron, O.",
+   "total_mi": 36.2,
+   "reverse_route": "681A",
+   "surface": "Via Bedford and Cuyahoga Falls on brick road practically all the",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cleveland",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 777,
+     "printed_page": null
+    },
+    {
+     "name": "Bedford",
+     "mi": 11.5,
+     "page": 4,
+     "leaf": 777,
+     "printed_page": null
+    },
+    {
+     "name": "Twinsburg",
+     "mi": 18.8,
+     "page": 4,
+     "leaf": 777,
+     "printed_page": null
+    },
+    {
+     "name": "Hudson",
+     "mi": 23.6,
+     "page": 4,
+     "leaf": 777,
+     "printed_page": null
+    },
+    {
+     "name": "Darrowville",
+     "mi": 26.2,
+     "page": 4,
+     "leaf": 777,
+     "printed_page": null
+    },
+    {
+     "name": "Stow Corners",
+     "mi": 29.1,
+     "page": 4,
+     "leaf": 777,
+     "printed_page": null
+    },
+    {
+     "name": "Cuyahoga Falls",
+     "mi": 32.1,
+     "page": 4,
+     "leaf": 777,
+     "printed_page": null
+    },
+    {
+     "name": "Akron",
+     "mi": 36.2,
+     "page": 5,
+     "leaf": 778,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "580",
+   "origin": "Akron",
+   "destination": "Youngstown, O.",
+   "total_mi": 49.6,
+   "reverse_route": "580R",
+   "surface": "Via Ravenna and Edinburgh. Fine brick to Ravenna; from there to Jackson good dirt or gravel; balance of the way fine macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Akron",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 778,
+     "printed_page": null
+    },
+    {
+     "name": "Cuyahoga Falls",
+     "mi": 4.1,
+     "page": 5,
+     "note": "rebuilt",
+     "leaf": 778,
+     "printed_page": null
+    },
+    {
+     "name": "Stow Corners",
+     "mi": 7.1,
+     "page": 5,
+     "leaf": 778,
+     "printed_page": null
+    },
+    {
+     "name": "Kent",
+     "mi": 11.3,
+     "page": 5,
+     "note": "rebuilt",
+     "leaf": 778,
+     "printed_page": null
+    },
+    {
+     "name": "Ravenna",
+     "mi": 17.3,
+     "page": 5,
+     "note": "rebuilt",
+     "leaf": 778,
+     "printed_page": null
+    },
+    {
+     "name": "Edinburgh",
+     "mi": 23.9,
+     "page": 6,
+     "leaf": 779,
+     "printed_page": null
+    },
+    {
+     "name": "Palmyra",
+     "mi": 28.8,
+     "page": 6,
+     "leaf": 779,
+     "printed_page": null
+    },
+    {
+     "name": "No. Jackson",
+     "mi": 38.3,
+     "page": 6,
+     "leaf": 779,
+     "printed_page": null
+    },
+    {
+     "name": "Jackson",
+     "mi": 39.0,
+     "page": 6,
+     "leaf": 779,
+     "printed_page": null
+    },
+    {
+     "name": "W. Austintown",
+     "mi": 42.3,
+     "page": 6,
+     "leaf": 779,
+     "printed_page": null
+    },
+    {
+     "name": "Austintown",
+     "mi": 43.8,
+     "page": 6,
+     "leaf": 779,
+     "printed_page": null
+    },
+    {
+     "name": "Youngstown",
+     "mi": 49.6,
+     "page": 6,
+     "leaf": 779,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "580R",
+   "origin": "Youngstown",
+   "destination": "Akron, O.",
+   "total_mi": 49.6,
+   "reverse_route": "580",
+   "surface": "Via Edinburgh and Ravenna. Fine macadam to Jackson; from there to Ravenna good dirt or gravel; balance of the way fine brick.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Youngstown",
+     "mi": 0.0,
+     "page": 7,
+     "leaf": 780,
+     "printed_page": null
+    },
+    {
+     "name": "Austintown",
+     "mi": 5.8,
+     "page": 7,
+     "leaf": 780,
+     "printed_page": null
+    },
+    {
+     "name": "W. Austintown",
+     "mi": 7.2,
+     "page": 7,
+     "leaf": 780,
+     "printed_page": null
+    },
+    {
+     "name": "Jackson",
+     "mi": 10.6,
+     "page": 7,
+     "leaf": 780,
+     "printed_page": null
+    },
+    {
+     "name": "No. Jackson",
+     "mi": 11.3,
+     "page": 7,
+     "leaf": 780,
+     "printed_page": null
+    },
+    {
+     "name": "Palmyra",
+     "mi": 20.8,
+     "page": 7,
+     "leaf": 780,
+     "printed_page": null
+    },
+    {
+     "name": "Edinburgh",
+     "mi": 25.7,
+     "page": 7,
+     "leaf": 780,
+     "printed_page": null
+    },
+    {
+     "name": "Ravenna",
+     "mi": 32.3,
+     "page": 7,
+     "leaf": 780,
+     "printed_page": null
+    },
+    {
+     "name": "Kent",
+     "mi": 38.3,
+     "page": 7,
+     "leaf": 780,
+     "printed_page": null
+    },
+    {
+     "name": "Stow Corners",
+     "mi": 42.5,
+     "page": 7,
+     "leaf": 780,
+     "printed_page": null
+    },
+    {
+     "name": "Cuyahoga Falls",
+     "mi": 45.5,
+     "page": 7,
+     "leaf": 780,
+     "printed_page": null
+    },
+    {
+     "name": "Akron",
+     "mi": 49.6,
+     "page": 7,
+     "leaf": 780,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
