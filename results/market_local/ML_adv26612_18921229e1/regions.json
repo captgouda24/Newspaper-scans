@@ -1,0 +1,133 @@
+{
+ "issue": "ML_adv26612_18921229e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5106,
+   "ocr_real_words": 0.845,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.815,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://saintpaulne.advantage-preservation.com/viewer/GetPdfFile?11828408"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3823,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.849,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://saintpaulne.advantage-preservation.com/viewer/GetPdfFile?11828409"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5103,
+   "ocr_real_words": 0.865,
+   "ocr_clean": 0.923,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.816,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://saintpaulne.advantage-preservation.com/viewer/GetPdfFile?11828410"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5641,
+   "ocr_real_words": 0.751,
+   "ocr_clean": 0.879,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.674,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://saintpaulne.advantage-preservation.com/viewer/GetPdfFile?11828411"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv26612_18921229_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.013,
+    0.049,
+    0.129,
+    0.147
+   ],
+   "ocr_hint": "\u2022' (Corrected Weekly*) ~\n;)rn",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "saintpaulne.advantage-preservation.com",
+  "title_id": "adv26612",
+  "source_title_id": "26612",
+  "source_title": "St. Paul Phonograph",
+  "town": "St. Paul",
+  "state": "Nebraska",
+  "source_issue": "Padv_saintpaulne_26612_189212_rest_18921229",
+  "source_shard": "20261214-024948_00318_d1e7e3277b",
+  "pages": [
+   4
+  ],
+  "page_urls": {
+   "4": "https://saintpaulne.advantage-preservation.com/viewer/GetPdfFile?11828411"
+  },
+  "county": "Howard",
+  "in_ca": 0,
+  "gapfill": ""
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00169,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   10
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
