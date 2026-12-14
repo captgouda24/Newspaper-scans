@@ -1,0 +1,120 @@
+{
+ "issue": "ML_gasn85033988_18751001e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6623,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7242,
+   "ocr_real_words": 0.798,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.8,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5786,
+   "ocr_real_words": 0.833,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.832,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4406,
+   "ocr_real_words": 0.741,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.739,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn85033988_18751001_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.604,
+    0.633,
+    0.823,
+    0.719
+   ],
+   "ocr_hint": "Markets Corrected Weekly, DAVENPORT",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn85033988",
+  "source_title_id": "sn85033988",
+  "source_title": "The Weekly Sumter republican.",
+  "town": "",
+  "state": "Georgia",
+  "source_issue": "Pga_sn85033988e1_18751001",
+  "source_shard": "20261213-202245_00017",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gua_wsr1875_ver01%2Fdata%2Fwsr1875_1875-10-01_1%2F0003.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn85033988",
+  "county": "Lee",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn85033988/1875-10-01/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00176,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
