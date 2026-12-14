@@ -1,0 +1,128 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn86053954_18450821e1",
+ "pages_checked": [
+  1,
+  2,
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.21,
+    0.08,
+    0.41,
+    0.27
+   ],
+   "distant": false,
+   "heading": "PRICES CURRENT.",
+   "market_place": null,
+   "date_text": "Corrected every Wednesday morning",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat Flour",
+     "grade_text": null,
+     "price_text": "4 [5]0",
+     "per_text": "per barrel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat Flour",
+     "grade_text": null,
+     "price_text": "4 [2]5",
+     "per_text": "per barrel",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "[8]0",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Rye",
+     "grade_text": null,
+     "price_text": "[6]0",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Sole Leather",
+     "grade_text": null,
+     "price_text": "2[0]",
+     "per_text": "per pound",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Timothy Seed",
+     "grade_text": null,
+     "price_text": "2 [2]5",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Stroudsburg",
+    "state": "PA",
+    "lat": 41.3221375,
+    "lon": -74.8035284,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.21,
+    0.27,
+    0.42,
+    0.49
+   ],
+   "distant": false,
+   "report_type": "securities",
+   "heading": "BANK NOTE LIST.",
+   "market_place": "Pennsylvania",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Pennsylvania",
+    "state": null,
+    "lat": null,
+    "lon": null,
+    "miles": null,
+    "tier": "unknown",
+    "terminal": false,
+    "cls": "unknown"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3
+  ]
+ },
+ "notes": "Prices Current is low resolution; the price columns were hard to read and only a few rows are given. The column headings and the rest of the rows (Rye, Corn, Oats, Flax Seed, Butter, Eggs, Plaster, Hickory wood, Mackerel, Potatoes) could not be read reliably, so they are left out."
+}
