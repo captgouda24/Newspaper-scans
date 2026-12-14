@@ -1,0 +1,139 @@
+{
+ "issue": "ML_sn2001063133_18910820e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5033,
+   "ocr_real_words": 0.947,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.949,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:sdhi:batch_sdhi_dagger_ver01:data:sn2001063133:00415623252:1891082001:0579"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9587,
+   "ocr_real_words": 0.943,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.949,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:sdhi:batch_sdhi_dagger_ver01:data:sn2001063133:00415623252:1891082001:0580"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8633,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:sdhi:batch_sdhi_dagger_ver01:data:sn2001063133:00415623252:1891082001:0581"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7017,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:sdhi:batch_sdhi_dagger_ver01:data:sn2001063133:00415623252:1891082001:0582"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn2001063133_18910820_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.0,
+    0.0,
+    0.56,
+    0.56
+   ],
+   "ocr_hint": "haiku screen: r1c1",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  1
+ ],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn2001063133_18910820_e1_s02",
+    "box": [
+     0.623,
+     0.879,
+     0.748,
+     0.984
+    ],
+    "ocr_hint": "CATTLE\u2014Common to prime.? 3.00 .\".25\nJLOFLS\u2014Shippers 4.75 & 5.30\nNEW YORK PRODUCE.\nWHEAT $ L.to !.13J$\nCORN 7,S ui .7s\nOATS\u2014Western aa & .37",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.00468,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   5,
+   7
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

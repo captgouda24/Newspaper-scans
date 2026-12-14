@@ -1,0 +1,97 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_baskes_gv1024_a92_1911_v_4_n0968_R",
+ "type": "bluebook_routes",
+ "archive_id": "baskes_gv1024_a92_1911_v_4",
+ "title": "Official Automobile Blue Book 1911, vol. 4",
+ "year": 1911,
+ "volume": "4",
+ "region": "Middle West: OH, MI, IN, IL, WI, IA, MN, MO, NE (Mississippi valley and west)",
+ "leaves": [
+  968,
+  969,
+  970,
+  971,
+  972
+ ],
+ "extra_leaves": [
+  973,
+  974,
+  975
+ ],
+ "none_found": false,
+ "notes": "Route 573 header is before the core pages, so it is not listed. Route 577 continues onto page 6 (extra) and ends at Ames. Hukley is passed about 1/2 mile off the road, so it is excluded. Route 578's header is on page 6 (extra), so it belongs to the next task. The 573A header prints 'Newtown' while the running directions say 'NEWTON'.",
+ "routes": [
+  {
+   "route": "573A",
+   "origin": "Newtown",
+   "destination": "Marshalltown, Ia.",
+   "total_mi": 30.8,
+   "reverse_route": "536A",
+   "surface": "The Blue Book car was unable to cover this route during the season of 1910, but it has been gathered from the best obtainable information and will be found very handy as a shortcut to those from Iowa going into northern and Minnesota points.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Newton",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 972,
+     "printed_page": null
+    },
+    {
+     "name": "Laurel",
+     "mi": 19.1,
+     "page": 5,
+     "leaf": 972,
+     "printed_page": null
+    },
+    {
+     "name": "Marshalltown",
+     "mi": 30.8,
+     "page": 5,
+     "leaf": 972,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "577",
+   "origin": "Des Moines",
+   "destination": "Ames, Ia.",
+   "total_mi": 32.1,
+   "reverse_route": "536B",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Des Moines",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 972,
+     "printed_page": null
+    },
+    {
+     "name": "Marquesville",
+     "mi": 5.8,
+     "page": 5,
+     "leaf": 972,
+     "printed_page": null
+    },
+    {
+     "name": "Ankeny",
+     "mi": 11.0,
+     "page": 6,
+     "leaf": 973,
+     "printed_page": null
+    },
+    {
+     "name": "Ames",
+     "mi": 32.1,
+     "page": 6,
+     "leaf": 973,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
