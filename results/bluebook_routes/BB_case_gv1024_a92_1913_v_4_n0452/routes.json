@@ -1,0 +1,281 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1913_v_4_n0452",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1913_v_4",
+ "title": "Official Automobile Blue Book 1913, vol. 4",
+ "year": 1913,
+ "volume": "4",
+ "region": "Middle West: IL, WI, OH, IN, MI, KY (IA extension routes only)",
+ "leaves": [
+  452,
+  453,
+  454,
+  455,
+  456,
+  457
+ ],
+ "extra_leaves": [
+  458,
+  459,
+  460
+ ],
+ "none_found": false,
+ "notes": "Route 308 directions end at Medina (44.4), where the book says to pick up Route 301 for the complete running directions to Oshkosh; those are not printed in this route, so it is marked incomplete.",
+ "routes": [
+  {
+   "route": "306",
+   "origin": "Stevens Point, Wis.",
+   "destination": "Merrill, Wis.",
+   "total_mi": 50.4,
+   "reverse_route": "306R",
+   "surface": "Via Wausau over fair sand and dirt road with a few bad stretches of deep sand.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Stevens Point",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 453,
+     "printed_page": null
+    },
+    {
+     "name": "Knowlton",
+     "mi": 15.0,
+     "page": 2,
+     "leaf": 453,
+     "printed_page": null
+    },
+    {
+     "name": "Mosinee",
+     "mi": 19.5,
+     "page": 2,
+     "leaf": 453,
+     "printed_page": null
+    },
+    {
+     "name": "Flanner",
+     "mi": 21.6,
+     "page": 3,
+     "leaf": 454,
+     "printed_page": null
+    },
+    {
+     "name": "Wausau",
+     "mi": 32.3,
+     "page": 3,
+     "leaf": 454,
+     "printed_page": null
+    },
+    {
+     "name": "Merrill",
+     "mi": 50.4,
+     "page": 3,
+     "leaf": 454,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "306R",
+   "origin": "Merrill, Wis.",
+   "destination": "Stevens Point, Wis.",
+   "total_mi": 50.4,
+   "reverse_route": "306",
+   "surface": "Via Wausau over fair sand and dirt road with a few bad stretches of deep sand.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Merrill",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 454,
+     "printed_page": null
+    },
+    {
+     "name": "Wausau",
+     "mi": 18.1,
+     "page": 4,
+     "leaf": 455,
+     "printed_page": null
+    },
+    {
+     "name": "Flanner",
+     "mi": 28.9,
+     "page": 4,
+     "leaf": 455,
+     "printed_page": null
+    },
+    {
+     "name": "Mosinee",
+     "mi": 30.9,
+     "page": 4,
+     "leaf": 455,
+     "printed_page": null
+    },
+    {
+     "name": "Knowlton",
+     "mi": 36.0,
+     "page": 4,
+     "leaf": 455,
+     "printed_page": null
+    },
+    {
+     "name": "Stevens Point",
+     "mi": 50.4,
+     "page": 4,
+     "leaf": 455,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "307",
+   "origin": "Wausau, Wis.",
+   "destination": "Green Bay, Wis.",
+   "total_mi": 96.2,
+   "reverse_route": "278",
+   "surface": "Via Shawano. Fair sand road with some fine views of rich farming district between Wausau and Shawano.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Wausau",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 456,
+     "printed_page": null
+    },
+    {
+     "name": "Birnamwood",
+     "mi": 21.3,
+     "page": 5,
+     "leaf": 456,
+     "printed_page": null
+    },
+    {
+     "name": "Bowler",
+     "mi": 36.1,
+     "page": 5,
+     "leaf": 456,
+     "printed_page": null
+    },
+    {
+     "name": "Tilleda",
+     "mi": 42.1,
+     "page": 5,
+     "leaf": 456,
+     "printed_page": null
+    },
+    {
+     "name": "Thornton",
+     "mi": 53.7,
+     "page": 5,
+     "leaf": 456,
+     "printed_page": null
+    },
+    {
+     "name": "Shawano",
+     "mi": 59.3,
+     "page": 6,
+     "leaf": 457,
+     "printed_page": null
+    },
+    {
+     "name": "Bonduel",
+     "mi": 68.0,
+     "page": 6,
+     "leaf": 457,
+     "printed_page": null
+    },
+    {
+     "name": "Angelica",
+     "mi": 75.8,
+     "page": 6,
+     "leaf": 457,
+     "printed_page": null
+    },
+    {
+     "name": "Howard",
+     "mi": 91.0,
+     "page": 6,
+     "leaf": 457,
+     "printed_page": null
+    },
+    {
+     "name": "Duck Creek",
+     "mi": 92.2,
+     "page": 6,
+     "leaf": 457,
+     "printed_page": null
+    },
+    {
+     "name": "Green Bay",
+     "mi": 96.2,
+     "page": 6,
+     "leaf": 457,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "308",
+   "origin": "Shawano, Wis.",
+   "destination": "Oshkosh, Wis.",
+   "total_mi": 66.3,
+   "reverse_route": "269",
+   "surface": "Via New London and Medina. First part to Medina over fair sandy road with several rough stretches. Rest of the way over excellent gravel.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Shawano",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 457,
+     "printed_page": null
+    },
+    {
+     "name": "Embarrass",
+     "mi": 11.2,
+     "page": 7,
+     "leaf": 458,
+     "printed_page": null
+    },
+    {
+     "name": "Clintonville",
+     "mi": 15.3,
+     "page": 7,
+     "leaf": 458,
+     "printed_page": null
+    },
+    {
+     "name": "Welcome",
+     "mi": 22.4,
+     "page": 7,
+     "leaf": 458,
+     "printed_page": null
+    },
+    {
+     "name": "New London",
+     "mi": 33.1,
+     "page": 7,
+     "leaf": 458,
+     "printed_page": null
+    },
+    {
+     "name": "Hortonville",
+     "mi": 40.1,
+     "page": 7,
+     "leaf": 458,
+     "printed_page": null
+    },
+    {
+     "name": "Medina",
+     "mi": 44.4,
+     "page": 7,
+     "leaf": 458,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
