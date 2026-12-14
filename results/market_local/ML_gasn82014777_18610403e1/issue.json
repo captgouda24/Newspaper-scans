@@ -1,0 +1,104 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_gasn82014777_18610403e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.39,
+    0.74,
+    0.57,
+    0.8
+   ],
+   "distant": true,
+   "heading": "MARKETS.",
+   "market_place": "Charleston, New York, Mobile, New Orleans",
+   "date_text": "April 1",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Charleston",
+    "state": "SC",
+    "lat": 32.7765656,
+    "lon": -79.9309216,
+    "miles": 127.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.39,
+    0.74,
+    0.57,
+    0.8
+   ],
+   "distant": false,
+   "heading": "MARKETS.",
+   "market_place": null,
+   "date_text": "April 1",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "Charleston",
+     "price_text": "sales 1,947 bales, prices 10 to 13",
+     "per_text": "cents",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "Mobile, Middlings",
+     "price_text": "12¼",
+     "per_text": "cents",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "New York, Middling Uplands",
+     "price_text": "11¾c. a 12¾c.",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "New Orleans",
+     "price_text": "12¾ a 13",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Augusta",
+    "state": "GA",
+    "lat": 33.4709702,
+    "lon": -81.9748379,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The markets section includes reports for Charleston, Mobile, New York and New Orleans (cotton, flour, grain). Charleston, Mobile and New Orleans are not on the exchange exclusion list, so the section would need transcription; the notes below are the readings."
+}
