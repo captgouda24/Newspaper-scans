@@ -1,0 +1,267 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1917_vol_4_n0650",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1917_vol_4",
+ "title": "Official Automobile Blue Book 1917, vol. 4",
+ "year": 1917,
+ "volume": "4",
+ "region": "OH, MI, IN, KY with extensions into NY, PA, TN, IL",
+ "leaves": [
+  650,
+  651,
+  652,
+  653,
+  654,
+  655
+ ],
+ "extra_leaves": [
+  656,
+  657,
+  658
+ ],
+ "none_found": false,
+ "notes": "Left mileage column is cut off on several lines; totals rebuilt. Claysville on Route 562 has its figure cut off. Route 561 surface text is cut at the right edge.",
+ "routes": [
+  {
+   "route": "560",
+   "origin": "Canton",
+   "destination": "Norwalk, O.",
+   "total_mi": 84.6,
+   "reverse_route": "456",
+   "surface": "Via Massillon, Wooster, Ashland and Ruggles. Macadam or brick to Ashland, except for about 7 miles of sandy dirt. Balance of the road concrete, brick and macadam. This route in connection with Route 510 forms a route from Canton to Toledo, but via Akron and Medina is probably more popular.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Canton",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 650,
+     "printed_page": null
+    },
+    {
+     "name": "Ashland",
+     "mi": 51.6,
+     "page": 1,
+     "printed_mi": 0.0,
+     "note": "reset",
+     "leaf": 650,
+     "printed_page": null
+    },
+    {
+     "name": "Savannah",
+     "mi": 58.7,
+     "page": 1,
+     "printed_mi": 7.1,
+     "note": "reset; rebuilt",
+     "leaf": 650,
+     "printed_page": null
+    },
+    {
+     "name": "Ruggles",
+     "mi": 63.7,
+     "page": 1,
+     "printed_mi": 12.1,
+     "note": "reset; rebuilt",
+     "leaf": 650,
+     "printed_page": null
+    },
+    {
+     "name": "New London",
+     "mi": 67.5,
+     "page": 1,
+     "printed_mi": 15.9,
+     "note": "reset; rebuilt",
+     "leaf": 650,
+     "printed_page": null
+    },
+    {
+     "name": "Fitchville",
+     "mi": 72.3,
+     "page": 1,
+     "printed_mi": 20.7,
+     "note": "reset; rebuilt",
+     "leaf": 650,
+     "printed_page": null
+    },
+    {
+     "name": "Olena",
+     "mi": 77.3,
+     "page": 1,
+     "printed_mi": 25.7,
+     "note": "reset; rebuilt",
+     "leaf": 650,
+     "printed_page": null
+    },
+    {
+     "name": "Norwalk",
+     "mi": 84.6,
+     "page": 1,
+     "printed_mi": 33.0,
+     "note": "reset; rebuilt",
+     "leaf": 650,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "561",
+   "origin": "Pittsburgh, Pa.",
+   "destination": "Wheeling, W. Va.",
+   "total_mi": 60.0,
+   "reverse_route": "562",
+   "surface": "Via Washington and the National Road. All macadam and brick, excepting for stretches of 5 miles each, which are rough pike.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Pittsburgh",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 653,
+     "printed_page": null
+    },
+    {
+     "name": "Carnegie",
+     "mi": 6.9,
+     "page": 4,
+     "leaf": 653,
+     "printed_page": null
+    },
+    {
+     "name": "Bridgeville",
+     "mi": 11.0,
+     "page": 4,
+     "leaf": 653,
+     "printed_page": null
+    },
+    {
+     "name": "Canonsburg",
+     "mi": 20.1,
+     "page": 4,
+     "leaf": 653,
+     "printed_page": null
+    },
+    {
+     "name": "Houston",
+     "mi": 21.6,
+     "page": 4,
+     "leaf": 653,
+     "printed_page": null
+    },
+    {
+     "name": "Washington, Pa.",
+     "mi": 28.2,
+     "page": 5,
+     "note": "rebuilt",
+     "leaf": 654,
+     "printed_page": null
+    },
+    {
+     "name": "Claysville",
+     "mi": 38.2,
+     "page": 5,
+     "leaf": 654,
+     "printed_page": null
+    },
+    {
+     "name": "West Alexander",
+     "mi": 44.2,
+     "page": 6,
+     "leaf": 655,
+     "printed_page": null
+    },
+    {
+     "name": "Elm Grove, W. Va.",
+     "mi": 54.2,
+     "page": 6,
+     "leaf": 655,
+     "printed_page": null
+    },
+    {
+     "name": "Wheeling",
+     "mi": 60.0,
+     "page": 6,
+     "leaf": 655,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "562",
+   "origin": "Wheeling, W. Va.",
+   "destination": "Pittsburgh, Pa.",
+   "total_mi": 60.0,
+   "reverse_route": "561",
+   "surface": "Via the National Road as far as Washington. All macadam and brick, except for two stretches of 5 miles each, which are rough pike or dirt.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Wheeling",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 655,
+     "printed_page": null
+    },
+    {
+     "name": "West Alexander",
+     "mi": 15.8,
+     "page": 6,
+     "leaf": 655,
+     "printed_page": null
+    },
+    {
+     "name": "Claysville",
+     "mi": null,
+     "page": 6,
+     "leaf": 655,
+     "printed_page": null
+    },
+    {
+     "name": "Washington, Pa.",
+     "mi": 31.8,
+     "page": 6,
+     "leaf": 655,
+     "printed_page": null
+    },
+    {
+     "name": "Houston",
+     "mi": 38.4,
+     "page": 6,
+     "leaf": 655,
+     "printed_page": null
+    },
+    {
+     "name": "Canonsburg",
+     "mi": 39.9,
+     "page": 6,
+     "leaf": 655,
+     "printed_page": null
+    },
+    {
+     "name": "Bridgeville",
+     "mi": 49.0,
+     "page": 7,
+     "note": "rebuilt",
+     "leaf": 656,
+     "printed_page": null
+    },
+    {
+     "name": "Carnegie",
+     "mi": 53.1,
+     "page": 7,
+     "note": "rebuilt",
+     "leaf": 656,
+     "printed_page": null
+    },
+    {
+     "name": "Pittsburgh",
+     "mi": 60.0,
+     "page": 7,
+     "note": "rebuilt",
+     "leaf": 656,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

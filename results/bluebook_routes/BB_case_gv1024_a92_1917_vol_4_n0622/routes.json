@@ -1,0 +1,621 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1917_vol_4_n0622",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1917_vol_4",
+ "title": "Official Automobile Blue Book 1917, vol. 4",
+ "year": 1917,
+ "volume": "4",
+ "region": "OH, MI, IN, KY with extensions into NY, PA, TN, IL",
+ "leaves": [
+  622,
+  623,
+  624,
+  625,
+  626,
+  627
+ ],
+ "extra_leaves": [
+  628,
+  629,
+  630
+ ],
+ "none_found": false,
+ "notes": "Left columns cut off on several pages (rebuilt). Route 534 Johnsonville figure 42.2 is a misprint; Route 534 resets at Kinsman. Right edge cut off for Wood Green, Wheatley and Cottam figures on Route 539; the road paragraph of Route 534 is cut off on the left.",
+ "routes": [
+  {
+   "route": "533a",
+   "origin": "Sharon, Pa.",
+   "destination": "Youngstown, O.",
+   "total_mi": 15.3,
+   "reverse_route": "566",
+   "surface": "Via Hubbard. Macadam and gravel.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Sharon",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 622,
+     "printed_page": null
+    },
+    {
+     "name": "Brookfield",
+     "mi": 2.9,
+     "page": 1,
+     "note": "rebuilt",
+     "leaf": 622,
+     "printed_page": null
+    },
+    {
+     "name": "Hubbard",
+     "mi": 8.2,
+     "page": 1,
+     "note": "rebuilt",
+     "leaf": 622,
+     "printed_page": null
+    },
+    {
+     "name": "Youngstown",
+     "mi": 15.3,
+     "page": 1,
+     "note": "rebuilt",
+     "leaf": 622,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "534",
+   "origin": "Conneaut, O.",
+   "destination": "Ravenna, O.",
+   "total_mi": 82.1,
+   "reverse_route": "500",
+   "surface": "Via Pierpont, Kinsman and Warren. Mostly dirt with many stretches of macadam Warren. Balance of road brick and macadam. Used in dry weather as a connection ween Buffalo and Akron or Canton.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Conneaut",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 622,
+     "printed_page": null
+    },
+    {
+     "name": "Kinsman",
+     "mi": 35.3,
+     "page": 1,
+     "printed_mi": 0.0,
+     "note": "reset",
+     "leaf": 622,
+     "printed_page": null
+    },
+    {
+     "name": "Johnsonville",
+     "mi": null,
+     "page": 1,
+     "printed_mi": 42.2,
+     "note": "misprint",
+     "leaf": 622,
+     "printed_page": null
+    },
+    {
+     "name": "Courtland",
+     "mi": 47.5,
+     "page": 1,
+     "printed_mi": 12.2,
+     "note": "reset",
+     "leaf": 622,
+     "printed_page": null
+    },
+    {
+     "name": "Warren",
+     "mi": 56.3,
+     "page": 1,
+     "printed_mi": 21.0,
+     "note": "reset",
+     "leaf": 622,
+     "printed_page": null
+    },
+    {
+     "name": "Leavittsburg",
+     "mi": 59.7,
+     "page": 1,
+     "printed_mi": 24.4,
+     "note": "reset",
+     "leaf": 622,
+     "printed_page": null
+    },
+    {
+     "name": "Braceville",
+     "mi": 64.0,
+     "page": 1,
+     "printed_mi": 28.7,
+     "note": "reset",
+     "leaf": 622,
+     "printed_page": null
+    },
+    {
+     "name": "Windham",
+     "mi": 69.0,
+     "page": 1,
+     "printed_mi": 33.7,
+     "note": "reset",
+     "leaf": 622,
+     "printed_page": null
+    },
+    {
+     "name": "Drakesburg",
+     "mi": 73.6,
+     "page": 1,
+     "printed_mi": 38.3,
+     "note": "reset",
+     "leaf": 622,
+     "printed_page": null
+    },
+    {
+     "name": "Ravenna",
+     "mi": 82.1,
+     "page": 1,
+     "printed_mi": 46.8,
+     "note": "reset",
+     "leaf": 622,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "535",
+   "origin": "Buffalo, N. Y.",
+   "destination": "Niagara Falls, N. Y.",
+   "total_mi": 26.4,
+   "reverse_route": "819",
+   "surface": "Via American side. A new boulevard. All brick. For excellent option via Canadian side, see Route 536.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Buffalo",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 623,
+     "printed_page": null
+    },
+    {
+     "name": "St. Johnsburg",
+     "mi": 16.5,
+     "page": 2,
+     "leaf": 623,
+     "printed_page": null
+    },
+    {
+     "name": "Niagara Falls",
+     "mi": 26.4,
+     "page": 2,
+     "leaf": 623,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "536",
+   "origin": "Buffalo, N. Y.",
+   "destination": "Niagara Falls, Ont.",
+   "total_mi": 21.8,
+   "reverse_route": "820",
+   "surface": "Via ferry to Fort Erie and Canadian Boulevard. All state road.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Buffalo",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 624,
+     "printed_page": null
+    },
+    {
+     "name": "Fort Erie",
+     "mi": 2.8,
+     "page": 3,
+     "note": "rebuilt",
+     "leaf": 624,
+     "printed_page": null
+    },
+    {
+     "name": "Bridgeburg",
+     "mi": 3.9,
+     "page": 3,
+     "leaf": 624,
+     "printed_page": null
+    },
+    {
+     "name": "Cozy Dell",
+     "mi": 4.8,
+     "page": 3,
+     "note": "rebuilt",
+     "leaf": 624,
+     "printed_page": null
+    },
+    {
+     "name": "Black Creek",
+     "mi": 11.4,
+     "page": 3,
+     "leaf": 624,
+     "printed_page": null
+    },
+    {
+     "name": "Chippawa",
+     "mi": 18.5,
+     "page": 3,
+     "note": "rebuilt",
+     "leaf": 624,
+     "printed_page": null
+    },
+    {
+     "name": "Niagara Falls",
+     "mi": 21.8,
+     "page": 3,
+     "leaf": 624,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "537",
+   "origin": "Niagara Falls, N. Y.",
+   "destination": "Hamilton, Ont.",
+   "total_mi": 49.3,
+   "reverse_route": "818",
+   "surface": "Via St. Catharines. Good gravel road all the way. A section of the Canadian trunk line between Buffalo and Michigan points.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Niagara Falls, N. Y.",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 625,
+     "printed_page": null
+    },
+    {
+     "name": "Niagara Falls, Ont.",
+     "mi": 0.5,
+     "page": 4,
+     "leaf": 625,
+     "printed_page": null
+    },
+    {
+     "name": "St. Davids",
+     "mi": 7.2,
+     "page": 4,
+     "leaf": 625,
+     "printed_page": null
+    },
+    {
+     "name": "Homer",
+     "mi": 11.7,
+     "page": 4,
+     "leaf": 625,
+     "printed_page": null
+    },
+    {
+     "name": "St. Catharines",
+     "mi": 15.0,
+     "page": 4,
+     "leaf": 625,
+     "printed_page": null
+    },
+    {
+     "name": "Jordan",
+     "mi": 21.8,
+     "page": 4,
+     "leaf": 625,
+     "printed_page": null
+    },
+    {
+     "name": "Vineland",
+     "mi": 23.1,
+     "page": 4,
+     "leaf": 625,
+     "printed_page": null
+    },
+    {
+     "name": "Beamsville",
+     "mi": 27.7,
+     "page": 4,
+     "leaf": 625,
+     "printed_page": null
+    },
+    {
+     "name": "Grimsby",
+     "mi": 32.6,
+     "page": 4,
+     "leaf": 625,
+     "printed_page": null
+    },
+    {
+     "name": "Winona P. O.",
+     "mi": 37.4,
+     "page": 4,
+     "leaf": 625,
+     "printed_page": null
+    },
+    {
+     "name": "Stony Creek",
+     "mi": 43.0,
+     "page": 4,
+     "leaf": 625,
+     "printed_page": null
+    },
+    {
+     "name": "Hamilton",
+     "mi": 49.3,
+     "page": 4,
+     "leaf": 625,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "538",
+   "origin": "Hamilton, Ont.",
+   "destination": "London, Ont.",
+   "total_mi": 77.7,
+   "reverse_route": "817",
+   "surface": "Via Woodstock. Good gravel road all the way. A section of the Canadian Trunk line between Buffalo and Michigan points.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Hamilton",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 626,
+     "printed_page": null
+    },
+    {
+     "name": "Ancaster",
+     "mi": 6.6,
+     "page": 5,
+     "note": "rebuilt",
+     "leaf": 626,
+     "printed_page": null
+    },
+    {
+     "name": "Alberton",
+     "mi": 12.3,
+     "page": 5,
+     "note": "rebuilt",
+     "leaf": 626,
+     "printed_page": null
+    },
+    {
+     "name": "Cainsville",
+     "mi": 19.5,
+     "page": 5,
+     "note": "rebuilt",
+     "leaf": 626,
+     "printed_page": null
+    },
+    {
+     "name": "Brantford",
+     "mi": 22.6,
+     "page": 5,
+     "note": "rebuilt",
+     "leaf": 626,
+     "printed_page": null
+    },
+    {
+     "name": "Burford",
+     "mi": 31.6,
+     "page": 5,
+     "note": "rebuilt",
+     "leaf": 626,
+     "printed_page": null
+    },
+    {
+     "name": "Cathcart",
+     "mi": 36.5,
+     "page": 5,
+     "note": "rebuilt",
+     "leaf": 626,
+     "printed_page": null
+    },
+    {
+     "name": "Woodstock",
+     "mi": 48.7,
+     "page": 5,
+     "note": "rebuilt",
+     "leaf": 626,
+     "printed_page": null
+    },
+    {
+     "name": "Ingersoll",
+     "mi": 57.7,
+     "page": 5,
+     "note": "rebuilt",
+     "leaf": 626,
+     "printed_page": null
+    },
+    {
+     "name": "Thamesford",
+     "mi": 63.8,
+     "page": 5,
+     "note": "rebuilt",
+     "leaf": 626,
+     "printed_page": null
+    },
+    {
+     "name": "Crumlin",
+     "mi": 72.1,
+     "page": 5,
+     "leaf": 626,
+     "printed_page": null
+    },
+    {
+     "name": "London",
+     "mi": 77.7,
+     "page": 5,
+     "note": "rebuilt",
+     "leaf": 626,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "539",
+   "origin": "London, Ont.",
+   "destination": "Detroit, Mich.",
+   "total_mi": 140.8,
+   "reverse_route": "816",
+   "surface": "Via Ridgetown. Good gravel road all the way. A section of the Canadian Trunk line between Buffalo and Detroit.",
+   "complete": true,
+   "places": [
+    {
+     "name": "London",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 626,
+     "printed_page": null
+    },
+    {
+     "name": "Lambeth",
+     "mi": 6.3,
+     "page": 6,
+     "leaf": 627,
+     "printed_page": null
+    },
+    {
+     "name": "Delaware",
+     "mi": 12.7,
+     "page": 6,
+     "leaf": 627,
+     "printed_page": null
+    },
+    {
+     "name": "Melbourne",
+     "mi": 21.9,
+     "page": 6,
+     "leaf": 627,
+     "printed_page": null
+    },
+    {
+     "name": "Strathburn",
+     "mi": 30.9,
+     "page": 6,
+     "leaf": 627,
+     "printed_page": null
+    },
+    {
+     "name": "Wood Green",
+     "mi": null,
+     "page": 6,
+     "leaf": 627,
+     "printed_page": null
+    },
+    {
+     "name": "Wardsville",
+     "mi": 36.9,
+     "page": 6,
+     "leaf": 627,
+     "printed_page": null
+    },
+    {
+     "name": "Clachan",
+     "mi": 44.3,
+     "page": 6,
+     "leaf": 627,
+     "printed_page": null
+    },
+    {
+     "name": "Highgate",
+     "mi": 51.7,
+     "page": 6,
+     "leaf": 627,
+     "printed_page": null
+    },
+    {
+     "name": "Ridgetown",
+     "mi": 57.9,
+     "page": 6,
+     "leaf": 627,
+     "printed_page": null
+    },
+    {
+     "name": "Blenheim",
+     "mi": 69.8,
+     "page": 6,
+     "leaf": 627,
+     "printed_page": null
+    },
+    {
+     "name": "Cedar Springs",
+     "mi": 73.8,
+     "page": 6,
+     "leaf": 627,
+     "printed_page": null
+    },
+    {
+     "name": "Wheatley",
+     "mi": null,
+     "page": 6,
+     "leaf": 627,
+     "printed_page": null
+    },
+    {
+     "name": "Leamington",
+     "mi": 107.4,
+     "page": 6,
+     "leaf": 627,
+     "printed_page": null
+    },
+    {
+     "name": "Ruthven",
+     "mi": 111.0,
+     "page": 6,
+     "leaf": 627,
+     "printed_page": null
+    },
+    {
+     "name": "Olinda",
+     "mi": 113.1,
+     "page": 6,
+     "leaf": 627,
+     "printed_page": null
+    },
+    {
+     "name": "Cottam",
+     "mi": null,
+     "page": 6,
+     "leaf": 627,
+     "printed_page": null
+    },
+    {
+     "name": "Essex",
+     "mi": 123.8,
+     "page": 6,
+     "leaf": 627,
+     "printed_page": null
+    },
+    {
+     "name": "Maidstone",
+     "mi": 127.9,
+     "page": 6,
+     "leaf": 627,
+     "printed_page": null
+    },
+    {
+     "name": "Windsor",
+     "mi": 140.4,
+     "page": 6,
+     "leaf": 627,
+     "printed_page": null
+    },
+    {
+     "name": "Detroit",
+     "mi": 140.8,
+     "page": 6,
+     "leaf": 627,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
