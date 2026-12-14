@@ -1,0 +1,88 @@
+{
+ "issue": "ML_adv26612_18920512e1",
+ "pages": [
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4975,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://saintpaulne.advantage-preservation.com/viewer/GetPdfFile?11828224"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5579,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://saintpaulne.advantage-preservation.com/viewer/GetPdfFile?11828227"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv26612_18920512_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.008,
+    0.186,
+    0.567,
+    0.34
+   ],
+   "ocr_hint": "Wheat 65 this means you. Bring some in.\nsye , .......60066\nCorn; go Trimmings, Jewel Trimmings and Mrs. J.L. Clank.'\nOats , 25 Cleopatra Trimmings at. Wilders.\n",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "saintpaulne.advantage-preservation.com",
+  "title_id": "adv26612",
+  "source_title_id": "26612",
+  "source_title": "St. Paul Phonograph",
+  "town": "St. Paul",
+  "state": "Nebraska",
+  "source_issue": "Padv_saintpaulne_26612_189205_rest_18920512",
+  "source_shard": "20261214-024948_00318_d1e7e3277b",
+  "pages": [
+   5
+  ],
+  "page_urls": {
+   "5": "https://saintpaulne.advantage-preservation.com/viewer/GetPdfFile?11828224"
+  },
+  "county": "Howard",
+  "in_ca": 0,
+  "gapfill": ""
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   5
+  ],
+  "failed": [],
+  "local_pages": [
+   5
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00182,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
