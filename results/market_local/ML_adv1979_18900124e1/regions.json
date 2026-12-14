@@ -1,0 +1,97 @@
+{
+ "issue": "ML_adv1979_18900124e1",
+ "pages": [
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8706,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://lyons.advantage-preservation.com/viewer/GetPdfFile?6834870"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2083,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://lyons.advantage-preservation.com/viewer/GetPdfFile?6834873"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "lyons.advantage-preservation.com",
+  "title_id": "adv1979",
+  "source_title_id": "1979",
+  "source_title": "Logan Valley Sun",
+  "town": "Lyons",
+  "state": "Nebraska",
+  "source_issue": "Padv_lyons_1979_189001_rest_18900124",
+  "source_shard": "20261213-224338_00277_3b567f41a7",
+  "pages": [
+   2
+  ],
+  "page_urls": {
+   "2": "https://lyons.advantage-preservation.com/viewer/GetPdfFile?6834870"
+  },
+  "county": "Burt",
+  "in_ca": 0
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "adv1979_18900124_e1_s02",
+    "box": [
+     0.817,
+     0.708,
+     0.99,
+     0.903
+    ],
+    "ocr_hint": "Quotations from Xew X'orlt, Chicayo, Omalta\nCorn\u2014No.-2 14 @ 14\u00a3\nlive 30 <& c\\\nL'utter\u2014Creamery \u00a30 @ 22\nEggs\u2014Fresh lfi @ 19\nBeans\u2014Navies 1 75 @ 1 80\nUuckwheat Fl",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0018,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
