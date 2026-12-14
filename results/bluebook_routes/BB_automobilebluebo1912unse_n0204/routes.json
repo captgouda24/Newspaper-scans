@@ -1,0 +1,334 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_automobilebluebo1912unse_n0204",
+ "type": "bluebook_routes",
+ "archive_id": "automobilebluebo1912unse",
+ "title": "Official Automobile Blue Book 1912, vol. 4",
+ "year": 1912,
+ "volume": "4",
+ "region": "Central States: IL, IN, KY, MI, OH, WI",
+ "leaves": [
+  204,
+  205,
+  206,
+  207,
+  208,
+  209
+ ],
+ "extra_leaves": [
+  210,
+  211,
+  212
+ ],
+ "none_found": false,
+ "notes": "Route 132A's printed directions stop at Wenona (53.0) with 'See Route 132 for complete directions rest of the way to Ottawa', so it is marked incomplete. Metamora, Rutland and Varna are named without their own figure, so mi is null.",
+ "routes": [
+  {
+   "route": "132",
+   "origin": "Peoria, Ill.",
+   "destination": "Ottawa, Ill.",
+   "total_mi": 84.5,
+   "reverse_route": "112",
+   "surface": "Via Washington, Wenona and Streator. Mostly good natural dirt nearly to Streator. Gravel rest of the way. Dirt stretches liable to be bad in wet weather.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Peoria",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 206,
+     "printed_page": null
+    },
+    {
+     "name": "E. Peoria",
+     "mi": 2.2,
+     "page": 3,
+     "leaf": 206,
+     "printed_page": null
+    },
+    {
+     "name": "Washington",
+     "mi": 12.0,
+     "page": 3,
+     "leaf": 206,
+     "printed_page": null
+    },
+    {
+     "name": "Metamora",
+     "mi": null,
+     "page": 3,
+     "leaf": 206,
+     "printed_page": null
+    },
+    {
+     "name": "Roanoke",
+     "mi": 27.8,
+     "page": 3,
+     "leaf": 206,
+     "printed_page": null
+    },
+    {
+     "name": "Rutland",
+     "mi": null,
+     "page": 3,
+     "leaf": 206,
+     "printed_page": null
+    },
+    {
+     "name": "Wenona",
+     "mi": 53.3,
+     "page": 3,
+     "leaf": 206,
+     "printed_page": null
+    },
+    {
+     "name": "Streator",
+     "mi": 68.7,
+     "page": 4,
+     "leaf": 207,
+     "printed_page": null
+    },
+    {
+     "name": "Grand Ridge",
+     "mi": 76.8,
+     "page": 4,
+     "leaf": 207,
+     "printed_page": null
+    },
+    {
+     "name": "So. Ottawa",
+     "mi": 83.6,
+     "page": 4,
+     "leaf": 207,
+     "printed_page": null
+    },
+    {
+     "name": "Ottawa",
+     "mi": 84.5,
+     "page": 4,
+     "leaf": 207,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "132A",
+   "origin": "Peoria, Ill.",
+   "destination": "Ottawa, Ill.",
+   "total_mi": 84.2,
+   "reverse_route": "112A",
+   "surface": "Via Lacon, Wenona and Streator. Gravel to a few miles beyond Chillicothe, rest of the way to Streator mostly dirt.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Peoria",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 207,
+     "printed_page": null
+    },
+    {
+     "name": "Sparland",
+     "mi": 31.1,
+     "page": 5,
+     "leaf": 208,
+     "printed_page": null
+    },
+    {
+     "name": "Lacon",
+     "mi": 32.5,
+     "page": 5,
+     "leaf": 208,
+     "printed_page": null
+    },
+    {
+     "name": "Varna",
+     "mi": null,
+     "page": 5,
+     "leaf": 208,
+     "printed_page": null
+    },
+    {
+     "name": "Wenona",
+     "mi": 53.0,
+     "page": 5,
+     "leaf": 208,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "133",
+   "origin": "Streator, Ill.",
+   "destination": "Kankakee, Ill.",
+   "total_mi": 52.7,
+   "reverse_route": "18A",
+   "surface": "Via Dwight. Fair to good dirt road with about 2 miles of sand just before reaching Kankakee.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Streator",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 208,
+     "printed_page": null
+    },
+    {
+     "name": "Dwight",
+     "mi": 23.0,
+     "page": 5,
+     "leaf": 208,
+     "printed_page": null
+    },
+    {
+     "name": "Reddick",
+     "mi": 32.0,
+     "page": 5,
+     "leaf": 208,
+     "printed_page": null
+    },
+    {
+     "name": "Kankakee",
+     "mi": 52.7,
+     "page": 5,
+     "leaf": 208,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "134",
+   "origin": "Peoria, Ill.",
+   "destination": "Bloomington, Ill.",
+   "total_mi": 43.3,
+   "reverse_route": "129",
+   "surface": "Via Mackinaw and Danvers. Good natural dirt roads with some gravel.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Peoria",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 209,
+     "printed_page": null
+    },
+    {
+     "name": "E. Peoria",
+     "mi": 2.2,
+     "page": 6,
+     "leaf": 209,
+     "printed_page": null
+    },
+    {
+     "name": "Groveland",
+     "mi": 8.4,
+     "page": 6,
+     "leaf": 209,
+     "printed_page": null
+    },
+    {
+     "name": "Tremont",
+     "mi": 14.9,
+     "page": 6,
+     "leaf": 209,
+     "printed_page": null
+    },
+    {
+     "name": "Mackinaw",
+     "mi": 23.2,
+     "page": 6,
+     "leaf": 209,
+     "printed_page": null
+    },
+    {
+     "name": "Lilly",
+     "mi": 27.0,
+     "page": 6,
+     "leaf": 209,
+     "printed_page": null
+    },
+    {
+     "name": "Danvers",
+     "mi": 32.9,
+     "page": 6,
+     "leaf": 209,
+     "printed_page": null
+    },
+    {
+     "name": "Bloomington",
+     "mi": 43.3,
+     "page": 6,
+     "leaf": 209,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "135",
+   "origin": "Peoria, Ill.",
+   "destination": "Springfield, Ill.",
+   "total_mi": 69.4,
+   "reverse_route": "163",
+   "surface": "Via Delavan and Middletown. Over fairly good natural dirt roads.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Peoria",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 209,
+     "printed_page": null
+    },
+    {
+     "name": "E. Peoria",
+     "mi": 2.2,
+     "page": 7,
+     "leaf": 210,
+     "printed_page": null
+    },
+    {
+     "name": "Groveland",
+     "mi": 8.4,
+     "page": 7,
+     "leaf": 210,
+     "printed_page": null
+    },
+    {
+     "name": "Dillon",
+     "mi": 16.5,
+     "page": 7,
+     "leaf": 210,
+     "printed_page": null
+    },
+    {
+     "name": "Delavan",
+     "mi": 25.4,
+     "page": 7,
+     "leaf": 210,
+     "printed_page": null
+    },
+    {
+     "name": "New Holland",
+     "mi": 40.3,
+     "page": 7,
+     "leaf": 210,
+     "printed_page": null
+    },
+    {
+     "name": "Middletown",
+     "mi": 46.2,
+     "page": 7,
+     "leaf": 210,
+     "printed_page": null
+    },
+    {
+     "name": "Springfield",
+     "mi": 69.4,
+     "page": 7,
+     "leaf": 210,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,386 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv_1024_a92_1915_v_4_n0714",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv_1024_a92_1915_v_4",
+ "title": "Official Automobile Blue Book 1915, vol. 4",
+ "year": 1915,
+ "volume": "4",
+ "region": "Middle West: IL, IN, OH, WI, MI, KY (IA extension routes only)",
+ "leaves": [
+  714,
+  715,
+  716,
+  717,
+  718,
+  719
+ ],
+ "extra_leaves": [
+  720,
+  721,
+  722
+ ],
+ "none_found": false,
+ "notes": "Route 494 stops at Attica (65.6) with 'picking up Route 180 for directions to La Fayette'; Route 495 stops at Danville (58.9) with 'For directions to Champaign, see Route 446 or 466'. Both are therefore marked incomplete. Route 496 header is only on an extra page and is not listed.",
+ "routes": [
+  {
+   "route": "491",
+   "origin": "Terre Haute",
+   "destination": "Indianapolis, Ind.",
+   "total_mi": 70.4,
+   "reverse_route": "444",
+   "surface": "Via National Road. Good gravel or stone all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Terre Haute",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 714,
+     "printed_page": null
+    },
+    {
+     "name": "Seeleyville",
+     "mi": 7.9,
+     "page": 1,
+     "leaf": 714,
+     "printed_page": null
+    },
+    {
+     "name": "Brazil",
+     "mi": 15.5,
+     "page": 1,
+     "leaf": 714,
+     "printed_page": null
+    },
+    {
+     "name": "Harmony",
+     "mi": 18.6,
+     "page": 1,
+     "leaf": 714,
+     "printed_page": null
+    },
+    {
+     "name": "Reelsville",
+     "mi": 24.5,
+     "page": 1,
+     "leaf": 714,
+     "printed_page": null
+    },
+    {
+     "name": "Manhattan",
+     "mi": 26.9,
+     "page": 1,
+     "leaf": 714,
+     "printed_page": null
+    },
+    {
+     "name": "Coatsville",
+     "mi": 30.4,
+     "page": 1,
+     "leaf": 714,
+     "printed_page": null
+    },
+    {
+     "name": "Mount Meridian",
+     "mi": 36.5,
+     "page": 1,
+     "leaf": 714,
+     "printed_page": null
+    },
+    {
+     "name": "Stilesville",
+     "mi": 43.5,
+     "page": 1,
+     "leaf": 714,
+     "printed_page": null
+    },
+    {
+     "name": "Belleville",
+     "mi": 51.7,
+     "page": 1,
+     "leaf": 714,
+     "printed_page": null
+    },
+    {
+     "name": "Plainfield",
+     "mi": 56.8,
+     "page": 3,
+     "leaf": 716,
+     "printed_page": null
+    },
+    {
+     "name": "Bridgeport",
+     "mi": 61.6,
+     "page": 3,
+     "leaf": 716,
+     "printed_page": null
+    },
+    {
+     "name": "Indianapolis",
+     "mi": 70.4,
+     "page": 3,
+     "leaf": 716,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "493",
+   "origin": "Terre Haute",
+   "destination": "La Fayette, Ind.",
+   "total_mi": 84.1,
+   "reverse_route": "462",
+   "surface": "Via Rockville and Crawfordsville. Good roads all the way. For Descriptive Outline, see Route 462.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Terre Haute",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 716,
+     "printed_page": null
+    },
+    {
+     "name": "Atherton",
+     "mi": 10.5,
+     "page": 3,
+     "leaf": 716,
+     "printed_page": null
+    },
+    {
+     "name": "Mecca",
+     "mi": 20.5,
+     "page": 3,
+     "leaf": 716,
+     "printed_page": null
+    },
+    {
+     "name": "Rockville",
+     "mi": 27.4,
+     "page": 3,
+     "leaf": 716,
+     "printed_page": null
+    },
+    {
+     "name": "Judson",
+     "mi": 34.3,
+     "page": 4,
+     "leaf": 717,
+     "printed_page": null
+    },
+    {
+     "name": "Waveland",
+     "mi": 42.0,
+     "page": 4,
+     "leaf": 717,
+     "printed_page": null
+    },
+    {
+     "name": "Crawfordsville",
+     "mi": 56.6,
+     "page": 4,
+     "leaf": 717,
+     "printed_page": null
+    },
+    {
+     "name": "Romney",
+     "mi": 71.9,
+     "page": 4,
+     "leaf": 717,
+     "printed_page": null
+    },
+    {
+     "name": "Elston",
+     "mi": 81.8,
+     "page": 4,
+     "leaf": 717,
+     "printed_page": null
+    },
+    {
+     "name": "La Fayette",
+     "mi": 84.1,
+     "page": 4,
+     "leaf": 717,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "494",
+   "origin": "Terre Haute",
+   "destination": "La Fayette, Ind.",
+   "total_mi": 91.6,
+   "reverse_route": "463",
+   "surface": "Via Attica and Veedersburg. Good gravel practically all the way over rather wild country, with some beautiful views from tops of the numerous hills. Used in connection with Route 451, this makes the best and most direct route between Terre Haute and Chicago.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Terre Haute",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 717,
+     "printed_page": null
+    },
+    {
+     "name": "N. Terre Haute",
+     "mi": 5.0,
+     "page": 4,
+     "leaf": 717,
+     "printed_page": null
+    },
+    {
+     "name": "Numa",
+     "mi": null,
+     "page": 4,
+     "leaf": 717,
+     "printed_page": null
+    },
+    {
+     "name": "Hudnut",
+     "mi": 13.8,
+     "page": 5,
+     "leaf": 718,
+     "printed_page": null
+    },
+    {
+     "name": "Armiesburg",
+     "mi": 21.3,
+     "page": 5,
+     "leaf": 718,
+     "printed_page": null
+    },
+    {
+     "name": "West Union",
+     "mi": 27.2,
+     "page": 5,
+     "leaf": 718,
+     "printed_page": null
+    },
+    {
+     "name": "Tangier",
+     "mi": 33.8,
+     "page": 5,
+     "leaf": 718,
+     "printed_page": null
+    },
+    {
+     "name": "Kingman",
+     "mi": 39.2,
+     "page": 5,
+     "leaf": 718,
+     "printed_page": null
+    },
+    {
+     "name": "Yeddo",
+     "mi": 42.9,
+     "page": 5,
+     "leaf": 718,
+     "printed_page": null
+    },
+    {
+     "name": "Steam Corners",
+     "mi": 46.2,
+     "page": 5,
+     "leaf": 718,
+     "printed_page": null
+    },
+    {
+     "name": "Veedersburg",
+     "mi": 52.2,
+     "page": 5,
+     "leaf": 718,
+     "printed_page": null
+    },
+    {
+     "name": "Stone Bluff",
+     "mi": null,
+     "page": 5,
+     "leaf": 718,
+     "printed_page": null
+    },
+    {
+     "name": "Rob Roy",
+     "mi": 61.4,
+     "page": 5,
+     "leaf": 718,
+     "printed_page": null
+    },
+    {
+     "name": "Attica",
+     "mi": 65.6,
+     "page": 5,
+     "leaf": 718,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "495",
+   "origin": "Terre Haute, Ind.",
+   "destination": "Champaign, Ill.",
+   "total_mi": 98.3,
+   "reverse_route": "179",
+   "surface": "Via Clinton, Newport and Danville. Good gravel most of the way, with some stretches of dirt between Danville and Champaign.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Terre Haute",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 719,
+     "printed_page": null
+    },
+    {
+     "name": "Atherton",
+     "mi": 10.5,
+     "page": 6,
+     "leaf": 719,
+     "printed_page": null
+    },
+    {
+     "name": "Clinton",
+     "mi": 15.4,
+     "page": 6,
+     "leaf": 719,
+     "printed_page": null
+    },
+    {
+     "name": "Highland",
+     "mi": 25.0,
+     "page": 6,
+     "leaf": 719,
+     "printed_page": null
+    },
+    {
+     "name": "Newport",
+     "mi": 31.4,
+     "page": 6,
+     "leaf": 719,
+     "printed_page": null
+    },
+    {
+     "name": "Cayuga",
+     "mi": 38.2,
+     "page": 6,
+     "leaf": 719,
+     "printed_page": null
+    },
+    {
+     "name": "New Jean",
+     "mi": 39.7,
+     "page": 6,
+     "leaf": 719,
+     "printed_page": null
+    },
+    {
+     "name": "Danville, Ill.",
+     "mi": 58.9,
+     "page": 6,
+     "leaf": 719,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
