@@ -1,0 +1,376 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1917_vol_4_n0791",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1917_vol_4",
+ "title": "Official Automobile Blue Book 1917, vol. 4",
+ "year": 1917,
+ "volume": "4",
+ "region": "OH, MI, IN, KY with extensions into NY, PA, TN, IL",
+ "leaves": [
+  791,
+  792,
+  793,
+  794,
+  795,
+  796
+ ],
+ "extra_leaves": [
+  797,
+  798,
+  799
+ ],
+ "none_found": false,
+ "notes": "Left-hand columns cut off on several pages; some totals rebuilt. Otisco on Route 690 omitted (figure cut off). Route 692 mileages reset at Aurora (29.3).",
+ "routes": [
+  {
+   "route": "690",
+   "origin": "Cincinnati, O.",
+   "destination": "Louisville, Ky.",
+   "total_mi": 130.5,
+   "reverse_route": "385",
+   "surface": "Madison and Charlestown, Ind. Thru rolling country. Coincides with Route Vevay. From there to Hanover mostly good stone, with some beautiful views Ohio River. Rest of the way the road is back on the plateau with no views of",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cincinnati",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 792,
+     "printed_page": null
+    },
+    {
+     "name": "Vevay",
+     "mi": 61.4,
+     "page": 2,
+     "leaf": 792,
+     "printed_page": null
+    },
+    {
+     "name": "Brooksburg",
+     "mi": 74.0,
+     "page": 3,
+     "leaf": 793,
+     "printed_page": null
+    },
+    {
+     "name": "Madison",
+     "mi": 81.5,
+     "page": 3,
+     "leaf": 793,
+     "printed_page": null
+    },
+    {
+     "name": "Hanover",
+     "mi": 88.2,
+     "page": 3,
+     "leaf": 793,
+     "printed_page": null
+    },
+    {
+     "name": "Swanville",
+     "mi": 94.1,
+     "page": 3,
+     "leaf": 793,
+     "printed_page": null
+    },
+    {
+     "name": "Lexington",
+     "mi": 98.8,
+     "page": 3,
+     "leaf": 793,
+     "printed_page": null
+    },
+    {
+     "name": "Charlestown",
+     "mi": 115.5,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 794,
+     "printed_page": null
+    },
+    {
+     "name": "Jeffersonville",
+     "mi": 129.2,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 794,
+     "printed_page": null
+    },
+    {
+     "name": "Louisville",
+     "mi": 130.5,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 794,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "692",
+   "origin": "Cincinnati, O.",
+   "destination": "Bedford, Ind.",
+   "total_mi": 131.7,
+   "reverse_route": "370",
+   "surface": "Lawrenceburg, Versailles and Seymour. Stone and gravel all of the way with a retches of concrete.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cincinnati",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 794,
+     "printed_page": null
+    },
+    {
+     "name": "Aurora",
+     "mi": 29.3,
+     "printed_mi": 0.0,
+     "note": "reset",
+     "page": 4,
+     "leaf": 794,
+     "printed_page": null
+    },
+    {
+     "name": "Dillsboro",
+     "mi": 39.5,
+     "note": "rebuilt",
+     "page": 4,
+     "leaf": 794,
+     "printed_page": null
+    },
+    {
+     "name": "Versailles",
+     "mi": 51.3,
+     "note": "rebuilt",
+     "page": 4,
+     "leaf": 794,
+     "printed_page": null
+    },
+    {
+     "name": "Holton",
+     "mi": 57.6,
+     "note": "rebuilt",
+     "page": 4,
+     "leaf": 794,
+     "printed_page": null
+    },
+    {
+     "name": "Nebraska",
+     "mi": 62.2,
+     "printed_mi": 32.9,
+     "note": "reset",
+     "page": 5,
+     "leaf": 795,
+     "printed_page": null
+    },
+    {
+     "name": "Butlerville",
+     "mi": 67.0,
+     "printed_mi": 37.7,
+     "note": "reset",
+     "page": 5,
+     "leaf": 795,
+     "printed_page": null
+    },
+    {
+     "name": "N. Vernon",
+     "mi": 74.7,
+     "printed_mi": 45.4,
+     "note": "reset",
+     "page": 5,
+     "leaf": 795,
+     "printed_page": null
+    },
+    {
+     "name": "Hayden",
+     "mi": 81.8,
+     "printed_mi": 52.5,
+     "note": "reset",
+     "page": 5,
+     "leaf": 795,
+     "printed_page": null
+    },
+    {
+     "name": "Seymour",
+     "mi": 91.6,
+     "printed_mi": 62.3,
+     "note": "reset",
+     "page": 5,
+     "leaf": 795,
+     "printed_page": null
+    },
+    {
+     "name": "Brownstown",
+     "mi": 101.8,
+     "printed_mi": 72.5,
+     "note": "reset",
+     "page": 5,
+     "leaf": 795,
+     "printed_page": null
+    },
+    {
+     "name": "Vallonia",
+     "mi": 105.7,
+     "printed_mi": 76.4,
+     "note": "reset",
+     "page": 5,
+     "leaf": 795,
+     "printed_page": null
+    },
+    {
+     "name": "Medora",
+     "mi": 111.5,
+     "printed_mi": 82.2,
+     "note": "reset",
+     "page": 5,
+     "leaf": 795,
+     "printed_page": null
+    },
+    {
+     "name": "Leesville",
+     "mi": 118.9,
+     "printed_mi": 89.6,
+     "note": "reset",
+     "page": 5,
+     "leaf": 795,
+     "printed_page": null
+    },
+    {
+     "name": "Bedford",
+     "mi": 131.7,
+     "printed_mi": 102.4,
+     "note": "reset",
+     "page": 5,
+     "leaf": 795,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "693",
+   "origin": "Madison",
+   "destination": "French Lick, Ind.",
+   "total_mi": 92.3,
+   "reverse_route": "372",
+   "surface": "Via Scottsburg, Salem and Paoli. Gravel practically all of the way. There are a fords that will be bad in wet weather.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Madison",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 796,
+     "printed_page": null
+    },
+    {
+     "name": "Kent",
+     "mi": 9.4,
+     "note": "rebuilt",
+     "page": 6,
+     "leaf": 796,
+     "printed_page": null
+    },
+    {
+     "name": "Scottsburg",
+     "mi": 25.1,
+     "note": "rebuilt",
+     "page": 6,
+     "leaf": 796,
+     "printed_page": null
+    },
+    {
+     "name": "Vienna",
+     "mi": 28.0,
+     "note": "rebuilt",
+     "page": 6,
+     "leaf": 796,
+     "printed_page": null
+    },
+    {
+     "name": "Underwood",
+     "mi": 31.3,
+     "note": "rebuilt",
+     "page": 6,
+     "leaf": 796,
+     "printed_page": null
+    },
+    {
+     "name": "Henryville",
+     "mi": 36.7,
+     "note": "rebuilt",
+     "page": 6,
+     "leaf": 796,
+     "printed_page": null
+    },
+    {
+     "name": "New Liberty",
+     "mi": 43.0,
+     "note": "rebuilt",
+     "page": 6,
+     "leaf": 796,
+     "printed_page": null
+    },
+    {
+     "name": "South Boston",
+     "mi": 49.4,
+     "note": "rebuilt",
+     "page": 6,
+     "leaf": 796,
+     "printed_page": null
+    },
+    {
+     "name": "Salem",
+     "mi": 57.0,
+     "note": "rebuilt",
+     "page": 6,
+     "leaf": 796,
+     "printed_page": null
+    },
+    {
+     "name": "Livonia",
+     "mi": 67.6,
+     "page": 7,
+     "leaf": 797,
+     "printed_page": null
+    },
+    {
+     "name": "Syria",
+     "mi": null,
+     "page": 7,
+     "leaf": 797,
+     "printed_page": null
+    },
+    {
+     "name": "Paoli",
+     "mi": 81.1,
+     "page": 7,
+     "leaf": 797,
+     "printed_page": null
+    },
+    {
+     "name": "Prospect Corners",
+     "mi": 90.2,
+     "page": 7,
+     "leaf": 797,
+     "printed_page": null
+    },
+    {
+     "name": "West Baden",
+     "mi": 91.0,
+     "page": 7,
+     "leaf": 797,
+     "printed_page": null
+    },
+    {
+     "name": "French Lick",
+     "mi": 92.3,
+     "page": 7,
+     "leaf": 797,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
