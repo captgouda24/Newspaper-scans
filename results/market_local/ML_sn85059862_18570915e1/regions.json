@@ -1,0 +1,119 @@
+{
+ "issue": "ML_sn85059862_18570915e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6088,
+   "ocr_real_words": 0.773,
+   "ocr_clean": 0.914,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.722,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5589,
+   "ocr_real_words": 0.762,
+   "ocr_clean": 0.907,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.706,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6354,
+   "ocr_real_words": 0.61,
+   "ocr_clean": 0.836,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.521,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5830,
+   "ocr_real_words": 0.721,
+   "ocr_clean": 0.898,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.661,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85059862_18570915_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.161,
+    0.224,
+    0.314,
+    0.329
+   ],
+   "ocr_hint": "Country Produce received in exchange\nand cssb paid if required. v'2n3fctf\nimportant to the poor,\nThote who desire riches, ale presented now",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85059862_18570915_e1_s03",
+    "box": [
+     0.831,
+     0.719,
+     0.984,
+     0.868
+    ],
+    "ocr_hint": "Canntry Produce received in\nsnd cash paid if reow red. -\nBUFFALO A CADEll - i\n''lAHIB TiiiniWifm wilt coiifini-nee its \\ w\nL; tinth Scho,n.siii- Ytsroti ibe tut",
+    "distant_cities": [
+     "buffalo"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00646,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
