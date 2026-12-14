@@ -1,0 +1,123 @@
+{
+ "issue": "ML_txsn86089143_19190107e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2652,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1037191/m1/1"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5271,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.903,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1037191/m1/2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2868,
+   "ocr_real_words": 0.855,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.084,
+   "ocr_q": 0.853,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1037191/m1/3"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3073,
+   "ocr_real_words": 0.843,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.851,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1037191/m1/4"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "txsn86089143_19190107_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.619,
+    0.885,
+    0.785,
+    0.975
+   ],
+   "ocr_hint": "NOLEN PRODUCE",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "tx",
+  "host": "texashistory.unt.edu",
+  "title_id": "txsn86089143",
+  "source_title_id": "sn86089143",
+  "source_title": "Semi-weekly New Era",
+  "town": "Hallettsville",
+  "state": "Texas",
+  "source_issue": "Ptx_metapth1037191_19190107",
+  "source_shard": "20261214-043249_00072",
+  "pages": [
+   1,
+   3
+  ],
+  "page_urls": {
+   "1": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1037191/m1/1/full/max/0/default.jpg",
+   "3": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1037191/m1/3/full/max/0/default.jpg"
+  },
+  "lccn": "sn86089143",
+  "county": "Lavaca County",
+  "ark": "metapth1037191",
+  "item_url": "",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00342,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
