@@ -1,0 +1,344 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1913_v_4_n0464",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1913_v_4",
+ "title": "Official Automobile Blue Book 1913, vol. 4",
+ "year": 1913,
+ "volume": "4",
+ "region": "Middle West: IL, WI, OH, IN, MI, KY (IA extension routes only)",
+ "leaves": [
+  464,
+  465,
+  466,
+  467,
+  468,
+  469,
+  470
+ ],
+ "extra_leaves": [
+  471,
+  472,
+  473
+ ],
+ "none_found": false,
+ "notes": "Route 325: Spokeville given as 90.5 at a point where the running total was only 77.5 and the next total was 89.9, a misprint (kept as printed_mi, mi set null). Route 327R has no surface paragraph printed; its running directions continue from page 5 onto page 6 (the 'Index Map' text at the top of page 6 is merely the running page header, not a new section).",
+ "routes": [
+  {
+   "route": "325",
+   "origin": "Eau Claire",
+   "destination": "Stevens Point, Wis.",
+   "total_mi": 130.2,
+   "reverse_route": "303",
+   "surface": "Via Chippewa Falls and Marshfield over well-traveled road practically all the way, with one or two short stretches of sand and a few stretches of travel.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Eau Claire",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 464,
+     "printed_page": null
+    },
+    {
+     "name": "Chippewa Falls",
+     "mi": 13.2,
+     "page": 1,
+     "leaf": 464,
+     "printed_page": null
+    },
+    {
+     "name": "Anson",
+     "mi": 20.0,
+     "page": 1,
+     "leaf": 464,
+     "printed_page": null
+    },
+    {
+     "name": "Cadott",
+     "mi": 28.7,
+     "page": 2,
+     "leaf": 465,
+     "printed_page": null
+    },
+    {
+     "name": "Stanley",
+     "mi": 40.0,
+     "page": 2,
+     "leaf": 465,
+     "printed_page": null
+    },
+    {
+     "name": "Thorp",
+     "mi": 46.6,
+     "page": 2,
+     "leaf": 465,
+     "printed_page": null
+    },
+    {
+     "name": "Withee",
+     "mi": 56.7,
+     "page": 2,
+     "leaf": 465,
+     "printed_page": null
+    },
+    {
+     "name": "Longwood",
+     "mi": 61.0,
+     "page": 2,
+     "leaf": 465,
+     "printed_page": null
+    },
+    {
+     "name": "Greenwood",
+     "mi": 69.0,
+     "page": 2,
+     "leaf": 465,
+     "printed_page": null
+    },
+    {
+     "name": "Loyal",
+     "mi": 76.1,
+     "page": 2,
+     "leaf": 465,
+     "printed_page": null
+    },
+    {
+     "name": "Spokeville",
+     "mi": null,
+     "printed_mi": 90.5,
+     "note": "misprint",
+     "page": 2,
+     "leaf": 465,
+     "printed_page": null
+    },
+    {
+     "name": "Mannville",
+     "mi": 90.2,
+     "page": 2,
+     "leaf": 465,
+     "printed_page": null
+    },
+    {
+     "name": "Marshfield",
+     "mi": 95.0,
+     "page": 2,
+     "leaf": 465,
+     "printed_page": null
+    },
+    {
+     "name": "Hewitt",
+     "mi": 99.9,
+     "page": 2,
+     "leaf": 465,
+     "printed_page": null
+    },
+    {
+     "name": "Auburndale",
+     "mi": 105.0,
+     "page": 2,
+     "leaf": 465,
+     "printed_page": null
+    },
+    {
+     "name": "Junction City",
+     "mi": 117.8,
+     "page": 3,
+     "leaf": 466,
+     "printed_page": null
+    },
+    {
+     "name": "Stevens Point",
+     "mi": 130.2,
+     "page": 3,
+     "leaf": 466,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "325A",
+   "origin": "Withee",
+   "destination": "Marshfield, Wis.",
+   "total_mi": 37.5,
+   "reverse_route": "303A",
+   "surface": "Via Abbottsford. Less than 1 mile shorter than the route via Greenwood and we do not believe road conditions are quite so good.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Withee",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 466,
+     "printed_page": null
+    },
+    {
+     "name": "Owen",
+     "mi": 1.8,
+     "page": 3,
+     "leaf": 466,
+     "printed_page": null
+    },
+    {
+     "name": "Curtiss",
+     "mi": 8.8,
+     "page": 3,
+     "leaf": 466,
+     "printed_page": null
+    },
+    {
+     "name": "Abbottsford",
+     "mi": 15.0,
+     "page": 3,
+     "leaf": 466,
+     "printed_page": null
+    },
+    {
+     "name": "Colby",
+     "mi": 17.5,
+     "page": 3,
+     "leaf": 466,
+     "printed_page": null
+    },
+    {
+     "name": "Unity",
+     "mi": 21.4,
+     "page": 3,
+     "leaf": 466,
+     "printed_page": null
+    },
+    {
+     "name": "Romeo",
+     "mi": 25.1,
+     "page": 3,
+     "leaf": 466,
+     "printed_page": null
+    },
+    {
+     "name": "Spencer",
+     "mi": 28.4,
+     "page": 4,
+     "leaf": 467,
+     "printed_page": null
+    },
+    {
+     "name": "Mannville",
+     "mi": 33.8,
+     "page": 4,
+     "leaf": 467,
+     "printed_page": null
+    },
+    {
+     "name": "Marshfield",
+     "mi": 37.5,
+     "page": 4,
+     "leaf": 467,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "326",
+   "origin": "Abbottsford",
+   "destination": "Wausau, Wis.",
+   "total_mi": 40.1,
+   "reverse_route": "309",
+   "surface": "Via Marathon. Fairly good natural dirt roads.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Abbottsford",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 467,
+     "printed_page": null
+    },
+    {
+     "name": "Colby",
+     "mi": 2.4,
+     "page": 4,
+     "leaf": 467,
+     "printed_page": null
+    },
+    {
+     "name": "Marathon",
+     "mi": 27.5,
+     "page": 4,
+     "leaf": 467,
+     "printed_page": null
+    },
+    {
+     "name": "Wausau",
+     "mi": 40.1,
+     "page": 4,
+     "leaf": 467,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "327",
+   "origin": "Chippewa Falls",
+   "destination": "Chetek, Wis.",
+   "total_mi": 38.3,
+   "reverse_route": "327R",
+   "surface": "A short route into a well-known resort section through sparsely settled country over level gravel roads most of the way, although the hills are rather rough in a few places.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Chippewa Falls",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 468,
+     "printed_page": null
+    },
+    {
+     "name": "Eagle Point",
+     "mi": 8.3,
+     "page": 5,
+     "leaf": 468,
+     "printed_page": null
+    },
+    {
+     "name": "Chetek",
+     "mi": 38.3,
+     "page": 5,
+     "leaf": 468,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "327R",
+   "origin": "Chetek",
+   "destination": "Chippewa Falls, Wis.",
+   "total_mi": 38.3,
+   "reverse_route": "327",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Chetek",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 468,
+     "printed_page": null
+    },
+    {
+     "name": "Eagle Point",
+     "mi": 30.0,
+     "page": 6,
+     "leaf": 469,
+     "printed_page": null
+    },
+    {
+     "name": "Chippewa Falls",
+     "mi": 38.3,
+     "page": 6,
+     "leaf": 469,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

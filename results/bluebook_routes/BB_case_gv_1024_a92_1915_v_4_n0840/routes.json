@@ -1,0 +1,552 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv_1024_a92_1915_v_4_n0840",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv_1024_a92_1915_v_4",
+ "title": "Official Automobile Blue Book 1915, vol. 4",
+ "year": 1915,
+ "volume": "4",
+ "region": "Middle West: IL, IN, OH, WI, MI, KY (IA extension routes only)",
+ "leaves": [
+  840,
+  841,
+  842,
+  843,
+  844,
+  845
+ ],
+ "extra_leaves": [
+  846,
+  847,
+  848
+ ],
+ "none_found": false,
+ "notes": "Page 7 (and later) headers belong to the next task (Route 574A, Note (a) New Castle/Bedford, Route 575, etc.), so Route 574A itself is excluded here even though its running directions are referenced in a cross-reference on page 5-6. The 'Note A' (Willoughby to Cleveland) and 'Note (a)' (Sharon to Youngstown) are untitled lettered options without a standard 'Route NNN' header; they are included since their directions and mileage are fully printed on core pages. 'Willoughby Beach' is named without its own mileage figure, so mi is null.",
+ "routes": [
+  {
+   "route": "572",
+   "origin": "Buffalo",
+   "destination": "Niagara Falls, N. Y.",
+   "total_mi": 26.4,
+   "reverse_route": "572R",
+   "surface": "A new boulevard. All macadam and brick.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Buffalo",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 840,
+     "printed_page": null
+    },
+    {
+     "name": "St. Johnsburg",
+     "mi": 16.5,
+     "page": 1,
+     "leaf": 840,
+     "printed_page": null
+    },
+    {
+     "name": "Niagara Falls",
+     "mi": 26.4,
+     "page": 1,
+     "leaf": 840,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "572R",
+   "origin": "Niagara Falls",
+   "destination": "Buffalo, N. Y.",
+   "total_mi": 26.4,
+   "reverse_route": "572",
+   "surface": "A new boulevard. All macadam and brick.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Niagara Falls",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 841,
+     "printed_page": null
+    },
+    {
+     "name": "St. Johnsburg",
+     "mi": 9.9,
+     "page": 2,
+     "leaf": 841,
+     "printed_page": null
+    },
+    {
+     "name": "Buffalo",
+     "mi": 26.4,
+     "page": 2,
+     "leaf": 841,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "573",
+   "origin": "Buffalo, N. Y.",
+   "destination": "Erie, Pa.",
+   "total_mi": 89.7,
+   "reverse_route": "571A",
+   "surface": "Via Fredonia, Westfield and North East. Macadam and good gravelly dirt.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Buffalo",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 841,
+     "printed_page": null
+    },
+    {
+     "name": "Evans",
+     "mi": 21.2,
+     "page": 2,
+     "leaf": 841,
+     "printed_page": null
+    },
+    {
+     "name": "Irving",
+     "mi": 29.1,
+     "page": 2,
+     "leaf": 841,
+     "printed_page": null
+    },
+    {
+     "name": "Silver Creek",
+     "mi": 32.5,
+     "page": 2,
+     "leaf": 841,
+     "printed_page": null
+    },
+    {
+     "name": "Sheridan",
+     "mi": 38.3,
+     "page": 3,
+     "leaf": 842,
+     "printed_page": null
+    },
+    {
+     "name": "Fredonia",
+     "mi": 44.2,
+     "page": 3,
+     "leaf": 842,
+     "printed_page": null
+    },
+    {
+     "name": "Brocton",
+     "mi": 50.9,
+     "page": 3,
+     "leaf": 842,
+     "printed_page": null
+    },
+    {
+     "name": "Portland",
+     "mi": 52.4,
+     "page": 3,
+     "leaf": 842,
+     "printed_page": null
+    },
+    {
+     "name": "Westfield",
+     "mi": 59.3,
+     "page": 3,
+     "leaf": 842,
+     "printed_page": null
+    },
+    {
+     "name": "Ripley, N. Y.",
+     "mi": 67.1,
+     "page": 3,
+     "leaf": 842,
+     "printed_page": null
+    },
+    {
+     "name": "North East, Pa.",
+     "mi": 74.6,
+     "page": 3,
+     "leaf": 842,
+     "printed_page": null
+    },
+    {
+     "name": "Moorheadville",
+     "mi": 78.8,
+     "page": 3,
+     "leaf": 842,
+     "printed_page": null
+    },
+    {
+     "name": "Harbour Creek",
+     "mi": 81.5,
+     "page": 3,
+     "leaf": 842,
+     "printed_page": null
+    },
+    {
+     "name": "Erie",
+     "mi": 89.7,
+     "page": 3,
+     "leaf": 842,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "573 A",
+   "origin": "Erie, Pa.",
+   "destination": "Cleveland, O.",
+   "total_mi": 102.0,
+   "reverse_route": "571",
+   "surface": "Via Conneaut, Ashtabula and Painesville. On good gravel or stone roads all the way. Descriptive outline in Route 571. See Note A for excellent option between Willoughby & Cleveland.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Erie",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 843,
+     "printed_page": null
+    },
+    {
+     "name": "Girard",
+     "mi": 17.4,
+     "page": 4,
+     "leaf": 843,
+     "printed_page": null
+    },
+    {
+     "name": "E. Springfield",
+     "mi": 22.8,
+     "page": 4,
+     "leaf": 843,
+     "printed_page": null
+    },
+    {
+     "name": "West Springfield, Pa.",
+     "mi": 26.6,
+     "page": 4,
+     "leaf": 843,
+     "printed_page": null
+    },
+    {
+     "name": "Conneaut, O.",
+     "mi": 31.1,
+     "page": 4,
+     "leaf": 843,
+     "printed_page": null
+    },
+    {
+     "name": "Amboy",
+     "mi": 34.6,
+     "page": 4,
+     "leaf": 843,
+     "printed_page": null
+    },
+    {
+     "name": "North Kingsville",
+     "mi": 38.7,
+     "page": 4,
+     "leaf": 843,
+     "printed_page": null
+    },
+    {
+     "name": "East Village",
+     "mi": 43.5,
+     "page": 4,
+     "leaf": 843,
+     "printed_page": null
+    },
+    {
+     "name": "Ashtabula",
+     "mi": 44.8,
+     "page": 4,
+     "leaf": 843,
+     "printed_page": null
+    },
+    {
+     "name": "Saybrook",
+     "mi": 50.7,
+     "page": 4,
+     "leaf": 843,
+     "printed_page": null
+    },
+    {
+     "name": "Geneva",
+     "mi": 55.0,
+     "page": 4,
+     "leaf": 843,
+     "printed_page": null
+    },
+    {
+     "name": "Unionville",
+     "mi": 59.4,
+     "page": 4,
+     "leaf": 843,
+     "printed_page": null
+    },
+    {
+     "name": "Madison",
+     "mi": 61.9,
+     "page": 4,
+     "leaf": 843,
+     "printed_page": null
+    },
+    {
+     "name": "Painesville",
+     "mi": 72.7,
+     "page": 4,
+     "leaf": 843,
+     "printed_page": null
+    },
+    {
+     "name": "Mentor",
+     "mi": 78.6,
+     "page": 4,
+     "leaf": 843,
+     "printed_page": null
+    },
+    {
+     "name": "Willoughby",
+     "mi": 83.2,
+     "page": 4,
+     "leaf": 843,
+     "printed_page": null
+    },
+    {
+     "name": "Wickliffe",
+     "mi": 87.8,
+     "page": 4,
+     "leaf": 843,
+     "printed_page": null
+    },
+    {
+     "name": "Euclid",
+     "mi": 91.6,
+     "page": 4,
+     "leaf": 843,
+     "printed_page": null
+    },
+    {
+     "name": "Cleveland",
+     "mi": 102.0,
+     "page": 5,
+     "leaf": 844,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "A",
+   "origin": "Willoughby",
+   "destination": "Cleveland, Ohio",
+   "total_mi": 22.0,
+   "reverse_route": "",
+   "surface": "A very good option to Route 573A on fine brick road following shore of Lake Erie all the way and taking in part of Cleveland Park system. During the first part of the summer Euclid Ave. may be closed for repairs at which time this will offer the best option.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Willoughby",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 844,
+     "printed_page": null
+    },
+    {
+     "name": "Willoughby Beach",
+     "mi": null,
+     "page": 5,
+     "leaf": 844,
+     "printed_page": null
+    },
+    {
+     "name": "Moss Point",
+     "mi": 7.2,
+     "page": 5,
+     "leaf": 844,
+     "printed_page": null
+    },
+    {
+     "name": "Cleveland",
+     "mi": 22.0,
+     "page": 5,
+     "leaf": 844,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "574",
+   "origin": "Conneaut, O.",
+   "destination": "Beaver Falls, Pa.",
+   "total_mi": 96.4,
+   "reverse_route": "699",
+   "surface": "Via Sharon and New Castle, on mixture of good dirt with considerable gravel and macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Conneaut",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 844,
+     "printed_page": null
+    },
+    {
+     "name": "Pierpont",
+     "mi": 13.7,
+     "page": 5,
+     "leaf": 844,
+     "printed_page": null
+    },
+    {
+     "name": "Andover",
+     "mi": 23.6,
+     "page": 5,
+     "leaf": 844,
+     "printed_page": null
+    },
+    {
+     "name": "Williamsfield",
+     "mi": 28.9,
+     "page": 5,
+     "leaf": 844,
+     "printed_page": null
+    },
+    {
+     "name": "Kinsman",
+     "mi": 35.3,
+     "page": 5,
+     "leaf": 844,
+     "printed_page": null
+    },
+    {
+     "name": "Vernon",
+     "mi": 39.6,
+     "page": 5,
+     "leaf": 844,
+     "printed_page": null
+    },
+    {
+     "name": "Burghill",
+     "mi": 41.6,
+     "page": 5,
+     "leaf": 844,
+     "printed_page": null
+    },
+    {
+     "name": "Hartford, Ohio",
+     "mi": 44.8,
+     "page": 5,
+     "leaf": 844,
+     "printed_page": null
+    },
+    {
+     "name": "Sharon, Pa.",
+     "mi": 53.4,
+     "page": 5,
+     "leaf": 844,
+     "printed_page": null
+    },
+    {
+     "name": "New Bethel",
+     "mi": 61.1,
+     "page": 5,
+     "leaf": 844,
+     "printed_page": null
+    },
+    {
+     "name": "New Wilmington",
+     "mi": 67.1,
+     "page": 5,
+     "leaf": 844,
+     "printed_page": null
+    },
+    {
+     "name": "New Castle",
+     "mi": 76.0,
+     "page": 6,
+     "leaf": 845,
+     "printed_page": null
+    },
+    {
+     "name": "Mahoningtown",
+     "mi": 78.6,
+     "page": 6,
+     "leaf": 845,
+     "printed_page": null
+    },
+    {
+     "name": "Moravia",
+     "mi": 82.9,
+     "page": 6,
+     "leaf": 845,
+     "printed_page": null
+    },
+    {
+     "name": "Newport",
+     "mi": 84.7,
+     "page": 6,
+     "leaf": 845,
+     "printed_page": null
+    },
+    {
+     "name": "Wampum",
+     "mi": 86.2,
+     "page": 6,
+     "leaf": 845,
+     "printed_page": null
+    },
+    {
+     "name": "Beaver Falls",
+     "mi": 96.4,
+     "page": 6,
+     "leaf": 845,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "574a",
+   "origin": "Sharon",
+   "destination": "Youngstown",
+   "total_mi": null,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Sharon",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 845,
+     "printed_page": null
+    },
+    {
+     "name": "Brookfield",
+     "mi": 3.0,
+     "page": 6,
+     "leaf": 845,
+     "printed_page": null
+    },
+    {
+     "name": "Hubbard",
+     "mi": 8.2,
+     "page": 6,
+     "leaf": 845,
+     "printed_page": null
+    },
+    {
+     "name": "Youngstown",
+     "mi": 15.3,
+     "page": 6,
+     "leaf": 845,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,419 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1920_v_7_n0291",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1920_v_7",
+ "title": "Official Automobile Blue Book 1920, vol. 7",
+ "year": 1920,
+ "volume": "7",
+ "region": "CO, NE, KS, TX, NM, AZ, OK, AR, LA",
+ "leaves": [
+  291,
+  292,
+  293,
+  294,
+  295,
+  296
+ ],
+ "extra_leaves": [
+  297,
+  298,
+  299
+ ],
+ "none_found": false,
+ "notes": "Route 258's running directions reset the odometer to 0.0 at Evans (per Route 201 directions, 53.2 miles from Denver); mileages for Evans onward were rebased by adding 53.2 to the printed figures, matching the header's total of 115.2 miles. Routes whose headers appear only on the EXTRA pages (260, 261) were excluded per instructions.",
+ "routes": [
+  {
+   "route": "251",
+   "origin": "Buena Vista, Colo.",
+   "destination": "Salida, Colo.",
+   "total_mi": 26.9,
+   "reverse_route": "401",
+   "surface": "Via Nathrop. Graded gravel roads, over rolling country.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Buena Vista",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 291,
+     "printed_page": null
+    },
+    {
+     "name": "Nathrop",
+     "mi": 8.1,
+     "page": 2,
+     "leaf": 292,
+     "printed_page": null
+    },
+    {
+     "name": "Smeltertown",
+     "mi": 25.1,
+     "page": 2,
+     "leaf": 292,
+     "printed_page": null
+    },
+    {
+     "name": "Salida",
+     "mi": 26.9,
+     "page": 2,
+     "leaf": 292,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "251a",
+   "origin": "Buena Vista",
+   "destination": "Mt. Princeton Hot Springs, Colo.",
+   "total_mi": 9.1,
+   "reverse_route": "",
+   "surface": "Wonderful views of mountains, peculiar formations and chalk cliffs, make this side trip well worth while.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Buena Vista",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 292,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Princeton Hot Springs",
+     "mi": 9.1,
+     "page": 2,
+     "leaf": 292,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "254",
+   "origin": "Denver",
+   "destination": "Ft. Morgan, Colo.",
+   "total_mi": 85.8,
+   "reverse_route": "87",
+   "surface": "Via Hudson. Practically all graded gravelly dirt road, with some sand. Thru rolling farming country. This is 30 miles shorter than Route 258 via Greeley with about the same road conditions. It is a section of the O. L. D. highway.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Denver",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 292,
+     "printed_page": null
+    },
+    {
+     "name": "Derby",
+     "mi": 8.5,
+     "page": 2,
+     "leaf": 292,
+     "printed_page": null
+    },
+    {
+     "name": "Barr Lake",
+     "mi": 18.9,
+     "page": 2,
+     "leaf": 292,
+     "printed_page": null
+    },
+    {
+     "name": "Hudson",
+     "mi": 30.9,
+     "page": 2,
+     "leaf": 292,
+     "printed_page": null
+    },
+    {
+     "name": "Wiggins",
+     "mi": 70.5,
+     "page": 2,
+     "leaf": 292,
+     "printed_page": null
+    },
+    {
+     "name": "Ft. Morgan",
+     "mi": 85.8,
+     "page": 3,
+     "leaf": 293,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "255",
+   "origin": "Denver",
+   "destination": "Colorado Springs, Colo.",
+   "total_mi": 75.1,
+   "reverse_route": "291",
+   "surface": "Via Littleton, Sedalia, Castle Rock and Palmer Lake. All gravel roads. See Note (a) for option between Sedalia and Palmer Lake.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Denver",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 293,
+     "printed_page": null
+    },
+    {
+     "name": "Littleton",
+     "mi": 9.4,
+     "page": 3,
+     "leaf": 293,
+     "printed_page": null
+    },
+    {
+     "name": "Sedalia",
+     "mi": 23.7,
+     "page": 3,
+     "leaf": 293,
+     "printed_page": null
+    },
+    {
+     "name": "Castle Rock",
+     "mi": 31.8,
+     "page": 3,
+     "leaf": 293,
+     "printed_page": null
+    },
+    {
+     "name": "Greenland",
+     "mi": 46.4,
+     "page": 3,
+     "leaf": 293,
+     "printed_page": null
+    },
+    {
+     "name": "Palmer Lake",
+     "mi": 52.1,
+     "page": 3,
+     "leaf": 293,
+     "printed_page": null
+    },
+    {
+     "name": "Monument",
+     "mi": 55.3,
+     "page": 4,
+     "leaf": 294,
+     "printed_page": null
+    },
+    {
+     "name": "Pikeview",
+     "mi": 69.3,
+     "page": 4,
+     "leaf": 294,
+     "printed_page": null
+    },
+    {
+     "name": "Colorado Springs",
+     "mi": 75.1,
+     "page": 4,
+     "leaf": 294,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "255a",
+   "origin": "Sedalia",
+   "destination": "Palmer Lake, Colo.",
+   "total_mi": 23.7,
+   "reverse_route": "291",
+   "surface": "Dirt and gravel road. This is a fair option to Route 255, traversing a rolling country close to the foothills. It has numerous washouts, however, and tourists will make better time over the regular route.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Sedalia",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 294,
+     "printed_page": null
+    },
+    {
+     "name": "Palmer Lake",
+     "mi": 23.7,
+     "page": 4,
+     "leaf": 294,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "258",
+   "origin": "Denver",
+   "destination": "Ft. Morgan, Colo.",
+   "total_mi": 115.2,
+   "reverse_route": "86",
+   "surface": "Via Greeley. Gravel and sandy-dirt. 30 miles shorter than route via Greeley with equal road conditions. Section of the \"O. L. D.\" highway.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Denver",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 294,
+     "printed_page": null
+    },
+    {
+     "name": "Evans",
+     "mi": 53.2,
+     "printed_mi": 0.0,
+     "page": 4,
+     "note": "reset",
+     "leaf": 294,
+     "printed_page": null
+    },
+    {
+     "name": "Greeley",
+     "mi": 56.3,
+     "printed_mi": 3.1,
+     "page": 4,
+     "note": "reset",
+     "leaf": 294,
+     "printed_page": null
+    },
+    {
+     "name": "Kersey",
+     "mi": 65.2,
+     "printed_mi": 12.0,
+     "page": 4,
+     "note": "reset",
+     "leaf": 294,
+     "printed_page": null
+    },
+    {
+     "name": "Orchard",
+     "mi": 93.2,
+     "printed_mi": 40.0,
+     "page": 5,
+     "note": "reset",
+     "leaf": 295,
+     "printed_page": null
+    },
+    {
+     "name": "Goodrich",
+     "mi": 96.4,
+     "printed_mi": 43.2,
+     "page": 5,
+     "note": "reset",
+     "leaf": 295,
+     "printed_page": null
+    },
+    {
+     "name": "Weldon",
+     "mi": 102.4,
+     "printed_mi": 49.2,
+     "page": 5,
+     "note": "reset",
+     "leaf": 295,
+     "printed_page": null
+    },
+    {
+     "name": "Ft. Morgan",
+     "mi": 115.2,
+     "printed_mi": 62.0,
+     "page": 5,
+     "note": "reset",
+     "leaf": 295,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "259",
+   "origin": "Ft. Morgan, Colo.",
+   "destination": "Bigspring, Neb.",
+   "total_mi": 122.4,
+   "reverse_route": "85",
+   "surface": "Via Brush, Sterling and Julesburg. Gravel and dirt road, most of which is graded. Thru slightly rolling grazing and farm land. This is a section of the O. L. D. highway to Sterling and a Lincoln highway feeder the balance of the way to Bigspring.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Ft. Morgan",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 295,
+     "printed_page": null
+    },
+    {
+     "name": "Brush",
+     "mi": 9.4,
+     "page": 5,
+     "leaf": 295,
+     "printed_page": null
+    },
+    {
+     "name": "Hillrose",
+     "mi": 19.2,
+     "page": 5,
+     "leaf": 295,
+     "printed_page": null
+    },
+    {
+     "name": "Merino",
+     "mi": 38.2,
+     "page": 6,
+     "leaf": 296,
+     "printed_page": null
+    },
+    {
+     "name": "Atwood",
+     "mi": 44.2,
+     "page": 6,
+     "leaf": 296,
+     "printed_page": null
+    },
+    {
+     "name": "Sterling",
+     "mi": 50.4,
+     "page": 6,
+     "leaf": 296,
+     "printed_page": null
+    },
+    {
+     "name": "Iliff",
+     "mi": 62.4,
+     "page": 6,
+     "leaf": 296,
+     "printed_page": null
+    },
+    {
+     "name": "Crook",
+     "mi": 78.0,
+     "page": 6,
+     "leaf": 296,
+     "printed_page": null
+    },
+    {
+     "name": "Red Lion",
+     "mi": 84.8,
+     "page": 6,
+     "leaf": 296,
+     "printed_page": null
+    },
+    {
+     "name": "Sedgwick",
+     "mi": 94.5,
+     "page": 6,
+     "leaf": 296,
+     "printed_page": null
+    },
+    {
+     "name": "Julesburg",
+     "mi": 110.9,
+     "page": 6,
+     "leaf": 296,
+     "printed_page": null
+    },
+    {
+     "name": "Bigspring",
+     "mi": 122.4,
+     "page": 6,
+     "leaf": 296,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

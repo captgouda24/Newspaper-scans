@@ -1,0 +1,231 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv_1024_a92_1915_v_4_n0326",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv_1024_a92_1915_v_4",
+ "title": "Official Automobile Blue Book 1915, vol. 4",
+ "year": 1915,
+ "volume": "4",
+ "region": "Middle West: IL, IN, OH, WI, MI, KY (IA extension routes only)",
+ "leaves": [
+  326,
+  327,
+  328,
+  329,
+  330,
+  331
+ ],
+ "extra_leaves": [
+  332,
+  333,
+  334
+ ],
+ "none_found": false,
+ "notes": "Route 164's header is not on these pages (its running directions begin mid-route at 34.0 on page 1), so it is excluded per task rules. Route 165 picks up Route 149 at mileage 93.8 to continue to Quincy; that continuation is not shown on the core pages, so Route 165 is marked incomplete. Routes 166 and 167 have their headers on page 7 and page 8 respectively, both EXTRA pages, so they are excluded from this task.",
+ "routes": [
+  {
+   "route": "164A",
+   "origin": "Springfield, Ill.",
+   "destination": "St. Louis, Mo.",
+   "total_mi": 107.8,
+   "reverse_route": "191A",
+   "surface": "Via Litchfield and Edwardsville over level country on natural dirt roads. See Route 164 for complete option via The Alton Way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Springfield",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 328,
+     "printed_page": null
+    },
+    {
+     "name": "Glenarm",
+     "mi": 14.3,
+     "page": 3,
+     "leaf": 328,
+     "printed_page": null
+    },
+    {
+     "name": "Litchfield",
+     "mi": 45.8,
+     "page": 4,
+     "leaf": 329,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Olive",
+     "mi": 56.8,
+     "page": 4,
+     "leaf": 329,
+     "printed_page": null
+    },
+    {
+     "name": "Staunton",
+     "mi": 63.2,
+     "page": 4,
+     "leaf": 329,
+     "printed_page": null
+    },
+    {
+     "name": "Hamel",
+     "mi": 74.2,
+     "page": 4,
+     "leaf": 329,
+     "printed_page": null
+    },
+    {
+     "name": "Edwardsville",
+     "mi": 82.5,
+     "page": 5,
+     "leaf": 330,
+     "printed_page": null
+    },
+    {
+     "name": "Marysville",
+     "mi": 90.7,
+     "page": 5,
+     "leaf": 330,
+     "printed_page": null
+    },
+    {
+     "name": "Collinsville",
+     "mi": 94.9,
+     "page": 5,
+     "leaf": 330,
+     "printed_page": null
+    },
+    {
+     "name": "East St. Louis",
+     "mi": 105.9,
+     "page": 5,
+     "leaf": 330,
+     "printed_page": null
+    },
+    {
+     "name": "St. Louis",
+     "mi": 107.8,
+     "page": 5,
+     "leaf": 330,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "165",
+   "origin": "Springfield",
+   "destination": "Quincy, Ill.",
+   "total_mi": 119.9,
+   "reverse_route": "153",
+   "surface": "Via Virginia, Beardstown and Rushville. Mostly natural dirt roads, with a little sand before reaching Beardstown, and some clay beyond. Roads are usually good during summer months.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Springfield",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 330,
+     "printed_page": null
+    },
+    {
+     "name": "Pleasant Plains",
+     "mi": 15.6,
+     "page": 5,
+     "leaf": 330,
+     "printed_page": null
+    },
+    {
+     "name": "Ashland",
+     "mi": 20.8,
+     "page": 6,
+     "leaf": 331,
+     "printed_page": null
+    },
+    {
+     "name": "Philadelphia",
+     "mi": 26.7,
+     "page": 6,
+     "leaf": 331,
+     "printed_page": null
+    },
+    {
+     "name": "Virginia",
+     "mi": 33.2,
+     "page": 6,
+     "leaf": 331,
+     "printed_page": null
+    },
+    {
+     "name": "Bluff Springs",
+     "mi": 40.7,
+     "page": 6,
+     "leaf": 331,
+     "printed_page": null
+    },
+    {
+     "name": "Beardstown",
+     "mi": 46.1,
+     "page": 6,
+     "leaf": 331,
+     "printed_page": null
+    },
+    {
+     "name": "Frederick",
+     "mi": 49.9,
+     "page": 6,
+     "leaf": 331,
+     "printed_page": null
+    },
+    {
+     "name": "Pleasant View",
+     "mi": 52.9,
+     "page": 6,
+     "leaf": 331,
+     "printed_page": null
+    },
+    {
+     "name": "Rushville",
+     "mi": 59.2,
+     "page": 6,
+     "leaf": 331,
+     "printed_page": null
+    },
+    {
+     "name": "Ripley",
+     "mi": 68.2,
+     "page": 6,
+     "leaf": 331,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Sterling",
+     "mi": 76.9,
+     "page": 6,
+     "leaf": 331,
+     "printed_page": null
+    },
+    {
+     "name": "Timewell",
+     "mi": 83.7,
+     "page": 6,
+     "leaf": 331,
+     "printed_page": null
+    },
+    {
+     "name": "Clayton",
+     "mi": 89.7,
+     "page": 6,
+     "leaf": 331,
+     "printed_page": null
+    },
+    {
+     "name": "Camp Point",
+     "mi": 95.7,
+     "page": 6,
+     "leaf": 331,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

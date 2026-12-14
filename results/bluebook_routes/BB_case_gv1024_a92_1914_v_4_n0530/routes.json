@@ -1,0 +1,406 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1914_v_4_n0530",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1914_v_4",
+ "title": "Official Automobile Blue Book 1914, vol. 4",
+ "year": 1914,
+ "volume": "4",
+ "region": "Middle West: IL, IN, WI, OH, MI, KY (IA extension routes only)",
+ "leaves": [
+  530,
+  531,
+  532,
+  533,
+  534
+ ],
+ "extra_leaves": [
+  535,
+  536,
+  537
+ ],
+ "none_found": false,
+ "notes": "Route 424R's printed directions end at Greensburg (47.4) with a cross-reference ('See Route 657 for directions to Indianapolis') rather than an entry for the destination; same pattern for Route 425, which ends at Aurora (52.2) referring to Route 514 for Cincinnati. Route 428 continues past core page 4 onto extra page 6 to reach its destination, French Lick Springs (131.0); Route 430, whose header first appears on extra page 6, is excluded as belonging to the next task.",
+ "routes": [
+  {
+   "route": "424",
+   "origin": "Indianapolis",
+   "destination": "Madison, Ind.",
+   "total_mi": 95.0,
+   "reverse_route": "424R",
+   "surface": "Via Shelbyville and Greensburg on Michigan Road. Good gravel practically all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Indianapolis",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 530,
+     "printed_page": null
+    },
+    {
+     "name": "Greensburg",
+     "mi": 47.6,
+     "page": 1,
+     "leaf": 530,
+     "printed_page": null
+    },
+    {
+     "name": "Napoleon",
+     "mi": 60.1,
+     "page": 1,
+     "leaf": 530,
+     "printed_page": null
+    },
+    {
+     "name": "Osgood",
+     "mi": 65.6,
+     "page": 1,
+     "leaf": 530,
+     "printed_page": null
+    },
+    {
+     "name": "Dabney",
+     "mi": 70.2,
+     "page": 1,
+     "leaf": 530,
+     "printed_page": null
+    },
+    {
+     "name": "New Marion",
+     "mi": 75.8,
+     "page": 1,
+     "leaf": 530,
+     "printed_page": null
+    },
+    {
+     "name": "Bryantsburg",
+     "mi": 84.4,
+     "page": 1,
+     "leaf": 530,
+     "printed_page": null
+    },
+    {
+     "name": "Bellevue",
+     "mi": 86.3,
+     "page": 1,
+     "leaf": 530,
+     "printed_page": null
+    },
+    {
+     "name": "Madison",
+     "mi": 95.0,
+     "page": 1,
+     "leaf": 530,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "424R",
+   "origin": "Madison",
+   "destination": "Indianapolis, Ind.",
+   "total_mi": 95.0,
+   "reverse_route": "424",
+   "surface": "Via Greensburg and Shelbyville on Michigan Road. Good gravel practically all the way.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Madison",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 530,
+     "printed_page": null
+    },
+    {
+     "name": "Bellevue",
+     "mi": 8.0,
+     "page": 1,
+     "leaf": 530,
+     "printed_page": null
+    },
+    {
+     "name": "Bryantsburg",
+     "mi": 10.6,
+     "page": 1,
+     "leaf": 530,
+     "printed_page": null
+    },
+    {
+     "name": "New Marion",
+     "mi": 19.2,
+     "page": 1,
+     "leaf": 530,
+     "printed_page": null
+    },
+    {
+     "name": "Dabney",
+     "mi": 24.8,
+     "page": 1,
+     "leaf": 530,
+     "printed_page": null
+    },
+    {
+     "name": "Osgood",
+     "mi": 29.4,
+     "page": 2,
+     "leaf": 531,
+     "printed_page": null
+    },
+    {
+     "name": "Napoleon",
+     "mi": 34.9,
+     "page": 2,
+     "leaf": 531,
+     "printed_page": null
+    },
+    {
+     "name": "Greensburg",
+     "mi": 47.4,
+     "page": 2,
+     "leaf": 531,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "425",
+   "origin": "Madison, Ind.",
+   "destination": "Cincinnati, O.",
+   "total_mi": 81.5,
+   "reverse_route": "664",
+   "surface": "Via Vevay and Lawrenceburg. Good stone practically all the way, following the Ohio River as far as Lawrenceburg, with many beautiful views of same.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Madison",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 531,
+     "printed_page": null
+    },
+    {
+     "name": "Brooksburg",
+     "mi": 7.5,
+     "page": 2,
+     "leaf": 531,
+     "printed_page": null
+    },
+    {
+     "name": "Lamb",
+     "mi": 12.3,
+     "page": 2,
+     "leaf": 531,
+     "printed_page": null
+    },
+    {
+     "name": "Vevay",
+     "mi": 20.4,
+     "page": 2,
+     "leaf": 531,
+     "printed_page": null
+    },
+    {
+     "name": "E. Enterprise",
+     "mi": 32.2,
+     "page": 2,
+     "leaf": 531,
+     "printed_page": null
+    },
+    {
+     "name": "Enterprise",
+     "mi": 34.4,
+     "page": 2,
+     "leaf": 531,
+     "printed_page": null
+    },
+    {
+     "name": "Rising Sun",
+     "mi": 43.8,
+     "page": 2,
+     "leaf": 531,
+     "printed_page": null
+    },
+    {
+     "name": "Aurora",
+     "mi": 52.2,
+     "page": 2,
+     "leaf": 531,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "428",
+   "origin": "Indianapolis",
+   "destination": "French Lick Spgs.",
+   "total_mi": 131.0,
+   "reverse_route": "511",
+   "surface": "Via Columbus, Seymour and Salem. Fine gravel to Brownstown over level country. From there on more rolling, with a few stretches of soft sandy gravel in dry weather.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Indianapolis",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 532,
+     "printed_page": null
+    },
+    {
+     "name": "Southport",
+     "mi": 7.4,
+     "page": 3,
+     "leaf": 532,
+     "printed_page": null
+    },
+    {
+     "name": "Greenwood",
+     "mi": 11.0,
+     "page": 3,
+     "leaf": 532,
+     "printed_page": null
+    },
+    {
+     "name": "Whiteland",
+     "mi": 15.4,
+     "page": 3,
+     "leaf": 532,
+     "printed_page": null
+    },
+    {
+     "name": "Franklin",
+     "mi": 20.7,
+     "page": 3,
+     "leaf": 532,
+     "printed_page": null
+    },
+    {
+     "name": "Amity",
+     "mi": 25.6,
+     "page": 3,
+     "leaf": 532,
+     "printed_page": null
+    },
+    {
+     "name": "Edinburg",
+     "mi": 31.3,
+     "page": 3,
+     "leaf": 532,
+     "printed_page": null
+    },
+    {
+     "name": "Taylorville",
+     "mi": 36.0,
+     "page": 3,
+     "leaf": 532,
+     "printed_page": null
+    },
+    {
+     "name": "Columbus",
+     "mi": 43.3,
+     "page": 3,
+     "leaf": 532,
+     "printed_page": null
+    },
+    {
+     "name": "Walesboro",
+     "mi": 47.8,
+     "page": 4,
+     "leaf": 533,
+     "printed_page": null
+    },
+    {
+     "name": "Waynesville",
+     "mi": 50.4,
+     "page": 4,
+     "leaf": 533,
+     "printed_page": null
+    },
+    {
+     "name": "Jonesville",
+     "mi": 53.3,
+     "page": 4,
+     "leaf": 533,
+     "printed_page": null
+    },
+    {
+     "name": "Seymour",
+     "mi": 62.9,
+     "page": 4,
+     "leaf": 533,
+     "printed_page": null
+    },
+    {
+     "name": "Brownstown",
+     "mi": 72.9,
+     "page": 4,
+     "leaf": 533,
+     "printed_page": null
+    },
+    {
+     "name": "Vallonia",
+     "mi": 76.7,
+     "page": 4,
+     "leaf": 533,
+     "printed_page": null
+    },
+    {
+     "name": "Kossuth",
+     "mi": 88.5,
+     "page": 4,
+     "leaf": 533,
+     "printed_page": null
+    },
+    {
+     "name": "Salem",
+     "mi": 95.6,
+     "page": 4,
+     "leaf": 533,
+     "printed_page": null
+    },
+    {
+     "name": "Livonia",
+     "mi": 106.2,
+     "page": 4,
+     "leaf": 533,
+     "printed_page": null
+    },
+    {
+     "name": "Syria",
+     "mi": 112.6,
+     "page": 6,
+     "leaf": 535,
+     "printed_page": null
+    },
+    {
+     "name": "Paoli",
+     "mi": 119.8,
+     "page": 6,
+     "leaf": 535,
+     "printed_page": null
+    },
+    {
+     "name": "Prospect Corners",
+     "mi": 128.9,
+     "page": 6,
+     "leaf": 535,
+     "printed_page": null
+    },
+    {
+     "name": "West Baden",
+     "mi": 129.7,
+     "page": 6,
+     "leaf": 535,
+     "printed_page": null
+    },
+    {
+     "name": "French Lick Springs",
+     "mi": 131.0,
+     "page": 6,
+     "leaf": 535,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
