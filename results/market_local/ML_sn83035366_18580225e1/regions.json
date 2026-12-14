@@ -1,0 +1,104 @@
+{
+ "issue": "ML_sn83035366_18580225e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7010,
+   "ocr_real_words": 0.843,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.842,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5819,
+   "ocr_real_words": 0.825,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.814,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6732,
+   "ocr_real_words": 0.808,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.786,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7273,
+   "ocr_real_words": 0.803,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.784,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035366_18580225_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.686,
+    0.317,
+    0.811,
+    0.484
+   ],
+   "ocr_hint": "FLOUR-$5,005,5O tO bM.\nRYE FLOUR. 13.0018 bbl.\nBUCKWHEAT FLOUR. f 1,75.\nCORN MEAL. 50c. bub.\nWHEAT (J080c.\nRYE 3o'38c.\nBUCKWHEAT 33c.\nOATS 13.\nCORN 33.\nCLOVER S",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00489,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
