@@ -1,0 +1,123 @@
+{
+ "issue": "ML_sn82015672_18570815e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8085,
+   "ocr_real_words": 0.721,
+   "ocr_clean": 0.905,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.666,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_harrison_ver01:data:sn82015672:00296021908:1857081501:0674"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8047,
+   "ocr_real_words": 0.742,
+   "ocr_clean": 0.931,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.706,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_harrison_ver01:data:sn82015672:00296021908:1857081501:0675"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8465,
+   "ocr_real_words": 0.601,
+   "ocr_clean": 0.854,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.524,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_harrison_ver01:data:sn82015672:00296021908:1857081501:0676"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9239,
+   "ocr_real_words": 0.686,
+   "ocr_clean": 0.907,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.636,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_harrison_ver01:data:sn82015672:00296021908:1857081501:0677"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82015672_18570815_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.18,
+    0.237,
+    0.324,
+    0.344
+   ],
+   "ocr_hint": "Flour dull; 40) bbls sold at 1.&7A for\nSUW a aeel ne of 5c.J 7,OJ\u00c47,iO for South Southern -\nern Southern a decline of tfOc a\nWheat quiet atl,80l,5 for white; 1,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82015672_18570815_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.7,
+    0.363,
+    0.845,
+    0.524
+   ],
+   "ocr_hint": "PRODUCE CF ALL KINDS, AND\nCommission .llcrchants,\nNo. 279 Broadway, stTvrrts Framlis ATixn\nmhl!-iyd.I ST. LOLIS, MISSOURI.\nWBOtltALE AND RETAIL DXALFR IS\nGrocer",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0066,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
