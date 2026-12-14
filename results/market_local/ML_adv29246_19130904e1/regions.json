@@ -1,0 +1,135 @@
+{
+ "issue": "ML_adv29246_19130904e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1451,
+   "ocr_real_words": 0.611,
+   "ocr_clean": 0.837,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.522,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://arapahoene.advantage-preservation.com/viewer/GetPdfFile?26239372"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2933,
+   "ocr_real_words": 0.832,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.139,
+   "ocr_q": 0.802,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://arapahoene.advantage-preservation.com/viewer/GetPdfFile?26239373"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2139,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.847,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://arapahoene.advantage-preservation.com/viewer/GetPdfFile?26239374"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3825,
+   "ocr_real_words": 0.841,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.128,
+   "ocr_q": 0.802,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://arapahoene.advantage-preservation.com/viewer/GetPdfFile?26239375"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv29246_19130904_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.341,
+    0.149,
+    0.517,
+    0.262
+   ],
+   "ocr_hint": "W. H. Casewell, cabbage, 1st, 50c;\nJohn Paskey, yellow corn, 1st, 50c;\n& S. Burke, rye, 1st, 50c; potatoes,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "arapahoene.advantage-preservation.com",
+  "title_id": "adv29246",
+  "source_title_id": "29246",
+  "source_title": "Public Mirror",
+  "town": "Arapahoe",
+  "state": "Nebraska",
+  "source_issue": "Padv_arapahoene_29246_191309_19130904",
+  "source_shard": "20261213-212713_00266_ef8be805b0",
+  "pages": [
+   2
+  ],
+  "page_urls": {
+   "2": "https://arapahoene.advantage-preservation.com/viewer/GetPdfFile?26239373"
+  },
+  "county": "Furnas",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00199,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   12,
+   16
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
