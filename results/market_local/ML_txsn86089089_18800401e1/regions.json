@@ -1,0 +1,122 @@
+{
+ "issue": "ML_txsn86089089_18800401e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4691,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1774644/m1/1"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4872,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.936,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1774644/m1/2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4216,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1774644/m1/3"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3662,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.934,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1774644/m1/4"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "txsn86089089_18800401_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.651,
+    0.667,
+    0.833,
+    0.797
+   ],
+   "ocr_hint": "PRODUCE\nCorrected by Simmons Beckham THOS DAVIS\nHIDES\n................8",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "tx",
+  "host": "texashistory.unt.edu",
+  "title_id": "txsn86089089",
+  "source_title_id": "sn86089089",
+  "source_title": "The Flatonia Argus",
+  "town": "Flatonia",
+  "state": "Texas",
+  "source_issue": "Ptx_metapth1774644_18800401",
+  "source_shard": "20261211-221601_00037",
+  "pages": [
+   2,
+   3
+  ],
+  "page_urls": {
+   "2": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1774644/m1/2/full/max/0/default.jpg",
+   "3": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1774644/m1/3/full/max/0/default.jpg"
+  },
+  "lccn": "sn86089089",
+  "county": "Fayette County",
+  "ark": "metapth1774644",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00396,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
