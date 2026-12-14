@@ -1,0 +1,316 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_baskes_gv1024_a92_1911_v_4_n0752",
+ "type": "bluebook_routes",
+ "archive_id": "baskes_gv1024_a92_1911_v_4",
+ "title": "Official Automobile Blue Book 1911, vol. 4",
+ "year": 1911,
+ "volume": "4",
+ "region": "Middle West: OH, MI, IN, IL, WI, IA, MN, MO, NE (Mississippi valley and west)",
+ "leaves": [
+  752,
+  753,
+  754,
+  755,
+  756,
+  757
+ ],
+ "extra_leaves": [
+  758,
+  759,
+  760
+ ],
+ "none_found": false,
+ "notes": "Route 384's header states a total of 192.2 m, but its own running directions terminate at Pittsburgh at mileage 129.0 (page 4) with no printed explanation for the discrepancy; complete is therefore set false for that route. Route 385's own running directions end at Darlington (95.1 m, page 9), where the printed text explicitly instructs the reader to set the odometer to 88.7 and continue via Route 384's directions (page 731/page 3-4 in this excerpt) to reach Pittsburgh, giving the printed total of 135.4 m; Pittsburgh is added at mi 135.4 per that printed figure, and complete is set true for Route 385. Page 5 and page 7 (top) are maps/ads only and were skipped.",
+ "routes": [
+  {
+   "route": "384",
+   "origin": "Cleveland, Ohio",
+   "destination": "Pittsburgh, Pa.",
+   "total_mi": 192.2,
+   "reverse_route": "757",
+   "surface": "There is really no satisfactory route between Cleveland and Pittsburg (considerable clay and some sand on all of them in that part of Ohio traversed, with winding, hilly roads in western Pennsylvania); but this is the shortest, quickest and best of the available lines. As the map shows, it takes as near a direct diagonal course from Cleveland to Beaver",
+   "complete": false,
+   "places": [
+    {
+     "name": "Cleveland",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 752,
+     "printed_page": null
+    },
+    {
+     "name": "Bedford",
+     "mi": 12.0,
+     "page": 1,
+     "leaf": 752,
+     "printed_page": null
+    },
+    {
+     "name": "Twinsburg",
+     "mi": 19.4,
+     "page": 2,
+     "leaf": 753,
+     "printed_page": null
+    },
+    {
+     "name": "Streetsboro",
+     "mi": 27.0,
+     "page": 2,
+     "leaf": 753,
+     "printed_page": null
+    },
+    {
+     "name": "Ravenna",
+     "mi": 34.9,
+     "page": 2,
+     "leaf": 753,
+     "printed_page": null
+    },
+    {
+     "name": "Edinburg",
+     "mi": 41.7,
+     "page": 2,
+     "leaf": 753,
+     "printed_page": null
+    },
+    {
+     "name": "Deerfield",
+     "mi": 49.2,
+     "page": 2,
+     "leaf": 753,
+     "printed_page": null
+    },
+    {
+     "name": "North Benton",
+     "mi": 52.8,
+     "page": 2,
+     "leaf": 753,
+     "printed_page": null
+    },
+    {
+     "name": "Salem",
+     "mi": 63.1,
+     "page": 2,
+     "leaf": 753,
+     "printed_page": null
+    },
+    {
+     "name": "Washingtonville",
+     "mi": 68.2,
+     "page": 3,
+     "leaf": 754,
+     "printed_page": null
+    },
+    {
+     "name": "Columbiana",
+     "mi": 72.4,
+     "page": 3,
+     "leaf": 754,
+     "printed_page": null
+    },
+    {
+     "name": "Unity, Ohio",
+     "mi": 80.0,
+     "page": 3,
+     "leaf": 754,
+     "printed_page": null
+    },
+    {
+     "name": "Darlington, Pa.",
+     "mi": 88.7,
+     "page": 3,
+     "leaf": 754,
+     "printed_page": null
+    },
+    {
+     "name": "Beaver Falls",
+     "mi": 96.9,
+     "page": 3,
+     "leaf": 754,
+     "printed_page": null
+    },
+    {
+     "name": "New Brighton",
+     "mi": 98.4,
+     "page": 3,
+     "leaf": 754,
+     "printed_page": null
+    },
+    {
+     "name": "Rochester",
+     "mi": 101.4,
+     "page": 3,
+     "leaf": 754,
+     "printed_page": null
+    },
+    {
+     "name": "Freedom",
+     "mi": 103.3,
+     "page": 4,
+     "leaf": 755,
+     "printed_page": null
+    },
+    {
+     "name": "Economy",
+     "mi": 110.3,
+     "page": 4,
+     "leaf": 755,
+     "printed_page": null
+    },
+    {
+     "name": "Ambridge",
+     "mi": 111.2,
+     "page": 4,
+     "leaf": 755,
+     "printed_page": null
+    },
+    {
+     "name": "Sewickley",
+     "mi": 115.4,
+     "page": 4,
+     "leaf": 755,
+     "printed_page": null
+    },
+    {
+     "name": "Pittsburgh",
+     "mi": 129.0,
+     "page": 4,
+     "leaf": 755,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "385",
+   "origin": "Cleveland, Ohio",
+   "destination": "Pittsburgh, Pa.",
+   "total_mi": 135.4,
+   "reverse_route": "758",
+   "surface": "Not as satisfactory a through trip as the shorter line, Route 383, but much traveled, especially in summer between Cleveland and Youngstown, and Youngstown and Pittsburgh. A hilly trip; roads variable, mostly dirt, with considerable clay and some macadam. In settled weather the going averages good, but if the trip is made in wet weather (which is not advised), car",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cleveland",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 757,
+     "printed_page": null
+    },
+    {
+     "name": "Chagrin Falls",
+     "mi": 18.9,
+     "page": 6,
+     "leaf": 757,
+     "printed_page": null
+    },
+    {
+     "name": "Auburn Center",
+     "mi": 27.2,
+     "page": 6,
+     "leaf": 757,
+     "printed_page": null
+    },
+    {
+     "name": "Auburn Corners",
+     "mi": 28.8,
+     "page": 8,
+     "leaf": 759,
+     "printed_page": null
+    },
+    {
+     "name": "Troy (Welshfield)",
+     "mi": 32.8,
+     "page": 8,
+     "leaf": 759,
+     "printed_page": null
+    },
+    {
+     "name": "Parkman",
+     "mi": 37.0,
+     "page": 8,
+     "leaf": 759,
+     "printed_page": null
+    },
+    {
+     "name": "Southington",
+     "mi": 44.6,
+     "page": 8,
+     "leaf": 759,
+     "printed_page": null
+    },
+    {
+     "name": "Warren",
+     "mi": 53.7,
+     "page": 8,
+     "leaf": 759,
+     "printed_page": null
+    },
+    {
+     "name": "Girard",
+     "mi": 62.7,
+     "page": 8,
+     "leaf": 759,
+     "printed_page": null
+    },
+    {
+     "name": "Youngstown",
+     "mi": 67.7,
+     "page": 8,
+     "leaf": 759,
+     "printed_page": null
+    },
+    {
+     "name": "Boardman",
+     "mi": null,
+     "page": 8,
+     "leaf": 759,
+     "printed_page": null
+    },
+    {
+     "name": "Poland",
+     "mi": 75.7,
+     "page": 9,
+     "leaf": 760,
+     "printed_page": null
+    },
+    {
+     "name": "New Middletown",
+     "mi": 80.9,
+     "page": 9,
+     "leaf": 760,
+     "printed_page": null
+    },
+    {
+     "name": "Petersburg",
+     "mi": 84.7,
+     "page": 9,
+     "leaf": 760,
+     "printed_page": null
+    },
+    {
+     "name": "Enon Valley",
+     "mi": 90.7,
+     "page": 9,
+     "leaf": 760,
+     "printed_page": null
+    },
+    {
+     "name": "Darlington, Pa.",
+     "mi": 95.1,
+     "page": 9,
+     "leaf": 760,
+     "printed_page": null
+    },
+    {
+     "name": "Pittsburgh",
+     "mi": 135.4,
+     "page": 9,
+     "note": "merged with Route 384's directions from mileage 88.7 onward, per printed text",
+     "leaf": 760,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
