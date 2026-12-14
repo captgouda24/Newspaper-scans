@@ -1,0 +1,18 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85055197_18531118e1_R",
+ "pages_checked": [
+  4
+ ],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "notes": "No regions flagged. Page 4 has OCR with 0 market candidates (OCR quality poor), so no reading was needed. Pages 1-3 have no OCR, and their images could not be fetched: the loc.gov issue lookup failed (pages/index.json: fetch_failed; _issues.json: pages null), and the rule-4 overview fetch command was denied in this session. Pages 1-3 are UNCHECKED; re-run once the images can be fetched."
+}
