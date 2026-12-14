@@ -1,0 +1,86 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2010270500_19061130e1_R",
+ "pages_checked": [
+  1
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.07,
+    0.85,
+    0.2,
+    0.87
+   ],
+   "distant": true,
+   "heading": "Sioux City Live Stock Market.",
+   "market_place": "Sioux City",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Sioux City",
+    "state": "IA",
+    "lat": 42.4999942,
+    "lon": -96.4003069,
+    "miles": 5.9,
+    "tier": "nearby",
+    "terminal": true,
+    "cls": "terminal_near"
+   }
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.07,
+    0.85,
+    0.2,
+    0.87
+   ],
+   "distant": false,
+   "heading": "Sioux City Live Stock Market.",
+   "market_place": "Sioux City",
+   "date_text": "Wednesday",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Steers",
+     "grade_text": "top",
+     "price_text": "$4.50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hogs",
+     "grade_text": "top",
+     "price_text": "$6.15",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Sioux City",
+    "state": "IA",
+    "lat": 42.4999942,
+    "lon": -96.4003069,
+    "miles": 5.9,
+    "tier": "nearby",
+    "terminal": true,
+    "cls": "terminal_near"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Sioux City is not on the distant list, so it is noted here as a short item: \"Top steers, $4.50. Top hogs, $6.15.\" Rows below."
+}
