@@ -14,7 +14,7 @@ expenses, balance sheets, corporate histories, officers). Published in the US be
 | Per-file index: edition year, IA identifier and volume label, leaves, HF path, bytes, SHA-256, source URL; plus one row per edition year 1868-1924 *without* an IA copy (HathiTrust-only or gap) | `data/poors_manual/editions_index.csv` (GitHub) |
 | Scripts | `scripts/poors_manual/archive_ia.py` (download, upload, verify size + LFS sha256 on HF, delete), `scripts/poors_manual/coverage_rows.py` (HathiTrust-only and gap rows) |
 
-Image choice: the original JP2s are kept unconverted (300-600 ppi scans; the long side is ~3,000-5,000 px), so
+Image choice: the JP2s are kept as IA serves them, not re-encoded (sampled pages: long side 3,400-4,300 px), so
 small table type stays readable; the IA PDF is kept as well because it is compact and searchable. Nothing is
 re-encoded.
 

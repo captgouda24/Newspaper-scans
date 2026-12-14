@@ -30,11 +30,12 @@ import urllib.request
 
 REPO = "captgouda24/newspaper-ads-data"
 UA = "newspaper-scans research collector (https://github.com/captgouda24/Newspaper-scans)"
-# IA identifier -> (edition year, IA volume label); years as in data/rail_dates/poors_editions.csv
+# IA identifier -> edition year (first year of the title span); otherwise as in data/rail_dates/poors_editions.csv
 EDITIONS = {
     "poorsmanualofrai1186unse": 1868,  # v.1, "for 1868-69" (poors_search.py labels it 1869)
     "india.history.resource.73994": 1869,  # 2nd series, "for 1869-70" (re-upload of a 300 ppi scan, 2026)
-    "manualrailroads00unkngoog": 1889,  # second scan of the 1889 edition (Harvard copy via Google) "poorsmanualofrai00unse": 1873, "poorsmanu1874a1875newyuoft": 1874,
+    "manualrailroads00unkngoog": 1889,  # second scan of the 1889 edition (Harvard copy via Google)
+    "poorsmanualofrai00unse": 1873, "poorsmanu1874a1875newyuoft": 1874,
     "poorsmanualofr1877newyuoft": 1876, "poorsmanualof10a11newyuoft": 1877, "poorsmanualofrai11newyuoft": 1878,
     "poorsmanualofr1880newyuoft": 1880, "poorsmanualofrai14newyuoft": 1881, "poorsmanualofrai15newyuoft": 1882,
     "poorsmanualofrai17newyuoft": 1884, "poorsmanualofrai18newyuoft": 1885, "poorsmanualofrai20newyuoft": 1887,
