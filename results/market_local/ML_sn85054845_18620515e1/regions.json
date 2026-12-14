@@ -1,0 +1,94 @@
+{
+ "issue": "ML_sn85054845_18620515e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5143,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.91,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5660,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4414,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.872,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4939,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.066,
+   "ocr_q": 0.852,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85054845_18620515_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.501,
+    0.123,
+    0.666,
+    0.302
+   ],
+   "ocr_hint": "Dealers in Produce, Flour, Bacon, Cheese,\nFish, Carbon and Lard Oil, Iron, Nails, Glass,\nCotton Yarns, and Pittsburgh Manufactures\ngenerally,'\nXo. 112 Second Si",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0058,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
