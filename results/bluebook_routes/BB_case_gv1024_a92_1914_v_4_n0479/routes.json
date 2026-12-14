@@ -1,0 +1,558 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1914_v_4_n0479",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1914_v_4",
+ "title": "Official Automobile Blue Book 1914, vol. 4",
+ "year": 1914,
+ "volume": "4",
+ "region": "Middle West: IL, IN, WI, OH, MI, KY (IA extension routes only)",
+ "leaves": [
+  479,
+  480,
+  481,
+  482,
+  483,
+  484
+ ],
+ "extra_leaves": [
+  485,
+  486,
+  487
+ ],
+ "none_found": false,
+ "notes": "Route 383's running directions reset odometer to zero at Goshen (23.8); later printed figures were rebased by adding 23.8, matching the printed total of 143.8. Route 384's 'Linkville 21.9' is a printed misprint (decreases from preceding total 28.8). Route 388 continues past page 9 (its last core/extra page here) without reaching Detroit, so it is marked incomplete.",
+ "routes": [
+  {
+   "route": "383",
+   "origin": "South Bend",
+   "destination": "Muncie, Ind.",
+   "total_mi": 143.8,
+   "reverse_route": "412",
+   "surface": "Via Goshen, Warsaw, Wabash and Marion. Good gravel practically all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "South Bend",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 479,
+     "printed_page": null
+    },
+    {
+     "name": "Goshen",
+     "mi": 23.8,
+     "page": 1,
+     "leaf": 479,
+     "printed_page": null
+    },
+    {
+     "name": "New Paris",
+     "mi": 29.8,
+     "printed_mi": 6.0,
+     "note": "reset",
+     "page": 1,
+     "leaf": 479,
+     "printed_page": null
+    },
+    {
+     "name": "Milford Jct.",
+     "mi": 34.9,
+     "printed_mi": 11.1,
+     "note": "reset",
+     "page": 1,
+     "leaf": 479,
+     "printed_page": null
+    },
+    {
+     "name": "Milford",
+     "mi": 36.3,
+     "printed_mi": 12.5,
+     "note": "reset",
+     "page": 1,
+     "leaf": 479,
+     "printed_page": null
+    },
+    {
+     "name": "Leesburg",
+     "mi": 42.0,
+     "printed_mi": 18.2,
+     "note": "reset",
+     "page": 1,
+     "leaf": 479,
+     "printed_page": null
+    },
+    {
+     "name": "Warsaw",
+     "mi": 48.5,
+     "printed_mi": 24.7,
+     "note": "reset",
+     "page": 1,
+     "leaf": 479,
+     "printed_page": null
+    },
+    {
+     "name": "Silver Lake",
+     "mi": 60.2,
+     "printed_mi": 36.4,
+     "note": "reset",
+     "page": 2,
+     "leaf": 480,
+     "printed_page": null
+    },
+    {
+     "name": "No. Manchester",
+     "mi": 70.8,
+     "printed_mi": 47.0,
+     "note": "reset",
+     "page": 2,
+     "leaf": 480,
+     "printed_page": null
+    },
+    {
+     "name": "Urbana",
+     "mi": 77.9,
+     "printed_mi": 54.1,
+     "note": "reset",
+     "page": 2,
+     "leaf": 480,
+     "printed_page": null
+    },
+    {
+     "name": "Spikerville",
+     "mi": 80.9,
+     "printed_mi": 57.1,
+     "note": "reset",
+     "page": 2,
+     "leaf": 480,
+     "printed_page": null
+    },
+    {
+     "name": "Wabash",
+     "mi": 85.5,
+     "printed_mi": 61.7,
+     "note": "reset",
+     "page": 2,
+     "leaf": 480,
+     "printed_page": null
+    },
+    {
+     "name": "So. Wabash",
+     "mi": 86.5,
+     "printed_mi": 62.7,
+     "note": "reset",
+     "page": 2,
+     "leaf": 480,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Vernon",
+     "mi": 94.4,
+     "printed_mi": 70.6,
+     "note": "reset",
+     "page": 2,
+     "leaf": 480,
+     "printed_page": null
+    },
+    {
+     "name": "Mier",
+     "mi": 100.8,
+     "printed_mi": 77.0,
+     "note": "reset",
+     "page": 2,
+     "leaf": 480,
+     "printed_page": null
+    },
+    {
+     "name": "Sweetser",
+     "mi": 103.7,
+     "printed_mi": 79.9,
+     "note": "reset",
+     "page": 2,
+     "leaf": 480,
+     "printed_page": null
+    },
+    {
+     "name": "Marion",
+     "mi": 109.6,
+     "printed_mi": 85.8,
+     "note": "reset",
+     "page": 2,
+     "leaf": 480,
+     "printed_page": null
+    },
+    {
+     "name": "Wheeling",
+     "mi": 131.5,
+     "printed_mi": 107.7,
+     "note": "reset",
+     "page": 3,
+     "leaf": 481,
+     "printed_page": null
+    },
+    {
+     "name": "Southport",
+     "mi": 134.4,
+     "printed_mi": 110.6,
+     "note": "reset",
+     "page": 3,
+     "leaf": 481,
+     "printed_page": null
+    },
+    {
+     "name": "Muncie",
+     "mi": 143.8,
+     "printed_mi": 120.0,
+     "note": "reset",
+     "page": 3,
+     "leaf": 481,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "383a",
+   "origin": "Muncie, Ind.",
+   "destination": "Winchester",
+   "total_mi": null,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Muncie",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 481,
+     "printed_page": null
+    },
+    {
+     "name": "Selma",
+     "mi": 6.2,
+     "page": 3,
+     "leaf": 481,
+     "printed_page": null
+    },
+    {
+     "name": "Parker",
+     "mi": 9.6,
+     "page": 3,
+     "leaf": 481,
+     "printed_page": null
+    },
+    {
+     "name": "Farmland",
+     "mi": 14.6,
+     "page": 3,
+     "leaf": 481,
+     "printed_page": null
+    },
+    {
+     "name": "Winchester",
+     "mi": 22.7,
+     "page": 3,
+     "leaf": 481,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "384",
+   "origin": "Goshen",
+   "destination": "Plymouth, Ind.",
+   "total_mi": 35.5,
+   "reverse_route": "384R",
+   "surface": "Via Bremen over fair dirt road.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Goshen",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 481,
+     "printed_page": null
+    },
+    {
+     "name": "Bremen",
+     "mi": 20.2,
+     "page": 3,
+     "leaf": 481,
+     "printed_page": null
+    },
+    {
+     "name": "Linkville",
+     "mi": null,
+     "printed_mi": 21.9,
+     "note": "misprint",
+     "page": 3,
+     "leaf": 481,
+     "printed_page": null
+    },
+    {
+     "name": "Harris",
+     "mi": 30.1,
+     "page": 3,
+     "leaf": 481,
+     "printed_page": null
+    },
+    {
+     "name": "Plymouth",
+     "mi": 35.5,
+     "page": 3,
+     "leaf": 481,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "384R",
+   "origin": "Plymouth",
+   "destination": "Goshen, Ind.",
+   "total_mi": 35.5,
+   "reverse_route": "384",
+   "surface": "Via Bremen over fair dirt road.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Plymouth",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 481,
+     "printed_page": null
+    },
+    {
+     "name": "Harris",
+     "mi": 5.4,
+     "page": 3,
+     "leaf": 481,
+     "printed_page": null
+    },
+    {
+     "name": "Linkville",
+     "mi": 6.4,
+     "page": 3,
+     "leaf": 481,
+     "printed_page": null
+    },
+    {
+     "name": "Bremen",
+     "mi": 15.3,
+     "page": 4,
+     "leaf": 482,
+     "printed_page": null
+    },
+    {
+     "name": "Goshen",
+     "mi": 35.5,
+     "page": 4,
+     "leaf": 482,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "385",
+   "origin": "South Bend",
+   "destination": "Fort Wayne, Ind.",
+   "total_mi": 78.6,
+   "reverse_route": "471",
+   "surface": "Via Ligonier and Churubusco. Good gravel all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "South Bend",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 482,
+     "printed_page": null
+    },
+    {
+     "name": "Ligonier",
+     "mi": 41.5,
+     "page": 4,
+     "leaf": 482,
+     "printed_page": null
+    },
+    {
+     "name": "Kimmell",
+     "mi": 47.1,
+     "page": 4,
+     "leaf": 482,
+     "printed_page": null
+    },
+    {
+     "name": "Wolf Lake",
+     "mi": 52.2,
+     "page": 4,
+     "leaf": 482,
+     "printed_page": null
+    },
+    {
+     "name": "Noblesville",
+     "mi": 56.6,
+     "page": 4,
+     "leaf": 482,
+     "printed_page": null
+    },
+    {
+     "name": "Churubusco",
+     "mi": 63.9,
+     "page": 4,
+     "leaf": 482,
+     "printed_page": null
+    },
+    {
+     "name": "Fort Wayne",
+     "mi": 78.6,
+     "page": 4,
+     "leaf": 482,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "388",
+   "origin": "South Bend, Ind.",
+   "destination": "Detroit, Mich.",
+   "total_mi": 207.8,
+   "reverse_route": "701",
+   "surface": "The most popular route to Detroit via Kalamazoo, Battle Creek and Jackson. Mostly fair to good gravel liable to be pretty soft in wet weather, with some sandy spots.",
+   "complete": false,
+   "places": [
+    {
+     "name": "South Bend",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 483,
+     "printed_page": null
+    },
+    {
+     "name": "Niles",
+     "mi": 10.8,
+     "page": 5,
+     "leaf": 483,
+     "printed_page": null
+    },
+    {
+     "name": "Summerville",
+     "mi": 17.2,
+     "page": 5,
+     "leaf": 483,
+     "printed_page": null
+    },
+    {
+     "name": "Dowagiac",
+     "mi": 25.3,
+     "page": 6,
+     "leaf": 484,
+     "printed_page": null
+    },
+    {
+     "name": "Decatur",
+     "mi": 40.4,
+     "page": 6,
+     "leaf": 484,
+     "printed_page": null
+    },
+    {
+     "name": "Paw Paw",
+     "mi": 50.6,
+     "page": 6,
+     "leaf": 484,
+     "printed_page": null
+    },
+    {
+     "name": "Almena",
+     "mi": 56.3,
+     "page": 6,
+     "leaf": 484,
+     "printed_page": null
+    },
+    {
+     "name": "Kalamazoo",
+     "mi": 69.0,
+     "page": 6,
+     "leaf": 484,
+     "printed_page": null
+    },
+    {
+     "name": "Galesburg",
+     "mi": 77.6,
+     "page": 7,
+     "leaf": 485,
+     "printed_page": null
+    },
+    {
+     "name": "Gull Lake Jct.",
+     "mi": 82.9,
+     "page": 7,
+     "leaf": 485,
+     "printed_page": null
+    },
+    {
+     "name": "Battle Creek",
+     "mi": 92.4,
+     "page": 7,
+     "leaf": 485,
+     "printed_page": null
+    },
+    {
+     "name": "Marshall",
+     "mi": 104.4,
+     "page": 8,
+     "leaf": 486,
+     "printed_page": null
+    },
+    {
+     "name": "Albion",
+     "mi": 115.7,
+     "page": 8,
+     "leaf": 486,
+     "printed_page": null
+    },
+    {
+     "name": "Parma",
+     "mi": 123.6,
+     "page": 8,
+     "leaf": 486,
+     "printed_page": null
+    },
+    {
+     "name": "Jackson",
+     "mi": 133.9,
+     "page": 8,
+     "leaf": 486,
+     "printed_page": null
+    },
+    {
+     "name": "Grass Lake",
+     "mi": 143.9,
+     "page": 9,
+     "leaf": 487,
+     "printed_page": null
+    },
+    {
+     "name": "Chelsea",
+     "mi": 155.2,
+     "page": 9,
+     "leaf": 487,
+     "printed_page": null
+    },
+    {
+     "name": "Lima Center",
+     "mi": 159.8,
+     "page": 9,
+     "leaf": 487,
+     "printed_page": null
+    },
+    {
+     "name": "Ann Arbor",
+     "mi": 169.9,
+     "page": 9,
+     "leaf": 487,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
