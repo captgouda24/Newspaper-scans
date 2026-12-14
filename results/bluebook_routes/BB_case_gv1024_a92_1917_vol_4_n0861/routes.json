@@ -1,0 +1,528 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1917_vol_4_n0861",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1917_vol_4",
+ "title": "Official Automobile Blue Book 1917, vol. 4",
+ "year": 1917,
+ "volume": "4",
+ "region": "OH, MI, IN, KY with extensions into NY, PA, TN, IL",
+ "leaves": [
+  861,
+  862,
+  863,
+  864,
+  865,
+  866
+ ],
+ "extra_leaves": [
+  867,
+  868,
+  869
+ ],
+ "none_found": false,
+ "notes": "Left-hand total column is cut off on pages 2, 4 and 6, so those mileages were rebuilt from the intermediate column. Route 768a is a note route printed as 'Note (a) Route 768'. Surface text for 766 and 768 is cut off at the right edge.",
+ "routes": [
+  {
+   "route": "763",
+   "origin": "Lima, O.",
+   "destination": "Cleveland, O.",
+   "total_mi": 153.5,
+   "reverse_route": "518",
+   "surface": "Via Findlay, Fostoria, Tiffin and Bellevue. The best connection between these cities. All good roads, mostly macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Lima",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 861,
+     "printed_page": null
+    },
+    {
+     "name": "Findlay",
+     "mi": 32.3,
+     "page": 1,
+     "leaf": 861,
+     "printed_page": null
+    },
+    {
+     "name": "Arcadia",
+     "mi": 41.1,
+     "page": 1,
+     "leaf": 861,
+     "printed_page": null
+    },
+    {
+     "name": "Fostoria",
+     "mi": 47.3,
+     "page": 1,
+     "leaf": 861,
+     "printed_page": null
+    },
+    {
+     "name": "Bascom",
+     "mi": 54.6,
+     "page": 1,
+     "leaf": 861,
+     "printed_page": null
+    },
+    {
+     "name": "Tiffin",
+     "mi": 60.9,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 862,
+     "printed_page": null
+    },
+    {
+     "name": "Lowell",
+     "mi": 69.8,
+     "page": 2,
+     "leaf": 862,
+     "printed_page": null
+    },
+    {
+     "name": "Bellevue",
+     "mi": 82.6,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 862,
+     "printed_page": null
+    },
+    {
+     "name": "Cleveland",
+     "mi": 153.5,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 862,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "765",
+   "origin": "Lima, O.",
+   "destination": "Canton, O.",
+   "total_mi": 160.4,
+   "reverse_route": "559",
+   "surface": "Via the Lincoln Highway thru Upper Sandusky, Bucyrus, Galion, Mansfield, Ashland, Wooster and Massillon. Brick and macadam all the way. For option via Marion see Route 766 to Marion and 746 to Canton.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Lima",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 862,
+     "printed_page": null
+    },
+    {
+     "name": "Ada",
+     "mi": 16.7,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 862,
+     "printed_page": null
+    },
+    {
+     "name": "Dola",
+     "mi": 24.2,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 862,
+     "printed_page": null
+    },
+    {
+     "name": "Dunkirk",
+     "mi": 27.3,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 862,
+     "printed_page": null
+    },
+    {
+     "name": "Patterson",
+     "mi": 33.4,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 862,
+     "printed_page": null
+    },
+    {
+     "name": "Forest",
+     "mi": 35.1,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 862,
+     "printed_page": null
+    },
+    {
+     "name": "Upper Sandusky",
+     "mi": 49.0,
+     "page": 3,
+     "leaf": 863,
+     "printed_page": null
+    },
+    {
+     "name": "Oceola",
+     "mi": 59.1,
+     "page": 3,
+     "leaf": 863,
+     "printed_page": null
+    },
+    {
+     "name": "Bucyrus",
+     "mi": 65.9,
+     "page": 3,
+     "leaf": 863,
+     "printed_page": null
+    },
+    {
+     "name": "Galion",
+     "mi": 76.9,
+     "page": 3,
+     "leaf": 863,
+     "printed_page": null
+    },
+    {
+     "name": "Canton",
+     "mi": 160.4,
+     "page": 3,
+     "leaf": 863,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "766",
+   "origin": "Lima, O.",
+   "destination": "Marion, O.",
+   "total_mi": 54.9,
+   "reverse_route": "758",
+   "surface": "Via Kenton and Meeker. Stone and gravel practically all the way except 3 of dirt which may be resurfaced this year. This route used in conjunction with Route 746 furnishes an option to Canton.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Lima",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 863,
+     "printed_page": null
+    },
+    {
+     "name": "Kenton",
+     "mi": 28.2,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 864,
+     "printed_page": null
+    },
+    {
+     "name": "Meeker",
+     "mi": 44.2,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 864,
+     "printed_page": null
+    },
+    {
+     "name": "Big Island",
+     "mi": 49.9,
+     "page": 4,
+     "leaf": 864,
+     "printed_page": null
+    },
+    {
+     "name": "Marion",
+     "mi": 54.9,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 864,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "767",
+   "origin": "Lima, O.",
+   "destination": "Columbus, O.",
+   "total_mi": 88.9,
+   "reverse_route": "629",
+   "surface": "Via Roundhead, Bellefontaine and Marysville. Gravel and macadam all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Lima",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 864,
+     "printed_page": null
+    },
+    {
+     "name": "Westminster",
+     "mi": 7.4,
+     "page": 4,
+     "leaf": 864,
+     "printed_page": null
+    },
+    {
+     "name": "Holden",
+     "mi": 15.6,
+     "page": 4,
+     "leaf": 864,
+     "printed_page": null
+    },
+    {
+     "name": "Roundhead",
+     "mi": 19.5,
+     "page": 4,
+     "leaf": 864,
+     "printed_page": null
+    },
+    {
+     "name": "Huntsville",
+     "mi": 27.8,
+     "page": 4,
+     "leaf": 864,
+     "printed_page": null
+    },
+    {
+     "name": "Bellefontaine",
+     "mi": 34.3,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 864,
+     "printed_page": null
+    },
+    {
+     "name": "Zanesfield",
+     "mi": 39.2,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 864,
+     "printed_page": null
+    },
+    {
+     "name": "Middleburg",
+     "mi": 45.2,
+     "page": 4,
+     "leaf": 864,
+     "printed_page": null
+    },
+    {
+     "name": "Marysville",
+     "mi": 58.1,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 864,
+     "printed_page": null
+    },
+    {
+     "name": "New California",
+     "mi": 67.1,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 864,
+     "printed_page": null
+    },
+    {
+     "name": "Dublin",
+     "mi": 75.3,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 864,
+     "printed_page": null
+    },
+    {
+     "name": "Columbus",
+     "mi": 88.9,
+     "page": 5,
+     "leaf": 865,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "768",
+   "origin": "Lima, O.",
+   "destination": "Dayton, O.",
+   "total_mi": 74.3,
+   "reverse_route": "711",
+   "surface": "Via Wapakoneta, Sidney and Piqua. Stone and gravel all the way with stretches of concrete. As some of this road between Troy and Dayton may be under construction during early part of 1917, it may be advisable to use Note (a) to Dayton.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Lima",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 865,
+     "printed_page": null
+    },
+    {
+     "name": "Wapakoneta",
+     "mi": 13.7,
+     "page": 5,
+     "leaf": 865,
+     "printed_page": null
+    },
+    {
+     "name": "Botkins",
+     "mi": 20.6,
+     "page": 5,
+     "leaf": 865,
+     "printed_page": null
+    },
+    {
+     "name": "Anna",
+     "mi": 25.6,
+     "page": 5,
+     "leaf": 865,
+     "printed_page": null
+    },
+    {
+     "name": "Sidney",
+     "mi": 33.2,
+     "page": 5,
+     "leaf": 865,
+     "printed_page": null
+    },
+    {
+     "name": "Piqua",
+     "mi": 45.9,
+     "page": 5,
+     "leaf": 865,
+     "printed_page": null
+    },
+    {
+     "name": "Troy",
+     "mi": 54.0,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 866,
+     "printed_page": null
+    },
+    {
+     "name": "Ginghamsburg",
+     "mi": 61.6,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 866,
+     "printed_page": null
+    },
+    {
+     "name": "Vandalia",
+     "mi": 64.5,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 866,
+     "printed_page": null
+    },
+    {
+     "name": "Borough Heights",
+     "mi": 66.7,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 866,
+     "printed_page": null
+    },
+    {
+     "name": "Dayton",
+     "mi": 74.3,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 866,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "768a",
+   "origin": "Troy, O.",
+   "destination": "Dayton, O.",
+   "total_mi": 20.7,
+   "reverse_route": "711",
+   "surface": "Rather poor dirt, gravel and macadam, and is given for use only in case regular route is closed.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Troy",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 866,
+     "printed_page": null
+    },
+    {
+     "name": "Dayton",
+     "mi": 20.7,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 866,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "769",
+   "origin": "Wapakoneta, O.",
+   "destination": "Columbus, O.",
+   "total_mi": 87,
+   "reverse_route": "630",
+   "surface": "Via Bellefontaine and Marysville. Gravel and macadam all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Wapakoneta",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 866,
+     "printed_page": null
+    },
+    {
+     "name": "St. Johns",
+     "mi": 6.0,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 866,
+     "printed_page": null
+    },
+    {
+     "name": "New Hampshire",
+     "mi": 13.0,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 866,
+     "printed_page": null
+    },
+    {
+     "name": "Lakeview",
+     "mi": 18.3,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 866,
+     "printed_page": null
+    },
+    {
+     "name": "Lewistown",
+     "mi": 23.8,
+     "page": 7,
+     "leaf": 867,
+     "printed_page": null
+    },
+    {
+     "name": "Bellefontaine",
+     "mi": 32.4,
+     "page": 7,
+     "leaf": 867,
+     "printed_page": null
+    },
+    {
+     "name": "Columbus",
+     "mi": 87.0,
+     "page": 7,
+     "leaf": 867,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
