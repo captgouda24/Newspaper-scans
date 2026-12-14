@@ -1,0 +1,324 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1917_vol_5_n0949",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1917_vol_5",
+ "title": "Official Automobile Blue Book 1917, vol. 5",
+ "year": 1917,
+ "volume": "5",
+ "region": "IL, WI, MN, IA, MO with extensions (incl. NE, KS)",
+ "leaves": [
+  949,
+  950,
+  951,
+  952,
+  953,
+  954
+ ],
+ "extra_leaves": [
+  955,
+  956,
+  957
+ ],
+ "none_found": false,
+ "notes": "Left mileage columns are cut off at the page edge in places (Park Rapids, Bemidji, and several places on routes 888-889); those mileages were rebuilt from the previous total plus the intermediate distance. Surface paragraphs are cut off at the page edge as printed.",
+ "routes": [
+  {
+   "route": "887",
+   "origin": "Detroit",
+   "destination": "Bemidji, Minn.",
+   "total_mi": 103.3,
+   "reverse_route": "842",
+   "surface": "Via Ponsford, Osage, Park Rapids and the Itasca State Park. Practically all di roads to Park Rapids. The first part as far as Ponsford is a very winding road whi follows thru the woods for quite a distance. Park Rapids to Bemidji is mostly gravel.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Detroit",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 949,
+     "printed_page": null
+    },
+    {
+     "name": "Ponsford",
+     "mi": 29.4,
+     "page": 1,
+     "leaf": 949,
+     "printed_page": null
+    },
+    {
+     "name": "Osage",
+     "mi": 39.0,
+     "page": 1,
+     "leaf": 949,
+     "printed_page": null
+    },
+    {
+     "name": "Park Rapids",
+     "mi": 48.3,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 950,
+     "printed_page": null
+    },
+    {
+     "name": "Bemidji",
+     "mi": 103.3,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 950,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "888",
+   "origin": "Detroit",
+   "destination": "Alexandria, Minn.",
+   "total_mi": 89.8,
+   "reverse_route": "834",
+   "surface": "Via Frazee, Perham, Henning and Parkers Prairie. All dirt roads thru rolling coun past many small lakes. Roads will be bad in wet weather.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Detroit",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 950,
+     "printed_page": null
+    },
+    {
+     "name": "Frazee",
+     "mi": 11.0,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 950,
+     "printed_page": null
+    },
+    {
+     "name": "Perham",
+     "mi": 22.9,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 950,
+     "printed_page": null
+    },
+    {
+     "name": "Ottertail",
+     "mi": 35.9,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 950,
+     "printed_page": null
+    },
+    {
+     "name": "Henning",
+     "mi": 48.5,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 950,
+     "printed_page": null
+    },
+    {
+     "name": "Parkers Prairie",
+     "mi": 67.6,
+     "page": 3,
+     "leaf": 951,
+     "printed_page": null
+    },
+    {
+     "name": "Alexandria",
+     "mi": 89.8,
+     "page": 3,
+     "leaf": 951,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "889",
+   "origin": "Alexandria",
+   "destination": "Willmar, Minn.",
+   "total_mi": 79.8,
+   "reverse_route": "868",
+   "surface": "Via Belgrade, New London and Spicer. Gravel and sandy dirt roads all the wa This is one of the main lines of travel for people going from northern Minnesota Iowa.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Alexandria",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 951,
+     "printed_page": null
+    },
+    {
+     "name": "Forada",
+     "mi": 7.5,
+     "page": 3,
+     "leaf": 951,
+     "printed_page": null
+    },
+    {
+     "name": "Terrace",
+     "mi": 30.4,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 952,
+     "printed_page": null
+    },
+    {
+     "name": "Belgrade",
+     "mi": 48.5,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 952,
+     "printed_page": null
+    },
+    {
+     "name": "New London",
+     "mi": 62.0,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 952,
+     "printed_page": null
+    },
+    {
+     "name": "Spicer",
+     "mi": 67.1,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 952,
+     "printed_page": null
+    },
+    {
+     "name": "Willmar",
+     "mi": 79.8,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 952,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "890",
+   "origin": "Willmar",
+   "destination": "Mankato, Minn.",
+   "total_mi": 127.8,
+   "reverse_route": "864",
+   "surface": "Via Olivia, Redwood Falls, Sleepy Eye and New Ulm. Gravel practically all the way This is an excellent connection between these points.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Willmar",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 953,
+     "printed_page": null
+    },
+    {
+     "name": "Svea",
+     "mi": 9.4,
+     "page": 5,
+     "leaf": 953,
+     "printed_page": null
+    },
+    {
+     "name": "Olivia",
+     "mi": 26.9,
+     "page": 5,
+     "leaf": 953,
+     "printed_page": null
+    },
+    {
+     "name": "Morton",
+     "mi": 43.2,
+     "page": 5,
+     "leaf": 953,
+     "printed_page": null
+    },
+    {
+     "name": "Redwood Falls",
+     "mi": 50.5,
+     "page": 5,
+     "leaf": 953,
+     "printed_page": null
+    },
+    {
+     "name": "Morgan",
+     "mi": 64.2,
+     "page": 5,
+     "leaf": 953,
+     "printed_page": null
+    },
+    {
+     "name": "Cobden",
+     "mi": 77.2,
+     "page": 6,
+     "leaf": 954,
+     "printed_page": null
+    },
+    {
+     "name": "Sleepy Eye",
+     "mi": 84.3,
+     "page": 6,
+     "leaf": 954,
+     "printed_page": null
+    },
+    {
+     "name": "Mankato",
+     "mi": 127.8,
+     "page": 6,
+     "leaf": 954,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "891",
+   "origin": "Redwood Falls, Minn.",
+   "destination": "Spirit Lake, Ia.",
+   "total_mi": 90.7,
+   "reverse_route": "1003",
+   "surface": "Via Sanborn, Windom and Jackson. Mostly dirt, with a few stretches of lowland gumbo, which would be very bad in wet weather.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Redwood Falls",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 954,
+     "printed_page": null
+    },
+    {
+     "name": "Sanborn",
+     "mi": 24.8,
+     "page": 6,
+     "leaf": 954,
+     "printed_page": null
+    },
+    {
+     "name": "Windom",
+     "mi": 49.4,
+     "page": 6,
+     "leaf": 954,
+     "printed_page": null
+    },
+    {
+     "name": "Jackson, Minn.",
+     "mi": 71.7,
+     "page": 7,
+     "leaf": 955,
+     "printed_page": null
+    },
+    {
+     "name": "Spirit Lake",
+     "mi": 90.7,
+     "page": 7,
+     "leaf": 955,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
