@@ -1,0 +1,97 @@
+{
+ "issue": "ML_sn83016872_18481117e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": false,
+   "note": "issue lookup on loc.gov failed, so the page image could not be identified; wait a few minutes and fetch again (do not guess the image address)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5579,
+   "ocr_real_words": 0.86,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.846,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4854,
+   "ocr_real_words": 0.797,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.772,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4903,
+   "ocr_real_words": 0.7,
+   "ocr_clean": 0.925,
+   "ocr_digits": 0.069,
+   "ocr_q": 0.661,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn83016872_18481117_e1_s02",
+    "box": [
+     0.414,
+     0.775,
+     0.54,
+     0.868
+    ],
+    "ocr_hint": "Liverpool Markets.\nCharleston, Nov, 10.",
+    "distant_cities": [
+     "liverpool"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0076,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
