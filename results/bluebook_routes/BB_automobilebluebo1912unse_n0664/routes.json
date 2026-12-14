@@ -1,0 +1,183 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_automobilebluebo1912unse_n0664",
+ "type": "bluebook_routes",
+ "archive_id": "automobilebluebo1912unse",
+ "title": "Official Automobile Blue Book 1912, vol. 4",
+ "year": 1912,
+ "volume": "4",
+ "region": "Central States: IL, IN, KY, MI, OH, WI",
+ "leaves": [
+  664,
+  665,
+  666,
+  667,
+  668
+ ],
+ "extra_leaves": [
+  669,
+  670,
+  671
+ ],
+ "none_found": false,
+ "notes": "Route 583 ends its running entries at Clyde 78.8 with 'See Route 581 for complete running directions rest of the way to Toledo', so Toledo is not listed and complete is false. Route 585 follows Route 581 to Woodville 101.7, then restarts at 0.0 (rebased by adding 101.7); it ends at Archbold 65.7 with 'follow Route 557' for the rest of the way to South Bend, so complete is false.",
+ "routes": [
+  {
+   "route": "583",
+   "origin": "Cleveland",
+   "destination": "Toledo, Ohio",
+   "total_mi": 120.6,
+   "reverse_route": "554",
+   "surface": "Via Lorain, Sandusky and Fremont. Not quite so much gravel or macadam as preceding route but an excellent option particularly in dry weather following shore of Lake Michigan more closely. For Descriptive Outline, see Route 554.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Cleveland",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 667,
+     "printed_page": null
+    },
+    {
+     "name": "Lorain",
+     "mi": 29.5,
+     "page": 4,
+     "leaf": 667,
+     "printed_page": null
+    },
+    {
+     "name": "Vermillion",
+     "mi": 40.0,
+     "page": 4,
+     "leaf": 667,
+     "printed_page": null
+    },
+    {
+     "name": "Ceylon Jct.",
+     "mi": 47.4,
+     "page": 5,
+     "leaf": 668,
+     "printed_page": null
+    },
+    {
+     "name": "Huron",
+     "mi": 50.8,
+     "page": 5,
+     "leaf": 668,
+     "printed_page": null
+    },
+    {
+     "name": "Sandusky",
+     "mi": 60.9,
+     "page": 5,
+     "leaf": 668,
+     "printed_page": null
+    },
+    {
+     "name": "Castalia",
+     "mi": 67.5,
+     "page": 5,
+     "leaf": 668,
+     "printed_page": null
+    },
+    {
+     "name": "Clyde",
+     "mi": 78.8,
+     "page": 5,
+     "leaf": 668,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "585",
+   "origin": "Cleveland, O.",
+   "destination": "South Bend, Ind.",
+   "total_mi": 283.0,
+   "reverse_route": "411",
+   "surface": "Not through Toledo. For through trips saving a little mileage and some time on good roads all the way.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Cleveland",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 668,
+     "printed_page": null
+    },
+    {
+     "name": "Woodville",
+     "mi": 101.7,
+     "printed_mi": 0.0,
+     "note": "reset",
+     "page": 5,
+     "leaf": 668,
+     "printed_page": null
+    },
+    {
+     "name": "Pemberville",
+     "mi": 108.0,
+     "printed_mi": 6.3,
+     "note": "reset",
+     "page": 5,
+     "leaf": 668,
+     "printed_page": null
+    },
+    {
+     "name": "Scotch Ridge",
+     "mi": 111.6,
+     "printed_mi": 9.9,
+     "note": "reset",
+     "page": 6,
+     "leaf": 669,
+     "printed_page": null
+    },
+    {
+     "name": "Bowling Green",
+     "mi": 119.0,
+     "printed_mi": 17.3,
+     "note": "reset",
+     "page": 6,
+     "leaf": 669,
+     "printed_page": null
+    },
+    {
+     "name": "Liberty Center",
+     "mi": 141.6,
+     "printed_mi": 39.9,
+     "note": "reset",
+     "page": 6,
+     "leaf": 669,
+     "printed_page": null
+    },
+    {
+     "name": "Napoleon",
+     "mi": 150.5,
+     "printed_mi": 48.8,
+     "note": "reset",
+     "page": 6,
+     "leaf": 669,
+     "printed_page": null
+    },
+    {
+     "name": "Ridgeville",
+     "mi": 158.3,
+     "printed_mi": 56.6,
+     "note": "reset",
+     "page": 6,
+     "leaf": 669,
+     "printed_page": null
+    },
+    {
+     "name": "Archbold",
+     "mi": 167.4,
+     "printed_mi": 65.7,
+     "note": "reset",
+     "page": 6,
+     "leaf": 669,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,441 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1913_v_4_n0832",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1913_v_4",
+ "title": "Official Automobile Blue Book 1913, vol. 4",
+ "year": 1913,
+ "volume": "4",
+ "region": "Middle West: IL, WI, OH, IN, MI, KY (IA extension routes only)",
+ "leaves": [
+  832,
+  833,
+  834,
+  835,
+  836,
+  837
+ ],
+ "extra_leaves": [
+  838,
+  839,
+  840
+ ],
+ "none_found": false,
+ "notes": "Some left-hand total digits are cut off by the binding on page 3 (Route 629); rebuilt from previous total plus intermediate distance. Route 628A ends at Lebanon (41.6) by referring to Route 628 for the remaining run to Cincinnati, with no figure printed, so it is marked incomplete.",
+ "routes": [
+  {
+   "route": "628A",
+   "origin": "Springfield",
+   "destination": "Cincinnati, O.",
+   "total_mi": 70.6,
+   "reverse_route": "652A",
+   "surface": "Via Xenia and Lebanon on fine gravel all the way.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Springfield",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 832,
+     "printed_page": null
+    },
+    {
+     "name": "Emery Chapel",
+     "mi": 4.0,
+     "page": 2,
+     "leaf": 833,
+     "printed_page": null
+    },
+    {
+     "name": "Yellow Springs",
+     "mi": 9.4,
+     "page": 2,
+     "leaf": 833,
+     "printed_page": null
+    },
+    {
+     "name": "Old Town",
+     "mi": 15.3,
+     "page": 2,
+     "leaf": 833,
+     "printed_page": null
+    },
+    {
+     "name": "Xenia",
+     "mi": 18.3,
+     "page": 2,
+     "leaf": 833,
+     "printed_page": null
+    },
+    {
+     "name": "Spring Valley",
+     "mi": 25.1,
+     "page": 2,
+     "leaf": 833,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Holly",
+     "mi": 28.1,
+     "page": 2,
+     "leaf": 833,
+     "printed_page": null
+    },
+    {
+     "name": "Waynesville",
+     "mi": 32.3,
+     "page": 2,
+     "leaf": 833,
+     "printed_page": null
+    },
+    {
+     "name": "Lebanon",
+     "mi": 41.6,
+     "page": 2,
+     "leaf": 833,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "629",
+   "origin": "Dayton",
+   "destination": "Cincinnati, O.",
+   "total_mi": 59.2,
+   "reverse_route": "652",
+   "surface": "Via Hamilton. Good gravel or macadam to Hamilton; from there on excellent macadam over the Mt. Healthy Pike.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Dayton",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 833,
+     "printed_page": null
+    },
+    {
+     "name": "Alexanderville",
+     "mi": 7.1,
+     "page": 2,
+     "leaf": 833,
+     "printed_page": null
+    },
+    {
+     "name": "W. Carrollton",
+     "mi": 7.9,
+     "page": 3,
+     "leaf": 834,
+     "printed_page": null
+    },
+    {
+     "name": "Miamisburg",
+     "mi": 10.8,
+     "page": 3,
+     "note": "rebuilt",
+     "leaf": 834,
+     "printed_page": null
+    },
+    {
+     "name": "Poast Town",
+     "mi": 21.3,
+     "page": 3,
+     "note": "rebuilt",
+     "leaf": 834,
+     "printed_page": null
+    },
+    {
+     "name": "Middletown",
+     "mi": 24.1,
+     "page": 3,
+     "note": "rebuilt",
+     "leaf": 834,
+     "printed_page": null
+    },
+    {
+     "name": "Exello",
+     "mi": 27.0,
+     "page": 3,
+     "leaf": 834,
+     "printed_page": null
+    },
+    {
+     "name": "Le Sourdsville",
+     "mi": 29.6,
+     "page": 3,
+     "leaf": 834,
+     "printed_page": null
+    },
+    {
+     "name": "Hamilton",
+     "mi": 37.5,
+     "page": 3,
+     "note": "rebuilt",
+     "leaf": 834,
+     "printed_page": null
+    },
+    {
+     "name": "New Berlin",
+     "mi": 47.3,
+     "page": 3,
+     "leaf": 834,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Healthy",
+     "mi": 49.3,
+     "page": 3,
+     "note": "rebuilt",
+     "leaf": 834,
+     "printed_page": null
+    },
+    {
+     "name": "Cincinnati",
+     "mi": 59.2,
+     "page": 4,
+     "leaf": 835,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "630",
+   "origin": "Springfield",
+   "destination": "Washington C. H., O.",
+   "total_mi": 37.7,
+   "reverse_route": "630R",
+   "surface": "Via So. Charleston and Jeffersonville on good stone or gravel all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Springfield",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 835,
+     "printed_page": null
+    },
+    {
+     "name": "So. Charleston",
+     "mi": 13.2,
+     "page": 4,
+     "leaf": 835,
+     "printed_page": null
+    },
+    {
+     "name": "So. Solon",
+     "mi": 19.9,
+     "page": 4,
+     "leaf": 835,
+     "printed_page": null
+    },
+    {
+     "name": "Jeffersonville",
+     "mi": 26.4,
+     "page": 4,
+     "leaf": 835,
+     "printed_page": null
+    },
+    {
+     "name": "Washington Court House",
+     "mi": 37.7,
+     "page": 4,
+     "leaf": 835,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "630R",
+   "origin": "Washington C. H.",
+   "destination": "Springfield, O.",
+   "total_mi": 37.7,
+   "reverse_route": "630",
+   "surface": "Via Jeffersonville and So. Charleston on good stone or gravel all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Washington Court House",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 836,
+     "printed_page": null
+    },
+    {
+     "name": "Jeffersonville",
+     "mi": 11.3,
+     "page": 5,
+     "leaf": 836,
+     "printed_page": null
+    },
+    {
+     "name": "South Solon",
+     "mi": 18.3,
+     "page": 5,
+     "leaf": 836,
+     "printed_page": null
+    },
+    {
+     "name": "South Charleston",
+     "mi": 24.5,
+     "page": 5,
+     "leaf": 836,
+     "printed_page": null
+    },
+    {
+     "name": "Springfield",
+     "mi": 37.7,
+     "page": 5,
+     "leaf": 836,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "631",
+   "origin": "Columbus",
+   "destination": "Washington C. H., O.",
+   "total_mi": 38.1,
+   "reverse_route": "631R",
+   "surface": "Via Mt. Sterling on fair to good gravel all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Columbus",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 836,
+     "printed_page": null
+    },
+    {
+     "name": "Briggsdale",
+     "mi": 4.9,
+     "page": 6,
+     "leaf": 837,
+     "printed_page": null
+    },
+    {
+     "name": "Grove City",
+     "mi": 8.1,
+     "page": 6,
+     "leaf": 837,
+     "printed_page": null
+    },
+    {
+     "name": "Pleasant Corners",
+     "mi": 11.2,
+     "page": 6,
+     "leaf": 837,
+     "printed_page": null
+    },
+    {
+     "name": "Harrisburg",
+     "mi": 14.7,
+     "page": 6,
+     "leaf": 837,
+     "printed_page": null
+    },
+    {
+     "name": "Era",
+     "mi": 20.7,
+     "page": 6,
+     "leaf": 837,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Sterling",
+     "mi": 22.7,
+     "page": 6,
+     "leaf": 837,
+     "printed_page": null
+    },
+    {
+     "name": "Madison Mills",
+     "mi": 28.6,
+     "page": 6,
+     "leaf": 837,
+     "printed_page": null
+    },
+    {
+     "name": "Washington Court House",
+     "mi": 38.1,
+     "page": 6,
+     "leaf": 837,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "631R",
+   "origin": "Washington C. H.",
+   "destination": "Columbus, O.",
+   "total_mi": 38.1,
+   "reverse_route": "631",
+   "surface": "Via Mt. Sterling on fair to good gravel all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Washington Court House",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 837,
+     "printed_page": null
+    },
+    {
+     "name": "Madison Mills",
+     "mi": 9.5,
+     "page": 6,
+     "leaf": 837,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Sterling",
+     "mi": 15.4,
+     "page": 6,
+     "leaf": 837,
+     "printed_page": null
+    },
+    {
+     "name": "Era",
+     "mi": 17.4,
+     "page": 6,
+     "leaf": 837,
+     "printed_page": null
+    },
+    {
+     "name": "Harrisburg",
+     "mi": 23.4,
+     "page": 6,
+     "leaf": 837,
+     "printed_page": null
+    },
+    {
+     "name": "Pleasant Corners",
+     "mi": 26.9,
+     "page": 6,
+     "leaf": 837,
+     "printed_page": null
+    },
+    {
+     "name": "Grove City",
+     "mi": 30.0,
+     "page": 6,
+     "leaf": 837,
+     "printed_page": null
+    },
+    {
+     "name": "Briggsdale",
+     "mi": 33.2,
+     "page": 6,
+     "leaf": 837,
+     "printed_page": null
+    },
+    {
+     "name": "Columbus",
+     "mi": 38.1,
+     "page": 7,
+     "leaf": 838,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
