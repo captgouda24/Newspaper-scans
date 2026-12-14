@@ -1,0 +1,16 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84023127_18460220e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "notes": "NOT READ: no image could be fetched (Bash permission denied for fetch_page_tiles.py, and no pre-fetched zooms were given). The empty reports do not mean the issue has no market. OCR of the flagged region on p3 [0.177,0.163,0.319,0.286] shows 'BURLINGTON MARKET, Feb. 9, 184?', probably a local market report. Pages 1-2 have no OCR and their overviews were not checked (loc.gov lookup failed). Re-queue this issue."
+}
