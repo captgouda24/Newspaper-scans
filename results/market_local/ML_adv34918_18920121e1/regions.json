@@ -1,0 +1,142 @@
+{
+ "issue": "ML_adv34918_18920121e1",
+ "pages": [
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3716,
+   "ocr_real_words": 0.796,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.776,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://creteheritagesocietyne.advantage-preservation.com/viewer/GetPdfFile?77461586"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7396,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.889,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://creteheritagesocietyne.advantage-preservation.com/viewer/GetPdfFile?77461587"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv34918_18920121_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.012,
+    0.009,
+    0.185,
+    0.159
+   ],
+   "ocr_hint": "CBETE MARKETS.\nCorrected ut noon on each press day.\nFnrntslied by McKcc * Warner.\nCorn.\u201e 5 .sr,\nOut* 22\nRTs GO\nBarley : 20\nFurnished by C. C. White\nWhe$t $ . \u00a95",
+   "distant_hint": false
+  },
+  {
+   "page_id": "adv34918_18920121_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.492,
+    0.858,
+    0.662,
+    1
+   ],
+   "ocr_hint": "MARKETS|\nThe ltitott tiuntitlon^ and rnllnar prlcee\narc carefully proparod for tlio WKEKCT\nWoRi.n-ltBnAtin. and a rellablo markot\nreview ot 11 vo stock, Rraln, ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "creteheritagesocietyne.advantage-preservation.com",
+  "title_id": "adv34918",
+  "source_title_id": "34918",
+  "source_title": "Crete Vidette",
+  "town": "Crete",
+  "state": "Nebraska",
+  "source_issue": "Padv_creteheritagesocietyne_34918_189201_rest_18920121",
+  "source_shard": "20261214-022008_00313_86df6751d4",
+  "pages": [
+   5,
+   6
+  ],
+  "page_urls": {
+   "5": "https://creteheritagesocietyne.advantage-preservation.com/viewer/GetPdfFile?77461586",
+   "6": "https://creteheritagesocietyne.advantage-preservation.com/viewer/GetPdfFile?77461587"
+  },
+  "county": "Saline",
+  "in_ca": 0
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 6,
+    "page_id": "adv34918_18920121_e1_s06",
+    "box": [
+     0.019,
+     0.685,
+     0.822,
+     0.8
+    ],
+    "ocr_hint": "ASHLAND'S postmaster, Mr. Laverty, graiu woro inspected a t Omaha, as fol-{ only initiation fees, nearly 1,000 alli- braska State Farmers alliance has\nha* concl",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   5
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00328,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
