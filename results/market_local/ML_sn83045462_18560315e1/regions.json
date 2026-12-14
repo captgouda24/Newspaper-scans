@@ -1,0 +1,137 @@
+{
+ "issue": "ML_sn83045462_18560315e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7814,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.862,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8093,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.808,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 8926,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.853,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8705,
+   "ocr_real_words": 0.862,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.832,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83045462_18560315_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.004,
+    0.11,
+    0.346,
+    0.215
+   ],
+   "ocr_hint": "spect, respect, the pleasing duty devolves on me of $2 50 to S3 per bushel; Oats 40a4G cents per\ntendering a memorial significant of a feoling bushel ; Beef 6a8",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn83045462_18560315_e1_s03",
+    "box": [
+     0.652,
+     0.123,
+     0.995,
+     0.333
+    ],
+    "ocr_hint": "50 doz*n Gloves, wool and cotton\nFlannels, Linens, and Oil Cloths\nTable Covers, Cabinets and Kentucky Jeans New \\orr, March 15.?Flour is drooping droopingm, -\nB",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00728,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   9,
+   10,
+   16,
+   20
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
