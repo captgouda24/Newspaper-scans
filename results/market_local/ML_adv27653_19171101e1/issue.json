@@ -1,0 +1,122 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_adv27653_19171101e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.163,
+    0.09,
+    0.353,
+    0.14
+   ],
+   "distant": false,
+   "heading": "Albion Markets.",
+   "market_place": "Albion",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": "No. 3 White",
+     "price_text": ".52",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cream",
+     "grade_text": null,
+     "price_text": ".45",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Eggs",
+     "grade_text": null,
+     "price_text": ".32",
+     "per_text": "per doz",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hens",
+     "grade_text": null,
+     "price_text": ".13",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Roosters",
+     "grade_text": null,
+     "price_text": ".08",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Springs",
+     "grade_text": null,
+     "price_text": ".13",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Albion",
+    "state": "NE",
+    "lat": 41.6908444,
+    "lon": -98.0036724,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.163,
+    0.14,
+    0.353,
+    0.222
+   ],
+   "distant": true,
+   "heading": "Omaha Live Stock Prices.",
+   "market_place": "Omaha",
+   "date_text": "Oct. 30",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Omaha",
+    "state": "NE",
+    "lat": 41.2586096,
+    "lon": -95.937792,
+    "miles": 111.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The Omaha Live Stock report continues through images 2 and 3 (page 3, about y 0.14-0.59). Treated as a wire report of Omaha, noted only. Albion blank price lines for wheat, corn and butter have only dots. The bbox for the Albion list is approximate."
+}

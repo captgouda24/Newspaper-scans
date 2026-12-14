@@ -1,0 +1,107 @@
+{
+ "issue": "ML_sn85026192_18550421e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2729,
+   "ocr_real_words": 0.956,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.964,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3732,
+   "ocr_real_words": 0.791,
+   "ocr_clean": 0.925,
+   "ocr_digits": 0.063,
+   "ocr_q": 0.747,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3903,
+   "ocr_real_words": 0.846,
+   "ocr_clean": 0.92,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.795,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3544,
+   "ocr_real_words": 0.798,
+   "ocr_clean": 0.917,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.747,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026192_18550421_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.1,
+    0.182,
+    0.327,
+    0.372
+   ],
+   "ocr_hint": "Wheat, .s1.;VW1.7 j; Plonr, $3.00.!).00 ; Rye,\n50(375; Corn, 50; Oats, 25''31 ; Flaxseed, !s7\nCl.OO; Timothy, $ 1.50ft 2.00 ;' Clover, S.OOfr\n5.50; Potatoes, f0",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00459,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   5,
+   6,
+   7
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
