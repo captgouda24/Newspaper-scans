@@ -1,0 +1,344 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_baskes_gv1024_a92_1911_v_4_n0931",
+ "type": "bluebook_routes",
+ "archive_id": "baskes_gv1024_a92_1911_v_4",
+ "title": "Official Automobile Blue Book 1911, vol. 4",
+ "year": 1911,
+ "volume": "4",
+ "region": "Middle West: OH, MI, IN, IL, WI, IA, MN, MO, NE (Mississippi valley and west)",
+ "leaves": [
+  931,
+  932,
+  933,
+  934,
+  935,
+  936
+ ],
+ "extra_leaves": [
+  937,
+  938,
+  939
+ ],
+ "none_found": false,
+ "notes": "Text on page 1 (top) preceding the Route 548 header (ending at Fort Dodge) belongs to a prior route not headed on these pages and was ignored. Route 550's printed header total (210.8 m, Waterloo to St. Paul-Minneapolis) is not reached by its own running-direction entries, which stop at Owatonna (141.4 m); the journey continues under a new header, Route 550-A (Owatonna to St. Paul, 69.4 m), so Route 550 is marked incomplete even though the combined mileage (141.4 + 69.4 = 210.8) matches the stated total.",
+ "routes": [
+  {
+   "route": "548",
+   "origin": "Waterloo",
+   "destination": "Mason City",
+   "total_mi": 81.7,
+   "reverse_route": "508",
+   "surface": "Via Charles City. Mostly level road of fair dirt in dry weather.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Waterloo",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 931,
+     "printed_page": null
+    },
+    {
+     "name": "Charles City",
+     "mi": 50.8,
+     "page": 1,
+     "leaf": 931,
+     "printed_page": null
+    },
+    {
+     "name": "Floyd",
+     "mi": 56.2,
+     "page": 1,
+     "leaf": 931,
+     "printed_page": null
+    },
+    {
+     "name": "Rudd",
+     "mi": 64.8,
+     "page": 1,
+     "leaf": 931,
+     "printed_page": null
+    },
+    {
+     "name": "Nora Springs",
+     "mi": 71.1,
+     "page": 2,
+     "leaf": 932,
+     "printed_page": null
+    },
+    {
+     "name": "Mason City",
+     "mi": 81.7,
+     "page": 2,
+     "leaf": 932,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "549",
+   "origin": "Waterloo",
+   "destination": "Mason City, Iowa",
+   "total_mi": 81.2,
+   "reverse_route": "562",
+   "surface": "Via Janesville, Clarksville, Greene and Rockford, on fairly good dirt roads in dry weather. This route for a large part of the distance follows the Shell Rock River.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Waterloo",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 932,
+     "printed_page": null
+    },
+    {
+     "name": "Janesville",
+     "mi": 15.9,
+     "page": 2,
+     "leaf": 932,
+     "printed_page": null
+    },
+    {
+     "name": "Shell Rock",
+     "mi": 26.1,
+     "page": 3,
+     "leaf": 933,
+     "printed_page": null
+    },
+    {
+     "name": "Clarksville",
+     "mi": 34.5,
+     "page": 3,
+     "leaf": 933,
+     "printed_page": null
+    },
+    {
+     "name": "Packard",
+     "mi": 38.1,
+     "page": 3,
+     "leaf": 933,
+     "printed_page": null
+    },
+    {
+     "name": "Greene",
+     "mi": 47.2,
+     "page": 3,
+     "leaf": 933,
+     "printed_page": null
+    },
+    {
+     "name": "Marble Rock",
+     "mi": 53.7,
+     "page": 3,
+     "leaf": 933,
+     "printed_page": null
+    },
+    {
+     "name": "Rockford",
+     "mi": 64.2,
+     "page": 4,
+     "leaf": 934,
+     "printed_page": null
+    },
+    {
+     "name": "Mason City",
+     "mi": 81.2,
+     "page": 4,
+     "leaf": 934,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "550",
+   "origin": "Waterloo",
+   "destination": "St. Paul - Minneapolis",
+   "total_mi": 210.8,
+   "reverse_route": "165",
+   "surface": "Via Charles City, Iowa, and Austin, Minn. Mostly level road of fair dirt in dry weather to Austin. From Austin to St. Paul mostly gravel.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Waterloo",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 934,
+     "printed_page": null
+    },
+    {
+     "name": "Janesville",
+     "mi": 15.9,
+     "page": 4,
+     "leaf": 934,
+     "printed_page": null
+    },
+    {
+     "name": "Waverly",
+     "mi": 21.8,
+     "page": 5,
+     "leaf": 935,
+     "printed_page": null
+    },
+    {
+     "name": "Erma Station",
+     "mi": 28.2,
+     "page": 5,
+     "leaf": 935,
+     "printed_page": null
+    },
+    {
+     "name": "Plainfield",
+     "mi": 32.2,
+     "page": 5,
+     "leaf": 935,
+     "printed_page": null
+    },
+    {
+     "name": "Nashua",
+     "mi": 39.8,
+     "page": 5,
+     "leaf": 935,
+     "printed_page": null
+    },
+    {
+     "name": "Charles City",
+     "mi": 51.1,
+     "page": 6,
+     "leaf": 936,
+     "printed_page": null
+    },
+    {
+     "name": "Osage",
+     "mi": 72.4,
+     "page": 6,
+     "leaf": 936,
+     "printed_page": null
+    },
+    {
+     "name": "Mitchell",
+     "mi": 77.3,
+     "page": 6,
+     "leaf": 936,
+     "printed_page": null
+    },
+    {
+     "name": "St. Ansgar",
+     "mi": 82.8,
+     "page": 6,
+     "leaf": 936,
+     "printed_page": null
+    },
+    {
+     "name": "Lyle",
+     "mi": 92.3,
+     "page": 7,
+     "leaf": 937,
+     "printed_page": null
+    },
+    {
+     "name": "Austin",
+     "mi": 104.7,
+     "page": 7,
+     "leaf": 937,
+     "printed_page": null
+    },
+    {
+     "name": "Loring",
+     "mi": 110.6,
+     "page": 7,
+     "leaf": 937,
+     "printed_page": null
+    },
+    {
+     "name": "Blooming Prairie",
+     "mi": 122.1,
+     "page": 7,
+     "leaf": 937,
+     "printed_page": null
+    },
+    {
+     "name": "Platt Station",
+     "mi": 135.6,
+     "page": 7,
+     "leaf": 937,
+     "printed_page": null
+    },
+    {
+     "name": "Owatonna",
+     "mi": 141.4,
+     "page": 8,
+     "leaf": 938,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "550-A",
+   "origin": "Owatonna",
+   "destination": "St. Paul, Minn.",
+   "total_mi": 69.4,
+   "reverse_route": "",
+   "surface": "Via Faribault, Northfield and Farmington, over rolling country on gravel roads most of the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Owatonna",
+     "mi": 0.0,
+     "page": 8,
+     "leaf": 938,
+     "printed_page": null
+    },
+    {
+     "name": "Milford",
+     "mi": 7.0,
+     "page": 8,
+     "leaf": 938,
+     "printed_page": null
+    },
+    {
+     "name": "Faribault",
+     "mi": 16.1,
+     "page": 8,
+     "leaf": 938,
+     "printed_page": null
+    },
+    {
+     "name": "Dundas",
+     "mi": 28.1,
+     "page": 9,
+     "leaf": 939,
+     "printed_page": null
+    },
+    {
+     "name": "Northfield",
+     "mi": 31.4,
+     "page": 9,
+     "leaf": 939,
+     "printed_page": null
+    },
+    {
+     "name": "Farmington",
+     "mi": 45.8,
+     "page": 9,
+     "leaf": 939,
+     "printed_page": null
+    },
+    {
+     "name": "Rosemont",
+     "mi": 53.5,
+     "page": 9,
+     "leaf": 939,
+     "printed_page": null
+    },
+    {
+     "name": "St. Paul",
+     "mi": 69.4,
+     "page": 9,
+     "leaf": 939,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

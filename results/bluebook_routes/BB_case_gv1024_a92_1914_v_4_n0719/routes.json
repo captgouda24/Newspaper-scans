@@ -1,0 +1,338 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1914_v_4_n0719",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1914_v_4",
+ "title": "Official Automobile Blue Book 1914, vol. 4",
+ "year": 1914,
+ "volume": "4",
+ "region": "Middle West: IL, IN, WI, OH, MI, KY (IA extension routes only)",
+ "leaves": [
+  719,
+  720,
+  721,
+  722,
+  723,
+  724
+ ],
+ "extra_leaves": [
+  725,
+  726,
+  727
+ ],
+ "none_found": false,
+ "notes": "Route 558 is already in progress on page 1 but its header is not printed on any core/extra page given, so it is omitted. Routes 563, 565, and 567 have their headers only on EXTRA pages (7, 8, 9) and are therefore excluded per instructions. Route 562's printed running directions end at Marion (85.6 m) with a note directing the reader to 'Route 590 for complete running directions to Columbus'; it never reaches the stated destination/total mileage within the given pages, so it is marked incomplete. 'Lucky' (Route 562) is mentioned with no mileage figure of its own, so its mi is set to the cumulative total of the entry line (12.7) per the stated rule.",
+ "routes": [
+  {
+   "route": "559",
+   "origin": "Napoleon",
+   "destination": "Lima, O.",
+   "total_mi": 51.7,
+   "reverse_route": "602",
+   "surface": "Via Ottawa on good gravel practically all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Napoleon",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 720,
+     "printed_page": null
+    },
+    {
+     "name": "Malinta",
+     "mi": 7.4,
+     "page": 2,
+     "leaf": 720,
+     "printed_page": null
+    },
+    {
+     "name": "Hamler",
+     "mi": 13.7,
+     "page": 2,
+     "leaf": 720,
+     "printed_page": null
+    },
+    {
+     "name": "Leipsic",
+     "mi": 23.9,
+     "page": 2,
+     "leaf": 720,
+     "printed_page": null
+    },
+    {
+     "name": "Columbus Grove",
+     "mi": 38.9,
+     "page": 2,
+     "leaf": 720,
+     "printed_page": null
+    },
+    {
+     "name": "West Cairo",
+     "mi": 45.2,
+     "page": 2,
+     "leaf": 720,
+     "printed_page": null
+    },
+    {
+     "name": "Lima",
+     "mi": 51.7,
+     "page": 2,
+     "leaf": 720,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "560",
+   "origin": "Toledo",
+   "destination": "Lima, O.",
+   "total_mi": 79.9,
+   "reverse_route": "601",
+   "surface": "Via Bowling Green and Findlay. Over level country on excellent macadam or gravel all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Toledo",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 721,
+     "printed_page": null
+    },
+    {
+     "name": "Maumee",
+     "mi": 9.1,
+     "page": 3,
+     "leaf": 721,
+     "printed_page": null
+    },
+    {
+     "name": "Perrysburg",
+     "mi": 10.6,
+     "page": 3,
+     "leaf": 721,
+     "printed_page": null
+    },
+    {
+     "name": "Bowling Green",
+     "mi": 23.2,
+     "page": 4,
+     "leaf": 722,
+     "printed_page": null
+    },
+    {
+     "name": "Portage",
+     "mi": 26.5,
+     "page": 4,
+     "leaf": 722,
+     "printed_page": null
+    },
+    {
+     "name": "Van Buren",
+     "mi": 39.2,
+     "page": 4,
+     "leaf": 722,
+     "printed_page": null
+    },
+    {
+     "name": "Mortimer",
+     "mi": 41.2,
+     "page": 4,
+     "leaf": 722,
+     "printed_page": null
+    },
+    {
+     "name": "Findlay",
+     "mi": 46.1,
+     "page": 4,
+     "leaf": 722,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Cory",
+     "mi": 57.9,
+     "page": 4,
+     "leaf": 722,
+     "printed_page": null
+    },
+    {
+     "name": "Bluffton",
+     "mi": 63.7,
+     "page": 4,
+     "leaf": 722,
+     "printed_page": null
+    },
+    {
+     "name": "Beaver Dam",
+     "mi": 70.0,
+     "page": 4,
+     "leaf": 722,
+     "printed_page": null
+    },
+    {
+     "name": "Lima",
+     "mi": 79.9,
+     "page": 4,
+     "leaf": 722,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "561",
+   "origin": "Bowling Green",
+   "destination": "Ottawa, O.",
+   "total_mi": 43.2,
+   "reverse_route": "603A",
+   "surface": "Via No. Baltimore and Leipsic. Excellent stone to No. Baltimore; good stone and gravel balance of the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Bowling Green",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 723,
+     "printed_page": null
+    },
+    {
+     "name": "Portage",
+     "mi": 4.2,
+     "page": 5,
+     "leaf": 723,
+     "printed_page": null
+    },
+    {
+     "name": "No. Baltimore",
+     "mi": 15.5,
+     "page": 5,
+     "leaf": 723,
+     "printed_page": null
+    },
+    {
+     "name": "McComb",
+     "mi": 24.7,
+     "page": 5,
+     "leaf": 723,
+     "printed_page": null
+    },
+    {
+     "name": "Leipsic",
+     "mi": 35.5,
+     "page": 5,
+     "leaf": 723,
+     "printed_page": null
+    },
+    {
+     "name": "Ottawa",
+     "mi": 43.2,
+     "page": 5,
+     "leaf": 723,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "562",
+   "origin": "Toledo",
+   "destination": "Columbus, O.",
+   "total_mi": 130.5,
+   "reverse_route": "639",
+   "surface": "Via Fostoria and Marion. Good gravel or stone all the way.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Toledo",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 724,
+     "printed_page": null
+    },
+    {
+     "name": "Lemoyne",
+     "mi": 12.7,
+     "page": 6,
+     "leaf": 724,
+     "printed_page": null
+    },
+    {
+     "name": "Lucky",
+     "mi": 12.7,
+     "page": 6,
+     "note": "no own figure, cumulative total used",
+     "leaf": 724,
+     "printed_page": null
+    },
+    {
+     "name": "Pemberville",
+     "mi": 19.5,
+     "page": 6,
+     "leaf": 724,
+     "printed_page": null
+    },
+    {
+     "name": "Bradner",
+     "mi": 26.9,
+     "page": 6,
+     "leaf": 724,
+     "printed_page": null
+    },
+    {
+     "name": "Fostoria",
+     "mi": 40.0,
+     "page": 6,
+     "leaf": 724,
+     "printed_page": null
+    },
+    {
+     "name": "Alveda",
+     "mi": 47.7,
+     "page": 6,
+     "leaf": 724,
+     "printed_page": null
+    },
+    {
+     "name": "Carey",
+     "mi": 55.0,
+     "page": 6,
+     "leaf": 724,
+     "printed_page": null
+    },
+    {
+     "name": "Crawford",
+     "mi": 58.8,
+     "page": 7,
+     "leaf": 725,
+     "printed_page": null
+    },
+    {
+     "name": "Lovell",
+     "mi": 60.9,
+     "page": 7,
+     "leaf": 725,
+     "printed_page": null
+    },
+    {
+     "name": "Upper Sandusky",
+     "mi": 66.3,
+     "page": 7,
+     "leaf": 725,
+     "printed_page": null
+    },
+    {
+     "name": "Little Sandusky",
+     "mi": 73.6,
+     "page": 7,
+     "leaf": 725,
+     "printed_page": null
+    },
+    {
+     "name": "Marion",
+     "mi": 85.6,
+     "page": 7,
+     "leaf": 725,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
