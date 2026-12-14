@@ -1,0 +1,162 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv_1024_a92_1915_v_4_n0466",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv_1024_a92_1915_v_4",
+ "title": "Official Automobile Blue Book 1915, vol. 4",
+ "year": 1915,
+ "volume": "4",
+ "region": "Middle West: IL, IN, OH, WI, MI, KY (IA extension routes only)",
+ "leaves": [
+  466,
+  467,
+  468,
+  469,
+  470,
+  471
+ ],
+ "extra_leaves": [
+  472,
+  473,
+  474
+ ],
+ "none_found": false,
+ "notes": "Route 246A's directions end at Portage (21.2) with 'See Route 246 for directions to Waupun'; the rest of the way is not printed as directions, so complete is false.",
+ "routes": [
+  {
+   "route": "244",
+   "origin": "Baraboo, Wis.",
+   "destination": "Kilbourn, Wis.",
+   "total_mi": 13.7,
+   "reverse_route": "244R",
+   "surface": "Via Delton. Fine macadam all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Baraboo",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 469,
+     "printed_page": null
+    },
+    {
+     "name": "Delton",
+     "mi": 10.1,
+     "page": 4,
+     "leaf": 469,
+     "printed_page": null
+    },
+    {
+     "name": "Kilbourn",
+     "mi": 13.7,
+     "page": 5,
+     "leaf": 470,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "244R",
+   "origin": "Kilbourn, Wis.",
+   "destination": "Baraboo, Wis.",
+   "total_mi": 13.7,
+   "reverse_route": "244",
+   "surface": "Via Delton. Fine macadam all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Kilbourn",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 470,
+     "printed_page": null
+    },
+    {
+     "name": "Delton",
+     "mi": 3.6,
+     "page": 5,
+     "leaf": 470,
+     "printed_page": null
+    },
+    {
+     "name": "Baraboo",
+     "mi": 13.7,
+     "page": 5,
+     "leaf": 470,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "246",
+   "origin": "Baraboo, Wis.",
+   "destination": "Waupun, Wis.",
+   "total_mi": 58.4,
+   "reverse_route": "260",
+   "surface": "Via Portage. First part to Portage over fair sand with a few very rough stretches. Rest of the way good gravel and dirt.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Baraboo",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 471,
+     "printed_page": null
+    },
+    {
+     "name": "Portage",
+     "mi": 16.9,
+     "page": 6,
+     "leaf": 471,
+     "printed_page": null
+    },
+    {
+     "name": "Friesland",
+     "mi": null,
+     "page": 6,
+     "leaf": 471,
+     "printed_page": null
+    },
+    {
+     "name": "Fox Lake",
+     "mi": 47.9,
+     "page": 6,
+     "leaf": 471,
+     "printed_page": null
+    },
+    {
+     "name": "Waupun",
+     "mi": 58.4,
+     "page": 6,
+     "leaf": 471,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "246A",
+   "origin": "Kilbourn, Wis.",
+   "destination": "Waupun, Wis.",
+   "total_mi": 62.7,
+   "reverse_route": "260A",
+   "surface": "Via Portage. First part to Portage rather poor rough sand, but some fine views of surrounding country. Rest of the way good gravel.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Kilbourn",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 471,
+     "printed_page": null
+    },
+    {
+     "name": "Portage",
+     "mi": 21.2,
+     "page": 7,
+     "leaf": 472,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
