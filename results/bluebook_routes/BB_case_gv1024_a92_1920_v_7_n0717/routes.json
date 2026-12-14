@@ -1,0 +1,438 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1920_v_7_n0717",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1920_v_7",
+ "title": "Official Automobile Blue Book 1920, vol. 7",
+ "year": 1920,
+ "volume": "7",
+ "region": "CO, NE, KS, TX, NM, AZ, OK, AR, LA",
+ "leaves": [
+  717,
+  718,
+  719,
+  720,
+  721,
+  722
+ ],
+ "extra_leaves": [
+  723,
+  724,
+  725
+ ],
+ "none_found": false,
+ "notes": "Route 834's header is on core page 6 but its running directions continue onto EXTRA page 7, where they are followed to completion. Note (a) on Route 834 and Route 835, whose headers appear only on EXTRA page 7, are excluded as they belong to the next task.",
+ "routes": [
+  {
+   "route": "822",
+   "origin": "San Antonio",
+   "destination": "Uvalde, Tex.",
+   "total_mi": 85.7,
+   "reverse_route": "599",
+   "surface": "Via Hondo and Sabinal. Dirt and gravel roads. This is the best connection between above terminals.",
+   "complete": true,
+   "places": [
+    {
+     "name": "San Antonio",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 717,
+     "printed_page": null
+    },
+    {
+     "name": "Castroville",
+     "mi": 25.4,
+     "page": 1,
+     "leaf": 717,
+     "printed_page": null
+    },
+    {
+     "name": "Hondo",
+     "mi": 41.7,
+     "page": 1,
+     "leaf": 717,
+     "printed_page": null
+    },
+    {
+     "name": "D'Hanis",
+     "mi": 51.0,
+     "page": 1,
+     "leaf": 717,
+     "printed_page": null
+    },
+    {
+     "name": "Sabinal",
+     "mi": 63.9,
+     "page": 1,
+     "leaf": 717,
+     "printed_page": null
+    },
+    {
+     "name": "Knippa",
+     "mi": 75.0,
+     "page": 1,
+     "leaf": 717,
+     "printed_page": null
+    },
+    {
+     "name": "Uvalde Station",
+     "mi": 85.7,
+     "page": 1,
+     "leaf": 717,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "823",
+   "origin": "Uvalde",
+   "destination": "Del Rio, Tex.",
+   "total_mi": 80.3,
+   "reverse_route": "598",
+   "surface": "Via Brackettville. Dirt road all the way. This is the best connection between the above terminals.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Uvalde Station",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 717,
+     "printed_page": null
+    },
+    {
+     "name": "Brackettville",
+     "mi": 48.5,
+     "page": 1,
+     "leaf": 717,
+     "printed_page": null
+    },
+    {
+     "name": "Del Rio",
+     "mi": 80.3,
+     "page": 2,
+     "leaf": 718,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "824",
+   "origin": "Del Rio",
+   "destination": "Ozona, Tex.",
+   "total_mi": 110.2,
+   "reverse_route": "597",
+   "surface": "Via Comstock. Dirt and stone roads. This is the best connection between the above terminals.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Del Rio",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 718,
+     "printed_page": null
+    },
+    {
+     "name": "Comstock",
+     "mi": 31.6,
+     "page": 2,
+     "leaf": 718,
+     "printed_page": null
+    },
+    {
+     "name": "Ozona",
+     "mi": 110.2,
+     "page": 2,
+     "leaf": 718,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "825",
+   "origin": "Ozona",
+   "destination": "Ft. Stockton, Tex.",
+   "total_mi": 118.3,
+   "reverse_route": "589",
+   "surface": "Via Sheffield. Dirt roads the entire distance. This is the best connection between the above terminals.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Ozona",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 718,
+     "printed_page": null
+    },
+    {
+     "name": "Sheffield",
+     "mi": 45.0,
+     "page": 3,
+     "leaf": 719,
+     "printed_page": null
+    },
+    {
+     "name": "Ft. Stockton",
+     "mi": 118.3,
+     "page": 3,
+     "leaf": 719,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "826",
+   "origin": "Ft. Stockton",
+   "destination": "Marfa, Tex.",
+   "total_mi": 87.9,
+   "reverse_route": "588",
+   "surface": "Via Chancellor Station and Alpine. Dirt roads the entire distance.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Ft. Stockton",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 719,
+     "printed_page": null
+    },
+    {
+     "name": "Alpine",
+     "mi": 61.4,
+     "page": 3,
+     "leaf": 719,
+     "printed_page": null
+    },
+    {
+     "name": "Marfa",
+     "mi": 87.9,
+     "page": 3,
+     "leaf": 719,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "827",
+   "origin": "Marfa",
+   "destination": "Sierra Blanca, Tex.",
+   "total_mi": 106.1,
+   "reverse_route": "587",
+   "surface": "Via Quebec, Valentine, Chispa Section House, Lobo Station, and Hot Wells. Natural dirt roads.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Marfa",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 719,
+     "printed_page": null
+    },
+    {
+     "name": "Valentine",
+     "mi": 36.2,
+     "page": 4,
+     "leaf": 720,
+     "printed_page": null
+    },
+    {
+     "name": "Hot Wells",
+     "mi": 82.7,
+     "page": 4,
+     "leaf": 720,
+     "printed_page": null
+    },
+    {
+     "name": "Sierra Blanca",
+     "mi": 106.1,
+     "page": 4,
+     "leaf": 720,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "828",
+   "origin": "Ft. Stockton",
+   "destination": "Grandfalls, Tex.",
+   "total_mi": 53.0,
+   "reverse_route": "580",
+   "surface": "Via Buena Vista. Natural prairie road.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Ft. Stockton",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 720,
+     "printed_page": null
+    },
+    {
+     "name": "Buena Vista",
+     "mi": 28.5,
+     "page": 4,
+     "leaf": 720,
+     "printed_page": null
+    },
+    {
+     "name": "Grandfalls",
+     "mi": 53.0,
+     "page": 4,
+     "leaf": 720,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "832",
+   "origin": "San Antonio",
+   "destination": "Medina Dam, Tex.",
+   "total_mi": 32.6,
+   "reverse_route": "",
+   "surface": "Via Cliff P. O. First 6 miles pavement and macadam; balance gravel. A very pleasant trip leading across farm lands into the hills northwest of San Antonio.",
+   "complete": true,
+   "places": [
+    {
+     "name": "San Antonio",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 720,
+     "printed_page": null
+    },
+    {
+     "name": "Cliff",
+     "mi": 23.2,
+     "page": 5,
+     "leaf": 721,
+     "printed_page": null
+    },
+    {
+     "name": "Medina Dam",
+     "mi": 32.6,
+     "page": 5,
+     "leaf": 721,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "833",
+   "origin": "San Antonio",
+   "destination": "Mason, Tex.",
+   "total_mi": 113.1,
+   "reverse_route": "741",
+   "surface": "Via Leon Springs, Boerne, Waring and Fredericksburg. Tarvia to Leon Springs Sta.; gravel to Boerne; gravel and dirt to Mason. Summary: 19 miles tarvia, 94 miles gravel and dirt.",
+   "complete": true,
+   "places": [
+    {
+     "name": "San Antonio",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 721,
+     "printed_page": null
+    },
+    {
+     "name": "Boerne",
+     "mi": 31.0,
+     "page": 5,
+     "leaf": 721,
+     "printed_page": null
+    },
+    {
+     "name": "Waring",
+     "mi": 44.3,
+     "page": 5,
+     "leaf": 721,
+     "printed_page": null
+    },
+    {
+     "name": "Fredericksburg",
+     "mi": 70.4,
+     "page": 6,
+     "leaf": 722,
+     "printed_page": null
+    },
+    {
+     "name": "Mason",
+     "mi": 113.1,
+     "page": 6,
+     "leaf": 722,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "834",
+   "origin": "Mason",
+   "destination": "Albany, Tex.",
+   "total_mi": 154.0,
+   "reverse_route": "740",
+   "surface": "Via Brady, Waldrip, Coleman and Baird. Graded dirt road with occasional stretches of gravel to Brady; dirt to Baird, with numerous rough stretches; stone to Albany. Summary: 30 miles dirt and gravel, 96 miles dirt, 28 miles stone.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Mason",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 722,
+     "printed_page": null
+    },
+    {
+     "name": "Camp San Saba",
+     "mi": 18.5,
+     "page": 6,
+     "leaf": 722,
+     "printed_page": null
+    },
+    {
+     "name": "Brady",
+     "mi": 29.9,
+     "page": 6,
+     "leaf": 722,
+     "printed_page": null
+    },
+    {
+     "name": "Lohn",
+     "mi": 45.4,
+     "page": 7,
+     "leaf": 723,
+     "printed_page": null
+    },
+    {
+     "name": "Waldrip",
+     "mi": 54.6,
+     "page": 7,
+     "leaf": 723,
+     "printed_page": null
+    },
+    {
+     "name": "Shield",
+     "mi": 66.0,
+     "page": 7,
+     "leaf": 723,
+     "printed_page": null
+    },
+    {
+     "name": "Coleman",
+     "mi": 83.5,
+     "page": 7,
+     "leaf": 723,
+     "printed_page": null
+    },
+    {
+     "name": "Baird",
+     "mi": 126.1,
+     "page": 7,
+     "leaf": 723,
+     "printed_page": null
+    },
+    {
+     "name": "Albany",
+     "mi": 154.0,
+     "page": 7,
+     "leaf": 723,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
