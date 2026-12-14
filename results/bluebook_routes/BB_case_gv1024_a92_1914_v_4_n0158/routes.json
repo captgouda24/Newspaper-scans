@@ -1,0 +1,385 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1914_v_4_n0158",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1914_v_4",
+ "title": "Official Automobile Blue Book 1914, vol. 4",
+ "year": 1914,
+ "volume": "4",
+ "region": "Middle West: IL, IN, WI, OH, MI, KY (IA extension routes only)",
+ "leaves": [
+  158,
+  159,
+  160,
+  161,
+  162
+ ],
+ "extra_leaves": [
+  163,
+  164,
+  165
+ ],
+ "none_found": false,
+ "notes": "Route 116R's text ends at Hollowayville (72.1 m) where it states 'picking up Route 131 for complete running directions to Ottawa' rather than printing further mileage entries to the 101.1 m total; marked incomplete since the directions do not continue to the printed destination on these pages. Route 118 continues onto an EXTRA page (page 6) to reach its destination, per instructions for routes started on CORE pages. Routes 120 and 121, whose headers appear only on EXTRA pages, are excluded.",
+ "routes": [
+  {
+   "route": "115",
+   "origin": "Ottawa",
+   "destination": "Chicago, Ill.",
+   "total_mi": 90.0,
+   "reverse_route": "23",
+   "surface": "Via Morris, Joliet and Archer Ave. Mostly stone or gravel, although some parts of Archer Ave. are badly in need of repair. There are a few miles of dirt road before reaching Morris.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Ottawa",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 158,
+     "printed_page": null
+    },
+    {
+     "name": "Morris",
+     "mi": 22.8,
+     "page": 1,
+     "leaf": 158,
+     "printed_page": null
+    },
+    {
+     "name": "Minooka",
+     "mi": 35.2,
+     "page": 1,
+     "leaf": 158,
+     "printed_page": null
+    },
+    {
+     "name": "Joliet",
+     "mi": 48.9,
+     "page": 2,
+     "leaf": 159,
+     "printed_page": null
+    },
+    {
+     "name": "Lockport",
+     "mi": 53.6,
+     "page": 2,
+     "leaf": 159,
+     "printed_page": null
+    },
+    {
+     "name": "Summit",
+     "mi": 76.8,
+     "page": 2,
+     "leaf": 159,
+     "printed_page": null
+    },
+    {
+     "name": "Chicago",
+     "mi": 90.0,
+     "page": 2,
+     "leaf": 159,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "116",
+   "origin": "Ottawa, Ill.",
+   "destination": "Davenport, Ia.",
+   "total_mi": 101.1,
+   "reverse_route": "116R",
+   "surface": "Via Princeton. Good gravel most of the way. A few stretches of sandy road beyond Mineral.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Ottawa",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 159,
+     "printed_page": null
+    },
+    {
+     "name": "Hollowayville",
+     "mi": 29.0,
+     "page": 2,
+     "leaf": 159,
+     "printed_page": null
+    },
+    {
+     "name": "Princeton",
+     "mi": 37.9,
+     "page": 2,
+     "leaf": 159,
+     "printed_page": null
+    },
+    {
+     "name": "Wyanet",
+     "mi": 44.1,
+     "page": 3,
+     "leaf": 160,
+     "printed_page": null
+    },
+    {
+     "name": "Sheffield",
+     "mi": 52.4,
+     "page": 3,
+     "leaf": 160,
+     "printed_page": null
+    },
+    {
+     "name": "Mineral",
+     "mi": 57.8,
+     "page": 3,
+     "leaf": 160,
+     "printed_page": null
+    },
+    {
+     "name": "Anawan",
+     "mi": 61.6,
+     "page": 3,
+     "leaf": 160,
+     "printed_page": null
+    },
+    {
+     "name": "Atkinson",
+     "mi": 67.3,
+     "page": 3,
+     "leaf": 160,
+     "printed_page": null
+    },
+    {
+     "name": "Geneseo",
+     "mi": 75.4,
+     "page": 3,
+     "leaf": 160,
+     "printed_page": null
+    },
+    {
+     "name": "Green River",
+     "mi": 87.8,
+     "page": 3,
+     "leaf": 160,
+     "printed_page": null
+    },
+    {
+     "name": "Silvas",
+     "mi": 92.1,
+     "page": 3,
+     "leaf": 160,
+     "printed_page": null
+    },
+    {
+     "name": "East Moline",
+     "mi": 93.4,
+     "page": 3,
+     "leaf": 160,
+     "printed_page": null
+    },
+    {
+     "name": "Moline",
+     "mi": 97.6,
+     "page": 4,
+     "leaf": 161,
+     "printed_page": null
+    },
+    {
+     "name": "Davenport",
+     "mi": 101.1,
+     "page": 4,
+     "leaf": 161,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "116R",
+   "origin": "Davenport, Ia.",
+   "destination": "Ottawa, Ill.",
+   "total_mi": 101.1,
+   "reverse_route": "116",
+   "surface": "Via Princeton. Good gravel most of the way. A few stretches of sandy road just before reaching Mineral.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Davenport",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 161,
+     "printed_page": null
+    },
+    {
+     "name": "Moline",
+     "mi": 3.5,
+     "page": 4,
+     "leaf": 161,
+     "printed_page": null
+    },
+    {
+     "name": "E. Moline",
+     "mi": 7.7,
+     "page": 4,
+     "leaf": 161,
+     "printed_page": null
+    },
+    {
+     "name": "Silvas",
+     "mi": 9.0,
+     "page": 4,
+     "leaf": 161,
+     "printed_page": null
+    },
+    {
+     "name": "Green River",
+     "mi": 13.3,
+     "page": 4,
+     "leaf": 161,
+     "printed_page": null
+    },
+    {
+     "name": "Geneseo",
+     "mi": 25.7,
+     "page": 5,
+     "leaf": 162,
+     "printed_page": null
+    },
+    {
+     "name": "Atkinson",
+     "mi": 33.8,
+     "page": 5,
+     "leaf": 162,
+     "printed_page": null
+    },
+    {
+     "name": "Anawan",
+     "mi": 39.5,
+     "page": 5,
+     "leaf": 162,
+     "printed_page": null
+    },
+    {
+     "name": "Mineral",
+     "mi": 43.3,
+     "page": 5,
+     "leaf": 162,
+     "printed_page": null
+    },
+    {
+     "name": "Sheffield",
+     "mi": 48.7,
+     "page": 5,
+     "leaf": 162,
+     "printed_page": null
+    },
+    {
+     "name": "Wyanet",
+     "mi": 57.0,
+     "page": 5,
+     "leaf": 162,
+     "printed_page": null
+    },
+    {
+     "name": "Princeton",
+     "mi": 63.2,
+     "page": 5,
+     "leaf": 162,
+     "printed_page": null
+    },
+    {
+     "name": "Hollowayville",
+     "mi": 72.1,
+     "page": 5,
+     "leaf": 162,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "118",
+   "origin": "Ottawa",
+   "destination": "Bloomington, Ill.",
+   "total_mi": 71.8,
+   "reverse_route": "122",
+   "surface": "Via Streator, Wenona and El Paso. Good gravel to Streator; from there on good dirt, bad in wet weather.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Ottawa",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 162,
+     "printed_page": null
+    },
+    {
+     "name": "Grand Ridge",
+     "mi": 7.9,
+     "page": 5,
+     "leaf": 162,
+     "printed_page": null
+    },
+    {
+     "name": "Streator",
+     "mi": 15.3,
+     "page": 6,
+     "leaf": 163,
+     "printed_page": null
+    },
+    {
+     "name": "Wenona",
+     "mi": 30.7,
+     "page": 6,
+     "leaf": 163,
+     "printed_page": null
+    },
+    {
+     "name": "Rutland",
+     "mi": 35.6,
+     "page": 6,
+     "leaf": 163,
+     "printed_page": null
+    },
+    {
+     "name": "Minonk",
+     "mi": 41.5,
+     "page": 6,
+     "leaf": 163,
+     "printed_page": null
+    },
+    {
+     "name": "Woodford",
+     "mi": 45.4,
+     "page": 6,
+     "leaf": 163,
+     "printed_page": null
+    },
+    {
+     "name": "El Paso",
+     "mi": 53.1,
+     "page": 6,
+     "leaf": 163,
+     "printed_page": null
+    },
+    {
+     "name": "Kappa",
+     "mi": 58.0,
+     "page": 6,
+     "leaf": 163,
+     "printed_page": null
+    },
+    {
+     "name": "Hudson",
+     "mi": 63.0,
+     "page": 6,
+     "leaf": 163,
+     "printed_page": null
+    },
+    {
+     "name": "Bloomington",
+     "mi": 71.8,
+     "page": 6,
+     "leaf": 163,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
