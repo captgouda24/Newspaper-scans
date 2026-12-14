@@ -1,0 +1,174 @@
+{
+ "issue": "ML_sn84023209_18600216e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4192,
+   "ocr_real_words": 0.949,
+   "ocr_clean": 0.997,
+   "ocr_digits": 0.006,
+   "ocr_q": 0.966,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4687,
+   "ocr_real_words": 0.957,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.974,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 5674,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.895,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6062,
+   "ocr_real_words": 0.808,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.794,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4865,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.931,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4684,
+   "ocr_real_words": 0.952,
+   "ocr_clean": 0.997,
+   "ocr_digits": 0.005,
+   "ocr_q": 0.969,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6848,
+   "ocr_real_words": 0.821,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.816,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5635,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.867,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84023209_18600216_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.398,
+    0.173,
+    0.752,
+    0.522
+   ],
+   "ocr_hint": "Liverpool Produce Market. Jan. 10.\n(Brokers' circular.) Ashes quiet at 28s Gd to\n29a for Pots and 30s for Pearls. Sugar heavp.\nCoffee quiet. Rice firm. Bark Phi",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84023209_18600216_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.567,
+    0.062,
+    0.751,
+    0.235
+   ],
+   "ocr_hint": "16. Tallow, 0 to 10. Dried Apple, 8 to 10) Eggs, 18\nPotatoes, 85 to 80 Beans, $0,76 a 1,00. Maple Sugar, 7 to\nBerlin Mills, Extra Family, $6,76; Double Extra, $",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   5,
+   8
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00692,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   5,
+   8
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
