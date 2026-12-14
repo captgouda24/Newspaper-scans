@@ -1,0 +1,421 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1920_v_4_n1013",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1920_v_4",
+ "title": "Official Automobile Blue Book 1920, vol. 4",
+ "year": 1920,
+ "volume": "4",
+ "region": "IN, KY, MI, OH",
+ "leaves": [
+  1013,
+  1014,
+  1015,
+  1016,
+  1017
+ ],
+ "extra_leaves": [
+  1018,
+  1019,
+  1020
+ ],
+ "none_found": false,
+ "notes": "Oden named in an entry without its own figure (mi null). Route 988 Levering to Cheboygan header on page 1; Route 993 header is on an extra page and was not listed.",
+ "routes": [
+  {
+   "route": "987a",
+   "origin": "Cross Village",
+   "destination": "Harbor Springs, Mich.",
+   "total_mi": 21.2,
+   "reverse_route": "",
+   "surface": "Via the shore route. Sand roads. This is a very scenic option to the regular route, but road is not as good.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cross Village",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 1013,
+     "printed_page": null
+    },
+    {
+     "name": "Harbor Springs",
+     "mi": 21.2,
+     "page": 1,
+     "leaf": 1013,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "988",
+   "origin": "Levering",
+   "destination": "Cheboygan, Mich.",
+   "total_mi": 16.8,
+   "reverse_route": "948",
+   "surface": "First 5 miles sandy gravel; last 11 miles stone.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Levering",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 1013,
+     "printed_page": null
+    },
+    {
+     "name": "Cheboygan",
+     "mi": 16.8,
+     "page": 2,
+     "leaf": 1014,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "989",
+   "origin": "Petoskey",
+   "destination": "Onaway, Mich.",
+   "total_mi": 45.3,
+   "reverse_route": "946",
+   "surface": "Via Alanson, Indian River and Afton. Alternating stretches of sand, gravel and macadam roads.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Petoskey",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 1014,
+     "printed_page": null
+    },
+    {
+     "name": "Bay View",
+     "mi": 1.3,
+     "page": 2,
+     "leaf": 1014,
+     "printed_page": null
+    },
+    {
+     "name": "Conway",
+     "mi": 5.9,
+     "page": 2,
+     "leaf": 1014,
+     "printed_page": null
+    },
+    {
+     "name": "Oden",
+     "mi": null,
+     "page": 2,
+     "leaf": 1014,
+     "printed_page": null
+    },
+    {
+     "name": "Alanson",
+     "mi": 11.1,
+     "page": 2,
+     "leaf": 1014,
+     "printed_page": null
+    },
+    {
+     "name": "Indian River",
+     "mi": 23.6,
+     "page": 2,
+     "leaf": 1014,
+     "printed_page": null
+    },
+    {
+     "name": "Afton",
+     "mi": 31.0,
+     "page": 2,
+     "leaf": 1014,
+     "printed_page": null
+    },
+    {
+     "name": "Tower",
+     "mi": 41.5,
+     "page": 2,
+     "leaf": 1014,
+     "printed_page": null
+    },
+    {
+     "name": "Onaway",
+     "mi": 45.3,
+     "page": 2,
+     "leaf": 1014,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "990",
+   "origin": "Mackinaw",
+   "destination": "Alpena, Mich.",
+   "total_mi": 118.5,
+   "reverse_route": "938",
+   "surface": "Via Cheboygan, Onaway and Rogers City. Alternating stretches of stone, gravel and dirt roads. A section of the East Michigan pike.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Mackinaw",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 1015,
+     "printed_page": null
+    },
+    {
+     "name": "Cheboygan",
+     "mi": 17.9,
+     "page": 3,
+     "leaf": 1015,
+     "printed_page": null
+    },
+    {
+     "name": "LeGrand",
+     "mi": 38.2,
+     "page": 3,
+     "leaf": 1015,
+     "printed_page": null
+    },
+    {
+     "name": "Tower",
+     "mi": 48.4,
+     "page": 3,
+     "leaf": 1015,
+     "printed_page": null
+    },
+    {
+     "name": "Onaway",
+     "mi": 52.2,
+     "page": 3,
+     "leaf": 1015,
+     "printed_page": null
+    },
+    {
+     "name": "Moltke Corners",
+     "mi": 71.3,
+     "page": 3,
+     "leaf": 1015,
+     "printed_page": null
+    },
+    {
+     "name": "Rogers City",
+     "mi": 77.4,
+     "page": 3,
+     "leaf": 1015,
+     "printed_page": null
+    },
+    {
+     "name": "Hagensville",
+     "mi": 84.0,
+     "page": 3,
+     "leaf": 1015,
+     "printed_page": null
+    },
+    {
+     "name": "Liske",
+     "mi": 86.0,
+     "page": 3,
+     "leaf": 1015,
+     "printed_page": null
+    },
+    {
+     "name": "Posen",
+     "mi": 93.1,
+     "page": 3,
+     "leaf": 1015,
+     "printed_page": null
+    },
+    {
+     "name": "Keating Corners",
+     "mi": 102.8,
+     "page": 3,
+     "leaf": 1015,
+     "printed_page": null
+    },
+    {
+     "name": "Alpena",
+     "mi": 118.5,
+     "page": 4,
+     "leaf": 1016,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "991",
+   "origin": "Alpena",
+   "destination": "Bay City, Mich.",
+   "total_mi": 156.7,
+   "reverse_route": "937",
+   "surface": "Via Spruce, Oscoda, Tawas City, Prescott, Standish and Pinconning. Alternating stretches of macadam and dirt, with a few stretches of gravel. From Oscoda to Tawas City the road runs thru a jack pine country and is very bad in wet weather; improvement is going on and during the coming touring season this route should be in better condition",
+   "complete": true,
+   "places": [
+    {
+     "name": "Alpena",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 1016,
+     "printed_page": null
+    },
+    {
+     "name": "Spruce",
+     "mi": 20.5,
+     "page": 4,
+     "leaf": 1016,
+     "printed_page": null
+    },
+    {
+     "name": "Lincoln",
+     "mi": 35.2,
+     "page": 4,
+     "leaf": 1016,
+     "printed_page": null
+    },
+    {
+     "name": "Gustin",
+     "mi": 39.9,
+     "page": 4,
+     "leaf": 1016,
+     "printed_page": null
+    },
+    {
+     "name": "Oscoda",
+     "mi": 57.5,
+     "page": 4,
+     "leaf": 1016,
+     "printed_page": null
+    },
+    {
+     "name": "Whittemore",
+     "mi": 93.5,
+     "page": 4,
+     "leaf": 1016,
+     "printed_page": null
+    },
+    {
+     "name": "Prescott",
+     "mi": 102.2,
+     "page": 5,
+     "leaf": 1017,
+     "printed_page": null
+    },
+    {
+     "name": "Maple Ridge",
+     "mi": 105.8,
+     "page": 5,
+     "leaf": 1017,
+     "printed_page": null
+    },
+    {
+     "name": "Sterling",
+     "mi": 118.3,
+     "page": 5,
+     "leaf": 1017,
+     "printed_page": null
+    },
+    {
+     "name": "Standish",
+     "mi": 123.1,
+     "page": 5,
+     "leaf": 1017,
+     "printed_page": null
+    },
+    {
+     "name": "Pinconning",
+     "mi": 133.0,
+     "page": 5,
+     "leaf": 1017,
+     "printed_page": null
+    },
+    {
+     "name": "Coggins Corners",
+     "mi": 138.8,
+     "page": 5,
+     "leaf": 1017,
+     "printed_page": null
+    },
+    {
+     "name": "Frasers Corners",
+     "mi": 140.3,
+     "page": 5,
+     "leaf": 1017,
+     "printed_page": null
+    },
+    {
+     "name": "Linwood",
+     "mi": 144.9,
+     "page": 5,
+     "leaf": 1017,
+     "printed_page": null
+    },
+    {
+     "name": "Kawkawlin",
+     "mi": 151.4,
+     "page": 5,
+     "leaf": 1017,
+     "printed_page": null
+    },
+    {
+     "name": "Bay City",
+     "mi": 156.7,
+     "page": 5,
+     "leaf": 1017,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "992",
+   "origin": "Cheboygan",
+   "destination": "Gaylord, Mich.",
+   "total_mi": 52.7,
+   "reverse_route": "941",
+   "surface": "Via Indian River. Gravel and sand roads.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cheboygan",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 1017,
+     "printed_page": null
+    },
+    {
+     "name": "Indian River",
+     "mi": 21.5,
+     "page": 6,
+     "leaf": 1018,
+     "printed_page": null
+    },
+    {
+     "name": "Rondo",
+     "mi": 28.9,
+     "page": 6,
+     "leaf": 1018,
+     "printed_page": null
+    },
+    {
+     "name": "Wolverine",
+     "mi": 32.2,
+     "page": 6,
+     "leaf": 1018,
+     "printed_page": null
+    },
+    {
+     "name": "Vanderbilt",
+     "mi": 44.3,
+     "page": 6,
+     "leaf": 1018,
+     "printed_page": null
+    },
+    {
+     "name": "Gaylord",
+     "mi": 52.7,
+     "page": 6,
+     "leaf": 1018,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85025181_18620621e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "notes": "NOT READ: no page could be checked. All 4 pages are in pages_without_ocr (loc.gov issue lookup failed at prelocate; no regions, no images pre-fetched). The worker's Bash call to fetch the overviews (rule 4) was denied by permissions, so no image was opened. Empty reports does NOT mean the issue has no market report; re-queue after the images can be fetched."
+}

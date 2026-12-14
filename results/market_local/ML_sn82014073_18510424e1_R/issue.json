@@ -1,0 +1,19 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn82014073_18510424e1_R",
+ "pages_checked": [
+  3,
+  4
+ ],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "notes": "INCOMPLETE: pages 1-2 not read. regions.json flagged no regions; pages 3-4 have OCR with 0 candidates (pages_checked by screen only). Pages 1-2 have no OCR and no pre-fetched images (regions.json: loc.gov issue lookup failed), and the rule-4 overview fetch command was refused in this session (Bash permission denied), so no image was opened. The earlier reading reported a quoted Ohio wheat item on page 2 (Massillon, Bolivar, Canal Dover, 'from sixty to sixty-five cents per bushel', bbox about [0.82,0.52,0.965,0.60]) but left rows empty; it could not be verified here and is not transcribed. Re-run once page 2's image can be fetched."
+}

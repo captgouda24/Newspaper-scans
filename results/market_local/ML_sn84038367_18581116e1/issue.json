@@ -1,0 +1,16 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84038367_18581116e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "notes": "NOT READ: no page could be viewed. All 4 pages lack OCR and have no flagged regions; the page-1 overview fetch failed after 5 retries (loc.gov HTTP 503: 'issue lookup on loc.gov failed, so the page image could not be identified'). Pages 2-4 were not tried because they rely on the same failed issue lookup. Empty reports does NOT mean the issue has no market report; release this issue and read it again once loc.gov responds."
+}
