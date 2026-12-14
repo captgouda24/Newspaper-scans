@@ -1,0 +1,78 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_txsn86089458_19030703e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.26,
+    0.78,
+    0.37,
+    0.82
+   ],
+   "distant": false,
+   "heading": "Wheat is coming in again (local item)",
+   "market_place": "Garland",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "70 and 71",
+     "per_text": "cents",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": "40 and 41",
+     "per_text": "cents per bushel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": null,
+     "price_text": "70",
+     "per_text": "cents per bushel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Prairie hay",
+     "grade_text": null,
+     "price_text": "$9 and $10",
+     "per_text": "per ton",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Garland",
+    "state": "TX",
+    "lat": 32.912624,
+    "lon": -96.6388833,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Market prices appear only in a running-text paragraph; bbox is approximate."
+}

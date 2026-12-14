@@ -1,0 +1,117 @@
+{
+ "issue": "ML_txsn83021367_18750401e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2910,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth720970/m1/1"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 1990,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.922,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth720970/m1/2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3519,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.936,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth720970/m1/3"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2750,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.07,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth720970/m1/4"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "txsn83021367_18750401_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.269,
+    0.08,
+    0.395,
+    0.177
+   ],
+   "ocr_hint": "COUNTRY PRODUCE\nopposite National Bank",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "tx",
+  "host": "texashistory.unt.edu",
+  "title_id": "txsn83021367",
+  "source_title_id": "sn83021367",
+  "source_title": "Denison Daily News",
+  "town": "Denison",
+  "state": "Texas",
+  "source_issue": "Ptx_metapth720970_18750401",
+  "source_shard": "20261211-213005_00036",
+  "pages": [
+   2
+  ],
+  "page_urls": {
+   "2": "https://texashistory.unt.edu/iiif/ark:/67531/metapth720970/m1/2/full/max/0/default.jpg"
+  },
+  "lccn": "sn83021367",
+  "county": "Grayson County",
+  "ark": "metapth720970",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00201,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
