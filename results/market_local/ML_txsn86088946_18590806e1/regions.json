@@ -1,0 +1,122 @@
+{
+ "issue": "ML_txsn86088946_18590806e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4295,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.006,
+   "ocr_q": 0.886,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth178819/m1/1"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8138,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.88,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth178819/m1/2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4608,
+   "ocr_real_words": 0.783,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.065,
+   "ocr_q": 0.751,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth178819/m1/3"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5726,
+   "ocr_real_words": 0.818,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.808,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth178819/m1/4"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "txsn86088946_18590806_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.2,
+    0.063,
+    0.311,
+    0.147
+   ],
+   "ocr_hint": "PRICES CURRENT",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "tx",
+  "host": "texashistory.unt.edu",
+  "title_id": "txsn86088946",
+  "source_title_id": "sn86088946",
+  "source_title": "The Hempstead Courier",
+  "town": "Hempstead",
+  "state": "Texas",
+  "source_issue": "Ptx_metapth178819_18590806",
+  "source_shard": "20261212-112945_00048",
+  "pages": [
+   3,
+   4
+  ],
+  "page_urls": {
+   "3": "https://texashistory.unt.edu/iiif/ark:/67531/metapth178819/m1/3/full/max/0/default.jpg",
+   "4": "https://texashistory.unt.edu/iiif/ark:/67531/metapth178819/m1/4/full/max/0/default.jpg"
+  },
+  "lccn": "sn86088946",
+  "county": "Waller County",
+  "ark": "metapth178819",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00358,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
