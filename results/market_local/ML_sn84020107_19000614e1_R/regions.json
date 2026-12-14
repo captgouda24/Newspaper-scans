@@ -1,0 +1,138 @@
+{
+ "issue": "ML_sn84020107_19000614e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517015015:1900061401:0172"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517015015:1900061401:0173"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517015015:1900061401:0174"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:sn84020107:00517015015:1900061401:0175"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19000614_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.574,
+    0.651,
+    0.718,
+    0.979
+   ],
+   "ocr_hint": "22%c depressed. Closing prices:\nWhkat\u2014July, 78%(07s%c: Aug., 74%o.\nCorn\u2014July, 88%c; Aug., 88%(080%c.\nOats\u2014July, 22%c: Aug., 22c.\nPork\u2014July, *11.25: Sept., $11.3",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19000614_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.44,
+    0.0,
+    1.0,
+    0.56
+   ],
+   "ocr_hint": "haiku screen: r1c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  },
+  {
+   "page_id": "sn84020107_19000614_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.0,
+    0.44,
+    0.56,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c1",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  2
+ ],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn84020107_19000614_e1_s02",
+    "box": [
+     0.692,
+     0.298,
+     0.831,
+     0.412
+    ],
+    "ocr_hint": "July.. 11.27 11.27 11.15 11.22\nSept.. 11.35 11.37 11.30 11.32\nOars received at Chicago\u2014Today\u2014Wheat,\nEstimate tomorrow\u2014Wheat, 90; corn, 600;\nHogs\u2014Kansas C1t,y, 1",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   1,
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 2,
+  "cost_usd": 0.006,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   11,
+   12,
+   19,
+   20
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
