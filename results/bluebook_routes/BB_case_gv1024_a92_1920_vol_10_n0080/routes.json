@@ -1,0 +1,276 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1920_vol_10_n0080",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1920_vol_10",
+ "title": "Official Automobile Blue Book 1920, vol. 10",
+ "year": 1920,
+ "volume": "10",
+ "region": "ND, SD, KS, MT, WY, CO, AB, SK, MB (plus NE)",
+ "leaves": [
+  80,
+  81,
+  82,
+  83,
+  84
+ ],
+ "extra_leaves": [
+  85,
+  86,
+  87
+ ],
+ "none_found": false,
+ "notes": "Route 33 header is on page 6 (EXTRA), so it is excluded. Sparks on Route 28 is named without its own figure. Route 32 restarts its odometer at Missouri Valley (27.3 from Omaha).",
+ "routes": [
+  {
+   "route": "27",
+   "origin": "Grand Island, Neb.",
+   "destination": "Bassett, Neb.",
+   "total_mi": 169.7,
+   "reverse_route": "611",
+   "surface": "Via St. Paul, North Loup, Ord and Burwell. Dragged dirt road to Scotia; sand to Burwell; balance very heavy sand, poor in places.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Grand Island",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 80,
+     "printed_page": null
+    },
+    {
+     "name": "St. Libory",
+     "mi": 11.0,
+     "page": 1,
+     "leaf": 80,
+     "printed_page": null
+    },
+    {
+     "name": "St. Paul",
+     "mi": 22.5,
+     "page": 1,
+     "leaf": 80,
+     "printed_page": null
+    },
+    {
+     "name": "Elba",
+     "mi": 34.9,
+     "page": 1,
+     "leaf": 80,
+     "printed_page": null
+    },
+    {
+     "name": "Cotesfield",
+     "mi": 42.9,
+     "page": 1,
+     "leaf": 80,
+     "printed_page": null
+    },
+    {
+     "name": "North Loup",
+     "mi": 62.0,
+     "page": 1,
+     "leaf": 80,
+     "printed_page": null
+    },
+    {
+     "name": "Ord",
+     "mi": 76.4,
+     "page": 2,
+     "leaf": 81,
+     "printed_page": null
+    },
+    {
+     "name": "Elyria",
+     "mi": 85.6,
+     "page": 2,
+     "leaf": 81,
+     "printed_page": null
+    },
+    {
+     "name": "Burwell",
+     "mi": 97.9,
+     "page": 2,
+     "leaf": 81,
+     "printed_page": null
+    },
+    {
+     "name": "Valleyview",
+     "mi": 111.8,
+     "page": 2,
+     "leaf": 81,
+     "printed_page": null
+    },
+    {
+     "name": "Providence",
+     "mi": 133.3,
+     "page": 2,
+     "leaf": 81,
+     "printed_page": null
+    },
+    {
+     "name": "Horse Foot",
+     "mi": 155.4,
+     "page": 3,
+     "leaf": 82,
+     "printed_page": null
+    },
+    {
+     "name": "Bassett",
+     "mi": 169.7,
+     "page": 3,
+     "leaf": 82,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "28",
+   "origin": "Bassett, Neb.",
+   "destination": "Rosebud, S. D.",
+   "total_mi": 112.8,
+   "reverse_route": "610",
+   "surface": "Via Spring View and Valentine. Sand and dirt all the way. Road winding and hilly to Spring View, also between Sparks and Valentine; balance mostly over open prairie.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Bassett",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 82,
+     "printed_page": null
+    },
+    {
+     "name": "Riverview",
+     "mi": 12.2,
+     "page": 3,
+     "leaf": 82,
+     "printed_page": null
+    },
+    {
+     "name": "Springview",
+     "mi": 26.1,
+     "page": 3,
+     "leaf": 82,
+     "printed_page": null
+    },
+    {
+     "name": "Norden",
+     "mi": 45.4,
+     "page": 3,
+     "leaf": 82,
+     "printed_page": null
+    },
+    {
+     "name": "Sparks",
+     "mi": null,
+     "page": 3,
+     "leaf": 82,
+     "printed_page": null
+    },
+    {
+     "name": "Valentine",
+     "mi": 78.0,
+     "page": 4,
+     "leaf": 83,
+     "printed_page": null
+    },
+    {
+     "name": "Lakeview",
+     "mi": 98.8,
+     "page": 4,
+     "leaf": 83,
+     "printed_page": null
+    },
+    {
+     "name": "Rosebud",
+     "mi": 112.8,
+     "page": 4,
+     "leaf": 83,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "32",
+   "origin": "Omaha, Neb.",
+   "destination": "Sioux City, Iowa",
+   "total_mi": 110.6,
+   "reverse_route": "427",
+   "surface": "Via Missouri Valley and Whiting. Dirt practically all of the way. Route 12 offers a longer and poorer option of the Nebraska side of the river.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Omaha",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 83,
+     "printed_page": null
+    },
+    {
+     "name": "Missouri Valley",
+     "mi": 27.3,
+     "page": 4,
+     "printed_mi": 0.0,
+     "note": "reset",
+     "leaf": 83,
+     "printed_page": null
+    },
+    {
+     "name": "River Sioux",
+     "mi": 50.5,
+     "page": 4,
+     "printed_mi": 23.2,
+     "note": "reset",
+     "leaf": 83,
+     "printed_page": null
+    },
+    {
+     "name": "Onawa",
+     "mi": 67.2,
+     "page": 5,
+     "printed_mi": 39.9,
+     "note": "reset",
+     "leaf": 84,
+     "printed_page": null
+    },
+    {
+     "name": "Whiting",
+     "mi": 75.5,
+     "page": 5,
+     "printed_mi": 48.2,
+     "note": "reset",
+     "leaf": 84,
+     "printed_page": null
+    },
+    {
+     "name": "Sloan",
+     "mi": 85.7,
+     "page": 5,
+     "printed_mi": 58.4,
+     "note": "reset",
+     "leaf": 84,
+     "printed_page": null
+    },
+    {
+     "name": "Salix",
+     "mi": 93.6,
+     "page": 5,
+     "printed_mi": 66.3,
+     "note": "reset",
+     "leaf": 84,
+     "printed_page": null
+    },
+    {
+     "name": "Sioux City",
+     "mi": 110.6,
+     "page": 5,
+     "printed_mi": 83.3,
+     "note": "reset",
+     "leaf": 84,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
