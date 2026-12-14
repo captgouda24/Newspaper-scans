@@ -1,0 +1,439 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv_1024_a92_1915_v_4_n0320",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv_1024_a92_1915_v_4",
+ "title": "Official Automobile Blue Book 1915, vol. 4",
+ "year": 1915,
+ "volume": "4",
+ "region": "Middle West: IL, IN, OH, WI, MI, KY (IA extension routes only)",
+ "leaves": [
+  320,
+  321,
+  322,
+  323,
+  324,
+  325
+ ],
+ "extra_leaves": [
+  326,
+  327,
+  328
+ ],
+ "none_found": false,
+ "notes": "Route 162A ends at Newman (96.7) by referring to Route 177 at mileage 35.4 for the rest of the way to Indianapolis; those directions are not printed here, so the route is marked incomplete. Auburn and E. Peoria are named in the text with no figure of their own.",
+ "routes": [
+  {
+   "route": "162",
+   "origin": "Springfield",
+   "destination": "Decatur, Ill.",
+   "total_mi": 41.0,
+   "reverse_route": "172A",
+   "surface": "Via Illiopolis, through a rich farming country. Good dirt roads; some stretches of macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Springfield",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 320,
+     "printed_page": null
+    },
+    {
+     "name": "Buffalo",
+     "mi": 15.8,
+     "page": 2,
+     "leaf": 321,
+     "printed_page": null
+    },
+    {
+     "name": "Illiopolis",
+     "mi": 24.2,
+     "page": 2,
+     "leaf": 321,
+     "printed_page": null
+    },
+    {
+     "name": "Niantic",
+     "mi": 29.0,
+     "page": 2,
+     "leaf": 321,
+     "printed_page": null
+    },
+    {
+     "name": "Decatur",
+     "mi": 41.0,
+     "page": 3,
+     "leaf": 322,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "162A",
+   "origin": "Springfield, Ill.",
+   "destination": "Indianapolis, Ind.",
+   "total_mi": 198.5,
+   "reverse_route": "447A",
+   "surface": "Via Decatur and Newman. Mostly good dirt in dry weather as far as Newman from there on mostly good gravel.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Springfield",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 322,
+     "printed_page": null
+    },
+    {
+     "name": "Decatur",
+     "mi": 41.0,
+     "page": 3,
+     "leaf": 322,
+     "printed_page": null
+    },
+    {
+     "name": "Hammond",
+     "mi": 62.5,
+     "page": 3,
+     "leaf": 322,
+     "printed_page": null
+    },
+    {
+     "name": "Atwood",
+     "mi": 70.0,
+     "page": 3,
+     "leaf": 322,
+     "printed_page": null
+    },
+    {
+     "name": "Tuscola",
+     "mi": 79.5,
+     "page": 3,
+     "leaf": 322,
+     "printed_page": null
+    },
+    {
+     "name": "Cemargo",
+     "mi": 86.3,
+     "page": 4,
+     "leaf": 323,
+     "printed_page": null
+    },
+    {
+     "name": "Murdock",
+     "mi": 90.9,
+     "page": 4,
+     "leaf": 323,
+     "printed_page": null
+    },
+    {
+     "name": "Newman",
+     "mi": 96.7,
+     "page": 4,
+     "leaf": 323,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "162B",
+   "origin": "Decatur",
+   "destination": "Champaign, Ill.",
+   "total_mi": 57.0,
+   "reverse_route": "172",
+   "surface": "Via Monticello. Several miles of gravel leaving Decatur. Balance mostly good natural roads.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Decatur",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 323,
+     "printed_page": null
+    },
+    {
+     "name": "Maroa",
+     "mi": 13.0,
+     "page": 4,
+     "leaf": 323,
+     "printed_page": null
+    },
+    {
+     "name": "Monticello",
+     "mi": 34.0,
+     "page": 4,
+     "leaf": 323,
+     "printed_page": null
+    },
+    {
+     "name": "Savoy",
+     "mi": 52.3,
+     "page": 4,
+     "leaf": 323,
+     "printed_page": null
+    },
+    {
+     "name": "Champaign",
+     "mi": 57.0,
+     "page": 4,
+     "leaf": 323,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "163",
+   "origin": "Springfield",
+   "destination": "Peoria, Ill.",
+   "total_mi": 69.4,
+   "reverse_route": "135",
+   "surface": "Via Middletown and Delavan. Over fairly good natural dirt roads.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Springfield",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 323,
+     "printed_page": null
+    },
+    {
+     "name": "Middletown",
+     "mi": 23.0,
+     "page": 5,
+     "leaf": 324,
+     "printed_page": null
+    },
+    {
+     "name": "New Holland",
+     "mi": 29.1,
+     "page": 5,
+     "leaf": 324,
+     "printed_page": null
+    },
+    {
+     "name": "Delavan",
+     "mi": 44.0,
+     "page": 5,
+     "leaf": 324,
+     "printed_page": null
+    },
+    {
+     "name": "Dillon",
+     "mi": 52.8,
+     "page": 5,
+     "leaf": 324,
+     "printed_page": null
+    },
+    {
+     "name": "Groveland",
+     "mi": 61.0,
+     "page": 5,
+     "leaf": 324,
+     "printed_page": null
+    },
+    {
+     "name": "E. Peoria",
+     "mi": null,
+     "page": 5,
+     "leaf": 324,
+     "printed_page": null
+    },
+    {
+     "name": "Peoria",
+     "mi": 69.4,
+     "page": 5,
+     "leaf": 324,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "164",
+   "origin": "Springfield, Ill.",
+   "destination": "St. Louis, Mo.",
+   "total_mi": 117.4,
+   "reverse_route": "191",
+   "surface": "Via \"The Alton Way\" over mostly good dirt with some stretches of gravel.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Springfield",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 325,
+     "printed_page": null
+    },
+    {
+     "name": "Chatham",
+     "mi": 10.9,
+     "page": 6,
+     "leaf": 325,
+     "printed_page": null
+    },
+    {
+     "name": "Auburn",
+     "mi": null,
+     "page": 6,
+     "leaf": 325,
+     "printed_page": null
+    },
+    {
+     "name": "Thayer",
+     "mi": 21.8,
+     "page": 6,
+     "leaf": 325,
+     "printed_page": null
+    },
+    {
+     "name": "Virden",
+     "mi": 24.8,
+     "page": 6,
+     "leaf": 325,
+     "printed_page": null
+    },
+    {
+     "name": "Girard",
+     "mi": 29.1,
+     "page": 6,
+     "leaf": 325,
+     "printed_page": null
+    },
+    {
+     "name": "Nilwood",
+     "mi": 33.8,
+     "page": 6,
+     "leaf": 325,
+     "printed_page": null
+    },
+    {
+     "name": "Carlinville",
+     "mi": 45.5,
+     "page": 7,
+     "leaf": 326,
+     "printed_page": null
+    },
+    {
+     "name": "Chesterfield",
+     "mi": 56.7,
+     "page": 7,
+     "leaf": 326,
+     "printed_page": null
+    },
+    {
+     "name": "Challacombe",
+     "mi": 62.2,
+     "page": 7,
+     "leaf": 326,
+     "printed_page": null
+    },
+    {
+     "name": "Medora",
+     "mi": 67.1,
+     "page": 7,
+     "leaf": 326,
+     "printed_page": null
+    },
+    {
+     "name": "Piasa",
+     "mi": 72.1,
+     "page": 7,
+     "leaf": 326,
+     "printed_page": null
+    },
+    {
+     "name": "Brighton",
+     "mi": 77.9,
+     "page": 7,
+     "leaf": 326,
+     "printed_page": null
+    },
+    {
+     "name": "Godfrey",
+     "mi": 84.5,
+     "page": 7,
+     "leaf": 326,
+     "printed_page": null
+    },
+    {
+     "name": "Alton",
+     "mi": 89.6,
+     "page": 8,
+     "leaf": 327,
+     "printed_page": null
+    },
+    {
+     "name": "E. Alton",
+     "mi": 93.4,
+     "page": 8,
+     "leaf": 327,
+     "printed_page": null
+    },
+    {
+     "name": "Woodriver",
+     "mi": 96.1,
+     "page": 8,
+     "leaf": 327,
+     "printed_page": null
+    },
+    {
+     "name": "Oldenburg",
+     "mi": 101.9,
+     "page": 8,
+     "leaf": 327,
+     "printed_page": null
+    },
+    {
+     "name": "Oldenburg Crossing",
+     "mi": 102.8,
+     "page": 8,
+     "leaf": 327,
+     "printed_page": null
+    },
+    {
+     "name": "Mitchell",
+     "mi": 104.3,
+     "page": 8,
+     "leaf": 327,
+     "printed_page": null
+    },
+    {
+     "name": "Nameoki",
+     "mi": 107.6,
+     "page": 8,
+     "leaf": 327,
+     "printed_page": null
+    },
+    {
+     "name": "Granite City",
+     "mi": 111.0,
+     "page": 9,
+     "leaf": 328,
+     "printed_page": null
+    },
+    {
+     "name": "Madison",
+     "mi": 112.7,
+     "page": 9,
+     "leaf": 328,
+     "printed_page": null
+    },
+    {
+     "name": "Venice",
+     "mi": 113.7,
+     "page": 9,
+     "leaf": 328,
+     "printed_page": null
+    },
+    {
+     "name": "St. Louis",
+     "mi": 117.4,
+     "page": 9,
+     "leaf": 328,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
