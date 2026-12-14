@@ -1,0 +1,125 @@
+{
+ "issue": "ML_sn83025167_18720126e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5403,
+   "ocr_real_words": 0.824,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.21,
+   "ocr_q": 0.803,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_dragonite_ver01:data:sn83025167:00279529352:1872012601:0684"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4201,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.868,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_dragonite_ver01:data:sn83025167:00279529352:1872012601:0685"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5952,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.868,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_dragonite_ver01:data:sn83025167:00279529352:1872012601:0686"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5602,
+   "ocr_real_words": 0.738,
+   "ocr_clean": 0.909,
+   "ocr_digits": 0.067,
+   "ocr_q": 0.685,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_dragonite_ver01:data:sn83025167:00279529352:1872012601:0687"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83025167_18720126_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.012,
+    0.47,
+    0.149,
+    0.609
+   ],
+   "ocr_hint": "Wheat 229 910 18,T94.570\nBarlejr 38,043 l,82H.0iU\n.At* 66.8-20 l,78t ,-jyo\nPotatoes- 2,4'jl 147.700\nDressed hogs 7w.fi70\nButter 114,600\nTallow 1,1,00\nWool 2.0i(",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83025167_18720126_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.25,
+    0.71,
+    0.482,
+    0.864
+   ],
+   "ocr_hint": "(Corrected weekly by) A aplended assortment of\ne a e A & e e\nWheat, No 1 98.a 00\ndo No.2 ,. 00(^ 0 00\ndo No. $ 80C'M' $0\nRejected 00(j\u00a30 00\nBarlffj 40f/yU 50\nOa",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00708,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   7
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
