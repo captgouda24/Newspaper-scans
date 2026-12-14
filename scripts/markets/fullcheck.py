@@ -181,7 +181,7 @@ def cmd_score(a):
             wd[r["weekday"]][0] += l
             wd[r["weekday"]][1] += 1
         pattern = " ".join(f"{k}:{v[0]}/{v[1]}" for k, v in sorted(wd.items(), key=lambda kv: "MonTueWedThuFriSatSun".index(kv[0])))
-        pages = collections.Counter(x["page_seq"] for _, d in items for x in d.get("reports", []) if not x.get("distant"))
+        pages = collections.Counter(x["page_seq"] for _, d in items for x in d.get("reports", []) if not x.get("distant") and x.get("report_type") != "securities")
         print(f"{r0['paper'][:55]} [{r0['kind']}] {r0['date'][:4]}: local in {sum(loc)}/{len(loc)} issues; "
               f"{pattern}; local report pages {dict(pages)}")
         # the OCR pipeline on the same issues, where it read them

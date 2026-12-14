@@ -14,13 +14,20 @@ TSV_NAME = "issue.tsv"     # in the issue's work dir, next to out/ (out/ is what
 SCHEMA = "market_local/v2"   # v2 (2026-12-09, notes/all_markets.md): every market report is transcribed with its
 # market_place; only wire reports of the big exchanges are noted without rows ("distant": true = such a wire report).
 # v1: only local reports were transcribed ("distant": true = any non-local report).
+# 2026-12-14 (same schema, notes/securities_stubs.md): a stock, bond or money table is noted as a stub, kind S here,
+# "report_type": "securities" with no rows in issue.json (the key is absent on every other report). Commodity rows are
+# unchanged, so readings before and after stay comparable.
+SECURITIES = "securities"
+# report_type values read as a securities stub (exact; never a prefix: "stock" would catch "stock_yards")
+SECURITIES_WORDS = {"securities", "security", "stocks", "bonds", "stocks and bonds", "stocks_bonds", "money",
+                    "money_gold_exchange", "gold", "exchange"}
 
 SPEC = """OUTPUT: write issue.tsv (path below), plain text, one record per line, fields separated by a TAB, an empty \
 field = not printed. Lines:
 P<TAB><page_seq of every image, space separated>
-R<TAB>page_seq<TAB>x0 y0 x1 y1<TAB>M or W (market report transcribed / wire report noted only)<TAB>heading<TAB>market_place<TAB>date_text<TAB>source_text<TAB>note
+R<TAB>page_seq<TAB>x0 y0 x1 y1<TAB>M, W or S (market report transcribed / wire report noted only / stock, bond or money table noted only)<TAB>heading<TAB>market_place<TAB>date_text<TAB>source_text<TAB>note
 (the bbox is ONE field: its four numbers separated by spaces)
-then, under each M line, one line per price row (none under a W line):
+then, under each M line, one line per price row (none under a W or S line):
 <TAB>section<TAB>commodity_text<TAB>grade_text<TAB>price_text<TAB>per_text<TAB>side b/s/u (buying/selling/unspecified)<TAB>legible 1/0
 (a line printed with no price, its price space blank or "a", is left out; an illegible price is written "?")
 N<TAB>notes (anything odd; omit the line if none)
@@ -31,6 +38,7 @@ R\t3\t0.06 0.70 0.18 0.84\tM\tOSKALOOSA MARKETS.\tOskaloosa\tCorrected Wednesday
 R\t3\t0.20 0.70 0.31 0.84\tM\tMARKETS.\tSt. Joseph\t\t\t
 \t\tWheat\t\t55@60\t\tu\t1
 R\t6\t0.5 0.1 0.7 0.3\tW\tCHICAGO GRAIN\tChicago\t\t\t
+R\t6\t0.72 0.1 0.98 0.4\tS\tSTOCKS AND BONDS\tNew York\t\t\t
 An issue with no market report: only the P line (and N if useful)."""
 
 SIDE = {"b": "buying", "s": "selling", "u": "unspecified"}
@@ -67,11 +75,21 @@ def repair_bbox(b):
 
 
 def repair(d, zooms=None):
-    """Deterministic fixes of a parsed or JSON reading before validation (feeder.py finish): each report's bbox
+    """Deterministic fixes of a parsed or JSON reading before validation (feeder.py finish): a securities stub's kind
+    normalized and its distant flag cleared, each report's bbox
     (repair_bbox), rows printed without a price dropped (PRICELESS), then, given the images shown (zooms.json),
     each report's page (repair_pages). Returns the number of reports changed."""
     n = 0
     for r in d.get("reports") or []:
+        if isinstance(r, dict) and str(r.get("report_type") or "").strip().lower() in SECURITIES_WORDS:
+            # a securities stub (rule 5a): its kind spelled one way and never also marked distant. Rows are NOT
+            # dropped here: a stub with rows may be a commodity table marked S by mistake, so validation sends it back
+            if r.get("report_type") != SECURITIES or r.get("distant"):
+                r.update(report_type=SECURITIES, distant=False)
+                n += 1
+        elif isinstance(r, dict) and "report_type" in r:
+            r.pop("report_type")        # the key marks securities stubs only (another kind or null: left out)
+            n += 1
         rows = r.get("rows") or []
         keep = [w for w in rows if not _priceless(w)]
         if len(keep) != len(rows):
@@ -161,8 +179,28 @@ def repair_pages(d, zooms):
 
 
 def _flag_distant(s):
-    """W (wire report, noted only) -> True. D (v1 'distant') is read the same way; M, L or empty -> False."""
+    """W (wire report, noted only) -> True. D (v1 'distant') is read the same way; M, L, S or empty -> False."""
     return (s or "").strip().upper()[:1] in ("W", "D")
+
+
+def _flag_securities(s):
+    """S (a stock, bond or money table, noted only) -> True"""
+    return (s or "").strip().upper()[:1] == "S"
+
+
+def is_securities(r):
+    """a securities stub (rule 5a of work/types/market_local.md): never a market report, never in a price panel"""
+    return isinstance(r, dict) and r.get("report_type") == SECURITIES
+
+
+def noted_only(r):
+    """a report noted without rows by rule: a wire report of a big exchange ("distant") or a securities stub"""
+    return isinstance(r, dict) and bool(r.get("distant") or r.get("report_type") == SECURITIES)
+
+
+def kind_letter(r):
+    """M, W or S for a parsed report (the inverse of the R line's kind field)"""
+    return "S" if is_securities(r) else "W" if r.get("distant") else "M"
 
 
 def parse(text, tid, screen=None):
@@ -187,10 +225,12 @@ def parse(text, tid, screen=None):
                     f = f[:2] + [" ".join(f[2:6])] + f[6:]
                     f += [""] * (9 - len(f))
                 bbox = repair_bbox([float(x) for x in f[2].replace(",", " ").replace("[", " ").replace("]", " ").split()])
-                out["reports"].append({"page_seq": int(f[1]), "bbox": bbox,
-                                       "distant": _flag_distant(f[3]), "heading": _nul(f[4]),
-                                       "market_place": _nul(f[5]), "date_text": _nul(f[6]),
-                                       "source_text": _nul(f[7]), "note": _nul("\t".join(f[8:])), "rows": []})
+                rep = {"page_seq": int(f[1]), "bbox": bbox, "distant": _flag_distant(f[3])}
+                if _flag_securities(f[3]):
+                    rep["report_type"] = SECURITIES
+                rep.update({"heading": _nul(f[4]), "market_place": _nul(f[5]), "date_text": _nul(f[6]),
+                            "source_text": _nul(f[7]), "note": _nul("\t".join(f[8:])), "rows": []})
+                out["reports"].append(rep)
             elif f[0] == "":
                 if not out["reports"]:
                     raise ValueError("a price row before any R line")

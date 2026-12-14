@@ -930,8 +930,9 @@ def _paper_placed(lccn):
 def _facts_of(d, tid=None):
     """(has a local report with rows that passes the place check (PLACE_CHECK; tid gives the paper), has a distant
     report, has any local report, local price rows) of issue.json. The last two count every report the reader did not
-    mark distant."""
-    reps = (d if isinstance(d, dict) else {}).get("reports") or []
+    mark distant. Securities stubs ("report_type": "securities", no rows; 2026-12-14) count as neither."""
+    reps = [r for r in ((d if isinstance(d, dict) else {}).get("reports") or [])
+            if not (isinstance(r, dict) and r.get("report_type") == "securities")]
     loc = [r for r in reps if not r.get("distant")]
     parts = (tid or "").split("_")
     lccn = parts[1] if len(parts) >= 3 else ""
@@ -1517,7 +1518,8 @@ def decide_cadence(readings):
         return "pending", ""
     sigs, sched = [], ""
     for d in readings:
-        reps = [r for r in ((d or {}).get("reports") or []) if not r.get("distant")]
+        reps = [r for r in ((d or {}).get("reports") or [])
+                if not r.get("distant") and r.get("report_type") != "securities"]
         sig = {}
         for r in reps:
             sig.update(_price_sig(r))

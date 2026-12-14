@@ -132,7 +132,7 @@ def place_facts(q, D):
             d = {}
         pol = own = 0
         for r in (d if isinstance(d, dict) else {}).get("reports") or []:
-            if r.get("distant"):
+            if r.get("distant") or r.get("report_type") == "securities":
                 continue
             n = len(r.get("rows") or [])
             pl = r.get("place")

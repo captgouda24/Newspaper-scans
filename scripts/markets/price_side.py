@@ -356,7 +356,7 @@ def cmd_measure(a):
         state = pp[1] if pp else "?"
         for rep in d.get("reports") or []:
             rows = rep.get("rows") or []
-            if rep.get("distant") or not rows:
+            if rep.get("distant") or rep.get("report_type") == "securities" or not rows:
                 continue
             f = set()
             rc = report_cue(rep)

@@ -12,7 +12,7 @@ if R.get("issue") != P["task_id"]:
     errs.append(f"issue should be {P['task_id']}")
 if not isinstance(R.get("reports"), list):
     errs.append("reports must be a list")
-nloc = nrows = 0
+nloc = nrows = nsec = 0
 for i, r in enumerate(R.get("reports") or []):
     w = f"report {i + 1}"
     if r.get("page_seq") not in seqs:
@@ -22,6 +22,17 @@ for i, r in enumerate(R.get("reports") or []):
         errs.append(f"{w}: bbox must be [x0,y0,x1,y1] page fractions")
     if not isinstance(r.get("distant"), bool):
         errs.append(f"{w}: distant must be true or false")
+    if "report_type" in r and r["report_type"] != "securities":
+        errs.append(f"{w}: report_type is only for a securities table (\"securities\"); leave it out otherwise")
+    if r.get("report_type") == "securities":
+        nsec += 1
+        if r.get("rows"):
+            errs.append(f"{w}: a securities table (stocks, bonds, money) is noted only: heading, place and box, no "
+                        f"rows. If it holds farm produce or other commodity prices, it is a market report: drop "
+                        f"report_type (TSV: kind M) and keep the rows")
+        if r.get("distant"):
+            errs.append(f"{w}: a securities table has \"distant\": false (report_type marks it)")
+        continue
     if r.get("distant"):
         if r.get("rows"):
             errs.append(f"{w}: distant (wire) reports get heading, place and box only (rows must be empty)")
@@ -38,5 +49,7 @@ for i, r in enumerate(R.get("reports") or []):
     nrows += len(rows)
 if errs:
     print("\n".join(errs)); sys.exit(1)
-# market_local/v2: "distant" = a wire report of a big exchange, noted without rows; every other report is transcribed
-print(f"OK: {nloc} market reports, {nrows} price rows, {len(R.get('reports') or []) - nloc} wire reports noted")
+# market_local/v2: "distant" = a wire report of a big exchange, noted without rows; "report_type": "securities" = a
+# stock, bond or money table, noted without rows (2026-12-14); every other report is transcribed
+print(f"OK: {nloc} market reports, {nrows} price rows, {len(R.get('reports') or []) - nloc - nsec} wire reports noted, "
+      f"{nsec} securities tables noted")
