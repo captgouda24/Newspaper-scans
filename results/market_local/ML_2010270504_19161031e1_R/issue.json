@@ -1,0 +1,80 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2010270504_19161031e1_R",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.5,
+    0.52,
+    0.65,
+    0.55
+   ],
+   "distant": false,
+   "heading": null,
+   "market_place": "",
+   "date_text": "yesterday",
+   "source_text": null,
+   "note": "Short item in CITY AND COUNTY NEWS: 'Flour in the local market advanced yesterday to $2.50 per sack and potatoes to $1.40 per bushel.'",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Flour",
+     "grade_text": null,
+     "price_text": "$2.50",
+     "per_text": "per sack",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "potatoes",
+     "grade_text": null,
+     "price_text": "$1.40",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "North Platte",
+    "state": "NE",
+    "lat": 41.132507,
+    "lon": -100.763969,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "Only market item is a one-sentence local price note on page 1. Page 4 'Flour at Less Than Wholesale' (Leypoldt & Pennington) is an ad with no prices; page 7 'Hogs and Cattle' (C. H. Walters) buying ad has no prices. Pages 2,3,5,6,8,9,10 checked from overviews only."
+}
