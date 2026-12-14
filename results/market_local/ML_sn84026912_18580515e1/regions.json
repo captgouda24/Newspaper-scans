@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn84026912_18580515e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6497,
+   "ocr_real_words": 0.627,
+   "ocr_clean": 0.875,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.56,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6080,
+   "ocr_real_words": 0.778,
+   "ocr_clean": 0.935,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.743,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6373,
+   "ocr_real_words": 0.716,
+   "ocr_clean": 0.909,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.664,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6730,
+   "ocr_real_words": 0.657,
+   "ocr_clean": 0.872,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.585,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84026912_18580515_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.491,
+    0.028,
+    0.646,
+    0.132
+   ],
+   "ocr_hint": "Anderson Prices Current.\nXsuKkaoN 0. H., Mftjr 11, 1S68.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00489,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4,
+   5,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
