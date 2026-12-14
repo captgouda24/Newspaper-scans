@@ -1,0 +1,122 @@
+{
+ "issue": "ML_txsn83025749_18711207e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7227,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.872,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth177644/m1/1"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7930,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth177644/m1/2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5266,
+   "ocr_real_words": 0.846,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.841,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth177644/m1/3"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5956,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.863,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth177644/m1/4"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "txsn83025749_18711207_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.655,
+    0.058,
+    0.933,
+    0.261
+   ],
+   "ocr_hint": "We give below he market quotations I will expuse for gale to the highest bidder for\n6th inst\nMOLASSES Choico Golden Syrup\nI Good XXX 8 25 to 8 50 W Smith to Smi",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "tx",
+  "host": "texashistory.unt.edu",
+  "title_id": "txsn83025749",
+  "source_title_id": "sn83025749",
+  "source_title": "The Colorado Citizen",
+  "town": "Columbus",
+  "state": "Texas",
+  "source_issue": "Ptx_metapth177644_18711207",
+  "source_shard": "20261212-112945_00048",
+  "pages": [
+   2,
+   3
+  ],
+  "page_urls": {
+   "2": "https://texashistory.unt.edu/iiif/ark:/67531/metapth177644/m1/2/full/max/0/default.jpg",
+   "3": "https://texashistory.unt.edu/iiif/ark:/67531/metapth177644/m1/3/full/max/0/default.jpg"
+  },
+  "lccn": "sn83025749",
+  "county": "Colorado County",
+  "ark": "metapth177644",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 2,
+  "regions_added": 0,
+  "cost_usd": 0.00354,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
