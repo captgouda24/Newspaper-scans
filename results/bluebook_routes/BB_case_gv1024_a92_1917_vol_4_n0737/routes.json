@@ -1,0 +1,411 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1917_vol_4_n0737",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1917_vol_4",
+ "title": "Official Automobile Blue Book 1917, vol. 4",
+ "year": 1917,
+ "volume": "4",
+ "region": "OH, MI, IN, KY with extensions into NY, PA, TN, IL",
+ "leaves": [
+  737,
+  738,
+  739,
+  740,
+  741
+ ],
+ "extra_leaves": [
+  742,
+  743,
+  744
+ ],
+ "none_found": false,
+ "notes": "Route 638 surface text is cut off at the right edge on page 1, so it follows the visible text. Several totals were cut off on pages 2, 4 and 6 and were rebuilt. The Riverside figure on Route 641 is cut off and was taken from the Route 640 reverse figures.",
+ "routes": [
+  {
+   "route": "638",
+   "origin": "Parkersburg",
+   "destination": "Charleston, W. Va.",
+   "total_mi": 83.1,
+   "reverse_route": "639",
+   "surface": "Via Ripley. Fair-to-poor dirt and clay. Several small fords and poor bridges. Makes a good trip in dry weather; impassable when wet. Nevertheless, the only feasible connection between the two cities. Note that some of the towns have no landmarks; mileages should, therefore, be watched closely.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Parkersburg",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 737,
+     "printed_page": null
+    },
+    {
+     "name": "Mineralwells P. O.",
+     "mi": 7.5,
+     "page": 1,
+     "leaf": 737,
+     "printed_page": null
+    },
+    {
+     "name": "Saulsbury",
+     "mi": 13.8,
+     "page": 1,
+     "leaf": 737,
+     "printed_page": null
+    },
+    {
+     "name": "Rockport",
+     "mi": 17.4,
+     "page": 1,
+     "leaf": 737,
+     "printed_page": null
+    },
+    {
+     "name": "Limestone Hill",
+     "mi": 19.4,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 738,
+     "printed_page": null
+    },
+    {
+     "name": "Lockhart P. O.",
+     "mi": 27.6,
+     "page": 2,
+     "leaf": 738,
+     "printed_page": null
+    },
+    {
+     "name": "New Era P. O.",
+     "mi": 33.0,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 738,
+     "printed_page": null
+    },
+    {
+     "name": "Ripley",
+     "mi": 41.6,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 738,
+     "printed_page": null
+    },
+    {
+     "name": "Fairplain P. O.",
+     "mi": 47.4,
+     "page": 2,
+     "leaf": 738,
+     "printed_page": null
+    },
+    {
+     "name": "Kenna P. O.",
+     "mi": 53.2,
+     "page": 2,
+     "leaf": 738,
+     "printed_page": null
+    },
+    {
+     "name": "Sissonville",
+     "mi": 66.8,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 738,
+     "printed_page": null
+    },
+    {
+     "name": "Charleston",
+     "mi": 83.1,
+     "page": 2,
+     "leaf": 738,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "639",
+   "origin": "Charleston",
+   "destination": "Parkersburg, W. Va.",
+   "total_mi": 83.1,
+   "reverse_route": "638",
+   "surface": "Via Ripley. Fair-to-poor dirt and clay, with several small fords and poor bridges. Makes a good trip in dry weather; impassable when wet. Nevertheless, the only available connection between the two cities. Note that some of the turns have no landmarks; mileages should, therefore, be watched closely.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Charleston",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 738,
+     "printed_page": null
+    },
+    {
+     "name": "Sissonville",
+     "mi": 16.3,
+     "page": 3,
+     "leaf": 739,
+     "printed_page": null
+    },
+    {
+     "name": "Kenna P. O.",
+     "mi": 29.9,
+     "page": 3,
+     "leaf": 739,
+     "printed_page": null
+    },
+    {
+     "name": "Fairplain P. O.",
+     "mi": 35.7,
+     "page": 3,
+     "leaf": 739,
+     "printed_page": null
+    },
+    {
+     "name": "Ripley",
+     "mi": 41.5,
+     "page": 3,
+     "leaf": 739,
+     "printed_page": null
+    },
+    {
+     "name": "New Era P. O.",
+     "mi": 50.1,
+     "page": 3,
+     "leaf": 739,
+     "printed_page": null
+    },
+    {
+     "name": "Limestone Hill",
+     "mi": 63.7,
+     "page": 3,
+     "leaf": 739,
+     "printed_page": null
+    },
+    {
+     "name": "Rockport P. O.",
+     "mi": 65.7,
+     "page": 3,
+     "leaf": 739,
+     "printed_page": null
+    },
+    {
+     "name": "Saulsbury P. O.",
+     "mi": 69.3,
+     "page": 3,
+     "leaf": 739,
+     "printed_page": null
+    },
+    {
+     "name": "Mineralwells",
+     "mi": 75.6,
+     "page": 3,
+     "leaf": 739,
+     "printed_page": null
+    },
+    {
+     "name": "Parkersburg",
+     "mi": 83.1,
+     "page": 3,
+     "leaf": 739,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "640",
+   "origin": "Charleston, W. Va.",
+   "destination": "Gallipolis, O.",
+   "total_mi": 58.6,
+   "reverse_route": "641",
+   "surface": "Via Mt. Pleasant. A fair dry weather connection down the Kanawha Valley for Ohio River points. A very beautiful trip over roads which vary from very poor to remarkably good. Some portions of these roads have been recently improved, and the balance has been designated for early improvement. The road is winding and hilly, and might, in some cases, be dangerous when wet. For Columbus use Routes 644 and 647.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Charleston",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 740,
+     "printed_page": null
+    },
+    {
+     "name": "Fry",
+     "mi": 11.5,
+     "page": 4,
+     "leaf": 740,
+     "printed_page": null
+    },
+    {
+     "name": "Poca",
+     "mi": 16.0,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 740,
+     "printed_page": null
+    },
+    {
+     "name": "Plymouth",
+     "mi": 19.7,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 740,
+     "printed_page": null
+    },
+    {
+     "name": "Riverside",
+     "mi": 23.0,
+     "page": 4,
+     "leaf": 740,
+     "printed_page": null
+    },
+    {
+     "name": "Buffalo",
+     "mi": 33.3,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 740,
+     "printed_page": null
+    },
+    {
+     "name": "Pliny",
+     "mi": 33.8,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 740,
+     "printed_page": null
+    },
+    {
+     "name": "Couch",
+     "mi": 48.4,
+     "page": 4,
+     "leaf": 740,
+     "printed_page": null
+    },
+    {
+     "name": "Henderson",
+     "mi": 54.0,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 740,
+     "printed_page": null
+    },
+    {
+     "name": "Pt. Pleasant, W. Va.",
+     "mi": 54.3,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 740,
+     "printed_page": null
+    },
+    {
+     "name": "Kanauga, O.",
+     "mi": 54.6,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 740,
+     "printed_page": null
+    },
+    {
+     "name": "Gallipolis",
+     "mi": 58.6,
+     "page": 5,
+     "leaf": 741,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "641",
+   "origin": "Gallipolis, O.",
+   "destination": "Charleston, W. Va.",
+   "total_mi": 58.6,
+   "reverse_route": "640",
+   "surface": "Via Mt. Pleasant. A fair dry weather connection up the Kanawha Valley. ... road to Riverside, varying from good to poor. Riverside to Poca very rough and ... up thru the mining settlements; balance fair-to-good dirt road.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Gallipolis",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 741,
+     "printed_page": null
+    },
+    {
+     "name": "Kanauga, O.",
+     "mi": 4.0,
+     "page": 5,
+     "leaf": 741,
+     "printed_page": null
+    },
+    {
+     "name": "Pt. Pleasant, W. Va.",
+     "mi": 4.3,
+     "page": 5,
+     "leaf": 741,
+     "printed_page": null
+    },
+    {
+     "name": "Henderson",
+     "mi": 4.6,
+     "page": 5,
+     "leaf": 741,
+     "printed_page": null
+    },
+    {
+     "name": "Couch",
+     "mi": 10.2,
+     "page": 5,
+     "leaf": 741,
+     "printed_page": null
+    },
+    {
+     "name": "Pliny",
+     "mi": 24.8,
+     "page": 5,
+     "leaf": 741,
+     "printed_page": null
+    },
+    {
+     "name": "Buffalo",
+     "mi": 25.3,
+     "page": 5,
+     "leaf": 741,
+     "printed_page": null
+    },
+    {
+     "name": "Riverside",
+     "mi": 35.6,
+     "page": 5,
+     "note": "rebuilt",
+     "leaf": 741,
+     "printed_page": null
+    },
+    {
+     "name": "Plymouth",
+     "mi": 38.8,
+     "page": 5,
+     "leaf": 741,
+     "printed_page": null
+    },
+    {
+     "name": "Poca",
+     "mi": 42.6,
+     "page": 5,
+     "leaf": 741,
+     "printed_page": null
+    },
+    {
+     "name": "Fry",
+     "mi": 47.1,
+     "page": 5,
+     "leaf": 741,
+     "printed_page": null
+    },
+    {
+     "name": "Charleston",
+     "mi": 58.6,
+     "page": 6,
+     "leaf": 742,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
