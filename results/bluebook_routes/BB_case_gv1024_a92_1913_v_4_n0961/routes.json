@@ -1,0 +1,306 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1913_v_4_n0961",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1913_v_4",
+ "title": "Official Automobile Blue Book 1913, vol. 4",
+ "year": 1913,
+ "volume": "4",
+ "region": "Middle West: IL, WI, OH, IN, MI, KY (IA extension routes only)",
+ "leaves": [
+  961,
+  962,
+  963,
+  964,
+  965
+ ],
+ "extra_leaves": [
+  966,
+  967,
+  968
+ ],
+ "none_found": false,
+ "notes": "Right edge of pages 1, 3, 5 cut at gutter (712 and 713 surface ends completed from partial words; 712 'Through [St.] Clair 52.1'); left total column cut on page 6 for New Hudson and Brighton, rebuilt. Note (a) of 712 given as 712a.",
+ "routes": [
+  {
+   "route": "710",
+   "origin": "Detroit",
+   "destination": "Saginaw, Mich.",
+   "total_mi": 92.6,
+   "reverse_route": "732",
+   "surface": "Via Flint on macadam or gravel practically all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Detroit",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 961,
+     "printed_page": null
+    },
+    {
+     "name": "Birmingham",
+     "mi": 17.3,
+     "page": 1,
+     "leaf": 961,
+     "printed_page": null
+    },
+    {
+     "name": "Pontiac",
+     "mi": 24.9,
+     "page": 1,
+     "leaf": 961,
+     "printed_page": null
+    },
+    {
+     "name": "Waterford",
+     "mi": 32.3,
+     "page": 1,
+     "leaf": 961,
+     "printed_page": null
+    },
+    {
+     "name": "Flint",
+     "mi": 59.7,
+     "page": 2,
+     "leaf": 962,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Morris",
+     "mi": 67.0,
+     "page": 2,
+     "leaf": 962,
+     "printed_page": null
+    },
+    {
+     "name": "Bridgeport",
+     "mi": 85.8,
+     "page": 2,
+     "leaf": 962,
+     "printed_page": null
+    },
+    {
+     "name": "Saginaw",
+     "mi": 92.6,
+     "page": 2,
+     "leaf": 962,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "710A",
+   "origin": "Saginaw",
+   "destination": "Bay City, Mich.",
+   "total_mi": 15.8,
+   "reverse_route": "732A",
+   "surface": "Macadam or gravel practically all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Saginaw",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 962,
+     "printed_page": null
+    },
+    {
+     "name": "Bay City",
+     "mi": 15.8,
+     "page": 3,
+     "leaf": 963,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "712",
+   "origin": "Detroit",
+   "destination": "Port Huron, Mich.",
+   "total_mi": 63.7,
+   "reverse_route": "716",
+   "surface": "Via Mt. Clemens and Marine City, following macadam to Mt. Clemens. From there to Marine City fair dirt and sand with a few rough stretches. Balance of the road along St. Clair River on good gravel or macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Detroit",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 963,
+     "printed_page": null
+    },
+    {
+     "name": "Roseville",
+     "mi": 11.7,
+     "page": 3,
+     "leaf": 963,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Clemens",
+     "mi": 19.8,
+     "page": 3,
+     "leaf": 963,
+     "printed_page": null
+    },
+    {
+     "name": "New Baltimore",
+     "mi": 30.4,
+     "page": 4,
+     "leaf": 964,
+     "printed_page": null
+    },
+    {
+     "name": "Anchorville",
+     "mi": 34.6,
+     "page": 4,
+     "leaf": 964,
+     "printed_page": null
+    },
+    {
+     "name": "Marine City",
+     "mi": 44.9,
+     "page": 5,
+     "leaf": 965,
+     "printed_page": null
+    },
+    {
+     "name": "St. Clair",
+     "mi": 52.1,
+     "page": 5,
+     "leaf": 965,
+     "printed_page": null
+    },
+    {
+     "name": "Port Huron",
+     "mi": 63.7,
+     "page": 5,
+     "leaf": 965,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "712a",
+   "origin": "Mt. Clemens",
+   "destination": "St. Clair",
+   "total_mi": null,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Mt. Clemens",
+     "mi": 0.0,
+     "printed_mi": 19.8,
+     "page": 5,
+     "note": "start point",
+     "leaf": 965,
+     "printed_page": null
+    },
+    {
+     "name": "Muttonville",
+     "mi": 15.2,
+     "printed_mi": 35.0,
+     "page": 5,
+     "note": "rebased",
+     "leaf": 965,
+     "printed_page": null
+    },
+    {
+     "name": "St. Clair",
+     "mi": 28.5,
+     "printed_mi": 48.3,
+     "page": 5,
+     "note": "rebased",
+     "leaf": 965,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "713",
+   "origin": "Mt. Clemens",
+   "destination": "Brighton, Mich.",
+   "total_mi": 53.7,
+   "reverse_route": "752",
+   "surface": "Via Pontiac and New Hudson. Very good gravel most of the way with some excellent stretches of fine macadam around Orchard Lake from which point may be seen many fine views.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Mt. Clemens",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 965,
+     "printed_page": null
+    },
+    {
+     "name": "Cady Corners",
+     "mi": 6.5,
+     "page": 6,
+     "leaf": 966,
+     "printed_page": null
+    },
+    {
+     "name": "Utica",
+     "mi": 12.3,
+     "page": 6,
+     "leaf": 966,
+     "printed_page": null
+    },
+    {
+     "name": "Amy",
+     "mi": 21.9,
+     "page": 6,
+     "leaf": 966,
+     "printed_page": null
+    },
+    {
+     "name": "Pontiac",
+     "mi": 25.2,
+     "page": 6,
+     "leaf": 966,
+     "printed_page": null
+    },
+    {
+     "name": "Orchard Lake",
+     "mi": 30.4,
+     "page": 6,
+     "leaf": 966,
+     "printed_page": null
+    },
+    {
+     "name": "Walled Lake",
+     "mi": 37.9,
+     "page": 6,
+     "leaf": 966,
+     "printed_page": null
+    },
+    {
+     "name": "Wixon",
+     "mi": 40.9,
+     "page": 6,
+     "leaf": 966,
+     "printed_page": null
+    },
+    {
+     "name": "New Hudson",
+     "mi": 45.1,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 966,
+     "printed_page": null
+    },
+    {
+     "name": "Brighton",
+     "mi": 53.7,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 966,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

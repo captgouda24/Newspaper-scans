@@ -1,0 +1,433 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1917_vol_5_n1005",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1917_vol_5",
+ "title": "Official Automobile Blue Book 1917, vol. 5",
+ "year": 1917,
+ "volume": "5",
+ "region": "IL, WI, MN, IA, MO with extensions (incl. NE, KS)",
+ "leaves": [
+  1005,
+  1006,
+  1007,
+  1008,
+  1009,
+  1010
+ ],
+ "extra_leaves": [
+  1011,
+  1012,
+  1013
+ ],
+ "none_found": false,
+ "notes": "Total column cut off at gutter on pages 2, 4 (route 947 part) and 6; totals rebuilt from intermediates. Route 944: entry printed '0.6' after 71.5 but total ends .7 (71.7), consistent with Farley 71.8. Route 942a reverse is 'Reverse Note (a) on Route 812'. Route 948 'Williams' cut at right edge ('Willian'). Route 953 header is on extra page 7, left for next task.",
+ "routes": [
+  {
+   "route": "942a",
+   "origin": "Waterloo",
+   "destination": "Bentons Corners, Iowa",
+   "total_mi": 8.2,
+   "reverse_route": "812",
+   "surface": "This route offers an excellent option out of Waterloo via Cedar Falls.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Waterloo",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 1005,
+     "printed_page": null
+    },
+    {
+     "name": "Cedar Falls",
+     "mi": 7.4,
+     "page": 1,
+     "leaf": 1005,
+     "printed_page": null
+    },
+    {
+     "name": "Benton's Corner",
+     "mi": 8.2,
+     "page": 1,
+     "leaf": 1005,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "944",
+   "origin": "Waterloo",
+   "destination": "Dubuque, Ia.",
+   "total_mi": 90.5,
+   "reverse_route": "486",
+   "surface": "Via Independence, Manchester and Dyersville. Dirt roads all the way. Last few miles into Dubuque hilly.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Waterloo",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 1005,
+     "printed_page": null
+    },
+    {
+     "name": "Jesup",
+     "mi": 15.7,
+     "page": 1,
+     "leaf": 1005,
+     "printed_page": null
+    },
+    {
+     "name": "Independence",
+     "mi": 24.5,
+     "page": 1,
+     "leaf": 1005,
+     "printed_page": null
+    },
+    {
+     "name": "Manchester",
+     "mi": 47.2,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 1006,
+     "printed_page": null
+    },
+    {
+     "name": "Earlville",
+     "mi": 56.7,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 1006,
+     "printed_page": null
+    },
+    {
+     "name": "Dyersville",
+     "mi": 64.8,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 1006,
+     "printed_page": null
+    },
+    {
+     "name": "Farley",
+     "mi": 71.8,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 1006,
+     "printed_page": null
+    },
+    {
+     "name": "Epworth",
+     "mi": 75.7,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 1006,
+     "printed_page": null
+    },
+    {
+     "name": "Centralia",
+     "mi": 81.1,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 1006,
+     "printed_page": null
+    },
+    {
+     "name": "Dubuque",
+     "mi": 90.5,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 1006,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "945",
+   "origin": "Waterloo",
+   "destination": "Cedar Rapids, Ia.",
+   "total_mi": 65.1,
+   "reverse_route": "951",
+   "surface": "Via Washburn, LaPorte City and Vinton. Dirt, gravel and macadam all the way. This is a section of the Red Ball Route.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Waterloo",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 1006,
+     "printed_page": null
+    },
+    {
+     "name": "Washburn",
+     "mi": 6.7,
+     "page": 2,
+     "leaf": 1006,
+     "printed_page": null
+    },
+    {
+     "name": "La Porte City",
+     "mi": 14.6,
+     "page": 2,
+     "leaf": 1006,
+     "printed_page": null
+    },
+    {
+     "name": "Vinton",
+     "mi": 34.1,
+     "page": 3,
+     "leaf": 1007,
+     "printed_page": null
+    },
+    {
+     "name": "Newhall",
+     "mi": 48.3,
+     "page": 3,
+     "leaf": 1007,
+     "printed_page": null
+    },
+    {
+     "name": "Cedar Rapids",
+     "mi": 65.1,
+     "page": 3,
+     "leaf": 1007,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "947",
+   "origin": "Waterloo",
+   "destination": "Marshalltown, Ia.",
+   "total_mi": 58.3,
+   "reverse_route": "961",
+   "surface": "Via Grundy Center. Good dirt road in dry weather over level country.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Waterloo",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 1007,
+     "printed_page": null
+    },
+    {
+     "name": "Hudson",
+     "mi": 8.7,
+     "page": 3,
+     "leaf": 1007,
+     "printed_page": null
+    },
+    {
+     "name": "Reinbeck",
+     "mi": 20.0,
+     "page": 3,
+     "leaf": 1007,
+     "printed_page": null
+    },
+    {
+     "name": "Grundy Center",
+     "mi": 30.2,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 1008,
+     "printed_page": null
+    },
+    {
+     "name": "Conrad",
+     "mi": 44.5,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 1008,
+     "printed_page": null
+    },
+    {
+     "name": "Marshalltown",
+     "mi": 58.3,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 1008,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "948",
+   "origin": "Waterloo",
+   "destination": "Ft. Dodge, Ia.",
+   "total_mi": 109.8,
+   "reverse_route": "993",
+   "surface": "Via Cedar Falls, Iowa Falls and Webster City. Mostly good dirt in dry weather. This is a section of the Hawkeye Highway.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Waterloo",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 1008,
+     "printed_page": null
+    },
+    {
+     "name": "Cedar Falls",
+     "mi": 7.0,
+     "page": 4,
+     "leaf": 1008,
+     "printed_page": null
+    },
+    {
+     "name": "Benson",
+     "mi": 12.1,
+     "page": 4,
+     "leaf": 1008,
+     "printed_page": null
+    },
+    {
+     "name": "New Hartford",
+     "mi": 17.8,
+     "page": 4,
+     "leaf": 1008,
+     "printed_page": null
+    },
+    {
+     "name": "Parkersburg",
+     "mi": 27.0,
+     "page": 4,
+     "leaf": 1008,
+     "printed_page": null
+    },
+    {
+     "name": "Aplington",
+     "mi": 32.2,
+     "page": 4,
+     "leaf": 1008,
+     "printed_page": null
+    },
+    {
+     "name": "Austinville",
+     "mi": 36.1,
+     "page": 4,
+     "leaf": 1008,
+     "printed_page": null
+    },
+    {
+     "name": "Ackley",
+     "mi": 43.2,
+     "page": 5,
+     "leaf": 1009,
+     "printed_page": null
+    },
+    {
+     "name": "Iowa Falls",
+     "mi": 56.2,
+     "page": 5,
+     "leaf": 1009,
+     "printed_page": null
+    },
+    {
+     "name": "Alden",
+     "mi": 63.8,
+     "page": 5,
+     "leaf": 1009,
+     "printed_page": null
+    },
+    {
+     "name": "Wilke",
+     "mi": 70.3,
+     "page": 5,
+     "leaf": 1009,
+     "printed_page": null
+    },
+    {
+     "name": "Williams",
+     "mi": 74.4,
+     "page": 5,
+     "leaf": 1009,
+     "printed_page": null
+    },
+    {
+     "name": "Blairsburg",
+     "mi": 79.7,
+     "page": 5,
+     "leaf": 1009,
+     "printed_page": null
+    },
+    {
+     "name": "Webster City",
+     "mi": 89.1,
+     "page": 5,
+     "leaf": 1009,
+     "printed_page": null
+    },
+    {
+     "name": "Duncombe",
+     "mi": 97.7,
+     "page": 5,
+     "leaf": 1009,
+     "printed_page": null
+    },
+    {
+     "name": "Fort Dodge",
+     "mi": 109.8,
+     "page": 5,
+     "leaf": 1009,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "951",
+   "origin": "Cedar Rapids",
+   "destination": "Waterloo, Ia.",
+   "total_mi": 65.1,
+   "reverse_route": "945",
+   "surface": "Via Vinton, La Porte City and Washburn. Dirt, gravel and macadam all the way. This is a section of the Red Ball Route.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cedar Rapids",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 1010,
+     "printed_page": null
+    },
+    {
+     "name": "Newhall",
+     "mi": 16.8,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 1010,
+     "printed_page": null
+    },
+    {
+     "name": "Vinton",
+     "mi": 31.0,
+     "page": 7,
+     "leaf": 1011,
+     "printed_page": null
+    },
+    {
+     "name": "La Porte City",
+     "mi": 50.5,
+     "page": 7,
+     "leaf": 1011,
+     "printed_page": null
+    },
+    {
+     "name": "Washburn",
+     "mi": 58.4,
+     "page": 7,
+     "leaf": 1011,
+     "printed_page": null
+    },
+    {
+     "name": "Waterloo",
+     "mi": 65.1,
+     "page": 7,
+     "leaf": 1011,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
