@@ -1,0 +1,130 @@
+{
+ "issue": "ML_txsn83021337_19220310e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3577,
+   "ocr_real_words": 0.865,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.869,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth914388/m1/1"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2260,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.874,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth914388/m1/2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4514,
+   "ocr_real_words": 0.814,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.063,
+   "ocr_q": 0.804,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth914388/m1/3"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3429,
+   "ocr_real_words": 0.832,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.825,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth914388/m1/4"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "tx",
+  "host": "texashistory.unt.edu",
+  "title_id": "txsn83021337",
+  "source_title_id": "sn83021337",
+  "source_title": "Bonham News",
+  "town": "Bonham",
+  "state": "Texas",
+  "source_issue": "Ptx_metapth914388_19220310",
+  "source_shard": "20261211-054624_00027",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://texashistory.unt.edu/iiif/ark:/67531/metapth914388/m1/3/full/max/0/default.jpg"
+  },
+  "lccn": "sn83021337",
+  "county": "Fannin County",
+  "ark": "metapth914388",
+  "in_ca": 0
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "txsn83021337_19220310_e1_s03",
+    "box": [
+     0.301,
+     0.277,
+     0.549,
+     0.394
+    ],
+    "ocr_hint": "alfalfa meal 17 25 Kansas City\nLI EbTOC K AND MEATS \u2014Chicago pcoplc and by the\u2019people \u201d\nhog prices advanced 25 to 35c heavy\nhogs advancing most Beef teers Up 10",
+    "distant_cities": [
+     "chicago",
+     "kansas city"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00171,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
