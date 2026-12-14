@@ -1,0 +1,103 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn87052123_18480516e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.76,
+    0.07,
+    0.97,
+    0.43
+   ],
+   "distant": false,
+   "heading": "Marktpreise",
+   "market_place": "Reading, Pa.",
+   "date_text": "Wöchentlich berichtigt",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Roggen",
+     "grade_text": null,
+     "price_text": "7[5]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Waizen",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Reading",
+    "state": "PA",
+    "lat": 40.336919,
+    "lon": -75.921965,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.76,
+    0.44,
+    0.97,
+    0.56
+   ],
+   "distant": false,
+   "heading": "Kurze Uebersicht der Märkte",
+   "market_place": "Philadelphia",
+   "date_text": "Mai 13, 1848",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Viehmarkt",
+     "grade_text": "Rindvieh",
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Philadelphia",
+    "state": "PA",
+    "lat": 39.952335,
+    "lon": -75.163789,
+    "miles": 48.1,
+    "tier": "nearby",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "notes": "Page 3 Marktpreise table and the Philadelphia market summary are too small to read reliably, so only partial or unreadable rows are given."
+}
