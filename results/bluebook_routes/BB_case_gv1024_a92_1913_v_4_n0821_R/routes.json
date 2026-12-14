@@ -1,0 +1,221 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1913_v_4_n0821_R",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1913_v_4",
+ "title": "Official Automobile Blue Book 1913, vol. 4",
+ "year": 1913,
+ "volume": "4",
+ "region": "Middle West: IL, WI, OH, IN, MI, KY (IA extension routes only)",
+ "leaves": [
+  821,
+  822,
+  823,
+  824,
+  825
+ ],
+ "extra_leaves": [
+  826,
+  827,
+  828
+ ],
+ "none_found": false,
+ "notes": "Pages 2-3 are advertisements. Page 4 total column is cut at the gutter (first digit lost); Tiffin, Newton, Fremont, Delaware totals rebuilt from intermediates. Route 621A surface line cut at right edge ('roa'). Route 622 ends at Oberlin 123.1 with 'pick up Route 551 for complete running directions to Cleveland' (no Cleveland figure printed). Route 624 header is on extra page 6, left for next task.",
+ "routes": [
+  {
+   "route": "621A",
+   "origin": "Bucyrus",
+   "destination": "Fremont, O.",
+   "total_mi": 45.5,
+   "reverse_route": "555",
+   "surface": "This is a short connection through Tiffin. Mostly all good macadam road",
+   "complete": true,
+   "places": [
+    {
+     "name": "Bucyrus",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 821,
+     "printed_page": null
+    },
+    {
+     "name": "Melmore",
+     "mi": 19.7,
+     "page": 1,
+     "leaf": 821,
+     "printed_page": null
+    },
+    {
+     "name": "Tiffin",
+     "mi": 27.0,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 824,
+     "printed_page": null
+    },
+    {
+     "name": "Fort Seneca",
+     "mi": null,
+     "page": 4,
+     "leaf": 824,
+     "printed_page": null
+    },
+    {
+     "name": "Newton",
+     "mi": 36.9,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 824,
+     "printed_page": null
+    },
+    {
+     "name": "Fremont",
+     "mi": 45.5,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 824,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "622",
+   "origin": "Columbus",
+   "destination": "Cleveland, O.",
+   "total_mi": 158.2,
+   "reverse_route": "591",
+   "surface": "Via Mansfield, Ashland and Oberlin. Although shorter than the preceding route there is considerable dirt between Mansfield and Oberlin which is the chief objection, particularly in wet weather.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Columbus",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 824,
+     "printed_page": null
+    },
+    {
+     "name": "Worthington",
+     "mi": 8.7,
+     "page": 4,
+     "leaf": 824,
+     "printed_page": null
+    },
+    {
+     "name": "Glenmary Park",
+     "mi": 11.6,
+     "page": 4,
+     "leaf": 824,
+     "printed_page": null
+    },
+    {
+     "name": "Delaware",
+     "mi": 24.2,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 824,
+     "printed_page": null
+    },
+    {
+     "name": "Westfield",
+     "mi": 35.7,
+     "page": 4,
+     "leaf": 824,
+     "printed_page": null
+    },
+    {
+     "name": "Cardington",
+     "mi": 42.4,
+     "page": 4,
+     "leaf": 824,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Gilead",
+     "mi": 48.3,
+     "page": 5,
+     "leaf": 825,
+     "printed_page": null
+    },
+    {
+     "name": "West Point",
+     "mi": 56.3,
+     "page": 5,
+     "leaf": 825,
+     "printed_page": null
+    },
+    {
+     "name": "Galion",
+     "mi": 62.5,
+     "page": 5,
+     "leaf": 825,
+     "printed_page": null
+    },
+    {
+     "name": "Ontario",
+     "mi": 70.4,
+     "page": 5,
+     "leaf": 825,
+     "printed_page": null
+    },
+    {
+     "name": "Mansfield",
+     "mi": 77.0,
+     "page": 5,
+     "leaf": 825,
+     "printed_page": null
+    },
+    {
+     "name": "Ashland",
+     "mi": 90.5,
+     "page": 5,
+     "leaf": 825,
+     "printed_page": null
+    },
+    {
+     "name": "Mankin",
+     "mi": 95.0,
+     "page": 5,
+     "leaf": 825,
+     "printed_page": null
+    },
+    {
+     "name": "Polk",
+     "mi": 99.8,
+     "page": 6,
+     "leaf": 826,
+     "printed_page": null
+    },
+    {
+     "name": "Sullivan",
+     "mi": 105.5,
+     "page": 6,
+     "leaf": 826,
+     "printed_page": null
+    },
+    {
+     "name": "Huntington",
+     "mi": 110.4,
+     "page": 6,
+     "leaf": 826,
+     "printed_page": null
+    },
+    {
+     "name": "Wellington",
+     "mi": 114.9,
+     "page": 6,
+     "leaf": 826,
+     "printed_page": null
+    },
+    {
+     "name": "Oberlin",
+     "mi": 123.1,
+     "page": 6,
+     "leaf": 826,
+     "printed_page": null
+    }
+   ],
+   "note": "Directions end at Oberlin (123.1); the book continues via Route 551 to Cleveland."
+  }
+ ]
+}
