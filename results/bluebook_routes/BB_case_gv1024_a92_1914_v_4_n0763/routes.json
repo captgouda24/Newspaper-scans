@@ -1,0 +1,530 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1914_v_4_n0763",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1914_v_4",
+ "title": "Official Automobile Blue Book 1914, vol. 4",
+ "year": 1914,
+ "volume": "4",
+ "region": "Middle West: IL, IN, WI, OH, MI, KY (IA extension routes only)",
+ "leaves": [
+  763,
+  764,
+  765,
+  766,
+  767,
+  768
+ ],
+ "extra_leaves": [
+  769,
+  770,
+  771
+ ],
+ "none_found": false,
+ "notes": "Routes 583, 585 and 588 end by referring to other routes (Route 582 to Toledo, Route 556 to South Bend, Route 560 to Lima), so their last printed entries fall short of the header totals and they are marked incomplete. Routes 585 and 588 restart at zero after following another route (Woodville 100.0, Clyde 77.5); figures rebased. Places named without their own figure have mi null.",
+ "routes": [
+  {
+   "route": "583",
+   "origin": "Cleveland",
+   "destination": "Toledo, O.",
+   "total_mi": 120.6,
+   "reverse_route": "554",
+   "surface": "Via Lorain, Sandusky and Fremont. Not quite so much gravel or macadam as preceding route, but an excellent option, particularly in dry weather, following shore of Lake Michigan more closely. For Descriptive Outline, see Route 554.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Cleveland",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 763,
+     "printed_page": null
+    },
+    {
+     "name": "Lorain",
+     "mi": 20.5,
+     "page": 1,
+     "leaf": 763,
+     "printed_page": null
+    },
+    {
+     "name": "Vermillion",
+     "mi": 40.0,
+     "page": 1,
+     "leaf": 763,
+     "printed_page": null
+    },
+    {
+     "name": "Ceylon Jct.",
+     "mi": 47.4,
+     "page": 1,
+     "leaf": 763,
+     "printed_page": null
+    },
+    {
+     "name": "Huron",
+     "mi": 50.8,
+     "page": 1,
+     "leaf": 763,
+     "printed_page": null
+    },
+    {
+     "name": "Sandusky",
+     "mi": 60.9,
+     "page": 2,
+     "leaf": 764,
+     "printed_page": null
+    },
+    {
+     "name": "Castalia",
+     "mi": 67.5,
+     "page": 2,
+     "leaf": 764,
+     "printed_page": null
+    },
+    {
+     "name": "Clyde",
+     "mi": 78.8,
+     "page": 2,
+     "leaf": 764,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "585",
+   "origin": "Cleveland, O.",
+   "destination": "South Bend, Ind.",
+   "total_mi": 283.0,
+   "reverse_route": "382",
+   "surface": "Not through Toledo. For through trips, saving a little mileage and some time, on good roads all the way.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Cleveland",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 764,
+     "printed_page": null
+    },
+    {
+     "name": "Woodville",
+     "mi": 100.0,
+     "page": 2,
+     "printed_mi": 0.0,
+     "note": "reset",
+     "leaf": 764,
+     "printed_page": null
+    },
+    {
+     "name": "Pemberville",
+     "mi": 106.3,
+     "page": 2,
+     "printed_mi": 6.3,
+     "note": "reset",
+     "leaf": 764,
+     "printed_page": null
+    },
+    {
+     "name": "Scotch Ridge",
+     "mi": 109.9,
+     "page": 2,
+     "printed_mi": 9.9,
+     "note": "reset",
+     "leaf": 764,
+     "printed_page": null
+    },
+    {
+     "name": "Bowling Green",
+     "mi": 117.3,
+     "page": 2,
+     "printed_mi": 17.3,
+     "note": "reset",
+     "leaf": 764,
+     "printed_page": null
+    },
+    {
+     "name": "Liberty Center",
+     "mi": 139.9,
+     "page": 3,
+     "printed_mi": 39.9,
+     "note": "reset",
+     "leaf": 765,
+     "printed_page": null
+    },
+    {
+     "name": "Napoleon",
+     "mi": 148.8,
+     "page": 3,
+     "printed_mi": 48.8,
+     "note": "reset",
+     "leaf": 765,
+     "printed_page": null
+    },
+    {
+     "name": "Ridgeville",
+     "mi": 156.6,
+     "page": 3,
+     "printed_mi": 56.6,
+     "note": "reset",
+     "leaf": 765,
+     "printed_page": null
+    },
+    {
+     "name": "Archbold",
+     "mi": 165.7,
+     "page": 3,
+     "printed_mi": 65.7,
+     "note": "reset",
+     "leaf": 765,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "588",
+   "origin": "Cleveland",
+   "destination": "Lima, O.",
+   "total_mi": 160.9,
+   "reverse_route": "604",
+   "surface": "Via Norwalk, Fostoria and Findlay. Macadam or gravel all the way.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Cleveland",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 765,
+     "printed_page": null
+    },
+    {
+     "name": "Clyde",
+     "mi": 77.5,
+     "page": 3,
+     "printed_mi": 0.0,
+     "note": "reset",
+     "leaf": 765,
+     "printed_page": null
+    },
+    {
+     "name": "Green Springs",
+     "mi": 83.8,
+     "page": 3,
+     "printed_mi": 6.3,
+     "note": "reset",
+     "leaf": 765,
+     "printed_page": null
+    },
+    {
+     "name": "Tiffin",
+     "mi": 96.4,
+     "page": 4,
+     "printed_mi": 18.9,
+     "note": "reset",
+     "leaf": 766,
+     "printed_page": null
+    },
+    {
+     "name": "Bascom",
+     "mi": null,
+     "page": 4,
+     "leaf": 766,
+     "printed_page": null
+    },
+    {
+     "name": "Fostoria",
+     "mi": 110.4,
+     "page": 4,
+     "printed_mi": 32.9,
+     "note": "reset",
+     "leaf": 766,
+     "printed_page": null
+    },
+    {
+     "name": "Arcadia",
+     "mi": 116.6,
+     "page": 4,
+     "printed_mi": 39.1,
+     "note": "reset",
+     "leaf": 766,
+     "printed_page": null
+    },
+    {
+     "name": "Findlay",
+     "mi": 125.4,
+     "page": 4,
+     "printed_mi": 47.9,
+     "note": "reset",
+     "leaf": 766,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "590",
+   "origin": "Cleveland",
+   "destination": "Columbus, O.",
+   "total_mi": 169.8,
+   "reverse_route": "621",
+   "surface": "Via Bellevue, Bucyrus and Marion. Over level country on gravel or macadam practically all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cleveland",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 766,
+     "printed_page": null
+    },
+    {
+     "name": "Bellevue",
+     "mi": 70.3,
+     "page": 4,
+     "leaf": 766,
+     "printed_page": null
+    },
+    {
+     "name": "Republic",
+     "mi": 84.2,
+     "page": 4,
+     "leaf": 766,
+     "printed_page": null
+    },
+    {
+     "name": "Bloomville",
+     "mi": 89.2,
+     "page": 4,
+     "leaf": 766,
+     "printed_page": null
+    },
+    {
+     "name": "Lykens",
+     "mi": 95.1,
+     "page": 4,
+     "leaf": 766,
+     "printed_page": null
+    },
+    {
+     "name": "Brokensward",
+     "mi": 99.4,
+     "page": 4,
+     "leaf": 766,
+     "printed_page": null
+    },
+    {
+     "name": "Bucyrus",
+     "mi": 106.9,
+     "page": 5,
+     "leaf": 767,
+     "printed_page": null
+    },
+    {
+     "name": "Marion",
+     "mi": 124.9,
+     "page": 5,
+     "leaf": 767,
+     "printed_page": null
+    },
+    {
+     "name": "Waldo",
+     "mi": 126.1,
+     "page": 5,
+     "leaf": 767,
+     "printed_page": null
+    },
+    {
+     "name": "Norton",
+     "mi": 127.9,
+     "page": 5,
+     "leaf": 767,
+     "printed_page": null
+    },
+    {
+     "name": "Delaware",
+     "mi": 145.5,
+     "page": 5,
+     "leaf": 767,
+     "printed_page": null
+    },
+    {
+     "name": "Lewis Center",
+     "mi": 153.1,
+     "page": 5,
+     "leaf": 767,
+     "printed_page": null
+    },
+    {
+     "name": "Worthington",
+     "mi": 160.1,
+     "page": 5,
+     "leaf": 767,
+     "printed_page": null
+    },
+    {
+     "name": "Columbus",
+     "mi": 169.8,
+     "page": 5,
+     "leaf": 767,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "591",
+   "origin": "Cleveland",
+   "destination": "Columbus, O.",
+   "total_mi": 160.0,
+   "reverse_route": "622",
+   "surface": "Via Oberlin, Ashland and Mansfield. Although shorter than the preceding route, there is considerable dirt between Oberlin and Ashland, which is the chief objection, particularly in wet weather.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cleveland",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 767,
+     "printed_page": null
+    },
+    {
+     "name": "Oberlin",
+     "mi": 33.4,
+     "page": 5,
+     "leaf": 767,
+     "printed_page": null
+    },
+    {
+     "name": "Wellington",
+     "mi": 41.5,
+     "page": 5,
+     "leaf": 767,
+     "printed_page": null
+    },
+    {
+     "name": "Huntington",
+     "mi": 46.1,
+     "page": 5,
+     "leaf": 767,
+     "printed_page": null
+    },
+    {
+     "name": "Sullivan",
+     "mi": 51.0,
+     "page": 5,
+     "leaf": 767,
+     "printed_page": null
+    },
+    {
+     "name": "Polk",
+     "mi": 56.7,
+     "page": 5,
+     "leaf": 767,
+     "printed_page": null
+    },
+    {
+     "name": "Mankin",
+     "mi": 61.5,
+     "page": 5,
+     "leaf": 767,
+     "printed_page": null
+    },
+    {
+     "name": "Ashland",
+     "mi": 66.0,
+     "page": 6,
+     "leaf": 768,
+     "printed_page": null
+    },
+    {
+     "name": "Olivesburg",
+     "mi": null,
+     "page": 6,
+     "leaf": 768,
+     "printed_page": null
+    },
+    {
+     "name": "Epworth",
+     "mi": 75.7,
+     "page": 6,
+     "leaf": 768,
+     "printed_page": null
+    },
+    {
+     "name": "Mansfield",
+     "mi": 83.0,
+     "page": 6,
+     "leaf": 768,
+     "printed_page": null
+    },
+    {
+     "name": "Ontario",
+     "mi": null,
+     "page": 6,
+     "leaf": 768,
+     "printed_page": null
+    },
+    {
+     "name": "Galion",
+     "mi": 97.5,
+     "page": 6,
+     "leaf": 768,
+     "printed_page": null
+    },
+    {
+     "name": "West Point",
+     "mi": 103.7,
+     "page": 6,
+     "leaf": 768,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Gilead",
+     "mi": 111.7,
+     "page": 6,
+     "leaf": 768,
+     "printed_page": null
+    },
+    {
+     "name": "Cardington",
+     "mi": null,
+     "page": 6,
+     "leaf": 768,
+     "printed_page": null
+    },
+    {
+     "name": "Westfield",
+     "mi": 124.3,
+     "page": 6,
+     "leaf": 768,
+     "printed_page": null
+    },
+    {
+     "name": "Delaware",
+     "mi": 135.8,
+     "page": 6,
+     "leaf": 768,
+     "printed_page": null
+    },
+    {
+     "name": "Lewis Center",
+     "mi": 143.4,
+     "page": 7,
+     "leaf": 769,
+     "printed_page": null
+    },
+    {
+     "name": "Worthington",
+     "mi": 150.4,
+     "page": 7,
+     "leaf": 769,
+     "printed_page": null
+    },
+    {
+     "name": "Columbus",
+     "mi": 160.0,
+     "page": 7,
+     "leaf": 769,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,150 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1920_v_4_n0094",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1920_v_4",
+ "title": "Official Automobile Blue Book 1920, vol. 4",
+ "year": 1920,
+ "volume": "4",
+ "region": "IN, KY, MI, OH",
+ "leaves": [
+  94,
+  95,
+  96,
+  97,
+  98
+ ],
+ "extra_leaves": [
+  99,
+  100,
+  101
+ ],
+ "none_found": false,
+ "notes": "Route 12 header is on an extra page and was omitted. Route 11 entries between mileage 0.4 and 4.2 span a page break (page 2 is an advertisement).",
+ "routes": [
+  {
+   "route": "10",
+   "origin": "Laporte, Ind.",
+   "destination": "Galien, Mich.",
+   "total_mi": 20.1,
+   "reverse_route": "846",
+   "surface": "Via New Carlisle. All concrete and macadam except 2½ miles of dirt just north of New Carlisle. Thru rolling farming country.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Laporte",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 94,
+     "printed_page": null
+    },
+    {
+     "name": "New Carlisle",
+     "mi": 13.1,
+     "page": 1,
+     "leaf": 94,
+     "printed_page": null
+    },
+    {
+     "name": "Galien",
+     "mi": 20.1,
+     "page": 1,
+     "leaf": 94,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "11",
+   "origin": "Michigan City, Ind.",
+   "destination": "St. Joseph, Mich.",
+   "total_mi": 45.1,
+   "reverse_route": "844",
+   "surface": "Via New Buffalo, Three Oaks, Galien and Stevensville. Macadam all the way. This is the best road between these points, altho Route 12 offers a more scenic option along the shore.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Michigan City",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 94,
+     "printed_page": null
+    },
+    {
+     "name": "New Buffalo",
+     "mi": 9.9,
+     "page": 3,
+     "leaf": 96,
+     "printed_page": null
+    },
+    {
+     "name": "Three Oaks",
+     "mi": 16.6,
+     "page": 3,
+     "leaf": 96,
+     "printed_page": null
+    },
+    {
+     "name": "Galien",
+     "mi": 22.6,
+     "page": 3,
+     "leaf": 96,
+     "printed_page": null
+    },
+    {
+     "name": "Glendora",
+     "mi": 28.3,
+     "page": 3,
+     "leaf": 96,
+     "printed_page": null
+    },
+    {
+     "name": "Baroda",
+     "mi": 33.6,
+     "page": 3,
+     "leaf": 96,
+     "printed_page": null
+    },
+    {
+     "name": "Stevensville",
+     "mi": 38.0,
+     "page": 3,
+     "leaf": 96,
+     "printed_page": null
+    },
+    {
+     "name": "St. Joseph",
+     "mi": 45.1,
+     "page": 5,
+     "leaf": 98,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "11a",
+   "origin": "Three Oaks, Mich.",
+   "destination": "Sawyer, Mich.",
+   "total_mi": 6.5,
+   "reverse_route": "845",
+   "surface": "Macadam and sandy dirt.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Three Oaks",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 98,
+     "printed_page": null
+    },
+    {
+     "name": "Sawyer",
+     "mi": 6.5,
+     "page": 5,
+     "leaf": 98,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
