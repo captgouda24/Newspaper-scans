@@ -1,0 +1,120 @@
+{
+ "issue": "ML_gasn90052416_18900701e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 21,
+   "ocr_real_words": 0.818,
+   "ocr_clean": 1.0,
+   "ocr_digits": 0.0,
+   "ocr_q": 0.018,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 29,
+   "ocr_real_words": 0.75,
+   "ocr_clean": 1.0,
+   "ocr_digits": 0.069,
+   "ocr_q": 0.022,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 394,
+   "ocr_real_words": 0.727,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.069,
+   "ocr_q": 0.282,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 219,
+   "ocr_real_words": 0.78,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.166,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn90052416_18900701_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.827,
+    0.848,
+    0.92,
+    0.933
+   ],
+   "ocr_hint": "Produce Mere",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn90052416",
+  "source_title_id": "sn90052416",
+  "source_title": "The evening post.",
+  "town": "Brunswick",
+  "state": "Georgia",
+  "source_issue": "Pga_sn90052416e1_18900701",
+  "source_shard": "20261214-003225_00028",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gu_brunswickevepost01_ver01%2Fdata%2Fsn90052416%2F20184193%2F1890070101%2F0003.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn90052416",
+  "county": "Glynn",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn90052416/1890-07-01/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00219,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
