@@ -1,0 +1,119 @@
+{
+ "issue": "ML_adv26612_18920526e1",
+ "pages": [
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4679,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.92,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://saintpaulne.advantage-preservation.com/viewer/GetPdfFile?11828232"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4334,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.863,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://saintpaulne.advantage-preservation.com/viewer/GetPdfFile?11828235"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv26612_18920526_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.007,
+    0.179,
+    0.722,
+    0.318
+   ],
+   "ocr_hint": "Rye \" T 60\u00a9<ss be sure to see Foster & Smith before lost his eyesight a short time ago, is editor on the night of the young peo\u00ad\nCorn : ao buying.\nOats 2ii\nBarl",
+   "distant_hint": false
+  },
+  {
+   "page_id": "adv26612_18920526_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.293,
+    0.042,
+    0.581,
+    0.158
+   ],
+   "ocr_hint": "..(Corrected Weeklr.) the salutatory\nWheat... to deliver\nOlta ward in his always free and linem-\nCorn... barassed manner and declared the wel\u00ad\nBye.:.. .\nKlax co",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "saintpaulne.advantage-preservation.com",
+  "title_id": "adv26612",
+  "source_title_id": "26612",
+  "source_title": "St. Paul Phonograph",
+  "town": "St. Paul",
+  "state": "Nebraska",
+  "source_issue": "Padv_saintpaulne_26612_189205_rest_18920526",
+  "source_shard": "20261214-024948_00318_d1e7e3277b",
+  "pages": [
+   5,
+   8
+  ],
+  "page_urls": {
+   "5": "https://saintpaulne.advantage-preservation.com/viewer/GetPdfFile?11828232",
+   "8": "https://saintpaulne.advantage-preservation.com/viewer/GetPdfFile?11828235"
+  },
+  "county": "Howard",
+  "in_ca": 0,
+  "gapfill": ""
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   5,
+   8
+  ],
+  "failed": [],
+  "local_pages": [
+   5,
+   8
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00366,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   10
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
