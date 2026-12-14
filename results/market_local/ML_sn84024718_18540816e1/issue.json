@@ -1,0 +1,114 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84024718_18540816e1",
+ "pages_checked": [
+  2
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.19,
+    0.92,
+    0.3,
+    1.0
+   ],
+   "distant": false,
+   "heading": "Staunton Market.",
+   "market_place": "Staunton",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Flour",
+     "grade_text": null,
+     "price_text": "$7.12½ to $7.25",
+     "per_text": "per barrel, cash",
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "Mediterranean",
+     "price_text": "$1.30",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "white",
+     "price_text": "$1.37½",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Staunton",
+    "state": "VA",
+    "lat": 38.15749,
+    "lon": -79.071325,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.3,
+    0.78,
+    0.31,
+    0.82
+   ],
+   "distant": false,
+   "heading": "(item) Flour had advanced 25 cents per barrel in New York...",
+   "market_place": "Richmond",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Flour",
+     "grade_text": null,
+     "price_text": "$8.25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "$1.20 to $1.60",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Richmond",
+    "state": "VA",
+    "lat": 37.5537575,
+    "lon": -77.4602617,
+    "miles": 97.3,
+    "tier": "regional",
+    "terminal": false,
+    "cls": "distant"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Short item on page 2 mentions New York and Baltimore flour prices (Baltimore: City Mills $7, Howard street $7.87½), noted in text but not transcribed as separate reports; Richmond flour/wheat prices included; bbox of the item is approximate and cut off at the right edge of image 3. Central Bank of Virginia statement is a bank report, not a market report."
+}
