@@ -1,0 +1,127 @@
+{
+ "issue": "ML_adv29595_19021001e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5949,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.904,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://seward.advantage-preservation.com/viewer/GetPdfFile?47412753"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7983,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.354,
+   "ocr_q": 0.881,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://seward.advantage-preservation.com/viewer/GetPdfFile?47412754"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5002,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://seward.advantage-preservation.com/viewer/GetPdfFile?47412755"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10118,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://seward.advantage-preservation.com/viewer/GetPdfFile?47412756"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv29595_19021001_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.005,
+    0.356,
+    0.263,
+    0.462
+   ],
+   "ocr_hint": "Oats\u2014$ bushel 182 25 urday from atrip to Sioux City, Iowa.\nRye\u2014$ buahel 3!5 X.Maggie A. Christian and Chas. O.\nBarloy\u2014^ bushel @ 23\nFlax Seed\u2014* buahel @ 60\nHogs",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "seward.advantage-preservation.com",
+  "title_id": "adv29595",
+  "source_title_id": "29595",
+  "source_title": "Blue Valley Blade",
+  "town": "Seward",
+  "state": "Nebraska",
+  "source_issue": "Padv_seward_29595_190210_19021001",
+  "source_shard": "20261214-175129_00360_a7d24f7f54",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://seward.advantage-preservation.com/viewer/GetPdfFile?47412755"
+  },
+  "county": "Seward",
+  "in_ca": 0,
+  "gapfill": "1"
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00177,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   5
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
