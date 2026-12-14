@@ -1,0 +1,134 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1917_vol_4_n0499",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1917_vol_4",
+ "title": "Official Automobile Blue Book 1917, vol. 4",
+ "year": 1917,
+ "volume": "4",
+ "region": "OH, MI, IN, KY with extensions into NY, PA, TN, IL",
+ "leaves": [
+  499,
+  500,
+  501,
+  502,
+  503,
+  504
+ ],
+ "extra_leaves": [
+  505,
+  506,
+  507
+ ],
+ "none_found": false,
+ "notes": "Left and right edges of the page images are cut off. The Stony Ridge figure is truncated, so mi is null. Several left-column totals are truncated and were rebuilt. The route continues past the pages given (Elyria and Cleveland not reached).",
+ "routes": [
+  {
+   "route": "451",
+   "origin": "Toledo, Ohio",
+   "destination": "Cleveland, Ohio",
+   "total_mi": 120.1,
+   "reverse_route": "510",
+   "surface": "Via Fremont, Bellevue, Norwalk, Oberlin and Elyria. Brick and asphalt, with so macadam, to Fremont. Macadam to Monroeville; concrete, brick and macadam Oberlin; macadam to Elyria; and Elyria to Cleveland, macadam and brick. More po lar than Route 458 via Sandusky. This route is used a great deal by Chicago-N York travel.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Toledo",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 499,
+     "printed_page": null
+    },
+    {
+     "name": "Stony Ridge",
+     "mi": null,
+     "page": 1,
+     "leaf": 499,
+     "printed_page": null
+    },
+    {
+     "name": "Lemoyne",
+     "mi": 12.7,
+     "page": 1,
+     "leaf": 499,
+     "printed_page": null
+    },
+    {
+     "name": "Woodville",
+     "mi": 19.5,
+     "page": 1,
+     "leaf": 499,
+     "printed_page": null
+    },
+    {
+     "name": "Fremont",
+     "mi": 34.3,
+     "page": 4,
+     "leaf": 502,
+     "printed_page": null
+    },
+    {
+     "name": "Clyde",
+     "mi": 41.9,
+     "page": 4,
+     "leaf": 502,
+     "printed_page": null
+    },
+    {
+     "name": "Bellevue",
+     "mi": 49.2,
+     "page": 4,
+     "leaf": 502,
+     "printed_page": null
+    },
+    {
+     "name": "Monroeville",
+     "mi": 57.6,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 504,
+     "printed_page": null
+    },
+    {
+     "name": "Norwalk",
+     "mi": 62.5,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 504,
+     "printed_page": null
+    },
+    {
+     "name": "Townsend",
+     "mi": 69.0,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 504,
+     "printed_page": null
+    },
+    {
+     "name": "Wakeman",
+     "mi": 74.2,
+     "page": 8,
+     "note": "rebuilt",
+     "leaf": 506,
+     "printed_page": null
+    },
+    {
+     "name": "Kipton",
+     "mi": 80.1,
+     "page": 8,
+     "leaf": 506,
+     "printed_page": null
+    },
+    {
+     "name": "Oberlin",
+     "mi": 86.0,
+     "page": 8,
+     "note": "rebuilt",
+     "leaf": 506,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
