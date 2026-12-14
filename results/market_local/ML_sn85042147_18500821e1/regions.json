@@ -1,0 +1,107 @@
+{
+ "issue": "ML_sn85042147_18500821e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": false,
+   "note": "issue lookup on loc.gov failed, so the page image could not be identified; wait a few minutes and fetch again (do not guess the image address)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8299,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.948,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8621,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.937,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7422,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.078,
+   "ocr_q": 0.917,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85042147_18500821_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.156,
+    0.781,
+    0.483,
+    0.89
+   ],
+   "ocr_hint": "The bill giving a territorial government to New without change in prices. Wheat unchanged. In Indian -\nMexico, without \"the Wilmot\" and with the U. S. dian Indi",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85042147_18500821_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.625,
+    0.255,
+    0.795,
+    0.364
+   ],
+   "ocr_hint": "mington Wilmington Common Rosin, as it was, $1 30 in yard ; 300\nbbls. White, $3 a $3 25 per 280 lbs ; and 400 a 500\nbbls. Spirits Turpentine, 32$ cents, cash.\nF",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [
+  1
+ ],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00368,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
