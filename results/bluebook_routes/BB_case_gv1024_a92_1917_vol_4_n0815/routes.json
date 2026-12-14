@@ -1,0 +1,305 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1917_vol_4_n0815",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1917_vol_4",
+ "title": "Official Automobile Blue Book 1917, vol. 4",
+ "year": 1917,
+ "volume": "4",
+ "region": "OH, MI, IN, KY with extensions into NY, PA, TN, IL",
+ "leaves": [
+  815,
+  816,
+  817,
+  818,
+  819,
+  820,
+  821,
+  822
+ ],
+ "extra_leaves": [
+  823,
+  824,
+  825
+ ],
+ "none_found": false,
+ "notes": "Right edge cut off on pages 3, 5 and 9: last words of 711 and 711a surface text completed (some, under construction, to Troy, main), 'Harm[ony]' and '[La]fayette' on route 714 completed. Total column cut off on page 4 (711) and page 6 (714 Harshman); totals rebuilt from intermediate figures. 711a reverse is a 'Reverse Note on Route 768'.",
+ "routes": [
+  {
+   "route": "711",
+   "origin": "Dayton",
+   "destination": "Lima, O.",
+   "total_mi": 74.3,
+   "reverse_route": "768",
+   "surface": "Via Piqua, Sidney and Wapakoneta. Stone and gravel all the way with some stretches of concrete. As some of this between Dayton and Troy may be under construction during the early part of 1917, it may be advisable to use Note (a) to Troy.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Dayton",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 817,
+     "printed_page": null
+    },
+    {
+     "name": "Borough Heights",
+     "mi": 7.7,
+     "page": 3,
+     "leaf": 817,
+     "printed_page": null
+    },
+    {
+     "name": "Vandalia",
+     "mi": 9.9,
+     "page": 3,
+     "leaf": 817,
+     "printed_page": null
+    },
+    {
+     "name": "Ginghamsburg",
+     "mi": 12.8,
+     "page": 3,
+     "leaf": 817,
+     "printed_page": null
+    },
+    {
+     "name": "Troy",
+     "mi": 20.4,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 818,
+     "printed_page": null
+    },
+    {
+     "name": "Piqua",
+     "mi": 28.5,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 818,
+     "printed_page": null
+    },
+    {
+     "name": "Sidney",
+     "mi": 41.2,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 818,
+     "printed_page": null
+    },
+    {
+     "name": "Anna",
+     "mi": 48.8,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 818,
+     "printed_page": null
+    },
+    {
+     "name": "Botkins",
+     "mi": 53.8,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 818,
+     "printed_page": null
+    },
+    {
+     "name": "Wapakoneta",
+     "mi": 60.6,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 818,
+     "printed_page": null
+    },
+    {
+     "name": "Lima",
+     "mi": 74.3,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 818,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "711a",
+   "origin": "Dayton",
+   "destination": "Troy, O.",
+   "total_mi": 20.7,
+   "reverse_route": "768",
+   "surface": "Rather poor dirt, gravel and macadam and is given for use only in case main route is closed.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Dayton",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 819,
+     "printed_page": null
+    },
+    {
+     "name": "Troy",
+     "mi": 20.7,
+     "page": 5,
+     "leaf": 819,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "712",
+   "origin": "Sidney",
+   "destination": "Kenton, O.",
+   "total_mi": 46.3,
+   "reverse_route": "474",
+   "surface": "Via Port Jefferson, Jackson Center, Indian Lake, New Richmond and Belle Center. Nearly all good gravel, some of it being a trifle worn. Indian Lake is a very popular summer resort for tourists from this section of Ohio and eastern Indiana.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Sidney",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 819,
+     "printed_page": null
+    },
+    {
+     "name": "Port Jefferson",
+     "mi": 5.0,
+     "page": 5,
+     "leaf": 819,
+     "printed_page": null
+    },
+    {
+     "name": "Jackson Center",
+     "mi": 14.3,
+     "page": 5,
+     "leaf": 819,
+     "printed_page": null
+    },
+    {
+     "name": "New Richmond",
+     "mi": 30.9,
+     "page": 5,
+     "leaf": 819,
+     "printed_page": null
+    },
+    {
+     "name": "Belle Center",
+     "mi": 32.8,
+     "page": 5,
+     "leaf": 819,
+     "printed_page": null
+    },
+    {
+     "name": "Kenton",
+     "mi": 46.3,
+     "page": 5,
+     "leaf": 819,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "714",
+   "origin": "Dayton",
+   "destination": "Columbus, O.",
+   "total_mi": 67.8,
+   "reverse_route": "626",
+   "surface": "Via Springfield. Good pike all the way. Owing to repairs between Alton and Columbus, it may be advisable to use Note (a).",
+   "complete": true,
+   "places": [
+    {
+     "name": "Dayton",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 820,
+     "printed_page": null
+    },
+    {
+     "name": "Harshman",
+     "mi": 4.1,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 820,
+     "printed_page": null
+    },
+    {
+     "name": "Fairfield",
+     "mi": 10.4,
+     "page": 6,
+     "leaf": 820,
+     "printed_page": null
+    },
+    {
+     "name": "Enon",
+     "mi": 16.6,
+     "page": 6,
+     "leaf": 820,
+     "printed_page": null
+    },
+    {
+     "name": "Springfield",
+     "mi": 24.4,
+     "page": 9,
+     "leaf": 823,
+     "printed_page": null
+    },
+    {
+     "name": "Harmony",
+     "mi": 30.3,
+     "page": 9,
+     "leaf": 823,
+     "printed_page": null
+    },
+    {
+     "name": "Vienna",
+     "mi": 34.9,
+     "page": 9,
+     "leaf": 823,
+     "printed_page": null
+    },
+    {
+     "name": "Brighton",
+     "mi": 37.5,
+     "page": 9,
+     "leaf": 823,
+     "printed_page": null
+    },
+    {
+     "name": "Summerford",
+     "mi": 41.3,
+     "page": 9,
+     "leaf": 823,
+     "printed_page": null
+    },
+    {
+     "name": "Lafayette",
+     "mi": 48.0,
+     "page": 9,
+     "leaf": 823,
+     "printed_page": null
+    },
+    {
+     "name": "West Jefferson",
+     "mi": 53.3,
+     "page": 9,
+     "leaf": 823,
+     "printed_page": null
+    },
+    {
+     "name": "Alton",
+     "mi": 58.4,
+     "page": 9,
+     "leaf": 823,
+     "printed_page": null
+    },
+    {
+     "name": "Columbus",
+     "mi": 67.8,
+     "page": 9,
+     "leaf": 823,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
