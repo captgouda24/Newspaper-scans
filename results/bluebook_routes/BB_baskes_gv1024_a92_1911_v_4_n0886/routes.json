@@ -1,0 +1,444 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_baskes_gv1024_a92_1911_v_4_n0886",
+ "type": "bluebook_routes",
+ "archive_id": "baskes_gv1024_a92_1911_v_4",
+ "title": "Official Automobile Blue Book 1911, vol. 4",
+ "year": 1911,
+ "volume": "4",
+ "region": "Middle West: OH, MI, IN, IL, WI, IA, MN, MO, NE (Mississippi valley and west)",
+ "leaves": [
+  886,
+  887,
+  888,
+  889,
+  890,
+  891,
+  892,
+  893
+ ],
+ "extra_leaves": [
+  894,
+  895,
+  896
+ ],
+ "none_found": false,
+ "notes": "Bridgeport (Route 513) and Guttenberg (Route 519) named in text without their own mileage figure or as a road not taken by this route, so excluded/null per rules. Route 522 and Route 523 have headers printed only on EXTRA pages (9 and 10) and so belong to the next task's set, excluded here. Route 521's final entry (Clinton, 39.0) appears on EXTRA page 9 but is included since Route 521's header is on a CORE page and the route is followed to completion there.",
+ "routes": [
+  {
+   "route": "513",
+   "origin": "Dubuque",
+   "destination": "Clinton, Ia.",
+   "total_mi": 75.1,
+   "reverse_route": "507",
+   "surface": "Via MAQUOKETA and DEWITT. Fairly good dirt roads, but very hilly to DeWitt.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Dubuque",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 886,
+     "printed_page": null
+    },
+    {
+     "name": "Key West",
+     "mi": 3.5,
+     "page": 1,
+     "leaf": 886,
+     "printed_page": null
+    },
+    {
+     "name": "Lamotte",
+     "mi": 15.4,
+     "page": 1,
+     "leaf": 886,
+     "printed_page": null
+    },
+    {
+     "name": "Cottonville",
+     "mi": 20.8,
+     "page": 1,
+     "leaf": 886,
+     "printed_page": null
+    },
+    {
+     "name": "Andrew",
+     "mi": 26.7,
+     "page": 1,
+     "leaf": 886,
+     "printed_page": null
+    },
+    {
+     "name": "Bridgeport",
+     "mi": null,
+     "page": 1,
+     "leaf": 886,
+     "printed_page": null
+    },
+    {
+     "name": "Maquoketa",
+     "mi": 34.5,
+     "page": 1,
+     "leaf": 886,
+     "printed_page": null
+    },
+    {
+     "name": "Delmars",
+     "mi": 40.3,
+     "page": 1,
+     "leaf": 886,
+     "printed_page": null
+    },
+    {
+     "name": "Welton",
+     "mi": 46.7,
+     "page": 1,
+     "leaf": 886,
+     "printed_page": null
+    },
+    {
+     "name": "DeWitt",
+     "mi": 54.1,
+     "page": 1,
+     "leaf": 886,
+     "printed_page": null
+    },
+    {
+     "name": "Elvira",
+     "mi": 65.4,
+     "page": 2,
+     "leaf": 887,
+     "printed_page": null
+    },
+    {
+     "name": "Clinton",
+     "mi": 75.1,
+     "page": 2,
+     "leaf": 887,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "515",
+   "origin": "Dubuque",
+   "destination": "Waterloo",
+   "total_mi": 90.7,
+   "reverse_route": "541",
+   "surface": "Via Manchester and Independence; first few miles quite hilly going out of Mississippi Valley; otherwise level with fairly good dirt roads in dry weather.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Dubuque",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 887,
+     "printed_page": null
+    },
+    {
+     "name": "Julien",
+     "mi": 6.4,
+     "page": 2,
+     "leaf": 887,
+     "printed_page": null
+    },
+    {
+     "name": "Centralia",
+     "mi": 9.6,
+     "page": 2,
+     "leaf": 887,
+     "printed_page": null
+    },
+    {
+     "name": "Epworth",
+     "mi": 14.9,
+     "page": 2,
+     "leaf": 887,
+     "printed_page": null
+    },
+    {
+     "name": "Farley",
+     "mi": 18.8,
+     "page": 2,
+     "leaf": 887,
+     "printed_page": null
+    },
+    {
+     "name": "Dyersville",
+     "mi": 25.9,
+     "page": 3,
+     "leaf": 888,
+     "printed_page": null
+    },
+    {
+     "name": "Earlville",
+     "mi": 34.0,
+     "page": 3,
+     "leaf": 888,
+     "printed_page": null
+    },
+    {
+     "name": "Manchester",
+     "mi": 43.5,
+     "page": 3,
+     "leaf": 888,
+     "printed_page": null
+    },
+    {
+     "name": "Independence",
+     "mi": 66.2,
+     "page": 3,
+     "leaf": 888,
+     "printed_page": null
+    },
+    {
+     "name": "Jesup",
+     "mi": 74.5,
+     "page": 3,
+     "leaf": 888,
+     "printed_page": null
+    },
+    {
+     "name": "Waterloo",
+     "mi": 90.7,
+     "page": 3,
+     "leaf": 888,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "519",
+   "origin": "Dubuque, Iowa",
+   "destination": "La Crosse, Wis.",
+   "total_mi": 168.0,
+   "reverse_route": "186",
+   "surface": "Via Dyersville, Ia., to McGregor, where ferry is taken to Prairie du Chien, following ridge road most of the way through Viroqua and Cashton. A very picturesque trip in dry weather.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Dubuque",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 889,
+     "printed_page": null
+    },
+    {
+     "name": "Dyersville",
+     "mi": 25.9,
+     "page": 4,
+     "leaf": 889,
+     "printed_page": null
+    },
+    {
+     "name": "Petersburg",
+     "mi": 34.6,
+     "page": 4,
+     "leaf": 889,
+     "printed_page": null
+    },
+    {
+     "name": "Colesburg",
+     "mi": 40.8,
+     "page": 4,
+     "leaf": 889,
+     "printed_page": null
+    },
+    {
+     "name": "Osterdock",
+     "mi": 49.0,
+     "page": 4,
+     "leaf": 889,
+     "printed_page": null
+    },
+    {
+     "name": "Garnavillo",
+     "mi": 61.3,
+     "page": 4,
+     "leaf": 889,
+     "printed_page": null
+    },
+    {
+     "name": "National",
+     "mi": 67.8,
+     "page": 4,
+     "leaf": 889,
+     "printed_page": null
+    },
+    {
+     "name": "Girard",
+     "mi": 73.0,
+     "page": 5,
+     "leaf": 890,
+     "printed_page": null
+    },
+    {
+     "name": "McGregor",
+     "mi": 79.0,
+     "page": 5,
+     "leaf": 890,
+     "printed_page": null
+    },
+    {
+     "name": "Prairie Du Chien",
+     "mi": 79.6,
+     "page": 5,
+     "leaf": 890,
+     "printed_page": null
+    },
+    {
+     "name": "Eastman",
+     "mi": 92.1,
+     "page": 5,
+     "leaf": 890,
+     "printed_page": null
+    },
+    {
+     "name": "Seneca",
+     "mi": 100.2,
+     "page": 5,
+     "leaf": 890,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Sterling",
+     "mi": 104.5,
+     "page": 5,
+     "leaf": 890,
+     "printed_page": null
+    },
+    {
+     "name": "Rising Sun",
+     "mi": 112.3,
+     "page": 5,
+     "leaf": 890,
+     "printed_page": null
+    },
+    {
+     "name": "Liberty Pole",
+     "mi": 119.3,
+     "page": 5,
+     "leaf": 890,
+     "printed_page": null
+    },
+    {
+     "name": "Viroqua",
+     "mi": 124.6,
+     "page": 5,
+     "leaf": 890,
+     "printed_page": null
+    },
+    {
+     "name": "Westby",
+     "mi": 131.7,
+     "page": 5,
+     "leaf": 890,
+     "printed_page": null
+    },
+    {
+     "name": "Newry",
+     "mi": 136.2,
+     "page": 5,
+     "leaf": 890,
+     "printed_page": null
+    },
+    {
+     "name": "Portland",
+     "mi": 143.5,
+     "page": 6,
+     "leaf": 891,
+     "printed_page": null
+    },
+    {
+     "name": "Middle Ridge",
+     "mi": 149.6,
+     "page": 6,
+     "leaf": 891,
+     "printed_page": null
+    },
+    {
+     "name": "Newberg Corners",
+     "mi": 152.2,
+     "page": 6,
+     "leaf": 891,
+     "printed_page": null
+    },
+    {
+     "name": "St. Joseph",
+     "mi": 155.4,
+     "page": 6,
+     "leaf": 891,
+     "printed_page": null
+    },
+    {
+     "name": "La Crosse",
+     "mi": 168.0,
+     "page": 6,
+     "leaf": 891,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "521",
+   "origin": "Davenport",
+   "destination": "Clinton, Iowa",
+   "total_mi": 39.0,
+   "reverse_route": "503",
+   "surface": "River route via Pleasant Valley, Le Clair, Princeton, La Follett and Camanche.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Davenport",
+     "mi": 0.0,
+     "page": 8,
+     "leaf": 893,
+     "printed_page": null
+    },
+    {
+     "name": "Pleasant Valley",
+     "mi": 9.7,
+     "page": 8,
+     "leaf": 893,
+     "printed_page": null
+    },
+    {
+     "name": "Le Clair",
+     "mi": 15.1,
+     "page": 8,
+     "leaf": 893,
+     "printed_page": null
+    },
+    {
+     "name": "Princeton",
+     "mi": 20.3,
+     "page": 8,
+     "leaf": 893,
+     "printed_page": null
+    },
+    {
+     "name": "La Follett",
+     "mi": 26.3,
+     "page": 8,
+     "leaf": 893,
+     "printed_page": null
+    },
+    {
+     "name": "Camanche",
+     "mi": 30.6,
+     "page": 8,
+     "leaf": 893,
+     "printed_page": null
+    },
+    {
+     "name": "Clinton",
+     "mi": 39.0,
+     "page": 9,
+     "leaf": 894,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,411 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1914_v_4_n0980",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1914_v_4",
+ "title": "Official Automobile Blue Book 1914, vol. 4",
+ "year": 1914,
+ "volume": "4",
+ "region": "Middle West: IL, IN, WI, OH, MI, KY (IA extension routes only)",
+ "leaves": [
+  980,
+  981,
+  982,
+  983,
+  984
+ ],
+ "extra_leaves": [
+  985,
+  986,
+  987
+ ],
+ "none_found": false,
+ "notes": "Routes 766 and 766A, though headed for Chicago (119.2 and 121.9 m respectively), each print their running directions only as far as a fork (\"The Bootjack\"), where the book explicitly redirects the reader to Routes 371 or 373 for the remainder of the trip into Chicago, rather than giving further mileage; 766A's redirect text continues onto page 3 (37.8, 38.2) before Route 767's header, but no new named place occurs there. Both are therefore marked complete: false. Route 769R prints the place as 'Almeno' versus 'Almena' in Route 769; kept as printed in each. Routes 771, 773, and 775, whose headers appear on EXTRA pages 6 and 8, were excluded per instructions.",
+ "routes": [
+  {
+   "route": "764",
+   "origin": "Grand Rapids",
+   "destination": "Grand Haven",
+   "total_mi": 31.2,
+   "reverse_route": "764R",
+   "surface": "Good natural roads throughout.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Grand Rapids",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 980,
+     "printed_page": null
+    },
+    {
+     "name": "Allendale",
+     "mi": 14.0,
+     "page": 1,
+     "leaf": 980,
+     "printed_page": null
+    },
+    {
+     "name": "Grand Haven",
+     "mi": 31.2,
+     "page": 1,
+     "leaf": 980,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "764R",
+   "origin": "Grand Haven",
+   "destination": "Grand Rapids",
+   "total_mi": 31.2,
+   "reverse_route": "764",
+   "surface": "Good natural roads throughout.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Grand Haven",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 980,
+     "printed_page": null
+    },
+    {
+     "name": "Allendale",
+     "mi": 17.2,
+     "page": 1,
+     "leaf": 980,
+     "printed_page": null
+    },
+    {
+     "name": "Grand Rapids",
+     "mi": 31.2,
+     "page": 1,
+     "leaf": 980,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "766",
+   "origin": "St. Joseph, Mich.",
+   "destination": "Chicago, Ill.",
+   "total_mi": 119.2,
+   "reverse_route": "6",
+   "surface": "First 8 miles good macadam or gravel, then soft gravel and sand almost to Glendora. Rest of the way gravel or macadam. The sandy stretches are bad only in very dry weather.",
+   "complete": false,
+   "places": [
+    {
+     "name": "St. Joseph",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 981,
+     "printed_page": null
+    },
+    {
+     "name": "Stevensville",
+     "mi": 7.2,
+     "page": 2,
+     "leaf": 981,
+     "printed_page": null
+    },
+    {
+     "name": "Baroda",
+     "mi": 11.7,
+     "page": 2,
+     "leaf": 981,
+     "printed_page": null
+    },
+    {
+     "name": "Hill's Corners",
+     "mi": 17.7,
+     "page": 2,
+     "leaf": 981,
+     "printed_page": null
+    },
+    {
+     "name": "Glendora",
+     "mi": 18.2,
+     "page": 2,
+     "leaf": 981,
+     "printed_page": null
+    },
+    {
+     "name": "Galien",
+     "mi": 24.5,
+     "page": 2,
+     "leaf": 981,
+     "printed_page": null
+    },
+    {
+     "name": "Hudson Lake",
+     "mi": 32.4,
+     "page": 2,
+     "leaf": 981,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "766A",
+   "origin": "St. Joseph, Mich.",
+   "destination": "Chicago, Ill.",
+   "total_mi": 121.9,
+   "reverse_route": "6A",
+   "surface": "Via Buchanan and Hudson Lake. First 6 miles macadam, from there quite sandy to Buchanan. Rest of the way gravel or macadam.",
+   "complete": false,
+   "places": [
+    {
+     "name": "St. Joseph",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 981,
+     "printed_page": null
+    },
+    {
+     "name": "Arden",
+     "mi": 10.1,
+     "page": 2,
+     "leaf": 981,
+     "printed_page": null
+    },
+    {
+     "name": "Buchanan",
+     "mi": 21.8,
+     "page": 2,
+     "leaf": 981,
+     "printed_page": null
+    },
+    {
+     "name": "New Carlisle",
+     "mi": 35.2,
+     "page": 2,
+     "leaf": 981,
+     "printed_page": null
+    },
+    {
+     "name": "Hudson Lake",
+     "mi": 36.0,
+     "page": 2,
+     "leaf": 981,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "767",
+   "origin": "St. Joseph, Mich.",
+   "destination": "Michigan City, Ind.",
+   "total_mi": 40.9,
+   "reverse_route": "4",
+   "surface": "Via Lakeside and New Buffalo. This makes the shortest connection for Chicago and should be fairly good all the way for this summer.",
+   "complete": true,
+   "places": [
+    {
+     "name": "St. Joseph",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 982,
+     "printed_page": null
+    },
+    {
+     "name": "Stevensville",
+     "mi": 7.1,
+     "page": 3,
+     "leaf": 982,
+     "printed_page": null
+    },
+    {
+     "name": "Bridgman",
+     "mi": 13.7,
+     "page": 3,
+     "leaf": 982,
+     "printed_page": null
+    },
+    {
+     "name": "Sawyer",
+     "mi": 19.8,
+     "page": 3,
+     "leaf": 982,
+     "printed_page": null
+    },
+    {
+     "name": "New Buffalo",
+     "mi": 30.8,
+     "page": 3,
+     "leaf": 982,
+     "printed_page": null
+    },
+    {
+     "name": "Michigan City",
+     "mi": 40.8,
+     "page": 3,
+     "leaf": 982,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "769",
+   "origin": "St. Joseph, Mich.",
+   "destination": "Kalamazoo",
+   "total_mi": 51.5,
+   "reverse_route": "769R",
+   "surface": "Good natural dirt with some gravel. A very pleasant trip except after very heavy rains.",
+   "complete": true,
+   "places": [
+    {
+     "name": "St. Joseph",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 983,
+     "printed_page": null
+    },
+    {
+     "name": "Benton Harbor",
+     "mi": 1.4,
+     "page": 4,
+     "leaf": 983,
+     "printed_page": null
+    },
+    {
+     "name": "Riverside",
+     "mi": null,
+     "page": 4,
+     "leaf": 983,
+     "printed_page": null
+    },
+    {
+     "name": "Coloma",
+     "mi": 11.7,
+     "page": 4,
+     "leaf": 983,
+     "printed_page": null
+    },
+    {
+     "name": "Watervliet",
+     "mi": 14.0,
+     "page": 4,
+     "leaf": 983,
+     "printed_page": null
+    },
+    {
+     "name": "Hartford",
+     "mi": 18.8,
+     "page": 4,
+     "leaf": 983,
+     "printed_page": null
+    },
+    {
+     "name": "Lawrence",
+     "mi": 24.6,
+     "page": 4,
+     "leaf": 983,
+     "printed_page": null
+    },
+    {
+     "name": "Paw Paw",
+     "mi": 33.3,
+     "page": 4,
+     "leaf": 983,
+     "printed_page": null
+    },
+    {
+     "name": "Almena",
+     "mi": 38.9,
+     "page": 4,
+     "leaf": 983,
+     "printed_page": null
+    },
+    {
+     "name": "Kalamazoo",
+     "mi": 51.5,
+     "page": 4,
+     "leaf": 983,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "769R",
+   "origin": "Kalamazoo",
+   "destination": "St. Joseph, Mich.",
+   "total_mi": 51.5,
+   "reverse_route": "769",
+   "surface": "Good natural dirt with some gravel. A very pleasant trip except after very heavy rains.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Kalamazoo",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 984,
+     "printed_page": null
+    },
+    {
+     "name": "Almeno",
+     "mi": 12.6,
+     "page": 5,
+     "leaf": 984,
+     "printed_page": null
+    },
+    {
+     "name": "Paw Paw",
+     "mi": 18.2,
+     "page": 5,
+     "leaf": 984,
+     "printed_page": null
+    },
+    {
+     "name": "Lawrence",
+     "mi": 26.9,
+     "page": 5,
+     "leaf": 984,
+     "printed_page": null
+    },
+    {
+     "name": "Hartford",
+     "mi": 32.7,
+     "page": 5,
+     "leaf": 984,
+     "printed_page": null
+    },
+    {
+     "name": "Watervliet",
+     "mi": 37.5,
+     "page": 5,
+     "leaf": 984,
+     "printed_page": null
+    },
+    {
+     "name": "Coloma",
+     "mi": 39.8,
+     "page": 5,
+     "leaf": 984,
+     "printed_page": null
+    },
+    {
+     "name": "Riverside",
+     "mi": 43.9,
+     "page": 5,
+     "leaf": 984,
+     "printed_page": null
+    },
+    {
+     "name": "Benton Harbor",
+     "mi": 50.1,
+     "page": 5,
+     "leaf": 984,
+     "printed_page": null
+    },
+    {
+     "name": "St. Joseph",
+     "mi": 51.5,
+     "page": 5,
+     "leaf": 984,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
