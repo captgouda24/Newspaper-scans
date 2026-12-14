@@ -1,0 +1,185 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84024361_18450917e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.775,
+    0.526,
+    0.963,
+    0.788
+   ],
+   "distant": true,
+   "heading": "Boston Wholesale Prices Current.",
+   "market_place": "Boston",
+   "date_text": null,
+   "source_text": "Corrected with great care weekly.",
+   "note": "Seeds, grain, flour, provisions, wool, hops, hay, eggs",
+   "rows": [],
+   "place": {
+    "place": "Boston",
+    "state": "IL",
+    "lat": 43.190466,
+    "lon": -70.877001,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.775,
+    0.788,
+    0.963,
+    0.832
+   ],
+   "distant": false,
+   "heading": "BRIGHTON MARKET.",
+   "market_place": "Brighton",
+   "date_text": "Monday, Sept. 8, 1845",
+   "source_text": null,
+   "note": "At market 700 Beef Cattle, 480 Stores, 3200 Sheep and 800 Swine.",
+   "rows": [
+    {
+     "section": "Prices",
+     "commodity_text": "Beef Cattle",
+     "grade_text": "a few Extra",
+     "price_text": "$5 a 5,25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Prices",
+     "commodity_text": "Beef Cattle",
+     "grade_text": "First quality",
+     "price_text": "$5",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Prices",
+     "commodity_text": "Beef Cattle",
+     "grade_text": "Second quality",
+     "price_text": "$4,25 a 4,75",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Prices",
+     "commodity_text": "Beef Cattle",
+     "grade_text": "Third quality",
+     "price_text": "$3,25 a 4,00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Prices",
+     "commodity_text": "Stores",
+     "grade_text": "Two years old",
+     "price_text": "$9 a 15",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Prices",
+     "commodity_text": "Stores",
+     "grade_text": "three years",
+     "price_text": "$16 a 24",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Prices",
+     "commodity_text": "Sheep",
+     "grade_text": "Lambs",
+     "price_text": "$1,33 a $1,75",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Prices",
+     "commodity_text": "Sheep",
+     "grade_text": "Old Sheep",
+     "price_text": "$1,50 to 2,00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Prices",
+     "commodity_text": "Swine",
+     "grade_text": "Old Hogs",
+     "price_text": "3 3-4 a 4",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Prices",
+     "commodity_text": "Swine",
+     "grade_text": "Old Hogs",
+     "price_text": "4 1-4",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Prices",
+     "commodity_text": "Swine",
+     "grade_text": "Shoats to peddle, Sows",
+     "price_text": "3",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Prices",
+     "commodity_text": "Swine",
+     "grade_text": "Shoats to peddle, Barrows",
+     "price_text": "4",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Retail",
+     "commodity_text": "Swine",
+     "grade_text": null,
+     "price_text": "3 1-2 to 5",
+     "per_text": null,
+     "side": "selling",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Boston",
+    "state": "MA",
+    "lat": 42.3584308,
+    "lon": -71.0597732,
+    "miles": 58.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "ISSUE block says paper printed in Boston, Illinois, but content (Dover, Aug. 30, 1845 ad; NH/Maine marriages) suggests a Dover, N.H. paper; Boston Wholesale Prices Current treated as distant Boston (Mass.) wire report and noted only. If Boston should count as the paper's own city it needs full transcription."
+}
