@@ -1,0 +1,148 @@
+{
+ "issue": "ML_gasn85034100_18741210e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 2864,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.874,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2546,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.834,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3353,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.914,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 2712,
+   "ocr_real_words": 0.866,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.066,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn85034100_18741210_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.089,
+    0.287,
+    0.321,
+    0.666
+   ],
+   "ocr_hint": "Market quiet; Middlings.\nLow Middlings...\nGood Ordinary...\nbuying at $1 08; selling at $1 10; Silver\nbuving at $1 02; selling at $1 05.\nSugars,. A\nCoffee, Rio, ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn85034100",
+  "source_title_id": "sn85034100",
+  "source_title": "Daily commercial.",
+  "town": "Rome",
+  "state": "Georgia",
+  "source_issue": "Pga_sn85034100e1_18741210",
+  "source_shard": "20261213-202245_00017",
+  "pages": [
+   1,
+   4
+  ],
+  "page_urls": {
+   "1": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gu_romedailycom_ver01%2Fdata%2Fsn85034100%2F11009247%2F1874121001%2F0001.jp2/full/2600,/0/default.jpg",
+   "4": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gu_romedailycom_ver01%2Fdata%2Fsn85034100%2F11009247%2F1874121001%2F0004.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn85034100",
+  "county": "Floyd",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn85034100/1874-12-10/ed-1.json",
+  "in_ca": 0
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "gasn85034100_18741210_e1_s01",
+    "box": [
+     0.217,
+     0.112,
+     0.552,
+     0.454
+    ],
+    "ocr_hint": "Cincinnati, December 8.\u2014Flour quiet and\nunchanged; corn firm and higher; ear 72\nshelled 73@74; pork dull at $20 00; R,\nJard dull and lower at 13 for steam on sp",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0036,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
