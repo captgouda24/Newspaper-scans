@@ -1,0 +1,408 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv_1024_a92_1915_v_4_n0648",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv_1024_a92_1915_v_4",
+ "title": "Official Automobile Blue Book 1915, vol. 4",
+ "year": 1915,
+ "volume": "4",
+ "region": "Middle West: IL, IN, OH, WI, MI, KY (IA extension routes only)",
+ "leaves": [
+  648,
+  649,
+  650,
+  651,
+  652,
+  653,
+  654
+ ],
+ "extra_leaves": [
+  655,
+  656,
+  657
+ ],
+ "none_found": false,
+ "notes": "Routes 424R and 425 end with 'See Route ... for directions' references; their destinations are not printed as entries, so complete is false.",
+ "routes": [
+  {
+   "route": "424",
+   "origin": "Indianapolis, Ind.",
+   "destination": "Madison, Ind.",
+   "total_mi": 95.0,
+   "reverse_route": "424R",
+   "surface": "Via Shelbyville and Greensburg on Michigan Road. Good gravel practically all the way. The dirt stretches between Indianapolis and Greensburg are under repair and we have been promised that they will be in good shape for 1915.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Indianapolis",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 648,
+     "printed_page": null
+    },
+    {
+     "name": "Greensburg",
+     "mi": 47.6,
+     "page": 1,
+     "leaf": 648,
+     "printed_page": null
+    },
+    {
+     "name": "Napoleon",
+     "mi": 60.1,
+     "page": 2,
+     "leaf": 649,
+     "printed_page": null
+    },
+    {
+     "name": "Osgood",
+     "mi": 65.6,
+     "page": 2,
+     "leaf": 649,
+     "printed_page": null
+    },
+    {
+     "name": "Dabney",
+     "mi": 70.2,
+     "page": 2,
+     "leaf": 649,
+     "printed_page": null
+    },
+    {
+     "name": "New Marion",
+     "mi": 75.8,
+     "page": 2,
+     "leaf": 649,
+     "printed_page": null
+    },
+    {
+     "name": "Bryantsburg",
+     "mi": 84.4,
+     "page": 2,
+     "leaf": 649,
+     "printed_page": null
+    },
+    {
+     "name": "Bellevue",
+     "mi": 86.3,
+     "page": 2,
+     "leaf": 649,
+     "printed_page": null
+    },
+    {
+     "name": "Madison",
+     "mi": 95.0,
+     "page": 2,
+     "leaf": 649,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "424R",
+   "origin": "Madison",
+   "destination": "Indianapolis, Ind.",
+   "total_mi": 95.0,
+   "reverse_route": "424",
+   "surface": "Via Greensburg and Shelbyville on Michigan Road. Good gravel practically all the way. The dirt stretches between Greensburg and Indianapolis are under repair and we have been promised that they will be in good shape for 1915.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Madison",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 649,
+     "printed_page": null
+    },
+    {
+     "name": "Bellevue",
+     "mi": 8.0,
+     "page": 2,
+     "leaf": 649,
+     "printed_page": null
+    },
+    {
+     "name": "Bryantsburg",
+     "mi": 10.6,
+     "page": 2,
+     "leaf": 649,
+     "printed_page": null
+    },
+    {
+     "name": "New Marion",
+     "mi": 19.2,
+     "page": 2,
+     "leaf": 649,
+     "printed_page": null
+    },
+    {
+     "name": "Dabney",
+     "mi": 24.8,
+     "page": 2,
+     "leaf": 649,
+     "printed_page": null
+    },
+    {
+     "name": "Osgood",
+     "mi": 29.4,
+     "page": 2,
+     "leaf": 649,
+     "printed_page": null
+    },
+    {
+     "name": "Napoleon",
+     "mi": 34.9,
+     "page": 2,
+     "leaf": 649,
+     "printed_page": null
+    },
+    {
+     "name": "Greensburg",
+     "mi": 47.4,
+     "page": 3,
+     "leaf": 650,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "425",
+   "origin": "Madison, Ind.",
+   "destination": "Cincinnati, O.",
+   "total_mi": 81.5,
+   "reverse_route": "664",
+   "surface": "Via Vevay and Lawrenceburg. Good stone practically all the way, following the Ohio River as far as Lawrenceburg, with many beautiful views of same.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Madison",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 650,
+     "printed_page": null
+    },
+    {
+     "name": "Brooksburg",
+     "mi": 7.5,
+     "page": 3,
+     "leaf": 650,
+     "printed_page": null
+    },
+    {
+     "name": "Lamb",
+     "mi": 12.3,
+     "page": 3,
+     "leaf": 650,
+     "printed_page": null
+    },
+    {
+     "name": "Vevay",
+     "mi": 20.4,
+     "page": 3,
+     "leaf": 650,
+     "printed_page": null
+    },
+    {
+     "name": "E. Enterprise",
+     "mi": 32.2,
+     "page": 3,
+     "leaf": 650,
+     "printed_page": null
+    },
+    {
+     "name": "Enterprise",
+     "mi": 34.4,
+     "page": 3,
+     "leaf": 650,
+     "printed_page": null
+    },
+    {
+     "name": "Rising Sun",
+     "mi": 43.8,
+     "page": 3,
+     "leaf": 650,
+     "printed_page": null
+    },
+    {
+     "name": "Aurora",
+     "mi": 52.2,
+     "page": 3,
+     "leaf": 650,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "428",
+   "origin": "Indianapolis",
+   "destination": "French Lick Springs, Ind.",
+   "total_mi": 131.2,
+   "reverse_route": "511",
+   "surface": "Via Columbus and Bedford. The best, though not the shortest, route to this famous resort. Almost all fine gravel or stone roads; over fairly level country to Columbus, thence wooded and hilly to French Lick.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Indianapolis",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 651,
+     "printed_page": null
+    },
+    {
+     "name": "Southport",
+     "mi": 7.4,
+     "page": 4,
+     "leaf": 651,
+     "printed_page": null
+    },
+    {
+     "name": "Greenwood",
+     "mi": 11.0,
+     "page": 4,
+     "leaf": 651,
+     "printed_page": null
+    },
+    {
+     "name": "Whiteland",
+     "mi": 15.4,
+     "page": 4,
+     "leaf": 651,
+     "printed_page": null
+    },
+    {
+     "name": "Franklin",
+     "mi": 20.7,
+     "page": 4,
+     "leaf": 651,
+     "printed_page": null
+    },
+    {
+     "name": "Amity",
+     "mi": 25.6,
+     "page": 4,
+     "leaf": 651,
+     "printed_page": null
+    },
+    {
+     "name": "Edinburg",
+     "mi": 31.3,
+     "page": 4,
+     "leaf": 651,
+     "printed_page": null
+    },
+    {
+     "name": "Taylorsville",
+     "mi": 36.0,
+     "page": 4,
+     "leaf": 651,
+     "printed_page": null
+    },
+    {
+     "name": "Columbus",
+     "mi": 43.3,
+     "page": 4,
+     "leaf": 651,
+     "printed_page": null
+    },
+    {
+     "name": "Sweet Ireland",
+     "mi": 52.3,
+     "page": 6,
+     "leaf": 653,
+     "printed_page": null
+    },
+    {
+     "name": "Ogilville P. O.",
+     "mi": 52.9,
+     "page": 6,
+     "leaf": 653,
+     "printed_page": null
+    },
+    {
+     "name": "Waymansville",
+     "mi": 57.8,
+     "page": 6,
+     "leaf": 653,
+     "printed_page": null
+    },
+    {
+     "name": "Spraytown",
+     "mi": 62.1,
+     "page": 6,
+     "leaf": 653,
+     "printed_page": null
+    },
+    {
+     "name": "Freetown",
+     "mi": 66.4,
+     "page": 6,
+     "leaf": 653,
+     "printed_page": null
+    },
+    {
+     "name": "Clear Spring",
+     "mi": 73.2,
+     "page": 6,
+     "leaf": 653,
+     "printed_page": null
+    },
+    {
+     "name": "Leesville",
+     "mi": 84.0,
+     "page": 6,
+     "leaf": 653,
+     "printed_page": null
+    },
+    {
+     "name": "Bedford",
+     "mi": 96.5,
+     "page": 6,
+     "leaf": 653,
+     "printed_page": null
+    },
+    {
+     "name": "Mitchell",
+     "mi": 107.2,
+     "page": 8,
+     "leaf": 655,
+     "printed_page": null
+    },
+    {
+     "name": "Orleans",
+     "mi": 112.4,
+     "page": 8,
+     "leaf": 655,
+     "printed_page": null
+    },
+    {
+     "name": "Paoli",
+     "mi": 120.1,
+     "page": 8,
+     "leaf": 655,
+     "printed_page": null
+    },
+    {
+     "name": "Prospect Corners",
+     "mi": 129.2,
+     "page": 8,
+     "leaf": 655,
+     "printed_page": null
+    },
+    {
+     "name": "West Baden",
+     "mi": 130.0,
+     "page": 8,
+     "leaf": 655,
+     "printed_page": null
+    },
+    {
+     "name": "French Lick Springs",
+     "mi": 131.2,
+     "page": 8,
+     "leaf": 655,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
