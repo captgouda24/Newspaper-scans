@@ -1,0 +1,168 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1920_v_4_n0948",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1920_v_4",
+ "title": "Official Automobile Blue Book 1920, vol. 4",
+ "year": 1920,
+ "volume": "4",
+ "region": "IN, KY, MI, OH",
+ "leaves": [
+  948,
+  949,
+  950,
+  951,
+  952
+ ],
+ "extra_leaves": [
+  953,
+  954,
+  955
+ ],
+ "none_found": false,
+ "notes": "Route 911 Note (a) printed 'Route 9?2' in surface text, read as 933 (consistent with the 'Route 933 to Cadillac' printed under Midland).",
+ "routes": [
+  {
+   "route": "910",
+   "origin": "Ludington",
+   "destination": "Reed City, Mich.",
+   "total_mi": 50.7,
+   "reverse_route": "909",
+   "surface": "Via Scottville, Custer, Branch, Baldwin and Chase. First 11 miles to Custer stone and macadam, next 11 miles gravel; balance a winding sand trail thru woods, except for stretches of gravel adjacent to Baldwin, Nirvana and Chase.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Ludington",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 948,
+     "printed_page": null
+    },
+    {
+     "name": "Scottville",
+     "mi": 8.3,
+     "page": 1,
+     "leaf": 948,
+     "printed_page": null
+    },
+    {
+     "name": "Custer",
+     "mi": 11.2,
+     "page": 1,
+     "leaf": 948,
+     "printed_page": null
+    },
+    {
+     "name": "Walhalla",
+     "mi": 16.9,
+     "page": 1,
+     "leaf": 948,
+     "printed_page": null
+    },
+    {
+     "name": "Baldwin",
+     "mi": 32.0,
+     "page": 1,
+     "leaf": 948,
+     "printed_page": null
+    },
+    {
+     "name": "Nirvana",
+     "mi": 39.3,
+     "page": 1,
+     "leaf": 948,
+     "printed_page": null
+    },
+    {
+     "name": "Chase",
+     "mi": 43.3,
+     "page": 1,
+     "leaf": 948,
+     "printed_page": null
+    },
+    {
+     "name": "Reed City",
+     "mi": 50.7,
+     "page": 1,
+     "leaf": 948,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "911",
+   "origin": "Saginaw",
+   "destination": "Bay City, Mich.",
+   "total_mi": 16.1,
+   "reverse_route": "912",
+   "surface": "Via the west side of the river. Macadam all the way. For option via the east side of the river, see Route 919.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Saginaw",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 950,
+     "printed_page": null
+    },
+    {
+     "name": "Bay City",
+     "mi": 16.1,
+     "page": 4,
+     "leaf": 951,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "911a",
+   "origin": "Bay City",
+   "destination": "Midland, Mich.",
+   "total_mi": 18.0,
+   "reverse_route": "972",
+   "surface": "Gravel road most of the way. This note when used with Route 933 forms a short Bay City-Cadillac connection.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Bay City",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 952,
+     "printed_page": null
+    },
+    {
+     "name": "Midland",
+     "mi": 18.0,
+     "page": 5,
+     "leaf": 952,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "912",
+   "origin": "Bay City",
+   "destination": "Saginaw, Mich.",
+   "total_mi": 16.1,
+   "reverse_route": "911",
+   "surface": "Via the west side of the river. Macadam all the way. For option via east side of river, see Route 920.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Bay City",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 952,
+     "printed_page": null
+    },
+    {
+     "name": "Saginaw",
+     "mi": 16.1,
+     "page": 6,
+     "leaf": 953,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
