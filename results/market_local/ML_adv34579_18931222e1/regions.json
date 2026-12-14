@@ -1,0 +1,72 @@
+{
+ "issue": "ML_adv34579_18931222e1",
+ "pages": [
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7732,
+   "ocr_real_words": 0.773,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.768,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://humphreylibraryne.advantage-preservation.com/viewer/GetPdfFile?73145019"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3528,
+   "ocr_real_words": 0.829,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.808,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://humphreylibraryne.advantage-preservation.com/viewer/GetPdfFile?73145021"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "humphreylibraryne.advantage-preservation.com",
+  "title_id": "adv34579",
+  "source_title_id": "34579",
+  "source_title": "Democrat",
+  "town": "Humphrey",
+  "state": "Nebraska",
+  "source_issue": "Padv_humphreylibraryne_34579_189312_rest_18931222",
+  "source_shard": "20261214-004502_00297_5d081173d2",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://humphreylibraryne.advantage-preservation.com/viewer/GetPdfFile?73145019"
+  },
+  "county": "Platte",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00168,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
