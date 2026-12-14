@@ -1,0 +1,117 @@
+{
+ "issue": "ML_sn84024649_18491115e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11304,
+   "ocr_real_words": 0.711,
+   "ocr_clean": 0.927,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.673,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_exmoor_ver01:data:sn84024649:00393347934:1849111501:0108"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9387,
+   "ocr_real_words": 0.853,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.819,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_exmoor_ver01:data:sn84024649:00393347934:1849111501:0109"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8841,
+   "ocr_real_words": 0.83,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.8,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_exmoor_ver01:data:sn84024649:00393347934:1849111501:0110"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12200,
+   "ocr_real_words": 0.675,
+   "ocr_clean": 0.904,
+   "ocr_digits": 0.073,
+   "ocr_q": 0.623,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_exmoor_ver01:data:sn84024649:00393347934:1849111501:0111"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84024649_18491115_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.331,
+    0.329,
+    0.494,
+    0.424
+   ],
+   "ocr_hint": "RICHMOND MARKETS\n<$F.NT. 11 \\L RF.M VHRS. We have very little alle alleration -",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84024649_18491115_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.333,
+    0.892,
+    0.494,
+    0.992
+   ],
+   "ocr_hint": "LIVE STOCK MARKET.\nBEEF.\u2014Scule weight\u2014 $2 to $2 75. Market amply\nIIOGS\u2014\u201c 44 50 to 4 75 net; market dull.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0022,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 3,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
