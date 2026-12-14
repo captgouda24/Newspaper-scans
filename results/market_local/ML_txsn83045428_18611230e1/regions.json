@@ -1,0 +1,90 @@
+{
+ "issue": "ML_txsn83045428_18611230e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8477,
+   "ocr_real_words": 0.77,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.769,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth236365/m1/1"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7185,
+   "ocr_real_words": 0.746,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.726,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth236365/m1/2"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "txsn83045428_18611230_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.662,
+    0.526,
+    0.749,
+    0.631
+   ],
+   "ocr_hint": "Our quotations show j\n10 \u00aelSi i\n14 \u00a9lGi\n18 \u00ae20\n4r \u00ae50",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "tx",
+  "host": "texashistory.unt.edu",
+  "title_id": "txsn83045428",
+  "source_title_id": "sn83045428",
+  "source_title": "The Tri-Weekly Telegraph",
+  "town": "Houston",
+  "state": "Texas",
+  "source_issue": "Ptx_metapth236365_18611230",
+  "source_shard": "20261214-221023_00086",
+  "pages": [
+   2
+  ],
+  "page_urls": {
+   "2": "https://texashistory.unt.edu/iiif/ark:/67531/metapth236365/m1/2/full/max/0/default.jpg"
+  },
+  "lccn": "sn83045428",
+  "county": "Harris County",
+  "ark": "metapth236365",
+  "item_url": "",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0019,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
