@@ -127,3 +127,63 @@ def wait(url):
 def backoff(url, seconds=120):
     k = service(url)
     _reserve(k, 0.0, min_start=time.time() + seconds)
+
+
+# ---------------------------------------------------------------- LoC health (owner, 2026-12-14: LoC outage)
+# Every LoC answer the preparation sees is noted here (note(url, code); code 0 = no HTTP answer: timeout, TLS error,
+# connection reset). loc_down() is True while LoC is failing: in the last HEALTH_WINDOW seconds at least
+# HEALTH_MIN_FAILS answers were 5xx (503 from www.loc.gov, Cloudflare 52x from tile.loc.gov) or no answer, and they
+# are at least HEALTH_FAIL_SHARE of all answers. The feeder then hands its readers work that needs no LoC
+# (bluebook_routes; feeder.py claim_fallback) until LoC answers normally again. Nothing here changes any rate.
+HEALTH = Path(os.environ.get("LOC_HEALTH_FILE", str(STATE.parent / "loc-health.json")))
+HEALTH_WINDOW = float(os.environ.get("LOC_HEALTH_WINDOW", "600"))
+HEALTH_MIN_FAILS = int(os.environ.get("LOC_HEALTH_MIN_FAILS", "6"))
+HEALTH_FAIL_SHARE = float(os.environ.get("LOC_HEALTH_FAIL_SHARE", "0.6"))
+
+
+def failed_code(code):
+    return code == 0 or 500 <= int(code) <= 599
+
+
+def note(url, code):
+    """record one LoC answer (HTTP status, 0 = none) for loc_down(); never raises. Other hosts are ignored."""
+    if "loc.gov" not in str(url or ""):
+        return
+    try:
+        code = int(code or 0)
+    except (TypeError, ValueError):
+        code = 0
+    try:
+        HEALTH.parent.mkdir(parents=True, exist_ok=True)
+        with open(str(HEALTH) + ".lock", "a+") as lk:
+            _lock(lk)
+            try:
+                try:
+                    h = json.loads(HEALTH.read_text())
+                except (OSError, ValueError):
+                    h = []
+                now = time.time()
+                h = [x for x in h if now - x[0] <= HEALTH_WINDOW][-400:] + [[round(now, 1), service(url), code]]
+                tmp = HEALTH.with_suffix(".tmp")
+                tmp.write_text(json.dumps(h))
+                tmp.replace(HEALTH)
+            finally:
+                _unlock(lk)
+    except Exception:
+        pass
+
+
+def health(now=None):
+    """(failed answers, all answers) in the window"""
+    now = time.time() if now is None else now
+    try:
+        h = json.loads(HEALTH.read_text())
+    except (OSError, ValueError):
+        return 0, 0
+    h = [x for x in h if now - x[0] <= HEALTH_WINDOW]
+    return sum(1 for x in h if failed_code(x[2])), len(h)
+
+
+def loc_down(now=None):
+    f, n = health(now)
+    return f >= HEALTH_MIN_FAILS and f >= HEALTH_FAIL_SHARE * n

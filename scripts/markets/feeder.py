@@ -43,6 +43,18 @@ import screen_scale  # noqa: E402  screen processes / claim rounds / pool from t
 import spots  # noqa: E402  pinned spots: where a paper prints its local report (off unless MARKET_PIN_SPOTS=1)
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "rail_dates"))
 import rail_tasks  # noqa: E402  rail_town / rail_segment tasks: claimed a few at a time ahead of market_local (RAIL_*)
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "maps"))
+import bluebook_tasks  # noqa: E402  bluebook_routes: road-guide pages from archive.org / HF, the fallback when LoC fails
+sys.path.append(str(Path(__file__).resolve().parent.parent))     # appended: scripts/queue.py must not shadow `queue`
+import loc_rate  # noqa: E402  LoC health (loc_rate.loc_down): the fallback starts while LoC is failing
+# Side tasks: task types handed to the readers among the issues, each with its own module (prepare, rules,
+# task_block, parse_reply, validate, write, check_out, agent_prompt, OUT_NAME): rail tasks (claimed a few at a time
+# ahead of market_local) and the fallback types (FALLBACK_TYPES, claimed while no market_local issue can be prepared).
+SIDE = {**{t: rail_tasks for t in rail_tasks.RAIL_TYPES}, **{t: bluebook_tasks for t in bluebook_tasks.TYPES}}
+
+
+def side_mod(kind):
+    return SIDE.get(kind)
 import importlib.util  # noqa: E402
 # loaded by path: putting scripts/ on sys.path would shadow the stdlib `queue` with scripts/queue.py
 _su_spec = importlib.util.spec_from_file_location("self_update", Path(__file__).resolve().parents[2] / "scripts" / "self_update.py")
@@ -100,6 +112,19 @@ RAIL_BATCH = int(os.environ.get("MARKET_RAIL_BATCH", "3"))
 RAIL_EVERY = float(os.environ.get("MARKET_RAIL_EVERY", "600"))
 RAIL_HELD = int(os.environ.get("MARKET_RAIL_HELD", "4"))
 RAIL_EMPTY_WAIT = 3600      # a rail type with no open task is not asked for again for an hour
+# Fallback work (owner, 2026-12-14: readers sat idle while LoC was down, 503 from www.loc.gov and Cloudflare 525 from
+# tile.loc.gov): when no market_local issue can be prepared, the feeder claims tasks whose images come from
+# archive.org / Hugging Face, never LoC, in FALLBACK_TYPES order, and hands them out like rail tasks. It does so when
+# (a) the queue has no market_local work for this machine, (b) LoC is failing (loc_rate.loc_down: repeated 5xx/52x
+# or no answer), or (c) no market_local issue became ready for FALLBACK_IDLE seconds while readers wait. It holds at
+# most about one fallback task per lane, so when LoC answers again market_local is first again at once (its issues
+# go on the ready list as before; fallback tasks are appended after them). Claude readers only (other engines'
+# accuracy on these pages is not measured). MARKET_FALLBACK_TYPES="" turns it off.
+FALLBACK_TYPES = tuple(t for t in os.environ.get("MARKET_FALLBACK_TYPES", "bluebook_routes").split(",")
+                       if t.strip() in SIDE and t.strip() not in rail_tasks.RAIL_TYPES)
+FALLBACK_BATCH = int(os.environ.get("MARKET_FALLBACK_BATCH", "4"))
+FALLBACK_IDLE = float(os.environ.get("MARKET_FALLBACK_IDLE", "300"))
+FALLBACK_EMPTY_WAIT = 1800  # a fallback type with no open task (or a failed calibration) is not asked for for 30 min
 
 
 def read_ahead(width):
@@ -719,6 +744,8 @@ def cmd_run(a):
         if left:
             s["unreleased"] = left
     s["done"] = False
+    s["started_at_ts"] = time.time()    # claim_fallback (c): no market_local issue ready since the start
+    s.pop("fallback_empty", None)
     s.pop("screen_broken", None)        # set again below if this machine's screen still cannot work
     s["limit"] = budget_from_args(s, a)
     s["no_meter"] = bool(getattr(a, "no_meter", False))
@@ -1605,7 +1632,7 @@ def issue_root(tid):
 def pre_one(t):
     """Pre-locate one claimed issue: bulk or live OCR, filters, Haiku screen, zooms. Returns (t, pr, seconds, zooms).
     A rail task (rail_town / rail_segment) only gets its images (rail_pre)."""
-    if t.get("type") in rail_tasks.RAIL_TYPES:
+    if side_mod(t.get("type")):
         return rail_pre(t)
     t0 = time.time()
     threading.current_thread().prep_tag = t["claimed"]     # profiling: LoC requests are counted per issue
@@ -1885,11 +1912,11 @@ def after_one(d, notes, t, pr, zooms):
     when this machine's screen cannot work (no Pillow: release it and stop). cost: its Haiku
     screen's USD."""
     tid, P, W = t["claimed"], t["params"]["params_file"], t["params"]["workdir"]
-    if t.get("type") in rail_tasks.RAIL_TYPES:
+    if side_mod(t.get("type")):
         if pr.returncode != 0 or not zooms:
             log(d, f"{tid}: {pr.stderr.strip()[-300:] or 'no images'}; releasing")
-            return "release", "rail images not readable here", 0.0
-        add_ready_rail(d, t, zooms)
+            return "release", f"{t.get('type')} images not readable here", 0.0
+        add_ready_rail(d, t, zooms, front=t.get("type") in rail_tasks.RAIL_TYPES)
         return "ready", None, 0.0
     if pr.returncode != 0:
         log(d, f"prelocate failed for {tid}; releasing: {pr.stderr.strip()[-300:]}")
@@ -1956,6 +1983,7 @@ def add_ready(d, tid, P, W, reg, zooms):
                            "pages_without_ocr": reg.get("pages_without_ocr") or [],
                            "zooms": [{k: z[k] for k in ("path", "page_seq", "page_id", "box", "kind")}
                                      for z in zooms] if zooms else None})
+        s["ml_ready_at"] = time.time()      # the last market_local issue made ready (claim_fallback (c))
         save(d, s)
 
 
@@ -2172,27 +2200,139 @@ def rail_pre(t):
     t0 = time.time()
     P, W = t["params"]["params_file"], t["params"]["workdir"]
     try:
-        imgs = rail_tasks.prepare(P, W)
+        imgs = side_mod(t.get("type")).prepare(P, W)
         return t, subprocess.CompletedProcess([], 0, "rail", ""), time.time() - t0, imgs
     except Exception as e:
-        return t, subprocess.CompletedProcess([], 1, "", f"rail images not readable here: {e!r}"[:300]), \
+        return t, subprocess.CompletedProcess([], 1, "", f"{t.get('type')} images not readable here: {e!r}"[:300]), \
             time.time() - t0, None
 
 
-def add_ready_rail(d, t, imgs):
-    """a prepared rail task goes to the FRONT of the ready list (ahead of market_local issues)"""
+def add_ready_rail(d, t, imgs, front=True):
+    """a prepared side task goes on the ready list: a rail task to the FRONT (ahead of market_local issues), a
+    fallback task (front=False) to the end, after any market_local issue"""
     with locked(d):
         s = load(d)
-        s["ready"].insert(0, {"task_id": t["claimed"], "params_file": t["params"]["params_file"],
+        s["ready"].insert(0 if front else len(s["ready"]), {"task_id": t["claimed"], "params_file": t["params"]["params_file"],
                               "workdir": t["params"]["workdir"], "regions": len(imgs), "kind": t.get("type"),
                               "ready_at": round(time.time(), 1), "pages_without_ocr": [],
                               "zooms": [{k: z.get(k) for k in ("path", "image", "page_seq", "page_id", "box", "kind")} for z in imgs]})
         save(d, s)
 
 
+def side_held(s, types):
+    """side tasks of these types this machine holds unread (being prepared, ready or handed out)"""
+    return sum(1 for x in s.get("preparing", []) if x.get("type") in types) + \
+        sum(1 for x in s.get("ready", []) if x.get("kind") in types) + \
+        sum(1 for x in s.get("handed", {}).values() if x.get("kind") in types)
+
+
+_CAL = {}       # type -> thread running its automatic calibration (calibrate_side)
+
+
+def calibrate_side(who, ttype, d):
+    """Pass the type's calibration (work/gold/<type>/) for this --who in the background, with the same single-shot
+    reader the lanes use (single_reader.py calibrate). Returns True if the --who may claim the type now."""
+    qm = queue_mod()
+    if qm.calibrated(who, ttype):
+        return True
+    th = _CAL.get(ttype)
+    if th is not None and th.is_alive():
+        return False
+    if th is not None:          # finished and still not calibrated: failed; try again after FALLBACK_EMPTY_WAIT
+        _CAL.pop(ttype, None)
+        with locked(d):
+            s = load(d)
+            s.setdefault("fallback_empty", {})[ttype] = time.time()
+            save(d, s)
+        log(d, f"{ttype}: calibration not passed for {who}; not claimed for {FALLBACK_EMPTY_WAIT // 60} min "
+               f"(see work/lanes/calibrate-{ttype}.log)")
+        return False
+
+    def run():
+        try:
+            lp = Path(os.environ.get("LANES_LOG_DIR", str(ROOT / "work" / "lanes")))
+            lp.mkdir(parents=True, exist_ok=True)
+            with open(lp / f"calibrate-{ttype}.log", "w", encoding="utf-8") as fh:
+                subprocess.run([sys.executable, str(ROOT / "scripts" / "markets" / "single_reader.py"), "calibrate",
+                                "--who", who, "--type", ttype], cwd=ROOT, stdout=fh, stderr=subprocess.STDOUT,
+                               timeout=3600)
+        except Exception as e:
+            log(d, f"{ttype}: calibration run failed: {e!r}")
+    th = threading.Thread(target=run, daemon=True)
+    _CAL[ttype] = th
+    th.start()
+    log(d, f"{ttype}: calibrating {who} on the gold pages first (work/gold/{ttype}/, a few minutes)")
+    return False
+
+
+def fallback_reason(d, market_got):
+    """Why this machine's readers need fallback work now (claim_fallback), or None."""
+    if market_got == 0:
+        return "no market_local work open"
+    if loc_rate.loc_down():
+        f, n = loc_rate.health()
+        return f"LoC is failing ({f} of its last {n} answers were 5xx or none)"
+    s = load(d) or {}
+    started = s.get("started_at_ts") or 0
+    last = max(s.get("ml_ready_at") or 0, started)
+    if last and time.time() - last >= FALLBACK_IDLE and not any(
+            not side_mod(x.get("kind")) for x in s.get("ready", [])):
+        return f"no market_local issue became ready for {int(time.time() - last) // 60} min"
+    return None
+
+
+def claim_fallback(who, d, why):
+    """Fallback tasks (FALLBACK_TYPES, in order) for this machine's readers, or []: at most FALLBACK_BATCH a claim
+    and about one per lane held. Never exits."""
+    if not FALLBACK_TYPES:
+        return []
+    try:
+        if engine_for(who) != "claude":
+            return []
+    except Exception:
+        return []
+    with locked(d):
+        s = load(d) or {}
+        if s.get("solo"):
+            return []
+        held = side_held(s, FALLBACK_TYPES)
+        cap = max(2, int(s.get("width") or 2) + 1)
+        n = min(FALLBACK_BATCH, cap - held)
+        empty = s.get("fallback_empty") or {}
+    if n <= 0:
+        return []
+    for t in FALLBACK_TYPES:
+        if time.time() - empty.get(t, 0) < FALLBACK_EMPTY_WAIT:
+            continue
+        if not calibrate_side(who, t, d):
+            continue
+        r = q("claim", "--who", who, "--type", t, "--batch", str(n), *(("--no-status",) if _STATUS_LOOP else ()),
+              timeout=CLAIM_TIMEOUT)
+        try:
+            txt = r.stdout or ""
+            tasks = json.loads(txt[txt.index("{"):]).get("tasks") or []
+        except ValueError:
+            tasks = []
+        if tasks:
+            for x in tasks:
+                x.setdefault("type", t)
+            note_claimed(d, tasks)
+            log(d, f"claimed {len(tasks)} {t} tasks ({why})")
+            return tasks
+        if "NO WORK OPEN" in (r.stdout or "") or "CALIBRATION NEEDED" in (r.stdout or ""):
+            with locked(d):
+                s = load(d)
+                s.setdefault("fallback_empty", {})[t] = time.time()
+                save(d, s)
+        elif r.returncode:
+            log(d, f"{t} claim got nothing: {((r.stdout or '') + (r.stderr or '')).strip()[-200:]}")
+    return []
+
+
 def claim_into(feed, chunk):
     """One claim for the streaming feed: its issues go to the pre-locate pool at once. Returns the number claimed
-    (0: no work open, -1: retry). A few rail tasks are claimed first (claim_rail)."""
+    (0: no work open, -1: retry). A few rail tasks are claimed first (claim_rail); fallback tasks when no
+    market_local issue can be prepared (claim_fallback: no work, LoC failing, or nothing ready for a while)."""
     try:
         rail = claim_rail(feed.who, feed.d)
     except Exception as e:
@@ -2201,11 +2341,20 @@ def claim_into(feed, chunk):
     if rail:
         feed.add(rail)
     tasks = claim_tasks(feed.who, feed.d, chunk)
+    fb = []
+    try:
+        why = fallback_reason(feed.d, len(tasks) if isinstance(tasks, list) else tasks)
+        if why:
+            fb = claim_fallback(feed.who, feed.d, why)
+    except Exception as e:
+        log(feed.d, f"fallback claim failed ({e!r})")
+    if fb:
+        feed.add(fb)
     if not isinstance(tasks, list):
-        return tasks
+        return len(fb) if fb else tasks
     feed.add(tasks)
     log(feed.d, f"claimed {len(tasks)}: pre-locating {feed.inflight()} issues")
-    return len(tasks)
+    return len(tasks) + len(fb)
 
 
 def fill(who, notes, d, pre_times, chunk=CLAIM_CHUNK):
@@ -2270,8 +2419,9 @@ def reader_text(it, brief=False, out="json"):
     steps; with brief, only the issue part, for lanes whose own prompt carries the rules), else the old one.
     out="tsv" (`--tsv`, Claude lanes): the reader writes the compact WORKDIR/issue.tsv, which `finish` converts.
     A rail task gets its own self-contained prompt (it writes WORKDIR/out/rail.json)."""
-    if it.get("kind") in rail_tasks.RAIL_TYPES:
-        return rail_tasks.agent_prompt(rail_tasks.load_params(it["params_file"]), it["zooms"], it["workdir"])
+    if side_mod(it.get("kind")):
+        m = side_mod(it["kind"])
+        return m.agent_prompt(m.load_params(it["params_file"]), it["zooms"], it["workdir"])
     if it.get("zooms"):
         if brief:
             return prefetch_zooms.issue_block(it["task_id"], it["params_file"], it["workdir"], it["zooms"], out)
@@ -2535,7 +2685,7 @@ def cmd_finish(a):
     it = s["handed"].get(a.id)
     if not it:
         sys.exit(f"{a.id} was not handed out by this feeder")
-    if it.get("kind") in rail_tasks.RAIL_TYPES:
+    if side_mod(it.get("kind")):
         return finish_rail(a, d, s, it)
     P, W = it["params_file"], it["workdir"]
     tsv = compact_tsv.pending(W)       # the reader wrote the compact issue.tsv (newer than issue.json): convert it
@@ -2630,10 +2780,11 @@ def finish_rail(a, d, s, it):
     """`finish` of a rail task: check WORKDIR/out/rail.json (rail_tasks.validate), store it with each row's source,
     and submit it like a reading (with the next done-many commit). No file: released (NO READING)."""
     P, W = it["params_file"], it["workdir"]
+    m = side_mod(it["kind"])
     out = os.path.join(W, "out")
-    f = os.path.join(out, rail_tasks.OUT_NAME)
+    f = os.path.join(out, m.OUT_NAME)
     if not os.path.exists(f):
-        left = release_many(a.who, [it], "no reading: the reader wrote no rail.json")
+        left = release_many(a.who, [it], f"no reading: the reader wrote no {m.OUT_NAME}")
         with locked(d):
             s = load(d)
             s["handed"].pop(a.id, None)
@@ -2642,12 +2793,12 @@ def finish_rail(a, d, s, it):
             save(d, s)
         print(f"NO READING {a.id}: {f} was not written; the task is " + ("released." if not left else "kept to retry."))
         sys.exit(4)
-    errs, rows = rail_tasks.check_out(P, out)
+    errs, rows = m.check_out(P, out)
     if errs:
         print("\n".join(errs[:20]))
         sys.exit(f"FIX NEEDED: fix {f} (the JSON object of work/types/{it['kind']}.md), then run the same finish again")
-    Pd = rail_tasks.load_params(P)
-    rail_tasks.write(W, Pd, json.load(open(f, encoding="utf-8")))
+    Pd = m.load_params(P)
+    m.write(W, Pd, json.load(open(f, encoding="utf-8")))
     took = (now() - dt.datetime.fromisoformat(it["at"])).total_seconds() / 60
     notes = f"{it['kind']}; {it['regions']} images; reader {took:.0f} min; feeder" + (f"; {a.notes}" if a.notes else "")
     entry = {"id": a.id, "results": out, "items": rows, "tokens": a.tokens, "notes": notes}

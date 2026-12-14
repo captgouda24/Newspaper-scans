@@ -38,6 +38,19 @@ import reader_auth  # noqa: E402  login failures of the reader CLI (not counted 
 import prefetch_zooms as pz  # noqa: E402
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "rail_dates"))
 import rail_tasks  # noqa: E402  rail_town / rail_segment tasks the feeder hands out among the issues (rail_one)
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "maps"))
+import bluebook_tasks  # noqa: E402  bluebook_routes: road-guide pages, the feeder's fallback work (rail_one)
+SIDE = {**{t: rail_tasks for t in rail_tasks.RAIL_TYPES}, **{t: bluebook_tasks for t in bluebook_tasks.TYPES}}
+
+
+def pages_conf():
+    """(model, effort) for page tasks (bluebook_routes): scripts/reader_settings.json claude.pages_model /
+    pages_effort, else sonnet / medium"""
+    try:
+        c = json.load(open(ROOT / "scripts" / "reader_settings.json", encoding="utf-8")).get("claude") or {}
+    except (OSError, ValueError):
+        c = {}
+    return c.get("pages_model") or "sonnet", c.get("pages_effort") or "medium"
 
 PY = sys.executable
 FEEDER = Path(os.environ.get("LANES_FEEDER", str(ROOT / "scripts" / "markets" / "feeder.py")))
@@ -672,12 +685,14 @@ RAIL_SYS = ("You are a careful reader of historical railroad reference books. Re
             "exact format the user gives. Never ask questions.")
 
 
-def rail_content(Pd, images):
-    """a rail task's single-shot message: the fixed rules (cached), the task block, each image with its number"""
-    c = [{"type": "text", "text": rail_tasks.rules(Pd["type"]), "cache_control": {"type": "ephemeral"}},
-         {"type": "text", "text": "\n\n" + rail_tasks.task_block(Pd, images)}]
-    for z in images:
-        c += [{"type": "text", "text": f"image {z['image']}"},
+def rail_content(Pd, images, m=rail_tasks):
+    """a side task's single-shot message: the fixed rules (cached), the task block, each image with its number (and
+    its label, for modules that give one: bluebook_tasks.image_labels)"""
+    c = [{"type": "text", "text": m.rules(Pd["type"]), "cache_control": {"type": "ephemeral"}},
+         {"type": "text", "text": "\n\n" + m.task_block(Pd, images)}]
+    labels = m.image_labels(images) if hasattr(m, "image_labels") else [None] * len(images)
+    for z, lab in zip(images, labels):
+        c += [{"type": "text", "text": f"image {z['image']}" + (f": {lab}" if lab else "")},
               {"type": "image", "source": {"type": "base64", "media_type": "image/jpeg",
                                            "data": base64.b64encode(open(z["path"], "rb").read()).decode()}}]
     c.append({"type": "text", "text": "Look at every image, then reply with the JSON object only."})
@@ -690,23 +705,25 @@ def rail_one(a, it):
     nothing is written, and finish releases the task for another reader. Claude only (the feeder claims rail tasks
     for Claude readers only)."""
     tid, W = it["task_id"], it["workdir"]
-    Pd = rail_tasks.load_params(it["params_file"])
+    m = SIDE.get(it.get("kind"), rail_tasks)
+    Pd = m.load_params(it["params_file"])
     engine = getattr(a, "engine", "claude") or "claude"
+    model, effort = (a.model, a.effort) if m is rail_tasks else pages_conf()
     recs, ok = [], False
     if engine == "claude":
-        c = rail_content(Pd, it["zooms"])
-        r = single_call(c, a.model, a.effort, a.cmd)
+        c = rail_content(Pd, it["zooms"], m)
+        r = single_call(c, model, effort, a.cmd)
         recs.append(r)
         if r.get("auth"):
             return login_failed(a, engine, tid, r.get("error"))
         for attempt in (1, 2):
             try:
-                d = rail_tasks.parse_reply(r["text"]) if r["ok"] else None
-                errs = rail_tasks.validate(Pd, d) if d is not None else [r.get("error") or "no reply"]
+                d = m.parse_reply(r["text"]) if r["ok"] else None
+                errs = m.validate(Pd, d) if d is not None else [r.get("error") or "no reply"]
             except ValueError as e:
                 d, errs = None, [f"not valid JSON: {e}"]
             if not errs:
-                rail_tasks.write(W, Pd, d)
+                m.write(W, Pd, d)
                 ok = True
                 break
             if attempt == 2 or not r["ok"]:
@@ -714,16 +731,16 @@ def rail_one(a, it):
             r = single_call(c + [{"type": "text", "text": "Your earlier reply:\n----\n" + (r["text"] or "").strip() +
                                   "\n----\nIt failed the format check:\n" + "\n".join("- " + e for e in errs[:20]) +
                                   "\nReply again with the COMPLETE corrected JSON object only."}],
-                            a.model, a.effort, a.cmd)
+                            model, effort, a.cmd)
             recs.append(r)
     tok = sum(x.get("tokens") or 0 for x in recs)
-    how = f"rail single {a.model}" + (" + retry" if len(recs) > 1 else "") + ("" if ok else " (invalid: released)")
+    how = f"{'rail' if m is rail_tasks else it.get('kind')} single {model}" + (" + retry" if len(recs) > 1 else "") + ("" if ok else " (invalid: released)")
     rc, out = feeder("finish", tid, "--who", a.who, "--tokens", str(tok), "--notes", issue_notes(how, recs, tok))
     log(f"{tid}: {how} ${sum(x.get('cost') or 0 for x in recs):.4f}; " + (out.strip().splitlines() or ["?"])[-1])
 
 
 def one_issue(a, it):
-    if it.get("kind") in rail_tasks.RAIL_TYPES:
+    if it.get("kind") in SIDE:
         return rail_one(a, it)
     tid, P, W = it["task_id"], it["params_file"], it["workdir"]
     engine = getattr(a, "engine", "claude") or "claude"
@@ -803,6 +820,49 @@ def lane(a):
         one_issue(a, it)
 
 
+def calibrate(a):
+    """read every gold task of a side type (work/gold/<type>/params.json) single-shot, as a lane would, into a results
+    folder, then `queue.py calibrate-score` (which records pass or fail on the queue branch). Returns the exit code."""
+    m = SIDE[a.type]
+    gold = ROOT / "work" / "gold" / a.type
+    G = json.load(open(gold / "params.json", encoding="utf-8"))
+    base = ROOT / "work" / "queue-tasks" / f"CAL_{a.type}_lane"
+    res = base / "results"
+    res.mkdir(parents=True, exist_ok=True)
+    model, effort = pages_conf()
+    for P in G["tasks"]:
+        tid = P["task_id"]
+        W = base / tid
+        W.mkdir(parents=True, exist_ok=True)
+        pf = W / "params.json"
+        pf.write_text(json.dumps(P), encoding="utf-8")
+        imgs = m.prepare(str(pf), str(W))
+        c = rail_content(P, imgs, m)
+        r = single_call(c, model, effort, a.cmd)
+        d, errs = None, ["no reply"]
+        for attempt in (1, 2):
+            try:
+                d = m.parse_reply(r["text"]) if r["ok"] else None
+                errs = m.validate(P, d) if d is not None else [r.get("error") or "no reply"]
+            except ValueError as e:
+                d, errs = None, [f"not valid JSON: {e}"]
+            if not errs or attempt == 2 or not r["ok"]:
+                break
+            r = single_call(c + [{"type": "text", "text": "Your earlier reply:\n----\n" + (r["text"] or "").strip() +
+                                  "\n----\nIt failed the format check:\n" + "\n".join("- " + e for e in errs[:20]) +
+                                  "\nReply again with the COMPLETE corrected JSON object only."}], model, effort, a.cmd)
+        print(f"{tid}: {model} {'valid' if not errs else 'INVALID: ' + '; '.join(errs[:3])}; tokens {r.get('tokens')}",
+              flush=True)
+        if d is not None:
+            (res / tid).mkdir(parents=True, exist_ok=True)
+            m.write(str(res / tid), P, d)
+            os.replace(res / tid / "out" / m.OUT_NAME, res / tid / m.OUT_NAME)
+    q = subprocess.run([PY, str(ROOT / "scripts" / "queue.py"), "calibrate-score", "--who", a.who, "--type", a.type,
+                        "--results", str(res)], cwd=ROOT, capture_output=True, text=True, timeout=900)
+    print(q.stdout[-3000:], q.stderr[-1000:])
+    return 0 if "CALIBRATION PASSED" in q.stdout else 1
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sp = ap.add_subparsers(dest="cmd_", required=True)
@@ -819,7 +879,14 @@ def main():
     p = sp.add_parser("prompt")
     p.add_argument("params"); p.add_argument("workdir")
     p.add_argument("--engine", choices=["claude", "codex"], default="claude")
+    c = sp.add_parser("calibrate", help="read a side type's gold pages with this reader and record the score "
+                                        "(queue.py calibrate-score); feeder.py runs it before the type's first claim")
+    c.add_argument("--who", required=True)
+    c.add_argument("--type", required=True, choices=sorted(set(SIDE) - set(rail_tasks.RAIL_TYPES)))
+    c.add_argument("--cmd", default="claude")
     a = ap.parse_args()
+    if a.cmd_ == "calibrate":
+        sys.exit(calibrate(a))
     if a.cmd_ == "lane":
         cx = a.engine == "codex"
         a.model = a.model or (CODEX_MODEL if cx else MODEL)

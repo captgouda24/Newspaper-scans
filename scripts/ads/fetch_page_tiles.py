@@ -43,8 +43,10 @@ def get(url, tries=5, as_json=False):
             req = urllib.request.Request(url, headers=UA)
             with urllib.request.urlopen(req, timeout=120) as r:
                 b = r.read()
+            loc_rate.note(url, 200)
             return json.loads(b) if as_json else b
         except urllib.error.HTTPError as e:
+            loc_rate.note(url, e.code)          # LoC health (loc_rate.loc_down): 5xx / Cloudflare 52x count as failing
             if e.code == 429 or (e.code == 403 and "www.loc.gov" in url):
                 loc_rate.backoff(url)
             if 400 <= e.code < 500 and e.code not in (408, 429) and not (e.code == 403 and "www.loc.gov" in url):
@@ -54,6 +56,8 @@ def get(url, tries=5, as_json=False):
             print(f"  retry {k+1} in {wait}s: {e}", file=sys.stderr)
             time.sleep(wait)
         except Exception as e:
+            if "loc.gov" in url:
+                loc_rate.note(url, 0)           # no HTTP answer (timeout, TLS, reset)
             wait = 5 * (2 ** k)
             print(f"  retry {k+1} in {wait}s: {e}", file=sys.stderr)
             time.sleep(wait)

@@ -1851,6 +1851,8 @@ def materialize_page(name, src, cand):
          **{k: r.get(k, "") for k in PAGE_PARAM_KEYS}, "leaf": int(r["leaf"]), "tier": int(r.get("tier") or 0)}
     if r.get("states"):
         P["states"] = [x for x in r["states"].split(";") if x]
+    if r.get("params_json"):        # further params of the type (bluebook_routes: leaves, extra_leaves, year ...)
+        P.update({k: v for k, v in json.loads(r["params_json"]).items() if k not in ("task_id", "type", "replicate_of")})
     (WT / "tasks" / "params").mkdir(parents=True, exist_ok=True)
     (WT / "tasks" / "virtual").mkdir(parents=True, exist_ok=True)
     pf = f"tasks/params/{tid}.json"
@@ -1878,11 +1880,37 @@ def table_validator():
 
 
 TABLE_TYPES = ("stat_table", "news_items")
+PAGE_TASK_TYPES = ("bluebook_routes",)      # scripts/maps/bluebook_tasks.py (check_out on <results>/routes.json)
+_PAGE_MOD = []
+
+
+def page_task_module():
+    if not _PAGE_MOD:
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("bluebook_tasks_q", ROOT / "scripts" / "maps" / "bluebook_tasks.py")
+        m = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(m)
+        _PAGE_MOD.append(m)
+    return _PAGE_MOD[0]
 
 
 def table_check(ttype, tid, results):
-    """[] if the results of a stat_table / news_items task pass the validator (or the type has none), else the
-    problems to print. The task's own params (tasks/params/<id>.json) give the leaf and states to check."""
+    """[] if the results of a stat_table / news_items / bluebook_routes task pass the validator (or the type has
+    none), else the problems to print. The task's own params (tasks/params/<id>.json) give the leaf and states to
+    check."""
+    if ttype in PAGE_TASK_TYPES:
+        m = page_task_module()
+        P = read_json(WT / "tasks" / "params" / f"{tid}.json")
+        if not P:
+            return []
+        f = Path(results) / m.OUT_NAME
+        if not f.exists():
+            return [f"{f} was not written"]
+        try:
+            d = json.loads(f.read_text(encoding="utf-8"))
+        except ValueError as e:
+            return [f"{f} is not valid JSON: {e}"]
+        return m.validate(P, d)
     if ttype not in TABLE_TYPES:
         return []
     params = read_json(WT / "tasks" / "params" / f"{tid}.json") or {"task_id": tid}

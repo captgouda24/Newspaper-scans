@@ -31,6 +31,7 @@ def fetch(url):
         loc_rate.wait(url)
         r = subprocess.run(["curl", "-sL", "--max-time", "180", "-w", "\n%{http_code}", url], capture_output=True)
         body, _, code = r.stdout.rpartition(b"\n")
+        loc_rate.note(url, int(code) if code.isdigit() else 0)     # LoC health (loc_rate.loc_down)
         if r.returncode == 0 and code == b"200" and body:
             return body
         if code in (b"429", b"403") or b"captcha" in body[:2000].lower():

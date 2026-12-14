@@ -1,0 +1,63 @@
+{
+ "calibration_for": "bluebook_routes",
+ "tasks": [
+  {
+   "task_id": "BB_case_gv1024_a92_1917_vol_5_n1032",
+   "type": "bluebook_routes",
+   "instructions_version": "v1",
+   "source": "calibration",
+   "archive_id": "case_gv1024_a92_1917_vol_5",
+   "title": "Official Automobile Blue Book 1917",
+   "year": 1917,
+   "volume": "5",
+   "region": "IL, WI, MN, IA, MO with extensions (incl. NE, KS)",
+   "leaf": 1032,
+   "leaves": [
+    1032,
+    1033,
+    1034,
+    1035,
+    1036,
+    1037,
+    1038
+   ],
+   "extra_leaves": [
+    1039,
+    1040,
+    1041
+   ],
+   "image_url": "https://archive.org/download/{archive_id}/page/n{leaf}_w1600.jpg",
+   "hf_dir": "",
+   "tier": 0
+  },
+  {
+   "task_id": "BB_case_gv1024_a92_1917_vol_5_n1039",
+   "type": "bluebook_routes",
+   "instructions_version": "v1",
+   "source": "calibration",
+   "archive_id": "case_gv1024_a92_1917_vol_5",
+   "title": "Official Automobile Blue Book 1917",
+   "year": 1917,
+   "volume": "5",
+   "region": "IL, WI, MN, IA, MO with extensions (incl. NE, KS)",
+   "leaf": 1039,
+   "leaves": [
+    1039,
+    1040,
+    1041,
+    1042,
+    1043,
+    1044
+   ],
+   "extra_leaves": [
+    1045,
+    1046,
+    1047
+   ],
+   "image_url": "https://archive.org/download/{archive_id}/page/n{leaf}_w1600.jpg",
+   "hf_dir": "",
+   "tier": 0
+  }
+ ],
+ "how": "Read each task as a real bluebook_routes task (work/types/bluebook_routes.md) into <results>/<task_id>/routes.json, then run queue.py calibrate-score with --results <results>."
+}
