@@ -1,0 +1,465 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1913_v_4_n0440",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1913_v_4",
+ "title": "Official Automobile Blue Book 1913, vol. 4",
+ "year": 1913,
+ "volume": "4",
+ "region": "Middle West: IL, WI, OH, IN, MI, KY (IA extension routes only)",
+ "leaves": [
+  440,
+  441,
+  442,
+  443,
+  444,
+  445
+ ],
+ "extra_leaves": [
+  446,
+  447,
+  448
+ ],
+ "none_found": false,
+ "notes": "Surface paragraphs for Routes 298 and 299 (identical boilerplate) were truncated to 60 words per instructions. Route 299's directions end at Powers (30.0) and refer the reader to Route 297 for the remainder to Menominee, so it is marked incomplete. 'Note (a)' and the connector 'Route 297A' are unusual lettered/unlabeled headers printed on page 2; transcribed per instructions for lettered note routes. Munising Junction (Route 297A) is named in the prose with no mileage figure of its own, so mi is null. Page 5 (core) contains only an index list and a route map, with no route text, so it contributes no entries. Routes 301A, 302, and 303 have their headers on page 7/8 (EXTRA pages) and are excluded as belonging to the next task.",
+ "routes": [
+  {
+   "route": "297",
+   "origin": "Escanaba",
+   "destination": "Menominee, Mich.",
+   "total_mi": 63.5,
+   "reverse_route": "795",
+   "surface": "Via Powers. Excellent gravel or macadam all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Escanaba",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 440,
+     "printed_page": null
+    },
+    {
+     "name": "Wilson",
+     "mi": 18.4,
+     "page": 1,
+     "leaf": 440,
+     "printed_page": null
+    },
+    {
+     "name": "Spaulding",
+     "mi": 22.0,
+     "page": 1,
+     "leaf": 440,
+     "printed_page": null
+    },
+    {
+     "name": "Powers",
+     "mi": 22.8,
+     "page": 1,
+     "leaf": 440,
+     "printed_page": null
+    },
+    {
+     "name": "Kloman",
+     "mi": 25.9,
+     "page": 1,
+     "leaf": 440,
+     "printed_page": null
+    },
+    {
+     "name": "Nadeau",
+     "mi": 28.5,
+     "page": 1,
+     "leaf": 440,
+     "printed_page": null
+    },
+    {
+     "name": "Bagley",
+     "mi": 32.7,
+     "page": 1,
+     "leaf": 440,
+     "printed_page": null
+    },
+    {
+     "name": "Talbot",
+     "mi": 36.1,
+     "page": 1,
+     "leaf": 440,
+     "printed_page": null
+    },
+    {
+     "name": "Daggett",
+     "mi": 39.1,
+     "page": 2,
+     "leaf": 441,
+     "printed_page": null
+    },
+    {
+     "name": "Stephenson",
+     "mi": 42.5,
+     "page": 2,
+     "leaf": 441,
+     "printed_page": null
+    },
+    {
+     "name": "Ingalls",
+     "mi": 45.0,
+     "page": 2,
+     "leaf": 441,
+     "printed_page": null
+    },
+    {
+     "name": "Wallace",
+     "mi": 48.5,
+     "page": 2,
+     "leaf": 441,
+     "printed_page": null
+    },
+    {
+     "name": "Menominee",
+     "mi": 63.5,
+     "page": 2,
+     "leaf": 441,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "(a)",
+   "origin": "Grand Rapids",
+   "destination": "Wayland",
+   "total_mi": null,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Grand Rapids",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 441,
+     "printed_page": null
+    },
+    {
+     "name": "Wayland",
+     "mi": 25.4,
+     "page": 2,
+     "leaf": 441,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "297A",
+   "origin": "Prominent fork",
+   "destination": "Munising",
+   "total_mi": null,
+   "reverse_route": "",
+   "surface": "Tourists wishing to use this route either from Marquette or from Menominee and Escanaba, follow routes Nos. 293 or 297 to the point brought out in the margin marked \"Prominent road at schoolhouse.\"",
+   "complete": true,
+   "places": [
+    {
+     "name": "Prominent fork",
+     "mi": 0.0,
+     "page": 2,
+     "note": "start point",
+     "leaf": 441,
+     "printed_page": null
+    },
+    {
+     "name": "Dixon",
+     "mi": 15.3,
+     "page": 2,
+     "leaf": 441,
+     "printed_page": null
+    },
+    {
+     "name": "Munising Junction",
+     "mi": null,
+     "page": 2,
+     "leaf": 441,
+     "printed_page": null
+    },
+    {
+     "name": "Hallston",
+     "mi": 25.1,
+     "page": 2,
+     "leaf": 441,
+     "printed_page": null
+    },
+    {
+     "name": "Munising",
+     "mi": 29.0,
+     "page": 2,
+     "leaf": 441,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "298",
+   "origin": "Marquette",
+   "destination": "Iron Mountain, Mich.",
+   "total_mi": 78.0,
+   "reverse_route": "296",
+   "surface": "This route has been covered through local information and most of the mileage taken from county maps, therefore numerous discrepancies in odometer readings may be noticed. Nevertheless, we believe that tourists will be able to follow the route data with very little trouble, as we understand that the road covered by this route is so improved that there is no",
+   "complete": true,
+   "places": [
+    {
+     "name": "Marquette",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 442,
+     "printed_page": null
+    },
+    {
+     "name": "Negaumee",
+     "mi": 12.1,
+     "page": 3,
+     "leaf": 442,
+     "printed_page": null
+    },
+    {
+     "name": "Ishpeming",
+     "mi": 15.4,
+     "page": 3,
+     "leaf": 442,
+     "printed_page": null
+    },
+    {
+     "name": "Clarkesburg",
+     "mi": 24.1,
+     "page": 3,
+     "leaf": 442,
+     "printed_page": null
+    },
+    {
+     "name": "Humboldt",
+     "mi": 26.2,
+     "page": 3,
+     "leaf": 442,
+     "printed_page": null
+    },
+    {
+     "name": "Republic",
+     "mi": 33.9,
+     "page": 3,
+     "leaf": 442,
+     "printed_page": null
+    },
+    {
+     "name": "Wibeck",
+     "mi": 41.0,
+     "page": 3,
+     "leaf": 442,
+     "printed_page": null
+    },
+    {
+     "name": "Floodwood",
+     "mi": 48.4,
+     "page": 3,
+     "leaf": 442,
+     "printed_page": null
+    },
+    {
+     "name": "Channing",
+     "mi": 56.1,
+     "page": 3,
+     "leaf": 442,
+     "printed_page": null
+    },
+    {
+     "name": "Sagola",
+     "mi": 58.9,
+     "page": 3,
+     "leaf": 442,
+     "printed_page": null
+    },
+    {
+     "name": "Randville",
+     "mi": 67.3,
+     "page": 3,
+     "leaf": 442,
+     "printed_page": null
+    },
+    {
+     "name": "Granite Bluff",
+     "mi": 69.1,
+     "page": 3,
+     "leaf": 442,
+     "printed_page": null
+    },
+    {
+     "name": "Twin Falls",
+     "mi": 74.0,
+     "page": 3,
+     "leaf": 442,
+     "printed_page": null
+    },
+    {
+     "name": "Iron Mountain",
+     "mi": 78.0,
+     "page": 3,
+     "leaf": 442,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "299",
+   "origin": "Iron Mountain",
+   "destination": "Menominee, Mich.",
+   "total_mi": 70.6,
+   "reverse_route": "295",
+   "surface": "This route has been covered through local information and most of the mileage taken from county maps, therefore numerous discrepancies in odometer readings may be noticed. Nevertheless, we believe that tourists will be able to follow the route data with very little trouble, as we understand that the road covered by this route is so improved that there is no",
+   "complete": false,
+   "places": [
+    {
+     "name": "Iron Mountain",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 443,
+     "printed_page": null
+    },
+    {
+     "name": "Quinnesec",
+     "mi": 4.4,
+     "page": 4,
+     "leaf": 443,
+     "printed_page": null
+    },
+    {
+     "name": "Norway",
+     "mi": 8.5,
+     "page": 4,
+     "leaf": 443,
+     "printed_page": null
+    },
+    {
+     "name": "Vulcan",
+     "mi": 10.6,
+     "page": 4,
+     "leaf": 443,
+     "printed_page": null
+    },
+    {
+     "name": "Loretto",
+     "mi": 13.6,
+     "page": 4,
+     "leaf": 443,
+     "printed_page": null
+    },
+    {
+     "name": "Waucedah",
+     "mi": 17.1,
+     "page": 4,
+     "leaf": 443,
+     "printed_page": null
+    },
+    {
+     "name": "Cedar",
+     "mi": 20.0,
+     "page": 4,
+     "leaf": 443,
+     "printed_page": null
+    },
+    {
+     "name": "Hermansville",
+     "mi": 23.0,
+     "page": 4,
+     "leaf": 443,
+     "printed_page": null
+    },
+    {
+     "name": "Powers",
+     "mi": 30.0,
+     "page": 4,
+     "leaf": 443,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "301",
+   "origin": "Stevens Point",
+   "destination": "Oshkosh, Wis.",
+   "total_mi": 79.1,
+   "reverse_route": "268",
+   "surface": "Via Waupaca, Fremont and Dale. First part to Amherst quite sandy, then natural dirt, with quite a few stretches of gravel to Fremont. Rest of the way excellent gravel.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Stevens Point",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 445,
+     "printed_page": null
+    },
+    {
+     "name": "Amherst Jct.",
+     "mi": 15.5,
+     "page": 6,
+     "leaf": 445,
+     "printed_page": null
+    },
+    {
+     "name": "Amherst",
+     "mi": 17.5,
+     "page": 6,
+     "leaf": 445,
+     "printed_page": null
+    },
+    {
+     "name": "Waupaca",
+     "mi": 30.0,
+     "page": 6,
+     "leaf": 445,
+     "printed_page": null
+    },
+    {
+     "name": "Weyauwega",
+     "mi": 38.8,
+     "page": 6,
+     "leaf": 445,
+     "printed_page": null
+    },
+    {
+     "name": "Fremont",
+     "mi": 45.8,
+     "page": 6,
+     "leaf": 445,
+     "printed_page": null
+    },
+    {
+     "name": "Redfield",
+     "mi": 50.6,
+     "page": 7,
+     "leaf": 446,
+     "printed_page": null
+    },
+    {
+     "name": "Dale",
+     "mi": 55.0,
+     "page": 7,
+     "leaf": 446,
+     "printed_page": null
+    },
+    {
+     "name": "Medina",
+     "mi": 57.0,
+     "page": 7,
+     "leaf": 446,
+     "printed_page": null
+    },
+    {
+     "name": "Oshkosh",
+     "mi": 79.1,
+     "page": 7,
+     "leaf": 446,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
