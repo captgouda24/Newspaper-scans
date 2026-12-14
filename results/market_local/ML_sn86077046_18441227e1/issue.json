@@ -1,0 +1,16 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn86077046_18441227e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "notes": "NOT READ: no OCR or regions for any page, and the page 1 overview fetch failed (loc.gov HTTP 503 after 5 retries; issue lookup failed). Pages 2-4 were not tried because the same issue lookup would fail. No page image was seen, so this is not a finding that the issue has no market report. Re-fetch later and read the issue."
+}
