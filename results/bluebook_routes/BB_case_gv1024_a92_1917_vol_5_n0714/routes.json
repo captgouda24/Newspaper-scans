@@ -1,0 +1,343 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1917_vol_5_n0714",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1917_vol_5",
+ "title": "Official Automobile Blue Book 1917, vol. 5",
+ "year": 1917,
+ "volume": "5",
+ "region": "IL, WI, MN, IA, MO with extensions (incl. NE, KS)",
+ "leaves": [
+  714,
+  715,
+  716,
+  717,
+  718,
+  719
+ ],
+ "extra_leaves": [
+  720,
+  721,
+  722
+ ],
+ "none_found": false,
+ "notes": "Pages 7-9 are EXTRA; routes 635, 636 and 638 have headers only there and are left out. Left-column totals for Medina and Hortonville on page 1 are cut off and were rebuilt.",
+ "routes": [
+  {
+   "route": "627",
+   "origin": "Oshkosh",
+   "destination": "Shawano, Wis.",
+   "total_mi": 66.3,
+   "reverse_route": "766",
+   "surface": "Via Medina and New London. First part to Medina gravel; rest of the way over sandy road with rough stretches.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Oshkosh",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 714,
+     "printed_page": null
+    },
+    {
+     "name": "Medina",
+     "mi": 21.9,
+     "page": 1,
+     "note": "rebuilt",
+     "leaf": 714,
+     "printed_page": null
+    },
+    {
+     "name": "Hortonville",
+     "mi": 26.2,
+     "page": 1,
+     "note": "rebuilt",
+     "leaf": 714,
+     "printed_page": null
+    },
+    {
+     "name": "New London",
+     "mi": 33.2,
+     "page": 2,
+     "leaf": 715,
+     "printed_page": null
+    },
+    {
+     "name": "Welcome",
+     "mi": 43.9,
+     "page": 2,
+     "leaf": 715,
+     "printed_page": null
+    },
+    {
+     "name": "Clintonville",
+     "mi": 51.0,
+     "page": 2,
+     "leaf": 715,
+     "printed_page": null
+    },
+    {
+     "name": "Embarrass",
+     "mi": null,
+     "page": 2,
+     "leaf": 715,
+     "printed_page": null
+    },
+    {
+     "name": "Shawano",
+     "mi": 66.3,
+     "page": 2,
+     "leaf": 715,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "631",
+   "origin": "Manitowoc",
+   "destination": "Milwaukee, Wis.",
+   "total_mi": 84.7,
+   "reverse_route": "530",
+   "surface": "Via Sheboygan and Port Washington. All gravel roads, over rolling country, with increasing stretches of macadam. 5 miles of concrete just north of Milwaukee.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Manitowoc",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 717,
+     "printed_page": null
+    },
+    {
+     "name": "Newton",
+     "mi": 10.1,
+     "page": 4,
+     "leaf": 717,
+     "printed_page": null
+    },
+    {
+     "name": "St. Wendel",
+     "mi": 16.8,
+     "page": 4,
+     "leaf": 717,
+     "printed_page": null
+    },
+    {
+     "name": "Erdmans Corners",
+     "mi": 25.2,
+     "page": 4,
+     "leaf": 717,
+     "printed_page": null
+    },
+    {
+     "name": "Sheboygan",
+     "mi": 28.7,
+     "page": 4,
+     "leaf": 717,
+     "printed_page": null
+    },
+    {
+     "name": "Gibbsville",
+     "mi": 39.0,
+     "page": 4,
+     "leaf": 717,
+     "printed_page": null
+    },
+    {
+     "name": "Cedar Grove",
+     "mi": 44.9,
+     "page": 4,
+     "leaf": 717,
+     "printed_page": null
+    },
+    {
+     "name": "Port Washington",
+     "mi": 58.3,
+     "page": 4,
+     "leaf": 717,
+     "printed_page": null
+    },
+    {
+     "name": "Lakefield Corners",
+     "mi": 66.4,
+     "page": 4,
+     "leaf": 717,
+     "printed_page": null
+    },
+    {
+     "name": "Milwaukee",
+     "mi": 84.7,
+     "page": 5,
+     "leaf": 718,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "631a",
+   "origin": "Port Washington",
+   "destination": "Saukville, Wis.",
+   "total_mi": 3.7,
+   "reverse_route": "528",
+   "surface": "This note used in connection with Route 649 from Saukville offers a very attractive option to Route 631 into Milwaukee.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Port Washington",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 718,
+     "printed_page": null
+    },
+    {
+     "name": "Saukville",
+     "mi": 3.7,
+     "page": 5,
+     "leaf": 718,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "631b",
+   "origin": "Route 631",
+   "destination": "Milwaukee, Wis.",
+   "total_mi": 8.0,
+   "reverse_route": "530",
+   "surface": "Via the Lake Shore Drive. Concrete and pavement all the way. Only one mile further than the regular route and much more desirable scenically, following, as it does, along the shore of Lake Michigan, past the city's best residence district and through Lake Park.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Mileage 77.9",
+     "mi": 0.0,
+     "page": 5,
+     "note": "start point",
+     "leaf": 718,
+     "printed_page": null
+    },
+    {
+     "name": "Milwaukee",
+     "mi": 8.0,
+     "page": 5,
+     "printed_mi": 85.9,
+     "note": "rebased",
+     "leaf": 718,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "632",
+   "origin": "Sheboygan",
+   "destination": "Fond du Lac, Wis.",
+   "total_mi": 41.9,
+   "reverse_route": "605",
+   "surface": "Via Plymouth and Greenbush. Good gravel all the way. Three and one-half miles concrete near Sheboygan.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Sheboygan",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 718,
+     "printed_page": null
+    },
+    {
+     "name": "Sheboygan Falls",
+     "mi": 6.1,
+     "page": 5,
+     "leaf": 718,
+     "printed_page": null
+    },
+    {
+     "name": "Plymouth",
+     "mi": 14.9,
+     "page": 5,
+     "leaf": 718,
+     "printed_page": null
+    },
+    {
+     "name": "Greenbush",
+     "mi": 21.3,
+     "page": 6,
+     "leaf": 719,
+     "printed_page": null
+    },
+    {
+     "name": "Fond du Lac",
+     "mi": 41.9,
+     "page": 6,
+     "leaf": 719,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "633",
+   "origin": "Manitowoc",
+   "destination": "Fond du Lac, Wis.",
+   "total_mi": 57.0,
+   "reverse_route": "604",
+   "surface": "Via Chilton and east shore of Lake Winnebago. Gravel roads all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Manitowoc",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 719,
+     "printed_page": null
+    },
+    {
+     "name": "Valders",
+     "mi": 12.2,
+     "page": 6,
+     "leaf": 719,
+     "printed_page": null
+    },
+    {
+     "name": "Hayton",
+     "mi": 25.4,
+     "page": 6,
+     "leaf": 719,
+     "printed_page": null
+    },
+    {
+     "name": "Chilton",
+     "mi": 28.1,
+     "page": 6,
+     "leaf": 719,
+     "printed_page": null
+    },
+    {
+     "name": "Brotherstown",
+     "mi": 40.2,
+     "page": 6,
+     "leaf": 719,
+     "printed_page": null
+    },
+    {
+     "name": "Calumetville",
+     "mi": 42.5,
+     "page": 6,
+     "leaf": 719,
+     "printed_page": null
+    },
+    {
+     "name": "Calumet Harbor",
+     "mi": 44.0,
+     "page": 6,
+     "leaf": 719,
+     "printed_page": null
+    },
+    {
+     "name": "Fond du Lac",
+     "mi": 57.0,
+     "page": 6,
+     "leaf": 719,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
