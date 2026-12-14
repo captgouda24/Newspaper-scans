@@ -987,3 +987,14 @@ per-volume record in `data/maps/bluebook_hf_pages.csv` (on main). 17 volumes, 9,
 | `maps/bluebook/case_gv1024_a92_1920_vol_3.pdf` | 91M | `dab91010a1fde8c0` | Automobile Blue Book 1920 vol. 3 (NJ, PA, MD, DE, DC, VA, WV (minor OH extension routes)); archive.org https://archive.org/details/case_gv1024_a92_1920_vol_3 file `case_gv1024_a92_1920_vol_3.pdf`, md5-verified, uploaded 2026-12-14 as the source of its pages | HF main |
 | `maps/bluebook/case_gv_1024_a92_1910_vol_1.pdf` | 60M | `ef7fc2cb1b577503` | Automobile Blue Book 1910 vol. 1 (New York and Canada); archive.org https://archive.org/details/case_gv_1024_a92_1910_vol_1 file `case_gv_1024_a92_1910_vol_1.pdf`, md5-verified, uploaded 2026-12-14 as the source of its pages | HF main |
 | `data/maps/bluebook_hf_pages.csv` | 4K | (in repo) | archive_id, hf_dir, pages, bytes, PDF used, leaf offset, match scores, date | main |
+
+## Newspaper Finder catalog extract (2026-12-14; branch `claude/newspaperfinder`; notes/newspaperfinder_leads.md)
+Catalog metadata only (title, town, provider, claimed years, link) from newspaperfinder.com, a free place-based index
+of digitized newspaper titles across 37 providers (it hosts no newspapers). Read through its JSON API
+(`/finder-api/catalogSearch`, one US state per query, all providers, years 1690-1922 = titles whose run overlaps
+that window), one request per 21 s (robots.txt Crawl-Delay 20), honest User-Agent. Years are the catalog's claims.
+| File | Size | SHA-256 (prefix) | Content | Branch |
+|---|---|---|---|---|
+| `data/newspaperfinder/nf_catalog_us.csv.gz` | 79K | `f8d4cd6d72f7def9` | one row per catalog record (query_state, title, town, st, data_provider, subscription free/paid, start_year, end_year, link, fetched); states crawled to the last page only. This version: Nebraska, 4,206 records | main |
+| `data/newspaperfinder/crawl_state.json` | 1K | n/a | pages done per state; `crawl_nf.py` resumes from it (a state whose raw pages are not on the machine restarts at page 0) | main |
+| `data/newspaperfinder/{crawl_nf.py,build_nf.py,compare_nf.py}`, `locations.json`, `providers.json` | 20K | n/a | crawler, raw -> CSV.gz builder, comparison with our inventories; snapshots of `getLocations` / `getDataProviders` (the filter bitmasks are built from them) | main |
