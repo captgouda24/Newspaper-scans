@@ -1,0 +1,35 @@
+{
+ "who": "@a_moral_animal",
+ "type": "bluebook_routes",
+ "scored_at": "2026-12-14T07:35:47.634361+00:00",
+ "session": "cc098fef-aa7f-46b2-ba58-35c4d032df9a",
+ "main_commit": "bfae1510e4db2760c332f13fd1a7680b274cf1fc",
+ "pass": true,
+ "summary": {
+  "pass": true,
+  "valid": true,
+  "route_recall": 1.0,
+  "total_ok": 1.0,
+  "place_recall": 1.0,
+  "place_precision": 1.0,
+  "miles_ok": 1.0,
+  "thresholds": {
+   "route_recall": 0.95,
+   "total_ok": 0.95,
+   "place_recall": 0.85,
+   "place_precision": 0.85,
+   "miles_ok": 0.9
+  },
+  "counts": {
+   "routes_gold": 9,
+   "routes_read": 9,
+   "routes_matched": 9,
+   "totals_ok": 9,
+   "places_gold": 93,
+   "places_read": 93,
+   "places_matched": 93,
+   "miles_gold": 92,
+   "miles_ok": 92
+  }
+ }
+}
