@@ -1,0 +1,85 @@
+{
+ "issue": "ML_adv1979_18900509e1",
+ "pages": [
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5962,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.935,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://lyons.advantage-preservation.com/viewer/GetPdfFile?6834944"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3727,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.864,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://lyons.advantage-preservation.com/viewer/GetPdfFile?6834947"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv1979_18900509_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.817,
+    0.73,
+    0.997,
+    1
+   ],
+   "ocr_hint": "Wheat-No. 2 71 71X.\nCora\u2014No. *niixad 17 O 57 17V*.\nOats\u2014Per bu 27 \u00a9 S5V4\nBarley *> \u2022 84 &\nRye 34 \u00a9 21\nHutter\u2014Creamery 1\u00b0 \u00a9 15\nButter\u2014Dairy ^ 14 O 75\nMess Pork-l",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "lyons.advantage-preservation.com",
+  "title_id": "adv1979",
+  "source_title_id": "1979",
+  "source_title": "Logan Valley Sun",
+  "town": "Lyons",
+  "state": "Nebraska",
+  "source_issue": "Padv_lyons_1979_189005_rest_18900509",
+  "source_shard": "20261214-004917_00301_2f03a5d948",
+  "pages": [
+   2
+  ],
+  "page_urls": {
+   "2": "https://lyons.advantage-preservation.com/viewer/GetPdfFile?6834944"
+  },
+  "county": "Burt",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0018,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,94 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_2017270211_18930413e1_R",
+ "pages_checked": [
+  3,
+  5
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.698,
+    0.05,
+    0.925,
+    0.17
+   ],
+   "distant": true,
+   "heading": "CHICAGO PRICES FOR ALL PRODUCE.",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": "Summers Morrison & Co. advertisement, no prices visible",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 474.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.64,
+    0.7,
+    0.82,
+    0.74
+   ],
+   "distant": true,
+   "heading": "Chicago Grain and Live Stock",
+   "market_place": "Chicago",
+   "date_text": "April 11, 1893",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 474.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.64,
+    0.76,
+    0.82,
+    0.8
+   ],
+   "distant": true,
+   "heading": "Omaha Live Stock",
+   "market_place": "Omaha",
+   "date_text": "April 11, 1893",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Omaha",
+    "state": "NE",
+    "lat": 41.2586096,
+    "lon": -95.937792,
+    "miles": 50.3,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 3 image 1 is an advertisement for a Chicago commission house with no prices; page 5 has only Chicago and Omaha wire reports (distant, noted only). Ad for linseed meal ($1.40 per 100 lbs, $25.00 per ton) is a retail ad, skipped."
+}

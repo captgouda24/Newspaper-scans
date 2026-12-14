@@ -1,0 +1,120 @@
+{
+ "issue": "ML_ga2020233304_18350414e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3389,
+   "ocr_real_words": 0.78,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.778,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3607,
+   "ocr_real_words": 0.848,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.855,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3525,
+   "ocr_real_words": 0.763,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.765,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3638,
+   "ocr_real_words": 0.836,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.83,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "ga2020233304_18350414_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.06,
+    0.595,
+    0.308,
+    0.79
+   ],
+   "ocr_hint": "Flour, per barrel, $7 a8 00 \u201cMaiden!\nFeathers, par ip . \u2018 49\n\u2018Hogs\u2019 Lard pr do 121-2]\nIron, per do Psy 28, 8\nOnions, per bushel, $200\nPeaches, dried, per bush. ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "ga2020233304",
+  "source_title_id": "2020233304",
+  "source_title": "Cassville gazette.",
+  "town": "Cassville",
+  "state": "Georgia",
+  "source_issue": "Pga_2020233304e1_18350414",
+  "source_shard": "20261213-162016_00004",
+  "pages": [
+   1
+  ],
+  "page_urls": {
+   "1": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gu_cassvillegazette01_ver01%2Fdata%2F2020233304%2F20205043%2F1835041401%2F0001.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "2020233304",
+  "county": "Bartow",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/2020233304/1835-04-14/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00177,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
