@@ -1,0 +1,102 @@
+{
+ "issue": "ML_adv26612_18900822e1",
+ "pages": [
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3996,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://saintpaulne.advantage-preservation.com/viewer/GetPdfFile?11824985"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5175,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.922,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://saintpaulne.advantage-preservation.com/viewer/GetPdfFile?11824988"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv26612_18900822_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.019,
+    0.875,
+    0.575,
+    0.969
+   ],
+   "ocr_hint": "call particular attention. These ladies Butter, 10c; Eggs, 11c; Hogs,. 13.10 You need a Nerve Tonjp and in Elecr provided, shall be for a period of five Corn, 4",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "saintpaulne.advantage-preservation.com",
+  "title_id": "adv26612",
+  "source_title_id": "26612",
+  "source_title": "St. Paul Phonograph",
+  "town": "St. Paul",
+  "state": "Nebraska",
+  "source_issue": "Padv_saintpaulne_26612_189008_rest_18900822",
+  "source_shard": "20261214-015449_00307_db93129b8b",
+  "pages": [
+   8
+  ],
+  "page_urls": {
+   "8": "https://saintpaulne.advantage-preservation.com/viewer/GetPdfFile?11824988"
+  },
+  "county": "Howard",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   8
+  ],
+  "failed": [],
+  "local_pages": [
+   8
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00184,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   10
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

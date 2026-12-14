@@ -1,0 +1,103 @@
+{
+ "issue": "ML_adv30592_18920323e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7235,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.872,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36277229"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4882,
+   "ocr_real_words": 0.855,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.836,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36277231"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv30592_18920323_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.57,
+    0.761,
+    0.993,
+    0.859
+   ],
+   "ocr_hint": "Cattle\u2014Extra fancy steers, $8.30\u00ae i.80; today Mr. Enloe, of Tennessee, reported well as astonishing to hear'lhe'olrf Uass\nHogs\u2014Extreme ranges, $4.00^1.65. sidy ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "adv30592_18920323_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.006,
+    0.386,
+    0.575,
+    0.501
+   ],
+   "ocr_hint": "and Ucilere, Si.60 @ $1.75; Wheat, 65 disease, dipth8ria. She left lor Lin\u00ad preacher held the people spell-bonnd\n@ ; Oats, 22; Corn, 22; ttye, coln Sunday.\n65; ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "neligh.advantage-preservation.com",
+  "title_id": "adv30592",
+  "source_title_id": "30592",
+  "source_title": "Antelope Tribune",
+  "town": "Neligh",
+  "state": "Nebraska",
+  "source_issue": "Padv_neligh_30592_189203_rest_18920323",
+  "source_shard": "20261214-030631_00321_4c590992b4",
+  "pages": [
+   1,
+   3
+  ],
+  "page_urls": {
+   "1": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36277229",
+   "3": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36277231"
+  },
+  "county": "Antelope",
+  "in_ca": 0,
+  "gapfill": ""
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00382,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
