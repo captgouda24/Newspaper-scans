@@ -1,0 +1,508 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1914_v_4_n0636",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1914_v_4",
+ "title": "Official Automobile Blue Book 1914, vol. 4",
+ "year": 1914,
+ "volume": "4",
+ "region": "Middle West: IL, IN, WI, OH, MI, KY (IA extension routes only)",
+ "leaves": [
+  636,
+  637,
+  638,
+  639,
+  640,
+  641,
+  642,
+  643
+ ],
+ "extra_leaves": [
+  644,
+  645,
+  646
+ ],
+ "none_found": false,
+ "notes": "Route 446 (partial header 'Route 446' only, no origin/destination/mileage line, on page 2) and Routes 501/503 (headers on EXTRA pages 9 and 11) were excluded per instructions. Route 447A's printed directions stop at Decatur (157.5) with a note to pick up Route 172 for the remainder to Springfield, so it is marked incomplete. Route 448 continues past page 10 (end of given extra pages) without reaching its destination, so it is marked incomplete.",
+ "routes": [
+  {
+   "route": "498A",
+   "origin": "Shelbyville",
+   "destination": "Springfield, Ill.",
+   "total_mi": 72.4,
+   "reverse_route": "169",
+   "surface": "Via Taylorville. Good dirt all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Shelbyville",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 636,
+     "printed_page": null
+    },
+    {
+     "name": "Assumption",
+     "mi": 21.8,
+     "page": 1,
+     "leaf": 636,
+     "printed_page": null
+    },
+    {
+     "name": "Taylorville",
+     "mi": 36.9,
+     "page": 1,
+     "leaf": 636,
+     "printed_page": null
+    },
+    {
+     "name": "Edinburg",
+     "mi": 50.0,
+     "page": 1,
+     "leaf": 636,
+     "printed_page": null
+    },
+    {
+     "name": "Roby",
+     "mi": 56.3,
+     "page": 1,
+     "leaf": 636,
+     "printed_page": null
+    },
+    {
+     "name": "Buckhart",
+     "mi": 59.0,
+     "page": 1,
+     "leaf": 636,
+     "printed_page": null
+    },
+    {
+     "name": "Rochester",
+     "mi": 63.8,
+     "page": 1,
+     "leaf": 636,
+     "printed_page": null
+    },
+    {
+     "name": "Springfield",
+     "mi": 72.4,
+     "page": 1,
+     "leaf": 636,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "499",
+   "origin": "Terre Haute",
+   "destination": "Vincennes, Ind.",
+   "total_mi": 63.0,
+   "reverse_route": "501",
+   "surface": "Via Sullivan. On good gravel all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Terre Haute",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 638,
+     "printed_page": null
+    },
+    {
+     "name": "Sullivan",
+     "mi": 28.1,
+     "page": 3,
+     "leaf": 638,
+     "printed_page": null
+    },
+    {
+     "name": "Paxton",
+     "mi": 34.2,
+     "page": 3,
+     "leaf": 638,
+     "printed_page": null
+    },
+    {
+     "name": "Carlisle",
+     "mi": 38.2,
+     "page": 3,
+     "leaf": 638,
+     "printed_page": null
+    },
+    {
+     "name": "Oaktown",
+     "mi": 45.1,
+     "page": 3,
+     "leaf": 638,
+     "printed_page": null
+    },
+    {
+     "name": "Busseron",
+     "mi": 47.0,
+     "page": 3,
+     "leaf": 638,
+     "printed_page": null
+    },
+    {
+     "name": "Bruceville",
+     "mi": 53.8,
+     "page": 3,
+     "leaf": 638,
+     "printed_page": null
+    },
+    {
+     "name": "Vincennes",
+     "mi": 63.0,
+     "page": 3,
+     "leaf": 638,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "500",
+   "origin": "Terre Haute",
+   "destination": "Columbus, Ind.",
+   "total_mi": 97.4,
+   "reverse_route": "436",
+   "surface": "Via Spencer and Bloomington. First part to Bloomington on fair stone pike over wild, hilly country with beautiful scenery. Balance of the way fair to good gravel and stone.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Terre Haute",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 638,
+     "printed_page": null
+    },
+    {
+     "name": "Ashboro",
+     "mi": 18.0,
+     "page": 5,
+     "leaf": 640,
+     "printed_page": null
+    },
+    {
+     "name": "Bowling Green",
+     "mi": 23.0,
+     "page": 5,
+     "leaf": 640,
+     "printed_page": null
+    },
+    {
+     "name": "Vandalia",
+     "mi": 35.1,
+     "page": 5,
+     "leaf": 640,
+     "printed_page": null
+    },
+    {
+     "name": "Spencer",
+     "mi": 41.4,
+     "page": 5,
+     "leaf": 640,
+     "printed_page": null
+    },
+    {
+     "name": "Ellettsville",
+     "mi": 51.4,
+     "page": 5,
+     "leaf": 640,
+     "printed_page": null
+    },
+    {
+     "name": "Bloomington",
+     "mi": 58.9,
+     "page": 5,
+     "leaf": 640,
+     "printed_page": null
+    },
+    {
+     "name": "Belmont",
+     "mi": 70.0,
+     "page": 7,
+     "leaf": 642,
+     "printed_page": null
+    },
+    {
+     "name": "Nashville",
+     "mi": 78.6,
+     "page": 7,
+     "leaf": 642,
+     "printed_page": null
+    },
+    {
+     "name": "Columbus",
+     "mi": 97.4,
+     "page": 7,
+     "leaf": 642,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "447",
+   "origin": "Indianapolis, Ind.",
+   "destination": "Champaign, Ill.",
+   "total_mi": 137.2,
+   "reverse_route": "177",
+   "surface": "Via Danville, Rockville and Newman. Gravel through Chrisman. From there on good natural dirt in summer months.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Indianapolis",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 639,
+     "printed_page": null
+    },
+    {
+     "name": "Danville",
+     "mi": 19.7,
+     "page": 6,
+     "leaf": 641,
+     "printed_page": null
+    },
+    {
+     "name": "New Winchester",
+     "mi": 26.3,
+     "page": 6,
+     "leaf": 641,
+     "printed_page": null
+    },
+    {
+     "name": "Bainbridge",
+     "mi": 35.5,
+     "page": 6,
+     "leaf": 641,
+     "printed_page": null
+    },
+    {
+     "name": "Hollandsburg",
+     "mi": 49.5,
+     "page": 6,
+     "leaf": 641,
+     "printed_page": null
+    },
+    {
+     "name": "Bellmore",
+     "mi": 51.4,
+     "page": 6,
+     "leaf": 641,
+     "printed_page": null
+    },
+    {
+     "name": "Rockville",
+     "mi": 58.2,
+     "page": 6,
+     "leaf": 641,
+     "printed_page": null
+    },
+    {
+     "name": "Montezuma",
+     "mi": 67.1,
+     "page": 6,
+     "leaf": 641,
+     "printed_page": null
+    },
+    {
+     "name": "Dana",
+     "mi": 74.7,
+     "page": 6,
+     "leaf": 641,
+     "printed_page": null
+    },
+    {
+     "name": "Chrisman",
+     "mi": 84.6,
+     "page": 6,
+     "leaf": 641,
+     "printed_page": null
+    },
+    {
+     "name": "Hetcalf",
+     "mi": 91.4,
+     "page": 6,
+     "leaf": 641,
+     "printed_page": null
+    },
+    {
+     "name": "Hume",
+     "mi": 95.2,
+     "page": 6,
+     "leaf": 641,
+     "printed_page": null
+    },
+    {
+     "name": "Newman",
+     "mi": 101.8,
+     "page": 6,
+     "leaf": 641,
+     "printed_page": null
+    },
+    {
+     "name": "Villa Grove",
+     "mi": 115.5,
+     "page": 6,
+     "leaf": 641,
+     "printed_page": null
+    },
+    {
+     "name": "Champaign",
+     "mi": 137.2,
+     "page": 6,
+     "leaf": 641,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "447A",
+   "origin": "Indianapolis, Ind.",
+   "destination": "Springfield, Ill.",
+   "total_mi": 197.4,
+   "reverse_route": "162A",
+   "surface": "Via Newman and Decatur. Mostly good gravel to Newman; from there on mostly good dirt in dry weather.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Indianapolis",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 641,
+     "printed_page": null
+    },
+    {
+     "name": "Newman",
+     "mi": 101.8,
+     "page": 6,
+     "leaf": 641,
+     "printed_page": null
+    },
+    {
+     "name": "Murdock",
+     "mi": 107.6,
+     "page": 8,
+     "leaf": 643,
+     "printed_page": null
+    },
+    {
+     "name": "Cemargo",
+     "mi": 112.2,
+     "page": 8,
+     "leaf": 643,
+     "printed_page": null
+    },
+    {
+     "name": "Tuscola",
+     "mi": 119.0,
+     "page": 8,
+     "leaf": 643,
+     "printed_page": null
+    },
+    {
+     "name": "Rockwood",
+     "mi": 128.5,
+     "page": 8,
+     "leaf": 643,
+     "printed_page": null
+    },
+    {
+     "name": "Hammond",
+     "mi": 136.0,
+     "page": 8,
+     "leaf": 643,
+     "printed_page": null
+    },
+    {
+     "name": "Decatur",
+     "mi": 157.5,
+     "page": 8,
+     "leaf": 643,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "448",
+   "origin": "Crawfordsville, Ind.",
+   "destination": "Chicago, Ill.",
+   "total_mi": 170.5,
+   "reverse_route": "16",
+   "surface": "This route in connection with Route 446 offers a very good option from Indianapolis to Chicago through almost entirely different country on good gravel or stone most of the way, taking in Mudlavia and Brook.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Crawfordsville",
+     "mi": 0.0,
+     "page": 8,
+     "leaf": 643,
+     "printed_page": null
+    },
+    {
+     "name": "New Richmond",
+     "mi": 12.6,
+     "page": 10,
+     "leaf": 645,
+     "printed_page": null
+    },
+    {
+     "name": "Newton",
+     "mi": 21.6,
+     "page": 10,
+     "leaf": 645,
+     "printed_page": null
+    },
+    {
+     "name": "Attica",
+     "mi": 32.9,
+     "page": 10,
+     "leaf": 645,
+     "printed_page": null
+    },
+    {
+     "name": "Rainesville",
+     "mi": 44.3,
+     "page": 10,
+     "leaf": 645,
+     "printed_page": null
+    },
+    {
+     "name": "Fowler",
+     "mi": 58.2,
+     "page": 10,
+     "leaf": 645,
+     "printed_page": null
+    },
+    {
+     "name": "Goodland",
+     "mi": 69.6,
+     "page": 10,
+     "leaf": 645,
+     "printed_page": null
+    },
+    {
+     "name": "Foresman",
+     "mi": 77.4,
+     "page": 10,
+     "leaf": 645,
+     "printed_page": null
+    },
+    {
+     "name": "Brook",
+     "mi": 80.9,
+     "page": 10,
+     "leaf": 645,
+     "printed_page": null
+    },
+    {
+     "name": "Morocco",
+     "mi": 90.9,
+     "page": 10,
+     "leaf": 645,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

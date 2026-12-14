@@ -1,0 +1,419 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1914_v_4_n0602",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1914_v_4",
+ "title": "Official Automobile Blue Book 1914, vol. 4",
+ "year": 1914,
+ "volume": "4",
+ "region": "Middle West: IL, IN, WI, OH, MI, KY (IA extension routes only)",
+ "leaves": [
+  602,
+  603,
+  604,
+  605,
+  606,
+  607
+ ],
+ "extra_leaves": [
+  608,
+  609,
+  610
+ ],
+ "none_found": false,
+ "notes": "Route 485's 'Maxwell' figure printed as '11.4' appears to be missing a leading digit (should be 111.4 based on surrounding cumulative mileage); rebuilt as 111.4. Routes 487 and 430 have their headers printed on EXTRA pages (7 and 8 respectively) and were excluded per instructions, though Routes 428 and 485 (headers on CORE pages) were followed onto EXTRA pages 7-8 to their completion.",
+ "routes": [
+  {
+   "route": "484",
+   "origin": "Fort Wayne",
+   "destination": "Indianapolis, Ind.",
+   "total_mi": 131.7,
+   "reverse_route": "410",
+   "surface": "Via Huntington, Marion and Anderson. Over level country on good gravel all the way. For Descriptive Outline, see Route 410.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Fort Wayne",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 602,
+     "printed_page": null
+    },
+    {
+     "name": "Huntington",
+     "mi": 31.5,
+     "page": 1,
+     "leaf": 602,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Etna",
+     "mi": 42.2,
+     "page": 1,
+     "leaf": 602,
+     "printed_page": null
+    },
+    {
+     "name": "Marion",
+     "mi": 56.2,
+     "page": 1,
+     "leaf": 602,
+     "printed_page": null
+    },
+    {
+     "name": "South Marion",
+     "mi": 58.0,
+     "page": 1,
+     "leaf": 602,
+     "printed_page": null
+    },
+    {
+     "name": "Fairmont",
+     "mi": 68.8,
+     "page": 1,
+     "leaf": 602,
+     "printed_page": null
+    },
+    {
+     "name": "Summitville",
+     "mi": 74.7,
+     "page": 1,
+     "leaf": 602,
+     "printed_page": null
+    },
+    {
+     "name": "Alexandria",
+     "mi": 80.9,
+     "page": 1,
+     "leaf": 602,
+     "printed_page": null
+    },
+    {
+     "name": "Anderson",
+     "mi": 92.1,
+     "page": 3,
+     "leaf": 604,
+     "printed_page": null
+    },
+    {
+     "name": "Pendleton",
+     "mi": 100.6,
+     "page": 3,
+     "leaf": 604,
+     "printed_page": null
+    },
+    {
+     "name": "McCordsville",
+     "mi": 116.0,
+     "page": 3,
+     "leaf": 604,
+     "printed_page": null
+    },
+    {
+     "name": "Oaklandon",
+     "mi": 118.2,
+     "page": 3,
+     "leaf": 604,
+     "printed_page": null
+    },
+    {
+     "name": "Indianapolis",
+     "mi": 131.7,
+     "page": 3,
+     "leaf": 604,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "428",
+   "origin": "Indianapolis",
+   "destination": "French Lick Spgs.",
+   "total_mi": 131.0,
+   "reverse_route": "511",
+   "surface": "Via Columbus, Seymour and Salem. Fine gravel to Brownstown over level country. From there on more rolling, with a few stretches of soft sandy gravel in dry weather.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Indianapolis",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 603,
+     "printed_page": null
+    },
+    {
+     "name": "Southport",
+     "mi": 7.4,
+     "page": 2,
+     "leaf": 603,
+     "printed_page": null
+    },
+    {
+     "name": "Greenwood",
+     "mi": 11.0,
+     "page": 2,
+     "leaf": 603,
+     "printed_page": null
+    },
+    {
+     "name": "Whiteland",
+     "mi": 15.4,
+     "page": 2,
+     "leaf": 603,
+     "printed_page": null
+    },
+    {
+     "name": "Franklin",
+     "mi": 20.7,
+     "page": 2,
+     "leaf": 603,
+     "printed_page": null
+    },
+    {
+     "name": "Amity",
+     "mi": 25.6,
+     "page": 2,
+     "leaf": 603,
+     "printed_page": null
+    },
+    {
+     "name": "Edinburg",
+     "mi": 31.3,
+     "page": 2,
+     "leaf": 603,
+     "printed_page": null
+    },
+    {
+     "name": "Taylorville",
+     "mi": 36.0,
+     "page": 2,
+     "leaf": 603,
+     "printed_page": null
+    },
+    {
+     "name": "Columbus",
+     "mi": 43.3,
+     "page": 2,
+     "leaf": 603,
+     "printed_page": null
+    },
+    {
+     "name": "Walesboro",
+     "mi": 47.8,
+     "page": 4,
+     "leaf": 605,
+     "printed_page": null
+    },
+    {
+     "name": "Waynesville",
+     "mi": 50.4,
+     "page": 4,
+     "leaf": 605,
+     "printed_page": null
+    },
+    {
+     "name": "Jonesville",
+     "mi": 53.3,
+     "page": 4,
+     "leaf": 605,
+     "printed_page": null
+    },
+    {
+     "name": "Brownstown",
+     "mi": 72.9,
+     "page": 4,
+     "leaf": 605,
+     "printed_page": null
+    },
+    {
+     "name": "Vallonia",
+     "mi": 76.7,
+     "page": 4,
+     "leaf": 605,
+     "printed_page": null
+    },
+    {
+     "name": "Kossuth",
+     "mi": 88.5,
+     "page": 4,
+     "leaf": 605,
+     "printed_page": null
+    },
+    {
+     "name": "Salem",
+     "mi": 95.6,
+     "page": 4,
+     "leaf": 605,
+     "printed_page": null
+    },
+    {
+     "name": "Livonia",
+     "mi": 106.2,
+     "page": 4,
+     "leaf": 605,
+     "printed_page": null
+    },
+    {
+     "name": "Syria",
+     "mi": 112.6,
+     "page": 8,
+     "leaf": 609,
+     "printed_page": null
+    },
+    {
+     "name": "Paoli",
+     "mi": 119.8,
+     "page": 8,
+     "leaf": 609,
+     "printed_page": null
+    },
+    {
+     "name": "Prospect Corners",
+     "mi": 128.9,
+     "page": 8,
+     "leaf": 609,
+     "printed_page": null
+    },
+    {
+     "name": "West Baden",
+     "mi": 129.7,
+     "page": 8,
+     "leaf": 609,
+     "printed_page": null
+    },
+    {
+     "name": "French Lick Springs",
+     "mi": 131.0,
+     "page": 8,
+     "leaf": 609,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "485",
+   "origin": "Fort Wayne",
+   "destination": "Indianapolis, Ind.",
+   "total_mi": 137.1,
+   "reverse_route": "411",
+   "surface": "Via Bluffton, Muncie, Anderson and Greenfield. Good gravel all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Fort Wayne",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 604,
+     "printed_page": null
+    },
+    {
+     "name": "Ossion",
+     "mi": 14.5,
+     "page": 5,
+     "leaf": 606,
+     "printed_page": null
+    },
+    {
+     "name": "Bluffton",
+     "mi": 23.8,
+     "page": 5,
+     "leaf": 606,
+     "printed_page": null
+    },
+    {
+     "name": "Petroleum",
+     "mi": 33.1,
+     "page": 5,
+     "leaf": 606,
+     "printed_page": null
+    },
+    {
+     "name": "Penville",
+     "mi": 40.7,
+     "page": 5,
+     "leaf": 606,
+     "printed_page": null
+    },
+    {
+     "name": "Redkey",
+     "mi": 50.4,
+     "page": 5,
+     "leaf": 606,
+     "printed_page": null
+    },
+    {
+     "name": "Fairview",
+     "mi": 56.4,
+     "page": 5,
+     "leaf": 606,
+     "printed_page": null
+    },
+    {
+     "name": "Albany",
+     "mi": 58.7,
+     "page": 5,
+     "leaf": 606,
+     "printed_page": null
+    },
+    {
+     "name": "Muncie",
+     "mi": 70.8,
+     "page": 5,
+     "leaf": 606,
+     "printed_page": null
+    },
+    {
+     "name": "Anderson",
+     "mi": 92.7,
+     "page": 5,
+     "leaf": 606,
+     "printed_page": null
+    },
+    {
+     "name": "Pendleton",
+     "mi": 101.2,
+     "page": 5,
+     "leaf": 606,
+     "printed_page": null
+    },
+    {
+     "name": "Eden",
+     "mi": 108.2,
+     "page": 5,
+     "leaf": 606,
+     "printed_page": null
+    },
+    {
+     "name": "Maxwell",
+     "mi": 111.4,
+     "printed_mi": "11.4",
+     "note": "rebuilt",
+     "page": 5,
+     "leaf": 606,
+     "printed_page": null
+    },
+    {
+     "name": "Greenfield",
+     "mi": 116.4,
+     "page": 7,
+     "leaf": 608,
+     "printed_page": null
+    },
+    {
+     "name": "Cumberland",
+     "mi": 126.1,
+     "page": 7,
+     "leaf": 608,
+     "printed_page": null
+    },
+    {
+     "name": "Indianapolis",
+     "mi": 137.1,
+     "page": 7,
+     "leaf": 608,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
