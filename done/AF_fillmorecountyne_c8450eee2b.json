@@ -1,0 +1,62 @@
+{
+ "task_id": "AF_fillmorecountyne_c8450eee2b",
+ "type": "adv_fetch",
+ "who": "GitHub Actions (adv_fetch)",
+ "claimed_at": "2026-12-14T18:48:56.893642+00:00",
+ "done_at": "2026-12-14T18:51:47.332073+00:00",
+ "session": "unknown",
+ "machine": "m-9bec57f2945b",
+ "main_commit": "5be8d482b6459a9c856567ab4d86eb0a2752a346",
+ "code_changes": [],
+ "items": 6,
+ "tokens": 0,
+ "notes": "shards: 20261214-185137_00374_c8450eee2b",
+ "limits": null,
+ "shards": [
+  "20261214-185137_00374_c8450eee2b"
+ ],
+ "host": "fillmorecountyne.advantage-preservation.com",
+ "uploads": [
+  {
+   "repo": "captgouda24/newspaper-ads-data",
+   "path": "portal/adv/pages/20261214-185137_00374_c8450eee2b.tar",
+   "sha256": "d726c9223e3ad01dc4ceee147ec3becced28b661d9ba8d6c02ccdd29713090b5",
+   "bytes": 1669120
+  },
+  {
+   "repo": "captgouda24/newspaper-ads-data",
+   "path": "portal/adv/pages/20261214-185137_00374_c8450eee2b.manifest.jsonl",
+   "sha256": "fc38ff78f577ac9da28c4f9bdf787c0c17cc02ff8e4648837a57c03362f1016f",
+   "bytes": 4218
+  },
+  {
+   "repo": "captgouda24/newspaper-ads-data",
+   "path": "portal/adv/ocr/20261214-185137_00374_c8450eee2b.jsonl.gz",
+   "sha256": "8dbb52747e0ef09e1863565a250a58b68f0d90e7f78217feb9f179fe7cfcc05e",
+   "bytes": 908654
+  },
+  {
+   "repo": "captgouda24/newspaper-ads-data",
+   "path": "portal/adv/regions/20261214-185137_00374_c8450eee2b.jsonl.gz",
+   "sha256": "d5a30108616486ba1f5886128d52e3ac8e0925156cbfe60b831fba5c14d27e60",
+   "bytes": 1595
+  },
+  {
+   "repo": "captgouda24/newspaper-ads-data",
+   "path": "portal/adv/done/20261214-185137_00374_c8450eee2b.txt",
+   "sha256": "100bb017da1d3cbba959a1669fe544f28e370621ec93afacc4324f8ed25d25f6",
+   "bytes": 679
+  }
+ ],
+ "shard_repo": "captgouda24/newspaper-ads-data",
+ "claim_cap": {
+  "hits": 6,
+  "since": "2026-12-14T18:11:56.240579+00:00",
+  "last": "2026-12-14T18:27:27.483479+00:00",
+  "scope": "adv_pause",
+  "cap": 5,
+  "held": 0,
+  "person_cap": 5,
+  "person_held": 0
+ }
+}
