@@ -1,0 +1,349 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_automobilebluebo1912unse_n0157",
+ "type": "bluebook_routes",
+ "archive_id": "automobilebluebo1912unse",
+ "title": "Official Automobile Blue Book 1912, vol. 4",
+ "year": 1912,
+ "volume": "4",
+ "region": "Central States: IL, IN, KY, MI, OH, WI",
+ "leaves": [
+  157,
+  158,
+  159,
+  160,
+  161,
+  162,
+  163
+ ],
+ "extra_leaves": [
+  164,
+  165,
+  166
+ ],
+ "none_found": false,
+ "notes": "Route 101's running directions appear on page 1 but its header is not on a core page, so it was omitted. Route 106R's header (page 8) and Route 107's header (page 9) fall only on EXTRA pages, so they were excluded per instructions. Route 106 continues onto EXTRA page 8 and was followed to its completion there.",
+ "routes": [
+  {
+   "route": "103",
+   "origin": "Rockford, Ill.",
+   "destination": "Dixon, Ill.",
+   "total_mi": 42.4,
+   "reverse_route": "139A",
+   "surface": "Via what is known as the Ridge Road. Although not quite as close to river roads are much better, particularly in wet weather.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Rockford",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 158,
+     "printed_page": null
+    },
+    {
+     "name": "Byron",
+     "mi": 14.7,
+     "page": 2,
+     "leaf": 158,
+     "printed_page": null
+    },
+    {
+     "name": "Dixon",
+     "mi": 42.4,
+     "page": 2,
+     "leaf": 158,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "104",
+   "origin": "Dixon, Ill.",
+   "destination": "Peoria, Ill.",
+   "total_mi": 107.1,
+   "reverse_route": "139",
+   "surface": "Via Princeton. Natural gravel road most of the way with a little sand before reaching Princeton and about 8 miles of dirt beyond Henry.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Dixon",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 159,
+     "printed_page": null
+    },
+    {
+     "name": "Ohio",
+     "mi": 28.2,
+     "page": 3,
+     "leaf": 159,
+     "printed_page": null
+    },
+    {
+     "name": "Princeton",
+     "mi": 42.5,
+     "page": 3,
+     "leaf": 159,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "105",
+   "origin": "Rockford, Ill.",
+   "destination": "Dubuque, Ia.",
+   "total_mi": 95.0,
+   "reverse_route": "105R",
+   "surface": "Via Freeport. First part to Freeport old macadam badly in need of repair. Mostly good dirt and gravel to Warren, and from there on over very hilly country on clay soil. Extreme caution should always be used for water bars on all grades.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Rockford",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 160,
+     "printed_page": null
+    },
+    {
+     "name": "Freeport",
+     "mi": 27.1,
+     "page": 4,
+     "leaf": 160,
+     "printed_page": null
+    },
+    {
+     "name": "Lena",
+     "mi": 39.4,
+     "page": 4,
+     "leaf": 160,
+     "printed_page": null
+    },
+    {
+     "name": "Nora",
+     "mi": 47.8,
+     "page": 4,
+     "leaf": 160,
+     "printed_page": null
+    },
+    {
+     "name": "Warren",
+     "mi": 51.3,
+     "page": 5,
+     "leaf": 161,
+     "printed_page": null
+    },
+    {
+     "name": "Shullsburg",
+     "mi": 67.0,
+     "page": 5,
+     "leaf": 161,
+     "printed_page": null
+    },
+    {
+     "name": "Leadmine",
+     "mi": 72.8,
+     "page": 5,
+     "leaf": 161,
+     "printed_page": null
+    },
+    {
+     "name": "Benton",
+     "mi": 75.3,
+     "page": 5,
+     "leaf": 161,
+     "printed_page": null
+    },
+    {
+     "name": "Hazel Green",
+     "mi": 80.6,
+     "page": 5,
+     "leaf": 161,
+     "printed_page": null
+    },
+    {
+     "name": "Fairplay",
+     "mi": 87.2,
+     "page": 5,
+     "leaf": 161,
+     "printed_page": null
+    },
+    {
+     "name": "E. Dubuque",
+     "mi": 93.3,
+     "page": 6,
+     "leaf": 162,
+     "printed_page": null
+    },
+    {
+     "name": "Dubuque",
+     "mi": 95.0,
+     "page": 6,
+     "leaf": 162,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "105R",
+   "origin": "Dubuque, Ia.",
+   "destination": "Rockford, Ill.",
+   "total_mi": 95.0,
+   "reverse_route": "105",
+   "surface": "Via Freeport. First part to Warren over very hilly country where caution should be used for some rough grades with water bars. From there on generally level country with gravel and rather worn macadam. For Descriptive Outline see Route 105.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Dubuque",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 162,
+     "printed_page": null
+    },
+    {
+     "name": "E. Dubuque",
+     "mi": 1.7,
+     "page": 6,
+     "leaf": 162,
+     "printed_page": null
+    },
+    {
+     "name": "Fairplay",
+     "mi": 7.7,
+     "page": 6,
+     "leaf": 162,
+     "printed_page": null
+    },
+    {
+     "name": "Hazel Green",
+     "mi": 14.4,
+     "page": 6,
+     "leaf": 162,
+     "printed_page": null
+    },
+    {
+     "name": "Benton",
+     "mi": 19.7,
+     "page": 6,
+     "leaf": 162,
+     "printed_page": null
+    },
+    {
+     "name": "Leadmine",
+     "mi": 22.2,
+     "page": 6,
+     "leaf": 162,
+     "printed_page": null
+    },
+    {
+     "name": "Shullsburg",
+     "mi": 28.0,
+     "page": 6,
+     "leaf": 162,
+     "printed_page": null
+    },
+    {
+     "name": "Warren",
+     "mi": 43.7,
+     "page": 7,
+     "leaf": 163,
+     "printed_page": null
+    },
+    {
+     "name": "Nora",
+     "mi": 47.1,
+     "page": 7,
+     "leaf": 163,
+     "printed_page": null
+    },
+    {
+     "name": "Lena",
+     "mi": 55.6,
+     "page": 7,
+     "leaf": 163,
+     "printed_page": null
+    },
+    {
+     "name": "Freeport",
+     "mi": 67.9,
+     "page": 7,
+     "leaf": 163,
+     "printed_page": null
+    },
+    {
+     "name": "Rockford",
+     "mi": 95.0,
+     "page": 7,
+     "leaf": 163,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "106",
+   "origin": "Freeport, Ill.",
+   "destination": "Clinton, Ia.",
+   "total_mi": 57.8,
+   "reverse_route": "106R",
+   "surface": "Via Mt. Carroll. Fair to good dirt roads in dry weather over rolling country most of the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Freeport",
+     "mi": 0.0,
+     "page": 7,
+     "leaf": 163,
+     "printed_page": null
+    },
+    {
+     "name": "Shannon",
+     "mi": 15.9,
+     "page": 7,
+     "leaf": 163,
+     "printed_page": null
+    },
+    {
+     "name": "Lanark",
+     "mi": 25.3,
+     "page": 8,
+     "leaf": 164,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Carroll",
+     "mi": 33.2,
+     "page": 8,
+     "leaf": 164,
+     "printed_page": null
+    },
+    {
+     "name": "Argo",
+     "mi": 39.9,
+     "page": 8,
+     "leaf": 164,
+     "printed_page": null
+    },
+    {
+     "name": "Fulton",
+     "mi": 54.3,
+     "page": 8,
+     "leaf": 164,
+     "printed_page": null
+    },
+    {
+     "name": "Lyons",
+     "mi": 55.4,
+     "page": 8,
+     "leaf": 164,
+     "printed_page": null
+    },
+    {
+     "name": "Clinton",
+     "mi": 57.8,
+     "page": 8,
+     "leaf": 164,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

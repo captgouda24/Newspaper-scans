@@ -1,0 +1,101 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1914_v_4_n0443",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1914_v_4",
+ "title": "Official Automobile Blue Book 1914, vol. 4",
+ "year": 1914,
+ "volume": "4",
+ "region": "Middle West: IL, IN, WI, OH, MI, KY (IA extension routes only)",
+ "leaves": [
+  443,
+  444,
+  445,
+  446,
+  447
+ ],
+ "extra_leaves": [
+  448,
+  449,
+  450
+ ],
+ "none_found": false,
+ "notes": "Pages 1-2 continue Route 340 whose header is not on the core pages, so it is excluded per instructions. Page 3 is an index/map page and page 4 is a city map page with no route headers, so both are skipped. Routes 362R and 363 have their headers on page 6, which is an EXTRA page, so they are excluded from this task.",
+ "routes": [
+  {
+   "route": "361",
+   "origin": "St. Paul",
+   "destination": "Minneapolis",
+   "total_mi": 9.9,
+   "reverse_route": "361R",
+   "surface": "Of the many routes between these two important cities, the following \"University Avenue route\" has been selected because of its directness and good pavement. Another much-used inter-city run is via Summit Ave., St. Paul, and Riverside Drive, Minneapolis.",
+   "complete": true,
+   "places": [
+    {
+     "name": "St. Paul",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 447,
+     "printed_page": null
+    },
+    {
+     "name": "Minneapolis",
+     "mi": 9.9,
+     "page": 5,
+     "leaf": 447,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "361R",
+   "origin": "Minneapolis",
+   "destination": "St. Paul",
+   "total_mi": 9.9,
+   "reverse_route": "361",
+   "surface": "Of the many routes between these two important cities, the following \"University Ave. route\" has been selected because of its directness and good pavement. Another much-used intercity run is via Summit Ave., St. Paul, and Riverside Drive, Minneapolis.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Minneapolis",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 447,
+     "printed_page": null
+    },
+    {
+     "name": "St. Paul",
+     "mi": 9.9,
+     "page": 5,
+     "leaf": 447,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "362",
+   "origin": "Minneapolis",
+   "destination": "St. Paul, Minn.",
+   "total_mi": 9.3,
+   "reverse_route": "362R",
+   "surface": "Via University Ave. This is an excellent option to Route 361R.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Minneapolis",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 447,
+     "printed_page": null
+    },
+    {
+     "name": "St. Paul",
+     "mi": 9.3,
+     "page": 5,
+     "leaf": 447,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

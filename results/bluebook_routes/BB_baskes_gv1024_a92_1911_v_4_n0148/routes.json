@@ -1,0 +1,195 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_baskes_gv1024_a92_1911_v_4_n0148",
+ "type": "bluebook_routes",
+ "archive_id": "baskes_gv1024_a92_1911_v_4",
+ "title": "Official Automobile Blue Book 1911, vol. 4",
+ "year": 1911,
+ "volume": "4",
+ "region": "Middle West: OH, MI, IN, IL, WI, IA, MN, MO, NE (Mississippi valley and west)",
+ "leaves": [
+  148,
+  149,
+  150,
+  151,
+  152
+ ],
+ "extra_leaves": [
+  153,
+  154,
+  155
+ ],
+ "none_found": false,
+ "notes": "Route 42 (header on page 6, an EXTRA page) and Route 44 (header on page 8, an EXTRA page) were excluded per the task rule that new routes whose header appears only on an EXTRA page belong to the next task. Route 41B's header is on page 4 (CORE) but its destination falls on page 6 (EXTRA), so it was followed to completion there. 'Rome Station' and 'ROCK RIVER BRIDGE' type station/bridge crossings were excluded as railroad stations/bridges, not populated places.",
+ "routes": [
+  {
+   "route": "41A",
+   "origin": "Ottawa",
+   "destination": "Peoria, Ill.",
+   "total_mi": 91.8,
+   "reverse_route": "61A",
+   "surface": "Via La Salle and Henry. Gravel all the way except for about 9 miles between Henry and Chillicothe, making what we believe to be the best route to Peoria (fall 1910) for all weather conditions, as there is much more gravel than on any other between these cities.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Ottawa",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 148,
+     "printed_page": null
+    },
+    {
+     "name": "La Salle",
+     "mi": 16.2,
+     "page": 2,
+     "leaf": 149,
+     "printed_page": null
+    },
+    {
+     "name": "Peru",
+     "mi": 18.2,
+     "page": 2,
+     "leaf": 149,
+     "printed_page": null
+    },
+    {
+     "name": "Seatonville",
+     "mi": 26.5,
+     "page": 2,
+     "leaf": 149,
+     "printed_page": null
+    },
+    {
+     "name": "Hollowayville",
+     "mi": 27.8,
+     "page": 3,
+     "leaf": 150,
+     "printed_page": null
+    },
+    {
+     "name": "Bureau Jct.",
+     "mi": 35.3,
+     "page": 3,
+     "leaf": 150,
+     "printed_page": null
+    },
+    {
+     "name": "Putnam",
+     "mi": 43.7,
+     "page": 3,
+     "leaf": 150,
+     "printed_page": null
+    },
+    {
+     "name": "Henry",
+     "mi": 50.3,
+     "page": 3,
+     "leaf": 150,
+     "printed_page": null
+    },
+    {
+     "name": "Chillicothe",
+     "mi": 72.0,
+     "page": 4,
+     "leaf": 151,
+     "printed_page": null
+    },
+    {
+     "name": "Mossville",
+     "mi": 82.3,
+     "page": 4,
+     "leaf": 151,
+     "printed_page": null
+    },
+    {
+     "name": "Peoria",
+     "mi": 91.8,
+     "page": 4,
+     "leaf": 151,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "41B",
+   "origin": "Ottawa",
+   "destination": "Peoria, Ill.",
+   "total_mi": 84.3,
+   "reverse_route": "61B",
+   "surface": "Via Streator, Wenona, Lacon and Chillicothe. Gravel to a few miles south of Streator, from which point to Chillicothe it is almost entirely a dirt road, good in dry weather but liable to be very bad after heavy rains.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Ottawa",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 151,
+     "printed_page": null
+    },
+    {
+     "name": "Grand Ridge",
+     "mi": 7.7,
+     "page": 5,
+     "leaf": 152,
+     "printed_page": null
+    },
+    {
+     "name": "Streator",
+     "mi": 15.8,
+     "page": 5,
+     "leaf": 152,
+     "printed_page": null
+    },
+    {
+     "name": "Wenona",
+     "mi": 31.3,
+     "page": 5,
+     "leaf": 152,
+     "printed_page": null
+    },
+    {
+     "name": "Varna",
+     "mi": 41.6,
+     "page": 5,
+     "leaf": 152,
+     "printed_page": null
+    },
+    {
+     "name": "Lacon",
+     "mi": 51.8,
+     "page": 5,
+     "leaf": 152,
+     "printed_page": null
+    },
+    {
+     "name": "Sparland",
+     "mi": 53.2,
+     "page": 5,
+     "leaf": 152,
+     "printed_page": null
+    },
+    {
+     "name": "Chillicothe",
+     "mi": 64.1,
+     "page": 6,
+     "leaf": 153,
+     "printed_page": null
+    },
+    {
+     "name": "Mossville",
+     "mi": 74.7,
+     "page": 6,
+     "leaf": 153,
+     "printed_page": null
+    },
+    {
+     "name": "Peoria",
+     "mi": 84.3,
+     "page": 6,
+     "leaf": 153,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
