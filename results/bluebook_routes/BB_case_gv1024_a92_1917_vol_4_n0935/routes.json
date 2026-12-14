@@ -1,0 +1,436 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1917_vol_4_n0935",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1917_vol_4",
+ "title": "Official Automobile Blue Book 1917, vol. 4",
+ "year": 1917,
+ "volume": "4",
+ "region": "OH, MI, IN, KY with extensions into NY, PA, TN, IL",
+ "leaves": [
+  935,
+  936,
+  937,
+  938,
+  939,
+  940
+ ],
+ "extra_leaves": [
+  941,
+  942,
+  943
+ ],
+ "none_found": false,
+ "notes": "Left edge of several pages (2, 4, 6) and right edge of others is cut off, so some total-mileage digits were rebuilt from the intermediate column. The Route 842 header total is cut off at '36' and was taken from the final entry (36.3). Some surface text is truncated at the page edge (Routes 835, 842).",
+ "routes": [
+  {
+   "route": "834",
+   "origin": "Niles, Mich.",
+   "destination": "La Porte, Ind.",
+   "total_mi": 29.0,
+   "reverse_route": "7",
+   "surface": "Via Hudson Lake and the \"Boot-jack.\" Excellent gravel with one-half mile concrete. This makes a fine connection for those going from Kalamazoo to Chicago avoiding South Bend.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Niles",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 935,
+     "printed_page": null
+    },
+    {
+     "name": "Hudson Lake",
+     "mi": 17.3,
+     "page": 1,
+     "leaf": 935,
+     "printed_page": null
+    },
+    {
+     "name": "La Porte",
+     "mi": 29.0,
+     "page": 1,
+     "leaf": 935,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "835",
+   "origin": "Niles, Mich.",
+   "destination": "Michigan City, Ind.",
+   "total_mi": 36.5,
+   "reverse_route": "8",
+   "surface": "Via Buchanan, Galien, Three Oaks and New Buffalo. Good macadam or gravel New Buffalo. Macadam rest of way. This is an excellent connection for those wish to go from Kalamazoo to Chicago by way of Niles and Michigan City.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Niles",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 935,
+     "printed_page": null
+    },
+    {
+     "name": "Buchanan",
+     "mi": 5.6,
+     "page": 1,
+     "leaf": 935,
+     "printed_page": null
+    },
+    {
+     "name": "Galien",
+     "mi": 14.0,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 936,
+     "printed_page": null
+    },
+    {
+     "name": "Three Oaks",
+     "mi": 19.7,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 936,
+     "printed_page": null
+    },
+    {
+     "name": "Michigan City",
+     "mi": 36.5,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 936,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "837",
+   "origin": "Kalamazoo, Mich.",
+   "destination": "South Bend, Ind.",
+   "total_mi": 73.6,
+   "reverse_route": "88",
+   "surface": "Via Three Rivers and Elkhart. Longer and less good than Route 833 via Niles. Mostly gravel or gravelly dirt to Elkhart, with some stretches which are rather heavy when dry. Balance from Elkhart gravel and macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Kalamazoo",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 936,
+     "printed_page": null
+    },
+    {
+     "name": "Schoolcraft",
+     "mi": 13.8,
+     "page": 2,
+     "leaf": 936,
+     "printed_page": null
+    },
+    {
+     "name": "Moorepark P. O.",
+     "mi": 20.8,
+     "page": 2,
+     "leaf": 936,
+     "printed_page": null
+    },
+    {
+     "name": "Three Rivers",
+     "mi": 25.6,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 936,
+     "printed_page": null
+    },
+    {
+     "name": "White Pigeon",
+     "mi": 36.1,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 936,
+     "printed_page": null
+    },
+    {
+     "name": "Mottville, Mich.",
+     "mi": 41.8,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 936,
+     "printed_page": null
+    },
+    {
+     "name": "Bristol, Ind.",
+     "mi": 48.5,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 936,
+     "printed_page": null
+    },
+    {
+     "name": "Elkhart",
+     "mi": 57.1,
+     "page": 3,
+     "leaf": 937,
+     "printed_page": null
+    },
+    {
+     "name": "Mishawaka",
+     "mi": 69.4,
+     "page": 3,
+     "leaf": 937,
+     "printed_page": null
+    },
+    {
+     "name": "South Bend",
+     "mi": 73.6,
+     "page": 3,
+     "leaf": 937,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "839",
+   "origin": "Kalamazoo",
+   "destination": "St. Joseph, Mich.",
+   "total_mi": 51.6,
+   "reverse_route": "15",
+   "surface": "Via Paw Paw, Lawrence, Hartford, Watervliet, Coloma and Benton Harbor. Gravel road all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Kalamazoo",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 937,
+     "printed_page": null
+    },
+    {
+     "name": "Almena",
+     "mi": 12.6,
+     "page": 3,
+     "leaf": 937,
+     "printed_page": null
+    },
+    {
+     "name": "Paw Paw",
+     "mi": 18.2,
+     "page": 3,
+     "leaf": 937,
+     "printed_page": null
+    },
+    {
+     "name": "Lawrence",
+     "mi": 26.7,
+     "page": 3,
+     "leaf": 937,
+     "printed_page": null
+    },
+    {
+     "name": "Hartford",
+     "mi": 32.6,
+     "page": 3,
+     "leaf": 937,
+     "printed_page": null
+    },
+    {
+     "name": "Watervliet",
+     "mi": 37.6,
+     "page": 3,
+     "leaf": 937,
+     "printed_page": null
+    },
+    {
+     "name": "Coloma",
+     "mi": 39.8,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 938,
+     "printed_page": null
+    },
+    {
+     "name": "Riverside",
+     "mi": 44.0,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 938,
+     "printed_page": null
+    },
+    {
+     "name": "Benton Harbor",
+     "mi": 50.1,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 938,
+     "printed_page": null
+    },
+    {
+     "name": "St. Joseph",
+     "mi": 51.6,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 938,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "841",
+   "origin": "St. Joseph, Mich.",
+   "destination": "South Bend, Ind.",
+   "total_mi": 34.4,
+   "reverse_route": "84",
+   "surface": "Via Niles. All gravel and macadam. Optional to Route 842, with better road conditions.",
+   "complete": true,
+   "places": [
+    {
+     "name": "St. Joseph",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 938,
+     "printed_page": null
+    },
+    {
+     "name": "Arden",
+     "mi": 9.9,
+     "page": 4,
+     "leaf": 938,
+     "printed_page": null
+    },
+    {
+     "name": "Berrien Springs",
+     "mi": 12.1,
+     "page": 4,
+     "leaf": 938,
+     "printed_page": null
+    },
+    {
+     "name": "Niles, Mich.",
+     "mi": 23.6,
+     "page": 5,
+     "leaf": 939,
+     "printed_page": null
+    },
+    {
+     "name": "South Bend, Ind.",
+     "mi": 34.4,
+     "page": 5,
+     "leaf": 939,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "842",
+   "origin": "St. Joseph, Mich.",
+   "destination": "South Bend, Ind.",
+   "total_mi": 36.3,
+   "reverse_route": "85",
+   "surface": "Via Buchanan. First 12 miles macadam, dirt to near Buchanan, balance gr Optional to Route 841, but not as good road conditions.",
+   "complete": true,
+   "places": [
+    {
+     "name": "St. Joseph",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 939,
+     "printed_page": null
+    },
+    {
+     "name": "Arden",
+     "mi": 10.1,
+     "page": 5,
+     "leaf": 939,
+     "printed_page": null
+    },
+    {
+     "name": "Buchanan, Mich.",
+     "mi": 21.8,
+     "page": 5,
+     "leaf": 939,
+     "printed_page": null
+    },
+    {
+     "name": "South Bend, Ind.",
+     "mi": 36.3,
+     "page": 5,
+     "leaf": 939,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "844",
+   "origin": "St. Joseph, Mich.",
+   "destination": "Michigan City, Ind.",
+   "total_mi": 42.9,
+   "reverse_route": "11",
+   "surface": "Via Stevensville, Bridgman, Sawyer, Three Oaks and New Buffalo. Good macadam to New Buffalo, balance of the way rather worn macadam. This is the preferable route between these two important shore points. For option between Sawyer and New Buffalo via the shore road, which is constantly being improved, see Note (a).",
+   "complete": true,
+   "places": [
+    {
+     "name": "St. Joseph",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 940,
+     "printed_page": null
+    },
+    {
+     "name": "Stevensville",
+     "mi": 7.0,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 940,
+     "printed_page": null
+    },
+    {
+     "name": "Morris",
+     "mi": 10.5,
+     "page": 6,
+     "leaf": 940,
+     "printed_page": null
+    },
+    {
+     "name": "Bridgman",
+     "mi": 13.5,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 940,
+     "printed_page": null
+    },
+    {
+     "name": "Sawyer",
+     "mi": 19.4,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 940,
+     "printed_page": null
+    },
+    {
+     "name": "Three Oaks",
+     "mi": 25.9,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 940,
+     "printed_page": null
+    },
+    {
+     "name": "New Buffalo",
+     "mi": 33.0,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 940,
+     "printed_page": null
+    },
+    {
+     "name": "Michigan City",
+     "mi": 42.9,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 940,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84023252_18500615e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "notes": "INCOMPLETE, needs re-read. No flagged regions. Page 1 has no OCR; its overview fetch failed (loc.gov HTTP 503 on 5 retries, issue lookup failed), so it could not be checked. Pages 2-4: OCR found 0 candidates but OCR is poor (real-word ratio 0.11-0.20) and the image screen failed on all pages (page image not fetched), so no page was actually looked at. Retry the fetch later."
+}

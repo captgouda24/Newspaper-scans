@@ -1,0 +1,350 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1917_vol_4_n0993",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1917_vol_4",
+ "title": "Official Automobile Blue Book 1917, vol. 4",
+ "year": 1917,
+ "volume": "4",
+ "region": "OH, MI, IN, KY with extensions into NY, PA, TN, IL",
+ "leaves": [
+  993,
+  994,
+  995,
+  996,
+  997
+ ],
+ "extra_leaves": [
+  998,
+  999,
+  1000
+ ],
+ "none_found": false,
+ "notes": "Right edges of several pages are cut off; the total column of Note (a) Route 914 is cut off on the left (rebuilt from intermediates, matches 41.4); the Route 914 totals for Pinerun through Milford and for Detroit are also partly cut off. 'Whitmore Lake' is partly cut off in the scan.",
+ "routes": [
+  {
+   "route": "911",
+   "origin": "Saginaw, Mich.",
+   "destination": "Bay City, Mich.",
+   "total_mi": 15.5,
+   "reverse_route": "912",
+   "surface": "Macadam and gravel all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Saginaw",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 993,
+     "printed_page": null
+    },
+    {
+     "name": "Bay City",
+     "mi": 15.5,
+     "page": 3,
+     "leaf": 995,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "912",
+   "origin": "Bay City, Mich.",
+   "destination": "Saginaw, Mich.",
+   "total_mi": 15.5,
+   "reverse_route": "911",
+   "surface": "Macadam and gravel all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Bay City",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 995,
+     "printed_page": null
+    },
+    {
+     "name": "Saginaw",
+     "mi": 15.5,
+     "page": 3,
+     "leaf": 995,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "914",
+   "origin": "Saginaw, Mich.",
+   "destination": "Detroit, Mich.",
+   "total_mi": 103.6,
+   "reverse_route": "802",
+   "surface": "Via Flint, Fenton, Milford and Farmington. Macadam and gravel all the way. The best connection between these points.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Saginaw",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 995,
+     "printed_page": null
+    },
+    {
+     "name": "Bridgeport",
+     "mi": 5.6,
+     "page": 3,
+     "leaf": 995,
+     "printed_page": null
+    },
+    {
+     "name": "Birch Run",
+     "mi": 15.3,
+     "page": 3,
+     "leaf": 995,
+     "printed_page": null
+    },
+    {
+     "name": "Clio",
+     "mi": 21.9,
+     "page": 3,
+     "leaf": 995,
+     "printed_page": null
+    },
+    {
+     "name": "Pinerun",
+     "mi": 22.9,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 996,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Morris",
+     "mi": 27.2,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 996,
+     "printed_page": null
+    },
+    {
+     "name": "Flint",
+     "mi": 34.7,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 996,
+     "printed_page": null
+    },
+    {
+     "name": "Fenton",
+     "mi": 50.3,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 996,
+     "printed_page": null
+    },
+    {
+     "name": "Highland Corners",
+     "mi": 62.4,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 996,
+     "printed_page": null
+    },
+    {
+     "name": "Highland",
+     "mi": 64.5,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 996,
+     "printed_page": null
+    },
+    {
+     "name": "Milford",
+     "mi": 68.2,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 996,
+     "printed_page": null
+    },
+    {
+     "name": "Novi",
+     "mi": 79.8,
+     "page": 4,
+     "leaf": 996,
+     "printed_page": null
+    },
+    {
+     "name": "Farmington",
+     "mi": 84.9,
+     "page": 4,
+     "leaf": 996,
+     "printed_page": null
+    },
+    {
+     "name": "Redford",
+     "mi": 90.6,
+     "page": 4,
+     "leaf": 996,
+     "printed_page": null
+    },
+    {
+     "name": "Detroit",
+     "mi": 103.6,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 996,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "914a",
+   "origin": "Milford, Mich.",
+   "destination": "Detroit, Mich.",
+   "total_mi": 41.4,
+   "reverse_route": "803",
+   "surface": "Gravel to Bloomfield Center, concrete balance of way. This is an excellent option Route 914 from Milford into Detroit.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Milford",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 996,
+     "printed_page": null
+    },
+    {
+     "name": "Commerce",
+     "mi": 6.7,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 996,
+     "printed_page": null
+    },
+    {
+     "name": "Bloomfield Center",
+     "mi": 21.0,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 996,
+     "printed_page": null
+    },
+    {
+     "name": "Birmingham",
+     "mi": 24.1,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 996,
+     "printed_page": null
+    },
+    {
+     "name": "Detroit",
+     "mi": 41.4,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 996,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "914b",
+   "origin": "Milford, Mich.",
+   "destination": "Ann Arbor, Mich.",
+   "total_mi": 26.3,
+   "reverse_route": "488",
+   "surface": "Gravel all the way. This note in connection with Route 914 offers a very attrac",
+   "complete": true,
+   "places": [
+    {
+     "name": "Milford",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 997,
+     "printed_page": null
+    },
+    {
+     "name": "New Hudson",
+     "mi": 5.9,
+     "page": 5,
+     "leaf": 997,
+     "printed_page": null
+    },
+    {
+     "name": "South Lyon",
+     "mi": 11.0,
+     "page": 5,
+     "leaf": 997,
+     "printed_page": null
+    },
+    {
+     "name": "Worden",
+     "mi": 16.1,
+     "page": 5,
+     "leaf": 997,
+     "printed_page": null
+    },
+    {
+     "name": "Ann Arbor",
+     "mi": 26.3,
+     "page": 5,
+     "leaf": 997,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "915",
+   "origin": "Flint, Mich.",
+   "destination": "Ann Arbor, Mich.",
+   "total_mi": 54.1,
+   "reverse_route": "488",
+   "surface": "Via Fenton and Brighton. Mostly gravel with a few stretches of sand. A v",
+   "complete": true,
+   "places": [
+    {
+     "name": "Flint",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 997,
+     "printed_page": null
+    },
+    {
+     "name": "Fenton",
+     "mi": 15.3,
+     "page": 5,
+     "leaf": 997,
+     "printed_page": null
+    },
+    {
+     "name": "Hartland",
+     "mi": 25.9,
+     "page": 5,
+     "leaf": 997,
+     "printed_page": null
+    },
+    {
+     "name": "Brighton",
+     "mi": 35.8,
+     "page": 5,
+     "leaf": 997,
+     "printed_page": null
+    },
+    {
+     "name": "Whitmore Lake",
+     "mi": 43.8,
+     "page": 5,
+     "leaf": 997,
+     "printed_page": null
+    },
+    {
+     "name": "Ann Arbor",
+     "mi": 54.1,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 998,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

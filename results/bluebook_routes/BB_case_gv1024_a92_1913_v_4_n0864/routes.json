@@ -1,0 +1,373 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1913_v_4_n0864",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1913_v_4",
+ "title": "Official Automobile Blue Book 1913, vol. 4",
+ "year": 1913,
+ "volume": "4",
+ "region": "Middle West: IL, WI, OH, IN, MI, KY (IA extension routes only)",
+ "leaves": [
+  864,
+  865,
+  866,
+  867,
+  868,
+  869,
+  870,
+  871
+ ],
+ "extra_leaves": [
+  872,
+  873,
+  874
+ ],
+ "none_found": false,
+ "notes": "Route 649R: left-edge digits of the total column are cut off, so Circleville, Bloomfield and Columbus were rebuilt from the intervals; this gives 44.6 although the header prints 42.6. Route 650R: the first total is printed 44.9 (the route's end figure) at Portsmouth; the origin is taken as 0.0. Route 651 continues past the last page given; some left-edge digits are cut off on page 11.",
+ "routes": [
+  {
+   "route": "649",
+   "origin": "Columbus, O.",
+   "destination": "Chillicothe, O.",
+   "total_mi": 44.6,
+   "reverse_route": "649R",
+   "surface": "Via Circleville. Fine gravel road all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Columbus",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 864,
+     "printed_page": null
+    },
+    {
+     "name": "Chadville",
+     "mi": 8.8,
+     "page": 2,
+     "leaf": 865,
+     "printed_page": null
+    },
+    {
+     "name": "Bloomfield",
+     "mi": 16.9,
+     "page": 2,
+     "leaf": 865,
+     "printed_page": null
+    },
+    {
+     "name": "Circleville",
+     "mi": 25.6,
+     "page": 2,
+     "leaf": 865,
+     "printed_page": null
+    },
+    {
+     "name": "Hopetown",
+     "mi": 41.2,
+     "page": 2,
+     "leaf": 865,
+     "printed_page": null
+    },
+    {
+     "name": "Chillicothe",
+     "mi": 44.6,
+     "page": 2,
+     "leaf": 865,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "649R",
+   "origin": "Chillicothe",
+   "destination": "Columbus, O.",
+   "total_mi": 42.6,
+   "reverse_route": "649",
+   "surface": "Via Circleville. Good gravel road all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Chillicothe",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 866,
+     "printed_page": null
+    },
+    {
+     "name": "Hopetown",
+     "mi": 3.4,
+     "page": 3,
+     "leaf": 866,
+     "printed_page": null
+    },
+    {
+     "name": "Circleville",
+     "mi": 19.0,
+     "page": 3,
+     "note": "rebuilt",
+     "leaf": 866,
+     "printed_page": null
+    },
+    {
+     "name": "Bloomfield",
+     "mi": 27.7,
+     "page": 3,
+     "note": "rebuilt",
+     "leaf": 866,
+     "printed_page": null
+    },
+    {
+     "name": "Columbus",
+     "mi": 44.6,
+     "page": 3,
+     "note": "rebuilt",
+     "leaf": 866,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "650",
+   "origin": "Chillicothe",
+   "destination": "Portsmouth, O.",
+   "total_mi": 44.9,
+   "reverse_route": "650R",
+   "surface": "Via Waverly and Piketon. Good stone road.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Chillicothe",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 866,
+     "printed_page": null
+    },
+    {
+     "name": "Massieville",
+     "mi": 5.2,
+     "page": 4,
+     "leaf": 867,
+     "printed_page": null
+    },
+    {
+     "name": "Waverly",
+     "mi": 15.6,
+     "page": 4,
+     "leaf": 867,
+     "printed_page": null
+    },
+    {
+     "name": "Piketon",
+     "mi": 20.2,
+     "page": 4,
+     "leaf": 867,
+     "printed_page": null
+    },
+    {
+     "name": "Wakefield",
+     "mi": 27.1,
+     "page": 4,
+     "leaf": 867,
+     "printed_page": null
+    },
+    {
+     "name": "Lucasville",
+     "mi": 34.4,
+     "page": 4,
+     "leaf": 867,
+     "printed_page": null
+    },
+    {
+     "name": "Portsmouth",
+     "mi": 44.9,
+     "page": 4,
+     "leaf": 867,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "650R",
+   "origin": "Portsmouth",
+   "destination": "Chillicothe, O.",
+   "total_mi": 44.9,
+   "reverse_route": "650",
+   "surface": "Via Piketon and Waverly. Good stone road.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Portsmouth",
+     "mi": 0.0,
+     "page": 4,
+     "printed_mi": 44.9,
+     "note": "origin total misprinted as 44.9 in the book",
+     "leaf": 867,
+     "printed_page": null
+    },
+    {
+     "name": "Lucasville",
+     "mi": 10.5,
+     "page": 4,
+     "leaf": 867,
+     "printed_page": null
+    },
+    {
+     "name": "Wakefield",
+     "mi": 17.8,
+     "page": 4,
+     "leaf": 867,
+     "printed_page": null
+    },
+    {
+     "name": "Piketon",
+     "mi": 24.5,
+     "page": 4,
+     "leaf": 867,
+     "printed_page": null
+    },
+    {
+     "name": "Waverly",
+     "mi": 29.3,
+     "page": 4,
+     "leaf": 867,
+     "printed_page": null
+    },
+    {
+     "name": "Massieville",
+     "mi": 39.7,
+     "page": 4,
+     "leaf": 867,
+     "printed_page": null
+    },
+    {
+     "name": "Chillicothe",
+     "mi": 44.9,
+     "page": 4,
+     "leaf": 867,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "651",
+   "origin": "Cincinnati",
+   "destination": "Columbus, O.",
+   "total_mi": 120.3,
+   "reverse_route": "628",
+   "surface": "Via Lebanon, Dayton and Springfield on good pike practically all the way.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Cincinnati",
+     "mi": 0.0,
+     "page": 10,
+     "leaf": 873,
+     "printed_page": null
+    },
+    {
+     "name": "Avondale",
+     "mi": 2.1,
+     "page": 10,
+     "leaf": 873,
+     "printed_page": null
+    },
+    {
+     "name": "Reading",
+     "mi": 9.6,
+     "page": 10,
+     "leaf": 873,
+     "printed_page": null
+    },
+    {
+     "name": "Sharon",
+     "mi": 13.3,
+     "page": 10,
+     "leaf": 873,
+     "printed_page": null
+    },
+    {
+     "name": "Pisgah",
+     "mi": 13.5,
+     "page": 10,
+     "leaf": 873,
+     "printed_page": null
+    },
+    {
+     "name": "Mason",
+     "mi": 21.3,
+     "page": 10,
+     "leaf": 873,
+     "printed_page": null
+    },
+    {
+     "name": "Lebanon",
+     "mi": 29.0,
+     "page": 10,
+     "leaf": 873,
+     "printed_page": null
+    },
+    {
+     "name": "Ridgeville",
+     "mi": 36.2,
+     "page": 10,
+     "leaf": 873,
+     "printed_page": null
+    },
+    {
+     "name": "Centerville",
+     "mi": 42.8,
+     "page": 10,
+     "leaf": 873,
+     "printed_page": null
+    },
+    {
+     "name": "Oakwood Loop",
+     "mi": 50.1,
+     "page": 11,
+     "note": "rebuilt",
+     "leaf": 874,
+     "printed_page": null
+    },
+    {
+     "name": "Dayton",
+     "mi": 52.5,
+     "page": 11,
+     "note": "rebuilt",
+     "leaf": 874,
+     "printed_page": null
+    },
+    {
+     "name": "Harshman",
+     "mi": 56.6,
+     "page": 11,
+     "note": "rebuilt",
+     "leaf": 874,
+     "printed_page": null
+    },
+    {
+     "name": "Fairfield",
+     "mi": 62.9,
+     "page": 11,
+     "leaf": 874,
+     "printed_page": null
+    },
+    {
+     "name": "Enon",
+     "mi": 69.1,
+     "page": 11,
+     "leaf": 874,
+     "printed_page": null
+    },
+    {
+     "name": "Springfield",
+     "mi": 76.9,
+     "page": 11,
+     "note": "rebuilt",
+     "leaf": 874,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
