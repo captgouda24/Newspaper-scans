@@ -1,0 +1,88 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn83016872_18500316e1",
+ "pages_checked": [
+  2
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.37,
+    0.4,
+    0.55,
+    0.45
+   ],
+   "distant": true,
+   "heading": "COTTON.—New Orleans, March 9.",
+   "market_place": "New Orleans",
+   "date_text": "March 9",
+   "source_text": null,
+   "note": "New Orleans cotton sales paragraph (Middling, Middling Fair quotations, stock on hand)",
+   "rows": [],
+   "place": {
+    "place": "New Orleans",
+    "state": "LA",
+    "lat": 29.9546482,
+    "lon": -90.075072,
+    "miles": 183.8,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.37,
+    0.45,
+    0.55,
+    0.465
+   ],
+   "distant": false,
+   "heading": null,
+   "market_place": "Yazoo City",
+   "date_text": "on Tuesday last",
+   "source_text": null,
+   "note": "Sentence following the New Orleans cotton report",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "Middling",
+     "price_text": "10¼",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "Middling Fair",
+     "price_text": "10¾",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Yazoo City",
+    "state": "MS",
+    "lat": 32.8551326,
+    "lon": -90.4056469,
+    "miles": 27.2,
+    "tier": "nearby",
+    "terminal": false,
+    "cls": "nearby"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2
+  ]
+ },
+ "notes": "Only page 2 images given. Cotton paragraph: New Orleans part noted as distant; Yazoo City prices transcribed."
+}
