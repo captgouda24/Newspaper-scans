@@ -1,0 +1,154 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1917_vol_5_n0691",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1917_vol_5",
+ "title": "Official Automobile Blue Book 1917, vol. 5",
+ "year": 1917,
+ "volume": "5",
+ "region": "IL, WI, MN, IA, MO with extensions (incl. NE, KS)",
+ "leaves": [
+  691,
+  692,
+  693,
+  694,
+  695,
+  696
+ ],
+ "extra_leaves": [
+  697,
+  698,
+  699
+ ],
+ "none_found": false,
+ "notes": "Pages 1-3 are magazine/advertisement content with no route text and were skipped. Page 6 is a city map/advertisement with no route text and was skipped. Routes 601 and 602, whose headers appear only on EXTRA pages (7 and 9), were excluded per instructions. Several total-column figures on page 4 (top image) were partly cropped at the left margin of the scan; these were reconstructed from the preceding total plus the intermediate distance (noted 'rebuilt').",
+ "routes": [
+  {
+   "route": "594",
+   "origin": "Green Lake",
+   "destination": "Oshkosh, Wis.",
+   "total_mi": 28.1,
+   "reverse_route": "621",
+   "surface": "Via Ripon. Gravel and gravelly dirt. Route 592 offers an excellent option.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Green Lake",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 694,
+     "printed_page": null
+    },
+    {
+     "name": "Ripon",
+     "mi": 7.1,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 694,
+     "printed_page": null
+    },
+    {
+     "name": "Pickett",
+     "mi": 14.7,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 694,
+     "printed_page": null
+    },
+    {
+     "name": "Oshkosh",
+     "mi": 28.1,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 694,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "595",
+   "origin": "Green Lake",
+   "destination": "Fond du Lac, Wis.",
+   "total_mi": 29.2,
+   "reverse_route": "620",
+   "surface": "Via Ripon. Mostly good gravel.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Green Lake",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 694,
+     "printed_page": null
+    },
+    {
+     "name": "Ripon",
+     "mi": 7.1,
+     "page": 5,
+     "leaf": 695,
+     "printed_page": null
+    },
+    {
+     "name": "Fond du Lac",
+     "mi": 29.2,
+     "page": 5,
+     "leaf": 695,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "597",
+   "origin": "Madison",
+   "destination": "Fond du Lac, Wis.",
+   "total_mi": 72.8,
+   "reverse_route": "613",
+   "surface": "Via Beaver Dam and Waupun. Gravel, with a few stretches of dirt.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Madison",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 695,
+     "printed_page": null
+    },
+    {
+     "name": "Sun Prairie",
+     "mi": 11.8,
+     "page": 5,
+     "leaf": 695,
+     "printed_page": null
+    },
+    {
+     "name": "Columbus",
+     "mi": 27.3,
+     "page": 5,
+     "leaf": 695,
+     "printed_page": null
+    },
+    {
+     "name": "Beaver Dam",
+     "mi": 39.5,
+     "page": 5,
+     "leaf": 695,
+     "printed_page": null
+    },
+    {
+     "name": "Waupun",
+     "mi": 53.6,
+     "page": 5,
+     "leaf": 695,
+     "printed_page": null
+    },
+    {
+     "name": "Fond du Lac",
+     "mi": 72.8,
+     "page": 5,
+     "leaf": 695,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
