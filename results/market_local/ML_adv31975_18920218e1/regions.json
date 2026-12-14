@@ -1,0 +1,95 @@
+{
+ "issue": "ML_adv31975_18920218e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4409,
+   "ocr_real_words": 0.801,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.78,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://scotiapublic.advantage-preservation.com/viewer/GetPdfFile?47666633"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5626,
+   "ocr_real_words": 0.68,
+   "ocr_clean": 0.874,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.607,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://scotiapublic.advantage-preservation.com/viewer/GetPdfFile?47666636"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv31975_18920218_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.419,
+    0.166,
+    0.816,
+    0.256
+   ],
+   "ocr_hint": "Steers $3.00. UORS 1-1.10. Wheat coln. Many counties famished uniformed Sunday to attend Mr. Clement.\nr>8c. Corn 23c. Oats30e. clubs of from twonty-Sve to 100 m",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "scotiapublic.advantage-preservation.com",
+  "title_id": "adv31975",
+  "source_title_id": "31975",
+  "source_title": "Greeley Herald",
+  "town": "Greeley",
+  "state": "Nebraska",
+  "source_issue": "Padv_scotiapublic_31975_189202_rest_18920218",
+  "source_shard": "20261214-023202_00314_11bf7614e8",
+  "pages": [
+   1
+  ],
+  "page_urls": {
+   "1": "https://scotiapublic.advantage-preservation.com/viewer/GetPdfFile?47666633"
+  },
+  "county": "Greeley",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00203,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
