@@ -1,0 +1,537 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1917_vol_4_n0890",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1917_vol_4",
+ "title": "Official Automobile Blue Book 1917, vol. 4",
+ "year": 1917,
+ "volume": "4",
+ "region": "OH, MI, IN, KY with extensions into NY, PA, TN, IL",
+ "leaves": [
+  890,
+  891,
+  892,
+  893,
+  894,
+  895
+ ],
+ "extra_leaves": [
+  896,
+  897,
+  898
+ ],
+ "none_found": false,
+ "notes": "Pages 1 and 3 have their left (total-mileage) column cut off by the curled page edge for parts of Routes 793, 795, and 796; those mileages were rebuilt by cumulative addition of the printed intermediate-distance column and flagged 'rebuilt'. Surface paragraphs for all four routes were likewise partially cut off at the left margin on pages 1, 3, 5, and 6; they are reconstructed here as closely as the surviving text permits. The small running page headers (e.g. 'Route 798' atop page 5) do not match the route actually printed there; route boundaries were determined from the full 'Route NNN—origin to destination—mileage' headers only.",
+ "routes": [
+  {
+   "route": "793",
+   "origin": "Jackson",
+   "destination": "Coldwater, Mich.",
+   "total_mi": 44.9,
+   "reverse_route": "93",
+   "surface": "Via Concord and Homer. Mostly all gravel. Connecting at Coldwater with Route 795 for South Bend.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Jackson",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 890,
+     "printed_page": null
+    },
+    {
+     "name": "Spring Arbor",
+     "mi": 9.0,
+     "page": 1,
+     "note": "rebuilt",
+     "leaf": 890,
+     "printed_page": null
+    },
+    {
+     "name": "Concord",
+     "mi": 14.2,
+     "page": 1,
+     "note": "rebuilt",
+     "leaf": 890,
+     "printed_page": null
+    },
+    {
+     "name": "Homer",
+     "mi": 23.2,
+     "page": 1,
+     "note": "rebuilt",
+     "leaf": 890,
+     "printed_page": null
+    },
+    {
+     "name": "Tekonsha",
+     "mi": 33.7,
+     "page": 1,
+     "note": "rebuilt",
+     "leaf": 890,
+     "printed_page": null
+    },
+    {
+     "name": "Girard",
+     "mi": 38.6,
+     "page": 1,
+     "note": "rebuilt",
+     "leaf": 890,
+     "printed_page": null
+    },
+    {
+     "name": "Coldwater",
+     "mi": 44.9,
+     "page": 1,
+     "note": "rebuilt",
+     "leaf": 890,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "795",
+   "origin": "Detroit, Mich.",
+   "destination": "South Bend, Ind.",
+   "total_mi": 189.4,
+   "reverse_route": "90",
+   "surface": "Via Ypsilanti, Coldwater and Elkhart. The short line, and practically a full alternate to the more traveled route through Battle Creek and Kalamazoo. Concrete to Ypsilanti; balance gravel.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Detroit",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 890,
+     "printed_page": null
+    },
+    {
+     "name": "Dearborn",
+     "mi": 10.4,
+     "page": 2,
+     "leaf": 891,
+     "printed_page": null
+    },
+    {
+     "name": "Wayne",
+     "mi": 17.7,
+     "page": 2,
+     "leaf": 891,
+     "printed_page": null
+    },
+    {
+     "name": "Ypsilanti",
+     "mi": 29.9,
+     "page": 2,
+     "leaf": 891,
+     "printed_page": null
+    },
+    {
+     "name": "Saline",
+     "mi": 39.8,
+     "page": 2,
+     "leaf": 891,
+     "printed_page": null
+    },
+    {
+     "name": "Clinton",
+     "mi": 51.7,
+     "page": 2,
+     "leaf": 891,
+     "printed_page": null
+    },
+    {
+     "name": "Sand Lake",
+     "mi": 57.2,
+     "page": 2,
+     "leaf": 891,
+     "printed_page": null
+    },
+    {
+     "name": "Cambridge Corners",
+     "mi": 65.0,
+     "page": 2,
+     "leaf": 891,
+     "printed_page": null
+    },
+    {
+     "name": "Somerset",
+     "mi": 73.1,
+     "page": 2,
+     "leaf": 891,
+     "printed_page": null
+    },
+    {
+     "name": "Somerset Center",
+     "mi": 75.0,
+     "page": 2,
+     "leaf": 891,
+     "printed_page": null
+    },
+    {
+     "name": "Moscow",
+     "mi": 80.0,
+     "page": 2,
+     "leaf": 891,
+     "printed_page": null
+    },
+    {
+     "name": "Jonesville",
+     "mi": 89.1,
+     "page": 2,
+     "leaf": 891,
+     "printed_page": null
+    },
+    {
+     "name": "Allen",
+     "mi": 94.9,
+     "page": 2,
+     "leaf": 891,
+     "printed_page": null
+    },
+    {
+     "name": "Quincy",
+     "mi": 100.9,
+     "page": 2,
+     "leaf": 891,
+     "printed_page": null
+    },
+    {
+     "name": "Coldwater",
+     "mi": 107.4,
+     "page": 2,
+     "leaf": 891,
+     "printed_page": null
+    },
+    {
+     "name": "Kinderhook",
+     "mi": 117.0,
+     "page": 2,
+     "leaf": 891,
+     "printed_page": null
+    },
+    {
+     "name": "Lake George",
+     "mi": 119.8,
+     "page": 2,
+     "leaf": 891,
+     "printed_page": null
+    },
+    {
+     "name": "Orland",
+     "mi": 129.2,
+     "page": 2,
+     "leaf": 891,
+     "printed_page": null
+    },
+    {
+     "name": "Howe",
+     "mi": 142.4,
+     "page": 3,
+     "note": "rebuilt",
+     "leaf": 892,
+     "printed_page": null
+    },
+    {
+     "name": "Shipshewana",
+     "mi": 152.5,
+     "page": 3,
+     "note": "rebuilt",
+     "leaf": 892,
+     "printed_page": null
+    },
+    {
+     "name": "Middlebury",
+     "mi": 158.9,
+     "page": 3,
+     "note": "rebuilt",
+     "leaf": 892,
+     "printed_page": null
+    },
+    {
+     "name": "Elkhart",
+     "mi": 173.0,
+     "page": 3,
+     "note": "rebuilt",
+     "leaf": 892,
+     "printed_page": null
+    },
+    {
+     "name": "Mishawaka",
+     "mi": 185.2,
+     "page": 3,
+     "note": "rebuilt",
+     "leaf": 892,
+     "printed_page": null
+    },
+    {
+     "name": "South Bend",
+     "mi": 189.4,
+     "page": 3,
+     "note": "rebuilt",
+     "leaf": 892,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "796",
+   "origin": "Detroit, Mich.",
+   "destination": "Ft. Wayne, Ind.",
+   "total_mi": 164.0,
+   "reverse_route": "145",
+   "surface": "Via Ypsilanti, Saline, Wauseon and Bryan. First 30 miles concrete. Balance mostly gravel and macadam. As the road between Hicksville and Ft. Wayne may be under construction during 1917, an excellent option to this route will be Route 798 to Toledo and Route 475 to Ft. Wayne via Napoleon and Defiance.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Detroit",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 892,
+     "printed_page": null
+    },
+    {
+     "name": "Dearborn",
+     "mi": 10.4,
+     "page": 3,
+     "leaf": 892,
+     "printed_page": null
+    },
+    {
+     "name": "Inkster",
+     "mi": 13.8,
+     "page": 3,
+     "leaf": 892,
+     "printed_page": null
+    },
+    {
+     "name": "Wayne",
+     "mi": 17.7,
+     "page": 3,
+     "leaf": 892,
+     "printed_page": null
+    },
+    {
+     "name": "Canton",
+     "mi": 22.5,
+     "page": 3,
+     "leaf": 892,
+     "printed_page": null
+    },
+    {
+     "name": "Denton",
+     "mi": 25.0,
+     "page": 3,
+     "leaf": 892,
+     "printed_page": null
+    },
+    {
+     "name": "Ypsilanti",
+     "mi": 29.9,
+     "page": 4,
+     "leaf": 893,
+     "printed_page": null
+    },
+    {
+     "name": "Saline",
+     "mi": 39.8,
+     "page": 4,
+     "leaf": 893,
+     "printed_page": null
+    },
+    {
+     "name": "Macon",
+     "mi": 48.3,
+     "page": 4,
+     "leaf": 893,
+     "printed_page": null
+    },
+    {
+     "name": "Tecumseh",
+     "mi": 54.6,
+     "page": 4,
+     "leaf": 893,
+     "printed_page": null
+    },
+    {
+     "name": "Adrian",
+     "mi": 65.1,
+     "page": 4,
+     "leaf": 893,
+     "printed_page": null
+    },
+    {
+     "name": "Madison",
+     "mi": 67.9,
+     "page": 4,
+     "leaf": 893,
+     "printed_page": null
+    },
+    {
+     "name": "Fairfield",
+     "mi": 71.2,
+     "page": 4,
+     "leaf": 893,
+     "printed_page": null
+    },
+    {
+     "name": "Jasper, Mich.",
+     "mi": 72.4,
+     "page": 4,
+     "leaf": 893,
+     "printed_page": null
+    },
+    {
+     "name": "Seward, O.",
+     "mi": 79.0,
+     "page": 4,
+     "leaf": 893,
+     "printed_page": null
+    },
+    {
+     "name": "Winameg",
+     "mi": 85.6,
+     "page": 4,
+     "leaf": 893,
+     "printed_page": null
+    },
+    {
+     "name": "Ottokee",
+     "mi": 90.7,
+     "page": 4,
+     "leaf": 893,
+     "printed_page": null
+    },
+    {
+     "name": "Wauseon",
+     "mi": 94.7,
+     "page": 4,
+     "leaf": 893,
+     "printed_page": null
+    },
+    {
+     "name": "Archbold",
+     "mi": 105.2,
+     "page": 5,
+     "note": "rebuilt",
+     "leaf": 894,
+     "printed_page": null
+    },
+    {
+     "name": "Bryan",
+     "mi": 120.1,
+     "page": 5,
+     "note": "rebuilt",
+     "leaf": 894,
+     "printed_page": null
+    },
+    {
+     "name": "Farmer",
+     "mi": 129.0,
+     "page": 5,
+     "note": "rebuilt",
+     "leaf": 894,
+     "printed_page": null
+    },
+    {
+     "name": "Hicksville, Ohio",
+     "mi": 138.6,
+     "page": 5,
+     "note": "rebuilt",
+     "leaf": 894,
+     "printed_page": null
+    },
+    {
+     "name": "Maysville, Ind.",
+     "mi": 149.0,
+     "page": 5,
+     "note": "rebuilt",
+     "leaf": 894,
+     "printed_page": null
+    },
+    {
+     "name": "Fort Wayne",
+     "mi": 164.0,
+     "page": 5,
+     "note": "rebuilt",
+     "leaf": 894,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "798",
+   "origin": "Detroit, Mich.",
+   "destination": "Toledo, O.",
+   "total_mi": 59.3,
+   "reverse_route": "490",
+   "surface": "Via Monroe. Concrete to Monroe. We understand the road between Monroe and Toledo is to be constructed during 1917. If this is under construction use Note (a) to Ida and Route 792 the balance of the way to Toledo.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Detroit",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 894,
+     "printed_page": null
+    },
+    {
+     "name": "Wyandotte",
+     "mi": 11.5,
+     "page": 6,
+     "leaf": 895,
+     "printed_page": null
+    },
+    {
+     "name": "Sibley",
+     "mi": 14.4,
+     "page": 6,
+     "leaf": 895,
+     "printed_page": null
+    },
+    {
+     "name": "Trenton",
+     "mi": 15.9,
+     "page": 6,
+     "leaf": 895,
+     "printed_page": null
+    },
+    {
+     "name": "Newport",
+     "mi": 29.5,
+     "page": 6,
+     "leaf": 895,
+     "printed_page": null
+    },
+    {
+     "name": "Monroe",
+     "mi": 38.5,
+     "page": 6,
+     "leaf": 895,
+     "printed_page": null
+    },
+    {
+     "name": "La Salle",
+     "mi": 42.9,
+     "page": 6,
+     "leaf": 895,
+     "printed_page": null
+    },
+    {
+     "name": "Erie, Mich.",
+     "mi": 48.4,
+     "page": 6,
+     "leaf": 895,
+     "printed_page": null
+    },
+    {
+     "name": "Toledo",
+     "mi": 59.3,
+     "page": 6,
+     "leaf": 895,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

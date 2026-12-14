@@ -1,0 +1,512 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1913_v_4_n0838",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1913_v_4",
+ "title": "Official Automobile Blue Book 1913, vol. 4",
+ "year": 1913,
+ "volume": "4",
+ "region": "Middle West: IL, WI, OH, IN, MI, KY (IA extension routes only)",
+ "leaves": [
+  838,
+  839,
+  840,
+  841,
+  842
+ ],
+ "extra_leaves": [
+  843,
+  844,
+  845
+ ],
+ "none_found": false,
+ "notes": "Route 631R's header is not on any core page (only its continuation appears on page 1), so it is not listed. Routes 637 and 639 have headers only on EXTRA pages (6 and 7) and so belong to the next task. Route 634's printed text ends at Richmond (102.8, rebuilt from a cut-off total column) with a reference to Route 633 for the rest of the directions rather than its own entries to Indianapolis; treated as complete since no further text was printed for it. A place name at mi 94.2 on Route 633 is cut off at the page edge in the scan ('Hop...').",
+ "routes": [
+  {
+   "route": "633",
+   "origin": "Columbus, O.",
+   "destination": "Indianapolis, Ind.",
+   "total_mi": 176.4,
+   "reverse_route": "416",
+   "surface": "Via National Road to Springfield then through Dayton and Eaton to Richmond meeting National Road again. Level country on good pike all the way. For Descriptive Outline, see Route 416.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Columbus",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 838,
+     "printed_page": null
+    },
+    {
+     "name": "Alton",
+     "mi": 9.4,
+     "page": 1,
+     "leaf": 838,
+     "printed_page": null
+    },
+    {
+     "name": "W. Jefferson",
+     "mi": 14.4,
+     "page": 1,
+     "leaf": 838,
+     "printed_page": null
+    },
+    {
+     "name": "Lafayette",
+     "mi": 21.8,
+     "page": 1,
+     "leaf": 838,
+     "printed_page": null
+    },
+    {
+     "name": "Summerford",
+     "mi": 26.5,
+     "page": 1,
+     "leaf": 838,
+     "printed_page": null
+    },
+    {
+     "name": "Brighton",
+     "mi": 30.3,
+     "page": 1,
+     "leaf": 838,
+     "printed_page": null
+    },
+    {
+     "name": "Vienna",
+     "mi": 32.9,
+     "page": 1,
+     "leaf": 838,
+     "printed_page": null
+    },
+    {
+     "name": "Harmony",
+     "mi": 37.5,
+     "page": 1,
+     "leaf": 838,
+     "printed_page": null
+    },
+    {
+     "name": "Springfield",
+     "mi": 43.4,
+     "page": 1,
+     "leaf": 838,
+     "printed_page": null
+    },
+    {
+     "name": "Enon",
+     "mi": 51.2,
+     "page": 1,
+     "leaf": 838,
+     "printed_page": null
+    },
+    {
+     "name": "Fairfield",
+     "mi": 57.4,
+     "page": 1,
+     "leaf": 838,
+     "printed_page": null
+    },
+    {
+     "name": "Harshman",
+     "mi": 63.7,
+     "page": 2,
+     "leaf": 839,
+     "printed_page": null
+    },
+    {
+     "name": "Dayton",
+     "mi": 67.8,
+     "page": 2,
+     "leaf": 839,
+     "printed_page": null
+    },
+    {
+     "name": "Kingsville",
+     "mi": 72.6,
+     "page": 2,
+     "leaf": 839,
+     "printed_page": null
+    },
+    {
+     "name": "New Lebanon",
+     "mi": 78.3,
+     "page": 2,
+     "leaf": 839,
+     "printed_page": null
+    },
+    {
+     "name": "Johnsville",
+     "mi": 80.2,
+     "page": 2,
+     "leaf": 839,
+     "printed_page": null
+    },
+    {
+     "name": "West Alexandria",
+     "mi": 86.2,
+     "page": 2,
+     "leaf": 839,
+     "printed_page": null
+    },
+    {
+     "name": "Eaton, Ohio",
+     "mi": 91.7,
+     "page": 2,
+     "leaf": 839,
+     "printed_page": null
+    },
+    {
+     "name": "Hop",
+     "mi": 94.2,
+     "page": 2,
+     "note": "name cut off at page edge in scan",
+     "leaf": 839,
+     "printed_page": null
+    },
+    {
+     "name": "Westville",
+     "mi": 102.0,
+     "page": 2,
+     "leaf": 839,
+     "printed_page": null
+    },
+    {
+     "name": "Richmond, Ind.",
+     "mi": 107.6,
+     "page": 2,
+     "leaf": 839,
+     "printed_page": null
+    },
+    {
+     "name": "Centerville",
+     "mi": 113.7,
+     "page": 4,
+     "leaf": 841,
+     "printed_page": null
+    },
+    {
+     "name": "Germantown",
+     "mi": 119.7,
+     "page": 4,
+     "leaf": 841,
+     "printed_page": null
+    },
+    {
+     "name": "Cambridge City",
+     "mi": 123.0,
+     "page": 4,
+     "leaf": 841,
+     "printed_page": null
+    },
+    {
+     "name": "Dublin",
+     "mi": 124.9,
+     "page": 4,
+     "leaf": 841,
+     "printed_page": null
+    },
+    {
+     "name": "Lewisville",
+     "mi": 132.8,
+     "page": 4,
+     "leaf": 841,
+     "printed_page": null
+    },
+    {
+     "name": "Dunreith",
+     "mi": 137.2,
+     "page": 4,
+     "leaf": 841,
+     "printed_page": null
+    },
+    {
+     "name": "Ogden",
+     "mi": 139.1,
+     "page": 4,
+     "leaf": 841,
+     "printed_page": null
+    },
+    {
+     "name": "Raysville",
+     "mi": 141.4,
+     "page": 4,
+     "leaf": 841,
+     "printed_page": null
+    },
+    {
+     "name": "Knightstown",
+     "mi": 142.2,
+     "page": 4,
+     "leaf": 841,
+     "printed_page": null
+    },
+    {
+     "name": "Charlottesville",
+     "mi": 146.8,
+     "page": 4,
+     "leaf": 841,
+     "printed_page": null
+    },
+    {
+     "name": "Cleveland",
+     "mi": 148.7,
+     "page": 4,
+     "leaf": 841,
+     "printed_page": null
+    },
+    {
+     "name": "Greenfield",
+     "mi": 155.2,
+     "page": 4,
+     "leaf": 841,
+     "printed_page": null
+    },
+    {
+     "name": "Cumberland",
+     "mi": 165.3,
+     "page": 4,
+     "leaf": 841,
+     "printed_page": null
+    },
+    {
+     "name": "Indianapolis",
+     "mi": 176.4,
+     "page": 4,
+     "leaf": 841,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "634",
+   "origin": "Columbus, O.",
+   "destination": "Indianapolis, Ind.",
+   "total_mi": 171.6,
+   "reverse_route": "417",
+   "surface": "Via National Road. Good gravel or macadam all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Columbus",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 841,
+     "printed_page": null
+    },
+    {
+     "name": "Alton",
+     "mi": 9.4,
+     "page": 4,
+     "leaf": 841,
+     "printed_page": null
+    },
+    {
+     "name": "W. Jefferson",
+     "mi": 14.4,
+     "page": 4,
+     "leaf": 841,
+     "printed_page": null
+    },
+    {
+     "name": "Lafayette",
+     "mi": 21.8,
+     "page": 5,
+     "leaf": 842,
+     "printed_page": null
+    },
+    {
+     "name": "Summerford",
+     "mi": 26.5,
+     "page": 5,
+     "leaf": 842,
+     "printed_page": null
+    },
+    {
+     "name": "Brighton",
+     "mi": 30.3,
+     "page": 5,
+     "leaf": 842,
+     "printed_page": null
+    },
+    {
+     "name": "Vienna",
+     "mi": 32.9,
+     "page": 5,
+     "leaf": 842,
+     "printed_page": null
+    },
+    {
+     "name": "Harmony",
+     "mi": 37.5,
+     "page": 5,
+     "leaf": 842,
+     "printed_page": null
+    },
+    {
+     "name": "Springfield",
+     "mi": 43.4,
+     "page": 5,
+     "leaf": 842,
+     "printed_page": null
+    },
+    {
+     "name": "Donnelsville",
+     "mi": 51.0,
+     "page": 5,
+     "leaf": 842,
+     "printed_page": null
+    },
+    {
+     "name": "Forgy",
+     "mi": 53.3,
+     "page": 5,
+     "leaf": 842,
+     "printed_page": null
+    },
+    {
+     "name": "Brandt",
+     "mi": 58.8,
+     "page": 5,
+     "leaf": 842,
+     "printed_page": null
+    },
+    {
+     "name": "Fountaine",
+     "mi": 61.2,
+     "page": 5,
+     "leaf": 842,
+     "printed_page": null
+    },
+    {
+     "name": "Tadmore",
+     "mi": 62.8,
+     "page": 5,
+     "leaf": 842,
+     "printed_page": null
+    },
+    {
+     "name": "Vandalia",
+     "mi": 64.9,
+     "page": 5,
+     "note": "rebuilt",
+     "leaf": 842,
+     "printed_page": null
+    },
+    {
+     "name": "Englewood",
+     "mi": 70.6,
+     "page": 5,
+     "leaf": 842,
+     "printed_page": null
+    },
+    {
+     "name": "Arlington",
+     "mi": 77.3,
+     "page": 5,
+     "leaf": 842,
+     "printed_page": null
+    },
+    {
+     "name": "Lewisburgh",
+     "mi": 83.5,
+     "page": 5,
+     "leaf": 842,
+     "printed_page": null
+    },
+    {
+     "name": "Gettysburg",
+     "mi": 93.3,
+     "page": 5,
+     "leaf": 842,
+     "printed_page": null
+    },
+    {
+     "name": "Richmond",
+     "mi": 102.8,
+     "page": 5,
+     "note": "rebuilt",
+     "leaf": 842,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "635",
+   "origin": "Richmond",
+   "destination": "Muncie, Ind.",
+   "total_mi": 48.3,
+   "reverse_route": "487",
+   "surface": "Via Newcastle. Fair to good gravel all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Richmond",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 842,
+     "printed_page": null
+    },
+    {
+     "name": "Greens Fork",
+     "mi": 10.5,
+     "page": 5,
+     "leaf": 842,
+     "printed_page": null
+    },
+    {
+     "name": "Hagerstown",
+     "mi": 17.1,
+     "page": 5,
+     "printed_mi": 7.1,
+     "note": "rebuilt",
+     "leaf": 842,
+     "printed_page": null
+    },
+    {
+     "name": "Newcastle",
+     "mi": 28.2,
+     "page": 6,
+     "leaf": 843,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Summit",
+     "mi": 33.7,
+     "page": 6,
+     "leaf": 843,
+     "printed_page": null
+    },
+    {
+     "name": "Springport",
+     "mi": 36.9,
+     "page": 6,
+     "leaf": 843,
+     "printed_page": null
+    },
+    {
+     "name": "Oakville",
+     "mi": 39.2,
+     "page": 6,
+     "leaf": 843,
+     "printed_page": null
+    },
+    {
+     "name": "Cowan",
+     "mi": 41.1,
+     "page": 6,
+     "leaf": 843,
+     "printed_page": null
+    },
+    {
+     "name": "Muncie",
+     "mi": 48.3,
+     "page": 6,
+     "leaf": 843,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,468 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1917_vol_4_n0749",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1917_vol_4",
+ "title": "Official Automobile Blue Book 1917, vol. 4",
+ "year": 1917,
+ "volume": "4",
+ "region": "OH, MI, IN, KY with extensions into NY, PA, TN, IL",
+ "leaves": [
+  749,
+  750,
+  751,
+  752,
+  753,
+  754
+ ],
+ "extra_leaves": [
+  755,
+  756,
+  757
+ ],
+ "none_found": false,
+ "notes": "On pages 2 and 6 the Total-mileage column was cut off along the inner margin; mileages for the affected intermediate places were reconstructed by adding the printed intermediate distance to the previous total and flagged with note 'rebuilt'. Route 651's header is on core page 5 but its directions finish on extra page 7; Route 652, whose header appears only on extra page 7, was excluded per instructions.",
+ "routes": [
+  {
+   "route": "647",
+   "origin": "Portsmouth",
+   "destination": "Columbus, O.",
+   "total_mi": 89.9,
+   "reverse_route": "619",
+   "surface": "Via Waverly, Chillicothe and Circleville. Gravel and macadam with some stretches of concrete. A few water bars north of Waverly.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Portsmouth",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 749,
+     "printed_page": null
+    },
+    {
+     "name": "Lucasville",
+     "mi": 10.4,
+     "page": 1,
+     "leaf": 749,
+     "printed_page": null
+    },
+    {
+     "name": "Wakefield P. O.",
+     "mi": 17.0,
+     "page": 1,
+     "leaf": 749,
+     "printed_page": null
+    },
+    {
+     "name": "Piketon",
+     "mi": 24.2,
+     "page": 1,
+     "leaf": 749,
+     "printed_page": null
+    },
+    {
+     "name": "Waverly",
+     "mi": 28.7,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 750,
+     "printed_page": null
+    },
+    {
+     "name": "Alma",
+     "mi": 33.0,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 750,
+     "printed_page": null
+    },
+    {
+     "name": "Chillicothe",
+     "mi": 41.1,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 750,
+     "printed_page": null
+    },
+    {
+     "name": "Hopetown",
+     "mi": 48.3,
+     "page": 2,
+     "leaf": 750,
+     "printed_page": null
+    },
+    {
+     "name": "Circleville",
+     "mi": 60.6,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 750,
+     "printed_page": null
+    },
+    {
+     "name": "Bloomfield",
+     "mi": 69.4,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 750,
+     "printed_page": null
+    },
+    {
+     "name": "Columbus",
+     "mi": 89.9,
+     "page": 3,
+     "leaf": 751,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "648",
+   "origin": "Chillicothe",
+   "destination": "Dayton, O.",
+   "total_mi": 74.6,
+   "reverse_route": "718",
+   "surface": "Via Washington Court House and Xenia. Macadam or gravel all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Chillicothe",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 751,
+     "printed_page": null
+    },
+    {
+     "name": "Frankfort",
+     "mi": 12.4,
+     "page": 3,
+     "leaf": 751,
+     "printed_page": null
+    },
+    {
+     "name": "Austin",
+     "mi": 15.7,
+     "page": 3,
+     "leaf": 751,
+     "printed_page": null
+    },
+    {
+     "name": "Washington Court House",
+     "mi": 29.7,
+     "page": 3,
+     "leaf": 751,
+     "printed_page": null
+    },
+    {
+     "name": "Jamestown",
+     "mi": 47.4,
+     "page": 3,
+     "leaf": 751,
+     "printed_page": null
+    },
+    {
+     "name": "Xenia",
+     "mi": 59.1,
+     "page": 3,
+     "leaf": 751,
+     "printed_page": null
+    },
+    {
+     "name": "Dayton",
+     "mi": 74.6,
+     "page": 3,
+     "leaf": 751,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "649",
+   "origin": "Chillicothe",
+   "destination": "Springfield, O.",
+   "total_mi": 67.4,
+   "reverse_route": "719",
+   "surface": "Via Washington Court House, Jeffersonville and South Charleston. Stone and gravel all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Chillicothe",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 752,
+     "printed_page": null
+    },
+    {
+     "name": "Washington Court House",
+     "mi": 29.7,
+     "page": 4,
+     "printed_mi": 0.0,
+     "note": "reset",
+     "leaf": 752,
+     "printed_page": null
+    },
+    {
+     "name": "Jeffersonville",
+     "mi": 41.0,
+     "page": 4,
+     "printed_mi": 11.3,
+     "note": "reset",
+     "leaf": 752,
+     "printed_page": null
+    },
+    {
+     "name": "South Solon",
+     "mi": 48.0,
+     "page": 4,
+     "printed_mi": 18.3,
+     "note": "reset",
+     "leaf": 752,
+     "printed_page": null
+    },
+    {
+     "name": "South Charleston",
+     "mi": 54.2,
+     "page": 4,
+     "printed_mi": 24.5,
+     "note": "reset",
+     "leaf": 752,
+     "printed_page": null
+    },
+    {
+     "name": "Springfield",
+     "mi": 67.4,
+     "page": 4,
+     "printed_mi": 37.7,
+     "note": "reset",
+     "leaf": 752,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "650",
+   "origin": "Chillicothe",
+   "destination": "Newark, O.",
+   "total_mi": 68.2,
+   "reverse_route": "527",
+   "surface": "Via Lancaster, Buckeye Lake and Jacksontown. Stone and macadam practically all the way. This is a very scenic trip via Buckeye Lake, which is a popular summer resort and a beautiful body of water.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Chillicothe",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 752,
+     "printed_page": null
+    },
+    {
+     "name": "Hopetown",
+     "mi": 3.5,
+     "page": 4,
+     "leaf": 752,
+     "printed_page": null
+    },
+    {
+     "name": "Kingston",
+     "mi": 11.1,
+     "page": 5,
+     "leaf": 753,
+     "printed_page": null
+    },
+    {
+     "name": "Meade",
+     "mi": 13.9,
+     "page": 5,
+     "leaf": 753,
+     "printed_page": null
+    },
+    {
+     "name": "Tarlton",
+     "mi": 20.7,
+     "page": 5,
+     "leaf": 753,
+     "printed_page": null
+    },
+    {
+     "name": "Oakland",
+     "mi": 23.8,
+     "page": 5,
+     "leaf": 753,
+     "printed_page": null
+    },
+    {
+     "name": "Lancaster",
+     "mi": 36.1,
+     "page": 5,
+     "leaf": 753,
+     "printed_page": null
+    },
+    {
+     "name": "Thurston",
+     "mi": 47.0,
+     "page": 5,
+     "leaf": 753,
+     "printed_page": null
+    },
+    {
+     "name": "Millersport",
+     "mi": null,
+     "page": 5,
+     "note": "figure cut off",
+     "leaf": 753,
+     "printed_page": null
+    },
+    {
+     "name": "Buckeye Lake Park",
+     "mi": 55.9,
+     "page": 5,
+     "leaf": 753,
+     "printed_page": null
+    },
+    {
+     "name": "Jacksontown",
+     "mi": 61.1,
+     "page": 5,
+     "leaf": 753,
+     "printed_page": null
+    },
+    {
+     "name": "Newark",
+     "mi": 68.2,
+     "page": 5,
+     "leaf": 753,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "651",
+   "origin": "Chillicothe",
+   "destination": "Cincinnati, O.",
+   "total_mi": 96.7,
+   "reverse_route": "673",
+   "surface": "Via Greenfield, Highland, Blanchester and Milford. An option to Route 652, over what is known as the College Road. Almost all gravel, excepting for city pavements. This is a very beautiful trip, especially the first part to Greenfield, through a very rolling country, crossing one ridge after another.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Chillicothe",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 753,
+     "printed_page": null
+    },
+    {
+     "name": "Frankfort",
+     "mi": 12.5,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 754,
+     "printed_page": null
+    },
+    {
+     "name": "Austin",
+     "mi": 15.8,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 754,
+     "printed_page": null
+    },
+    {
+     "name": "Greenfield",
+     "mi": 27.1,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 754,
+     "printed_page": null
+    },
+    {
+     "name": "East Monroe",
+     "mi": 33.5,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 754,
+     "printed_page": null
+    },
+    {
+     "name": "Leesburg",
+     "mi": 36.8,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 754,
+     "printed_page": null
+    },
+    {
+     "name": "Highland",
+     "mi": 39.2,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 754,
+     "printed_page": null
+    },
+    {
+     "name": "New Vienna",
+     "mi": 44.4,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 754,
+     "printed_page": null
+    },
+    {
+     "name": "Martinsville",
+     "mi": 50.8,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 754,
+     "printed_page": null
+    },
+    {
+     "name": "Blanchester",
+     "mi": 60.4,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 754,
+     "printed_page": null
+    },
+    {
+     "name": "Butlerville",
+     "mi": 66.7,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 754,
+     "printed_page": null
+    },
+    {
+     "name": "Goshen",
+     "mi": 72.7,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 754,
+     "printed_page": null
+    },
+    {
+     "name": "Milford",
+     "mi": 81.3,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 754,
+     "printed_page": null
+    },
+    {
+     "name": "Plainville",
+     "mi": 85.8,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 754,
+     "printed_page": null
+    },
+    {
+     "name": "Cincinnati",
+     "mi": 96.7,
+     "page": 7,
+     "leaf": 755,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

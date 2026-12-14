@@ -1,0 +1,551 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv_1024_a92_1915_v_4_n0870",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv_1024_a92_1915_v_4",
+ "title": "Official Automobile Blue Book 1915, vol. 4",
+ "year": 1915,
+ "volume": "4",
+ "region": "Middle West: IL, IN, OH, WI, MI, KY (IA extension routes only)",
+ "leaves": [
+  870,
+  871,
+  872,
+  873,
+  874,
+  875
+ ],
+ "extra_leaves": [
+  876,
+  877,
+  878
+ ],
+ "none_found": false,
+ "notes": "Routes 593 and 594 end their printed running directions (at Piqua 50.9 and Coshocton 92.4 respectively) short of the header's stated total mileage (98.9 and 124.1), with a cross-reference ('See Route 611...', 'See Route 689...') directing the reader to another route for the remainder of the journey; since the directions do not resume at 0.0 within this route's text, these are marked complete: false rather than 'reset'. Route 591's header is preceded on page 1 by running directions and a 'Note (a)' belonging to an earlier route whose header is not on the core pages, so that text was excluded per instructions. Route 595 (header on EXTRA page 7) and Route 601 (header on EXTRA page 9) were excluded as their headers are not on the core pages.",
+ "routes": [
+  {
+   "route": "591",
+   "origin": "Cleveland",
+   "destination": "Columbus, O.",
+   "total_mi": 153.1,
+   "reverse_route": "622",
+   "surface": "The most direct route. Via Medina, Ashland, Mansfield, Galion and Delaware. Asphalt, macadam and brick to Medina; thence fair-to-good dirt to Ashland; balance good gravel and macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cleveland",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 870,
+     "printed_page": null
+    },
+    {
+     "name": "Brooklyn",
+     "mi": 4.7,
+     "page": 1,
+     "leaf": 870,
+     "printed_page": null
+    },
+    {
+     "name": "Strongsville",
+     "mi": 16.0,
+     "page": 2,
+     "leaf": 871,
+     "printed_page": null
+    },
+    {
+     "name": "Brunswick",
+     "mi": 21.2,
+     "page": 2,
+     "leaf": 871,
+     "printed_page": null
+    },
+    {
+     "name": "Medina",
+     "mi": 28.4,
+     "page": 2,
+     "leaf": 871,
+     "printed_page": null
+    },
+    {
+     "name": "Whittlesey",
+     "mi": 33.2,
+     "page": 2,
+     "leaf": 871,
+     "printed_page": null
+    },
+    {
+     "name": "Lodi",
+     "mi": 39.3,
+     "page": 2,
+     "leaf": 871,
+     "printed_page": null
+    },
+    {
+     "name": "West Salem",
+     "mi": 45.7,
+     "page": 2,
+     "leaf": 871,
+     "printed_page": null
+    },
+    {
+     "name": "Ashland",
+     "mi": 59.1,
+     "page": 2,
+     "leaf": 871,
+     "printed_page": null
+    },
+    {
+     "name": "Olivesburg",
+     "mi": 65.1,
+     "page": 2,
+     "leaf": 871,
+     "printed_page": null
+    },
+    {
+     "name": "Epworth",
+     "mi": 68.8,
+     "page": 2,
+     "leaf": 871,
+     "printed_page": null
+    },
+    {
+     "name": "Mansfield",
+     "mi": 76.1,
+     "page": 3,
+     "leaf": 872,
+     "printed_page": null
+    },
+    {
+     "name": "Galion",
+     "mi": 90.6,
+     "page": 3,
+     "leaf": 872,
+     "printed_page": null
+    },
+    {
+     "name": "West Point",
+     "mi": 96.8,
+     "page": 3,
+     "leaf": 872,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Gilead",
+     "mi": 104.8,
+     "page": 3,
+     "leaf": 872,
+     "printed_page": null
+    },
+    {
+     "name": "Cardington",
+     "mi": 110.3,
+     "page": 3,
+     "leaf": 872,
+     "printed_page": null
+    },
+    {
+     "name": "Westfield",
+     "mi": 117.4,
+     "page": 3,
+     "leaf": 872,
+     "printed_page": null
+    },
+    {
+     "name": "Delaware",
+     "mi": 128.9,
+     "page": 3,
+     "leaf": 872,
+     "printed_page": null
+    },
+    {
+     "name": "Lewis Center",
+     "mi": 136.5,
+     "page": 3,
+     "leaf": 872,
+     "printed_page": null
+    },
+    {
+     "name": "Glenmary Park",
+     "mi": 141.6,
+     "page": 3,
+     "leaf": 872,
+     "printed_page": null
+    },
+    {
+     "name": "Worthington",
+     "mi": 143.5,
+     "page": 3,
+     "leaf": 872,
+     "printed_page": null
+    },
+    {
+     "name": "Columbus",
+     "mi": 153.1,
+     "page": 3,
+     "leaf": 872,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "591A",
+   "origin": "Cleveland",
+   "destination": "Mansfield, O.",
+   "total_mi": 83.3,
+   "reverse_route": "622A",
+   "surface": "Via Elyria, Oberlin and New London. Good brick or concrete to Oberlin. Balance of the way practically all good macadam or stone. This is a new route and for 1915 will be the best route between Cleveland and Mansfield. It is advisable to use this in connection with Route 591 for Columbus travel.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cleveland",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 873,
+     "printed_page": null
+    },
+    {
+     "name": "Oberlin",
+     "mi": 34.1,
+     "page": 4,
+     "leaf": 873,
+     "printed_page": null
+    },
+    {
+     "name": "Wellington",
+     "mi": 42.2,
+     "page": 4,
+     "leaf": 873,
+     "printed_page": null
+    },
+    {
+     "name": "Brighton",
+     "mi": 47.0,
+     "page": 4,
+     "leaf": 873,
+     "printed_page": null
+    },
+    {
+     "name": "Rochester",
+     "mi": 51.7,
+     "page": 4,
+     "leaf": 873,
+     "printed_page": null
+    },
+    {
+     "name": "New London",
+     "mi": 57.3,
+     "page": 4,
+     "leaf": 873,
+     "printed_page": null
+    },
+    {
+     "name": "Herford",
+     "mi": 59.1,
+     "page": 4,
+     "leaf": 873,
+     "printed_page": null
+    },
+    {
+     "name": "Ruggles",
+     "mi": 61.2,
+     "page": 4,
+     "leaf": 873,
+     "printed_page": null
+    },
+    {
+     "name": "Savannah",
+     "mi": 65.9,
+     "page": 4,
+     "leaf": 873,
+     "printed_page": null
+    },
+    {
+     "name": "Olivesburg",
+     "mi": 72.1,
+     "page": 4,
+     "leaf": 873,
+     "printed_page": null
+    },
+    {
+     "name": "Epworth",
+     "mi": 76.0,
+     "page": 4,
+     "leaf": 873,
+     "printed_page": null
+    },
+    {
+     "name": "Mansfield",
+     "mi": 83.3,
+     "page": 4,
+     "leaf": 873,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "592",
+   "origin": "Bellevue",
+   "destination": "Springfield, O.",
+   "total_mi": 116.2,
+   "reverse_route": "653",
+   "surface": "Via Bucyrus, Marion and Marysville. A direct connection over fine gravel roads for points in Northwestern and Northeastern Ohio.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Bellevue",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 873,
+     "printed_page": null
+    },
+    {
+     "name": "Bucyrus",
+     "mi": 35.9,
+     "page": 4,
+     "leaf": 873,
+     "printed_page": null
+    },
+    {
+     "name": "Marion",
+     "mi": 53.5,
+     "page": 4,
+     "leaf": 873,
+     "printed_page": null
+    },
+    {
+     "name": "Prospect",
+     "mi": 63.9,
+     "page": 5,
+     "leaf": 874,
+     "printed_page": null
+    },
+    {
+     "name": "Pharisburg",
+     "mi": 74.1,
+     "page": 5,
+     "leaf": 874,
+     "printed_page": null
+    },
+    {
+     "name": "Marysville",
+     "mi": 82.4,
+     "page": 5,
+     "leaf": 874,
+     "printed_page": null
+    },
+    {
+     "name": "Milford Center",
+     "mi": 87.9,
+     "page": 5,
+     "leaf": 874,
+     "printed_page": null
+    },
+    {
+     "name": "Irwin",
+     "mi": 92.8,
+     "page": 5,
+     "leaf": 874,
+     "printed_page": null
+    },
+    {
+     "name": "Mechanicsburg",
+     "mi": 98.2,
+     "page": 5,
+     "leaf": 874,
+     "printed_page": null
+    },
+    {
+     "name": "New Moorefield",
+     "mi": 108.7,
+     "page": 5,
+     "leaf": 874,
+     "printed_page": null
+    },
+    {
+     "name": "Springfield",
+     "mi": 116.2,
+     "page": 5,
+     "leaf": 874,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "593",
+   "origin": "Marysville, O.",
+   "destination": "Richmond, Ind.",
+   "total_mi": 98.9,
+   "reverse_route": "419",
+   "surface": "Via Urbana. Good macadam all the way.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Marysville",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 874,
+     "printed_page": null
+    },
+    {
+     "name": "Milford Center",
+     "mi": 5.3,
+     "page": 5,
+     "leaf": 874,
+     "printed_page": null
+    },
+    {
+     "name": "Urbana",
+     "mi": 24.4,
+     "page": 5,
+     "leaf": 874,
+     "printed_page": null
+    },
+    {
+     "name": "St. Paris",
+     "mi": 35.8,
+     "page": 5,
+     "leaf": 874,
+     "printed_page": null
+    },
+    {
+     "name": "Lena",
+     "mi": 39.7,
+     "page": 5,
+     "leaf": 874,
+     "printed_page": null
+    },
+    {
+     "name": "Fletcher",
+     "mi": 44.1,
+     "page": 5,
+     "leaf": 874,
+     "printed_page": null
+    },
+    {
+     "name": "Piqua",
+     "mi": 50.9,
+     "page": 6,
+     "leaf": 875,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "594",
+   "origin": "Cleveland",
+   "destination": "Zanesville, O.",
+   "total_mi": 124.1,
+   "reverse_route": "643",
+   "surface": "Via Medina, Wooster and Coshocton. Good pavement as far as Medina; balance of the way over good dirt or gravel, with stretches of fine macadam.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Cleveland",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 875,
+     "printed_page": null
+    },
+    {
+     "name": "Brooklyn",
+     "mi": 3.8,
+     "page": 6,
+     "leaf": 875,
+     "printed_page": null
+    },
+    {
+     "name": "Brunswick",
+     "mi": 21.1,
+     "page": 6,
+     "leaf": 875,
+     "printed_page": null
+    },
+    {
+     "name": "Medina",
+     "mi": 28.1,
+     "page": 6,
+     "leaf": 875,
+     "printed_page": null
+    },
+    {
+     "name": "Seville",
+     "mi": 36.8,
+     "page": 6,
+     "leaf": 875,
+     "printed_page": null
+    },
+    {
+     "name": "Creston",
+     "mi": 39.5,
+     "page": 6,
+     "leaf": 875,
+     "printed_page": null
+    },
+    {
+     "name": "No. Jackson",
+     "mi": 41.1,
+     "page": 6,
+     "leaf": 875,
+     "printed_page": null
+    },
+    {
+     "name": "Madisonburg",
+     "mi": 48.1,
+     "page": 6,
+     "leaf": 875,
+     "printed_page": null
+    },
+    {
+     "name": "Wooster",
+     "mi": 52.4,
+     "page": 6,
+     "leaf": 875,
+     "printed_page": null
+    },
+    {
+     "name": "Moorland",
+     "mi": 58.4,
+     "page": 6,
+     "leaf": 875,
+     "printed_page": null
+    },
+    {
+     "name": "Holmesville",
+     "mi": 64.5,
+     "page": 6,
+     "leaf": 875,
+     "printed_page": null
+    },
+    {
+     "name": "Millersburg",
+     "mi": 70.0,
+     "page": 6,
+     "leaf": 875,
+     "printed_page": null
+    },
+    {
+     "name": "Bloomfield",
+     "mi": 78.2,
+     "page": 6,
+     "leaf": 875,
+     "printed_page": null
+    },
+    {
+     "name": "Keene",
+     "mi": 86.5,
+     "page": 7,
+     "leaf": 876,
+     "printed_page": null
+    },
+    {
+     "name": "Coshocton",
+     "mi": 92.4,
+     "page": 7,
+     "leaf": 876,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

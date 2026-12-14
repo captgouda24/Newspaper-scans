@@ -1,0 +1,472 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1917_vol_4_n0205",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1917_vol_4",
+ "title": "Official Automobile Blue Book 1917, vol. 4",
+ "year": 1917,
+ "volume": "4",
+ "region": "OH, MI, IN, KY with extensions into NY, PA, TN, IL",
+ "leaves": [
+  205,
+  206,
+  207,
+  208,
+  209
+ ],
+ "extra_leaves": [
+  210,
+  211,
+  212
+ ],
+ "none_found": false,
+ "notes": "Totals for several entries were partly obscured by the page gutter/curl (e.g. in Routes 146, 147, 150a, 155); these were rebuilt from the previous total plus the printed intermediate mileage and marked 'rebuilt'. Routes 156 and 160, whose headers appear only on EXTRA pages (6 and 8), were excluded per instructions. Routes 151 and 155, which began on CORE page 5, were followed to completion onto EXTRA page 6.",
+ "routes": [
+  {
+   "route": "145a",
+   "origin": "Hicksville",
+   "destination": "Defiance",
+   "total_mi": 21.4,
+   "reverse_route": "475",
+   "surface": "Via Bruenersburg. Gravel road all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Hicksville",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 205,
+     "printed_page": null
+    },
+    {
+     "name": "Bruenersburg",
+     "mi": 19.4,
+     "page": 1,
+     "leaf": 205,
+     "printed_page": null
+    },
+    {
+     "name": "Defiance",
+     "mi": 21.4,
+     "page": 1,
+     "leaf": 205,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "146",
+   "origin": "Bryan, O.",
+   "destination": "Jackson, Mich.",
+   "total_mi": 64.3,
+   "reverse_route": "857",
+   "surface": "Via Somerset. Mostly good gravel, with some good dirt. This makes an excellent connection from Northwestern Ohio into Central Michigan.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Bryan",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 205,
+     "printed_page": null
+    },
+    {
+     "name": "Pulaski",
+     "mi": 4.2,
+     "page": 1,
+     "leaf": 205,
+     "printed_page": null
+    },
+    {
+     "name": "West Unity",
+     "mi": 10.7,
+     "page": 1,
+     "leaf": 205,
+     "printed_page": null
+    },
+    {
+     "name": "Alvordton",
+     "mi": 16.3,
+     "page": 1,
+     "leaf": 205,
+     "printed_page": null
+    },
+    {
+     "name": "Primrose",
+     "mi": 17.3,
+     "page": 1,
+     "leaf": 205,
+     "printed_page": null
+    },
+    {
+     "name": "Waldron",
+     "mi": 21.5,
+     "page": 1,
+     "leaf": 205,
+     "printed_page": null
+    },
+    {
+     "name": "Hudson",
+     "mi": 33.2,
+     "page": 1,
+     "leaf": 205,
+     "printed_page": null
+    },
+    {
+     "name": "Somerset",
+     "mi": 47.9,
+     "page": 1,
+     "leaf": 205,
+     "printed_page": null
+    },
+    {
+     "name": "Jackson",
+     "mi": 64.3,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 206,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "147",
+   "origin": "Bryan, Ohio",
+   "destination": "Battle Creek, Mich.",
+   "total_mi": 86.6,
+   "reverse_route": "829",
+   "surface": "Via Coldwater. A splendid connection from northwestern Ohio into south-central Michigan. Good gravel and macadam (excepting some 3 or 4 miles) to Fremont, Ind. Next 34 miles good gravel, followed by 7 miles of natural gravelly dirt; balance macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Bryan",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 206,
+     "printed_page": null
+    },
+    {
+     "name": "West Jefferson",
+     "mi": 6.6,
+     "page": 2,
+     "leaf": 206,
+     "printed_page": null
+    },
+    {
+     "name": "Montpelier",
+     "mi": 10.5,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 206,
+     "printed_page": null
+    },
+    {
+     "name": "Bridgewater Center",
+     "mi": 16.4,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 206,
+     "printed_page": null
+    },
+    {
+     "name": "Cooney",
+     "mi": 22.3,
+     "page": 2,
+     "leaf": 206,
+     "printed_page": null
+    },
+    {
+     "name": "Fremont",
+     "mi": 35.9,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 206,
+     "printed_page": null
+    },
+    {
+     "name": "Kinderhook",
+     "mi": 40.3,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 206,
+     "printed_page": null
+    },
+    {
+     "name": "Coldwater",
+     "mi": 53.9,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 206,
+     "printed_page": null
+    },
+    {
+     "name": "Battle Creek",
+     "mi": 86.6,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 206,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "150",
+   "origin": "Ft. Wayne, Ind.",
+   "destination": "Toledo, Ohio",
+   "total_mi": 111.2,
+   "reverse_route": "475",
+   "surface": "Via New Haven, Defiance, Napoleon and Maumee. Concrete to New Haven. Gravel and macadam balance of way. An excellent option to Defiance is to use Route 145 to Hicksville, in conjunction with Note (a) at end of same. For thru travel to Cleveland, use this route at Defiance and use Note (a) to Portage, then Routes 102 & 451.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Ft. Wayne",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 206,
+     "printed_page": null
+    },
+    {
+     "name": "New Haven",
+     "mi": 6.5,
+     "page": 3,
+     "leaf": 207,
+     "printed_page": null
+    },
+    {
+     "name": "Woodburn",
+     "mi": 18.0,
+     "page": 3,
+     "leaf": 207,
+     "printed_page": null
+    },
+    {
+     "name": "Antwerp",
+     "mi": 26.8,
+     "page": 3,
+     "leaf": 207,
+     "printed_page": null
+    },
+    {
+     "name": "Defiance",
+     "mi": 51.2,
+     "page": 3,
+     "leaf": 207,
+     "printed_page": null
+    },
+    {
+     "name": "Florida",
+     "mi": 61.1,
+     "page": 3,
+     "leaf": 207,
+     "printed_page": null
+    },
+    {
+     "name": "Napoleon",
+     "mi": 68.9,
+     "page": 3,
+     "leaf": 207,
+     "printed_page": null
+    },
+    {
+     "name": "Liberty Center",
+     "mi": 78.0,
+     "page": 3,
+     "leaf": 207,
+     "printed_page": null
+    },
+    {
+     "name": "Neapolis",
+     "mi": 88.2,
+     "page": 4,
+     "leaf": 208,
+     "printed_page": null
+    },
+    {
+     "name": "Waterville",
+     "mi": 96.2,
+     "page": 4,
+     "leaf": 208,
+     "printed_page": null
+    },
+    {
+     "name": "Maumee",
+     "mi": 102.0,
+     "page": 4,
+     "leaf": 208,
+     "printed_page": null
+    },
+    {
+     "name": "Toledo",
+     "mi": 111.2,
+     "page": 4,
+     "leaf": 208,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "150a",
+   "origin": "Defiance",
+   "destination": "Portage, O.",
+   "total_mi": 38.9,
+   "reverse_route": "513",
+   "surface": "Via Canal Road to Florida, then north of Malinta. Macadam, stone and gravel all the way. This Note used in connection with Route 102 to Fremont, then 451 to Cleveland, offers an excellent connection for travel from the west going to Cleveland via Defiance.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Defiance",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 208,
+     "printed_page": null
+    },
+    {
+     "name": "Florida",
+     "mi": 9.8,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 208,
+     "printed_page": null
+    },
+    {
+     "name": "Portage",
+     "mi": 38.9,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 208,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "151",
+   "origin": "Defiance",
+   "destination": "Fostoria, O.",
+   "total_mi": 58.1,
+   "reverse_route": "519",
+   "surface": "Via Deshler and North Baltimore. A fine connection across Northwestern Ohio which provides, in conjunction with Route 150 from Ft. Wayne, and Route 763 to Cleveland, the best and shortest route between these two cities. Good stone, gravel and macadam all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Defiance",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 209,
+     "printed_page": null
+    },
+    {
+     "name": "New Bavaria",
+     "mi": 12.3,
+     "page": 5,
+     "leaf": 209,
+     "printed_page": null
+    },
+    {
+     "name": "Deshler",
+     "mi": 27.9,
+     "page": 5,
+     "leaf": 209,
+     "printed_page": null
+    },
+    {
+     "name": "Hoytville",
+     "mi": 35.1,
+     "page": 5,
+     "leaf": 209,
+     "printed_page": null
+    },
+    {
+     "name": "North Baltimore",
+     "mi": 41.0,
+     "page": 5,
+     "leaf": 209,
+     "printed_page": null
+    },
+    {
+     "name": "Galatea",
+     "mi": 43.4,
+     "page": 5,
+     "leaf": 209,
+     "printed_page": null
+    },
+    {
+     "name": "Bairdstown",
+     "mi": 45.3,
+     "page": 5,
+     "leaf": 209,
+     "printed_page": null
+    },
+    {
+     "name": "Bloomdale",
+     "mi": 48.2,
+     "page": 5,
+     "leaf": 209,
+     "printed_page": null
+    },
+    {
+     "name": "Fostoria",
+     "mi": 58.1,
+     "page": 5,
+     "leaf": 209,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "155",
+   "origin": "Fort Wayne, Ind.",
+   "destination": "Lima, O.",
+   "total_mi": 65.4,
+   "reverse_route": "780",
+   "surface": "Via Van Wert and Delphos. Concrete and good gravel to the Ohio State line, then 5 or 6 miles of dirt, slippery when wet; balance good stone road to Lima. The 5 or 6 miles between the State Line and Van Wert may be avoided by following the detour given in Note (a).",
+   "complete": true,
+   "places": [
+    {
+     "name": "Ft. Wayne",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 209,
+     "printed_page": null
+    },
+    {
+     "name": "New Haven",
+     "mi": 6.5,
+     "page": 5,
+     "leaf": 209,
+     "printed_page": null
+    },
+    {
+     "name": "Van Wert",
+     "mi": 34.5,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 210,
+     "printed_page": null
+    },
+    {
+     "name": "Delphos",
+     "mi": 47.7,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 210,
+     "printed_page": null
+    },
+    {
+     "name": "Gomer",
+     "mi": 56.1,
+     "page": 6,
+     "leaf": 210,
+     "printed_page": null
+    },
+    {
+     "name": "Lima",
+     "mi": 65.4,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 210,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

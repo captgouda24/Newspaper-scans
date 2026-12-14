@@ -1,0 +1,185 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_baskes_gv1024_a92_1911_v_4_n1009",
+ "type": "bluebook_routes",
+ "archive_id": "baskes_gv1024_a92_1911_v_4",
+ "title": "Official Automobile Blue Book 1911, vol. 4",
+ "year": 1911,
+ "volume": "4",
+ "region": "Middle West: OH, MI, IN, IL, WI, IA, MN, MO, NE (Mississippi valley and west)",
+ "leaves": [
+  1009,
+  1010,
+  1011,
+  1012,
+  1013,
+  1014
+ ],
+ "extra_leaves": [
+  1015,
+  1016,
+  1017
+ ],
+ "none_found": false,
+ "notes": "Route 607's header is not printed on the core pages (page 1 only shows a mid-route continuation), so it is excluded per instructions. Route 611's header appears on core page 5 and is followed through pages 6-9; it does not reach its 297.2-mile destination (Cedar Rapids) within the given pages, so complete=false. Arcadia (avoid...leading into Arcadia) and Ralston (avoiding roads leading into Ralston) were excluded as places the road is described as bypassing, not passing through. Honey Creek and the C.&N.W. station were excluded as railroad stations. 'Old Boone' (163.9) was treated as a duplicate reference to the town bolded later as BOONE (165.6) and listed only once.",
+ "routes": [
+  {
+   "route": "611",
+   "origin": "Omaha",
+   "destination": "Cedar Rapids, Ia.",
+   "total_mi": 297.2,
+   "reverse_route": "536",
+   "surface": "Via Denison, Boone and Marshalltown. Mostly rolling country for the first 100 miles, then comparatively level through a rich farming country. Good dirt roads for the entire distance in settled weather—but almost impassable in wet weather on account of the \"gumbo\" (local term for a very sticky mud), encountered on nine-tenths of the distance.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Omaha",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 1013,
+     "printed_page": null
+    },
+    {
+     "name": "Council Bluffs",
+     "mi": 4.5,
+     "page": 5,
+     "leaf": 1013,
+     "printed_page": null
+    },
+    {
+     "name": "Crescent",
+     "mi": 12.5,
+     "page": 5,
+     "leaf": 1013,
+     "printed_page": null
+    },
+    {
+     "name": "Loveland",
+     "mi": 20.3,
+     "page": 5,
+     "leaf": 1013,
+     "printed_page": null
+    },
+    {
+     "name": "Missouri Valley",
+     "mi": 27.8,
+     "page": 5,
+     "leaf": 1013,
+     "printed_page": null
+    },
+    {
+     "name": "Logan",
+     "mi": 37.2,
+     "page": 6,
+     "leaf": 1014,
+     "printed_page": null
+    },
+    {
+     "name": "Woodbine",
+     "mi": 48.0,
+     "page": 6,
+     "leaf": 1014,
+     "printed_page": null
+    },
+    {
+     "name": "Dunlap",
+     "mi": 59.6,
+     "page": 7,
+     "leaf": 1015,
+     "printed_page": null
+    },
+    {
+     "name": "Dow City",
+     "mi": 68.3,
+     "page": 7,
+     "leaf": 1015,
+     "printed_page": null
+    },
+    {
+     "name": "Arion",
+     "mi": 70.8,
+     "page": 7,
+     "leaf": 1015,
+     "printed_page": null
+    },
+    {
+     "name": "Denison",
+     "mi": 78.7,
+     "page": 7,
+     "leaf": 1015,
+     "printed_page": null
+    },
+    {
+     "name": "Vail",
+     "mi": 88.0,
+     "page": 7,
+     "leaf": 1015,
+     "printed_page": null
+    },
+    {
+     "name": "West Side",
+     "mi": 93.8,
+     "page": 8,
+     "leaf": 1016,
+     "printed_page": null
+    },
+    {
+     "name": "Carroll",
+     "mi": 106.6,
+     "page": 8,
+     "leaf": 1016,
+     "printed_page": null
+    },
+    {
+     "name": "Glidden",
+     "mi": 114.3,
+     "page": 8,
+     "leaf": 1016,
+     "printed_page": null
+    },
+    {
+     "name": "Scranton",
+     "mi": 125.9,
+     "page": 8,
+     "leaf": 1016,
+     "printed_page": null
+    },
+    {
+     "name": "Jefferson",
+     "mi": 136.1,
+     "page": 8,
+     "leaf": 1016,
+     "printed_page": null
+    },
+    {
+     "name": "Grand Junction",
+     "mi": 144.2,
+     "page": 9,
+     "leaf": 1017,
+     "printed_page": null
+    },
+    {
+     "name": "Beaver",
+     "mi": 149.3,
+     "page": 9,
+     "leaf": 1017,
+     "printed_page": null
+    },
+    {
+     "name": "Ogden",
+     "mi": 155.5,
+     "page": 9,
+     "leaf": 1017,
+     "printed_page": null
+    },
+    {
+     "name": "Boone",
+     "mi": 165.6,
+     "page": 9,
+     "leaf": 1017,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

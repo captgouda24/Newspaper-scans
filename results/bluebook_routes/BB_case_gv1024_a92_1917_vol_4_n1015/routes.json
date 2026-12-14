@@ -1,0 +1,486 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1917_vol_4_n1015",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1917_vol_4",
+ "title": "Official Automobile Blue Book 1917, vol. 4",
+ "year": 1917,
+ "volume": "4",
+ "region": "OH, MI, IN, KY with extensions into NY, PA, TN, IL",
+ "leaves": [
+  1015,
+  1016,
+  1017,
+  1018,
+  1019,
+  1020
+ ],
+ "extra_leaves": [
+  1021,
+  1022,
+  1023
+ ],
+ "none_found": false,
+ "notes": "Several cut-off/curled total-mileage columns on pages 4, 6, and 8 required rebuilding totals from the previous total plus intermediate distance (marked 'rebuilt'). Route 957 uses a 'follow Route 956 ... reset odometer' construction; later figures are shown as printed with 33.2 added and marked 'reset'. Route 957 continues past the last core page and is marked incomplete.",
+ "routes": [
+  {
+   "route": "948",
+   "origin": "Cheboygan, Mich.",
+   "destination": "Levering, Mich.",
+   "total_mi": 16.7,
+   "reverse_route": "988",
+   "surface": "Dirt and gravel. This connects at Levering with Routes 986 and 987 to Petoskey. At Indian River connection is made with Route 992 to Gaylord.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cheboygan",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 1015,
+     "printed_page": null
+    },
+    {
+     "name": "Levering",
+     "mi": 16.7,
+     "page": 1,
+     "leaf": 1015,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "951",
+   "origin": "Traverse City, Mich.",
+   "destination": "Petoskey, Mich.",
+   "total_mi": 70.6,
+   "reverse_route": "981",
+   "surface": "Via Charlevoix. Up the shore of Lake Michigan most of the way. All gravel with some few short stretches of sand. Over rolling country, with many charming views.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Traverse City",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 1017,
+     "printed_page": null
+    },
+    {
+     "name": "Acme",
+     "mi": 7.5,
+     "page": 3,
+     "leaf": 1017,
+     "printed_page": null
+    },
+    {
+     "name": "Elk Rapids",
+     "mi": 17.7,
+     "page": 3,
+     "leaf": 1017,
+     "printed_page": null
+    },
+    {
+     "name": "Kewadin",
+     "mi": 21.6,
+     "page": 3,
+     "leaf": 1017,
+     "printed_page": null
+    },
+    {
+     "name": "Torch Lake",
+     "mi": 31.9,
+     "page": 3,
+     "leaf": 1017,
+     "printed_page": null
+    },
+    {
+     "name": "Eastport",
+     "mi": 34.3,
+     "page": 3,
+     "leaf": 1017,
+     "printed_page": null
+    },
+    {
+     "name": "Norwood",
+     "mi": 42.5,
+     "page": 3,
+     "leaf": 1017,
+     "printed_page": null
+    },
+    {
+     "name": "Charlevoix",
+     "mi": 53.2,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 1018,
+     "printed_page": null
+    },
+    {
+     "name": "Bayshore",
+     "mi": 63.0,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 1018,
+     "printed_page": null
+    },
+    {
+     "name": "Petoskey",
+     "mi": 70.6,
+     "page": 5,
+     "leaf": 1019,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "952",
+   "origin": "Charlevoix, Mich.",
+   "destination": "Boyne City, Mich.",
+   "total_mi": 18.3,
+   "reverse_route": "944",
+   "surface": "Via Horton's Bay. Gravel all the way. This is a very popular option to Route 953. Note (a) gives a popular connection from Horton's Bay to Petoskey.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Charlevoix",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 1019,
+     "printed_page": null
+    },
+    {
+     "name": "Horton's Bay",
+     "mi": 11.8,
+     "page": 5,
+     "leaf": 1019,
+     "printed_page": null
+    },
+    {
+     "name": "Boyne City",
+     "mi": 18.3,
+     "page": 5,
+     "leaf": 1019,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "952a",
+   "origin": "Horton's Bay, Mich.",
+   "destination": "Petoskey, Mich.",
+   "total_mi": 11.5,
+   "reverse_route": "981",
+   "surface": "Macadam and gravel all the way. A popular connection.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Horton's Bay",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 1019,
+     "printed_page": null
+    },
+    {
+     "name": "Petoskey",
+     "mi": 11.5,
+     "page": 5,
+     "leaf": 1019,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "953",
+   "origin": "Charlevoix, Mich.",
+   "destination": "Gaylord, Mich.",
+   "total_mi": 44.3,
+   "reverse_route": "943",
+   "surface": "Via Boyne City and Boyne Falls. Gravel practically all the way with a few stretches of sand. Route 952 offers a very popular option to Boyne City.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Charlevoix",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 1019,
+     "printed_page": null
+    },
+    {
+     "name": "Ironton",
+     "mi": 6.8,
+     "page": 5,
+     "leaf": 1019,
+     "printed_page": null
+    },
+    {
+     "name": "Boyne City",
+     "mi": 17.6,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 1020,
+     "printed_page": null
+    },
+    {
+     "name": "Boyne Falls",
+     "mi": 23.5,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 1020,
+     "printed_page": null
+    },
+    {
+     "name": "Elmira",
+     "mi": 33.2,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 1020,
+     "printed_page": null
+    },
+    {
+     "name": "Gaylord",
+     "mi": 44.3,
+     "page": 6,
+     "leaf": 1020,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "954",
+   "origin": "Traverse City, Mich.",
+   "destination": "Old Mission, Mich., and Return",
+   "total_mi": 33.8,
+   "reverse_route": "955",
+   "surface": "The Peninsula trip up the east side and down the west of this beautiful promontory, which extends northward into Grand Traverse Bay. Gravel all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Traverse City",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 1020,
+     "printed_page": null
+    },
+    {
+     "name": "Old Mission",
+     "mi": 16.8,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 1020,
+     "printed_page": null
+    },
+    {
+     "name": "Bower's Harbor",
+     "mi": 22.5,
+     "page": 7,
+     "note": "rebuilt",
+     "leaf": 1021,
+     "printed_page": null
+    },
+    {
+     "name": "Edgewood",
+     "mi": 30.7,
+     "page": 7,
+     "leaf": 1021,
+     "printed_page": null
+    },
+    {
+     "name": "Traverse City",
+     "mi": 33.8,
+     "page": 7,
+     "leaf": 1021,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "955",
+   "origin": "Traverse City, Mich.",
+   "destination": "Old Mission, Mich., and Return",
+   "total_mi": 33.8,
+   "reverse_route": "954",
+   "surface": "The Peninsula trip up the west side and down the east of this beautiful promontory, which extends northward into Grand Traverse Bay. Gravel all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Traverse City",
+     "mi": 0.0,
+     "page": 7,
+     "leaf": 1021,
+     "printed_page": null
+    },
+    {
+     "name": "Bower's Harbor",
+     "mi": 11.3,
+     "page": 7,
+     "leaf": 1021,
+     "printed_page": null
+    },
+    {
+     "name": "Old Mission",
+     "mi": 17.0,
+     "page": 7,
+     "leaf": 1021,
+     "printed_page": null
+    },
+    {
+     "name": "Traverse City",
+     "mi": 33.8,
+     "page": 7,
+     "leaf": 1021,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "956",
+   "origin": "Traverse City, Mich.",
+   "destination": "Manistee, Mich.",
+   "total_mi": 65.4,
+   "reverse_route": "891",
+   "surface": "Via Interlochen, Benzonia and Bear Lake. For the most part this route follows one division of the West Michigan Pike and is about 90 per cent gravel. The remainder, with a few stretches between Grawn and Benzonia, is fair-to-good sandy gravel, not heavy or bad at any time.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Traverse City",
+     "mi": 0.0,
+     "page": 8,
+     "leaf": 1022,
+     "printed_page": null
+    },
+    {
+     "name": "Grawn",
+     "mi": 9.6,
+     "page": 8,
+     "leaf": 1022,
+     "printed_page": null
+    },
+    {
+     "name": "Interlochen",
+     "mi": 13.5,
+     "page": 8,
+     "leaf": 1022,
+     "printed_page": null
+    },
+    {
+     "name": "Bendon",
+     "mi": 18.4,
+     "page": 8,
+     "leaf": 1022,
+     "printed_page": null
+    },
+    {
+     "name": "Beulah",
+     "mi": 32.5,
+     "page": 8,
+     "leaf": 1022,
+     "printed_page": null
+    },
+    {
+     "name": "Benzonia",
+     "mi": 33.3,
+     "page": 8,
+     "leaf": 1022,
+     "printed_page": null
+    },
+    {
+     "name": "Bear Lake",
+     "mi": 47.3,
+     "page": 8,
+     "leaf": 1022,
+     "printed_page": null
+    },
+    {
+     "name": "Manistee",
+     "mi": 65.4,
+     "page": 9,
+     "leaf": 1023,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "956a",
+   "origin": "Beulah, Mich.",
+   "destination": "Elberta, Mich.",
+   "total_mi": 16.4,
+   "reverse_route": "892",
+   "surface": "Stone road. A very popular option around the north shore of Crystal Lake. This connects at Elberta with Route 957 to Manistee.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Beulah",
+     "mi": 0.0,
+     "page": 9,
+     "leaf": 1023,
+     "printed_page": null
+    },
+    {
+     "name": "Crystal",
+     "mi": 12.3,
+     "page": 9,
+     "leaf": 1023,
+     "printed_page": null
+    },
+    {
+     "name": "Elberta",
+     "mi": 16.4,
+     "page": 9,
+     "leaf": 1023,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "957",
+   "origin": "Traverse City, Mich.",
+   "destination": "Manistee, Mich.",
+   "total_mi": 72.8,
+   "reverse_route": "892",
+   "surface": "Via Benzonia, Elberta and Arcadia. Longer than Route 956 and not so good, but just about as scenic. Mostly all gravel roads.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Traverse City",
+     "mi": 0.0,
+     "page": 9,
+     "leaf": 1023,
+     "printed_page": null
+    },
+    {
+     "name": "Benzonia",
+     "mi": 33.2,
+     "page": 9,
+     "leaf": 1023,
+     "printed_page": null
+    },
+    {
+     "name": "Elberta",
+     "mi": 39.8,
+     "page": 9,
+     "printed_mi": 6.6,
+     "note": "reset",
+     "leaf": 1023,
+     "printed_page": null
+    },
+    {
+     "name": "Arcadia",
+     "mi": 50.6,
+     "page": 9,
+     "printed_mi": 17.4,
+     "note": "reset",
+     "leaf": 1023,
+     "printed_page": null
+    },
+    {
+     "name": "Onekama",
+     "mi": 60.2,
+     "page": 9,
+     "printed_mi": 27.0,
+     "note": "reset",
+     "leaf": 1023,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

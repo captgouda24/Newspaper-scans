@@ -1,0 +1,258 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_baskes_gv1024_a92_1911_v_4_n0973",
+ "type": "bluebook_routes",
+ "archive_id": "baskes_gv1024_a92_1911_v_4",
+ "title": "Official Automobile Blue Book 1911, vol. 4",
+ "year": 1911,
+ "volume": "4",
+ "region": "Middle West: OH, MI, IN, IL, WI, IA, MN, MO, NE (Mississippi valley and west)",
+ "leaves": [
+  973,
+  974,
+  975,
+  976,
+  977,
+  978,
+  979,
+  980
+ ],
+ "extra_leaves": [
+  981,
+  982,
+  983
+ ],
+ "none_found": false,
+ "notes": "Route 583's printed directions end at Missouri Valley (81.4 m), stating 'follow Route 536 the rest of the way to Omaha' rather than continuing with this route's own mileage to its stated 109.2 m total, so it is marked incomplete. Route 591 header appears on page 9, which is an EXTRA page, so it (and Route 593, which follows) is excluded per task rules. Text at the top of page 1 preceding the 'Route 578—Des Moines to Boone' header belongs to a prior task and was ignored.",
+ "routes": [
+  {
+   "route": "578",
+   "origin": "Des Moines, Ia.",
+   "destination": "Boone, Ia.",
+   "total_mi": 42.7,
+   "reverse_route": "611A",
+   "surface": "Via Madrid. Over dirt roads practically all the way with one or two short sandy stretches.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Des Moines",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 973,
+     "printed_page": null
+    },
+    {
+     "name": "Highland Park",
+     "mi": 2.9,
+     "page": 1,
+     "leaf": 973,
+     "printed_page": null
+    },
+    {
+     "name": "Saylor",
+     "mi": null,
+     "page": 1,
+     "leaf": 973,
+     "printed_page": null
+    },
+    {
+     "name": "Ankeny",
+     "mi": 11.0,
+     "page": 1,
+     "leaf": 973,
+     "printed_page": null
+    },
+    {
+     "name": "Polk City",
+     "mi": 15.6,
+     "page": 1,
+     "leaf": 973,
+     "printed_page": null
+    },
+    {
+     "name": "Madrid",
+     "mi": 26.1,
+     "page": 2,
+     "leaf": 974,
+     "printed_page": null
+    },
+    {
+     "name": "Boone",
+     "mi": 42.7,
+     "page": 2,
+     "leaf": 974,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "581",
+   "origin": "Sioux City",
+   "destination": "Fort Dodge",
+   "total_mi": 146.4,
+   "reverse_route": "555",
+   "surface": "Via Le Mars and Storm Lake; first part to Cherokee over rolling country, with a few heavy grades. In dry weather roads are good for this section, first half being dirt with some yellow clay. From Storm Lake all black dirt.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Sioux City",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 975,
+     "printed_page": null
+    },
+    {
+     "name": "Leeds",
+     "mi": 4.8,
+     "page": 4,
+     "leaf": 976,
+     "printed_page": null
+    },
+    {
+     "name": "Hinton",
+     "mi": 11.3,
+     "page": 4,
+     "leaf": 976,
+     "printed_page": null
+    },
+    {
+     "name": "Merrill",
+     "mi": 19.3,
+     "page": 4,
+     "leaf": 976,
+     "printed_page": null
+    },
+    {
+     "name": "Le Mars",
+     "mi": 26.3,
+     "page": 4,
+     "leaf": 976,
+     "printed_page": null
+    },
+    {
+     "name": "Ovens Station",
+     "mi": 33.0,
+     "page": 4,
+     "leaf": 976,
+     "printed_page": null
+    },
+    {
+     "name": "Remsen Station",
+     "mi": 37.7,
+     "page": 5,
+     "leaf": 977,
+     "printed_page": null
+    },
+    {
+     "name": "Marcus",
+     "mi": 46.3,
+     "page": 5,
+     "leaf": 977,
+     "printed_page": null
+    },
+    {
+     "name": "Cherokee",
+     "mi": 64.0,
+     "page": 5,
+     "leaf": 977,
+     "printed_page": null
+    },
+    {
+     "name": "Alta",
+     "mi": 80.6,
+     "page": 5,
+     "leaf": 977,
+     "printed_page": null
+    },
+    {
+     "name": "Storm Lake",
+     "mi": 86.2,
+     "page": 5,
+     "leaf": 977,
+     "printed_page": null
+    },
+    {
+     "name": "Newell",
+     "mi": 98.5,
+     "page": 6,
+     "leaf": 978,
+     "printed_page": null
+    },
+    {
+     "name": "Fonda",
+     "mi": 108.4,
+     "page": 6,
+     "leaf": 978,
+     "printed_page": null
+    },
+    {
+     "name": "Pomeroy",
+     "mi": 117.8,
+     "page": 6,
+     "leaf": 978,
+     "printed_page": null
+    },
+    {
+     "name": "Manson",
+     "mi": 126.6,
+     "page": 6,
+     "leaf": 978,
+     "printed_page": null
+    },
+    {
+     "name": "Fort Dodge",
+     "mi": 146.4,
+     "page": 6,
+     "leaf": 978,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "583",
+   "origin": "Sioux City",
+   "destination": "Omaha",
+   "total_mi": 109.2,
+   "reverse_route": "616",
+   "surface": "Via Onawa and Missouri Valley; good dirt roads as far as River Sioux; next 6 miles only fair,—very bad in wet weather. Interesting ride from there on along the bluffs most of the way.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Sioux City",
+     "mi": 0.0,
+     "page": 7,
+     "leaf": 979,
+     "printed_page": null
+    },
+    {
+     "name": "Whitney",
+     "mi": 34.7,
+     "page": 8,
+     "leaf": 980,
+     "printed_page": null
+    },
+    {
+     "name": "Onawa",
+     "mi": 42.7,
+     "page": 8,
+     "leaf": 980,
+     "printed_page": null
+    },
+    {
+     "name": "River Sioux",
+     "mi": 59.0,
+     "page": 8,
+     "leaf": 980,
+     "printed_page": null
+    },
+    {
+     "name": "Missouri Valley",
+     "mi": 81.4,
+     "page": 8,
+     "leaf": 980,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
