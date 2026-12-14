@@ -1,0 +1,88 @@
+{
+ "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
+ "type": "stat_table",
+ "scored_at": "2026-12-14T08:00:10.676972+00:00",
+ "session": "unknown",
+ "main_commit": "3641a0c238348ac3ae9792a7ea2a604a38bf053c",
+ "pass": true,
+ "summary": {
+  "pass": true,
+  "recall": 0.992,
+  "precision": 0.992,
+  "pages": {
+   "ST_quarterlyreporto00unse_n0010": {
+    "gold": 441,
+    "read": 441,
+    "matched": 440,
+    "missing_examples": [
+     [
+      "rush",
+      "106"
+     ]
+    ],
+    "extra_examples": [
+     [
+      "rush",
+      "10?"
+     ]
+    ]
+   },
+   "ST_annualreportbur00inspgoog_n0025": {
+    "gold": 95,
+    "read": 95,
+    "matched": 90,
+    "missing_examples": [
+     [
+      "totalvalue",
+      "63651057/50"
+     ],
+     [
+      "shipstuff",
+      "6815"
+     ],
+     [
+      "vinegar",
+      "10"
+     ],
+     [
+      "wool",
+      "5238"
+     ],
+     [
+      "totalvalue",
+      "22435773/20"
+     ]
+    ],
+    "extra_examples": [
+     [
+      "aggregatevalue",
+      "63651057/50"
+     ],
+     [
+      "shipstuff",
+      "6315"
+     ],
+     [
+      "vinnegar",
+      "10"
+     ],
+     [
+      "wool",
+      "5236"
+     ],
+     [
+      "aggregatevalue",
+      "22435773/20"
+     ]
+    ]
+   },
+   "ST_censusofiowaasre00iowa_0_n0150": {
+    "gold": 215,
+    "read": 215,
+    "matched": 215,
+    "missing_examples": [],
+    "extra_examples": []
+   }
+  }
+ }
+}
