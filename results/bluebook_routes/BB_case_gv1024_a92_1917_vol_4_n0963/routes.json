@@ -1,0 +1,475 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1917_vol_4_n0963",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1917_vol_4",
+ "title": "Official Automobile Blue Book 1917, vol. 4",
+ "year": 1917,
+ "volume": "4",
+ "region": "OH, MI, IN, KY with extensions into NY, PA, TN, IL",
+ "leaves": [
+  963,
+  964,
+  965,
+  966,
+  967,
+  968
+ ],
+ "extra_leaves": [
+  969,
+  970,
+  971
+ ],
+ "none_found": false,
+ "notes": "Many total-column figures on pages 2, 4 and 6 are cut off at the page edge and were rebuilt from the intermediate column. Route 884 restarts at Wayland (reset odometer, 20.5 miles from Grand Rapids). Route 885 ends on page 7.",
+ "routes": [
+  {
+   "route": "880",
+   "origin": "Grand Rapids, Mich.",
+   "destination": "Grand Haven, Mich.",
+   "total_mi": 34.0,
+   "reverse_route": "881",
+   "surface": "Via Berlin, Coopersville and Spring Lake. Gravel, with some concrete.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Grand Rapids",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 963,
+     "printed_page": null
+    },
+    {
+     "name": "Berlin",
+     "mi": 11.7,
+     "page": 1,
+     "leaf": 963,
+     "printed_page": null
+    },
+    {
+     "name": "Coopersville",
+     "mi": 18.0,
+     "page": 1,
+     "leaf": 963,
+     "printed_page": null
+    },
+    {
+     "name": "Spring Lake",
+     "mi": 31.8,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 964,
+     "printed_page": null
+    },
+    {
+     "name": "Grand Haven",
+     "mi": 34.0,
+     "page": 2,
+     "leaf": 964,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "881",
+   "origin": "Grand Haven, Mich.",
+   "destination": "Grand Rapids, Mich.",
+   "total_mi": 34.0,
+   "reverse_route": "880",
+   "surface": "Via Spring Lake, Coopersville and Berlin. Gravel, with some concrete.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Grand Haven",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 964,
+     "printed_page": null
+    },
+    {
+     "name": "Spring Lake",
+     "mi": 2.2,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 964,
+     "printed_page": null
+    },
+    {
+     "name": "Coopersville",
+     "mi": 16.0,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 964,
+     "printed_page": null
+    },
+    {
+     "name": "Berlin",
+     "mi": 22.3,
+     "page": 3,
+     "leaf": 965,
+     "printed_page": null
+    },
+    {
+     "name": "Grand Rapids",
+     "mi": 34.0,
+     "page": 3,
+     "leaf": 965,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "882",
+   "origin": "Grand Rapids, Mich.",
+   "destination": "Muskegon, Mich.",
+   "total_mi": 46.8,
+   "reverse_route": "883",
+   "surface": "Via Kent City. Macadam and gravel all the way, the first part over rolling country, with some fine views.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Grand Rapids",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 965,
+     "printed_page": null
+    },
+    {
+     "name": "Ballard Corners",
+     "mi": 12.0,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 966,
+     "printed_page": null
+    },
+    {
+     "name": "Sparta",
+     "mi": 14.9,
+     "page": 4,
+     "leaf": 966,
+     "printed_page": null
+    },
+    {
+     "name": "Kent City",
+     "mi": 20.9,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 966,
+     "printed_page": null
+    },
+    {
+     "name": "Casnovia",
+     "mi": 23.8,
+     "page": 4,
+     "leaf": 966,
+     "printed_page": null
+    },
+    {
+     "name": "Muskegon",
+     "mi": 46.8,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 966,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "882a",
+   "origin": "Muskegon, Mich.",
+   "destination": "Lake Harbor, Mich.",
+   "total_mi": 6.0,
+   "reverse_route": "",
+   "surface": "Macadam and gravel all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Muskegon",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 966,
+     "printed_page": null
+    },
+    {
+     "name": "Lake Harbor",
+     "mi": 6.0,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 966,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "883",
+   "origin": "Muskegon, Mich.",
+   "destination": "Grand Rapids, Mich.",
+   "total_mi": 46.8,
+   "reverse_route": "882",
+   "surface": "Via Kent City. Macadam and gravel all the way, the latter part of this route being over rolling country, with some fine views.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Muskegon",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 966,
+     "printed_page": null
+    },
+    {
+     "name": "Casnovia",
+     "mi": 23.0,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 966,
+     "printed_page": null
+    },
+    {
+     "name": "Kent City",
+     "mi": 25.9,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 966,
+     "printed_page": null
+    },
+    {
+     "name": "Sparta",
+     "mi": 31.9,
+     "page": 4,
+     "leaf": 966,
+     "printed_page": null
+    },
+    {
+     "name": "Ballard Corners",
+     "mi": 34.8,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 966,
+     "printed_page": null
+    },
+    {
+     "name": "Grand Rapids",
+     "mi": 46.8,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 966,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "884",
+   "origin": "Grand Rapids, Mich.",
+   "destination": "Paw Paw, Mich.",
+   "total_mi": 62.4,
+   "reverse_route": "82",
+   "surface": "Via Wayland and Allegan. Good road all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Grand Rapids",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 967,
+     "printed_page": null
+    },
+    {
+     "name": "Wayland",
+     "mi": 20.5,
+     "page": 5,
+     "printed_mi": 0.0,
+     "note": "reset",
+     "leaf": 967,
+     "printed_page": null
+    },
+    {
+     "name": "Hopkins",
+     "mi": 29.8,
+     "page": 5,
+     "printed_mi": 9.3,
+     "note": "reset",
+     "leaf": 967,
+     "printed_page": null
+    },
+    {
+     "name": "Allegan",
+     "mi": 40.2,
+     "page": 5,
+     "printed_mi": 19.7,
+     "note": "reset",
+     "leaf": 967,
+     "printed_page": null
+    },
+    {
+     "name": "Gobleville",
+     "mi": 52.6,
+     "page": 5,
+     "printed_mi": 32.1,
+     "note": "reset",
+     "leaf": 967,
+     "printed_page": null
+    },
+    {
+     "name": "Paw Paw",
+     "mi": 62.4,
+     "page": 5,
+     "printed_mi": 41.9,
+     "note": "reset",
+     "leaf": 967,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "885",
+   "origin": "Muskegon, Mich.",
+   "destination": "St. Joseph, Mich.",
+   "total_mi": 100.4,
+   "reverse_route": "14",
+   "surface": "A section of the West Michigan Pike. Via Grand Haven, Holland and South Haven. All gravel except a few stretches of sandy dirt between Watervliet and Holland.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Muskegon",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 967,
+     "printed_page": null
+    },
+    {
+     "name": "Muskegon Heights",
+     "mi": 2.8,
+     "page": 6,
+     "leaf": 968,
+     "printed_page": null
+    },
+    {
+     "name": "Mona Beach",
+     "mi": 3.9,
+     "page": 6,
+     "leaf": 968,
+     "printed_page": null
+    },
+    {
+     "name": "Ferrysburg",
+     "mi": 11.8,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 968,
+     "printed_page": null
+    },
+    {
+     "name": "Grand Haven",
+     "mi": 13.2,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 968,
+     "printed_page": null
+    },
+    {
+     "name": "West Olive",
+     "mi": 26.3,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 968,
+     "printed_page": null
+    },
+    {
+     "name": "Holland",
+     "mi": 35.9,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 968,
+     "printed_page": null
+    },
+    {
+     "name": "Graafschap",
+     "mi": 39.9,
+     "page": 6,
+     "leaf": 968,
+     "printed_page": null
+    },
+    {
+     "name": "Saugatuck",
+     "mi": 49.7,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 968,
+     "printed_page": null
+    },
+    {
+     "name": "Douglas",
+     "mi": 50.8,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 968,
+     "printed_page": null
+    },
+    {
+     "name": "Ganges",
+     "mi": 56.0,
+     "page": 6,
+     "leaf": 968,
+     "printed_page": null
+    },
+    {
+     "name": "Glenn",
+     "mi": 60.9,
+     "page": 6,
+     "leaf": 968,
+     "printed_page": null
+    },
+    {
+     "name": "South Haven",
+     "mi": 70.2,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 968,
+     "printed_page": null
+    },
+    {
+     "name": "Covert",
+     "mi": 77.9,
+     "page": 7,
+     "leaf": 969,
+     "printed_page": null
+    },
+    {
+     "name": "Watervliet",
+     "mi": 86.3,
+     "page": 7,
+     "leaf": 969,
+     "printed_page": null
+    },
+    {
+     "name": "Coloma",
+     "mi": 88.6,
+     "page": 7,
+     "leaf": 969,
+     "printed_page": null
+    },
+    {
+     "name": "Riverside",
+     "mi": 92.8,
+     "page": 7,
+     "leaf": 969,
+     "printed_page": null
+    },
+    {
+     "name": "Benton Harbor",
+     "mi": 98.9,
+     "page": 7,
+     "leaf": 969,
+     "printed_page": null
+    },
+    {
+     "name": "St. Joseph",
+     "mi": 100.4,
+     "page": 7,
+     "leaf": 969,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
