@@ -1,0 +1,132 @@
+{
+ "issue": "ML_oksn96087996_19200101e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1940,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.935,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc1170200/m1/1"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 1248,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.903,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc1170200/m1/2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1510,
+   "ocr_real_words": 0.852,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.071,
+   "ocr_q": 0.842,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc1170200/m1/3"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1874,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.081,
+   "ocr_q": 0.917,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc1170200/m1/4"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "oksn96087996_19200101_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.533,
+    0.232,
+    0.73,
+    0.326
+   ],
+   "ocr_hint": "Produce more\u2014",
+   "distant_hint": false
+  },
+  {
+   "page_id": "oksn96087996_19200101_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.561,
+    0.845,
+    0.799,
+    0.938
+   ],
+   "ocr_hint": "Produce House",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ok",
+  "host": "gateway.okhistory.org",
+  "title_id": "oksn96087996",
+  "source_title_id": "sn96087996",
+  "source_title": "The Hitchcock Clarion",
+  "town": "Hitchcock",
+  "state": "Oklahoma",
+  "source_issue": "Pok_metadc1170200_19200101",
+  "source_shard": "20261212-102249_00044",
+  "pages": [
+   2
+  ],
+  "page_urls": {
+   "2": "https://gateway.okhistory.org/iiif/ark:/67531/metadc1170200/m1/2/full/max/0/default.jpg"
+  },
+  "lccn": "sn96087996",
+  "county": "Blaine County",
+  "ark": "metadc1170200",
+  "item_url": "",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00195,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
