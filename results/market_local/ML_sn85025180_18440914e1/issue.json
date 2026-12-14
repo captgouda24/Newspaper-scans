@@ -1,0 +1,16 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85025180_18440914e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "notes": "NOT READ: no zoom images had been pre-fetched (pages/*/screen empty) and the fetch command (fetch_page_tiles.py) was denied permission in this session, so no page image was opened. Nothing was transcribed; empty reports does NOT mean the issue has no market report. The OCR hint for the p3 region [0.354,0.046,0.67,0.386] shows 'THE MARKETS.' and a dealer's produce list (Wheat $1 per bushel, Rye, Corn 45 and 50 cts, Oats 25 cts, Flax seed $1 40), so a market report is likely there. Pages 1-2 have no OCR and also need overviews. Re-queue this issue for reading."
+}
