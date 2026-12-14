@@ -1,0 +1,293 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1917_vol_5_n0306",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1917_vol_5",
+ "title": "Official Automobile Blue Book 1917, vol. 5",
+ "year": 1917,
+ "volume": "5",
+ "region": "IL, WI, MN, IA, MO with extensions (incl. NE, KS)",
+ "leaves": [
+  306,
+  307,
+  308,
+  309,
+  310
+ ],
+ "extra_leaves": [
+  311,
+  312,
+  313
+ ],
+ "none_found": false,
+ "notes": "Pages 6-8 are EXTRA and contain only the headers for Routes 240 and 242, which start there and are excluded per task instructions. Route 236 uses a reset odometer at Taylorville (see Route 234); mi values rebased to route origin with printed figures preserved and noted 'reset'.",
+ "routes": [
+  {
+   "route": "234",
+   "origin": "Springfield, Ill.",
+   "destination": "Shelbyville, Ill.",
+   "total_mi": 72.4,
+   "reverse_route": "342",
+   "surface": "Via Taylorville and Assumption. Good dirt all the way. Bad in wet weather.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Springfield",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 306,
+     "printed_page": null
+    },
+    {
+     "name": "Rochester",
+     "mi": 8.6,
+     "page": 1,
+     "leaf": 306,
+     "printed_page": null
+    },
+    {
+     "name": "Buckhart",
+     "mi": 13.4,
+     "page": 1,
+     "leaf": 306,
+     "printed_page": null
+    },
+    {
+     "name": "Roby",
+     "mi": 16.1,
+     "page": 1,
+     "leaf": 306,
+     "printed_page": null
+    },
+    {
+     "name": "Edinburg",
+     "mi": 22.4,
+     "page": 1,
+     "leaf": 306,
+     "printed_page": null
+    },
+    {
+     "name": "Taylorville",
+     "mi": 35.5,
+     "page": 1,
+     "leaf": 306,
+     "printed_page": null
+    },
+    {
+     "name": "Assumption",
+     "mi": 50.6,
+     "page": 2,
+     "leaf": 307,
+     "printed_page": null
+    },
+    {
+     "name": "Shelbyville",
+     "mi": 72.4,
+     "page": 2,
+     "leaf": 307,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "236",
+   "origin": "Springfield, Ill.",
+   "destination": "Vandalia, Ill.",
+   "total_mi": 88.3,
+   "reverse_route": "374",
+   "surface": "Via Taylorville and Nokomis. Dirt all the way. The Logan Lee Highway follows this route practically all the way between Taylorville and Vandalia. This route connects at Vandalia with the main trunk lines to southern Illinois.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Springfield",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 307,
+     "printed_page": null
+    },
+    {
+     "name": "Taylorville",
+     "mi": 35.5,
+     "printed_mi": 0.0,
+     "note": "reset",
+     "page": 2,
+     "leaf": 307,
+     "printed_page": null
+    },
+    {
+     "name": "Vanderville",
+     "mi": 44.5,
+     "printed_mi": 9.0,
+     "note": "reset",
+     "page": 2,
+     "leaf": 307,
+     "printed_page": null
+    },
+    {
+     "name": "Nokomis",
+     "mi": 53.8,
+     "printed_mi": 18.3,
+     "note": "reset",
+     "page": 2,
+     "leaf": 307,
+     "printed_page": null
+    },
+    {
+     "name": "Vera",
+     "mi": 82.1,
+     "printed_mi": 46.6,
+     "note": "reset",
+     "page": 3,
+     "leaf": 308,
+     "printed_page": null
+    },
+    {
+     "name": "Vandalia",
+     "mi": 88.3,
+     "printed_mi": 52.8,
+     "note": "reset",
+     "page": 3,
+     "leaf": 308,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "238",
+   "origin": "Vandalia, Ill.",
+   "destination": "Anna, Ill.",
+   "total_mi": 121.2,
+   "reverse_route": "366",
+   "surface": "Via Centralia, Du Quoin and Carbondale. Dirt all the way, very poor between Carbondale and Anna. From Sandoval to Anna the Egyptian Trail follows this route most of the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Vandalia",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 308,
+     "printed_page": null
+    },
+    {
+     "name": "Shebonier",
+     "mi": 7.2,
+     "page": 3,
+     "leaf": 308,
+     "printed_page": null
+    },
+    {
+     "name": "Vernon",
+     "mi": 11.8,
+     "page": 3,
+     "leaf": 308,
+     "printed_page": null
+    },
+    {
+     "name": "Patoka",
+     "mi": 16.1,
+     "page": 3,
+     "leaf": 308,
+     "printed_page": null
+    },
+    {
+     "name": "Sandoval",
+     "mi": 27.0,
+     "page": 4,
+     "leaf": 309,
+     "printed_page": null
+    },
+    {
+     "name": "Centralia",
+     "mi": 33.5,
+     "page": 4,
+     "leaf": 309,
+     "printed_page": null
+    },
+    {
+     "name": "Irvington",
+     "mi": 41.2,
+     "page": 4,
+     "leaf": 309,
+     "printed_page": null
+    },
+    {
+     "name": "Richview",
+     "mi": 46.1,
+     "page": 4,
+     "leaf": 309,
+     "printed_page": null
+    },
+    {
+     "name": "Ashley",
+     "mi": 50.3,
+     "page": 4,
+     "leaf": 309,
+     "printed_page": null
+    },
+    {
+     "name": "Tamaroa",
+     "mi": 67.2,
+     "page": 4,
+     "leaf": 309,
+     "printed_page": null
+    },
+    {
+     "name": "Duquoin",
+     "mi": 76.6,
+     "page": 5,
+     "leaf": 310,
+     "printed_page": null
+    },
+    {
+     "name": "Elkville",
+     "mi": 85.0,
+     "page": 5,
+     "leaf": 310,
+     "printed_page": null
+    },
+    {
+     "name": "Hallidayboro",
+     "mi": 86.6,
+     "page": 5,
+     "leaf": 310,
+     "printed_page": null
+    },
+    {
+     "name": "De Soto",
+     "mi": 92.1,
+     "page": 5,
+     "leaf": 310,
+     "printed_page": null
+    },
+    {
+     "name": "Carbondale",
+     "mi": 98.6,
+     "page": 5,
+     "leaf": 310,
+     "printed_page": null
+    },
+    {
+     "name": "Makanda",
+     "mi": 107.2,
+     "page": 5,
+     "leaf": 310,
+     "printed_page": null
+    },
+    {
+     "name": "Cobden",
+     "mi": 115.9,
+     "page": 5,
+     "leaf": 310,
+     "printed_page": null
+    },
+    {
+     "name": "Anna",
+     "mi": 121.2,
+     "page": 5,
+     "leaf": 310,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
