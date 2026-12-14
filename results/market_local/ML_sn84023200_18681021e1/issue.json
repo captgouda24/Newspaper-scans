@@ -1,0 +1,16 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84023200_18681021e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "notes": "NOT READ: no page image could be viewed. Overview fetch for pages 1 and 2 (no OCR) failed: loc.gov returned HTTP 503 repeatedly and the issue lookup failed for s01; the s02 fetch was killed at the background time limit while still retrying. Pages 3 and 4 have poor OCR (ocr_q 0.30 / 0.22) with 0 OCR candidates, and the haiku screen also failed on all 4 pages (page image not fetched). No flagged regions. The empty reports list does not show that the issue has no market report; this issue should be re-fetched and read again once loc.gov is reachable."
+}
