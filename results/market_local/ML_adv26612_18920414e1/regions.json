@@ -1,0 +1,119 @@
+{
+ "issue": "ML_adv26612_18920414e1",
+ "pages": [
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4233,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://saintpaulne.advantage-preservation.com/viewer/GetPdfFile?11828192"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4305,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://saintpaulne.advantage-preservation.com/viewer/GetPdfFile?11828195"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv26612_18920414_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.011,
+    0.19,
+    0.443,
+    0.334
+   ],
+   "ocr_hint": "Wheat 65 during the week.\nRyo w . . . ,\nCorn , <\u2022\u2022:,..25\nOats * 25 Mayor Rincker has set next Monday trimmings at Kotik & Jorgensea's.\nBarley ::. 2S@40 evening ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "adv26612_18920414_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.282,
+    0.049,
+    0.715,
+    0.175
+   ],
+   "ocr_hint": "Wheat.. ..55@60\nOats ..mm zens and, music both vocal and instru\u00ad\n0*rn.\nRye .23@25 mental, constituted part of the pro\u00ad ing cars,, elegant free reclining cfiair\n",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "saintpaulne.advantage-preservation.com",
+  "title_id": "adv26612",
+  "source_title_id": "26612",
+  "source_title": "St. Paul Phonograph",
+  "town": "St. Paul",
+  "state": "Nebraska",
+  "source_issue": "Padv_saintpaulne_26612_189204_rest_18920414",
+  "source_shard": "20261214-024948_00318_d1e7e3277b",
+  "pages": [
+   5,
+   8
+  ],
+  "page_urls": {
+   "5": "https://saintpaulne.advantage-preservation.com/viewer/GetPdfFile?11828192",
+   "8": "https://saintpaulne.advantage-preservation.com/viewer/GetPdfFile?11828195"
+  },
+  "county": "Howard",
+  "in_ca": 0,
+  "gapfill": ""
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   5,
+   8
+  ],
+  "failed": [],
+  "local_pages": [
+   5,
+   8
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00342,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   10
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
