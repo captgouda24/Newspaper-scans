@@ -1,0 +1,104 @@
+{
+ "issue": "ML_txsn86089729_19200102e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2627,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth400170/m1/1"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3499,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.931,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth400170/m1/2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3148,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth400170/m1/3"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 420,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.395,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth400170/m1/4"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "tx",
+  "host": "texashistory.unt.edu",
+  "title_id": "txsn86089729",
+  "source_title_id": "sn86089729",
+  "source_title": "The Texas Mesquiter",
+  "town": "Mesquite",
+  "state": "Texas",
+  "source_issue": "Ptx_metapth400170_19200102",
+  "source_shard": "20261212-080443_00045",
+  "pages": [
+   2
+  ],
+  "page_urls": {
+   "2": "https://texashistory.unt.edu/iiif/ark:/67531/metapth400170/m1/2/full/max/0/default.jpg"
+  },
+  "lccn": "sn86089729",
+  "county": "Dallas County",
+  "ark": "metapth400170",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00175,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
