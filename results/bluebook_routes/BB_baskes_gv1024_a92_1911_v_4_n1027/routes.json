@@ -1,0 +1,267 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_baskes_gv1024_a92_1911_v_4_n1027",
+ "type": "bluebook_routes",
+ "archive_id": "baskes_gv1024_a92_1911_v_4",
+ "title": "Official Automobile Blue Book 1911, vol. 4",
+ "year": 1911,
+ "volume": "4",
+ "region": "Middle West: OH, MI, IN, IL, WI, IA, MN, MO, NE (Mississippi valley and west)",
+ "leaves": [
+  1027,
+  1028,
+  1029,
+  1030,
+  1031,
+  1032
+ ],
+ "extra_leaves": [
+  1033,
+  1034,
+  1035
+ ],
+ "none_found": false,
+ "notes": "Route 618: first part follows Route 611 to Denison with no Denison mileage printed, odometer reset at Denison (0.0), so mi null and printed figures kept; directions end at Sioux Rapids (74.1), rest of way referred to Route 556. Route 623 header is on EXTRA page 7, left for next task.",
+ "routes": [
+  {
+   "route": "616",
+   "origin": "Omaha, Neb.",
+   "destination": "Sioux City, Iowa",
+   "total_mi": 109.2,
+   "reverse_route": "573",
+   "surface": "Via Onawa; mostly over rolling country on fairly good dirt roads in dry weather; two or three miles of poor road before reaching River Sioux, which is bad in wet weather.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Omaha",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 1027,
+     "printed_page": null
+    },
+    {
+     "name": "Council Bluffs",
+     "mi": 4.5,
+     "page": 1,
+     "leaf": 1027,
+     "printed_page": null
+    },
+    {
+     "name": "Crescent",
+     "mi": 12.5,
+     "page": 2,
+     "leaf": 1028,
+     "printed_page": null
+    },
+    {
+     "name": "Loveland",
+     "mi": 20.3,
+     "page": 2,
+     "leaf": 1028,
+     "printed_page": null
+    },
+    {
+     "name": "Missouri Valley",
+     "mi": 27.8,
+     "page": 2,
+     "leaf": 1028,
+     "printed_page": null
+    },
+    {
+     "name": "River Sioux",
+     "mi": 50.2,
+     "page": 2,
+     "leaf": 1028,
+     "printed_page": null
+    },
+    {
+     "name": "Onawa",
+     "mi": 66.4,
+     "page": 3,
+     "leaf": 1029,
+     "printed_page": null
+    },
+    {
+     "name": "Whiting",
+     "mi": 74.4,
+     "page": 3,
+     "leaf": 1029,
+     "printed_page": null
+    },
+    {
+     "name": "Sloan",
+     "mi": 85.1,
+     "page": 3,
+     "leaf": 1029,
+     "printed_page": null
+    },
+    {
+     "name": "Salix",
+     "mi": 92.8,
+     "page": 3,
+     "leaf": 1029,
+     "printed_page": null
+    },
+    {
+     "name": "Sioux City",
+     "mi": 109.2,
+     "page": 4,
+     "leaf": 1030,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "618",
+   "origin": "Omaha, Neb.",
+   "destination": "Spirit Lake, Ia.",
+   "total_mi": 192.7,
+   "reverse_route": "593",
+   "surface": "Via Denison and Storm Lake. Mostly good natural road, making a good trip in dry weather.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Omaha",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 1030,
+     "printed_page": null
+    },
+    {
+     "name": "Denison",
+     "mi": null,
+     "printed_mi": 0.0,
+     "note": "reset",
+     "page": 4,
+     "leaf": 1030,
+     "printed_page": null
+    },
+    {
+     "name": "Deloit",
+     "mi": null,
+     "printed_mi": 7.3,
+     "note": "reset",
+     "page": 4,
+     "leaf": 1030,
+     "printed_page": null
+    },
+    {
+     "name": "Kiron",
+     "mi": null,
+     "printed_mi": 13.9,
+     "note": "reset",
+     "page": 4,
+     "leaf": 1030,
+     "printed_page": null
+    },
+    {
+     "name": "Odebolt",
+     "mi": null,
+     "printed_mi": 26.0,
+     "note": "reset",
+     "page": 4,
+     "leaf": 1030,
+     "printed_page": null
+    },
+    {
+     "name": "Schaler",
+     "mi": null,
+     "printed_mi": 41.0,
+     "note": "reset",
+     "page": 4,
+     "leaf": 1030,
+     "printed_page": null
+    },
+    {
+     "name": "Storm Lake",
+     "mi": null,
+     "printed_mi": 55.1,
+     "note": "reset",
+     "page": 5,
+     "leaf": 1031,
+     "printed_page": null
+    },
+    {
+     "name": "Truesdale",
+     "mi": null,
+     "printed_mi": 61.6,
+     "note": "reset",
+     "page": 5,
+     "leaf": 1031,
+     "printed_page": null
+    },
+    {
+     "name": "Rembrandt",
+     "mi": null,
+     "printed_mi": 69.0,
+     "note": "reset",
+     "page": 5,
+     "leaf": 1031,
+     "printed_page": null
+    },
+    {
+     "name": "Sioux Rapids",
+     "mi": null,
+     "printed_mi": 74.1,
+     "note": "reset",
+     "page": 5,
+     "leaf": 1031,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "621",
+   "origin": "Lincoln",
+   "destination": "Omaha",
+   "total_mi": 63.9,
+   "reverse_route": "613",
+   "surface": "Via LOUISVILLE; fair dirt road over slightly rolling country most of the way; last 12 miles from MILLARD, good macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Lincoln",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 1031,
+     "printed_page": null
+    },
+    {
+     "name": "Havelock",
+     "mi": 5.4,
+     "page": 5,
+     "leaf": 1031,
+     "printed_page": null
+    },
+    {
+     "name": "Waverly",
+     "mi": 12.3,
+     "page": 6,
+     "leaf": 1032,
+     "printed_page": null
+    },
+    {
+     "name": "Louisville",
+     "mi": 35.4,
+     "page": 6,
+     "leaf": 1032,
+     "printed_page": null
+    },
+    {
+     "name": "Millard",
+     "mi": 51.5,
+     "page": 7,
+     "leaf": 1033,
+     "printed_page": null
+    },
+    {
+     "name": "Omaha",
+     "mi": 63.9,
+     "page": 7,
+     "leaf": 1033,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
