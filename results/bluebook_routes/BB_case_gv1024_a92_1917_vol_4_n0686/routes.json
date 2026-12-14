@@ -1,0 +1,595 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1917_vol_4_n0686",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1917_vol_4",
+ "title": "Official Automobile Blue Book 1917, vol. 4",
+ "year": 1917,
+ "volume": "4",
+ "region": "OH, MI, IN, KY with extensions into NY, PA, TN, IL",
+ "leaves": [
+  686,
+  687,
+  688,
+  689,
+  690,
+  691
+ ],
+ "extra_leaves": [
+  692,
+  693,
+  694
+ ],
+ "none_found": false,
+ "notes": "Left total columns are cut off on several pages, so many totals were rebuilt from the intermediate distances. On route 593 the printed intermediates 7.3 and 3.7 disagree with the total column, so the totals were used. In route 597, E. Fultonham's figure is cut off and South Zanesville and W. Rushville have no figure of their own. Williamsport is cut off in the print.",
+ "routes": [
+  {
+   "route": "591a",
+   "origin": "Cambridge",
+   "destination": "Newcomerstown, O.",
+   "total_mi": 23.6,
+   "reverse_route": "",
+   "surface": "Dirt roads with numerous rough grades. However, this is a very scenic connection.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cambridge",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 686,
+     "printed_page": null
+    },
+    {
+     "name": "North Salem",
+     "mi": 10.0,
+     "page": 1,
+     "note": "rebuilt",
+     "leaf": 686,
+     "printed_page": null
+    },
+    {
+     "name": "Newcomerstown",
+     "mi": 23.6,
+     "page": 1,
+     "leaf": 686,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "592",
+   "origin": "Cambridge",
+   "destination": "Marietta, O.",
+   "total_mi": 57.1,
+   "reverse_route": "637",
+   "surface": "Via Byesville, Caldwell and Dexter City. Fair to good dirt connection with stretch of good brick between Belle Valley and Dudley. This is the best route to follow in going from points on the National Road to Marietta.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cambridge",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 686,
+     "printed_page": null
+    },
+    {
+     "name": "Byesville",
+     "mi": 7.9,
+     "page": 2,
+     "leaf": 687,
+     "printed_page": null
+    },
+    {
+     "name": "Fairview",
+     "mi": 13.8,
+     "page": 2,
+     "leaf": 687,
+     "printed_page": null
+    },
+    {
+     "name": "Ava",
+     "mi": 19.4,
+     "page": 2,
+     "leaf": 687,
+     "printed_page": null
+    },
+    {
+     "name": "Coal Ridge",
+     "mi": 21.8,
+     "page": 2,
+     "leaf": 687,
+     "printed_page": null
+    },
+    {
+     "name": "Belle Valley",
+     "mi": 23.9,
+     "page": 2,
+     "leaf": 687,
+     "printed_page": null
+    },
+    {
+     "name": "Caldwell",
+     "mi": 27.7,
+     "page": 2,
+     "leaf": 687,
+     "printed_page": null
+    },
+    {
+     "name": "Dudley",
+     "mi": 31.6,
+     "page": 2,
+     "leaf": 687,
+     "printed_page": null
+    },
+    {
+     "name": "Dexter City",
+     "mi": 35.8,
+     "page": 2,
+     "leaf": 687,
+     "printed_page": null
+    },
+    {
+     "name": "Marietta",
+     "mi": 57.1,
+     "page": 3,
+     "note": "rebuilt",
+     "leaf": 688,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "593",
+   "origin": "Cambridge",
+   "destination": "Steubenville, O.",
+   "total_mi": 68.0,
+   "reverse_route": "573",
+   "surface": "Via Cadiz. Mostly dirt with several stretches of stone or macadam. Parts of the route are hilly but very scenic. A very desirable option, especially in wet weather, via Route 591 to Bridgeport and then 575 to Steubenville.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cambridge",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 688,
+     "printed_page": null
+    },
+    {
+     "name": "Winterset",
+     "mi": 11.1,
+     "page": 3,
+     "note": "rebuilt",
+     "leaf": 688,
+     "printed_page": null
+    },
+    {
+     "name": "Antrim",
+     "mi": 16.9,
+     "page": 3,
+     "note": "rebuilt",
+     "leaf": 688,
+     "printed_page": null
+    },
+    {
+     "name": "Londonderry",
+     "mi": 21.1,
+     "page": 3,
+     "note": "rebuilt",
+     "leaf": 688,
+     "printed_page": null
+    },
+    {
+     "name": "Smyrna",
+     "mi": 25.7,
+     "page": 3,
+     "note": "rebuilt",
+     "leaf": 688,
+     "printed_page": null
+    },
+    {
+     "name": "Piedmont",
+     "mi": 28.6,
+     "page": 3,
+     "note": "rebuilt",
+     "leaf": 688,
+     "printed_page": null
+    },
+    {
+     "name": "E. Piedmont",
+     "mi": 29.0,
+     "page": 3,
+     "note": "rebuilt",
+     "leaf": 688,
+     "printed_page": null
+    },
+    {
+     "name": "Moorefield",
+     "mi": 30.7,
+     "page": 3,
+     "note": "rebuilt",
+     "leaf": 688,
+     "printed_page": null
+    },
+    {
+     "name": "Cadiz",
+     "mi": 42.2,
+     "page": 4,
+     "leaf": 689,
+     "printed_page": null
+    },
+    {
+     "name": "Hopedale",
+     "mi": 49.6,
+     "page": 4,
+     "leaf": 689,
+     "printed_page": null
+    },
+    {
+     "name": "Bloomingdale",
+     "mi": 54.5,
+     "page": 4,
+     "leaf": 689,
+     "printed_page": null
+    },
+    {
+     "name": "Wintersville",
+     "mi": 62.8,
+     "page": 4,
+     "leaf": 689,
+     "printed_page": null
+    },
+    {
+     "name": "Steubenville",
+     "mi": 68.0,
+     "page": 4,
+     "leaf": 689,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "594",
+   "origin": "Zanesville, O.",
+   "destination": "Parkersburg, W. Va.",
+   "total_mi": 79.1,
+   "reverse_route": "631",
+   "surface": "Via McConnellsville and Marietta. Rough clay dirt thru hilly country to Marietta, balance brick and concrete except 4 miles of good dirt. A better option to Marietta is to follow Route 591 to Cambridge and then 592.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Zanesville",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 689,
+     "printed_page": null
+    },
+    {
+     "name": "Duncan Falls",
+     "mi": 9.0,
+     "page": 4,
+     "leaf": 689,
+     "printed_page": null
+    },
+    {
+     "name": "Philo",
+     "mi": 9.4,
+     "page": 4,
+     "leaf": 689,
+     "printed_page": null
+    },
+    {
+     "name": "Eagleport",
+     "mi": 19.9,
+     "page": 4,
+     "leaf": 689,
+     "printed_page": null
+    },
+    {
+     "name": "Malta",
+     "mi": 27.8,
+     "page": 4,
+     "leaf": 689,
+     "printed_page": null
+    },
+    {
+     "name": "McConnellsville",
+     "mi": 28.2,
+     "page": 4,
+     "leaf": 689,
+     "printed_page": null
+    },
+    {
+     "name": "Neelysville",
+     "mi": 33.9,
+     "page": 5,
+     "leaf": 690,
+     "printed_page": null
+    },
+    {
+     "name": "Beverly",
+     "mi": 44.7,
+     "page": 5,
+     "note": "rebuilt",
+     "leaf": 690,
+     "printed_page": null
+    },
+    {
+     "name": "Coal Run",
+     "mi": 49.1,
+     "page": 5,
+     "note": "rebuilt",
+     "leaf": 690,
+     "printed_page": null
+    },
+    {
+     "name": "Lowell",
+     "mi": 54.6,
+     "page": 5,
+     "note": "rebuilt",
+     "leaf": 690,
+     "printed_page": null
+    },
+    {
+     "name": "Marietta",
+     "mi": 64.6,
+     "page": 5,
+     "note": "rebuilt",
+     "leaf": 690,
+     "printed_page": null
+    },
+    {
+     "name": "Williamstown",
+     "mi": 65.3,
+     "page": 5,
+     "note": "rebuilt",
+     "leaf": 690,
+     "printed_page": null
+    },
+    {
+     "name": "Boaz",
+     "mi": 69.6,
+     "page": 5,
+     "note": "rebuilt",
+     "leaf": 690,
+     "printed_page": null
+    },
+    {
+     "name": "Parkersburg",
+     "mi": 79.1,
+     "page": 5,
+     "note": "rebuilt",
+     "leaf": 690,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "597",
+   "origin": "Zanesville",
+   "destination": "Cincinnati, O.",
+   "total_mi": 154.4,
+   "reverse_route": "670",
+   "surface": "Via Lancaster, Circleville and Washington Court House. Gravel or stone all the way. Part of a thru trunk line between Pittsburgh and Cincinnati.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Zanesville",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 690,
+     "printed_page": null
+    },
+    {
+     "name": "South Zanesville",
+     "mi": null,
+     "page": 6,
+     "leaf": 691,
+     "printed_page": null
+    },
+    {
+     "name": "White Cottage",
+     "mi": 7.8,
+     "page": 6,
+     "leaf": 691,
+     "printed_page": null
+    },
+    {
+     "name": "E. Fultonham",
+     "mi": null,
+     "page": 6,
+     "leaf": 691,
+     "printed_page": null
+    },
+    {
+     "name": "Fultonham",
+     "mi": 10.5,
+     "page": 6,
+     "leaf": 691,
+     "printed_page": null
+    },
+    {
+     "name": "Sego",
+     "mi": 14.3,
+     "page": 6,
+     "leaf": 691,
+     "printed_page": null
+    },
+    {
+     "name": "Somerset",
+     "mi": 19.8,
+     "page": 6,
+     "leaf": 691,
+     "printed_page": null
+    },
+    {
+     "name": "Rushville",
+     "mi": 27.4,
+     "page": 6,
+     "leaf": 691,
+     "printed_page": null
+    },
+    {
+     "name": "W. Rushville",
+     "mi": null,
+     "page": 6,
+     "leaf": 691,
+     "printed_page": null
+    },
+    {
+     "name": "Colfax",
+     "mi": 31.8,
+     "page": 6,
+     "leaf": 691,
+     "printed_page": null
+    },
+    {
+     "name": "Lancaster",
+     "mi": 37.5,
+     "page": 6,
+     "leaf": 691,
+     "printed_page": null
+    },
+    {
+     "name": "Amanda",
+     "mi": 46.8,
+     "page": 6,
+     "leaf": 691,
+     "printed_page": null
+    },
+    {
+     "name": "Circleville",
+     "mi": 58.2,
+     "page": 6,
+     "leaf": 691,
+     "printed_page": null
+    },
+    {
+     "name": "Williamsport",
+     "mi": 67.5,
+     "page": 6,
+     "leaf": 691,
+     "printed_page": null
+    },
+    {
+     "name": "New Holland",
+     "mi": 75.0,
+     "page": 6,
+     "leaf": 691,
+     "printed_page": null
+    },
+    {
+     "name": "Washington Court House",
+     "mi": 84.7,
+     "page": 7,
+     "note": "rebuilt",
+     "leaf": 692,
+     "printed_page": null
+    },
+    {
+     "name": "Jasper",
+     "mi": 89.2,
+     "page": 7,
+     "leaf": 692,
+     "printed_page": null
+    },
+    {
+     "name": "Sabina",
+     "mi": 95.8,
+     "page": 7,
+     "leaf": 692,
+     "printed_page": null
+    },
+    {
+     "name": "Wilmington",
+     "mi": 106.6,
+     "page": 7,
+     "note": "rebuilt",
+     "leaf": 692,
+     "printed_page": null
+    },
+    {
+     "name": "Sligo",
+     "mi": 111.6,
+     "page": 7,
+     "leaf": 692,
+     "printed_page": null
+    },
+    {
+     "name": "Clarksville",
+     "mi": 116.0,
+     "page": 7,
+     "note": "rebuilt",
+     "leaf": 692,
+     "printed_page": null
+    },
+    {
+     "name": "Rochester",
+     "mi": 123.2,
+     "page": 7,
+     "leaf": 692,
+     "printed_page": null
+    },
+    {
+     "name": "Morrow",
+     "mi": 125.3,
+     "page": 7,
+     "note": "rebuilt",
+     "leaf": 692,
+     "printed_page": null
+    },
+    {
+     "name": "Hopkinsville",
+     "mi": 130.3,
+     "page": 7,
+     "leaf": 692,
+     "printed_page": null
+    },
+    {
+     "name": "Fosters",
+     "mi": 132.5,
+     "page": 7,
+     "leaf": 692,
+     "printed_page": null
+    },
+    {
+     "name": "20-Mile Stand",
+     "mi": 134.5,
+     "page": 7,
+     "leaf": 692,
+     "printed_page": null
+    },
+    {
+     "name": "Montgomery",
+     "mi": 141.6,
+     "page": 7,
+     "note": "rebuilt",
+     "leaf": 692,
+     "printed_page": null
+    },
+    {
+     "name": "Pleasant Ridge",
+     "mi": 146.7,
+     "page": 7,
+     "leaf": 692,
+     "printed_page": null
+    },
+    {
+     "name": "Norwood",
+     "mi": 148.9,
+     "page": 7,
+     "note": "rebuilt",
+     "leaf": 692,
+     "printed_page": null
+    },
+    {
+     "name": "Cincinnati",
+     "mi": 154.4,
+     "page": 7,
+     "note": "rebuilt",
+     "leaf": 692,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
