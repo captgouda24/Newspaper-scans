@@ -1,0 +1,31 @@
+{
+ "type": "bluebook_routes",
+ "kind": "pages",
+ "index": "tasks/sources/index_bluebook_routes.tsv.gz",
+ "id_prefix": "BB",
+ "priority": 7,
+ "status": "ready",
+ "replicate_every": 10,
+ "instructions_version": "v1",
+ "n_tasks": 5240,
+ "description": "Automobile Blue Book / Goodrich route-book pages, 5-8 pages a task: every route's total miles, surface and running miles. Images from archive.org (never LoC): the feeder's fallback work when LoC fails. work/types/bluebook_routes.md; notes/bluebook_focus_plan.md.",
+ "tiers": {
+  "1": {
+   "what": "focus states (IA, NE, KS, OH, MI): shards whose routes mostly start or end there, 1911-1921",
+   "tasks": 555
+  },
+  "2": {
+   "what": "the other routes of the volumes that cover the focus states",
+   "tasks": 988
+  },
+  "3": {
+   "what": "every other open Blue Book volume, 1910-1923 (East, South, West)",
+   "tasks": 3370
+  },
+  "4": {
+   "what": "Goodrich route books (New York 1916, California 1915) and volumes without a per-page OCR index",
+   "tasks": 327
+  }
+ },
+ "built_from": "data/maps/bluebook_shards.csv (scripts/maps/32_bluebook_shards.py)"
+}
