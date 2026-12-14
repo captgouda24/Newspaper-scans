@@ -1,0 +1,103 @@
+{
+ "issue": "ML_adv34918_18930323e1",
+ "pages": [
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4324,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://creteheritagesocietyne.advantage-preservation.com/viewer/GetPdfFile?77458344"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5636,
+   "ocr_real_words": 0.948,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.957,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://creteheritagesocietyne.advantage-preservation.com/viewer/GetPdfFile?77458345"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv34918_18930323_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.016,
+    0.179,
+    0.664,
+    0.36
+   ],
+   "ocr_hint": "CRETE MARKETS. on a farm.\nOOBIIEOTED AT NOON ON EACH PEESS DAY.\nFurnished by Hopkins & Buck.\nCorn S .28 from a serious case of erysipelas in the\nOats 25 face, f",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "creteheritagesocietyne.advantage-preservation.com",
+  "title_id": "adv34918",
+  "source_title_id": "34918",
+  "source_title": "Crete Vidette",
+  "town": "Crete",
+  "state": "Nebraska",
+  "source_issue": "Padv_creteheritagesocietyne_34918_189303_rest_18930323",
+  "source_shard": "20261214-055604_00332_994f44e584",
+  "pages": [
+   5
+  ],
+  "page_urls": {
+   "5": "https://creteheritagesocietyne.advantage-preservation.com/viewer/GetPdfFile?77458344"
+  },
+  "county": "Saline",
+  "in_ca": 0,
+  "gapfill": ""
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   5
+  ],
+  "failed": [],
+  "local_pages": [
+   5
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00179,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
