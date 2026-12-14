@@ -1,0 +1,176 @@
+{
+ "issue": "ML_sn90062046_18530216e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2368,
+   "ocr_real_words": 0.976,
+   "ocr_clean": 0.997,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.994,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2447,
+   "ocr_real_words": 0.97,
+   "ocr_clean": 0.997,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.988,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3051,
+   "ocr_real_words": 0.967,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.004,
+   "ocr_q": 0.982,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2863,
+   "ocr_real_words": 0.964,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.98,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3031,
+   "ocr_real_words": 0.963,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.978,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2487,
+   "ocr_real_words": 0.964,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.976,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 3915,
+   "ocr_real_words": 0.956,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.069,
+   "ocr_q": 0.962,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3428,
+   "ocr_real_words": 0.959,
+   "ocr_clean": 0.997,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.977,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn90062046_18530216_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.458,
+    0.574,
+    0.666,
+    0.903
+   ],
+   "ocr_hint": "Corrected weekly by C. S. Fisher, Pattens' Building.\nApples, P bbl., ----- sl.ou @ 1,25\nBeef IP 0 lb. ------ 4 06\nBeans, P bush., - - - - 1,75 0 2,25\nButter pib",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn90062046_18530216_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.655,
+    0.183,
+    0.863,
+    0.381
+   ],
+   "ocr_hint": "BRIGHTON CATTLE MARKET LATEST DATE.\nAt market, liOO beef cattle, no stores, 10 pairs of work\ning oxen, 40 cows and calves, 3< 00 sheep, 30 swine.\nBeef Cattle\u2014Ex",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   7
+  ],
+  "failed": [],
+  "local_pages": [
+   7
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00807,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   7
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
