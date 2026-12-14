@@ -1,0 +1,104 @@
+{
+ "issue": "ML_sn84023209_18590519e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7627,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.92,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8958,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8869,
+   "ocr_real_words": 0.778,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.756,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9765,
+   "ocr_real_words": 0.773,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.742,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84023209_18590519_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.4,
+    0.061,
+    0.541,
+    0.431
+   ],
+   "ocr_hint": "Povillol. BultCT.lS ii,H. Cheeie,9toll Lard, 00\nlo U. Tallow, S to 00. Dried Apple, T to j JSggi, H\nPotatoe,nto2 Beaw,$0,76al,25. Maple Sugar, to g\nOtilons-O0. ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00358,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   5,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
