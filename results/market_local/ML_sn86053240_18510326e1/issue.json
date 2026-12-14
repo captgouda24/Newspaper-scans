@@ -1,0 +1,58 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn86053240_18510326e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.42,
+    0.125,
+    0.57,
+    0.165
+   ],
+   "distant": false,
+   "heading": "The Market.",
+   "market_place": "Charleston",
+   "date_text": "Saturday",
+   "source_text": null,
+   "note": "In Charleston, on Saturday, the market was firm; 300 bales of Cotton were sold",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": null,
+     "price_text": "8 1/2 to 11",
+     "per_text": "per bale lot of 300 bales sold",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Charleston",
+    "state": "SC",
+    "lat": 32.7765656,
+    "lon": -79.9309216,
+    "miles": 83.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "notes": "Price digits in the Cotton item are small and partly faint, so the reading is a best guess. Page 1 has a table of crop yields (Potatoes, Onions and others), which is not a market report and is skipped."
+}
