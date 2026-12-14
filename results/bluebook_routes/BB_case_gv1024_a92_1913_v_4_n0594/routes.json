@@ -1,0 +1,371 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1913_v_4_n0594",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1913_v_4",
+ "title": "Official Automobile Blue Book 1913, vol. 4",
+ "year": 1913,
+ "volume": "4",
+ "region": "Middle West: IL, WI, OH, IN, MI, KY (IA extension routes only)",
+ "leaves": [
+  594,
+  595,
+  596,
+  597,
+  598,
+  599
+ ],
+ "extra_leaves": [
+  600,
+  601,
+  602
+ ],
+ "none_found": false,
+ "notes": "Left mileage column is cut off on page 3 for Cambridge City, Milton and Connersville in Route 434R (rebuilt). Route 436 ends on extra page 7.",
+ "routes": [
+  {
+   "route": "434",
+   "origin": "Columbus, Ind.",
+   "destination": "Richmond, Ind.",
+   "total_mi": 95.3,
+   "reverse_route": "434R",
+   "surface": "Via Greensburg and Connersville. First part to Greensburg good gravel and stone. Rest of the way excellent macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Columbus",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 594,
+     "printed_page": null
+    },
+    {
+     "name": "Nortonburg",
+     "mi": 9.3,
+     "page": 1,
+     "leaf": 594,
+     "printed_page": null
+    },
+    {
+     "name": "Hope",
+     "mi": 14.4,
+     "page": 1,
+     "leaf": 594,
+     "printed_page": null
+    },
+    {
+     "name": "Burney",
+     "mi": 22.3,
+     "page": 1,
+     "leaf": 594,
+     "printed_page": null
+    },
+    {
+     "name": "Greensburg",
+     "mi": 31.7,
+     "page": 2,
+     "leaf": 595,
+     "printed_page": null
+    },
+    {
+     "name": "Sandusky",
+     "mi": 37.5,
+     "page": 2,
+     "leaf": 595,
+     "printed_page": null
+    },
+    {
+     "name": "Williamstown",
+     "mi": 39.8,
+     "page": 2,
+     "leaf": 595,
+     "printed_page": null
+    },
+    {
+     "name": "Milroy",
+     "mi": null,
+     "page": 2,
+     "leaf": 595,
+     "printed_page": null
+    },
+    {
+     "name": "Rushville",
+     "mi": 52.0,
+     "page": 2,
+     "leaf": 595,
+     "printed_page": null
+    },
+    {
+     "name": "Glenwood",
+     "mi": 59.6,
+     "page": 2,
+     "leaf": 595,
+     "printed_page": null
+    },
+    {
+     "name": "Connersville",
+     "mi": 68.2,
+     "page": 2,
+     "leaf": 595,
+     "printed_page": null
+    },
+    {
+     "name": "Milton",
+     "mi": 78.5,
+     "page": 2,
+     "leaf": 595,
+     "printed_page": null
+    },
+    {
+     "name": "Cambridge City",
+     "mi": 80.7,
+     "page": 2,
+     "leaf": 595,
+     "printed_page": null
+    },
+    {
+     "name": "Germantown",
+     "mi": 82.4,
+     "page": 3,
+     "leaf": 596,
+     "printed_page": null
+    },
+    {
+     "name": "Centerville",
+     "mi": 89.6,
+     "page": 3,
+     "leaf": 596,
+     "printed_page": null
+    },
+    {
+     "name": "Richmond",
+     "mi": 95.3,
+     "page": 3,
+     "leaf": 596,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "434R",
+   "origin": "Richmond",
+   "destination": "Columbus, Ind.",
+   "total_mi": 95.3,
+   "reverse_route": "434",
+   "surface": "Via Connersville and Greensburg. First part to Greensburg excellent macadam. Balance of the way good gravel and stone.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Richmond",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 596,
+     "printed_page": null
+    },
+    {
+     "name": "Centerville",
+     "mi": 5.7,
+     "page": 3,
+     "leaf": 596,
+     "printed_page": null
+    },
+    {
+     "name": "Germantown",
+     "mi": 12.9,
+     "page": 3,
+     "leaf": 596,
+     "printed_page": null
+    },
+    {
+     "name": "Cambridge City",
+     "mi": 14.6,
+     "page": 3,
+     "note": "rebuilt",
+     "leaf": 596,
+     "printed_page": null
+    },
+    {
+     "name": "Milton",
+     "mi": 16.8,
+     "page": 3,
+     "note": "rebuilt",
+     "leaf": 596,
+     "printed_page": null
+    },
+    {
+     "name": "Connersville",
+     "mi": 27.1,
+     "page": 3,
+     "note": "rebuilt",
+     "leaf": 596,
+     "printed_page": null
+    },
+    {
+     "name": "Glenwood",
+     "mi": 35.7,
+     "page": 4,
+     "leaf": 597,
+     "printed_page": null
+    },
+    {
+     "name": "Rushville",
+     "mi": 43.3,
+     "page": 4,
+     "leaf": 597,
+     "printed_page": null
+    },
+    {
+     "name": "Milroy",
+     "mi": null,
+     "page": 4,
+     "leaf": 597,
+     "printed_page": null
+    },
+    {
+     "name": "Williamstown",
+     "mi": 55.5,
+     "page": 4,
+     "leaf": 597,
+     "printed_page": null
+    },
+    {
+     "name": "Sandusky",
+     "mi": 57.8,
+     "page": 4,
+     "leaf": 597,
+     "printed_page": null
+    },
+    {
+     "name": "Greensburg",
+     "mi": 63.6,
+     "page": 4,
+     "leaf": 597,
+     "printed_page": null
+    },
+    {
+     "name": "Burney",
+     "mi": 73.0,
+     "page": 4,
+     "leaf": 597,
+     "printed_page": null
+    },
+    {
+     "name": "Hope",
+     "mi": 80.9,
+     "page": 4,
+     "leaf": 597,
+     "printed_page": null
+    },
+    {
+     "name": "Nortonburg",
+     "mi": 86.0,
+     "page": 4,
+     "leaf": 597,
+     "printed_page": null
+    },
+    {
+     "name": "Columbus",
+     "mi": 95.3,
+     "page": 5,
+     "leaf": 598,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "436",
+   "origin": "Columbus, Ind.",
+   "destination": "Terre Haute, Ind.",
+   "total_mi": 97.4,
+   "reverse_route": "500",
+   "surface": "Via Bloomington and Spencer. First part to Bloomington fair to good gravel and stone. Balance of the way rather poor stone pike over wild, hilly country with beautiful scenery.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Columbus",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 598,
+     "printed_page": null
+    },
+    {
+     "name": "Nashville",
+     "mi": 18.8,
+     "page": 5,
+     "leaf": 598,
+     "printed_page": null
+    },
+    {
+     "name": "Belmont",
+     "mi": 27.4,
+     "page": 5,
+     "leaf": 598,
+     "printed_page": null
+    },
+    {
+     "name": "Bloomington",
+     "mi": 38.5,
+     "page": 6,
+     "leaf": 599,
+     "printed_page": null
+    },
+    {
+     "name": "Ellettsville",
+     "mi": 46.0,
+     "page": 6,
+     "leaf": 599,
+     "printed_page": null
+    },
+    {
+     "name": "Spencer",
+     "mi": 56.0,
+     "page": 6,
+     "leaf": 599,
+     "printed_page": null
+    },
+    {
+     "name": "Vandalia",
+     "mi": 63.2,
+     "page": 6,
+     "leaf": 599,
+     "printed_page": null
+    },
+    {
+     "name": "Beamer",
+     "mi": 69.3,
+     "page": 6,
+     "leaf": 599,
+     "printed_page": null
+    },
+    {
+     "name": "Bowling Green",
+     "mi": 74.2,
+     "page": 6,
+     "leaf": 599,
+     "printed_page": null
+    },
+    {
+     "name": "Ashboro",
+     "mi": 79.4,
+     "page": 7,
+     "leaf": 600,
+     "printed_page": null
+    },
+    {
+     "name": "Swall's Corners",
+     "mi": 90.6,
+     "page": 7,
+     "leaf": 600,
+     "printed_page": null
+    },
+    {
+     "name": "Terre Haute",
+     "mi": 97.4,
+     "page": 7,
+     "leaf": 600,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
