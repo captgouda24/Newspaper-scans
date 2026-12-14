@@ -1,0 +1,293 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv_1024_a92_1915_v_4_n0379",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv_1024_a92_1915_v_4",
+ "title": "Official Automobile Blue Book 1915, vol. 4",
+ "year": 1915,
+ "volume": "4",
+ "region": "Middle West: IL, IN, OH, WI, MI, KY (IA extension routes only)",
+ "leaves": [
+  379,
+  380,
+  381,
+  382,
+  383
+ ],
+ "extra_leaves": [
+  384,
+  385,
+  386
+ ],
+ "none_found": false,
+ "notes": "Route 196A continues Route 196's directions to Anna (140.3), then resets odometer to zero there; later figures are printed values plus 140.3, marked 'reset'. 'Lenzburg' is passed over to right with no mileage figure of its own, so mi is null. Routes 197 and 197R begin on EXTRA pages (6 and 8) and are excluded per task rules.",
+ "routes": [
+  {
+   "route": "196",
+   "origin": "St. Louis, Mo.",
+   "destination": "Paducah, Ky.",
+   "total_mi": 193.2,
+   "reverse_route": "198",
+   "surface": "Via Pinckneyville, Murphysboro and Anna. Natural dirt roads which will be very bad in wet weather and are rough in places even in dry weather.",
+   "complete": true,
+   "places": [
+    {
+     "name": "St. Louis, Mo.",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 379,
+     "printed_page": null
+    },
+    {
+     "name": "East St. Louis, Ill.",
+     "mi": 2.2,
+     "page": 1,
+     "leaf": 379,
+     "printed_page": null
+    },
+    {
+     "name": "Belleville",
+     "mi": 15.6,
+     "page": 1,
+     "leaf": 379,
+     "printed_page": null
+    },
+    {
+     "name": "Freeburg",
+     "mi": 23.6,
+     "page": 1,
+     "leaf": 379,
+     "printed_page": null
+    },
+    {
+     "name": "New Athens",
+     "mi": 31.5,
+     "page": 1,
+     "leaf": 379,
+     "printed_page": null
+    },
+    {
+     "name": "Lenzburg",
+     "mi": null,
+     "page": 2,
+     "leaf": 380,
+     "printed_page": null
+    },
+    {
+     "name": "Old Town",
+     "mi": 40.6,
+     "page": 2,
+     "leaf": 380,
+     "printed_page": null
+    },
+    {
+     "name": "Marissa",
+     "mi": 41.3,
+     "page": 2,
+     "leaf": 380,
+     "printed_page": null
+    },
+    {
+     "name": "Tilden",
+     "mi": 47.0,
+     "page": 2,
+     "leaf": 380,
+     "printed_page": null
+    },
+    {
+     "name": "Coulterville",
+     "mi": 51.7,
+     "page": 2,
+     "leaf": 380,
+     "printed_page": null
+    },
+    {
+     "name": "Swanwick",
+     "mi": 56.0,
+     "page": 2,
+     "leaf": 380,
+     "printed_page": null
+    },
+    {
+     "name": "Pinckneyville",
+     "mi": 67.3,
+     "page": 2,
+     "leaf": 380,
+     "printed_page": null
+    },
+    {
+     "name": "Vergennes",
+     "mi": 82.7,
+     "page": 3,
+     "leaf": 381,
+     "printed_page": null
+    },
+    {
+     "name": "Murphysboro",
+     "mi": 94.2,
+     "page": 3,
+     "leaf": 381,
+     "printed_page": null
+    },
+    {
+     "name": "Sand Ridge",
+     "mi": 103.3,
+     "page": 3,
+     "leaf": 381,
+     "printed_page": null
+    },
+    {
+     "name": "Grand Tower",
+     "mi": 113.4,
+     "page": 3,
+     "leaf": 381,
+     "printed_page": null
+    },
+    {
+     "name": "Ware",
+     "mi": 130.7,
+     "page": 3,
+     "leaf": 381,
+     "printed_page": null
+    },
+    {
+     "name": "Jonesboro",
+     "mi": 138.9,
+     "page": 3,
+     "leaf": 381,
+     "printed_page": null
+    },
+    {
+     "name": "Anna",
+     "mi": 140.3,
+     "page": 4,
+     "leaf": 382,
+     "printed_page": null
+    },
+    {
+     "name": "Belknap",
+     "mi": 164.0,
+     "page": 4,
+     "leaf": 382,
+     "printed_page": null
+    },
+    {
+     "name": "Grinnell",
+     "mi": 170.2,
+     "page": 4,
+     "leaf": 382,
+     "printed_page": null
+    },
+    {
+     "name": "Metropolis",
+     "mi": 183.0,
+     "page": 4,
+     "leaf": 382,
+     "printed_page": null
+    },
+    {
+     "name": "Brookport",
+     "mi": 192.6,
+     "page": 5,
+     "leaf": 383,
+     "printed_page": null
+    },
+    {
+     "name": "Paducah, Ky.",
+     "mi": 193.2,
+     "page": 5,
+     "leaf": 383,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "196A",
+   "origin": "St. Louis, Mo.",
+   "destination": "Cairo, Ill.",
+   "total_mi": 177.0,
+   "reverse_route": "198A",
+   "surface": "Via Anna, over poor dirt road practically all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "St. Louis, Mo.",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 383,
+     "printed_page": null
+    },
+    {
+     "name": "Anna, Ill.",
+     "mi": 140.3,
+     "page": 5,
+     "leaf": 383,
+     "printed_page": null
+    },
+    {
+     "name": "Mill Creek",
+     "mi": 149.7,
+     "printed_mi": 9.4,
+     "note": "reset",
+     "page": 5,
+     "leaf": 383,
+     "printed_page": null
+    },
+    {
+     "name": "Elco",
+     "mi": 152.8,
+     "printed_mi": 12.5,
+     "note": "reset",
+     "page": 5,
+     "leaf": 383,
+     "printed_page": null
+    },
+    {
+     "name": "Tammes",
+     "mi": 157.9,
+     "printed_mi": 17.6,
+     "note": "reset",
+     "page": 5,
+     "leaf": 383,
+     "printed_page": null
+    },
+    {
+     "name": "Sandusky",
+     "mi": 159.8,
+     "printed_mi": 19.5,
+     "note": "reset",
+     "page": 5,
+     "leaf": 383,
+     "printed_page": null
+    },
+    {
+     "name": "Unity",
+     "mi": 163.4,
+     "printed_mi": 23.1,
+     "note": "reset",
+     "page": 5,
+     "leaf": 383,
+     "printed_page": null
+    },
+    {
+     "name": "Cache",
+     "mi": 167.6,
+     "printed_mi": 27.3,
+     "note": "reset",
+     "page": 5,
+     "leaf": 383,
+     "printed_page": null
+    },
+    {
+     "name": "Cairo",
+     "mi": 177.0,
+     "printed_mi": 36.7,
+     "note": "reset",
+     "page": 5,
+     "leaf": 383,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

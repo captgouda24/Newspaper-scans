@@ -1,0 +1,528 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1914_v_4_n0208",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1914_v_4",
+ "title": "Official Automobile Blue Book 1914, vol. 4",
+ "year": 1914,
+ "volume": "4",
+ "region": "Middle West: IL, IN, WI, OH, MI, KY (IA extension routes only)",
+ "leaves": [
+  208,
+  209,
+  210,
+  211,
+  212,
+  213,
+  214
+ ],
+ "extra_leaves": [
+  215,
+  216,
+  217
+ ],
+ "none_found": false,
+ "notes": "Route 156R's header is on CORE page 7 but its running directions conclude on EXTRA page 8, followed per task rules. Route 153's early continuation (mileages 71.0-117.9, Galesburg) at top of page 1 was omitted because its own origin-destination header was printed on an earlier page outside this task's set.",
+ "routes": [
+  {
+   "route": "153",
+   "origin": "Quincy",
+   "destination": "Springfield, Ill.",
+   "total_mi": 119.9,
+   "reverse_route": "165",
+   "surface": "Via Rushville, Beardstown and Virginia. Natural dirt most of the way with some clay to Beardstown and a few short stretches of sand just beyond. Generally good going, however, during summer months.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Quincy",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 208,
+     "printed_page": null
+    },
+    {
+     "name": "Camp Point",
+     "mi": 24.1,
+     "page": 1,
+     "leaf": 208,
+     "printed_page": null
+    },
+    {
+     "name": "Clayton",
+     "mi": 30.2,
+     "page": 1,
+     "leaf": 208,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Sterling",
+     "mi": 43.0,
+     "page": 2,
+     "leaf": 209,
+     "printed_page": null
+    },
+    {
+     "name": "Ripley",
+     "mi": 51.7,
+     "page": 2,
+     "leaf": 209,
+     "printed_page": null
+    },
+    {
+     "name": "Rushville",
+     "mi": 60.7,
+     "page": 2,
+     "leaf": 209,
+     "printed_page": null
+    },
+    {
+     "name": "Pleasant View",
+     "mi": 67.0,
+     "page": 2,
+     "leaf": 209,
+     "printed_page": null
+    },
+    {
+     "name": "Frederick",
+     "mi": 70.0,
+     "page": 2,
+     "leaf": 209,
+     "printed_page": null
+    },
+    {
+     "name": "Beardstown",
+     "mi": 73.8,
+     "page": 2,
+     "leaf": 209,
+     "printed_page": null
+    },
+    {
+     "name": "Bluff Springs",
+     "mi": 79.2,
+     "page": 2,
+     "leaf": 209,
+     "printed_page": null
+    },
+    {
+     "name": "Virginia",
+     "mi": 86.7,
+     "page": 2,
+     "leaf": 209,
+     "printed_page": null
+    },
+    {
+     "name": "Philadelphia",
+     "mi": 93.2,
+     "page": 2,
+     "leaf": 209,
+     "printed_page": null
+    },
+    {
+     "name": "Ashland",
+     "mi": 99.1,
+     "page": 2,
+     "leaf": 209,
+     "printed_page": null
+    },
+    {
+     "name": "Pleasant Plains",
+     "mi": 104.3,
+     "page": 2,
+     "leaf": 209,
+     "printed_page": null
+    },
+    {
+     "name": "Springfield",
+     "mi": 119.9,
+     "page": 2,
+     "leaf": 209,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "154",
+   "origin": "Quincy, Ill.",
+   "destination": "St. Louis, Mo.",
+   "total_mi": 151.4,
+   "reverse_route": "200",
+   "surface": "Via Hannibal and Louisiana. Gravel or rock road most of the way, some stretches in need of repair. We believe, however, this route will be in good shape for 1914.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Quincy",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 210,
+     "printed_page": null
+    },
+    {
+     "name": "Marblehead",
+     "mi": 6.9,
+     "page": 3,
+     "leaf": 210,
+     "printed_page": null
+    },
+    {
+     "name": "Shepherd",
+     "mi": 16.5,
+     "page": 3,
+     "leaf": 210,
+     "printed_page": null
+    },
+    {
+     "name": "Hannibal",
+     "mi": 18.7,
+     "page": 4,
+     "leaf": 211,
+     "printed_page": null
+    },
+    {
+     "name": "New London",
+     "mi": 29.0,
+     "page": 4,
+     "leaf": 211,
+     "printed_page": null
+    },
+    {
+     "name": "Frankford",
+     "mi": 37.5,
+     "page": 4,
+     "leaf": 211,
+     "printed_page": null
+    },
+    {
+     "name": "Louisiana",
+     "mi": 53.4,
+     "page": 4,
+     "leaf": 211,
+     "printed_page": null
+    },
+    {
+     "name": "Prairieville",
+     "mi": 68.6,
+     "page": 4,
+     "leaf": 211,
+     "printed_page": null
+    },
+    {
+     "name": "Eolia",
+     "mi": 69.3,
+     "page": 4,
+     "leaf": 211,
+     "printed_page": null
+    },
+    {
+     "name": "Auburn",
+     "mi": 77.0,
+     "page": 4,
+     "leaf": 211,
+     "printed_page": null
+    },
+    {
+     "name": "Troy",
+     "mi": 88.0,
+     "page": 4,
+     "leaf": 211,
+     "printed_page": null
+    },
+    {
+     "name": "Moscow Mills",
+     "mi": 92.3,
+     "page": 4,
+     "leaf": 211,
+     "printed_page": null
+    },
+    {
+     "name": "Flint",
+     "mi": 102.6,
+     "page": 4,
+     "leaf": 211,
+     "printed_page": null
+    },
+    {
+     "name": "Wentzville",
+     "mi": 106.3,
+     "page": 4,
+     "leaf": 211,
+     "printed_page": null
+    },
+    {
+     "name": "Dardenne",
+     "mi": 114.4,
+     "page": 5,
+     "leaf": 212,
+     "printed_page": null
+    },
+    {
+     "name": "Cottleville",
+     "mi": 120.5,
+     "page": 5,
+     "leaf": 212,
+     "printed_page": null
+    },
+    {
+     "name": "Harvester",
+     "mi": 124.8,
+     "page": 5,
+     "leaf": 212,
+     "printed_page": null
+    },
+    {
+     "name": "St. Charles",
+     "mi": 131.2,
+     "page": 5,
+     "leaf": 212,
+     "printed_page": null
+    },
+    {
+     "name": "Pattonville",
+     "mi": 137.1,
+     "page": 5,
+     "leaf": 212,
+     "printed_page": null
+    },
+    {
+     "name": "Wellston",
+     "mi": 145.0,
+     "page": 5,
+     "leaf": 212,
+     "printed_page": null
+    },
+    {
+     "name": "St. Louis",
+     "mi": 151.4,
+     "page": 5,
+     "leaf": 212,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "155",
+   "origin": "Quincy, Ill.",
+   "destination": "Keokuk, Ia.",
+   "total_mi": 37.2,
+   "reverse_route": "155R",
+   "surface": "Good gravel most of the way to Ursa; from there on dirt; good during dry weather.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Quincy",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 212,
+     "printed_page": null
+    },
+    {
+     "name": "Ursa",
+     "mi": 11.6,
+     "page": 5,
+     "leaf": 212,
+     "printed_page": null
+    },
+    {
+     "name": "Marcelline",
+     "mi": 14.4,
+     "page": 5,
+     "leaf": 212,
+     "printed_page": null
+    },
+    {
+     "name": "Lima",
+     "mi": 18.9,
+     "page": 5,
+     "leaf": 212,
+     "printed_page": null
+    },
+    {
+     "name": "Sutter",
+     "mi": 27.1,
+     "page": 5,
+     "leaf": 212,
+     "printed_page": null
+    },
+    {
+     "name": "Hamilton",
+     "mi": 34.8,
+     "page": 5,
+     "leaf": 212,
+     "printed_page": null
+    },
+    {
+     "name": "Keokuk",
+     "mi": 37.2,
+     "page": 6,
+     "leaf": 213,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "155R",
+   "origin": "Keokuk, Ia.",
+   "destination": "Quincy, Ill.",
+   "total_mi": 37.2,
+   "reverse_route": "155",
+   "surface": "Dirt road as far as Ursa, good during dry weather; from there on good gravel.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Keokuk",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 213,
+     "printed_page": null
+    },
+    {
+     "name": "Hamilton",
+     "mi": 2.2,
+     "page": 6,
+     "leaf": 213,
+     "printed_page": null
+    },
+    {
+     "name": "Sutter",
+     "mi": 10.1,
+     "page": 6,
+     "leaf": 213,
+     "printed_page": null
+    },
+    {
+     "name": "Lima",
+     "mi": 18.3,
+     "page": 6,
+     "leaf": 213,
+     "printed_page": null
+    },
+    {
+     "name": "Marcelline",
+     "mi": 22.8,
+     "page": 6,
+     "leaf": 213,
+     "printed_page": null
+    },
+    {
+     "name": "Ursa",
+     "mi": 25.6,
+     "page": 6,
+     "leaf": 213,
+     "printed_page": null
+    },
+    {
+     "name": "Quincy",
+     "mi": 37.2,
+     "page": 6,
+     "leaf": 213,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "156",
+   "origin": "Keokuk",
+   "destination": "Burlington, Ia.",
+   "total_mi": 41.9,
+   "reverse_route": "156R",
+   "surface": "Crossing the river immediately into Illinois as far as Fort Madison, where the river is again crossed, continuing into Burlington on the Iowa side. Good dirt roads in dry weather with some sand.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Keokuk",
+     "mi": 0.0,
+     "page": 7,
+     "leaf": 214,
+     "printed_page": null
+    },
+    {
+     "name": "Hamilton",
+     "mi": 2.3,
+     "page": 7,
+     "leaf": 214,
+     "printed_page": null
+    },
+    {
+     "name": "Powellton",
+     "mi": 15.8,
+     "page": 7,
+     "leaf": 214,
+     "printed_page": null
+    },
+    {
+     "name": "Fort Madison",
+     "mi": 23.8,
+     "page": 7,
+     "leaf": 214,
+     "printed_page": null
+    },
+    {
+     "name": "Wever",
+     "mi": 30.8,
+     "page": 7,
+     "leaf": 214,
+     "printed_page": null
+    },
+    {
+     "name": "Burlington",
+     "mi": 41.9,
+     "page": 7,
+     "leaf": 214,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "156R",
+   "origin": "Burlington",
+   "destination": "Keokuk, Ia.",
+   "total_mi": 41.9,
+   "reverse_route": "156",
+   "surface": "Following the west side of the Mississippi River to Fort Madison, then crossing over onto east side of the river into Illinois. Fair dirt road in good weather with some sand.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Burlington",
+     "mi": 0.0,
+     "page": 7,
+     "leaf": 214,
+     "printed_page": null
+    },
+    {
+     "name": "Wever",
+     "mi": 11.1,
+     "page": 8,
+     "leaf": 215,
+     "printed_page": null
+    },
+    {
+     "name": "Fort Madison",
+     "mi": 18.1,
+     "page": 8,
+     "leaf": 215,
+     "printed_page": null
+    },
+    {
+     "name": "Powellton",
+     "mi": 26.1,
+     "page": 8,
+     "leaf": 215,
+     "printed_page": null
+    },
+    {
+     "name": "Hamilton",
+     "mi": 39.6,
+     "page": 8,
+     "leaf": 215,
+     "printed_page": null
+    },
+    {
+     "name": "Keokuk",
+     "mi": 41.9,
+     "page": 8,
+     "leaf": 215,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

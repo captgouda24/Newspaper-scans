@@ -1,0 +1,210 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_automobilebluebo1912unse_n0088",
+ "type": "bluebook_routes",
+ "archive_id": "automobilebluebo1912unse",
+ "title": "Official Automobile Blue Book 1912, vol. 4",
+ "year": 1912,
+ "volume": "4",
+ "region": "Central States: IL, IN, KY, MI, OH, WI",
+ "leaves": [
+  88,
+  89,
+  90,
+  91,
+  92,
+  93
+ ],
+ "extra_leaves": [
+  94,
+  95,
+  96
+ ],
+ "none_found": false,
+ "notes": "Route 20's header is not present on the core pages (its entries on page 1 continue a route begun in the prior task); it is omitted. Route 25's header appears only on EXTRA page 8, so it is omitted per instructions. The page-6 top running header is misprinted 'Route 23' even though the mileage entries there (61.1-86.7, ending at OTTAWA) are the continuation and conclusion of Route 22, matching its stated 86.7 m total; the true Route 23 header follows further down page 6. Oswego (Route 22) is named in the prose with no mileage figure of its own, so its mi is null.",
+ "routes": [
+  {
+   "route": "22",
+   "origin": "Chicago",
+   "destination": "Ottawa, Ill.",
+   "total_mi": 86.7,
+   "reverse_route": "114",
+   "surface": "Via Aurora and Yorkville. Gravel practically all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Chicago",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 91,
+     "printed_page": null
+    },
+    {
+     "name": "Garfield Park",
+     "mi": 4.7,
+     "page": 4,
+     "leaf": 91,
+     "printed_page": null
+    },
+    {
+     "name": "Forest Park",
+     "mi": 10.4,
+     "page": 4,
+     "leaf": 91,
+     "printed_page": null
+    },
+    {
+     "name": "Proviso",
+     "mi": 16.2,
+     "page": 4,
+     "leaf": 91,
+     "printed_page": null
+    },
+    {
+     "name": "Fullersburg",
+     "mi": 19.8,
+     "page": 4,
+     "leaf": 91,
+     "printed_page": null
+    },
+    {
+     "name": "Hinsdale",
+     "mi": 20.7,
+     "page": 4,
+     "leaf": 91,
+     "printed_page": null
+    },
+    {
+     "name": "Downers Grove",
+     "mi": 25.1,
+     "page": 4,
+     "leaf": 91,
+     "printed_page": null
+    },
+    {
+     "name": "Naperville",
+     "mi": 32.4,
+     "page": 4,
+     "leaf": 91,
+     "printed_page": null
+    },
+    {
+     "name": "Aurora",
+     "mi": 41.2,
+     "page": 5,
+     "leaf": 92,
+     "printed_page": null
+    },
+    {
+     "name": "Montgomery",
+     "mi": 43.8,
+     "page": 5,
+     "leaf": 92,
+     "printed_page": null
+    },
+    {
+     "name": "Oswego",
+     "mi": null,
+     "page": 5,
+     "leaf": 92,
+     "printed_page": null
+    },
+    {
+     "name": "Yorkville",
+     "mi": 53.3,
+     "page": 5,
+     "leaf": 92,
+     "printed_page": null
+    },
+    {
+     "name": "Newark",
+     "mi": 66.3,
+     "page": 6,
+     "leaf": 93,
+     "printed_page": null
+    },
+    {
+     "name": "Norway",
+     "mi": 73.2,
+     "page": 6,
+     "leaf": 93,
+     "printed_page": null
+    },
+    {
+     "name": "Danway",
+     "mi": 75.9,
+     "page": 6,
+     "leaf": 93,
+     "printed_page": null
+    },
+    {
+     "name": "Ottawa",
+     "mi": 86.7,
+     "page": 6,
+     "leaf": 93,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "23",
+   "origin": "Chicago",
+   "destination": "Ottawa, Ill.",
+   "total_mi": 89.2,
+   "reverse_route": "115",
+   "surface": "Via Archer Ave., Joliet and Morris. Mostly stone or gravel, although some parts of Archer Ave. are badly in need of repair. There are a few miles of dirt road after leaving Morris.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Chicago",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 93,
+     "printed_page": null
+    },
+    {
+     "name": "Summit",
+     "mi": 13.2,
+     "page": 6,
+     "leaf": 93,
+     "printed_page": null
+    },
+    {
+     "name": "Joliet",
+     "mi": 40.4,
+     "page": 7,
+     "leaf": 94,
+     "printed_page": null
+    },
+    {
+     "name": "Channahon",
+     "mi": 51.4,
+     "page": 7,
+     "leaf": 94,
+     "printed_page": null
+    },
+    {
+     "name": "Morris",
+     "mi": 64.0,
+     "page": 7,
+     "leaf": 94,
+     "printed_page": null
+    },
+    {
+     "name": "Marseilles",
+     "mi": 81.5,
+     "page": 7,
+     "leaf": 94,
+     "printed_page": null
+    },
+    {
+     "name": "Ottawa",
+     "mi": 89.2,
+     "page": 7,
+     "leaf": 94,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

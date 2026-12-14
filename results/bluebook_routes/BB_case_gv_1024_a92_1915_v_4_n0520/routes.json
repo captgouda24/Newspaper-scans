@@ -1,0 +1,392 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv_1024_a92_1915_v_4_n0520",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv_1024_a92_1915_v_4",
+ "title": "Official Automobile Blue Book 1915, vol. 4",
+ "year": 1915,
+ "volume": "4",
+ "region": "Middle West: IL, IN, OH, WI, MI, KY (IA extension routes only)",
+ "leaves": [
+  520,
+  521,
+  522,
+  523,
+  524
+ ],
+ "extra_leaves": [
+  525,
+  526,
+  527
+ ],
+ "none_found": false,
+ "notes": "Route 304's own running directions end at Blair, 104.2 (page 5 top), where the text states 'For directions to La Crosse turn left and follow Route 323, which comes in at this point at mileage 44.9'; the route does not continue with its own printed directions to the 145.3 total, so it is marked incomplete rather than reset (Route 323's mileage figures are not part of this route's printed sequence). Route 304A's header is on core page 5 but its directions continue onto extra page 6, followed to completion. Routes 306, 306R, and 307, whose headers first appear on extra pages, are excluded per instructions.",
+ "routes": [
+  {
+   "route": "303",
+   "origin": "Stevens Point, Wis.",
+   "destination": "Eau Claire, Wis.",
+   "total_mi": 130.2,
+   "reverse_route": "325",
+   "surface": "Via Marshfield and Chippewa Falls. Over well-traveled road practically all the way, with one or two short stretches of sand and a few stretches of gravel.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Stevens Point",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 520,
+     "printed_page": null
+    },
+    {
+     "name": "Junction City",
+     "mi": 12.4,
+     "page": 1,
+     "leaf": 520,
+     "printed_page": null
+    },
+    {
+     "name": "Auburndale",
+     "mi": 25.2,
+     "page": 1,
+     "leaf": 520,
+     "printed_page": null
+    },
+    {
+     "name": "Hewitt",
+     "mi": 30.3,
+     "page": 1,
+     "leaf": 520,
+     "printed_page": null
+    },
+    {
+     "name": "Marshfield",
+     "mi": 35.2,
+     "page": 2,
+     "leaf": 521,
+     "printed_page": null
+    },
+    {
+     "name": "Mannville",
+     "mi": 38.9,
+     "page": 2,
+     "leaf": 521,
+     "printed_page": null
+    },
+    {
+     "name": "Spokeville",
+     "mi": 49.6,
+     "page": 2,
+     "leaf": 521,
+     "printed_page": null
+    },
+    {
+     "name": "Loyal",
+     "mi": 54.1,
+     "page": 2,
+     "leaf": 521,
+     "printed_page": null
+    },
+    {
+     "name": "Greenwood",
+     "mi": 61.2,
+     "page": 2,
+     "leaf": 521,
+     "printed_page": null
+    },
+    {
+     "name": "Longwood",
+     "mi": 69.2,
+     "page": 2,
+     "leaf": 521,
+     "printed_page": null
+    },
+    {
+     "name": "Withee",
+     "mi": 73.5,
+     "page": 2,
+     "leaf": 521,
+     "printed_page": null
+    },
+    {
+     "name": "Thorp",
+     "mi": 83.6,
+     "page": 2,
+     "leaf": 521,
+     "printed_page": null
+    },
+    {
+     "name": "Stanley",
+     "mi": 90.2,
+     "page": 2,
+     "leaf": 521,
+     "printed_page": null
+    },
+    {
+     "name": "Cadott",
+     "mi": 101.5,
+     "page": 2,
+     "leaf": 521,
+     "printed_page": null
+    },
+    {
+     "name": "Anson",
+     "mi": 110.2,
+     "page": 2,
+     "leaf": 521,
+     "printed_page": null
+    },
+    {
+     "name": "Chippewa Falls",
+     "mi": 117.0,
+     "page": 2,
+     "leaf": 521,
+     "printed_page": null
+    },
+    {
+     "name": "Eau Claire",
+     "mi": 130.2,
+     "page": 3,
+     "leaf": 522,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "303A",
+   "origin": "Marshfield, Wis.",
+   "destination": "Withee, Wis.",
+   "total_mi": 37.5,
+   "reverse_route": "325A",
+   "surface": "Via Abbottsford. Less than one mile shorter than the route via Greenwood and we do not believe road conditions are quite so good.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Marshfield",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 522,
+     "printed_page": null
+    },
+    {
+     "name": "Mannville",
+     "mi": 3.7,
+     "page": 3,
+     "leaf": 522,
+     "printed_page": null
+    },
+    {
+     "name": "Spencer",
+     "mi": 9.1,
+     "page": 3,
+     "leaf": 522,
+     "printed_page": null
+    },
+    {
+     "name": "Romeo",
+     "mi": 12.4,
+     "page": 3,
+     "leaf": 522,
+     "printed_page": null
+    },
+    {
+     "name": "Unity",
+     "mi": 16.1,
+     "page": 3,
+     "leaf": 522,
+     "printed_page": null
+    },
+    {
+     "name": "Abbotsford",
+     "mi": 22.5,
+     "page": 3,
+     "leaf": 522,
+     "printed_page": null
+    },
+    {
+     "name": "Curtiss",
+     "mi": 28.6,
+     "page": 3,
+     "leaf": 522,
+     "printed_page": null
+    },
+    {
+     "name": "Owen",
+     "mi": 35.8,
+     "page": 3,
+     "leaf": 522,
+     "printed_page": null
+    },
+    {
+     "name": "Withee",
+     "mi": 37.5,
+     "page": 3,
+     "leaf": 522,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "304",
+   "origin": "Stevens Point, Wis.",
+   "destination": "LaCrosse, Wis.",
+   "total_mi": 145.3,
+   "reverse_route": "335",
+   "surface": "Via Marshfield, Neillsville and Blair. First part over good natural dirt roads on level country to Neillsville. Next few miles, particularly to Merrillan, through wild bottom lands, with considerable sand. Good valley roads to Blair, then somewhat hilly most of the way to LaCrosse.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Stevens Point",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 522,
+     "printed_page": null
+    },
+    {
+     "name": "Marshfield",
+     "mi": 35.2,
+     "page": 3,
+     "leaf": 522,
+     "printed_page": null
+    },
+    {
+     "name": "Klondike Corners",
+     "mi": 39.9,
+     "page": 4,
+     "leaf": 523,
+     "printed_page": null
+    },
+    {
+     "name": "Granton",
+     "mi": 52.6,
+     "page": 4,
+     "leaf": 523,
+     "printed_page": null
+    },
+    {
+     "name": "Neillsville",
+     "mi": 61.0,
+     "page": 4,
+     "leaf": 523,
+     "printed_page": null
+    },
+    {
+     "name": "Merrillan",
+     "mi": 79.5,
+     "page": 4,
+     "leaf": 523,
+     "printed_page": null
+    },
+    {
+     "name": "Alma Center",
+     "mi": 83.4,
+     "page": 4,
+     "leaf": 523,
+     "printed_page": null
+    },
+    {
+     "name": "Hixton",
+     "mi": 90.4,
+     "page": 4,
+     "leaf": 523,
+     "printed_page": null
+    },
+    {
+     "name": "Sechlerville",
+     "mi": 91.4,
+     "page": 4,
+     "leaf": 523,
+     "printed_page": null
+    },
+    {
+     "name": "Blair",
+     "mi": 103.5,
+     "page": 5,
+     "leaf": 524,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "304A",
+   "origin": "Stevens Point, Wis.",
+   "destination": "LaCrosse, Wis.",
+   "total_mi": 140.2,
+   "reverse_route": "335A",
+   "surface": "Via Marshfield, Neillsville and Black River Falls. Almost all the way from Neillsville to Black River Falls across a desolate sandy country. Rest of the way, with the exception of a few short stretches, particularly one just beyond Melrose, is good natural dirt road over hilly country, with one or two heavy grades.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Stevens Point",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 524,
+     "printed_page": null
+    },
+    {
+     "name": "Merrillan",
+     "mi": 79.4,
+     "page": 5,
+     "leaf": 524,
+     "printed_page": null
+    },
+    {
+     "name": "Black River Falls",
+     "mi": 91.4,
+     "page": 5,
+     "leaf": 524,
+     "printed_page": null
+    },
+    {
+     "name": "Melrose",
+     "mi": 107.0,
+     "page": 5,
+     "leaf": 524,
+     "printed_page": null
+    },
+    {
+     "name": "Burr Oak",
+     "mi": 114.1,
+     "page": 6,
+     "leaf": 525,
+     "printed_page": null
+    },
+    {
+     "name": "Mindoro",
+     "mi": 118.2,
+     "page": 6,
+     "leaf": 525,
+     "printed_page": null
+    },
+    {
+     "name": "Holman",
+     "mi": 129.2,
+     "page": 6,
+     "leaf": 525,
+     "printed_page": null
+    },
+    {
+     "name": "Midway",
+     "mi": 131.6,
+     "page": 6,
+     "leaf": 525,
+     "printed_page": null
+    },
+    {
+     "name": "Onalaska",
+     "mi": 134.9,
+     "page": 6,
+     "leaf": 525,
+     "printed_page": null
+    },
+    {
+     "name": "La Crosse",
+     "mi": 140.2,
+     "page": 6,
+     "leaf": 525,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

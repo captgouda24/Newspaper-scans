@@ -1,0 +1,342 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1914_v_4_n0122",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1914_v_4",
+ "title": "Official Automobile Blue Book 1914, vol. 4",
+ "year": 1914,
+ "volume": "4",
+ "region": "Middle West: IL, IN, WI, OH, MI, KY (IA extension routes only)",
+ "leaves": [
+  122,
+  123,
+  124,
+  125,
+  126,
+  127
+ ],
+ "extra_leaves": [
+  128,
+  129,
+  130
+ ],
+ "none_found": false,
+ "notes": "Routes 91, 91A and 93 begin on page 7 (an EXTRA page) and so were excluded. Pages 5 and 6 contain only a route map, index list, city map and advertisements, with no route headers. Route 72R's printed 'Reverse route, No. 72R' appears to be a misprint (should likely read '72') but is kept as printed. Route 75R's printed directions end at 23.5 m. with 'picking up Route 66R at mileage 23.0 for directions to Chicago' — the route hands off to Route 66R rather than printing its own arrival at Chicago, so it is marked incomplete though the header gives 40.0 m. Several place names (Volo, Hainesville, Lake Villa) appear in running text without their own mileage figures in certain routes, so mi is null for those occurrences per instructions.",
+ "routes": [
+  {
+   "route": "69",
+   "origin": "Elgin, Ill.",
+   "destination": "Lake Geneva, Wis.",
+   "total_mi": 48.4,
+   "reverse_route": "222A",
+   "surface": "Only one of the many routes that may be picked out between these two points. Roads are all gravel.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Elgin",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 122,
+     "printed_page": null
+    },
+    {
+     "name": "Dundee",
+     "mi": 4.5,
+     "page": 1,
+     "leaf": 122,
+     "printed_page": null
+    },
+    {
+     "name": "Algonquin",
+     "mi": 9.6,
+     "page": 1,
+     "leaf": 122,
+     "printed_page": null
+    },
+    {
+     "name": "Crystal Lake",
+     "mi": 16.1,
+     "page": 2,
+     "leaf": 123,
+     "printed_page": null
+    },
+    {
+     "name": "McHenry",
+     "mi": 24.7,
+     "page": 2,
+     "leaf": 123,
+     "printed_page": null
+    },
+    {
+     "name": "Ringwood",
+     "mi": 28.6,
+     "page": 2,
+     "leaf": 123,
+     "printed_page": null
+    },
+    {
+     "name": "Hebron",
+     "mi": 39.3,
+     "page": 2,
+     "leaf": 123,
+     "printed_page": null
+    },
+    {
+     "name": "Lake Geneva",
+     "mi": 48.4,
+     "page": 2,
+     "leaf": 123,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "70",
+   "origin": "McHenry, Ill.",
+   "destination": "Waukegan, Ill.",
+   "total_mi": 23.2,
+   "reverse_route": "70R",
+   "surface": "Via Volo and Grass Lake. Gravel mostly all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "McHenry",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 123,
+     "printed_page": null
+    },
+    {
+     "name": "Volo",
+     "mi": null,
+     "page": 2,
+     "leaf": 123,
+     "printed_page": null
+    },
+    {
+     "name": "Hainesville",
+     "mi": null,
+     "page": 2,
+     "leaf": 123,
+     "printed_page": null
+    },
+    {
+     "name": "Grays Lake",
+     "mi": 12.2,
+     "page": 2,
+     "leaf": 123,
+     "printed_page": null
+    },
+    {
+     "name": "Warrenton",
+     "mi": 19.0,
+     "page": 2,
+     "leaf": 123,
+     "printed_page": null
+    },
+    {
+     "name": "Waukegan",
+     "mi": 23.2,
+     "page": 2,
+     "leaf": 123,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "70R",
+   "origin": "Waukegan, Ill.",
+   "destination": "McHenry, Ill.",
+   "total_mi": 23.2,
+   "reverse_route": "70",
+   "surface": "Via Grass Lake and Volo. Gravel practically all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Waukegan",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 124,
+     "printed_page": null
+    },
+    {
+     "name": "Grays Lake",
+     "mi": 11.0,
+     "page": 3,
+     "leaf": 124,
+     "printed_page": null
+    },
+    {
+     "name": "Hainesville",
+     "mi": 12.3,
+     "page": 3,
+     "leaf": 124,
+     "printed_page": null
+    },
+    {
+     "name": "Volo",
+     "mi": 17.8,
+     "page": 3,
+     "leaf": 124,
+     "printed_page": null
+    },
+    {
+     "name": "McHenry",
+     "mi": 23.2,
+     "page": 3,
+     "leaf": 124,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "72",
+   "origin": "Waukegan, Ill.",
+   "destination": "Fox Lake, Ill.",
+   "total_mi": 19.5,
+   "reverse_route": "72R",
+   "surface": "Via Lake Villa. Gravel most of the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Waukegan",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 124,
+     "printed_page": null
+    },
+    {
+     "name": "Lake Villa",
+     "mi": 13.5,
+     "page": 3,
+     "leaf": 124,
+     "printed_page": null
+    },
+    {
+     "name": "Fox Lake",
+     "mi": 19.5,
+     "page": 3,
+     "leaf": 124,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "72R",
+   "origin": "Fox Lake, Ill.",
+   "destination": "Waukegan, Ill.",
+   "total_mi": 19.5,
+   "reverse_route": "72R",
+   "surface": "Via Lake Villa. Gravel most of the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Fox Lake Sta.",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 124,
+     "printed_page": null
+    },
+    {
+     "name": "Lake Villa",
+     "mi": null,
+     "page": 4,
+     "leaf": 125,
+     "printed_page": null
+    },
+    {
+     "name": "Waukegan",
+     "mi": 19.5,
+     "page": 4,
+     "leaf": 125,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "75",
+   "origin": "Chicago, Ill.",
+   "destination": "Libertyville, Ill.",
+   "total_mi": 40.0,
+   "reverse_route": "75R",
+   "surface": "Via Maywood, Desplaines, Wheeling and Half Day. On pavement or gravel all the way, making a very enjoyable trip following Desplaines River Valley. Particularly useful for local trips, as connection is made with numerous through routes at Wheeling, Half Day and Libertyville.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Chicago",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 125,
+     "printed_page": null
+    },
+    {
+     "name": "Desplaines",
+     "mi": 22.5,
+     "page": 4,
+     "leaf": 125,
+     "printed_page": null
+    },
+    {
+     "name": "Wheeling",
+     "mi": 29.6,
+     "page": 4,
+     "leaf": 125,
+     "printed_page": null
+    },
+    {
+     "name": "Half Day",
+     "mi": 34.2,
+     "page": 4,
+     "leaf": 125,
+     "printed_page": null
+    },
+    {
+     "name": "Libertyville",
+     "mi": 40.0,
+     "page": 4,
+     "leaf": 125,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "75R",
+   "origin": "Libertyville, Ill.",
+   "destination": "Chicago, Ill.",
+   "total_mi": 40.0,
+   "reverse_route": "75",
+   "surface": "Via Half Day, Wheeling, Desplaines and Maywood. On pavement or good gravel particularly all the way, making a very enjoyable trip following Des Plaines River Valley. Particularly useful for local trips, with numerous connections to through routes at both Half Day and Wheeling.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Libertyville",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 125,
+     "printed_page": null
+    },
+    {
+     "name": "Half Day",
+     "mi": 5.8,
+     "page": 4,
+     "leaf": 125,
+     "printed_page": null
+    },
+    {
+     "name": "Wheeling",
+     "mi": 10.4,
+     "page": 4,
+     "leaf": 125,
+     "printed_page": null
+    },
+    {
+     "name": "Desplaines",
+     "mi": 17.3,
+     "page": 4,
+     "leaf": 125,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
