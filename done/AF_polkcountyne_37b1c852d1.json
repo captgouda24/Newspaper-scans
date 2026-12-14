@@ -1,0 +1,62 @@
+{
+ "task_id": "AF_polkcountyne_37b1c852d1",
+ "type": "adv_fetch",
+ "who": "GitHub Actions (adv_fetch)",
+ "claimed_at": "2026-12-14T05:23:00.886666+00:00",
+ "done_at": "2026-12-14T05:25:19.524496+00:00",
+ "session": "unknown",
+ "machine": "m-dad457e4d39f",
+ "main_commit": "a17eab894b53a66e2f240c931e1b51507ef8491d",
+ "code_changes": [],
+ "items": 5,
+ "tokens": 0,
+ "notes": "shards: 20261214-052439_00327_37b1c852d1",
+ "limits": null,
+ "shards": [
+  "20261214-052439_00327_37b1c852d1"
+ ],
+ "host": "polkcountyne.advantage-preservation.com",
+ "uploads": [
+  {
+   "repo": "captgouda24/newspaper-ads-data",
+   "path": "portal/adv/pages/20261214-052439_00327_37b1c852d1.tar",
+   "sha256": "c8345b869d28002f5941336539dc0b593b56dd2d5990d82e8cba3d1dfe9ba1be",
+   "bytes": 1136640
+  },
+  {
+   "repo": "captgouda24/newspaper-ads-data",
+   "path": "portal/adv/pages/20261214-052439_00327_37b1c852d1.manifest.jsonl",
+   "sha256": "f53b8d2f559ab724f7718fd80b1b74a4a84f5ac1c0f09f7c556d453a3b2020b3",
+   "bytes": 2980
+  },
+  {
+   "repo": "captgouda24/newspaper-ads-data",
+   "path": "portal/adv/ocr/20261214-052439_00327_37b1c852d1.jsonl.gz",
+   "sha256": "58dba4b61db7c6a119acdca262b8931e8c028bcac743e73d9e33c65e3b951971",
+   "bytes": 652940
+  },
+  {
+   "repo": "captgouda24/newspaper-ads-data",
+   "path": "portal/adv/regions/20261214-052439_00327_37b1c852d1.jsonl.gz",
+   "sha256": "478fe620e6ceafe48de66086034b2793c41c6618f4231b1818626d0344fcdfd9",
+   "bytes": 1150
+  },
+  {
+   "repo": "captgouda24/newspaper-ads-data",
+   "path": "portal/adv/done/20261214-052439_00327_37b1c852d1.txt",
+   "sha256": "23acf4a6b278cf3c38c615f518bc636534aa29c1eefdc7cd7bd02e10f0877845",
+   "bytes": 405
+  }
+ ],
+ "shard_repo": "captgouda24/newspaper-ads-data",
+ "claim_cap": {
+  "hits": 7,
+  "since": "2026-12-14T03:16:14.960942+00:00",
+  "last": "2026-12-14T04:16:48.252328+00:00",
+  "scope": "adv_pause",
+  "cap": 5,
+  "held": 0,
+  "person_cap": 5,
+  "person_held": 0
+ }
+}
