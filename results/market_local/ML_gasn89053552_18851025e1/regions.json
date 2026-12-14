@@ -1,0 +1,105 @@
+{
+ "issue": "ML_gasn89053552_18851025e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7978,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6197,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.885,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1781,
+   "ocr_real_words": 0.835,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.838,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn89053552_18851025_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.023,
+    0.097,
+    0.715,
+    0.344
+   ],
+   "ocr_hint": "market.\nCom and wheat remain at about the\ngame quotations. Corn sells for 65 cents, Mr. Fontaine is a gentleman\n\u2018and wheat commands 75 to 80 cents, c-\ncording t",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn89053552",
+  "source_title_id": "sn89053552",
+  "source_title": "The Athens chronicle.",
+  "town": "Athens",
+  "state": "Georgia",
+  "source_issue": "Pga_sn89053552e1_18851025",
+  "source_shard": "20261213-233106_00025",
+  "pages": [
+   2
+  ],
+  "page_urls": {
+   "2": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gu_athchronicle01_ver01%2Fdata%2Fsn89053552%2F11000795%2F1885102501%2F0002.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn89053552",
+  "county": "Clarke",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn89053552/1885-10-25/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00171,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
