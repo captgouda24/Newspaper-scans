@@ -1,0 +1,326 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1917_vol_5_n0201",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1917_vol_5",
+ "title": "Official Automobile Blue Book 1917, vol. 5",
+ "year": 1917,
+ "volume": "5",
+ "region": "IL, WI, MN, IA, MO with extensions (incl. NE, KS)",
+ "leaves": [
+  201,
+  202,
+  203,
+  204,
+  205,
+  206
+ ],
+ "extra_leaves": [
+  207,
+  208,
+  209
+ ],
+ "none_found": false,
+ "notes": "Route 133 odometer resets at Princeton (66.7); Route 133 left-column figures on page 6 partly cut off at left edge (Peru 20.1, La Salle 22.1 read from partial digits). Route 137 and 139 headers are only on extra pages and omitted.",
+ "routes": [
+  {
+   "route": "130",
+   "origin": "Ottawa",
+   "destination": "Rockford, Ill.",
+   "total_mi": 71.9,
+   "reverse_route": "494",
+   "surface": "Via Earlville and Rochelle. The shortest and best connection from Ottawa to the Lincoln Highway. All gravel, excepting for 3 miles of dirt south of Earlville and miles of dirt between Rochelle and Rockford.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Ottawa",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 201,
+     "printed_page": null
+    },
+    {
+     "name": "Freedom",
+     "mi": 11.7,
+     "page": 1,
+     "leaf": 201,
+     "printed_page": null
+    },
+    {
+     "name": "Earlville",
+     "mi": 18.9,
+     "page": 1,
+     "leaf": 201,
+     "printed_page": null
+    },
+    {
+     "name": "Pawpaw",
+     "mi": 27.3,
+     "page": 1,
+     "leaf": 201,
+     "printed_page": null
+    },
+    {
+     "name": "Rochelle",
+     "mi": 46.4,
+     "page": 1,
+     "leaf": 201,
+     "printed_page": null
+    },
+    {
+     "name": "New Milford",
+     "mi": 65.2,
+     "page": 1,
+     "leaf": 201,
+     "printed_page": null
+    },
+    {
+     "name": "Rockford",
+     "mi": 71.9,
+     "page": 1,
+     "leaf": 201,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "131",
+   "origin": "Galesburg",
+   "destination": "Chicago, Ill.",
+   "total_mi": 183.9,
+   "reverse_route": "35",
+   "surface": "Via Galva, Kewanee, Princeton, Mendota, Sandwich and Aurora. Gravel or stone road, except between Galesburg and Buda and between Lamoille and Somonauk. In dry weather, the roads are excellent, but in wet weather it is preferable to go by way of La Salle and Ottawa between Princeton and Somonauk.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Galesburg",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 203,
+     "printed_page": null
+    },
+    {
+     "name": "Wataga",
+     "mi": 7.1,
+     "page": 3,
+     "leaf": 203,
+     "printed_page": null
+    },
+    {
+     "name": "Oneida",
+     "mi": 11.6,
+     "page": 3,
+     "leaf": 203,
+     "printed_page": null
+    },
+    {
+     "name": "Altona",
+     "mi": 15.9,
+     "page": 3,
+     "leaf": 203,
+     "printed_page": null
+    },
+    {
+     "name": "Galva",
+     "mi": 25.7,
+     "page": 3,
+     "leaf": 203,
+     "printed_page": null
+    },
+    {
+     "name": "Kewanee",
+     "mi": 37.4,
+     "page": 4,
+     "leaf": 204,
+     "printed_page": null
+    },
+    {
+     "name": "Neponset",
+     "mi": 45.8,
+     "page": 4,
+     "leaf": 204,
+     "printed_page": null
+    },
+    {
+     "name": "Buda",
+     "mi": 52.9,
+     "page": 4,
+     "leaf": 204,
+     "printed_page": null
+    },
+    {
+     "name": "Wyanet",
+     "mi": 60.4,
+     "page": 4,
+     "leaf": 204,
+     "printed_page": null
+    },
+    {
+     "name": "Princeton",
+     "mi": 66.7,
+     "page": 4,
+     "leaf": 204,
+     "printed_page": null
+    },
+    {
+     "name": "Dover",
+     "mi": 73.1,
+     "page": 4,
+     "leaf": 204,
+     "printed_page": null
+    },
+    {
+     "name": "Lamoille",
+     "mi": 82.6,
+     "page": 5,
+     "leaf": 205,
+     "printed_page": null
+    },
+    {
+     "name": "Mendota",
+     "mi": 91.6,
+     "page": 5,
+     "leaf": 205,
+     "printed_page": null
+    },
+    {
+     "name": "Earlville",
+     "mi": 104.0,
+     "page": 5,
+     "leaf": 205,
+     "printed_page": null
+    },
+    {
+     "name": "Leland",
+     "mi": 112.0,
+     "page": 5,
+     "leaf": 205,
+     "printed_page": null
+    },
+    {
+     "name": "Somonauk",
+     "mi": 119.1,
+     "page": 5,
+     "leaf": 205,
+     "printed_page": null
+    },
+    {
+     "name": "Chicago",
+     "mi": 183.9,
+     "page": 5,
+     "leaf": 205,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "133",
+   "origin": "Galesburg",
+   "destination": "La Salle, Ill.",
+   "total_mi": 88.8,
+   "reverse_route": "125",
+   "surface": "Via Galva, Kewanee, Buda, Princeton and Peru. Dirt to Buda, balance gravel. One mile concrete between Princeton and La Salle.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Galesburg",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 205,
+     "printed_page": null
+    },
+    {
+     "name": "Princeton",
+     "mi": 66.7,
+     "page": 5,
+     "printed_mi": 0.0,
+     "note": "reset",
+     "leaf": 205,
+     "printed_page": null
+    },
+    {
+     "name": "Hollowayville",
+     "mi": 75.8,
+     "page": 5,
+     "printed_mi": 9.1,
+     "note": "reset",
+     "leaf": 205,
+     "printed_page": null
+    },
+    {
+     "name": "Seatonville",
+     "mi": 77.0,
+     "page": 5,
+     "printed_mi": 10.3,
+     "note": "reset",
+     "leaf": 205,
+     "printed_page": null
+    },
+    {
+     "name": "Peru",
+     "mi": 86.8,
+     "page": 6,
+     "printed_mi": 20.1,
+     "note": "reset",
+     "leaf": 206,
+     "printed_page": null
+    },
+    {
+     "name": "La Salle",
+     "mi": 88.8,
+     "page": 6,
+     "printed_mi": 22.1,
+     "note": "reset",
+     "leaf": 206,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "135",
+   "origin": "Galesburg",
+   "destination": "Peoria, Ill.",
+   "total_mi": 49.7,
+   "reverse_route": "169",
+   "surface": "Via Brimfield. Dirt first 26 miles; next 16 miles gravel; balance concrete and brick. A longer option, but not as good as this, may be had by following Route 137 to Farmington and then Route 415 into Peoria.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Galesburg",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 206,
+     "printed_page": null
+    },
+    {
+     "name": "Knoxville",
+     "mi": 15.1,
+     "page": 6,
+     "leaf": 206,
+     "printed_page": null
+    },
+    {
+     "name": "Brimfield",
+     "mi": 29.2,
+     "page": 6,
+     "leaf": 206,
+     "printed_page": null
+    },
+    {
+     "name": "Kickapoo",
+     "mi": 37.2,
+     "page": 6,
+     "leaf": 206,
+     "printed_page": null
+    },
+    {
+     "name": "Peoria",
+     "mi": 49.7,
+     "page": 7,
+     "leaf": 207,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
