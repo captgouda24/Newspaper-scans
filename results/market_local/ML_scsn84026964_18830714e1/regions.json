@@ -1,0 +1,123 @@
+{
+ "issue": "ML_scsn84026964_18830714e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7119,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.881,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5395,
+   "ocr_real_words": 0.81,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.777,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6487,
+   "ocr_real_words": 0.804,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.768,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5146,
+   "ocr_real_words": 0.843,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.815,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "scsn84026964_18830714_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.785,
+    0.115,
+    0.918,
+    0.266
+   ],
+   "ocr_hint": "Corrected\nLow 3 9\nMiddling O'^aQ\u2019i\nGood Middling\nCorn p hu\nMeal V bti 80(ttt*5\nOats p bu\nBlitter Goshen p lb So\nButter Country Bi\nEggs V vloz\ni Hay P ew t\nSweet",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "sc",
+  "host": "historicnewspapers.sc.edu",
+  "title_id": "scsn84026964",
+  "source_title_id": "sn84026964",
+  "source_title": "The Aiken recorder. [volume]",
+  "town": "Aiken",
+  "state": "South Carolina",
+  "source_issue": "Psc_sn84026964e1_18830714",
+  "source_shard": "20261214-013842_00008",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://historicnewspapers.sc.edu/lccn/sn84026964/1883-07-14/ed-1/seq-3.jp2"
+  },
+  "lccn": "sn84026964",
+  "county": "Aiken",
+  "ark": "sn84026964e1",
+  "item_url": "",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00165,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

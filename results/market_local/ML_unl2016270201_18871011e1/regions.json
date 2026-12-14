@@ -1,0 +1,94 @@
+{
+ "issue": "ML_unl2016270201_18871011e1",
+ "pages": [
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4696,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2F2016270201%2F00000000015%2F1887101101%2F0273.jp2"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3306,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.869,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2F2016270201%2F00000000015%2F1887101101%2F0275.jp2"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "unl2016270201_18871011_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.52,
+    0.216,
+    0.665,
+    0.357
+   ],
+   "ocr_hint": "Wheat No. 2, 4n.\n\" \" 3 40.\nCorn,\nOats, 2 1.\nRye, 3 35.\nBarley, :)0.dr.'-,.\nHogs, $3.S0 i\" $1.00.\nCattle, $3.0OeY.:j.5O. Plattsmouth Markets.\nOctober, 11 187",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "unl",
+  "host": "nebnewspapers.unl.edu",
+  "title_id": "unl2016270201",
+  "source_title_id": "2016270201",
+  "source_title": "The Plattsmouth daily herald",
+  "town": "Plattsmouth",
+  "state": "Nebraska",
+  "source_issue": "ML_2016270201_18871011e1",
+  "source_shard": "s20261213-231542_00038",
+  "pages": [
+   4
+  ],
+  "page_urls": {
+   "4": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2F2016270201%2F00000000015%2F1887101101%2F0275.jp2/full/pct:75/0/default.jpg"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00168,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
