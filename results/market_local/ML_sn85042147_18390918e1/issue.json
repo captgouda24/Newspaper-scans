@@ -1,0 +1,16 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85042147_18390918e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "notes": "NOT READ: no page images were available. regions.json had no regions, and all 4 pages were in pages_without_ocr because the loc.gov issue lookup failed. Fetching the page 1 overview (rule 4) ran into HTTP 429 Too Many Requests from loc.gov and timed out after 300 s. The Bash call for the four overviews in a loop was denied. No page was viewed, so this is not a finding of 'no market report'. Release and re-queue this issue once loc.gov stops rate-limiting."
+}

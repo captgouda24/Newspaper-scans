@@ -1,0 +1,16 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85042204_18510920e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "notes": "NOT READ: no page images available. regions.json says the loc.gov issue lookup failed for all 4 pages (no OCR, haiku screen failed: image not fetched). Rule-4 overview fetch for page 1 (fetch_page_tiles.py --overview-only --only sn85042204_18510920_e1_s01) got HTTP 429 Too Many Requests on retries and did not finish within 300 s; pages 2-4 not attempted. No pages were examined, so the empty reports list does NOT mean the issue has no market report; re-queue this issue for a later read."
+}

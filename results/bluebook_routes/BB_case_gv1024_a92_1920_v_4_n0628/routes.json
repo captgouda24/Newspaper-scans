@@ -1,0 +1,614 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1920_v_4_n0628",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1920_v_4",
+ "title": "Official Automobile Blue Book 1920, vol. 4",
+ "year": 1920,
+ "volume": "4",
+ "region": "IN, KY, MI, OH",
+ "leaves": [
+  628,
+  629,
+  630,
+  631,
+  632,
+  633
+ ],
+ "extra_leaves": [
+  634,
+  635,
+  636
+ ],
+ "none_found": false,
+ "notes": "Route 578's, 579's, and 580's headers are printed only on EXTRA pages (7, 8, 9), so they are excluded from this task. In Route 573, the printed total at Antrim (50.1) decreases from the previous running total (51.7), so it is flagged as a misprint. Route 574 resets its odometer to 0.0 at Wellsville (28.3 miles into the route per text), so later figures are rebased (+28.3).",
+ "routes": [
+  {
+   "route": "572",
+   "origin": "Steubenville",
+   "destination": "Salem, O.",
+   "total_mi": 53.1,
+   "reverse_route": "549",
+   "surface": "Via Wellsville and Lisbon. Principally dirt roads, with some macadam. A very scenic trip.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Steubenville",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 628,
+     "printed_page": null
+    },
+    {
+     "name": "Wintersville",
+     "mi": 5.0,
+     "page": 1,
+     "leaf": 628,
+     "printed_page": null
+    },
+    {
+     "name": "Richmond",
+     "mi": 11.2,
+     "page": 1,
+     "leaf": 628,
+     "printed_page": null
+    },
+    {
+     "name": "Wellsville",
+     "mi": 28.3,
+     "page": 1,
+     "leaf": 628,
+     "printed_page": null
+    },
+    {
+     "name": "Glasgow",
+     "mi": 32.8,
+     "page": 1,
+     "leaf": 628,
+     "printed_page": null
+    },
+    {
+     "name": "West Point",
+     "mi": 37.8,
+     "page": 1,
+     "leaf": 628,
+     "printed_page": null
+    },
+    {
+     "name": "Lisbon",
+     "mi": 42.7,
+     "page": 1,
+     "leaf": 628,
+     "printed_page": null
+    },
+    {
+     "name": "Salem",
+     "mi": 53.1,
+     "page": 2,
+     "leaf": 629,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "573",
+   "origin": "Steubenville",
+   "destination": "Cambridge, O.",
+   "total_mi": 68.0,
+   "reverse_route": "593",
+   "surface": "Via Cadiz. Principally dirt with several stretches of stone and macadam. Parts of the route are hilly but very scenic. A very desirable option, especially in wet weather, is via Route 550 to Bridgeport and then Route 578 to Cambridge.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Steubenville",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 629,
+     "printed_page": null
+    },
+    {
+     "name": "Wintersville",
+     "mi": 5.2,
+     "page": 2,
+     "leaf": 629,
+     "printed_page": null
+    },
+    {
+     "name": "Bloomingdale",
+     "mi": 13.5,
+     "page": 2,
+     "leaf": 629,
+     "printed_page": null
+    },
+    {
+     "name": "Hopedale",
+     "mi": 18.4,
+     "page": 2,
+     "leaf": 629,
+     "printed_page": null
+    },
+    {
+     "name": "Cadiz",
+     "mi": 25.8,
+     "page": 2,
+     "leaf": 629,
+     "printed_page": null
+    },
+    {
+     "name": "Moorefield",
+     "mi": 37.5,
+     "page": 2,
+     "leaf": 629,
+     "printed_page": null
+    },
+    {
+     "name": "East Piedmont",
+     "mi": 39.0,
+     "page": 2,
+     "leaf": 629,
+     "printed_page": null
+    },
+    {
+     "name": "Piedmont",
+     "mi": 39.4,
+     "page": 2,
+     "leaf": 629,
+     "printed_page": null
+    },
+    {
+     "name": "Smyrna",
+     "mi": 42.3,
+     "page": 2,
+     "leaf": 629,
+     "printed_page": null
+    },
+    {
+     "name": "Londonderry",
+     "mi": 45.9,
+     "page": 2,
+     "leaf": 629,
+     "printed_page": null
+    },
+    {
+     "name": "Antrim",
+     "mi": null,
+     "printed_mi": 50.1,
+     "note": "misprint",
+     "page": 3,
+     "leaf": 630,
+     "printed_page": null
+    },
+    {
+     "name": "Winterset",
+     "mi": 55.9,
+     "page": 3,
+     "leaf": 630,
+     "printed_page": null
+    },
+    {
+     "name": "Cambridge",
+     "mi": 68.0,
+     "page": 3,
+     "leaf": 630,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "574",
+   "origin": "Steubenville, O.",
+   "destination": "Rochester, Pa.",
+   "total_mi": 51.4,
+   "reverse_route": "574R",
+   "surface": "Via Wellsville and East Liverpool. Principally a winding dirt road, bad in wet weather.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Steubenville",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 630,
+     "printed_page": null
+    },
+    {
+     "name": "Wellsville",
+     "mi": 28.3,
+     "note": "reset",
+     "page": 3,
+     "leaf": 630,
+     "printed_page": null
+    },
+    {
+     "name": "East Liverpool",
+     "mi": 32.4,
+     "printed_mi": 4.1,
+     "note": "reset",
+     "page": 3,
+     "leaf": 630,
+     "printed_page": null
+    },
+    {
+     "name": "Smiths Ferry",
+     "mi": 37.5,
+     "printed_mi": 9.2,
+     "note": "reset",
+     "page": 3,
+     "leaf": 630,
+     "printed_page": null
+    },
+    {
+     "name": "Midland",
+     "mi": 39.5,
+     "printed_mi": 11.2,
+     "note": "reset",
+     "page": 3,
+     "leaf": 630,
+     "printed_page": null
+    },
+    {
+     "name": "Industry",
+     "mi": 42.9,
+     "printed_mi": 14.6,
+     "note": "reset",
+     "page": 3,
+     "leaf": 630,
+     "printed_page": null
+    },
+    {
+     "name": "Vanport",
+     "mi": 47.5,
+     "printed_mi": 19.2,
+     "note": "reset",
+     "page": 3,
+     "leaf": 630,
+     "printed_page": null
+    },
+    {
+     "name": "Beaver",
+     "mi": 49.8,
+     "printed_mi": 21.5,
+     "note": "reset",
+     "page": 3,
+     "leaf": 630,
+     "printed_page": null
+    },
+    {
+     "name": "Rochester",
+     "mi": 51.4,
+     "printed_mi": 23.1,
+     "note": "reset",
+     "page": 3,
+     "leaf": 630,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "574R",
+   "origin": "Rochester, Pa.",
+   "destination": "Steubenville, O.",
+   "total_mi": 51.4,
+   "reverse_route": "574",
+   "surface": "Via East Liverpool and Wellsville. Principally a winding dirt road, bad in wet weather.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Rochester",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 631,
+     "printed_page": null
+    },
+    {
+     "name": "Beaver",
+     "mi": 1.7,
+     "page": 4,
+     "leaf": 631,
+     "printed_page": null
+    },
+    {
+     "name": "Vanport",
+     "mi": 3.9,
+     "page": 4,
+     "leaf": 631,
+     "printed_page": null
+    },
+    {
+     "name": "Industry",
+     "mi": 8.5,
+     "page": 4,
+     "leaf": 631,
+     "printed_page": null
+    },
+    {
+     "name": "Midland",
+     "mi": 11.9,
+     "page": 4,
+     "leaf": 631,
+     "printed_page": null
+    },
+    {
+     "name": "Smiths Ferry",
+     "mi": 13.9,
+     "page": 4,
+     "leaf": 631,
+     "printed_page": null
+    },
+    {
+     "name": "East Liverpool",
+     "mi": 19.0,
+     "page": 4,
+     "leaf": 631,
+     "printed_page": null
+    },
+    {
+     "name": "Wellsville",
+     "mi": 23.1,
+     "page": 4,
+     "leaf": 631,
+     "printed_page": null
+    },
+    {
+     "name": "Steubenville",
+     "mi": 51.4,
+     "page": 4,
+     "leaf": 631,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "575",
+   "origin": "Wheeling, W. Va.",
+   "destination": "Canton, O.",
+   "total_mi": 85.8,
+   "reverse_route": "550",
+   "surface": "Via Steubenville. Principally brick and macadam roads. Thru picturesque, hilly country, passing several small mill and mining towns. Follows the Ohio river to Steubenville. Route 576 offers a preferable option.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Wheeling",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 631,
+     "printed_page": null
+    },
+    {
+     "name": "Bridgeport, O.",
+     "mi": 1.1,
+     "page": 4,
+     "leaf": 631,
+     "printed_page": null
+    },
+    {
+     "name": "Martin's Ferry",
+     "mi": 3.1,
+     "page": 4,
+     "leaf": 631,
+     "printed_page": null
+    },
+    {
+     "name": "Tiltonsville",
+     "mi": 8.7,
+     "page": 5,
+     "leaf": 632,
+     "printed_page": null
+    },
+    {
+     "name": "Rayland",
+     "mi": 10.1,
+     "page": 5,
+     "leaf": 632,
+     "printed_page": null
+    },
+    {
+     "name": "Warrenton",
+     "mi": 11.1,
+     "page": 5,
+     "leaf": 632,
+     "printed_page": null
+    },
+    {
+     "name": "Brilliant",
+     "mi": 18.5,
+     "page": 5,
+     "leaf": 632,
+     "printed_page": null
+    },
+    {
+     "name": "Mingo",
+     "mi": 22.2,
+     "page": 5,
+     "leaf": 632,
+     "printed_page": null
+    },
+    {
+     "name": "Steubenville",
+     "mi": 25.0,
+     "page": 5,
+     "leaf": 632,
+     "printed_page": null
+    },
+    {
+     "name": "Wintersville",
+     "mi": 30.6,
+     "page": 5,
+     "leaf": 632,
+     "printed_page": null
+    },
+    {
+     "name": "Richmond",
+     "mi": 37.0,
+     "page": 5,
+     "leaf": 632,
+     "printed_page": null
+    },
+    {
+     "name": "East Springfield",
+     "mi": 41.8,
+     "page": 5,
+     "leaf": 632,
+     "printed_page": null
+    },
+    {
+     "name": "Amsterdam",
+     "mi": 46.2,
+     "page": 5,
+     "leaf": 632,
+     "printed_page": null
+    },
+    {
+     "name": "Harlem",
+     "mi": 51.9,
+     "page": 5,
+     "leaf": 632,
+     "printed_page": null
+    },
+    {
+     "name": "Carrollton",
+     "mi": 58.3,
+     "page": 5,
+     "leaf": 632,
+     "printed_page": null
+    },
+    {
+     "name": "New Harrisburg",
+     "mi": 64.2,
+     "page": 5,
+     "leaf": 632,
+     "printed_page": null
+    },
+    {
+     "name": "Morges Corners",
+     "mi": 69.6,
+     "page": 5,
+     "leaf": 632,
+     "printed_page": null
+    },
+    {
+     "name": "Magnolia",
+     "mi": 72.6,
+     "page": 5,
+     "leaf": 632,
+     "printed_page": null
+    },
+    {
+     "name": "Industry",
+     "mi": 81.4,
+     "page": 6,
+     "leaf": 633,
+     "printed_page": null
+    },
+    {
+     "name": "Canton",
+     "mi": 85.8,
+     "page": 6,
+     "leaf": 633,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "576",
+   "origin": "Wheeling, W. Va.",
+   "destination": "Canton, O.",
+   "total_mi": 92.8,
+   "reverse_route": "551",
+   "surface": "Via Cadiz, Uhrichsville, New Philadelphia, Dover and Massillon. Brick, stone and macadam, except 4 miles of dirt south of Tappan.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Wheeling",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 633,
+     "printed_page": null
+    },
+    {
+     "name": "Bridgeport, O.",
+     "mi": 1.2,
+     "page": 6,
+     "leaf": 633,
+     "printed_page": null
+    },
+    {
+     "name": "Colerain",
+     "mi": 7.2,
+     "page": 6,
+     "leaf": 633,
+     "printed_page": null
+    },
+    {
+     "name": "Pleasant Grove",
+     "mi": 10.1,
+     "page": 6,
+     "leaf": 633,
+     "printed_page": null
+    },
+    {
+     "name": "Harrisville",
+     "mi": 13.7,
+     "page": 6,
+     "leaf": 633,
+     "printed_page": null
+    },
+    {
+     "name": "Georgetown",
+     "mi": 17.5,
+     "page": 6,
+     "leaf": 633,
+     "printed_page": null
+    },
+    {
+     "name": "Science Hill",
+     "mi": 20.6,
+     "page": 6,
+     "leaf": 633,
+     "printed_page": null
+    },
+    {
+     "name": "Cadiz",
+     "mi": 24.7,
+     "page": 6,
+     "leaf": 633,
+     "printed_page": null
+    },
+    {
+     "name": "Laceyville",
+     "mi": 33.3,
+     "page": 6,
+     "leaf": 633,
+     "printed_page": null
+    },
+    {
+     "name": "Tappan",
+     "mi": 38.7,
+     "page": 6,
+     "leaf": 633,
+     "printed_page": null
+    },
+    {
+     "name": "Dennison",
+     "mi": 48.4,
+     "page": 6,
+     "leaf": 633,
+     "printed_page": null
+    },
+    {
+     "name": "Uhrichsville",
+     "mi": 49.1,
+     "page": 7,
+     "leaf": 634,
+     "printed_page": null
+    },
+    {
+     "name": "Canton",
+     "mi": 92.8,
+     "page": 7,
+     "leaf": 634,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

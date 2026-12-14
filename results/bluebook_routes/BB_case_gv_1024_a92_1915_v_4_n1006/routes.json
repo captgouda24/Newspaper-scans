@@ -1,0 +1,452 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv_1024_a92_1915_v_4_n1006",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv_1024_a92_1915_v_4",
+ "title": "Official Automobile Blue Book 1915, vol. 4",
+ "year": 1915,
+ "volume": "4",
+ "region": "Middle West: IL, IN, OH, WI, MI, KY (IA extension routes only)",
+ "leaves": [
+  1006,
+  1007,
+  1008,
+  1009,
+  1010
+ ],
+ "extra_leaves": [
+  1011,
+  1012,
+  1013
+ ],
+ "none_found": false,
+ "notes": "Page-header labels on pp.2-5 ('Route 686', 'Route 687', 'Route 688', 'Route 689') are running page titles and lag the actual route headers printed in the body text; route boundaries were determined from the boxed header lines ('Route NNN—Origin to Destination—X m.') rather than the top-of-page running titles. Route 689's header box falls on an EXTRA page (6) and is therefore excluded from this task.",
+ "routes": [
+  {
+   "route": "684",
+   "origin": "Canton, O.",
+   "destination": "Pittsburgh, Pa.",
+   "total_mi": 101.8,
+   "reverse_route": "696",
+   "surface": "Via Alliance, Salem, Darlington, Beaver Falls and Sewickley. Mostly macadam and brick.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Canton",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 1006,
+     "printed_page": null
+    },
+    {
+     "name": "Louisville",
+     "mi": 6.8,
+     "page": 1,
+     "leaf": 1006,
+     "printed_page": null
+    },
+    {
+     "name": "Harrisburg",
+     "mi": 11.2,
+     "page": 1,
+     "leaf": 1006,
+     "printed_page": null
+    },
+    {
+     "name": "Alliance",
+     "mi": 18.9,
+     "page": 1,
+     "leaf": 1006,
+     "printed_page": null
+    },
+    {
+     "name": "Pittsburgh",
+     "mi": 101.8,
+     "page": 1,
+     "leaf": 1006,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "686",
+   "origin": "Canton, O.",
+   "destination": "Wheeling, W. Va.",
+   "total_mi": 85.8,
+   "reverse_route": "694",
+   "surface": "Via Steubenville. Thru hilly country with beautiful scenery. Fair-to-good roads to Steubenville; balance macadam and brick.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Canton",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 1007,
+     "printed_page": null
+    },
+    {
+     "name": "Industry",
+     "mi": 4.4,
+     "page": 2,
+     "leaf": 1007,
+     "printed_page": null
+    },
+    {
+     "name": "Magnolia",
+     "mi": 13.2,
+     "page": 2,
+     "leaf": 1007,
+     "printed_page": null
+    },
+    {
+     "name": "New Harrisburg",
+     "mi": 16.6,
+     "page": 2,
+     "leaf": 1007,
+     "printed_page": null
+    },
+    {
+     "name": "Carrollton",
+     "mi": 27.5,
+     "page": 2,
+     "leaf": 1007,
+     "printed_page": null
+    },
+    {
+     "name": "Harlem",
+     "mi": 33.9,
+     "page": 2,
+     "leaf": 1007,
+     "printed_page": null
+    },
+    {
+     "name": "Amsterdam",
+     "mi": 39.6,
+     "page": 2,
+     "leaf": 1007,
+     "printed_page": null
+    },
+    {
+     "name": "East Springfield",
+     "mi": 44.0,
+     "page": 2,
+     "leaf": 1007,
+     "printed_page": null
+    },
+    {
+     "name": "Richmond",
+     "mi": 48.8,
+     "page": 2,
+     "leaf": 1007,
+     "printed_page": null
+    },
+    {
+     "name": "Wintersville",
+     "mi": 55.2,
+     "page": 2,
+     "leaf": 1007,
+     "printed_page": null
+    },
+    {
+     "name": "Steubenville",
+     "mi": 60.8,
+     "page": 2,
+     "leaf": 1007,
+     "printed_page": null
+    },
+    {
+     "name": "Mingo",
+     "mi": 63.8,
+     "page": 3,
+     "leaf": 1008,
+     "printed_page": null
+    },
+    {
+     "name": "Brilliant",
+     "mi": 67.5,
+     "page": 3,
+     "leaf": 1008,
+     "printed_page": null
+    },
+    {
+     "name": "Warrenton",
+     "mi": 74.7,
+     "page": 3,
+     "leaf": 1008,
+     "printed_page": null
+    },
+    {
+     "name": "Rayland P. O.",
+     "mi": 75.9,
+     "page": 3,
+     "leaf": 1008,
+     "printed_page": null
+    },
+    {
+     "name": "Tiltonville",
+     "mi": 77.2,
+     "page": 3,
+     "leaf": 1008,
+     "printed_page": null
+    },
+    {
+     "name": "Martin's Ferry",
+     "mi": 82.9,
+     "page": 3,
+     "leaf": 1008,
+     "printed_page": null
+    },
+    {
+     "name": "Bridgeport, O.",
+     "mi": 84.9,
+     "page": 3,
+     "leaf": 1008,
+     "printed_page": null
+    },
+    {
+     "name": "Wheeling, W. VA.",
+     "mi": 85.8,
+     "page": 3,
+     "leaf": 1008,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "686A",
+   "origin": "Salem",
+   "destination": "Steubenville, O.",
+   "total_mi": 47.9,
+   "reverse_route": "694A",
+   "surface": "Via Lisbon and Wellsville. Macadam and good dirt; last 8 miles mostly brick. A beautiful trip; fast when dry.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Salem",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 1008,
+     "printed_page": null
+    },
+    {
+     "name": "Lisbon",
+     "mi": 10.4,
+     "page": 3,
+     "leaf": 1008,
+     "printed_page": null
+    },
+    {
+     "name": "West Point",
+     "mi": 15.3,
+     "page": 4,
+     "leaf": 1009,
+     "printed_page": null
+    },
+    {
+     "name": "Glasgow",
+     "mi": 20.3,
+     "page": 4,
+     "leaf": 1009,
+     "printed_page": null
+    },
+    {
+     "name": "Wellsville",
+     "mi": 24.8,
+     "page": 4,
+     "leaf": 1009,
+     "printed_page": null
+    },
+    {
+     "name": "Knoxville",
+     "mi": 34.8,
+     "page": 4,
+     "leaf": 1009,
+     "printed_page": null
+    },
+    {
+     "name": "Steubenville",
+     "mi": 47.9,
+     "page": 4,
+     "leaf": 1009,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "687",
+   "origin": "Steubenville, O.",
+   "destination": "Pittsburgh, Pa.",
+   "total_mi": 41.0,
+   "reverse_route": "695",
+   "surface": "Mostly clay road, some of it very rough; not advisable when wet.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Steubenville, Ohio",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 1009,
+     "printed_page": null
+    },
+    {
+     "name": "Hollidays Cove, W. Va.",
+     "mi": 3.8,
+     "page": 4,
+     "leaf": 1009,
+     "printed_page": null
+    },
+    {
+     "name": "Paris",
+     "mi": 8.6,
+     "page": 5,
+     "leaf": 1010,
+     "printed_page": null
+    },
+    {
+     "name": "Florence, Pa.",
+     "mi": 13.5,
+     "page": 5,
+     "leaf": 1010,
+     "printed_page": null
+    },
+    {
+     "name": "Santiago",
+     "mi": 23.4,
+     "page": 5,
+     "leaf": 1010,
+     "printed_page": null
+    },
+    {
+     "name": "Grafton",
+     "mi": 36.5,
+     "page": 5,
+     "leaf": 1010,
+     "printed_page": null
+    },
+    {
+     "name": "Pittsburgh",
+     "mi": 41.0,
+     "page": 5,
+     "leaf": 1010,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "688",
+   "origin": "Canton, O.",
+   "destination": "Wheeling, W. Va.",
+   "total_mi": 88.7,
+   "reverse_route": "693A",
+   "surface": "Via New Philadelphia and Cadiz. The best connection between these two cities. Over rolling country, becoming hilly at the southeastern end. Mostly good gravel roads with some macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Canton",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 1010,
+     "printed_page": null
+    },
+    {
+     "name": "New Philadelphia",
+     "mi": 31.1,
+     "page": 5,
+     "leaf": 1010,
+     "printed_page": null
+    },
+    {
+     "name": "Midvale",
+     "mi": 36.5,
+     "page": 5,
+     "leaf": 1010,
+     "printed_page": null
+    },
+    {
+     "name": "Uhrichsville",
+     "mi": 40.5,
+     "page": 5,
+     "leaf": 1010,
+     "printed_page": null
+    },
+    {
+     "name": "Dennison",
+     "mi": 41.3,
+     "page": 5,
+     "leaf": 1010,
+     "printed_page": null
+    },
+    {
+     "name": "Franklin",
+     "mi": 50.8,
+     "page": 6,
+     "leaf": 1011,
+     "printed_page": null
+    },
+    {
+     "name": "Laceyville",
+     "mi": 56.1,
+     "page": 6,
+     "leaf": 1011,
+     "printed_page": null
+    },
+    {
+     "name": "Cadiz",
+     "mi": 64.9,
+     "page": 6,
+     "leaf": 1011,
+     "printed_page": null
+    },
+    {
+     "name": "Science Hill",
+     "mi": 68.6,
+     "page": 6,
+     "leaf": 1011,
+     "printed_page": null
+    },
+    {
+     "name": "Georgetown",
+     "mi": 71.6,
+     "page": 6,
+     "leaf": 1011,
+     "printed_page": null
+    },
+    {
+     "name": "Harrisville",
+     "mi": 75.4,
+     "page": 6,
+     "leaf": 1011,
+     "printed_page": null
+    },
+    {
+     "name": "Pleasant Grove",
+     "mi": 78.9,
+     "page": 6,
+     "leaf": 1011,
+     "printed_page": null
+    },
+    {
+     "name": "Colerain",
+     "mi": 81.8,
+     "page": 6,
+     "leaf": 1011,
+     "printed_page": null
+    },
+    {
+     "name": "Bridgeport, O.",
+     "mi": 87.5,
+     "page": 6,
+     "leaf": 1011,
+     "printed_page": null
+    },
+    {
+     "name": "Wheeling, W. VA.",
+     "mi": 88.7,
+     "page": 6,
+     "leaf": 1011,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

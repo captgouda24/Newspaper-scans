@@ -1,0 +1,207 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_baskes_gv1024_a92_1911_v_4_n0905",
+ "type": "bluebook_routes",
+ "archive_id": "baskes_gv1024_a92_1911_v_4",
+ "title": "Official Automobile Blue Book 1911, vol. 4",
+ "year": 1911,
+ "volume": "4",
+ "region": "Middle West: OH, MI, IN, IL, WI, IA, MN, MO, NE (Mississippi valley and west)",
+ "leaves": [
+  905,
+  906,
+  907,
+  908,
+  909,
+  910
+ ],
+ "extra_leaves": [
+  911,
+  912,
+  913
+ ],
+ "none_found": false,
+ "notes": "Route 529's printed running directions stop at Clarence (41.5 m), which refers the reader to Route No. 505 for the remainder to Cedar Rapids; hence marked incomplete. Route 536's header appears only on EXTRA page 7, so it is excluded per instructions. Route 533 continues onto EXTRA page 7, where it reaches its destination, Davenport.",
+ "routes": [
+  {
+   "route": "529",
+   "origin": "Davenport, Ia.",
+   "destination": "Cedar Rapids, Ia.",
+   "total_mi": 79.7,
+   "reverse_route": "533",
+   "surface": "Via Mechanicsville and Marion. Good dirt roads in dry weather. The first part of this route, to Clarence, was not covered by the Blue Book car for 1910 work, but has been made up from reliable information and authentic county maps, and we feel that tourists will have no trouble in following directions.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Davenport",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 905,
+     "printed_page": null
+    },
+    {
+     "name": "Maysville",
+     "mi": 11.7,
+     "page": 2,
+     "leaf": 906,
+     "printed_page": null
+    },
+    {
+     "name": "Bennett",
+     "mi": 27.5,
+     "page": 2,
+     "leaf": 906,
+     "printed_page": null
+    },
+    {
+     "name": "Clarence",
+     "mi": 41.5,
+     "page": 2,
+     "leaf": 906,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "531",
+   "origin": "Cedar Rapids, Ia.",
+   "destination": "Clinton, Ia.",
+   "total_mi": 89.9,
+   "reverse_route": "505",
+   "surface": "This is a continuation of the main route east from OMAHA to Clinton and CHICAGO. Mostly level, with a few sections of rolling country; good dirt roads in dry weather.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cedar Rapids",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 908,
+     "printed_page": null
+    },
+    {
+     "name": "Marion",
+     "mi": 4.9,
+     "page": 4,
+     "leaf": 908,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Vernon",
+     "mi": 18.7,
+     "page": 4,
+     "leaf": 908,
+     "printed_page": null
+    },
+    {
+     "name": "Lisbon",
+     "mi": 20.4,
+     "page": 4,
+     "leaf": 908,
+     "printed_page": null
+    },
+    {
+     "name": "Mechanicsville",
+     "mi": 27.4,
+     "page": 4,
+     "leaf": 908,
+     "printed_page": null
+    },
+    {
+     "name": "Stanwood",
+     "mi": 33.3,
+     "page": 4,
+     "leaf": 908,
+     "printed_page": null
+    },
+    {
+     "name": "Clarence",
+     "mi": 38.1,
+     "page": 5,
+     "leaf": 909,
+     "printed_page": null
+    },
+    {
+     "name": "Lowden",
+     "mi": 46.7,
+     "page": 5,
+     "leaf": 909,
+     "printed_page": null
+    },
+    {
+     "name": "Wheatland",
+     "mi": 52.8,
+     "page": 5,
+     "leaf": 909,
+     "printed_page": null
+    },
+    {
+     "name": "Grand Mound",
+     "mi": 63.3,
+     "page": 5,
+     "leaf": 909,
+     "printed_page": null
+    },
+    {
+     "name": "De Witt",
+     "mi": 68.9,
+     "page": 5,
+     "leaf": 909,
+     "printed_page": null
+    },
+    {
+     "name": "Elvira",
+     "mi": 80.3,
+     "page": 5,
+     "leaf": 909,
+     "printed_page": null
+    },
+    {
+     "name": "Clinton",
+     "mi": 89.9,
+     "page": 6,
+     "leaf": 910,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "533",
+   "origin": "Cedar Rapids, Ia.",
+   "destination": "Davenport, Ia.",
+   "total_mi": 79.7,
+   "reverse_route": "529",
+   "surface": "Via Marion and Mechanicsville. Good dirt roads in dry weather. The latter part of this route, from Clarence to Davenport, was not covered by the Blue Book car for 1910, but has been gathered from reliable information and authentic county maps, and we feel that tourists will have no trouble in following directions.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cedar Rapids",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 910,
+     "printed_page": null
+    },
+    {
+     "name": "Clarence",
+     "mi": 38.1,
+     "page": 6,
+     "leaf": 910,
+     "printed_page": null
+    },
+    {
+     "name": "Bennett",
+     "mi": 52.2,
+     "page": 6,
+     "leaf": 910,
+     "printed_page": null
+    },
+    {
+     "name": "Davenport",
+     "mi": 79.7,
+     "page": 7,
+     "leaf": 911,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

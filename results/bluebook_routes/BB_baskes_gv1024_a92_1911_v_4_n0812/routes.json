@@ -1,0 +1,336 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_baskes_gv1024_a92_1911_v_4_n0812",
+ "type": "bluebook_routes",
+ "archive_id": "baskes_gv1024_a92_1911_v_4",
+ "title": "Official Automobile Blue Book 1911, vol. 4",
+ "year": 1911,
+ "volume": "4",
+ "region": "Middle West: OH, MI, IN, IL, WI, IA, MN, MO, NE (Mississippi valley and west)",
+ "leaves": [
+  812,
+  813,
+  814,
+  815,
+  816
+ ],
+ "extra_leaves": [
+  817,
+  818,
+  819
+ ],
+ "none_found": false,
+ "notes": "Route 437 (Traverse City to Grand Rapids) header appears only on EXTRA page 6, so it was excluded from this task. Route 435 continues from CORE page 5 onto EXTRA page 6 and was followed to its destination there.",
+ "routes": [
+  {
+   "route": "431",
+   "origin": "Traverse City",
+   "destination": "Petoskey, Mich.",
+   "total_mi": 69.8,
+   "reverse_route": "435",
+   "surface": "Good gravel road for the most part with some excellent stone, but caution should be used not to get out of the beaten track in center of road. Beautiful scenery through rolling country with frequent views of Lake Michigan.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Traverse City",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 812,
+     "printed_page": null
+    },
+    {
+     "name": "Acme",
+     "mi": 7.4,
+     "page": 1,
+     "leaf": 812,
+     "printed_page": null
+    },
+    {
+     "name": "Elk Rapids",
+     "mi": 17.4,
+     "page": 1,
+     "leaf": 812,
+     "printed_page": null
+    },
+    {
+     "name": "Milton Center",
+     "mi": 22.6,
+     "page": 1,
+     "leaf": 812,
+     "printed_page": null
+    },
+    {
+     "name": "Torch Lake",
+     "mi": 31.5,
+     "page": 1,
+     "leaf": 812,
+     "printed_page": null
+    },
+    {
+     "name": "Eastport",
+     "mi": 33.8,
+     "page": 1,
+     "leaf": 812,
+     "printed_page": null
+    },
+    {
+     "name": "Norwood",
+     "mi": 42.0,
+     "page": 2,
+     "leaf": 813,
+     "printed_page": null
+    },
+    {
+     "name": "Charlevoix",
+     "mi": 52.7,
+     "page": 2,
+     "leaf": 813,
+     "printed_page": null
+    },
+    {
+     "name": "Petoskey",
+     "mi": 69.8,
+     "page": 3,
+     "leaf": 814,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "433",
+   "origin": "Petoskey",
+   "destination": "Mackinaw City, Mich.",
+   "total_mi": 41.6,
+   "reverse_route": "433R",
+   "surface": "This route has not been covered by the Blue Book car, but for the benefit of those desiring to make this trip the following approximate mileages and directions, gathered from the best local information, will be found helpful.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Petoskey",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 814,
+     "printed_page": null
+    },
+    {
+     "name": "Bay View",
+     "mi": 1.1,
+     "page": 3,
+     "leaf": 814,
+     "printed_page": null
+    },
+    {
+     "name": "Oden",
+     "mi": 9.5,
+     "page": 3,
+     "leaf": 814,
+     "printed_page": null
+    },
+    {
+     "name": "Alanson",
+     "mi": 12.0,
+     "page": 3,
+     "leaf": 814,
+     "printed_page": null
+    },
+    {
+     "name": "Brutus",
+     "mi": 17.3,
+     "page": 3,
+     "leaf": 814,
+     "printed_page": null
+    },
+    {
+     "name": "Pellston",
+     "mi": 22.8,
+     "page": 3,
+     "leaf": 814,
+     "printed_page": null
+    },
+    {
+     "name": "Van",
+     "mi": 26.3,
+     "page": 4,
+     "leaf": 815,
+     "printed_page": null
+    },
+    {
+     "name": "Lakewood",
+     "mi": 28.2,
+     "page": 4,
+     "leaf": 815,
+     "printed_page": null
+    },
+    {
+     "name": "Levering",
+     "mi": 29.2,
+     "page": 4,
+     "leaf": 815,
+     "printed_page": null
+    },
+    {
+     "name": "Mackinaw City",
+     "mi": 41.6,
+     "page": 4,
+     "leaf": 815,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "433R",
+   "origin": "Mackinaw City",
+   "destination": "Petoskey, Mich.",
+   "total_mi": 41.6,
+   "reverse_route": "433",
+   "surface": "This route has not been covered by the Blue Book car, but for the benefit of those desiring to make this trip the following approximate mileages and directions, gathered from the best local information, will be found helpful.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Mackinaw City",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 815,
+     "printed_page": null
+    },
+    {
+     "name": "Levering",
+     "mi": 12.0,
+     "page": 4,
+     "leaf": 815,
+     "printed_page": null
+    },
+    {
+     "name": "Lakewood",
+     "mi": 13.4,
+     "page": 4,
+     "leaf": 815,
+     "printed_page": null
+    },
+    {
+     "name": "Van",
+     "mi": 15.2,
+     "page": 4,
+     "leaf": 815,
+     "printed_page": null
+    },
+    {
+     "name": "Pellston",
+     "mi": 18.8,
+     "page": 4,
+     "leaf": 815,
+     "printed_page": null
+    },
+    {
+     "name": "Brutus",
+     "mi": 24.3,
+     "page": 4,
+     "leaf": 815,
+     "printed_page": null
+    },
+    {
+     "name": "Alanson",
+     "mi": 29.5,
+     "page": 4,
+     "leaf": 815,
+     "printed_page": null
+    },
+    {
+     "name": "Oden",
+     "mi": 32.1,
+     "page": 4,
+     "leaf": 815,
+     "printed_page": null
+    },
+    {
+     "name": "Bay View",
+     "mi": 40.5,
+     "page": 4,
+     "leaf": 815,
+     "printed_page": null
+    },
+    {
+     "name": "Petoskey",
+     "mi": 41.6,
+     "page": 4,
+     "leaf": 815,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "435",
+   "origin": "Petoskey",
+   "destination": "Traverse City, Mich.",
+   "total_mi": 69.8,
+   "reverse_route": "431",
+   "surface": "Good gravel road for the most part, but caution should be used not to get out of the beaten tracks in center of road. Beautiful scenery through rolling country with frequent views of Lake Michigan.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Petoskey",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 816,
+     "printed_page": null
+    },
+    {
+     "name": "Charlevoix",
+     "mi": 17.1,
+     "page": 5,
+     "leaf": 816,
+     "printed_page": null
+    },
+    {
+     "name": "Norwood",
+     "mi": 27.8,
+     "page": 5,
+     "leaf": 816,
+     "printed_page": null
+    },
+    {
+     "name": "Eastport",
+     "mi": 35.9,
+     "page": 5,
+     "leaf": 816,
+     "printed_page": null
+    },
+    {
+     "name": "Torch Lake",
+     "mi": 38.3,
+     "page": 5,
+     "leaf": 816,
+     "printed_page": null
+    },
+    {
+     "name": "Milton Center",
+     "mi": 47.2,
+     "page": 5,
+     "leaf": 816,
+     "printed_page": null
+    },
+    {
+     "name": "Elk Rapids",
+     "mi": 52.5,
+     "page": 6,
+     "leaf": 817,
+     "printed_page": null
+    },
+    {
+     "name": "Acme",
+     "mi": 62.4,
+     "page": 6,
+     "leaf": 817,
+     "printed_page": null
+    },
+    {
+     "name": "Traverse City",
+     "mi": 69.8,
+     "page": 6,
+     "leaf": 817,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
