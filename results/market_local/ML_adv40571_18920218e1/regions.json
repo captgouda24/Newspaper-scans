@@ -1,0 +1,101 @@
+{
+ "issue": "ML_adv40571_18920218e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8398,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://dvoracekmemorialne.advantage-preservation.com/viewer/GetPdfFile?115281004"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5205,
+   "ocr_real_words": 0.837,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.84,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://dvoracekmemorialne.advantage-preservation.com/viewer/GetPdfFile?115281006"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv40571_18920218_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.143,
+    0.106,
+    0.435,
+    0.277
+   ],
+   "ocr_hint": "\u2014Yesterday\u2019s markets wheat 62, corn\n26. vats 20, hogs 4.10, hay 5.00 to 5.50, Kubicek, et al, action for $1,000) dam-\nbutter 12 to 15, eggs 14. ages for loss of",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "dvoracekmemorialne.advantage-preservation.com",
+  "title_id": "adv40571",
+  "source_title_id": "40571",
+  "source_title": "The Wilber Republican",
+  "town": "",
+  "state": "Nebraska",
+  "source_issue": "Padv_dvoracekmemorialne_40571_189202_rest_18920218",
+  "source_shard": "20261214-053754_00329_b91b97e568",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://dvoracekmemorialne.advantage-preservation.com/viewer/GetPdfFile?115281006"
+  },
+  "county": "Saline",
+  "in_ca": 0,
+  "gapfill": ""
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00198,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   9
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

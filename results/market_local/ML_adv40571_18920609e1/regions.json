@@ -1,0 +1,101 @@
+{
+ "issue": "ML_adv40571_18920609e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6528,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://dvoracekmemorialne.advantage-preservation.com/viewer/GetPdfFile?115281069"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5213,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.835,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://dvoracekmemorialne.advantage-preservation.com/viewer/GetPdfFile?115281071"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv40571_18920609_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.031,
+    0.297,
+    0.391,
+    0.476
+   ],
+   "ocr_hint": "\u2014Yesterdays markets, wheat\n50, oats 25 , butter 8, eggs 11, hogs 4.00 | \u2014Some will\nto 4.15,\n\u2014Marrie ad, June rg\neen judge. Mr.\ncounty\n-The issue of the new Bone",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "dvoracekmemorialne.advantage-preservation.com",
+  "title_id": "adv40571",
+  "source_title_id": "40571",
+  "source_title": "The Wilber Republican",
+  "town": "",
+  "state": "Nebraska",
+  "source_issue": "Padv_dvoracekmemorialne_40571_189206_rest_18920609",
+  "source_shard": "20261214-053754_00329_b91b97e568",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://dvoracekmemorialne.advantage-preservation.com/viewer/GetPdfFile?115281071"
+  },
+  "county": "Saline",
+  "in_ca": 0,
+  "gapfill": ""
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00172,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   9
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
