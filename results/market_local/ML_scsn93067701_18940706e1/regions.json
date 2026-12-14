@@ -1,0 +1,125 @@
+{
+ "issue": "ML_scsn93067701_18940706e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7666,
+   "ocr_real_words": 0.801,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.766,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6296,
+   "ocr_real_words": 0.777,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.754,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6608,
+   "ocr_real_words": 0.841,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.826,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4258,
+   "ocr_real_words": 0.725,
+   "ocr_clean": 0.933,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.691,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "scsn93067701_18940706_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.613,
+    0.191,
+    0.816,
+    0.283
+   ],
+   "ocr_hint": "Produce Market\nCorrected By T Davei.porL Shoe Childrens",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "sc",
+  "host": "historicnewspapers.sc.edu",
+  "title_id": "scsn93067701",
+  "source_title_id": "sn93067701",
+  "source_title": "The ledger. [volume]",
+  "town": "Gaffney",
+  "state": "South Carolina",
+  "source_issue": "Psc_sn93067701e1_18940706",
+  "source_shard": "20261214-013842_00008",
+  "pages": [
+   4
+  ],
+  "page_urls": {
+   "4": "https://historicnewspapers.sc.edu/lccn/sn93067701/1894-07-06/ed-1/seq-4.jp2"
+  },
+  "lccn": "sn93067701",
+  "county": "Cherokee",
+  "ark": "sn93067701e1",
+  "item_url": "",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0018,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
