@@ -194,6 +194,24 @@ session's 2-hour limit at host 39 of 58.
   own page files place it elsewhere). None of the earlier 9,376 units had been fetched, so the 192 units no longer in
   the plan were dropped from the sample.
 
+**Completed 2026-12-14 02:50-05:31 UTC** (same command, in chunks of 4-7 hosts with `--hosts`; two more pauses that
+other clients signalled, 03:16-04:16 and 04:18-05:22, were waited out): all 58 Nebraska hosts listed. In all 717 titles
+read, **122 not on their home page (97 in the window)**, 8,001 title-year page counts (3,705 in 1855-1922). Sidney's
+list adds Plaindealer Telegraph 1881-85, Peoples Poniard 1892-99, Sidney Telegraph and the Peoples Poniard 1899 and
+Sidney Republican 1901-02. Nebraska in `titles_all.tsv`: 888 titles (717 `browse`, 146 `home`, 4 of them in the
+window, 25 `list`). Sample: 206,636 units, Nebraska 49,796. HF done lists re-read (22,613 units).
+
+**Gap-fill now: 968 target county-years (511 / 371 / 86 by priority 1 / 2 / 3), 305 titles, 10,048 units (1,478
+layer 1).** 31 county-years are new against the 941 above:
+- Cheyenne 1881-84, 1892-94 (Plaindealer Telegraph, Peoples Poniard: Sidney);
+- Perkins 1889-90, 1893-94, 1903-10 (Madrid News, Perkins County News / Sentinel / Tribune, Venango Argus: priority 1);
+- Howard 1908-11, 1913, 1916 (Phonograph Press, Republican: St. Paul);
+- Polk 1873-75, 1884, 1887 (Homesteader, Osceola Record);
+- Otoe 1857 (Nebraska News, Wyoming Telescope).
+
+Dropped: Custer 1893-96 (the title's own page files now place it elsewhere). None of the gap-fill units had been
+fetched yet, so the 60 units no longer planned were dropped from the sample.
+
 **Read order.** `reading_stage.py`: the portal index has a column `gapfill` (the unit's priority: the scrape
 manifest's new `gapfill` field, else the unit's row in `sample.tsv.gz`), and `queue_rows` sorts gap-fill issues first
 within their state, by priority, layer and date, ahead of every other Nebraska issue (layer 1 included). The queue
@@ -209,4 +227,3 @@ Tests: `scripts/tests/test_ne_browse.py`.
 ## Not done (needs the owner, or a free adv_fetch slot)
 
 - Community History Archive: 120 county-years (Merrick 47) only there. Needs Advantage Archives' permission.
-- The 20 Nebraska hosts the browse run did not reach (above), Sidney's missing titles among them.
