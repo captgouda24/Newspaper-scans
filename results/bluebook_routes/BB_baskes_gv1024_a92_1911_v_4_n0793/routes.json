@@ -1,0 +1,172 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_baskes_gv1024_a92_1911_v_4_n0793",
+ "type": "bluebook_routes",
+ "archive_id": "baskes_gv1024_a92_1911_v_4",
+ "title": "Official Automobile Blue Book 1911, vol. 4",
+ "year": 1911,
+ "volume": "4",
+ "region": "Middle West: OH, MI, IN, IL, WI, IA, MN, MO, NE (Mississippi valley and west)",
+ "leaves": [
+  793,
+  794,
+  795,
+  796,
+  797,
+  798
+ ],
+ "extra_leaves": [
+  799,
+  800,
+  801
+ ],
+ "none_found": false,
+ "notes": "Route 407 header is before the core pages and is excluded. Pages 7-9 treated as EXTRA per the task listing, although the image captions label them core. Mileages for Stutphens Corners, Vriesland, Hudsonville, Jenison and Holland on the Holland routes are the parenthetical cumulative figures in the text. Station entries (Granville Station, Jenison Station, Hudsonville Station) were left out.",
+ "routes": [
+  {
+   "route": "410",
+   "origin": "Grand Rapids",
+   "destination": "Holland, Mich.",
+   "total_mi": 30.8,
+   "reverse_route": "410R",
+   "surface": "Via Granville, Jenison, Vriesland and Zeeland. Very good natural road.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Grand Rapids",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 796,
+     "printed_page": null
+    },
+    {
+     "name": "Stutphens Corners",
+     "mi": 17.8,
+     "page": 5,
+     "leaf": 797,
+     "printed_page": null
+    },
+    {
+     "name": "Vriesland",
+     "mi": 21.7,
+     "page": 5,
+     "leaf": 797,
+     "printed_page": null
+    },
+    {
+     "name": "Zeeland",
+     "mi": 25.5,
+     "page": 5,
+     "leaf": 797,
+     "printed_page": null
+    },
+    {
+     "name": "Holland",
+     "mi": 30.8,
+     "page": 5,
+     "leaf": 797,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "410R",
+   "origin": "Holland",
+   "destination": "Grand Rapids, Mich.",
+   "total_mi": 30.8,
+   "reverse_route": "410",
+   "surface": "Via Zeeland, Vriesland, Jenison and Granville. Very good natural road.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Holland",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 797,
+     "printed_page": null
+    },
+    {
+     "name": "Zeeland",
+     "mi": 5.3,
+     "page": 5,
+     "leaf": 797,
+     "printed_page": null
+    },
+    {
+     "name": "Vriesland",
+     "mi": 9.1,
+     "page": 5,
+     "leaf": 797,
+     "printed_page": null
+    },
+    {
+     "name": "Stutphens Corners",
+     "mi": 13.0,
+     "page": 5,
+     "leaf": 797,
+     "printed_page": null
+    },
+    {
+     "name": "Hudsonville",
+     "mi": 17.0,
+     "page": 5,
+     "leaf": 797,
+     "printed_page": null
+    },
+    {
+     "name": "Jenison",
+     "mi": 22.5,
+     "page": 5,
+     "leaf": 797,
+     "printed_page": null
+    },
+    {
+     "name": "Granville",
+     "mi": 23.5,
+     "page": 6,
+     "leaf": 798,
+     "printed_page": null
+    },
+    {
+     "name": "Grand Rapids",
+     "mi": 30.8,
+     "page": 6,
+     "leaf": 798,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "412",
+   "origin": "Grand Rapids",
+   "destination": "Grand Haven",
+   "total_mi": 31.2,
+   "reverse_route": "412R",
+   "surface": "Good natural roads throughout.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Grand Rapids",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 798,
+     "printed_page": null
+    },
+    {
+     "name": "Allendale",
+     "mi": 14.0,
+     "page": 6,
+     "leaf": 798,
+     "printed_page": null
+    },
+    {
+     "name": "Grand Haven",
+     "mi": 31.2,
+     "page": 7,
+     "leaf": 799,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
