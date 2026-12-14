@@ -1,0 +1,128 @@
+{
+ "issue": "ML_txsn87090959_18551203e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4263,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1879527/m1/1"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4568,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1879527/m1/2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5255,
+   "ocr_real_words": 0.869,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.868,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1879527/m1/3"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5405,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.889,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1879527/m1/4"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "txsn87090959_18551203_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.749,
+    0.54,
+    1,
+    0.639
+   ],
+   "ocr_hint": "constitutional CORRECTED WEEKLY BY CHARLES C\nBeeswax ...... 2 1 92 during a",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "tx",
+  "host": "texashistory.unt.edu",
+  "title_id": "txsn87090959",
+  "source_title_id": "sn87090959",
+  "source_title": "The Liberty Gazette",
+  "town": "Liberty",
+  "state": "Texas",
+  "source_issue": "Ptx_metapth1879527_18551203",
+  "source_shard": "20261214-201621_00084",
+  "pages": [
+   2
+  ],
+  "page_urls": {
+   "2": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1879527/m1/2/full/max/0/default.jpg"
+  },
+  "lccn": "sn87090959",
+  "county": "Liberty County",
+  "ark": "metapth1879527",
+  "item_url": "",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00218,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
