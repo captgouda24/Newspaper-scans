@@ -1,0 +1,90 @@
+{
+ "issue": "ML_gasn90052122_18800402e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3496,
+   "ocr_real_words": 0.818,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.826,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6730,
+   "ocr_real_words": 0.866,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.871,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn90052122_18800402_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.545,
+    0.106,
+    0.69,
+    0.232
+   ],
+   "ocr_hint": "Cotton 11 to 12} ; market firm,\nSweet potatoes 50 ce ts pe buel\ngood\n\u201clin de and,\nChickens 15 to 20 conts ver\nEggs 15 cents per doze\nHides 14 to 17 cents per po",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn90052122",
+  "source_title_id": "sn90052122",
+  "source_title": "South Georgian.",
+  "town": "",
+  "state": "Georgia",
+  "source_issue": "Pga_sn90052122e1_18800402",
+  "source_shard": "20261213-220528_00020",
+  "pages": [
+   1
+  ],
+  "page_urls": {
+   "1": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gu_macsouthgeorgian01_ver01%2Fdata%2Fsn90052122%2F11008067%2F1880040201%2F0025.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn90052122",
+  "county": "Montgomery",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn90052122/1880-04-02/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00259,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
