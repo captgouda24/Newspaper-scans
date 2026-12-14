@@ -1,0 +1,400 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1917_vol_4_n0958",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1917_vol_4",
+ "title": "Official Automobile Blue Book 1917, vol. 4",
+ "year": 1917,
+ "volume": "4",
+ "region": "OH, MI, IN, KY with extensions into NY, PA, TN, IL",
+ "leaves": [
+  958,
+  959,
+  960,
+  961,
+  962
+ ],
+ "extra_leaves": [
+  963,
+  964,
+  965
+ ],
+ "none_found": false,
+ "notes": "Total column cut off at the gutter on right-hand pages (pages 1, 3, 5 and part of route 875 p1): totals rebuilt from intermediate column, checking against header totals. Route 874 follows Route 873 to Hastings (37.7) and resets odometer. Left edge of some header paragraphs cut; words completed (Via, Grand, concrete).",
+ "routes": [
+  {
+   "route": "874",
+   "origin": "Grand Rapids",
+   "destination": "Battle Creek, Mich.",
+   "total_mi": 67.7,
+   "reverse_route": "827",
+   "surface": "Via Hastings. Stone or gravel all the way. May be used with Route 828 as a Grand Rapids-Ft. Wayne option.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Grand Rapids",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 958,
+     "printed_page": null
+    },
+    {
+     "name": "Hastings",
+     "mi": 37.7,
+     "printed_mi": 0.0,
+     "note": "reset",
+     "page": 1,
+     "leaf": 958,
+     "printed_page": null
+    },
+    {
+     "name": "Maple Grove",
+     "mi": 50.4,
+     "printed_mi": 12.7,
+     "note": "rebuilt; reset",
+     "page": 1,
+     "leaf": 958,
+     "printed_page": null
+    },
+    {
+     "name": "Assyria",
+     "mi": 56.4,
+     "printed_mi": 18.7,
+     "note": "rebuilt; reset",
+     "page": 1,
+     "leaf": 958,
+     "printed_page": null
+    },
+    {
+     "name": "Battle Creek",
+     "mi": 67.7,
+     "printed_mi": 30.0,
+     "note": "rebuilt; reset",
+     "page": 1,
+     "leaf": 958,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "875",
+   "origin": "Jackson, Mich.",
+   "destination": "Toledo, O.",
+   "total_mi": 72.3,
+   "reverse_route": "482",
+   "surface": "Via Manchester, Clinton, Tecumseh, Blissfield and Ottawa Lake. Mostly gravel and macadam, some dirt. Used with Route 873 as the best connection between Grand Rapids and Toledo.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Jackson",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 958,
+     "printed_page": null
+    },
+    {
+     "name": "Napoleon",
+     "mi": 10.6,
+     "note": "rebuilt",
+     "page": 1,
+     "leaf": 958,
+     "printed_page": null
+    },
+    {
+     "name": "Manchester",
+     "mi": 21.7,
+     "page": 2,
+     "leaf": 959,
+     "printed_page": null
+    },
+    {
+     "name": "Clinton",
+     "mi": 29.5,
+     "page": 2,
+     "leaf": 959,
+     "printed_page": null
+    },
+    {
+     "name": "Tecumseh",
+     "mi": 34.6,
+     "page": 2,
+     "leaf": 959,
+     "printed_page": null
+    },
+    {
+     "name": "Palmyra",
+     "mi": 45.1,
+     "page": 2,
+     "leaf": 959,
+     "printed_page": null
+    },
+    {
+     "name": "Blissfield",
+     "mi": 49.8,
+     "page": 2,
+     "leaf": 959,
+     "printed_page": null
+    },
+    {
+     "name": "Ottawa Lake, Mich.",
+     "mi": 58.1,
+     "page": 2,
+     "leaf": 959,
+     "printed_page": null
+    },
+    {
+     "name": "Sylvania, O.",
+     "mi": 62.3,
+     "page": 2,
+     "leaf": 959,
+     "printed_page": null
+    },
+    {
+     "name": "Toledo",
+     "mi": 72.3,
+     "page": 2,
+     "leaf": 959,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "876",
+   "origin": "Grand Rapids",
+   "destination": "Kalamazoo, Mich.",
+   "total_mi": 47.9,
+   "reverse_route": "821",
+   "surface": "Via Corinth, Wayland and Plainwell. Gravel with some stretches of concrete. For short cut to Paw Paw, avoiding Kalamazoo, see Route 884.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Grand Rapids",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 960,
+     "printed_page": null
+    },
+    {
+     "name": "Moline",
+     "mi": 15.2,
+     "note": "rebuilt",
+     "page": 3,
+     "leaf": 960,
+     "printed_page": null
+    },
+    {
+     "name": "Wayland",
+     "mi": 20.5,
+     "note": "rebuilt",
+     "page": 3,
+     "leaf": 960,
+     "printed_page": null
+    },
+    {
+     "name": "Bradley",
+     "mi": 23.4,
+     "note": "rebuilt",
+     "page": 3,
+     "leaf": 960,
+     "printed_page": null
+    },
+    {
+     "name": "Martin",
+     "mi": 29.8,
+     "note": "rebuilt",
+     "page": 3,
+     "leaf": 960,
+     "printed_page": null
+    },
+    {
+     "name": "Plainwell",
+     "mi": 36.2,
+     "note": "rebuilt",
+     "page": 3,
+     "leaf": 960,
+     "printed_page": null
+    },
+    {
+     "name": "Coopers Corners",
+     "mi": 41.2,
+     "note": "rebuilt",
+     "page": 3,
+     "leaf": 960,
+     "printed_page": null
+    },
+    {
+     "name": "Kalamazoo",
+     "mi": 47.9,
+     "note": "rebuilt",
+     "page": 3,
+     "leaf": 960,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "877",
+   "origin": "Grand Rapids",
+   "destination": "Holland, Mich.",
+   "total_mi": 30.5,
+   "reverse_route": "878",
+   "surface": "Via Grandville and Zeeland. Gravel or macadam all the way except two miles concrete west of Grand Rapids.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Grand Rapids",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 960,
+     "printed_page": null
+    },
+    {
+     "name": "Grandville",
+     "mi": 7.1,
+     "note": "rebuilt",
+     "page": 3,
+     "leaf": 960,
+     "printed_page": null
+    },
+    {
+     "name": "Forest Grove",
+     "mi": 18.6,
+     "page": 4,
+     "leaf": 961,
+     "printed_page": null
+    },
+    {
+     "name": "Vriesland",
+     "mi": 21.5,
+     "page": 4,
+     "leaf": 961,
+     "printed_page": null
+    },
+    {
+     "name": "Zeeland",
+     "mi": 25.2,
+     "page": 4,
+     "leaf": 961,
+     "printed_page": null
+    },
+    {
+     "name": "Holland",
+     "mi": 30.5,
+     "page": 4,
+     "leaf": 961,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "878",
+   "origin": "Holland",
+   "destination": "Grand Rapids, Mich.",
+   "total_mi": 30.5,
+   "reverse_route": "877",
+   "surface": "Via Zeeland and Grandville. Gravel or macadam all the way, with two miles concrete into Grand Rapids.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Holland",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 961,
+     "printed_page": null
+    },
+    {
+     "name": "Zeeland",
+     "mi": 5.3,
+     "page": 4,
+     "leaf": 961,
+     "printed_page": null
+    },
+    {
+     "name": "Vriesland",
+     "mi": 9.0,
+     "page": 4,
+     "leaf": 961,
+     "printed_page": null
+    },
+    {
+     "name": "Grandville",
+     "mi": 23.4,
+     "page": 4,
+     "leaf": 961,
+     "printed_page": null
+    },
+    {
+     "name": "Grand Rapids",
+     "mi": 30.5,
+     "page": 4,
+     "leaf": 961,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "879",
+   "origin": "Holland",
+   "destination": "Kalamazoo, Mich.",
+   "total_mi": 48.4,
+   "reverse_route": "849",
+   "surface": "Via Allegan and Plainwell. Dirt or gravel all the way. In wet weather it is advisable to go via Grand Rapids.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Holland",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 962,
+     "printed_page": null
+    },
+    {
+     "name": "Hamilton",
+     "mi": 10.2,
+     "page": 5,
+     "leaf": 962,
+     "printed_page": null
+    },
+    {
+     "name": "Allegan",
+     "mi": 23.5,
+     "note": "rebuilt",
+     "page": 5,
+     "leaf": 962,
+     "printed_page": null
+    },
+    {
+     "name": "Otsego",
+     "mi": 33.3,
+     "note": "rebuilt",
+     "page": 5,
+     "leaf": 962,
+     "printed_page": null
+    },
+    {
+     "name": "Plainwell",
+     "mi": 36.5,
+     "note": "rebuilt",
+     "page": 5,
+     "leaf": 962,
+     "printed_page": null
+    },
+    {
+     "name": "Coopers Corners",
+     "mi": 41.5,
+     "page": 5,
+     "leaf": 962,
+     "printed_page": null
+    },
+    {
+     "name": "Kalamazoo",
+     "mi": 48.4,
+     "note": "rebuilt",
+     "page": 5,
+     "leaf": 962,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
