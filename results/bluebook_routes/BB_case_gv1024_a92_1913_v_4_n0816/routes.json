@@ -1,0 +1,130 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1913_v_4_n0816",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1913_v_4",
+ "title": "Official Automobile Blue Book 1913, vol. 4",
+ "year": 1913,
+ "volume": "4",
+ "region": "Middle West: IL, WI, OH, IN, MI, KY (IA extension routes only)",
+ "leaves": [
+  816,
+  817,
+  818,
+  819,
+  820
+ ],
+ "extra_leaves": [
+  821,
+  822,
+  823
+ ],
+ "none_found": false,
+ "notes": "Left-column totals for Delaware and Marion are cut off at the page edge and were rebuilt. The directions end at Bellevue (99.5) with 'See Route 551 for Cleveland', so the printed mileage stops short of the 171.5 header total and the route is marked incomplete. Republic is named without its own figure.",
+ "routes": [
+  {
+   "route": "621",
+   "origin": "Columbus, O.",
+   "destination": "Cleveland, O.",
+   "total_mi": 171.5,
+   "reverse_route": "590",
+   "surface": "Via Marion, Bucyrus and Bellevue. Over level country on gravel or macadam practically all the way.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Columbus",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 819,
+     "printed_page": null
+    },
+    {
+     "name": "Worthington",
+     "mi": 8.7,
+     "page": 4,
+     "leaf": 819,
+     "printed_page": null
+    },
+    {
+     "name": "Glenmary Park",
+     "mi": 11.6,
+     "page": 4,
+     "leaf": 819,
+     "printed_page": null
+    },
+    {
+     "name": "Lewis Center",
+     "mi": 16.7,
+     "page": 4,
+     "leaf": 819,
+     "printed_page": null
+    },
+    {
+     "name": "Delaware",
+     "mi": 24.3,
+     "page": 5,
+     "note": "rebuilt",
+     "leaf": 820,
+     "printed_page": null
+    },
+    {
+     "name": "Norton",
+     "mi": 33.7,
+     "page": 5,
+     "leaf": 820,
+     "printed_page": null
+    },
+    {
+     "name": "Marion",
+     "mi": 44.9,
+     "page": 5,
+     "note": "rebuilt",
+     "leaf": 820,
+     "printed_page": null
+    },
+    {
+     "name": "Bucyrus",
+     "mi": 62.9,
+     "page": 6,
+     "leaf": 821,
+     "printed_page": null
+    },
+    {
+     "name": "Brokensward",
+     "mi": 70.4,
+     "page": 6,
+     "leaf": 821,
+     "printed_page": null
+    },
+    {
+     "name": "Lykens",
+     "mi": 73.9,
+     "page": 6,
+     "leaf": 821,
+     "printed_page": null
+    },
+    {
+     "name": "Bloomville",
+     "mi": 80.6,
+     "page": 6,
+     "leaf": 821,
+     "printed_page": null
+    },
+    {
+     "name": "Republic",
+     "mi": null,
+     "page": 6,
+     "leaf": 821,
+     "printed_page": null
+    },
+    {
+     "name": "Bellevue",
+     "mi": 99.5,
+     "page": 6,
+     "leaf": 821,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
