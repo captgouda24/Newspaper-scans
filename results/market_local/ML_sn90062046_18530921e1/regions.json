@@ -1,0 +1,188 @@
+{
+ "issue": "ML_sn90062046_18530921e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2076,
+   "ocr_real_words": 0.974,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.076,
+   "ocr_q": 0.988,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2418,
+   "ocr_real_words": 0.966,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.068,
+   "ocr_q": 0.983,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3386,
+   "ocr_real_words": 0.963,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.007,
+   "ocr_q": 0.975,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2939,
+   "ocr_real_words": 0.971,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.001,
+   "ocr_q": 0.987,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3207,
+   "ocr_real_words": 0.97,
+   "ocr_clean": 0.998,
+   "ocr_digits": 0.002,
+   "ocr_q": 0.989,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2548,
+   "ocr_real_words": 0.962,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.978,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 3118,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.111,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3615,
+   "ocr_real_words": 0.957,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.968,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn90062046_18530921_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.274,
+    0.686,
+    0.484,
+    0.863
+   ],
+   "ocr_hint": "Corrected for the Oranits Farmer, by C. 8. Fisher.\nApple&Pbbk, 00 a 2 00\nBeef, . %,- --...\u201e 507\nBean \u00df , *- - - - 1,75 0 2,00\nButter,\nCabbages, dos, - - - . \u201e 5",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn90062046_18530921_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.467,
+    0.41,
+    0.676,
+    0.537
+   ],
+   "ocr_hint": "Pork\u2014Prime, sl4 0 1450 ; Mess, 17, 0 17,50; Clear\n$20,00 ;ex. Clear. $21.00.\nBeef\u2014 Prime, $6,00 7,00 ; No. 1,9,50 ; Eastern mess, 12\na 12.50 ; Western mess, sl4",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn90062046_18530921_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.467,
+    0.062,
+    0.677,
+    0.334
+   ],
+   "ocr_hint": "CAMBRIDGE CATTLE MARKET LATEST DATE.\nAt market, 1500 beeves, 1169 stores,4s74 sheep and lambs,\n'\"tef\u2014^tra, $7,a7,75; Ist quality, $6,75 0 7, 2nd,\n25 i\u00ae 6,50, ; ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   7
+  ],
+  "failed": [],
+  "local_pages": [
+   7
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00851,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   7
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
