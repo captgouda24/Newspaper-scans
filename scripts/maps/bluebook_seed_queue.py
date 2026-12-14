@@ -57,7 +57,7 @@ def source_files(T, status):
     for t in T:
         tiers[str(t["tier"])] = tiers.get(str(t["tier"]), 0) + 1
     src = {"type": "bluebook_routes", "kind": "pages", "index": idx, "id_prefix": "BB", "priority": 7,
-           "status": status, "replicate_every": 10, "instructions_version": "v1", "n_tasks": len(T),
+           "status": status, "replicate_every": 10, "instructions_version": "v2", "n_tasks": len(T),
            "description": "Automobile Blue Book / Goodrich route-book pages, 5-8 pages a task: every route's total "
                           "miles, surface and running miles. Images from archive.org (never LoC): the feeder's "
                           "fallback work when LoC fails. work/types/bluebook_routes.md; notes/bluebook_focus_plan.md.",

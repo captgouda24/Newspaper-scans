@@ -904,7 +904,7 @@ Inventory, coverage and pilot: `notes/bluebook_focus_plan.md`.
 | `work/maps/bluebook/bb1917v5_pilot_handcheck.csv` | 4K | `0a6bc8732b61c66a` | 24 hand checks (reverse route, full-res re-read, reverse totals) | main |
 | `work/maps/bluebook/bb1917v5_pilot_clason1926_compare.csv` | 4K | `b65d6156e3379665` | 16 town pairs, Blue Book 1917 vs Clason 1926 Iowa sheet | main |
 | `data/maps/bluebook_shards.csv` | 916K | `f340b6ad2fe2c0ca` | bluebook_routes task index: 5,240 shards (5-8 core leaves + 3 extra) of 41 open Blue Book / Goodrich volumes, tiers 1-4; `scripts/maps/32_bluebook_shards.py` from the archive.org per-leaf OCR + the inventory; seeded to queue-state by `scripts/maps/bluebook_seed_queue.py` | main |
-| `work/gold/bluebook_routes/params.json` | 4K | `4183b9df8b9e272f` | calibration set for bluebook_routes: 2 tasks (1917 vol. 5 leaves 1032-1047), score_cmd.txt runs `scripts/maps/bluebook_tasks.py score` | main |
+| `work/gold/bluebook_routes/params.json` | 4K | `10280778c87fa208` | calibration set for bluebook_routes (instructions v2 since 2026-12-14): 2 tasks (1917 vol. 5 leaves 1032-1047), score_cmd.txt runs `scripts/maps/bluebook_tasks.py score` | main |
 | `work/gold/bluebook_routes/answers/BB_case_gv1024_a92_1917_vol_5_n1032.json` | 8K | `0da14b6a11f856d4` | gold routes (3 routes, 43 places) from the hand-checked pilot | main |
 | `work/gold/bluebook_routes/answers/BB_case_gv1024_a92_1917_vol_5_n1039.json` | 8K | `974f5f1d2de8d450` | gold routes (6 routes, 50 places) from the hand-checked pilot, reset routes with cumulative miles | main |
 

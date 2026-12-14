@@ -1,4 +1,4 @@
-# Task type `bluebook_routes` (v1): the routes on 5-8 pages of a 1910s road guide
+# Task type `bluebook_routes` (v2): the routes on 5-8 pages of a 1910s road guide
 
 **Why.** The project builds a year-by-year road network, 1900-1925, to measure each newspaper town's market access.
 The Automobile Blue Books (and Goodrich Route Books) print every motor route with its total miles, a road-surface

@@ -28,7 +28,7 @@ STAMP = os.path.join(tempfile.gettempdir(), "bluebook_fetch.last")
 SPLIT_OVERLAP = 0.06        # the two halves of a page overlap by 6% of its height
 MAX_MI = 1500.0
 
-RULES = """AUTOMOBILE ROAD GUIDE ROUTES (bluebook_routes/v1). The images are pages of an Automobile Blue Book (or a \
+RULES = """AUTOMOBILE ROAD GUIDE ROUTES (bluebook_routes/v2). The images are pages of an Automobile Blue Book (or a \
 Goodrich Route Book), a 1901-1929 motor touring guide. Each route starts with a header such as \
 "Route 971-Des Moines, Ia., to Mason City, Ia.-128.5 m." (Goodrich: "Route 39 ONEONTA TO BINGHAMTON, N. Y.-66.0 \
 Miles"), then a short paragraph on the road (surface, via towns), then numbered running directions, each with the \
