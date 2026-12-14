@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn85042002_18551122e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": false,
+   "note": "issue has 6 pages on loc.gov"
+  },
+  {
+   "page_seq": 2,
+   "ocr": false,
+   "note": "issue has 6 pages on loc.gov"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6720,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.85,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7361,
+   "ocr_real_words": 0.931,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.937,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": false,
+   "note": "issue has 6 pages on loc.gov"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8381,
+   "ocr_real_words": 0.846,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.832,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85042002_18551122_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.635,
+    0.405,
+    0.969,
+    0.553
+   ],
+   "ocr_hint": "Baltimore, Nov. 22.?Flour has improved. City fully respectfully announce to their friends and the public, that\nMills, $9. Ohio sold for #9 12 1-2, but at the cl",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [
+  1,
+  5
+ ],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00394,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
