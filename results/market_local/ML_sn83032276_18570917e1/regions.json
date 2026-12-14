@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn83032276_18570917e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5306,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5528,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.934,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 6302,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6635,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.874,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83032276_18570917_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.0,
+    0.489,
+    0.161,
+    0.747
+   ],
+   "ocr_hint": "Butter, good, \u00a3 fb. }5\nEggs, j* dozen, 12\nThe [,-ewisMwn Mills are paying fur good\nWhite Wheat, $1 45\nWheat that will make Lewistown Ex Extra -\ntra Extra Flour,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83032276_18570917_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.004,
+    0.826,
+    0.161,
+    0.964
+   ],
+   "ocr_hint": "a Dt)!v ; Ur or , 9\u00b0rn Meal offering, but the\ni'helH . ? a ?*P' e Hie demand\u2014the former\nGrain* 1 ou J J * an 'l Hns fitter at 4 bbl.\nt'Serin* , . re 18 a fair a",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00668,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
