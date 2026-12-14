@@ -1,0 +1,218 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1913_v_4_n0145",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1913_v_4",
+ "title": "Official Automobile Blue Book 1913, vol. 4",
+ "year": 1913,
+ "volume": "4",
+ "region": "Middle West: IL, WI, OH, IN, MI, KY (IA extension routes only)",
+ "leaves": [
+  145,
+  146,
+  147,
+  148,
+  149,
+  150
+ ],
+ "extra_leaves": [
+  151,
+  152,
+  153
+ ],
+ "none_found": false,
+ "notes": null,
+ "routes": [
+  {
+   "route": "100",
+   "origin": "Clinton",
+   "destination": "Davenport, Ia.",
+   "total_mi": 38.3,
+   "reverse_route": "100R",
+   "surface": "Via Princeton on River Road. Mostly all dirt with a few stretches of cinder road, good in dry weather.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Clinton",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 145,
+     "printed_page": null
+    },
+    {
+     "name": "Princeton",
+     "mi": 18.3,
+     "page": 1,
+     "leaf": 145,
+     "printed_page": null
+    },
+    {
+     "name": "Le Claire",
+     "mi": 23.3,
+     "page": 1,
+     "leaf": 145,
+     "printed_page": null
+    },
+    {
+     "name": "Pleasant Valley",
+     "mi": 28.8,
+     "page": 2,
+     "leaf": 146,
+     "printed_page": null
+    },
+    {
+     "name": "Davenport",
+     "mi": 38.3,
+     "page": 2,
+     "leaf": 146,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "100R",
+   "origin": "Davenport",
+   "destination": "Clinton, Ia.",
+   "total_mi": 38.3,
+   "reverse_route": "100",
+   "surface": "Via Princeton on River Road. Mostly dirt with a few stretches of cinder road, good in dry weather.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Davenport",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 146,
+     "printed_page": null
+    },
+    {
+     "name": "Pleasant Valley",
+     "mi": 9.5,
+     "page": 2,
+     "leaf": 146,
+     "printed_page": null
+    },
+    {
+     "name": "Le Claire",
+     "mi": 15.0,
+     "page": 2,
+     "leaf": 146,
+     "printed_page": null
+    },
+    {
+     "name": "Princeton",
+     "mi": 20.0,
+     "page": 2,
+     "leaf": 146,
+     "printed_page": null
+    },
+    {
+     "name": "Clinton",
+     "mi": 38.3,
+     "page": 3,
+     "leaf": 147,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "102",
+   "origin": "Rockford",
+   "destination": "Ottawa, Ill.",
+   "total_mi": 86.0,
+   "reverse_route": "120",
+   "surface": "Via Rochelle and Mendota. Natural dirt roads all the way usually good during summer months.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Rockford",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 147,
+     "printed_page": null
+    },
+    {
+     "name": "Old Milford",
+     "mi": 6.5,
+     "page": 3,
+     "leaf": 147,
+     "printed_page": null
+    },
+    {
+     "name": "Rochelle",
+     "mi": 26.2,
+     "page": 3,
+     "leaf": 147,
+     "printed_page": null
+    },
+    {
+     "name": "West Brooklyn",
+     "mi": 46.2,
+     "page": 3,
+     "leaf": 147,
+     "printed_page": null
+    },
+    {
+     "name": "Mendota",
+     "mi": 56.7,
+     "page": 4,
+     "leaf": 148,
+     "printed_page": null
+    },
+    {
+     "name": "Troy Grove",
+     "mi": 64.4,
+     "page": 4,
+     "leaf": 148,
+     "printed_page": null
+    },
+    {
+     "name": "Ottawa",
+     "mi": 86.0,
+     "page": 4,
+     "leaf": 148,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "103",
+   "origin": "Rockford, Ill.",
+   "destination": "Madison, Wis.",
+   "total_mi": 76.0,
+   "reverse_route": "236",
+   "surface": "Via Beloit and Janesville. On gravel and macadam all the way paralleling Rock River to Janesville.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Rockford",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 148,
+     "printed_page": null
+    },
+    {
+     "name": "Roscoe",
+     "mi": 11.5,
+     "page": 5,
+     "leaf": 149,
+     "printed_page": null
+    },
+    {
+     "name": "Beloit",
+     "mi": 17.6,
+     "page": 5,
+     "leaf": 149,
+     "printed_page": null
+    },
+    {
+     "name": "Janesville",
+     "mi": 30.8,
+     "page": 5,
+     "leaf": 149,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

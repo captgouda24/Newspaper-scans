@@ -1,0 +1,276 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_baskes_gv1024_a92_1911_v_4_n0944",
+ "type": "bluebook_routes",
+ "archive_id": "baskes_gv1024_a92_1911_v_4",
+ "title": "Official Automobile Blue Book 1911, vol. 4",
+ "year": 1911,
+ "volume": "4",
+ "region": "Middle West: OH, MI, IN, IL, WI, IA, MN, MO, NE (Mississippi valley and west)",
+ "leaves": [
+  944,
+  945,
+  946,
+  947,
+  948
+ ],
+ "extra_leaves": [
+  949,
+  950,
+  951
+ ],
+ "none_found": false,
+ "notes": "Route 554 breaks off at Iowa Falls (50.2; 50.8 at the college buildings) with 'Now follow Route No. 547, Waterloo to Ft. Dodge, for complete running directions rest of the way', so its destination is not printed and complete is false. Albion (553) and Aurelia (555) have no figure of their own in the text; Albion uses the entry mileage 98.6, Aurelia is null.",
+ "routes": [
+  {
+   "route": "553",
+   "origin": "Fort Dodge",
+   "destination": "Marshalltown, Ia.",
+   "total_mi": 105.8,
+   "reverse_route": "554",
+   "surface": "Via Webster City and Iowa Falls. On good natural dirt roads in dry weather.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Fort Dodge",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 944,
+     "printed_page": null
+    },
+    {
+     "name": "Iowa Falls",
+     "mi": 55.4,
+     "page": 1,
+     "leaf": 944,
+     "printed_page": null
+    },
+    {
+     "name": "Eldora",
+     "mi": 77.0,
+     "page": 1,
+     "leaf": 944,
+     "printed_page": null
+    },
+    {
+     "name": "Gifford",
+     "mi": 81.9,
+     "page": 1,
+     "leaf": 944,
+     "printed_page": null
+    },
+    {
+     "name": "Union",
+     "mi": 85.8,
+     "page": 1,
+     "leaf": 944,
+     "printed_page": null
+    },
+    {
+     "name": "Liscomb",
+     "mi": 93.0,
+     "page": 2,
+     "leaf": 945,
+     "printed_page": null
+    },
+    {
+     "name": "Albion",
+     "mi": 98.6,
+     "page": 2,
+     "leaf": 945,
+     "printed_page": null
+    },
+    {
+     "name": "Marshalltown",
+     "mi": 105.8,
+     "page": 2,
+     "leaf": 945,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "554",
+   "origin": "Marshalltown",
+   "destination": "Fort Dodge, Ia.",
+   "total_mi": 105.8,
+   "reverse_route": "553",
+   "surface": "Via Iowa Falls and Webster City. On good natural dirt roads in dry weather.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Marshalltown",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 945,
+     "printed_page": null
+    },
+    {
+     "name": "Albion",
+     "mi": 7.1,
+     "page": 2,
+     "leaf": 945,
+     "printed_page": null
+    },
+    {
+     "name": "Union",
+     "mi": 20.0,
+     "page": 3,
+     "leaf": 946,
+     "printed_page": null
+    },
+    {
+     "name": "Gifford",
+     "mi": 23.9,
+     "page": 3,
+     "leaf": 946,
+     "printed_page": null
+    },
+    {
+     "name": "Eldora",
+     "mi": 29.8,
+     "page": 3,
+     "leaf": 946,
+     "printed_page": null
+    },
+    {
+     "name": "Iowa Falls",
+     "mi": 50.2,
+     "page": 3,
+     "leaf": 946,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "555",
+   "origin": "Fort Dodge",
+   "destination": "Sioux City",
+   "total_mi": 146.4,
+   "reverse_route": "571",
+   "surface": "Via Storm Lake and Cherokee; first half over level country; last half rolling, with a few steep grades; fair dirt roads in dry weather,—not to be attempted in wet weather.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Fort Dodge",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 946,
+     "printed_page": null
+    },
+    {
+     "name": "Manson",
+     "mi": 19.8,
+     "page": 4,
+     "leaf": 947,
+     "printed_page": null
+    },
+    {
+     "name": "Pomeroy",
+     "mi": 28.6,
+     "page": 4,
+     "leaf": 947,
+     "printed_page": null
+    },
+    {
+     "name": "Fonda",
+     "mi": 39.0,
+     "page": 4,
+     "leaf": 947,
+     "printed_page": null
+    },
+    {
+     "name": "Newell",
+     "mi": 47.9,
+     "page": 4,
+     "leaf": 947,
+     "printed_page": null
+    },
+    {
+     "name": "Storm Lake",
+     "mi": 60.1,
+     "page": 4,
+     "leaf": 947,
+     "printed_page": null
+    },
+    {
+     "name": "Alta",
+     "mi": 65.8,
+     "page": 5,
+     "leaf": 948,
+     "printed_page": null
+    },
+    {
+     "name": "Aurelia",
+     "mi": null,
+     "page": 5,
+     "leaf": 948,
+     "printed_page": null
+    },
+    {
+     "name": "Cherokee",
+     "mi": 82.4,
+     "page": 5,
+     "leaf": 948,
+     "printed_page": null
+    },
+    {
+     "name": "Marcus",
+     "mi": 100.0,
+     "page": 5,
+     "leaf": 948,
+     "printed_page": null
+    },
+    {
+     "name": "Remson",
+     "mi": 108.7,
+     "page": 5,
+     "leaf": 948,
+     "printed_page": null
+    },
+    {
+     "name": "Ovens",
+     "mi": 113.4,
+     "page": 5,
+     "leaf": 948,
+     "printed_page": null
+    },
+    {
+     "name": "Le Mars",
+     "mi": 120.1,
+     "page": 6,
+     "leaf": 949,
+     "printed_page": null
+    },
+    {
+     "name": "Merrill",
+     "mi": 127.0,
+     "page": 6,
+     "leaf": 949,
+     "printed_page": null
+    },
+    {
+     "name": "Hinton",
+     "mi": 135.1,
+     "page": 6,
+     "leaf": 949,
+     "printed_page": null
+    },
+    {
+     "name": "Leeds",
+     "mi": 141.6,
+     "page": 6,
+     "leaf": 949,
+     "printed_page": null
+    },
+    {
+     "name": "Sioux City",
+     "mi": 146.4,
+     "page": 6,
+     "leaf": 949,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
