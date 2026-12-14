@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn86083352_18490410e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7564,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_abra_ver01:data:sn86083352:0041566882A:1849041001:0233"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7240,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_abra_ver01:data:sn86083352:0041566882A:1849041001:0234"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7743,
+   "ocr_real_words": 0.829,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.807,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_abra_ver01:data:sn86083352:0041566882A:1849041001:0235"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6507,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_abra_ver01:data:sn86083352:0041566882A:1849041001:0236"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn86083352_18490410_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.145,
+    0.069,
+    0.292,
+    0.213
+   ],
+   "ocr_hint": "Eastern Markets au assortment of Boots\nand Shoes, the most complete and extensive\never offered in this city. Among his stock\nmay be found Gentlemen's and Boys' ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn86083352_18490410_e1_s02",
+    "box": [
+     0.05,
+     0.458,
+     0.196,
+     0.561
+    ],
+    "ocr_hint": "WHEAT was selling in St. Louis, on the 3d\nreturned corn 30 cts. i'ork, prime \u00a77.00\u2014\nmess, $8.50 lard, 5\\ to 5A cts.",
+    "distant_cities": [
+     "st louis"
+    ]
+   }
+  ]
+ }
+}
