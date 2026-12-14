@@ -1,0 +1,87 @@
+{
+ "issue": "ML_adv30592_18890731e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9560,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36276673"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5057,
+   "ocr_real_words": 0.804,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.778,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36276675"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv30592_18890731_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.01,
+    0.208,
+    0.443,
+    0.323
+   ],
+   "ocr_hint": "Ho?s, $3 50 @$3GU; Cows, $1.50 day to help on some railroad survey\u00ad\n@2.50; Fat Steers, $3.00 @ $3.30; ing between here and Oakdale, and out by grandiloquently e",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "neligh.advantage-preservation.com",
+  "title_id": "adv30592",
+  "source_title_id": "30592",
+  "source_title": "Antelope Tribune",
+  "town": "Neligh",
+  "state": "Nebraska",
+  "source_issue": "Padv_neligh_30592_188907_rest_18890731",
+  "source_shard": "20261214-000457_00291_9303ed0b0e",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36276675"
+  },
+  "county": "Antelope",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00182,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

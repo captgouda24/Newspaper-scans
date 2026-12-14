@@ -1,0 +1,98 @@
+{
+ "issue": "ML_adv30592_18890612e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 370,
+   "ocr_real_words": 0.695,
+   "ocr_clean": 0.892,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.234,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36276643"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5270,
+   "ocr_real_words": 0.76,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.729,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36276645"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv30592_18890612_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.011,
+    0.266,
+    0.216,
+    0.369
+   ],
+   "ocr_hint": "Hogs, $3.40\u00ae ; Cow ?! .V) i ( si -ioq.l nf\n@2.50; Fat Stern. $3 UO (.s, .iJ.oU,\nWheat 70,3SO, Oats H ; \u2022 '\u2022\u2022ni, 23'* ,\nRye, 25; Htv kwheal, ()0f3(';.j; Uuj, \u2022$.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "neligh.advantage-preservation.com",
+  "title_id": "adv30592",
+  "source_title_id": "30592",
+  "source_title": "Antelope Tribune",
+  "town": "Neligh",
+  "state": "Nebraska",
+  "source_issue": "Padv_neligh_30592_188906_rest_18890612",
+  "source_shard": "20261214-000457_00291_9303ed0b0e",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36276645"
+  },
+  "county": "Antelope",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00183,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
