@@ -1,0 +1,104 @@
+{
+ "issue": "ML_sn87056248_18660920e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7730,
+   "ocr_real_words": 0.829,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.795,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7866,
+   "ocr_real_words": 0.767,
+   "ocr_clean": 0.92,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.72,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6558,
+   "ocr_real_words": 0.734,
+   "ocr_clean": 0.911,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.683,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5054,
+   "ocr_real_words": 0.629,
+   "ocr_clean": 0.864,
+   "ocr_digits": 0.084,
+   "ocr_q": 0.555,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87056248_18660920_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.407,
+    0.052,
+    0.554,
+    0.227
+   ],
+   "ocr_hint": "Flour per barre' 410.00 t!3.0i\nWheat per bushel $1,7502.00\n'orn\nOats .... 30 HI\nPotatoes . . . .... .20 25\nClover seed $5, 00 (a 7,00\nFlax seed. -\nPork \"ros? ne",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00501,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
