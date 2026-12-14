@@ -1,0 +1,120 @@
+{
+ "issue": "ML_adv26612_18920421e1",
+ "pages": [
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4239,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.884,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://saintpaulne.advantage-preservation.com/viewer/GetPdfFile?11828200"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4475,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://saintpaulne.advantage-preservation.com/viewer/GetPdfFile?11828203"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv26612_18920421_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.01,
+    0.15,
+    0.358,
+    0.289
+   ],
+   "ocr_hint": "(CORRECTED WEEKLY.) Theo. J.-Steen the hardware man\ns.V FRANK BARTLE, TI1EOROCER. | from Dannebrog was in : the city On\nWheat j Monday.\nRyo.. 60@(15 65\nCorn Why",
+   "distant_hint": false
+  },
+  {
+   "page_id": "adv26612_18920421_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.317,
+    0.047,
+    0.396,
+    0.13
+   ],
+   "ocr_hint": "(Corrected Weekly.)",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "saintpaulne.advantage-preservation.com",
+  "title_id": "adv26612",
+  "source_title_id": "26612",
+  "source_title": "St. Paul Phonograph",
+  "town": "St. Paul",
+  "state": "Nebraska",
+  "source_issue": "Padv_saintpaulne_26612_189204_rest_18920421",
+  "source_shard": "20261214-024948_00318_d1e7e3277b",
+  "pages": [
+   5,
+   8
+  ],
+  "page_urls": {
+   "5": "https://saintpaulne.advantage-preservation.com/viewer/GetPdfFile?11828200",
+   "8": "https://saintpaulne.advantage-preservation.com/viewer/GetPdfFile?11828203"
+  },
+  "county": "Howard",
+  "in_ca": 0,
+  "gapfill": ""
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   5,
+   8
+  ],
+  "failed": [],
+  "local_pages": [
+   5,
+   8
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00374,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   10,
+   13
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
