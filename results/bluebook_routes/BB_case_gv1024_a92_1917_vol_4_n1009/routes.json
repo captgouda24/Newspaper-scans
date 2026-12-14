@@ -1,0 +1,378 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1917_vol_4_n1009",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1917_vol_4",
+ "title": "Official Automobile Blue Book 1917, vol. 4",
+ "year": 1917,
+ "volume": "4",
+ "region": "OH, MI, IN, KY with extensions into NY, PA, TN, IL",
+ "leaves": [
+  1009,
+  1010,
+  1011,
+  1012,
+  1013,
+  1014
+ ],
+ "extra_leaves": [
+  1015,
+  1016,
+  1017
+ ],
+ "none_found": false,
+ "notes": "Right edge of left-hand pages and left total column of right-hand pages cut off: totals rebuilt from intermediate column; route 940 resets odometer at Standish (32.5), end on page 3 under misprinted running head 'Route 941'; 'Selki...' cut at edge read as Selkirk; route 944 surface truncated at right edge; Ponshewaing Sta. and Bay View Sta. omitted as stations.",
+ "routes": [
+  {
+   "route": "940",
+   "origin": "Bay City",
+   "destination": "Gaylord, Mich.",
+   "total_mi": 140.5,
+   "reverse_route": "993",
+   "surface": "Gravel and stone to Prescott, easy sand across stumpland balance of the way. This is one of the main connections from the Saginaw Bay section to the Traverse Bay regions. This connects at Gaylord with Route 941 to Cheboygan and 943 to Charlevoix.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Bay City",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 1009,
+     "printed_page": null
+    },
+    {
+     "name": "Standish",
+     "mi": 32.5,
+     "page": 1,
+     "printed_mi": 0.0,
+     "note": "reset",
+     "leaf": 1009,
+     "printed_page": null
+    },
+    {
+     "name": "Sterling",
+     "mi": 37.2,
+     "page": 1,
+     "printed_mi": 4.7,
+     "note": "reset",
+     "leaf": 1009,
+     "printed_page": null
+    },
+    {
+     "name": "Maple Ridge",
+     "mi": 49.5,
+     "page": 1,
+     "printed_mi": 17.0,
+     "note": "reset",
+     "leaf": 1009,
+     "printed_page": null
+    },
+    {
+     "name": "Prescott",
+     "mi": 53.1,
+     "page": 1,
+     "printed_mi": 20.6,
+     "note": "reset",
+     "leaf": 1009,
+     "printed_page": null
+    },
+    {
+     "name": "Selkirk",
+     "mi": 68.4,
+     "page": 1,
+     "printed_mi": 35.9,
+     "note": "reset",
+     "leaf": 1009,
+     "printed_page": null
+    },
+    {
+     "name": "Rose City",
+     "mi": 78.0,
+     "page": 2,
+     "printed_mi": 45.5,
+     "note": "rebuilt; reset",
+     "leaf": 1010,
+     "printed_page": null
+    },
+    {
+     "name": "Luzerne",
+     "mi": 95.8,
+     "page": 2,
+     "printed_mi": 63.3,
+     "note": "rebuilt; reset",
+     "leaf": 1010,
+     "printed_page": null
+    },
+    {
+     "name": "Lovell's",
+     "mi": 116.1,
+     "page": 2,
+     "printed_mi": 83.6,
+     "note": "rebuilt; reset",
+     "leaf": 1010,
+     "printed_page": null
+    },
+    {
+     "name": "Gaylord",
+     "mi": 140.5,
+     "page": 3,
+     "printed_mi": 108.0,
+     "note": "reset",
+     "leaf": 1011,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "941",
+   "origin": "Gaylord",
+   "destination": "Cheboygan, Mich.",
+   "total_mi": 52.7,
+   "reverse_route": "992",
+   "surface": "Via Indian River. Gravel and sand.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Gaylord",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 1011,
+     "printed_page": null
+    },
+    {
+     "name": "Vanderbilt",
+     "mi": 8.4,
+     "page": 3,
+     "leaf": 1011,
+     "printed_page": null
+    },
+    {
+     "name": "Wolverine",
+     "mi": 20.5,
+     "page": 3,
+     "leaf": 1011,
+     "printed_page": null
+    },
+    {
+     "name": "Rondo",
+     "mi": 23.8,
+     "page": 3,
+     "leaf": 1011,
+     "printed_page": null
+    },
+    {
+     "name": "Indian River",
+     "mi": 31.2,
+     "page": 3,
+     "leaf": 1011,
+     "printed_page": null
+    },
+    {
+     "name": "Cheboygan",
+     "mi": 52.7,
+     "page": 3,
+     "leaf": 1011,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "942",
+   "origin": "Gaylord",
+   "destination": "Petoskey, Mich.",
+   "total_mi": 37.6,
+   "reverse_route": "997",
+   "surface": "Via Vanderbilt and Springvale. Dirt all the way. A very good option may be had by using Route 943 to Boyne City and Route 900 from there to Petoskey.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Gaylord",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 1012,
+     "printed_page": null
+    },
+    {
+     "name": "Vanderbilt",
+     "mi": 8.4,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 1012,
+     "printed_page": null
+    },
+    {
+     "name": "Springvale",
+     "mi": 22.1,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 1012,
+     "printed_page": null
+    },
+    {
+     "name": "Petoskey",
+     "mi": 37.6,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 1012,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "943",
+   "origin": "Gaylord",
+   "destination": "Charlevoix, Mich.",
+   "total_mi": 44.3,
+   "reverse_route": "953",
+   "surface": "Via Boyne Falls, Boyne City and south shore of Pine Lake. Gravel practically all the way with a few short stretches of sand. Route 944 offers a very popular option from Boyne City to Charlevoix via the north shore of Pine Lake.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Gaylord",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 1012,
+     "printed_page": null
+    },
+    {
+     "name": "Elmira",
+     "mi": 11.1,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 1012,
+     "printed_page": null
+    },
+    {
+     "name": "Boyne Falls",
+     "mi": 20.8,
+     "page": 5,
+     "leaf": 1013,
+     "printed_page": null
+    },
+    {
+     "name": "Boyne City",
+     "mi": 26.7,
+     "page": 5,
+     "leaf": 1013,
+     "printed_page": null
+    },
+    {
+     "name": "Ironton",
+     "mi": 37.5,
+     "page": 5,
+     "leaf": 1013,
+     "printed_page": null
+    },
+    {
+     "name": "Charlevoix",
+     "mi": 44.3,
+     "page": 5,
+     "leaf": 1013,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "944",
+   "origin": "Boyne City",
+   "destination": "Charlevoix, Mich.",
+   "total_mi": 18.3,
+   "reverse_route": "952",
+   "surface": "Via Horton's Bay. Gravel all the way. This is a very popular option to Route",
+   "complete": true,
+   "places": [
+    {
+     "name": "Boyne City",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 1013,
+     "printed_page": null
+    },
+    {
+     "name": "Horton's Bay",
+     "mi": 6.5,
+     "page": 5,
+     "leaf": 1013,
+     "printed_page": null
+    },
+    {
+     "name": "Charlevoix",
+     "mi": 18.3,
+     "page": 5,
+     "leaf": 1013,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "946",
+   "origin": "Onaway",
+   "destination": "Petoskey, Mich.",
+   "total_mi": 44.6,
+   "reverse_route": "989",
+   "surface": "Via Indian River, Alanson and Conway. Gravelly dirt and sand. One of the main connections from the east shore to the West Shore.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Onaway",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 1014,
+     "printed_page": null
+    },
+    {
+     "name": "Tower",
+     "mi": 3.6,
+     "page": 6,
+     "leaf": 1014,
+     "printed_page": null
+    },
+    {
+     "name": "Afton",
+     "mi": 14.0,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 1014,
+     "printed_page": null
+    },
+    {
+     "name": "Indian River",
+     "mi": 21.4,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 1014,
+     "printed_page": null
+    },
+    {
+     "name": "Alanson",
+     "mi": 33.7,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 1014,
+     "printed_page": null
+    },
+    {
+     "name": "Ogden",
+     "mi": 36.5,
+     "page": 6,
+     "leaf": 1014,
+     "printed_page": null
+    },
+    {
+     "name": "Conway",
+     "mi": 36.6,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 1014,
+     "printed_page": null
+    },
+    {
+     "name": "Petoskey",
+     "mi": 44.6,
+     "page": 7,
+     "leaf": 1015,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

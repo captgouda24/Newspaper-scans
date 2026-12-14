@@ -1,0 +1,474 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1917_vol_4_n1021",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1917_vol_4",
+ "title": "Official Automobile Blue Book 1917, vol. 4",
+ "year": 1917,
+ "volume": "4",
+ "region": "OH, MI, IN, KY with extensions into NY, PA, TN, IL",
+ "leaves": [
+  1021,
+  1022,
+  1023,
+  1024,
+  1025,
+  1026
+ ],
+ "extra_leaves": [
+  1027,
+  1028,
+  1029
+ ],
+ "none_found": false,
+ "notes": "Left total column cut off on pages 4 and 6 (Routes 958, 960, 961): totals rebuilt from intermediate figures. Route 961 surface left edge cut (\"This\", \"Gaylord\" partly inferred).",
+ "routes": [
+  {
+   "route": "955",
+   "origin": "Traverse City",
+   "destination": "Old Mission, Mich., and Return",
+   "total_mi": 33.8,
+   "reverse_route": "954",
+   "surface": "The Peninsula trip up the west side and down the east of this beautiful promontory which extends northward into Grand Traverse Bay. Gravel all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Traverse City",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 1021,
+     "printed_page": null
+    },
+    {
+     "name": "Bower's Harbor",
+     "mi": 11.3,
+     "page": 1,
+     "leaf": 1021,
+     "printed_page": null
+    },
+    {
+     "name": "Old Mission",
+     "mi": 17.0,
+     "page": 1,
+     "leaf": 1021,
+     "printed_page": null
+    },
+    {
+     "name": "Traverse City",
+     "mi": 33.8,
+     "page": 1,
+     "leaf": 1021,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "956",
+   "origin": "Traverse City",
+   "destination": "Manistee, Mich.",
+   "total_mi": 65.4,
+   "reverse_route": "891",
+   "surface": "Via Interlochen, Benzonia and Bear Lake. For the most part this route follows one division of the West Michigan Pike and is about 90 per cent gravel. The remainder, with a few stretches between Grawn and Benzonia, is fair-to-good sandy gravel, not heavy or bad at any time.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Traverse City",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 1022,
+     "printed_page": null
+    },
+    {
+     "name": "Grawn",
+     "mi": 9.6,
+     "page": 2,
+     "leaf": 1022,
+     "printed_page": null
+    },
+    {
+     "name": "Interlochen",
+     "mi": 13.5,
+     "page": 2,
+     "leaf": 1022,
+     "printed_page": null
+    },
+    {
+     "name": "Bendon",
+     "mi": null,
+     "page": 2,
+     "leaf": 1022,
+     "printed_page": null
+    },
+    {
+     "name": "Beulah",
+     "mi": 32.5,
+     "page": 2,
+     "leaf": 1022,
+     "printed_page": null
+    },
+    {
+     "name": "Benzonia",
+     "mi": 33.3,
+     "page": 2,
+     "leaf": 1022,
+     "printed_page": null
+    },
+    {
+     "name": "Bear Lake",
+     "mi": 47.3,
+     "page": 2,
+     "leaf": 1022,
+     "printed_page": null
+    },
+    {
+     "name": "Manistee",
+     "mi": 65.4,
+     "page": 3,
+     "leaf": 1023,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "956a",
+   "origin": "Beulah",
+   "destination": "Elberta, Mich.",
+   "total_mi": 16.4,
+   "reverse_route": "892",
+   "surface": "Stone road. A very popular option around the north shore of Crystal Lake. This connects at Elberta with Route 957 to Manistee.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Beulah",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 1023,
+     "printed_page": null
+    },
+    {
+     "name": "Crystal",
+     "mi": 12.3,
+     "page": 3,
+     "leaf": 1023,
+     "printed_page": null
+    },
+    {
+     "name": "Elberta",
+     "mi": 16.4,
+     "page": 3,
+     "leaf": 1023,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "957",
+   "origin": "Traverse City",
+   "destination": "Manistee, Mich.",
+   "total_mi": 72.8,
+   "reverse_route": "892",
+   "surface": "Via Benzonia, Elberta and Arcadia. Longer than Route 956 and not so good, but just about as scenic. Mostly all gravel roads.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Traverse City",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 1023,
+     "printed_page": null
+    },
+    {
+     "name": "Benzonia",
+     "mi": 33.2,
+     "printed_mi": 0.0,
+     "note": "reset",
+     "page": 3,
+     "leaf": 1023,
+     "printed_page": null
+    },
+    {
+     "name": "Lewis",
+     "mi": 36.6,
+     "printed_mi": 3.4,
+     "note": "reset",
+     "page": 3,
+     "leaf": 1023,
+     "printed_page": null
+    },
+    {
+     "name": "Elberta",
+     "mi": 39.8,
+     "printed_mi": 6.6,
+     "note": "reset",
+     "page": 3,
+     "leaf": 1023,
+     "printed_page": null
+    },
+    {
+     "name": "Arcadia",
+     "mi": 50.6,
+     "printed_mi": 17.4,
+     "note": "reset",
+     "page": 3,
+     "leaf": 1023,
+     "printed_page": null
+    },
+    {
+     "name": "Onekama",
+     "mi": 60.2,
+     "printed_mi": 27.0,
+     "note": "reset",
+     "page": 3,
+     "leaf": 1023,
+     "printed_page": null
+    },
+    {
+     "name": "Manistee",
+     "mi": 72.8,
+     "printed_mi": 39.6,
+     "note": "reset",
+     "page": 4,
+     "leaf": 1024,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "958",
+   "origin": "Traverse City",
+   "destination": "Benzonia, Mich.",
+   "total_mi": 84.1,
+   "reverse_route": "893",
+   "surface": "\"Around the Horn.\" A splendid scenic trip thru the Lake Country of Leelanau County. Gravel, and sandy gravel—not by any means bad. A wonderful trip thru a wild unfrequented country among beautiful lakes and attractive resorts. Note: This may be made a round-trip by returning from Benzonia via Route 892 to Traverse City.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Traverse City",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 1024,
+     "printed_page": null
+    },
+    {
+     "name": "Suttons Bay",
+     "mi": 16.7,
+     "note": "rebuilt",
+     "page": 4,
+     "leaf": 1024,
+     "printed_page": null
+    },
+    {
+     "name": "Omena",
+     "mi": 22.3,
+     "note": "rebuilt",
+     "page": 4,
+     "leaf": 1024,
+     "printed_page": null
+    },
+    {
+     "name": "Leland",
+     "mi": 39.3,
+     "note": "rebuilt",
+     "page": 4,
+     "leaf": 1024,
+     "printed_page": null
+    },
+    {
+     "name": "Glen Arbor",
+     "mi": 57.6,
+     "note": "rebuilt",
+     "page": 4,
+     "leaf": 1024,
+     "printed_page": null
+    },
+    {
+     "name": "Empire",
+     "mi": 65.6,
+     "note": "rebuilt",
+     "page": 4,
+     "leaf": 1024,
+     "printed_page": null
+    },
+    {
+     "name": "Honor",
+     "mi": 77.1,
+     "note": "rebuilt",
+     "page": 4,
+     "leaf": 1024,
+     "printed_page": null
+    },
+    {
+     "name": "Beulah",
+     "mi": 83.4,
+     "page": 5,
+     "leaf": 1025,
+     "printed_page": null
+    },
+    {
+     "name": "Benzonia",
+     "mi": 84.1,
+     "page": 5,
+     "leaf": 1025,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "958a",
+   "origin": "Omena",
+   "destination": "Cedar Lodge, Mich.",
+   "total_mi": 9.9,
+   "reverse_route": "",
+   "surface": "Gravel all the way. This goes out to the end of the \"Horn,\" one of the many scenic points on the west shore.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Omena",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 1025,
+     "printed_page": null
+    },
+    {
+     "name": "Northport",
+     "mi": 5.4,
+     "page": 5,
+     "leaf": 1025,
+     "printed_page": null
+    },
+    {
+     "name": "Cedar Lodge",
+     "mi": 9.9,
+     "page": 5,
+     "leaf": 1025,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "960",
+   "origin": "Manistee",
+   "destination": "Muskegon, Mich.",
+   "total_mi": 98.5,
+   "reverse_route": "889",
+   "surface": "Via the West Michigan Pike. Practically all gravel and macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Manistee",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 1025,
+     "printed_page": null
+    },
+    {
+     "name": "Scottville",
+     "mi": 21.7,
+     "page": 5,
+     "leaf": 1025,
+     "printed_page": null
+    },
+    {
+     "name": "Ludington",
+     "mi": 30.0,
+     "page": 5,
+     "leaf": 1025,
+     "printed_page": null
+    },
+    {
+     "name": "Pentwater",
+     "mi": 46.3,
+     "page": 5,
+     "leaf": 1025,
+     "printed_page": null
+    },
+    {
+     "name": "Hart",
+     "mi": 54.8,
+     "note": "rebuilt",
+     "page": 6,
+     "leaf": 1026,
+     "printed_page": null
+    },
+    {
+     "name": "Shelby",
+     "mi": 62.2,
+     "page": 6,
+     "leaf": 1026,
+     "printed_page": null
+    },
+    {
+     "name": "Montague",
+     "mi": 81.1,
+     "note": "rebuilt",
+     "page": 6,
+     "leaf": 1026,
+     "printed_page": null
+    },
+    {
+     "name": "Whitehall",
+     "mi": 81.7,
+     "note": "rebuilt",
+     "page": 6,
+     "leaf": 1026,
+     "printed_page": null
+    },
+    {
+     "name": "North Muskegon",
+     "mi": 95.3,
+     "page": 6,
+     "leaf": 1026,
+     "printed_page": null
+    },
+    {
+     "name": "Muskegon",
+     "mi": 98.5,
+     "note": "rebuilt",
+     "page": 6,
+     "leaf": 1026,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "961",
+   "origin": "Traverse City",
+   "destination": "Kalkaska, Mich.",
+   "total_mi": 26.9,
+   "reverse_route": "901",
+   "surface": "Via Acme and Barker. Gravel all the way. Caution for numerous RR crossings. This route in connection with Routes 900 and 953 offers the best direct connection to Gaylord.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Traverse City",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 1026,
+     "printed_page": null
+    },
+    {
+     "name": "Acme",
+     "mi": 7.5,
+     "note": "rebuilt",
+     "page": 6,
+     "leaf": 1026,
+     "printed_page": null
+    },
+    {
+     "name": "Barker",
+     "mi": 17.0,
+     "page": 7,
+     "leaf": 1027,
+     "printed_page": null
+    },
+    {
+     "name": "Kalkaska",
+     "mi": 26.9,
+     "page": 7,
+     "leaf": 1027,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
