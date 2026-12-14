@@ -1,0 +1,501 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv_1024_a92_1915_v_4_n0960",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv_1024_a92_1915_v_4",
+ "title": "Official Automobile Blue Book 1915, vol. 4",
+ "year": 1915,
+ "volume": "4",
+ "region": "Middle West: IL, IN, OH, WI, MI, KY (IA extension routes only)",
+ "leaves": [
+  960,
+  961,
+  962,
+  963,
+  964
+ ],
+ "extra_leaves": [
+  965,
+  966,
+  967
+ ],
+ "none_found": false,
+ "notes": "Route 653 directions end at Bucyrus 80.3 (book: 'See Route 621 for directions balance of the way to Bellevue'); Route 655 ends at Richmond 69.3 (book: 'See Route 633 for directions to Indianapolis'); both set complete false as the book prints no further entries here. 655A and 656 headers are on extra page 6 and excluded.",
+ "routes": [
+  {
+   "route": "652",
+   "origin": "Cincinnati",
+   "destination": "Dayton, O.",
+   "total_mi": 56.1,
+   "reverse_route": "629",
+   "surface": "Via Middletown & Miamisburg. Good stone or macadam road practically all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cincinnati",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 960,
+     "printed_page": null
+    },
+    {
+     "name": "Avondale",
+     "mi": 3.7,
+     "page": 1,
+     "leaf": 960,
+     "printed_page": null
+    },
+    {
+     "name": "Glendale",
+     "mi": null,
+     "page": 2,
+     "leaf": 961,
+     "printed_page": null
+    },
+    {
+     "name": "Princeton",
+     "mi": 22.8,
+     "page": 2,
+     "leaf": 961,
+     "printed_page": null
+    },
+    {
+     "name": "Le Sourdsville",
+     "mi": null,
+     "page": 2,
+     "leaf": 961,
+     "printed_page": null
+    },
+    {
+     "name": "Excello",
+     "mi": 30.1,
+     "page": 2,
+     "leaf": 961,
+     "printed_page": null
+    },
+    {
+     "name": "Middletown",
+     "mi": 33.0,
+     "page": 2,
+     "leaf": 961,
+     "printed_page": null
+    },
+    {
+     "name": "Franklin",
+     "mi": 39.5,
+     "page": 2,
+     "leaf": 961,
+     "printed_page": null
+    },
+    {
+     "name": "Miamisburg",
+     "mi": 45.3,
+     "page": 2,
+     "leaf": 961,
+     "printed_page": null
+    },
+    {
+     "name": "West Carrollton",
+     "mi": 48.2,
+     "page": 2,
+     "leaf": 961,
+     "printed_page": null
+    },
+    {
+     "name": "Alexanderville",
+     "mi": 49.0,
+     "page": 2,
+     "leaf": 961,
+     "printed_page": null
+    },
+    {
+     "name": "Dayton",
+     "mi": 56.1,
+     "page": 2,
+     "leaf": 961,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "652A",
+   "origin": "Cincinnati",
+   "destination": "Springfield, O.",
+   "total_mi": 70.6,
+   "reverse_route": "628A",
+   "surface": "Via Lebanon and Xenia. On fine gravel all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cincinnati",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 961,
+     "printed_page": null
+    },
+    {
+     "name": "Lebanon",
+     "mi": 29.0,
+     "page": 2,
+     "leaf": 961,
+     "printed_page": null
+    },
+    {
+     "name": "Waynesville",
+     "mi": 38.3,
+     "page": 2,
+     "leaf": 961,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Holly",
+     "mi": 42.5,
+     "page": 2,
+     "leaf": 961,
+     "printed_page": null
+    },
+    {
+     "name": "Spring Valley",
+     "mi": 45.5,
+     "page": 2,
+     "leaf": 961,
+     "printed_page": null
+    },
+    {
+     "name": "Xenia",
+     "mi": 52.3,
+     "page": 2,
+     "leaf": 961,
+     "printed_page": null
+    },
+    {
+     "name": "Old Town",
+     "mi": 55.3,
+     "page": 2,
+     "leaf": 961,
+     "printed_page": null
+    },
+    {
+     "name": "Yellow Springs",
+     "mi": 61.2,
+     "page": 2,
+     "leaf": 961,
+     "printed_page": null
+    },
+    {
+     "name": "Emery Chapel",
+     "mi": 66.6,
+     "page": 3,
+     "leaf": 962,
+     "printed_page": null
+    },
+    {
+     "name": "Springfield",
+     "mi": 70.6,
+     "page": 3,
+     "leaf": 962,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "653",
+   "origin": "Springfield",
+   "destination": "Bellevue, O.",
+   "total_mi": 116.2,
+   "reverse_route": "592",
+   "surface": "Via Marysville, Marion and Bucyrus. A direct connection over fine gravel roads for points in Northeastern and Northwestern Ohio.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Springfield",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 962,
+     "printed_page": null
+    },
+    {
+     "name": "New Moorefield",
+     "mi": 7.5,
+     "page": 3,
+     "leaf": 962,
+     "printed_page": null
+    },
+    {
+     "name": "Mechanicsburg",
+     "mi": 18.0,
+     "page": 3,
+     "leaf": 962,
+     "printed_page": null
+    },
+    {
+     "name": "Irwin",
+     "mi": 23.4,
+     "page": 3,
+     "leaf": 962,
+     "printed_page": null
+    },
+    {
+     "name": "Milford Center",
+     "mi": 28.3,
+     "page": 3,
+     "leaf": 962,
+     "printed_page": null
+    },
+    {
+     "name": "Marysville",
+     "mi": 33.8,
+     "page": 3,
+     "leaf": 962,
+     "printed_page": null
+    },
+    {
+     "name": "Pharisburg",
+     "mi": 42.1,
+     "page": 3,
+     "leaf": 962,
+     "printed_page": null
+    },
+    {
+     "name": "Prospect",
+     "mi": 52.3,
+     "page": 3,
+     "leaf": 962,
+     "printed_page": null
+    },
+    {
+     "name": "Marion",
+     "mi": 62.7,
+     "page": 3,
+     "leaf": 962,
+     "printed_page": null
+    },
+    {
+     "name": "Bucyrus",
+     "mi": 80.3,
+     "page": 3,
+     "leaf": 962,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "654",
+   "origin": "Cincinnati",
+   "destination": "Columbus, O.",
+   "total_mi": 107.6,
+   "reverse_route": "627",
+   "surface": "Via Lebanon and Xenia. The best connection between these cities. Excellent macadam and gravel all the way. The first part, rolling and very pretty, thru the Little Miami Valley.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cincinnati",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 963,
+     "printed_page": null
+    },
+    {
+     "name": "Reading",
+     "mi": 9.5,
+     "page": 4,
+     "leaf": 963,
+     "printed_page": null
+    },
+    {
+     "name": "Sharon",
+     "mi": 13.3,
+     "page": 4,
+     "leaf": 963,
+     "printed_page": null
+    },
+    {
+     "name": "Pisgah",
+     "mi": 17.2,
+     "page": 4,
+     "leaf": 963,
+     "printed_page": null
+    },
+    {
+     "name": "Mason",
+     "mi": 21.3,
+     "page": 4,
+     "leaf": 963,
+     "printed_page": null
+    },
+    {
+     "name": "Lebanon",
+     "mi": 29.1,
+     "page": 4,
+     "leaf": 963,
+     "printed_page": null
+    },
+    {
+     "name": "Glentown",
+     "mi": 31.8,
+     "page": 4,
+     "leaf": 963,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Holly",
+     "mi": 42.7,
+     "page": 4,
+     "leaf": 963,
+     "printed_page": null
+    },
+    {
+     "name": "Xenia",
+     "mi": 52.6,
+     "page": 4,
+     "leaf": 963,
+     "printed_page": null
+    },
+    {
+     "name": "Cedarville",
+     "mi": 61.3,
+     "page": 4,
+     "leaf": 963,
+     "printed_page": null
+    },
+    {
+     "name": "Selma",
+     "mi": 67.9,
+     "page": 4,
+     "leaf": 963,
+     "printed_page": null
+    },
+    {
+     "name": "South Charleston",
+     "mi": 72.6,
+     "page": 4,
+     "leaf": 963,
+     "printed_page": null
+    },
+    {
+     "name": "London",
+     "mi": 83.2,
+     "page": 4,
+     "leaf": 963,
+     "printed_page": null
+    },
+    {
+     "name": "West Jefferson",
+     "mi": 93.5,
+     "page": 5,
+     "leaf": 964,
+     "printed_page": null
+    },
+    {
+     "name": "Alton",
+     "mi": 98.4,
+     "page": 5,
+     "leaf": 964,
+     "printed_page": null
+    },
+    {
+     "name": "Rome",
+     "mi": 100.2,
+     "page": 5,
+     "leaf": 964,
+     "printed_page": null
+    },
+    {
+     "name": "Columbus",
+     "mi": 107.6,
+     "page": 5,
+     "leaf": 964,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "655",
+   "origin": "Cincinnati, O.",
+   "destination": "Indianapolis, Ind.",
+   "total_mi": 138.0,
+   "reverse_route": "420",
+   "surface": "Via Hamilton and Richmond. Good pike all the way, slightly rolling country to Eaton. For Descriptive Outline, see Route 420.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Cincinnati",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 964,
+     "printed_page": null
+    },
+    {
+     "name": "Avondale",
+     "mi": 3.7,
+     "page": 5,
+     "leaf": 964,
+     "printed_page": null
+    },
+    {
+     "name": "Hamilton",
+     "mi": 25.5,
+     "page": 5,
+     "leaf": 964,
+     "printed_page": null
+    },
+    {
+     "name": "Seven Mile",
+     "mi": 32.0,
+     "page": 5,
+     "leaf": 964,
+     "printed_page": null
+    },
+    {
+     "name": "Collinsville",
+     "mi": 36.0,
+     "page": 5,
+     "leaf": 964,
+     "printed_page": null
+    },
+    {
+     "name": "Somerville",
+     "mi": 39.9,
+     "page": 5,
+     "leaf": 964,
+     "printed_page": null
+    },
+    {
+     "name": "Camden",
+     "mi": 44.8,
+     "page": 5,
+     "leaf": 964,
+     "printed_page": null
+    },
+    {
+     "name": "Eaton, Ohio",
+     "mi": 53.4,
+     "page": 5,
+     "leaf": 964,
+     "printed_page": null
+    },
+    {
+     "name": "New Hope",
+     "mi": 55.9,
+     "page": 5,
+     "leaf": 964,
+     "printed_page": null
+    },
+    {
+     "name": "Westville",
+     "mi": 63.7,
+     "page": 5,
+     "leaf": 964,
+     "printed_page": null
+    },
+    {
+     "name": "Richmond, Ind.",
+     "mi": 69.3,
+     "page": 5,
+     "leaf": 964,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
