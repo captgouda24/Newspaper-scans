@@ -306,6 +306,70 @@ The screen-empty share of read issues with no local report is similar elsewhere:
 - Such empties held a local report in about 21% of rescues (failed_screen_requeue.py) and 87–91% in the Nebraska
   rereads above. They should be requeued with `unscreened_requeue.py --state <State>`, as Kansas and Nebraska
   were.
+- Done for Iowa, Ohio, Kansas, Michigan and Missouri on 2026-12-14: section 8.
+
+## 8. Never-screened empties requeued in five states (2026-12-14)
+
+**What was queued: 23,689 rescue re-reads (`<id>_R`)** of market_local first readings with no local report whose
+Haiku page screen never ran or failed on every page. They are screened again with the current prompt (330d5ecfda7).
+
+| state | tier 1 | tier 2 | queued | pages | screen $ | expected issues with a local price |
+|---|---|---|---|---|---|---|
+| Iowa | 7,066 | 476 | 7,542 | 56,733 | 102 | ~630 |
+| Ohio | 5,463 | 156 | 5,619 | 31,608 | 57 | ~720 |
+| Kansas | 3,345 | 278 | 3,623 | 22,553 | 41 | ~450 |
+| Michigan | 4,852 | 368 | 5,220 | 37,562 | 68 | ~610 |
+| Missouri | 1,507 | 178 | 1,685 | 9,021 | 16 | ~290 |
+| **total** | **22,233** | **1,456** | **23,689** | **157,477** | **283** | **~2,700 (11%)** |
+
+**Which issues.**
+- Candidates come from `scripts/markets/unscreened_requeue.plan`, unchanged: first readings with no local report,
+  not Haiku-screened on every page, not on a requeue list read by queue.py, not in checks/, and with no `_R` done or
+  claimed.
+- Kept only these done-note classes:
+  - OCR-only feeder closes with no screen in the note ("N regions: nothing to read (feeder)"), mostly codex lanes;
+  - reader paths marked "no screen";
+  - "0 pages screened";
+  - screen failed ("OCR ONLY", "screen FAILED").
+- Left out: 1,247 partial screens (Iowa 437, Ohio 290, Michigan 357, Missouri 163) and 78 unclassified notes.
+  The partial screens could be a later list.
+- Also dropped: ids on any `data/markets/rescreen/requeue_*.txt` list, and ids whose `<id>_R` was already a task.
+  crop_requeue.plan re-checked these at push time and skipped none.
+- Tier 1: the paper-decade has a read issue with a local report (coverage.parquet of 2026-12-13). Tier 2: all
+  others, any year.
+- Tier 1 was pushed for all five states before tier 2. Rows keep the first reading's priority (-1), so the feeder
+  orders them by task id within that priority, not by tier.
+- List: `data/markets/rescreen/requeue_unscreened_5states.txt` (id, tier, state, class). queue.py does not read
+  it; the tasks are explicit rows in tasks/virtual and tasks/params.
+
+**Why Kansas still had 3,623.** The Kansas list of 2026-12-11 (`requeue_kansas_unscreened.txt`, 8,080 ids) is
+almost all re-read: 7,975 `_R` done. The 3,623 are first readings finished after that list was made, mostly by codex
+lanes in the 1890s and 1900s: 1,591 OCR-only closes and 1,233 "no screen" reader paths. Codex lanes keep closing
+issues without a screen, so this pool refills.
+
+**Expected yield.** Each issue gets the measured rescue rate of its state and class. The rate is the share of earlier
+`_R` re-reads, from first readings with "0 regions", that have a local report:
+
+| first-reading class | Iowa | Ohio | Kansas | Michigan | Missouri |
+|---|---|---|---|---|---|
+| OCR-only, codex lane | 12/608 (2%) | 21/368 (6%) | 359/2,484 (14%) | 10/238 (4%) | 0/38 (used 3.4%, pooled without Kansas) |
+| OCR-only, claude lane | 8/23 | 10/44 | 34/171 (20%) | 2/15 | (pooled 54/253, 21%) |
+| OCR-only, no lane tag | 12/118 (10%) | 19/98 (19%) | 26/306 (8%) | 2/87 | (pooled 59/615, 10%) |
+| screen failed | 157/758 (21%) | 226/798 (28%) | 242/1,208 (20%) | 153/745 (21%) | 5/20 (used pooled 22%) |
+| "0 pages screened" | 797/1,972 (40%) | 527/1,414 (37%) | 408/2,552 (16%) | 361/1,323 (27%) | 68/266 (26%) |
+| "no screen" reader path | pooled 4/35 (11%) | | | | |
+
+Small cells use the pooled rate. The queued mix is about 85% OCR-only closes, which hold fewer local reports than
+the 21% headline (failed screens). That gives about 11% overall, roughly 2,700 issues; a plausible range is
+1,800–3,500.
+
+**Cost.**
+- Screen: 157,477 pages × $0.0018 ≈ **$283**.
+- Reads: about 30% of issues × $0.05 ≈ **$355**.
+- Total about **$640** API-equivalent, about $0.24 per expected new local issue.
+
+**Commits.** queue-state: ten pushes, one per tier and state, 32a7b3d8e50 (tier 1 Iowa) through 148d6f93ae5 (tier 2
+Missouri).
 
 ## Files
 
@@ -314,5 +378,6 @@ The screen-empty share of read issues with no local report is similar elsewhere:
 - `data/markets/rescreen/screen_prompt_test.csv`: every Haiku call of the prompt test (page, kind, prompt, verdict,
   confidence, cost).
 - `data/markets/rescreen/requeue_nebraska_screen0.txt`: the rescue list.
+- `data/markets/rescreen/requeue_unscreened_5states.txt`: the five-state never-screened rescue list (section 8).
 - `scripts/markets/screen0_requeue.py`; `scripts/tests/test_screen0_requeue.py`.
 - The OCR and page images used are not kept: they are re-fetchable from LoC and Advantage.
