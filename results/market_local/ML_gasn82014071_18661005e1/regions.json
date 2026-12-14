@@ -1,0 +1,133 @@
+{
+ "issue": "ML_gasn82014071_18661005e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5774,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.862,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6506,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.886,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5666,
+   "ocr_real_words": 0.869,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.069,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7038,
+   "ocr_real_words": 0.767,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.756,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn82014071",
+  "source_title_id": "sn82014071",
+  "source_title": "The Rome weekly courier.",
+  "town": "Rome",
+  "state": "Georgia",
+  "source_issue": "Pga_sn82014071e1_18661005",
+  "source_shard": "20261213-183928_00012",
+  "pages": [
+   1,
+   2
+  ],
+  "page_urls": {
+   "1": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gua_rmc1866_ver01%2Fdata%2Frmc1866_1866-10-05_1%2F0001.jp2/full/2600,/0/default.jpg",
+   "2": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gua_rmc1866_ver01%2Fdata%2Frmc1866_1866-10-05_1%2F0002.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn82014071",
+  "county": "Floyd",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn82014071/1866-10-05/ed-1.json",
+  "in_ca": 0
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "gasn82014071_18661005_e1_s02",
+    "box": [
+     0.452,
+     0.647,
+     0.688,
+     0.75
+    ],
+    "ocr_hint": "MARKETS. an example of this man,:\nNew York, Sept. 29.\u2014Cotton\u2019 active\nWheat more active, 2a3, cents \u201cgood,\u201d and cheers.]",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.0033,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
