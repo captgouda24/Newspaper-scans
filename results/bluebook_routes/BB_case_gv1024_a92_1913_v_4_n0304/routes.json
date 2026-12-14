@@ -1,0 +1,401 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1913_v_4_n0304",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1913_v_4",
+ "title": "Official Automobile Blue Book 1913, vol. 4",
+ "year": 1913,
+ "volume": "4",
+ "region": "Middle West: IL, WI, OH, IN, MI, KY (IA extension routes only)",
+ "leaves": [
+  304,
+  305,
+  306,
+  307,
+  308,
+  309
+ ],
+ "extra_leaves": [
+  310,
+  311,
+  312
+ ],
+ "none_found": false,
+ "notes": "Route 198A's header total (177.0) covers the whole way to St. Louis; the directions printed here stop at Anna (36.7) and refer to Route 198 for the rest, so complete is false. Places named with no figure of their own (Unity, Olive Branch, Cape Girardeau by ferry) have mi null.",
+ "routes": [
+  {
+   "route": "198A",
+   "origin": "Cairo, Ill.",
+   "destination": "St. Louis, Mo.",
+   "total_mi": 177.0,
+   "reverse_route": "196A",
+   "surface": "Via Anna over poor dirt road practically all the way.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Cairo",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 304,
+     "printed_page": null
+    },
+    {
+     "name": "Cache",
+     "mi": 9.4,
+     "page": 1,
+     "leaf": 304,
+     "printed_page": null
+    },
+    {
+     "name": "Unity",
+     "mi": null,
+     "page": 1,
+     "leaf": 304,
+     "printed_page": null
+    },
+    {
+     "name": "Sandusky",
+     "mi": 17.2,
+     "page": 1,
+     "leaf": 304,
+     "printed_page": null
+    },
+    {
+     "name": "Tammes",
+     "mi": 19.2,
+     "page": 1,
+     "leaf": 304,
+     "printed_page": null
+    },
+    {
+     "name": "Elco",
+     "mi": 24.2,
+     "page": 1,
+     "leaf": 304,
+     "printed_page": null
+    },
+    {
+     "name": "Mill Creek",
+     "mi": 27.3,
+     "page": 1,
+     "leaf": 304,
+     "printed_page": null
+    },
+    {
+     "name": "Anna",
+     "mi": 36.7,
+     "page": 2,
+     "leaf": 305,
+     "printed_page": null
+    }
+   ],
+   "note": "Directions end at Anna (36.7); the book says to pick up Route 198 for complete running directions to St. Louis."
+  },
+  {
+   "route": "199",
+   "origin": "Cairo, Ill.",
+   "destination": "Cape Girardeau, Mo.",
+   "total_mi": 37.7,
+   "reverse_route": "199R",
+   "surface": "Via Fayville. Very poor dirt road all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cairo",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 305,
+     "printed_page": null
+    },
+    {
+     "name": "Cache",
+     "mi": 9.5,
+     "page": 2,
+     "leaf": 305,
+     "printed_page": null
+    },
+    {
+     "name": "Unity",
+     "mi": 13.7,
+     "page": 2,
+     "leaf": 305,
+     "printed_page": null
+    },
+    {
+     "name": "Olive Branch",
+     "mi": null,
+     "page": 2,
+     "leaf": 305,
+     "printed_page": null
+    },
+    {
+     "name": "Fayville",
+     "mi": 24.5,
+     "page": 2,
+     "leaf": 305,
+     "printed_page": null
+    },
+    {
+     "name": "Thebes",
+     "mi": 29.0,
+     "page": 2,
+     "leaf": 305,
+     "printed_page": null
+    },
+    {
+     "name": "East Cape Girardeau",
+     "mi": 37.7,
+     "page": 3,
+     "leaf": 306,
+     "printed_page": null
+    },
+    {
+     "name": "Cape Girardeau",
+     "mi": null,
+     "page": 3,
+     "leaf": 306,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "199R",
+   "origin": "Cape Girardeau, Mo.",
+   "destination": "Cairo, Ill.",
+   "total_mi": 37.7,
+   "reverse_route": "199",
+   "surface": "Via Fayville on very poor dirt road all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cape Girardeau",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 306,
+     "printed_page": null
+    },
+    {
+     "name": "East Cape Girardeau",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 306,
+     "printed_page": null
+    },
+    {
+     "name": "Thebes",
+     "mi": 8.7,
+     "page": 3,
+     "leaf": 306,
+     "printed_page": null
+    },
+    {
+     "name": "Fayville",
+     "mi": 13.2,
+     "page": 3,
+     "leaf": 306,
+     "printed_page": null
+    },
+    {
+     "name": "Olive Branch",
+     "mi": null,
+     "page": 3,
+     "leaf": 306,
+     "printed_page": null
+    },
+    {
+     "name": "Unity",
+     "mi": 24.0,
+     "page": 4,
+     "leaf": 307,
+     "printed_page": null
+    },
+    {
+     "name": "Cache",
+     "mi": 28.2,
+     "page": 4,
+     "leaf": 307,
+     "printed_page": null
+    },
+    {
+     "name": "Cairo",
+     "mi": 37.7,
+     "page": 4,
+     "leaf": 307,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "200",
+   "origin": "St. Louis, Mo.",
+   "destination": "Quincy, Ill.",
+   "total_mi": 151.4,
+   "reverse_route": "156",
+   "surface": "Via Louisiana and Hannibal. Gravel or rock road most of the way, some stretches in need of repair. However, we believe this route will be in good shape for 1913.",
+   "complete": true,
+   "places": [
+    {
+     "name": "St. Louis",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 307,
+     "printed_page": null
+    },
+    {
+     "name": "Wellston",
+     "mi": 6.4,
+     "page": 4,
+     "leaf": 307,
+     "printed_page": null
+    },
+    {
+     "name": "Pattonville",
+     "mi": 14.3,
+     "page": 4,
+     "leaf": 307,
+     "printed_page": null
+    },
+    {
+     "name": "St. Charles",
+     "mi": 20.2,
+     "page": 5,
+     "leaf": 308,
+     "printed_page": null
+    },
+    {
+     "name": "Harvester",
+     "mi": 26.6,
+     "page": 5,
+     "leaf": 308,
+     "printed_page": null
+    },
+    {
+     "name": "Cottleville",
+     "mi": 30.8,
+     "page": 5,
+     "leaf": 308,
+     "printed_page": null
+    },
+    {
+     "name": "Dardenne",
+     "mi": 37.0,
+     "page": 5,
+     "leaf": 308,
+     "printed_page": null
+    },
+    {
+     "name": "Wentzville",
+     "mi": 45.1,
+     "page": 5,
+     "leaf": 308,
+     "printed_page": null
+    },
+    {
+     "name": "Flint",
+     "mi": 48.8,
+     "page": 5,
+     "leaf": 308,
+     "printed_page": null
+    },
+    {
+     "name": "Moscow Mills",
+     "mi": 59.1,
+     "page": 5,
+     "leaf": 308,
+     "printed_page": null
+    },
+    {
+     "name": "Troy",
+     "mi": 63.4,
+     "page": 5,
+     "leaf": 308,
+     "printed_page": null
+    },
+    {
+     "name": "Auburn",
+     "mi": 74.4,
+     "page": 5,
+     "leaf": 308,
+     "printed_page": null
+    },
+    {
+     "name": "Eolia",
+     "mi": 82.1,
+     "page": 5,
+     "leaf": 308,
+     "printed_page": null
+    },
+    {
+     "name": "Prairieville",
+     "mi": 82.8,
+     "page": 5,
+     "leaf": 308,
+     "printed_page": null
+    },
+    {
+     "name": "Stark",
+     "mi": 92.0,
+     "page": 5,
+     "leaf": 308,
+     "printed_page": null
+    },
+    {
+     "name": "Louisiana",
+     "mi": 98.0,
+     "page": 5,
+     "leaf": 308,
+     "printed_page": null
+    },
+    {
+     "name": "Frankford",
+     "mi": 113.9,
+     "page": 6,
+     "leaf": 309,
+     "printed_page": null
+    },
+    {
+     "name": "New London",
+     "mi": 122.4,
+     "page": 6,
+     "leaf": 309,
+     "printed_page": null
+    },
+    {
+     "name": "Oakwood",
+     "mi": 130.0,
+     "page": 6,
+     "leaf": 309,
+     "printed_page": null
+    },
+    {
+     "name": "Hannibal",
+     "mi": 132.7,
+     "page": 6,
+     "leaf": 309,
+     "printed_page": null
+    },
+    {
+     "name": "Shepherd",
+     "mi": 134.9,
+     "page": 6,
+     "leaf": 309,
+     "printed_page": null
+    },
+    {
+     "name": "Marblehead",
+     "mi": 144.5,
+     "page": 6,
+     "leaf": 309,
+     "printed_page": null
+    },
+    {
+     "name": "Quincy",
+     "mi": 151.4,
+     "page": 6,
+     "leaf": 309,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
