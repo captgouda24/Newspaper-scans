@@ -1,0 +1,94 @@
+{
+ "issue": "ML_unl2016270201_18871007e1",
+ "pages": [
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4626,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2F2016270201%2F00000000015%2F1887100701%2F0261.jp2"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3315,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.881,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2F2016270201%2F00000000015%2F1887100701%2F0263.jp2"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "unl2016270201_18871007_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.054,
+    0.841,
+    0.203,
+    0.981
+   ],
+   "ocr_hint": "Plattsmouth Markets.\nFCKSISIIED BY W. n. NEWELL & CO.\nWheat No. 2, 43.\n\" \" 3 40.\nCorn, 2 23.\nOats, 2 la\nRye, 2 35.\nBarley, 30.35.\n1 Hogs, 4.00.\nCattle, $3.003.5",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "unl",
+  "host": "nebnewspapers.unl.edu",
+  "title_id": "unl2016270201",
+  "source_title_id": "2016270201",
+  "source_title": "The Plattsmouth daily herald",
+  "town": "Plattsmouth",
+  "state": "Nebraska",
+  "source_issue": "ML_2016270201_18871007e1",
+  "source_shard": "s20261213-231542_00038",
+  "pages": [
+   4
+  ],
+  "page_urls": {
+   "4": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2F2016270201%2F00000000015%2F1887100701%2F0263.jp2/full/pct:75/0/default.jpg"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00164,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
