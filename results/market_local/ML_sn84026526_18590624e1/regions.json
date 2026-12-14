@@ -1,0 +1,104 @@
+{
+ "issue": "ML_sn84026526_18590624e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5255,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7703,
+   "ocr_real_words": 0.683,
+   "ocr_clean": 0.9,
+   "ocr_digits": 0.062,
+   "ocr_q": 0.628,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5981,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.071,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5079,
+   "ocr_real_words": 0.869,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.856,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84026526_18590624_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.476,
+    0.63,
+    0.943,
+    0.841
+   ],
+   "ocr_hint": "Bill to grantlegal representatives of Gustavus set forth the just rights of American citi- .bine, b.75 to 0.00. Corn, 1.5 to 00. Wheat,\nHorner deceased (Surgeon",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00471,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
