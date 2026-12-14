@@ -1,0 +1,31 @@
+{
+ "who": "Patrick Zhao",
+ "type": "news_items",
+ "scored_at": "2026-12-14T07:29:38.843338+00:00",
+ "session": "cf10c65b-771f-5327-a7ce-0908c3ae2567",
+ "main_commit": "6c11371b9bcfc865ff61bea0ddd780ee6db33900",
+ "pass": true,
+ "summary": {
+  "pass": true,
+  "valid": true,
+  "item_recall": 1.0,
+  "item_precision": 1.0,
+  "events_agree": 0.949,
+  "capacity_ok": 1.0,
+  "thresholds": {
+   "item_recall": 0.9,
+   "item_precision": 0.9,
+   "events_agree": 0.75,
+   "capacity_ok": 0.85
+  },
+  "counts": {
+   "gold": 59,
+   "read": 59,
+   "matched": 59,
+   "ev_n": 59,
+   "ev_ok": 56,
+   "cap_n": 4,
+   "cap_ok": 4
+  }
+ }
+}
