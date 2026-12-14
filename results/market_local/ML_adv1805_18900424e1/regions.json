@@ -1,0 +1,190 @@
+{
+ "issue": "ML_adv1805_18900424e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3553,
+   "ocr_real_words": 0.776,
+   "ocr_clean": 0.932,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.739,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://ponca.advantage-preservation.com/viewer/GetPdfFile?5672852"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5881,
+   "ocr_real_words": 0.818,
+   "ocr_clean": 0.935,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.782,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://ponca.advantage-preservation.com/viewer/GetPdfFile?5672853"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5369,
+   "ocr_real_words": 0.798,
+   "ocr_clean": 0.922,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.751,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://ponca.advantage-preservation.com/viewer/GetPdfFile?5672854"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2706,
+   "ocr_real_words": 0.825,
+   "ocr_clean": 0.932,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.786,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://ponca.advantage-preservation.com/viewer/GetPdfFile?5672855"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2810,
+   "ocr_real_words": 0.841,
+   "ocr_clean": 0.93,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.799,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://ponca.advantage-preservation.com/viewer/GetPdfFile?5672856"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5592,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.839,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://ponca.advantage-preservation.com/viewer/GetPdfFile?5672857"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5018,
+   "ocr_real_words": 0.735,
+   "ocr_clean": 0.92,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.691,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://ponca.advantage-preservation.com/viewer/GetPdfFile?5672858"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 288,
+   "ocr_real_words": 0.685,
+   "ocr_clean": 0.847,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.171,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://ponca.advantage-preservation.com/viewer/GetPdfFile?5672859"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv1805_18900424_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.53,
+    0.451,
+    0.639,
+    0.538
+   ],
+   "ocr_hint": "THE MARKETS.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "ponca.advantage-preservation.com",
+  "title_id": "adv1805",
+  "source_title_id": "1805",
+  "source_title": "Northern Nebraska Journal",
+  "town": "Ponca",
+  "state": "Nebraska",
+  "source_issue": "Padv_ponca_1805_189004_rest_18900424",
+  "source_shard": "20261214-004928_00301_38a42943b4",
+  "pages": [
+   5
+  ],
+  "page_urls": {
+   "5": "https://ponca.advantage-preservation.com/viewer/GetPdfFile?5672856"
+  },
+  "county": "Dixon",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   5
+  ],
+  "failed": [],
+  "local_pages": [
+   5
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0018,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   7,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
