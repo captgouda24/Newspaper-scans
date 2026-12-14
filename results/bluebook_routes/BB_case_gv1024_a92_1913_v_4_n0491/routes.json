@@ -1,0 +1,332 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1913_v_4_n0491",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1913_v_4",
+ "title": "Official Automobile Blue Book 1913, vol. 4",
+ "year": 1913,
+ "volume": "4",
+ "region": "Middle West: IL, WI, OH, IN, MI, KY (IA extension routes only)",
+ "leaves": [
+  491,
+  492,
+  493,
+  494,
+  495,
+  496,
+  497,
+  498
+ ],
+ "extra_leaves": [
+  499,
+  500,
+  501
+ ],
+ "none_found": false,
+ "notes": "Route 364 Notes (a) and (b) are prose option paragraphs, not listed as separate routes. Route 371 header is on an EXTRA page (page 9) and is excluded.",
+ "routes": [
+  {
+   "route": "362",
+   "origin": "Minneapolis, Minn.",
+   "destination": "St. Paul, Minn.",
+   "total_mi": 9.3,
+   "reverse_route": "362R",
+   "surface": "Via University Ave. This is an excellent option to Route 361R.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Minneapolis",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 491,
+     "printed_page": null
+    },
+    {
+     "name": "St. Paul",
+     "mi": 9.3,
+     "page": 1,
+     "leaf": 491,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "362R",
+   "origin": "St. Paul, Minn.",
+   "destination": "Minneapolis, Minn.",
+   "total_mi": 9.3,
+   "reverse_route": "362",
+   "surface": "Via University Ave. This is an excellent option to Route 361.",
+   "complete": true,
+   "places": [
+    {
+     "name": "St. Paul",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 491,
+     "printed_page": null
+    },
+    {
+     "name": "Minneapolis",
+     "mi": 9.3,
+     "page": 1,
+     "leaf": 491,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "363",
+   "origin": "St. Paul, Minn.",
+   "destination": "Eau Claire, Wis.",
+   "total_mi": 87.0,
+   "reverse_route": "321",
+   "surface": "Via Hudson and Menomonie. Over generally level country, with some rolling sections, on very good natural roads most of the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "St. Paul",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 491,
+     "printed_page": null
+    },
+    {
+     "name": "Lakeland",
+     "mi": 17.4,
+     "page": 2,
+     "leaf": 492,
+     "printed_page": null
+    },
+    {
+     "name": "Hudson",
+     "mi": 17.9,
+     "page": 2,
+     "leaf": 492,
+     "printed_page": null
+    },
+    {
+     "name": "Hammond",
+     "mi": 33.8,
+     "page": 2,
+     "leaf": 492,
+     "printed_page": null
+    },
+    {
+     "name": "Baldwin",
+     "mi": 37.6,
+     "page": 2,
+     "leaf": 492,
+     "printed_page": null
+    },
+    {
+     "name": "Wilson",
+     "mi": 47.5,
+     "page": 2,
+     "leaf": 492,
+     "printed_page": null
+    },
+    {
+     "name": "Knapp",
+     "mi": 52.3,
+     "page": 3,
+     "leaf": 493,
+     "printed_page": null
+    },
+    {
+     "name": "North Menominee",
+     "mi": 61.7,
+     "page": 3,
+     "leaf": 493,
+     "printed_page": null
+    },
+    {
+     "name": "Menomonie",
+     "mi": 63.3,
+     "page": 3,
+     "leaf": 493,
+     "printed_page": null
+    },
+    {
+     "name": "Eau Claire",
+     "mi": 87.0,
+     "page": 3,
+     "leaf": 493,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "364",
+   "origin": "St. Paul, Minn.",
+   "destination": "LaCrosse, Wis.",
+   "total_mi": 162.1,
+   "reverse_route": "340",
+   "surface": "Via Rochester and Winona. Generally level country, with some rolling sections and one or two long grades between Winona and La Crosse. For Descriptive Outline, see Route 340.",
+   "complete": true,
+   "places": [
+    {
+     "name": "St. Paul",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 493,
+     "printed_page": null
+    },
+    {
+     "name": "Westcott",
+     "mi": 9.9,
+     "page": 4,
+     "leaf": 494,
+     "printed_page": null
+    },
+    {
+     "name": "Rich Valley",
+     "mi": 15.9,
+     "page": 4,
+     "leaf": 494,
+     "printed_page": null
+    },
+    {
+     "name": "Hampton",
+     "mi": 26.6,
+     "page": 4,
+     "leaf": 494,
+     "printed_page": null
+    },
+    {
+     "name": "Cannon Falls",
+     "mi": 36.6,
+     "page": 4,
+     "leaf": 494,
+     "printed_page": null
+    },
+    {
+     "name": "Wastedo",
+     "mi": 44.5,
+     "page": 4,
+     "leaf": 494,
+     "printed_page": null
+    },
+    {
+     "name": "Hader",
+     "mi": 48.1,
+     "page": 4,
+     "leaf": 494,
+     "printed_page": null
+    },
+    {
+     "name": "Zumbrota",
+     "mi": 56.5,
+     "page": 4,
+     "leaf": 494,
+     "printed_page": null
+    },
+    {
+     "name": "Pine Island",
+     "mi": 63.0,
+     "page": 4,
+     "leaf": 494,
+     "printed_page": null
+    },
+    {
+     "name": "Oronoco",
+     "mi": 70.0,
+     "page": 5,
+     "leaf": 495,
+     "printed_page": null
+    },
+    {
+     "name": "Rochester",
+     "mi": 81.1,
+     "page": 5,
+     "leaf": 495,
+     "printed_page": null
+    },
+    {
+     "name": "Chester",
+     "mi": 87.5,
+     "page": 5,
+     "leaf": 495,
+     "printed_page": null
+    },
+    {
+     "name": "Eyota",
+     "mi": 94.3,
+     "page": 5,
+     "leaf": 495,
+     "printed_page": null
+    },
+    {
+     "name": "Dover",
+     "mi": 99.4,
+     "page": 5,
+     "leaf": 495,
+     "printed_page": null
+    },
+    {
+     "name": "St. Charles",
+     "mi": 103.0,
+     "page": 5,
+     "leaf": 495,
+     "printed_page": null
+    },
+    {
+     "name": "Utica",
+     "mi": 108.9,
+     "page": 5,
+     "leaf": 495,
+     "printed_page": null
+    },
+    {
+     "name": "Lewiston",
+     "mi": 113.5,
+     "page": 5,
+     "leaf": 495,
+     "printed_page": null
+    },
+    {
+     "name": "Stockton",
+     "mi": 120.2,
+     "page": 5,
+     "leaf": 495,
+     "printed_page": null
+    },
+    {
+     "name": "Winona",
+     "mi": 128.0,
+     "page": 5,
+     "leaf": 495,
+     "printed_page": null
+    },
+    {
+     "name": "Witoka",
+     "mi": 137.5,
+     "page": 6,
+     "leaf": 496,
+     "printed_page": null
+    },
+    {
+     "name": "Ridgeway",
+     "mi": 141.1,
+     "page": 6,
+     "leaf": 496,
+     "printed_page": null
+    },
+    {
+     "name": "La Crescent",
+     "mi": 158.8,
+     "page": 6,
+     "leaf": 496,
+     "printed_page": null
+    },
+    {
+     "name": "La Crosse",
+     "mi": 162.1,
+     "page": 6,
+     "leaf": 496,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
