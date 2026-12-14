@@ -1,0 +1,117 @@
+{
+ "issue": "ML_txsn86089453_18850403e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4338,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.934,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1326743/m1/1"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4281,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.938,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1326743/m1/2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3653,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.924,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1326743/m1/3"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5499,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1326743/m1/4"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "txsn86089453_18850403_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.631,
+    0.636,
+    0.861,
+    0.758
+   ],
+   "ocr_hint": "Country Produce\nCANNED GOODS JACKSONVILLE\nAll Kinds Fruits in their Season",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "tx",
+  "host": "texashistory.unt.edu",
+  "title_id": "txsn86089453",
+  "source_title_id": "sn86089453",
+  "source_title": "The Jacksonville Intelligencer",
+  "town": "Jacksonville",
+  "state": "Texas",
+  "source_issue": "Ptx_metapth1326743_18850403",
+  "source_shard": "20261212-003038_00039",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1326743/m1/3/full/max/0/default.jpg"
+  },
+  "lccn": "sn86089453",
+  "county": "Cherokee County",
+  "ark": "metapth1326743",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00177,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

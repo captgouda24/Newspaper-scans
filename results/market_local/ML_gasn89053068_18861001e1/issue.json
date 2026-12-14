@@ -1,0 +1,195 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_gasn89053068_18861001e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.64,
+    0.055,
+    0.76,
+    0.105
+   ],
+   "distant": false,
+   "heading": "COTTON MARKETS.",
+   "market_place": "New York",
+   "date_text": null,
+   "source_text": "Reported by S. M. Inman & Co.",
+   "note": "one-line-per-town cotton table; New York kept in full since the table also lists Atlanta, Charleston, Hartwell",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "Middling",
+     "price_text": "9[⅜]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 656.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.64,
+    0.055,
+    0.76,
+    0.105
+   ],
+   "distant": false,
+   "heading": "COTTON MARKETS.",
+   "market_place": "Batimore",
+   "date_text": null,
+   "source_text": "Reported by S. M. Inman & Co.",
+   "note": "printed 'BATIMORE' (Baltimore); kept in full as part of a table with non-exchange towns",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "Middling",
+     "price_text": "9[⅜]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Batimore",
+    "state": null,
+    "lat": null,
+    "lon": null,
+    "miles": null,
+    "tier": "unknown",
+    "terminal": false,
+    "cls": "unknown"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.64,
+    0.055,
+    0.76,
+    0.105
+   ],
+   "distant": false,
+   "heading": "COTTON MARKETS.",
+   "market_place": "Atlanta",
+   "date_text": null,
+   "source_text": "Reported by S. M. Inman & Co.",
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "Middling",
+     "price_text": "8[¾]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Atlanta",
+    "state": "GA",
+    "lat": 33.7489954,
+    "lon": -84.3879824,
+    "miles": 93.2,
+    "tier": "regional",
+    "terminal": false,
+    "cls": "distant"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.64,
+    0.055,
+    0.76,
+    0.105
+   ],
+   "distant": false,
+   "heading": "COTTON MARKETS.",
+   "market_place": "Charleston",
+   "date_text": null,
+   "source_text": "Reported by S. M. Inman & Co.",
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "Middling",
+     "price_text": "9",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Charleston",
+    "state": "SC",
+    "lat": 32.7765656,
+    "lon": -79.9309216,
+    "miles": 204.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.64,
+    0.055,
+    0.76,
+    0.105
+   ],
+   "distant": false,
+   "heading": "COTTON MARKETS.",
+   "market_place": "Hartwell",
+   "date_text": null,
+   "source_text": "Reported by S. M. Inman & Co.",
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "Middling",
+     "price_text": "8[⅝]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Hartwell",
+    "state": "GA",
+    "lat": 34.3528825,
+    "lon": -82.932087,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Single COTTON MARKETS table with one line per town (grade 'Middling' given once, ditto marks for the rest), split into one report per town. The small fractions are hard to read, so they are bracketed. The rest of the crop is a jeweler's ad and political announcements."
+}
