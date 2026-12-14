@@ -1,0 +1,625 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1914_v_4_n0402",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1914_v_4",
+ "title": "Official Automobile Blue Book 1914, vol. 4",
+ "year": 1914,
+ "volume": "4",
+ "region": "Middle West: IL, IN, WI, OH, MI, KY (IA extension routes only)",
+ "leaves": [
+  402,
+  403,
+  404,
+  405,
+  406
+ ],
+ "extra_leaves": [
+  407,
+  408,
+  409
+ ],
+ "none_found": false,
+ "notes": "Route 301 continues past the core pages; the Eagle Inn ad page begins with the tail of a route before 286 (ignored). On page 8 the final line of the bottom half reaches 28.4 (center of a town whose name is on the next page). Route 301 completion not verified from the extra pages here.",
+ "routes": [
+  {
+   "route": "286",
+   "origin": "Sturgeon Bay",
+   "destination": "Ephraim, Wis.",
+   "total_mi": 27.3,
+   "reverse_route": "286R",
+   "surface": "First half of the way nearly all good macadam, remainder good natural dirt, although most of this may be macadam by summer of 1914.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Sturgeon Bay",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 402,
+     "printed_page": null
+    },
+    {
+     "name": "Egg Harbor",
+     "mi": 16.4,
+     "page": 1,
+     "leaf": 402,
+     "printed_page": null
+    },
+    {
+     "name": "Fish Creek",
+     "mi": 22.4,
+     "page": 1,
+     "leaf": 402,
+     "printed_page": null
+    },
+    {
+     "name": "Ephraim",
+     "mi": 27.3,
+     "page": 1,
+     "leaf": 402,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "286R",
+   "origin": "Ephraim",
+   "destination": "Sturgeon Bay, Wis.",
+   "total_mi": 27.3,
+   "reverse_route": "286",
+   "surface": "First part over rolling country on good natural dirt, last 12 miles being all macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Ephraim",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 403,
+     "printed_page": null
+    },
+    {
+     "name": "Fish Creek",
+     "mi": 5.0,
+     "page": 2,
+     "leaf": 403,
+     "printed_page": null
+    },
+    {
+     "name": "Egg Harbor",
+     "mi": 10.9,
+     "page": 2,
+     "leaf": 403,
+     "printed_page": null
+    },
+    {
+     "name": "Sturgeon Bay",
+     "mi": 27.3,
+     "page": 2,
+     "leaf": 403,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "291",
+   "origin": "Menominee, Mich.",
+   "destination": "Green Bay, Wis.",
+   "total_mi": 58.2,
+   "reverse_route": "279",
+   "surface": "Via Peshtigo and Oconto. Most of the way on fairly good stone and gravel, with the exception of about six miles between Little and Big Suamico, which is pretty heavy sand in dry weather.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Menominee, Mich.",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 404,
+     "printed_page": null
+    },
+    {
+     "name": "Marinette, Wis.",
+     "mi": 1.6,
+     "page": 3,
+     "leaf": 404,
+     "printed_page": null
+    },
+    {
+     "name": "Peshtigo",
+     "mi": 8.7,
+     "page": 3,
+     "leaf": 404,
+     "printed_page": null
+    },
+    {
+     "name": "Oconto",
+     "mi": 24.2,
+     "page": 3,
+     "leaf": 404,
+     "printed_page": null
+    },
+    {
+     "name": "Collardsville",
+     "mi": 30.4,
+     "page": 3,
+     "leaf": 404,
+     "printed_page": null
+    },
+    {
+     "name": "Brookside",
+     "mi": 35.1,
+     "page": 3,
+     "leaf": 404,
+     "printed_page": null
+    },
+    {
+     "name": "Little Suamico",
+     "mi": 41.3,
+     "page": 3,
+     "leaf": 404,
+     "printed_page": null
+    },
+    {
+     "name": "Big Suamico",
+     "mi": 47.1,
+     "page": 4,
+     "leaf": 405,
+     "printed_page": null
+    },
+    {
+     "name": "Duck Creek",
+     "mi": 54.2,
+     "page": 4,
+     "leaf": 405,
+     "printed_page": null
+    },
+    {
+     "name": "Green Bay",
+     "mi": 58.2,
+     "page": 4,
+     "leaf": 405,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "293",
+   "origin": "Menominee",
+   "destination": "Escanaba, Mich.",
+   "total_mi": 63.5,
+   "reverse_route": "297",
+   "surface": "Via Powers. Excellent gravel or macadam all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Menominee",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 405,
+     "printed_page": null
+    },
+    {
+     "name": "Wallace",
+     "mi": 15.0,
+     "page": 4,
+     "leaf": 405,
+     "printed_page": null
+    },
+    {
+     "name": "Ingalls",
+     "mi": 18.4,
+     "page": 4,
+     "leaf": 405,
+     "printed_page": null
+    },
+    {
+     "name": "Stephenson",
+     "mi": 21.0,
+     "page": 4,
+     "leaf": 405,
+     "printed_page": null
+    },
+    {
+     "name": "Talbot",
+     "mi": 27.4,
+     "page": 4,
+     "leaf": 405,
+     "printed_page": null
+    },
+    {
+     "name": "Bagley",
+     "mi": 30.8,
+     "page": 4,
+     "leaf": 405,
+     "printed_page": null
+    },
+    {
+     "name": "Nadeau",
+     "mi": 35.0,
+     "page": 4,
+     "leaf": 405,
+     "printed_page": null
+    },
+    {
+     "name": "Kloman",
+     "mi": 37.6,
+     "page": 4,
+     "leaf": 405,
+     "printed_page": null
+    },
+    {
+     "name": "Powers",
+     "mi": 40.7,
+     "page": 4,
+     "leaf": 405,
+     "printed_page": null
+    },
+    {
+     "name": "Wilson",
+     "mi": 45.1,
+     "page": 4,
+     "leaf": 405,
+     "printed_page": null
+    },
+    {
+     "name": "Bark River",
+     "mi": 51.4,
+     "page": 4,
+     "leaf": 405,
+     "printed_page": null
+    },
+    {
+     "name": "Escanaba",
+     "mi": 63.5,
+     "page": 5,
+     "leaf": 406,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "293A",
+   "origin": "Escanaba",
+   "destination": "Marquette, Mich.",
+   "total_mi": 78.5,
+   "reverse_route": "296A",
+   "surface": "Via Gladstone on good gravel or macadam a larger part of the distance.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Escanaba",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 406,
+     "printed_page": null
+    },
+    {
+     "name": "Gladstone",
+     "mi": 7.8,
+     "page": 5,
+     "leaf": 406,
+     "printed_page": null
+    },
+    {
+     "name": "Kipley",
+     "mi": 9.9,
+     "page": 5,
+     "leaf": 406,
+     "printed_page": null
+    },
+    {
+     "name": "Masonville",
+     "mi": 13.2,
+     "page": 5,
+     "leaf": 406,
+     "printed_page": null
+    },
+    {
+     "name": "Rapid River",
+     "mi": 14.8,
+     "page": 5,
+     "leaf": 406,
+     "printed_page": null
+    },
+    {
+     "name": "Trenary",
+     "mi": 35.6,
+     "page": 5,
+     "leaf": 406,
+     "printed_page": null
+    },
+    {
+     "name": "Winters",
+     "mi": 37.5,
+     "page": 5,
+     "leaf": 406,
+     "printed_page": null
+    },
+    {
+     "name": "Limestone",
+     "mi": 42.4,
+     "page": 5,
+     "leaf": 406,
+     "printed_page": null
+    },
+    {
+     "name": "Rumley",
+     "mi": 53.1,
+     "page": 5,
+     "leaf": 406,
+     "printed_page": null
+    },
+    {
+     "name": "Yalmer",
+     "mi": 66.2,
+     "page": 5,
+     "leaf": 406,
+     "printed_page": null
+    },
+    {
+     "name": "Harvey",
+     "mi": 74.7,
+     "page": 5,
+     "leaf": 406,
+     "printed_page": null
+    },
+    {
+     "name": "Marquette",
+     "mi": 78.5,
+     "page": 5,
+     "leaf": 406,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "296A",
+   "origin": "Marquette",
+   "destination": "Escanaba, Mich.",
+   "total_mi": 78.5,
+   "reverse_route": "293A",
+   "surface": "Via Gladstone. Good gravel or macadam a larger part of the distance.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Marquette",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 407,
+     "printed_page": null
+    },
+    {
+     "name": "Harvey",
+     "mi": 3.8,
+     "page": 6,
+     "leaf": 407,
+     "printed_page": null
+    },
+    {
+     "name": "Yalmer",
+     "mi": 12.3,
+     "page": 6,
+     "leaf": 407,
+     "printed_page": null
+    },
+    {
+     "name": "Rumley",
+     "mi": 25.4,
+     "page": 6,
+     "leaf": 407,
+     "printed_page": null
+    },
+    {
+     "name": "Chatham",
+     "mi": 30.7,
+     "page": 6,
+     "leaf": 407,
+     "printed_page": null
+    },
+    {
+     "name": "Limestone",
+     "mi": 36.1,
+     "page": 6,
+     "leaf": 407,
+     "printed_page": null
+    },
+    {
+     "name": "Winters",
+     "mi": 41.0,
+     "page": 6,
+     "leaf": 407,
+     "printed_page": null
+    },
+    {
+     "name": "Trenary",
+     "mi": 42.9,
+     "page": 6,
+     "leaf": 407,
+     "printed_page": null
+    },
+    {
+     "name": "Rapid River",
+     "mi": 63.7,
+     "page": 6,
+     "leaf": 407,
+     "printed_page": null
+    },
+    {
+     "name": "Masonville",
+     "mi": 65.3,
+     "page": 6,
+     "leaf": 407,
+     "printed_page": null
+    },
+    {
+     "name": "Kipley",
+     "mi": 65.6,
+     "page": 6,
+     "leaf": 407,
+     "printed_page": null
+    },
+    {
+     "name": "Gladstone",
+     "mi": 70.7,
+     "page": 6,
+     "leaf": 407,
+     "printed_page": null
+    },
+    {
+     "name": "Escanaba",
+     "mi": 78.5,
+     "page": 6,
+     "leaf": 407,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "297",
+   "origin": "Escanaba",
+   "destination": "Menominee, Mich.",
+   "total_mi": 63.5,
+   "reverse_route": "795",
+   "surface": "Via Powers. Excellent gravel or macadam all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Escanaba",
+     "mi": 0.0,
+     "page": 7,
+     "leaf": 408,
+     "printed_page": null
+    },
+    {
+     "name": "Bark River",
+     "mi": 12.1,
+     "page": 7,
+     "leaf": 408,
+     "printed_page": null
+    },
+    {
+     "name": "Wilson",
+     "mi": 18.4,
+     "page": 7,
+     "leaf": 408,
+     "printed_page": null
+    },
+    {
+     "name": "Spaulding",
+     "mi": 22.0,
+     "page": 7,
+     "leaf": 408,
+     "printed_page": null
+    },
+    {
+     "name": "Powers",
+     "mi": 22.8,
+     "page": 7,
+     "leaf": 408,
+     "printed_page": null
+    },
+    {
+     "name": "Kloman",
+     "mi": 25.9,
+     "page": 7,
+     "leaf": 408,
+     "printed_page": null
+    },
+    {
+     "name": "Nadeau",
+     "mi": 28.5,
+     "page": 7,
+     "leaf": 408,
+     "printed_page": null
+    },
+    {
+     "name": "Bagley",
+     "mi": 32.7,
+     "page": 7,
+     "leaf": 408,
+     "printed_page": null
+    },
+    {
+     "name": "Talbot",
+     "mi": 36.1,
+     "page": 7,
+     "leaf": 408,
+     "printed_page": null
+    },
+    {
+     "name": "Daggett",
+     "mi": 39.1,
+     "page": 7,
+     "leaf": 408,
+     "printed_page": null
+    },
+    {
+     "name": "Stephenson",
+     "mi": 42.5,
+     "page": 7,
+     "leaf": 408,
+     "printed_page": null
+    },
+    {
+     "name": "Ingalls",
+     "mi": 45.0,
+     "page": 7,
+     "leaf": 408,
+     "printed_page": null
+    },
+    {
+     "name": "Wallace",
+     "mi": 48.5,
+     "page": 7,
+     "leaf": 408,
+     "printed_page": null
+    },
+    {
+     "name": "Menominee",
+     "mi": 63.5,
+     "page": 7,
+     "leaf": 408,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "301",
+   "origin": "Stevens Point",
+   "destination": "Oshkosh, Wis.",
+   "total_mi": 79.1,
+   "reverse_route": "268",
+   "surface": "Via Waupaca, Fremont and Dale. First part to Amherst quite sandy, then natural dirt, with quite a few stretches of gravel to Fremont. Rest of the way excellent gravel.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Stevens Point",
+     "mi": 0.0,
+     "page": 8,
+     "leaf": 409,
+     "printed_page": null
+    },
+    {
+     "name": "Amherst Jct.",
+     "mi": 15.5,
+     "page": 8,
+     "leaf": 409,
+     "printed_page": null
+    },
+    {
+     "name": "Amherst",
+     "mi": 17.5,
+     "page": 8,
+     "leaf": 409,
+     "printed_page": null
+    },
+    {
+     "name": "Sheridan Station",
+     "mi": 23.5,
+     "page": 8,
+     "leaf": 409,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
