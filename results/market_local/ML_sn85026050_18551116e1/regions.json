@@ -1,0 +1,129 @@
+{
+ "issue": "ML_sn85026050_18551116e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6290,
+   "ocr_real_words": 0.863,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.856,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7920,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9088,
+   "ocr_real_words": 0.839,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.827,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6419,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026050_18551116_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.295,
+    0.482,
+    0.439,
+    0.601
+   ],
+   "ocr_hint": "Hide per pound 4 a 6\nFlaxseed per bushel.... i no\nTimothy seed perba.... 2 00\nClover seed per ba 5,00\nrlam88moked perpouud. la\nBeans perbushel 1 so\nPotatoes per",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85026050_18551116_e1_s03",
+    "box": [
+     0.294,
+     0.63,
+     0.442,
+     0.74
+    ],
+    "ocr_hint": "Buffalo Market.\nBuffalo, Nov. 13.\nFLOI R Quiet. Pales 400 hbls at $$.37 '.ViS.00 for com\nmon Obio and Illinois: fi,75 for fancy do.\nWHEAT Dull and lower. Sales ",
+    "distant_cities": [
+     "buffalo"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00561,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 2,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

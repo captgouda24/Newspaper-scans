@@ -1,0 +1,100 @@
+{
+ "issue": "ML_adv34921_18901030e1",
+ "pages": [
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6838,
+   "ocr_real_words": 0.832,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.832,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://creteheritagesocietyne.advantage-preservation.com/viewer/GetPdfFile?77461317"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3070,
+   "ocr_real_words": 0.535,
+   "ocr_clean": 0.914,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.499,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://creteheritagesocietyne.advantage-preservation.com/viewer/GetPdfFile?77461319"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv34921_18901030_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.811,
+    0.718,
+    0.99,
+    0.838
+   ],
+   "ocr_hint": "Corn\u2014No. - mired 42 4!(\nOats\u2014l'oc t>u 40 41U\nUarlcy 00 111\nHuttcr\u2014Crcnuiory 23 (ft 2H\nPork\u2014Per bbl 9 75 WO '\nKgys\u2014Fresh. . 17 O 1K\nper , new, c o m b 17 (\u2022$ 18\n",
+   "distant_hint": false
+  },
+  {
+   "page_id": "adv34921_18901030_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.651,
+    0.917,
+    0.981,
+    1
+   ],
+   "ocr_hint": "Highest Cosh Prices Paid for Corn\nWheat and Oaits.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "creteheritagesocietyne.advantage-preservation.com",
+  "title_id": "adv34921",
+  "source_title_id": "34921",
+  "source_title": "State Vidette",
+  "town": "Crete",
+  "state": "Nebraska",
+  "source_issue": "Padv_creteheritagesocietyne_34921_189010_rest_18901030",
+  "source_shard": "20261213-235215_00287_d286add22e",
+  "pages": [
+   6,
+   8
+  ],
+  "page_urls": {
+   "6": "https://creteheritagesocietyne.advantage-preservation.com/viewer/GetPdfFile?77461317",
+   "8": "https://creteheritagesocietyne.advantage-preservation.com/viewer/GetPdfFile?77461319"
+  },
+  "county": "Saline",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   6,
+   8
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00328,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

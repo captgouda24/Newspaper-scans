@@ -1,0 +1,130 @@
+{
+ "issue": "ML_unl2016270201_18871104e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3956,
+   "ocr_real_words": 0.822,
+   "ocr_clean": 0.895,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.752,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2F2016270201%2F00000000015%2F1887110401%2F0356.jp2"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4474,
+   "ocr_real_words": 0.779,
+   "ocr_clean": 0.875,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.697,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2F2016270201%2F00000000015%2F1887110401%2F0357.jp2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5488,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.937,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2F2016270201%2F00000000015%2F1887110401%2F0358.jp2"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4242,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.851,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2F2016270201%2F00000000015%2F1887110401%2F0359.jp2"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "unl2016270201_18871104_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.77,
+    0.328,
+    0.929,
+    0.419
+   ],
+   "ocr_hint": "Omaha markets top-ether with\n- . I . ... . 1 .1 -. -. .1 . . 4. 1 1 nctn 1 in 1",
+   "distant_hint": true
+  },
+  {
+   "page_id": "unl2016270201_18871104_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.232,
+    0.786,
+    0.373,
+    0.925
+   ],
+   "ocr_hint": "PlattsiYioutri Markets.\nFURNISHED BY W. n. NEWELL CO.\nWheat No. 2, 48.\nCorn, 2 7.\nOats, 3 18.\nRye, 2 35.\nBarlev, 30.\nHogs, $3.80 $4.00.\nCattle, $3.003.50.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "unl",
+  "host": "nebnewspapers.unl.edu",
+  "title_id": "unl2016270201",
+  "source_title_id": "2016270201",
+  "source_title": "The Plattsmouth daily herald",
+  "town": "Plattsmouth",
+  "state": "Nebraska",
+  "source_issue": "ML_2016270201_18871104e1",
+  "source_shard": "s20261213-232706_00039",
+  "pages": [
+   1,
+   2
+  ],
+  "page_urls": {
+   "1": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2F2016270201%2F00000000015%2F1887110401%2F0356.jp2/full/pct:75/0/default.jpg",
+   "2": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2F2016270201%2F00000000015%2F1887110401%2F0357.jp2/full/pct:75/0/default.jpg"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00334,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
