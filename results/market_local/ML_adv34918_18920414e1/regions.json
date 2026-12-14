@@ -1,0 +1,103 @@
+{
+ "issue": "ML_adv34918_18920414e1",
+ "pages": [
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3503,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://creteheritagesocietyne.advantage-preservation.com/viewer/GetPdfFile?77458232"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6662,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://creteheritagesocietyne.advantage-preservation.com/viewer/GetPdfFile?77458233"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv34918_18920414_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.01,
+    0,
+    0.669,
+    0.161
+   ],
+   "ocr_hint": "CRETE MARKETS. at Baltzley's.\nCorrected at noon on each press day.\nFamished by McKec & Warner.\nCorn. $ .25 gains at The Fair.\nOats \u2022 .. .20 .55 \u2014Best goods at l",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "creteheritagesocietyne.advantage-preservation.com",
+  "title_id": "adv34918",
+  "source_title_id": "34918",
+  "source_title": "Crete Vidette",
+  "town": "Crete",
+  "state": "Nebraska",
+  "source_issue": "Padv_creteheritagesocietyne_34918_189204_rest_18920414",
+  "source_shard": "20261214-055604_00332_994f44e584",
+  "pages": [
+   5
+  ],
+  "page_urls": {
+   "5": "https://creteheritagesocietyne.advantage-preservation.com/viewer/GetPdfFile?77458232"
+  },
+  "county": "Saline",
+  "in_ca": 0,
+  "gapfill": ""
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   5
+  ],
+  "failed": [],
+  "local_pages": [
+   5
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00175,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

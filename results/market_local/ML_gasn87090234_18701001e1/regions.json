@@ -1,0 +1,146 @@
+{
+ "issue": "ML_gasn87090234_18701001e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6031,
+   "ocr_real_words": 0.799,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.799,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5611,
+   "ocr_real_words": 0.853,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.854,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7665,
+   "ocr_real_words": 0.865,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.859,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7080,
+   "ocr_real_words": 0.799,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.802,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn87090234_18701001_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.638,
+    0.196,
+    0.691,
+    0.28
+   ],
+   "ocr_hint": "MARKETS.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn87090234",
+  "source_title_id": "sn87090234",
+  "source_title": "The daily constitutionalist.",
+  "town": "Augusta",
+  "state": "Georgia",
+  "source_issue": "Pga_sn87090234e1_18701001",
+  "source_shard": "20261213-192807_00014",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gu_augdailyconst05_ver01%2Fdata%2Fsn87090234%2F11002867%2F1870100101%2F0311.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn87090234",
+  "county": "Richmond",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn87090234/1870-10-01/ed-1.json",
+  "in_ca": 0
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "gasn87090234_18701001_e1_s03",
+    "box": [
+     0.572,
+     0.705,
+     0.836,
+     0.915
+    ],
+    "ocr_hint": "COTTON\u2014At the opening of the market\nthere was an active demaud for Liverpool mid NOT A MEDICINE,\nling at Ife; New Yori middling, 14%, but ___\nGerman\ndling. 1,08",
+    "distant_cities": [
+     "liverpool",
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0019,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
