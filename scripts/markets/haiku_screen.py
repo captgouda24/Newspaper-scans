@@ -37,6 +37,14 @@ CALLS = threading.Semaphore(int(os.environ.get("MARKET_SCREEN_CALLS", "12")))   
 QUARTERS = {"r1c1": (0, 0), "r1c2": (0, 1), "r2c1": (1, 0), "r2c2": (1, 1)}
 
 SYSTEM = "You screen scanned historical newspaper pages for market reports. Answer with one JSON line only."
+# Buying-price ads (2026-12-14, notes/screen_misses.md): the reader rules (work/types/market_local.md rule 5) count a
+# dealer's buying list and a short local price item, but the old line "Retail store advertisements with prices are NOT
+# market reports" made Haiku call such pages none. Of a random sample of 150 Nebraska issues this screen had called
+# empty, 3 held a dealer's, mill's or creamery's price list it saw and passed over, and 3-4 more a single local buying
+# price. On the test pages the reworded line below found 12 of 12 runs on 6 dealer-list pages (old wording 5 of 12),
+# kept 19 of 20 known local-report pages as before (same verdicts), flagged 0 of 4 retail-only ads, and flagged 3 of 74
+# random pages of screen-empty issues (one creamery "paying 24 cents for cream", one cream ad, one "highest market
+# prices paid" with no figure).
 QUESTION = """Above: one newspaper page ({paper}, {date}, page {seq}): the whole page, then its four quarters (slightly
 overlapping).
 
@@ -46,7 +54,10 @@ heading such as "Markets", "Local Markets", "Home Markets", "<Town> Markets", "P
 weekly by ...", or a paragraph of telegraphed quotations. It can be small. It is LOCAL if the prices are for the
 paper's own town or nearby towns (or the heading names no city and it is not obviously telegraphed); DISTANT if it is
 a big-city market (Chicago, New York, St. Louis, Kansas City, Omaha, Toledo, Cincinnati, Detroit, Liverpool...).
-Retail store advertisements with prices are NOT market reports.
+Retail store advertisements selling groceries or goods are NOT market reports, BUT a dealer's, mill's, creamery's,
+elevator's or store's list of the prices it PAYS farmers (or charges) for farm produce -- poultry, eggs, butter,
+cream, grain, hogs, hides, feed -- ("Poultry Wanted ... we will pay", "We pay ... for eggs", "Mill prices for
+feed", "Cash for produce") IS a LOCAL market report, even when it is set as an advertisement.
 
 Reply with ONE JSON line and nothing else:
 {{"market_report": "none|local|distant|both", "local_quarters": ["r1c1", ...], "confidence": "high|medium|low"}}
