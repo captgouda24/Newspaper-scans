@@ -1,0 +1,232 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1920_v_7_n0464",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1920_v_7",
+ "title": "Official Automobile Blue Book 1920, vol. 7",
+ "year": 1920,
+ "volume": "7",
+ "region": "CO, NE, KS, TX, NM, AZ, OK, AR, LA",
+ "leaves": [
+  464,
+  465,
+  466,
+  467,
+  468,
+  469
+ ],
+ "extra_leaves": [
+  470,
+  471,
+  472
+ ],
+ "none_found": false,
+ "notes": "Route 504 total column has an out-of-order figure (0.7 after 1.1) at a non-place entry. Woodside appears in the Route 503 directions only as Woodside Sta., so it is omitted. The page 6 running head reads Route 512, but its top entries continue Route 511.",
+ "routes": [
+  {
+   "route": "503",
+   "origin": "Price",
+   "destination": "Greenriver, Utah",
+   "total_mi": 66.8,
+   "reverse_route": "450",
+   "surface": "Via Woodside. Practically all prairie and desert road. We cannot recommend this trip. Tourists making it should be prepared to put up with some rough, hard going, and by no means attempt the trip unless the roads are dry.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Price",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 464,
+     "printed_page": null
+    },
+    {
+     "name": "Wellington",
+     "mi": 6.6,
+     "page": 1,
+     "leaf": 464,
+     "printed_page": null
+    },
+    {
+     "name": "Greenriver",
+     "mi": 66.8,
+     "page": 1,
+     "leaf": 464,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "504",
+   "origin": "Greenriver, Utah",
+   "destination": "Grand Junction, Colo.",
+   "total_mi": 119.9,
+   "reverse_route": "449",
+   "surface": "Via Thompson and Mack. Principally prairie and desert roads to Mack; balance practically all graded dirt. We do not advise this trip unless the tourist is willing and prepared to put up with rough, hard going, and then only when the roads are dry.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Greenriver",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 464,
+     "printed_page": null
+    },
+    {
+     "name": "Elgin",
+     "mi": 1.3,
+     "page": 1,
+     "leaf": 464,
+     "printed_page": null
+    },
+    {
+     "name": "Thompsons",
+     "mi": 32.5,
+     "page": 2,
+     "leaf": 465,
+     "printed_page": null
+    },
+    {
+     "name": "Cisco",
+     "mi": 55.7,
+     "page": 2,
+     "leaf": 465,
+     "printed_page": null
+    },
+    {
+     "name": "Mack",
+     "mi": 96.9,
+     "page": 2,
+     "leaf": 465,
+     "printed_page": null
+    },
+    {
+     "name": "Loma",
+     "mi": 100.1,
+     "page": 2,
+     "leaf": 465,
+     "printed_page": null
+    },
+    {
+     "name": "Fruita",
+     "mi": 105.2,
+     "page": 2,
+     "leaf": 465,
+     "printed_page": null
+    },
+    {
+     "name": "Grand Junction",
+     "mi": 119.9,
+     "page": 2,
+     "leaf": 465,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "511",
+   "origin": "Albuquerque",
+   "destination": "Santa Fe, N. M.",
+   "total_mi": 66.6,
+   "reverse_route": "512",
+   "surface": "Via Alameda and La Bajada Hills. Practically all graded dirt, with some sandy stretches. The climb up La Bajada hill is steep and contains several sharp turns. Caution should be exercised on this hill, as a long wheelbase car cannot make all the turns without backing.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Albuquerque",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 466,
+     "printed_page": null
+    },
+    {
+     "name": "Alameda",
+     "mi": 8.0,
+     "page": 3,
+     "leaf": 466,
+     "printed_page": null
+    },
+    {
+     "name": "Sandia Pueblo Village",
+     "mi": 14.2,
+     "page": 3,
+     "leaf": 466,
+     "printed_page": null
+    },
+    {
+     "name": "Domingo",
+     "mi": 39.3,
+     "page": 6,
+     "leaf": 469,
+     "printed_page": null
+    },
+    {
+     "name": "La Bajada",
+     "mi": 45.0,
+     "page": 6,
+     "leaf": 469,
+     "printed_page": null
+    },
+    {
+     "name": "Santa Fe",
+     "mi": 66.6,
+     "page": 6,
+     "leaf": 469,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "512",
+   "origin": "Santa Fe",
+   "destination": "Albuquerque, N. M.",
+   "total_mi": 66.6,
+   "reverse_route": "511",
+   "surface": "Via La Bajada Hills and Alameda. Practically all graded dirt, with some sandy stretches. The descent down the La Bajada hill is steep and has several sharp turns. Caution should be exercised on this hill, as a long wheelbase car cannot make all the turns without backing.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Santa Fe",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 469,
+     "printed_page": null
+    },
+    {
+     "name": "La Bajada",
+     "mi": 21.6,
+     "page": 6,
+     "leaf": 469,
+     "printed_page": null
+    },
+    {
+     "name": "Domingo",
+     "mi": 27.3,
+     "page": 7,
+     "leaf": 470,
+     "printed_page": null
+    },
+    {
+     "name": "Sandia Pueblo Village",
+     "mi": 52.4,
+     "page": 7,
+     "leaf": 470,
+     "printed_page": null
+    },
+    {
+     "name": "Alameda",
+     "mi": 58.6,
+     "page": 7,
+     "leaf": 470,
+     "printed_page": null
+    },
+    {
+     "name": "Albuquerque",
+     "mi": 66.6,
+     "page": 7,
+     "leaf": 470,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

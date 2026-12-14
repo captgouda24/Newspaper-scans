@@ -1,0 +1,145 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1920_vol_10_n0209",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1920_vol_10",
+ "title": "Official Automobile Blue Book 1920, vol. 10",
+ "year": 1920,
+ "volume": "10",
+ "region": "ND, SD, KS, MT, WY, CO, AB, SK, MB (plus NE)",
+ "leaves": [
+  209,
+  210,
+  211,
+  212,
+  213,
+  214
+ ],
+ "extra_leaves": [
+  215,
+  216,
+  217
+ ],
+ "none_found": false,
+ "notes": "Image captions mark pages 7-9 as core, but the page list marks them EXTRA. The page list was followed, so Routes 159, 160 and 161, headed on pages 7 and 9, are omitted.",
+ "routes": [
+  {
+   "route": "155",
+   "origin": "Estes Park, East Entrance to Rocky Mountain National Park",
+   "destination": "Lyons, Colo.",
+   "total_mi": 36.4,
+   "reverse_route": "148",
+   "surface": "Via Allens park and South St. Vrain canyon. Dirt and gravel roads. A very scenic drive, but care must be used as the greater part of the road is unimproved, narrow and winding. Better time can be made on the main road via Routes 213 or 214.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Estes Park",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 209,
+     "printed_page": null
+    },
+    {
+     "name": "Allens Park",
+     "mi": 16.2,
+     "page": 1,
+     "leaf": 209,
+     "printed_page": null
+    },
+    {
+     "name": "Lyons",
+     "mi": 36.4,
+     "page": 1,
+     "leaf": 209,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "158",
+   "origin": "Denver",
+   "destination": "Grand Lake, Colo.",
+   "total_mi": 103.6,
+   "reverse_route": "159",
+   "surface": "Via Golden, Idaho Springs, Empire, Fraser and Granby. Concrete to Golden; balance gravel and dirt. Summary: 12 miles concrete; 81 miles gravel and dirt.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Denver",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 214,
+     "printed_page": null
+    },
+    {
+     "name": "Fraser",
+     "mi": 72.5,
+     "page": 6,
+     "leaf": 214,
+     "printed_page": null
+    },
+    {
+     "name": "Tabernash",
+     "mi": 76.3,
+     "printed_mi": 3.8,
+     "note": "reset",
+     "page": 6,
+     "leaf": 214,
+     "printed_page": null
+    },
+    {
+     "name": "Granby",
+     "mi": 88.6,
+     "printed_mi": 16.1,
+     "note": "reset",
+     "page": 6,
+     "leaf": 214,
+     "printed_page": null
+    },
+    {
+     "name": "Stillwater P. O.",
+     "mi": 97.0,
+     "printed_mi": 24.5,
+     "note": "reset",
+     "page": 6,
+     "leaf": 214,
+     "printed_page": null
+    },
+    {
+     "name": "Grand Lake",
+     "mi": 103.6,
+     "printed_mi": 31.1,
+     "note": "reset",
+     "page": 6,
+     "leaf": 214,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "158a",
+   "origin": "Granby",
+   "destination": "Hot Sulphur Springs, Colo.",
+   "total_mi": 11.5,
+   "reverse_route": "303a",
+   "surface": "Dirt roads all the way. This is the shortest and best route between the above terminals.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Granby",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 214,
+     "printed_page": null
+    },
+    {
+     "name": "Hot Sulphur Springs",
+     "mi": 11.5,
+     "page": 6,
+     "leaf": 214,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

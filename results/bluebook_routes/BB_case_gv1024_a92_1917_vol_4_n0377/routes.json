@@ -1,0 +1,320 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1917_vol_4_n0377",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1917_vol_4",
+ "title": "Official Automobile Blue Book 1917, vol. 4",
+ "year": 1917,
+ "volume": "4",
+ "region": "OH, MI, IN, KY with extensions into NY, PA, TN, IL",
+ "leaves": [
+  377,
+  378,
+  379,
+  380,
+  381
+ ],
+ "extra_leaves": [
+  382,
+  383,
+  384
+ ],
+ "none_found": false,
+ "notes": "Cut-off total column on pages 4 and 6: mileages rebuilt from intermediate distances. Right edge cuts part of the surface text for routes 344 and 349. Pages 6-8 are listed as EXTRA although their image captions say core; the page list was followed, so routes 350 and 352 are omitted.",
+ "routes": [
+  {
+   "route": "344",
+   "origin": "Vincennes",
+   "destination": "French Lick, Ind.",
+   "total_mi": 64.1,
+   "reverse_route": "378",
+   "surface": "Via Washington and Loogootee, first 40 miles being practically all good gravel a few miles beyond Loogootee, where road conditions become quite poor and country very hilly.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Vincennes",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 377,
+     "printed_page": null
+    },
+    {
+     "name": "Prospect Corners",
+     "mi": 62.1,
+     "page": 1,
+     "leaf": 377,
+     "printed_page": null
+    },
+    {
+     "name": "West Baden",
+     "mi": 62.9,
+     "page": 1,
+     "leaf": 377,
+     "printed_page": null
+    },
+    {
+     "name": "French Lick",
+     "mi": 64.1,
+     "page": 1,
+     "leaf": 377,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "346",
+   "origin": "Vincennes",
+   "destination": "Evansville, Ind.",
+   "total_mi": 57.4,
+   "reverse_route": "347",
+   "surface": "Via Princeton. This is a section of the Dixie Bee Line. All gravel or macadam over rolling country.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Vincennes",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 377,
+     "printed_page": null
+    },
+    {
+     "name": "St. Thomas",
+     "mi": 7.3,
+     "page": 1,
+     "leaf": 377,
+     "printed_page": null
+    },
+    {
+     "name": "Hazleton",
+     "mi": 14.8,
+     "page": 1,
+     "leaf": 377,
+     "printed_page": null
+    },
+    {
+     "name": "Patoka",
+     "mi": 22.0,
+     "page": 3,
+     "leaf": 379,
+     "printed_page": null
+    },
+    {
+     "name": "Princeton",
+     "mi": 26.4,
+     "page": 3,
+     "leaf": 379,
+     "printed_page": null
+    },
+    {
+     "name": "Fort Branch",
+     "mi": 34.6,
+     "page": 3,
+     "leaf": 379,
+     "printed_page": null
+    },
+    {
+     "name": "Haubstadt",
+     "mi": 37.6,
+     "page": 3,
+     "leaf": 379,
+     "printed_page": null
+    },
+    {
+     "name": "Warrenton",
+     "mi": 41.5,
+     "page": 3,
+     "leaf": 379,
+     "printed_page": null
+    },
+    {
+     "name": "Stringtown",
+     "mi": 52.3,
+     "page": 3,
+     "leaf": 379,
+     "printed_page": null
+    },
+    {
+     "name": "Evansville",
+     "mi": 57.4,
+     "page": 4,
+     "leaf": 380,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "347",
+   "origin": "Evansville",
+   "destination": "Vincennes, Ind.",
+   "total_mi": 57.4,
+   "reverse_route": "346",
+   "surface": "Via Princeton. This is a section of the Dixie Bee Line. All gravel or macadam over rolling country.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Evansville",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 380,
+     "printed_page": null
+    },
+    {
+     "name": "Stringtown",
+     "mi": 5.1,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 380,
+     "printed_page": null
+    },
+    {
+     "name": "Warrenton",
+     "mi": 15.9,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 380,
+     "printed_page": null
+    },
+    {
+     "name": "Haubstadt",
+     "mi": 19.8,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 380,
+     "printed_page": null
+    },
+    {
+     "name": "Fort Branch",
+     "mi": 22.8,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 380,
+     "printed_page": null
+    },
+    {
+     "name": "Princeton",
+     "mi": 31.0,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 380,
+     "printed_page": null
+    },
+    {
+     "name": "Patoka",
+     "mi": 35.4,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 380,
+     "printed_page": null
+    },
+    {
+     "name": "Hazleton",
+     "mi": 42.5,
+     "page": 5,
+     "leaf": 381,
+     "printed_page": null
+    },
+    {
+     "name": "St. Thomas",
+     "mi": 50.1,
+     "page": 5,
+     "leaf": 381,
+     "printed_page": null
+    },
+    {
+     "name": "Vincennes",
+     "mi": 57.4,
+     "page": 5,
+     "leaf": 381,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "349",
+   "origin": "Princeton",
+   "destination": "Jasper, Ind.",
+   "total_mi": 53.5,
+   "reverse_route": "377",
+   "surface": "Via Winslow and Petersburg. Worn stone to Winslow, balance gravel except miles of dirt.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Princeton",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 381,
+     "printed_page": null
+    },
+    {
+     "name": "Francisco",
+     "mi": 7.8,
+     "page": 5,
+     "leaf": 381,
+     "printed_page": null
+    },
+    {
+     "name": "Oakland City",
+     "mi": 14.2,
+     "page": 5,
+     "leaf": 381,
+     "printed_page": null
+    },
+    {
+     "name": "Winslow",
+     "mi": 23.5,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 382,
+     "printed_page": null
+    },
+    {
+     "name": "Petersburg",
+     "mi": 32.6,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 382,
+     "printed_page": null
+    },
+    {
+     "name": "Alford",
+     "mi": 34.5,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 382,
+     "printed_page": null
+    },
+    {
+     "name": "Algiers",
+     "mi": 38.5,
+     "page": 6,
+     "leaf": 382,
+     "printed_page": null
+    },
+    {
+     "name": "Otwell",
+     "mi": 43.5,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 382,
+     "printed_page": null
+    },
+    {
+     "name": "Ireland",
+     "mi": 49.2,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 382,
+     "printed_page": null
+    },
+    {
+     "name": "Jasper",
+     "mi": 53.5,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 382,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
