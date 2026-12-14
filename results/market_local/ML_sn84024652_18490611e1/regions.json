@@ -1,0 +1,119 @@
+{
+ "issue": "ML_sn84024652_18490611e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6951,
+   "ocr_real_words": 0.954,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.007,
+   "ocr_q": 0.959,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7409,
+   "ocr_real_words": 0.949,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.956,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6252,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.914,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5661,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84024652_18490611_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.164,
+    0.843,
+    0.321,
+    1
+   ],
+   "ocr_hint": "FLOUR....\u00a74 75 a $4 87.\nBEEF....$25 a 3? gross, 51 a ft? nett.\nHERRINGS....SO 25\u2014Shad \u00a76 a $7.\nBACON....Virginia cured, hog round, 7 a 7f\nWHEAT....95 c for red ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84024652_18490611_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.365,
+    0.577,
+    0.533,
+    0.684
+   ],
+   "ocr_hint": "COUNTRY PRODUCE\u2014which they promise\nto sell at cheaper rates than they can be procured\nelsewhere in this market.\na call, feeling satisfied that it will be to the",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84024652_18490611_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.365,
+    0.056,
+    0.533,
+    0.178
+   ],
+   "ocr_hint": "of country produce,\nTobacco, Flour, Wheat. Corn\nStores, on Cary Street, nearly opposite to the Co Columbian -\nlumbian Columbian Tavern, on the\nwhere he will be ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "AttributeError: module 'loc_rate' has no attribute 'note'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

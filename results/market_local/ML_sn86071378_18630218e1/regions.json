@@ -1,0 +1,107 @@
+{
+ "issue": "ML_sn86071378_18630218e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5567,
+   "ocr_real_words": 0.741,
+   "ocr_clean": 0.868,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.657,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6029,
+   "ocr_real_words": 0.784,
+   "ocr_clean": 0.901,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.722,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5090,
+   "ocr_real_words": 0.699,
+   "ocr_clean": 0.87,
+   "ocr_digits": 0.195,
+   "ocr_q": 0.621,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5203,
+   "ocr_real_words": 0.571,
+   "ocr_clean": 0.8,
+   "ocr_digits": 0.083,
+   "ocr_q": 0.466,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn86071378_18630218_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.294,
+    0.783,
+    0.457,
+    0.921
+   ],
+   "ocr_hint": "290 bu Oats 33 bu Beets\n320 bu Corn 46 bu Carrots\n624 bu Potatoes 19 bu Tomatoes\n34 bu Onions 2 bu small Onions\n11 bu Beans 94 bu Apples\n26 bu Buckwheat 12 bu I",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn86071378_18630218_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.327,
+    0.549,
+    0.456,
+    0.644
+   ],
+   "ocr_hint": "Wheat and Corn 11 00\nFlour and Me;.! 684 50\nPork and Beef 259 39 !",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "AttributeError: module 'loc_rate' has no attribute 'note'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

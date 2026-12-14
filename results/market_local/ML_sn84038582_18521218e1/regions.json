@@ -1,0 +1,82 @@
+{
+ "issue": "ML_sn84038582_18521218e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12309,
+   "ocr_real_words": 0.468,
+   "ocr_clean": 0.842,
+   "ocr_digits": 0.088,
+   "ocr_q": 0.402,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10488,
+   "ocr_real_words": 0.604,
+   "ocr_clean": 0.839,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.518,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9538,
+   "ocr_real_words": 0.54,
+   "ocr_clean": 0.871,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.481,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7741,
+   "ocr_real_words": 0.372,
+   "ocr_clean": 0.841,
+   "ocr_digits": 0.065,
+   "ocr_q": 0.32,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "AttributeError: module 'loc_rate' has no attribute 'note'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
