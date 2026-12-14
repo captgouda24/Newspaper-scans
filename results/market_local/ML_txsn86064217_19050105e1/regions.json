@@ -1,0 +1,141 @@
+{
+ "issue": "ML_txsn86064217_19050105e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3140,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.926,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth730521/m1/1"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5605,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth730521/m1/2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 4056,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth730521/m1/3"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5724,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth730521/m1/4"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "txsn86064217_19050105_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.597,
+    0.368,
+    0.937,
+    0.694
+   ],
+   "ocr_hint": "ey if Pazo Ointment fails to cure Turkeys per lb      08\nany case no matter of how long Hens 20c each or per lb\nstanding in 6 to 14 days First ap- Frying chicke",
+   "distant_hint": false
+  },
+  {
+   "page_id": "txsn86064217_19050105_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.705,
+    0.706,
+    0.941,
+    0.879
+   ],
+   "ocr_hint": "The Live Stock Reporter gives reflection next morning\nthe following figures which show chances are they felt like seven\nin brief the business done on the variet",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "tx",
+  "host": "texashistory.unt.edu",
+  "title_id": "txsn86064217",
+  "source_title_id": "sn86064217",
+  "source_title": "The Jacksboro Gazette",
+  "town": "Jacksboro",
+  "state": "Texas",
+  "source_issue": "Ptx_metapth730521_19050105",
+  "source_shard": "20261213-001911_00057",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://texashistory.unt.edu/iiif/ark:/67531/metapth730521/m1/3/full/max/0/default.jpg"
+  },
+  "lccn": "sn86064217",
+  "county": "Jack County",
+  "ark": "metapth730521",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00197,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   8,
+   10
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
