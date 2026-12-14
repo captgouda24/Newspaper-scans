@@ -1,0 +1,175 @@
+{
+ "issue": "ML_txsn85033848_18571104e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 10596,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth235965/m1/1"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11506,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth235965/m1/2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11617,
+   "ocr_real_words": 0.84,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.838,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth235965/m1/3"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 14593,
+   "ocr_real_words": 0.813,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.802,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth235965/m1/4"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "txsn85033848_18571104_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.785,
+    0.747,
+    0.858,
+    0.834
+   ],
+   "ocr_hint": "HOUSTON MARKETS\nCOTTON",
+   "distant_hint": false
+  },
+  {
+   "page_id": "txsn85033848_18571104_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.865,
+    0.14,
+    0.979,
+    0.254
+   ],
+   "ocr_hint": "Quotations for corresponding date for\nMiddling grades 10 Sjlljc\nWe have to note a still further decline ii\nhides without a prospect of a apeedy recovs\nry in the",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "tx",
+  "host": "texashistory.unt.edu",
+  "title_id": "txsn85033848",
+  "source_title_id": "sn85033848",
+  "source_title": "The Weekly Telegraph",
+  "town": "Houston",
+  "state": "Texas",
+  "source_issue": "Ptx_metapth235965_18571104",
+  "source_shard": "20261214-201621_00084",
+  "pages": [
+   1,
+   2
+  ],
+  "page_urls": {
+   "1": "https://texashistory.unt.edu/iiif/ark:/67531/metapth235965/m1/1/full/max/0/default.jpg",
+   "2": "https://texashistory.unt.edu/iiif/ark:/67531/metapth235965/m1/2/full/max/0/default.jpg"
+  },
+  "lccn": "sn85033848",
+  "county": "Harris County",
+  "ark": "metapth235965",
+  "item_url": "",
+  "in_ca": 0
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "txsn85033848_18571104_e1_s02",
+    "box": [
+     0.332,
+     0.062,
+     0.579,
+     0.176
+    ],
+    "ocr_hint": "Markets room over Armstrong s store Thursday of steamboats\nNew Yohk Oct 31 \u2014Cotton quiet Flour night Two men were afterwards arrested\n4 85 5 4 90 White wheat 1 ",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00376,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   7,
+   8,
+   10,
+   12
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
