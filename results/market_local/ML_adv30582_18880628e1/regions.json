@@ -1,0 +1,97 @@
+{
+ "issue": "ML_adv30582_18880628e1",
+ "pages": [
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8338,
+   "ocr_real_words": 0.868,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.864,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://northloup.advantage-preservation.com/viewer/GetPdfFile?36249431"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2401,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.88,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://northloup.advantage-preservation.com/viewer/GetPdfFile?36249433"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv30582_18880628_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.029,
+    0.073,
+    0.658,
+    0.244
+   ],
+   "ocr_hint": "Butter 10 12 into\nPotatoes 00 @ 00 some of the finest colts in the\nOuions 00 @ 0.00 county.\"\nBeans 0.00 \u2014Rev. Ivisler, of New Texas,\nCorn 30 @ 35 Penna.,who has",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "northloup.advantage-preservation.com",
+  "title_id": "adv30582",
+  "source_title_id": "30582",
+  "source_title": "The Loyalist",
+  "town": "",
+  "state": "Nebraska",
+  "source_issue": "Padv_northloup_30582_188806_rest_18880628",
+  "source_shard": "20261213-225248_00279_7353b6be03",
+  "pages": [
+   4
+  ],
+  "page_urls": {
+   "4": "https://northloup.advantage-preservation.com/viewer/GetPdfFile?36249433"
+  },
+  "county": "Valley",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00175,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
