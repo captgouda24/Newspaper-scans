@@ -1,0 +1,95 @@
+{
+ "issue": "ML_adv31975_18920714e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4182,
+   "ocr_real_words": 0.773,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.77,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://scotiapublic.advantage-preservation.com/viewer/GetPdfFile?47666717"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6393,
+   "ocr_real_words": 0.744,
+   "ocr_clean": 0.929,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.706,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://scotiapublic.advantage-preservation.com/viewer/GetPdfFile?47666720"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv31975_18920714_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.418,
+    0.801,
+    0.717,
+    0.9
+   ],
+   "ocr_hint": "tables call at Sommors' meat market.\nSteors $3.25. Hogs $5.20. Wiioat this day. Wlion hodied In 1835 he had\n5<)e. Corn 27c. Oats 21c. expended \u00a300.000 that ho h",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "scotiapublic.advantage-preservation.com",
+  "title_id": "adv31975",
+  "source_title_id": "31975",
+  "source_title": "Greeley Herald",
+  "town": "Greeley",
+  "state": "Nebraska",
+  "source_issue": "Padv_scotiapublic_31975_189207_rest_18920714",
+  "source_shard": "20261214-023202_00314_11bf7614e8",
+  "pages": [
+   1
+  ],
+  "page_urls": {
+   "1": "https://scotiapublic.advantage-preservation.com/viewer/GetPdfFile?47666717"
+  },
+  "county": "Greeley",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00206,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

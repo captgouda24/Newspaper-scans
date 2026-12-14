@@ -1,0 +1,95 @@
+{
+ "issue": "ML_adv31975_18911217e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4045,
+   "ocr_real_words": 0.863,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.845,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://scotiapublic.advantage-preservation.com/viewer/GetPdfFile?47666597"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4295,
+   "ocr_real_words": 0.8,
+   "ocr_clean": 0.919,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.751,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://scotiapublic.advantage-preservation.com/viewer/GetPdfFile?47666600"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv31975_18911217_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.148,
+    0.254,
+    0.438,
+    0.344
+   ],
+   "ocr_hint": "Steers $2.85, Hogs $3.10. Wheat 189), In front o* the court-hou<e at Greeley Onter.\n05c. Corn 25c. Oats2Dc. p ni., when and where duo attendance w|t| be",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "scotiapublic.advantage-preservation.com",
+  "title_id": "adv31975",
+  "source_title_id": "31975",
+  "source_title": "Greeley Herald",
+  "town": "Greeley",
+  "state": "Nebraska",
+  "source_issue": "Padv_scotiapublic_31975_189112_rest_18911217",
+  "source_shard": "20261214-013150_00305_b0c5b44e44",
+  "pages": [
+   4
+  ],
+  "page_urls": {
+   "4": "https://scotiapublic.advantage-preservation.com/viewer/GetPdfFile?47666600"
+  },
+  "county": "Greeley",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00185,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
