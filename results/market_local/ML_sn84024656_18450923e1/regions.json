@@ -1,0 +1,105 @@
+{
+ "issue": "ML_sn84024656_18450923e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12536,
+   "ocr_real_words": 0.637,
+   "ocr_clean": 0.864,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.562,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_appaloosa_ver01:data:sn84024656:00414184625:1845092301:0817"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 13823,
+   "ocr_real_words": 0.756,
+   "ocr_clean": 0.925,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.714,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_appaloosa_ver01:data:sn84024656:00414184625:1845092301:0818"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 14602,
+   "ocr_real_words": 0.675,
+   "ocr_clean": 0.899,
+   "ocr_digits": 0.068,
+   "ocr_q": 0.619,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_appaloosa_ver01:data:sn84024656:00414184625:1845092301:0819"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 15813,
+   "ocr_real_words": 0.674,
+   "ocr_clean": 0.881,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.606,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_appaloosa_ver01:data:sn84024656:00414184625:1845092301:0820"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84024656_18450923_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.435,
+    0.423,
+    0.587,
+    0.608
+   ],
+   "ocr_hint": "CRAIN \u2014 Wheat, has declined 5c, we quote it at 9tl lo\n95c for besi parcels Com 47*a50c. Oal* irom wagons\nand Depot, 35;i374<*.\ner r nails\u2014if to 44c.\nN. C. COTTO",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0026,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
