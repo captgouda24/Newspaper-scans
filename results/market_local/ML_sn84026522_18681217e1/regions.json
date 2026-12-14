@@ -1,0 +1,102 @@
+{
+ "issue": "ML_sn84026522_18681217e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8373,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6371,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.931,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7517,
+   "ocr_real_words": 0.856,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.84,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6714,
+   "ocr_real_words": 0.822,
+   "ocr_clean": 0.933,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.784,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84026522_18681217_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.166,
+    0.739,
+    0.295,
+    0.874
+   ],
+   "ocr_hint": "Flour Superfine. . . ..$1000I2 00\nLard Leaf in Bbls p It) 222.V\nPotatoes Irish bus 2 50\nMeal Good \"r3 bushel SOc\nEggs Pel dozen 20(oj2\"c\nPo ; r ir r y Chickens ",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00334,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3,
+   4
+  ],
+  "dropped": 2,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
