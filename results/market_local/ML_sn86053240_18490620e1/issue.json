@@ -1,0 +1,84 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn86053240_18490620e1",
+ "pages_checked": [
+  2,
+  3,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.34,
+    0.1,
+    0.62,
+    0.15
+   ],
+   "distant": false,
+   "heading": "Cotton.",
+   "market_place": "Charleston",
+   "date_text": null,
+   "source_text": null,
+   "note": "Prices from 5 3-4 to 7 1-2 cents per pound",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": null,
+     "price_text": "5 3-4 to 7 1-2",
+     "per_text": "cents per pound",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Charleston",
+    "state": "SC",
+    "lat": 32.7765656,
+    "lon": -79.9309216,
+    "miles": 83.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.01,
+    0.05,
+    0.17,
+    0.3
+   ],
+   "distant": true,
+   "heading": "Telegraphic News",
+   "market_place": "Liverpool",
+   "date_text": "June 14th, 1849",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Liverpool",
+    "state": null,
+    "lat": null,
+    "lon": null,
+    "miles": null,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "notes": "Page 3 duplicates page 2; the cotton item is recorded once, on page 2. The Liverpool market report on page 4 is a wire report, noted only."
+}
