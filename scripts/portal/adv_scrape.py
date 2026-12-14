@@ -159,7 +159,9 @@ def sample_nebraska():
 
 
 SAMPLE_COLS = ["unit", "host", "pub_id", "title", "town", "year", "month", "layer", "gap", "title_pages", "state",
-               "st", "county", "group", "in_ca"]
+               "st", "county", "group", "in_ca", "gapfill"]
+# gapfill: priority (1 first) of a Nebraska gap-fill unit (scripts/portal/adv_gapfill.py: a few title-months for a
+# county-year without a local price); empty for the regular sample. weekly_plan fetches gap-fill units first (tier G).
 
 
 def state_groups(units):
@@ -426,7 +428,8 @@ def fetch_rest(u, prelocate):
 
 # ---------------------------------------------------------------- weekly plan (town-decade screen, rest-of-month units)
 def weekly_plan(units, done, results):
-    """Fetch order [(tier, unit)] for units not done: A monthly units of pending town-decades, B monthly units of open
+    """Fetch order [(tier, unit)] for units not done: G gap-fill units (sample column gapfill, by priority, layer,
+    year; scripts/portal/adv_gapfill.py), A monthly units of pending town-decades, B monthly units of open
     ones, W rest-of-month units (weekly fill) of open town-decades, C monthly units of empty ones.
     Town-decade screen and usual pages as scripts/portal/weekly.py; a rest unit is made for each town-month of an open
     decade whose monthly unit gave an issue, for the town's title with the best hit rate that month, so the town gets
@@ -453,12 +456,15 @@ def weekly_plan(units, done, results):
     for s in st.values():
         s["status"] = ("open" if s["strong"] >= 1 or s["hits"] >= WK.OPEN_HITS else
                        "empty" if s["fetched"] >= min(WK.SCREEN_MIN, max(s["monthly"], 1)) else "pending")
-    A, B, C, rest = [], [], [], {}
+    A, B, C, Gf, rest = [], [], [], [], {}
     for u in units:
         k = tk(u)
         status = st[k]["status"]
         what = done.get(u["unit"])
         if what is None:
+            if str(u.get("gapfill") or "").strip():
+                Gf.append(u)
+                continue
             (A if status == "pending" else B if status == "open" else C).append(u)
         elif what != "empty" and status == "open":
             f, h = st[k]["papers"][u["pub_id"] + u["host"]]
@@ -469,7 +475,9 @@ def weekly_plan(units, done, results):
                           usual_pages=",".join(map(str, WK.usual_pages(table, u["host"] + u["pub_id"], int(u["year"])))))
                 rest[tm] = (score, ru)
     Wl = sorted((ru for _, ru in rest.values() if ru["unit"] not in done), key=lambda x: (x["year"], x["month"], x["unit"]))
-    return [("A", u) for u in A] + [("B", u) for u in B] + [("W", u) for u in Wl] + [("C", u) for u in C], st
+    Gf.sort(key=lambda u: (int(u["gapfill"]), int(u["layer"]), int(u["year"])))
+    return ([("G", u) for u in Gf] + [("A", u) for u in A] + [("B", u) for u in B] + [("W", u) for u in Wl] +
+            [("C", u) for u in C]), st
 
 
 _upload = [None]     # the shard upload running in the background (one at a time)
@@ -639,7 +647,7 @@ def fetch(hours, shard_size, max_units, weekly_on=True, min_pace=MIN_PACE, state
         import weekly as WK
         todo, st = weekly_plan(units, done, WK.load_results("adv"))
         log(f"plan: town-decades {dict(collections.Counter(s['status'] for s in st.values()))}; to fetch by tier "
-            f"{dict(collections.Counter(t for t, _ in todo))} (A screening, B open monthly, W rest-of-month weekly "
+            f"{dict(collections.Counter(t for t, _ in todo))} (G gap-fill, A screening, B open monthly, W rest-of-month weekly "
             f"fill, C empty monthly)")
     else:
         todo = [("M", u) for u in units if u["unit"] not in done]
@@ -684,7 +692,7 @@ def fetch(hours, shard_size, max_units, weekly_on=True, min_pace=MIN_PACE, state
                 log("server: " + U.ADAPT.report())
             log("requests per issue so far: " + ", ".join(
                 f"{t} {stats[t + '_req'] / stats[t + '_iss']:.2f} ({stats[t + '_iss']} issues, {stats[t + '_units']} units)"
-                for t in "ABWCM" if stats[t + "_iss"]))
+                for t in "GABWCM" if stats[t + "_iss"]))
         if sum(1 for _ in open(pend)) >= shard_size:
             n_shards = ship(n_shards)
     ship(n_shards, final=True)
@@ -692,7 +700,7 @@ def fetch(hours, shard_size, max_units, weekly_on=True, min_pace=MIN_PACE, state
         log("server: " + U.ADAPT.report())
     log(f"fetch: stopped after {n} units this run; requests per issue: " + ", ".join(
         f"{t} {stats[t + '_req'] / stats[t + '_iss']:.2f} ({stats[t + '_iss']} issues, {stats[t + '_units']} units)"
-        for t in "ABWCM" if stats[t + "_iss"]))
+        for t in "GABWCM" if stats[t + "_iss"]))
 
 
 # ---------------------------------------------------------------- fetch-block: one adv_fetch task (scripts/portal/adv_fetch.py)
