@@ -1,0 +1,86 @@
+{
+ "issue": "ML_adv30366_18961110e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3493,
+   "ocr_real_words": 0.84,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.81,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://dixoncounty.advantage-preservation.com/viewer/GetPdfFile?34352036"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 6490,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.087,
+   "ocr_q": 0.889,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://dixoncounty.advantage-preservation.com/viewer/GetPdfFile?34352037"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv30366_18961110_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.151,
+    0.701,
+    0.435,
+    1
+   ],
+   "ocr_hint": "The Vatican has received the names of $3.00 to $3.75; sheep, fair to choice, $2.00\nthe candidates for the rectorship of the to $3.50; wheat, No. 2 red, 74c to 7",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "dixoncounty.advantage-preservation.com",
+  "title_id": "adv30366",
+  "source_title_id": "30366",
+  "source_title": "Newcastle Times",
+  "town": "Newcastle",
+  "state": "Nebraska",
+  "source_issue": "Padv_dixoncounty_30366_189611_rest_18961110",
+  "source_shard": "20261214-053435_00328_dae89022dc",
+  "pages": [
+   2
+  ],
+  "page_urls": {
+   "2": "https://dixoncounty.advantage-preservation.com/viewer/GetPdfFile?34352037"
+  },
+  "county": "Dixon",
+  "in_ca": 0,
+  "gapfill": ""
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00169,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
