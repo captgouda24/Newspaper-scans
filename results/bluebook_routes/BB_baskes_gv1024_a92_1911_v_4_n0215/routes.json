@@ -1,0 +1,402 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_baskes_gv1024_a92_1911_v_4_n0215",
+ "type": "bluebook_routes",
+ "archive_id": "baskes_gv1024_a92_1911_v_4",
+ "title": "Official Automobile Blue Book 1911, vol. 4",
+ "year": 1911,
+ "volume": "4",
+ "region": "Middle West: OH, MI, IN, IL, WI, IA, MN, MO, NE (Mississippi valley and west)",
+ "leaves": [
+  215,
+  216,
+  217,
+  218,
+  219,
+  220,
+  221,
+  222
+ ],
+ "extra_leaves": [
+  223,
+  224,
+  225
+ ],
+ "none_found": false,
+ "notes": "Route 84A's header prints no explicit total mileage (total_mi null) and has no surface paragraph. Route 84A's own running directions end at Virginia (49.6 m), where text directs the reader to follow Route 84 to finish to Quincy; only places printed under 84A's own numbering are listed. 'Harristown' is passed 'over to the left/right' with no mileage figure attached to it specifically, so mi is null for that entry in both Route 85 and Route 85R. Route 85R's directions continue past the core pages onto EXTRA page 9 to reach its destination (Springfield), per instructions to follow continuing routes onto extra pages. Route 86's header appears only on EXTRA page 9 and is excluded from this task.",
+ "routes": [
+  {
+   "route": "84",
+   "origin": "Springfield",
+   "destination": "Quincy, Ill.",
+   "total_mi": 120.4,
+   "reverse_route": "79",
+   "surface": "Via Virginia, Beardstown and Rushville. First part to Beardstown being a direct route over good road, with one or two sandy stretches between Virginia and Beardstown. Rest of the way largely good clay surface in dry weather over rolling country.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Springfield",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 215,
+     "printed_page": null
+    },
+    {
+     "name": "Pleasant Plains",
+     "mi": 15.6,
+     "page": 1,
+     "leaf": 215,
+     "printed_page": null
+    },
+    {
+     "name": "Ashland",
+     "mi": 20.8,
+     "page": 1,
+     "leaf": 215,
+     "printed_page": null
+    },
+    {
+     "name": "Philadelphia",
+     "mi": 26.7,
+     "page": 1,
+     "leaf": 215,
+     "printed_page": null
+    },
+    {
+     "name": "Virginia",
+     "mi": 33.2,
+     "page": 2,
+     "leaf": 216,
+     "printed_page": null
+    },
+    {
+     "name": "Bluff Springs",
+     "mi": 40.7,
+     "page": 2,
+     "leaf": 216,
+     "printed_page": null
+    },
+    {
+     "name": "Beardstown",
+     "mi": 46.1,
+     "page": 2,
+     "leaf": 216,
+     "printed_page": null
+    },
+    {
+     "name": "Frederick",
+     "mi": 49.9,
+     "page": 2,
+     "leaf": 216,
+     "printed_page": null
+    },
+    {
+     "name": "Pleasant View",
+     "mi": 52.9,
+     "page": 2,
+     "leaf": 216,
+     "printed_page": null
+    },
+    {
+     "name": "Rushville",
+     "mi": 59.2,
+     "page": 2,
+     "leaf": 216,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Sterling",
+     "mi": 76.9,
+     "page": 3,
+     "leaf": 217,
+     "printed_page": null
+    },
+    {
+     "name": "Timewell",
+     "mi": 83.7,
+     "page": 3,
+     "leaf": 217,
+     "printed_page": null
+    },
+    {
+     "name": "Clayton",
+     "mi": 89.7,
+     "page": 3,
+     "leaf": 217,
+     "printed_page": null
+    },
+    {
+     "name": "Camp Point",
+     "mi": 95.7,
+     "page": 3,
+     "leaf": 217,
+     "printed_page": null
+    },
+    {
+     "name": "Coatsburg",
+     "mi": 101.2,
+     "page": 3,
+     "leaf": 217,
+     "printed_page": null
+    },
+    {
+     "name": "Paloma",
+     "mi": 104.0,
+     "page": 3,
+     "leaf": 217,
+     "printed_page": null
+    },
+    {
+     "name": "Fowler",
+     "mi": 108.3,
+     "page": 4,
+     "leaf": 218,
+     "printed_page": null
+    },
+    {
+     "name": "Quincy",
+     "mi": 120.4,
+     "page": 4,
+     "leaf": 218,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "84A",
+   "origin": "Springfield",
+   "destination": "Quincy via Jacksonville",
+   "total_mi": null,
+   "reverse_route": "79A",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Springfield",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 218,
+     "printed_page": null
+    },
+    {
+     "name": "Berlin",
+     "mi": 15.2,
+     "page": 4,
+     "leaf": 218,
+     "printed_page": null
+    },
+    {
+     "name": "Jacksonville",
+     "mi": 33.3,
+     "page": 5,
+     "leaf": 219,
+     "printed_page": null
+    },
+    {
+     "name": "Arcadia",
+     "mi": 41.0,
+     "page": 5,
+     "leaf": 219,
+     "printed_page": null
+    },
+    {
+     "name": "Virginia",
+     "mi": 49.6,
+     "page": 5,
+     "leaf": 219,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "85",
+   "origin": "Springfield",
+   "destination": "Champaign, Ill.",
+   "total_mi": 98.5,
+   "reverse_route": "85R",
+   "surface": "Via Decatur, Moroa and Monticello. Over mostly good natural roads in dry weather with several miles of gravel both sides of Decatur.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Springfield",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 219,
+     "printed_page": null
+    },
+    {
+     "name": "Dawson",
+     "mi": 10.0,
+     "page": 5,
+     "leaf": 219,
+     "printed_page": null
+    },
+    {
+     "name": "Buffalo",
+     "mi": 14.0,
+     "page": 5,
+     "leaf": 219,
+     "printed_page": null
+    },
+    {
+     "name": "Lanesville",
+     "mi": 19.0,
+     "page": 6,
+     "leaf": 220,
+     "printed_page": null
+    },
+    {
+     "name": "Illiopolis",
+     "mi": 24.0,
+     "page": 6,
+     "leaf": 220,
+     "printed_page": null
+    },
+    {
+     "name": "Mantic",
+     "mi": 30.5,
+     "page": 6,
+     "leaf": 220,
+     "printed_page": null
+    },
+    {
+     "name": "Harristown",
+     "mi": null,
+     "page": 6,
+     "leaf": 220,
+     "printed_page": null
+    },
+    {
+     "name": "Decatur",
+     "mi": 42.0,
+     "page": 6,
+     "leaf": 220,
+     "printed_page": null
+    },
+    {
+     "name": "Moroa",
+     "mi": 55.0,
+     "page": 6,
+     "leaf": 220,
+     "printed_page": null
+    },
+    {
+     "name": "Monticello",
+     "mi": 76.0,
+     "page": 6,
+     "leaf": 220,
+     "printed_page": null
+    },
+    {
+     "name": "Savoy",
+     "mi": 94.3,
+     "page": 6,
+     "leaf": 220,
+     "printed_page": null
+    },
+    {
+     "name": "Champaign",
+     "mi": 98.5,
+     "page": 6,
+     "leaf": 220,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "85R",
+   "origin": "Champaign",
+   "destination": "Springfield, Ill.",
+   "total_mi": 98.5,
+   "reverse_route": "85",
+   "surface": "Via Monticello, Moroa and Decatur. Mostly good natural road in dry weather, with fine stretches of gravel both sides of Decatur.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Champaign",
+     "mi": 0.0,
+     "page": 7,
+     "leaf": 221,
+     "printed_page": null
+    },
+    {
+     "name": "Savoy",
+     "mi": 4.2,
+     "page": 7,
+     "leaf": 221,
+     "printed_page": null
+    },
+    {
+     "name": "Monticello",
+     "mi": 22.6,
+     "page": 8,
+     "leaf": 222,
+     "printed_page": null
+    },
+    {
+     "name": "Moroa",
+     "mi": 43.5,
+     "page": 8,
+     "leaf": 222,
+     "printed_page": null
+    },
+    {
+     "name": "Decatur",
+     "mi": 56.5,
+     "page": 8,
+     "leaf": 222,
+     "printed_page": null
+    },
+    {
+     "name": "Harristown",
+     "mi": null,
+     "page": 8,
+     "leaf": 222,
+     "printed_page": null
+    },
+    {
+     "name": "Mantic",
+     "mi": 68.0,
+     "page": 8,
+     "leaf": 222,
+     "printed_page": null
+    },
+    {
+     "name": "Illiopolis",
+     "mi": 74.5,
+     "page": 9,
+     "leaf": 223,
+     "printed_page": null
+    },
+    {
+     "name": "Lanesville",
+     "mi": 79.5,
+     "page": 9,
+     "leaf": 223,
+     "printed_page": null
+    },
+    {
+     "name": "Buffalo",
+     "mi": 84.5,
+     "page": 9,
+     "leaf": 223,
+     "printed_page": null
+    },
+    {
+     "name": "Dawson",
+     "mi": 88.5,
+     "page": 9,
+     "leaf": 223,
+     "printed_page": null
+    },
+    {
+     "name": "Springfield",
+     "mi": 98.5,
+     "page": 9,
+     "leaf": 223,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

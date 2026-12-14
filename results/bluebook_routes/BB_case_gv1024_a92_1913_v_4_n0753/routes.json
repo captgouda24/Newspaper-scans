@@ -1,0 +1,274 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1913_v_4_n0753",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1913_v_4",
+ "title": "Official Automobile Blue Book 1913, vol. 4",
+ "year": 1913,
+ "volume": "4",
+ "region": "Middle West: IL, WI, OH, IN, MI, KY (IA extension routes only)",
+ "leaves": [
+  753,
+  754,
+  755,
+  756,
+  757,
+  758
+ ],
+ "extra_leaves": [
+  759,
+  760,
+  761
+ ],
+ "none_found": false,
+ "notes": "Route 571: the figure for North Kingsville's mileage is cut off at the page edge on page 3 (printed as '63.' with the decimal digit illegible), so mi is null. Route 571A's header appears on CORE page 5, but the route continues through CORE page 6 (no route text, ads only) and onto EXTRA pages 7-9; it does not reach its destination (Buffalo) within the provided pages, so complete is false.",
+ "routes": [
+  {
+   "route": "571",
+   "origin": "Cleveland, O.",
+   "destination": "Erie, Pa.",
+   "total_mi": 101.0,
+   "reverse_route": "573A",
+   "surface": "Via Painesville, Ashtabula and Conneaut. Good gravel or stone roads all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cleveland",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 754,
+     "printed_page": null
+    },
+    {
+     "name": "Euclid",
+     "mi": 10.4,
+     "page": 2,
+     "leaf": 754,
+     "printed_page": null
+    },
+    {
+     "name": "Wickliffe",
+     "mi": 14.2,
+     "page": 2,
+     "leaf": 754,
+     "printed_page": null
+    },
+    {
+     "name": "Willoughby",
+     "mi": 18.8,
+     "page": 2,
+     "leaf": 754,
+     "printed_page": null
+    },
+    {
+     "name": "Mentor",
+     "mi": 23.4,
+     "page": 2,
+     "leaf": 754,
+     "printed_page": null
+    },
+    {
+     "name": "Painesville",
+     "mi": 29.3,
+     "page": 2,
+     "leaf": 754,
+     "printed_page": null
+    },
+    {
+     "name": "Madison",
+     "mi": 40.1,
+     "page": 2,
+     "leaf": 754,
+     "printed_page": null
+    },
+    {
+     "name": "Unionville",
+     "mi": 42.6,
+     "page": 2,
+     "leaf": 754,
+     "printed_page": null
+    },
+    {
+     "name": "Geneva",
+     "mi": 47.0,
+     "page": 2,
+     "leaf": 754,
+     "printed_page": null
+    },
+    {
+     "name": "Saybrook",
+     "mi": 51.3,
+     "page": 2,
+     "leaf": 754,
+     "printed_page": null
+    },
+    {
+     "name": "Ashtabula",
+     "mi": 57.1,
+     "page": 2,
+     "leaf": 754,
+     "printed_page": null
+    },
+    {
+     "name": "North Kingsville",
+     "mi": null,
+     "page": 3,
+     "note": "illegible",
+     "leaf": 755,
+     "printed_page": null
+    },
+    {
+     "name": "Amboy",
+     "mi": 67.4,
+     "page": 3,
+     "leaf": 755,
+     "printed_page": null
+    },
+    {
+     "name": "Conneaut",
+     "mi": 70.9,
+     "page": 3,
+     "leaf": 755,
+     "printed_page": null
+    },
+    {
+     "name": "West Springfield",
+     "mi": 75.4,
+     "page": 3,
+     "leaf": 755,
+     "printed_page": null
+    },
+    {
+     "name": "East Springfield",
+     "mi": 79.2,
+     "page": 3,
+     "leaf": 755,
+     "printed_page": null
+    },
+    {
+     "name": "Girard",
+     "mi": 84.6,
+     "page": 5,
+     "leaf": 757,
+     "printed_page": null
+    },
+    {
+     "name": "Fairview",
+     "mi": 88.5,
+     "page": 5,
+     "leaf": 757,
+     "printed_page": null
+    },
+    {
+     "name": "Erie",
+     "mi": 101.0,
+     "page": 5,
+     "leaf": 757,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "571A",
+   "origin": "Erie, Pa.",
+   "destination": "Buffalo, N. Y.",
+   "total_mi": 89.6,
+   "reverse_route": "573",
+   "surface": "Via Westfield and Fredonia. Practically all good gravel roads with the exception of a few short stretches east of Silver Creek, but only after very heavy rains.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Erie",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 757,
+     "printed_page": null
+    },
+    {
+     "name": "Harbor Creek",
+     "mi": 8.2,
+     "page": 8,
+     "leaf": 760,
+     "printed_page": null
+    },
+    {
+     "name": "North East",
+     "mi": 15.2,
+     "page": 8,
+     "leaf": 760,
+     "printed_page": null
+    },
+    {
+     "name": "State Line",
+     "mi": 19.8,
+     "page": 8,
+     "leaf": 760,
+     "printed_page": null
+    },
+    {
+     "name": "Ripley",
+     "mi": 22.7,
+     "page": 8,
+     "leaf": 760,
+     "printed_page": null
+    },
+    {
+     "name": "Westfield",
+     "mi": 30.5,
+     "page": 8,
+     "leaf": 760,
+     "printed_page": null
+    },
+    {
+     "name": "Portland",
+     "mi": 37.4,
+     "page": 8,
+     "leaf": 760,
+     "printed_page": null
+    },
+    {
+     "name": "Brocton",
+     "mi": 38.9,
+     "page": 8,
+     "leaf": 760,
+     "printed_page": null
+    },
+    {
+     "name": "Fredonia",
+     "mi": 45.7,
+     "page": 8,
+     "leaf": 760,
+     "printed_page": null
+    },
+    {
+     "name": "Sheridan",
+     "mi": 51.6,
+     "page": 9,
+     "leaf": 761,
+     "printed_page": null
+    },
+    {
+     "name": "Silver Creek",
+     "mi": 57.4,
+     "page": 9,
+     "leaf": 761,
+     "printed_page": null
+    },
+    {
+     "name": "Irving",
+     "mi": 60.8,
+     "page": 9,
+     "leaf": 761,
+     "printed_page": null
+    },
+    {
+     "name": "Evans",
+     "mi": 68.4,
+     "page": 9,
+     "leaf": 761,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

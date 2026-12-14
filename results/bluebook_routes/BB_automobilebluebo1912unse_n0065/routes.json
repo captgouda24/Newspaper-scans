@@ -1,0 +1,464 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_automobilebluebo1912unse_n0065",
+ "type": "bluebook_routes",
+ "archive_id": "automobilebluebo1912unse",
+ "title": "Official Automobile Blue Book 1912, vol. 4",
+ "year": 1912,
+ "volume": "4",
+ "region": "Central States: IL, IN, KY, MI, OH, WI",
+ "leaves": [
+  65,
+  66,
+  67,
+  68,
+  69,
+  70
+ ],
+ "extra_leaves": [
+  71,
+  72,
+  73
+ ],
+ "none_found": false,
+ "notes": "Route 3's header was not on these core pages (it began on an earlier page), so it was excluded per instructions. Routes 8 and 9 both follow Route 1 to Valparaiso (mileage 50.9) where the odometer resets to zero; later mileages were rebased by adding 50.9 to the printed figures.",
+ "routes": [
+  {
+   "route": "4",
+   "origin": "Michigan City, Ind.",
+   "destination": "St. Joseph, Mich.",
+   "total_mi": 40.8,
+   "reverse_route": "764",
+   "surface": "Via New Buffalo and Lakeside. Not highly recommended, particularly in very dry weather, on account of the sand coming into and going out of New Buffalo. Some other soft spots beyond but not so bad.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Michigan City",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 68,
+     "printed_page": null
+    },
+    {
+     "name": "New Buffalo",
+     "mi": 10.0,
+     "page": 4,
+     "leaf": 68,
+     "printed_page": null
+    },
+    {
+     "name": "Lakeside",
+     "mi": 16.0,
+     "page": 4,
+     "leaf": 68,
+     "printed_page": null
+    },
+    {
+     "name": "Sawyer",
+     "mi": 21.0,
+     "page": 4,
+     "leaf": 68,
+     "printed_page": null
+    },
+    {
+     "name": "Bridgman",
+     "mi": 27.1,
+     "page": 4,
+     "leaf": 68,
+     "printed_page": null
+    },
+    {
+     "name": "Stevensville",
+     "mi": 33.7,
+     "page": 5,
+     "leaf": 69,
+     "printed_page": null
+    },
+    {
+     "name": "St. Joseph",
+     "mi": 40.8,
+     "page": 5,
+     "leaf": 69,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "6",
+   "origin": "Chicago, Ill.",
+   "destination": "St. Joseph, Mich.",
+   "total_mi": 115.7,
+   "reverse_route": "763",
+   "surface": "This route is identical with the South Bend routes with over 80 miles of macadam or gravel. West of there a mixture of gravel with about 12 miles of soft sandy road from Galien to Stevensville. However, we believe it to be the best route under ordinary conditions.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Chicago",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 69,
+     "printed_page": null
+    },
+    {
+     "name": "Hudson Lake",
+     "mi": 83.4,
+     "page": 5,
+     "leaf": 69,
+     "printed_page": null
+    },
+    {
+     "name": "Galien",
+     "mi": 91.2,
+     "page": 5,
+     "leaf": 69,
+     "printed_page": null
+    },
+    {
+     "name": "Glendora",
+     "mi": 97.0,
+     "page": 5,
+     "leaf": 69,
+     "printed_page": null
+    },
+    {
+     "name": "Hill's Corners",
+     "mi": 98.0,
+     "page": 5,
+     "leaf": 69,
+     "printed_page": null
+    },
+    {
+     "name": "Baroda",
+     "mi": 104.1,
+     "page": 5,
+     "leaf": 69,
+     "printed_page": null
+    },
+    {
+     "name": "Stevensville",
+     "mi": 108.5,
+     "page": 5,
+     "leaf": 69,
+     "printed_page": null
+    },
+    {
+     "name": "St. Joseph",
+     "mi": 115.7,
+     "page": 5,
+     "leaf": 69,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "6A",
+   "origin": "Chicago, Ill.",
+   "destination": "St. Joseph, Mich.",
+   "total_mi": 119.2,
+   "reverse_route": "763 A",
+   "surface": "Via Hudson Lake and Buchanan. Very sandy from Buchanan to within six miles of St. Joe.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Chicago",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 70,
+     "printed_page": null
+    },
+    {
+     "name": "Hudson Lake",
+     "mi": 81.3,
+     "page": 6,
+     "leaf": 70,
+     "printed_page": null
+    },
+    {
+     "name": "Warwick",
+     "mi": 88.1,
+     "page": 6,
+     "leaf": 70,
+     "printed_page": null
+    },
+    {
+     "name": "Buchanan",
+     "mi": 97.4,
+     "page": 6,
+     "leaf": 70,
+     "printed_page": null
+    },
+    {
+     "name": "Arden",
+     "mi": 109.1,
+     "page": 6,
+     "leaf": 70,
+     "printed_page": null
+    },
+    {
+     "name": "St. Joseph",
+     "mi": 119.2,
+     "page": 6,
+     "leaf": 70,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "8",
+   "origin": "Chicago, Ill.",
+   "destination": "Fort Wayne, Ind.",
+   "total_mi": 166.1,
+   "reverse_route": "473",
+   "surface": "Direct route via Valparaiso and Plymouth, but has the objection of about 20 miles of rather poor road with some sand just after leaving the South Bend route beyond Valparaiso.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Chicago",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 70,
+     "printed_page": null
+    },
+    {
+     "name": "Valparaiso",
+     "mi": 50.9,
+     "page": 6,
+     "leaf": 70,
+     "printed_page": null
+    },
+    {
+     "name": "Wanatah",
+     "mi": 60.9,
+     "printed_mi": 10.0,
+     "note": "reset",
+     "page": 7,
+     "leaf": 71,
+     "printed_page": null
+    },
+    {
+     "name": "Hanna",
+     "mi": 68.5,
+     "printed_mi": 17.6,
+     "note": "reset",
+     "page": 7,
+     "leaf": 71,
+     "printed_page": null
+    },
+    {
+     "name": "Hamlet",
+     "mi": 80.3,
+     "printed_mi": 29.4,
+     "note": "reset",
+     "page": 7,
+     "leaf": 71,
+     "printed_page": null
+    },
+    {
+     "name": "Donaldson",
+     "mi": 88.6,
+     "printed_mi": 37.7,
+     "note": "reset",
+     "page": 7,
+     "leaf": 71,
+     "printed_page": null
+    },
+    {
+     "name": "Plymouth",
+     "mi": 96.0,
+     "printed_mi": 45.1,
+     "note": "reset",
+     "page": 7,
+     "leaf": 71,
+     "printed_page": null
+    },
+    {
+     "name": "Bourbon",
+     "mi": 107.5,
+     "printed_mi": 56.6,
+     "note": "reset",
+     "page": 7,
+     "leaf": 71,
+     "printed_page": null
+    },
+    {
+     "name": "Etna Green",
+     "mi": 112.2,
+     "printed_mi": 61.3,
+     "note": "reset",
+     "page": 7,
+     "leaf": 71,
+     "printed_page": null
+    },
+    {
+     "name": "Atwood",
+     "mi": 116.9,
+     "printed_mi": 66.0,
+     "note": "reset",
+     "page": 7,
+     "leaf": 71,
+     "printed_page": null
+    },
+    {
+     "name": "Warsaw",
+     "mi": 124.3,
+     "printed_mi": 73.4,
+     "note": "reset",
+     "page": 7,
+     "leaf": 71,
+     "printed_page": null
+    },
+    {
+     "name": "Pierceton",
+     "mi": 133.4,
+     "printed_mi": 82.5,
+     "note": "reset",
+     "page": 8,
+     "leaf": 72,
+     "printed_page": null
+    },
+    {
+     "name": "Larwell",
+     "mi": 138.6,
+     "printed_mi": 87.7,
+     "note": "reset",
+     "page": 8,
+     "leaf": 72,
+     "printed_page": null
+    },
+    {
+     "name": "Columbia City",
+     "mi": 146.1,
+     "printed_mi": 95.2,
+     "note": "reset",
+     "page": 8,
+     "leaf": 72,
+     "printed_page": null
+    },
+    {
+     "name": "Fort Wayne",
+     "mi": 166.1,
+     "printed_mi": 115.2,
+     "note": "reset",
+     "page": 8,
+     "leaf": 72,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "9",
+   "origin": "Chicago, Ill.",
+   "destination": "Logansport, Ind.",
+   "total_mi": 129.9,
+   "reverse_route": "424",
+   "surface": "Via Valparaiso and Knox. Good roads with the exception of about 20 miles of rather poor road with some sand just after leaving Valparaiso.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Chicago",
+     "mi": 0.0,
+     "page": 8,
+     "leaf": 72,
+     "printed_page": null
+    },
+    {
+     "name": "Valparaiso",
+     "mi": 50.9,
+     "page": 8,
+     "leaf": 72,
+     "printed_page": null
+    },
+    {
+     "name": "Wanatah",
+     "mi": 60.9,
+     "printed_mi": 10.0,
+     "note": "reset",
+     "page": 8,
+     "leaf": 72,
+     "printed_page": null
+    },
+    {
+     "name": "Hanna",
+     "mi": 68.5,
+     "printed_mi": 17.6,
+     "note": "reset",
+     "page": 8,
+     "leaf": 72,
+     "printed_page": null
+    },
+    {
+     "name": "Knox",
+     "mi": 84.2,
+     "printed_mi": 33.3,
+     "note": "reset",
+     "page": 9,
+     "leaf": 73,
+     "printed_page": null
+    },
+    {
+     "name": "Bass Lake",
+     "mi": 90.3,
+     "printed_mi": 39.4,
+     "note": "reset",
+     "page": 9,
+     "leaf": 73,
+     "printed_page": null
+    },
+    {
+     "name": "Bass Lake Jct.",
+     "mi": 92.8,
+     "printed_mi": 41.9,
+     "note": "reset",
+     "page": 9,
+     "leaf": 73,
+     "printed_page": null
+    },
+    {
+     "name": "Winamac",
+     "mi": 101.8,
+     "printed_mi": 50.9,
+     "note": "reset",
+     "page": 9,
+     "leaf": 73,
+     "printed_page": null
+    },
+    {
+     "name": "Star City",
+     "mi": 110.2,
+     "printed_mi": 59.3,
+     "note": "reset",
+     "page": 9,
+     "leaf": 73,
+     "printed_page": null
+    },
+    {
+     "name": "Oak",
+     "mi": 114.4,
+     "printed_mi": 63.5,
+     "note": "reset",
+     "page": 9,
+     "leaf": 73,
+     "printed_page": null
+    },
+    {
+     "name": "Royal Center",
+     "mi": 119.2,
+     "printed_mi": 68.3,
+     "note": "reset",
+     "page": 9,
+     "leaf": 73,
+     "printed_page": null
+    },
+    {
+     "name": "Logansport",
+     "mi": 129.9,
+     "printed_mi": 79.0,
+     "note": "reset",
+     "page": 9,
+     "leaf": 73,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
