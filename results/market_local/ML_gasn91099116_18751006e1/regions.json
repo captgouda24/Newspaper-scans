@@ -1,0 +1,132 @@
+{
+ "issue": "ML_gasn91099116_18751006e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5481,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4672,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4782,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3355,
+   "ocr_real_words": 0.854,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn91099116_18751006_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.316,
+    0.266,
+    0.505,
+    0.359
+   ],
+   "ocr_hint": "CALHOUN PRICES CURRENT.\nCORRECTED WEEKLY BY BOAZ & BARRETT. requires it Dr.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "gasn91099116_18751006_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.317,
+    0.457,
+    0.543,
+    0.541
+   ],
+   "ocr_hint": "ATLANTA PRICES CURRENT. \u201cFrom actual experienee",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn91099116",
+  "source_title_id": "sn91099116",
+  "source_title": "Calhoun weekly times.",
+  "town": "Calhoun",
+  "state": "Georgia",
+  "source_issue": "Pga_sn91099116e1_18751006",
+  "source_shard": "20261213-202245_00017",
+  "pages": [
+   2
+  ],
+  "page_urls": {
+   "2": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gu_calweeklytimes02_ver01%2Fdata%2Fsn91099116%2F11003584%2F1875100601%2F0226.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn91099116",
+  "county": "Gordon",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn91099116/1875-10-06/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00189,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
