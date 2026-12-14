@@ -1,0 +1,109 @@
+{
+ "issue": "ML_sn83035083_18861118e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7409,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.876,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027224:1886111801:0486"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5969,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.885,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027224:1886111801:0487"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4930,
+   "ocr_real_words": 0.865,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.849,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027224:1886111801:0489"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7726,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.872,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_fu_ver01:data:sn83035083:00296027224:1886111801:0490"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035083_18861118_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.597,
+    0.188,
+    0.941,
+    0.297
+   ],
+   "ocr_hint": "Wheat Middlings 15 OO\nBarley Meal. IG-OO\nKje Short! 15.00\nWe pay 35c for Oats, 75c to $S i o ? 5 13 e j\n78c for Wheat.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00471,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
