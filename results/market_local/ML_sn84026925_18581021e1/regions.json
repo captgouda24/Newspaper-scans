@@ -1,0 +1,127 @@
+{
+ "issue": "ML_sn84026925_18581021e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7541,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.922,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 9022,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8563,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.087,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8894,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.886,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84026925_18581021_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.682,
+    0.527,
+    0.958,
+    0.801
+   ],
+   "ocr_hint": "SUGAR, Brown, lb 10 ? 124\nSALT. W sack ? 2 00 I\nYARN, bunch 1 20 ? 1 80\nBACON, Hams, $ lb @ 184 ' Oct. 6. Paid J. W. P. Hope for twenty-one\nBUTTER, 3) lb 12} ? ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84026925_18581021_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.682,
+    0.789,
+    0.971,
+    1
+   ],
+   "ocr_hint": "CHARLESTON PRICES CURRENT, i\nCORRECTED WEEKLY BY J. A. ESTES & CO. 1 Paid out since, building Kell's bridge, $1,019 00\nBAGGING, Gunny, ft yd ? 16\nBALE ROPE, ft ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84026925_18581021_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.82,
+    0.128,
+    0.971,
+    0.25
+   ],
+   "ocr_hint": "upwards of 1 ,f>00 bales, at about former prices,\nlamely, 9 a 12c. ': ?\nThe sales of cotton to-day are 1,000 bales, clo*\nling quiet. Rates in flour are nearly s",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00392,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   5
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
