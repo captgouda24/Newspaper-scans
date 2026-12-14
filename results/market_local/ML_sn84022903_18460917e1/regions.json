@@ -1,0 +1,114 @@
+{
+ "issue": "ML_sn84022903_18460917e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12903,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11984,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.929,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 12702,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13566,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.006,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84022903_18460917_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.284,
+    0.66,
+    0.43,
+    0.769
+   ],
+   "ocr_hint": "Prices\u2014Beef Cattle\u2014 An advance was effected, and we\nquote to correspond\u2014extrab 50 ; first quality 85 a 525 ; second\n425a475; third \u00a73 a \u00a74.\nuftwe;'\u2014rv\u2018;uking Ca",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84022903_18460917_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.291,
+    0.329,
+    0.423,
+    0.431
+   ],
+   "ocr_hint": "CASH PRICES CURRENT.\npUCE, PropUCE, Irox & STeEL, PLASTER, SaLT, LIME, &c. &c.\nCLAPP, at the Depot Store, Concord, N. H.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00372,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
