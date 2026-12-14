@@ -1,0 +1,117 @@
+{
+ "issue": "ML_sn84022932_18541216e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13143,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.937,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nhd:batch_nhd_jefferson_ver01:data:sn84022932:00542868491:1854121601:0405"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11194,
+   "ocr_real_words": 0.952,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.963,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nhd:batch_nhd_jefferson_ver01:data:sn84022932:00542868491:1854121601:0406"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 14149,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nhd:batch_nhd_jefferson_ver01:data:sn84022932:00542868491:1854121601:0407"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11148,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.931,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nhd:batch_nhd_jefferson_ver01:data:sn84022932:00542868491:1854121601:0408"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84022932_18541216_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.135,
+    0.373,
+    0.269,
+    0.73
+   ],
+   "ocr_hint": "Corrected Weekly, by W. Odlin.\nAPPLES, green, perbbl, - - - $L00@1.25\ns ried, per ib., - - - - 4@5\nBEEF, per hund., - - - - - 6.50 @ 8.00\nBEANS, white, per bush",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84022932_18541216_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.135,
+    0.715,
+    0.269,
+    0.873
+   ],
+   "ocr_hint": ": BOSTON MARKET.\nProvisions.\u2014Pork is firm and in fair demand. Sales\nof prime at 13.50; mess at ;::.75 @ 15; and clear at\n$16.50 @l7 per bbl., 4 mos. sis in fair",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00301,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
