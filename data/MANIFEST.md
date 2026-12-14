@@ -953,3 +953,37 @@ winter-wheat columns, so every correct reader failed precision. Rye rows added t
 | `work/gold/stat_table/answers/ST_quarterlyreporto00unse_n0010/cells.csv` | 40K | `2e054a88ac494a55` | 74 rows (73 counties + Total) x 6 columns (winter wheat, rye) | main |
 | `work/gold/stat_table/answers/ST_quarterlyreporto00unse_n0010/page.json` | 4K | `65c4f6b42e7bdf57` | page.json with columns c1-c6 | main |
 | `work/gold/stat_table/params.json` | 4K | `b41f1d9ba47b124e` | 3 calibration tasks | main |
+
+## Blue Book page images on HF (2026-12-14, `maps/bluebook/pages/` in the public dataset captgouda24/newspaper-ads-data)
+Public-domain Automobile Blue Book pages, rendered from the archive.org Text PDFs (PDF page leaf+1 = archive.org n<leaf>,
+checked per volume against the archive.org page images) as 1600 px greyscale JPEG q75, one file per leaf a bluebook_routes
+task of tier 1 or 2 reads (core and extra leaves): `maps/bluebook/pages/<archive_id>/n<leaf>.jpg`. The queue's
+bluebook_routes index rows of these volumes carry `hf_dir`; readers fetch from HF first and fall back to archive.org (a
+tier-3 leaf of the same volume is not staged and comes from archive.org). Made by `scripts/maps/bluebook_stage_hf.py`;
+per-volume record in `data/maps/bluebook_hf_pages.csv` (on main). 17 volumes, 9,468 pages, 4.86 GB.
+| Path | Size | SHA-256 (prefix) | Content | Branch |
+|---|---|---|---|---|
+| `maps/bluebook/pages/case_gv1024_a92_1917_vol_5/` | 608M | per file (LFS) | 1135 page images, Automobile Blue Book 1917 vol. 5 (IL, WI, MN, IA, MO with extensions (incl. NE, KS)) | HF main |
+| `maps/bluebook/pages/automobilebluebo1912unse/` | 476M | per file (LFS) | 828 page images, Automobile Blue Book 1912 vol. 4 (Central States: IL, IN, KY, MI, OH, WI) | HF main |
+| `maps/bluebook/pages/case_gv1024_a92_1920_v_4/` | 521M | per file (LFS) | 909 page images, Automobile Blue Book 1920 vol. 4 (IN, KY, MI, OH) | HF main |
+| `maps/bluebook/pages/case_gv1024_a92_1920_v_7/` | 457M | per file (LFS) | 805 page images, Automobile Blue Book 1920 vol. 7 (CO, NE, KS, TX, NM, AZ, OK, AR, LA) | HF main |
+| `maps/bluebook/pages/baskes_gv1024_a92_1910_vol_3/` | 4M | per file (LFS) | 9 page images, Automobile Blue Book 1910 vol. 3 (NJ, PA, DE, MD and the South (minor OH extension routes)) | HF main |
+| `maps/bluebook/pages/case_gv1024_a92_1920_vol_10/` | 384M | per file (LFS) | 703 page images, Automobile Blue Book 1920 vol. 10 (ND, SD, KS, MT, WY, CO, AB, SK, MB (plus NE)) | HF main |
+| `maps/bluebook/pages/case_gv1024_a92_1920_vol_3/` | 11M | per file (LFS) | 20 page images, Automobile Blue Book 1920 vol. 3 (NJ, PA, MD, DE, DC, VA, WV (minor OH extension routes)) | HF main |
+| `maps/bluebook/pages/case_gv_1024_a92_1910_vol_1/` | 4M | per file (LFS) | 9 page images, Automobile Blue Book 1910 vol. 1 (New York and Canada) | HF main |
+| `maps/bluebook/pages/baskes_gv1024_a92_1911_v_4/` | 444M | per file (LFS) | 1019 page images, Automobile Blue Book 1911 vol. 4 (Middle West: OH, MI, IN, IL, WI, IA, MN, MO, NE (Mississippi valley and west)) | HF main |
+| `maps/bluebook/pages/baskes_gv1024_a92_1916_v_3/` | 4M | per file (LFS) | 8 page images, Automobile Blue Book 1916 vol. 3 (DE, MD, NJ, PA, VA, WV) | HF main |
+| `maps/bluebook/pages/case_gv_1024_a92_1915_v_4/` | 539M | per file (LFS) | 1045 page images, Automobile Blue Book 1915 vol. 4 (Middle West: IL, IN, OH, WI, MI, KY (IA extension routes only)) | HF main |
+| `maps/bluebook/pages/officialautomobi00unse_0/` | 37M | per file (LFS) | 59 page images, Automobile Blue Book 1921 vol. 9 (AB, BC, ID, MB, MT, NE, ND, OR, SK, SD, northern UT, WA, WY) | HF main |
+| `maps/bluebook/pages/case_gv1024_a92_1913_v_4/` | 422M | per file (LFS) | 977 page images, Automobile Blue Book 1913 vol. 4 (Middle West: IL, WI, OH, IN, MI, KY (IA extension routes only)) | HF main |
+| `maps/bluebook/pages/case_gv1024_a92_1914_v_4/` | 447M | per file (LFS) | 975 page images, Automobile Blue Book 1914 vol. 4 (Middle West: IL, IN, WI, OH, MI, KY (IA extension routes only)) | HF main |
+| `maps/bluebook/pages/case_gv1024_a92_1915_v_3/` | 11M | per file (LFS) | 25 page images, Automobile Blue Book 1915 vol. 3 (NJ, PA and the South) | HF main |
+| `maps/bluebook/pages/case_gv1024_a92_1917_v_3/` | 5M | per file (LFS) | 9 page images, Automobile Blue Book 1917 vol. 3 (NJ, PA, MD, DE, northern VA, WV) | HF main |
+| `maps/bluebook/pages/case_gv1024_a92_1917_vol_4/` | 482M | per file (LFS) | 933 page images, Automobile Blue Book 1917 vol. 4 (OH, MI, IN, KY with extensions into NY, PA, TN, IL) | HF main |
+| `maps/bluebook/baskes_gv1024_a92_1910_vol_3.pdf` | 59M | `b1a25cb311b49a9a` | Automobile Blue Book 1910 vol. 3 (NJ, PA, DE, MD and the South (minor OH extension routes)); archive.org https://archive.org/details/baskes_gv1024_a92_1910_vol_3 file `baskes_gv1024_a92_1910_vol_3.pdf`, md5-verified, uploaded 2026-12-14 as the source of its pages | HF main |
+| `maps/bluebook/baskes_gv1024_a92_1916_v_3.pdf` | 88M | `a6e2c495a9afc910` | Automobile Blue Book 1916 vol. 3 (DE, MD, NJ, PA, VA, WV); archive.org https://archive.org/details/baskes_gv1024_a92_1916_v_3 file `baskes_gv1024_a92_1916_v_3.pdf`, md5-verified, uploaded 2026-12-14 as the source of its pages | HF main |
+| `maps/bluebook/case_gv1024_a92_1915_v_3.pdf` | 83M | `53511015d77b5d6d` | Automobile Blue Book 1915 vol. 3 (NJ, PA and the South); archive.org https://archive.org/details/case_gv1024_a92_1915_v_3 file `case_gv1024_a92_1915_v_3.pdf`, md5-verified, uploaded 2026-12-14 as the source of its pages | HF main |
+| `maps/bluebook/case_gv1024_a92_1917_v_3.pdf` | 78M | `e0fec72dae5b98c0` | Automobile Blue Book 1917 vol. 3 (NJ, PA, MD, DE, northern VA, WV); archive.org https://archive.org/details/case_gv1024_a92_1917_v_3 file `case_gv1024_a92_1917_v_3.pdf`, md5-verified, uploaded 2026-12-14 as the source of its pages | HF main |
+| `maps/bluebook/case_gv1024_a92_1920_vol_3.pdf` | 91M | `dab91010a1fde8c0` | Automobile Blue Book 1920 vol. 3 (NJ, PA, MD, DE, DC, VA, WV (minor OH extension routes)); archive.org https://archive.org/details/case_gv1024_a92_1920_vol_3 file `case_gv1024_a92_1920_vol_3.pdf`, md5-verified, uploaded 2026-12-14 as the source of its pages | HF main |
+| `maps/bluebook/case_gv_1024_a92_1910_vol_1.pdf` | 60M | `ef7fc2cb1b577503` | Automobile Blue Book 1910 vol. 1 (New York and Canada); archive.org https://archive.org/details/case_gv_1024_a92_1910_vol_1 file `case_gv_1024_a92_1910_vol_1.pdf`, md5-verified, uploaded 2026-12-14 as the source of its pages | HF main |
+| `data/maps/bluebook_hf_pages.csv` | 4K | (in repo) | archive_id, hf_dir, pages, bytes, PDF used, leaf offset, match scores, date | main |
