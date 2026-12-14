@@ -1,0 +1,475 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1917_vol_4_n0541",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1917_vol_4",
+ "title": "Official Automobile Blue Book 1917, vol. 4",
+ "year": 1917,
+ "volume": "4",
+ "region": "OH, MI, IN, KY with extensions into NY, PA, TN, IL",
+ "leaves": [
+  541,
+  542,
+  543,
+  544,
+  545,
+  546
+ ],
+ "extra_leaves": [
+  547,
+  548,
+  549
+ ],
+ "none_found": false,
+ "notes": "Many totals on pages 1-2 and 4-6 are torn/cut off on the page margin; these were rebuilt by adding the printed intermediate distance to the previous total and are flagged with note:\"rebuilt\". Route 485 appears to pass a place named 'Freeport' twice (62.3 and 76.2); both are transcribed as printed. Route 490's full text continues past page 9 (which contains only hotel advertisements in this excerpt), so it is marked incomplete.",
+ "routes": [
+  {
+   "route": "485",
+   "origin": "Jackson",
+   "destination": "Grand Rapids, Mich.",
+   "total_mi": 104.6,
+   "reverse_route": "873",
+   "surface": "Via Eaton, Charlotte and Hastings. Good gravel and stone practically all the way. Used with Route 482 as the main Toledo-Grand Rapids Route. For option via Grand Rapids-Lansing Pike use Note (a) in conjunction with Route 860, not nearly as good, however, as the following route.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Jackson",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 541,
+     "printed_page": null
+    },
+    {
+     "name": "Minard",
+     "mi": 10.2,
+     "page": 1,
+     "leaf": 541,
+     "printed_page": null
+    },
+    {
+     "name": "Eaton Rapids",
+     "mi": 29.0,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 542,
+     "printed_page": null
+    },
+    {
+     "name": "Charlotte",
+     "mi": 39.6,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 542,
+     "printed_page": null
+    },
+    {
+     "name": "Freeport",
+     "mi": 62.3,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 542,
+     "printed_page": null
+    },
+    {
+     "name": "Hastings",
+     "mi": 66.9,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 542,
+     "printed_page": null
+    },
+    {
+     "name": "Freeport",
+     "mi": 76.2,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 542,
+     "printed_page": null
+    },
+    {
+     "name": "Bowne",
+     "mi": 82.4,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 542,
+     "printed_page": null
+    },
+    {
+     "name": "Alto",
+     "mi": 85.9,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 542,
+     "printed_page": null
+    },
+    {
+     "name": "Cascade",
+     "mi": 94.5,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 542,
+     "printed_page": null
+    },
+    {
+     "name": "Grand Rapids",
+     "mi": 104.6,
+     "page": 3,
+     "leaf": 543,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "485a",
+   "origin": "Charlotte",
+   "destination": "Mulliken, Mich.",
+   "total_mi": 15.8,
+   "reverse_route": "871",
+   "surface": "Gravel all the way. A connection to the Lansing-Grand Rapids Pike. Not so good a way as via Route 485.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Charlotte",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 543,
+     "printed_page": null
+    },
+    {
+     "name": "Mulliken",
+     "mi": 15.8,
+     "page": 3,
+     "leaf": 543,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "486",
+   "origin": "Toledo, Ohio",
+   "destination": "Adrian, Mich.",
+   "total_mi": 38.7,
+   "reverse_route": "855",
+   "surface": "Via Richfield Center and Blissfield. Gravel all the way. Used in wet weather the best road to Blissfield, although in dry weather Route 482 is as good and much shorter.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Toledo",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 543,
+     "printed_page": null
+    },
+    {
+     "name": "Richfield Center",
+     "mi": 15.7,
+     "page": 3,
+     "leaf": 543,
+     "printed_page": null
+    },
+    {
+     "name": "Berkey",
+     "mi": 18.9,
+     "page": 3,
+     "leaf": 543,
+     "printed_page": null
+    },
+    {
+     "name": "Blissfield",
+     "mi": 28.0,
+     "page": 3,
+     "leaf": 543,
+     "printed_page": null
+    },
+    {
+     "name": "Palmyra",
+     "mi": 32.7,
+     "page": 3,
+     "leaf": 543,
+     "printed_page": null
+    },
+    {
+     "name": "Adrian",
+     "mi": 38.7,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 544,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "487",
+   "origin": "Toledo, O.",
+   "destination": "Ann Arbor, Mich.",
+   "total_mi": 53.1,
+   "reverse_route": "792",
+   "surface": "Via Ida, Milan and Saline. First 17 miles concrete, balance mostly sandy dirt. Sometimes used in connection with Note (b) as a Toledo-Detroit Route, but not as good as Route 490. See Note (a) for connection to Monroe and Note (b) for connection to Ypsilanti.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Toledo",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 544,
+     "printed_page": null
+    },
+    {
+     "name": "W. Toledo",
+     "mi": 3.8,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 544,
+     "printed_page": null
+    },
+    {
+     "name": "Temperance",
+     "mi": 9.5,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 544,
+     "printed_page": null
+    },
+    {
+     "name": "Ida",
+     "mi": 18.5,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 544,
+     "printed_page": null
+    },
+    {
+     "name": "Dundee",
+     "mi": 25.3,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 544,
+     "printed_page": null
+    },
+    {
+     "name": "Milan",
+     "mi": 35.0,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 544,
+     "printed_page": null
+    },
+    {
+     "name": "Saline",
+     "mi": 44.2,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 544,
+     "printed_page": null
+    },
+    {
+     "name": "Ann Arbor",
+     "mi": 53.1,
+     "page": 5,
+     "leaf": 545,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "487a",
+   "origin": "Ida",
+   "destination": "Monroe, Mich.",
+   "total_mi": 9.5,
+   "reverse_route": "798",
+   "surface": "While regular Toledo-Detroit Route is under construction (which will be until spring) this note used in conjunction with Route 487 will form the best way to Monroe.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Ida",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 545,
+     "printed_page": null
+    },
+    {
+     "name": "Monroe",
+     "mi": 9.5,
+     "page": 5,
+     "leaf": 545,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "487b",
+   "origin": "Milan",
+   "destination": "Ypsilanti, Mich.",
+   "total_mi": 12.1,
+   "reverse_route": "791",
+   "surface": "Via Stonycreek. Gravel and dirt.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Milan",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 545,
+     "printed_page": null
+    },
+    {
+     "name": "Stonycreek",
+     "mi": 5.3,
+     "page": 5,
+     "leaf": 545,
+     "printed_page": null
+    },
+    {
+     "name": "Ypsilanti",
+     "mi": 12.1,
+     "page": 5,
+     "leaf": 545,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "488",
+   "origin": "Ann Arbor",
+   "destination": "Flint, Mich.",
+   "total_mi": 54.1,
+   "reverse_route": "915",
+   "surface": "Via Brighton and Fenton. Mostly gravel, with a few stretches of sand. See Note (a) for connection to New Hudson and Milford.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Ann Arbor",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 545,
+     "printed_page": null
+    },
+    {
+     "name": "Whitmore Lake",
+     "mi": 10.0,
+     "page": 5,
+     "note": "rebuilt",
+     "leaf": 545,
+     "printed_page": null
+    },
+    {
+     "name": "Brighton",
+     "mi": 18.3,
+     "page": 5,
+     "leaf": 545,
+     "printed_page": null
+    },
+    {
+     "name": "Hartland",
+     "mi": 28.2,
+     "page": 6,
+     "leaf": 546,
+     "printed_page": null
+    },
+    {
+     "name": "Fenton",
+     "mi": 39.4,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 546,
+     "printed_page": null
+    },
+    {
+     "name": "Flint",
+     "mi": 54.1,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 546,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "488a",
+   "origin": "Ann Arbor",
+   "destination": "Milford, Mich.",
+   "total_mi": 26.3,
+   "reverse_route": "914",
+   "surface": "Via New Hudson. Mostly gravel. Connecting at New Hudson with Route 852 for Orchard Lake and Mt. Clemens.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Ann Arbor",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 546,
+     "printed_page": null
+    },
+    {
+     "name": "Worden",
+     "mi": 10.2,
+     "page": 6,
+     "leaf": 546,
+     "printed_page": null
+    },
+    {
+     "name": "South Lyon",
+     "mi": 15.4,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 546,
+     "printed_page": null
+    },
+    {
+     "name": "New Hudson",
+     "mi": 22.1,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 546,
+     "printed_page": null
+    },
+    {
+     "name": "Milford",
+     "mi": 26.3,
+     "page": 6,
+     "leaf": 546,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "490",
+   "origin": "Toledo, O.",
+   "destination": "Detroit, Mich.",
+   "total_mi": 59.3,
+   "reverse_route": "798",
+   "surface": "Via Monroe. Pavement and macadam to the Michigan state line. From there to Monroe will be stone late this spring, but the road will be torn up until then; use Route 487 to Ida and Note (a) to Monroe, then follow these directions to Detroit.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Toledo",
+     "mi": 0.0,
+     "page": 7,
+     "leaf": 547,
+     "printed_page": null
+    },
+    {
+     "name": "Erie",
+     "mi": 10.9,
+     "page": 7,
+     "leaf": 547,
+     "printed_page": null
+    },
+    {
+     "name": "La Salle",
+     "mi": 16.4,
+     "page": 7,
+     "leaf": 547,
+     "printed_page": null
+    },
+    {
+     "name": "Monroe",
+     "mi": 20.8,
+     "page": 7,
+     "leaf": 547,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
