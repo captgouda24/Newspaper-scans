@@ -1,0 +1,104 @@
+{
+ "issue": "ML_sn84038367_18561118e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10452,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8627,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.88,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10061,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.852,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9838,
+   "ocr_real_words": 0.843,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.809,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84038367_18561118_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.861,
+    0.783,
+    0.981,
+    0.891
+   ],
+   "ocr_hint": "Barley\u20141112ie bu.'hcl.\nFlaxseep\u2014S$0c@$l 1& bushel. '4.\nTimothy Skew\u2014$2 60 bushel. $ f: >\nPotatoes\u2014New ia djinind At 8Jc V bushel.\nWhite Be am\u2014#2 V bu sbel.\nHide",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00459,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
