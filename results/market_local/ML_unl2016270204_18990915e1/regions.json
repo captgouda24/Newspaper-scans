@@ -1,0 +1,93 @@
+{
+ "issue": "ML_unl2016270204_18990915e1",
+ "pages": [
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5644,
+   "ocr_real_words": 0.856,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.064,
+   "ocr_q": 0.835,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2F2016270204%2F00000000004%2F1899091501%2F0513.jp2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5648,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.895,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2F2016270204%2F00000000004%2F1899091501%2F0514.jp2"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "unl2016270204_18990915_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.065,
+    0.603,
+    0.203,
+    0.737
+   ],
+   "ocr_hint": "Produce CAI.I. OX\nSixth and\nPearl streets.\nNEW : ADVERTISEMENTS\nI A nV nr IL'm h i wanted to travel and\nI tlUl OP rinll appoint aScms. rGO\nLi I'r month salary a",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "unl",
+  "host": "nebnewspapers.unl.edu",
+  "title_id": "unl2016270204",
+  "source_title_id": "2016270204",
+  "source_title": "Semi-weekly news-herald",
+  "town": "Plattsmouth",
+  "state": "Nebraska",
+  "source_issue": "ML_2016270204_18990915e1",
+  "source_shard": "s20261214-021104_00048",
+  "pages": [
+   2
+  ],
+  "page_urls": {
+   "2": "https://nebnewspapers.unl.edu/images/iiif/batch_nbu_plattsmouth01_ver01%2Fdata%2F2016270204%2F00000000004%2F1899091501%2F0513.jp2/full/pct:75/0/default.jpg"
+  }
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00174,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
