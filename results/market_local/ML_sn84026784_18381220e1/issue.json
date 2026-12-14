@@ -1,0 +1,16 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84026784_18381220e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "notes": "NOT READ: no page images available. regions.json says the loc.gov issue lookup failed for all 4 pages (no OCR, haiku screen failed: page image not fetched), and pages/ has no images. Rule 4 overview fetch could not be run (Bash permission denied in this session). Empty reports mean nothing was checked, not that the issue has no market report; refetch and re-read."
+}

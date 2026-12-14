@@ -1,0 +1,16 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn83021460_18380317e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "notes": "NOT READ: all 4 pages have no OCR and no flagged regions (loc.gov issue lookup failed at prelocate; Haiku screen also failed to fetch images). Rule 4 overview fetch (fetch_page_tiles.py --overview-only) was denied permission in this headless session, and no pre-fetched images were supplied, so no page was viewed. Empty reports here mean unread, not 'no market report'; re-queue once the page images can be fetched."
+}
