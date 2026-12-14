@@ -1,0 +1,78 @@
+{
+ "who": "@a_moral_animal",
+ "type": "stat_table",
+ "scored_at": "2026-12-14T07:38:28.960936+00:00",
+ "session": "cc098fef-aa7f-46b2-ba58-35c4d032df9a",
+ "main_commit": "bfae1510e4db2760c332f13fd1a7680b274cf1fc",
+ "pass": false,
+ "summary": {
+  "pass": false,
+  "recall": 0.8788,
+  "precision": 0.8788,
+  "pages": {
+   "ST_quarterlyreporto00unse_n0010": {
+    "gold": 441,
+    "read": 441,
+    "matched": 441,
+    "missing_examples": [],
+    "extra_examples": []
+   },
+   "ST_annualreportbur00inspgoog_n0025": {
+    "gold": 95,
+    "read": 95,
+    "matched": 4,
+    "missing_examples": [
+     [
+      "cattle",
+      "4583"
+     ],
+     [
+      "hogs",
+      "13249"
+     ],
+     [
+      "horsesandmules",
+      "400"
+     ],
+     [
+      "sheep",
+      "2475"
+     ],
+     [
+      "wheat",
+      "9495"
+     ]
+    ],
+    "extra_examples": [
+     [
+      "cattlehead",
+      "4583"
+     ],
+     [
+      "hogshead",
+      "18249"
+     ],
+     [
+      "horsesandmuleshead",
+      "400"
+     ],
+     [
+      "sheephead",
+      "2475"
+     ],
+     [
+      "wheatbushels",
+      "9495"
+     ]
+    ]
+   },
+   "ST_censusofiowaasre00iowa_0_n0150": {
+    "gold": 215,
+    "read": 215,
+    "matched": 215,
+    "missing_examples": [],
+    "extra_examples": []
+   }
+  }
+ }
+}
