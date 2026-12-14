@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn85025182_18651115e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6916,
+   "ocr_real_words": 0.839,
+   "ocr_clean": 0.932,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.799,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7439,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.838,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7003,
+   "ocr_real_words": 0.809,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.061,
+   "ocr_q": 0.773,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7297,
+   "ocr_real_words": 0.678,
+   "ocr_clean": 0.864,
+   "ocr_digits": 0.061,
+   "ocr_q": 0.599,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85025182_18651115_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.552,
+    0.43,
+    0.701,
+    0.555
+   ],
+   "ocr_hint": "WHEAT, 62 23 BUTTER, 10\nRYE. \" 1 CO EGGS. H5\nCORN, SO TALLOW, 15\nOATS, 50 LARD, per lb. 33 1\nBUCKWHEAT,! CO lOTATOES, 1 CO i\nFLOUR pr bb! 12 00 DIUD AITLCS2 52 ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00489,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
