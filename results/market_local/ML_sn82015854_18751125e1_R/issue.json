@@ -1,0 +1,123 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn82015854_18751125e1_R",
+ "pages_checked": [
+  2,
+  5
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.2,
+    0.112,
+    0.37,
+    0.19
+   ],
+   "distant": true,
+   "heading": null,
+   "market_place": "New York",
+   "date_text": "on the 17th",
+   "source_text": null,
+   "note": "News paragraph: gold premium and New York closing quotations for produce and cattle (wire report)",
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 994.8,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.2,
+    0.189,
+    0.37,
+    0.212
+   ],
+   "distant": false,
+   "heading": null,
+   "market_place": "East Liberty, Pa.",
+   "date_text": "on the 17th",
+   "source_text": null,
+   "note": "News paragraph on East Liberty stock yards",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cattle",
+     "grade_text": "Best",
+     "price_text": "$6.00@6.50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cattle",
+     "grade_text": "medium",
+     "price_text": "$5.00@5.25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cattle",
+     "grade_text": "common",
+     "price_text": "$3.50@4.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hogs",
+     "grade_text": "Yorkers",
+     "price_text": "$7.00@7.25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hogs",
+     "grade_text": "Philadelphias",
+     "price_text": "$7.50@7.75",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Sheep",
+     "grade_text": "according to quality",
+     "price_text": "$4.00@5.50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Pittsburgh",
+    "state": "PA",
+    "lat": 40.4406248,
+    "lon": -79.9958864,
+    "miles": 687.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 2 NY paragraph opens with 'Gold closed in New York, on the 17th, at 114 1/4' (gold premium sentence inside the wire paragraph, not a separate table). Page 5 images show only store ads (Lutz & Hon, D. T. Coats, N. H. Hall); 'Produce of all kinds wanted in exchange' without prices."
+}
