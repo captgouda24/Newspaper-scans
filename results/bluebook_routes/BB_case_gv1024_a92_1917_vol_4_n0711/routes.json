@@ -1,0 +1,453 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1917_vol_4_n0711",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1917_vol_4",
+ "title": "Official Automobile Blue Book 1917, vol. 4",
+ "year": 1917,
+ "volume": "4",
+ "region": "OH, MI, IN, KY with extensions into NY, PA, TN, IL",
+ "leaves": [
+  711,
+  712,
+  713,
+  714,
+  715,
+  716,
+  717,
+  718
+ ],
+ "extra_leaves": [
+  719,
+  720,
+  721
+ ],
+ "none_found": false,
+ "notes": "Total column cut off on pages 2, 4 and 6 for several entries; rebuilt from header totals and intermediate distances. Columbia Center/Pataskala figure assignment on page 1 is uncertain.",
+ "routes": [
+  {
+   "route": "612a",
+   "origin": "Hanover, O.",
+   "destination": "Zanesville, O.",
+   "total_mi": 18.5,
+   "reverse_route": "583",
+   "surface": "Macadam and gravel all the way. This note in connection with Route 612 offers an excellent option over Route 615 to Zanesville, but is not as good.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Hanover",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 711,
+     "printed_page": null
+    },
+    {
+     "name": "Nashport",
+     "mi": 6.4,
+     "page": 1,
+     "leaf": 711,
+     "printed_page": null
+    },
+    {
+     "name": "Irville",
+     "mi": 7.3,
+     "page": 1,
+     "leaf": 711,
+     "printed_page": null
+    },
+    {
+     "name": "Zanesville",
+     "mi": 18.5,
+     "page": 1,
+     "leaf": 711,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "612b",
+   "origin": "Tuscarawas Sta.",
+   "destination": "New Philadelphia, O.",
+   "total_mi": 8.5,
+   "reverse_route": "556",
+   "surface": "Via Beidler. Gravel and dirt. Shorter but not as good as regular route.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Tuscarawas Sta.",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 711,
+     "printed_page": null
+    },
+    {
+     "name": "Tuscarawas",
+     "mi": 1.0,
+     "page": 1,
+     "leaf": 711,
+     "printed_page": null
+    },
+    {
+     "name": "Beidler",
+     "mi": 4.3,
+     "page": 1,
+     "leaf": 711,
+     "printed_page": null
+    },
+    {
+     "name": "New Philadelphia",
+     "mi": 8.5,
+     "page": 1,
+     "leaf": 711,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "615",
+   "origin": "Columbus, O.",
+   "destination": "Zanesville, O.",
+   "total_mi": 62.9,
+   "reverse_route": "583",
+   "surface": "Via Newark. Macadam or gravel, with increasing stretches of brick and concrete. As National Road to Jacksontown will be closed most of 1917, this will be the route to Zanesville.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Columbus",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 711,
+     "printed_page": null
+    },
+    {
+     "name": "Columbia Center",
+     "mi": 16.1,
+     "page": 1,
+     "leaf": 711,
+     "printed_page": null
+    },
+    {
+     "name": "Pataskala",
+     "mi": null,
+     "page": 1,
+     "leaf": 711,
+     "printed_page": null
+    },
+    {
+     "name": "Granville",
+     "mi": 26.6,
+     "page": 1,
+     "leaf": 711,
+     "printed_page": null
+    },
+    {
+     "name": "Newark",
+     "mi": 33.4,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 712,
+     "printed_page": null
+    },
+    {
+     "name": "Jacksontown",
+     "mi": 40.5,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 712,
+     "printed_page": null
+    },
+    {
+     "name": "Linnville",
+     "mi": 44.3,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 712,
+     "printed_page": null
+    },
+    {
+     "name": "Brownsville",
+     "mi": 49.0,
+     "page": 2,
+     "leaf": 712,
+     "printed_page": null
+    },
+    {
+     "name": "Gratiot",
+     "mi": 51.3,
+     "page": 2,
+     "leaf": 712,
+     "printed_page": null
+    },
+    {
+     "name": "Hopewell",
+     "mi": 53.8,
+     "page": 2,
+     "leaf": 712,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Sterling",
+     "mi": 54.8,
+     "page": 2,
+     "leaf": 712,
+     "printed_page": null
+    },
+    {
+     "name": "Zanesville",
+     "mi": 62.9,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 712,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "618",
+   "origin": "Columbus, O.",
+   "destination": "Parkersburg, W. Va.",
+   "total_mi": 115.2,
+   "reverse_route": "632",
+   "surface": "Via Lancaster and Athens. Gravel or stone practically all the way. Connecting at Parkersburg with several routes (see Vol. 6) to the south. Note—Ferry across Ohio River at Parkersburg does not run later than 8 p. m., so allowance should be made to reach there in time.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Columbus",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 712,
+     "printed_page": null
+    },
+    {
+     "name": "Winchester",
+     "mi": 14.1,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 712,
+     "printed_page": null
+    },
+    {
+     "name": "Carroll",
+     "mi": null,
+     "page": 3,
+     "leaf": 713,
+     "printed_page": null
+    },
+    {
+     "name": "Lancaster",
+     "mi": 29.4,
+     "page": 3,
+     "leaf": 713,
+     "printed_page": null
+    },
+    {
+     "name": "Rockbridge",
+     "mi": 40.6,
+     "page": 3,
+     "leaf": 713,
+     "printed_page": null
+    },
+    {
+     "name": "Logan",
+     "mi": 48.8,
+     "page": 3,
+     "leaf": 713,
+     "printed_page": null
+    },
+    {
+     "name": "Haydenville",
+     "mi": 55.6,
+     "page": 4,
+     "leaf": 714,
+     "printed_page": null
+    },
+    {
+     "name": "Nelsonville",
+     "mi": 61.4,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 714,
+     "printed_page": null
+    },
+    {
+     "name": "Floodwood",
+     "mi": 65.8,
+     "page": 4,
+     "leaf": 714,
+     "printed_page": null
+    },
+    {
+     "name": "Circle Hill",
+     "mi": 68.4,
+     "page": 4,
+     "leaf": 714,
+     "printed_page": null
+    },
+    {
+     "name": "Chauncey",
+     "mi": 70.2,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 714,
+     "printed_page": null
+    },
+    {
+     "name": "Athens",
+     "mi": 76.1,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 714,
+     "printed_page": null
+    },
+    {
+     "name": "Canaanville",
+     "mi": 82.3,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 714,
+     "printed_page": null
+    },
+    {
+     "name": "Guysville",
+     "mi": 87.5,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 714,
+     "printed_page": null
+    },
+    {
+     "name": "Coolville",
+     "mi": 98.8,
+     "page": 5,
+     "leaf": 715,
+     "printed_page": null
+    },
+    {
+     "name": "Torch",
+     "mi": 101.0,
+     "page": 5,
+     "leaf": 715,
+     "printed_page": null
+    },
+    {
+     "name": "Little Hocking",
+     "mi": 106.5,
+     "page": 5,
+     "leaf": 715,
+     "printed_page": null
+    },
+    {
+     "name": "Rockland",
+     "mi": 112.7,
+     "page": 5,
+     "leaf": 715,
+     "printed_page": null
+    },
+    {
+     "name": "Belpre",
+     "mi": 114.7,
+     "page": 5,
+     "leaf": 715,
+     "printed_page": null
+    },
+    {
+     "name": "Parkersburg",
+     "mi": 115.2,
+     "page": 5,
+     "leaf": 715,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "619",
+   "origin": "Columbus, O.",
+   "destination": "Portsmouth, O.",
+   "total_mi": 89.9,
+   "reverse_route": "647",
+   "surface": "Via Circleville, Chillicothe and Waverly. Gravel and macadam with some short stretches of concrete. A few water bars north of Waverly.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Columbus",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 716,
+     "printed_page": null
+    },
+    {
+     "name": "Bloomfield",
+     "mi": 16.8,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 716,
+     "printed_page": null
+    },
+    {
+     "name": "Circleville",
+     "mi": 25.6,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 716,
+     "printed_page": null
+    },
+    {
+     "name": "Hopetown",
+     "mi": 41.6,
+     "page": 6,
+     "leaf": 716,
+     "printed_page": null
+    },
+    {
+     "name": "Chillicothe",
+     "mi": 45.1,
+     "page": 7,
+     "leaf": 717,
+     "printed_page": null
+    },
+    {
+     "name": "Alma",
+     "mi": 56.9,
+     "page": 7,
+     "leaf": 717,
+     "printed_page": null
+    },
+    {
+     "name": "Waverly",
+     "mi": 61.2,
+     "page": 7,
+     "leaf": 717,
+     "printed_page": null
+    },
+    {
+     "name": "Piketon",
+     "mi": 65.7,
+     "page": 7,
+     "leaf": 717,
+     "printed_page": null
+    },
+    {
+     "name": "Wakefield",
+     "mi": 72.9,
+     "page": 7,
+     "leaf": 717,
+     "printed_page": null
+    },
+    {
+     "name": "Lucasville",
+     "mi": 79.5,
+     "page": 7,
+     "leaf": 717,
+     "printed_page": null
+    },
+    {
+     "name": "Portsmouth",
+     "mi": 89.9,
+     "page": 7,
+     "leaf": 717,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

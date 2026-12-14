@@ -1,0 +1,325 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv_1024_a92_1915_v_4_n1115",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv_1024_a92_1915_v_4",
+ "title": "Official Automobile Blue Book 1915, vol. 4",
+ "year": 1915,
+ "volume": "4",
+ "region": "Middle West: IL, IN, OH, WI, MI, KY (IA extension routes only)",
+ "leaves": [
+  1115,
+  1116,
+  1117,
+  1118,
+  1119
+ ],
+ "extra_leaves": [
+  1120,
+  1121,
+  1122
+ ],
+ "none_found": false,
+ "notes": "Route 761 header is on an EXTRA page and was excluded. Route 756 page 1 top (Leland to Traverse City) belongs to the previous route and was ignored.",
+ "routes": [
+  {
+   "route": "756",
+   "origin": "Grand Rapids",
+   "destination": "Cadillac, Mich.",
+   "total_mi": 128.9,
+   "reverse_route": "781",
+   "surface": "Via Rockford, Greenville, Lakeview and Remus. Very good gravel practically all the way. Longer than Route 757, and probably no better.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Grand Rapids",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 1115,
+     "printed_page": null
+    },
+    {
+     "name": "Rockford",
+     "mi": 15.6,
+     "page": 2,
+     "leaf": 1116,
+     "printed_page": null
+    },
+    {
+     "name": "Greenville",
+     "mi": 34.0,
+     "page": 2,
+     "leaf": 1116,
+     "printed_page": null
+    },
+    {
+     "name": "Langston",
+     "mi": 43.3,
+     "page": 2,
+     "leaf": 1116,
+     "printed_page": null
+    },
+    {
+     "name": "Lakeview",
+     "mi": 52.9,
+     "page": 2,
+     "leaf": 1116,
+     "printed_page": null
+    },
+    {
+     "name": "Remus",
+     "mi": 69.9,
+     "page": 2,
+     "leaf": 1116,
+     "printed_page": null
+    },
+    {
+     "name": "Barryton",
+     "mi": 80.2,
+     "page": 2,
+     "leaf": 1116,
+     "printed_page": null
+    },
+    {
+     "name": "Sears",
+     "mi": 92.2,
+     "page": 2,
+     "leaf": 1116,
+     "printed_page": null
+    },
+    {
+     "name": "Evart",
+     "mi": 95.8,
+     "page": 2,
+     "leaf": 1116,
+     "printed_page": null
+    },
+    {
+     "name": "Avondale",
+     "mi": 104.5,
+     "page": 2,
+     "leaf": 1116,
+     "printed_page": null
+    },
+    {
+     "name": "Lucas",
+     "mi": 120.8,
+     "page": 3,
+     "leaf": 1117,
+     "printed_page": null
+    },
+    {
+     "name": "Cadillac",
+     "mi": 128.9,
+     "page": 3,
+     "leaf": 1117,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "757",
+   "origin": "Grand Rapids",
+   "destination": "Cadillac, Mich.",
+   "total_mi": 108.5,
+   "reverse_route": "782",
+   "surface": "Via Big Rapids. This is the short route between these two cities, and probably the best for 1915. Almost all good gravel to Reed City, balance poor sandy dirt. A fair option would be to use this route as far as Reed City, there turning eastward to Evart and following Route 756 from there to Cadillac.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Grand Rapids",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 1117,
+     "printed_page": null
+    },
+    {
+     "name": "Rockford",
+     "mi": 15.7,
+     "page": 3,
+     "leaf": 1117,
+     "printed_page": null
+    },
+    {
+     "name": "Cedar Springs",
+     "mi": 23.1,
+     "page": 4,
+     "leaf": 1118,
+     "printed_page": null
+    },
+    {
+     "name": "Sand Lake",
+     "mi": 29.9,
+     "page": 4,
+     "leaf": 1118,
+     "printed_page": null
+    },
+    {
+     "name": "Pierson",
+     "mi": 32.2,
+     "page": 4,
+     "leaf": 1118,
+     "printed_page": null
+    },
+    {
+     "name": "Howard City",
+     "mi": 39.0,
+     "page": 4,
+     "leaf": 1118,
+     "printed_page": null
+    },
+    {
+     "name": "Morley",
+     "mi": 46.8,
+     "page": 4,
+     "leaf": 1118,
+     "printed_page": null
+    },
+    {
+     "name": "Stanwood",
+     "mi": 53.0,
+     "page": 4,
+     "leaf": 1118,
+     "printed_page": null
+    },
+    {
+     "name": "Big Rapids",
+     "mi": 62.7,
+     "page": 4,
+     "leaf": 1118,
+     "printed_page": null
+    },
+    {
+     "name": "Paris",
+     "mi": 68.6,
+     "page": 4,
+     "leaf": 1118,
+     "printed_page": null
+    },
+    {
+     "name": "Reed City",
+     "mi": 76.2,
+     "page": 4,
+     "leaf": 1118,
+     "printed_page": null
+    },
+    {
+     "name": "Ashton",
+     "mi": 83.1,
+     "page": 4,
+     "leaf": 1118,
+     "printed_page": null
+    },
+    {
+     "name": "Le Roy",
+     "mi": 90.1,
+     "page": 4,
+     "leaf": 1118,
+     "printed_page": null
+    },
+    {
+     "name": "Tustin",
+     "mi": 94.9,
+     "page": 5,
+     "leaf": 1119,
+     "printed_page": null
+    },
+    {
+     "name": "Cadillac",
+     "mi": 108.5,
+     "page": 5,
+     "leaf": 1119,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "759",
+   "origin": "Grand Rapids",
+   "destination": "Flint, Mich.",
+   "total_mi": 105.4,
+   "reverse_route": "740",
+   "surface": "Via Ionia, St. Johns and Owosso. Very good dirt and gravel road.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Grand Rapids",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 1119,
+     "printed_page": null
+    },
+    {
+     "name": "Ada",
+     "mi": 9.5,
+     "page": 5,
+     "leaf": 1119,
+     "printed_page": null
+    },
+    {
+     "name": "Lowell",
+     "mi": 18.1,
+     "page": 5,
+     "leaf": 1119,
+     "printed_page": null
+    },
+    {
+     "name": "Ionia",
+     "mi": 32.5,
+     "page": 5,
+     "leaf": 1119,
+     "printed_page": null
+    },
+    {
+     "name": "Lyons",
+     "mi": 39.5,
+     "page": 5,
+     "leaf": 1119,
+     "printed_page": null
+    },
+    {
+     "name": "Pewamo",
+     "mi": 45.5,
+     "page": 6,
+     "leaf": 1120,
+     "printed_page": null
+    },
+    {
+     "name": "Fowler",
+     "mi": 50.8,
+     "page": 6,
+     "leaf": 1120,
+     "printed_page": null
+    },
+    {
+     "name": "St. Johns",
+     "mi": 59.7,
+     "page": 6,
+     "leaf": 1120,
+     "printed_page": null
+    },
+    {
+     "name": "Ovid",
+     "mi": 69.5,
+     "page": 6,
+     "leaf": 1120,
+     "printed_page": null
+    },
+    {
+     "name": "Owosso",
+     "mi": 80.5,
+     "page": 6,
+     "leaf": 1120,
+     "printed_page": null
+    },
+    {
+     "name": "Flint",
+     "mi": 105.4,
+     "page": 6,
+     "leaf": 1120,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
