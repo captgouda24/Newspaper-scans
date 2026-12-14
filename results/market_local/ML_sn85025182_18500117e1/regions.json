@@ -1,0 +1,94 @@
+{
+ "issue": "ML_sn85025182_18500117e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6637,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.904,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6464,
+   "ocr_real_words": 0.952,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.963,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7090,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8901,
+   "ocr_real_words": 0.788,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.762,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85025182_18500117_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.173,
+    0.476,
+    0.313,
+    0.632
+   ],
+   "ocr_hint": "Country produce.\nTheir iriends and the public are invited to\ncall and see them.\nBloomsburg, Nov. 20, 1819.\nNew Goods.\u2014New Firm.\nThe Cheapest goods in Light Stre",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00596,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

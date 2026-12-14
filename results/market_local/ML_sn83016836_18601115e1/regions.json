@@ -1,0 +1,95 @@
+{
+ "issue": "ML_sn83016836_18601115e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4787,
+   "ocr_real_words": 0.943,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.941,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3872,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.068,
+   "ocr_q": 0.885,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4715,
+   "ocr_real_words": 0.861,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.821,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5079,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83016836_18601115_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.208,
+    0.349,
+    0.369,
+    0.439
+   ],
+   "ocr_hint": "sell at 25cts. per bushel, corn $1,00, wheat\n$1,25, oats, 80 ots. and we have heard of no",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "AttributeError: module 'loc_rate' has no attribute 'note'",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
