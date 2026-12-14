@@ -1,0 +1,123 @@
+{
+ "issue": "ML_gasn89053814_18530107e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7556,
+   "ocr_real_words": 0.766,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.759,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5279,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6169,
+   "ocr_real_words": 0.817,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.816,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3104,
+   "ocr_real_words": 0.772,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.77,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn89053814_18530107_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.213,
+    0.321,
+    0.43,
+    0.441
+   ],
+   "ocr_hint": "ON PRODUCE, STOCKS, NOTES,\nColumbus, Jan. 7\nMRS. H. E, MARBLE, aanrdeds\nWill resume the exercises of her School for\nYOUNG LADIES, on Monday next, 10th inst.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn89053814",
+  "source_title_id": "sn89053814",
+  "source_title": "The Tri-weekly times and sentinel.",
+  "town": "Columbus",
+  "state": "Georgia",
+  "source_issue": "Pga_sn89053814e1_18530107",
+  "source_shard": "20261214-130053_00063",
+  "pages": [
+   2,
+   3
+  ],
+  "page_urls": {
+   "2": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gua_coltritimessnet_ver01%2Fdata%2Fsn89053814%2F11004511%2F1853010701%2F0004.jp2/full/2600,/0/default.jpg",
+   "3": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gua_coltritimessnet_ver01%2Fdata%2Fsn89053814%2F11004511%2F1853010701%2F0005.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn89053814",
+  "county": "Muscogee",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn89053814/1853-01-07/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00366,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
