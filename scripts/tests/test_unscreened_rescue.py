@@ -192,6 +192,53 @@ def test_non_claude_never_claims_the_rescue():
     assert not q.no_rereads(SimpleNamespace(who="Volunteer (Claude Opus 5.5)"))
 
 
+def test_panel_check_with_rows_replaces_empty_first_reading():
+    """commodities.superseding_rereads: a Claude CHECK re-read with local rows replaces a first reading with none (the
+    first reading missed the report); it never replaces one with rows; a deeper rescue with rows still wins."""
+    import sys
+    sys.path.insert(0, str(ROOT / "scripts" / "markets"))
+    import commodities as C
+    t = tempfile.mkdtemp(prefix="unscr-panel-")
+    wt = Path(t)
+    rd = wt / "results" / "market_local"
+    W, O = ("Wheat", "75"), ("Oats", "30")
+
+    def put(tid, rows, kind=None):
+        f = rd / tid / "issue.json"
+        f.parent.mkdir(parents=True, exist_ok=True)
+        f.write_text(json.dumps({"schema": "market_local/v2", "reports": [{"page_seq": 1, "heading": "Markets",
+                     "distant": False, "rows": [{"commodity_text": c, "price_text": p} for c, p in rows]}] if rows else []}))
+        if kind:
+            (wt / "tasks" / "params").mkdir(parents=True, exist_ok=True)
+            (wt / "tasks" / "params" / f"{tid}.json").write_text(json.dumps({"reread": kind}))
+    put("ML_sn1_19000101e1", []); put("ML_sn1_19000101e1_R", [W], "check")           # missed: the check replaces it
+    put("ML_sn1_19000102e1", [O]); put("ML_sn1_19000102e1_R", [W, O], "check")       # first has rows: it stands
+    put("ML_sn1_19000103e1", []); put("ML_sn1_19000103e1_R", [], "check")            # both empty: nothing
+    put("ML_sn1_19000104e1", []); put("ML_sn1_19000104e1_R", [W], "check")
+    put("ML_sn1_19000104e1_R_R", [W, O], "rescue")                                    # deeper rescue with rows wins
+    put("ML_sn1_19000105e1", []); put("ML_sn1_19000105e1_R", [W], "check")
+    put("ML_sn1_19000105e1_R_R", [], "rescue")                                        # empty rescue: the check stays
+    put("ML_sn1_19000106e1", []); put("ML_sn1_19000106e1_R", [O], "rescue")          # rescues as before
+    sup = C.superseding_rereads(rd, rescreen=Path(t) / "none")
+    assert sup == {"ML_sn1_19000101e1_R": "ML_sn1_19000101e1", "ML_sn1_19000104e1_R_R": "ML_sn1_19000104e1",
+                   "ML_sn1_19000105e1_R": "ML_sn1_19000105e1", "ML_sn1_19000106e1_R": "ML_sn1_19000106e1"}, sup
+    old = C.RESCREEN
+    C.RESCREEN = Path(t) / "none"
+    try:
+        rows = list(C.iter_rows(rd))
+    finally:
+        C.RESCREEN = old
+    first = {}
+    for r in rows:
+        if r["reading"] == "first":
+            first.setdefault(r["issue"], set()).add(r["task_id"])
+    assert first == {"ML_sn1_19000101e1": {"ML_sn1_19000101e1_R"}, "ML_sn1_19000102e1": {"ML_sn1_19000102e1"},
+                     "ML_sn1_19000104e1": {"ML_sn1_19000104e1_R_R"}, "ML_sn1_19000105e1": {"ML_sn1_19000105e1_R"},
+                     "ML_sn1_19000106e1": {"ML_sn1_19000106e1_R"}}, first
+    kinds = {(r["task_id"], r["reading"]) for r in rows}
+    assert ("ML_sn1_19000102e1_R", "check") in kinds and ("ML_sn1_19000104e1_R", "check") in kinds
+
+
 if __name__ == "__main__":
     for name, f in list(globals().items()):
         if name.startswith("test_") and callable(f):

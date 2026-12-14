@@ -444,12 +444,16 @@ def issue_root(tid):
 def superseding_rereads(results, rescreen=None, rescues=None):
     """{<id>_R: <id>} for the second readings that REPLACE their issue's first reading in the panel (the first reading
     is then labelled "superseded"; the re-read "first").
-    Only rescue re-reads replace: a re-read of a first reading that failed, came back empty, or was read with the old,
+    Rescue re-reads replace: a re-read of a first reading that failed, came back empty, or was read with the old,
     too-small crops (params "reread": "rescue", stamped by queue.py reread_kind; for an _R task made before that field,
     the rescue lists, with checks/ winning, as in queue.py). Check readings (_R that clear or measure another reading)
-    never replace: they stay "check" and the first reading stands.
+    stay "check" and the first reading stands, except over a first reading with no local rows (below).
     A rescue re-read with no local rows never replaces a first reading that has some: an empty or failed re-read
     (a screen failure, every model call failed) must not erase rows.
+    A CHECK re-read replaces only a reading with no local rows, and only when it has some (2026-12-14,
+    notes/codex_audit.md): the first reading missed a report the blind Claude check transcribed (1,164 issues on
+    2026-12-14, 920 of them closed empty by Codex or Gemini lanes with no page screen). A first reading with rows
+    always stands against a check.
     A third reading (<id>_R_R, a rescue of an issue whose second reading was never read) is weighed the same way
     against the reading in use before it (the first reading, or the second if that replaced it): the deepest rescue
     that qualifies wins, and the value is always the first reading's id <id>, so each issue has one entry at most.
@@ -460,7 +464,8 @@ def superseding_rereads(results, rescreen=None, rescues=None):
     lists, chains = None, {}
     ps = sorted(rd.glob("*_R/issue.json"))
     prm = read_many([wt / "tasks" / "params" / f"{p.parent.name}.json" for p in ps])
-    for p, ptxt in zip(ps, prm):
+    txts = read_many(ps)            # every re-read in one pass (checks too: one with rows can replace an empty reading)
+    for p, ptxt, txt in zip(ps, prm, txts):
         tid = p.parent.name
         base = tid[:-2]
         try:
@@ -473,24 +478,26 @@ def superseding_rereads(results, rescreen=None, rescues=None):
             else:
                 lists = rescue_list_ids(rescreen) if lists is None else lists
                 kind = "rescue" if base in lists else "check"
-        if kind != "rescue":
-            continue
         try:
-            new = json.loads(p.read_text(encoding="utf-8"))
-        except (OSError, ValueError):
+            new = json.loads(txt)
+        except (TypeError, ValueError):
             continue
-        chains.setdefault(issue_root(tid), []).append((tid, new))
-        if rescues is not None:
+        if kind != "rescue" and not _local_rows(new):
+            continue            # a check with no local rows never replaces anything
+        chains.setdefault(issue_root(tid), []).append((tid, new, kind))
+        if rescues is not None and kind == "rescue":
             rescues.add(tid)
     out = {}
-    for root, rr in chains.items():
+    roots = sorted(chains)
+    for root, ctxt in zip(roots, read_many([rd / r / "issue.json" for r in roots])):
+        rr = chains[root]
         try:
-            cur = json.loads((rd / root / "issue.json").read_text(encoding="utf-8"))
-        except (OSError, ValueError):
+            cur = json.loads(ctxt)
+        except (TypeError, ValueError):
             cur = None
         win = None
-        for tid, new in sorted(rr, key=lambda x: len(x[0])):        # second readings, then third
-            if _local_rows(new) or not _local_rows(cur):
+        for tid, new, kind in sorted(rr, key=lambda x: len(x[0])):        # second readings, then third
+            if (_local_rows(new) or not _local_rows(cur)) if kind == "rescue" else not _local_rows(cur):
                 win, cur = tid, new
         if win:
             out[win] = root
