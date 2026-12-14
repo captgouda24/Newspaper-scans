@@ -1,0 +1,151 @@
+{
+ "issue": "ML_sn83025167_18720119e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5833,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.857,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_dragonite_ver01:data:sn83025167:00279529352:1872011901:0680"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3635,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.876,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_dragonite_ver01:data:sn83025167:00279529352:1872011901:0681"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6029,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.862,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_dragonite_ver01:data:sn83025167:00279529352:1872011901:0682"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5476,
+   "ocr_real_words": 0.713,
+   "ocr_clean": 0.882,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.642,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_dragonite_ver01:data:sn83025167:00279529352:1872011901:0683"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83025167_18720119_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.25,
+    0.727,
+    0.383,
+    0.988
+   ],
+   "ocr_hint": "CRESCO MARKET.\n(Corrected weekly by)\ne a e A S e e\nWheat, No. 1 08.s 00\ndo No.2 .. 00$0 00\ndo No. 3 80&0 00\nRejected 00^)0 00\nCorn 2500 00\nBarley 45(u0 50\nOats ",
+   "distant_hint": false,
+   "source": "local_override"
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn83025167_18720119_e1_s02",
+    "box": [
+     0.247,
+     0.67,
+     0.383,
+     0.88
+    ],
+    "ocr_hint": "future.\"\u2014Courier, New Market, Canada.\nquality combined.\"\u2014New York Times.\nSpecimen copies keut free to any address.\nWheat, No. 1 08.s 00\nRejected 00^)0 00\nCorn 2",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ],
+  "local_override": [
+   {
+    "page_seq": 2,
+    "box": [
+     0.25,
+     0.727,
+     0.383,
+     0.988
+    ],
+    "ocr_hint": "CRESCO MARKET.\n(Corrected weekly by)\ne a e A S e e\nWheat, No. 1 08.s 00\ndo No.2 .. 00$0 00\ndo No. 3 80&0 00\nRejected 00^)0 00\nCorn 2500 00\nBarley 45(u0 50\nOats "
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00652,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   7
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
