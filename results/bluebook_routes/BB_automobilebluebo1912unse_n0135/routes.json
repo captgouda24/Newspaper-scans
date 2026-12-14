@@ -1,0 +1,346 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_automobilebluebo1912unse_n0135",
+ "type": "bluebook_routes",
+ "archive_id": "automobilebluebo1912unse",
+ "title": "Official Automobile Blue Book 1912, vol. 4",
+ "year": 1912,
+ "volume": "4",
+ "region": "Central States: IL, IN, KY, MI, OH, WI",
+ "leaves": [
+  135,
+  136,
+  137,
+  138,
+  139
+ ],
+ "extra_leaves": [
+  140,
+  141,
+  142
+ ],
+ "none_found": false,
+ "notes": "Route 55R's running directions end at Dolton (11.6 m), deferring to Route 171 for the remainder into Chicago rather than continuing its own numbered sequence, so it is marked incomplete. Several totals on pages 4 and 6 were printed with the leading digit cut off at the margin and were rebuilt from the previous total plus the intermediate distance; the rebuilt figures matched the visible trailing digits. Route 58R's and Route 60's headers appear only on EXTRA pages and were excluded per instructions.",
+ "routes": [
+  {
+   "route": "55",
+   "origin": "Chicago, Ill.",
+   "destination": "Highlands, Ind.",
+   "total_mi": 29.9,
+   "reverse_route": "55R",
+   "surface": "Via Oak Glen. Optional exit for connection to Indiana routes. Fairly good with the exception of about one mile through Dolton.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Chicago",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 135,
+     "printed_page": null
+    },
+    {
+     "name": "Dolton",
+     "mi": 18.5,
+     "page": 1,
+     "leaf": 135,
+     "printed_page": null
+    },
+    {
+     "name": "Oak Glen",
+     "mi": 24.8,
+     "page": 1,
+     "leaf": 135,
+     "printed_page": null
+    },
+    {
+     "name": "Lansing",
+     "mi": 26.2,
+     "page": 1,
+     "leaf": 135,
+     "printed_page": null
+    },
+    {
+     "name": "Munster",
+     "mi": 26.9,
+     "page": 1,
+     "leaf": 135,
+     "printed_page": null
+    },
+    {
+     "name": "Highlands",
+     "mi": 29.9,
+     "page": 1,
+     "leaf": 135,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "55R",
+   "origin": "Highlands, Ind.",
+   "destination": "Chicago, Ill.",
+   "total_mi": 29.9,
+   "reverse_route": "55",
+   "surface": "Via Oak Glen. Useful as an optional entrance into Chicago, the chief objection being about a mile of rather poor going through Dolton.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Highlands",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 135,
+     "printed_page": null
+    },
+    {
+     "name": "Munster",
+     "mi": 3.0,
+     "page": 3,
+     "leaf": 137,
+     "printed_page": null
+    },
+    {
+     "name": "Lansing",
+     "mi": null,
+     "page": 3,
+     "note": "cut off",
+     "leaf": 137,
+     "printed_page": null
+    },
+    {
+     "name": "Oak Glen",
+     "mi": 5.1,
+     "page": 3,
+     "leaf": 137,
+     "printed_page": null
+    },
+    {
+     "name": "Dolton",
+     "mi": 11.6,
+     "page": 3,
+     "leaf": 137,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "57",
+   "origin": "Chicago, Ill.",
+   "destination": "Crown Point, Ind.",
+   "total_mi": 43.0,
+   "reverse_route": "57R",
+   "surface": "Via Hammond and Dyer. Good macadam most of the way except about 3 miles between old Wolf Lake Clubhouse and Hammond.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Chicago",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 137,
+     "printed_page": null
+    },
+    {
+     "name": "Jackson Park",
+     "mi": 7.9,
+     "page": 3,
+     "leaf": 137,
+     "printed_page": null
+    },
+    {
+     "name": "South Chicago",
+     "mi": 12.7,
+     "page": 3,
+     "leaf": 137,
+     "printed_page": null
+    },
+    {
+     "name": "Hammond",
+     "mi": 21.1,
+     "page": 3,
+     "leaf": 137,
+     "printed_page": null
+    },
+    {
+     "name": "Dyer",
+     "mi": 30.9,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 138,
+     "printed_page": null
+    },
+    {
+     "name": "St. Johns",
+     "mi": 36.3,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 138,
+     "printed_page": null
+    },
+    {
+     "name": "Crown Point",
+     "mi": 43.0,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 138,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "57R",
+   "origin": "Crown Point, Ind.",
+   "destination": "Chicago, Ill.",
+   "total_mi": 43.0,
+   "reverse_route": "57",
+   "surface": "Via Dyer and Hammond. Good macadam practically all the way, with exception of about 3 miles north of Hammond.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Crown Point",
+     "mi": 0.0,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 138,
+     "printed_page": null
+    },
+    {
+     "name": "St. John",
+     "mi": 6.7,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 138,
+     "printed_page": null
+    },
+    {
+     "name": "Dyer",
+     "mi": 12.1,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 138,
+     "printed_page": null
+    },
+    {
+     "name": "Hammond",
+     "mi": 22.0,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 138,
+     "printed_page": null
+    },
+    {
+     "name": "South Chicago",
+     "mi": 30.4,
+     "page": 5,
+     "leaf": 139,
+     "printed_page": null
+    },
+    {
+     "name": "Jackson Park",
+     "mi": 34.0,
+     "page": 5,
+     "leaf": 139,
+     "printed_page": null
+    },
+    {
+     "name": "Washington Park",
+     "mi": 36.1,
+     "page": 5,
+     "leaf": 139,
+     "printed_page": null
+    },
+    {
+     "name": "Chicago",
+     "mi": 43.0,
+     "page": 5,
+     "leaf": 139,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "58",
+   "origin": "Chicago, Ill.",
+   "destination": "Crown Point, Ind.",
+   "total_mi": 42.1,
+   "reverse_route": "58R",
+   "surface": "Via New Ross and Merrillville. Gravel or stone practically all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Chicago",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 139,
+     "printed_page": null
+    },
+    {
+     "name": "Jackson Park",
+     "mi": 6.9,
+     "page": 5,
+     "leaf": 139,
+     "printed_page": null
+    },
+    {
+     "name": "South Chicago",
+     "mi": 13.5,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 140,
+     "printed_page": null
+    },
+    {
+     "name": "East Chicago",
+     "mi": 21.4,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 140,
+     "printed_page": null
+    },
+    {
+     "name": "Calumet",
+     "mi": 22.4,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 140,
+     "printed_page": null
+    },
+    {
+     "name": "Gibson",
+     "mi": 24.0,
+     "page": 6,
+     "leaf": 140,
+     "printed_page": null
+    },
+    {
+     "name": "Hessville",
+     "mi": 25.1,
+     "page": 6,
+     "leaf": 140,
+     "printed_page": null
+    },
+    {
+     "name": "New Ross",
+     "mi": 32.0,
+     "page": 6,
+     "leaf": 140,
+     "printed_page": null
+    },
+    {
+     "name": "Merrillville",
+     "mi": 37.0,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 140,
+     "printed_page": null
+    },
+    {
+     "name": "Crown Point",
+     "mi": 42.1,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 140,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
