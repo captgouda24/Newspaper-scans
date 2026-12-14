@@ -1,0 +1,120 @@
+{
+ "issue": "ML_gasn82014071_18680410e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4523,
+   "ocr_real_words": 0.833,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.835,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6581,
+   "ocr_real_words": 0.856,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.856,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7149,
+   "ocr_real_words": 0.85,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.848,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5850,
+   "ocr_real_words": 0.81,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.809,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn82014071_18680410_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.555,
+    0.258,
+    0.598,
+    0.341
+   ],
+   "ocr_hint": "Markets.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn82014071",
+  "source_title_id": "sn82014071",
+  "source_title": "The Rome weekly courier.",
+  "town": "Rome",
+  "state": "Georgia",
+  "source_issue": "Pga_sn82014071e1_18680410",
+  "source_shard": "20261213-190557_00013",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gua_rmc1868_ver01%2Fdata%2Frmc1868_1868-04-10_1%2F0003.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn82014071",
+  "county": "Floyd",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn82014071/1868-04-10/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00169,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

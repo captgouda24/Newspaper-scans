@@ -1,0 +1,123 @@
+{
+ "issue": "ML_gasn85038491_18671002e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5810,
+   "ocr_real_words": 0.798,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.804,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8071,
+   "ocr_real_words": 0.827,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.83,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5408,
+   "ocr_real_words": 0.771,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.774,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5932,
+   "ocr_real_words": 0.795,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.802,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn85038491_18671002_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.853,
+    0.112,
+    0.956,
+    0.222
+   ],
+   "ocr_hint": "PRODUCE AND PROVISIONS.\nfollo owing\nthey will not to\nprices,\n\u2018orreeting our marketwon applica!",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn85038491",
+  "source_title_id": "sn85038491",
+  "source_title": "Georgia journal and messenger.",
+  "town": "Macon",
+  "state": "Georgia",
+  "source_issue": "Pga_sn85038491e1_18671002",
+  "source_shard": "20261213-190557_00013",
+  "pages": [
+   2,
+   3
+  ],
+  "page_urls": {
+   "2": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gu_gajournmess02_ver01%2Fdata%2Fsn85038491%2F11007994%2F1867100201%2F0096.jp2/full/2600,/0/default.jpg",
+   "3": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gu_gajournmess02_ver01%2Fdata%2Fsn85038491%2F11007994%2F1867100201%2F0097.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn85038491",
+  "county": "Bibb",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn85038491/1867-10-02/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00366,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
