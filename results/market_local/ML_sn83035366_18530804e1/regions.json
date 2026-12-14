@@ -1,0 +1,104 @@
+{
+ "issue": "ML_sn83035366_18530804e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4083,
+   "ocr_real_words": 0.861,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.221,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6553,
+   "ocr_real_words": 0.847,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.839,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6629,
+   "ocr_real_words": 0.792,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.768,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7719,
+   "ocr_real_words": 0.7,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.67,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83035366_18530804_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.044,
+    0.132,
+    0.207,
+    0.249
+   ],
+   "ocr_hint": "Wheat - -Timothy 90,80e Clover seed 5.00\nllatler - - , 12 Kg \" - 06 1\nBeeswax 25 Sail - - - - 2.20\nFiah - - . Hams - - 09\nOats - - . 371 Sides - - -Shoulders - ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.0048,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
