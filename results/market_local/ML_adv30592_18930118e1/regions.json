@@ -1,0 +1,99 @@
+{
+ "issue": "ML_adv30592_18930118e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6575,
+   "ocr_real_words": 0.65,
+   "ocr_clean": 0.849,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.564,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36277400"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4474,
+   "ocr_real_words": 0.835,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.805,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36277402"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv30592_18930118_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.007,
+    0.415,
+    0.543,
+    0.531
+   ],
+   "ocr_hint": "and Heifers, $1.50 \u00a3 $1.75; Wheat. 50 \"Rev. M L Holt who has been do-\n@\n66; Buckwneat,, 50 ; Uay, $ : iug effective evangelistic work at delivered a short addre",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "neligh.advantage-preservation.com",
+  "title_id": "adv30592",
+  "source_title_id": "30592",
+  "source_title": "Antelope Tribune",
+  "town": "Neligh",
+  "state": "Nebraska",
+  "source_issue": "Padv_neligh_30592_189301_rest_18930118",
+  "source_shard": "20261214-064701_00340_eb287f534b",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://neligh.advantage-preservation.com/viewer/GetPdfFile?36277402"
+  },
+  "county": "Antelope",
+  "in_ca": 0,
+  "gapfill": ""
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00201,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
