@@ -1,0 +1,104 @@
+{
+ "who": "Patrick Zhao",
+ "type": "stat_table",
+ "scored_at": "2026-12-14T07:42:03.795728+00:00",
+ "session": "cf10c65b-771f-5327-a7ce-0908c3ae2567",
+ "main_commit": "bfae1510e4db2760c332f13fd1a7680b274cf1fc",
+ "pass": true,
+ "summary": {
+  "pass": true,
+  "recall": 0.988,
+  "precision": 0.988,
+  "pages": {
+   "ST_quarterlyreporto00unse_n0010": {
+    "gold": 441,
+    "read": 441,
+    "matched": 441,
+    "missing_examples": [],
+    "extra_examples": []
+   },
+   "ST_annualreportbur00inspgoog_n0025": {
+    "gold": 95,
+    "read": 95,
+    "matched": 89,
+    "missing_examples": [
+     [
+      "hogs",
+      "13249"
+     ],
+     [
+      "totalvalue",
+      "63651057/50"
+     ],
+     [
+      "shipstuff",
+      "6815"
+     ],
+     [
+      "vinegar",
+      "10"
+     ],
+     [
+      "wool",
+      "5238"
+     ]
+    ],
+    "extra_examples": [
+     [
+      "hogs",
+      "18249"
+     ],
+     [
+      "aggregatevalueoftheforegoingcommodities",
+      "63651057/50"
+     ],
+     [
+      "shipstuff",
+      "6315"
+     ],
+     [
+      "vinnegar",
+      "10"
+     ],
+     [
+      "wool",
+      "5236"
+     ]
+    ]
+   },
+   "ST_censusofiowaasre00iowa_0_n0150": {
+    "gold": 215,
+    "read": 215,
+    "matched": 212,
+    "missing_examples": [
+     [
+      "parkersburg",
+      "38330"
+     ],
+     [
+      "delaware",
+      "7"
+     ],
+     [
+      "peosta",
+      "1800"
+     ]
+    ],
+    "extra_examples": [
+     [
+      "parkersburg",
+      "38830"
+     ],
+     [
+      "manchester",
+      "7"
+     ],
+     [
+      "epworth",
+      "1800"
+     ]
+    ]
+   }
+  }
+ }
+}
