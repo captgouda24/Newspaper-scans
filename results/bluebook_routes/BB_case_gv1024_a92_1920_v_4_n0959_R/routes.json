@@ -1,0 +1,793 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1920_v_4_n0959_R",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1920_v_4",
+ "title": "Official Automobile Blue Book 1920, vol. 4",
+ "year": 1920,
+ "volume": "4",
+ "region": "IN, KY, MI, OH",
+ "leaves": [
+  959,
+  960,
+  961,
+  962,
+  963,
+  964
+ ],
+ "extra_leaves": [
+  965,
+  966,
+  967
+ ],
+ "none_found": false,
+ "notes": "918a is Note (a) Route 918 (reverse given as Note (a) on Route 802). Route 931 refers to Route 930 for Saginaw-Alma (37.6) and resets odometer at Alma; Croton reached at edge of town, Holton at its southern edge. Route 932 header is on extra page 7, left for next task.",
+ "routes": [
+  {
+   "route": "918a",
+   "origin": "Vassar",
+   "destination": "Mt. Morris, Mich.",
+   "total_mi": 22.9,
+   "reverse_route": "802",
+   "surface": "Stone roads. This note connects at Mt. Morris with Route 914 to Flint.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Vassar",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 959,
+     "printed_page": null
+    },
+    {
+     "name": "Tuscola",
+     "mi": 5.9,
+     "page": 1,
+     "leaf": 959,
+     "printed_page": null
+    },
+    {
+     "name": "Pine Run",
+     "mi": 18.6,
+     "page": 1,
+     "leaf": 959,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Morris",
+     "mi": 22.9,
+     "page": 1,
+     "leaf": 959,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "919",
+   "origin": "Saginaw",
+   "destination": "Bay City, Mich.",
+   "total_mi": 17.0,
+   "reverse_route": "920",
+   "surface": "Via east side of river. Stone and gravel all the way. Thru a flat farming country devoted principally to sugar beet raising. An excellent option to the route via the west side of river.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Saginaw",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 959,
+     "printed_page": null
+    },
+    {
+     "name": "Bay City",
+     "mi": 17.0,
+     "page": 1,
+     "leaf": 959,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "920",
+   "origin": "Bay City",
+   "destination": "Saginaw, Mich.",
+   "total_mi": 17.0,
+   "reverse_route": "919",
+   "surface": "Via east side of river. Stone and gravel road all the way. Thru a flat farming country devoted principally to sugar beet growing. An excellent optior to the route via west side of river.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Bay City",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 959,
+     "printed_page": null
+    },
+    {
+     "name": "Saginaw",
+     "mi": 17.0,
+     "page": 1,
+     "leaf": 959,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "925",
+   "origin": "Bay City",
+   "destination": "Harbor Beach, Mich.",
+   "total_mi": 84.5,
+   "reverse_route": "809",
+   "surface": "Via Munger, Fairgrove, Caro, Cass City and Bad Axe. Stone and gravel road all the way. Thru a flat farming country devoted principally to the growing of sugar beets.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Bay City",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 959,
+     "printed_page": null
+    },
+    {
+     "name": "Munger",
+     "mi": 8.8,
+     "page": 2,
+     "leaf": 960,
+     "printed_page": null
+    },
+    {
+     "name": "Fairgrove",
+     "mi": 20.3,
+     "page": 2,
+     "leaf": 960,
+     "printed_page": null
+    },
+    {
+     "name": "Caro",
+     "mi": 30.0,
+     "page": 2,
+     "leaf": 960,
+     "printed_page": null
+    },
+    {
+     "name": "Ellington",
+     "mi": 35.8,
+     "page": 2,
+     "leaf": 960,
+     "printed_page": null
+    },
+    {
+     "name": "Elmwood",
+     "mi": 38.6,
+     "page": 2,
+     "leaf": 960,
+     "printed_page": null
+    },
+    {
+     "name": "Cass City",
+     "mi": 44.7,
+     "page": 2,
+     "leaf": 960,
+     "printed_page": null
+    },
+    {
+     "name": "Greenleaf",
+     "mi": 53.4,
+     "page": 2,
+     "leaf": 960,
+     "printed_page": null
+    },
+    {
+     "name": "Bad Axe",
+     "mi": 66.7,
+     "page": 2,
+     "leaf": 960,
+     "printed_page": null
+    },
+    {
+     "name": "Verona",
+     "mi": 72.7,
+     "page": 2,
+     "leaf": 960,
+     "printed_page": null
+    },
+    {
+     "name": "Harbor Beach",
+     "mi": 84.5,
+     "page": 2,
+     "leaf": 960,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "926",
+   "origin": "Harbor Beach",
+   "destination": "Port Huron, Mich.",
+   "total_mi": 62.3,
+   "reverse_route": "810",
+   "surface": "Via the shore, thru Snug Harbor, Lexington and Lakeport. First 12 miles gravel; then alternating stretches of gravelly dirt and dirt to Lakeport; balance concrete and pavement. This road was under construction in various places in 1919 and will probably be torn up in places during the greater part of 1920.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Harbor Beach",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 960,
+     "printed_page": null
+    },
+    {
+     "name": "Forestville",
+     "mi": 12.9,
+     "page": 2,
+     "leaf": 960,
+     "printed_page": null
+    },
+    {
+     "name": "Richmondville",
+     "mi": 19.1,
+     "page": 2,
+     "leaf": 960,
+     "printed_page": null
+    },
+    {
+     "name": "Forester",
+     "mi": 24.2,
+     "page": 2,
+     "leaf": 960,
+     "printed_page": null
+    },
+    {
+     "name": "Snug Harbor",
+     "mi": 26.2,
+     "page": 2,
+     "leaf": 960,
+     "printed_page": null
+    },
+    {
+     "name": "Port Sanilac",
+     "mi": 29.0,
+     "page": 2,
+     "leaf": 960,
+     "printed_page": null
+    },
+    {
+     "name": "Lexington",
+     "mi": 40.2,
+     "page": 2,
+     "leaf": 960,
+     "printed_page": null
+    },
+    {
+     "name": "Lakeport",
+     "mi": 51.7,
+     "page": 2,
+     "leaf": 960,
+     "printed_page": null
+    },
+    {
+     "name": "Gratiot Beach",
+     "mi": 57.5,
+     "page": 2,
+     "leaf": 960,
+     "printed_page": null
+    },
+    {
+     "name": "Port Huron",
+     "mi": 62.3,
+     "page": 2,
+     "leaf": 960,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "927",
+   "origin": "Saginaw",
+   "destination": "Harbor Beach, Mich.",
+   "total_mi": 83.9,
+   "reverse_route": "812",
+   "surface": "Via Caro, Cass City and Bad Axe. Gravel all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Saginaw",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 961,
+     "printed_page": null
+    },
+    {
+     "name": "Reese",
+     "mi": 12.9,
+     "page": 3,
+     "leaf": 961,
+     "printed_page": null
+    },
+    {
+     "name": "Watrousville",
+     "mi": 21.2,
+     "page": 3,
+     "leaf": 961,
+     "printed_page": null
+    },
+    {
+     "name": "Caro",
+     "mi": 29.4,
+     "page": 3,
+     "leaf": 961,
+     "printed_page": null
+    },
+    {
+     "name": "Ellington",
+     "mi": 35.2,
+     "page": 3,
+     "leaf": 961,
+     "printed_page": null
+    },
+    {
+     "name": "Elmwood",
+     "mi": 38.0,
+     "page": 3,
+     "leaf": 961,
+     "printed_page": null
+    },
+    {
+     "name": "Cass City",
+     "mi": 44.1,
+     "page": 3,
+     "leaf": 961,
+     "printed_page": null
+    },
+    {
+     "name": "Greenleaf",
+     "mi": 52.8,
+     "page": 3,
+     "leaf": 961,
+     "printed_page": null
+    },
+    {
+     "name": "Bad Axe",
+     "mi": 66.1,
+     "page": 3,
+     "leaf": 961,
+     "printed_page": null
+    },
+    {
+     "name": "Verona",
+     "mi": 72.1,
+     "page": 3,
+     "leaf": 961,
+     "printed_page": null
+    },
+    {
+     "name": "Harbor Beach",
+     "mi": 83.9,
+     "page": 3,
+     "leaf": 961,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "928",
+   "origin": "Harbor Beach",
+   "destination": "Port Huron, Mich.",
+   "total_mi": 75.0,
+   "reverse_route": "811",
+   "surface": "Via Deckerville and Lakeport. Gravel from Harbor Beach to Deckerville; balance sand and dirt. Route 926 offers an option via the shore.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Harbor Beach",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 961,
+     "printed_page": null
+    },
+    {
+     "name": "Ruth",
+     "mi": 12.5,
+     "page": 3,
+     "leaf": 961,
+     "printed_page": null
+    },
+    {
+     "name": "Deckerville",
+     "mi": 25.4,
+     "page": 3,
+     "leaf": 961,
+     "printed_page": null
+    },
+    {
+     "name": "Downington",
+     "mi": 26.4,
+     "page": 4,
+     "leaf": 962,
+     "printed_page": null
+    },
+    {
+     "name": "Carsonville",
+     "mi": 35.3,
+     "page": 4,
+     "leaf": 962,
+     "printed_page": null
+    },
+    {
+     "name": "Applegate",
+     "mi": 41.7,
+     "page": 4,
+     "leaf": 962,
+     "printed_page": null
+    },
+    {
+     "name": "Croswell",
+     "mi": 47.7,
+     "page": 4,
+     "leaf": 962,
+     "printed_page": null
+    },
+    {
+     "name": "Lexington",
+     "mi": 52.9,
+     "page": 4,
+     "leaf": 962,
+     "printed_page": null
+    },
+    {
+     "name": "Lakeport",
+     "mi": 64.4,
+     "page": 4,
+     "leaf": 962,
+     "printed_page": null
+    },
+    {
+     "name": "Gratiot Beach",
+     "mi": 70.2,
+     "page": 4,
+     "leaf": 962,
+     "printed_page": null
+    },
+    {
+     "name": "Port Huron",
+     "mi": 75.0,
+     "page": 4,
+     "leaf": 962,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "929",
+   "origin": "Saginaw",
+   "destination": "Lansing, Mich.",
+   "total_mi": 83.8,
+   "reverse_route": "864",
+   "surface": "Via St. Charles, Chesaning, Owasso, Perry and Williamston. Stone road to St. Charles; dirt road to Owasso; balance gravel. Thru a rolling farming country.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Saginaw",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 962,
+     "printed_page": null
+    },
+    {
+     "name": "Swan Creek",
+     "mi": 10.4,
+     "page": 4,
+     "leaf": 962,
+     "printed_page": null
+    },
+    {
+     "name": "St. Charles",
+     "mi": 18.8,
+     "page": 4,
+     "leaf": 962,
+     "printed_page": null
+    },
+    {
+     "name": "Chesaning",
+     "mi": 27.6,
+     "page": 5,
+     "leaf": 963,
+     "printed_page": null
+    },
+    {
+     "name": "Owosso",
+     "mi": 43.5,
+     "page": 5,
+     "leaf": 963,
+     "printed_page": null
+    },
+    {
+     "name": "Perry",
+     "mi": 56.5,
+     "page": 5,
+     "leaf": 963,
+     "printed_page": null
+    },
+    {
+     "name": "Williamston",
+     "mi": 69.3,
+     "page": 5,
+     "leaf": 963,
+     "printed_page": null
+    },
+    {
+     "name": "Okemos",
+     "mi": 77.2,
+     "page": 5,
+     "leaf": 963,
+     "printed_page": null
+    },
+    {
+     "name": "E. Lansing",
+     "mi": 80.5,
+     "page": 5,
+     "leaf": 963,
+     "printed_page": null
+    },
+    {
+     "name": "Lansing",
+     "mi": 83.8,
+     "page": 5,
+     "leaf": 963,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "930",
+   "origin": "Saginaw",
+   "destination": "Grand Rapids, Mich.",
+   "total_mi": 116.0,
+   "reverse_route": "898",
+   "surface": "Via St. Louis, Alma, Crystal, Greenville and Rockford. All gravel except some scattered stretches of dirt between mileages 51.0 and Sheridan (aggregating 5 miles), and some concrete adjacent to Alma and Grand Rapids. This is the best way between these points. First half of the route goes thru a flat farming country devoted principally to sugar beet raising.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Saginaw",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 963,
+     "printed_page": null
+    },
+    {
+     "name": "Hemlock",
+     "mi": 15.4,
+     "page": 5,
+     "leaf": 963,
+     "printed_page": null
+    },
+    {
+     "name": "Merrill",
+     "mi": 20.2,
+     "page": 5,
+     "leaf": 963,
+     "printed_page": null
+    },
+    {
+     "name": "Wheeler",
+     "mi": 25.7,
+     "page": 5,
+     "leaf": 963,
+     "printed_page": null
+    },
+    {
+     "name": "Breckenridge",
+     "mi": 27.7,
+     "page": 5,
+     "leaf": 963,
+     "printed_page": null
+    },
+    {
+     "name": "St. Louis",
+     "mi": 34.2,
+     "page": 5,
+     "leaf": 963,
+     "printed_page": null
+    },
+    {
+     "name": "Alma",
+     "mi": 37.6,
+     "page": 5,
+     "leaf": 963,
+     "printed_page": null
+    },
+    {
+     "name": "Sumner",
+     "mi": 50.3,
+     "page": 6,
+     "leaf": 964,
+     "printed_page": null
+    },
+    {
+     "name": "Crystal",
+     "mi": 58.0,
+     "page": 6,
+     "leaf": 964,
+     "printed_page": null
+    },
+    {
+     "name": "Sheridan",
+     "mi": 70.5,
+     "page": 6,
+     "leaf": 964,
+     "printed_page": null
+    },
+    {
+     "name": "Millers",
+     "mi": 76.2,
+     "page": 6,
+     "leaf": 964,
+     "printed_page": null
+    },
+    {
+     "name": "Greenville",
+     "mi": 82.6,
+     "page": 6,
+     "leaf": 964,
+     "printed_page": null
+    },
+    {
+     "name": "Rockford",
+     "mi": 101.5,
+     "page": 6,
+     "leaf": 964,
+     "printed_page": null
+    },
+    {
+     "name": "Grand Rapids",
+     "mi": 116.0,
+     "page": 6,
+     "leaf": 964,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "931",
+   "origin": "Saginaw",
+   "destination": "Muskegon, Mich.",
+   "total_mi": 138.8,
+   "reverse_route": "888",
+   "surface": "Via St. Louis, Alma, Vestaburg, Edmore, Lakeview, Howard City, Croton Dam, Newago and Holton. All gravel, stone, macadam and concrete, except scattered stretches of dirt between Alma and Six Lakes. First half of the route goes thru level farming country, devoted largely to sugar beet raising; last half thru pretty rolling and wooded farming country.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Saginaw",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 964,
+     "printed_page": null
+    },
+    {
+     "name": "Alma",
+     "mi": 37.6,
+     "page": 6,
+     "leaf": 964,
+     "printed_page": null
+    },
+    {
+     "name": "Riverdale",
+     "mi": 46.9,
+     "printed_mi": 9.3,
+     "note": "reset",
+     "page": 6,
+     "leaf": 964,
+     "printed_page": null
+    },
+    {
+     "name": "Vestaburg",
+     "mi": 51.1,
+     "printed_mi": 13.5,
+     "note": "reset",
+     "page": 6,
+     "leaf": 964,
+     "printed_page": null
+    },
+    {
+     "name": "Cedar Lake",
+     "mi": 55.5,
+     "printed_mi": 17.9,
+     "note": "reset",
+     "page": 6,
+     "leaf": 964,
+     "printed_page": null
+    },
+    {
+     "name": "Edmore",
+     "mi": 59.1,
+     "printed_mi": 21.5,
+     "note": "reset",
+     "page": 6,
+     "leaf": 964,
+     "printed_page": null
+    },
+    {
+     "name": "Six Lakes",
+     "mi": 65.8,
+     "printed_mi": 28.2,
+     "note": "reset",
+     "page": 6,
+     "leaf": 964,
+     "printed_page": null
+    },
+    {
+     "name": "Lakeview",
+     "mi": 72.8,
+     "printed_mi": 35.2,
+     "note": "reset",
+     "page": 6,
+     "leaf": 964,
+     "printed_page": null
+    },
+    {
+     "name": "Amble",
+     "mi": 79.0,
+     "printed_mi": 41.4,
+     "note": "reset",
+     "page": 6,
+     "leaf": 964,
+     "printed_page": null
+    },
+    {
+     "name": "Howard City",
+     "mi": 85.2,
+     "printed_mi": 47.6,
+     "note": "reset",
+     "page": 6,
+     "leaf": 964,
+     "printed_page": null
+    },
+    {
+     "name": "Croton",
+     "mi": 97.5,
+     "printed_mi": 59.9,
+     "note": "reset",
+     "page": 6,
+     "leaf": 964,
+     "printed_page": null
+    },
+    {
+     "name": "Newago",
+     "mi": 104.8,
+     "printed_mi": 67.2,
+     "note": "reset",
+     "page": 6,
+     "leaf": 964,
+     "printed_page": null
+    },
+    {
+     "name": "Holton",
+     "mi": 119.8,
+     "printed_mi": 82.2,
+     "note": "reset",
+     "page": 7,
+     "leaf": 965,
+     "printed_page": null
+    },
+    {
+     "name": "Twin Lake",
+     "mi": 127.1,
+     "printed_mi": 89.5,
+     "note": "reset",
+     "page": 7,
+     "leaf": 965,
+     "printed_page": null
+    },
+    {
+     "name": "Muskegon",
+     "mi": 138.8,
+     "printed_mi": 101.2,
+     "note": "reset",
+     "page": 7,
+     "leaf": 965,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,121 @@
+{
+ "issue": "ML_sn82015672_18500615e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6155,
+   "ocr_real_words": 0.833,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.812,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_harrison_ver01:data:sn82015672:00296021817:1850061501:0613"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6393,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_harrison_ver01:data:sn82015672:00296021817:1850061501:0614"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7254,
+   "ocr_real_words": 0.846,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.818,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_harrison_ver01:data:sn82015672:00296021817:1850061501:0615"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7392,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.88,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:in:batch_in_harrison_ver01:data:sn82015672:00296021817:1850061501:0616"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82015672_18500615_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.017,
+    0.042,
+    0.174,
+    0.189
+   ],
+   "ocr_hint": "CORRECTED REGULARLY EY LASCOCK, EKO.'S.\nIt, Flour, per barrel\nWheat, per bushel, old---new\nCo'n, per bushel,\ni Rjre, per buslicl\nHay, loose, per 100 lbs\nOats, p",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn82015672_18500615_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.025,
+    0.288,
+    0.19,
+    0.487
+   ],
+   "ocr_hint": "Flour The market is almost bare of lots in\nfirst hands, and we have heard of only some few\nJiunJreiibbls sold at 7 75.iS\"t forsupirfine Imli Imli-tna, -\ntna, Im",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00471,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
