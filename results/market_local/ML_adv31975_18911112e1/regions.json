@@ -1,0 +1,87 @@
+{
+ "issue": "ML_adv31975_18911112e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4191,
+   "ocr_real_words": 0.816,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.807,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://scotiapublic.advantage-preservation.com/viewer/GetPdfFile?47666577"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4964,
+   "ocr_real_words": 0.768,
+   "ocr_clean": 0.91,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.713,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_url": "https://scotiapublic.advantage-preservation.com/viewer/GetPdfFile?47666580"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "adv31975_18911112_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.147,
+    0.448,
+    0.303,
+    0.538
+   ],
+   "ocr_hint": "Steers $2.85. Hogs $3.20. Wheat\n63c.\nCorn 24c. Oata 10c.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "adv",
+  "host": "scotiapublic.advantage-preservation.com",
+  "title_id": "adv31975",
+  "source_title_id": "31975",
+  "source_title": "Greeley Herald",
+  "town": "Greeley",
+  "state": "Nebraska",
+  "source_issue": "Padv_scotiapublic_31975_189111_rest_18911112",
+  "source_shard": "20261214-013150_00305_b0c5b44e44",
+  "pages": [
+   4
+  ],
+  "page_urls": {
+   "4": "https://scotiapublic.advantage-preservation.com/viewer/GetPdfFile?47666580"
+  },
+  "county": "Greeley",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00187,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
