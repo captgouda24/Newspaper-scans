@@ -1,0 +1,310 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1913_v_4_n0920",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1913_v_4",
+ "title": "Official Automobile Blue Book 1913, vol. 4",
+ "year": 1913,
+ "volume": "4",
+ "region": "Middle West: IL, WI, OH, IN, MI, KY (IA extension routes only)",
+ "leaves": [
+  920,
+  921,
+  922,
+  923,
+  924,
+  925
+ ],
+ "extra_leaves": [
+  926,
+  927,
+  928
+ ],
+ "none_found": false,
+ "notes": "Route 689A directions end at Irville 97.5 with a reference to Route 692A (mileage 11.2) for the rest, so it is marked incomplete. Reedsburg figure cut off at page edge (39.?). Leading digits of some totals on page 3 are cut off and were rebuilt. Patterson Station omitted as a station name.",
+ "routes": [
+  {
+   "route": "689A",
+   "origin": "Canton, O.",
+   "destination": "Columbus, O.",
+   "total_mi": 146.5,
+   "reverse_route": "625",
+   "surface": "Via Coshocton and Newark. Gravel most of the way although some parts are rather soft and work, particularly in wet weather.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Canton",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 920,
+     "printed_page": null
+    },
+    {
+     "name": "Dresden",
+     "mi": 88.5,
+     "page": 1,
+     "leaf": 920,
+     "printed_page": null
+    },
+    {
+     "name": "Shannon",
+     "mi": 94.2,
+     "page": 1,
+     "leaf": 920,
+     "printed_page": null
+    },
+    {
+     "name": "Irville",
+     "mi": 97.5,
+     "page": 2,
+     "leaf": 921,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "690",
+   "origin": "Canton, O.",
+   "destination": "Lima, O.",
+   "total_mi": 153.4,
+   "reverse_route": "606",
+   "surface": "Via Wooster, Mansfield and Bucyrus. First part of the way to Mansfield over rolling country with some fairly steep grades after leaving Wooster on natural dirt for the most part. Beyond Mansfield roads are practically all gravel or macadam over level country.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Canton",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 921,
+     "printed_page": null
+    },
+    {
+     "name": "Massillon",
+     "mi": 8.0,
+     "page": 2,
+     "leaf": 921,
+     "printed_page": null
+    },
+    {
+     "name": "Brookfield",
+     "mi": 10.2,
+     "page": 2,
+     "leaf": 921,
+     "printed_page": null
+    },
+    {
+     "name": "Greenville",
+     "mi": 13.2,
+     "page": 2,
+     "leaf": 921,
+     "printed_page": null
+    },
+    {
+     "name": "Dalton",
+     "mi": 17.1,
+     "page": 2,
+     "leaf": 921,
+     "printed_page": null
+    },
+    {
+     "name": "East Union",
+     "mi": 23.4,
+     "page": 2,
+     "leaf": 921,
+     "printed_page": null
+    },
+    {
+     "name": "Wooster",
+     "mi": 30.1,
+     "page": 2,
+     "leaf": 921,
+     "printed_page": null
+    },
+    {
+     "name": "Jefferson",
+     "mi": 34.5,
+     "page": 2,
+     "leaf": 921,
+     "printed_page": null
+    },
+    {
+     "name": "Reedsburg",
+     "mi": null,
+     "page": 2,
+     "note": "cut off",
+     "leaf": 921,
+     "printed_page": null
+    },
+    {
+     "name": "Jeromesville",
+     "mi": 43.8,
+     "page": 2,
+     "leaf": 921,
+     "printed_page": null
+    },
+    {
+     "name": "Hayesville",
+     "mi": 48.2,
+     "page": 2,
+     "leaf": 921,
+     "printed_page": null
+    },
+    {
+     "name": "Mifflin",
+     "mi": 53.7,
+     "page": 2,
+     "leaf": 921,
+     "printed_page": null
+    },
+    {
+     "name": "Mansfield",
+     "mi": 62.0,
+     "page": 2,
+     "leaf": 921,
+     "printed_page": null
+    },
+    {
+     "name": "Ontario",
+     "mi": 68.7,
+     "page": 3,
+     "leaf": 922,
+     "printed_page": null
+    },
+    {
+     "name": "Galion",
+     "mi": 77.0,
+     "page": 3,
+     "leaf": 922,
+     "printed_page": null
+    },
+    {
+     "name": "Bucyrus",
+     "mi": 88.0,
+     "page": 3,
+     "leaf": 922,
+     "printed_page": null
+    },
+    {
+     "name": "Osceola",
+     "mi": 94.6,
+     "page": 3,
+     "leaf": 922,
+     "printed_page": null
+    },
+    {
+     "name": "Upper Sandusky",
+     "mi": 104.6,
+     "page": 3,
+     "note": "rebuilt",
+     "leaf": 922,
+     "printed_page": null
+    },
+    {
+     "name": "Forest",
+     "mi": 118.4,
+     "page": 3,
+     "note": "rebuilt",
+     "leaf": 922,
+     "printed_page": null
+    },
+    {
+     "name": "Dunkirk",
+     "mi": 126.2,
+     "page": 3,
+     "leaf": 922,
+     "printed_page": null
+    },
+    {
+     "name": "Ada",
+     "mi": 136.5,
+     "page": 3,
+     "note": "rebuilt",
+     "leaf": 922,
+     "printed_page": null
+    },
+    {
+     "name": "Lima",
+     "mi": 153.4,
+     "page": 3,
+     "note": "rebuilt",
+     "leaf": 922,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "691",
+   "origin": "Wheeling, W. Va.",
+   "destination": "Pittsburgh, Pa.",
+   "total_mi": 61.9,
+   "reverse_route": "691R",
+   "surface": "Via National Road and Washington, Pa. Hilly winding road, mostly fair dirt and rough pike with some short stretches of macadam. While not a good wet-weather trip it compares favorably with most of the routes in the Allegheny district.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Wheeling, W. Va.",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 924,
+     "printed_page": null
+    },
+    {
+     "name": "Elm Grove",
+     "mi": 6.3,
+     "page": 8,
+     "leaf": 927,
+     "printed_page": null
+    },
+    {
+     "name": "W. Alexander",
+     "mi": 16.7,
+     "page": 8,
+     "leaf": 927,
+     "printed_page": null
+    },
+    {
+     "name": "Claysville",
+     "mi": 22.7,
+     "page": 8,
+     "leaf": 927,
+     "printed_page": null
+    },
+    {
+     "name": "Washington, Pa.",
+     "mi": 32.7,
+     "page": 8,
+     "leaf": 927,
+     "printed_page": null
+    },
+    {
+     "name": "Canonsburg",
+     "mi": 41.5,
+     "page": 8,
+     "leaf": 927,
+     "printed_page": null
+    },
+    {
+     "name": "Bridgeville",
+     "mi": 50.9,
+     "page": 8,
+     "leaf": 927,
+     "printed_page": null
+    },
+    {
+     "name": "Carnegie",
+     "mi": 55.0,
+     "page": 8,
+     "leaf": 927,
+     "printed_page": null
+    },
+    {
+     "name": "Pittsburgh",
+     "mi": 61.9,
+     "page": 8,
+     "leaf": 927,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

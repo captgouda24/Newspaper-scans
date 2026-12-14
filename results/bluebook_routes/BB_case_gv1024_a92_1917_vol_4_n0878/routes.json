@@ -1,0 +1,135 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1917_vol_4_n0878",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1917_vol_4",
+ "title": "Official Automobile Blue Book 1917, vol. 4",
+ "year": 1917,
+ "volume": "4",
+ "region": "OH, MI, IN, KY with extensions into NY, PA, TN, IL",
+ "leaves": [
+  878,
+  879,
+  880,
+  881,
+  882,
+  883,
+  884
+ ],
+ "extra_leaves": [
+  885,
+  886,
+  887
+ ],
+ "none_found": false,
+ "notes": "Route 786 total column is cut off at left; its odometer resets at Ottawa (20.6), so later figures were rebased by adding 20.6. Route 791 header is only on an extra page and was excluded.",
+ "routes": [
+  {
+   "route": "786",
+   "origin": "Lima, O.",
+   "destination": "Wauseon, O.",
+   "total_mi": 61.8,
+   "reverse_route": "479",
+   "surface": "Via Ottawa and Napoleon. Gravel all the way. An excellent connection for Detroit.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Lima",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 878,
+     "printed_page": null
+    },
+    {
+     "name": "Ottawa",
+     "mi": 20.6,
+     "printed_mi": 0.0,
+     "note": "reset",
+     "page": 1,
+     "leaf": 878,
+     "printed_page": null
+    },
+    {
+     "name": "Holgate",
+     "mi": 39.6,
+     "printed_mi": 19.0,
+     "note": "reset",
+     "page": 1,
+     "leaf": 878,
+     "printed_page": null
+    },
+    {
+     "name": "Napoleon",
+     "mi": 50.3,
+     "printed_mi": 29.7,
+     "note": "reset",
+     "page": 1,
+     "leaf": 878,
+     "printed_page": null
+    },
+    {
+     "name": "Wauseon",
+     "mi": 61.8,
+     "printed_mi": 41.2,
+     "note": "reset",
+     "page": 1,
+     "leaf": 878,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "788",
+   "origin": "Ottawa, O.",
+   "destination": "Bowling Green, O.",
+   "total_mi": 43.2,
+   "reverse_route": "466",
+   "surface": "Via Leipsic and No. Baltimore. Good gravel and stone to No. Baltimore; balance the way excellent stone. An excellent option for Toledo over Route 671.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Ottawa",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 878,
+     "printed_page": null
+    },
+    {
+     "name": "Leipsic",
+     "mi": 7.7,
+     "page": 2,
+     "leaf": 879,
+     "printed_page": null
+    },
+    {
+     "name": "McComb",
+     "mi": 18.5,
+     "page": 2,
+     "leaf": 879,
+     "printed_page": null
+    },
+    {
+     "name": "No. Baltimore",
+     "mi": 27.7,
+     "page": 2,
+     "leaf": 879,
+     "printed_page": null
+    },
+    {
+     "name": "Portage",
+     "mi": 39.0,
+     "page": 2,
+     "leaf": 879,
+     "printed_page": null
+    },
+    {
+     "name": "Bowling Green",
+     "mi": 43.2,
+     "page": 2,
+     "leaf": 879,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "schema": "rail_town/v1",
+ "task_id": "RT_ypsilanti_MI",
+ "type": "rail_town",
+ "town_key": "ypsilanti_MI",
+ "gnis_id": "1616910",
+ "town": "Ypsilanti",
+ "state": "Michigan",
+ "none_found": false,
+ "notes": "Image 1 does not print the road's name on the visible crop; 'Michigan Central Railroad' is inferred from the Detroit to St. Joseph history. The 1846 row is a whole-line segment passing through Ypsilanti. Images 2-6 only mention Ypsilanti as an officer residence or line terminus without opening dates.",
+ "rows": [
+  {
+   "image": 1,
+   "road": "Michigan Central Railroad",
+   "from": "Detroit",
+   "to": "Ypsilanti",
+   "town_named": true,
+   "reaches_town": true,
+   "event": "opened",
+   "date": "1839-01",
+   "quote": "opened the first section from Detroit to Ypsilanti, 29.4 miles, in January, 1839.",
+   "edition": "Poor's Manual of the Railroads, 1869 edition",
+   "ia_identifier": "poorsmanualofrai1186unse",
+   "page_leaf": 71,
+   "page_url": "https://archive.org/details/poorsmanualofrai1186unse/page/n71",
+   "quote_ocr": 1.0
+  },
+  {
+   "image": 1,
+   "road": "Michigan Central Railroad",
+   "from": "Detroit",
+   "to": "Kalamazoo",
+   "town_named": false,
+   "reaches_town": true,
+   "event": "completed",
+   "date": "1846-03",
+   "quote": "In March, 1846, the road was completed and opened as far as Kalamazoo, 143 miles from Detroit; the sections between Ypsilanti and this point having been brought into use at various intermediate dates.",
+   "note": "passes through Ypsilanti",
+   "edition": "Poor's Manual of the Railroads, 1869 edition",
+   "ia_identifier": "poorsmanualofrai1186unse",
+   "page_leaf": 71,
+   "page_url": "https://archive.org/details/poorsmanualofrai1186unse/page/n71",
+   "quote_ocr": 0.97
+  }
+ ]
+}
