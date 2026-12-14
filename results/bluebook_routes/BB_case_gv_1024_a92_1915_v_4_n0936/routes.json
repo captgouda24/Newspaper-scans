@@ -1,0 +1,554 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv_1024_a92_1915_v_4_n0936",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv_1024_a92_1915_v_4",
+ "title": "Official Automobile Blue Book 1915, vol. 4",
+ "year": 1915,
+ "volume": "4",
+ "region": "Middle West: IL, IN, OH, WI, MI, KY (IA extension routes only)",
+ "leaves": [
+  936,
+  937,
+  938,
+  939,
+  940,
+  941
+ ],
+ "extra_leaves": [
+  942,
+  943,
+  944
+ ],
+ "none_found": false,
+ "notes": "Route 647 continues onto EXTRA page 7, where it is followed to its printed destination (Marion, 78.3 m.), though that page also carries the running header 'Route 648' and later begins Route 648's own header, which belongs to the next task and is not included here. Earlier text at the top of page 1 (entries 39.8–77.1, ending at Zanesville) continues a route whose header appears on an earlier, non-provided page and so was excluded per instructions.",
+ "routes": [
+  {
+   "route": "645A",
+   "origin": "Parkersburg, W. Va.",
+   "destination": "Charleston, W. Va.",
+   "total_mi": 83.1,
+   "reverse_route": "645B",
+   "surface": "Via Ripley. Fair-to-poor dirt and clay. Several small fords and poor bridges. Not a good trip in dry weather; impassable when wet. Nevertheless, the only feasible connection between the two cities. Note that some of the towns have no landmarks; mileages should, therefore, be watched closely.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Parkersburg",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 936,
+     "printed_page": null
+    },
+    {
+     "name": "Mineralwells P. O.",
+     "mi": 7.5,
+     "page": 2,
+     "leaf": 937,
+     "printed_page": null
+    },
+    {
+     "name": "Saulsbury",
+     "mi": 13.8,
+     "page": 2,
+     "leaf": 937,
+     "printed_page": null
+    },
+    {
+     "name": "Rockport",
+     "mi": 17.4,
+     "page": 2,
+     "leaf": 937,
+     "printed_page": null
+    },
+    {
+     "name": "Limestone Hill",
+     "mi": 19.4,
+     "page": 2,
+     "leaf": 937,
+     "printed_page": null
+    },
+    {
+     "name": "Lockhart P. O.",
+     "mi": 27.6,
+     "page": 2,
+     "leaf": 937,
+     "printed_page": null
+    },
+    {
+     "name": "New Era P. O.",
+     "mi": 33.0,
+     "page": 2,
+     "leaf": 937,
+     "printed_page": null
+    },
+    {
+     "name": "Ripley",
+     "mi": 41.6,
+     "page": 2,
+     "leaf": 937,
+     "printed_page": null
+    },
+    {
+     "name": "Fairplain P. O.",
+     "mi": 47.4,
+     "page": 2,
+     "leaf": 937,
+     "printed_page": null
+    },
+    {
+     "name": "Kenna P. O.",
+     "mi": 53.2,
+     "page": 2,
+     "leaf": 937,
+     "printed_page": null
+    },
+    {
+     "name": "Sissonville",
+     "mi": 66.8,
+     "page": 2,
+     "leaf": 937,
+     "printed_page": null
+    },
+    {
+     "name": "Charleston",
+     "mi": 83.1,
+     "page": 2,
+     "leaf": 937,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "645B",
+   "origin": "Charleston",
+   "destination": "Parkersburg, W. Va.",
+   "total_mi": 83.1,
+   "reverse_route": "645A",
+   "surface": "Via Ripley. Fair-to-poor dirt and clay, with several small fords and poor bridges. Not a good trip in dry weather; impassable when wet. Nevertheless, the only available connection between the two cities. Note that some of the turns have no landmarks; mileages should, therefore, be watched closely.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Charleston",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 938,
+     "printed_page": null
+    },
+    {
+     "name": "Sissonville",
+     "mi": 16.3,
+     "page": 3,
+     "leaf": 938,
+     "printed_page": null
+    },
+    {
+     "name": "Kenna P. O.",
+     "mi": 29.9,
+     "page": 3,
+     "leaf": 938,
+     "printed_page": null
+    },
+    {
+     "name": "Fairplain P. O.",
+     "mi": 35.7,
+     "page": 3,
+     "leaf": 938,
+     "printed_page": null
+    },
+    {
+     "name": "Ripley",
+     "mi": 41.5,
+     "page": 3,
+     "leaf": 938,
+     "printed_page": null
+    },
+    {
+     "name": "New Era P. O.",
+     "mi": 50.1,
+     "page": 3,
+     "leaf": 938,
+     "printed_page": null
+    },
+    {
+     "name": "Limestone Hill",
+     "mi": 63.7,
+     "page": 3,
+     "leaf": 938,
+     "printed_page": null
+    },
+    {
+     "name": "Rockport P. O.",
+     "mi": 65.7,
+     "page": 3,
+     "leaf": 938,
+     "printed_page": null
+    },
+    {
+     "name": "Saulsbury P. O.",
+     "mi": 69.3,
+     "page": 3,
+     "leaf": 938,
+     "printed_page": null
+    },
+    {
+     "name": "Mineralwells",
+     "mi": 75.6,
+     "page": 4,
+     "leaf": 939,
+     "printed_page": null
+    },
+    {
+     "name": "Parkersburg",
+     "mi": 83.1,
+     "page": 4,
+     "leaf": 939,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "646",
+   "origin": "Zanesville",
+   "destination": "Cincinnati, O.",
+   "total_mi": 153.3,
+   "reverse_route": "669",
+   "surface": "Via Lancaster, Circleville and Washington Court House. Good stone or gravel practically all the way. This route used in connection with 648R is one of the best routes to Columbus.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Zanesville",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 939,
+     "printed_page": null
+    },
+    {
+     "name": "South Zanesville",
+     "mi": 2.1,
+     "page": 4,
+     "leaf": 939,
+     "printed_page": null
+    },
+    {
+     "name": "White Cottage",
+     "mi": 7.8,
+     "page": 4,
+     "leaf": 939,
+     "printed_page": null
+    },
+    {
+     "name": "E. Fultonham",
+     "mi": 9.7,
+     "page": 4,
+     "leaf": 939,
+     "printed_page": null
+    },
+    {
+     "name": "Fultonham",
+     "mi": 10.5,
+     "page": 4,
+     "leaf": 939,
+     "printed_page": null
+    },
+    {
+     "name": "Sego",
+     "mi": 14.3,
+     "page": 4,
+     "leaf": 939,
+     "printed_page": null
+    },
+    {
+     "name": "Somerset",
+     "mi": 19.8,
+     "page": 4,
+     "leaf": 939,
+     "printed_page": null
+    },
+    {
+     "name": "Rushville",
+     "mi": 27.4,
+     "page": 4,
+     "leaf": 939,
+     "printed_page": null
+    },
+    {
+     "name": "W. Rushville",
+     "mi": 28.5,
+     "page": 4,
+     "leaf": 939,
+     "printed_page": null
+    },
+    {
+     "name": "Colfax",
+     "mi": 31.8,
+     "page": 4,
+     "leaf": 939,
+     "printed_page": null
+    },
+    {
+     "name": "Lancaster",
+     "mi": 37.5,
+     "page": 4,
+     "leaf": 939,
+     "printed_page": null
+    },
+    {
+     "name": "Amanda",
+     "mi": 46.8,
+     "page": 4,
+     "leaf": 939,
+     "printed_page": null
+    },
+    {
+     "name": "Circleville",
+     "mi": 58.2,
+     "page": 5,
+     "leaf": 940,
+     "printed_page": null
+    },
+    {
+     "name": "Williamsport",
+     "mi": 67.5,
+     "page": 5,
+     "leaf": 940,
+     "printed_page": null
+    },
+    {
+     "name": "New Holland",
+     "mi": 75.0,
+     "page": 5,
+     "leaf": 940,
+     "printed_page": null
+    },
+    {
+     "name": "Washington Court House",
+     "mi": 84.6,
+     "page": 5,
+     "leaf": 940,
+     "printed_page": null
+    },
+    {
+     "name": "Sabina",
+     "mi": 95.5,
+     "page": 5,
+     "leaf": 940,
+     "printed_page": null
+    },
+    {
+     "name": "Wilmington",
+     "mi": 106.0,
+     "page": 5,
+     "leaf": 940,
+     "printed_page": null
+    },
+    {
+     "name": "Sligo",
+     "mi": 110.9,
+     "page": 5,
+     "leaf": 940,
+     "printed_page": null
+    },
+    {
+     "name": "Clarksville",
+     "mi": 115.2,
+     "page": 5,
+     "leaf": 940,
+     "printed_page": null
+    },
+    {
+     "name": "Rochester",
+     "mi": 122.3,
+     "page": 5,
+     "leaf": 940,
+     "printed_page": null
+    },
+    {
+     "name": "Morrow",
+     "mi": 124.1,
+     "page": 5,
+     "leaf": 940,
+     "printed_page": null
+    },
+    {
+     "name": "Hopkinsville",
+     "mi": 129.3,
+     "page": 5,
+     "leaf": 940,
+     "printed_page": null
+    },
+    {
+     "name": "20-Mile Stand",
+     "mi": 133.4,
+     "page": 5,
+     "leaf": 940,
+     "printed_page": null
+    },
+    {
+     "name": "16-Mile Stand",
+     "mi": 136.9,
+     "page": 5,
+     "leaf": 940,
+     "printed_page": null
+    },
+    {
+     "name": "Montgomery",
+     "mi": 140.4,
+     "page": 5,
+     "leaf": 940,
+     "printed_page": null
+    },
+    {
+     "name": "Silverton",
+     "mi": 144.0,
+     "page": 5,
+     "leaf": 940,
+     "printed_page": null
+    },
+    {
+     "name": "Pleasant Ridge",
+     "mi": 145.6,
+     "page": 5,
+     "leaf": 940,
+     "printed_page": null
+    },
+    {
+     "name": "Norwood",
+     "mi": 147.8,
+     "page": 5,
+     "leaf": 940,
+     "printed_page": null
+    },
+    {
+     "name": "Cincinnati",
+     "mi": 153.3,
+     "page": 6,
+     "leaf": 941,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "647",
+   "origin": "Coshocton",
+   "destination": "Marion, O.",
+   "total_mi": 78.3,
+   "reverse_route": "607A",
+   "surface": "Via Mt. Vernon. First part to Mt. Vernon over wild country with many rough places; balance good dirt or gravel.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Coshocton",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 941,
+     "printed_page": null
+    },
+    {
+     "name": "Roscoe",
+     "mi": 0.9,
+     "page": 6,
+     "leaf": 941,
+     "printed_page": null
+    },
+    {
+     "name": "Warsaw",
+     "mi": 9.8,
+     "page": 6,
+     "leaf": 941,
+     "printed_page": null
+    },
+    {
+     "name": "Nellie",
+     "mi": 12.9,
+     "page": 6,
+     "leaf": 941,
+     "printed_page": null
+    },
+    {
+     "name": "Walhonding",
+     "mi": 17.6,
+     "page": 6,
+     "leaf": 941,
+     "printed_page": null
+    },
+    {
+     "name": "Millwood",
+     "mi": 25.7,
+     "page": 6,
+     "leaf": 941,
+     "printed_page": null
+    },
+    {
+     "name": "Howard",
+     "mi": 28.8,
+     "page": 6,
+     "leaf": 941,
+     "printed_page": null
+    },
+    {
+     "name": "Monroe Mills",
+     "mi": 31.0,
+     "page": 6,
+     "leaf": 941,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Vernon",
+     "mi": 37.4,
+     "page": 6,
+     "leaf": 941,
+     "printed_page": null
+    },
+    {
+     "name": "Lucerne",
+     "mi": 48.0,
+     "page": 7,
+     "leaf": 942,
+     "printed_page": null
+    },
+    {
+     "name": "Chesterville",
+     "mi": 51.1,
+     "page": 7,
+     "leaf": 942,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Gilead",
+     "mi": 61.8,
+     "page": 7,
+     "leaf": 942,
+     "printed_page": null
+    },
+    {
+     "name": "Edison",
+     "mi": 63.6,
+     "page": 7,
+     "leaf": 942,
+     "printed_page": null
+    },
+    {
+     "name": "Denmark",
+     "mi": 67.3,
+     "page": 7,
+     "leaf": 942,
+     "printed_page": null
+    },
+    {
+     "name": "Claridon",
+     "mi": 71.3,
+     "page": 7,
+     "leaf": 942,
+     "printed_page": null
+    },
+    {
+     "name": "Marion",
+     "mi": 78.3,
+     "page": 7,
+     "leaf": 942,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

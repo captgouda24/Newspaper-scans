@@ -1,0 +1,531 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1920_v_4_n0995",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1920_v_4",
+ "title": "Official Automobile Blue Book 1920, vol. 4",
+ "year": 1920,
+ "volume": "4",
+ "region": "IN, KY, MI, OH",
+ "leaves": [
+  995,
+  996,
+  997,
+  998,
+  999,
+  1000
+ ],
+ "extra_leaves": [
+  1001,
+  1002,
+  1003
+ ],
+ "none_found": false,
+ "notes": "Route 960's main header is not on a core page (text at top of page 1 continues that route from a prior page), so it was excluded; only its lettered Notes (a)/(b)/(c), whose headers do appear on page 1, are included as 960a/960b/960c. Routes 968, 972, and Note (a) 972 have headers only on EXTRA pages 7-8-9 and are excluded per instructions. Route 966's header is on core page 6 but its directions reset the odometer at Remus (59.8 m. from Cadillac per Route 968) and continue onto extra page 7 to reach Lansing; later place mileages are rebased (printed figure + 59.8) with note 'reset'.",
+ "routes": [
+  {
+   "route": "960a",
+   "origin": "Scottville, Mich.",
+   "destination": "Pentwater, Mich.",
+   "total_mi": 20.5,
+   "reverse_route": "889",
+   "surface": "Gravel and dirt road. A short option between Scottville to Pentwater.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Scottville",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 995,
+     "printed_page": null
+    },
+    {
+     "name": "Pentwater",
+     "mi": 20.5,
+     "page": 1,
+     "leaf": 995,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "960b",
+   "origin": "Shelby, Mich.",
+   "destination": "Whitehall, Mich.",
+   "total_mi": 15.4,
+   "reverse_route": "889",
+   "surface": "Via New Era, Rothbury and Montague. This road is now under construction, being concreted, and when finished (which is improbable for 1920 travel) will supersede the present line of the West Michigan pike. It may be used intermittently during the present season as fast as new stretches are completed.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Shelby",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 995,
+     "printed_page": null
+    },
+    {
+     "name": "New Era",
+     "mi": 4.7,
+     "page": 1,
+     "leaf": 995,
+     "printed_page": null
+    },
+    {
+     "name": "Rothbury",
+     "mi": 8.4,
+     "page": 1,
+     "leaf": 995,
+     "printed_page": null
+    },
+    {
+     "name": "Montague",
+     "mi": 14.9,
+     "page": 1,
+     "leaf": 995,
+     "printed_page": null
+    },
+    {
+     "name": "Whitehall",
+     "mi": 15.4,
+     "page": 1,
+     "leaf": 995,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "960c",
+   "origin": "Shelby, Mich.",
+   "destination": "Muskegon, Mich.",
+   "total_mi": 48.0,
+   "reverse_route": "889",
+   "surface": "Via Ferry and Holton. Gravel and macadam all the way. This note while longer than the regular route can be used for 1920 travel to avoid the 8-mile stretch of bad dirt between Shelby and Montague.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Shelby",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 995,
+     "printed_page": null
+    },
+    {
+     "name": "Ferry",
+     "mi": 8.6,
+     "page": 2,
+     "leaf": 996,
+     "printed_page": null
+    },
+    {
+     "name": "Holton",
+     "mi": 28.7,
+     "page": 2,
+     "leaf": 996,
+     "printed_page": null
+    },
+    {
+     "name": "Twin Lake",
+     "mi": 36.5,
+     "page": 2,
+     "leaf": 996,
+     "printed_page": null
+    },
+    {
+     "name": "Muskegon",
+     "mi": 48.0,
+     "page": 2,
+     "leaf": 996,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "961",
+   "origin": "Traverse City, Mich.",
+   "destination": "Kalkaska, Mich.",
+   "total_mi": 26.9,
+   "reverse_route": "901",
+   "surface": "Via Acme and Barker. Gravel all the way. Caution for numerous RR crossings. This route in connection with Routes 900 and 953 offers the best direct connection to Gaylord.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Traverse City",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 996,
+     "printed_page": null
+    },
+    {
+     "name": "Acme",
+     "mi": 7.5,
+     "page": 2,
+     "leaf": 996,
+     "printed_page": null
+    },
+    {
+     "name": "Barker",
+     "mi": 17.0,
+     "page": 2,
+     "leaf": 996,
+     "printed_page": null
+    },
+    {
+     "name": "Kalkaska",
+     "mi": 26.9,
+     "page": 2,
+     "leaf": 996,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "962",
+   "origin": "Traverse City, Mich.",
+   "destination": "Cadillac, Mich.",
+   "total_mi": 53.8,
+   "reverse_route": "899",
+   "surface": "Via Buckley and Manton. All gravel with the exception of some scattered stretches of sandy dirt, aggregating 7 miles. One of the main routes connecting northern Michigan. Thru rolling farming country all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Traverse City",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 996,
+     "printed_page": null
+    },
+    {
+     "name": "Buckley",
+     "mi": 19.9,
+     "page": 3,
+     "leaf": 997,
+     "printed_page": null
+    },
+    {
+     "name": "Sherman",
+     "mi": 26.5,
+     "page": 3,
+     "leaf": 997,
+     "printed_page": null
+    },
+    {
+     "name": "Manton",
+     "mi": 42.1,
+     "page": 3,
+     "leaf": 997,
+     "printed_page": null
+    },
+    {
+     "name": "Cadillac",
+     "mi": 53.8,
+     "page": 3,
+     "leaf": 997,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "964",
+   "origin": "Cadillac, Mich.",
+   "destination": "Grand Rapids, Mich.",
+   "total_mi": 110.9,
+   "reverse_route": "896",
+   "surface": "Via Tustin, Reed City, Big Rapids, Howard City and Rockford. All gravel and stone in good shape except about a mile of sandy dirt between Stanwood and Morley, which will probably be gravelled for 1920 travel. This is a section of the Mackinaw trail and one of the most important north and south trunk line connections in the state. Thru",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cadillac",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 997,
+     "printed_page": null
+    },
+    {
+     "name": "Tustin",
+     "mi": 16.1,
+     "page": 3,
+     "leaf": 997,
+     "printed_page": null
+    },
+    {
+     "name": "Leroy",
+     "mi": 21.6,
+     "page": 3,
+     "leaf": 997,
+     "printed_page": null
+    },
+    {
+     "name": "Ashton",
+     "mi": 28.5,
+     "page": 3,
+     "leaf": 997,
+     "printed_page": null
+    },
+    {
+     "name": "Reed City",
+     "mi": 35.4,
+     "page": 3,
+     "leaf": 997,
+     "printed_page": null
+    },
+    {
+     "name": "Paris",
+     "mi": 43.0,
+     "page": 3,
+     "leaf": 997,
+     "printed_page": null
+    },
+    {
+     "name": "Big Rapids",
+     "mi": 48.8,
+     "page": 4,
+     "leaf": 998,
+     "printed_page": null
+    },
+    {
+     "name": "Stanwood",
+     "mi": 58.4,
+     "page": 4,
+     "leaf": 998,
+     "printed_page": null
+    },
+    {
+     "name": "Morley",
+     "mi": 64.7,
+     "page": 4,
+     "leaf": 998,
+     "printed_page": null
+    },
+    {
+     "name": "Howard City",
+     "mi": 72.2,
+     "page": 4,
+     "leaf": 998,
+     "printed_page": null
+    },
+    {
+     "name": "Pierson",
+     "mi": 79.2,
+     "page": 4,
+     "leaf": 998,
+     "printed_page": null
+    },
+    {
+     "name": "Sand Lake",
+     "mi": 81.4,
+     "page": 4,
+     "leaf": 998,
+     "printed_page": null
+    },
+    {
+     "name": "Cedar Springs",
+     "mi": 88.0,
+     "page": 4,
+     "leaf": 998,
+     "printed_page": null
+    },
+    {
+     "name": "Rockford",
+     "mi": 95.4,
+     "page": 4,
+     "leaf": 998,
+     "printed_page": null
+    },
+    {
+     "name": "Grand Rapids",
+     "mi": 110.9,
+     "page": 5,
+     "leaf": 999,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "964a",
+   "origin": "Reed City, Mich.",
+   "destination": "Evart, Mich.",
+   "total_mi": 14.9,
+   "reverse_route": "934",
+   "surface": "Gravel all the way. This connects at Evart with Routes south and east and should be used by travel from Cadillac in preference to the direct route to Evart, as the direct route thru Lucas is very poor in places and is being reconstructed.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Reed City",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 999,
+     "printed_page": null
+    },
+    {
+     "name": "Evart",
+     "mi": 14.9,
+     "page": 5,
+     "leaf": 999,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "964b",
+   "origin": "Big Rapids, Mich.",
+   "destination": "Remus, Mich.",
+   "total_mi": 23.1,
+   "reverse_route": "861",
+   "surface": "Via Rodney and Mecosta. All gravel except 5 miles of dirt between mileage 11.0 and 16.0. A connection between the Grand Rapids-Cadillac and the Lansing-Cadillac routes.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Big Rapids",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 999,
+     "printed_page": null
+    },
+    {
+     "name": "Rodney",
+     "mi": 9.2,
+     "page": 5,
+     "leaf": 999,
+     "printed_page": null
+    },
+    {
+     "name": "Mecosta",
+     "mi": 17.6,
+     "page": 5,
+     "leaf": 999,
+     "printed_page": null
+    },
+    {
+     "name": "Remus",
+     "mi": 23.1,
+     "page": 5,
+     "leaf": 999,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "964c",
+   "origin": "Cedar Springs, Mich.",
+   "destination": "Kent City, Mich.",
+   "total_mi": 10.2,
+   "reverse_route": "883",
+   "surface": "About two-thirds gravel; balance sandy dirt. A cut off to the Grand Rapids-Muskegon route.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cedar Springs",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 999,
+     "printed_page": null
+    },
+    {
+     "name": "Kent City",
+     "mi": 10.2,
+     "page": 5,
+     "leaf": 999,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "966",
+   "origin": "Cadillac, Mich.",
+   "destination": "Lansing, Mich.",
+   "total_mi": 157.9,
+   "reverse_route": "861",
+   "surface": "Via Lucas, Evart, Remus, Greenville, Belding, Ionia and Portland. Gravel or stone practically all the way, except a 15-mile stretch of dirt between Lucas and Evart. This dirt stretch is rather poor and will be impassable in wet weather. It may be under construction during 1920. This dirt stretch can be circumvented by using Route 964 to Reed City, then",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cadillac",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 1000,
+     "printed_page": null
+    },
+    {
+     "name": "Remus",
+     "mi": 59.8,
+     "page": 6,
+     "leaf": 1000,
+     "printed_page": null
+    },
+    {
+     "name": "Sylvester",
+     "mi": 69.1,
+     "printed_mi": 9.3,
+     "page": 6,
+     "note": "reset",
+     "leaf": 1000,
+     "printed_page": null
+    },
+    {
+     "name": "Lakeview",
+     "mi": 77.2,
+     "printed_mi": 17.4,
+     "page": 6,
+     "note": "reset",
+     "leaf": 1000,
+     "printed_page": null
+    },
+    {
+     "name": "Langston",
+     "mi": 86.8,
+     "printed_mi": 27.0,
+     "page": 6,
+     "note": "reset",
+     "leaf": 1000,
+     "printed_page": null
+    },
+    {
+     "name": "Greenville",
+     "mi": 96.2,
+     "printed_mi": 36.4,
+     "page": 6,
+     "note": "reset",
+     "leaf": 1000,
+     "printed_page": null
+    },
+    {
+     "name": "Belding",
+     "mi": 103.6,
+     "printed_mi": 43.8,
+     "page": 6,
+     "note": "reset",
+     "leaf": 1000,
+     "printed_page": null
+    },
+    {
+     "name": "Ionia",
+     "mi": 118.5,
+     "printed_mi": 58.7,
+     "page": 6,
+     "note": "reset",
+     "leaf": 1000,
+     "printed_page": null
+    },
+    {
+     "name": "Portland",
+     "mi": 134.9,
+     "printed_mi": 75.1,
+     "page": 7,
+     "note": "reset",
+     "leaf": 1001,
+     "printed_page": null
+    },
+    {
+     "name": "Lansing",
+     "mi": 157.9,
+     "printed_mi": 98.1,
+     "page": 7,
+     "note": "reset",
+     "leaf": 1001,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

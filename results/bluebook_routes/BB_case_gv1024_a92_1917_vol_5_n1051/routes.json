@@ -1,0 +1,301 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1917_vol_5_n1051",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1917_vol_5",
+ "title": "Official Automobile Blue Book 1917, vol. 5",
+ "year": 1917,
+ "volume": "5",
+ "region": "IL, WI, MN, IA, MO with extensions (incl. NE, KS)",
+ "leaves": [
+  1051,
+  1052,
+  1053,
+  1054,
+  1055,
+  1056
+ ],
+ "extra_leaves": [
+  1057,
+  1058,
+  1059
+ ],
+ "none_found": false,
+ "notes": "Route 987's header is printed on page 7, an EXTRA page, so it was excluded (belongs to the next task). For Route 986, the inline mileage figures for 'Dexter' (no figure given) and 'Menlo' (figure partly cut off by page curvature) could not be confidently determined, so mi is null for those two places.",
+ "routes": [
+  {
+   "route": "984",
+   "origin": "Des Moines, Ia.",
+   "destination": "St. Joseph, Mo.",
+   "total_mi": 199.3,
+   "reverse_route": "1061",
+   "surface": "Via Winterset, Creston, Lennox, Bedford and Maryville. Dirt roads all the way. This is a section of the Saints Highway.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Des Moines",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 1051,
+     "printed_page": null
+    },
+    {
+     "name": "Norfolk",
+     "mi": 10.3,
+     "page": 1,
+     "leaf": 1051,
+     "printed_page": null
+    },
+    {
+     "name": "Martensdale",
+     "mi": 19.7,
+     "page": 2,
+     "leaf": 1052,
+     "printed_page": null
+    },
+    {
+     "name": "Bevington",
+     "mi": 23.2,
+     "page": 2,
+     "leaf": 1052,
+     "printed_page": null
+    },
+    {
+     "name": "Winterset",
+     "mi": 37.2,
+     "page": 2,
+     "leaf": 1052,
+     "printed_page": null
+    },
+    {
+     "name": "Macksburg",
+     "mi": 53.8,
+     "page": 2,
+     "leaf": 1052,
+     "printed_page": null
+    },
+    {
+     "name": "Creston",
+     "mi": 74.0,
+     "page": 2,
+     "leaf": 1052,
+     "printed_page": null
+    },
+    {
+     "name": "Kent",
+     "mi": 84.4,
+     "page": 3,
+     "leaf": 1053,
+     "printed_page": null
+    },
+    {
+     "name": "Lennox",
+     "mi": 94.5,
+     "page": 3,
+     "leaf": 1053,
+     "printed_page": null
+    },
+    {
+     "name": "Sharpsburg",
+     "mi": 104.1,
+     "page": 3,
+     "leaf": 1053,
+     "printed_page": null
+    },
+    {
+     "name": "Bedford",
+     "mi": 118.1,
+     "page": 3,
+     "leaf": 1053,
+     "printed_page": null
+    },
+    {
+     "name": "Gaynor",
+     "mi": 131.3,
+     "page": 3,
+     "leaf": 1053,
+     "printed_page": null
+    },
+    {
+     "name": "Orrsburg",
+     "mi": 135.9,
+     "page": 3,
+     "leaf": 1053,
+     "printed_page": null
+    },
+    {
+     "name": "Maryville",
+     "mi": 150.0,
+     "page": 4,
+     "leaf": 1054,
+     "printed_page": null
+    },
+    {
+     "name": "Bolckow",
+     "mi": 170.2,
+     "page": 4,
+     "leaf": 1054,
+     "printed_page": null
+    },
+    {
+     "name": "Rosendale",
+     "mi": 176.3,
+     "page": 4,
+     "leaf": 1054,
+     "printed_page": null
+    },
+    {
+     "name": "Wyeth",
+     "mi": 178.6,
+     "page": 4,
+     "leaf": 1054,
+     "printed_page": null
+    },
+    {
+     "name": "Savannah",
+     "mi": 185.5,
+     "page": 4,
+     "leaf": 1054,
+     "printed_page": null
+    },
+    {
+     "name": "St. Joseph",
+     "mi": 199.3,
+     "page": 4,
+     "leaf": 1054,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "986",
+   "origin": "Des Moines, Ia.",
+   "destination": "Omaha, Neb.",
+   "total_mi": 143.7,
+   "reverse_route": "1034",
+   "surface": "Via Stuart, Adair and Atlantic. This is a section of the Great White Way. The roads are dirt and are kept in excellent shape during touring season by dragging.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Des Moines",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 1054,
+     "printed_page": null
+    },
+    {
+     "name": "Van Meter",
+     "mi": 20.3,
+     "page": 5,
+     "leaf": 1055,
+     "printed_page": null
+    },
+    {
+     "name": "De Soto",
+     "mi": 24.0,
+     "page": 5,
+     "leaf": 1055,
+     "printed_page": null
+    },
+    {
+     "name": "Earlham",
+     "mi": 32.1,
+     "page": 5,
+     "leaf": 1055,
+     "printed_page": null
+    },
+    {
+     "name": "Dexter",
+     "mi": null,
+     "page": 5,
+     "leaf": 1055,
+     "printed_page": null
+    },
+    {
+     "name": "Stuart",
+     "mi": 43.3,
+     "page": 5,
+     "leaf": 1055,
+     "printed_page": null
+    },
+    {
+     "name": "Menlo",
+     "mi": null,
+     "page": 5,
+     "leaf": 1055,
+     "printed_page": null
+    },
+    {
+     "name": "Casey",
+     "mi": 54.2,
+     "page": 5,
+     "leaf": 1055,
+     "printed_page": null
+    },
+    {
+     "name": "Adair",
+     "mi": 62.1,
+     "page": 5,
+     "leaf": 1055,
+     "printed_page": null
+    },
+    {
+     "name": "Anita",
+     "mi": 71.5,
+     "page": 6,
+     "leaf": 1056,
+     "printed_page": null
+    },
+    {
+     "name": "Wiota",
+     "mi": 78.7,
+     "page": 6,
+     "leaf": 1056,
+     "printed_page": null
+    },
+    {
+     "name": "Atlantic",
+     "mi": 86.1,
+     "page": 6,
+     "leaf": 1056,
+     "printed_page": null
+    },
+    {
+     "name": "Lewis",
+     "mi": 95.8,
+     "page": 6,
+     "leaf": 1056,
+     "printed_page": null
+    },
+    {
+     "name": "Oakland",
+     "mi": 112.4,
+     "page": 6,
+     "leaf": 1056,
+     "printed_page": null
+    },
+    {
+     "name": "Quick",
+     "mi": 127.7,
+     "page": 6,
+     "leaf": 1056,
+     "printed_page": null
+    },
+    {
+     "name": "Council Bluffs",
+     "mi": 139.2,
+     "page": 7,
+     "leaf": 1057,
+     "printed_page": null
+    },
+    {
+     "name": "Omaha",
+     "mi": 143.7,
+     "page": 7,
+     "leaf": 1057,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

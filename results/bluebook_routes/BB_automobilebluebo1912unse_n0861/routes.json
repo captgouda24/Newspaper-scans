@@ -1,0 +1,457 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_automobilebluebo1912unse_n0861",
+ "type": "bluebook_routes",
+ "archive_id": "automobilebluebo1912unse",
+ "title": "Official Automobile Blue Book 1912, vol. 4",
+ "year": 1912,
+ "volume": "4",
+ "region": "Central States: IL, IN, KY, MI, OH, WI",
+ "leaves": [
+  861,
+  862,
+  863,
+  864,
+  865,
+  866
+ ],
+ "extra_leaves": [
+  867,
+  868,
+  869
+ ],
+ "none_found": false,
+ "notes": "Route 770R and Route 781 headers appear only on EXTRA pages (7 and 8), so they were excluded per instructions. The text at the top of page 1 before the Route 764 (St. Joseph to Michigan City) header belongs to a prior route and was ignored.",
+ "routes": [
+  {
+   "route": "764",
+   "origin": "St. Joseph, Mich.",
+   "destination": "Michigan City, Ind.",
+   "total_mi": 40.8,
+   "reverse_route": "4",
+   "surface": "Via Lakeside and New Buffalo. Although making the shortest connection for Chicago this route is not particularly recommended, especially in dry weather, as there is considerable sand, the worst stretches being in the vicinity of New Buffalo.",
+   "complete": true,
+   "places": [
+    {
+     "name": "St. Joseph",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 861,
+     "printed_page": null
+    },
+    {
+     "name": "Stevensville",
+     "mi": 7.1,
+     "page": 1,
+     "leaf": 861,
+     "printed_page": null
+    },
+    {
+     "name": "Bridgman",
+     "mi": 13.7,
+     "page": 1,
+     "leaf": 861,
+     "printed_page": null
+    },
+    {
+     "name": "Sawyer",
+     "mi": 19.8,
+     "page": 1,
+     "leaf": 861,
+     "printed_page": null
+    },
+    {
+     "name": "New Buffalo",
+     "mi": 30.8,
+     "page": 1,
+     "leaf": 861,
+     "printed_page": null
+    },
+    {
+     "name": "Michigan City",
+     "mi": 40.8,
+     "page": 2,
+     "leaf": 862,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "765",
+   "origin": "St. Joseph, Mich.",
+   "destination": "Kalamazoo",
+   "total_mi": 51.5,
+   "reverse_route": "765R",
+   "surface": "Good natural road with some gravel. A very pleasant trip except after very heavy rains.",
+   "complete": true,
+   "places": [
+    {
+     "name": "St. Joseph",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 862,
+     "printed_page": null
+    },
+    {
+     "name": "Benton Harbor",
+     "mi": 1.4,
+     "page": 2,
+     "leaf": 862,
+     "printed_page": null
+    },
+    {
+     "name": "Riverside",
+     "mi": null,
+     "page": 2,
+     "leaf": 862,
+     "printed_page": null
+    },
+    {
+     "name": "Coloma",
+     "mi": 11.7,
+     "page": 2,
+     "leaf": 862,
+     "printed_page": null
+    },
+    {
+     "name": "Watervliet",
+     "mi": 14.0,
+     "page": 2,
+     "leaf": 862,
+     "printed_page": null
+    },
+    {
+     "name": "Hartford",
+     "mi": 18.8,
+     "page": 2,
+     "leaf": 862,
+     "printed_page": null
+    },
+    {
+     "name": "Lawrence",
+     "mi": 24.6,
+     "page": 2,
+     "leaf": 862,
+     "printed_page": null
+    },
+    {
+     "name": "Paw Paw",
+     "mi": 33.3,
+     "page": 3,
+     "leaf": 863,
+     "printed_page": null
+    },
+    {
+     "name": "Almena",
+     "mi": 38.9,
+     "page": 3,
+     "leaf": 863,
+     "printed_page": null
+    },
+    {
+     "name": "Kalamazoo",
+     "mi": 51.5,
+     "page": 3,
+     "leaf": 863,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "765R",
+   "origin": "Kalamazoo",
+   "destination": "St. Joseph, Mich.",
+   "total_mi": 51.5,
+   "reverse_route": "765",
+   "surface": "Good natural road with some gravel. A very pleasant trip except after very heavy rains.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Kalamazoo",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 863,
+     "printed_page": null
+    },
+    {
+     "name": "Almena",
+     "mi": 12.6,
+     "page": 3,
+     "leaf": 863,
+     "printed_page": null
+    },
+    {
+     "name": "Paw Paw",
+     "mi": 18.2,
+     "page": 3,
+     "leaf": 863,
+     "printed_page": null
+    },
+    {
+     "name": "Lawrence",
+     "mi": 26.9,
+     "page": 3,
+     "leaf": 863,
+     "printed_page": null
+    },
+    {
+     "name": "Hartford",
+     "mi": 32.7,
+     "page": 3,
+     "leaf": 863,
+     "printed_page": null
+    },
+    {
+     "name": "Watervliet",
+     "mi": 37.5,
+     "page": 3,
+     "leaf": 863,
+     "printed_page": null
+    },
+    {
+     "name": "Coloma",
+     "mi": 39.8,
+     "page": 4,
+     "leaf": 864,
+     "printed_page": null
+    },
+    {
+     "name": "Riverside",
+     "mi": null,
+     "page": 4,
+     "leaf": 864,
+     "printed_page": null
+    },
+    {
+     "name": "Benton Harbor",
+     "mi": 50.1,
+     "page": 4,
+     "leaf": 864,
+     "printed_page": null
+    },
+    {
+     "name": "St. Joseph",
+     "mi": 51.5,
+     "page": 4,
+     "leaf": 864,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "767",
+   "origin": "Kalamazoo, Mich.",
+   "destination": "Fort Wayne, Ind.",
+   "total_mi": 98.6,
+   "reverse_route": "479",
+   "surface": "Via Howe and Kendallville, Ind. Mostly good gravel. The Blue Book car has been unable to cover a large part of this route but data has been compiled from the best obtainable local information, which we believe will be found quite accurate.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Kalamazoo",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 864,
+     "printed_page": null
+    },
+    {
+     "name": "Mendon",
+     "mi": 23.9,
+     "page": 4,
+     "leaf": 864,
+     "printed_page": null
+    },
+    {
+     "name": "Sturgis",
+     "mi": 38.9,
+     "page": 5,
+     "leaf": 865,
+     "printed_page": null
+    },
+    {
+     "name": "Howe",
+     "mi": null,
+     "page": 5,
+     "leaf": 865,
+     "printed_page": null
+    },
+    {
+     "name": "La Grange",
+     "mi": 54.3,
+     "page": 5,
+     "leaf": 865,
+     "printed_page": null
+    },
+    {
+     "name": "Valentine",
+     "mi": 59.0,
+     "page": 5,
+     "leaf": 865,
+     "printed_page": null
+    },
+    {
+     "name": "Wolcottville",
+     "mi": 64.7,
+     "page": 5,
+     "leaf": 865,
+     "printed_page": null
+    },
+    {
+     "name": "Kendallville",
+     "mi": 74.0,
+     "page": 5,
+     "leaf": 865,
+     "printed_page": null
+    },
+    {
+     "name": "Lisbon",
+     "mi": 76.2,
+     "page": 5,
+     "leaf": 865,
+     "printed_page": null
+    },
+    {
+     "name": "Avilla",
+     "mi": 79.4,
+     "page": 5,
+     "leaf": 865,
+     "printed_page": null
+    },
+    {
+     "name": "Swan",
+     "mi": 83.0,
+     "page": 5,
+     "leaf": 865,
+     "printed_page": null
+    },
+    {
+     "name": "Laotta",
+     "mi": 84.5,
+     "page": 5,
+     "leaf": 865,
+     "printed_page": null
+    },
+    {
+     "name": "Huntertown",
+     "mi": 88.6,
+     "page": 5,
+     "leaf": 865,
+     "printed_page": null
+    },
+    {
+     "name": "Fort Wayne",
+     "mi": 98.6,
+     "page": 5,
+     "leaf": 865,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "769",
+   "origin": "Kalamazoo, Mich.",
+   "destination": "Elkhart, Ind.",
+   "total_mi": 56.5,
+   "reverse_route": "418",
+   "surface": "Fair gravel road for the most part with stretches of fair natural road.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Kalamazoo",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 866,
+     "printed_page": null
+    },
+    {
+     "name": "Schoolcraft",
+     "mi": 13.5,
+     "page": 6,
+     "leaf": 866,
+     "printed_page": null
+    },
+    {
+     "name": "Moore Park",
+     "mi": null,
+     "page": 6,
+     "leaf": 866,
+     "printed_page": null
+    },
+    {
+     "name": "Three Rivers",
+     "mi": 24.9,
+     "page": 6,
+     "leaf": 866,
+     "printed_page": null
+    },
+    {
+     "name": "White Pigeon",
+     "mi": 35.6,
+     "page": 6,
+     "leaf": 866,
+     "printed_page": null
+    },
+    {
+     "name": "Vistula",
+     "mi": 41.2,
+     "page": 6,
+     "leaf": 866,
+     "printed_page": null
+    },
+    {
+     "name": "Bristol",
+     "mi": 47.7,
+     "page": 6,
+     "leaf": 866,
+     "printed_page": null
+    },
+    {
+     "name": "Elkhart",
+     "mi": 56.5,
+     "page": 6,
+     "leaf": 866,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "770",
+   "origin": "Paw Paw",
+   "destination": "South Haven, Mich.",
+   "total_mi": 28.6,
+   "reverse_route": "770R",
+   "surface": "Via Lawrence and Bangor. On mixture of sand and soft gravelly dirt. Not revised for 1912.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Paw Paw",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 866,
+     "printed_page": null
+    },
+    {
+     "name": "Lawrence",
+     "mi": 8.7,
+     "page": 6,
+     "leaf": 866,
+     "printed_page": null
+    },
+    {
+     "name": "Bangor",
+     "mi": 17.7,
+     "page": 7,
+     "leaf": 867,
+     "printed_page": null
+    },
+    {
+     "name": "South Haven",
+     "mi": 28.6,
+     "page": 7,
+     "leaf": 867,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

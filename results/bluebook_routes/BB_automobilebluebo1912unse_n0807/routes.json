@@ -1,0 +1,407 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_automobilebluebo1912unse_n0807",
+ "type": "bluebook_routes",
+ "archive_id": "automobilebluebo1912unse",
+ "title": "Official Automobile Blue Book 1912, vol. 4",
+ "year": 1912,
+ "volume": "4",
+ "region": "Central States: IL, IN, KY, MI, OH, WI",
+ "leaves": [
+  807,
+  808,
+  809,
+  810,
+  811
+ ],
+ "extra_leaves": [
+  812,
+  813,
+  814
+ ],
+ "none_found": false,
+ "notes": "Route 704's header is not on any given page (its running directions appear mid-stream on page 1); it is omitted per instructions. Route 713's header appears only on EXTRA page 7, so it is omitted. Route 706's place at 28.5m ('Old Por...') is cut off at the physical page edge; reconstructed as 'Oldport' with uncertainty noted. Route 709 does not reach Fort Wayne within the given pages (its directions refer the reader to Route 559 after Napoleon, 107.2m), so it is marked incomplete.",
+ "routes": [
+  {
+   "route": "706",
+   "origin": "Detroit, Mich.",
+   "destination": "Toledo, O.",
+   "total_mi": 58.4,
+   "reverse_route": "567",
+   "surface": "Via Monroe. First 20 miles practically all pavement. From there on to state line a mixture of clay, dirt and a few sandy spots. Clay liable to be very bad in wet weather, although considerable improvements are planned for this route which should put it in much better shape for summer of 1912.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Detroit",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 808,
+     "printed_page": null
+    },
+    {
+     "name": "Ecorse",
+     "mi": 9.0,
+     "page": 3,
+     "leaf": 809,
+     "printed_page": null
+    },
+    {
+     "name": "Wyandotte",
+     "mi": 11.8,
+     "page": 3,
+     "leaf": 809,
+     "printed_page": null
+    },
+    {
+     "name": "Sibley",
+     "mi": 14.5,
+     "page": 3,
+     "leaf": 809,
+     "printed_page": null
+    },
+    {
+     "name": "Trenton",
+     "mi": 16.0,
+     "page": 3,
+     "leaf": 809,
+     "printed_page": null
+    },
+    {
+     "name": "Brownstown",
+     "mi": 19.8,
+     "page": 3,
+     "leaf": 809,
+     "printed_page": null
+    },
+    {
+     "name": "Oldport",
+     "mi": 28.5,
+     "page": 3,
+     "note": "page edge cut off, name uncertain",
+     "leaf": 809,
+     "printed_page": null
+    },
+    {
+     "name": "Monroe",
+     "mi": 37.7,
+     "page": 3,
+     "leaf": 809,
+     "printed_page": null
+    },
+    {
+     "name": "La Salle",
+     "mi": 42.2,
+     "page": 3,
+     "leaf": 809,
+     "printed_page": null
+    },
+    {
+     "name": "Erie, Mich.",
+     "mi": 47.7,
+     "page": 3,
+     "leaf": 809,
+     "printed_page": null
+    },
+    {
+     "name": "Toledo",
+     "mi": 58.4,
+     "page": 3,
+     "leaf": 809,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "707",
+   "origin": "Detroit, Mich.",
+   "destination": "Toledo, O.",
+   "total_mi": 76.3,
+   "reverse_route": "568",
+   "surface": "Via Ypsilanti. This is much longer than the preceding route through Monroe, but in wet weather, unless improvements are made during the early summer of 1912 on the short route, this is liable to be better on account of the sandy nature of the soil. Pavement first few miles out of Detroit and last 17 miles into Toledo.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Detroit",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 809,
+     "printed_page": null
+    },
+    {
+     "name": "Dearborn",
+     "mi": 10.1,
+     "page": 3,
+     "leaf": 809,
+     "printed_page": null
+    },
+    {
+     "name": "Wayne",
+     "mi": 17.3,
+     "page": 3,
+     "leaf": 809,
+     "printed_page": null
+    },
+    {
+     "name": "Ypsilanti",
+     "mi": 29.4,
+     "page": 4,
+     "leaf": 810,
+     "printed_page": null
+    },
+    {
+     "name": "Stonycreek",
+     "mi": 36.0,
+     "page": 4,
+     "leaf": 810,
+     "printed_page": null
+    },
+    {
+     "name": "Milan",
+     "mi": 41.3,
+     "page": 4,
+     "leaf": 810,
+     "printed_page": null
+    },
+    {
+     "name": "Dundee",
+     "mi": 50.9,
+     "page": 4,
+     "leaf": 810,
+     "printed_page": null
+    },
+    {
+     "name": "Toledo",
+     "mi": 76.3,
+     "page": 4,
+     "leaf": 810,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "709",
+   "origin": "Detroit, Mich.",
+   "destination": "Fort Wayne, Ind.",
+   "total_mi": 173.2,
+   "reverse_route": "478",
+   "surface": "Via Ypsilanti, Adrian and Napoleon. Considerable pavement first few miles out of Detroit with fairly good gravel roads in Michigan and good gravel all the way in Indiana.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Detroit",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 810,
+     "printed_page": null
+    },
+    {
+     "name": "Clinton",
+     "mi": 51.3,
+     "page": 4,
+     "leaf": 810,
+     "printed_page": null
+    },
+    {
+     "name": "Tecumseh",
+     "mi": 56.2,
+     "page": 4,
+     "leaf": 810,
+     "printed_page": null
+    },
+    {
+     "name": "Adrian",
+     "mi": 66.2,
+     "page": 5,
+     "leaf": 811,
+     "printed_page": null
+    },
+    {
+     "name": "Madison",
+     "mi": 69.2,
+     "page": 5,
+     "leaf": 811,
+     "printed_page": null
+    },
+    {
+     "name": "Jasper",
+     "mi": 74.0,
+     "page": 5,
+     "leaf": 811,
+     "printed_page": null
+    },
+    {
+     "name": "Seward",
+     "mi": 80.2,
+     "page": 5,
+     "leaf": 811,
+     "printed_page": null
+    },
+    {
+     "name": "Lyons",
+     "mi": 81.9,
+     "page": 5,
+     "leaf": 811,
+     "printed_page": null
+    },
+    {
+     "name": "Winameg",
+     "mi": 87.2,
+     "page": 5,
+     "leaf": 811,
+     "printed_page": null
+    },
+    {
+     "name": "Ottokee",
+     "mi": 92.2,
+     "page": 5,
+     "leaf": 811,
+     "printed_page": null
+    },
+    {
+     "name": "Wauseon",
+     "mi": 95.9,
+     "page": 5,
+     "leaf": 811,
+     "printed_page": null
+    },
+    {
+     "name": "Napoleon",
+     "mi": 107.2,
+     "page": 5,
+     "leaf": 811,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "711",
+   "origin": "Detroit",
+   "destination": "Grand Rapids, Mich.",
+   "total_mi": 148.7,
+   "reverse_route": "751",
+   "surface": "Via Lansing on straight road almost all the way, practically all gravel—good under ordinary conditions.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Detroit",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 811,
+     "printed_page": null
+    },
+    {
+     "name": "Farmington",
+     "mi": 18.7,
+     "page": 5,
+     "leaf": 811,
+     "printed_page": null
+    },
+    {
+     "name": "Novi",
+     "mi": 23.8,
+     "page": 5,
+     "leaf": 811,
+     "printed_page": null
+    },
+    {
+     "name": "New Hudson",
+     "mi": 31.0,
+     "page": 5,
+     "leaf": 811,
+     "printed_page": null
+    },
+    {
+     "name": "Brighton",
+     "mi": 39.4,
+     "page": 5,
+     "leaf": 811,
+     "printed_page": null
+    },
+    {
+     "name": "Howell",
+     "mi": 49.4,
+     "page": 5,
+     "leaf": 811,
+     "printed_page": null
+    },
+    {
+     "name": "Fleming",
+     "mi": 54.2,
+     "page": 5,
+     "leaf": 811,
+     "printed_page": null
+    },
+    {
+     "name": "Fowlersville",
+     "mi": 57.7,
+     "page": 5,
+     "leaf": 811,
+     "printed_page": null
+    },
+    {
+     "name": "Weberville",
+     "mi": 62.8,
+     "page": 5,
+     "leaf": 811,
+     "printed_page": null
+    },
+    {
+     "name": "Williamston",
+     "mi": 68.5,
+     "page": 5,
+     "leaf": 811,
+     "printed_page": null
+    },
+    {
+     "name": "Okemos",
+     "mi": 76.2,
+     "page": 5,
+     "leaf": 811,
+     "printed_page": null
+    },
+    {
+     "name": "Lansing",
+     "mi": 82.6,
+     "page": 6,
+     "leaf": 812,
+     "printed_page": null
+    },
+    {
+     "name": "Grand Ledge",
+     "mi": 93.3,
+     "page": 6,
+     "leaf": 812,
+     "printed_page": null
+    },
+    {
+     "name": "Sunfield",
+     "mi": 105.7,
+     "page": 6,
+     "leaf": 812,
+     "printed_page": null
+    },
+    {
+     "name": "Lake Odessa",
+     "mi": 114.7,
+     "page": 6,
+     "leaf": 812,
+     "printed_page": null
+    },
+    {
+     "name": "Cascade",
+     "mi": 139.0,
+     "page": 6,
+     "leaf": 812,
+     "printed_page": null
+    },
+    {
+     "name": "Grand Rapids",
+     "mi": 148.7,
+     "page": 6,
+     "leaf": 812,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

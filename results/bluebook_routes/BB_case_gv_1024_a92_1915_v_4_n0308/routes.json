@@ -1,0 +1,627 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv_1024_a92_1915_v_4_n0308",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv_1024_a92_1915_v_4",
+ "title": "Official Automobile Blue Book 1915, vol. 4",
+ "year": 1915,
+ "volume": "4",
+ "region": "Middle West: IL, IN, OH, WI, MI, KY (IA extension routes only)",
+ "leaves": [
+  308,
+  309,
+  310,
+  311,
+  312,
+  313
+ ],
+ "extra_leaves": [
+  314,
+  315,
+  316
+ ],
+ "none_found": false,
+ "notes": "Running directions at the top of page 6 (mileage 23.1-73.4, ending at Monmouth) continue Route 159 from a page before the core set and have no header printed on a core page, so they are omitted per instructions; only the 'Route 159-Bushnell to Farmington' header/directions on page 6 are included as Route 159. Route 158's destination (Galesburg) is not reached on the core pages shown, so it is marked incomplete. Colusa, named only as the destination of a side road not traveled ('Avoid road to left leading to Colusa'), is excluded from Route 157.",
+ "routes": [
+  {
+   "route": "155",
+   "origin": "Quincy, Ill.",
+   "destination": "Keokuk, Ia.",
+   "total_mi": 37.2,
+   "reverse_route": "155R",
+   "surface": "Good gravel most of the way to Ursa; from there on dirt; good during dry weather.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Quincy",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 308,
+     "printed_page": null
+    },
+    {
+     "name": "Ursa",
+     "mi": 11.6,
+     "page": 1,
+     "leaf": 308,
+     "printed_page": null
+    },
+    {
+     "name": "Marcelline",
+     "mi": 14.4,
+     "page": 1,
+     "leaf": 308,
+     "printed_page": null
+    },
+    {
+     "name": "Lima",
+     "mi": 18.9,
+     "page": 1,
+     "leaf": 308,
+     "printed_page": null
+    },
+    {
+     "name": "Sutter",
+     "mi": 27.1,
+     "page": 1,
+     "leaf": 308,
+     "printed_page": null
+    },
+    {
+     "name": "Hamilton",
+     "mi": 35.0,
+     "page": 1,
+     "leaf": 308,
+     "printed_page": null
+    },
+    {
+     "name": "Keokuk, Iowa",
+     "mi": 37.2,
+     "page": 1,
+     "leaf": 308,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "155a",
+   "origin": "Ursa",
+   "destination": "Bowen, Ill.",
+   "total_mi": null,
+   "reverse_route": "",
+   "surface": "Ursa to Bowen, Ill. From center of Ursa go north across RR. 0.2; at right-hand road 0.5 turn right, leaving poles; recross RR. 1.3.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Ursa",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 308,
+     "printed_page": null
+    },
+    {
+     "name": "Mendon",
+     "mi": 5.2,
+     "page": 1,
+     "leaf": 308,
+     "printed_page": null
+    },
+    {
+     "name": "Loraine",
+     "mi": 12.3,
+     "page": 1,
+     "leaf": 308,
+     "printed_page": null
+    },
+    {
+     "name": "Chili",
+     "mi": 20.1,
+     "page": 1,
+     "leaf": 308,
+     "printed_page": null
+    },
+    {
+     "name": "Bowen",
+     "mi": 25.0,
+     "page": 1,
+     "leaf": 308,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "155R",
+   "origin": "Keokuk, Ia.",
+   "destination": "Quincy, Ill.",
+   "total_mi": 37.2,
+   "reverse_route": "155",
+   "surface": "Dirt road as far as Ursa, good during dry weather; from there on good gravel.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Keokuk, Iowa",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 308,
+     "printed_page": null
+    },
+    {
+     "name": "Hamilton",
+     "mi": 2.0,
+     "page": 1,
+     "leaf": 308,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "156",
+   "origin": "Keokuk",
+   "destination": "Burlington, Ia.",
+   "total_mi": 42.6,
+   "reverse_route": "156R",
+   "surface": "Via Fort Madison. Fair dirt road with some sand, except between Montrose & Keokuk, which is macadam. Owing to the destruction of the old road on the Illinois side, caused by the building of the Keokuk Dam, this route now follows the Iowa side of the river. These notes furnished thru the courtesy of the Keokuk Automobile Club.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Keokuk",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 309,
+     "printed_page": null
+    },
+    {
+     "name": "Galland",
+     "mi": 8.0,
+     "page": 2,
+     "leaf": 309,
+     "printed_page": null
+    },
+    {
+     "name": "Montrose",
+     "mi": 11.4,
+     "page": 2,
+     "leaf": 309,
+     "printed_page": null
+    },
+    {
+     "name": "Ft. Madison",
+     "mi": 23.4,
+     "page": 2,
+     "leaf": 309,
+     "printed_page": null
+    },
+    {
+     "name": "Wever",
+     "mi": 31.5,
+     "page": 2,
+     "leaf": 309,
+     "printed_page": null
+    },
+    {
+     "name": "Burlington",
+     "mi": 42.6,
+     "page": 3,
+     "leaf": 310,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "156R",
+   "origin": "Burlington",
+   "destination": "Keokuk, Ia.",
+   "total_mi": 42.6,
+   "reverse_route": "156",
+   "surface": "Via Fort Madison. Fair dirt road with some sand, except between Keokuk to Montrose, which is macadam. Owing to the destruction of the old road on the Illinois side, caused by the building of the Keokuk Dam, this route now follows the Iowa side of the river.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Burlington",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 310,
+     "printed_page": null
+    },
+    {
+     "name": "Wever",
+     "mi": 11.1,
+     "page": 3,
+     "leaf": 310,
+     "printed_page": null
+    },
+    {
+     "name": "Ft. Madison",
+     "mi": 19.2,
+     "page": 3,
+     "leaf": 310,
+     "printed_page": null
+    },
+    {
+     "name": "Montrose",
+     "mi": 31.2,
+     "page": 3,
+     "leaf": 310,
+     "printed_page": null
+    },
+    {
+     "name": "Galland",
+     "mi": 34.6,
+     "page": 3,
+     "leaf": 310,
+     "printed_page": null
+    },
+    {
+     "name": "Keokuk",
+     "mi": 42.6,
+     "page": 3,
+     "leaf": 310,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "157",
+   "origin": "Ft. Madison, Ia.",
+   "destination": "Peoria, Ill.",
+   "total_mi": 101.8,
+   "reverse_route": "137",
+   "surface": "Via La Harpe, Bushnell and Farmington, over a section of the Waubonsie Trail, poles being marked with white bands. Good dirt practically all the way, which will be bad in wet weather.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Fort Madison, Iowa",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 311,
+     "printed_page": null
+    },
+    {
+     "name": "Niota, Ill.",
+     "mi": 1.7,
+     "page": 4,
+     "leaf": 311,
+     "printed_page": null
+    },
+    {
+     "name": "La Harpe",
+     "mi": 20.9,
+     "page": 4,
+     "leaf": 311,
+     "printed_page": null
+    },
+    {
+     "name": "Blandinsville",
+     "mi": 27.8,
+     "page": 4,
+     "leaf": 311,
+     "printed_page": null
+    },
+    {
+     "name": "Good Hope",
+     "mi": 38.0,
+     "page": 4,
+     "leaf": 311,
+     "printed_page": null
+    },
+    {
+     "name": "Bushnell",
+     "mi": 47.5,
+     "page": 4,
+     "leaf": 311,
+     "printed_page": null
+    },
+    {
+     "name": "Prairie City",
+     "mi": 54.4,
+     "page": 4,
+     "leaf": 311,
+     "printed_page": null
+    },
+    {
+     "name": "Ellisville",
+     "mi": 62.5,
+     "page": 5,
+     "leaf": 312,
+     "printed_page": null
+    },
+    {
+     "name": "Fairview",
+     "mi": 70.0,
+     "page": 5,
+     "leaf": 312,
+     "printed_page": null
+    },
+    {
+     "name": "Farmington",
+     "mi": 79.8,
+     "page": 5,
+     "leaf": 312,
+     "printed_page": null
+    },
+    {
+     "name": "Trivoli",
+     "mi": 85.7,
+     "page": 5,
+     "leaf": 312,
+     "printed_page": null
+    },
+    {
+     "name": "Hanna",
+     "mi": 90.6,
+     "page": 5,
+     "leaf": 312,
+     "printed_page": null
+    },
+    {
+     "name": "Limestone Sta.",
+     "mi": 98.5,
+     "page": 5,
+     "leaf": 312,
+     "printed_page": null
+    },
+    {
+     "name": "Peoria",
+     "mi": 101.8,
+     "page": 5,
+     "leaf": 312,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "158",
+   "origin": "Keokuk, Ia.",
+   "destination": "Galesburg, Ill.",
+   "total_mi": 89.8,
+   "reverse_route": "147",
+   "surface": "Via Carthage, La Harpe and Monmouth. Fair dirt road all the way, which will be bad in wet weather. The people along the line of this route have promised to keep it dragged in 1915.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Keokuk, Iowa",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 312,
+     "printed_page": null
+    },
+    {
+     "name": "Hamilton, Ill.",
+     "mi": 2.3,
+     "page": 5,
+     "leaf": 312,
+     "printed_page": null
+    },
+    {
+     "name": "Elvaston",
+     "mi": 7.7,
+     "page": 5,
+     "leaf": 312,
+     "printed_page": null
+    },
+    {
+     "name": "Carthage",
+     "mi": 13.7,
+     "page": 5,
+     "leaf": 312,
+     "printed_page": null
+    },
+    {
+     "name": "Burnside",
+     "mi": 21.6,
+     "page": 5,
+     "leaf": 312,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "159",
+   "origin": "Bushnell",
+   "destination": "Farmington, Ill.",
+   "total_mi": 38.2,
+   "reverse_route": "137A",
+   "surface": "Via Canton, on natural dirt roads.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Bushnell",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 313,
+     "printed_page": null
+    },
+    {
+     "name": "Manley",
+     "mi": 5.0,
+     "page": 6,
+     "leaf": 313,
+     "printed_page": null
+    },
+    {
+     "name": "Canton",
+     "mi": 28.0,
+     "page": 6,
+     "leaf": 313,
+     "printed_page": null
+    },
+    {
+     "name": "Norris",
+     "mi": 32.7,
+     "page": 6,
+     "leaf": 313,
+     "printed_page": null
+    },
+    {
+     "name": "Farmington",
+     "mi": 38.2,
+     "page": 6,
+     "leaf": 313,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "160",
+   "origin": "Burlington",
+   "destination": "Davenport, Ia.",
+   "total_mi": 80.6,
+   "reverse_route": "160R",
+   "surface": "Via Muscatine over natural dirt roads. The last half of the way from Grand View is over the Great White Way, which is kept up by dragging, and in the dry season is an excellent dirt road.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Burlington",
+     "mi": 0.0,
+     "page": 7,
+     "leaf": 314,
+     "printed_page": null
+    },
+    {
+     "name": "Mediapolis",
+     "mi": 15.8,
+     "page": 7,
+     "leaf": 314,
+     "printed_page": null
+    },
+    {
+     "name": "Newport",
+     "mi": 21.6,
+     "page": 7,
+     "leaf": 314,
+     "printed_page": null
+    },
+    {
+     "name": "Wapello",
+     "mi": 28.2,
+     "page": 7,
+     "leaf": 314,
+     "printed_page": null
+    },
+    {
+     "name": "Grand View",
+     "mi": 36.7,
+     "page": 7,
+     "leaf": 314,
+     "printed_page": null
+    },
+    {
+     "name": "Fruitland",
+     "mi": null,
+     "page": 7,
+     "leaf": 314,
+     "printed_page": null
+    },
+    {
+     "name": "Muscatine",
+     "mi": 51.3,
+     "page": 7,
+     "leaf": 314,
+     "printed_page": null
+    },
+    {
+     "name": "Sweetland Center",
+     "mi": 58.3,
+     "page": 8,
+     "leaf": 315,
+     "printed_page": null
+    },
+    {
+     "name": "Pleasant Prairie",
+     "mi": 64.3,
+     "page": 8,
+     "leaf": 315,
+     "printed_page": null
+    },
+    {
+     "name": "Blue Grass",
+     "mi": 70.5,
+     "page": 8,
+     "leaf": 315,
+     "printed_page": null
+    },
+    {
+     "name": "Davenport",
+     "mi": 80.6,
+     "page": 8,
+     "leaf": 315,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "160R",
+   "origin": "Davenport",
+   "destination": "Burlington, Ia.",
+   "total_mi": 80.6,
+   "reverse_route": "160",
+   "surface": "Via Muscatine over natural dirt roads. The first half of the way to Grand View is over the Great White Way, which is kept up by dragging, and in the dry season is an excellent dirt road.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Davenport",
+     "mi": 0.0,
+     "page": 8,
+     "leaf": 315,
+     "printed_page": null
+    },
+    {
+     "name": "Blue Grass",
+     "mi": 10.1,
+     "page": 8,
+     "leaf": 315,
+     "printed_page": null
+    },
+    {
+     "name": "Pleasant Prairie",
+     "mi": 16.3,
+     "page": 8,
+     "leaf": 315,
+     "printed_page": null
+    },
+    {
+     "name": "Muscatine",
+     "mi": 29.3,
+     "page": 8,
+     "leaf": 315,
+     "printed_page": null
+    },
+    {
+     "name": "Grand View",
+     "mi": 43.9,
+     "page": 9,
+     "leaf": 316,
+     "printed_page": null
+    },
+    {
+     "name": "Wapello",
+     "mi": 52.4,
+     "page": 9,
+     "leaf": 316,
+     "printed_page": null
+    },
+    {
+     "name": "Newport",
+     "mi": 59.0,
+     "page": 9,
+     "leaf": 316,
+     "printed_page": null
+    },
+    {
+     "name": "Mediapolis",
+     "mi": 64.3,
+     "page": 9,
+     "leaf": 316,
+     "printed_page": null
+    },
+    {
+     "name": "Burlington",
+     "mi": 80.6,
+     "page": 9,
+     "leaf": 316,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

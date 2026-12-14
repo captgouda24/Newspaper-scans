@@ -1,0 +1,666 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv_1024_a92_1915_v_4_n0852",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv_1024_a92_1915_v_4",
+ "title": "Official Automobile Blue Book 1915, vol. 4",
+ "year": 1915,
+ "volume": "4",
+ "region": "Middle West: IL, IN, OH, WI, MI, KY (IA extension routes only)",
+ "leaves": [
+  852,
+  853,
+  854,
+  855,
+  856,
+  857
+ ],
+ "extra_leaves": [
+  858,
+  859,
+  860
+ ],
+ "none_found": false,
+ "notes": "Route 576A's running directions stop at Kinsman (46.5) and hand off to Route 699 ('picking up Route 699 at mileage 61.1 for directions to Conneaut'); Conneaut itself is given no mileage figure within Route 576A's own text, so it is listed with mi null and marked complete: false.",
+ "routes": [
+  {
+   "route": "576A",
+   "origin": "Ravenna",
+   "destination": "Conneaut, O.",
+   "total_mi": 81.8,
+   "reverse_route": "574A",
+   "surface": "Via Warren and Kinsman. Good dirt, with considerable gravel and macadam.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Ravenna",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 852,
+     "printed_page": null
+    },
+    {
+     "name": "Windham",
+     "mi": 13.1,
+     "page": 1,
+     "leaf": 852,
+     "printed_page": null
+    },
+    {
+     "name": "Warren",
+     "mi": 25.6,
+     "page": 1,
+     "leaf": 852,
+     "printed_page": null
+    },
+    {
+     "name": "Courtland",
+     "mi": 34.2,
+     "page": 1,
+     "leaf": 852,
+     "printed_page": null
+    },
+    {
+     "name": "Johnson",
+     "mi": 39.6,
+     "page": 1,
+     "leaf": 852,
+     "printed_page": null
+    },
+    {
+     "name": "Kinsman",
+     "mi": 46.5,
+     "page": 1,
+     "leaf": 852,
+     "printed_page": null
+    },
+    {
+     "name": "Conneaut",
+     "mi": null,
+     "page": 1,
+     "note": "reached via Route 699, mileage 61.1 belongs to that route, not given for Route 576A",
+     "leaf": 852,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "577",
+   "origin": "Ravenna",
+   "destination": "Salem, O.",
+   "total_mi": 28.2,
+   "reverse_route": "696A",
+   "surface": "Via Edinburg. Dirt or clay roads, which will be bad in wet weather.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Ravenna",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 852,
+     "printed_page": null
+    },
+    {
+     "name": "Edinburg",
+     "mi": 6.8,
+     "page": 1,
+     "leaf": 852,
+     "printed_page": null
+    },
+    {
+     "name": "Deerfield",
+     "mi": 14.3,
+     "page": 1,
+     "leaf": 852,
+     "printed_page": null
+    },
+    {
+     "name": "N. Benton",
+     "mi": 17.9,
+     "page": 2,
+     "leaf": 853,
+     "printed_page": null
+    },
+    {
+     "name": "Salem",
+     "mi": 28.2,
+     "page": 2,
+     "leaf": 853,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "578",
+   "origin": "Cleveland",
+   "destination": "Youngstown, O.",
+   "total_mi": 66.3,
+   "reverse_route": "698",
+   "surface": "Via Warren. First part out of Cleveland excellent brick; balance of the way to Youngstown natural dirt, with some stretches of poor sand and rough clay. This is not to be compared with Route 576, which is practically all pavement.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cleveland",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 853,
+     "printed_page": null
+    },
+    {
+     "name": "Randall",
+     "mi": 10.5,
+     "page": 2,
+     "leaf": 853,
+     "printed_page": null
+    },
+    {
+     "name": "Chagrin Falls",
+     "mi": 18.3,
+     "page": 2,
+     "leaf": 853,
+     "printed_page": null
+    },
+    {
+     "name": "Auburn Center",
+     "mi": 26.4,
+     "page": 2,
+     "leaf": 853,
+     "printed_page": null
+    },
+    {
+     "name": "Auburn Corners",
+     "mi": 27.9,
+     "page": 2,
+     "leaf": 853,
+     "printed_page": null
+    },
+    {
+     "name": "Troy",
+     "mi": 31.7,
+     "page": 2,
+     "leaf": 853,
+     "printed_page": null
+    },
+    {
+     "name": "Parkman",
+     "mi": 36.0,
+     "page": 2,
+     "leaf": 853,
+     "printed_page": null
+    },
+    {
+     "name": "Southington",
+     "mi": 43.3,
+     "page": 2,
+     "leaf": 853,
+     "printed_page": null
+    },
+    {
+     "name": "Warren",
+     "mi": 52.2,
+     "page": 3,
+     "leaf": 854,
+     "printed_page": null
+    },
+    {
+     "name": "Niles",
+     "mi": 57.0,
+     "page": 3,
+     "leaf": 854,
+     "printed_page": null
+    },
+    {
+     "name": "Girard",
+     "mi": 61.5,
+     "page": 3,
+     "leaf": 854,
+     "printed_page": null
+    },
+    {
+     "name": "Youngstown",
+     "mi": 66.3,
+     "page": 3,
+     "leaf": 854,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "578A",
+   "origin": "Warren, O.",
+   "destination": "New Castle, Pa.",
+   "total_mi": 34.0,
+   "reverse_route": "699A",
+   "surface": "Via New Bedford. Mostly clay road, which will be very bad in wet weather.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Warren",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 854,
+     "printed_page": null
+    },
+    {
+     "name": "Churchill",
+     "mi": 10.5,
+     "page": 4,
+     "leaf": 855,
+     "printed_page": null
+    },
+    {
+     "name": "Hubbard",
+     "mi": 15.5,
+     "page": 4,
+     "leaf": 855,
+     "printed_page": null
+    },
+    {
+     "name": "New Bedford",
+     "mi": 22.1,
+     "page": 4,
+     "leaf": 855,
+     "printed_page": null
+    },
+    {
+     "name": "Marr",
+     "mi": 25.1,
+     "page": 4,
+     "leaf": 855,
+     "printed_page": null
+    },
+    {
+     "name": "New Castle",
+     "mi": 34.0,
+     "page": 4,
+     "leaf": 855,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "578B",
+   "origin": "Youngstown, O.",
+   "destination": "Beaver Falls, Pa.",
+   "total_mi": 33.1,
+   "reverse_route": "697A",
+   "surface": "Via Darlington. Fair dirt roads, with some brick and macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Youngstown",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 855,
+     "printed_page": null
+    },
+    {
+     "name": "Poland",
+     "mi": 6.4,
+     "page": 4,
+     "leaf": 855,
+     "printed_page": null
+    },
+    {
+     "name": "New Middletown",
+     "mi": 11.1,
+     "page": 4,
+     "leaf": 855,
+     "printed_page": null
+    },
+    {
+     "name": "Petersburg",
+     "mi": 15.5,
+     "page": 4,
+     "leaf": 855,
+     "printed_page": null
+    },
+    {
+     "name": "Enon",
+     "mi": 20.6,
+     "page": 4,
+     "leaf": 855,
+     "printed_page": null
+    },
+    {
+     "name": "Darlington",
+     "mi": 24.9,
+     "page": 4,
+     "leaf": 855,
+     "printed_page": null
+    },
+    {
+     "name": "Beaver Falls",
+     "mi": 33.1,
+     "page": 5,
+     "leaf": 856,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "579",
+   "origin": "Cleveland",
+   "destination": "Canton, O.",
+   "total_mi": 56.9,
+   "reverse_route": "681",
+   "surface": "Via Brecksville and Akron. Over slightly rolling country. First 15 miles brick; then good gravel and macadam balance of the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cleveland",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 856,
+     "printed_page": null
+    },
+    {
+     "name": "Independence",
+     "mi": 9.8,
+     "page": 5,
+     "leaf": 856,
+     "printed_page": null
+    },
+    {
+     "name": "Brecksville",
+     "mi": 14.3,
+     "page": 5,
+     "leaf": 856,
+     "printed_page": null
+    },
+    {
+     "name": "Richfield",
+     "mi": 23.4,
+     "page": 5,
+     "leaf": 856,
+     "printed_page": null
+    },
+    {
+     "name": "Ghent",
+     "mi": 25.5,
+     "page": 5,
+     "leaf": 856,
+     "printed_page": null
+    },
+    {
+     "name": "Fairlawn",
+     "mi": 30.2,
+     "page": 5,
+     "leaf": 856,
+     "printed_page": null
+    },
+    {
+     "name": "Akron",
+     "mi": 33.8,
+     "page": 5,
+     "leaf": 856,
+     "printed_page": null
+    },
+    {
+     "name": "Uniontown",
+     "mi": 44.4,
+     "page": 5,
+     "leaf": 856,
+     "printed_page": null
+    },
+    {
+     "name": "Greentown",
+     "mi": 47.8,
+     "page": 5,
+     "leaf": 856,
+     "printed_page": null
+    },
+    {
+     "name": "New Berlin",
+     "mi": 51.4,
+     "page": 5,
+     "leaf": 856,
+     "printed_page": null
+    },
+    {
+     "name": "Canton",
+     "mi": 56.9,
+     "page": 5,
+     "leaf": 856,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "579A",
+   "origin": "Cleveland",
+   "destination": "Akron, O.",
+   "total_mi": 36.2,
+   "reverse_route": "681A",
+   "surface": "Via Bedford and Cuyahoga Falls, on brick road practically all the way. For better, though longer, exit to Bedford, see Route 576, Note (a).",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cleveland",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 857,
+     "printed_page": null
+    },
+    {
+     "name": "Bedford",
+     "mi": 11.5,
+     "page": 6,
+     "leaf": 857,
+     "printed_page": null
+    },
+    {
+     "name": "Twinsburg",
+     "mi": 18.8,
+     "page": 6,
+     "leaf": 857,
+     "printed_page": null
+    },
+    {
+     "name": "Hudson",
+     "mi": 23.6,
+     "page": 6,
+     "leaf": 857,
+     "printed_page": null
+    },
+    {
+     "name": "Darrowville",
+     "mi": 26.2,
+     "page": 7,
+     "leaf": 858,
+     "printed_page": null
+    },
+    {
+     "name": "Stow Corners",
+     "mi": 29.1,
+     "page": 7,
+     "leaf": 858,
+     "printed_page": null
+    },
+    {
+     "name": "Cuyahoga Falls",
+     "mi": 32.1,
+     "page": 7,
+     "leaf": 858,
+     "printed_page": null
+    },
+    {
+     "name": "Akron",
+     "mi": 36.2,
+     "page": 7,
+     "leaf": 858,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "580",
+   "origin": "Salem, O.",
+   "destination": "Washington, Pa.",
+   "total_mi": 74.5,
+   "reverse_route": "580R",
+   "surface": "Via Lisbon and E. Liverpool. The best connection between Cleveland and points on the National Road. 29 miles brick; balance fair-to-good dirt roads, being improved.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Salem",
+     "mi": 0.0,
+     "page": 7,
+     "leaf": 858,
+     "printed_page": null
+    },
+    {
+     "name": "Lisbon",
+     "mi": 10.4,
+     "page": 7,
+     "leaf": 858,
+     "printed_page": null
+    },
+    {
+     "name": "E. Liverpool",
+     "mi": 26.4,
+     "page": 7,
+     "leaf": 858,
+     "printed_page": null
+    },
+    {
+     "name": "Chester",
+     "mi": 27.3,
+     "page": 7,
+     "leaf": 858,
+     "printed_page": null
+    },
+    {
+     "name": "Hookstown",
+     "mi": 34.2,
+     "page": 8,
+     "leaf": 859,
+     "printed_page": null
+    },
+    {
+     "name": "Frankfort",
+     "mi": 43.8,
+     "page": 8,
+     "leaf": 859,
+     "printed_page": null
+    },
+    {
+     "name": "Florence",
+     "mi": 47.2,
+     "page": 8,
+     "leaf": 859,
+     "printed_page": null
+    },
+    {
+     "name": "Burgettstown",
+     "mi": 51.5,
+     "page": 8,
+     "leaf": 859,
+     "printed_page": null
+    },
+    {
+     "name": "Hickory",
+     "mi": 60.5,
+     "page": 8,
+     "leaf": 859,
+     "printed_page": null
+    },
+    {
+     "name": "Washington",
+     "mi": 74.5,
+     "page": 8,
+     "leaf": 859,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "580R",
+   "origin": "Washington, Pa.",
+   "destination": "Salem, O.",
+   "total_mi": 74.5,
+   "reverse_route": "580",
+   "surface": "Via E. Liverpool and Lisbon. The best connection between points on the National Road and Cleveland. 29 miles brick; balance fair-to-good dirt.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Washington",
+     "mi": 0.0,
+     "page": 8,
+     "leaf": 859,
+     "printed_page": null
+    },
+    {
+     "name": "Westland P. O.",
+     "mi": 10.9,
+     "page": 9,
+     "leaf": 860,
+     "printed_page": null
+    },
+    {
+     "name": "Hickory",
+     "mi": 13.7,
+     "page": 9,
+     "leaf": 860,
+     "printed_page": null
+    },
+    {
+     "name": "Burgettstown",
+     "mi": 23.0,
+     "page": 9,
+     "leaf": 860,
+     "printed_page": null
+    },
+    {
+     "name": "Florence",
+     "mi": 27.3,
+     "page": 9,
+     "leaf": 860,
+     "printed_page": null
+    },
+    {
+     "name": "Frankfort Spgs",
+     "mi": 30.7,
+     "page": 9,
+     "leaf": 860,
+     "printed_page": null
+    },
+    {
+     "name": "Hookstown",
+     "mi": 40.3,
+     "page": 9,
+     "leaf": 860,
+     "printed_page": null
+    },
+    {
+     "name": "Chester",
+     "mi": 47.2,
+     "page": 9,
+     "leaf": 860,
+     "printed_page": null
+    },
+    {
+     "name": "E. Liverpool",
+     "mi": 48.1,
+     "page": 9,
+     "leaf": 860,
+     "printed_page": null
+    },
+    {
+     "name": "Lisbon",
+     "mi": 64.1,
+     "page": 9,
+     "leaf": 860,
+     "printed_page": null
+    },
+    {
+     "name": "Salem",
+     "mi": 74.5,
+     "page": 9,
+     "leaf": 860,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
