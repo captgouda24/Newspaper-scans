@@ -1,0 +1,940 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_gasn90052019_18680701e1",
+ "pages_checked": [
+  3,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.42,
+    0.754,
+    0.544,
+    0.79
+   ],
+   "distant": true,
+   "heading": "NEW ORLEANS, June 30",
+   "market_place": "New Orleans",
+   "date_text": "June 30",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New Orleans",
+    "state": "LA",
+    "lat": 29.9546482,
+    "lon": -90.075072,
+    "miles": 534.3,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.42,
+    0.791,
+    0.544,
+    0.808
+   ],
+   "distant": false,
+   "heading": "CHARLESTON, June 30",
+   "market_place": "Charleston",
+   "date_text": "June 30",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "middling",
+     "price_text": "30½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Charleston",
+    "state": "SC",
+    "lat": 32.7765656,
+    "lon": -79.9309216,
+    "miles": 127.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.42,
+    0.809,
+    0.544,
+    0.819
+   ],
+   "distant": false,
+   "heading": "SAVANNAH, June 30",
+   "market_place": "Savannah",
+   "date_text": "June 30",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "middlings held at",
+     "price_text": "30@31½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Savannah",
+    "state": "GA",
+    "lat": 32.0835407,
+    "lon": -81.0998342,
+    "miles": 108.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.42,
+    0.827,
+    0.544,
+    0.955
+   ],
+   "distant": false,
+   "heading": "Augusta Market",
+   "market_place": "Augusta",
+   "date_text": "Tuesday, June 30",
+   "source_text": "Office Daily Constitutionalist",
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "middling",
+     "price_text": "30c",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Bacon",
+     "grade_text": "Shoulders",
+     "price_text": "15@15½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Bacon",
+     "grade_text": "B. B. Sides",
+     "price_text": "17@17½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Bacon",
+     "grade_text": "C. R. Sides",
+     "price_text": "18@18½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Bacon",
+     "grade_text": "C. Sides",
+     "price_text": "18½@19",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Bacon",
+     "grade_text": "Dry Salt Shoulders",
+     "price_text": "14½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Bacon",
+     "grade_text": "Dry Salt C. R. Sides",
+     "price_text": "17",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Bacon",
+     "grade_text": "Bellies",
+     "price_text": "16",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Bacon",
+     "grade_text": "Hams",
+     "price_text": "18@22",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "white",
+     "price_text": "$2 20@2 30",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "red",
+     "price_text": "$1 90@2 20",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": "$1@1 10",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": "Prime White",
+     "price_text": "$1 20",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": "Mixed, from depot",
+     "price_text": "$1 15@1 18",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn meal",
+     "grade_text": "wholesale",
+     "price_text": "$1 20",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn meal",
+     "grade_text": "retail",
+     "price_text": "$1 30",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Pea meal",
+     "grade_text": null,
+     "price_text": "$1 25@1 30",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Flour",
+     "grade_text": "City Mills",
+     "price_text": "$11 00@14 00",
+     "per_text": "barrel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Flour",
+     "grade_text": "retail, higher",
+     "price_text": "$1",
+     "per_text": "per barrel higher",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Peas",
+     "grade_text": null,
+     "price_text": "$1 20@1 25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Augusta",
+    "state": "GA",
+    "lat": 33.4709702,
+    "lon": -81.9748379,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.707,
+    0.205,
+    0.83,
+    0.25
+   ],
+   "distant": true,
+   "heading": "NEW ORLEANS, June 29",
+   "market_place": "New Orleans",
+   "date_text": "June 29",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New Orleans",
+    "state": "LA",
+    "lat": 29.9546482,
+    "lon": -90.075072,
+    "miles": 534.3,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.707,
+    0.255,
+    0.83,
+    0.265
+   ],
+   "distant": false,
+   "heading": "SAVANNAH, June 29",
+   "market_place": "Savannah",
+   "date_text": "June 29",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "middlings held at",
+     "price_text": "30½@31",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Savannah",
+    "state": "GA",
+    "lat": 32.0835407,
+    "lon": -81.0998342,
+    "miles": 108.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.707,
+    0.271,
+    0.83,
+    0.282
+   ],
+   "distant": false,
+   "heading": "CHARLESTON, June 29",
+   "market_place": "Charleston",
+   "date_text": "June 29",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "middlings",
+     "price_text": "30",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Charleston",
+    "state": "SC",
+    "lat": 32.7765656,
+    "lon": -79.9309216,
+    "miles": 127.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.707,
+    0.29,
+    0.83,
+    0.425
+   ],
+   "distant": false,
+   "heading": "Augusta Market",
+   "market_place": "Augusta",
+   "date_text": "Monday, June 29",
+   "source_text": "Office Daily Constitutionalist",
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Bacon",
+     "grade_text": "Shoulders",
+     "price_text": "15@15½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Bacon",
+     "grade_text": "B. B. Sides",
+     "price_text": "17@17½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Bacon",
+     "grade_text": "C. R. Sides",
+     "price_text": "18@18½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Bacon",
+     "grade_text": "C. Sides",
+     "price_text": "18½@19",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Bacon",
+     "grade_text": "Dry Salt Shoulders",
+     "price_text": "14½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Bacon",
+     "grade_text": "Dry Salt C. R. Sides",
+     "price_text": "17",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Bacon",
+     "grade_text": "Bellies",
+     "price_text": "16",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Bacon",
+     "grade_text": "Hams",
+     "price_text": "18@22",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "white",
+     "price_text": "$2 20@2 30",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "red",
+     "price_text": "$1 90@2 20",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": "$1@1 10",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": "Prime White",
+     "price_text": "$1 20",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": "Mixed, from depot",
+     "price_text": "$1 18",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn meal",
+     "grade_text": "wholesale",
+     "price_text": "$1 20",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn meal",
+     "grade_text": "retail",
+     "price_text": "$1 30",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Pea meal",
+     "grade_text": null,
+     "price_text": "$1 35@1 40",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Flour",
+     "grade_text": "City Mills",
+     "price_text": "$11 00@14 00",
+     "per_text": "barrel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Flour",
+     "grade_text": "retail, higher",
+     "price_text": "$1",
+     "per_text": "per barrel higher",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Peas",
+     "grade_text": null,
+     "price_text": "$1 20@1 25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Augusta",
+    "state": "GA",
+    "lat": 33.4709702,
+    "lon": -81.9748379,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.833,
+    0.205,
+    0.986,
+    0.553
+   ],
+   "distant": false,
+   "heading": "Augusta weekly review (Bacon, Corn, Wheat, Flour, etc.)",
+   "market_place": "Augusta",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Bacon",
+     "grade_text": "Shoulders",
+     "price_text": "15@15½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Bacon",
+     "grade_text": "B. B. Sides",
+     "price_text": "17@17½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Bacon",
+     "grade_text": "C. R. Sides",
+     "price_text": "18@18½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Bacon",
+     "grade_text": "Clear Sides",
+     "price_text": "18½@19",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": "white",
+     "price_text": "?@$1 20",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": "mixed",
+     "price_text": "?@1 15",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "White",
+     "price_text": "2 20@2 30",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "Red",
+     "price_text": "1 90@2 10",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Flour",
+     "grade_text": "Granite Mills",
+     "price_text": "$11 00@$14 00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Flour",
+     "grade_text": "Augusta",
+     "price_text": "$11 50@$15 50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Flour",
+     "grade_text": "Excelsior",
+     "price_text": "$11 00@$14 00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Meal",
+     "grade_text": "Prime White Corn Meal, bolted",
+     "price_text": "$1 20",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Domestics",
+     "grade_text": "Drills",
+     "price_text": "17 cents",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Molasses",
+     "grade_text": null,
+     "price_text": "55@58",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Buckwheat flour",
+     "grade_text": "barrels",
+     "price_text": "$13",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Buckwheat flour",
+     "grade_text": "half do",
+     "price_text": "$7 00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Buckwheat flour",
+     "grade_text": "quarter do",
+     "price_text": "$3 75@4",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hay",
+     "grade_text": "North River",
+     "price_text": "$2",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": "Goshen",
+     "price_text": "50@54",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": "Country",
+     "price_text": "25@35",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Eggs",
+     "grade_text": null,
+     "price_text": "20",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Feathers",
+     "grade_text": null,
+     "price_text": "65c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cheese",
+     "grade_text": null,
+     "price_text": "15@19c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Bagging",
+     "grade_text": null,
+     "price_text": "25 cents nominal",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Rope",
+     "grade_text": null,
+     "price_text": "12@12½ cents nominal",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Salt",
+     "grade_text": "from store",
+     "price_text": "$2 25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cow Peas",
+     "grade_text": null,
+     "price_text": "$1 20@1 30",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Augusta",
+    "state": "GA",
+    "lat": 33.4709702,
+    "lon": -81.9748379,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.832,
+    0.555,
+    0.93,
+    0.64
+   ],
+   "distant": false,
+   "report_type": "securities",
+   "heading": "FINANCIAL",
+   "market_place": "Augusta",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Augusta",
+    "state": "GA",
+    "lat": 33.4709702,
+    "lon": -81.9748379,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.581,
+    0.751,
+    0.702,
+    0.934
+   ],
+   "distant": true,
+   "heading": "Markets. Foreign and Domestic",
+   "market_place": "New York",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 665.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 4,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 3 top has a cut-off cotton item (heading not visible) and the Augusta Financial lines (gold, silver, securities) are not transcribed. Cotton sale amounts omitted."
+}
