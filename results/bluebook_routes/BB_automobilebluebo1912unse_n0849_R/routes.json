@@ -1,0 +1,187 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_automobilebluebo1912unse_n0849_R",
+ "type": "bluebook_routes",
+ "archive_id": "automobilebluebo1912unse",
+ "title": "Official Automobile Blue Book 1912, vol. 4",
+ "year": 1912,
+ "volume": "4",
+ "region": "Central States: IL, IN, KY, MI, OH, WI",
+ "leaves": [
+  849,
+  850,
+  851,
+  852,
+  853,
+  854,
+  855
+ ],
+ "extra_leaves": [
+  856,
+  857,
+  858
+ ],
+ "none_found": false,
+ "notes": "Route 756 begins before the core pages and is skipped. Note (a) Holland to Crawford's Cafe has no route number and is skipped. Stations (Granville, Jenison, Hudsonville Station) were handled by the station rule.",
+ "routes": [
+  {
+   "route": "759",
+   "origin": "Grand Rapids",
+   "destination": "Holland, Mich.",
+   "total_mi": 30.8,
+   "reverse_route": "759R",
+   "surface": "Via Granville, Jenison, Vriesland and Zeeland. Very good natural road.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Grand Rapids",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 852,
+     "printed_page": null
+    },
+    {
+     "name": "Granville",
+     "mi": 6.9,
+     "page": 4,
+     "leaf": 852,
+     "printed_page": null
+    },
+    {
+     "name": "Jenison",
+     "mi": 8.2,
+     "page": 4,
+     "leaf": 852,
+     "printed_page": null
+    },
+    {
+     "name": "Stutphens Corners",
+     "mi": 17.8,
+     "page": 6,
+     "leaf": 854,
+     "printed_page": null
+    },
+    {
+     "name": "Vriesland",
+     "mi": 21.7,
+     "page": 6,
+     "leaf": 854,
+     "printed_page": null
+    },
+    {
+     "name": "Zeeland",
+     "mi": 25.5,
+     "page": 6,
+     "leaf": 854,
+     "printed_page": null
+    },
+    {
+     "name": "Holland",
+     "mi": 30.8,
+     "page": 6,
+     "leaf": 854,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "759R",
+   "origin": "Holland",
+   "destination": "Grand Rapids, Mich.",
+   "total_mi": 30.8,
+   "reverse_route": "759",
+   "surface": "Via Zeeland, Vriesland, Jenison and Granville. Very good natural road.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Holland",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 854,
+     "printed_page": null
+    },
+    {
+     "name": "Zeeland",
+     "mi": 5.3,
+     "page": 7,
+     "leaf": 855,
+     "printed_page": null
+    },
+    {
+     "name": "Vriesland",
+     "mi": 9.1,
+     "page": 7,
+     "leaf": 855,
+     "printed_page": null
+    },
+    {
+     "name": "Stutphens Corners",
+     "mi": 13.0,
+     "page": 7,
+     "leaf": 855,
+     "printed_page": null
+    },
+    {
+     "name": "Hudsonville",
+     "mi": 17.0,
+     "page": 7,
+     "leaf": 855,
+     "printed_page": null
+    },
+    {
+     "name": "Jenison",
+     "mi": 22.5,
+     "page": 7,
+     "leaf": 855,
+     "printed_page": null
+    },
+    {
+     "name": "Granville",
+     "mi": 23.5,
+     "page": 7,
+     "leaf": 855,
+     "printed_page": null
+    },
+    {
+     "name": "Grand Rapids",
+     "mi": 30.8,
+     "page": 7,
+     "leaf": 855,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "761",
+   "origin": "Grand Rapids",
+   "destination": "Grand Haven",
+   "total_mi": 31.2,
+   "reverse_route": "761R",
+   "surface": "Good natural roads throughout.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Grand Rapids",
+     "mi": 0.0,
+     "page": 7,
+     "leaf": 855,
+     "printed_page": null
+    },
+    {
+     "name": "Allendale",
+     "mi": 14.0,
+     "page": 7,
+     "leaf": 855,
+     "printed_page": null
+    },
+    {
+     "name": "Grand Haven",
+     "mi": 31.2,
+     "page": 8,
+     "leaf": 856,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
