@@ -1,0 +1,337 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1917_vol_5_n0955",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1917_vol_5",
+ "title": "Official Automobile Blue Book 1917, vol. 5",
+ "year": 1917,
+ "volume": "5",
+ "region": "IL, WI, MN, IA, MO with extensions (incl. NE, KS)",
+ "leaves": [
+  955,
+  956,
+  957,
+  958,
+  959
+ ],
+ "extra_leaves": [
+  960,
+  961,
+  962
+ ],
+ "none_found": false,
+ "notes": "Route 895 total column cut off on page 4; Milbank, Altamont, Clear Lake and Brookings rebuilt from intermediate distances. Route 897 total 68.5 before Kirkhoven looks misprinted (not a place). Places named without their own figure (Fairmount, Dumont, Collis) have null mi.",
+ "routes": [
+  {
+   "route": "893",
+   "origin": "Fargo, N. D.",
+   "destination": "Ortonville, Minn.",
+   "total_mi": 129.4,
+   "reverse_route": "903",
+   "surface": "Via Hickson, Christine, Wahpeton and Wheaton. Dirt roads all the way. These roads will be impassable in wet weather. Caution for built up road thru marshy country two miles west of White Rock.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Fargo",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 955,
+     "printed_page": null
+    },
+    {
+     "name": "Hickson",
+     "mi": 15.9,
+     "page": 1,
+     "leaf": 955,
+     "printed_page": null
+    },
+    {
+     "name": "Christine",
+     "mi": 23.0,
+     "page": 2,
+     "leaf": 956,
+     "printed_page": null
+    },
+    {
+     "name": "Abercrombie",
+     "mi": 34.8,
+     "page": 2,
+     "leaf": 956,
+     "printed_page": null
+    },
+    {
+     "name": "Wahpeton, N. D.",
+     "mi": 54.0,
+     "page": 2,
+     "leaf": 956,
+     "printed_page": null
+    },
+    {
+     "name": "Fairmount",
+     "mi": null,
+     "page": 2,
+     "leaf": 956,
+     "printed_page": null
+    },
+    {
+     "name": "White Rock, S. D.",
+     "mi": 81.1,
+     "page": 2,
+     "leaf": 956,
+     "printed_page": null
+    },
+    {
+     "name": "Wheaton, Minn.",
+     "mi": 92.1,
+     "page": 2,
+     "leaf": 956,
+     "printed_page": null
+    },
+    {
+     "name": "Dumont",
+     "mi": null,
+     "page": 2,
+     "leaf": 956,
+     "printed_page": null
+    },
+    {
+     "name": "Collis",
+     "mi": null,
+     "page": 2,
+     "leaf": 956,
+     "printed_page": null
+    },
+    {
+     "name": "Graceville",
+     "mi": 109.8,
+     "page": 2,
+     "leaf": 956,
+     "printed_page": null
+    },
+    {
+     "name": "Clinton",
+     "mi": 117.8,
+     "page": 2,
+     "leaf": 956,
+     "printed_page": null
+    },
+    {
+     "name": "Ortonville",
+     "mi": 129.4,
+     "page": 2,
+     "leaf": 956,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "894",
+   "origin": "Wheaton",
+   "destination": "Alexandria, Minn.",
+   "total_mi": 59.6,
+   "reverse_route": "838",
+   "surface": "Via Herman and Holm City. Gravel and sandy dirt most of the way, with a few stretches of graded clay.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Wheaton",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 957,
+     "printed_page": null
+    },
+    {
+     "name": "Herman",
+     "mi": 16.9,
+     "page": 3,
+     "leaf": 957,
+     "printed_page": null
+    },
+    {
+     "name": "Hoffman",
+     "mi": 34.3,
+     "page": 3,
+     "leaf": 957,
+     "printed_page": null
+    },
+    {
+     "name": "Holm City",
+     "mi": 49.3,
+     "page": 3,
+     "leaf": 957,
+     "printed_page": null
+    },
+    {
+     "name": "Alexandria",
+     "mi": 59.6,
+     "page": 3,
+     "leaf": 957,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "895",
+   "origin": "Ortonville, Minn.",
+   "destination": "Brookings, S. D.",
+   "total_mi": 85.6,
+   "reverse_route": "902",
+   "surface": "Via Milbank. Dirt road over prairie country, bad in wet weather.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Ortonville, Minn.",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 957,
+     "printed_page": null
+    },
+    {
+     "name": "Big Stone City, S. D.",
+     "mi": 2.2,
+     "page": 3,
+     "leaf": 957,
+     "printed_page": null
+    },
+    {
+     "name": "Milbank",
+     "mi": 15.3,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 958,
+     "printed_page": null
+    },
+    {
+     "name": "Labolt",
+     "mi": 28.9,
+     "page": 4,
+     "leaf": 958,
+     "printed_page": null
+    },
+    {
+     "name": "Altamont",
+     "mi": 43.7,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 958,
+     "printed_page": null
+    },
+    {
+     "name": "Clear Lake",
+     "mi": 49.9,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 958,
+     "printed_page": null
+    },
+    {
+     "name": "Brookings",
+     "mi": 85.6,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 958,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "896",
+   "origin": "Brookings",
+   "destination": "Sioux Falls, S. D.",
+   "total_mi": 56.7,
+   "reverse_route": "901",
+   "surface": "Via Dell Rapids on good dirt all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Brookings",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 958,
+     "printed_page": null
+    },
+    {
+     "name": "Dell Rapids",
+     "mi": 37.2,
+     "page": 4,
+     "leaf": 958,
+     "printed_page": null
+    },
+    {
+     "name": "Sioux Falls",
+     "mi": 56.7,
+     "page": 5,
+     "leaf": 959,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "897",
+   "origin": "Ortonville",
+   "destination": "Willmar, Minn.",
+   "total_mi": 83.3,
+   "reverse_route": "844",
+   "surface": "Via Appleton and Benson. Dirt all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Ortonville",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 959,
+     "printed_page": null
+    },
+    {
+     "name": "Appleton",
+     "mi": 25.0,
+     "page": 5,
+     "leaf": 959,
+     "printed_page": null
+    },
+    {
+     "name": "Benson",
+     "mi": 51.9,
+     "page": 5,
+     "leaf": 959,
+     "printed_page": null
+    },
+    {
+     "name": "DeGraff",
+     "mi": 58.3,
+     "page": 5,
+     "leaf": 959,
+     "printed_page": null
+    },
+    {
+     "name": "Murdock",
+     "mi": 64.0,
+     "page": 5,
+     "leaf": 959,
+     "printed_page": null
+    },
+    {
+     "name": "Kirkhoven",
+     "mi": 68.4,
+     "page": 5,
+     "leaf": 959,
+     "printed_page": null
+    },
+    {
+     "name": "Pennock",
+     "mi": 75.9,
+     "page": 5,
+     "leaf": 959,
+     "printed_page": null
+    },
+    {
+     "name": "Willmar",
+     "mi": 83.3,
+     "page": 6,
+     "leaf": 960,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
