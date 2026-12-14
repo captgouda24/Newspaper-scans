@@ -1,0 +1,301 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1917_vol_4_n0662",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1917_vol_4",
+ "title": "Official Automobile Blue Book 1917, vol. 4",
+ "year": 1917,
+ "volume": "4",
+ "region": "OH, MI, IN, KY with extensions into NY, PA, TN, IL",
+ "leaves": [
+  662,
+  663,
+  664,
+  665,
+  666
+ ],
+ "extra_leaves": [
+  667,
+  668,
+  669
+ ],
+ "none_found": false,
+ "notes": "Pages 1-3 contain only the continuation of Route 564 (header on an earlier page). In Note (b), the figure for North Randall is cut off at the page edge. In Route 566, the first column is cut off at the left edge; figures were rebuilt from the intermediate distances after the reset at Beaver Falls (35.2).",
+ "routes": [
+  {
+   "route": "565a",
+   "origin": "Salem, O.",
+   "destination": "Ravenna, O.",
+   "total_mi": 28.2,
+   "reverse_route": "496",
+   "surface": "Via Edinburg. Dirt or clay roads, which will be bad in wet weather. A short option between these points than Route 564.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Salem",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 665,
+     "printed_page": null
+    },
+    {
+     "name": "N. Benton",
+     "mi": 10.3,
+     "page": 4,
+     "leaf": 665,
+     "printed_page": null
+    },
+    {
+     "name": "Deerfield",
+     "mi": 14.1,
+     "page": 4,
+     "leaf": 665,
+     "printed_page": null
+    },
+    {
+     "name": "Edinburgh",
+     "mi": 21.4,
+     "page": 4,
+     "leaf": 665,
+     "printed_page": null
+    },
+    {
+     "name": "Ravenna",
+     "mi": 28.2,
+     "page": 4,
+     "leaf": 665,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "565b",
+   "origin": "Bedford, O.",
+   "destination": "Cleveland, O.",
+   "total_mi": 15.3,
+   "reverse_route": "496",
+   "surface": "Via Warrensville. Pavement all the way. This is a very popular option to regular route and but little longer.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Bedford",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 665,
+     "printed_page": null
+    },
+    {
+     "name": "North Randall",
+     "mi": null,
+     "page": 4,
+     "leaf": 665,
+     "printed_page": null
+    },
+    {
+     "name": "Warrensville",
+     "mi": 4.9,
+     "page": 4,
+     "leaf": 665,
+     "printed_page": null
+    },
+    {
+     "name": "Cleveland",
+     "mi": 15.3,
+     "page": 4,
+     "leaf": 665,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "565",
+   "origin": "Ravenna, O.",
+   "destination": "Akron, O.",
+   "total_mi": 28.0,
+   "reverse_route": "509",
+   "surface": "Via Stow Corners. Brick road all the way. This route is repeated elsewhere in sections, but is given complete here as it is an important connection for Pittsburgh travel going west.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Ravenna",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 665,
+     "printed_page": null
+    },
+    {
+     "name": "Kent",
+     "mi": 6.1,
+     "page": 4,
+     "leaf": 665,
+     "printed_page": null
+    },
+    {
+     "name": "Stow Corners",
+     "mi": 10.5,
+     "page": 4,
+     "leaf": 665,
+     "printed_page": null
+    },
+    {
+     "name": "Cuyahoga Falls",
+     "mi": 23.5,
+     "page": 4,
+     "leaf": 665,
+     "printed_page": null
+    },
+    {
+     "name": "Akron",
+     "mi": 28.0,
+     "page": 4,
+     "leaf": 665,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "566",
+   "origin": "Pittsburgh, Pa.",
+   "destination": "Cleveland, O.",
+   "total_mi": 146.2,
+   "reverse_route": "498",
+   "surface": "Via Beaver Falls, Youngstown, Edinburg and Ravenna. Concrete, brick or macadam, except 5 or 6 miles of dirt. Not quite so popular as Route 564 although mileage and conditions are about equal. For connection to Sharon see Note (a). An option from Youngstown to Cleveland is given in Route 567.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Pittsburgh",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 666,
+     "printed_page": null
+    },
+    {
+     "name": "Beaver Falls",
+     "mi": 35.2,
+     "page": 5,
+     "printed_mi": 0.0,
+     "note": "reset",
+     "leaf": 666,
+     "printed_page": null
+    },
+    {
+     "name": "Darlington, Pa.",
+     "mi": 43.4,
+     "page": 5,
+     "printed_mi": 8.2,
+     "note": "reset",
+     "leaf": 666,
+     "printed_page": null
+    },
+    {
+     "name": "Unity, Ohio",
+     "mi": 52.1,
+     "page": 5,
+     "printed_mi": 16.9,
+     "note": "reset",
+     "leaf": 666,
+     "printed_page": null
+    },
+    {
+     "name": "New Springfield",
+     "mi": 56.7,
+     "page": 5,
+     "printed_mi": 21.5,
+     "note": "reset",
+     "leaf": 666,
+     "printed_page": null
+    },
+    {
+     "name": "North Lima",
+     "mi": 60.8,
+     "page": 5,
+     "printed_mi": 25.6,
+     "note": "reset",
+     "leaf": 666,
+     "printed_page": null
+    },
+    {
+     "name": "Boardman",
+     "mi": 66.1,
+     "page": 5,
+     "printed_mi": 30.9,
+     "note": "reset",
+     "leaf": 666,
+     "printed_page": null
+    },
+    {
+     "name": "Youngstown",
+     "mi": 71.6,
+     "page": 5,
+     "printed_mi": 36.4,
+     "note": "reset",
+     "leaf": 666,
+     "printed_page": null
+    },
+    {
+     "name": "Austintown",
+     "mi": 77.6,
+     "page": 5,
+     "printed_mi": 42.4,
+     "note": "reset",
+     "leaf": 666,
+     "printed_page": null
+    },
+    {
+     "name": "W. Austintown",
+     "mi": 79.0,
+     "page": 5,
+     "printed_mi": 43.8,
+     "note": "reset",
+     "leaf": 666,
+     "printed_page": null
+    },
+    {
+     "name": "N. Jackson",
+     "mi": 82.6,
+     "page": 5,
+     "printed_mi": 47.4,
+     "note": "reset",
+     "leaf": 666,
+     "printed_page": null
+    },
+    {
+     "name": "Palmyra",
+     "mi": 92.9,
+     "page": 5,
+     "printed_mi": 57.7,
+     "note": "reset",
+     "leaf": 666,
+     "printed_page": null
+    },
+    {
+     "name": "Edinburg",
+     "mi": 98.0,
+     "page": 5,
+     "printed_mi": 62.8,
+     "note": "reset",
+     "leaf": 666,
+     "printed_page": null
+    },
+    {
+     "name": "Ravenna",
+     "mi": 104.6,
+     "page": 6,
+     "printed_mi": 69.4,
+     "note": "reset",
+     "leaf": 667,
+     "printed_page": null
+    },
+    {
+     "name": "Cleveland",
+     "mi": 146.2,
+     "page": 6,
+     "printed_mi": 111.0,
+     "note": "reset",
+     "leaf": 667,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
