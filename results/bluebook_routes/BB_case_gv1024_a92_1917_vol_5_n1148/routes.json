@@ -1,0 +1,447 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1917_vol_5_n1148",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1917_vol_5",
+ "title": "Official Automobile Blue Book 1917, vol. 5",
+ "year": 1917,
+ "volume": "5",
+ "region": "IL, WI, MN, IA, MO with extensions (incl. NE, KS)",
+ "leaves": [
+  1148,
+  1149,
+  1150,
+  1151,
+  1152,
+  1153
+ ],
+ "extra_leaves": [
+  1154,
+  1155,
+  1156
+ ],
+ "none_found": false,
+ "notes": "Route 1082's Trimble entry had a cut-off total-mileage column (printed '7.8'), rebuilt from 0.0+27.8.",
+ "routes": [
+  {
+   "route": "1081",
+   "origin": "Kansas City, Mo.",
+   "destination": "St. Joseph, Mo.",
+   "total_mi": 65.1,
+   "reverse_route": "1068",
+   "surface": "Via Parkville, Platte City and De Kalb. Gravel or dirt to Parkville, good dirt to De Kalb, balance macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Kansas City",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 1148,
+     "printed_page": null
+    },
+    {
+     "name": "N. Kansas City",
+     "mi": 3.2,
+     "page": 1,
+     "leaf": 1148,
+     "printed_page": null
+    },
+    {
+     "name": "Parkville",
+     "mi": 10.6,
+     "page": 1,
+     "leaf": 1148,
+     "printed_page": null
+    },
+    {
+     "name": "Platte City",
+     "mi": 28.5,
+     "page": 2,
+     "leaf": 1149,
+     "printed_page": null
+    },
+    {
+     "name": "Weston",
+     "mi": 36.0,
+     "page": 2,
+     "leaf": 1149,
+     "printed_page": null
+    },
+    {
+     "name": "Dye",
+     "mi": 42.2,
+     "page": 2,
+     "leaf": 1149,
+     "printed_page": null
+    },
+    {
+     "name": "De Kalb",
+     "mi": 50.4,
+     "page": 2,
+     "leaf": 1149,
+     "printed_page": null
+    },
+    {
+     "name": "St. Joseph",
+     "mi": 65.1,
+     "page": 3,
+     "leaf": 1150,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "1082",
+   "origin": "Kansas City, Mo.",
+   "destination": "St. Joseph, Mo.",
+   "total_mi": 63.7,
+   "reverse_route": "1070",
+   "surface": "Via Edgerton and Dearborn. Dirt most of the way. This is a section of the Jefferson Highway. Route 1068 offers a preferable option.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Kansas City",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 1150,
+     "printed_page": null
+    },
+    {
+     "name": "Trimble",
+     "mi": 27.8,
+     "page": 3,
+     "note": "rebuilt",
+     "leaf": 1150,
+     "printed_page": null
+    },
+    {
+     "name": "Edgerton",
+     "mi": 34.2,
+     "page": 4,
+     "leaf": 1151,
+     "printed_page": null
+    },
+    {
+     "name": "Dearborn",
+     "mi": 42.9,
+     "page": 4,
+     "leaf": 1151,
+     "printed_page": null
+    },
+    {
+     "name": "Halleck",
+     "mi": 50.0,
+     "page": 4,
+     "leaf": 1151,
+     "printed_page": null
+    },
+    {
+     "name": "St. Joseph",
+     "mi": 63.7,
+     "page": 5,
+     "leaf": 1152,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "1084",
+   "origin": "Kansas City, Mo.",
+   "destination": "Hiawatha, Kan.",
+   "total_mi": 98.5,
+   "reverse_route": "1042",
+   "surface": "Via Leavenworth and Atchison. First 16 miles macadam. Balance dirt and clay—bad in wet weather.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Kansas City",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 1152,
+     "printed_page": null
+    },
+    {
+     "name": "Kansas City, Kan.",
+     "mi": 3.3,
+     "page": 5,
+     "leaf": 1152,
+     "printed_page": null
+    },
+    {
+     "name": "Wallula",
+     "mi": 22.1,
+     "page": 5,
+     "leaf": 1152,
+     "printed_page": null
+    },
+    {
+     "name": "Leavenworth",
+     "mi": 31.2,
+     "page": 5,
+     "leaf": 1152,
+     "printed_page": null
+    },
+    {
+     "name": "Lowemont",
+     "mi": 41.0,
+     "page": 5,
+     "leaf": 1152,
+     "printed_page": null
+    },
+    {
+     "name": "Atchison",
+     "mi": 57.1,
+     "page": 6,
+     "leaf": 1153,
+     "printed_page": null
+    },
+    {
+     "name": "Lancaster",
+     "mi": 67.5,
+     "page": 6,
+     "leaf": 1153,
+     "printed_page": null
+    },
+    {
+     "name": "Huron",
+     "mi": 74.5,
+     "page": 6,
+     "leaf": 1153,
+     "printed_page": null
+    },
+    {
+     "name": "Everest",
+     "mi": 80.9,
+     "page": 6,
+     "leaf": 1153,
+     "printed_page": null
+    },
+    {
+     "name": "Willis",
+     "mi": 88.2,
+     "page": 6,
+     "leaf": 1153,
+     "printed_page": null
+    },
+    {
+     "name": "Hiawatha",
+     "mi": 98.5,
+     "page": 6,
+     "leaf": 1153,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "1086",
+   "origin": "Hiawatha, Kan.",
+   "destination": "Omaha, Neb.",
+   "total_mi": 122.9,
+   "reverse_route": "1041",
+   "surface": "Via Verdon, Nebraska City, Plattsmouth and Fort Crook. Natural roads the entire distance. The Blue Book car was unable to cover this route, but same was written from some very excellent maps contributed by Mr. R. A. Duff, of Nebraska City.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Hiawatha, Kan.",
+     "mi": 0.0,
+     "page": 7,
+     "leaf": 1154,
+     "printed_page": null
+    },
+    {
+     "name": "Falls City",
+     "mi": 18.7,
+     "page": 7,
+     "leaf": 1154,
+     "printed_page": null
+    },
+    {
+     "name": "Verdon",
+     "mi": 30.1,
+     "page": 7,
+     "leaf": 1154,
+     "printed_page": null
+    },
+    {
+     "name": "Stella",
+     "mi": 39.6,
+     "page": 7,
+     "leaf": 1154,
+     "printed_page": null
+    },
+    {
+     "name": "Howe",
+     "mi": 48.2,
+     "page": 7,
+     "leaf": 1154,
+     "printed_page": null
+    },
+    {
+     "name": "Auburn",
+     "mi": 54.2,
+     "page": 7,
+     "leaf": 1154,
+     "printed_page": null
+    },
+    {
+     "name": "Julian",
+     "mi": 64.2,
+     "page": 7,
+     "leaf": 1154,
+     "printed_page": null
+    },
+    {
+     "name": "Nebraska City",
+     "mi": 74.8,
+     "page": 7,
+     "leaf": 1154,
+     "printed_page": null
+    },
+    {
+     "name": "Wyoming",
+     "mi": 82.0,
+     "page": 7,
+     "leaf": 1154,
+     "printed_page": null
+    },
+    {
+     "name": "Murray",
+     "mi": 94.9,
+     "page": 7,
+     "leaf": 1154,
+     "printed_page": null
+    },
+    {
+     "name": "Mynard",
+     "mi": 98.9,
+     "page": 7,
+     "leaf": 1154,
+     "printed_page": null
+    },
+    {
+     "name": "Plattsmouth",
+     "mi": 102.5,
+     "page": 7,
+     "leaf": 1154,
+     "printed_page": null
+    },
+    {
+     "name": "La Platte",
+     "mi": 108.7,
+     "page": 8,
+     "leaf": 1155,
+     "printed_page": null
+    },
+    {
+     "name": "Fort Crook",
+     "mi": 112.7,
+     "page": 8,
+     "leaf": 1155,
+     "printed_page": null
+    },
+    {
+     "name": "Albright",
+     "mi": 115.6,
+     "page": 8,
+     "leaf": 1155,
+     "printed_page": null
+    },
+    {
+     "name": "South Omaha",
+     "mi": 118.7,
+     "page": 8,
+     "leaf": 1155,
+     "printed_page": null
+    },
+    {
+     "name": "Omaha",
+     "mi": 122.9,
+     "page": 8,
+     "leaf": 1155,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "1088",
+   "origin": "Kansas City, Mo.",
+   "destination": "Topeka, Kan.",
+   "total_mi": 78.2,
+   "reverse_route": "1088R",
+   "surface": "Via Lawrence. Upon careful inquiry and after covering several routes last Fall the Blue Book representative was convinced that the following route data was the best between Kansas City and Topeka for this year. It has one of the best and simplest exits from Kansas City. Fair-to-poor macadam road to Bonner Springs and fair dirt from there to Topeka with",
+   "complete": true,
+   "places": [
+    {
+     "name": "Kansas City",
+     "mi": 0.0,
+     "page": 8,
+     "leaf": 1155,
+     "printed_page": null
+    },
+    {
+     "name": "Kansas City, Kan.",
+     "mi": 3.3,
+     "page": 8,
+     "leaf": 1155,
+     "printed_page": null
+    },
+    {
+     "name": "Edwardsville",
+     "mi": 16.2,
+     "page": 8,
+     "leaf": 1155,
+     "printed_page": null
+    },
+    {
+     "name": "Bonner Springs",
+     "mi": 20.0,
+     "page": 8,
+     "leaf": 1155,
+     "printed_page": null
+    },
+    {
+     "name": "Lanape",
+     "mi": 29.8,
+     "page": 9,
+     "leaf": 1156,
+     "printed_page": null
+    },
+    {
+     "name": "De Soto",
+     "mi": 31.1,
+     "page": 9,
+     "leaf": 1156,
+     "printed_page": null
+    },
+    {
+     "name": "Eudora",
+     "mi": 40.6,
+     "page": 9,
+     "leaf": 1156,
+     "printed_page": null
+    },
+    {
+     "name": "Lawrence",
+     "mi": 49.2,
+     "page": 9,
+     "leaf": 1156,
+     "printed_page": null
+    },
+    {
+     "name": "Big Springs",
+     "mi": 65.7,
+     "page": 9,
+     "leaf": 1156,
+     "printed_page": null
+    },
+    {
+     "name": "Topeka",
+     "mi": 78.2,
+     "page": 9,
+     "leaf": 1156,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,303 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_baskes_gv1024_a92_1911_v_4_n0505",
+ "type": "bluebook_routes",
+ "archive_id": "baskes_gv1024_a92_1911_v_4",
+ "title": "Official Automobile Blue Book 1911, vol. 4",
+ "year": 1911,
+ "volume": "4",
+ "region": "Middle West: OH, MI, IN, IL, WI, IA, MN, MO, NE (Mississippi valley and west)",
+ "leaves": [
+  505,
+  506,
+  507,
+  508,
+  509,
+  510,
+  511,
+  512
+ ],
+ "extra_leaves": [
+  513,
+  514,
+  515
+ ],
+ "none_found": false,
+ "notes": "Pages 9-11 are EXTRA per the page list (despite their image captions saying 'core'); their route headers (236, 237) therefore belong to the next task and are excluded here. Page 4's running header reads 'Route 235' at top but its content (100.9-123.4, ending at Louisville) is clearly the continuation of Route 233 per the header on page 1 and total mileage 123.4; the actual 'Route 235' header begins on page 4 bottom. Paoli's total was printed as '119.' (no decimal), recorded as 119.0.",
+ "routes": [
+  {
+   "route": "233",
+   "origin": "Indianapolis, Ind.",
+   "destination": "Louisville, Ky.",
+   "total_mi": 123.4,
+   "reverse_route": "701",
+   "surface": "Via COLUMBUS and SCOTTSBURG; good gravel or stone road practically all the way. A few stretches of dirt south of SEYMOUR.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Indianapolis",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 505,
+     "printed_page": null
+    },
+    {
+     "name": "Seymour",
+     "mi": 62.9,
+     "page": 1,
+     "leaf": 505,
+     "printed_page": null
+    },
+    {
+     "name": "Uniontown",
+     "mi": 73.9,
+     "page": 1,
+     "leaf": 505,
+     "printed_page": null
+    },
+    {
+     "name": "Cruthersville",
+     "mi": 77.6,
+     "page": 2,
+     "leaf": 506,
+     "printed_page": null
+    },
+    {
+     "name": "Scottsburg",
+     "mi": 88.7,
+     "page": 2,
+     "leaf": 506,
+     "printed_page": null
+    },
+    {
+     "name": "Vienna",
+     "mi": 91.3,
+     "page": 2,
+     "leaf": 506,
+     "printed_page": null
+    },
+    {
+     "name": "Underwood",
+     "mi": 94.8,
+     "page": 2,
+     "leaf": 506,
+     "printed_page": null
+    },
+    {
+     "name": "Henryville",
+     "mi": 100.1,
+     "page": 2,
+     "leaf": 506,
+     "printed_page": null
+    },
+    {
+     "name": "Memphis",
+     "mi": 104.6,
+     "page": 4,
+     "leaf": 508,
+     "printed_page": null
+    },
+    {
+     "name": "Sellersburg",
+     "mi": 110.5,
+     "page": 4,
+     "leaf": 508,
+     "printed_page": null
+    },
+    {
+     "name": "New Albany, Ind.",
+     "mi": 118.2,
+     "page": 4,
+     "leaf": 508,
+     "printed_page": null
+    },
+    {
+     "name": "Louisville",
+     "mi": 123.4,
+     "page": 4,
+     "leaf": 508,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "235",
+   "origin": "Indianapolis",
+   "destination": "French Lick Springs",
+   "total_mi": 131.3,
+   "reverse_route": "261",
+   "surface": "Via COLUMBUS, SEYMOUR, SALEM and PAOLI. Good gravel most of the way. CAUTION should be used for some bad hills between BROWNSTOWN and PAOLI.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Indianapolis",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 508,
+     "printed_page": null
+    },
+    {
+     "name": "Edgewood",
+     "mi": 5.8,
+     "page": 6,
+     "leaf": 510,
+     "printed_page": null
+    },
+    {
+     "name": "Southport",
+     "mi": 7.4,
+     "page": 6,
+     "leaf": 510,
+     "printed_page": null
+    },
+    {
+     "name": "Greenwood",
+     "mi": 11.0,
+     "page": 6,
+     "leaf": 510,
+     "printed_page": null
+    },
+    {
+     "name": "Whiteland",
+     "mi": 15.4,
+     "page": 6,
+     "leaf": 510,
+     "printed_page": null
+    },
+    {
+     "name": "Franklin",
+     "mi": 20.7,
+     "page": 6,
+     "leaf": 510,
+     "printed_page": null
+    },
+    {
+     "name": "Amity",
+     "mi": 25.6,
+     "page": 6,
+     "leaf": 510,
+     "printed_page": null
+    },
+    {
+     "name": "Edinburg",
+     "mi": 31.3,
+     "page": 6,
+     "leaf": 510,
+     "printed_page": null
+    },
+    {
+     "name": "Taylorville",
+     "mi": 36.0,
+     "page": 6,
+     "leaf": 510,
+     "printed_page": null
+    },
+    {
+     "name": "Columbus",
+     "mi": 43.3,
+     "page": 6,
+     "leaf": 510,
+     "printed_page": null
+    },
+    {
+     "name": "Walesboro",
+     "mi": 47.8,
+     "page": 7,
+     "leaf": 511,
+     "printed_page": null
+    },
+    {
+     "name": "Waynesfield",
+     "mi": 50.5,
+     "page": 7,
+     "leaf": 511,
+     "printed_page": null
+    },
+    {
+     "name": "Jonesburg",
+     "mi": 54.4,
+     "page": 7,
+     "leaf": 511,
+     "printed_page": null
+    },
+    {
+     "name": "Seymour",
+     "mi": 62.9,
+     "page": 7,
+     "leaf": 511,
+     "printed_page": null
+    },
+    {
+     "name": "Brownstown",
+     "mi": 73.0,
+     "page": 7,
+     "leaf": 511,
+     "printed_page": null
+    },
+    {
+     "name": "Vallonia",
+     "mi": 76.9,
+     "page": 8,
+     "leaf": 512,
+     "printed_page": null
+    },
+    {
+     "name": "Plattsburg",
+     "mi": 87.3,
+     "page": 8,
+     "leaf": 512,
+     "printed_page": null
+    },
+    {
+     "name": "Kossuth",
+     "mi": 88.5,
+     "page": 8,
+     "leaf": 512,
+     "printed_page": null
+    },
+    {
+     "name": "Salem",
+     "mi": 95.6,
+     "page": 8,
+     "leaf": 512,
+     "printed_page": null
+    },
+    {
+     "name": "Livonia",
+     "mi": 106.3,
+     "page": 8,
+     "leaf": 512,
+     "printed_page": null
+    },
+    {
+     "name": "Bromer",
+     "mi": 112.3,
+     "page": 8,
+     "leaf": 512,
+     "printed_page": null
+    },
+    {
+     "name": "Paoli",
+     "mi": 119.0,
+     "page": 8,
+     "leaf": 512,
+     "printed_page": null
+    },
+    {
+     "name": "West Baden",
+     "mi": 130.1,
+     "page": 8,
+     "leaf": 512,
+     "printed_page": null
+    },
+    {
+     "name": "French Lick Springs",
+     "mi": 131.3,
+     "page": 8,
+     "leaf": 512,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
