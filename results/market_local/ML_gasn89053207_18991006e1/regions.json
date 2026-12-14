@@ -1,0 +1,160 @@
+{
+ "issue": "ML_gasn89053207_18991006e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3057,
+   "ocr_real_words": 0.829,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.833,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2226,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.88,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3333,
+   "ocr_real_words": 0.817,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.813,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3891,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.927,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4523,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3901,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn89053207",
+  "source_title_id": "sn89053207",
+  "source_title": "Americus times-recorder.",
+  "town": "Americus",
+  "state": "Georgia",
+  "source_issue": "Pga_sn89053207e1_18991006",
+  "source_shard": "20261214-030559_00036",
+  "pages": [
+   2
+  ],
+  "page_urls": {
+   "2": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gua_awr1899_ver01%2Fdata%2Fawr1899_1899-10-06_1%2F0002.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn89053207",
+  "county": "Sumter",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn89053207/1899-10-06/ed-1.json",
+  "in_ca": 0
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "gasn89053207_18991006_e1_s02",
+    "box": [
+     0.02,
+     0.076,
+     0.194,
+     0.191
+    ],
+    "ocr_hint": "Only Quotations to Guide Tavestors\nWere tr Lverpooi and In Mall\nour\nan the Staple Had dumped\nNoawsily Que Cent.\nNew Care",
+    "distant_cities": [
+     "liverpool"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00191,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

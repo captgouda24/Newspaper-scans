@@ -1,0 +1,107 @@
+{
+ "issue": "ML_sn2003060105_18820217e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6856,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_detroit_ver02:data:sn2003060105:00296023553:1882021701:0137"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4763,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.871,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_detroit_ver02:data:sn2003060105:00296023553:1882021701:0138"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5877,
+   "ocr_real_words": 0.86,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.071,
+   "ocr_q": 0.848,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_detroit_ver02:data:sn2003060105:00296023553:1882021701:0139"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8154,
+   "ocr_real_words": 0.808,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.796,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_detroit_ver02:data:sn2003060105:00296023553:1882021701:0140"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn2003060105_18820217_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.185,
+    0.055,
+    0.323,
+    0.161
+   ],
+   "ocr_hint": "Wheat $1.33; com by the bushel 30 cts;\noats 40e't; barley $1.50 per centum; bay\n$9. per ton; clover seed $4.60 to $4.05;\neggs IS; butler 23o. to 23c; pork $7 50",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0033,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
