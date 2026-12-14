@@ -60,9 +60,9 @@ def meta(ident):
         return json.load(r)
 
 
-def download(url, path, expect_size=None):
-    for attempt in range(5):
-        r = subprocess.run(["curl", "-sSfL", "--retry", "3", "--connect-timeout", "60", "--speed-time", "120", "--speed-limit", "1000", "-A", UA, "-o", path, url])
+def download(url, path, expect_size=None, tries=5):
+    for attempt in range(tries):
+        r = subprocess.run(["curl", "-sSfL", "--retry", "3", "--connect-timeout", "60", "--speed-time", "120", "--speed-limit", "500000", "-A", UA, "-o", path, url])
         if r.returncode == 0 and (expect_size is None or os.path.getsize(path) == expect_size):
             return
         time.sleep(10 * (attempt + 1))
@@ -132,7 +132,15 @@ def run(kind, workdir, index_path, idents):
             url = f"https://archive.org/download/{ident}/{ia_name}"
             p = os.path.join(d, hf_name)
             raw = p[:-3] if gz else p
-            download(url, raw, int(names[ia_name]["size"]))
+            # the archive.org/download redirect sometimes lands on a slow mirror; the item's own servers are fast
+            direct = [f"https://{m[h]}{m['dir']}/{ia_name}" for h in ("d1", "d2") if m.get(h) and m.get("dir")]
+            for i, u in enumerate(direct + [url]):
+                try:
+                    download(u, raw, int(names[ia_name]["size"]), tries=2 if i < len(direct) else 5)
+                    break
+                except RuntimeError:
+                    if u == url:
+                        raise
             if gz:
                 with open(raw, "rb") as fi, gzip.open(p, "wb", 9) as fo:
                     shutil.copyfileobj(fi, fo)

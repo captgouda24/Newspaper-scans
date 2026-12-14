@@ -48,7 +48,7 @@ volume is allowed one at a time for people). Most of the 1904-1924 volumes are G
     pip install huggingface_hub
     python3 -c "from huggingface_hub import snapshot_download; snapshot_download('captgouda24/newspaper-ads-data', repo_type='dataset', allow_patterns=['poors_manual/ia_ocr/*'], local_dir='.', token='dummy')"
 
-(`ia_scans/` is ~31 GB; fetch one edition with `allow_patterns=['poors_manual/ia_scans/<id>/*']`.) To rebuild from
+(`ia_scans/` is 30.9 GB, `ia_ocr/` 2.1 GB, 165 files in all; fetch one edition with `allow_patterns=['poors_manual/ia_scans/<id>/*']`.) To rebuild from
 the source: `python3 -I scripts/poors_manual/archive_ia.py {ocr|chocr|scans} WORKDIR INDEX_CSV [ID ...]`.
 A page leaf `nN` in the page index is `https://archive.org/download/<id>/page/nN.jpg` online and the N-th JP2 in
 the zip.

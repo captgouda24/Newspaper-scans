@@ -849,3 +849,12 @@ Owner decision 2026-12-13 (terms on https://www.cityofwayne.org/629/Newspapers a
 | `data/portal/wayne/market_crops.csv` | 182,320 bytes (546 rows) | `790233f029ee2aaf` | manifest of the private crops (boxes, size, sha256, crop path) | `claude/wayne-archive` |
 | `data/portal/wayne/quotes_pilot.csv` | 19,684 bytes (89 rows, 10 crops) | `be9be936665ec962` | pilot transcription by eye, same columns as `data/portal/ord_quiz/quotes.csv`; worker instruction in `notes/wayne.md` | `claude/wayne-archive` |
 | `data/portal/wayne/quotes.csv` | 1036711 bytes (4,540 rows, 546 crops) | `64623f8fbad5dbb1` | Wayne local market price lists, all 546 located crops (pilot's 10 included; pilot 1912-02-01 wheat corrected), transcribed by eye from the private crops by six parallel workers 2026-12-13, prices exactly as printed; Ord columns. 55 Herald crops 1919-23 (481 rows) noted `PLACE UNCERTAIN (probably Wakefield)`; year-ago lists noted `reprint of <date>`; notes/wayne.md section 6. Our own transcription | main |
+
+## Poor's Manual of the Railroads: full archive of the Internet Archive editions (2026-12-14; branch `claude/gallant-feynman-44wath`; notes/poors_manual.md)
+Public domain (US publication before 1929). Every file's IA source URL, size and SHA-256 (verified against the HF LFS sha256 after upload) is in the index.
+
+| File | Size | SHA-256 (prefix) | Source / how produced | Location |
+|---|---|---|---|---|
+| `data/poors_manual/editions_index.csv` | 72168 bytes (195 rows) | `daa8cf55cad206c5` | One row per archived file (165) plus one row per edition year 1868-1924 without an IA copy (29 HathiTrust-only, 1 gap: 1918); `scripts/poors_manual/archive_ia.py`, `coverage_rows.py` | branch `claude/gallant-feynman-44wath` |
+| HF `poors_manual/ia_ocr/<identifier>/` | 109 files, 2.14 GB (82 search text/page index/plain text, 0.13 GB; 27 chOCR word-box files, 2.01 GB) | per file in the index | Internet Archive OCR of 28 IA items (editions 1868, 1869, 1873, 1874, 1876-1878, 1880-1882, 1884, 1885, 1887, 1889 x2, 1891-1903), retrieved 2026-12-14; `_djvu.txt` gzipped by us | public HF `captgouda24/newspaper-ads-data` |
+| HF `poors_manual/ia_scans/<identifier>/` | 56 files, 30.88 GB (28 IA PDFs 4.27 GB; 27 `_jp2.zip` + 1 `_tif.zip` page-image archives 26.61 GB) | per file in the index | Internet Archive scans as served (JP2 not re-encoded; sampled pages 3,400-4,300 px long side), retrieved 2026-12-14 | public HF `captgouda24/newspaper-ads-data` |
