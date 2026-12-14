@@ -1,0 +1,16 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84022465_18410616e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "notes": "NOT READ: no page images available. regions.json lists no regions and all 4 pages in pages_without_ocr (loc.gov issue lookup failed; pages/index.json shows s01 fetch_failed, _issues.json has pages null). Rule 4 overview fetch was attempted but the Bash command was denied in this session, so no page was viewed. Empty reports do NOT mean the issue has no market report; requeue for a retry once loc.gov resolves the issue."
+}
