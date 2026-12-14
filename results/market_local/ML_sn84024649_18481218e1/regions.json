@@ -1,0 +1,105 @@
+{
+ "issue": "ML_sn84024649_18481218e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8026,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.874,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_dartmoor_ver03:data:sn84024649:00393347922:1848121801:0160"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9333,
+   "ocr_real_words": 0.853,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.823,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_dartmoor_ver03:data:sn84024649:00393347922:1848121801:0161"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9526,
+   "ocr_real_words": 0.816,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.781,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_dartmoor_ver03:data:sn84024649:00393347922:1848121801:0162"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8448,
+   "ocr_real_words": 0.858,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.836,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_dartmoor_ver03:data:sn84024649:00393347922:1848121801:0163"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84024649_18481218_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.474,
+    0.875,
+    0.642,
+    1
+   ],
+   "ocr_hint": "BALTIMORE MARKETS. Dec, 13\u2014 P. ,\\J.\nFlour\u2014The market continues without animation,\nwith limited sales uf Howard street brands at $5 per bar barrel. -\nrel. barrel",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00175,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
