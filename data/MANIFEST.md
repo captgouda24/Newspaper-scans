@@ -879,3 +879,12 @@ Not redistributable (ICPSR terms): never copy to git or the public HF dataset. C
 
 ## Kansas price dispersion (added 2026-12-14, branch claude/ks-dispersion)
 | `output/ks_dispersion/` (`board_*.csv`, `news_*.csv`, `county_*.csv`, `ks_dispersion.png`, `code/`) | <1 MB | n/a (regenerated) | Aggregates only (yearly/era cross-county statistics and coefficients) of the Kansas State Board of Agriculture county prices (ICPSR 7594, private: county values never committed) and of market_local newspaper prices (HF `market_local/dataset/latest`, build 2026-12-13); see `notes/ks_price_dispersion.md` | claude/ks-dispersion |
+
+## Poor's Manual of the Railroads: full archive of the Internet Archive editions (2026-12-14; branch `claude/gallant-feynman-44wath`; notes/poors_manual.md)
+Public domain (US publication before 1929). Every file's IA source URL, size and SHA-256 (verified against the HF LFS sha256 after upload) is in the index.
+
+| File | Size | SHA-256 (prefix) | Source / how produced | Location |
+|---|---|---|---|---|
+| `data/poors_manual/editions_index.csv` | 72168 bytes (195 rows) | `daa8cf55cad206c5` | One row per archived file (165) plus one row per edition year 1868-1924 without an IA copy (29 HathiTrust-only, 1 gap: 1918); `scripts/poors_manual/archive_ia.py`, `coverage_rows.py` | branch `claude/gallant-feynman-44wath` |
+| HF `poors_manual/ia_ocr/<identifier>/` | 109 files, 2.14 GB (82 search text/page index/plain text, 0.13 GB; 27 chOCR word-box files, 2.01 GB) | per file in the index | Internet Archive OCR of 28 IA items (editions 1868, 1869, 1873, 1874, 1876-1878, 1880-1882, 1884, 1885, 1887, 1889 x2, 1891-1903), retrieved 2026-12-14; `_djvu.txt` gzipped by us | public HF `captgouda24/newspaper-ads-data` |
+| HF `poors_manual/ia_scans/<identifier>/` | 56 files, 30.88 GB (28 IA PDFs 4.27 GB; 27 `_jp2.zip` + 1 `_tif.zip` page-image archives 26.61 GB) | per file in the index | Internet Archive scans as served (JP2 not re-encoded; sampled pages 3,400-4,300 px long side), retrieved 2026-12-14 | public HF `captgouda24/newspaper-ads-data` |
