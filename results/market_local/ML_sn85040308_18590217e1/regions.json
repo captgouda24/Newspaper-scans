@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn85040308_18590217e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9778,
+   "ocr_real_words": 0.949,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.953,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9700,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8416,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.886,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8997,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85040308_18590217_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.608,
+    0.638,
+    0.741,
+    0.773
+   ],
+   "ocr_hint": "Winter Wheat.. ..100.a 151.13. W. Flour \u2018 S.OOafi.OO\nSpring Wheat. . .0.00 a .105 Eggs . )c\nBarley 85.s .60 White Beans.. i. .75 a i\u2019l 0\nCorn (in the ear). 80.<",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0018,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
