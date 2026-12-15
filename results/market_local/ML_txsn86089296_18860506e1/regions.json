@@ -1,0 +1,133 @@
+{
+ "issue": "ML_txsn86089296_18860506e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3423,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.08,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1142618/m1/1"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3260,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1142618/m1/2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2955,
+   "ocr_real_words": 0.931,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.941,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1142618/m1/3"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2749,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.868,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1142618/m1/4"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "txsn86089296_18860506_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.674,
+    0.228,
+    0.841,
+    0.318
+   ],
+   "ocr_hint": "Highest cash prices paid",
+   "distant_hint": false
+  },
+  {
+   "page_id": "txsn86089296_18860506_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.37,
+    0.371,
+    0.579,
+    0.516
+   ],
+   "ocr_hint": "Country Produce\nU rc on South Commerce St 16 tf\na E BRUCE ty\n\u2014DEALER IS\u2014 will result in a\nSaddles\nHarness ing",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "tx",
+  "host": "texashistory.unt.edu",
+  "title_id": "txsn86089296",
+  "source_title_id": "sn86089296",
+  "source_title": "The Wills Point Chronicle",
+  "town": "Wills Point",
+  "state": "Texas",
+  "source_issue": "Ptx_metapth1142618_18860506",
+  "source_shard": "20261215-091454_00097",
+  "pages": [
+   3,
+   4
+  ],
+  "page_urls": {
+   "3": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1142618/m1/3/full/max/0/default.jpg",
+   "4": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1142618/m1/4/full/max/0/default.jpg"
+  },
+  "lccn": "sn86089296",
+  "county": "Van Zandt County",
+  "ark": "metapth1142618",
+  "item_url": "",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0032,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
