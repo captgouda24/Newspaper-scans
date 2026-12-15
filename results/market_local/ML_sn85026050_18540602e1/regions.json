@@ -1,0 +1,116 @@
+{
+ "issue": "ML_sn85026050_18540602e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7850,
+   "ocr_real_words": 0.797,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.786,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7591,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7849,
+   "ocr_real_words": 0.753,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.727,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9312,
+   "ocr_real_words": 0.669,
+   "ocr_clean": 0.922,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.63,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026050_18540602_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.159,
+    0.027,
+    0.308,
+    0.174
+   ],
+   "ocr_hint": "CORRECTED WEEKLY.\nWheel perbushel. 190193\nFloor per barrel t 9, .10\nCora per bushel .. 4)1\nOats per bushel 36\nflutter per ponnd U I-J\nF.ggs per doirn 9\nClieeae ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026050_18540602_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.17,
+    0.445,
+    0.292,
+    0.577
+   ],
+   "ocr_hint": "COUNTRY PRODUCE,\nNEBRASKA RILL PASSED!\nW3I. It. KRIDLIVR'S\nNew Clothing Store.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00462,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

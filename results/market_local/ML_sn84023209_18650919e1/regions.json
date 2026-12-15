@@ -1,0 +1,133 @@
+{
+ "issue": "ML_sn84023209_18650919e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9741,
+   "ocr_real_words": 0.846,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.832,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9710,
+   "ocr_real_words": 0.808,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.79,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10155,
+   "ocr_real_words": 0.681,
+   "ocr_clean": 0.917,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.638,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10330,
+   "ocr_real_words": 0.668,
+   "ocr_clean": 0.901,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.614,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4330,
+   "ocr_real_words": 0.549,
+   "ocr_clean": 0.839,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.471,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5455,
+   "ocr_real_words": 0.443,
+   "ocr_clean": 0.849,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.385,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84023209_18650919_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.282,
+    0.139,
+    0.432,
+    0.36
+   ],
+   "ocr_hint": "week's prices mostly JH iO to $1 a per head in lots.\nPa-jrisioss. Butter, t;ito40. Cheese 1'itolliLarS\niv.oii. Tallow, 12. !JrledApple,leto20. KKjs,23cest\nPotat",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   5
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00627,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   5,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
