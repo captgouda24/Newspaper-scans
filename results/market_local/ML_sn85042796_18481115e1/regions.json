@@ -1,0 +1,117 @@
+{
+ "issue": "ML_sn85042796_18481115e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6593,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7205,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.929,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7236,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.876,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7691,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.88,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85042796_18481115_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.842,
+    0.481,
+    0.93,
+    0.568
+   ],
+   "ocr_hint": "THE MARKETS.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85042796_18481115_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.016,
+    0.214,
+    0.192,
+    0.365
+   ],
+   "ocr_hint": "CAMDEN PRICES CURRENT. _\nBagging, per yd. 18 to 20 fLtinl. lb 8 to 10\nKaron, lb. 71 to 8 Molasses. gall.31 to 40\nBatter. lb. 12 to 18 ; Maekarel, bhl 8 to 12\nBr",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2,
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00681,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
