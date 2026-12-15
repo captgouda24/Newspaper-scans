@@ -1,0 +1,177 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84020428_18560219e1",
+ "pages_checked": [
+  2,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.785,
+    0.765,
+    0.922,
+    0.835
+   ],
+   "distant": false,
+   "heading": "DOVER MARKETS.",
+   "market_place": "Dover",
+   "date_text": "Dover, Feb. 19, 1856.",
+   "source_text": "Corrected Semi-Weekly for the Reporter.",
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Flour",
+     "grade_text": null,
+     "price_text": "$11 00",
+     "per_text": "pr. bl.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "new",
+     "price_text": "1 85",
+     "per_text": "bu.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": null,
+     "price_text": "65",
+     "per_text": "bu.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": "37½",
+     "per_text": "bu.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Flaxseed",
+     "grade_text": null,
+     "price_text": "1 50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wood",
+     "grade_text": "hickory",
+     "price_text": "4 00",
+     "per_text": "cord",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wood",
+     "grade_text": "oak",
+     "price_text": "3 50",
+     "per_text": "cord",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": "31",
+     "per_text": "per lb.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "I. Potatoes",
+     "grade_text": null,
+     "price_text": "50",
+     "per_text": "bu.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Sweet Potatoes",
+     "grade_text": null,
+     "price_text": "62",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Poultry — chickens",
+     "grade_text": null,
+     "price_text": "3 25",
+     "per_text": "doz.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Poultry — fowls",
+     "grade_text": null,
+     "price_text": "3 50",
+     "per_text": "doz.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Poultry — ducks",
+     "grade_text": null,
+     "price_text": "2 40",
+     "per_text": "doz.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Fish — mackerel",
+     "grade_text": "3s",
+     "price_text": "6 50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Fish — herrings",
+     "grade_text": null,
+     "price_text": "5 00",
+     "per_text": "bbl.",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Dover",
+    "state": "DE",
+    "lat": 39.1588277,
+    "lon": -75.5211386,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": []
+ },
+ "notes": "Flagged region p4 (0.44-1.0 box) is ads only (Landreth, Peterson, Waples, Cosmopolitan Art; a plaster-mill ad offers 70 cents per hundred for bones - ad, not a market report); p4 zoom fetch failed with 503s, read from the screen quarter image. Dover Markets on p2 bottom right was not flagged (OCR regions dropped by screen) but found on the p2 screen overview and zoomed. Wire reports not recorded as rows: p2 col 5 'THE MARKETS' in Philadelphia correspondence (flour, rye flour, corn meal, wheat, rye, corn; signed Philo., approx bbox [0.49,0.73,0.65,0.81], Philadelphia ~75 mi from Dover) and p2 col 6 Liverpool 'Flour Wheat and Corn Market' in European news (approx [0.65,0.33,0.80,0.37]); both distant, left out as report entries since they carry no rows."
+}
