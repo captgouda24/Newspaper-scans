@@ -1,0 +1,453 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1917_v_3_n0785",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1917_v_3",
+ "title": "Official Automobile Blue Book 1917, vol. 3",
+ "year": 1917,
+ "volume": "3",
+ "region": "NJ, PA, MD, DE, northern VA, WV",
+ "leaves": [
+  785,
+  786,
+  787,
+  788,
+  789,
+  790
+ ],
+ "extra_leaves": [
+  791,
+  792,
+  793
+ ],
+ "none_found": false,
+ "notes": "Routes 671 and 672 are round trips; the header gives no separate origin/destination, so the title is split into origin 'Round Trip' and destination as printed. Route 671 ends at the top of page 3 (under the Route 672 running head). Route 674R ends at the top of page 7 (extra page); the Route 676 header on page 7 is left for the next task.",
+ "routes": [
+  {
+   "route": "670",
+   "origin": "Washington, D. C.",
+   "destination": "Mt. Vernon, Va.",
+   "total_mi": 16.8,
+   "reverse_route": "",
+   "surface": "Via Alexandria. All asphalt and gravel road.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Washington",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 785,
+     "printed_page": null
+    },
+    {
+     "name": "Alexandria",
+     "mi": 8.9,
+     "page": 1,
+     "leaf": 785,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Vernon",
+     "mi": 16.8,
+     "page": 2,
+     "leaf": 786,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "671",
+   "origin": "Round Trip",
+   "destination": "Soldiers' Home and Rock Creek Park",
+   "total_mi": 16.0,
+   "reverse_route": "",
+   "surface": "A very popular drive over boulevard roads all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Washington",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 786,
+     "printed_page": null
+    },
+    {
+     "name": "Washington",
+     "mi": 16.0,
+     "page": 3,
+     "leaf": 787,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "672",
+   "origin": "Round Trip",
+   "destination": "Kensington and Wheaton, Md.",
+   "total_mi": 21.8,
+   "reverse_route": "",
+   "surface": "A very popular drive going via Connecticut Ave., and returning by way of 14th St. Asphalt and macadam all the way. The numerous toll-gates which formerly served to lessen the pleasure of this drive have all been abolished.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Washington",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 787,
+     "printed_page": null
+    },
+    {
+     "name": "Kensington",
+     "mi": 9.7,
+     "page": 3,
+     "leaf": 787,
+     "printed_page": null
+    },
+    {
+     "name": "Wheaton",
+     "mi": 11.4,
+     "page": 3,
+     "leaf": 787,
+     "printed_page": null
+    },
+    {
+     "name": "Sligo",
+     "mi": 14.8,
+     "page": 3,
+     "leaf": 787,
+     "printed_page": null
+    },
+    {
+     "name": "Silver Spring",
+     "mi": 15.3,
+     "page": 3,
+     "leaf": 787,
+     "printed_page": null
+    },
+    {
+     "name": "Brightwood",
+     "mi": 17.3,
+     "page": 4,
+     "leaf": 788,
+     "printed_page": null
+    },
+    {
+     "name": "Washington",
+     "mi": 21.8,
+     "page": 4,
+     "leaf": 788,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "674",
+   "origin": "Washington, D. C.",
+   "destination": "Leonardtown and Point Lookout, Md.",
+   "total_mi": 84.4,
+   "reverse_route": "674R",
+   "surface": "Via T. B., Waldorf and Mechanicsville. First 81 miles State highway—asphalt, macadam and gravel. From the Confederate Prisoners' Monument at mileage 81.4 to the Point Lookout Lighthouse is a natural dirt road—good in dry weather. It runs thru attractive pine and holly woods onto a short narrow sandy neck leading to the lighthouse.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Washington",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 788,
+     "printed_page": null
+    },
+    {
+     "name": "Anacostia",
+     "mi": 4.0,
+     "page": 4,
+     "leaf": 788,
+     "printed_page": null
+    },
+    {
+     "name": "Good Hope, D. C.",
+     "mi": 5.2,
+     "page": 4,
+     "leaf": 788,
+     "printed_page": null
+    },
+    {
+     "name": "Surrattsville, Md.",
+     "mi": 13.5,
+     "page": 4,
+     "leaf": 788,
+     "printed_page": null
+    },
+    {
+     "name": "T. B.",
+     "mi": 18.4,
+     "page": 4,
+     "leaf": 788,
+     "printed_page": null
+    },
+    {
+     "name": "Waldorf",
+     "mi": 24.3,
+     "page": 4,
+     "leaf": 788,
+     "printed_page": null
+    },
+    {
+     "name": "Bryantown",
+     "mi": 31.1,
+     "page": 5,
+     "leaf": 789,
+     "printed_page": null
+    },
+    {
+     "name": "Hughesville",
+     "mi": 34.9,
+     "page": 5,
+     "leaf": 789,
+     "printed_page": null
+    },
+    {
+     "name": "Charlotte Hall",
+     "mi": 38.7,
+     "page": 5,
+     "leaf": 789,
+     "printed_page": null
+    },
+    {
+     "name": "Mechanicsville",
+     "mi": 42.0,
+     "page": 5,
+     "leaf": 789,
+     "printed_page": null
+    },
+    {
+     "name": "Helen",
+     "mi": 47.5,
+     "page": 5,
+     "leaf": 789,
+     "printed_page": null
+    },
+    {
+     "name": "Morganza",
+     "mi": 48.5,
+     "page": 5,
+     "leaf": 789,
+     "printed_page": null
+    },
+    {
+     "name": "Loveville",
+     "mi": 50.1,
+     "page": 5,
+     "leaf": 789,
+     "printed_page": null
+    },
+    {
+     "name": "Leonardtown",
+     "mi": 56.0,
+     "page": 5,
+     "leaf": 789,
+     "printed_page": null
+    },
+    {
+     "name": "Great Mills",
+     "mi": 65.0,
+     "page": 5,
+     "leaf": 789,
+     "printed_page": null
+    },
+    {
+     "name": "Jarobesville",
+     "mi": 67.9,
+     "page": 5,
+     "leaf": 789,
+     "printed_page": null
+    },
+    {
+     "name": "Park Hall",
+     "mi": 69.1,
+     "page": 5,
+     "leaf": 789,
+     "printed_page": null
+    },
+    {
+     "name": "St. Mary's City",
+     "mi": 71.5,
+     "page": 5,
+     "leaf": 789,
+     "printed_page": null
+    },
+    {
+     "name": "St. Inigoes",
+     "mi": 75.0,
+     "page": 5,
+     "leaf": 789,
+     "printed_page": null
+    },
+    {
+     "name": "Scotland",
+     "mi": 79.4,
+     "page": 5,
+     "leaf": 789,
+     "printed_page": null
+    },
+    {
+     "name": "Point Lookout Lighthouse",
+     "mi": 84.4,
+     "page": 5,
+     "leaf": 789,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "674R",
+   "origin": "Point Lookout and Leonardtown, Md.",
+   "destination": "Washington, D. C.",
+   "total_mi": 84.4,
+   "reverse_route": "674",
+   "surface": "Via Mechanicsville, Waldorf and T. B. First 3 miles from Lighthouse to the Confederate Prisoners' Monument is a natural dirt road—good in dry weather. Eventually this will be made State road. Remaining 81 miles State highway (asphalt, macadam and gravel).",
+   "complete": true,
+   "places": [
+    {
+     "name": "Point Lookout Lighthouse",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 790,
+     "printed_page": null
+    },
+    {
+     "name": "Scotland",
+     "mi": 5.0,
+     "page": 6,
+     "leaf": 790,
+     "printed_page": null
+    },
+    {
+     "name": "St. Inigoes",
+     "mi": 9.4,
+     "page": 6,
+     "leaf": 790,
+     "printed_page": null
+    },
+    {
+     "name": "St. Mary's City",
+     "mi": 12.9,
+     "page": 6,
+     "leaf": 790,
+     "printed_page": null
+    },
+    {
+     "name": "Park Hall",
+     "mi": 15.3,
+     "page": 6,
+     "leaf": 790,
+     "printed_page": null
+    },
+    {
+     "name": "Jarobesville",
+     "mi": 16.5,
+     "page": 6,
+     "leaf": 790,
+     "printed_page": null
+    },
+    {
+     "name": "Leonardtown",
+     "mi": 28.4,
+     "page": 6,
+     "leaf": 790,
+     "printed_page": null
+    },
+    {
+     "name": "Loveville",
+     "mi": 34.3,
+     "page": 6,
+     "leaf": 790,
+     "printed_page": null
+    },
+    {
+     "name": "Morganza",
+     "mi": 35.8,
+     "page": 6,
+     "leaf": 790,
+     "printed_page": null
+    },
+    {
+     "name": "Helen",
+     "mi": 36.9,
+     "page": 6,
+     "leaf": 790,
+     "printed_page": null
+    },
+    {
+     "name": "Mechanicsville",
+     "mi": 42.4,
+     "page": 6,
+     "leaf": 790,
+     "printed_page": null
+    },
+    {
+     "name": "Charlotte Hall",
+     "mi": 45.7,
+     "page": 6,
+     "leaf": 790,
+     "printed_page": null
+    },
+    {
+     "name": "Hughesville",
+     "mi": 49.5,
+     "page": 6,
+     "leaf": 790,
+     "printed_page": null
+    },
+    {
+     "name": "Bryantown",
+     "mi": 53.3,
+     "page": 6,
+     "leaf": 790,
+     "printed_page": null
+    },
+    {
+     "name": "Waldorf",
+     "mi": 60.1,
+     "page": 6,
+     "leaf": 790,
+     "printed_page": null
+    },
+    {
+     "name": "T. B.",
+     "mi": 66.0,
+     "page": 6,
+     "leaf": 790,
+     "printed_page": null
+    },
+    {
+     "name": "Surrattsville, Md.",
+     "mi": 70.9,
+     "page": 6,
+     "leaf": 790,
+     "printed_page": null
+    },
+    {
+     "name": "Good Hope, D. C.",
+     "mi": 79.2,
+     "page": 6,
+     "leaf": 790,
+     "printed_page": null
+    },
+    {
+     "name": "Anacostia",
+     "mi": 80.4,
+     "page": 6,
+     "leaf": 790,
+     "printed_page": null
+    },
+    {
+     "name": "Washington",
+     "mi": 84.4,
+     "page": 7,
+     "leaf": 791,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
