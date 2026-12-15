@@ -1,0 +1,98 @@
+{
+ "issue": "ML_sn85038115_18690511e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8314,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": false,
+   "note": "issue has 4 pages on loc.gov"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8392,
+   "ocr_real_words": 0.865,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.062,
+   "ocr_q": 0.844,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": false,
+   "note": "issue has 4 pages on loc.gov"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18690511_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.386,
+    0.531,
+    0.515,
+    0.776
+   ],
+   "ocr_hint": "WOODSFIELD PRODUCE MARKET\nWheat per bushel... ,. ......51,50\nFlour per barrel 8,0010,00\nFlour per hundred 4,505,00\nCom per bushel .\". 75\nOats \" 4550\nBeans \" 2,5",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18690511_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.499,
+    0.211,
+    0.63,
+    0.314
+   ],
+   "ocr_hint": "and prices lirm at our quotations. Red\nWheat is held at 6 ;0a7 00,' fancy 8 50a\n9 25 ; superfine 5 25a5 50. Rye Flour\n6 00.\nBUTTER Dull at 35a40c with a fair:",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [
+  4
+ ],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00418,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
