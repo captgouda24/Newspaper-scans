@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn86079077_18700820e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: all 4 pages are in pages_without_ocr (rule 4), but the overview fetch failed. loc.gov returned HTTP 429 Too Many Requests on page 1 (4 retries), and the command was killed at its time limit. No page image was seen, so empty reports does NOT mean the issue has no market report. Re-queue this issue once loc.gov stops rate-limiting."
+}
