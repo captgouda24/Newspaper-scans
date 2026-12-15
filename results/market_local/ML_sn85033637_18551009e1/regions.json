@@ -1,0 +1,105 @@
+{
+ "issue": "ML_sn85033637_18551009e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7227,
+   "ocr_real_words": 0.79,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.76,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7295,
+   "ocr_real_words": 0.798,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.778,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8499,
+   "ocr_real_words": 0.732,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.707,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7615,
+   "ocr_real_words": 0.706,
+   "ocr_clean": 0.932,
+   "ocr_digits": 0.065,
+   "ocr_q": 0.672,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85033637_18551009_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.188,
+    0.033,
+    0.345,
+    0.189
+   ],
+   "ocr_hint": "Markets and Commercial.\nHILLSDALE PIUCE CUIUtr'NiT.\n8 r aboard Orner TuisfAT Monino Oct 9.\nFlourbU ttoo Beef cwf\nWheal dos 10 centa\nCorn ? butl; 5 Do llama V 15",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00504,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
