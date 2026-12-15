@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn87007277_18880616e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6184,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.006,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:msar:batch_msar_lightningbolt_ver03:data:sn87007277:00415662415:1888061601:0612"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4373,
+   "ocr_real_words": 0.964,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.981,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:msar:batch_msar_lightningbolt_ver03:data:sn87007277:00415662415:1888061601:0613"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3944,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.869,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:msar:batch_msar_lightningbolt_ver03:data:sn87007277:00415662415:1888061601:0614"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6114,
+   "ocr_real_words": 0.781,
+   "ocr_clean": 0.933,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.745,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:msar:batch_msar_lightningbolt_ver03:data:sn87007277:00415662415:1888061601:0615"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87007277_18880616_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.067,
+    0.606,
+    0.215,
+    0.786
+   ],
+   "ocr_hint": "Markets. New Orleans, June\n12. -Low middling cotton 8 15-16,\nmiddling 9 7-16, good middling 9\n13-16. Sugar 6. Molasses nom.\nFlour $3 65. Corn 68. Pork\n$15$. Bac",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
