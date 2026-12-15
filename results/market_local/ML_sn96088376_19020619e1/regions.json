@@ -1,0 +1,128 @@
+{
+ "issue": "ML_sn96088376_19020619e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6380,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:oru:batch_oru_neahkahnie_ver01:data:sn96088376:00295868417:1902061901:0305"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4173,
+   "ocr_real_words": 0.828,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.814,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:oru:batch_oru_neahkahnie_ver01:data:sn96088376:00295868417:1902061901:0306"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3254,
+   "ocr_real_words": 0.742,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.708,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:oru:batch_oru_neahkahnie_ver01:data:sn96088376:00295868417:1902061901:0307"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4405,
+   "ocr_real_words": 0.862,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.848,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:oru:batch_oru_neahkahnie_ver01:data:sn96088376:00295868417:1902061901:0308"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn96088376_19020619_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.654,
+    0.623,
+    0.798,
+    0.936
+   ],
+   "ocr_hint": "r PORTLAND MARKETS.\nWheat Walla Walla, 6565Xc;\nbluestem, 6867c; valley, 66'c\nBarley - Feed, $2222.50; brewing,\n$23 per ton.\nFlour Best grades, $2.903.40 per\nbar",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn96088376_19020619_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.44,
+    0.44,
+    1.0,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  2
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   1,
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.00596,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   7
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
