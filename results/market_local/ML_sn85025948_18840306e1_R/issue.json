@@ -1,0 +1,616 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85025948_18840306e1_R",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.87,
+    0.04,
+    0.97,
+    0.093
+   ],
+   "distant": true,
+   "heading": null,
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 275.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.87,
+    0.098,
+    0.97,
+    0.133
+   ],
+   "distant": false,
+   "heading": "Pittsburger Viehmarkt.",
+   "market_place": "Pittsburg",
+   "date_text": "3. März 1884",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Rindvieh",
+     "grade_text": "Prima Beef",
+     "price_text": "7—7½",
+     "per_text": "Cents",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Rindvieh",
+     "grade_text": "Geringere Qualität",
+     "price_text": "6—6½",
+     "per_text": "Cents",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Schafe",
+     "grade_text": null,
+     "price_text": "5—7½",
+     "per_text": "Cents per Pfund",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Lämmer",
+     "grade_text": null,
+     "price_text": "6½—8",
+     "per_text": "Cents per Pfund",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Schweine",
+     "grade_text": null,
+     "price_text": "$7.00—7.75",
+     "per_text": "per Centner im Großen",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Pittsburgh",
+    "state": "PA",
+    "lat": 40.4406248,
+    "lon": -79.9958864,
+    "miles": 161.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.87,
+    0.136,
+    0.97,
+    0.168
+   ],
+   "distant": false,
+   "report_type": "securities",
+   "heading": "New Yorker Geldmarkt.",
+   "market_place": "New York",
+   "date_text": "3. März 1884",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 476.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.87,
+    0.172,
+    0.97,
+    0.343
+   ],
+   "distant": false,
+   "heading": "Columbus Grocery- und Produkten-Markt.",
+   "market_place": "Columbus, O.",
+   "date_text": "4. März 1884",
+   "source_text": "J. H. Barcus u. Co.",
+   "note": null,
+   "rows": [
+    {
+     "section": "Wholesale Preise",
+     "commodity_text": "Kaffee (Java)",
+     "grade_text": null,
+     "price_text": "18—26½",
+     "per_text": "Cts. per Pfd.",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Wholesale Preise",
+     "commodity_text": "Kaffee (Rio)",
+     "grade_text": null,
+     "price_text": "10½—14½",
+     "per_text": "Cts. per Pfd.",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Wholesale Preise",
+     "commodity_text": "Zucker",
+     "grade_text": null,
+     "price_text": "6¼—8½",
+     "per_text": null,
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Wholesale Preise",
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": "—23",
+     "per_text": null,
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Wholesale Preise",
+     "commodity_text": "Käse (New York)",
+     "grade_text": null,
+     "price_text": "—14½",
+     "per_text": null,
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Wholesale Preise",
+     "commodity_text": "Käse (West. Reserve)",
+     "grade_text": null,
+     "price_text": "7—11½",
+     "per_text": null,
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Wholesale Preise",
+     "commodity_text": "Schinken",
+     "grade_text": null,
+     "price_text": "14—15",
+     "per_text": null,
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Wholesale Preise",
+     "commodity_text": "Schultern",
+     "grade_text": null,
+     "price_text": "9—",
+     "per_text": null,
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Wholesale Preise",
+     "commodity_text": "Schweineschmalz",
+     "grade_text": "Steam",
+     "price_text": "—8¾",
+     "per_text": null,
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Wholesale Preise",
+     "commodity_text": "Schweineschmalz",
+     "grade_text": "Kettle",
+     "price_text": "11½—12",
+     "per_text": null,
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Wholesale Preise",
+     "commodity_text": "Eier",
+     "grade_text": null,
+     "price_text": "—22",
+     "per_text": "per Dzd.",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Retail Preise",
+     "commodity_text": "Kaffee (Java)",
+     "grade_text": null,
+     "price_text": "22—30",
+     "per_text": "Cts. per Pfd.",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Retail Preise",
+     "commodity_text": "Kaffee (Rio)",
+     "grade_text": null,
+     "price_text": "12½—16",
+     "per_text": null,
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Retail Preise",
+     "commodity_text": "Zucker",
+     "grade_text": null,
+     "price_text": "7—10",
+     "per_text": null,
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Retail Preise",
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": "25—30",
+     "per_text": null,
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Retail Preise",
+     "commodity_text": "Reis",
+     "grade_text": null,
+     "price_text": "3 Pfund für 25 Cts.",
+     "per_text": null,
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Retail Preise",
+     "commodity_text": "Schinken",
+     "grade_text": null,
+     "price_text": "16 Cents",
+     "per_text": "per Pfund",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Retail Preise",
+     "commodity_text": "Schultern",
+     "grade_text": null,
+     "price_text": "10½",
+     "per_text": null,
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Retail Preise",
+     "commodity_text": "Breakfast Bacon",
+     "grade_text": null,
+     "price_text": "13—",
+     "per_text": null,
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Retail Preise",
+     "commodity_text": "Schweineschmalz",
+     "grade_text": null,
+     "price_text": "12½",
+     "per_text": null,
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Retail Preise",
+     "commodity_text": "Eier",
+     "grade_text": null,
+     "price_text": "25",
+     "per_text": "Cts per Dutzend",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Retail Preise",
+     "commodity_text": "Kartoffeln",
+     "grade_text": null,
+     "price_text": "50-60",
+     "per_text": "Cts per Buschel",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Retail Preise",
+     "commodity_text": "Süßkartoffeln",
+     "grade_text": null,
+     "price_text": "$1.60",
+     "per_text": null,
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Retail Preise",
+     "commodity_text": "Bohnen",
+     "grade_text": null,
+     "price_text": "$3.25",
+     "per_text": null,
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Retail Preise",
+     "commodity_text": "Aepfel",
+     "grade_text": null,
+     "price_text": "—50",
+     "per_text": "Cts. per Peck",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Retail Preise",
+     "commodity_text": "Kornmehl",
+     "grade_text": null,
+     "price_text": "25—30",
+     "per_text": null,
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Retail Preise",
+     "commodity_text": "Zwiebeln",
+     "grade_text": null,
+     "price_text": "—25",
+     "per_text": null,
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Retail Preise",
+     "commodity_text": "Cranberries",
+     "grade_text": null,
+     "price_text": "15—16",
+     "per_text": "Cts. per Qrt.",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Retail Preise",
+     "commodity_text": "Pickels",
+     "grade_text": null,
+     "price_text": "6-10",
+     "per_text": "Cts. per Dutzend",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Retail Preise",
+     "commodity_text": "Hühner, lebend",
+     "grade_text": null,
+     "price_text": "25—30",
+     "per_text": "Cts. per Stück",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Retail Preise",
+     "commodity_text": "Hühner, gepuzt",
+     "grade_text": null,
+     "price_text": "30—35",
+     "per_text": null,
+     "side": "selling",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Columbus",
+    "state": "OH",
+    "lat": 39.962762,
+    "lon": -82.996291,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.87,
+    0.35,
+    0.97,
+    0.395
+   ],
+   "distant": false,
+   "heading": "Columbus Getreide-Markt.",
+   "market_place": "Columbus, O.",
+   "date_text": "4. März 1884",
+   "source_text": "M. McAllister & Sons",
+   "note": null,
+   "rows": [
+    {
+     "section": "Wholesale-Preise",
+     "commodity_text": "Mehl, Patent",
+     "grade_text": null,
+     "price_text": "$5.50—6.25",
+     "per_text": "per Brl.",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Wholesale-Preise",
+     "commodity_text": "Weizen",
+     "grade_text": null,
+     "price_text": "95—1.02",
+     "per_text": "per Bushel",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Wholesale-Preise",
+     "commodity_text": "Welschkorn",
+     "grade_text": null,
+     "price_text": "—50",
+     "per_text": "per Bushel",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Wholesale-Preise",
+     "commodity_text": "Hafer",
+     "grade_text": null,
+     "price_text": "—40",
+     "per_text": "per Bushel",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Wholesale-Preise",
+     "commodity_text": "Roggen",
+     "grade_text": null,
+     "price_text": "60—65",
+     "per_text": "per Bushel",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Wholesale-Preise",
+     "commodity_text": "Kleesamen",
+     "grade_text": null,
+     "price_text": "$5.25—5.40",
+     "per_text": "per Bushel",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Wholesale-Preise",
+     "commodity_text": "Timothy Samen",
+     "grade_text": null,
+     "price_text": "1.75—2.00",
+     "per_text": "per Bushel",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Wholesale-Preise",
+     "commodity_text": "Gepreßtes Heu",
+     "grade_text": null,
+     "price_text": "$10.00—12.00",
+     "per_text": "per Ton.",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Wholesale-Preise",
+     "commodity_text": "Loses Heu",
+     "grade_text": null,
+     "price_text": "8.00—10.00",
+     "per_text": "per Ton",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Wholesale-Preise",
+     "commodity_text": "Stroh",
+     "grade_text": null,
+     "price_text": "5.00—6.00",
+     "per_text": "per Ton",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Wholesale-Preise",
+     "commodity_text": "Kleie",
+     "grade_text": null,
+     "price_text": "$18.00—20.00",
+     "per_text": "per Ton",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Wholesale-Preise",
+     "commodity_text": "Shorts",
+     "grade_text": null,
+     "price_text": "19.00—20.00",
+     "per_text": "per Ton",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Wholesale-Preise",
+     "commodity_text": "Middlings",
+     "grade_text": null,
+     "price_text": "20.00—22.00",
+     "per_text": "per Ton",
+     "side": "selling",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Columbus",
+    "state": "OH",
+    "lat": 39.962762,
+    "lon": -82.996291,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.87,
+    0.51,
+    0.97,
+    0.81
+   ],
+   "distant": true,
+   "heading": "Cincinnatier Marktbericht.",
+   "market_place": "Cincinnati",
+   "date_text": "3. März 1884",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Cincinnati",
+    "state": "OH",
+    "lat": 39.1034569,
+    "lon": -84.5152726,
+    "miles": 100.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "First W record (top of image 2) has no visible heading; place Chicago is a guess from the stock-yard and whisky items. Cincinnati report runs past the bottom of image 4. A Chicago Markt heading appears near the page bottom in the overview but is outside the given images."
+}
