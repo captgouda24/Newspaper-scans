@@ -1,0 +1,51 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn88064005_19030919e1",
+ "pages_checked": [
+  2
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.8,
+    0.555,
+    0.97,
+    0.58
+   ],
+   "distant": false,
+   "heading": null,
+   "market_place": "Welsh",
+   "date_text": null,
+   "source_text": null,
+   "note": "Short news item: 'Eggs are selling for 25 cents a dozen in Welsh. Poultry raising ought to be profitable at such prices.'",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Eggs",
+     "grade_text": null,
+     "price_text": "25 cents",
+     "per_text": "a dozen",
+     "side": "selling",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Welsh",
+    "state": "LA",
+    "lat": 30.2360403,
+    "lon": -92.8226453,
+    "miles": 44.9,
+    "tier": "nearby",
+    "terminal": false,
+    "cls": "nearby"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 2 region (0.44-1.0 x 0.44-1.0) read from 4 pre-fetched zooms; page 2 overview also shows no market column. Pages 1 and 3 are listed in pages_without_ocr but have no overview (page 1 fetch_failed, page 3 none) and the overview fetch command was denied in this session, so pages 1 and 3 were not checked. Page 4 had no flagged region and was not read."
+}
