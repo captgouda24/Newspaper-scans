@@ -1,0 +1,131 @@
+{
+ "issue": "ML_txsn83004682_18860901e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4440,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.88,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth505558/m1/1"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2879,
+   "ocr_real_words": 0.788,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.765,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth505558/m1/2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2720,
+   "ocr_real_words": 0.842,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.83,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth505558/m1/3"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4268,
+   "ocr_real_words": 0.848,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.848,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth505558/m1/4"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "txsn83004682_18860901_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.588,
+    0.636,
+    0.729,
+    0.751
+   ],
+   "ocr_hint": "prices corrected by\nlb\nlotl\nWhite Fawn $s 711\nKansas Cronby tNo 1 8 76\nKansas Crosby s Diamond\nColoradoHuaiarien Patent 4 4$",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "tx",
+  "host": "texashistory.unt.edu",
+  "title_id": "txsn83004682",
+  "source_title_id": "sn83004682",
+  "source_title": "The El Paso Times",
+  "town": "El Paso",
+  "state": "Texas",
+  "source_issue": "Ptx_metapth505558_18860901",
+  "source_shard": "20261215-091454_00097",
+  "pages": [
+   3,
+   4
+  ],
+  "page_urls": {
+   "3": "https://texashistory.unt.edu/iiif/ark:/67531/metapth505558/m1/3/full/max/0/default.jpg",
+   "4": "https://texashistory.unt.edu/iiif/ark:/67531/metapth505558/m1/4/full/max/0/default.jpg"
+  },
+  "lccn": "sn83004682",
+  "county": "El Paso County",
+  "ark": "metapth505558",
+  "item_url": "",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00376,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
