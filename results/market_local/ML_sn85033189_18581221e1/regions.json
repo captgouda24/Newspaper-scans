@@ -1,0 +1,104 @@
+{
+ "issue": "ML_sn85033189_18581221e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10206,
+   "ocr_real_words": 0.858,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.84,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7665,
+   "ocr_real_words": 0.843,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.814,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10432,
+   "ocr_real_words": 0.724,
+   "ocr_clean": 0.9,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.666,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10803,
+   "ocr_real_words": 0.727,
+   "ocr_clean": 0.905,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.672,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85033189_18581221_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.442,
+    0.686,
+    0.59,
+    0.841
+   ],
+   "ocr_hint": "the farmer. Our quotations ar*> as follows ;\nPouk.\u2014sl.so t $1,75 per hundred, ;ccordire\nto weight.\nFlour.\u2014 $2,00 to \u00a7**.2s. at whole a\u2019. , per } jlUi .\ndrod for",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00531,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
