@@ -1,0 +1,422 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1917_v_3_n0524",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1917_v_3",
+ "title": "Official Automobile Blue Book 1917, vol. 3",
+ "year": 1917,
+ "volume": "3",
+ "region": "NJ, PA, MD, DE, northern VA, WV",
+ "leaves": [
+  524,
+  525,
+  526,
+  527,
+  528,
+  529,
+  530
+ ],
+ "extra_leaves": [
+  531,
+  532,
+  533
+ ],
+ "none_found": false,
+ "notes": "Route 491 ends on extra page 8. Lettered note routes 487a and 489a start at a mileage point of another route; their start points are listed at 0.0 with printed figures kept.",
+ "routes": [
+  {
+   "route": "487a",
+   "origin": "Westminster",
+   "destination": "Cooksville, Md.",
+   "total_mi": 18.2,
+   "reverse_route": "677",
+   "surface": "A saving of 7 miles, but over greatly inferior roads.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Westminster",
+     "mi": 0.0,
+     "page": 1,
+     "printed_mi": 24.3,
+     "note": "start point",
+     "leaf": 524,
+     "printed_page": null
+    },
+    {
+     "name": "Hood's Mills",
+     "mi": 15.9,
+     "page": 1,
+     "printed_mi": 40.2,
+     "note": "rebased",
+     "leaf": 524,
+     "printed_page": null
+    },
+    {
+     "name": "Cooksville",
+     "mi": 18.2,
+     "page": 1,
+     "printed_mi": 42.5,
+     "note": "rebased",
+     "leaf": 524,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "489",
+   "origin": "Gettysburg, Pa.",
+   "destination": "Baltimore, Md.",
+   "total_mi": 53.0,
+   "reverse_route": "651",
+   "surface": "Via Westminster and Reisterstown. Macadam and concrete all the way. A longer and more scenic option is Route 486 to Frederick, and Route 607 to Baltimore, with optional entrance into Baltimore via North Ave. in Note (a).",
+   "complete": true,
+   "places": [
+    {
+     "name": "Gettysburg",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 524,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Zion",
+     "mi": 2.8,
+     "page": 1,
+     "leaf": 524,
+     "printed_page": null
+    },
+    {
+     "name": "Littlestown, Pa.",
+     "mi": 10.0,
+     "page": 1,
+     "leaf": 524,
+     "printed_page": null
+    },
+    {
+     "name": "Silver Run, Md.",
+     "mi": 14.9,
+     "page": 1,
+     "leaf": 524,
+     "printed_page": null
+    },
+    {
+     "name": "Union Mills",
+     "mi": 16.6,
+     "page": 1,
+     "leaf": 524,
+     "printed_page": null
+    },
+    {
+     "name": "Westminster",
+     "mi": 24.1,
+     "page": 2,
+     "leaf": 525,
+     "printed_page": null
+    },
+    {
+     "name": "Reese",
+     "mi": 27.5,
+     "page": 2,
+     "leaf": 525,
+     "printed_page": null
+    },
+    {
+     "name": "Finksburg",
+     "mi": 32.0,
+     "page": 2,
+     "leaf": 525,
+     "printed_page": null
+    },
+    {
+     "name": "Reisterstown",
+     "mi": 35.5,
+     "page": 2,
+     "leaf": 525,
+     "printed_page": null
+    },
+    {
+     "name": "Garner",
+     "mi": 39.9,
+     "page": 2,
+     "leaf": 525,
+     "printed_page": null
+    },
+    {
+     "name": "Turnpike",
+     "mi": 41.4,
+     "page": 2,
+     "leaf": 525,
+     "printed_page": null
+    },
+    {
+     "name": "Pikesville",
+     "mi": 44.3,
+     "page": 2,
+     "leaf": 525,
+     "printed_page": null
+    },
+    {
+     "name": "Baltimore",
+     "mi": 53.0,
+     "page": 3,
+     "leaf": 526,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "489a",
+   "origin": "Druid Hill Park Entrance",
+   "destination": "Mt. Vernon Pl., Baltimore",
+   "total_mi": 3.6,
+   "reverse_route": "651",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Druid Hill Park Entrance",
+     "mi": 0.0,
+     "page": 3,
+     "printed_mi": 49.7,
+     "note": "start point",
+     "leaf": 526,
+     "printed_page": null
+    },
+    {
+     "name": "Baltimore",
+     "mi": 3.6,
+     "page": 3,
+     "printed_mi": 53.3,
+     "note": "rebased",
+     "leaf": 526,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "490",
+   "origin": "Gettysburg",
+   "destination": "Lancaster, Pa.",
+   "total_mi": 52.1,
+   "reverse_route": "272",
+   "surface": "Via York and the Lancaster Pike. Macadam and stone road. In conjunction with Route 491 this provides the best connection between Gettysburg and Philadelphia. Toll 93c.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Gettysburg",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 526,
+     "printed_page": null
+    },
+    {
+     "name": "New Oxford",
+     "mi": 9.7,
+     "page": 3,
+     "leaf": 526,
+     "printed_page": null
+    },
+    {
+     "name": "Abbottstown",
+     "mi": 13.7,
+     "page": 3,
+     "leaf": 526,
+     "printed_page": null
+    },
+    {
+     "name": "Thomasville",
+     "mi": 21.5,
+     "page": 3,
+     "leaf": 526,
+     "printed_page": null
+    },
+    {
+     "name": "York",
+     "mi": 28.6,
+     "page": 3,
+     "leaf": 526,
+     "printed_page": null
+    },
+    {
+     "name": "Hellam",
+     "mi": 35.8,
+     "page": 3,
+     "leaf": 526,
+     "printed_page": null
+    },
+    {
+     "name": "Wrightsville",
+     "mi": 39.7,
+     "page": 3,
+     "leaf": 526,
+     "printed_page": null
+    },
+    {
+     "name": "Columbia",
+     "mi": 41.8,
+     "page": 5,
+     "leaf": 528,
+     "printed_page": null
+    },
+    {
+     "name": "Mountville",
+     "mi": 45.4,
+     "page": 5,
+     "leaf": 528,
+     "printed_page": null
+    },
+    {
+     "name": "Lancaster",
+     "mi": 52.1,
+     "page": 5,
+     "leaf": 528,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "491",
+   "origin": "Lancaster",
+   "destination": "Philadelphia, Pa.",
+   "total_mi": 65.6,
+   "reverse_route": "271",
+   "surface": "Via Coatesville, Downingtown, Bryn Mawr and Ardmore. Macadam practically all the way, with numerous toll-gates. Toll charges 67c.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Lancaster",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 528,
+     "printed_page": null
+    },
+    {
+     "name": "Soudersburg",
+     "mi": 8.4,
+     "page": 5,
+     "leaf": 528,
+     "printed_page": null
+    },
+    {
+     "name": "Paradise",
+     "mi": 9.8,
+     "page": 5,
+     "leaf": 528,
+     "printed_page": null
+    },
+    {
+     "name": "Leamans",
+     "mi": 10.7,
+     "page": 5,
+     "leaf": 528,
+     "printed_page": null
+    },
+    {
+     "name": "Vintage",
+     "mi": 12.5,
+     "page": 5,
+     "leaf": 528,
+     "printed_page": null
+    },
+    {
+     "name": "Sadsburyville",
+     "mi": 22.6,
+     "page": 5,
+     "leaf": 528,
+     "printed_page": null
+    },
+    {
+     "name": "Coatesville",
+     "mi": 26.4,
+     "page": 6,
+     "leaf": 529,
+     "printed_page": null
+    },
+    {
+     "name": "Thorndale",
+     "mi": 30.1,
+     "page": 6,
+     "leaf": 529,
+     "printed_page": null
+    },
+    {
+     "name": "Downingtown",
+     "mi": 32.6,
+     "page": 6,
+     "leaf": 529,
+     "printed_page": null
+    },
+    {
+     "name": "E. Downingtown",
+     "mi": 33.1,
+     "page": 6,
+     "leaf": 529,
+     "printed_page": null
+    },
+    {
+     "name": "Whitford",
+     "mi": 36.5,
+     "page": 6,
+     "leaf": 529,
+     "printed_page": null
+    },
+    {
+     "name": "Exton",
+     "mi": 37.9,
+     "page": 6,
+     "leaf": 529,
+     "printed_page": null
+    },
+    {
+     "name": "Paoli",
+     "mi": 45.4,
+     "page": 6,
+     "leaf": 529,
+     "printed_page": null
+    },
+    {
+     "name": "Daylesford",
+     "mi": 46.6,
+     "page": 7,
+     "leaf": 530,
+     "printed_page": null
+    },
+    {
+     "name": "Berwyn",
+     "mi": 47.7,
+     "page": 7,
+     "leaf": 530,
+     "printed_page": null
+    },
+    {
+     "name": "Wayne",
+     "mi": 50.7,
+     "page": 7,
+     "leaf": 530,
+     "printed_page": null
+    },
+    {
+     "name": "Bryn Mawr",
+     "mi": 54.9,
+     "page": 7,
+     "leaf": 530,
+     "printed_page": null
+    },
+    {
+     "name": "Ardmore",
+     "mi": 56.6,
+     "page": 7,
+     "leaf": 530,
+     "printed_page": null
+    },
+    {
+     "name": "Philadelphia",
+     "mi": 65.6,
+     "page": 8,
+     "leaf": 531,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
