@@ -1,0 +1,521 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1920_vol_3_n0199",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1920_vol_3",
+ "title": "Official Automobile Blue Book 1920, vol. 3",
+ "year": 1920,
+ "volume": "3",
+ "region": "NJ, PA, MD, DE, DC, VA, WV (minor OH extension routes)",
+ "leaves": [
+  199,
+  200,
+  201,
+  202,
+  203,
+  204
+ ],
+ "extra_leaves": [
+  205,
+  206,
+  207
+ ],
+ "none_found": false,
+ "notes": "Route 81: directions restart at 0.0 after the Staten Island Ferry (53.3); later figures rebased by adding 53.3 (Columbus Circle printed 5.5 = 58.8). Route 86 prints 'Matawan Sta. 31.4' (a station figure, skipped).",
+ "routes": [
+  {
+   "route": "81",
+   "origin": "Asbury Park, N. J.",
+   "destination": "New York City, N. Y.",
+   "total_mi": 58.8,
+   "reverse_route": "1",
+   "surface": "Via Long Branch, Seabright, Rumson road, Red Bank, Keyport, Perth Amboy and Staten Island. Pavement, macadam and concrete to Red Bank; gravel to Keyport; balance macadam and pavement.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Asbury Park",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 199,
+     "printed_page": null
+    },
+    {
+     "name": "Allenhurst",
+     "mi": 1.5,
+     "page": 1,
+     "leaf": 199,
+     "printed_page": null
+    },
+    {
+     "name": "Deal Beach",
+     "mi": 2.9,
+     "page": 2,
+     "leaf": 200,
+     "printed_page": null
+    },
+    {
+     "name": "West End",
+     "mi": 6.1,
+     "page": 2,
+     "leaf": 200,
+     "printed_page": null
+    },
+    {
+     "name": "Long Branch",
+     "mi": 6.6,
+     "page": 2,
+     "leaf": 200,
+     "printed_page": null
+    },
+    {
+     "name": "Monmouth Beach",
+     "mi": 8.7,
+     "page": 2,
+     "leaf": 200,
+     "printed_page": null
+    },
+    {
+     "name": "Seabright",
+     "mi": 10.9,
+     "page": 2,
+     "leaf": 200,
+     "printed_page": null
+    },
+    {
+     "name": "Red Bank",
+     "mi": 16.8,
+     "page": 2,
+     "leaf": 200,
+     "printed_page": null
+    },
+    {
+     "name": "Headdons",
+     "mi": 18.9,
+     "page": 2,
+     "leaf": 200,
+     "printed_page": null
+    },
+    {
+     "name": "Middletown",
+     "mi": 21.3,
+     "page": 2,
+     "leaf": 200,
+     "printed_page": null
+    },
+    {
+     "name": "Keyport",
+     "mi": 27.6,
+     "page": 2,
+     "leaf": 200,
+     "printed_page": null
+    },
+    {
+     "name": "Morgan",
+     "mi": 31.6,
+     "page": 2,
+     "leaf": 200,
+     "printed_page": null
+    },
+    {
+     "name": "South Amboy",
+     "mi": 34.0,
+     "page": 2,
+     "leaf": 200,
+     "printed_page": null
+    },
+    {
+     "name": "Perth Amboy",
+     "mi": 37.5,
+     "page": 3,
+     "leaf": 201,
+     "printed_page": null
+    },
+    {
+     "name": "Tottenville",
+     "mi": 38.1,
+     "page": 3,
+     "leaf": 201,
+     "printed_page": null
+    },
+    {
+     "name": "Princess Bay",
+     "mi": 40.3,
+     "page": 3,
+     "leaf": 201,
+     "printed_page": null
+    },
+    {
+     "name": "Huguenot",
+     "mi": 41.8,
+     "page": 3,
+     "leaf": 201,
+     "printed_page": null
+    },
+    {
+     "name": "Bloomingview",
+     "mi": 42.4,
+     "page": 3,
+     "leaf": 201,
+     "printed_page": null
+    },
+    {
+     "name": "Seaside Park",
+     "mi": 43.5,
+     "page": 3,
+     "leaf": 201,
+     "printed_page": null
+    },
+    {
+     "name": "Giffords",
+     "mi": 44.5,
+     "page": 3,
+     "leaf": 201,
+     "printed_page": null
+    },
+    {
+     "name": "New Dorp",
+     "mi": 47.0,
+     "page": 3,
+     "leaf": 201,
+     "printed_page": null
+    },
+    {
+     "name": "Linden Park",
+     "mi": 48.7,
+     "page": 3,
+     "leaf": 201,
+     "printed_page": null
+    },
+    {
+     "name": "Grassmere",
+     "mi": 49.4,
+     "page": 3,
+     "leaf": 201,
+     "printed_page": null
+    },
+    {
+     "name": "Concord",
+     "mi": 50.3,
+     "page": 3,
+     "leaf": 201,
+     "printed_page": null
+    },
+    {
+     "name": "Stapleton",
+     "mi": 51.9,
+     "page": 3,
+     "leaf": 201,
+     "printed_page": null
+    },
+    {
+     "name": "Tompkinsville",
+     "mi": 52.6,
+     "page": 3,
+     "leaf": 201,
+     "printed_page": null
+    },
+    {
+     "name": "St. George",
+     "mi": 53.1,
+     "page": 3,
+     "leaf": 201,
+     "printed_page": null
+    },
+    {
+     "name": "Columbus Circle",
+     "mi": 58.8,
+     "printed_mi": 5.5,
+     "note": "reset",
+     "page": 4,
+     "leaf": 202,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "82",
+   "origin": "Asbury Park",
+   "destination": "Perth Amboy, N. J.",
+   "total_mi": 38.1,
+   "reverse_route": "2",
+   "surface": "Via Long Branch, Seabright, Atlantic Highlands, Port Monmouth, Keyport and South Amboy. Macadam with some pavement to Highlands; gravel to Keyport; pavement to South Amboy; balance gravel.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Asbury Park",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 202,
+     "printed_page": null
+    },
+    {
+     "name": "Allenhurst",
+     "mi": 1.5,
+     "page": 4,
+     "leaf": 202,
+     "printed_page": null
+    },
+    {
+     "name": "Deal Beach",
+     "mi": 2.9,
+     "page": 4,
+     "leaf": 202,
+     "printed_page": null
+    },
+    {
+     "name": "West End",
+     "mi": 6.1,
+     "page": 4,
+     "leaf": 202,
+     "printed_page": null
+    },
+    {
+     "name": "Long Branch",
+     "mi": 6.6,
+     "page": 4,
+     "leaf": 202,
+     "printed_page": null
+    },
+    {
+     "name": "Monmouth Beach",
+     "mi": 8.6,
+     "page": 4,
+     "leaf": 202,
+     "printed_page": null
+    },
+    {
+     "name": "Seabright",
+     "mi": 11.1,
+     "page": 5,
+     "leaf": 203,
+     "printed_page": null
+    },
+    {
+     "name": "Highlands",
+     "mi": 13.6,
+     "page": 5,
+     "leaf": 203,
+     "printed_page": null
+    },
+    {
+     "name": "Atlantic Highlands",
+     "mi": 17.3,
+     "page": 5,
+     "leaf": 203,
+     "printed_page": null
+    },
+    {
+     "name": "Port Monmouth",
+     "mi": 21.3,
+     "page": 5,
+     "leaf": 203,
+     "printed_page": null
+    },
+    {
+     "name": "Keansburg",
+     "mi": 24.3,
+     "page": 5,
+     "leaf": 203,
+     "printed_page": null
+    },
+    {
+     "name": "Keyport",
+     "mi": 28.2,
+     "page": 5,
+     "leaf": 203,
+     "printed_page": null
+    },
+    {
+     "name": "Morgan",
+     "mi": 32.2,
+     "page": 5,
+     "leaf": 203,
+     "printed_page": null
+    },
+    {
+     "name": "South Amboy",
+     "mi": 34.6,
+     "page": 5,
+     "leaf": 203,
+     "printed_page": null
+    },
+    {
+     "name": "Perth Amboy",
+     "mi": 38.1,
+     "page": 6,
+     "leaf": 204,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "83",
+   "origin": "Asbury Park",
+   "destination": "Red Bank, N. J.",
+   "total_mi": 11.4,
+   "reverse_route": "3",
+   "surface": "Via West Long Branch and Eatontown. Macadam all the way. First part of this route is thru a resort section; balance thru a farming area.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Asbury Park",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 204,
+     "printed_page": null
+    },
+    {
+     "name": "Interlaken",
+     "mi": 1.1,
+     "page": 6,
+     "leaf": 204,
+     "printed_page": null
+    },
+    {
+     "name": "Oakhurst",
+     "mi": 4.0,
+     "page": 6,
+     "leaf": 204,
+     "printed_page": null
+    },
+    {
+     "name": "West Long Branch",
+     "mi": 5.0,
+     "page": 6,
+     "leaf": 204,
+     "printed_page": null
+    },
+    {
+     "name": "Eatontown",
+     "mi": 8.0,
+     "page": 6,
+     "leaf": 204,
+     "printed_page": null
+    },
+    {
+     "name": "Shrewsbury",
+     "mi": 9.5,
+     "page": 6,
+     "leaf": 204,
+     "printed_page": null
+    },
+    {
+     "name": "Red Bank",
+     "mi": 11.4,
+     "page": 6,
+     "leaf": 204,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "86",
+   "origin": "Long Branch",
+   "destination": "Somerville, N. J.",
+   "total_mi": 49.3,
+   "reverse_route": "283",
+   "surface": "Via Matawan, Old Bridge, South River, New Brunswick and Bound Brook. Gravel and macadam to Matawan; gravel to South River; balance macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Long Branch",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 204,
+     "printed_page": null
+    },
+    {
+     "name": "Eatontown",
+     "mi": 4.6,
+     "page": 6,
+     "leaf": 204,
+     "printed_page": null
+    },
+    {
+     "name": "Tinton Falls",
+     "mi": 7.1,
+     "page": 6,
+     "leaf": 204,
+     "printed_page": null
+    },
+    {
+     "name": "Lincroft",
+     "mi": 9.4,
+     "page": 6,
+     "leaf": 204,
+     "printed_page": null
+    },
+    {
+     "name": "Holmdel",
+     "mi": 12.9,
+     "page": 6,
+     "leaf": 204,
+     "printed_page": null
+    },
+    {
+     "name": "Wickatunk",
+     "mi": 17.4,
+     "page": 6,
+     "leaf": 204,
+     "printed_page": null
+    },
+    {
+     "name": "Morganville",
+     "mi": 19.3,
+     "page": 6,
+     "leaf": 204,
+     "printed_page": null
+    },
+    {
+     "name": "Matawan",
+     "mi": 21.5,
+     "page": 6,
+     "leaf": 204,
+     "printed_page": null
+    },
+    {
+     "name": "Browntown",
+     "mi": 25.2,
+     "page": 6,
+     "leaf": 204,
+     "printed_page": null
+    },
+    {
+     "name": "Old Bridge",
+     "mi": 28.5,
+     "page": 7,
+     "leaf": 205,
+     "printed_page": null
+    },
+    {
+     "name": "South River",
+     "mi": 30.7,
+     "page": 7,
+     "leaf": 205,
+     "printed_page": null
+    },
+    {
+     "name": "New Brunswick",
+     "mi": 36.5,
+     "page": 7,
+     "leaf": 205,
+     "printed_page": null
+    },
+    {
+     "name": "Bound Brook",
+     "mi": 44.6,
+     "page": 7,
+     "leaf": 205,
+     "printed_page": null
+    },
+    {
+     "name": "Somerville",
+     "mi": 49.3,
+     "page": 7,
+     "leaf": 205,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
