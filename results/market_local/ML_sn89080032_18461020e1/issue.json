@@ -1,0 +1,147 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn89080032_18461020e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.215,
+    0.045,
+    0.36,
+    0.088
+   ],
+   "distant": false,
+   "heading": "COMMERCIAL",
+   "market_place": "Hillsdale",
+   "date_text": "Standard Office, Hillsdale, Oct. 20, 1846.",
+   "source_text": null,
+   "note": "Running text",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "52 cents",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Flour",
+     "grade_text": null,
+     "price_text": "$3 75",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Hillsdale",
+    "state": "MI",
+    "lat": 41.9199642,
+    "lon": -84.6306764,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.215,
+    0.088,
+    0.36,
+    0.103
+   ],
+   "distant": true,
+   "heading": "BUFFALO, Oct. 12.",
+   "market_place": "Buffalo",
+   "date_text": "Oct. 12",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Buffalo",
+    "state": "NY",
+    "lat": 42.8864468,
+    "lon": -78.8783689,
+    "miles": 300.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.215,
+    0.103,
+    0.36,
+    0.116
+   ],
+   "distant": true,
+   "heading": "NEW YORK, Oct. 10.",
+   "market_place": "New York",
+   "date_text": "Oct. 10",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 557.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.07,
+    0.245,
+    0.215,
+    0.273
+   ],
+   "distant": false,
+   "heading": "Look a Here Stranger!",
+   "market_place": "Hillsdale",
+   "date_text": "Hillsdale, Oct. 20, 184[6].",
+   "source_text": "L. C. Tillotson",
+   "note": "Dealer buying notice; 'COLE' as printed (probably coal/charcoal). Row taken from the earlier reading's notes (8 cents per bushel); not re-checked against the image in this pass.",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "COLE",
+     "grade_text": null,
+     "price_text": "8 cents",
+     "per_text": "per bushel",
+     "side": "buying",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Hillsdale",
+    "state": "MI",
+    "lat": 41.9199642,
+    "lon": -84.6306764,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": []
+ },
+ "notes": "Page 3 region 0-0.56 zoomed. Commercial column: Hillsdale wheat/flour transcribed; Buffalo and New York items are wire reports (noted, no rows; Hillsdale not within 50 miles). Tillotson buying notice: the earlier reading noted '8 cents per bushel for COLE' but gave the report no rows, so it failed validation. In this fix that price is now a row. I could not find the zoom image to re-check it, so the exact printed wording ('8 cents', 'per bushel') is unverified. 'Cars came in' goods list and store ads skipped; no securities tables seen."
+}
