@@ -1,0 +1,200 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gb1024_a92_1914_v_2_n0822",
+ "type": "bluebook_routes",
+ "archive_id": "case_gb1024_a92_1914_v_2",
+ "title": "Official Automobile Blue Book 1914, vol. 2",
+ "year": 1914,
+ "volume": "2",
+ "region": "New England and Eastern Canada",
+ "leaves": [
+  822,
+  823,
+  824,
+  825,
+  826,
+  827
+ ],
+ "extra_leaves": [
+  828,
+  829,
+  830
+ ],
+ "none_found": false,
+ "notes": "Route 501 continues beyond the last page given (the following pages are maps); it is cut off at mileage 66.7.",
+ "routes": [
+  {
+   "route": "498",
+   "origin": "Profile House",
+   "destination": "Bethlehem and Lancaster, N. H.",
+   "total_mi": 26.7,
+   "reverse_route": "498R",
+   "surface": "A splendid scenic trip. Good dirt and gravel roads; some stiff grades.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Profile House",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 822,
+     "printed_page": null
+    },
+    {
+     "name": "Bethlehem",
+     "mi": 9.6,
+     "page": 1,
+     "leaf": 822,
+     "printed_page": null
+    },
+    {
+     "name": "Whitefield",
+     "mi": 18.2,
+     "page": 2,
+     "leaf": 823,
+     "printed_page": null
+    },
+    {
+     "name": "Lancaster",
+     "mi": 26.7,
+     "page": 2,
+     "leaf": 823,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "498R",
+   "origin": "Lancaster",
+   "destination": "Bethlehem and Profile House, N. H.",
+   "total_mi": 26.7,
+   "reverse_route": "498",
+   "surface": "A splendid scenic trip. Good dirt and gravel roads; some stiff grades.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Lancaster",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 823,
+     "printed_page": null
+    },
+    {
+     "name": "Whitefield",
+     "mi": 8.5,
+     "page": 2,
+     "leaf": 823,
+     "printed_page": null
+    },
+    {
+     "name": "Bethlehem",
+     "mi": 17.1,
+     "page": 3,
+     "leaf": 824,
+     "printed_page": null
+    },
+    {
+     "name": "Profile House",
+     "mi": 26.7,
+     "page": 3,
+     "leaf": 824,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "501",
+   "origin": "Manchester, Vt.",
+   "destination": "Franklin, N. H.",
+   "total_mi": 97.5,
+   "reverse_route": "489",
+   "surface": "Via Peru Mountains, Springfield, Claremont and Lake Sunapee. Fair-to-good gravel and dirt roads. Descriptive outline in Route No. 489.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Manchester",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 826,
+     "printed_page": null
+    },
+    {
+     "name": "Manchester Depot",
+     "mi": 1.8,
+     "page": 5,
+     "leaf": 826,
+     "printed_page": null
+    },
+    {
+     "name": "Peru",
+     "mi": 11.5,
+     "page": 6,
+     "leaf": 827,
+     "printed_page": null
+    },
+    {
+     "name": "Londonderry",
+     "mi": 16.5,
+     "page": 6,
+     "leaf": 827,
+     "printed_page": null
+    },
+    {
+     "name": "Simonsville",
+     "mi": 23.9,
+     "page": 6,
+     "leaf": 827,
+     "printed_page": null
+    },
+    {
+     "name": "Chester",
+     "mi": 30.6,
+     "page": 6,
+     "leaf": 827,
+     "printed_page": null
+    },
+    {
+     "name": "Springfield, Vt.",
+     "mi": 38.9,
+     "page": 6,
+     "leaf": 827,
+     "printed_page": null
+    },
+    {
+     "name": "North Charlestown, N. H.",
+     "mi": 48.0,
+     "page": 7,
+     "leaf": 828,
+     "printed_page": null
+    },
+    {
+     "name": "Claremont, N. H.",
+     "mi": 53.4,
+     "page": 7,
+     "leaf": 828,
+     "printed_page": null
+    },
+    {
+     "name": "Kellyville",
+     "mi": 60.0,
+     "page": 7,
+     "leaf": 828,
+     "printed_page": null
+    },
+    {
+     "name": "Newport",
+     "mi": 63.2,
+     "page": 7,
+     "leaf": 828,
+     "printed_page": null
+    },
+    {
+     "name": "Guild",
+     "mi": 65.6,
+     "page": 7,
+     "leaf": 828,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
