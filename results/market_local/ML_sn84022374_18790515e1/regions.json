@@ -1,0 +1,110 @@
+{
+ "issue": "ML_sn84022374_18790515e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10409,
+   "ocr_real_words": 0.854,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.828,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_calais_ver03:data:sn84022374:00332895370:1879051501:0292"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10899,
+   "ocr_real_words": 0.855,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.829,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_calais_ver03:data:sn84022374:00332895370:1879051501:0293"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7954,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.83,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_calais_ver03:data:sn84022374:00332895370:1879051501:0294"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7651,
+   "ocr_real_words": 0.776,
+   "ocr_clean": 0.912,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.723,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_calais_ver03:data:sn84022374:00332895370:1879051501:0295"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84022374_18790515_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.029,
+    0.813,
+    0.176,
+    0.93
+   ],
+   "ocr_hint": "Mutton, .04a.Off! Egg, sgo\nLamb, .05*.06 BUckemilh'i, 6 90\nButter, .10to.lt Hay\u2014portoa\u2014 IG Uuali u>\nCbeeae. 10e.ll, Lumber\u2014perM^ Lumber\u2014perM^Meel\u2014per -\nMeel\u2014per",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00462,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   7
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
