@@ -1,0 +1,96 @@
+{
+ "issue": "ML_sn87079926_18651125e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4382,
+   "ocr_real_words": 0.805,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.781,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5466,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4773,
+   "ocr_real_words": 0.803,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.783,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4302,
+   "ocr_real_words": 0.695,
+   "ocr_clean": 0.927,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.658,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87079926_18651125_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.051,
+    0.824,
+    0.208,
+    0.983
+   ],
+   "ocr_hint": "Corrected wceekly:\nApples, (dry) $ bushel ... 4 00\nBuckwheat \" ... 15\nBeans, \" . . . 4 OH\nButter \" lb 45\nBeef \" \" ... 0Q,J\nHoards M. 2J 0i'\norn \" bushel . 1 5'\n",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0064,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
