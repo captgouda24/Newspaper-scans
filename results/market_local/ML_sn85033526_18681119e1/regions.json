@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn85033526_18681119e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7168,
+   "ocr_real_words": 0.858,
+   "ocr_clean": 0.933,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.817,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5725,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.838,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8791,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7064,
+   "ocr_real_words": 0.845,
+   "ocr_clean": 0.935,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.807,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 340,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.322,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85033526_18681119_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.146,
+    0.862,
+    0.369,
+    0.986
+   ],
+   "ocr_hint": "with the most severe pains in my chest and Wheat No. 1 perbnuh 80|Biickwlieatprcwt\nhead. It was with great difficulty that I Bolted,\u2022 3 50\ncould brea'he. My lun",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00573,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
