@@ -1,0 +1,114 @@
+{
+ "issue": "ML_sn95079605_18691108e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7981,
+   "ocr_real_words": 0.946,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.949,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10243,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.934,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9547,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.062,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9697,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.938,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95079605_18691108_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.04,
+    0.893,
+    0.171,
+    0.989
+   ],
+   "ocr_hint": "of cattle at $3@6.50 per 100 lbs. gross; 700\nsheep and lambs at $2@6 each; cows and\ncalves, $30@70; veal calves, $6@8 per 100",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95079605_18691108_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.155,
+    0.464,
+    0.287,
+    0.612
+   ],
+   "ocr_hint": "well supplied with country produce, and\nthere was quite a large attendance of buy buyers -\ners buyers and sellers. Poultry is coming in\u2014\nturkeys, geese, ducks, ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.0041,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   4
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
