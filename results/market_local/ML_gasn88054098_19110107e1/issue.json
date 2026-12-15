@@ -1,0 +1,103 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_gasn88054098_19110107e1",
+ "pages_checked": [
+  5
+ ],
+ "reports": [
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.2,
+    0.476,
+    0.343,
+    0.515
+   ],
+   "distant": false,
+   "heading": "GRIFFITH & WELCH COTTON REPORT.",
+   "market_place": "Athens",
+   "date_text": null,
+   "source_text": null,
+   "note": "Griffith & Welch",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "Middling",
+     "price_text": "14 7-8",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Athens",
+    "state": "GA",
+    "lat": 33.960948,
+    "lon": -83.3779358,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.2,
+    0.52,
+    0.343,
+    0.598
+   ],
+   "distant": true,
+   "heading": "NEW YORK COTTON.",
+   "market_place": "New York",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 694.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.2,
+    0.602,
+    0.343,
+    0.666
+   ],
+   "distant": true,
+   "heading": "LIVERPOOL COTTON.",
+   "market_place": "Liverpool",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Liverpool",
+    "state": null,
+    "lat": null,
+    "lon": null,
+    "miles": null,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The New Orleans item on image 1 (Hester's weekly cotton statement, amount in sight) is a supply statistic with no prices, so it was skipped. The Liverpool table runs past the bottom of image 2 but is only noted."
+}
