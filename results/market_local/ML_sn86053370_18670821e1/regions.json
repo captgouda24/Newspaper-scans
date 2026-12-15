@@ -1,0 +1,116 @@
+{
+ "issue": "ML_sn86053370_18670821e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6838,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.931,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6403,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8025,
+   "ocr_real_words": 0.84,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.075,
+   "ocr_q": 0.823,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5913,
+   "ocr_real_words": 0.868,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.845,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn86053370_18670821_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.174,
+    0.841,
+    0.313,
+    0.983
+   ],
+   "ocr_hint": "best pair ducks, ] 00\nbest pair geese, 1 00\nbest pair shanghai chickens, 1 00\nbost pair poland chickens, 1 00\nbest pnirfommon chickens. 1 00 Best bushel White W",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn86053370_18670821_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.303,
+    0.032,
+    0.441,
+    0.136
+   ],
+   "ocr_hint": "best bushel ear corn, 1 00\nbest bushel clover seed, 2 00\nbest bushel timothy seed, 1 00\nbest bushel (In seeil, 1 00\nbest bushel millet teed, 1 00",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00495,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
