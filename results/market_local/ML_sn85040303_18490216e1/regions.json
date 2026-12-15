@@ -1,0 +1,143 @@
+{
+ "issue": "ML_sn85040303_18490216e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7591,
+   "ocr_real_words": 0.952,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.952,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 8348,
+   "ocr_real_words": 0.949,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.954,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7992,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7741,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.88,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85040303_18490216_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.284,
+    0.443,
+    0.432,
+    0.541
+   ],
+   "ocr_hint": "sellers at $5,25a55,50.\nwheat for milling. Genessee held at $1,30. Ohio\n$1,15a51.18. Rye 65Ja66. Oats are 31 ;i32.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85040303_18490216_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.444,
+    0.884,
+    0.592,
+    0.996
+   ],
+   "ocr_hint": "Markets, European intelligence, Congressional.\n&c. &c., see lightning despatches.\nto omit the Constitution of the \u2018 Racine County\nCentral I armers Clu .b Jt wil",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85040303_18490216_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.707,
+    0.053,
+    0.985,
+    0.219
+   ],
+   "ocr_hint": "Grain.\u2014 For Wheat there is no inquiry. No sales.\nGenessee held at 1,30; good Ohio 1,i5a18. Corn\n\u2014sales of 20,000 bushels at 54a55e. for w hite, and\n59a60 for ye",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85040303_18490216_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.842,
+    0.58,
+    0.984,
+    0.688
+   ],
+   "ocr_hint": "Stock market rattier heavy, and Treasury A\u2019otw\nle'.l oti'te New loan 7|.\nFair demand lor Flour.it $5,62a.\u2019> S7a*>,oo fir\npure. (Joni iii lair request at 55c. to",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85040303_18490216_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.291,
+    0.05,
+    0.429,
+    0.201
+   ],
+   "ocr_hint": "SOUTHPORT PRICES CURRENT.\nPREVIOUS TO EACH PUBLICATIOX.\nWheat, winter, 60 to 68\nWheat, spring, 59 to 58\nFlour, <3 25 to 4 00\nCorn, 38\nOats, 22\nPotatoes, 50 1\nPo",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
