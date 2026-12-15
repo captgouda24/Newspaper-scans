@@ -1,0 +1,203 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1917_v_2_n0284",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1917_v_2",
+ "title": "Official Automobile Blue Book 1917, vol. 2",
+ "year": 1917,
+ "volume": "2",
+ "region": "New England, adjacent Canada and Maritime Provinces",
+ "leaves": [
+  284,
+  285,
+  286,
+  287,
+  288,
+  289,
+  290
+ ],
+ "extra_leaves": [
+  291,
+  292,
+  293
+ ],
+ "none_found": false,
+ "notes": "Route 195 notes (a) and (b) continue Route 195 mileages and were rebased to their start points. Route 195 main header is not on the core pages. Page 8 (Route 202) and page 10 (Route 203) are extra pages, so those routes were left out.",
+ "routes": [
+  {
+   "route": "195a",
+   "origin": "Sag Harbor, L. I.",
+   "destination": "Montauk Point, L. I.",
+   "total_mi": 21.9,
+   "reverse_route": "",
+   "surface": "Via Easthampton and Amagansett.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Sag Harbor",
+     "mi": 0.0,
+     "page": 1,
+     "printed_mi": 7.8,
+     "note": "start point",
+     "leaf": 284,
+     "printed_page": null
+    },
+    {
+     "name": "Easthampton",
+     "mi": 6.7,
+     "page": 1,
+     "printed_mi": 14.5,
+     "note": "rebased",
+     "leaf": 284,
+     "printed_page": null
+    },
+    {
+     "name": "Amagansett",
+     "mi": 9.6,
+     "page": 1,
+     "printed_mi": 17.4,
+     "note": "rebased",
+     "leaf": 284,
+     "printed_page": null
+    },
+    {
+     "name": "Montauk Point",
+     "mi": 21.9,
+     "page": 1,
+     "printed_mi": 29.7,
+     "note": "rebased",
+     "leaf": 284,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "195b",
+   "origin": "Lynbrook, L. I.",
+   "destination": "Rockaway Park, L. I.",
+   "total_mi": 13.0,
+   "reverse_route": "",
+   "surface": "Via Far Rockaway.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Lynbrook",
+     "mi": 0.0,
+     "page": 1,
+     "printed_mi": 96.3,
+     "note": "start point",
+     "leaf": 284,
+     "printed_page": null
+    },
+    {
+     "name": "Far Rockaway",
+     "mi": 6.0,
+     "page": 1,
+     "printed_mi": 102.3,
+     "note": "rebased",
+     "leaf": 284,
+     "printed_page": null
+    },
+    {
+     "name": "Arverne",
+     "mi": 8.8,
+     "page": 1,
+     "printed_mi": 105.1,
+     "note": "rebased",
+     "leaf": 284,
+     "printed_page": null
+    },
+    {
+     "name": "Rockaway Park",
+     "mi": 13.0,
+     "page": 1,
+     "printed_mi": 109.3,
+     "note": "rebased",
+     "leaf": 284,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "201",
+   "origin": "Providence, R. I.",
+   "destination": "Boston, Mass.",
+   "total_mi": 44.2,
+   "reverse_route": "255",
+   "surface": "The more popular route, via Pawtucket, N. Attleboro, Plainville, Wrentham, Walpole and Dedham. All macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Providence",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 288,
+     "printed_page": null
+    },
+    {
+     "name": "Pawtucket",
+     "mi": 4.3,
+     "page": 5,
+     "leaf": 288,
+     "printed_page": null
+    },
+    {
+     "name": "N. Attleboro",
+     "mi": 12.3,
+     "page": 5,
+     "leaf": 288,
+     "printed_page": null
+    },
+    {
+     "name": "Plainville",
+     "mi": 14.0,
+     "page": 5,
+     "leaf": 288,
+     "printed_page": null
+    },
+    {
+     "name": "Wrentham",
+     "mi": 18.9,
+     "page": 6,
+     "leaf": 289,
+     "printed_page": null
+    },
+    {
+     "name": "Walpole",
+     "mi": 25.7,
+     "page": 6,
+     "leaf": 289,
+     "printed_page": null
+    },
+    {
+     "name": "Norwood",
+     "mi": 30.0,
+     "page": 6,
+     "leaf": 289,
+     "printed_page": null
+    },
+    {
+     "name": "Dedham",
+     "mi": 34.2,
+     "page": 6,
+     "leaf": 289,
+     "printed_page": null
+    },
+    {
+     "name": "W. Roxbury",
+     "mi": 37.2,
+     "page": 7,
+     "leaf": 290,
+     "printed_page": null
+    },
+    {
+     "name": "Boston",
+     "mi": 44.2,
+     "page": 7,
+     "leaf": 290,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
