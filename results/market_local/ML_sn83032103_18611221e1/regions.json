@@ -1,0 +1,114 @@
+{
+ "issue": "ML_sn83032103_18611221e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6576,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.938,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6938,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5685,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8780,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83032103_18611221_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.169,
+    0.242,
+    0.313,
+    0.404
+   ],
+   "ocr_hint": "Farm produce bears nearly its accustomed\nvalue, and has been produced so abun abundantly -\ndantly abundantly that it is now proposed to forward\nheavy contributi",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83032103_18611221_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.559,
+    0.599,
+    0.702,
+    0.75
+   ],
+   "ocr_hint": "BRIDGETON PRICES CURRENT.\nW. Wheat $1 40 its. Pot&ties 60 cts.\nR. Wheat 1 35 \u201c Butter, 20 tt$ perlb\nCora, 45 \u201c Eggs, 16 \u201c\nRye, 65 \u201c Hams, 12 \u201c\nOats, 35 << Lard,",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00336,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
