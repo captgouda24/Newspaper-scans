@@ -1,0 +1,102 @@
+{
+ "issue": "ML_sn85027003_18670815e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5771,
+   "ocr_real_words": 0.839,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.83,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6014,
+   "ocr_real_words": 0.802,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.787,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4965,
+   "ocr_real_words": 0.81,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.064,
+   "ocr_q": 0.777,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5457,
+   "ocr_real_words": 0.823,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.805,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85027003_18670815_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.015,
+    0.427,
+    0.367,
+    0.594
+   ],
+   "ocr_hint": "GREENVILLE PRICES CURRENT.\n8RA0Y, FER8U8QN & MILLER, MERCHANTS.\nGREENVILLE, B. C., AUQ. 14, 1887.\nAPPLES, ? bushel, Dried $1 50 gg fH\nBEEF, B n, fresh, aeeortli",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00332,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
