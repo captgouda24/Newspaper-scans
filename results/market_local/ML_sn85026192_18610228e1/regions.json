@@ -1,0 +1,107 @@
+{
+ "issue": "ML_sn85026192_18610228e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7347,
+   "ocr_real_words": 0.774,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.754,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7480,
+   "ocr_real_words": 0.719,
+   "ocr_clean": 0.914,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.671,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 7588,
+   "ocr_real_words": 0.741,
+   "ocr_clean": 0.921,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.697,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8680,
+   "ocr_real_words": 0.7,
+   "ocr_clean": 0.931,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.666,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026192_18610228_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.176,
+    0.467,
+    0.349,
+    0.704
+   ],
+   "ocr_hint": "CORRECTED WEEKLY BY F. R. MILLER & CO.\nWheat V bu.. 85(f51 00 Flour V'brl S5.60\nCorn (shell-id) ...-35c Hams 1 lb 10c\nCom (car) bu 31e Shoulders f?tb 8c\nRve f? ",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00585,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   5,
+   6,
+   7
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
