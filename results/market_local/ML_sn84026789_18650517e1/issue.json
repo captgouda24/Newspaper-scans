@@ -1,0 +1,16 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84026789_18650517e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "notes": "NOT READ: no page images available. All 4 pages lack OCR, regions.json says the loc.gov issue lookup failed, and pages/index.json shows s01 fetch_failed. Rule 4 says to fetch overviews, but the fetch command was denied in this session (Bash permission denied). No pages were checked, so do not treat this issue as having no market report; it needs to be fetched again and re-read."
+}
