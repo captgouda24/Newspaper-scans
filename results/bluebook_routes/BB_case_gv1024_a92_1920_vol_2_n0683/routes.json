@@ -1,0 +1,625 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1920_vol_2_n0683",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1920_vol_2",
+ "title": "Official Automobile Blue Book 1920, vol. 2",
+ "year": 1920,
+ "volume": "2",
+ "region": "New England",
+ "leaves": [
+  683,
+  684,
+  685,
+  686,
+  687,
+  688
+ ],
+ "extra_leaves": [
+  689,
+  690,
+  691
+ ],
+ "none_found": false,
+ "notes": "Wolfboro Center mileage printed blurred (read 3.9). Route 469 follows Route 463 to Rochester (23.2) then restarts; later figures rebuilt by adding 23.2. Barrington 7.2 appears in the RR-crossing text of Route 472.",
+ "routes": [
+  {
+   "route": "463a",
+   "origin": "Ossipee, N. H.",
+   "destination": "Holderness, N. H.",
+   "total_mi": 32.8,
+   "reverse_route": "576",
+   "surface": "Via Water Village, Tuftonboro, Sandwich and Sandwich Center. Dirt and gravel. Thru a wooded section the entire distance. A good connection to northern end of Lake Winnipesaukee.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Ossipee",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 683,
+     "printed_page": null
+    },
+    {
+     "name": "Water Village",
+     "mi": 3.7,
+     "page": 1,
+     "leaf": 683,
+     "printed_page": null
+    },
+    {
+     "name": "Tuftonboro",
+     "mi": 5.8,
+     "page": 1,
+     "leaf": 683,
+     "printed_page": null
+    },
+    {
+     "name": "Moultonboro",
+     "mi": 16.4,
+     "page": 1,
+     "leaf": 683,
+     "printed_page": null
+    },
+    {
+     "name": "Sandwich",
+     "mi": 19.0,
+     "page": 1,
+     "leaf": 683,
+     "printed_page": null
+    },
+    {
+     "name": "Center Sandwich",
+     "mi": 21.0,
+     "page": 1,
+     "leaf": 683,
+     "printed_page": null
+    },
+    {
+     "name": "Holderness",
+     "mi": 32.8,
+     "page": 1,
+     "leaf": 683,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "464",
+   "origin": "Dover, N. H.",
+   "destination": "Wells, Me.",
+   "total_mi": 20.1,
+   "reverse_route": "713",
+   "surface": "Via South Berwick and North Berwick. About equal alternating stretches of gravel and dirt.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Dover",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 683,
+     "printed_page": null
+    },
+    {
+     "name": "South Berwick",
+     "mi": 4.5,
+     "page": 1,
+     "leaf": 683,
+     "printed_page": null
+    },
+    {
+     "name": "North Berwick",
+     "mi": 11.0,
+     "page": 2,
+     "leaf": 684,
+     "printed_page": null
+    },
+    {
+     "name": "Wells",
+     "mi": 20.1,
+     "page": 2,
+     "leaf": 684,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "466",
+   "origin": "Ossipee, N. H.",
+   "destination": "Portland, Me.",
+   "total_mi": 58.5,
+   "reverse_route": "714",
+   "surface": "Via Center Ossipee, Effingham Falls, Freedom, Porter, Cornish, Standish, Gorham and Westbrook. First 16 miles state gravel; last 14 miles state gravel and macadam; balance alternating stretches of dirt and gravel. A good connection thru farming country from east central New Hampshire to the metropolis of Maine.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Ossipee",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 684,
+     "printed_page": null
+    },
+    {
+     "name": "Center Ossipee",
+     "mi": 5.5,
+     "page": 2,
+     "leaf": 684,
+     "printed_page": null
+    },
+    {
+     "name": "Effingham Falls",
+     "mi": 11.0,
+     "page": 2,
+     "leaf": 684,
+     "printed_page": null
+    },
+    {
+     "name": "Freedom, N. H.",
+     "mi": 13.2,
+     "page": 2,
+     "leaf": 684,
+     "printed_page": null
+    },
+    {
+     "name": "Porter, Me.",
+     "mi": 19.4,
+     "page": 2,
+     "leaf": 684,
+     "printed_page": null
+    },
+    {
+     "name": "Kezar Falls",
+     "mi": 21.8,
+     "page": 2,
+     "leaf": 684,
+     "printed_page": null
+    },
+    {
+     "name": "Cornish",
+     "mi": 26.6,
+     "page": 2,
+     "leaf": 684,
+     "printed_page": null
+    },
+    {
+     "name": "North Limington",
+     "mi": 33.1,
+     "page": 2,
+     "leaf": 684,
+     "printed_page": null
+    },
+    {
+     "name": "East Limington",
+     "mi": 34.1,
+     "page": 2,
+     "leaf": 684,
+     "printed_page": null
+    },
+    {
+     "name": "Standish",
+     "mi": 41.2,
+     "page": 2,
+     "leaf": 684,
+     "printed_page": null
+    },
+    {
+     "name": "Portland",
+     "mi": 58.5,
+     "page": 2,
+     "leaf": 684,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "469",
+   "origin": "Portsmouth",
+   "destination": "Meredith, N. H.",
+   "total_mi": 64.3,
+   "reverse_route": "579",
+   "surface": "Via Dover, Rochester, Farmington, Alton and Weirs. Macadam, gravel and dirt. This route leads thru a hilly, wooded country and at Alton Bay it connects with route around east side of Lake Winnipesaukee and at Meredith with route to Bretton Woods.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Portsmouth",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 684,
+     "printed_page": null
+    },
+    {
+     "name": "Rochester",
+     "mi": 23.2,
+     "page": 2,
+     "printed_mi": 0.0,
+     "note": "reset",
+     "leaf": 684,
+     "printed_page": null
+    },
+    {
+     "name": "Farmington",
+     "mi": 31.2,
+     "page": 3,
+     "printed_mi": 8.0,
+     "note": "reset",
+     "leaf": 685,
+     "printed_page": null
+    },
+    {
+     "name": "New Durham",
+     "mi": 38.3,
+     "page": 3,
+     "printed_mi": 15.1,
+     "note": "reset",
+     "leaf": 685,
+     "printed_page": null
+    },
+    {
+     "name": "Alton",
+     "mi": 41.1,
+     "page": 3,
+     "printed_mi": 17.9,
+     "note": "reset",
+     "leaf": 685,
+     "printed_page": null
+    },
+    {
+     "name": "Alton Bay",
+     "mi": 42.3,
+     "page": 3,
+     "printed_mi": 19.1,
+     "note": "reset",
+     "leaf": 685,
+     "printed_page": null
+    },
+    {
+     "name": "West Alton",
+     "mi": 49.6,
+     "page": 3,
+     "printed_mi": 26.4,
+     "note": "reset",
+     "leaf": 685,
+     "printed_page": null
+    },
+    {
+     "name": "Weirs",
+     "mi": 59.7,
+     "page": 3,
+     "printed_mi": 36.5,
+     "note": "reset",
+     "leaf": 685,
+     "printed_page": null
+    },
+    {
+     "name": "Meredith",
+     "mi": 64.3,
+     "page": 3,
+     "printed_mi": 41.1,
+     "note": "reset",
+     "leaf": 685,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "470",
+   "origin": "Alton",
+   "destination": "Meredith, N. H.",
+   "total_mi": 41.5,
+   "reverse_route": "577",
+   "surface": "Via Wolfeboro and Moultonboro. Macadam, gravel and dirt. Around the east and north sides of Lake Winnipesaukee. Over a hilly road with some fine views of the lake and surrounding mountains. Longer and not as good as Route 469.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Alton",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 685,
+     "printed_page": null
+    },
+    {
+     "name": "Alton Bay",
+     "mi": 1.2,
+     "page": 4,
+     "leaf": 686,
+     "printed_page": null
+    },
+    {
+     "name": "South Wolfeboro",
+     "mi": 11.0,
+     "page": 4,
+     "leaf": 686,
+     "printed_page": null
+    },
+    {
+     "name": "Wolfeboro",
+     "mi": 13.7,
+     "page": 4,
+     "leaf": 686,
+     "printed_page": null
+    },
+    {
+     "name": "Mirror Lake",
+     "mi": 18.1,
+     "page": 4,
+     "leaf": 686,
+     "printed_page": null
+    },
+    {
+     "name": "Melvin Village",
+     "mi": 23.7,
+     "page": 4,
+     "leaf": 686,
+     "printed_page": null
+    },
+    {
+     "name": "Moultonboro",
+     "mi": 31.7,
+     "page": 4,
+     "leaf": 686,
+     "printed_page": null
+    },
+    {
+     "name": "Center Harbor",
+     "mi": 36.8,
+     "page": 4,
+     "leaf": 686,
+     "printed_page": null
+    },
+    {
+     "name": "Meredith",
+     "mi": 41.5,
+     "page": 4,
+     "leaf": 686,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "470a",
+   "origin": "Wolfeboro",
+   "destination": "Ossipee, N. H.",
+   "total_mi": 9.2,
+   "reverse_route": "571",
+   "surface": "Via Wolfboro Falls and Wolfboro Center. Dirt and gravel. A connection from Lake Winnipesaukee to the Portland-White Mountains Route.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Wolfeboro",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 686,
+     "printed_page": null
+    },
+    {
+     "name": "Wolfboro Falls",
+     "mi": 0.8,
+     "page": 4,
+     "leaf": 686,
+     "printed_page": null
+    },
+    {
+     "name": "Wolfboro Center",
+     "mi": 3.9,
+     "page": 4,
+     "leaf": 686,
+     "printed_page": null
+    },
+    {
+     "name": "N. Wolfeboro",
+     "mi": 6.3,
+     "page": 4,
+     "leaf": 686,
+     "printed_page": null
+    },
+    {
+     "name": "Ossipee",
+     "mi": 9.2,
+     "page": 4,
+     "leaf": 686,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "472",
+   "origin": "Dover",
+   "destination": "Concord, N. H.",
+   "total_mi": 37.5,
+   "reverse_route": "503",
+   "surface": "Via East Barrington, West Barrington, Northwood and Epsom. Alternating stretches of gravel and dirt. Some rough in places but can be used at nearly all times. Thru a hilly and rolling farming and wooded country. A longer but better option is via Portsmouth to Manchester.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Dover",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 686,
+     "printed_page": null
+    },
+    {
+     "name": "Barrington",
+     "mi": 7.2,
+     "page": 5,
+     "leaf": 687,
+     "printed_page": null
+    },
+    {
+     "name": "W. Barrington",
+     "mi": 13.2,
+     "page": 5,
+     "leaf": 687,
+     "printed_page": null
+    },
+    {
+     "name": "Northwood",
+     "mi": 16.1,
+     "page": 5,
+     "leaf": 687,
+     "printed_page": null
+    },
+    {
+     "name": "Northwood Ridge",
+     "mi": 17.6,
+     "page": 5,
+     "leaf": 687,
+     "printed_page": null
+    },
+    {
+     "name": "Northwood Center",
+     "mi": 19.1,
+     "page": 5,
+     "leaf": 687,
+     "printed_page": null
+    },
+    {
+     "name": "Epsom",
+     "mi": 25.8,
+     "page": 5,
+     "leaf": 687,
+     "printed_page": null
+    },
+    {
+     "name": "Gossville",
+     "mi": 26.9,
+     "page": 5,
+     "leaf": 687,
+     "printed_page": null
+    },
+    {
+     "name": "Concord",
+     "mi": 37.5,
+     "page": 5,
+     "leaf": 687,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "473",
+   "origin": "Rochester, N. H.",
+   "destination": "Biddeford, Me.",
+   "total_mi": 35.0,
+   "reverse_route": "723",
+   "surface": "Via East Rochester, Sanford and Alfred. First 2.9 miles worn macadam. 15.8 miles gravelly narrow dirt. 15.3 miles gravel. 1 mile macadam. Road is winding thru a hilly farming and wooded country. Most direct route to Biddeford and the shore route. Liable to be somewhat muddy in wet weather, but passable.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Rochester",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 687,
+     "printed_page": null
+    },
+    {
+     "name": "East Rochester, N. H.",
+     "mi": 2.8,
+     "page": 5,
+     "leaf": 687,
+     "printed_page": null
+    },
+    {
+     "name": "Eastwood, Me.",
+     "mi": 10.9,
+     "page": 5,
+     "leaf": 687,
+     "printed_page": null
+    },
+    {
+     "name": "Sanford",
+     "mi": 17.0,
+     "page": 5,
+     "leaf": 687,
+     "printed_page": null
+    },
+    {
+     "name": "Alfred",
+     "mi": 21.8,
+     "page": 5,
+     "leaf": 687,
+     "printed_page": null
+    },
+    {
+     "name": "Biddeford",
+     "mi": 35.0,
+     "page": 6,
+     "leaf": 688,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "474",
+   "origin": "Portsmouth",
+   "destination": "Manchester, N. H.",
+   "total_mi": 46.5,
+   "reverse_route": "506",
+   "surface": "Via Greenland, Exeter and Candia. Gravel and macadam all the way. This route used in conjunction with Route 305 forms the best route between Portsmouth and Concord.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Portsmouth",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 688,
+     "printed_page": null
+    },
+    {
+     "name": "Greenland",
+     "mi": 5.4,
+     "page": 6,
+     "leaf": 688,
+     "printed_page": null
+    },
+    {
+     "name": "Stratham",
+     "mi": 10.2,
+     "page": 6,
+     "leaf": 688,
+     "printed_page": null
+    },
+    {
+     "name": "Exeter",
+     "mi": 14.1,
+     "page": 6,
+     "leaf": 688,
+     "printed_page": null
+    },
+    {
+     "name": "Epping",
+     "mi": 22.5,
+     "page": 7,
+     "leaf": 689,
+     "printed_page": null
+    },
+    {
+     "name": "W. Epping",
+     "mi": 25.1,
+     "page": 7,
+     "leaf": 689,
+     "printed_page": null
+    },
+    {
+     "name": "Raymond",
+     "mi": 28.5,
+     "page": 7,
+     "leaf": 689,
+     "printed_page": null
+    },
+    {
+     "name": "Candia",
+     "mi": 35.1,
+     "page": 7,
+     "leaf": 689,
+     "printed_page": null
+    },
+    {
+     "name": "Manchester",
+     "mi": 46.5,
+     "page": 7,
+     "leaf": 689,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
