@@ -1,0 +1,14 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85067106_18960131e1_R",
+ "pages_checked": [
+  4
+ ],
+ "reports": [],
+ "screen": {
+  "regions": 3,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "p4 region 1 (0.19,0.134-0.441,0.25) read from pre-fetched zoom1/zoom2: J. H. Heller grocery retail ad (sausage, steak, potatoes 35c/bu etc.), skipped as store retail ad. Regions 2 (0.31,0.865-0.462,0.991) and 3 (0.866,0.709-0.996,0.871) were NOT viewed: no pre-fetched zoom existed and Bash (fetch_page_tiles.py) was denied in this session. Their OCR hints look like retail meat-market / grocery ads (C. E. Koons 'Porterhouse steaks... at retail prices'; 'Country Produce, Pickle Goods... 1202 East Sixth Street'), probably not market reports, but unverified: re-check those two regions."
+}
