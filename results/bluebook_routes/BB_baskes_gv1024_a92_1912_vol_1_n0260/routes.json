@@ -1,0 +1,222 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_baskes_gv1024_a92_1912_vol_1_n0260",
+ "type": "bluebook_routes",
+ "archive_id": "baskes_gv1024_a92_1912_vol_1",
+ "title": "Official Automobile Blue Book 1912, vol. 1",
+ "year": 1912,
+ "volume": "1",
+ "region": "New York and Canada",
+ "leaves": [
+  260,
+  261,
+  262,
+  263,
+  264,
+  265
+ ],
+ "extra_leaves": [
+  266,
+  267,
+  268
+ ],
+ "none_found": false,
+ "notes": "Page 9 of the task (leaf 268) is the last given; Route 101 continues beyond it. Page numbering follows the task's page list (route 101 begins on page 6 with its intro; first entries on page 7). Pages 3-5 are maps and page 8 is an advertisement.",
+ "routes": [
+  {
+   "route": "91",
+   "origin": "Albany, N. Y.",
+   "destination": "Troy, N. Y.",
+   "total_mi": 8.3,
+   "reverse_route": "94",
+   "surface": "This is somewhat longer than the direct route via Broadway but avoids about one-half of the bad pavement. See Note (a).",
+   "complete": true,
+   "places": [
+    {
+     "name": "Albany",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 260,
+     "printed_page": null
+    },
+    {
+     "name": "Troy",
+     "mi": 8.3,
+     "page": 1,
+     "leaf": 260,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "92",
+   "origin": "Albany, N. Y.",
+   "destination": "Troy, N. Y.",
+   "total_mi": 16.2,
+   "reverse_route": "95",
+   "surface": "Via Cohoes. Only good route between Albany and Troy.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Albany",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 260,
+     "printed_page": null
+    },
+    {
+     "name": "Cohoes",
+     "mi": 12.1,
+     "page": 1,
+     "leaf": 260,
+     "printed_page": null
+    },
+    {
+     "name": "Troy",
+     "mi": 16.2,
+     "page": 1,
+     "leaf": 260,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "94",
+   "origin": "Troy, N. Y.",
+   "destination": "Albany, N. Y.",
+   "total_mi": 8.3,
+   "reverse_route": "91",
+   "surface": "Fair route avoiding about one-half of the bad stone pavement.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Troy",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 261,
+     "printed_page": null
+    },
+    {
+     "name": "Albany",
+     "mi": 8.3,
+     "page": 2,
+     "leaf": 261,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "95",
+   "origin": "Troy, N. Y.",
+   "destination": "Albany, N. Y.",
+   "total_mi": 16.2,
+   "reverse_route": "92",
+   "surface": "Via Cohoes.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Troy",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 261,
+     "printed_page": null
+    },
+    {
+     "name": "Cohoes",
+     "mi": 4.1,
+     "page": 2,
+     "leaf": 261,
+     "printed_page": null
+    },
+    {
+     "name": "Albany",
+     "mi": 16.2,
+     "page": 2,
+     "leaf": 261,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "101",
+   "origin": "New York City",
+   "destination": "Greenport, L. I.",
+   "total_mi": 103.9,
+   "reverse_route": "104",
+   "surface": "Via North Shore of Long Island with short cut via Jericho. Note (a). Fair to good dirt roads, some macadam. For greater convenience this route is begun at Queensboro Bridge.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Long Island City",
+     "mi": 0.0,
+     "page": 7,
+     "leaf": 266,
+     "printed_page": null
+    },
+    {
+     "name": "Winfield",
+     "mi": 2.7,
+     "page": 7,
+     "leaf": 266,
+     "printed_page": null
+    },
+    {
+     "name": "Corona",
+     "mi": 4.7,
+     "page": 7,
+     "leaf": 266,
+     "printed_page": null
+    },
+    {
+     "name": "Flushing",
+     "mi": 6.6,
+     "page": 7,
+     "leaf": 266,
+     "printed_page": null
+    },
+    {
+     "name": "Bayside",
+     "mi": 10.1,
+     "page": 9,
+     "leaf": 268,
+     "printed_page": null
+    },
+    {
+     "name": "Little Neck",
+     "mi": 12.0,
+     "page": 9,
+     "leaf": 268,
+     "printed_page": null
+    },
+    {
+     "name": "Manhasset",
+     "mi": 14.2,
+     "page": 9,
+     "leaf": 268,
+     "printed_page": null
+    },
+    {
+     "name": "Manhasset Hills",
+     "mi": 14.7,
+     "page": 9,
+     "leaf": 268,
+     "printed_page": null
+    },
+    {
+     "name": "Roslyn",
+     "mi": 17.6,
+     "page": 9,
+     "leaf": 268,
+     "printed_page": null
+    },
+    {
+     "name": "E. Norwich",
+     "mi": 24.4,
+     "page": 9,
+     "leaf": 268,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
