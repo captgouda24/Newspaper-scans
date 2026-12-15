@@ -1,0 +1,116 @@
+{
+ "issue": "ML_scsn93067794_18890905e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5607,
+   "ocr_real_words": 0.821,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.805,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2819,
+   "ocr_real_words": 0.836,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.809,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2792,
+   "ocr_real_words": 0.773,
+   "ocr_clean": 0.914,
+   "ocr_digits": 0.075,
+   "ocr_q": 0.722,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6441,
+   "ocr_real_words": 0.81,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.8,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "scsn93067794_18890905_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.78,
+    0.264,
+    0.954,
+    0.35
+   ],
+   "ocr_hint": "August Some Statement Corrected by Jft",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "sc",
+  "host": "historicnewspapers.sc.edu",
+  "title_id": "scsn93067794",
+  "source_title_id": "sn93067794",
+  "source_title": "The Darlington news.",
+  "town": "Darlington",
+  "state": "South Carolina",
+  "source_issue": "Psc_sn93067794e1_18890905",
+  "source_shard": "20261215-065015_00027",
+  "pages": [
+   1
+  ],
+  "page_urls": {
+   "1": "https://historicnewspapers.sc.edu/lccn/sn93067794/1889-09-05/ed-1/seq-1.jp2"
+  },
+  "lccn": "sn93067794",
+  "county": "Darlington",
+  "ark": "sn93067794e1",
+  "item_url": "",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00294,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
