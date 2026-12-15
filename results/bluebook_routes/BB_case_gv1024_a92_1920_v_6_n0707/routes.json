@@ -1,0 +1,254 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1920_v_6_n0707",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1920_v_6",
+ "title": "Official Automobile Blue Book 1920, vol. 6",
+ "year": 1920,
+ "volume": "6",
+ "region": "Southeastern States",
+ "leaves": [
+  707,
+  708,
+  709,
+  710,
+  711,
+  712
+ ],
+ "extra_leaves": [
+  713,
+  714,
+  715
+ ],
+ "none_found": false,
+ "notes": "Route 641 header is on page 7 (EXTRA) so it is excluded. Route 637 restarts at Holly Hill (0.0 = 48.6 from Charleston); later figures were rebased by adding 48.6.",
+ "routes": [
+  {
+   "route": "635",
+   "origin": "Columbia",
+   "destination": "Charleston, S. C.",
+   "total_mi": 113.7,
+   "reverse_route": "636",
+   "surface": "Via Holly Hill. Clay roads most of the way with a few sandy stretches.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Columbia",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 707,
+     "printed_page": null
+    },
+    {
+     "name": "New Brookland",
+     "mi": 1.3,
+     "page": 1,
+     "leaf": 707,
+     "printed_page": null
+    },
+    {
+     "name": "Cameron",
+     "mi": 40.9,
+     "page": 1,
+     "leaf": 707,
+     "printed_page": null
+    },
+    {
+     "name": "Holly Hill",
+     "mi": 65.1,
+     "page": 1,
+     "leaf": 707,
+     "printed_page": null
+    },
+    {
+     "name": "Charleston",
+     "mi": 113.7,
+     "page": 2,
+     "leaf": 708,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "636",
+   "origin": "Charleston",
+   "destination": "Columbia, S. C.",
+   "total_mi": 113.7,
+   "reverse_route": "635",
+   "surface": "Via Holly Hill. Clay roads most of the way, with a few sandy stretches.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Charleston",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 708,
+     "printed_page": null
+    },
+    {
+     "name": "Holly Hill",
+     "mi": 48.6,
+     "page": 2,
+     "leaf": 708,
+     "printed_page": null
+    },
+    {
+     "name": "Cameron",
+     "mi": 72.8,
+     "page": 2,
+     "leaf": 708,
+     "printed_page": null
+    },
+    {
+     "name": "New Brookland",
+     "mi": 112.4,
+     "page": 3,
+     "leaf": 709,
+     "printed_page": null
+    },
+    {
+     "name": "Columbia",
+     "mi": 113.7,
+     "page": 3,
+     "leaf": 709,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "637",
+   "origin": "Charleston, S. C.",
+   "destination": "Augusta, Ga.",
+   "total_mi": 154.3,
+   "reverse_route": "218",
+   "surface": "Via Orangeburg and Aiken. Sand-clay and dirt road all the way; several rough stretches and a few sandy spots.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Charleston",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 709,
+     "printed_page": null
+    },
+    {
+     "name": "Holly Hill",
+     "mi": 48.6,
+     "printed_mi": 0.0,
+     "note": "reset",
+     "page": 3,
+     "leaf": 709,
+     "printed_page": null
+    },
+    {
+     "name": "Orangeburg",
+     "mi": 78.9,
+     "printed_mi": 30.3,
+     "note": "reset",
+     "page": 3,
+     "leaf": 709,
+     "printed_page": null
+    },
+    {
+     "name": "Neeses",
+     "mi": 95.2,
+     "printed_mi": 46.6,
+     "note": "reset",
+     "page": 4,
+     "leaf": 710,
+     "printed_page": null
+    },
+    {
+     "name": "Springfield",
+     "mi": 105.1,
+     "printed_mi": 56.5,
+     "note": "reset",
+     "page": 4,
+     "leaf": 710,
+     "printed_page": null
+    },
+    {
+     "name": "Williston",
+     "mi": 116.0,
+     "printed_mi": 67.4,
+     "note": "reset",
+     "page": 4,
+     "leaf": 710,
+     "printed_page": null
+    },
+    {
+     "name": "Windsor",
+     "mi": 124.3,
+     "printed_mi": 75.7,
+     "note": "reset",
+     "page": 4,
+     "leaf": 710,
+     "printed_page": null
+    },
+    {
+     "name": "Oakwood",
+     "mi": 130.3,
+     "printed_mi": 81.7,
+     "note": "reset",
+     "page": 4,
+     "leaf": 710,
+     "printed_page": null
+    },
+    {
+     "name": "Montmorenci",
+     "mi": 132.1,
+     "printed_mi": 83.5,
+     "note": "reset",
+     "page": 4,
+     "leaf": 710,
+     "printed_page": null
+    },
+    {
+     "name": "Aiken",
+     "mi": 137.7,
+     "printed_mi": 89.1,
+     "note": "reset",
+     "page": 4,
+     "leaf": 710,
+     "printed_page": null
+    },
+    {
+     "name": "Warrenville",
+     "mi": 143.1,
+     "printed_mi": 94.5,
+     "note": "reset",
+     "page": 4,
+     "leaf": 710,
+     "printed_page": null
+    },
+    {
+     "name": "Langley",
+     "mi": 146.2,
+     "printed_mi": 97.6,
+     "note": "reset",
+     "page": 4,
+     "leaf": 710,
+     "printed_page": null
+    },
+    {
+     "name": "Clearwater",
+     "mi": 149.4,
+     "printed_mi": 100.8,
+     "note": "reset",
+     "page": 4,
+     "leaf": 710,
+     "printed_page": null
+    },
+    {
+     "name": "Augusta",
+     "mi": 154.3,
+     "printed_mi": 105.7,
+     "note": "reset",
+     "page": 4,
+     "leaf": 710,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
