@@ -1,0 +1,125 @@
+{
+ "issue": "ML_sn83016107_18980617e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7329,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.926,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mdu:batch_mdu_henson_ver01:data:sn83016107:00415625571:1898061701:0520"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7483,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mdu:batch_mdu_henson_ver01:data:sn83016107:00415625571:1898061701:0521"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11609,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.938,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mdu:batch_mdu_henson_ver01:data:sn83016107:00415625571:1898061701:0522"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7047,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.096,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mdu:batch_mdu_henson_ver01:data:sn83016107:00415625571:1898061701:0523"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83016107_18980617_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.276,
+    0.089,
+    0.406,
+    0.229
+   ],
+   "ocr_hint": "General Commission Merchants, Flour, Grain\nFeeds, Seeds and Canned Goods, 10*2 South\nStreet, Baltimore, Md.\nMilling Wheat 92 \u00a9 93\nWhite Corn . 36 \u00ae 36H\nYellow C",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn83016107_18980617_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.508,
+    0.236,
+    0.639,
+    0.38
+   ],
+   "ocr_hint": "Highest cash prices paid. Also 100.000\nTomato Plants for sale. J. Barnes Bailey,\nForest Hill, Md : dec3l\nCharles Voltz, Calvary, Md. 3ju3t\n32#\u2019Wanted.\u2014Operators",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   4
+  ],
+  "failed": [
+   3
+  ],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00522,
+  "audit": false,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
