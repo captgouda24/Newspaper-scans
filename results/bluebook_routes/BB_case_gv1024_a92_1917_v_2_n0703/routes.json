@@ -1,0 +1,382 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1917_v_2_n0703",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1917_v_2",
+ "title": "Official Automobile Blue Book 1917, vol. 2",
+ "year": 1917,
+ "volume": "2",
+ "region": "New England, adjacent Canada and Maritime Provinces",
+ "leaves": [
+  703,
+  704,
+  705,
+  706,
+  707,
+  708
+ ],
+ "extra_leaves": [
+  709,
+  710,
+  711
+ ],
+ "none_found": false,
+ "notes": "Somerville left-column total partly illegible (75.?), rebuilt as 75.0 + 0.1.",
+ "routes": [
+  {
+   "route": "424a",
+   "origin": "Hopkinton, N. H.",
+   "destination": "Bradford, N. H.",
+   "total_mi": 17.9,
+   "reverse_route": "456",
+   "surface": "Via Henniker.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Hopkinton",
+     "mi": 0.0,
+     "printed_mi": 7.8,
+     "note": "start point",
+     "page": 1,
+     "leaf": 703,
+     "printed_page": null
+    },
+    {
+     "name": "Henniker",
+     "mi": 8.6,
+     "printed_mi": 16.4,
+     "note": "rebased",
+     "page": 1,
+     "leaf": 703,
+     "printed_page": null
+    },
+    {
+     "name": "Bradford",
+     "mi": 17.9,
+     "printed_mi": 25.7,
+     "note": "rebased",
+     "page": 1,
+     "leaf": 703,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "425",
+   "origin": "Concord",
+   "destination": "Keene, N. H.",
+   "total_mi": 51.2,
+   "reverse_route": "443",
+   "surface": "Via Hopkinton, Henniker, Hillsboro and Munsonville. This is the shortest connection from the Capital to Keene—optional way is Route 426. About 15 miles macadam; balance dirt and gravel thru rolling country.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Concord",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 703,
+     "printed_page": null
+    },
+    {
+     "name": "Hopkinton",
+     "mi": 7.8,
+     "page": 1,
+     "leaf": 703,
+     "printed_page": null
+    },
+    {
+     "name": "Henniker",
+     "mi": 16.4,
+     "page": 2,
+     "leaf": 704,
+     "printed_page": null
+    },
+    {
+     "name": "Hillsboro",
+     "mi": 23.3,
+     "page": 2,
+     "leaf": 704,
+     "printed_page": null
+    },
+    {
+     "name": "Hillsboro Lower Village",
+     "mi": 26.0,
+     "page": 2,
+     "leaf": 704,
+     "printed_page": null
+    },
+    {
+     "name": "South Stoddard",
+     "mi": 35.8,
+     "page": 2,
+     "leaf": 704,
+     "printed_page": null
+    },
+    {
+     "name": "Munsonville",
+     "mi": 40.5,
+     "page": 2,
+     "leaf": 704,
+     "printed_page": null
+    },
+    {
+     "name": "E. Sullivan",
+     "mi": 44.2,
+     "page": 2,
+     "leaf": 704,
+     "printed_page": null
+    },
+    {
+     "name": "Keene",
+     "mi": 51.2,
+     "page": 2,
+     "leaf": 704,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "426",
+   "origin": "Concord",
+   "destination": "Keene, N. H.",
+   "total_mi": 57.1,
+   "reverse_route": "443A",
+   "surface": "Via Hillsboro, Antrim, Hancock, Dublin and Marlboro. An option to Route 425. Dirt from Hillsboro to Dublin; balance alternating stretches of gravel, dirt and macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Concord",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 704,
+     "printed_page": null
+    },
+    {
+     "name": "Hillsboro",
+     "mi": 23.3,
+     "page": 2,
+     "leaf": 704,
+     "printed_page": null
+    },
+    {
+     "name": "Antrim",
+     "mi": 30.7,
+     "page": 2,
+     "leaf": 704,
+     "printed_page": null
+    },
+    {
+     "name": "Hancock",
+     "mi": 36.5,
+     "page": 2,
+     "leaf": 704,
+     "printed_page": null
+    },
+    {
+     "name": "Dublin",
+     "mi": 43.9,
+     "page": 3,
+     "leaf": 705,
+     "printed_page": null
+    },
+    {
+     "name": "Marlboro",
+     "mi": 52.5,
+     "page": 3,
+     "leaf": 705,
+     "printed_page": null
+    },
+    {
+     "name": "Keene",
+     "mi": 57.1,
+     "page": 3,
+     "leaf": 705,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "428",
+   "origin": "Concord, N. H.",
+   "destination": "Boston, Mass.",
+   "total_mi": 78.3,
+   "reverse_route": "237",
+   "surface": "Second section of the principal trunk-line from the White Mountains, via Manchester, Nashua, Lowell, Winchester and Medford. Connecting at Winchester with Route 418 to Waltham. For variant, via Harvard Square, Cambridge—see Note (a). All State road.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Concord",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 705,
+     "printed_page": null
+    },
+    {
+     "name": "Pembroke",
+     "mi": 5.8,
+     "page": 3,
+     "leaf": 705,
+     "printed_page": null
+    },
+    {
+     "name": "Suncook",
+     "mi": 7.6,
+     "page": 4,
+     "leaf": 706,
+     "printed_page": null
+    },
+    {
+     "name": "Manchester",
+     "mi": 18.6,
+     "page": 4,
+     "leaf": 706,
+     "printed_page": null
+    },
+    {
+     "name": "W. Manchester",
+     "mi": 19.4,
+     "page": 4,
+     "leaf": 706,
+     "printed_page": null
+    },
+    {
+     "name": "Reed's Ferry",
+     "mi": 27.2,
+     "page": 4,
+     "leaf": 706,
+     "printed_page": null
+    },
+    {
+     "name": "Thornton's Ferry",
+     "mi": 30.7,
+     "page": 4,
+     "leaf": 706,
+     "printed_page": null
+    },
+    {
+     "name": "Nashua, N. H.",
+     "mi": 36.6,
+     "page": 4,
+     "leaf": 706,
+     "printed_page": null
+    },
+    {
+     "name": "Tyngsboro, Mass.",
+     "mi": 43.2,
+     "page": 4,
+     "leaf": 706,
+     "printed_page": null
+    },
+    {
+     "name": "N. Chelmsford",
+     "mi": 46.6,
+     "page": 5,
+     "leaf": 707,
+     "printed_page": null
+    },
+    {
+     "name": "Lowell",
+     "mi": 51.0,
+     "page": 5,
+     "leaf": 707,
+     "printed_page": null
+    },
+    {
+     "name": "Tewksbury",
+     "mi": 55.6,
+     "page": 5,
+     "leaf": 707,
+     "printed_page": null
+    },
+    {
+     "name": "Wilmington",
+     "mi": 61.3,
+     "page": 5,
+     "leaf": 707,
+     "printed_page": null
+    },
+    {
+     "name": "Woburn",
+     "mi": 66.5,
+     "page": 5,
+     "leaf": 707,
+     "printed_page": null
+    },
+    {
+     "name": "Winchester",
+     "mi": 68.6,
+     "page": 6,
+     "leaf": 708,
+     "printed_page": null
+    },
+    {
+     "name": "Medford",
+     "mi": 71.7,
+     "page": 6,
+     "leaf": 708,
+     "printed_page": null
+    },
+    {
+     "name": "Somerville",
+     "mi": 75.1,
+     "note": "rebuilt",
+     "page": 6,
+     "leaf": 708,
+     "printed_page": null
+    },
+    {
+     "name": "Cambridgeport",
+     "mi": 76.5,
+     "page": 6,
+     "leaf": 708,
+     "printed_page": null
+    },
+    {
+     "name": "BOSTON",
+     "mi": 78.3,
+     "page": 6,
+     "leaf": 708,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "428a",
+   "origin": "Winchester, Mass.",
+   "destination": "Boston, Mass.",
+   "total_mi": 10.4,
+   "reverse_route": "237",
+   "surface": "Via Harvard Square.",
+   "complete": true,
+   "places": [
+    {
+     "name": "WINCHESTER",
+     "mi": 0.0,
+     "printed_mi": 68.6,
+     "note": "start point",
+     "page": 6,
+     "leaf": 708,
+     "printed_page": null
+    },
+    {
+     "name": "Cambridge",
+     "mi": 7.4,
+     "printed_mi": 76.0,
+     "note": "rebased",
+     "page": 6,
+     "leaf": 708,
+     "printed_page": null
+    },
+    {
+     "name": "BOSTON",
+     "mi": 10.4,
+     "printed_mi": 79.0,
+     "note": "rebased",
+     "page": 6,
+     "leaf": 708,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
