@@ -1,0 +1,120 @@
+{
+ "issue": "ML_txsn86089296_18860603e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3386,
+   "ocr_real_words": 0.862,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.851,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1142616/m1/1"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3287,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1142616/m1/2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3110,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1142616/m1/3"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4998,
+   "ocr_real_words": 0.81,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.098,
+   "ocr_q": 0.796,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1142616/m1/4"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "txsn86089296_18860603_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.695,
+    0.219,
+    0.863,
+    0.309
+   ],
+   "ocr_hint": "Highest cash prices paid",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "tx",
+  "host": "texashistory.unt.edu",
+  "title_id": "txsn86089296",
+  "source_title_id": "sn86089296",
+  "source_title": "The Wills Point Chronicle",
+  "town": "Wills Point",
+  "state": "Texas",
+  "source_issue": "Ptx_metapth1142616_18860603",
+  "source_shard": "20261215-091454_00097",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1142616/m1/3/full/max/0/default.jpg"
+  },
+  "lccn": "sn86089296",
+  "county": "Van Zandt County",
+  "ark": "metapth1142616",
+  "item_url": "",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00224,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
