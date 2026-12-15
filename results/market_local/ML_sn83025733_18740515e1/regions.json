@@ -1,0 +1,127 @@
+{
+ "issue": "ML_sn83025733_18740515e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4125,
+   "ocr_real_words": 0.689,
+   "ocr_clean": 0.918,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.646,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:txdn:batch_txdn_bentley_ver01:data:sn83025733:00200297532:1874051501:0714"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4496,
+   "ocr_real_words": 0.742,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.709,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:txdn:batch_txdn_bentley_ver01:data:sn83025733:00200297532:1874051501:0715"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3774,
+   "ocr_real_words": 0.712,
+   "ocr_clean": 0.922,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.67,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:txdn:batch_txdn_bentley_ver01:data:sn83025733:00200297532:1874051501:0716"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6460,
+   "ocr_real_words": 0.681,
+   "ocr_clean": 0.903,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.628,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:txdn:batch_txdn_bentley_ver01:data:sn83025733:00200297532:1874051501:0717"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83025733_18740515_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.44,
+    0.0,
+    1.0,
+    0.56
+   ],
+   "ocr_hint": "haiku screen: r1c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  },
+  {
+   "page_id": "sn83025733_18740515_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.44,
+    0.44,
+    1.0,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  4
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 2,
+  "cost_usd": 0.0057,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4,
+   6,
+   7
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
