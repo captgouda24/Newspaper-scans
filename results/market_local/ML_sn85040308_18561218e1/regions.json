@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85040308_18561218e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8656,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 11778,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8855,
+   "ocr_real_words": 0.822,
+   "ocr_clean": 0.935,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.785,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11817,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.113,
+   "ocr_q": 0.868,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85040308_18561218_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.374,
+    0.81,
+    0.505,
+    0.959
+   ],
+   "ocr_hint": "tory Territory were corrected by the\nof the Fderal Government. Theabom Theabominations -\ninations Theabominations of polygamy, and the outrages\nof a theocratic ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85040308_18561218_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.614,
+    0.358,
+    0.728,
+    0.484
+   ],
+   "ocr_hint": "Winter Wheat, Do o 1,00\nSpring Wheat, 78 s 82\nBarley, 1,00 a 1.25\nShelled Corn 10 ctn. for 6u lbs.\nCam, in the ear, per bus 25 a 28\nOats, 30 a 31\nFntatun new 4u",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00205,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
