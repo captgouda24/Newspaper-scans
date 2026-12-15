@@ -1,0 +1,144 @@
+{
+ "issue": "ML_sn90050272_18770215e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9563,
+   "ocr_real_words": 0.958,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.968,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:arhi:batch_arhi_jupiter_ver01:data:sn90050272:00513688787:1877021501:0021"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 4638,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.917,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:arhi:batch_arhi_jupiter_ver01:data:sn90050272:00513688787:1877021501:0022"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5074,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:arhi:batch_arhi_jupiter_ver01:data:sn90050272:00513688787:1877021501:0023"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7849,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:arhi:batch_arhi_jupiter_ver01:data:sn90050272:00513688787:1877021501:0024"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn90050272_18770215_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.17,
+    0.166,
+    0.312,
+    0.263
+   ],
+   "ocr_hint": "be corrected by repudiation; even were\nit so, the evil would be preferable to\nthe remedy.\u201d",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn90050272_18770215_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.298,
+    0.708,
+    0.442,
+    0.843
+   ],
+   "ocr_hint": "Apples\u2014green. pel bushel.,.. 75 @ 125\ndried, per pound 5 @ 6\nBacon\u2014clear sides, \u201c \u2014 @ 12\nhams, \u201c (di 12\nshoulders, \u201c \u2014 @ 8\nButler, per pound, 10 @ 15\nCoffee, \u201c ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn90050272_18770215_e1_s02",
+    "box": [
+     0.297,
+     0.867,
+     0.441,
+     0.998
+    ],
+    "ocr_hint": "Wool, \u201c \u2014 @ 40\nLatest Bt. Louis Market.\nWheat\u2014dull and lower, quoted at $1.45,\nCorn\u2014dull, 33c.\nOats\u2014market dull, 33c. bid for white, none\noff red.\nBacon\u2014clear s",
+    "distant_cities": [
+     "st louis"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00344,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
