@@ -1,0 +1,132 @@
+{
+ "issue": "ML_sn83016368_18710805e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9472,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.935,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mdu:batch_mdu_indianhead_ver01:data:sn83016368:0041562749A:1871080501:0092"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 12025,
+   "ocr_real_words": 0.956,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.967,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mdu:batch_mdu_indianhead_ver01:data:sn83016368:0041562749A:1871080501:0093"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11469,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.941,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mdu:batch_mdu_indianhead_ver01:data:sn83016368:0041562749A:1871080501:0094"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6100,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.929,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mdu:batch_mdu_indianhead_ver01:data:sn83016368:0041562749A:1871080501:0095"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83016368_18710805_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.741,
+    0.443,
+    0.865,
+    0.592
+   ],
+   "ocr_hint": "BALTIMORE MARKETS.\nFLOUR\u2014Howard st. Super $ 4.50(455.50\n\u201c \u201c Family 0.75(4 7.50\nRye Flour 5.25(4 5.50\nCorn Meal\u2014City Mills 3.75(4 4.00\nGRAIN\u2014Red Wheat 1.33(4 1.4",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn83016368_18710805_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.851,
+    0.751,
+    0.971,
+    0.882
+   ],
+   "ocr_hint": "Highest Prices Paid for\nAugust 13.\u20141 y.\nJOHN D. HAMMOND & CO.,\nmTJt HARNESS,\nTRUNK, \u201e",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83016368_18710805_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.243,
+    0.342,
+    0.371,
+    0.511
+   ],
+   "ocr_hint": "prices iu the Baltimore markets on Wednesday\nlast:\nBeef, Toiler House....\u2014a2q Butter, cooking . 'JTt.i-J)\nBeef, Kirloin 2UaOO Lard, per lb IXa2O\nRoasting pieces",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2,
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00432,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
