@@ -1,0 +1,258 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1915_v_3_n0882",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1915_v_3",
+ "title": "Official Automobile Blue Book 1915, vol. 3",
+ "year": 1915,
+ "volume": "3",
+ "region": "NJ, PA and the South",
+ "leaves": [
+  882,
+  883,
+  884,
+  885,
+  886
+ ],
+ "extra_leaves": [
+  887,
+  888,
+  889
+ ],
+ "none_found": false,
+ "notes": "Route 725 ends at the Portsmouth-Norfolk Ferry (120.6 m), after which the text says to go on to Norfolk; Norfolk is given the header total. Route 725R continues onto page 6 (extra page). Route 726 header is on page 6 and is left to the next task.",
+ "routes": [
+  {
+   "route": "725",
+   "origin": "Richmond",
+   "destination": "Norfolk, Va.",
+   "total_mi": 120.6,
+   "reverse_route": "725R",
+   "surface": "Via Petersburg and Suffolk. This is far from being a first-class road, there being much bad sand and many mud holes.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Richmond",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 882,
+     "printed_page": null
+    },
+    {
+     "name": "Manchester",
+     "mi": 1.9,
+     "page": 1,
+     "leaf": 882,
+     "printed_page": null
+    },
+    {
+     "name": "Petersburg",
+     "mi": 22.6,
+     "page": 1,
+     "leaf": 882,
+     "printed_page": null
+    },
+    {
+     "name": "Estes",
+     "mi": 30.7,
+     "page": 1,
+     "leaf": 882,
+     "printed_page": null
+    },
+    {
+     "name": "Disputanta",
+     "mi": 37.8,
+     "page": 2,
+     "leaf": 883,
+     "printed_page": null
+    },
+    {
+     "name": "Waverly",
+     "mi": 49.5,
+     "page": 2,
+     "leaf": 883,
+     "printed_page": null
+    },
+    {
+     "name": "Wakefield",
+     "mi": 58.9,
+     "page": 2,
+     "leaf": 883,
+     "printed_page": null
+    },
+    {
+     "name": "Windsor",
+     "mi": 84.3,
+     "page": 3,
+     "leaf": 884,
+     "printed_page": null
+    },
+    {
+     "name": "Kings Ferry",
+     "mi": 91.7,
+     "page": 3,
+     "leaf": 884,
+     "printed_page": null
+    },
+    {
+     "name": "Suffolk",
+     "mi": 98.1,
+     "page": 3,
+     "leaf": 884,
+     "printed_page": null
+    },
+    {
+     "name": "Morris Fork",
+     "mi": 106.4,
+     "page": 3,
+     "leaf": 884,
+     "printed_page": null
+    },
+    {
+     "name": "Shoulder Hill",
+     "mi": 110.1,
+     "page": 3,
+     "leaf": 884,
+     "printed_page": null
+    },
+    {
+     "name": "Hodges Ferry",
+     "mi": 113.8,
+     "page": 3,
+     "leaf": 884,
+     "printed_page": null
+    },
+    {
+     "name": "Norfolk",
+     "mi": 120.6,
+     "page": 3,
+     "leaf": 884,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "725R",
+   "origin": "Norfolk",
+   "destination": "Richmond, Va.",
+   "total_mi": 120.6,
+   "reverse_route": "725",
+   "surface": "Via Suffolk & Petersburg. Bad sand and ruts to Petersburg. Balance fine. Descriptive Outline in Route 725.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Norfolk",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 885,
+     "printed_page": null
+    },
+    {
+     "name": "Hodge's Ferry",
+     "mi": 6.8,
+     "page": 4,
+     "leaf": 885,
+     "printed_page": null
+    },
+    {
+     "name": "Shoulder Hill",
+     "mi": 10.5,
+     "page": 4,
+     "leaf": 885,
+     "printed_page": null
+    },
+    {
+     "name": "Morris Fork",
+     "mi": 14.2,
+     "page": 4,
+     "leaf": 885,
+     "printed_page": null
+    },
+    {
+     "name": "Stevers",
+     "mi": 19.1,
+     "page": 4,
+     "leaf": 885,
+     "printed_page": null
+    },
+    {
+     "name": "Suffolk",
+     "mi": 21.6,
+     "page": 4,
+     "leaf": 885,
+     "printed_page": null
+    },
+    {
+     "name": "King's Forks",
+     "mi": 28.9,
+     "page": 4,
+     "leaf": 885,
+     "printed_page": null
+    },
+    {
+     "name": "Windsor",
+     "mi": 36.3,
+     "page": 4,
+     "leaf": 885,
+     "printed_page": null
+    },
+    {
+     "name": "Zuni",
+     "mi": 44.1,
+     "page": 5,
+     "leaf": 886,
+     "printed_page": null
+    },
+    {
+     "name": "Ivor",
+     "mi": 52.9,
+     "page": 5,
+     "leaf": 886,
+     "printed_page": null
+    },
+    {
+     "name": "Wakefield",
+     "mi": 61.7,
+     "page": 5,
+     "leaf": 886,
+     "printed_page": null
+    },
+    {
+     "name": "Waverly",
+     "mi": 71.1,
+     "page": 5,
+     "leaf": 886,
+     "printed_page": null
+    },
+    {
+     "name": "Disputanta",
+     "mi": 82.8,
+     "page": 5,
+     "leaf": 886,
+     "printed_page": null
+    },
+    {
+     "name": "Estes",
+     "mi": 89.9,
+     "page": 6,
+     "leaf": 887,
+     "printed_page": null
+    },
+    {
+     "name": "Petersburg",
+     "mi": 98.0,
+     "page": 6,
+     "leaf": 887,
+     "printed_page": null
+    },
+    {
+     "name": "Richmond",
+     "mi": 120.6,
+     "page": 6,
+     "leaf": 887,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
