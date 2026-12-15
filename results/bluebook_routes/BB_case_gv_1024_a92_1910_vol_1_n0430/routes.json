@@ -1,0 +1,255 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv_1024_a92_1910_vol_1_n0430",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv_1024_a92_1910_vol_1",
+ "title": "Official Automobile Blue Book 1910, vol. 1",
+ "year": 1910,
+ "volume": "1",
+ "region": "New York and Canada",
+ "leaves": [
+  430,
+  431,
+  432,
+  433,
+  434
+ ],
+ "extra_leaves": [
+  435,
+  436,
+  437
+ ],
+ "none_found": false,
+ "notes": "Route 225's directions end at Malone (61.4 m); the book continues the trip to Ogdensburg (130.4 m total = 61.4 + 69.0) as Route 226, so Route 225 is marked incomplete on these pages. Pages 4-5 skip mileages 36.1 to 47.4. Route 226 has no road paragraph.",
+ "routes": [
+  {
+   "route": "223",
+   "origin": "Elizabethtown",
+   "destination": "Malone, N. Y.",
+   "total_mi": 92.3,
+   "reverse_route": "335",
+   "surface": "This is not an easy route, but it is the most practicable way from that part of the Adirondacks of which Elizabethtown is the natural center to the Thousand Islands. The greater part of the trip is over rough roads, with frequent stretches of sand, relieved by a few improved stretches in the vicinity of Lake Placid and Saranac Lake.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Elizabethtown",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 430,
+     "printed_page": null
+    },
+    {
+     "name": "Keene Center",
+     "mi": 12.4,
+     "page": 1,
+     "leaf": 430,
+     "printed_page": null
+    },
+    {
+     "name": "Upper Jay",
+     "mi": 18.5,
+     "page": 2,
+     "leaf": 431,
+     "printed_page": null
+    },
+    {
+     "name": "Lake Placid",
+     "mi": 33.9,
+     "page": 3,
+     "leaf": 432,
+     "printed_page": null
+    },
+    {
+     "name": "Saranac Lake",
+     "mi": 44.1,
+     "page": 3,
+     "leaf": 432,
+     "printed_page": null
+    },
+    {
+     "name": "McCullums",
+     "mi": 64.0,
+     "page": 3,
+     "leaf": 432,
+     "printed_page": null
+    },
+    {
+     "name": "Meacham Lake",
+     "mi": 68.9,
+     "page": 3,
+     "leaf": 432,
+     "printed_page": null
+    },
+    {
+     "name": "Duane Center",
+     "mi": 75.8,
+     "page": 3,
+     "leaf": 432,
+     "printed_page": null
+    },
+    {
+     "name": "Malone",
+     "mi": 92.3,
+     "page": 3,
+     "leaf": 432,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "225",
+   "origin": "Plattsburgh",
+   "destination": "Ogdensburg, N. Y.",
+   "total_mi": 130.4,
+   "reverse_route": "334",
+   "surface": "Macadam to Mooers, dirt and sand road (with some clay) most of way to and through Malone and Potsdam to Canton; unexcelled macadam Canton to Ogdensburg, with connecting route, Canton to Watertown. Not heavily traveled between Mooers and Malone, but not difficult for semi-mountainous country.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Plattsburgh",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 433,
+     "printed_page": null
+    },
+    {
+     "name": "East Beekmantown",
+     "mi": 4.6,
+     "page": 4,
+     "leaf": 433,
+     "printed_page": null
+    },
+    {
+     "name": "Beekmantown",
+     "mi": 6.6,
+     "page": 4,
+     "leaf": 433,
+     "printed_page": null
+    },
+    {
+     "name": "W. Chazy",
+     "mi": 10.3,
+     "page": 4,
+     "leaf": 433,
+     "printed_page": null
+    },
+    {
+     "name": "Sciota",
+     "mi": 16.2,
+     "page": 4,
+     "leaf": 433,
+     "printed_page": null
+    },
+    {
+     "name": "Mooers",
+     "mi": 21.4,
+     "page": 4,
+     "leaf": 433,
+     "printed_page": null
+    },
+    {
+     "name": "Ellenburg P. O.",
+     "mi": 33.4,
+     "page": 4,
+     "leaf": 433,
+     "printed_page": null
+    },
+    {
+     "name": "Ellenburg Corners",
+     "mi": 36.1,
+     "page": 4,
+     "leaf": 433,
+     "printed_page": null
+    },
+    {
+     "name": "Chateaugay",
+     "mi": 49.0,
+     "page": 5,
+     "leaf": 434,
+     "printed_page": null
+    },
+    {
+     "name": "Burke",
+     "mi": 54.1,
+     "page": 5,
+     "leaf": 434,
+     "printed_page": null
+    },
+    {
+     "name": "Malone",
+     "mi": 61.4,
+     "page": 5,
+     "leaf": 434,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "226",
+   "origin": "Malone",
+   "destination": "Ogdensburg, N. Y.",
+   "total_mi": 69.0,
+   "reverse_route": "333",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Malone",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 434,
+     "printed_page": null
+    },
+    {
+     "name": "North Bangor",
+     "mi": 5.5,
+     "page": 5,
+     "leaf": 434,
+     "printed_page": null
+    },
+    {
+     "name": "Bangor",
+     "mi": 7.6,
+     "page": 5,
+     "leaf": 434,
+     "printed_page": null
+    },
+    {
+     "name": "Nicholville",
+     "mi": 22.9,
+     "page": 5,
+     "leaf": 434,
+     "printed_page": null
+    },
+    {
+     "name": "Hopkinton",
+     "mi": 25.4,
+     "page": 5,
+     "leaf": 434,
+     "printed_page": null
+    },
+    {
+     "name": "Potsdam",
+     "mi": 39.5,
+     "page": 5,
+     "leaf": 434,
+     "printed_page": null
+    },
+    {
+     "name": "Canton",
+     "mi": 50.4,
+     "page": 5,
+     "leaf": 434,
+     "printed_page": null
+    },
+    {
+     "name": "Ogdensburg",
+     "mi": 69.0,
+     "page": 6,
+     "leaf": 435,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
