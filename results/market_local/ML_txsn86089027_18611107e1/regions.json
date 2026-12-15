@@ -1,0 +1,88 @@
+{
+ "issue": "ML_txsn86089027_18611107e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4776,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth179321/m1/1"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3072,
+   "ocr_real_words": 0.839,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.835,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth179321/m1/2"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "txsn86089027_18611107_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.197,
+    0.889,
+    0.347,
+    0.975
+   ],
+   "ocr_hint": "Country produce dry hides dsc taken",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "tx",
+  "host": "texashistory.unt.edu",
+  "title_id": "txsn86089027",
+  "source_title_id": "sn86089027",
+  "source_title": "The Navarro Express",
+  "town": "Corsicana",
+  "state": "Texas",
+  "source_issue": "Ptx_metapth179321_18611107",
+  "source_shard": "20261214-221023_00086",
+  "pages": [
+   2
+  ],
+  "page_urls": {
+   "2": "https://texashistory.unt.edu/iiif/ark:/67531/metapth179321/m1/2/full/max/0/default.jpg"
+  },
+  "lccn": "sn86089027",
+  "county": "Navarro County",
+  "ark": "metapth179321",
+  "item_url": "",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00184,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
