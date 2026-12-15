@@ -1,0 +1,123 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84022650_18910918e1",
+ "pages_checked": [
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.27,
+    0.35,
+    0.43,
+    0.45
+   ],
+   "distant": false,
+   "heading": "The Wheat Market",
+   "market_place": "Corvallis",
+   "date_text": "yesterday",
+   "source_text": null,
+   "note": "Wheat was 80 cents in Corvallis yesterday",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "80 cents",
+     "per_text": "per bu",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Corvallis",
+    "state": "OR",
+    "lat": 44.571648,
+    "lon": -123.277703,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.27,
+    0.35,
+    0.43,
+    0.45
+   ],
+   "distant": false,
+   "heading": "The Wheat Market (Albany)",
+   "market_place": "Albany",
+   "date_text": "yesterday",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "80[¾] cents",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Albany",
+    "state": "OR",
+    "lat": 44.6365107,
+    "lon": -123.1059282,
+    "miles": 9.6,
+    "tier": "nearby",
+    "terminal": false,
+    "cls": "local"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.27,
+    0.35,
+    0.43,
+    0.45
+   ],
+   "distant": false,
+   "heading": "The Wheat Market (Salem)",
+   "market_place": "Salem",
+   "date_text": "yesterday",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "77 cents",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Salem",
+    "state": "OR",
+    "lat": 44.9428975,
+    "lon": -123.0350963,
+    "miles": 28.3,
+    "tier": "nearby",
+    "terminal": false,
+    "cls": "nearby"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Albany figure printed as \"80⅔\"-like fraction, uncertain; Last Saturday quotes (Salem 77, Albany 78½, Corvallis 80) omitted as past prices in the same paragraph."
+}
