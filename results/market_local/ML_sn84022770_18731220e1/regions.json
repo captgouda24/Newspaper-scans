@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn84022770_18731220e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4533,
+   "ocr_real_words": 0.944,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.952,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wa:batch_wa_juno_ver02:data:sn84022770:00200291062:1873122001:0987"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4982,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.941,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wa:batch_wa_juno_ver02:data:sn84022770:00200291062:1873122001:0988"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 4598,
+   "ocr_real_words": 0.858,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.124,
+   "ocr_q": 0.837,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wa:batch_wa_juno_ver02:data:sn84022770:00200291062:1873122001:0989"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6182,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.798,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wa:batch_wa_juno_ver02:data:sn84022770:00200291062:1873122001:0990"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84022770_18731220_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.205,
+    0.004,
+    0.366,
+    0.194
+   ],
+   "ocr_hint": "Flour. Oregon City, XXX f blil.. 7 sfirss 00\nMiddling*. V t'\"i 35 Officio no\nCorn Meal. Wlltel 4 00W4 50\n\u2022 \u2022round Itarlev {> ton 35 00fs.40 00\nItran and Shorts,",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84022770_18731220_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.206,
+    0.285,
+    0.367,
+    0.423
+   ],
+   "ocr_hint": "Sheep, \\> head 3 00(J?.4 (X)\nOnions, V bushel 1 Outfit 50\nPotatoes, s<lsfio\nMutter, Kastern, in tubs, y lb S3\u00ael7H\nCheese, '\u2022 1HW.25\nCured Meats, llams ICM2S\nLar",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84022770_18731220_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.5,
+    0.426,
+    0.658,
+    0.588
+   ],
+   "ocr_hint": "Produce. R. A.\nNov. 26, 1871. 4:tf\nCarlton House.\nJOHN VAN WORM Kit, PROPRIETOR.\n\\LL who desire a good boarding place will\ndo well to put up at thealxive house,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00513,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
