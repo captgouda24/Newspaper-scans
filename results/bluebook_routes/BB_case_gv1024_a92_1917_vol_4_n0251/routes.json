@@ -1,0 +1,511 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1917_vol_4_n0251",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1917_vol_4",
+ "title": "Official Automobile Blue Book 1917, vol. 4",
+ "year": 1917,
+ "volume": "4",
+ "region": "OH, MI, IN, KY with extensions into NY, PA, TN, IL",
+ "leaves": [
+  251,
+  252,
+  253,
+  254,
+  255,
+  256,
+  257,
+  258
+ ],
+ "extra_leaves": [
+  259,
+  260,
+  261
+ ],
+ "none_found": false,
+ "notes": "Left total column is cut off on several pages, so many totals are rebuilt from the intermediate distances. Dick and Wabash on Route 205 have their figures cut off at the right edge. Route 216 and Route 218 headers are on EXTRA pages and are not listed.",
+ "routes": [
+  {
+   "route": "205",
+   "origin": "Marion, Ind.",
+   "destination": "Celina, Ohio",
+   "total_mi": 57.5,
+   "reverse_route": "776",
+   "surface": "Via Montpelier, Balbec, Dick, and Wabash. Gravel all the way. This route in conjunction with Route 244 forms an excellent option over Route 204 between Marion and Lima and is preferred by many people.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Marion",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 251,
+     "printed_page": null
+    },
+    {
+     "name": "Roll",
+     "mi": 14.1,
+     "page": 1,
+     "leaf": 251,
+     "printed_page": null
+    },
+    {
+     "name": "Montpelier",
+     "mi": 20.0,
+     "page": 1,
+     "leaf": 251,
+     "printed_page": null
+    },
+    {
+     "name": "Balbec",
+     "mi": 27.0,
+     "page": 1,
+     "leaf": 251,
+     "printed_page": null
+    },
+    {
+     "name": "Polington",
+     "mi": 31.9,
+     "page": 1,
+     "leaf": 251,
+     "printed_page": null
+    },
+    {
+     "name": "Briant",
+     "mi": 36.6,
+     "page": 1,
+     "leaf": 251,
+     "printed_page": null
+    },
+    {
+     "name": "Dick",
+     "mi": null,
+     "page": 1,
+     "note": "figure cut off",
+     "leaf": 251,
+     "printed_page": null
+    },
+    {
+     "name": "Wabash",
+     "mi": null,
+     "page": 1,
+     "note": "figure cut off",
+     "leaf": 251,
+     "printed_page": null
+    },
+    {
+     "name": "Celina",
+     "mi": 57.5,
+     "page": 1,
+     "leaf": 251,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "206",
+   "origin": "Marion, Ind.",
+   "destination": "Van Wert, Ohio",
+   "total_mi": 76.5,
+   "reverse_route": "782",
+   "surface": "Via Vanburen, Warren, Bluffton, Decatur and Middleberry. Over excellent stone or gravel roads all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Marion",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 252,
+     "printed_page": null
+    },
+    {
+     "name": "Vanburen",
+     "mi": 12.8,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 252,
+     "printed_page": null
+    },
+    {
+     "name": "Warren",
+     "mi": 21.4,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 252,
+     "printed_page": null
+    },
+    {
+     "name": "Bluffton",
+     "mi": 37.9,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 252,
+     "printed_page": null
+    },
+    {
+     "name": "Honduras",
+     "mi": 46.1,
+     "page": 2,
+     "leaf": 252,
+     "printed_page": null
+    },
+    {
+     "name": "Decatur",
+     "mi": 56.7,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 252,
+     "printed_page": null
+    },
+    {
+     "name": "Middleberry, O.",
+     "mi": 67.5,
+     "page": 2,
+     "leaf": 252,
+     "printed_page": null
+    },
+    {
+     "name": "Van Wert",
+     "mi": 76.5,
+     "page": 3,
+     "leaf": 253,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "210",
+   "origin": "La Fayette",
+   "destination": "Muncie, Ind.",
+   "total_mi": 87.1,
+   "reverse_route": "235",
+   "surface": "Via Frankfort, Tipton, Elwood and Alexandria. All good gravel roads thru a level country.",
+   "complete": true,
+   "places": [
+    {
+     "name": "LAFAYETTE",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 253,
+     "printed_page": null
+    },
+    {
+     "name": "Frankfort",
+     "mi": 24.1,
+     "page": 3,
+     "printed_mi": 0.0,
+     "note": "reset",
+     "leaf": 253,
+     "printed_page": null
+    },
+    {
+     "name": "Boyleston",
+     "mi": 30.3,
+     "page": 3,
+     "printed_mi": 6.2,
+     "note": "reset",
+     "leaf": 253,
+     "printed_page": null
+    },
+    {
+     "name": "Tetersburg",
+     "mi": 43.8,
+     "page": 3,
+     "printed_mi": 19.7,
+     "note": "reset",
+     "leaf": 253,
+     "printed_page": null
+    },
+    {
+     "name": "Tipton",
+     "mi": 50.0,
+     "page": 3,
+     "printed_mi": 25.9,
+     "note": "reset",
+     "leaf": 253,
+     "printed_page": null
+    },
+    {
+     "name": "Elwood",
+     "mi": 60.9,
+     "page": 3,
+     "printed_mi": 36.8,
+     "note": "reset",
+     "leaf": 253,
+     "printed_page": null
+    },
+    {
+     "name": "Alexandria",
+     "mi": 70.6,
+     "page": 3,
+     "printed_mi": 46.5,
+     "note": "reset",
+     "leaf": 253,
+     "printed_page": null
+    },
+    {
+     "name": "Bethel",
+     "mi": 78.2,
+     "page": 3,
+     "printed_mi": 54.1,
+     "note": "reset",
+     "leaf": 253,
+     "printed_page": null
+    },
+    {
+     "name": "MUNCIE",
+     "mi": 87.1,
+     "page": 3,
+     "printed_mi": 63.0,
+     "note": "reset",
+     "leaf": 253,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "212",
+   "origin": "La Fayette",
+   "destination": "Indianapolis, Ind.",
+   "total_mi": 66.7,
+   "reverse_route": "261",
+   "surface": "Via Frankfort and Lebanon. Gravel and stone all the way. For option to Lebanon via Thorntown, see Route 213. For connection Frankfort to Kirklin on Michigan Road, see Note (a). This is a section of the Jackson Highway.",
+   "complete": true,
+   "places": [
+    {
+     "name": "LAFAYETTE",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 254,
+     "printed_page": null
+    },
+    {
+     "name": "Dayton",
+     "mi": 7.5,
+     "page": 4,
+     "leaf": 254,
+     "printed_page": null
+    },
+    {
+     "name": "Mulberry",
+     "mi": 13.1,
+     "page": 4,
+     "leaf": 254,
+     "printed_page": null
+    },
+    {
+     "name": "Frankfort",
+     "mi": 24.1,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 254,
+     "printed_page": null
+    },
+    {
+     "name": "Antioch",
+     "mi": 27.6,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 254,
+     "printed_page": null
+    },
+    {
+     "name": "Mechanicsburg",
+     "mi": 32.7,
+     "page": 4,
+     "leaf": 254,
+     "printed_page": null
+    },
+    {
+     "name": "Pike",
+     "mi": 35.0,
+     "page": 4,
+     "leaf": 254,
+     "printed_page": null
+    },
+    {
+     "name": "Lebanon",
+     "mi": 40.3,
+     "page": 4,
+     "note": "rebuilt",
+     "leaf": 254,
+     "printed_page": null
+    },
+    {
+     "name": "Royalton",
+     "mi": 47.9,
+     "page": 5,
+     "leaf": 255,
+     "printed_page": null
+    },
+    {
+     "name": "Traders Point",
+     "mi": 55.0,
+     "page": 5,
+     "leaf": 255,
+     "printed_page": null
+    },
+    {
+     "name": "Flackville",
+     "mi": 62.0,
+     "page": 5,
+     "leaf": 255,
+     "printed_page": null
+    },
+    {
+     "name": "INDIANAPOLIS",
+     "mi": 66.7,
+     "page": 5,
+     "leaf": 255,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "212a",
+   "origin": "Frankfort",
+   "destination": "Kirklin, Ind.",
+   "total_mi": 12.1,
+   "reverse_route": "264",
+   "surface": "Gravel road. Making an option between Frankfort and Indianapolis via Michigan Road. Not as good road conditions as Route 212.",
+   "complete": true,
+   "places": [
+    {
+     "name": "FRANKFORT",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 255,
+     "printed_page": null
+    },
+    {
+     "name": "Cyclone",
+     "mi": 6.5,
+     "page": 5,
+     "leaf": 255,
+     "printed_page": null
+    },
+    {
+     "name": "KIRKLIN",
+     "mi": 12.1,
+     "page": 5,
+     "leaf": 255,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "213",
+   "origin": "La Fayette",
+   "destination": "Lebanon, Ind.",
+   "total_mi": 36.8,
+   "reverse_route": "262",
+   "surface": "Via Thorntown. Nearly all good gravel with a few worn stretches. This is an excellent option to Route 212, altho road conditions are not as good.",
+   "complete": true,
+   "places": [
+    {
+     "name": "LAFAYETTE",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 255,
+     "printed_page": null
+    },
+    {
+     "name": "Thorntown",
+     "mi": 26.6,
+     "page": 5,
+     "leaf": 255,
+     "printed_page": null
+    },
+    {
+     "name": "LEBANON",
+     "mi": 36.8,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 256,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "215",
+   "origin": "La Fayette",
+   "destination": "Terre Haute, Ind.",
+   "total_mi": 85.2,
+   "reverse_route": "322",
+   "surface": "Via Crawfordsville and Rockville. Good gravel roads all the way. For excellent option via Attica, see Route 218. For connections to The Shades, see reference at mileage 36.3.",
+   "complete": true,
+   "places": [
+    {
+     "name": "LAFAYETTE",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 256,
+     "printed_page": null
+    },
+    {
+     "name": "Elston",
+     "mi": 2.1,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 256,
+     "printed_page": null
+    },
+    {
+     "name": "Romney",
+     "mi": 12.0,
+     "page": 6,
+     "note": "rebuilt",
+     "leaf": 256,
+     "printed_page": null
+    },
+    {
+     "name": "Linden",
+     "mi": 16.3,
+     "page": 8,
+     "note": "rebuilt",
+     "leaf": 258,
+     "printed_page": null
+    },
+    {
+     "name": "Crawfordsville",
+     "mi": 26.7,
+     "page": 8,
+     "note": "rebuilt",
+     "leaf": 258,
+     "printed_page": null
+    },
+    {
+     "name": "Waveland",
+     "mi": 41.3,
+     "page": 8,
+     "note": "rebuilt",
+     "leaf": 258,
+     "printed_page": null
+    },
+    {
+     "name": "Marshall",
+     "mi": 52.1,
+     "page": 8,
+     "note": "rebuilt",
+     "leaf": 258,
+     "printed_page": null
+    },
+    {
+     "name": "Rockville",
+     "mi": 59.2,
+     "page": 8,
+     "note": "rebuilt",
+     "leaf": 258,
+     "printed_page": null
+    },
+    {
+     "name": "TERRE HAUTE",
+     "mi": 85.2,
+     "page": 8,
+     "note": "rebuilt",
+     "leaf": 258,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
