@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn85038180_18680220e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5953,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.873,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7510,
+   "ocr_real_words": 0.823,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.816,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8200,
+   "ocr_real_words": 0.803,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.781,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6348,
+   "ocr_real_words": 0.743,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.069,
+   "ocr_q": 0.713,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038180_18680220_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.285,
+    0.488,
+    0.431,
+    0.66
+   ],
+   "ocr_hint": "Apples. (eren)(lfl1.00 Flour . .,..12 OOfei IS 50\nBacon flams.... J2 I'ViithciH OOflifift\nBeans fjS.OO Lard 12tfil; Com Meal l.on Ft aches (dnji (Mfiti o0\nChick",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00688,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

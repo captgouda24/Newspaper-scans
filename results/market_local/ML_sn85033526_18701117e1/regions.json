@@ -1,0 +1,137 @@
+{
+ "issue": "ML_sn85033526_18701117e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6479,
+   "ocr_real_words": 0.801,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.766,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mnhi:batch_mnhi_datsun_ver01:data:sn85033526:00212472554:1870111701:0204"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5737,
+   "ocr_real_words": 0.76,
+   "ocr_clean": 0.888,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.689,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mnhi:batch_mnhi_datsun_ver01:data:sn85033526:00212472554:1870111701:0205"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7190,
+   "ocr_real_words": 0.769,
+   "ocr_clean": 0.918,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.721,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mnhi:batch_mnhi_datsun_ver01:data:sn85033526:00212472554:1870111701:0206"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5072,
+   "ocr_real_words": 0.628,
+   "ocr_clean": 0.833,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.534,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mnhi:batch_mnhi_datsun_ver01:data:sn85033526:00212472554:1870111701:0207"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5896,
+   "ocr_real_words": 0.752,
+   "ocr_clean": 0.878,
+   "ocr_digits": 0.072,
+   "ocr_q": 0.674,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mnhi:batch_mnhi_datsun_ver01:data:sn85033526:00212472554:1870111701:0208"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85033526_18701117_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.544,
+    0.012,
+    0.735,
+    0.202
+   ],
+   "ocr_hint": "Wheat has dropped to 76c for No. 1\n70o for No. 2.\nOats bring 86c on the streets.\nCorn, shelled, 6oa60c.\nBarley\u2014very little demand may be in a is\nquoted at 48a60",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85033526_18701117_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.55,
+    0.139,
+    0.652,
+    0.268
+   ],
+   "ocr_hint": "\"Wheat\u201480c. for^o. 1\nCorn\u201454.Jc.\nOats\u201441Joj\nWheat\u2014Steady, st91.00 for No. 1.\nCorn\u2014Dull, at C41o.\nOats\u2014Firm at 4u^c.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3,
+   4
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00498,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
