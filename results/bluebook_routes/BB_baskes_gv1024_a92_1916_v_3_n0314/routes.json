@@ -1,0 +1,249 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_baskes_gv1024_a92_1916_v_3_n0314",
+ "type": "bluebook_routes",
+ "archive_id": "baskes_gv1024_a92_1916_v_3",
+ "title": "Official Automobile Blue Book 1916, vol. 3",
+ "year": 1916,
+ "volume": "3",
+ "region": "DE, MD, NJ, PA, VA, WV",
+ "leaves": [
+  314,
+  315,
+  316,
+  317,
+  318,
+  319
+ ],
+ "extra_leaves": [
+  320,
+  321,
+  322
+ ],
+ "none_found": false,
+ "notes": "Route 274 continues past the last given page (ends at 65.4 on page 8, destination Baltimore not reached).",
+ "routes": [
+  {
+   "route": "273",
+   "origin": "Philadelphia",
+   "destination": "Kennett Square, Pa.",
+   "total_mi": 42.2,
+   "reverse_route": "273R",
+   "surface": "Via Paoli and West Chester. Better, though slightly longer, connection to West Chester than Route 270A.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Philadelphia",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 314,
+     "printed_page": null
+    },
+    {
+     "name": "Paoli",
+     "mi": 21.1,
+     "page": 1,
+     "leaf": 314,
+     "printed_page": null
+    },
+    {
+     "name": "West Chester",
+     "mi": 29.9,
+     "page": 1,
+     "leaf": 314,
+     "printed_page": null
+    },
+    {
+     "name": "Darlington's Corners",
+     "mi": 33.1,
+     "page": 1,
+     "leaf": 314,
+     "printed_page": null
+    },
+    {
+     "name": "Pocopson",
+     "mi": 35.8,
+     "page": 1,
+     "leaf": 314,
+     "printed_page": null
+    },
+    {
+     "name": "Parkersville",
+     "mi": 37.4,
+     "page": 1,
+     "leaf": 314,
+     "printed_page": null
+    },
+    {
+     "name": "Kennett Square",
+     "mi": 42.2,
+     "page": 1,
+     "leaf": 314,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "273R",
+   "origin": "Kennett Square",
+   "destination": "Philadelphia, Pa.",
+   "total_mi": 42.2,
+   "reverse_route": "273",
+   "surface": "Via West Chester and Paoli. A better, though slighly longer, connection from West Chester into Philadelphia than Route 493.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Kennett Square",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 314,
+     "printed_page": null
+    },
+    {
+     "name": "Parkersville",
+     "mi": 4.8,
+     "page": 1,
+     "leaf": 314,
+     "printed_page": null
+    },
+    {
+     "name": "Pocopson",
+     "mi": 6.4,
+     "page": 1,
+     "leaf": 314,
+     "printed_page": null
+    },
+    {
+     "name": "Darlington's Corners",
+     "mi": 9.1,
+     "page": 1,
+     "leaf": 314,
+     "printed_page": null
+    },
+    {
+     "name": "West Chester",
+     "mi": 12.3,
+     "page": 1,
+     "leaf": 314,
+     "printed_page": null
+    },
+    {
+     "name": "Paoli",
+     "mi": 21.1,
+     "page": 2,
+     "leaf": 315,
+     "printed_page": null
+    },
+    {
+     "name": "Philadelphia",
+     "mi": 42.2,
+     "page": 2,
+     "leaf": 315,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "274",
+   "origin": "Philadelphia, Pa.",
+   "destination": "Baltimore, Md.",
+   "total_mi": 104.8,
+   "reverse_route": "646",
+   "surface": "New and improved short route. Via Chester, Wilmington, Newark, Elkton, Havre de Grace and Bel Air. Macadam and stone road to Wilmington, balance all fine new macadam. With option, Newark to Bel Air via Rising Sun and Conowingo in Note (a). Toll for entire trip, including bridge across Susquehanna River, $1.15-$1.20.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Philadelphia",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 316,
+     "printed_page": null
+    },
+    {
+     "name": "Darby",
+     "mi": 8.0,
+     "page": 4,
+     "leaf": 317,
+     "printed_page": null
+    },
+    {
+     "name": "Norwood",
+     "mi": 10.9,
+     "page": 5,
+     "leaf": 318,
+     "printed_page": null
+    },
+    {
+     "name": "Chester",
+     "mi": 15.4,
+     "page": 5,
+     "leaf": 318,
+     "printed_page": null
+    },
+    {
+     "name": "Marcus Hook",
+     "mi": 19.3,
+     "page": 5,
+     "leaf": 318,
+     "printed_page": null
+    },
+    {
+     "name": "Wilmington",
+     "mi": 28.2,
+     "page": 7,
+     "leaf": 320,
+     "printed_page": null
+    },
+    {
+     "name": "Newark",
+     "mi": 42.0,
+     "page": 7,
+     "leaf": 320,
+     "printed_page": null
+    },
+    {
+     "name": "Elkton",
+     "mi": 48.7,
+     "page": 8,
+     "leaf": 321,
+     "printed_page": null
+    },
+    {
+     "name": "North East",
+     "mi": 54.7,
+     "page": 8,
+     "leaf": 321,
+     "printed_page": null
+    },
+    {
+     "name": "Charlestown",
+     "mi": 57.8,
+     "page": 8,
+     "leaf": 321,
+     "printed_page": null
+    },
+    {
+     "name": "Principio Furnace",
+     "mi": 61.1,
+     "page": 8,
+     "leaf": 321,
+     "printed_page": null
+    },
+    {
+     "name": "Perryville",
+     "mi": 63.9,
+     "page": 8,
+     "leaf": 321,
+     "printed_page": null
+    },
+    {
+     "name": "Havre de Grace",
+     "mi": 64.8,
+     "page": 8,
+     "leaf": 321,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
