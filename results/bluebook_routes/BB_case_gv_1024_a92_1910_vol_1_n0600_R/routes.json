@@ -1,0 +1,390 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv_1024_a92_1910_vol_1_n0600_R",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv_1024_a92_1910_vol_1",
+ "title": "Official Automobile Blue Book 1910, vol. 1",
+ "year": 1910,
+ "volume": "1",
+ "region": "New York and Canada",
+ "leaves": [
+  600,
+  601,
+  602,
+  603,
+  604
+ ],
+ "extra_leaves": [
+  605,
+  606,
+  607
+ ],
+ "none_found": false,
+ "notes": "Route 391 is general directions only with three alternative routes (1, 2, 3); the figures of alternatives 2 and 3 restart from Elmira, so they are kept as printed_mi with mi null. Repeated Tioga and Wellsboro are listed once. Route 395 header is on an extra page and omitted.",
+ "routes": [
+  {
+   "route": "385",
+   "origin": "Elmira",
+   "destination": "Binghamton, N. Y.",
+   "total_mi": 63.6,
+   "reverse_route": "361",
+   "surface": "Main-traveled line through Wellsburg, Chemung and Waverly, skirting the lower edge of OWEGO; thence through Appalachin and Endicott, entering Binghamton by Riverside Drive and Front St., crossing the Chenango River into Court St. Macadam greater part of the way; numerous dangerous RR. crossings.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Elmira",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 600,
+     "printed_page": null
+    },
+    {
+     "name": "Wellsburg",
+     "mi": 6.8,
+     "page": 1,
+     "leaf": 600,
+     "printed_page": null
+    },
+    {
+     "name": "Lowman",
+     "mi": 8.0,
+     "page": 1,
+     "leaf": 600,
+     "printed_page": null
+    },
+    {
+     "name": "Chemung",
+     "mi": 14.1,
+     "page": 1,
+     "leaf": 600,
+     "printed_page": null
+    },
+    {
+     "name": "Waverly",
+     "mi": 18.6,
+     "page": 1,
+     "leaf": 600,
+     "printed_page": null
+    },
+    {
+     "name": "East Waverly",
+     "mi": 19.7,
+     "page": 1,
+     "leaf": 600,
+     "printed_page": null
+    },
+    {
+     "name": "Barton",
+     "mi": 25.7,
+     "page": 1,
+     "leaf": 600,
+     "printed_page": null
+    },
+    {
+     "name": "Smithboro",
+     "mi": 28.4,
+     "page": 2,
+     "leaf": 601,
+     "printed_page": null
+    },
+    {
+     "name": "Nichols",
+     "mi": 30.5,
+     "page": 2,
+     "leaf": 601,
+     "printed_page": null
+    },
+    {
+     "name": "Lounsberry",
+     "mi": 33.7,
+     "page": 2,
+     "leaf": 601,
+     "printed_page": null
+    },
+    {
+     "name": "Owego",
+     "mi": 39.3,
+     "page": 2,
+     "leaf": 601,
+     "printed_page": null
+    },
+    {
+     "name": "Appalachin",
+     "mi": 47.1,
+     "page": 2,
+     "leaf": 601,
+     "printed_page": null
+    },
+    {
+     "name": "Vestal",
+     "mi": 53.3,
+     "page": 2,
+     "leaf": 601,
+     "printed_page": null
+    },
+    {
+     "name": "Endicott",
+     "mi": 54.4,
+     "page": 2,
+     "leaf": 601,
+     "printed_page": null
+    },
+    {
+     "name": "Binghamton",
+     "mi": 63.6,
+     "page": 3,
+     "leaf": 602,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "387",
+   "origin": "Elmira",
+   "destination": "Watkins Glen, N. Y.",
+   "total_mi": 23.2,
+   "reverse_route": "411",
+   "surface": "Out Lake, Church and Main Sts., Park Place and College Ave., turning right through Eldridge Park and running north on Grand Central Ave. Roads average fair through Horseheads, Pine Valley and Montour Falls into S. Franklin St., Watkins; frequent RR. and trolley crossings, and numerous small bridges.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Elmira",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 602,
+     "printed_page": null
+    },
+    {
+     "name": "Horseheads",
+     "mi": 6.5,
+     "page": 3,
+     "leaf": 602,
+     "printed_page": null
+    },
+    {
+     "name": "Pine Valley",
+     "mi": 10.9,
+     "page": 3,
+     "leaf": 602,
+     "printed_page": null
+    },
+    {
+     "name": "Millport",
+     "mi": 13.8,
+     "page": 4,
+     "leaf": 603,
+     "printed_page": null
+    },
+    {
+     "name": "Montour Falls",
+     "mi": 20.4,
+     "page": 4,
+     "leaf": 603,
+     "printed_page": null
+    },
+    {
+     "name": "Watkins Glen",
+     "mi": 23.2,
+     "page": 4,
+     "leaf": 603,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "391",
+   "origin": "Elmira",
+   "destination": "Wellsboro, Pa.",
+   "total_mi": null,
+   "reverse_route": "",
+   "surface": "(1) Via Corning and Tioga; (2) via Millerton and Tioga, and (3) via Roseville and Mansfield. Not revised for 1910—general directions and approximate distances only.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Elmira",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 603,
+     "printed_page": null
+    },
+    {
+     "name": "Big Flats",
+     "mi": null,
+     "page": 4,
+     "leaf": 603,
+     "printed_page": null
+    },
+    {
+     "name": "Gibson",
+     "mi": null,
+     "page": 4,
+     "leaf": 603,
+     "printed_page": null
+    },
+    {
+     "name": "Corning",
+     "mi": 18,
+     "page": 4,
+     "leaf": 603,
+     "printed_page": null
+    },
+    {
+     "name": "Painted Post",
+     "mi": 20.5,
+     "page": 4,
+     "leaf": 603,
+     "printed_page": null
+    },
+    {
+     "name": "Erwin",
+     "mi": 26,
+     "page": 4,
+     "leaf": 603,
+     "printed_page": null
+    },
+    {
+     "name": "Presho",
+     "mi": null,
+     "page": 4,
+     "leaf": 603,
+     "printed_page": null
+    },
+    {
+     "name": "Lindley",
+     "mi": 31,
+     "page": 4,
+     "leaf": 603,
+     "printed_page": null
+    },
+    {
+     "name": "Lawrenceville",
+     "mi": 33.5,
+     "page": 4,
+     "leaf": 603,
+     "printed_page": null
+    },
+    {
+     "name": "Tioga",
+     "mi": 39.5,
+     "page": 5,
+     "leaf": 604,
+     "printed_page": null
+    },
+    {
+     "name": "Hammond",
+     "mi": 44.5,
+     "page": 5,
+     "leaf": 604,
+     "printed_page": null
+    },
+    {
+     "name": "Middlebury",
+     "mi": 50.5,
+     "page": 5,
+     "leaf": 604,
+     "printed_page": null
+    },
+    {
+     "name": "Stokesdale",
+     "mi": null,
+     "page": 5,
+     "leaf": 604,
+     "printed_page": null
+    },
+    {
+     "name": "Wellsboro",
+     "mi": 57,
+     "page": 5,
+     "leaf": 604,
+     "printed_page": null
+    },
+    {
+     "name": "Southport",
+     "mi": null,
+     "printed_mi": 3,
+     "note": "misprint",
+     "page": 5,
+     "leaf": 604,
+     "printed_page": null
+    },
+    {
+     "name": "Wells",
+     "mi": null,
+     "printed_mi": 6.5,
+     "note": "misprint",
+     "page": 5,
+     "leaf": 604,
+     "printed_page": null
+    },
+    {
+     "name": "Webb Mills",
+     "mi": null,
+     "page": 5,
+     "leaf": 604,
+     "printed_page": null
+    },
+    {
+     "name": "Millerton",
+     "mi": null,
+     "printed_mi": 12,
+     "note": "misprint",
+     "page": 5,
+     "leaf": 604,
+     "printed_page": null
+    },
+    {
+     "name": "Trowbridge",
+     "mi": null,
+     "printed_mi": 15,
+     "note": "misprint",
+     "page": 5,
+     "leaf": 604,
+     "printed_page": null
+    },
+    {
+     "name": "Jackson Summit",
+     "mi": null,
+     "printed_mi": 17.5,
+     "note": "misprint",
+     "page": 5,
+     "leaf": 604,
+     "printed_page": null
+    },
+    {
+     "name": "French Mills",
+     "mi": null,
+     "printed_mi": 11.5,
+     "note": "misprint",
+     "page": 6,
+     "leaf": 605,
+     "printed_page": null
+    },
+    {
+     "name": "Daggett's Mills",
+     "mi": null,
+     "printed_mi": 13.5,
+     "note": "misprint",
+     "page": 6,
+     "leaf": 605,
+     "printed_page": null
+    },
+    {
+     "name": "Mansfield",
+     "mi": null,
+     "printed_mi": 26.5,
+     "note": "misprint",
+     "page": 6,
+     "leaf": 605,
+     "printed_page": null
+    },
+    {
+     "name": "East Charleston",
+     "mi": null,
+     "page": 6,
+     "leaf": 605,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
