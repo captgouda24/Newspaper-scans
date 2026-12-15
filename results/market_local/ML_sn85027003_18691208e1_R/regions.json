@@ -1,0 +1,95 @@
+{
+ "issue": "ML_sn85027003_18691208e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": false,
+   "note": "issue lookup on loc.gov failed, so the page image could not be identified; wait a few minutes and fetch again (do not guess the image address)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6978,
+   "ocr_real_words": 0.779,
+   "ocr_clean": 0.932,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.742,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3831,
+   "ocr_real_words": 0.726,
+   "ocr_clean": 0.906,
+   "ocr_digits": 0.08,
+   "ocr_q": 0.672,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3392,
+   "ocr_real_words": 0.751,
+   "ocr_clean": 0.916,
+   "ocr_digits": 0.083,
+   "ocr_q": 0.703,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85027003_18691208_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.437,
+    0.705,
+    0.608,
+    0.884
+   ],
+   "ocr_hint": "Country produce bought and sold.\nDee 8 29 ft\nThe Greet Pictorial Annual.\nHot tetter's United States Almanac for\n1^0, f?p distribution, gralit, throughout\nthe Un",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [
+  1
+ ],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00366,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
