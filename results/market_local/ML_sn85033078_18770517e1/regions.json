@@ -1,0 +1,141 @@
+{
+ "issue": "ML_sn85033078_18770517e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7984,
+   "ocr_real_words": 0.955,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.969,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_ada_ver01:data:sn85033078:00271769453:1877051701:0167"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6251,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.89,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_ada_ver01:data:sn85033078:00271769453:1877051701:0168"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5230,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_ada_ver01:data:sn85033078:00271769453:1877051701:0169"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9260,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.926,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_ada_ver01:data:sn85033078:00271769453:1877051701:0170"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85033078_18770517_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.669,
+    0.234,
+    0.805,
+    0.398
+   ],
+   "ocr_hint": "Oats, * 50\nCorn, per hundred Jbs. 75\nCorn Meal, 3,25\nBye,per bast\u00a9?, 55\nPotatoes. \u201c . 1.00\nTurnips, ** 25\nBeans, '* 1.75\nOnions. 1.00\nFresh Pork, ;n hoc 7.00\nMe",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn85033078_18770517_e1_s01",
+    "box": [
+     0.033,
+     0.843,
+     0.176,
+     0.992
+    ],
+    "ocr_hint": "I ,; T. The following were the closing quota quotations -\ntions quotations for produce: No. 2 Chicago Spring Wheat,\n$1.90@1.92; No. 2 Milwaukee, $1.96; Oats,\nWe",
+    "distant_cities": [
+     "chicago",
+     "milwaukee"
+    ]
+   },
+   {
+    "page_seq": 1,
+    "page_id": "sn85033078_18770517_e1_s01",
+    "box": [
+     0.158,
+     0.347,
+     0.428,
+     0.485
+    ],
+    "ocr_hint": "In Chicago, May 11th, Spring wheat No.\n2, closed at cash. Cash com \u2014James M. Porter, of Newark, N. J.,\nclosed at 54c for No. 2. Oats\u2014No. 2 sold\nat 44(^44 cash o",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   4
+  ],
+  "failed": [
+   2,
+   3
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00359,
+  "audit": false,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

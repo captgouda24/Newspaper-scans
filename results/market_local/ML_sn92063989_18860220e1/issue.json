@@ -1,0 +1,68 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn92063989_18860220e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.147,
+    0.874,
+    0.247,
+    0.958
+   ],
+   "distant": true,
+   "heading": "THE MARKETS. FLOUR AND GRAIN. PROVISIONS. FARM PRODUCE.",
+   "market_place": "Boston",
+   "date_text": "Boston, Feb. 17",
+   "source_text": null,
+   "note": "Boston wire market report (flour, grain, provisions, farm produce)",
+   "rows": [],
+   "place": {
+    "place": "Boston",
+    "state": "MA",
+    "lat": 42.3584308,
+    "lon": -71.0597732,
+    "miles": 67.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.147,
+    0.82,
+    0.247,
+    0.874
+   ],
+   "distant": false,
+   "report_type": "securities",
+   "heading": "THE MARKETS. MONEY.",
+   "market_place": "Boston",
+   "date_text": "Boston, Feb. 17",
+   "source_text": null,
+   "note": "Money market paragraph: discount rates, clearing house rate, New York funds, silver bullion, Bell telephone stock",
+   "rows": [],
+   "place": {
+    "place": "Boston",
+    "state": "MA",
+    "lat": 42.3584308,
+    "lon": -71.0597732,
+    "miles": 67.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Only market content is the Boston wire report under THE MARKETS; produce part noted as distant, money part as securities."
+}
