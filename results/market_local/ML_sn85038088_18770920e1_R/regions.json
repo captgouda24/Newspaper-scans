@@ -1,0 +1,113 @@
+{
+ "issue": "ML_sn85038088_18770920e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9182,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.947,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028897:1877092001:0262"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5970,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.865,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028897:1877092001:0263"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7451,
+   "ocr_real_words": 0.865,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.844,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028897:1877092001:0264"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 10229,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.869,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028897:1877092001:0266"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038088_18770920_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.183,
+    0.575,
+    0.305,
+    0.68
+   ],
+   "ocr_hint": "Corn in Houston, 55 cts per bushel\nCotton 8? to 10 Hay timothy 24 per ton.\nDried apples from the North 7J to 8 cts.\nper lb. Side meat 9 cts Eggs 20, Butter\n25 c",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038088_18770920_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.51,
+    0.691,
+    0.729,
+    0.867
+   ],
+   "ocr_hint": "Si 75a3 25. Rve flour. $3 50(84. Grain Wheat.\nprime wicnoice reo, ai 10(91 zb; prime to enoice mil\nand amber, $1 25(g)130; prime to choice white, $1 33.\nCorn, 4",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00664,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
