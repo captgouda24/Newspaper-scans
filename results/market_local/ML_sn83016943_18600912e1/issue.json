@@ -1,0 +1,95 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn83016943_18600912e1",
+ "pages_checked": [
+  2
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.09,
+    0.53,
+    0.25,
+    0.575
+   ],
+   "distant": false,
+   "heading": "CORN.",
+   "market_place": "Scooba",
+   "date_text": null,
+   "source_text": null,
+   "note": "Major Whitset of Gainsville, Ala., has engaged 1000 bushels of corn to be delivered at the Scooba station on the RR at 65 cents per bushel, clear of expense; he buys at the west at 20 cents per bushel (second row is a western price, no town named).",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": "delivered at the Scooba station, clear of expense",
+     "price_text": "65 cents",
+     "per_text": "per bushel",
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": "He buys at the west",
+     "commodity_text": "Corn",
+     "grade_text": null,
+     "price_text": "20 cents",
+     "per_text": "per bushel",
+     "side": "buying",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Scooba",
+    "state": "MS",
+    "lat": 32.8281868,
+    "lon": -88.4764273,
+    "miles": 20.0,
+    "tier": "nearby",
+    "terminal": false,
+    "cls": "nearby"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.09,
+    0.9,
+    0.25,
+    0.93
+   ],
+   "distant": false,
+   "heading": "COTTON.",
+   "market_place": "Mobile",
+   "date_text": "Saturday",
+   "source_text": "The Sunday Tribune of Mobile",
+   "note": "Sales amounted to 200 bales.",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "middlings",
+     "price_text": "10[¼]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Mobile",
+    "state": "AL",
+    "lat": 30.6943566,
+    "lon": -88.0430541,
+    "miles": 169.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": []
+ },
+ "notes": "Item 'Cotton by M. & O. RR.' gives bales and road earnings only, no prices; not transcribed."
+}
