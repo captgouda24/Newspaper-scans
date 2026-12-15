@@ -1,0 +1,413 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1920_vol_2_n0562",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1920_vol_2",
+ "title": "Official Automobile Blue Book 1920, vol. 2",
+ "year": 1920,
+ "volume": "2",
+ "region": "New England",
+ "leaves": [
+  562,
+  563,
+  564,
+  565,
+  566
+ ],
+ "extra_leaves": [
+  567,
+  568,
+  569
+ ],
+ "none_found": false,
+ "notes": "Route 392 Amenia onward uses a reset odometer at Amenia (52.0 from Pittsfield per Route 391 reference). Route 396 begins on page 5 and ends on page 6; route 394 begins page 4 and ends on page 5.",
+ "routes": [
+  {
+   "route": "391a",
+   "origin": "Stockbridge",
+   "destination": "Great Barrington, Mass.",
+   "total_mi": 10.7,
+   "reverse_route": "16",
+   "surface": "Via Glendale and Housatonic. Macadam and state gravel. This is 3.2 miles longer than regular route, but avoids Monument mountain.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Stockbridge",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 562,
+     "printed_page": null
+    },
+    {
+     "name": "Glendale",
+     "mi": 2.2,
+     "page": 1,
+     "leaf": 562,
+     "printed_page": null
+    },
+    {
+     "name": "Housatonic",
+     "mi": 5.1,
+     "page": 1,
+     "leaf": 562,
+     "printed_page": null
+    },
+    {
+     "name": "Great Barrington",
+     "mi": 10.7,
+     "page": 1,
+     "leaf": 562,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "391b",
+   "origin": "Lakeville, Conn.",
+   "destination": "Amenia, N. Y.",
+   "total_mi": 11.7,
+   "reverse_route": "16",
+   "surface": "Via Sharon. First 8.7 miles of macadam; 3 miles of gravelly dirt. Thru a hilly farming section. One mile shorter than regular route but not as good.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Lakeville",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 562,
+     "printed_page": null
+    },
+    {
+     "name": "Sharon, Conn.",
+     "mi": 6.6,
+     "page": 1,
+     "leaf": 562,
+     "printed_page": null
+    },
+    {
+     "name": "Amenia, N. Y.",
+     "mi": 11.7,
+     "page": 1,
+     "leaf": 562,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "392",
+   "origin": "Pittsfield, Mass.",
+   "destination": "Poughkeepsie, N. Y.",
+   "total_mi": 78.2,
+   "reverse_route": "53",
+   "surface": "Via Lenox, Stockbridge, Great Barrington, Amenia, Millbrook and S. Millbrook. All macadam except 10 miles of gravel. This is the main thorofare from the Berkshire hills to Hudson river points. Thru a hilly farming country.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Pittsfield, Mass.",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 562,
+     "printed_page": null
+    },
+    {
+     "name": "Amenia, N. Y.",
+     "mi": 52.0,
+     "page": 1,
+     "printed_mi": 0.0,
+     "note": "reset",
+     "leaf": 562,
+     "printed_page": null
+    },
+    {
+     "name": "Lithgow",
+     "mi": 57.0,
+     "page": 1,
+     "printed_mi": 5.0,
+     "note": "reset",
+     "leaf": 562,
+     "printed_page": null
+    },
+    {
+     "name": "Mabbettsville",
+     "mi": 60.3,
+     "page": 1,
+     "printed_mi": 8.3,
+     "note": "reset",
+     "leaf": 562,
+     "printed_page": null
+    },
+    {
+     "name": "Millbrook",
+     "mi": 62.5,
+     "page": 1,
+     "printed_mi": 10.5,
+     "note": "reset",
+     "leaf": 562,
+     "printed_page": null
+    },
+    {
+     "name": "So. Millbrook",
+     "mi": 63.2,
+     "page": 2,
+     "printed_mi": 11.2,
+     "note": "reset",
+     "leaf": 563,
+     "printed_page": null
+    },
+    {
+     "name": "Washington Hollow",
+     "mi": 66.4,
+     "page": 2,
+     "printed_mi": 14.4,
+     "note": "reset",
+     "leaf": 563,
+     "printed_page": null
+    },
+    {
+     "name": "Pleasant Valley",
+     "mi": 71.1,
+     "page": 2,
+     "printed_mi": 19.1,
+     "note": "reset",
+     "leaf": 563,
+     "printed_page": null
+    },
+    {
+     "name": "Poughkeepsie",
+     "mi": 78.2,
+     "page": 2,
+     "printed_mi": 26.2,
+     "note": "reset",
+     "leaf": 563,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "393",
+   "origin": "Carmel, N. Y.",
+   "destination": "Norwalk, Conn.",
+   "total_mi": 30.6,
+   "reverse_route": "9",
+   "surface": "Via Brewster, Ridgefield, North Wilton, Wilton and South Wilton. First 23.3 miles brick and macadam; 7.3 miles dirt and gravel. This route traverses a hilly, farming country. Somewhat shorter but is not as good as Route 31 from Brewster to Danbury, combined with Route 150, Danbury to Norwalk.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Carmel",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 564,
+     "printed_page": null
+    },
+    {
+     "name": "Brewster",
+     "mi": 4.6,
+     "page": 3,
+     "leaf": 564,
+     "printed_page": null
+    },
+    {
+     "name": "Titicus, Conn.",
+     "mi": 15.7,
+     "page": 3,
+     "leaf": 564,
+     "printed_page": null
+    },
+    {
+     "name": "Ridgefield",
+     "mi": 16.7,
+     "page": 3,
+     "leaf": 564,
+     "printed_page": null
+    },
+    {
+     "name": "North Wilton",
+     "mi": 20.7,
+     "page": 3,
+     "leaf": 564,
+     "printed_page": null
+    },
+    {
+     "name": "Wilton",
+     "mi": 24.9,
+     "page": 3,
+     "leaf": 564,
+     "printed_page": null
+    },
+    {
+     "name": "So. Wilton",
+     "mi": 27.0,
+     "page": 3,
+     "leaf": 564,
+     "printed_page": null
+    },
+    {
+     "name": "Norwalk",
+     "mi": 30.6,
+     "page": 3,
+     "leaf": 564,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "394",
+   "origin": "Great Barrington, Mass.",
+   "destination": "Kingston, N. Y.",
+   "total_mi": 55.0,
+   "reverse_route": "50",
+   "surface": "Via S. Egremont, Hillsdale, Pine Plains, Red Hook and Rhinebeck. Macadam to Hillsdale; gravel to Pine Plains; then 2.5 miles macadam; 4 miles under construction; last 18 miles macadam. Thru a hilly farming country. Route 391 to Millerton, combined with Route 209 to Kingston, offers an option to this route.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Great Barrington",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 565,
+     "printed_page": null
+    },
+    {
+     "name": "S. Egremont, Mass.",
+     "mi": 3.8,
+     "page": 4,
+     "leaf": 565,
+     "printed_page": null
+    },
+    {
+     "name": "Hillsdale, N. Y.",
+     "mi": 10.3,
+     "page": 4,
+     "leaf": 565,
+     "printed_page": null
+    },
+    {
+     "name": "Copake",
+     "mi": 16.4,
+     "page": 4,
+     "leaf": 565,
+     "printed_page": null
+    },
+    {
+     "name": "Ancram",
+     "mi": 22.8,
+     "page": 4,
+     "leaf": 565,
+     "printed_page": null
+    },
+    {
+     "name": "Pine Plains",
+     "mi": 29.5,
+     "page": 5,
+     "leaf": 566,
+     "printed_page": null
+    },
+    {
+     "name": "Kingston",
+     "mi": 55.0,
+     "page": 5,
+     "leaf": 566,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "395",
+   "origin": "Great Barrington, Mass.",
+   "destination": "Catskill, N. Y.",
+   "total_mi": 30.6,
+   "reverse_route": "48",
+   "surface": "Via S. Egremont, Martindale and Greendale. Connection from the Berkshires to the Catskills. Macadam first 21.2 miles; balance gravel and dirt road. Thru a hilly farming country.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Great Barrington, Mass.",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 566,
+     "printed_page": null
+    },
+    {
+     "name": "Greendale",
+     "mi": 27.1,
+     "page": 5,
+     "leaf": 566,
+     "printed_page": null
+    },
+    {
+     "name": "Catskill",
+     "mi": 30.6,
+     "page": 5,
+     "leaf": 566,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "396",
+   "origin": "Great Barrington, Mass.",
+   "destination": "Hudson, N. Y.",
+   "total_mi": 27.2,
+   "reverse_route": "46",
+   "surface": "Via S. Egremont, Hillside, Craryville and Claverack. All macadam except 1.6 miles which is of state gravel. This route traverses a hilly farming country and is the best connection from Berkshire hill resorts to points on the Hudson between Albany and Poughkeepsie.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Great Barrington",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 566,
+     "printed_page": null
+    },
+    {
+     "name": "S. Egremont, Mass.",
+     "mi": 3.7,
+     "page": 5,
+     "leaf": 566,
+     "printed_page": null
+    },
+    {
+     "name": "Hillsdale, N. Y.",
+     "mi": 10.6,
+     "page": 6,
+     "leaf": 567,
+     "printed_page": null
+    },
+    {
+     "name": "Craryville",
+     "mi": 13.7,
+     "page": 6,
+     "leaf": 567,
+     "printed_page": null
+    },
+    {
+     "name": "Martindale",
+     "mi": 17.5,
+     "page": 6,
+     "leaf": 567,
+     "printed_page": null
+    },
+    {
+     "name": "Hollowville",
+     "mi": 20.9,
+     "page": 6,
+     "leaf": 567,
+     "printed_page": null
+    },
+    {
+     "name": "Claverack",
+     "mi": 23.8,
+     "page": 6,
+     "leaf": 567,
+     "printed_page": null
+    },
+    {
+     "name": "Hudson",
+     "mi": 27.2,
+     "page": 6,
+     "leaf": 567,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
