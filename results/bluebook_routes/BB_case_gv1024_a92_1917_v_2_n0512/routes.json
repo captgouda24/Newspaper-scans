@@ -1,0 +1,284 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1917_v_2_n0512",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1917_v_2",
+ "title": "Official Automobile Blue Book 1917, vol. 2",
+ "year": 1917,
+ "volume": "2",
+ "region": "New England, adjacent Canada and Maritime Provinces",
+ "leaves": [
+  512,
+  513,
+  514,
+  515,
+  516,
+  517,
+  518
+ ],
+ "extra_leaves": [
+  519,
+  520,
+  521
+ ],
+ "none_found": false,
+ "notes": "Route 328 pages missing mileage 29.3 to 33.7 (between pages 5 and 6); 328A completes on extra page 8.",
+ "routes": [
+  {
+   "route": "326",
+   "origin": "Pittsfield, Mass.",
+   "destination": "Greenfield, Mass.",
+   "total_mi": 55.3,
+   "reverse_route": "362",
+   "surface": "Via Lithia, Ashfield and Shelburne Falls. With option via South Ashfield, Conway and Deerfield—not so good as regular route. First 5 miles macadam, then gravel to Ashfield; balance State road.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Pittsfield",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 512,
+     "printed_page": null
+    },
+    {
+     "name": "Lithia",
+     "mi": 28.7,
+     "page": 1,
+     "leaf": 512,
+     "printed_page": null
+    },
+    {
+     "name": "Ashfield",
+     "mi": 36.7,
+     "page": 1,
+     "leaf": 512,
+     "printed_page": null
+    },
+    {
+     "name": "Buckland",
+     "mi": 41.7,
+     "page": 1,
+     "leaf": 512,
+     "printed_page": null
+    },
+    {
+     "name": "Shelburne Falls",
+     "mi": 46.2,
+     "page": 1,
+     "leaf": 512,
+     "printed_page": null
+    },
+    {
+     "name": "Shelburne",
+     "mi": 50.1,
+     "page": 2,
+     "leaf": 513,
+     "printed_page": null
+    },
+    {
+     "name": "Greenfield",
+     "mi": 55.3,
+     "page": 2,
+     "leaf": 513,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "326a",
+   "origin": "Ashfield",
+   "destination": "Greenfield",
+   "total_mi": 18.6,
+   "reverse_route": "362",
+   "surface": "Via S. Ashfield, Conway and Deerfield—not so good as regular route.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Ashfield",
+     "mi": 0.0,
+     "page": 2,
+     "note": "start point",
+     "leaf": 513,
+     "printed_page": null
+    },
+    {
+     "name": "S. Ashfield",
+     "mi": 1.7,
+     "page": 2,
+     "printed_mi": 38.4,
+     "note": "rebased",
+     "leaf": 513,
+     "printed_page": null
+    },
+    {
+     "name": "Conway",
+     "mi": 7.2,
+     "page": 2,
+     "printed_mi": 43.9,
+     "note": "rebased",
+     "leaf": 513,
+     "printed_page": null
+    },
+    {
+     "name": "Deerfield",
+     "mi": 15.1,
+     "page": 2,
+     "printed_mi": 51.8,
+     "note": "rebased",
+     "leaf": 513,
+     "printed_page": null
+    },
+    {
+     "name": "Greenfield",
+     "mi": 18.6,
+     "page": 2,
+     "printed_mi": 55.3,
+     "note": "rebased",
+     "leaf": 513,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "328",
+   "origin": "Pittsfield, Mass.",
+   "destination": "Manchester, Vt.",
+   "total_mi": 58.7,
+   "reverse_route": "512",
+   "surface": "Via Lanesboro, Williamstown, Pownal, Bennington, S. Shaftsbury and Arlington. First 38 miles macadam; balance gravel.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Pittsfield",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 513,
+     "printed_page": null
+    },
+    {
+     "name": "Lanesboro",
+     "mi": 5.6,
+     "page": 3,
+     "leaf": 514,
+     "printed_page": null
+    },
+    {
+     "name": "S. Williamstown",
+     "mi": 16.7,
+     "page": 3,
+     "leaf": 514,
+     "printed_page": null
+    },
+    {
+     "name": "Williamstown, Mass.",
+     "mi": 22.1,
+     "page": 5,
+     "leaf": 516,
+     "printed_page": null
+    },
+    {
+     "name": "Pownal, Vt.",
+     "mi": 26.8,
+     "page": 5,
+     "leaf": 516,
+     "printed_page": null
+    },
+    {
+     "name": "Pownal Center",
+     "mi": 29.3,
+     "page": 5,
+     "leaf": 516,
+     "printed_page": null
+    },
+    {
+     "name": "Bennington",
+     "mi": 35.6,
+     "page": 6,
+     "leaf": 517,
+     "printed_page": null
+    },
+    {
+     "name": "S. Shaftsbury",
+     "mi": 40.7,
+     "page": 6,
+     "leaf": 517,
+     "printed_page": null
+    },
+    {
+     "name": "Shaftsbury Center",
+     "mi": 43.4,
+     "page": 6,
+     "leaf": 517,
+     "printed_page": null
+    },
+    {
+     "name": "Arlington",
+     "mi": 50.6,
+     "page": 7,
+     "leaf": 518,
+     "printed_page": null
+    },
+    {
+     "name": "Manchester",
+     "mi": 58.7,
+     "page": 7,
+     "leaf": 518,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "328A",
+   "origin": "Pittsfield",
+   "destination": "Williamstown, Mass.",
+   "total_mi": 27.4,
+   "reverse_route": "512A",
+   "surface": "Via Cheshire, Adams and N. Adams, connecting at N. Adams with Route 71 to Greenfield, over the Mohawk Trail. All State road.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Pittsfield",
+     "mi": 0.0,
+     "page": 7,
+     "leaf": 518,
+     "printed_page": null
+    },
+    {
+     "name": "Berkshire",
+     "mi": 6.5,
+     "page": 7,
+     "leaf": 518,
+     "printed_page": null
+    },
+    {
+     "name": "Cheshire",
+     "mi": 10.6,
+     "page": 7,
+     "leaf": 518,
+     "printed_page": null
+    },
+    {
+     "name": "Adams",
+     "mi": 15.7,
+     "page": 7,
+     "leaf": 518,
+     "printed_page": null
+    },
+    {
+     "name": "N. Adams",
+     "mi": 21.9,
+     "page": 8,
+     "leaf": 519,
+     "printed_page": null
+    },
+    {
+     "name": "Williamstown",
+     "mi": 27.4,
+     "page": 8,
+     "leaf": 519,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
