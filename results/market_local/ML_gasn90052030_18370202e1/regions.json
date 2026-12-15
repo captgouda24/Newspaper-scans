@@ -1,0 +1,128 @@
+{
+ "issue": "ML_gasn90052030_18370202e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7022,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.881,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6986,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.89,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2602,
+   "ocr_real_words": 0.778,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.081,
+   "ocr_q": 0.779,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4623,
+   "ocr_real_words": 0.833,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.842,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn90052030_18370202_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.02,
+    0.033,
+    0.26,
+    0.19
+   ],
+   "ocr_hint": "ly our quotations. by ders\nsell, but are not met Holders ss seem quite anxious to POSITIVELY\npre inde ores \u2018bane i hope sesh\nThe subjoined table of quotations, ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn90052030",
+  "source_title_id": "sn90052030",
+  "source_title": "The Georgia constitutionalist.",
+  "town": "Augusta",
+  "state": "Georgia",
+  "source_issue": "Pga_sn90052030e1_18370202",
+  "source_shard": "20261215-163342_00167",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gua_tayloraugusta02_ver03%2Fdata%2Fsn90052030%2F11002890%2F1837020201%2F0575.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn90052030",
+  "county": "Richmond",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn90052030/1837-02-02/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00203,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
