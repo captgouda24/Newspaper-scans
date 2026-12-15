@@ -1,0 +1,109 @@
+{
+ "issue": "ML_sn83016209_18810819e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6663,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.139,
+   "ocr_q": 0.901,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mdu:batch_mdu_fireweed_ver01:data:sn83016209:00383342417:1881081901:0775"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7725,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mdu:batch_mdu_fireweed_ver01:data:sn83016209:00383342417:1881081901:0776"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8634,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mdu:batch_mdu_fireweed_ver01:data:sn83016209:00383342417:1881081901:0777"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2487,
+   "ocr_real_words": 0.852,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.827,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mdu:batch_mdu_fireweed_ver01:data:sn83016209:00383342417:1881081901:0778"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83016209_18810819_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.169,
+    0.87,
+    0.294,
+    0.971
+   ],
+   "ocr_hint": "Cattle, up\u2014best, to s|c; good, 4} to SR:;\nmedium fair, 4 to 4j r; thin steers, oxen\nand cows, 3 to Bje- 830 Sheep and Landis\n\u2014Lambs, sto 6|e; Sheep, 3 to 4c. 10",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00543,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
