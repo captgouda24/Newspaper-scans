@@ -1,0 +1,124 @@
+{
+ "issue": "ML_scsn86063785_19050505e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6051,
+   "ocr_real_words": 0.865,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.854,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2823,
+   "ocr_real_words": 0.754,
+   "ocr_clean": 0.91,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.701,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3500,
+   "ocr_real_words": 0.597,
+   "ocr_clean": 0.832,
+   "ocr_digits": 0.063,
+   "ocr_q": 0.508,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6895,
+   "ocr_real_words": 0.749,
+   "ocr_clean": 0.915,
+   "ocr_digits": 0.069,
+   "ocr_q": 0.7,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "scsn86063785_19050505_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.423,
+    0.137,
+    0.58,
+    0.242
+   ],
+   "ocr_hint": "Those figures represent prices paid j\nStrict middling 7 14",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "sc",
+  "host": "historicnewspapers.sc.edu",
+  "title_id": "scsn86063785",
+  "source_title_id": "sn86063785",
+  "source_title": "The Camden chronicle.",
+  "town": "Camden",
+  "state": "South Carolina",
+  "source_issue": "Psc_sn86063785e1_19050505",
+  "source_shard": "20261215-094200_00030",
+  "pages": [
+   1
+  ],
+  "page_urls": {
+   "1": "https://historicnewspapers.sc.edu/lccn/sn86063785/1905-05-05/ed-1/seq-1.jp2"
+  },
+  "lccn": "sn86063785",
+  "county": "Kershaw",
+  "ark": "sn86063785e1",
+  "item_url": "",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00211,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

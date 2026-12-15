@@ -1,0 +1,540 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1917_v_3_n0428",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1917_v_3",
+ "title": "Official Automobile Blue Book 1917, vol. 3",
+ "year": 1917,
+ "volume": "3",
+ "region": "NJ, PA, MD, DE, northern VA, WV",
+ "leaves": [
+  428,
+  429,
+  430,
+  431,
+  432
+ ],
+ "extra_leaves": [
+  433,
+  434,
+  435
+ ],
+ "none_found": false,
+ "notes": "Muncy Valley in Route 387 is named without its own figure (mi null). Route 392 has an odometer reset notation at the end; totals kept as printed.",
+ "routes": [
+  {
+   "route": "387",
+   "origin": "Wilkes-Barre",
+   "destination": "Eagles Mere, Pa.",
+   "total_mi": 57.4,
+   "reverse_route": "387R",
+   "surface": "The most direct route via Plymouth, Hunlock Creek, Harveyville, Fairmount Springs and Muncy Valley. A much better way is Route 386, which, however, is 45 miles longer. Dirt road for the greater part—very hilly in places.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Wilkes-Barre",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 428,
+     "printed_page": null
+    },
+    {
+     "name": "Plymouth",
+     "mi": 4.8,
+     "page": 1,
+     "leaf": 428,
+     "printed_page": null
+    },
+    {
+     "name": "W. Nanticoke",
+     "mi": 8.4,
+     "page": 1,
+     "leaf": 428,
+     "printed_page": null
+    },
+    {
+     "name": "Hunlock Creek",
+     "mi": 11.3,
+     "page": 1,
+     "leaf": 428,
+     "printed_page": null
+    },
+    {
+     "name": "Harveyville",
+     "mi": 22.1,
+     "page": 1,
+     "leaf": 428,
+     "printed_page": null
+    },
+    {
+     "name": "Fairmount Springs",
+     "mi": 26.9,
+     "page": 1,
+     "leaf": 428,
+     "printed_page": null
+    },
+    {
+     "name": "Lungerville",
+     "mi": 43.1,
+     "page": 1,
+     "leaf": 428,
+     "printed_page": null
+    },
+    {
+     "name": "Muncy Valley",
+     "mi": null,
+     "page": 2,
+     "leaf": 429,
+     "printed_page": null
+    },
+    {
+     "name": "Eagles Mere",
+     "mi": 57.4,
+     "page": 2,
+     "leaf": 429,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "387R",
+   "origin": "Eagles Mere",
+   "destination": "Wilkes-Barre, Pa.",
+   "total_mi": 57.4,
+   "reverse_route": "387",
+   "surface": "The most direct way via Muncy Valley, Fairmount Springs, Harveyville, Hunlock Creek and Plymouth. A much better connection is Route 386R, which, however, is 45 miles longer. Dirt roads for the greater—very hilly in places.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Eagles Mere",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 429,
+     "printed_page": null
+    },
+    {
+     "name": "Muncy Valley",
+     "mi": 6.7,
+     "page": 2,
+     "leaf": 429,
+     "printed_page": null
+    },
+    {
+     "name": "Lungerville",
+     "mi": 14.3,
+     "page": 2,
+     "leaf": 429,
+     "printed_page": null
+    },
+    {
+     "name": "Fairmount Springs",
+     "mi": 30.5,
+     "page": 2,
+     "leaf": 429,
+     "printed_page": null
+    },
+    {
+     "name": "Harveyville",
+     "mi": 35.3,
+     "page": 2,
+     "leaf": 429,
+     "printed_page": null
+    },
+    {
+     "name": "Hunlock Creek",
+     "mi": 46.1,
+     "page": 2,
+     "leaf": 429,
+     "printed_page": null
+    },
+    {
+     "name": "W. Nanticoke",
+     "mi": 49.1,
+     "page": 2,
+     "leaf": 429,
+     "printed_page": null
+    },
+    {
+     "name": "Plymouth",
+     "mi": 52.6,
+     "page": 3,
+     "leaf": 430,
+     "printed_page": null
+    },
+    {
+     "name": "Wilkes-Barre",
+     "mi": 57.4,
+     "page": 3,
+     "leaf": 430,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "388",
+   "origin": "Towanda",
+   "destination": "Wellsboro, Pa.",
+   "total_mi": 53.9,
+   "reverse_route": "440",
+   "surface": "Connecting route via Burlington, Troy and Mansfield. Dirt roads, with some macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Towanda",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 430,
+     "printed_page": null
+    },
+    {
+     "name": "Burlington",
+     "mi": 12.4,
+     "page": 3,
+     "leaf": 430,
+     "printed_page": null
+    },
+    {
+     "name": "West Burlington",
+     "mi": 16.3,
+     "page": 3,
+     "leaf": 430,
+     "printed_page": null
+    },
+    {
+     "name": "East Troy",
+     "mi": 19.6,
+     "page": 3,
+     "leaf": 430,
+     "printed_page": null
+    },
+    {
+     "name": "Troy",
+     "mi": 22.8,
+     "page": 3,
+     "leaf": 430,
+     "printed_page": null
+    },
+    {
+     "name": "Sylvania",
+     "mi": 26.7,
+     "page": 3,
+     "leaf": 430,
+     "printed_page": null
+    },
+    {
+     "name": "Mainsburg",
+     "mi": 35.4,
+     "page": 3,
+     "leaf": 430,
+     "printed_page": null
+    },
+    {
+     "name": "Mansfield",
+     "mi": 40.3,
+     "page": 3,
+     "leaf": 430,
+     "printed_page": null
+    },
+    {
+     "name": "East Charleston",
+     "mi": 47.8,
+     "page": 3,
+     "leaf": 430,
+     "printed_page": null
+    },
+    {
+     "name": "Wellsboro",
+     "mi": 53.9,
+     "page": 3,
+     "leaf": 430,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "389",
+   "origin": "Wilkes-Barre",
+   "destination": "Williamsport, Pa.",
+   "total_mi": 86.5,
+   "reverse_route": "427",
+   "surface": "Via Nanticoke, Berwick, Danville, Washingtonville, Turbotville, Muncy and Montoursville. With option Danville to Muncy via Milton in Route 386. Dirt-road for the most part, with occasional stretches of macadam; winding through the hills and valleys.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Wilkes-Barre",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 430,
+     "printed_page": null
+    },
+    {
+     "name": "Danville",
+     "mi": 49.7,
+     "page": 3,
+     "leaf": 430,
+     "printed_page": null
+    },
+    {
+     "name": "Washingtonville",
+     "mi": 57.6,
+     "page": 4,
+     "leaf": 431,
+     "printed_page": null
+    },
+    {
+     "name": "Turbotville",
+     "mi": 65.3,
+     "page": 4,
+     "leaf": 431,
+     "printed_page": null
+    },
+    {
+     "name": "Muncy",
+     "mi": 73.3,
+     "page": 4,
+     "leaf": 431,
+     "printed_page": null
+    },
+    {
+     "name": "Montoursville",
+     "mi": 82.0,
+     "page": 4,
+     "leaf": 431,
+     "printed_page": null
+    },
+    {
+     "name": "Williamsport",
+     "mi": 86.5,
+     "page": 4,
+     "leaf": 431,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "391",
+   "origin": "Wilkes-Barre",
+   "destination": "Harrisburg, Pa.",
+   "total_mi": 116.2,
+   "reverse_route": "469",
+   "surface": "Via Berwick, Bloomsburg, Danville, Northumberland, Selinsgrove, Port Trevorton and New Buffalo. Macadam, gravel and dirt.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Wilkes-Barre",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 431,
+     "printed_page": null
+    },
+    {
+     "name": "Nanticoke",
+     "mi": 7.2,
+     "page": 4,
+     "leaf": 431,
+     "printed_page": null
+    },
+    {
+     "name": "West Nanticoke",
+     "mi": 8.6,
+     "page": 4,
+     "leaf": 431,
+     "printed_page": null
+    },
+    {
+     "name": "Shickshinny",
+     "mi": 17.4,
+     "page": 4,
+     "leaf": 431,
+     "printed_page": null
+    },
+    {
+     "name": "Beach Haven",
+     "mi": 24.7,
+     "page": 4,
+     "leaf": 431,
+     "printed_page": null
+    },
+    {
+     "name": "Berwick",
+     "mi": 27.9,
+     "page": 4,
+     "leaf": 431,
+     "printed_page": null
+    },
+    {
+     "name": "Almedia",
+     "mi": 36.6,
+     "page": 4,
+     "leaf": 431,
+     "printed_page": null
+    },
+    {
+     "name": "Espy",
+     "mi": 37.6,
+     "page": 4,
+     "leaf": 431,
+     "printed_page": null
+    },
+    {
+     "name": "Bloomsburg",
+     "mi": 40.5,
+     "page": 4,
+     "leaf": 431,
+     "printed_page": null
+    },
+    {
+     "name": "Grovania",
+     "mi": 45.2,
+     "page": 4,
+     "leaf": 431,
+     "printed_page": null
+    },
+    {
+     "name": "Danville",
+     "mi": 49.7,
+     "page": 5,
+     "leaf": 432,
+     "printed_page": null
+    },
+    {
+     "name": "Northumberland",
+     "mi": 61.0,
+     "page": 5,
+     "leaf": 432,
+     "printed_page": null
+    },
+    {
+     "name": "Harrisburg",
+     "mi": 116.2,
+     "page": 5,
+     "leaf": 432,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "392",
+   "origin": "Northumberland",
+   "destination": "Altoona, Pa.",
+   "total_mi": 104.5,
+   "reverse_route": "515",
+   "surface": "Via Lewisburg, Penn Hall, State College, Warrior's Mark and Tyrone. Including a side trip to Penn's Cave—a very interesting natural phenomenon—in Note (a). Dirt and stone road, with a number of stretches of macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Northumberland",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 432,
+     "printed_page": null
+    },
+    {
+     "name": "Lewisburg",
+     "mi": 8.1,
+     "page": 5,
+     "leaf": 432,
+     "printed_page": null
+    },
+    {
+     "name": "Vicksburg",
+     "mi": 13.6,
+     "page": 5,
+     "leaf": 432,
+     "printed_page": null
+    },
+    {
+     "name": "Mifflinburg",
+     "mi": 17.3,
+     "page": 5,
+     "leaf": 432,
+     "printed_page": null
+    },
+    {
+     "name": "Hartleton",
+     "mi": 23.1,
+     "page": 5,
+     "leaf": 432,
+     "printed_page": null
+    },
+    {
+     "name": "Woodward",
+     "mi": 33.9,
+     "page": 5,
+     "leaf": 432,
+     "printed_page": null
+    },
+    {
+     "name": "Millheim",
+     "mi": 40.5,
+     "page": 5,
+     "leaf": 432,
+     "printed_page": null
+    },
+    {
+     "name": "Penn Hall",
+     "mi": 45.2,
+     "page": 5,
+     "leaf": 432,
+     "printed_page": null
+    },
+    {
+     "name": "Spring Mills",
+     "mi": 46.1,
+     "page": 5,
+     "leaf": 432,
+     "printed_page": null
+    },
+    {
+     "name": "Oak Hall",
+     "mi": 59.3,
+     "page": 6,
+     "leaf": 433,
+     "printed_page": null
+    },
+    {
+     "name": "Boalsburg",
+     "mi": 60.5,
+     "page": 6,
+     "leaf": 433,
+     "printed_page": null
+    },
+    {
+     "name": "Pine Grove Mills",
+     "mi": 66.4,
+     "page": 6,
+     "leaf": 433,
+     "printed_page": null
+    },
+    {
+     "name": "Graysville",
+     "mi": 74.4,
+     "page": 6,
+     "leaf": 433,
+     "printed_page": null
+    },
+    {
+     "name": "Warrior's Mark",
+     "mi": 82.6,
+     "page": 6,
+     "leaf": 433,
+     "printed_page": null
+    },
+    {
+     "name": "Tyrone",
+     "mi": 89.5,
+     "page": 6,
+     "leaf": 433,
+     "printed_page": null
+    },
+    {
+     "name": "Altoona",
+     "mi": 104.5,
+     "page": 6,
+     "leaf": 433,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
