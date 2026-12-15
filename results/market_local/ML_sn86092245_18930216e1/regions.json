@@ -1,0 +1,101 @@
+{
+ "issue": "ML_sn86092245_18930216e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5045,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.868,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wvu:batch_wvu_floyd_ver01:data:sn86092245:00279550328:1893021601:0031"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4979,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.864,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wvu:batch_wvu_floyd_ver01:data:sn86092245:00279550328:1893021601:0032"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4195,
+   "ocr_real_words": 0.849,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.829,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wvu:batch_wvu_floyd_ver01:data:sn86092245:00279550328:1893021601:0033"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5447,
+   "ocr_real_words": 0.81,
+   "ocr_clean": 0.932,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.771,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wvu:batch_wvu_floyd_ver01:data:sn86092245:00279550328:1893021601:0034"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn86092245_18930216_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.812,
+    0.604,
+    0.958,
+    0.753
+   ],
+   "ocr_hint": "32 cents por bushel, corn 40 cents\nper owt., medium clover seed $8.00\nper bushel, alttiko seed $7.25 per\nbushel, butter 20 cents per pound,\neggs 20 oents per do",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00608,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
