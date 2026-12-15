@@ -1,0 +1,132 @@
+{
+ "issue": "ML_sn85032971_18800916e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4995,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.951,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:arhi:batch_arhi_epidote_ver01:data:sn85032971:00516990508:1880091601:0346"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4517,
+   "ocr_real_words": 0.744,
+   "ocr_clean": 0.926,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.704,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:arhi:batch_arhi_epidote_ver01:data:sn85032971:00516990508:1880091601:0347"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 4705,
+   "ocr_real_words": 0.771,
+   "ocr_clean": 0.926,
+   "ocr_digits": 0.086,
+   "ocr_q": 0.73,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:arhi:batch_arhi_epidote_ver01:data:sn85032971:00516990508:1880091601:0348"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3298,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.868,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:arhi:batch_arhi_epidote_ver01:data:sn85032971:00516990508:1880091601:0349"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85032971_18800916_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.276,
+    0.027,
+    0.42,
+    0.176
+   ],
+   "ocr_hint": "I MAGNOLIA MARKET.\nI GROCERIES,\nFlour.- $8. to $9:60 per bbl.\n\u2018 Bacon.\u2014124 cts Clear sides 13\nHaus -15 cts.\n! Moi absm\u2014Prime, 75 cts., Choice Lnuislana\n$1,00\n\u2014C",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85032971_18800916_e1_s03",
+    "box": [
+     0.273,
+     0.21,
+     0.42,
+     0.418
+    ],
+    "ocr_hint": "MARKETS BY TELEGRAPH.\n, New YoRK, September 13.\u2014Money at\nk(a3 Prime Mercantile, 44(5). bar silver\nit$1 131. Sterling steady at 81. Sixty days\n184, sight. COTTON",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0036,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
