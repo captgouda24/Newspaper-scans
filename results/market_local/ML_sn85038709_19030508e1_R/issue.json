@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85038709_19030508e1_R",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: zoom fetch for page 5 region [0.652,0.307,0.95,0.625] failed with HTTP 404 on IIIF info.json. The iiif_base in params points to LCCN sn86061215 (batch mimtptc_chelsea_ver01), not sn85038709, so the image mapping looks wrong. The haiku screen also failed to fetch every page. The OCR hint shows 'GENERAL MARKETS. Tuesday, May 5. DETROIT.- Wheat ...', which would probably be a distant Detroit wire report, but I did not verify it from an image, so I recorded no report. The issue needs a re-read once the page images resolve."
+}
