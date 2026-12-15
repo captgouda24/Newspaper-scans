@@ -1,0 +1,176 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84023209_18771219e1",
+ "pages_checked": [
+  2
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.86,
+    0.244,
+    0.975,
+    0.26
+   ],
+   "distant": false,
+   "heading": "ST. ALBANS BUTTER MARKET",
+   "market_place": "St. Albans",
+   "date_text": "Dec 18",
+   "source_text": null,
+   "note": "Market quiet, receipts light, no change to note.",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": "winter",
+     "price_text": "15 to 23 cents",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": "fall ends",
+     "price_text": "25 cents",
+     "per_text": "per pound",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Saint Albans",
+    "state": "VT",
+    "lat": 44.810879,
+    "lon": -73.0831924,
+    "miles": 45.6,
+    "tier": "nearby",
+    "terminal": false,
+    "cls": "nearby"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.86,
+    0.261,
+    0.975,
+    0.293
+   ],
+   "distant": false,
+   "heading": "RICHMOND MARKET",
+   "market_place": "Richmond",
+   "date_text": "December 17",
+   "source_text": null,
+   "note": "Cheese sold at about the same rates as last week (no price printed).",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": "15 to 25 cents",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": "best October",
+     "price_text": "25 cents",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": "November",
+     "price_text": "20 to 23 cents",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": "fair",
+     "price_text": "15 to 18",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Richmond",
+    "state": "VT",
+    "lat": 44.4053306,
+    "lon": -72.9929016,
+    "miles": 22.9,
+    "tier": "nearby",
+    "terminal": false,
+    "cls": "nearby"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.86,
+    0.296,
+    0.98,
+    0.66
+   ],
+   "distant": true,
+   "heading": "THE MARKETS. BOSTON MARKET. BOSTON CATTLE MARKET, AT CAMBRIDGE AND BRIGHTON.",
+   "market_place": "Boston",
+   "date_text": "For the week ending Tuesday, December 18, 1877",
+   "source_text": "Reported and telegraphed expressly for the Green Mountain Freeman.",
+   "note": "Continues below y 0.66 (not seen).",
+   "rows": [],
+   "place": {
+    "place": "Boston",
+    "state": "MA",
+    "lat": 42.3584308,
+    "lon": -71.0597732,
+    "miles": 151.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.865,
+    0.445,
+    0.975,
+    0.482
+   ],
+   "distant": false,
+   "report_type": "securities",
+   "heading": "Gold in Boston, Tuesday",
+   "market_place": "Boston",
+   "date_text": null,
+   "source_text": null,
+   "note": "Gold premium and U.S. bonds within the Boston market report.",
+   "rows": [],
+   "place": {
+    "place": "Boston",
+    "state": "MA",
+    "lat": 42.3584308,
+    "lon": -71.0597732,
+    "miles": 151.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Read the existing page-2 zooms (zoom1-5) only. Bash was denied, so I could not fetch the page-2 overview or a zoom for the right column below y 0.66, where the Boston report continues and a Montpelier local market may follow. That part should be re-checked."
+}
