@@ -1,0 +1,137 @@
+{
+ "issue": "ML_sn85033395_18711221e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5810,
+   "ocr_real_words": 0.758,
+   "ocr_clean": 0.918,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.711,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:tu:batch_tu_homer_ver01:data:sn85033395:00212470375:1871122101:0616"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6023,
+   "ocr_real_words": 0.708,
+   "ocr_clean": 0.907,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.656,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:tu:batch_tu_homer_ver01:data:sn85033395:00212470375:1871122101:0617"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 7273,
+   "ocr_real_words": 0.699,
+   "ocr_clean": 0.917,
+   "ocr_digits": 0.07,
+   "ocr_q": 0.655,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:tu:batch_tu_homer_ver01:data:sn85033395:00212470375:1871122101:0618"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5509,
+   "ocr_real_words": 0.783,
+   "ocr_clean": 0.925,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.74,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:tu:batch_tu_homer_ver01:data:sn85033395:00212470375:1871122101:0619"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85033395_18711221_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.393,
+    0.821,
+    0.523,
+    0.973
+   ],
+   "ocr_hint": "Poultry Chickens, 152Xv,. ..\nSuirar New Orleans, IHtI'J; Demerara,\n12'Xial3: coffee and crushed, 13314.\nSalt 13 65 for 7 bush barrels; table,\ndoz, 00c (3 ?2 50.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85033395_18711221_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.393,
+    0.404,
+    0.523,
+    0.732
+   ],
+   "ocr_hint": "!2'50g3 CO.... Bacon-shoulders. 78rf;\niham. 1114H,; clear Ri.leu, 0(50\nRve. 1 206(1 25....Barlev, 90fl OO..\nMeal,850O Lard, bbl, 1011 ; cans,\n1011.... Butter, 2",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85033395_18711221_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.491,
+    0.51,
+    0.721,
+    0.731
+   ],
+   "ocr_hint": "Caster Beans ....46 PATENT AND FAMILY MEDICINES,\nBuckwheat-. .,..... ....5'-'\nStone Coal ....80 nnd a well selected stock of all Ciooda\nCorn in the ear -. 70 us",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [
+   4
+  ],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00468,
+  "audit": false,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

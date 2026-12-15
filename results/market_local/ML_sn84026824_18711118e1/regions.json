@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn84026824_18711118e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7679,
+   "ocr_real_words": 0.858,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.836,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wvu:batch_wvu_antares_ver02:data:sn84026824:0027176778A:1871111801:0399"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7767,
+   "ocr_real_words": 0.837,
+   "ocr_clean": 0.932,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.797,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wvu:batch_wvu_antares_ver02:data:sn84026824:0027176778A:1871111801:0400"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7905,
+   "ocr_real_words": 0.735,
+   "ocr_clean": 0.896,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.673,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wvu:batch_wvu_antares_ver02:data:sn84026824:0027176778A:1871111801:0401"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7484,
+   "ocr_real_words": 0.69,
+   "ocr_clean": 0.876,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.618,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wvu:batch_wvu_antares_ver02:data:sn84026824:0027176778A:1871111801:0402"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84026824_18711118_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.425,
+    0.684,
+    0.581,
+    0.898
+   ],
+   "ocr_hint": "Shepkerdstown Market.\nCorrcctiJ iceekly by I). S. Rrntck'.\n\"family FLOUK - $8 00 9 00\nEXTRA FLOUR - - 7 ou 8 00\nSUl'BH FLOUI& - - C.ju 660\nBUCKWHEAT, per cwt. 0",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2
+  ],
+  "failed": [
+   3
+  ],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 2,
+  "regions_added": 0,
+  "cost_usd": 0.00382,
+  "audit": false,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

@@ -1,0 +1,164 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84026824_18690619e1",
+ "pages_checked": [
+  1,
+  2,
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.83,
+    0.29,
+    1.0,
+    0.4
+   ],
+   "distant": false,
+   "heading": "The Markets. Shepherdstown Market.",
+   "market_place": "Shepherdstown",
+   "date_text": null,
+   "source_text": "Corrected weekly by B. S. Pendleton.",
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Flour",
+     "grade_text": null,
+     "price_text": "$6,50 a 9,50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "Red",
+     "price_text": "$1,25 a 1,[8]0",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": null,
+     "price_text": "75 a 80",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": "65 a 65",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wool",
+     "grade_text": null,
+     "price_text": "30 a 35",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": "20 a 20",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Eggs",
+     "grade_text": null,
+     "price_text": "15 a 15",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Bacon",
+     "grade_text": null,
+     "price_text": "18 a 2[5]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Lard",
+     "grade_text": null,
+     "price_text": "20 a [2]0",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Potatoes",
+     "grade_text": null,
+     "price_text": "75 a 1,00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Shepherdstown",
+    "state": "WV",
+    "lat": 39.430374,
+    "lon": -77.804289,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.83,
+    0.4,
+    1.0,
+    0.47
+   ],
+   "distant": true,
+   "heading": "BALTIMORE MARKET.",
+   "market_place": "Baltimore",
+   "date_text": null,
+   "source_text": null,
+   "note": "wire report (prose): wheat, corn, oats",
+   "rows": [],
+   "place": {
+    "place": "Baltimore",
+    "state": "MD",
+    "lat": 39.2903848,
+    "lon": -76.6121893,
+    "miles": 64.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "notes": "No OCR for any page, so I read the overviews. Page 1 (ads, fiction) and page 3 (ads, legal notices) have no markets. Page 4 overview fetch FAILED 3 times (loc.gov 503), so page 4 is unchecked and needs a re-read. Shepherdstown is about 65 mi from Baltimore, so the Baltimore report has no rows."
+}
