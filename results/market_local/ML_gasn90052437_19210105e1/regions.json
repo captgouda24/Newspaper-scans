@@ -1,0 +1,120 @@
+{
+ "issue": "ML_gasn90052437_19210105e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 1679,
+   "ocr_real_words": 0.85,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.859,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3198,
+   "ocr_real_words": 0.826,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.836,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2032,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.931,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 209,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.191,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn90052437_19210105_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.668,
+    0.585,
+    0.928,
+    0.707
+   ],
+   "ocr_hint": "ton, de for peanuts $1.25 for corn, $15.00 a\nfor peanut hay, 12\u00a2 a pound for fat hogs,\npound for youns cattle, 75\u00a2 a bushel for\npotatoes, 75c a gallon for syrup",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn90052437",
+  "source_title_id": "sn90052437",
+  "source_title": "The Miller County liberal.",
+  "town": "Colquitt",
+  "state": "Georgia",
+  "source_issue": "Pga_sn90052437e1_19210105",
+  "source_shard": "20261215-140354_00157",
+  "pages": [
+   1
+  ],
+  "page_urls": {
+   "1": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gu_millercountyliberal01_ver01%2Fdata%2Fsn90052437%2F11004385%2F1921010501%2F0450.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn90052437",
+  "county": "Miller",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn90052437/1921-01-05/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00188,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
