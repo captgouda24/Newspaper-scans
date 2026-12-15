@@ -1,0 +1,366 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv_1024_a92_1910_vol_1_n0556_R",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv_1024_a92_1910_vol_1",
+ "title": "Official Automobile Blue Book 1910, vol. 1",
+ "year": 1910,
+ "volume": "1",
+ "region": "New York and Canada",
+ "leaves": [
+  556,
+  557,
+  558,
+  559,
+  560,
+  561
+ ],
+ "extra_leaves": [
+  562,
+  563,
+  564
+ ],
+ "none_found": false,
+ "notes": "Route 333's directions end at Malone (69.0); the rest to Plattsburgh is under Route 334. Pages 7-9 treated as EXTRA, so routes 340, 343 and 344 (headers there) are left out.",
+ "routes": [
+  {
+   "route": "333",
+   "origin": "Ogdensburg",
+   "destination": "Plattsburgh, N. Y.",
+   "total_mi": 130.4,
+   "reverse_route": "226",
+   "surface": "Via CANTON, POTSDAM, Nicholville, Bangor, MALONE, Chateaugay and Mooers. Unexcelled macadam to Canton; dirt and sand road (with some clay), most of way to and through Malone to Mooers; macadam balance of way to Plattsburgh.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Ogdensburg",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 556,
+     "printed_page": null
+    },
+    {
+     "name": "Canton",
+     "mi": 18.6,
+     "page": 1,
+     "leaf": 556,
+     "printed_page": null
+    },
+    {
+     "name": "Potsdam",
+     "mi": 29.5,
+     "page": 1,
+     "leaf": 556,
+     "printed_page": null
+    },
+    {
+     "name": "Hopkinton",
+     "mi": 43.6,
+     "page": 1,
+     "leaf": 556,
+     "printed_page": null
+    },
+    {
+     "name": "Nicholville",
+     "mi": 46.1,
+     "page": 2,
+     "leaf": 557,
+     "printed_page": null
+    },
+    {
+     "name": "Bangor",
+     "mi": 61.4,
+     "page": 2,
+     "leaf": 557,
+     "printed_page": null
+    },
+    {
+     "name": "North Bangor",
+     "mi": 63.5,
+     "page": 2,
+     "leaf": 557,
+     "printed_page": null
+    },
+    {
+     "name": "Malone",
+     "mi": 69.0,
+     "page": 2,
+     "leaf": 557,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "334",
+   "origin": "Malone",
+   "destination": "Plattsburg, N. Y.",
+   "total_mi": 61.4,
+   "reverse_route": "225",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Malone",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 557,
+     "printed_page": null
+    },
+    {
+     "name": "Burke",
+     "mi": 7.3,
+     "page": 2,
+     "leaf": 557,
+     "printed_page": null
+    },
+    {
+     "name": "Chateaugay",
+     "mi": 12.4,
+     "page": 2,
+     "leaf": 557,
+     "printed_page": null
+    },
+    {
+     "name": "Ellenburg Corners",
+     "mi": 25.3,
+     "page": 2,
+     "leaf": 557,
+     "printed_page": null
+    },
+    {
+     "name": "Ellenburg P. O.",
+     "mi": 28.0,
+     "page": 2,
+     "leaf": 557,
+     "printed_page": null
+    },
+    {
+     "name": "Mooers Forks",
+     "mi": 37.2,
+     "page": 2,
+     "leaf": 557,
+     "printed_page": null
+    },
+    {
+     "name": "Mooers",
+     "mi": 40.0,
+     "page": 3,
+     "leaf": 558,
+     "printed_page": null
+    },
+    {
+     "name": "Sciota",
+     "mi": 45.2,
+     "page": 3,
+     "leaf": 558,
+     "printed_page": null
+    },
+    {
+     "name": "W. Chazy",
+     "mi": 51.1,
+     "page": 3,
+     "leaf": 558,
+     "printed_page": null
+    },
+    {
+     "name": "Beekmantown",
+     "mi": 54.8,
+     "page": 3,
+     "leaf": 558,
+     "printed_page": null
+    },
+    {
+     "name": "E. Beekmantown",
+     "mi": 56.8,
+     "page": 3,
+     "leaf": 558,
+     "printed_page": null
+    },
+    {
+     "name": "Plattsburgh",
+     "mi": 61.4,
+     "page": 3,
+     "leaf": 558,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "335",
+   "origin": "Malone",
+   "destination": "Saranac Lake and Lake Placid, N. Y.",
+   "total_mi": null,
+   "reverse_route": "",
+   "surface": "This is not an easy route, but it is the most practicable way into the Adirondacks from the North, and the principal connection between the Thousand Islands and Lake Champlain. The greater part of the trip is over rough roads, with frequent stretches of sand, relieved by a few improved pieces in the vicinity of Saranac Lake and Lake Placid.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Malone",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 558,
+     "printed_page": null
+    },
+    {
+     "name": "Duane Center",
+     "mi": 16.5,
+     "page": 3,
+     "leaf": 558,
+     "printed_page": null
+    },
+    {
+     "name": "Meacham Lake",
+     "mi": 23.4,
+     "page": 4,
+     "leaf": 559,
+     "printed_page": null
+    },
+    {
+     "name": "McColloms",
+     "mi": 28.3,
+     "page": 4,
+     "leaf": 559,
+     "printed_page": null
+    },
+    {
+     "name": "Pecks Corners",
+     "mi": 46.3,
+     "page": 4,
+     "leaf": 559,
+     "printed_page": null
+    },
+    {
+     "name": "Saranac Lake",
+     "mi": 48.2,
+     "page": 4,
+     "leaf": 559,
+     "printed_page": null
+    },
+    {
+     "name": "Lake Placid",
+     "mi": 58.4,
+     "page": 4,
+     "leaf": 559,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "336",
+   "origin": "Lake Placid",
+   "destination": "Keene Center and Elizabethtown via Cascade Lake",
+   "total_mi": 27.6,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Lake Placid",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 560,
+     "printed_page": null
+    },
+    {
+     "name": "Keene Center",
+     "mi": 15.2,
+     "page": 5,
+     "leaf": 560,
+     "printed_page": null
+    },
+    {
+     "name": "Elizabethtown",
+     "mi": 27.6,
+     "page": 5,
+     "leaf": 560,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "337",
+   "origin": "Lake Placid",
+   "destination": "Keene Center and Elizabethtown via Wilmington Notch and Upper Jay",
+   "total_mi": 33.9,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Lake Placid",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 560,
+     "printed_page": null
+    },
+    {
+     "name": "Upper Jay",
+     "mi": 15.4,
+     "page": 6,
+     "leaf": 561,
+     "printed_page": null
+    },
+    {
+     "name": "Keene Center",
+     "mi": 21.5,
+     "page": 6,
+     "leaf": 561,
+     "printed_page": null
+    },
+    {
+     "name": "Elizabethtown",
+     "mi": 33.9,
+     "page": 6,
+     "leaf": 561,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "339",
+   "origin": "Ogdensburg",
+   "destination": "Alexandria Bay, N. Y.",
+   "total_mi": 38.5,
+   "reverse_route": "340",
+   "surface": "Out Main St. and the River Road, through Morristown, Hammond and Browns' Corner, entering Alexandria Bay by Main St. A picturesque trip, with fairly good roads greater part of the way; some clay, bad in wet weather.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Ogdensburg",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 561,
+     "printed_page": null
+    },
+    {
+     "name": "Morristown",
+     "mi": 10.8,
+     "page": 6,
+     "leaf": 561,
+     "printed_page": null
+    },
+    {
+     "name": "Briar Hill",
+     "mi": 14.8,
+     "page": 6,
+     "leaf": 561,
+     "printed_page": null
+    },
+    {
+     "name": "Hammond",
+     "mi": 20.8,
+     "page": 7,
+     "leaf": 562,
+     "printed_page": null
+    },
+    {
+     "name": "Alexandria Bay",
+     "mi": 38.5,
+     "page": 7,
+     "leaf": 562,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
