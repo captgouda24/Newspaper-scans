@@ -1,0 +1,122 @@
+{
+ "issue": "ML_sn85033995_18750227e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7490,
+   "ocr_real_words": 0.537,
+   "ocr_clean": 0.866,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.475,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mohi:batch_mohi_dagwood_ver01:data:sn85033995:00294556539:1875022701:0218"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8817,
+   "ocr_real_words": 0.596,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.572,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mohi:batch_mohi_dagwood_ver01:data:sn85033995:00294556539:1875022701:0219"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9365,
+   "ocr_real_words": 0.526,
+   "ocr_clean": 0.893,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.48,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mohi:batch_mohi_dagwood_ver01:data:sn85033995:00294556539:1875022701:0220"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5500,
+   "ocr_real_words": 0.551,
+   "ocr_clean": 0.906,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.51,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mohi:batch_mohi_dagwood_ver01:data:sn85033995:00294556539:1875022701:0221"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85033995_18750227_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.8,
+    0.165,
+    0.985,
+    0.336
+   ],
+   "ocr_hint": "COUNTRY PRODUCE. FIKST CLASS C0\nriv pr (wnt. - a-riwt priM.tUlovrtd foi\npntiuot utl\nFive Per Cent, off for Cash. TNA INSURANCE\nflftla r-a-tfai ta tftr R.llreMii",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85033995_18750227_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.723,
+    0.204,
+    0.936,
+    0.326
+   ],
+   "ocr_hint": "Produce taken in exchange Foa goods.\nv\"\" -\n0C0D8 DELIVERED",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2,
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0057,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
