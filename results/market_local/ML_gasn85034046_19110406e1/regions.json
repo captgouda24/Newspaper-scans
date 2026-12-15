@@ -1,0 +1,194 @@
+{
+ "issue": "ML_gasn85034046_19110406e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3624,
+   "ocr_real_words": 0.947,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.963,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3397,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.943,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3698,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.937,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5837,
+   "ocr_real_words": 0.952,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.007,
+   "ocr_q": 0.961,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3141,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.926,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3841,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.946,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3267,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.944,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3439,
+   "ocr_real_words": 0.949,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.96,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn85034046_19110406_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.694,
+    0.881,
+    0.846,
+    0.995
+   ],
+   "ocr_hint": "These prices are corrected\nweek by Bowen Bros. MARKETS. +",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn85034046",
+  "source_title_id": "sn85034046",
+  "source_title": "North Georgia citizen.",
+  "town": "Dalton",
+  "state": "Georgia",
+  "source_issue": "Pga_sn85034046e1_19110406",
+  "source_shard": "20261215-073248_00138",
+  "pages": [
+   6
+  ],
+  "page_urls": {
+   "6": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gua_ngc1911_ver01%2Fdata%2Fngc1911_1911-04-06_1%2F0006.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn85034046",
+  "county": "Whitfield",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn85034046/1911-04-06/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   6
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00174,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   8,
+   10
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
