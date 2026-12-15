@@ -1,0 +1,60 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_scsn93067701_19010301e1",
+ "pages_checked": [
+  2
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.56,
+    0.54,
+    0.73,
+    0.58
+   ],
+   "distant": false,
+   "heading": "Local Cotton Report",
+   "market_place": "Gaffney",
+   "date_text": "today",
+   "source_text": "The following are the prices paid for cotton in Gaffney today:",
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "Good Middling",
+     "price_text": "9:¾",
+     "per_text": "per lb",
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "Middling",
+     "price_text": "9:00",
+     "per_text": "per lb",
+     "side": "buying",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Gaffney",
+    "state": "SC",
+    "lat": 35.0717945,
+    "lon": -81.6498195,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Cotton prices printed \"9:¾\" and \"9:00\" (likely 9¾ and 9); per_text not printed, \"per lb\" is assumed."
+}
