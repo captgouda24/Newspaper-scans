@@ -1,0 +1,388 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1916_v_1_n0114",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1916_v_1",
+ "title": "Official Automobile Blue Book 1916, vol. 1",
+ "year": 1916,
+ "volume": "1",
+ "region": "New York State and Adjacent Canada",
+ "leaves": [
+  114,
+  115,
+  116,
+  117,
+  118,
+  119
+ ],
+ "extra_leaves": [
+  120,
+  121,
+  122
+ ],
+ "none_found": false,
+ "notes": "Pages 7-9 treated as EXTRA per task text (routes 21, 21R, 23, 23R headers there belong to next task). Top of page 1 is the end of a previous route and was ignored.",
+ "routes": [
+  {
+   "route": "17",
+   "origin": "Dobbs Ferry, N. Y.",
+   "destination": "Greenwich, Conn.",
+   "total_mi": 16.0,
+   "reverse_route": "17R",
+   "surface": "All macadam. A connection to Shore Route and Long Island Sound points.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Dobbs Ferry",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 114,
+     "printed_page": null
+    },
+    {
+     "name": "Ardsley",
+     "mi": 1.1,
+     "page": 1,
+     "leaf": 114,
+     "printed_page": null
+    },
+    {
+     "name": "White Plains",
+     "mi": 7.0,
+     "page": 1,
+     "leaf": 114,
+     "printed_page": null
+    },
+    {
+     "name": "Purchase, N. Y.",
+     "mi": 9.9,
+     "page": 1,
+     "leaf": 114,
+     "printed_page": null
+    },
+    {
+     "name": "Glenville, Conn.",
+     "mi": 13.5,
+     "page": 2,
+     "leaf": 115,
+     "printed_page": null
+    },
+    {
+     "name": "Greenwich",
+     "mi": 16.0,
+     "page": 2,
+     "leaf": 115,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "17R",
+   "origin": "Greenwich, Conn.",
+   "destination": "Dobbs Ferry, N. Y.",
+   "total_mi": 16.0,
+   "reverse_route": "17",
+   "surface": "All macadam. A connection to Hudson River Route.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Greenwich",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 115,
+     "printed_page": null
+    },
+    {
+     "name": "Glenville, Conn.",
+     "mi": 2.5,
+     "page": 2,
+     "leaf": 115,
+     "printed_page": null
+    },
+    {
+     "name": "Purchase, N. Y.",
+     "mi": 6.1,
+     "page": 2,
+     "leaf": 115,
+     "printed_page": null
+    },
+    {
+     "name": "White Plains",
+     "mi": 9.0,
+     "page": 2,
+     "leaf": 115,
+     "printed_page": null
+    },
+    {
+     "name": "Ardsley",
+     "mi": 14.9,
+     "page": 2,
+     "leaf": 115,
+     "printed_page": null
+    },
+    {
+     "name": "Dobbs Ferry",
+     "mi": 16.0,
+     "page": 2,
+     "leaf": 115,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "18",
+   "origin": "Dobbs Ferry",
+   "destination": "New Rochelle, N. Y.",
+   "total_mi": 12.3,
+   "reverse_route": "18R",
+   "surface": "Via Ardsley and Scarsdale. All macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Dobbs Ferry",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 116,
+     "printed_page": null
+    },
+    {
+     "name": "Scarsdale",
+     "mi": 5.0,
+     "page": 3,
+     "leaf": 116,
+     "printed_page": null
+    },
+    {
+     "name": "New Rochelle",
+     "mi": 12.3,
+     "page": 3,
+     "leaf": 116,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "18R",
+   "origin": "New Rochelle",
+   "destination": "Dobbs Ferry, N. Y.",
+   "total_mi": 12.3,
+   "reverse_route": "18",
+   "surface": "Via Scarsdale and Ardsley. All macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "New Rochelle",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 116,
+     "printed_page": null
+    },
+    {
+     "name": "Scarsdale",
+     "mi": 7.3,
+     "page": 3,
+     "leaf": 116,
+     "printed_page": null
+    },
+    {
+     "name": "Ardsley",
+     "mi": 11.2,
+     "page": 3,
+     "leaf": 116,
+     "printed_page": null
+    },
+    {
+     "name": "Dobbs Ferry",
+     "mi": 12.3,
+     "page": 4,
+     "leaf": 117,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "19",
+   "origin": "Tarrytown",
+   "destination": "Port Chester, N. Y.",
+   "total_mi": 13.2,
+   "reverse_route": "19R",
+   "surface": "Via White Plains. All macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Tarrytown",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 117,
+     "printed_page": null
+    },
+    {
+     "name": "White Plains",
+     "mi": 7.0,
+     "page": 4,
+     "leaf": 117,
+     "printed_page": null
+    },
+    {
+     "name": "Port Chester",
+     "mi": 13.2,
+     "page": 4,
+     "leaf": 117,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "19R",
+   "origin": "Port Chester",
+   "destination": "Tarrytown, N. Y.",
+   "total_mi": 13.2,
+   "reverse_route": "19",
+   "surface": "Via White Plains. All macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Port Chester",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 117,
+     "printed_page": null
+    },
+    {
+     "name": "White Plains",
+     "mi": 6.2,
+     "page": 4,
+     "leaf": 117,
+     "printed_page": null
+    },
+    {
+     "name": "Tarrytown",
+     "mi": 13.2,
+     "page": 5,
+     "leaf": 118,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "20",
+   "origin": "Port Chester",
+   "destination": "Carmel, N. Y.",
+   "total_mi": 40.6,
+   "reverse_route": "20R",
+   "surface": "A splendid connection between suburban points on Long Island Sound and the Harlem Valley or the Hudson River towns. All macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Port Chester",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 118,
+     "printed_page": null
+    },
+    {
+     "name": "Armonk",
+     "mi": 10.2,
+     "page": 5,
+     "leaf": 118,
+     "printed_page": null
+    },
+    {
+     "name": "Bedford",
+     "mi": 18.0,
+     "page": 5,
+     "leaf": 118,
+     "printed_page": null
+    },
+    {
+     "name": "Cross River",
+     "mi": 23.0,
+     "page": 5,
+     "leaf": 118,
+     "printed_page": null
+    },
+    {
+     "name": "North Salem",
+     "mi": 30.0,
+     "page": 5,
+     "leaf": 118,
+     "printed_page": null
+    },
+    {
+     "name": "Brewster",
+     "mi": 36.1,
+     "page": 5,
+     "leaf": 118,
+     "printed_page": null
+    },
+    {
+     "name": "Carmel",
+     "mi": 40.6,
+     "page": 6,
+     "leaf": 119,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "20R",
+   "origin": "Carmel",
+   "destination": "Port Chester, N. Y.",
+   "total_mi": 40.6,
+   "reverse_route": "20",
+   "surface": "A splendid connection between the Hudson and Harlem valleys and suburban towns on Long Island Sound. All macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Carmel",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 119,
+     "printed_page": null
+    },
+    {
+     "name": "Brewster",
+     "mi": 4.5,
+     "page": 6,
+     "leaf": 119,
+     "printed_page": null
+    },
+    {
+     "name": "North Salem",
+     "mi": 10.8,
+     "page": 6,
+     "leaf": 119,
+     "printed_page": null
+    },
+    {
+     "name": "Cross River",
+     "mi": 17.7,
+     "page": 6,
+     "leaf": 119,
+     "printed_page": null
+    },
+    {
+     "name": "Bedford",
+     "mi": 22.5,
+     "page": 6,
+     "leaf": 119,
+     "printed_page": null
+    },
+    {
+     "name": "Armonk",
+     "mi": 30.4,
+     "page": 6,
+     "leaf": 119,
+     "printed_page": null
+    },
+    {
+     "name": "Port Chester",
+     "mi": 40.6,
+     "page": 6,
+     "leaf": 119,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
