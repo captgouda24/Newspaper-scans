@@ -1,0 +1,19 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85038115_18621001e1",
+ "pages_checked": [
+  1,
+  2
+ ],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "notes": "No OCR regions; all 4 pages in pages_without_ocr. Overviews of pages 1 and 2 checked: news, politics, war correspondence, business cards, no market heading or price table. Pages 3 and 4 NOT checked: their overviews were not fetched (page 3 had only tiles.json, page 4 only service.json) and the Bash call to fetch them was denied. Re-run needed for pages 3-4."
+}
