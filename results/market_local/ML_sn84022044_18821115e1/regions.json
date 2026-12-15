@@ -1,0 +1,101 @@
+{
+ "issue": "ML_sn84022044_18821115e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3369,
+   "ocr_real_words": 0.845,
+   "ocr_clean": 0.932,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.804,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nvln:batch_nvln_rhyolite_ver01:data:sn84022044:00279555284:1882111501:1085"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4420,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nvln:batch_nvln_rhyolite_ver01:data:sn84022044:00279555284:1882111501:1086"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6201,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.907,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nvln:batch_nvln_rhyolite_ver01:data:sn84022044:00279555284:1882111501:1087"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3493,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.068,
+   "ocr_q": 0.85,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nvln:batch_nvln_rhyolite_ver01:data:sn84022044:00279555284:1882111501:1088"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84022044_18821115_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.012,
+    0.272,
+    0.155,
+    0.407
+   ],
+   "ocr_hint": "MEAT MARKETS.\nCALIFORNIA MARKET!\nWest side SOUTH MAIN STREET.\nWm> Sholderer,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [
+   1,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.0033,
+  "audit": false,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

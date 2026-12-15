@@ -1,0 +1,168 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85034374_18880317e1",
+ "pages_checked": [
+  3,
+  5
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.115,
+    0.045,
+    0.235,
+    0.105
+   ],
+   "distant": true,
+   "heading": "The Markets.",
+   "market_place": "New Orleans",
+   "date_text": "March 15,",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New Orleans",
+    "state": "LA",
+    "lat": 29.9546482,
+    "lon": -90.075072,
+    "miles": 244.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.115,
+    0.045,
+    0.235,
+    0.105
+   ],
+   "distant": false,
+   "heading": "The Markets.",
+   "market_place": "New Orleans",
+   "date_text": "March 15,",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Pork (St. Louis)",
+     "grade_text": null,
+     "price_text": "$14 25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Flour (St. Louis)",
+     "grade_text": null,
+     "price_text": "4 25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn (St. Louis)",
+     "grade_text": null,
+     "price_text": "43 3-4",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats (St. Louis)",
+     "grade_text": null,
+     "price_text": "30 3-4",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "New Orleans",
+    "state": "LA",
+    "lat": 29.9546482,
+    "lon": -90.075072,
+    "miles": 244.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.115,
+    0.125,
+    0.235,
+    0.19
+   ],
+   "distant": false,
+   "heading": "GREENVILLE COTTON MARKET.",
+   "market_place": "Greenville",
+   "date_text": "Corrected Weekly by N. Goldstein & Co.",
+   "source_text": "N. Goldstein & Co.",
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "Good ordinary",
+     "price_text": "8 3-4",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "Low middling",
+     "price_text": "9 1-8",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "Middling",
+     "price_text": "9 1-2",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "Good middling",
+     "price_text": "10",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Greenville",
+    "state": "MS",
+    "lat": 33.399438,
+    "lon": -91.053463,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Duplicate/uncertain first R line for New Orleans: cotton quotes (Ordinary 8 1-4, Good Ordinary 8 7-8, Low Middling 9 5-16, Middling 9 6-8) are a New Orleans wire report; the entry above is mis-specified. Compress statements (receipts/shipments of cotton) are not price reports."
+}

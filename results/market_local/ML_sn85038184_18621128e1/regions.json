@@ -1,0 +1,102 @@
+{
+ "issue": "ML_sn85038184_18621128e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8502,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9445,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.857,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7755,
+   "ocr_real_words": 0.75,
+   "ocr_clean": 0.917,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.702,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7419,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.873,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038184_18621128_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.277,
+    0.316,
+    0.506,
+    0.467
+   ],
+   "ocr_hint": "POJIIEHOY RETAIL MARKETS.\nWheat (White). S1.10 (3 bush. M M U tj M C 5 1 M\nWheat (Red) . 1.00c -fr bush. OtJH 0MLli\"i Q Q wij q u-i\nFamily Flour.. S0.OOr5.25T3 ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00304,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

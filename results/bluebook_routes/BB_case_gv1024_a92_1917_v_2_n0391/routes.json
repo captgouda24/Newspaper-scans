@@ -1,0 +1,370 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1917_v_2_n0391",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1917_v_2",
+ "title": "Official Automobile Blue Book 1917, vol. 2",
+ "year": 1917,
+ "volume": "2",
+ "region": "New England, adjacent Canada and Maritime Provinces",
+ "leaves": [
+  391,
+  392,
+  393,
+  394,
+  395,
+  396
+ ],
+ "extra_leaves": [
+  397,
+  398,
+  399
+ ],
+ "none_found": false,
+ "notes": "Route 243 continues past the last page given (Crockerville 51.0 is the last place; no destination reached). The Route 238 Note (a) on page 1 precedes the first route header and is omitted.",
+ "routes": [
+  {
+   "route": "240",
+   "origin": "Boston, Mass.",
+   "destination": "Keene, N. H.",
+   "total_mi": 89.0,
+   "reverse_route": "441",
+   "surface": "The direct route, via Concord, North Acton, Littleton Common, Groton, Townsend, Ashby, Jaffrey, Dublin and Marlboro. With shore from Jaffrey to Keene in Note (a). All macadam in Massachusetts; balance gravel and dirt with some macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Boston",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 391,
+     "printed_page": null
+    },
+    {
+     "name": "North Acton",
+     "mi": 25.5,
+     "page": 1,
+     "leaf": 391,
+     "printed_page": null
+    },
+    {
+     "name": "Littleton Common",
+     "mi": 28.5,
+     "page": 2,
+     "leaf": 392,
+     "printed_page": null
+    },
+    {
+     "name": "Groton",
+     "mi": 35.6,
+     "page": 2,
+     "leaf": 392,
+     "printed_page": null
+    },
+    {
+     "name": "Townsend Harbor",
+     "mi": 41.9,
+     "page": 2,
+     "leaf": 392,
+     "printed_page": null
+    },
+    {
+     "name": "Townsend",
+     "mi": 43.9,
+     "page": 2,
+     "leaf": 392,
+     "printed_page": null
+    },
+    {
+     "name": "West Townsend",
+     "mi": 45.8,
+     "page": 2,
+     "leaf": 392,
+     "printed_page": null
+    },
+    {
+     "name": "Ashby",
+     "mi": 50.8,
+     "page": 2,
+     "leaf": 392,
+     "printed_page": null
+    },
+    {
+     "name": "West Rindge",
+     "mi": 64.1,
+     "page": 2,
+     "leaf": 392,
+     "printed_page": null
+    },
+    {
+     "name": "East Jaffrey",
+     "mi": 67.8,
+     "page": 2,
+     "leaf": 392,
+     "printed_page": null
+    },
+    {
+     "name": "Jaffrey",
+     "mi": 69.7,
+     "page": 2,
+     "leaf": 392,
+     "printed_page": null
+    },
+    {
+     "name": "Dublin",
+     "mi": 76.1,
+     "page": 3,
+     "leaf": 393,
+     "printed_page": null
+    },
+    {
+     "name": "Marlboro",
+     "mi": 84.3,
+     "page": 3,
+     "leaf": 393,
+     "printed_page": null
+    },
+    {
+     "name": "Keene",
+     "mi": 89.0,
+     "page": 3,
+     "leaf": 393,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "240a",
+   "origin": "Jaffrey, N. H.",
+   "destination": "Marlboro, N. H.",
+   "total_mi": 10.6,
+   "reverse_route": "",
+   "surface": "A short-cut.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Jaffrey",
+     "mi": 0.0,
+     "page": 3,
+     "printed_mi": 69.7,
+     "note": "start point",
+     "leaf": 393,
+     "printed_page": null
+    },
+    {
+     "name": "Marlboro",
+     "mi": 10.6,
+     "page": 3,
+     "printed_mi": 80.3,
+     "note": "rebased",
+     "leaf": 393,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "241",
+   "origin": "Nashua, N. H.",
+   "destination": "Keene, N. H.",
+   "total_mi": 49.5,
+   "reverse_route": "442",
+   "surface": "Via Milford, Wilton, Peterboro, Dublin and Marlboro. This road has been signed by the State by brown bands on poles and culverts. Mostly State road with some dirt.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Nashua",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 393,
+     "printed_page": null
+    },
+    {
+     "name": "S. Merrimack",
+     "mi": 5.7,
+     "page": 3,
+     "leaf": 393,
+     "printed_page": null
+    },
+    {
+     "name": "Milford",
+     "mi": 11.5,
+     "page": 3,
+     "leaf": 393,
+     "printed_page": null
+    },
+    {
+     "name": "Wilton",
+     "mi": 16.2,
+     "page": 3,
+     "leaf": 393,
+     "printed_page": null
+    },
+    {
+     "name": "W. Wilton",
+     "mi": 20.2,
+     "page": 4,
+     "leaf": 394,
+     "printed_page": null
+    },
+    {
+     "name": "Peterboro",
+     "mi": 29.3,
+     "page": 4,
+     "leaf": 394,
+     "printed_page": null
+    },
+    {
+     "name": "W. Peterboro",
+     "mi": 31.3,
+     "page": 4,
+     "leaf": 394,
+     "printed_page": null
+    },
+    {
+     "name": "Dublin",
+     "mi": 36.3,
+     "page": 4,
+     "leaf": 394,
+     "printed_page": null
+    },
+    {
+     "name": "Marlboro",
+     "mi": 44.9,
+     "page": 5,
+     "leaf": 395,
+     "printed_page": null
+    },
+    {
+     "name": "Keene",
+     "mi": 49.5,
+     "page": 5,
+     "leaf": 395,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "241a",
+   "origin": "Milford, N. H.",
+   "destination": "Mileage 16.2",
+   "total_mi": 4.7,
+   "reverse_route": "",
+   "surface": "All gravel.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Milford",
+     "mi": 0.0,
+     "page": 5,
+     "printed_mi": 11.5,
+     "note": "start point",
+     "leaf": 395,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Vernon",
+     "mi": 4.4,
+     "page": 5,
+     "printed_mi": 15.9,
+     "note": "rebased",
+     "leaf": 395,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "243",
+   "origin": "Boston, Mass.",
+   "destination": "Greenfield, Mass.",
+   "total_mi": 98.7,
+   "reverse_route": "369",
+   "surface": "Via Cambridge, Lexington, Concord, No. Acton, Littleton Common, Ayer, Fitchburg, Westminster, Gardner, Athol, Orange, Miller's Falls, Turner's Falls. With short-cut thru Templeton in Note (a). State macadam all the way.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Boston",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 395,
+     "printed_page": null
+    },
+    {
+     "name": "Cambridge",
+     "mi": 3.2,
+     "page": 5,
+     "leaf": 395,
+     "printed_page": null
+    },
+    {
+     "name": "Arlington",
+     "mi": 7.0,
+     "page": 6,
+     "leaf": 396,
+     "printed_page": null
+    },
+    {
+     "name": "Arlington Heights",
+     "mi": 8.7,
+     "page": 6,
+     "leaf": 396,
+     "printed_page": null
+    },
+    {
+     "name": "Lexington",
+     "mi": 11.9,
+     "page": 6,
+     "leaf": 396,
+     "printed_page": null
+    },
+    {
+     "name": "Concord",
+     "mi": 18.8,
+     "page": 7,
+     "leaf": 397,
+     "printed_page": null
+    },
+    {
+     "name": "North Acton",
+     "mi": 25.5,
+     "page": 8,
+     "leaf": 398,
+     "printed_page": null
+    },
+    {
+     "name": "Littleton Common",
+     "mi": 28.5,
+     "page": 8,
+     "leaf": 398,
+     "printed_page": null
+    },
+    {
+     "name": "Ayer",
+     "mi": 35.2,
+     "page": 8,
+     "leaf": 398,
+     "printed_page": null
+    },
+    {
+     "name": "Lunenburg",
+     "mi": 43.7,
+     "page": 9,
+     "leaf": 399,
+     "printed_page": null
+    },
+    {
+     "name": "Fitchburg",
+     "mi": 47.7,
+     "page": 9,
+     "leaf": 399,
+     "printed_page": null
+    },
+    {
+     "name": "Crockerville",
+     "mi": 51.0,
+     "page": 9,
+     "leaf": 399,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
