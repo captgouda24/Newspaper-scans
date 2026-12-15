@@ -1,0 +1,122 @@
+{
+ "issue": "ML_sn85033078_18770816e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 6549,
+   "ocr_real_words": 0.963,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.969,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_ada_ver01:data:sn85033078:00271769453:1877081601:0219"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6908,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.066,
+   "ocr_q": 0.858,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_ada_ver01:data:sn85033078:00271769453:1877081601:0220"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8527,
+   "ocr_real_words": 0.964,
+   "ocr_clean": 0.997,
+   "ocr_digits": 0.005,
+   "ocr_q": 0.982,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_ada_ver01:data:sn85033078:00271769453:1877081601:0221"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85033078_18770816_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.549,
+    0.175,
+    0.68,
+    0.318
+   ],
+   "ocr_hint": "CORRECTED WEEKLY BY STAFFORD A COLE\nFlour, per barrel \u00a3S.f>o\nAVheat, per bushel T.2f)\nOats, \u2018 4.5\nCorn, per hundred lbs g>,\nCorn Meal, \u201c .. . ].25 CORRECTED WEE",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn85033078_18770816_e1_s01",
+    "box": [
+     0.671,
+     0.108,
+     0.808,
+     0.55
+    ],
+    "ocr_hint": "MILWAUKEE MARKET.\nMilwaukee. Aug. 13.\u2014 Wheat\u2014Firm\nat $1.12 for No. 1; $1.14 for hard: sl.ll\nfor No. 2; $1.02(51.08 for No. 3; $1,061\nseller August; SI.OO seller",
+    "distant_cities": [
+     "milwaukee"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00531,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

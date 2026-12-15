@@ -1,0 +1,134 @@
+{
+ "issue": "ML_sn84023209_18740520e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10868,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.944,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vtu:batch_vtu_hildene_ver01:data:sn84023209:00202197607:1874052001:0288"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 11023,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vtu:batch_vtu_hildene_ver01:data:sn84023209:00202197607:1874052001:0289"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10958,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.917,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vtu:batch_vtu_hildene_ver01:data:sn84023209:00202197607:1874052001:0290"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11339,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vtu:batch_vtu_hildene_ver01:data:sn84023209:00202197607:1874052001:0291"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84023209_18740520_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.85,
+    0.319,
+    0.984,
+    0.477
+   ],
+   "ocr_hint": "Si.75a 10.00. Bulls. &c..5 00.\nVTorkinn Oxen. ilM)al t), icr pair, or accor.l accor.l-inir -\ninir accor.l-inir to their value as beef, steers ?7il.\"',\nWitch Cow",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84023209_18740520_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.852,
+    0.856,
+    0.983,
+    0.984
+   ],
+   "ocr_hint": "MONTPELIER MARKET.\nfor the week ending May -20, lo7t.\nApples, dried new lSfii.t P lb; Butter 30& I5t ;\nBeef 4 20; beef, dried, given weight, iie ; Pork\nfresh 8l",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84023209_18740520_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.371,
+    0.872,
+    0.503,
+    0.974
+   ],
+   "ocr_hint": "barrels of salt, 70 of lime, 90 of flour, 60\nbarrels of whiskey, 200 sacks of flour, 6\ncords of hard wood, 7 cords of soft wood,\n18 or 20 head of cattle, 50 or ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2,
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0044,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   5,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
