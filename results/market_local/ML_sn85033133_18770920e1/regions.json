@@ -1,0 +1,138 @@
+{
+ "issue": "ML_sn85033133_18770920e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8328,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_idlewild_ver01:data:sn85033133:00514159385:1877092001:0764"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7711,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.949,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_idlewild_ver01:data:sn85033133:00514159385:1877092001:0765"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 8560,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.081,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_idlewild_ver01:data:sn85033133:00514159385:1877092001:0766"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11817,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.146,
+   "ocr_q": 0.88,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_idlewild_ver01:data:sn85033133:00514159385:1877092001:0767"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85033133_18770920_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.259,
+    0.433,
+    0.386,
+    0.578
+   ],
+   "ocr_hint": "Class 20\u2014 Flour, Grain and &eds.\nBeat Barrel of Hower, D Oliver $8 00\n\u201c Wbite winter wheat, Herman Keth 1 00\n\u201c Spring \u201c \u201c 1 00\n\u201c half bushel flax seed \u201c 1 00\n\u201c ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85033133_18770920_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.259,
+    0.283,
+    0.387,
+    0.379
+   ],
+   "ocr_hint": ", Class 12\u2014 Poultry and Birds.\nBest exhibit farm fowls, Robert Newman $2 00\ndo pair turkeys do 1 00\ndo Geese do 1 00\ndo ducks do 1 00",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85033133_18770920_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.37,
+    0.711,
+    0.497,
+    0.876
+   ],
+   "ocr_hint": "24U'@24%c. Rye 54c, Barley BeefCattle\nWheat 90\u00ae 1 00\nFlour, per cwt 3 25@3 50\nCorn 40<9\nWool, unwashed ft It> .. 23(\u00ae25\nBeef Cattle 2 25\u00ae3 50\nFreshbutter,pet lb",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00724,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
