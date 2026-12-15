@@ -1,0 +1,133 @@
+{
+ "issue": "ML_sn83016368_18701105e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10370,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mdu:batch_mdu_indianhead_ver01:data:sn83016368:0041562749A:1870110501:0049"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11493,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.931,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mdu:batch_mdu_indianhead_ver01:data:sn83016368:0041562749A:1870110501:0050"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9798,
+   "ocr_real_words": 0.804,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.804,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mdu:batch_mdu_indianhead_ver01:data:sn83016368:0041562749A:1870110501:0051"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6263,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mdu:batch_mdu_indianhead_ver01:data:sn83016368:0041562749A:1870110501:0052"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6477,
+   "ocr_real_words": 0.952,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.964,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mdu:batch_mdu_indianhead_ver01:data:sn83016368:0041562749A:1870110501:0053"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5102,
+   "ocr_real_words": 0.33,
+   "ocr_clean": 0.877,
+   "ocr_digits": 0.091,
+   "ocr_q": 0.296,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mdu:batch_mdu_indianhead_ver01:data:sn83016368:0041562749A:1870110501:0054"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83016368_18701105_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.697,
+    0.412,
+    0.815,
+    0.543
+   ],
+   "ocr_hint": "prices paid for adulterated articles.\nWHOLESALE AND RETAIL.\u2014\nJ. MUSSELMAN A CO.,\nGreat East India Tea and Coffee Co.\nFeb. 19, 1870.\u20141 y.\nSpear\u2019s Preserving Solu",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3,
+   4,
+   5
+  ],
+  "failed": [
+   1,
+   2,
+   6
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 2,
+  "regions_added": 0,
+  "cost_usd": 0.00506,
+  "audit": false,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
