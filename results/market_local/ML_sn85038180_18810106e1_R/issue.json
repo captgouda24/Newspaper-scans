@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85038180_18810106e1_R",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: zoom of the only flagged region (p4 box 0.642,0.632,0.71,0.732, OCR 'COUNTRY PRODUCE.', likely a local market report) could not be fetched; loc.gov returned HTTP 429/503 on two attempts (first killed at the 10-min limit, second exited FAILED). No image seen, so no rows; the empty reports list does not mean there is no market report. Re-queue this issue."
+}
