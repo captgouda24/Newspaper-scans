@@ -1,0 +1,102 @@
+{
+ "issue": "ML_sn83032103_18560816e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7195,
+   "ocr_real_words": 0.955,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.965,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7714,
+   "ocr_real_words": 0.953,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.961,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8792,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.905,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8589,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83032103_18560816_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.568,
+    0.762,
+    0.709,
+    0.876
+   ],
+   "ocr_hint": "W. Wheat $1 50 cts. I Potatoes $ 1 00 cts.\nR. Wheat 1 40 \u201c | Sutter, 25 cts. per lb.\nOld Corn, \u201c Eggs, 14 \u201c \u201c doz.\nNew Corn, 60 \u201c Hams, 15 \u201c \u201c lb.\nRye, 75 \u201c Lor",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0034,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
