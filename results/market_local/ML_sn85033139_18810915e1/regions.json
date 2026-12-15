@@ -1,0 +1,125 @@
+{
+ "issue": "ML_sn85033139_18810915e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7395,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_grace_ver01:data:sn85033139:00271769350:1881091501:0285"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7342,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_grace_ver01:data:sn85033139:00271769350:1881091501:0286"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7413,
+   "ocr_real_words": 0.947,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.958,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_grace_ver01:data:sn85033139:00271769350:1881091501:0287"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7478,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.889,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_grace_ver01:data:sn85033139:00271769350:1881091501:0288"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85033139_18810915_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.171,
+    0.285,
+    0.299,
+    0.418
+   ],
+   "ocr_hint": "Wheat, No. bush 24239 G\nCorn, \u201c \u201c 43114\nOats, \u201c \u201c 497991\nBarley, \u201c 114688\nRye, \u201c \u201c 79845\nPotatoes, \u201c \u201c 1714C8\nRoot Crops, \u201c \u201c 33450\nCranberries, \u201c \u201c 45\nApples, ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85033139_18810915_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.281,
+    0.049,
+    0.41,
+    0.196
+   ],
+   "ocr_hint": "of the various articles of produce as re reported -\nported reported for us by J. Schnette <fc Bros.\nWheat\u2014Spring. 126a130\nRte 90a96\nBareev Joa9o\nOats 30a38\nCoen",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00624,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   6,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
