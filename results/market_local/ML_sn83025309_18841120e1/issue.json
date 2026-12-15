@@ -1,0 +1,95 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn83025309_18841120e1",
+ "pages_checked": [
+  3,
+  7
+ ],
+ "reports": [
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.005,
+    0.275,
+    0.205,
+    0.435
+   ],
+   "distant": true,
+   "heading": "CHICAGO MARKETS. LIVE STOCK",
+   "market_place": "Chicago",
+   "date_text": "November 10",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 1191.8,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.005,
+    0.375,
+    0.205,
+    0.405
+   ],
+   "distant": true,
+   "heading": "WOOL",
+   "market_place": "Boston",
+   "date_text": "Nov. 10",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Boston",
+    "state": "MA",
+    "lat": 42.3584308,
+    "lon": -71.0597732,
+    "miles": 1965.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.005,
+    0.405,
+    0.205,
+    0.465
+   ],
+   "distant": false,
+   "report_type": "securities",
+   "heading": "WALL STREET QUOTATIONS.",
+   "market_place": "New York",
+   "date_text": "Nov. 10",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 1870.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 3 taxable property table and roll of honor are not market reports. Chicago live stock and Boston wool are noted only as distant; the Wall Street quotations are stock quotations."
+}
