@@ -1,0 +1,126 @@
+{
+ "issue": "ML_sn85033133_18740820e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8035,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.922,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_idlewild_ver01:data:sn85033133:00514159385:1874082001:0132"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9117,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.936,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_idlewild_ver01:data:sn85033133:00514159385:1874082001:0133"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7070,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.908,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_idlewild_ver01:data:sn85033133:00514159385:1874082001:0134"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6487,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_idlewild_ver01:data:sn85033133:00514159385:1874082001:0135"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85033133_18740820_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.487,
+    0.041,
+    0.614,
+    0.21
+   ],
+   "ocr_hint": "Wheat per bn s l )\u00ae 85\nFlour,per cwt \u20143 M@3 20\nCorn per l>u.. 50@ 55\nOate, per bu... 3<M 35\nBeef, per cwt......... .2 90\u00a93 50\nWool, unwashed, per lb 2*k<s 29\nBa",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85033133_18740820_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.611,
+    0.409,
+    0.71,
+    0.511
+   ],
+   "ocr_hint": "Produce!\naccosn t at highest prior.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00592,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
