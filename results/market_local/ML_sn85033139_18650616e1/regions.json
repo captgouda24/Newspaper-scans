@@ -1,0 +1,133 @@
+{
+ "issue": "ML_sn85033139_18650616e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6167,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7457,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.889,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6150,
+   "ocr_real_words": 0.829,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.805,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 5431,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85033139_18650616_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.283,
+    0.795,
+    0.429,
+    0.95
+   ],
+   "ocr_hint": "Lumber 3,001,000 ft. a \u00a3l5 f.r m. \u00a345.016.00 !\nShingles 10,950,000, a\u00a3s \u201c 431800.00\nPosts, 223.470. a 10 cts. 22.347.00\nStaves. 8,000. a \u00a35O per m. 4 000 00 !\nW",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85033139_18650616_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.058,
+    0.247,
+    0.202,
+    0.396
+   ],
+   "ocr_hint": "Dealer in Produce, Provittot , Arc.\nWHEAT White Winter, I 1,10(31,15\ndo Red, do *I,OO\ndo Spring, $0 35a9P\nCORN, 76\nOATS, 3517/40\nPOTATOES, 18(325\nBEANS, s2\u2018oo\nB",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85033139_18650616_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.451,
+    0.422,
+    0.573,
+    0.526
+   ],
+   "ocr_hint": "PRODUCE, LUMBER,\nManitowoc, May 5, 1803.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   1,
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00636,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   6,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
