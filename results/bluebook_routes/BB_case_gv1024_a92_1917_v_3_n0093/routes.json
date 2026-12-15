@@ -1,0 +1,507 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1917_v_3_n0093",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1917_v_3",
+ "title": "Official Automobile Blue Book 1917, vol. 3",
+ "year": 1917,
+ "volume": "3",
+ "region": "NJ, PA, MD, DE, northern VA, WV",
+ "leaves": [
+  93,
+  94,
+  95,
+  96,
+  97,
+  98,
+  99
+ ],
+ "extra_leaves": [
+  100,
+  101,
+  102
+ ],
+ "none_found": false,
+ "notes": "Page 1 top and page 5 top (before first header) handled as: page 5 top is continuation of Route 2R. Note (a) rebased from Route 3 mileage 53.9.",
+ "routes": [
+  {
+   "route": "2",
+   "origin": "New York City, N. Y.",
+   "destination": "Suffern, N. Y.",
+   "total_mi": 37.6,
+   "reverse_route": "2R",
+   "surface": "Via Yonkers, Tarrytown, Nyack and Spring Valley. All macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "New York City",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 93,
+     "printed_page": null
+    },
+    {
+     "name": "Yonkers",
+     "mi": 12.9,
+     "page": 1,
+     "leaf": 93,
+     "printed_page": null
+    },
+    {
+     "name": "Hastings-on-Hudson",
+     "mi": 17.2,
+     "page": 3,
+     "leaf": 95,
+     "printed_page": null
+    },
+    {
+     "name": "Dobbs Ferry",
+     "mi": 18.2,
+     "page": 3,
+     "leaf": 95,
+     "printed_page": null
+    },
+    {
+     "name": "Irvington",
+     "mi": 20.5,
+     "page": 3,
+     "leaf": 95,
+     "printed_page": null
+    },
+    {
+     "name": "Tarrytown",
+     "mi": 23.2,
+     "page": 3,
+     "leaf": 95,
+     "printed_page": null
+    },
+    {
+     "name": "Nyack",
+     "mi": 24.2,
+     "page": 3,
+     "leaf": 95,
+     "printed_page": null
+    },
+    {
+     "name": "West Nyack",
+     "mi": 27.2,
+     "page": 3,
+     "leaf": 95,
+     "printed_page": null
+    },
+    {
+     "name": "Nanuet",
+     "mi": 29.3,
+     "page": 3,
+     "leaf": 95,
+     "printed_page": null
+    },
+    {
+     "name": "Spring Valley",
+     "mi": 31.7,
+     "page": 4,
+     "leaf": 96,
+     "printed_page": null
+    },
+    {
+     "name": "Monsey",
+     "mi": 32.8,
+     "page": 4,
+     "leaf": 96,
+     "printed_page": null
+    },
+    {
+     "name": "Suffern",
+     "mi": 37.6,
+     "page": 4,
+     "leaf": 96,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "2R",
+   "origin": "Suffern",
+   "destination": "New York City, N. Y.",
+   "total_mi": 37.6,
+   "reverse_route": "2",
+   "surface": "Via Nyack, Tarrytown, Dobbs Ferry and Yonkers. All macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Suffern",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 96,
+     "printed_page": null
+    },
+    {
+     "name": "Monsey",
+     "mi": 4.8,
+     "page": 4,
+     "leaf": 96,
+     "printed_page": null
+    },
+    {
+     "name": "Spring Valley",
+     "mi": 5.9,
+     "page": 4,
+     "leaf": 96,
+     "printed_page": null
+    },
+    {
+     "name": "Nanuet",
+     "mi": 8.3,
+     "page": 4,
+     "leaf": 96,
+     "printed_page": null
+    },
+    {
+     "name": "West Nyack",
+     "mi": 10.4,
+     "page": 4,
+     "leaf": 96,
+     "printed_page": null
+    },
+    {
+     "name": "Nyack",
+     "mi": 13.4,
+     "page": 4,
+     "leaf": 96,
+     "printed_page": null
+    },
+    {
+     "name": "Tarrytown",
+     "mi": 14.4,
+     "page": 4,
+     "leaf": 96,
+     "printed_page": null
+    },
+    {
+     "name": "Irvington",
+     "mi": 17.0,
+     "page": 5,
+     "leaf": 97,
+     "printed_page": null
+    },
+    {
+     "name": "Dobbs Ferry",
+     "mi": 19.4,
+     "page": 5,
+     "leaf": 97,
+     "printed_page": null
+    },
+    {
+     "name": "Hastings-on-Hudson",
+     "mi": 20.4,
+     "page": 5,
+     "leaf": 97,
+     "printed_page": null
+    },
+    {
+     "name": "Yonkers",
+     "mi": 24.7,
+     "page": 5,
+     "leaf": 97,
+     "printed_page": null
+    },
+    {
+     "name": "New York City",
+     "mi": 37.6,
+     "page": 5,
+     "leaf": 97,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "3",
+   "origin": "New York City",
+   "destination": "Greenwood Lake and Goshen, N. Y.",
+   "total_mi": 73.2,
+   "reverse_route": "3R",
+   "surface": "Via Paterson, Pompton Lake and Warwick. First 46 miles macadam; then 7 miles of dirt and gravel, narrow and winding—somewhat rocky; balance macadam and gravel. Not so good as Route 1 to Tuxedo, and thence via Note (a) on that route to Greenwood Lake.",
+   "complete": true,
+   "places": [
+    {
+     "name": "New York City",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 97,
+     "printed_page": null
+    },
+    {
+     "name": "Arcola",
+     "mi": 18.9,
+     "page": 5,
+     "leaf": 97,
+     "printed_page": null
+    },
+    {
+     "name": "Warren Point",
+     "mi": 20.2,
+     "page": 5,
+     "leaf": 97,
+     "printed_page": null
+    },
+    {
+     "name": "Paterson",
+     "mi": 23.6,
+     "page": 6,
+     "leaf": 98,
+     "printed_page": null
+    },
+    {
+     "name": "Point View",
+     "mi": 29.4,
+     "page": 6,
+     "leaf": 98,
+     "printed_page": null
+    },
+    {
+     "name": "Pompton",
+     "mi": 32.0,
+     "page": 6,
+     "leaf": 98,
+     "printed_page": null
+    },
+    {
+     "name": "Pompton Lakes",
+     "mi": 32.8,
+     "page": 6,
+     "leaf": 98,
+     "printed_page": null
+    },
+    {
+     "name": "Haskell",
+     "mi": 35.2,
+     "page": 6,
+     "leaf": 98,
+     "printed_page": null
+    },
+    {
+     "name": "Wanaque",
+     "mi": 36.3,
+     "page": 6,
+     "leaf": 98,
+     "printed_page": null
+    },
+    {
+     "name": "Midvale",
+     "mi": 37.0,
+     "page": 6,
+     "leaf": 98,
+     "printed_page": null
+    },
+    {
+     "name": "Hewitt",
+     "mi": 44.4,
+     "page": 6,
+     "leaf": 98,
+     "printed_page": null
+    },
+    {
+     "name": "Browns",
+     "mi": 47.7,
+     "page": 6,
+     "leaf": 98,
+     "printed_page": null
+    },
+    {
+     "name": "Greenwood Lake",
+     "mi": 53.9,
+     "page": 6,
+     "leaf": 98,
+     "printed_page": null
+    },
+    {
+     "name": "Bellvale",
+     "mi": 58.4,
+     "page": 6,
+     "leaf": 98,
+     "printed_page": null
+    },
+    {
+     "name": "Warwick",
+     "mi": 61.7,
+     "page": 6,
+     "leaf": 98,
+     "printed_page": null
+    },
+    {
+     "name": "Florida",
+     "mi": 67.4,
+     "page": 6,
+     "leaf": 98,
+     "printed_page": null
+    },
+    {
+     "name": "Goshen",
+     "mi": 73.2,
+     "page": 6,
+     "leaf": 98,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "3a",
+   "origin": "Greenwood Lake, N. Y.",
+   "destination": "Tuxedo, N. Y.",
+   "total_mi": 9.5,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Greenwood Lake",
+     "mi": 0.0,
+     "page": 6,
+     "note": "start point",
+     "printed_mi": 53.9,
+     "leaf": 98,
+     "printed_page": null
+    },
+    {
+     "name": "Tuxedo",
+     "mi": 9.5,
+     "page": 6,
+     "printed_mi": 63.4,
+     "note": "rebased",
+     "leaf": 98,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "3R",
+   "origin": "Goshen, N. Y.",
+   "destination": "Greenwood Lake and New York City",
+   "total_mi": 73.2,
+   "reverse_route": "3",
+   "surface": "Via Warwick, Pompton Lake, and Paterson. First 20 miles macadam and gravel; next 7 miles dirt and gravel, narrow and winding—somewhat rocky, last 46 miles macadam. Better way to New York is via Route 348 thru Tuxedo.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Goshen",
+     "mi": 0.0,
+     "page": 7,
+     "leaf": 99,
+     "printed_page": null
+    },
+    {
+     "name": "Florida",
+     "mi": 5.8,
+     "page": 7,
+     "leaf": 99,
+     "printed_page": null
+    },
+    {
+     "name": "Warwick",
+     "mi": 11.5,
+     "page": 7,
+     "leaf": 99,
+     "printed_page": null
+    },
+    {
+     "name": "Bellvale",
+     "mi": 14.8,
+     "page": 7,
+     "leaf": 99,
+     "printed_page": null
+    },
+    {
+     "name": "Greenwood Lake",
+     "mi": 19.3,
+     "page": 7,
+     "leaf": 99,
+     "printed_page": null
+    },
+    {
+     "name": "Browns",
+     "mi": 25.5,
+     "page": 7,
+     "leaf": 99,
+     "printed_page": null
+    },
+    {
+     "name": "Hewitt",
+     "mi": 28.8,
+     "page": 7,
+     "leaf": 99,
+     "printed_page": null
+    },
+    {
+     "name": "Midvale",
+     "mi": 36.2,
+     "page": 7,
+     "leaf": 99,
+     "printed_page": null
+    },
+    {
+     "name": "Wanaque",
+     "mi": 36.9,
+     "page": 7,
+     "leaf": 99,
+     "printed_page": null
+    },
+    {
+     "name": "Haskell",
+     "mi": 38.0,
+     "page": 7,
+     "leaf": 99,
+     "printed_page": null
+    },
+    {
+     "name": "Pompton Lakes",
+     "mi": 40.4,
+     "page": 7,
+     "leaf": 99,
+     "printed_page": null
+    },
+    {
+     "name": "Pompton",
+     "mi": 41.2,
+     "page": 7,
+     "leaf": 99,
+     "printed_page": null
+    },
+    {
+     "name": "Point View",
+     "mi": 43.8,
+     "page": 7,
+     "leaf": 99,
+     "printed_page": null
+    },
+    {
+     "name": "Paterson",
+     "mi": 49.6,
+     "page": 7,
+     "leaf": 99,
+     "printed_page": null
+    },
+    {
+     "name": "Warren Point",
+     "mi": 53.0,
+     "page": 7,
+     "leaf": 99,
+     "printed_page": null
+    },
+    {
+     "name": "Arcola",
+     "mi": 54.3,
+     "page": 8,
+     "leaf": 100,
+     "printed_page": null
+    },
+    {
+     "name": "New York City",
+     "mi": 73.2,
+     "page": 8,
+     "leaf": 100,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
