@@ -1,0 +1,310 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv_1024_a92_1910_vol_1_n0401_R",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv_1024_a92_1910_vol_1",
+ "title": "Official Automobile Blue Book 1910, vol. 1",
+ "year": 1910,
+ "volume": "1",
+ "region": "New York and Canada",
+ "leaves": [
+  401,
+  402,
+  403,
+  404,
+  405,
+  406,
+  407
+ ],
+ "extra_leaves": [
+  408,
+  409,
+  410
+ ],
+ "none_found": false,
+ "notes": "Route 203 header gives '(19 m)' only for Glens Falls, so total_mi is null. Sagamore's 41 miles is printed in the entry text. Headers for Routes 207 and 208 are on EXTRA pages and are omitted.",
+ "routes": [
+  {
+   "route": "203",
+   "origin": "Saratoga",
+   "destination": "Glens Falls and Lake George, N. Y.",
+   "total_mi": null,
+   "reverse_route": "",
+   "surface": "Out Maple Ave., thence on State Road through Wilton to GLENS FALLS and LAKE GEORGE, extended along the western shore of the lake to Marion, Bolton and Sagamore.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Saratoga",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 403,
+     "printed_page": null
+    },
+    {
+     "name": "Lake George",
+     "mi": 28.2,
+     "page": 3,
+     "leaf": 403,
+     "printed_page": null
+    },
+    {
+     "name": "Marion",
+     "mi": null,
+     "page": 3,
+     "leaf": 403,
+     "printed_page": null
+    },
+    {
+     "name": "Bolton",
+     "mi": null,
+     "page": 3,
+     "leaf": 403,
+     "printed_page": null
+    },
+    {
+     "name": "Sagamore",
+     "mi": 41.0,
+     "page": 3,
+     "leaf": 403,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "203A",
+   "origin": "Saratoga",
+   "destination": "Glens Falls",
+   "total_mi": null,
+   "reverse_route": "",
+   "surface": "Alternate to No. 2 along the upper Hudson Valley, principally useful in planning round trips between Saratoga and Glens Falls-Lake George points. (This somewhat longer way to Schuylerville is much better than the direct main road which is clay and full of ruts for several miles.)",
+   "complete": true,
+   "places": [
+    {
+     "name": "Saratoga",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 404,
+     "printed_page": null
+    },
+    {
+     "name": "Schuylerville",
+     "mi": 13.5,
+     "page": 4,
+     "leaf": 404,
+     "printed_page": null
+    },
+    {
+     "name": "Northumberland",
+     "mi": 15.5,
+     "page": 4,
+     "leaf": 404,
+     "printed_page": null
+    },
+    {
+     "name": "Fort Miller",
+     "mi": null,
+     "page": 4,
+     "leaf": 404,
+     "printed_page": null
+    },
+    {
+     "name": "Moses Kill",
+     "mi": null,
+     "page": 4,
+     "leaf": 404,
+     "printed_page": null
+    },
+    {
+     "name": "Fort Edward",
+     "mi": 26.5,
+     "page": 4,
+     "leaf": 404,
+     "printed_page": null
+    },
+    {
+     "name": "Sandy Hill",
+     "mi": null,
+     "page": 4,
+     "leaf": 404,
+     "printed_page": null
+    },
+    {
+     "name": "Glens Falls",
+     "mi": 32.5,
+     "page": 4,
+     "leaf": 404,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "204",
+   "origin": "Saratoga",
+   "destination": "Sacandaga Park, N. Y.",
+   "total_mi": 36.5,
+   "reverse_route": "",
+   "surface": "Connecting route for the Adirondacks. Mostly good dirt road.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Saratoga",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 404,
+     "printed_page": null
+    },
+    {
+     "name": "Ballston",
+     "mi": 6.4,
+     "page": 5,
+     "leaf": 405,
+     "printed_page": null
+    },
+    {
+     "name": "Galway",
+     "mi": 17.4,
+     "page": 5,
+     "leaf": 405,
+     "printed_page": null
+    },
+    {
+     "name": "Hagadorn Mills",
+     "mi": 23.6,
+     "page": 5,
+     "leaf": 405,
+     "printed_page": null
+    },
+    {
+     "name": "Fish House",
+     "mi": 28.9,
+     "page": 5,
+     "leaf": 405,
+     "printed_page": null
+    },
+    {
+     "name": "Northville",
+     "mi": 35.1,
+     "page": 5,
+     "leaf": 405,
+     "printed_page": null
+    },
+    {
+     "name": "Sacandaga Park",
+     "mi": 36.5,
+     "page": 5,
+     "leaf": 405,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "206",
+   "origin": "Saratoga",
+   "destination": "Richfield Springs, N. Y.",
+   "total_mi": 77.4,
+   "reverse_route": "",
+   "surface": "Running nearly south through Ballston to Ballston Center, where right turn is made (south and west) through Charlton and Glenville to Amsterdam. Thence along the Mohawk Valley to Fonda and Fort Plain, where a short-cut is taken across to Richfield Springs. Mostly fair to good dirt roads—occasional rough stretches.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Saratoga",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 405,
+     "printed_page": null
+    },
+    {
+     "name": "Ballston",
+     "mi": 6.7,
+     "page": 6,
+     "leaf": 406,
+     "printed_page": null
+    },
+    {
+     "name": "Charlton",
+     "mi": 15.9,
+     "page": 6,
+     "leaf": 406,
+     "printed_page": null
+    },
+    {
+     "name": "Glenville",
+     "mi": 21.0,
+     "page": 6,
+     "leaf": 406,
+     "printed_page": null
+    },
+    {
+     "name": "Amsterdam",
+     "mi": 28.9,
+     "page": 6,
+     "leaf": 406,
+     "printed_page": null
+    },
+    {
+     "name": "Tribes Hill",
+     "mi": 34.2,
+     "page": 7,
+     "leaf": 407,
+     "printed_page": null
+    },
+    {
+     "name": "Fonda",
+     "mi": 39.6,
+     "page": 7,
+     "leaf": 407,
+     "printed_page": null
+    },
+    {
+     "name": "Palatine Bridge",
+     "mi": 51.0,
+     "page": 7,
+     "leaf": 407,
+     "printed_page": null
+    },
+    {
+     "name": "Nelliston",
+     "mi": 54.0,
+     "page": 7,
+     "leaf": 407,
+     "printed_page": null
+    },
+    {
+     "name": "Fort Plain",
+     "mi": 54.4,
+     "page": 7,
+     "leaf": 407,
+     "printed_page": null
+    },
+    {
+     "name": "Starkville",
+     "mi": 63.0,
+     "page": 7,
+     "leaf": 407,
+     "printed_page": null
+    },
+    {
+     "name": "Vanhornsville",
+     "mi": 66.9,
+     "page": 7,
+     "leaf": 407,
+     "printed_page": null
+    },
+    {
+     "name": "Warren",
+     "mi": 74.3,
+     "page": 7,
+     "leaf": 407,
+     "printed_page": null
+    },
+    {
+     "name": "Richfield Springs",
+     "mi": 77.4,
+     "page": 7,
+     "leaf": 407,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

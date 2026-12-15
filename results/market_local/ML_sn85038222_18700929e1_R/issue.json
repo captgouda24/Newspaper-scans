@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85038222_18700929e1_R",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: zoom of the one flagged region (page 4, box 0.564,0.477,0.705,0.681, OCR hint 'Country Produce.') could not be fetched; loc.gov returned HTTP 429 on every retry in two attempts (fetch_page_tiles.py printed FAILED). No image was viewed, so reports is empty because nothing was read, not because no market was found. The region may be a local 'Country Produce' market report; this issue needs a re-read."
+}
