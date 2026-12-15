@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85033781_18970324e1_R",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: Bash permission was denied in this session, so the zoom fetch (fetch_page_tiles.py) could not run, and no zoom images could be opened (could not list the pages dir). Neither flagged region was viewed: p5 [0.637,0.847,0.791,0.934] (OCR: 'Highest Cash Prices Paid For HIDES', probably an ad) and p7 [0.214,0.676,0.369,0.986] (OCR: grain tables, 'Wheat, March', 'Wheat No. 2 Spring', probably wire reports of the big exchanges). Also, regions.json shows page 3 with ocr_band no_ocr (0 words) but it is not in pages_without_ocr. This issue needs a re-read; empty reports does NOT mean there are no markets."
+}
