@@ -1,0 +1,295 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_baskes_gv1024_a92_1916_vol_2_n0110",
+ "type": "bluebook_routes",
+ "archive_id": "baskes_gv1024_a92_1916_vol_2",
+ "title": "Official Automobile Blue Book 1916, vol. 2",
+ "year": 1916,
+ "volume": "2",
+ "region": "New England and Eastern Canada",
+ "leaves": [
+  110,
+  111,
+  112,
+  113,
+  114,
+  115
+ ],
+ "extra_leaves": [
+  116,
+  117,
+  118
+ ],
+ "none_found": false,
+ "notes": "56R entries from Beacon 1.1 onward are at the top of page 3 under a Route 59 running head. Route 59 ends at Columbus Circle, 72.5, at the top of page 6.",
+ "routes": [
+  {
+   "route": "56",
+   "origin": "Poughkeepsie",
+   "destination": "Newburgh, N. Y.",
+   "total_mi": 16.3,
+   "reverse_route": "56R",
+   "surface": "All State macadam, winding.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Poughkeepsie",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 110,
+     "printed_page": null
+    },
+    {
+     "name": "Wappingers Falls",
+     "mi": 7.6,
+     "page": 1,
+     "leaf": 110,
+     "printed_page": null
+    },
+    {
+     "name": "Hughsonville",
+     "mi": 9.0,
+     "page": 1,
+     "leaf": 110,
+     "printed_page": null
+    },
+    {
+     "name": "Beacon",
+     "mi": 15.2,
+     "page": 1,
+     "leaf": 110,
+     "printed_page": null
+    },
+    {
+     "name": "Newburgh",
+     "mi": 16.3,
+     "page": 2,
+     "leaf": 111,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "56R",
+   "origin": "Newburgh",
+   "destination": "Poughkeepsie, N. Y.",
+   "total_mi": 16.3,
+   "reverse_route": "56",
+   "surface": "All State macadam, winding.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Newburgh",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 111,
+     "printed_page": null
+    },
+    {
+     "name": "Beacon",
+     "mi": 1.1,
+     "page": 3,
+     "leaf": 112,
+     "printed_page": null
+    },
+    {
+     "name": "Hughsonville",
+     "mi": 7.3,
+     "page": 3,
+     "leaf": 112,
+     "printed_page": null
+    },
+    {
+     "name": "Wappingers Falls",
+     "mi": 8.7,
+     "page": 3,
+     "leaf": 112,
+     "printed_page": null
+    },
+    {
+     "name": "Poughkeepsie",
+     "mi": 16.3,
+     "page": 3,
+     "leaf": 112,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "59",
+   "origin": "Poughkeepsie",
+   "destination": "New York",
+   "total_mi": 72.5,
+   "reverse_route": "14",
+   "surface": "Via Peekskill, Tarrytown and Yonkers. Practically all macadam, part of which is new. For descriptivee outline see Route 14.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Poughkeepsie",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 112,
+     "printed_page": null
+    },
+    {
+     "name": "Wappingers Falls",
+     "mi": 7.6,
+     "page": 3,
+     "leaf": 112,
+     "printed_page": null
+    },
+    {
+     "name": "Fishkill Village",
+     "mi": 12.6,
+     "page": 3,
+     "leaf": 112,
+     "printed_page": null
+    },
+    {
+     "name": "Peekskill",
+     "mi": 31.7,
+     "page": 3,
+     "leaf": 112,
+     "printed_page": null
+    },
+    {
+     "name": "Buchanan",
+     "mi": 34.4,
+     "page": 3,
+     "leaf": 112,
+     "printed_page": null
+    },
+    {
+     "name": "Croton",
+     "mi": 39.4,
+     "page": 4,
+     "leaf": 113,
+     "printed_page": null
+    },
+    {
+     "name": "Harmon",
+     "mi": 40.5,
+     "page": 4,
+     "leaf": 113,
+     "printed_page": null
+    },
+    {
+     "name": "Ossining",
+     "mi": 43.2,
+     "page": 4,
+     "leaf": 113,
+     "printed_page": null
+    },
+    {
+     "name": "Scarboro",
+     "mi": 44.9,
+     "page": 5,
+     "leaf": 114,
+     "printed_page": null
+    },
+    {
+     "name": "Tarrytown",
+     "mi": 49.1,
+     "page": 5,
+     "leaf": 114,
+     "printed_page": null
+    },
+    {
+     "name": "Irvington",
+     "mi": 50.4,
+     "page": 5,
+     "leaf": 114,
+     "printed_page": null
+    },
+    {
+     "name": "Dobbs Ferry",
+     "mi": 53.5,
+     "page": 5,
+     "leaf": 114,
+     "printed_page": null
+    },
+    {
+     "name": "Hastings-on-Hudson",
+     "mi": 55.7,
+     "page": 5,
+     "leaf": 114,
+     "printed_page": null
+    },
+    {
+     "name": "Yonkers",
+     "mi": 59.7,
+     "page": 6,
+     "leaf": 115,
+     "printed_page": null
+    },
+    {
+     "name": "Columbus Circle",
+     "mi": 72.5,
+     "page": 6,
+     "leaf": 115,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "59A",
+   "origin": "Peekskill",
+   "destination": "Port Chester, N. Y.",
+   "total_mi": 39.7,
+   "reverse_route": "118",
+   "surface": "Via Pines Bridge, Mt. Kisco and Armonk. Connecting with Route 24 for Ridgefield. All State macadam. This is a very beautiful trip through the heart of the reservoir district of Westchester County. It is the best and shortest connection from Peekskill to any point on Long Island Sound.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Peekskill",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 115,
+     "printed_page": null
+    },
+    {
+     "name": "Yorktown",
+     "mi": 6.4,
+     "page": 6,
+     "leaf": 115,
+     "printed_page": null
+    },
+    {
+     "name": "Pines Bridge",
+     "mi": 18.8,
+     "page": 6,
+     "leaf": 115,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Kisco",
+     "mi": 22.9,
+     "page": 6,
+     "leaf": 115,
+     "printed_page": null
+    },
+    {
+     "name": "New Castle",
+     "mi": 23.8,
+     "page": 6,
+     "leaf": 115,
+     "printed_page": null
+    },
+    {
+     "name": "Armonk",
+     "mi": 29.5,
+     "page": 7,
+     "leaf": 116,
+     "printed_page": null
+    },
+    {
+     "name": "Port Chester",
+     "mi": 39.7,
+     "page": 7,
+     "leaf": 116,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

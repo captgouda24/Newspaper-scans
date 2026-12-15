@@ -1,0 +1,618 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1917_v_3_n0655",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1917_v_3",
+ "title": "Official Automobile Blue Book 1917, vol. 3",
+ "year": 1917,
+ "volume": "3",
+ "region": "NJ, PA, MD, DE, northern VA, WV",
+ "leaves": [
+  655,
+  656,
+  657,
+  658,
+  659,
+  660
+ ],
+ "extra_leaves": [
+  661,
+  662,
+  663
+ ],
+ "none_found": false,
+ "notes": "Note route 589a has no origin/destination place names printed; mileage points used. Westfield-Corry 591 etc. include bold intermediate entries such as Brooklyn Square, Cutting and State Line.",
+ "routes": [
+  {
+   "route": "589",
+   "origin": "Dubois, Pa.",
+   "destination": "Williamsport, Pa.",
+   "total_mi": 136.4,
+   "reverse_route": "445",
+   "surface": "Via Clearfield, Bellefonte and Lock Haven. With short-cut to Bellefonte, avoiding Philipsburg, in Note (a), and option from Philipsburg to Bellefonte via Port Matilda in Note (b). About 1/2 macadam and stone road; balance fair-to-good shale and dirt.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Dubois",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 655,
+     "printed_page": null
+    },
+    {
+     "name": "Luthersburg",
+     "mi": 6.0,
+     "page": 1,
+     "leaf": 655,
+     "printed_page": null
+    },
+    {
+     "name": "Curwensville",
+     "mi": 18.5,
+     "page": 1,
+     "leaf": 655,
+     "printed_page": null
+    },
+    {
+     "name": "Clearfield",
+     "mi": 24.8,
+     "page": 2,
+     "leaf": 656,
+     "printed_page": null
+    },
+    {
+     "name": "Woodlawn",
+     "mi": 31.2,
+     "page": 2,
+     "leaf": 656,
+     "printed_page": null
+    },
+    {
+     "name": "Bigler",
+     "mi": 33.6,
+     "page": 2,
+     "leaf": 656,
+     "printed_page": null
+    },
+    {
+     "name": "Wallaceton",
+     "mi": 35.9,
+     "page": 2,
+     "leaf": 656,
+     "printed_page": null
+    },
+    {
+     "name": "Philipsburg",
+     "mi": 41.7,
+     "page": 2,
+     "leaf": 656,
+     "printed_page": null
+    },
+    {
+     "name": "Winburne",
+     "mi": 51.6,
+     "page": 2,
+     "leaf": 656,
+     "printed_page": null
+    },
+    {
+     "name": "Drifting",
+     "mi": 56.0,
+     "page": 2,
+     "leaf": 656,
+     "printed_page": null
+    },
+    {
+     "name": "Moshannon",
+     "mi": 63.3,
+     "page": 2,
+     "leaf": 656,
+     "printed_page": null
+    },
+    {
+     "name": "Snow Shoe",
+     "mi": 66.4,
+     "page": 2,
+     "leaf": 656,
+     "printed_page": null
+    },
+    {
+     "name": "Milesburg",
+     "mi": 80.1,
+     "page": 2,
+     "leaf": 656,
+     "printed_page": null
+    },
+    {
+     "name": "Bellefonte",
+     "mi": 82.7,
+     "page": 3,
+     "leaf": 657,
+     "printed_page": null
+    },
+    {
+     "name": "Williamsport",
+     "mi": 136.4,
+     "page": 3,
+     "leaf": 657,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "589a",
+   "origin": "Mileage 34.0",
+   "destination": "Mileage 51.5",
+   "total_mi": 17.5,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Mileage 34.0",
+     "mi": 0.0,
+     "page": 3,
+     "note": "start point",
+     "leaf": 657,
+     "printed_page": null
+    },
+    {
+     "name": "Grahamton",
+     "mi": 1.5,
+     "printed_mi": 35.5,
+     "page": 3,
+     "note": "rebased",
+     "leaf": 657,
+     "printed_page": null
+    },
+    {
+     "name": "Kylertown",
+     "mi": 8.3,
+     "printed_mi": 42.3,
+     "page": 3,
+     "note": "rebased",
+     "leaf": 657,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "590",
+   "origin": "Franklin, Pa.",
+   "destination": "Butler, Pa.",
+   "total_mi": 41.0,
+   "reverse_route": "550",
+   "surface": "Dirt and gravel road.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Franklin",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 657,
+     "printed_page": null
+    },
+    {
+     "name": "Harrisville",
+     "mi": 20.0,
+     "page": 3,
+     "leaf": 657,
+     "printed_page": null
+    },
+    {
+     "name": "Keister",
+     "mi": 25.8,
+     "page": 3,
+     "leaf": 657,
+     "printed_page": null
+    },
+    {
+     "name": "Butler",
+     "mi": 41.0,
+     "page": 3,
+     "leaf": 657,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "591",
+   "origin": "Westfield, N. Y.",
+   "destination": "Corry, Pa.",
+   "total_mi": 36.6,
+   "reverse_route": "591R",
+   "surface": "Via Mayville, Sherman, Clymer and Columbus. This is an option to Route 591A Macadam to Mayville; balance dirt and gravel, winding and hilly.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Westfield",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 657,
+     "printed_page": null
+    },
+    {
+     "name": "Mayville",
+     "mi": 6.5,
+     "page": 3,
+     "leaf": 657,
+     "printed_page": null
+    },
+    {
+     "name": "Summerdale",
+     "mi": 10.8,
+     "page": 3,
+     "leaf": 657,
+     "printed_page": null
+    },
+    {
+     "name": "Sherman, N. Y.",
+     "mi": 15.3,
+     "page": 3,
+     "leaf": 657,
+     "printed_page": null
+    },
+    {
+     "name": "Clymer",
+     "mi": 26.3,
+     "page": 3,
+     "leaf": 657,
+     "printed_page": null
+    },
+    {
+     "name": "Columbus, Pa.",
+     "mi": 32.9,
+     "page": 3,
+     "leaf": 657,
+     "printed_page": null
+    },
+    {
+     "name": "Corry",
+     "mi": 36.6,
+     "page": 3,
+     "leaf": 657,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "591A",
+   "origin": "Westfield, N. Y.",
+   "destination": "Corry, Pa.",
+   "total_mi": 38.3,
+   "reverse_route": "591B",
+   "surface": "An option to Route 591. Via Ripley and Findlay Lake. Gravel roads.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Westfield",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 658,
+     "printed_page": null
+    },
+    {
+     "name": "Forsyth",
+     "mi": 4.2,
+     "page": 4,
+     "leaf": 658,
+     "printed_page": null
+    },
+    {
+     "name": "Ripley, N. Y.",
+     "mi": 7.8,
+     "page": 4,
+     "leaf": 658,
+     "printed_page": null
+    },
+    {
+     "name": "State Line, Pa.",
+     "mi": 11.0,
+     "page": 4,
+     "leaf": 658,
+     "printed_page": null
+    },
+    {
+     "name": "Findlay Lake",
+     "mi": 21.5,
+     "page": 4,
+     "leaf": 658,
+     "printed_page": null
+    },
+    {
+     "name": "Cutting",
+     "mi": 30.3,
+     "page": 4,
+     "leaf": 658,
+     "printed_page": null
+    },
+    {
+     "name": "Corry",
+     "mi": 38.3,
+     "page": 4,
+     "leaf": 658,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "591B",
+   "origin": "Corry, Pa.",
+   "destination": "Westfield, N. Y.",
+   "total_mi": 38.3,
+   "reverse_route": "591A",
+   "surface": "An option to Route 591R. Via Findlay Lake and Ripley. Dirt and gravel.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Corry",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 658,
+     "printed_page": null
+    },
+    {
+     "name": "Cutting",
+     "mi": 8.0,
+     "page": 4,
+     "leaf": 658,
+     "printed_page": null
+    },
+    {
+     "name": "Findlay Lake",
+     "mi": 16.8,
+     "page": 4,
+     "leaf": 658,
+     "printed_page": null
+    },
+    {
+     "name": "State Line, Pa.",
+     "mi": 27.3,
+     "page": 4,
+     "leaf": 658,
+     "printed_page": null
+    },
+    {
+     "name": "Ripley, N. Y.",
+     "mi": 30.5,
+     "page": 4,
+     "leaf": 658,
+     "printed_page": null
+    },
+    {
+     "name": "Forsyth",
+     "mi": 34.1,
+     "page": 4,
+     "leaf": 658,
+     "printed_page": null
+    },
+    {
+     "name": "Westfield",
+     "mi": 38.3,
+     "page": 4,
+     "leaf": 658,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "591R",
+   "origin": "Corry, Pa.",
+   "destination": "Westfield, N. Y.",
+   "total_mi": 36.6,
+   "reverse_route": "591",
+   "surface": "Via Columbus, Clymer, Sherman and Mayville. An option to Route 591B. Dirt and gravel, winding and hilly, to Mayville; balance macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Corry",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 659,
+     "printed_page": null
+    },
+    {
+     "name": "Columbus, Pa.",
+     "mi": 3.8,
+     "page": 5,
+     "leaf": 659,
+     "printed_page": null
+    },
+    {
+     "name": "Clymer, N. Y.",
+     "mi": 10.4,
+     "page": 5,
+     "leaf": 659,
+     "printed_page": null
+    },
+    {
+     "name": "Sherman",
+     "mi": 21.2,
+     "page": 5,
+     "leaf": 659,
+     "printed_page": null
+    },
+    {
+     "name": "Summerdale",
+     "mi": 25.9,
+     "page": 5,
+     "leaf": 659,
+     "printed_page": null
+    },
+    {
+     "name": "Mayville",
+     "mi": 30.2,
+     "page": 5,
+     "leaf": 659,
+     "printed_page": null
+    },
+    {
+     "name": "Westfield",
+     "mi": 36.6,
+     "page": 5,
+     "leaf": 659,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "592",
+   "origin": "Jamestown, N. Y.",
+   "destination": "Youngsville, Pa.",
+   "total_mi": 20.1,
+   "reverse_route": "592R",
+   "surface": "Via Busti and Sugar Grove. Gravel and dirt with some clay.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Jamestown",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 659,
+     "printed_page": null
+    },
+    {
+     "name": "Brooklyn Square",
+     "mi": 0.2,
+     "page": 5,
+     "leaf": 659,
+     "printed_page": null
+    },
+    {
+     "name": "Busti, N. Y.",
+     "mi": 4.7,
+     "page": 5,
+     "leaf": 659,
+     "printed_page": null
+    },
+    {
+     "name": "Sugar Grove, Pa.",
+     "mi": 9.7,
+     "page": 5,
+     "leaf": 659,
+     "printed_page": null
+    },
+    {
+     "name": "Youngsville",
+     "mi": 20.1,
+     "page": 5,
+     "leaf": 659,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "592R",
+   "origin": "Youngsville, Pa.",
+   "destination": "Jamestown, N. Y.",
+   "total_mi": 20.1,
+   "reverse_route": "592",
+   "surface": "Via Sugar Grove and Busti. Gravel and dirt with some clay.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Youngsville",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 660,
+     "printed_page": null
+    },
+    {
+     "name": "Sugar Grove, Pa.",
+     "mi": 10.4,
+     "page": 6,
+     "leaf": 660,
+     "printed_page": null
+    },
+    {
+     "name": "Busti, N. Y.",
+     "mi": 15.4,
+     "page": 6,
+     "leaf": 660,
+     "printed_page": null
+    },
+    {
+     "name": "Brooklyn Square",
+     "mi": 19.9,
+     "page": 6,
+     "leaf": 660,
+     "printed_page": null
+    },
+    {
+     "name": "Jamestown",
+     "mi": 20.1,
+     "page": 6,
+     "leaf": 660,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "593",
+   "origin": "Westfield",
+   "destination": "Jamestown, N. Y.",
+   "total_mi": 25.3,
+   "reverse_route": "593R",
+   "surface": "Via Mayville and the east shore of Chautauqua Lake. Part of this road—Mayville to Fluvanna—will be under construction in 1917. Balance concrete. A picturesque trip.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Westfield",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 660,
+     "printed_page": null
+    },
+    {
+     "name": "Mayville",
+     "mi": 6.3,
+     "page": 6,
+     "leaf": 660,
+     "printed_page": null
+    },
+    {
+     "name": "Hartfield",
+     "mi": 8.3,
+     "page": 6,
+     "leaf": 660,
+     "printed_page": null
+    },
+    {
+     "name": "Dewittville",
+     "mi": 11.0,
+     "page": 6,
+     "leaf": 660,
+     "printed_page": null
+    },
+    {
+     "name": "Bay View",
+     "mi": 16.1,
+     "page": 6,
+     "leaf": 660,
+     "printed_page": null
+    },
+    {
+     "name": "Bemus Point",
+     "mi": 17.4,
+     "page": 6,
+     "leaf": 660,
+     "printed_page": null
+    },
+    {
+     "name": "Fluvanna",
+     "mi": 21.3,
+     "page": 6,
+     "leaf": 660,
+     "printed_page": null
+    },
+    {
+     "name": "Jamestown",
+     "mi": 25.3,
+     "page": 6,
+     "leaf": 660,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

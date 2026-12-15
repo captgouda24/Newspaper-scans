@@ -1,0 +1,339 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1917_v_2_n0506",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1917_v_2",
+ "title": "Official Automobile Blue Book 1917, vol. 2",
+ "year": 1917,
+ "volume": "2",
+ "region": "New England, adjacent Canada and Maritime Provinces",
+ "leaves": [
+  506,
+  507,
+  508,
+  509,
+  510,
+  511
+ ],
+ "extra_leaves": [
+  512,
+  513,
+  514
+ ],
+ "none_found": false,
+ "notes": "Route 322a header says Mileage 7.5 but its entries start at 17.5; places rebased from 17.5 so Huntington equals the printed 17.6 m.",
+ "routes": [
+  {
+   "route": "321",
+   "origin": "Pittsfield, Mass.",
+   "destination": "Springfield, Mass.",
+   "total_mi": 56.0,
+   "reverse_route": "308",
+   "surface": "Via Lenox, Lee, Jacob's Ladder, Chester, Huntington, Russell and Westfield. A beautiful trip and the best way between the two cities. All macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Pittsfield",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 506,
+     "printed_page": null
+    },
+    {
+     "name": "Lenox",
+     "mi": 6.6,
+     "page": 1,
+     "leaf": 506,
+     "printed_page": null
+    },
+    {
+     "name": "Lee",
+     "mi": 11.0,
+     "page": 2,
+     "leaf": 507,
+     "printed_page": null
+    },
+    {
+     "name": "E. Lee",
+     "mi": 13.0,
+     "page": 2,
+     "leaf": 507,
+     "printed_page": null
+    },
+    {
+     "name": "Bonnyrigg",
+     "mi": 24.0,
+     "page": 3,
+     "leaf": 508,
+     "printed_page": null
+    },
+    {
+     "name": "Chester",
+     "mi": 28.3,
+     "page": 3,
+     "leaf": 508,
+     "printed_page": null
+    },
+    {
+     "name": "Huntington",
+     "mi": 35.0,
+     "page": 3,
+     "leaf": 508,
+     "printed_page": null
+    },
+    {
+     "name": "Russell",
+     "mi": 39.0,
+     "page": 3,
+     "leaf": 508,
+     "printed_page": null
+    },
+    {
+     "name": "Woronoco",
+     "mi": 41.7,
+     "page": 3,
+     "leaf": 508,
+     "printed_page": null
+    },
+    {
+     "name": "Westfield",
+     "mi": 47.5,
+     "page": 3,
+     "leaf": 508,
+     "printed_page": null
+    },
+    {
+     "name": "W. Springfield",
+     "mi": 54.3,
+     "page": 4,
+     "leaf": 509,
+     "printed_page": null
+    },
+    {
+     "name": "Springfield",
+     "mi": 56.0,
+     "page": 4,
+     "leaf": 509,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "322",
+   "origin": "Pittsfield, Mass.",
+   "destination": "Springfield, Mass.",
+   "total_mi": 55.3,
+   "reverse_route": "309",
+   "surface": "Via Dalton, Hinsdale, Peru and Huntington. An option to Route 321, over Peru Mountain. First 10 and last 21 miles macadam; balance fair country road—narrow in stretches. Reported in bad condition Fall of 1916.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Pittsfield",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 509,
+     "printed_page": null
+    },
+    {
+     "name": "Dalton",
+     "mi": 5.5,
+     "page": 4,
+     "leaf": 509,
+     "printed_page": null
+    },
+    {
+     "name": "Hinsdale",
+     "mi": 9.5,
+     "page": 4,
+     "leaf": 509,
+     "printed_page": null
+    },
+    {
+     "name": "Peru",
+     "mi": 13.9,
+     "page": 4,
+     "leaf": 509,
+     "printed_page": null
+    },
+    {
+     "name": "North Chester",
+     "mi": 26.0,
+     "page": 5,
+     "leaf": 510,
+     "printed_page": null
+    },
+    {
+     "name": "Huntington",
+     "mi": 34.3,
+     "page": 5,
+     "leaf": 510,
+     "printed_page": null
+    },
+    {
+     "name": "Springfield",
+     "mi": 55.3,
+     "page": 5,
+     "leaf": 510,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "322a",
+   "origin": "Mileage 7.5",
+   "destination": "Huntington",
+   "total_mi": 17.6,
+   "reverse_route": "",
+   "surface": "Via Ringville and S. Worthington. Mileages estimated.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Mileage 7.5",
+     "mi": 0.0,
+     "page": 5,
+     "note": "start point",
+     "leaf": 510,
+     "printed_page": null
+    },
+    {
+     "name": "Worthington Center",
+     "mi": 3.7,
+     "printed_mi": 21.2,
+     "page": 5,
+     "note": "rebased",
+     "leaf": 510,
+     "printed_page": null
+    },
+    {
+     "name": "Ringville",
+     "mi": 6.0,
+     "printed_mi": 23.5,
+     "page": 5,
+     "note": "rebased",
+     "leaf": 510,
+     "printed_page": null
+    },
+    {
+     "name": "S. Worthington",
+     "mi": 8.4,
+     "printed_mi": 25.9,
+     "page": 5,
+     "note": "rebased",
+     "leaf": 510,
+     "printed_page": null
+    },
+    {
+     "name": "Huntington",
+     "mi": 17.6,
+     "printed_mi": 35.1,
+     "page": 5,
+     "note": "rebased",
+     "leaf": 510,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "323",
+   "origin": "Pittsfield, Mass.",
+   "destination": "Northampton, Mass.",
+   "total_mi": 44.4,
+   "reverse_route": "310",
+   "surface": "Via Dalton, Windsor, Cummington, Lithia, Goshen, Williamsburg and Florence. A better way is via Routes 321 and 305. Macadam to Hinsdale, fair-to-good dirt over Windsor Mtn.; balance practically all macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Pittsfield",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 510,
+     "printed_page": null
+    },
+    {
+     "name": "Dalton",
+     "mi": 5.5,
+     "page": 5,
+     "leaf": 510,
+     "printed_page": null
+    },
+    {
+     "name": "Windsor",
+     "mi": 12.6,
+     "page": 5,
+     "leaf": 510,
+     "printed_page": null
+    },
+    {
+     "name": "E. Windsor",
+     "mi": 17.4,
+     "page": 5,
+     "leaf": 510,
+     "printed_page": null
+    },
+    {
+     "name": "W. Cummington",
+     "mi": 19.2,
+     "page": 5,
+     "leaf": 510,
+     "printed_page": null
+    },
+    {
+     "name": "Cummington",
+     "mi": 24.2,
+     "page": 5,
+     "leaf": 510,
+     "printed_page": null
+    },
+    {
+     "name": "Swift River",
+     "mi": 27.1,
+     "page": 6,
+     "leaf": 511,
+     "printed_page": null
+    },
+    {
+     "name": "Lithia",
+     "mi": 28.7,
+     "page": 6,
+     "leaf": 511,
+     "printed_page": null
+    },
+    {
+     "name": "Goshen",
+     "mi": 31.0,
+     "page": 6,
+     "leaf": 511,
+     "printed_page": null
+    },
+    {
+     "name": "Williamsburg",
+     "mi": 36.3,
+     "page": 6,
+     "leaf": 511,
+     "printed_page": null
+    },
+    {
+     "name": "Haydenville",
+     "mi": 38.4,
+     "page": 6,
+     "leaf": 511,
+     "printed_page": null
+    },
+    {
+     "name": "Florence",
+     "mi": 41.7,
+     "page": 6,
+     "leaf": 511,
+     "printed_page": null
+    },
+    {
+     "name": "Northampton",
+     "mi": 44.4,
+     "page": 6,
+     "leaf": 511,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
