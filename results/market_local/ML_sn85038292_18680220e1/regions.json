@@ -1,0 +1,105 @@
+{
+ "issue": "ML_sn85038292_18680220e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6398,
+   "ocr_real_words": 0.8,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.781,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7439,
+   "ocr_real_words": 0.809,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.787,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6899,
+   "ocr_real_words": 0.62,
+   "ocr_clean": 0.912,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.577,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5922,
+   "ocr_real_words": 0.779,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.754,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038292_18680220_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.684,
+    0.09,
+    0.829,
+    0.284
+   ],
+   "ocr_hint": "d Extra 18 50*$U. Rye Floor 7 75a#R 26,\n* nary, sold at $2 ; Virginia Valley *t $2-\n10 80; and Maryland at 2 55*52 60.\ni* >* t*> lOat IT. Oats is quoted at 79\n,",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00549,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
