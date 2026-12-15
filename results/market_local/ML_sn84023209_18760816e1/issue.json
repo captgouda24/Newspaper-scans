@@ -1,0 +1,203 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84023209_18760816e1",
+ "pages_checked": [
+  2,
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.86,
+    0.2,
+    0.99,
+    0.4
+   ],
+   "distant": true,
+   "heading": "BOSTON CATTLE MARKET",
+   "market_place": "Boston",
+   "date_text": "for the week ending Tuesday",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Boston",
+    "state": "MA",
+    "lat": 42.3584308,
+    "lon": -71.0597732,
+    "miles": 151.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.86,
+    0.4,
+    0.99,
+    0.44
+   ],
+   "distant": false,
+   "report_type": "securities",
+   "heading": "Gold in Boston",
+   "market_place": "Boston",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Boston",
+    "state": "MA",
+    "lat": 42.3584308,
+    "lon": -71.0597732,
+    "miles": 151.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.86,
+    0.44,
+    0.99,
+    0.88
+   ],
+   "distant": true,
+   "heading": "BOSTON MARKET (Flour and Grains, Provisions, Wool, Butter, Eggs)",
+   "market_place": "Boston",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Boston",
+    "state": "MA",
+    "lat": 42.3584308,
+    "lon": -71.0597732,
+    "miles": 151.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.86,
+    0.88,
+    0.94,
+    0.95
+   ],
+   "distant": false,
+   "heading": "MONTPELIER MARKET. RETAIL PRICES.",
+   "market_place": "Montpelier",
+   "date_text": "For the week ending",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Beef",
+     "grade_text": "fresh",
+     "price_text": "8@12",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Veal",
+     "grade_text": null,
+     "price_text": "6@12",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn meal",
+     "grade_text": null,
+     "price_text": "$1.4[0]",
+     "per_text": "per 100 lbs",
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Montpelier",
+    "state": "VT",
+    "lat": 44.2595456,
+    "lon": -72.5758753,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.36,
+    0.24,
+    0.47,
+    0.26
+   ],
+   "distant": false,
+   "heading": "ST. ALBANS BUTTER MARKET, Aug. 15th.",
+   "market_place": "St. Albans",
+   "date_text": "Aug. 15th",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": "good",
+     "price_text": "16 to 18 cents",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": "choice",
+     "price_text": "19 to 22 cents",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": "gilt edged",
+     "price_text": "25 cents",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Saint Albans",
+    "state": "VT",
+    "lat": 44.810879,
+    "lon": -73.0831924,
+    "miles": 45.6,
+    "tier": "nearby",
+    "terminal": false,
+    "cls": "nearby"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Montpelier retail list is very faint; only a few rows readable. Boston reports are wire reports of a big exchange city."
+}
