@@ -1,0 +1,585 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1917_v_3_n0100",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1917_v_3",
+ "title": "Official Automobile Blue Book 1917, vol. 3",
+ "year": 1917,
+ "volume": "3",
+ "region": "NJ, PA, MD, DE, northern VA, WV",
+ "leaves": [
+  100,
+  101,
+  102,
+  103,
+  104,
+  105,
+  106
+ ],
+ "extra_leaves": [
+  107,
+  108,
+  109
+ ],
+ "none_found": false,
+ "notes": "Paterson named only as 'thru outskirts of Paterson' with no figure of its own (mi null). Highland Falls total in Route 6 is partly cut off; rebuilt from 38.4 + 4.5.",
+ "routes": [
+  {
+   "route": "4",
+   "origin": "Hackensack",
+   "destination": "Pompton, N. J.",
+   "total_mi": 19.7,
+   "reverse_route": "4R",
+   "surface": "Via Arcola, Ridgewood and Oakland. All macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Hackensack",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 100,
+     "printed_page": null
+    },
+    {
+     "name": "Arcola",
+     "mi": 3.7,
+     "page": 1,
+     "leaf": 100,
+     "printed_page": null
+    },
+    {
+     "name": "Ridgewood",
+     "mi": 8.0,
+     "page": 1,
+     "leaf": 100,
+     "printed_page": null
+    },
+    {
+     "name": "Wortendyke",
+     "mi": 10.3,
+     "page": 1,
+     "leaf": 100,
+     "printed_page": null
+    },
+    {
+     "name": "Oakland",
+     "mi": 16.1,
+     "page": 1,
+     "leaf": 100,
+     "printed_page": null
+    },
+    {
+     "name": "Pompton",
+     "mi": 19.7,
+     "page": 1,
+     "leaf": 100,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "4R",
+   "origin": "Pompton",
+   "destination": "Hackensack, N. J.",
+   "total_mi": 19.7,
+   "reverse_route": "4",
+   "surface": "Via Oakland, Ridgewood and Arcola. All macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Pompton",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 100,
+     "printed_page": null
+    },
+    {
+     "name": "Oakland",
+     "mi": 3.6,
+     "page": 1,
+     "leaf": 100,
+     "printed_page": null
+    },
+    {
+     "name": "Ridgewood",
+     "mi": 11.7,
+     "page": 2,
+     "leaf": 101,
+     "printed_page": null
+    },
+    {
+     "name": "Arcola",
+     "mi": 16.0,
+     "page": 2,
+     "leaf": 101,
+     "printed_page": null
+    },
+    {
+     "name": "Hackensack",
+     "mi": 19.7,
+     "page": 2,
+     "leaf": 101,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "5",
+   "origin": "Newark, N. J.",
+   "destination": "Newburgh, N. Y.",
+   "total_mi": 61.6,
+   "reverse_route": "5R",
+   "surface": "Via Passaic, Ridgewood and Hohokus. A connection for upper Hudson routes. All macadam, some of it worn.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Newark",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 101,
+     "printed_page": null
+    },
+    {
+     "name": "Nutley",
+     "mi": 5.1,
+     "page": 2,
+     "leaf": 101,
+     "printed_page": null
+    },
+    {
+     "name": "Passaic",
+     "mi": 9.8,
+     "page": 2,
+     "leaf": 101,
+     "printed_page": null
+    },
+    {
+     "name": "Ridgewood",
+     "mi": 19.2,
+     "page": 2,
+     "leaf": 101,
+     "printed_page": null
+    },
+    {
+     "name": "Hohokus, N. J.",
+     "mi": 20.5,
+     "page": 2,
+     "leaf": 101,
+     "printed_page": null
+    },
+    {
+     "name": "Newburgh, N. Y.",
+     "mi": 61.6,
+     "page": 2,
+     "leaf": 101,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "5R",
+   "origin": "Newburgh, N. Y.",
+   "destination": "Newark, N. J.",
+   "total_mi": 61.6,
+   "reverse_route": "5",
+   "surface": "Via Hohokus, Ridgewood and Passaic. A connection from upper Hudson routes. All macadam, some of it worn.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Newburgh, N. Y.",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 101,
+     "printed_page": null
+    },
+    {
+     "name": "Hohokus, N. J.",
+     "mi": 41.1,
+     "page": 2,
+     "leaf": 101,
+     "printed_page": null
+    },
+    {
+     "name": "Ridgewood",
+     "mi": 42.4,
+     "page": 2,
+     "leaf": 101,
+     "printed_page": null
+    },
+    {
+     "name": "Paterson",
+     "mi": null,
+     "page": 3,
+     "leaf": 102,
+     "printed_page": null
+    },
+    {
+     "name": "Passaic",
+     "mi": 51.8,
+     "page": 3,
+     "leaf": 102,
+     "printed_page": null
+    },
+    {
+     "name": "Nutley",
+     "mi": 56.5,
+     "page": 3,
+     "leaf": 102,
+     "printed_page": null
+    },
+    {
+     "name": "Newark",
+     "mi": 61.6,
+     "page": 3,
+     "leaf": 102,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "6",
+   "origin": "New York City",
+   "destination": "West Point, N. Y.",
+   "total_mi": 44.8,
+   "reverse_route": "6R",
+   "surface": "Via Dyckman St. Ferry, Alpine, Nyack, Rockland Lake, Congers and West Haverstraw. Nearly all macadam. Attractive winding road through picturesque section.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Dyckman St.—Englewood Ferry",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 102,
+     "printed_page": null
+    },
+    {
+     "name": "Alpine, N. J.",
+     "mi": 6.3,
+     "page": 3,
+     "leaf": 102,
+     "printed_page": null
+    },
+    {
+     "name": "Piermont, N. Y.",
+     "mi": 14.2,
+     "page": 4,
+     "leaf": 103,
+     "printed_page": null
+    },
+    {
+     "name": "Nyack",
+     "mi": 17.9,
+     "page": 4,
+     "leaf": 103,
+     "printed_page": null
+    },
+    {
+     "name": "Rockland Lake",
+     "mi": 22.4,
+     "page": 4,
+     "leaf": 103,
+     "printed_page": null
+    },
+    {
+     "name": "Congers",
+     "mi": 24.1,
+     "page": 4,
+     "leaf": 103,
+     "printed_page": null
+    },
+    {
+     "name": "Haverstraw",
+     "mi": 27.3,
+     "page": 4,
+     "leaf": 103,
+     "printed_page": null
+    },
+    {
+     "name": "West Haverstraw",
+     "mi": 28.8,
+     "page": 4,
+     "leaf": 103,
+     "printed_page": null
+    },
+    {
+     "name": "Stony Point",
+     "mi": 30.3,
+     "page": 4,
+     "leaf": 103,
+     "printed_page": null
+    },
+    {
+     "name": "Tompkins Cove",
+     "mi": 32.5,
+     "page": 4,
+     "leaf": 103,
+     "printed_page": null
+    },
+    {
+     "name": "Jonespoint",
+     "mi": 34.9,
+     "page": 4,
+     "leaf": 103,
+     "printed_page": null
+    },
+    {
+     "name": "Palisade Park",
+     "mi": 37.4,
+     "page": 4,
+     "leaf": 103,
+     "printed_page": null
+    },
+    {
+     "name": "Highland Falls",
+     "mi": 42.9,
+     "page": 5,
+     "leaf": 104,
+     "printed_page": null
+    },
+    {
+     "name": "West Point",
+     "mi": 44.8,
+     "page": 5,
+     "leaf": 104,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "6R",
+   "origin": "West Point, N. Y.",
+   "destination": "New York City",
+   "total_mi": 44.8,
+   "reverse_route": "6",
+   "surface": "Via West Haverstraw, Congers, Rockland Lake, Nyack, Piermont and the Englewood-Dyckman St. Ferry. Macadam nearly all the way. Rolling and winding road, no bad grades. A very beautiful trip with many fine views of the Hudson.",
+   "complete": true,
+   "places": [
+    {
+     "name": "West Point",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 104,
+     "printed_page": null
+    },
+    {
+     "name": "Highland Falls",
+     "mi": 1.9,
+     "page": 5,
+     "leaf": 104,
+     "printed_page": null
+    },
+    {
+     "name": "Palisade Park",
+     "mi": 6.4,
+     "page": 5,
+     "leaf": 104,
+     "printed_page": null
+    },
+    {
+     "name": "Jonespoint",
+     "mi": 9.9,
+     "page": 5,
+     "leaf": 104,
+     "printed_page": null
+    },
+    {
+     "name": "Tompkins Cove",
+     "mi": 12.3,
+     "page": 5,
+     "leaf": 104,
+     "printed_page": null
+    },
+    {
+     "name": "Stony Point",
+     "mi": 14.5,
+     "page": 5,
+     "leaf": 104,
+     "printed_page": null
+    },
+    {
+     "name": "West Haverstraw",
+     "mi": 15.0,
+     "page": 5,
+     "leaf": 104,
+     "printed_page": null
+    },
+    {
+     "name": "Haverstraw",
+     "mi": 16.5,
+     "page": 5,
+     "leaf": 104,
+     "printed_page": null
+    },
+    {
+     "name": "Congers",
+     "mi": 20.7,
+     "page": 5,
+     "leaf": 104,
+     "printed_page": null
+    },
+    {
+     "name": "Rockland Lake",
+     "mi": 22.4,
+     "page": 5,
+     "leaf": 104,
+     "printed_page": null
+    },
+    {
+     "name": "Nyack",
+     "mi": 26.9,
+     "page": 5,
+     "leaf": 104,
+     "printed_page": null
+    },
+    {
+     "name": "Piermont, N. Y.",
+     "mi": 30.6,
+     "page": 6,
+     "leaf": 105,
+     "printed_page": null
+    },
+    {
+     "name": "Alpine, N. J.",
+     "mi": 38.5,
+     "page": 6,
+     "leaf": 105,
+     "printed_page": null
+    },
+    {
+     "name": "Englewood-Dyckman St. Ferry",
+     "mi": 44.8,
+     "page": 6,
+     "leaf": 105,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "7",
+   "origin": "New York City",
+   "destination": "Haverstraw, N. Y.",
+   "total_mi": 30.9,
+   "reverse_route": "7R",
+   "surface": "Via Dyckman St. Ferry, Englewood, Nanuet and New City. Nearly all macadam. As the Dyckman St. Ferry does not run during the late fall and winter, it will be necessary to use the West 130th St. Ferry at that season. See Note at head of Route 1.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Dyckman St.—Englewood Ferry",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 105,
+     "printed_page": null
+    },
+    {
+     "name": "Englewood",
+     "mi": 2.7,
+     "page": 6,
+     "leaf": 105,
+     "printed_page": null
+    },
+    {
+     "name": "Hillsdale",
+     "mi": 14.2,
+     "page": 6,
+     "leaf": 105,
+     "printed_page": null
+    },
+    {
+     "name": "Montvale, N. J.",
+     "mi": 16.8,
+     "page": 7,
+     "leaf": 106,
+     "printed_page": null
+    },
+    {
+     "name": "Pearl River, N. Y.",
+     "mi": 18.2,
+     "page": 7,
+     "leaf": 106,
+     "printed_page": null
+    },
+    {
+     "name": "Nanuet",
+     "mi": 21.5,
+     "page": 7,
+     "leaf": 106,
+     "printed_page": null
+    },
+    {
+     "name": "New City",
+     "mi": 25.8,
+     "page": 7,
+     "leaf": 106,
+     "printed_page": null
+    },
+    {
+     "name": "Haverstraw",
+     "mi": 30.9,
+     "page": 7,
+     "leaf": 106,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "7R",
+   "origin": "Haverstraw, N. Y.",
+   "destination": "New York City",
+   "total_mi": 30.9,
+   "reverse_route": "7",
+   "surface": "Via New City, Nanuet, Englewood and Dyckman St. Ferry. Nearly all macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Haverstraw",
+     "mi": 0.0,
+     "page": 7,
+     "leaf": 106,
+     "printed_page": null
+    },
+    {
+     "name": "New City",
+     "mi": 5.1,
+     "page": 7,
+     "leaf": 106,
+     "printed_page": null
+    },
+    {
+     "name": "Nanuet",
+     "mi": 9.4,
+     "page": 7,
+     "leaf": 106,
+     "printed_page": null
+    },
+    {
+     "name": "Pearl River, N. Y.",
+     "mi": 12.7,
+     "page": 7,
+     "leaf": 106,
+     "printed_page": null
+    },
+    {
+     "name": "Montvale, N. J.",
+     "mi": 14.1,
+     "page": 7,
+     "leaf": 106,
+     "printed_page": null
+    },
+    {
+     "name": "Englewood",
+     "mi": 28.3,
+     "page": 8,
+     "leaf": 107,
+     "printed_page": null
+    },
+    {
+     "name": "Englewood-Dyckman St. Ferry",
+     "mi": 30.9,
+     "page": 8,
+     "leaf": 107,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

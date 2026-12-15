@@ -1,0 +1,399 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1915_v_3_n0315",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1915_v_3",
+ "title": "Official Automobile Blue Book 1915, vol. 3",
+ "year": 1915,
+ "volume": "3",
+ "region": "NJ, PA and the South",
+ "leaves": [
+  315,
+  316,
+  317,
+  318,
+  319,
+  320,
+  321
+ ],
+ "extra_leaves": [
+  322,
+  323,
+  324
+ ],
+ "none_found": false,
+ "notes": "Routes 297 and 297R are round trips whose return legs restart at 0.0 from Valley Forge Park; return figures are rebased by adding the outbound total (22.5 for 297, 29.9 for 297R). Germantown and Chestnut Hill in 297R outbound have no figures of their own. Route 301 header is on an extra page and was left out.",
+ "routes": [
+  {
+   "route": "294",
+   "origin": "Philadelphia, Pa.",
+   "destination": "Salem, N. J.",
+   "total_mi": 36.8,
+   "reverse_route": "249",
+   "surface": "Via Woodbury. Mostly good macadam and shell roads.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Philadelphia",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 315,
+     "printed_page": null
+    },
+    {
+     "name": "Camden",
+     "mi": 2.0,
+     "page": 1,
+     "leaf": 315,
+     "printed_page": null
+    },
+    {
+     "name": "Gloucester",
+     "mi": 5.8,
+     "page": 1,
+     "leaf": 315,
+     "printed_page": null
+    },
+    {
+     "name": "Westville",
+     "mi": 7.2,
+     "page": 1,
+     "leaf": 315,
+     "printed_page": null
+    },
+    {
+     "name": "Woodbury",
+     "mi": 9.9,
+     "page": 1,
+     "leaf": 315,
+     "printed_page": null
+    },
+    {
+     "name": "Mantua",
+     "mi": 13.4,
+     "page": 1,
+     "leaf": 315,
+     "printed_page": null
+    },
+    {
+     "name": "Jefferson",
+     "mi": 16.7,
+     "page": 1,
+     "leaf": 315,
+     "printed_page": null
+    },
+    {
+     "name": "Mullica Hill",
+     "mi": 18.5,
+     "page": 1,
+     "leaf": 315,
+     "printed_page": null
+    },
+    {
+     "name": "Masonville",
+     "mi": 22.5,
+     "page": 1,
+     "leaf": 315,
+     "printed_page": null
+    },
+    {
+     "name": "Woodstown",
+     "mi": 26.9,
+     "page": 1,
+     "leaf": 315,
+     "printed_page": null
+    },
+    {
+     "name": "Salem",
+     "mi": 36.8,
+     "page": 1,
+     "leaf": 315,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "297",
+   "origin": "Philadelphia",
+   "destination": "Philadelphia, Pa.",
+   "total_mi": 52.4,
+   "reverse_route": "297R",
+   "surface": "A round trip; going via the Main Line, and returning via the North Bank of the Schuylkill. All macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Philadelphia",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 316,
+     "printed_page": null
+    },
+    {
+     "name": "Ardmore",
+     "mi": 9.0,
+     "page": 3,
+     "leaf": 317,
+     "printed_page": null
+    },
+    {
+     "name": "Haverford",
+     "mi": 10.2,
+     "page": 3,
+     "leaf": 317,
+     "printed_page": null
+    },
+    {
+     "name": "Bryn Mawr",
+     "mi": 11.2,
+     "page": 3,
+     "leaf": 317,
+     "printed_page": null
+    },
+    {
+     "name": "Rosemont",
+     "mi": 11.8,
+     "page": 3,
+     "leaf": 317,
+     "printed_page": null
+    },
+    {
+     "name": "Villanova",
+     "mi": 12.6,
+     "page": 3,
+     "leaf": 317,
+     "printed_page": null
+    },
+    {
+     "name": "The Gulph",
+     "mi": 13.5,
+     "page": 3,
+     "leaf": 317,
+     "printed_page": null
+    },
+    {
+     "name": "King of Prussia",
+     "mi": 17.7,
+     "page": 3,
+     "leaf": 317,
+     "printed_page": null
+    },
+    {
+     "name": "Port Kennedy",
+     "mi": 20.2,
+     "page": 3,
+     "leaf": 317,
+     "printed_page": null
+    },
+    {
+     "name": "Valley Forge Park",
+     "mi": 22.5,
+     "page": 3,
+     "leaf": 317,
+     "printed_page": null
+    },
+    {
+     "name": "Port Kennedy",
+     "mi": 24.8,
+     "printed_mi": 2.3,
+     "note": "reset",
+     "page": 3,
+     "leaf": 317,
+     "printed_page": null
+    },
+    {
+     "name": "Norritonville",
+     "mi": 30.6,
+     "printed_mi": 8.1,
+     "note": "reset",
+     "page": 3,
+     "leaf": 317,
+     "printed_page": null
+    },
+    {
+     "name": "Barren Hill",
+     "mi": 38.0,
+     "printed_mi": 15.5,
+     "note": "reset",
+     "page": 3,
+     "leaf": 317,
+     "printed_page": null
+    },
+    {
+     "name": "Chestnut Hill",
+     "mi": 41.0,
+     "printed_mi": 18.5,
+     "note": "reset",
+     "page": 4,
+     "leaf": 318,
+     "printed_page": null
+    },
+    {
+     "name": "Germantown",
+     "mi": 42.8,
+     "printed_mi": 20.3,
+     "note": "reset",
+     "page": 4,
+     "leaf": 318,
+     "printed_page": null
+    },
+    {
+     "name": "Philadelphia",
+     "mi": 52.4,
+     "printed_mi": 29.9,
+     "note": "reset",
+     "page": 4,
+     "leaf": 318,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "297R",
+   "origin": "Philadelphia",
+   "destination": "Philadelphia, Pa.",
+   "total_mi": 52.4,
+   "reverse_route": "297",
+   "surface": "A round trip; going via the north bank of the Schuylkill and returning by way of the \"Main Line.\" All macadam. Descriptive outline in Route 297.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Philadelphia",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 318,
+     "printed_page": null
+    },
+    {
+     "name": "Germantown",
+     "mi": null,
+     "page": 4,
+     "leaf": 318,
+     "printed_page": null
+    },
+    {
+     "name": "Chestnut Hill",
+     "mi": null,
+     "page": 4,
+     "leaf": 318,
+     "printed_page": null
+    },
+    {
+     "name": "Barren Hill",
+     "mi": 14.4,
+     "page": 4,
+     "leaf": 318,
+     "printed_page": null
+    },
+    {
+     "name": "Norritonville",
+     "mi": 21.8,
+     "page": 4,
+     "leaf": 318,
+     "printed_page": null
+    },
+    {
+     "name": "Jeffersonville",
+     "mi": 24.2,
+     "page": 4,
+     "leaf": 318,
+     "printed_page": null
+    },
+    {
+     "name": "Port Kennedy",
+     "mi": 27.6,
+     "page": 4,
+     "leaf": 318,
+     "printed_page": null
+    },
+    {
+     "name": "Valley Forge Park",
+     "mi": 29.9,
+     "page": 4,
+     "leaf": 318,
+     "printed_page": null
+    },
+    {
+     "name": "Port Kennedy",
+     "mi": 32.2,
+     "printed_mi": 2.3,
+     "note": "reset",
+     "page": 5,
+     "leaf": 319,
+     "printed_page": null
+    },
+    {
+     "name": "King of Prussia",
+     "mi": 34.7,
+     "printed_mi": 4.8,
+     "note": "reset",
+     "page": 5,
+     "leaf": 319,
+     "printed_page": null
+    },
+    {
+     "name": "The Gulph",
+     "mi": 37.6,
+     "printed_mi": 7.7,
+     "note": "reset",
+     "page": 5,
+     "leaf": 319,
+     "printed_page": null
+    },
+    {
+     "name": "Villanova",
+     "mi": 39.8,
+     "printed_mi": 9.9,
+     "note": "reset",
+     "page": 5,
+     "leaf": 319,
+     "printed_page": null
+    },
+    {
+     "name": "Rosemont",
+     "mi": 40.6,
+     "printed_mi": 10.7,
+     "note": "reset",
+     "page": 5,
+     "leaf": 319,
+     "printed_page": null
+    },
+    {
+     "name": "Bryn Mawr",
+     "mi": 41.2,
+     "printed_mi": 11.3,
+     "note": "reset",
+     "page": 5,
+     "leaf": 319,
+     "printed_page": null
+    },
+    {
+     "name": "Haverford",
+     "mi": 42.2,
+     "printed_mi": 12.3,
+     "note": "reset",
+     "page": 5,
+     "leaf": 319,
+     "printed_page": null
+    },
+    {
+     "name": "Ardmore",
+     "mi": 43.4,
+     "printed_mi": 13.5,
+     "note": "reset",
+     "page": 5,
+     "leaf": 319,
+     "printed_page": null
+    },
+    {
+     "name": "Philadelphia",
+     "mi": 52.4,
+     "printed_mi": 22.5,
+     "note": "reset",
+     "page": 5,
+     "leaf": 319,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

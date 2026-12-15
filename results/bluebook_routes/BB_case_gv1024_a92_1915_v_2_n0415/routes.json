@@ -1,0 +1,222 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1915_v_2_n0415",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1915_v_2",
+ "title": "Official Automobile Blue Book 1915, vol. 2",
+ "year": 1915,
+ "volume": "2",
+ "region": "New England and Eastern Canada",
+ "leaves": [
+  415,
+  416,
+  417,
+  418,
+  419,
+  420,
+  421
+ ],
+ "extra_leaves": [
+  422,
+  423,
+  424
+ ],
+ "none_found": false,
+ "notes": "Route 271 continues past the last page (Newton onward); the destination entry is not on the pages given. Route 271 ends mid-entry at 32.1 on page 10, so it is marked incomplete.",
+ "routes": [
+  {
+   "route": "267",
+   "origin": "Salem, Mass.",
+   "destination": "Lawrence, Mass.",
+   "total_mi": 21.0,
+   "reverse_route": "432",
+   "surface": "Via Danvers. Macadam and good gravel.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Salem",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 415,
+     "printed_page": null
+    },
+    {
+     "name": "Danversport",
+     "mi": 3.2,
+     "page": 1,
+     "leaf": 415,
+     "printed_page": null
+    },
+    {
+     "name": "Danvers",
+     "mi": 4.1,
+     "page": 1,
+     "leaf": 415,
+     "printed_page": null
+    },
+    {
+     "name": "Middleton",
+     "mi": 9.1,
+     "page": 1,
+     "leaf": 415,
+     "printed_page": null
+    },
+    {
+     "name": "N. Andover Center",
+     "mi": 17.2,
+     "page": 1,
+     "leaf": 415,
+     "printed_page": null
+    },
+    {
+     "name": "Lawrence",
+     "mi": 21.0,
+     "page": 1,
+     "leaf": 415,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "269",
+   "origin": "Salem, Mass.",
+   "destination": "Lowell, Mass.",
+   "total_mi": 25.2,
+   "reverse_route": "431",
+   "surface": "Via Reading. Macadam practically all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Salem",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 416,
+     "printed_page": null
+    },
+    {
+     "name": "Peabody",
+     "mi": 1.6,
+     "page": 2,
+     "leaf": 416,
+     "printed_page": null
+    },
+    {
+     "name": "S. Peabody",
+     "mi": 3.1,
+     "page": 2,
+     "leaf": 416,
+     "printed_page": null
+    },
+    {
+     "name": "South Lynnfield",
+     "mi": 5.7,
+     "page": 2,
+     "leaf": 416,
+     "printed_page": null
+    },
+    {
+     "name": "Lynnfield",
+     "mi": 6.3,
+     "page": 2,
+     "leaf": 416,
+     "printed_page": null
+    },
+    {
+     "name": "Reading",
+     "mi": 11.4,
+     "page": 2,
+     "leaf": 416,
+     "printed_page": null
+    },
+    {
+     "name": "Wilmington",
+     "mi": 15.3,
+     "page": 2,
+     "leaf": 416,
+     "printed_page": null
+    },
+    {
+     "name": "Tewksbury",
+     "mi": 20.8,
+     "page": 2,
+     "leaf": 416,
+     "printed_page": null
+    },
+    {
+     "name": "Lowell",
+     "mi": 25.2,
+     "page": 2,
+     "leaf": 416,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "271",
+   "origin": "Worcester",
+   "destination": "Boston, Mass.",
+   "total_mi": 43.9,
+   "reverse_route": "246",
+   "surface": "Popular thru route via Marlboro, entering on Beacon Boulevard. Newly improved macadam practically all the way. Descriptive outline in Route 246.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Worcester",
+     "mi": 0.0,
+     "page": 8,
+     "leaf": 422,
+     "printed_page": null
+    },
+    {
+     "name": "Shrewsbury",
+     "mi": 5.6,
+     "page": 8,
+     "leaf": 422,
+     "printed_page": null
+    },
+    {
+     "name": "Northboro",
+     "mi": 10.1,
+     "page": 8,
+     "leaf": 422,
+     "printed_page": null
+    },
+    {
+     "name": "Marlboro",
+     "mi": 15.7,
+     "page": 8,
+     "leaf": 422,
+     "printed_page": null
+    },
+    {
+     "name": "So. Sudbury",
+     "mi": 23.3,
+     "page": 10,
+     "leaf": 424,
+     "printed_page": null
+    },
+    {
+     "name": "Wayland",
+     "mi": 26.1,
+     "page": 10,
+     "leaf": 424,
+     "printed_page": null
+    },
+    {
+     "name": "Weston",
+     "mi": 29.5,
+     "page": 10,
+     "leaf": 424,
+     "printed_page": null
+    },
+    {
+     "name": "Auburndale",
+     "mi": 32.1,
+     "page": 10,
+     "leaf": 424,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
