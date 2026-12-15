@@ -1,0 +1,125 @@
+{
+ "issue": "ML_scsn93067701_19001204e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6371,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3757,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5283,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.895,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2518,
+   "ocr_real_words": 0.942,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.085,
+   "ocr_q": 0.955,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "scsn93067701_19001204_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.405,
+    0,
+    0.592,
+    0.096
+   ],
+   "ocr_hint": "prices paid\ncies in the very best companies\n0:60 at the lowest rates",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "sc",
+  "host": "historicnewspapers.sc.edu",
+  "title_id": "scsn93067701",
+  "source_title_id": "sn93067701",
+  "source_title": "The ledger. [volume]",
+  "town": "Gaffney",
+  "state": "South Carolina",
+  "source_issue": "Psc_sn93067701e1_19001204",
+  "source_shard": "20261215-085506_00029",
+  "pages": [
+   2
+  ],
+  "page_urls": {
+   "2": "https://historicnewspapers.sc.edu/lccn/sn93067701/1900-12-04/ed-1/seq-2.jp2"
+  },
+  "lccn": "sn93067701",
+  "county": "Cherokee",
+  "ark": "sn93067701e1",
+  "item_url": "",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.002,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
