@@ -1,0 +1,97 @@
+{
+ "issue": "ML_sn85026050_18631204e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7671,
+   "ocr_real_words": 0.777,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.757,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10353,
+   "ocr_real_words": 0.798,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.785,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8277,
+   "ocr_real_words": 0.73,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.699,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": false,
+   "note": "issue has 4 pages on loc.gov"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026050_18631204_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.548,
+    0.766,
+    0.694,
+    0.907
+   ],
+   "ocr_hint": "CORRECTED WEEKLY\nWssur, ear bsahal Red l,li WhiU 1,14\nFlods, par barrsl tT.Si\nCos, par taahel, .'.\nCtu, is tha Ear ... M\nRts, per beahal .r..i..r,....j...\nOats,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [
+  4
+ ],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00477,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
