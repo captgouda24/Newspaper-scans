@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn84022770_18720817e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4869,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.007,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wa:batch_wa_juno_ver02:data:sn84022770:00200291062:1872081701:0705"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5247,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.927,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wa:batch_wa_juno_ver02:data:sn84022770:00200291062:1872081701:0706"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4120,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.87,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wa:batch_wa_juno_ver02:data:sn84022770:00200291062:1872081701:0707"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4053,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.843,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wa:batch_wa_juno_ver02:data:sn84022770:00200291062:1872081701:0708"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84022770_18720817_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.348,
+    0.254,
+    0.487,
+    0.392
+   ],
+   "ocr_hint": "HAMS\u2014Sugar cured, per pound, 20c.\nBACON\u2014per pound, 18c.\nSMOULDERS\u2014 14c.\nCHEESE\u2014 25c.\nLARD\u2014 11 18c.\nFLOUR\u2014Extra Fine, per barrel, $7 00.\nSuperfine. 6 00.\nSHORTS\u2014",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0048,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
