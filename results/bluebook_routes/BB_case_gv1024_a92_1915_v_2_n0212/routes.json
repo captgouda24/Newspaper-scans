@@ -1,0 +1,424 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1915_v_2_n0212",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1915_v_2",
+ "title": "Official Automobile Blue Book 1915, vol. 2",
+ "year": 1915,
+ "volume": "2",
+ "region": "New England and Eastern Canada",
+ "leaves": [
+  212,
+  213,
+  214,
+  215,
+  216
+ ],
+ "extra_leaves": [
+  217,
+  218,
+  219
+ ],
+ "none_found": false,
+ "notes": "Route 167's Norfolk entry and the end of Route 167/Note (a) on page 1 are not separate headers; page 1's top contained the tail of Route 166 (ignored). Route 173 continues past page 6 onto page 7 (not shown as route text; the New Jersey Tour pages are ads), so it is marked incomplete.",
+ "routes": [
+  {
+   "route": "167",
+   "origin": "Hartford, Conn.",
+   "destination": "Kingston, N. Y.",
+   "total_mi": 87.3,
+   "reverse_route": "55",
+   "surface": "From the Connecticut Valley to the Catskills; via Winsted, Norfolk, Canaan and Pine Plains. All state macadam to Canaan, then fair gravel to Salisbury, balance macadam and good gravel.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Hartford",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 212,
+     "printed_page": null
+    },
+    {
+     "name": "Norfolk",
+     "mi": 35.5,
+     "page": 1,
+     "leaf": 212,
+     "printed_page": null
+    },
+    {
+     "name": "Canaan",
+     "mi": 42.9,
+     "page": 1,
+     "leaf": 212,
+     "printed_page": null
+    },
+    {
+     "name": "Salisbury",
+     "mi": 49.4,
+     "page": 2,
+     "leaf": 213,
+     "printed_page": null
+    },
+    {
+     "name": "Lakeville, Conn.",
+     "mi": 51.0,
+     "page": 2,
+     "leaf": 213,
+     "printed_page": null
+    },
+    {
+     "name": "Millerton, N. Y.",
+     "mi": 54.8,
+     "page": 2,
+     "leaf": 213,
+     "printed_page": null
+    },
+    {
+     "name": "Pulvers Corners",
+     "mi": 60.7,
+     "page": 2,
+     "leaf": 213,
+     "printed_page": null
+    },
+    {
+     "name": "Pine Plains",
+     "mi": 64.8,
+     "page": 2,
+     "leaf": 213,
+     "printed_page": null
+    },
+    {
+     "name": "Lafayetteville",
+     "mi": 71.2,
+     "page": 2,
+     "leaf": 213,
+     "printed_page": null
+    },
+    {
+     "name": "Rock City",
+     "mi": 75.8,
+     "page": 2,
+     "leaf": 213,
+     "printed_page": null
+    },
+    {
+     "name": "Rhinebeck",
+     "mi": 82.2,
+     "page": 2,
+     "leaf": 213,
+     "printed_page": null
+    },
+    {
+     "name": "Rhinecliff",
+     "mi": 83.9,
+     "page": 2,
+     "leaf": 213,
+     "printed_page": null
+    },
+    {
+     "name": "Kingston, N. Y.",
+     "mi": 87.3,
+     "page": 3,
+     "leaf": 214,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "168",
+   "origin": "Norfolk, Conn.",
+   "destination": "Catskill, N. Y.",
+   "total_mi": 45.5,
+   "reverse_route": "52",
+   "surface": "A useful connection between the Southern Berkshires and the Catskills, connecting at Norfolk with routes from Hartford, Waterbury and Danbury. All good macadam and good dirt.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Norfolk, Conn.",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 214,
+     "printed_page": null
+    },
+    {
+     "name": "Canaan, Conn.",
+     "mi": 7.4,
+     "page": 3,
+     "leaf": 214,
+     "printed_page": null
+    },
+    {
+     "name": "Ashley Falls, Mass.",
+     "mi": 9.6,
+     "page": 3,
+     "leaf": 214,
+     "printed_page": null
+    },
+    {
+     "name": "Sheffield",
+     "mi": 13.6,
+     "page": 3,
+     "leaf": 214,
+     "printed_page": null
+    },
+    {
+     "name": "S. Egremont, Mass.",
+     "mi": 18.7,
+     "page": 3,
+     "leaf": 214,
+     "printed_page": null
+    },
+    {
+     "name": "Hillsdale, N. Y.",
+     "mi": 25.1,
+     "page": 3,
+     "leaf": 214,
+     "printed_page": null
+    },
+    {
+     "name": "Craryville",
+     "mi": 28.2,
+     "page": 3,
+     "leaf": 214,
+     "printed_page": null
+    },
+    {
+     "name": "Martindale",
+     "mi": 31.9,
+     "page": 3,
+     "leaf": 214,
+     "printed_page": null
+    },
+    {
+     "name": "Hollowville",
+     "mi": 35.2,
+     "page": 3,
+     "leaf": 214,
+     "printed_page": null
+    },
+    {
+     "name": "Catskill",
+     "mi": 45.5,
+     "page": 3,
+     "leaf": 214,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "170",
+   "origin": "Hartford",
+   "destination": "Waterbury, Conn.",
+   "total_mi": 30.3,
+   "reverse_route": "126",
+   "surface": "Best way via Farmington and Plainville. All macadam. The road up Southington Mountain is very well-graded, and the ascent is now very easy. Descriptive outline in Route 126.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Hartford",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 215,
+     "printed_page": null
+    },
+    {
+     "name": "W. Hartford",
+     "mi": 3.6,
+     "page": 4,
+     "leaf": 215,
+     "printed_page": null
+    },
+    {
+     "name": "Farmington",
+     "mi": 9.0,
+     "page": 4,
+     "leaf": 215,
+     "printed_page": null
+    },
+    {
+     "name": "Plainville",
+     "mi": 13.6,
+     "page": 4,
+     "leaf": 215,
+     "printed_page": null
+    },
+    {
+     "name": "Southington",
+     "mi": 18.3,
+     "page": 4,
+     "leaf": 215,
+     "printed_page": null
+    },
+    {
+     "name": "Plantsville",
+     "mi": 19.9,
+     "page": 4,
+     "leaf": 215,
+     "printed_page": null
+    },
+    {
+     "name": "Milldale",
+     "mi": 22.3,
+     "page": 4,
+     "leaf": 215,
+     "printed_page": null
+    },
+    {
+     "name": "Marion P. O.",
+     "mi": 23.5,
+     "page": 4,
+     "leaf": 215,
+     "printed_page": null
+    },
+    {
+     "name": "Waterbury",
+     "mi": 30.3,
+     "page": 4,
+     "leaf": 215,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "171",
+   "origin": "Hartford",
+   "destination": "Waterbury, Conn.",
+   "total_mi": 34.8,
+   "reverse_route": "127",
+   "surface": "Alternate route, via Bristol and Thomaston. Less popular and longer than Route 170.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Hartford",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 216,
+     "printed_page": null
+    },
+    {
+     "name": "W. Hartford",
+     "mi": 3.6,
+     "page": 5,
+     "leaf": 216,
+     "printed_page": null
+    },
+    {
+     "name": "Farmington",
+     "mi": 9.0,
+     "page": 5,
+     "leaf": 216,
+     "printed_page": null
+    },
+    {
+     "name": "Plainville",
+     "mi": 13.6,
+     "page": 5,
+     "leaf": 216,
+     "printed_page": null
+    },
+    {
+     "name": "Forestville",
+     "mi": 15.7,
+     "page": 5,
+     "leaf": 216,
+     "printed_page": null
+    },
+    {
+     "name": "Bristol",
+     "mi": 18.1,
+     "page": 5,
+     "leaf": 216,
+     "printed_page": null
+    },
+    {
+     "name": "Terryville",
+     "mi": 22.0,
+     "page": 5,
+     "leaf": 216,
+     "printed_page": null
+    },
+    {
+     "name": "Plymouth",
+     "mi": 24.2,
+     "page": 5,
+     "leaf": 216,
+     "printed_page": null
+    },
+    {
+     "name": "Thomaston",
+     "mi": 25.2,
+     "page": 5,
+     "leaf": 216,
+     "printed_page": null
+    },
+    {
+     "name": "Waterville",
+     "mi": 32.1,
+     "page": 5,
+     "leaf": 216,
+     "printed_page": null
+    },
+    {
+     "name": "Waterbury",
+     "mi": 34.8,
+     "page": 5,
+     "leaf": 216,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "173",
+   "origin": "Hartford",
+   "destination": "New Haven, Conn.",
+   "total_mi": 37.1,
+   "reverse_route": "103",
+   "surface": "Shortest route via the Turnpike thru Meriden. Fine macadam all the way except 1 m. thru Wallingford. Option to Berlin via New Britain, note (a). For descriptive outline see Route 103.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Hartford",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 217,
+     "printed_page": null
+    },
+    {
+     "name": "Berlin",
+     "mi": 11.0,
+     "page": 6,
+     "leaf": 217,
+     "printed_page": null
+    },
+    {
+     "name": "Meriden",
+     "mi": 17.2,
+     "page": 6,
+     "leaf": 217,
+     "printed_page": null
+    },
+    {
+     "name": "Tracy",
+     "mi": 20.0,
+     "page": 6,
+     "leaf": 217,
+     "printed_page": null
+    },
+    {
+     "name": "Wallingford",
+     "mi": 23.6,
+     "page": 6,
+     "leaf": 217,
+     "printed_page": null
+    },
+    {
+     "name": "North Haven",
+     "mi": 28.7,
+     "page": 6,
+     "leaf": 217,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
