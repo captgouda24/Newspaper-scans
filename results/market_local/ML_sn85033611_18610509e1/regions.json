@@ -1,0 +1,98 @@
+{
+ "issue": "ML_sn85033611_18610509e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7025,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.935,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6110,
+   "ocr_real_words": 0.947,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.961,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6467,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.92,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6946,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.895,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85033611_18610509_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.187,
+    0.441,
+    0.327,
+    0.65
+   ],
+   "ocr_hint": "Dowagiac Prices Current.\nFlour uf00 $6.00 per bbl.\nWheat c. for Red ; f 100 190or White.\nCoax cob, 22c. shelled 25c.\nOats 18c. pe bushel.\nBeaxs 75c. per bushel.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [
+   4
+  ],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00498,
+  "audit": false,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
