@@ -1,0 +1,284 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_baskes_gv1024_a92_1910_vol_3_n0243_R",
+ "type": "bluebook_routes",
+ "archive_id": "baskes_gv1024_a92_1910_vol_3",
+ "title": "Official Automobile Blue Book 1910, vol. 3",
+ "year": 1910,
+ "volume": "3",
+ "region": "NJ, PA, DE, MD and the South (minor OH extension routes)",
+ "leaves": [
+  243,
+  244,
+  245,
+  246,
+  247,
+  248
+ ],
+ "extra_leaves": [
+  249,
+  250,
+  251
+ ],
+ "none_found": false,
+ "notes": "Route 113 has no printed total; its connecting route to Atlantic Highlands/Highlands (page 5) was not listed separately. Elberon and South Elberon have no figure of their own. Route 116 gives two routes, the first via Hightstown (48.3 m); the second begins as Route 117 on an extra page.",
+ "routes": [
+  {
+   "route": "111",
+   "origin": "Tottenville",
+   "destination": "New York",
+   "total_mi": 22.9,
+   "reverse_route": "",
+   "surface": "(Macadam practically throughout, but two more ferries to cross, in place of one the other way.)",
+   "complete": true,
+   "places": [
+    {
+     "name": "Tottenville",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 243,
+     "printed_page": null
+    },
+    {
+     "name": "Rossville",
+     "mi": 4.4,
+     "page": 1,
+     "leaf": 243,
+     "printed_page": null
+    },
+    {
+     "name": "New Springville",
+     "mi": 9.5,
+     "page": 1,
+     "leaf": 243,
+     "printed_page": null
+    },
+    {
+     "name": "Graniteville",
+     "mi": 11.8,
+     "page": 1,
+     "leaf": 243,
+     "printed_page": null
+    },
+    {
+     "name": "Port Richmond, S. I.",
+     "mi": 13.3,
+     "page": 1,
+     "leaf": 243,
+     "printed_page": null
+    },
+    {
+     "name": "Jersey City",
+     "mi": 22.9,
+     "page": 2,
+     "leaf": 244,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "113",
+   "origin": "New Brunswick",
+   "destination": "Jersey North Coast",
+   "total_mi": null,
+   "reverse_route": "194",
+   "surface": "Via Old Bridge and MATAWAN to RED BANK, thence over the Rumson Road to SEABRIGHT, LONG BRANCH and ASBURY PARK. With connecting route to New Monmouth, Atlantic Highlands and Highlands to Seabright, joining the Red Bank-Seabright-Long Branch-Asbury Park route.",
+   "complete": true,
+   "places": [
+    {
+     "name": "New Brunswick",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 244,
+     "printed_page": null
+    },
+    {
+     "name": "Old Bridge",
+     "mi": 8.1,
+     "page": 3,
+     "leaf": 245,
+     "printed_page": null
+    },
+    {
+     "name": "Matawan",
+     "mi": 16.3,
+     "page": 3,
+     "leaf": 245,
+     "printed_page": null
+    },
+    {
+     "name": "Middletown",
+     "mi": 23.7,
+     "page": 3,
+     "leaf": 245,
+     "printed_page": null
+    },
+    {
+     "name": "Red Bank",
+     "mi": 28.4,
+     "page": 3,
+     "leaf": 245,
+     "printed_page": null
+    },
+    {
+     "name": "Shrewsbury",
+     "mi": 30.2,
+     "page": 3,
+     "leaf": 245,
+     "printed_page": null
+    },
+    {
+     "name": "Eatontown",
+     "mi": 31.6,
+     "page": 3,
+     "leaf": 245,
+     "printed_page": null
+    },
+    {
+     "name": "Seabright",
+     "mi": 34.5,
+     "page": 4,
+     "leaf": 246,
+     "printed_page": null
+    },
+    {
+     "name": "Long Branch",
+     "mi": 38.7,
+     "page": 4,
+     "leaf": 246,
+     "printed_page": null
+    },
+    {
+     "name": "West End",
+     "mi": 40.1,
+     "page": 4,
+     "leaf": 246,
+     "printed_page": null
+    },
+    {
+     "name": "Elberon",
+     "mi": null,
+     "page": 4,
+     "leaf": 246,
+     "printed_page": null
+    },
+    {
+     "name": "South Elberon",
+     "mi": null,
+     "page": 4,
+     "leaf": 246,
+     "printed_page": null
+    },
+    {
+     "name": "Deal",
+     "mi": 43.1,
+     "page": 4,
+     "leaf": 246,
+     "printed_page": null
+    },
+    {
+     "name": "Allenhurst",
+     "mi": 43.8,
+     "page": 4,
+     "leaf": 246,
+     "printed_page": null
+    },
+    {
+     "name": "Asbury Park",
+     "mi": 45.5,
+     "page": 5,
+     "leaf": 247,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "116",
+   "origin": "New Brunswick",
+   "destination": "Lakewood, N. J.",
+   "total_mi": null,
+   "reverse_route": "200",
+   "surface": "Good, level roads throughout.",
+   "complete": true,
+   "places": [
+    {
+     "name": "New Brunswick",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 248,
+     "printed_page": null
+    },
+    {
+     "name": "Dayton",
+     "mi": 10.3,
+     "page": 6,
+     "leaf": 248,
+     "printed_page": null
+    },
+    {
+     "name": "Cranbury",
+     "mi": 15.2,
+     "page": 6,
+     "leaf": 248,
+     "printed_page": null
+    },
+    {
+     "name": "Hightstown",
+     "mi": 17.8,
+     "page": 6,
+     "leaf": 248,
+     "printed_page": null
+    },
+    {
+     "name": "Manalapan",
+     "mi": 24.6,
+     "page": 6,
+     "leaf": 248,
+     "printed_page": null
+    },
+    {
+     "name": "Millhurst",
+     "mi": 27.5,
+     "page": 6,
+     "leaf": 248,
+     "printed_page": null
+    },
+    {
+     "name": "Freehold",
+     "mi": 31.4,
+     "page": 7,
+     "leaf": 249,
+     "printed_page": null
+    },
+    {
+     "name": "Adelphia",
+     "mi": 34.8,
+     "page": 7,
+     "leaf": 249,
+     "printed_page": null
+    },
+    {
+     "name": "Ardena",
+     "mi": 36.5,
+     "page": 7,
+     "leaf": 249,
+     "printed_page": null
+    },
+    {
+     "name": "Farmingdale",
+     "mi": 39.9,
+     "page": 7,
+     "leaf": 249,
+     "printed_page": null
+    },
+    {
+     "name": "Lakewood",
+     "mi": 48.3,
+     "page": 7,
+     "leaf": 249,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,277 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gb1024_a92_1914_v_2_n0385",
+ "type": "bluebook_routes",
+ "archive_id": "case_gb1024_a92_1914_v_2",
+ "title": "Official Automobile Blue Book 1914, vol. 2",
+ "year": 1914,
+ "volume": "2",
+ "region": "New England and Eastern Canada",
+ "leaves": [
+  385,
+  386,
+  387,
+  388,
+  389,
+  390
+ ],
+ "extra_leaves": [
+  391,
+  392,
+  393
+ ],
+ "none_found": false,
+ "notes": "Route 233 header total is cut off at the page edge (43.4 taken from the final entry). The Gloucester-Ipswich connection and Note (a) are listed as separate routes. Pigeon Cove has no figure of its own in Note (a).",
+ "routes": [
+  {
+   "route": "232",
+   "origin": "Boston, Mass.",
+   "destination": "Portsmouth, N. H.",
+   "total_mi": 57.6,
+   "reverse_route": "415",
+   "surface": "Via the Newburyport Turnpike and the Lafayette Road. For quick trips to the East or to the White Mountains, with connection at Hampton for Dover, avoiding Portsmouth,—see Route 236B. Macadam and good gravel to Hampton; balance somewhat worn, but will probably be repaired before the season opens in 1914. Inquire at Hampton as to condition of road.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Boston",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 385,
+     "printed_page": null
+    },
+    {
+     "name": "Cambridge",
+     "mi": 2.6,
+     "page": 1,
+     "leaf": 385,
+     "printed_page": null
+    },
+    {
+     "name": "Somerville",
+     "mi": 3.6,
+     "page": 1,
+     "leaf": 385,
+     "printed_page": null
+    },
+    {
+     "name": "Medford",
+     "mi": 4.5,
+     "page": 1,
+     "leaf": 385,
+     "printed_page": null
+    },
+    {
+     "name": "Everett",
+     "mi": 7.0,
+     "page": 1,
+     "leaf": 385,
+     "printed_page": null
+    },
+    {
+     "name": "Lynnfield",
+     "mi": 15.3,
+     "page": 1,
+     "leaf": 385,
+     "printed_page": null
+    },
+    {
+     "name": "Newburyport",
+     "mi": 36.4,
+     "page": 2,
+     "leaf": 386,
+     "printed_page": null
+    },
+    {
+     "name": "Salisbury, Mass.",
+     "mi": 39.0,
+     "page": 2,
+     "leaf": 386,
+     "printed_page": null
+    },
+    {
+     "name": "Smithtown, N. H.",
+     "mi": 41.7,
+     "page": 2,
+     "leaf": 386,
+     "printed_page": null
+    },
+    {
+     "name": "Hampton Falls",
+     "mi": 44.6,
+     "page": 2,
+     "leaf": 386,
+     "printed_page": null
+    },
+    {
+     "name": "Hampton",
+     "mi": 46.7,
+     "page": 2,
+     "leaf": 386,
+     "printed_page": null
+    },
+    {
+     "name": "Portsmouth",
+     "mi": 57.6,
+     "page": 2,
+     "leaf": 386,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "233",
+   "origin": "Boston",
+   "destination": "Gloucester and Rockport, Mass.",
+   "total_mi": 43.4,
+   "reverse_route": "417",
+   "surface": "Excellent macadam all the way. With directions for picturesque Cape Ann circuit. With connection to Ipswich, making an agreeable variant to Route 231.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Boston",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 387,
+     "printed_page": null
+    },
+    {
+     "name": "Beverly",
+     "mi": 24.8,
+     "page": 3,
+     "leaf": 387,
+     "printed_page": null
+    },
+    {
+     "name": "Beverly Farms",
+     "mi": 29.0,
+     "page": 4,
+     "leaf": 388,
+     "printed_page": null
+    },
+    {
+     "name": "Manchester-by-the-Sea",
+     "mi": 31.6,
+     "page": 4,
+     "leaf": 388,
+     "printed_page": null
+    },
+    {
+     "name": "Gloucester",
+     "mi": 38.4,
+     "page": 6,
+     "leaf": 390,
+     "printed_page": null
+    },
+    {
+     "name": "Rockport",
+     "mi": 43.4,
+     "page": 8,
+     "leaf": 392,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "233",
+   "origin": "Gloucester",
+   "destination": "Ipswich",
+   "total_mi": null,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Gloucester",
+     "mi": 0.0,
+     "page": 8,
+     "leaf": 392,
+     "printed_page": null
+    },
+    {
+     "name": "W. Gloucester",
+     "mi": 3.1,
+     "page": 8,
+     "leaf": 392,
+     "printed_page": null
+    },
+    {
+     "name": "Essex",
+     "mi": 6.8,
+     "page": 8,
+     "leaf": 392,
+     "printed_page": null
+    },
+    {
+     "name": "Ipswich",
+     "mi": 12.0,
+     "page": 9,
+     "leaf": 393,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "233a",
+   "origin": "Gloucester",
+   "destination": "Rockport",
+   "total_mi": null,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Gloucester",
+     "mi": 0.0,
+     "printed_mi": 38.4,
+     "note": "start point",
+     "page": 9,
+     "leaf": 393,
+     "printed_page": null
+    },
+    {
+     "name": "Annisquam",
+     "mi": 3.7,
+     "printed_mi": 42.1,
+     "note": "rebased",
+     "page": 9,
+     "leaf": 393,
+     "printed_page": null
+    },
+    {
+     "name": "Bay View",
+     "mi": 5.2,
+     "printed_mi": 43.6,
+     "note": "rebased",
+     "page": 9,
+     "leaf": 393,
+     "printed_page": null
+    },
+    {
+     "name": "Lanesville",
+     "mi": 7.6,
+     "printed_mi": 46.0,
+     "note": "rebased",
+     "page": 9,
+     "leaf": 393,
+     "printed_page": null
+    },
+    {
+     "name": "Pigeon Cove",
+     "mi": null,
+     "page": 9,
+     "leaf": 393,
+     "printed_page": null
+    },
+    {
+     "name": "Rockport",
+     "mi": 11.2,
+     "printed_mi": 49.6,
+     "note": "rebased",
+     "page": 9,
+     "leaf": 393,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
