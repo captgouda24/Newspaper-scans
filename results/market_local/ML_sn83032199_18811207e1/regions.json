@@ -1,0 +1,122 @@
+{
+ "issue": "ML_sn83032199_18811207e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9649,
+   "ocr_real_words": 0.786,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.783,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:pst:batch_pst_lasch_ver01:data:sn83032199:00212477874:1881120701:1040"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10232,
+   "ocr_real_words": 0.765,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.741,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:pst:batch_pst_lasch_ver01:data:sn83032199:00212477874:1881120701:1041"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8760,
+   "ocr_real_words": 0.761,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.73,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:pst:batch_pst_lasch_ver01:data:sn83032199:00212477874:1881120701:1042"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7504,
+   "ocr_real_words": 0.683,
+   "ocr_clean": 0.929,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.648,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:pst:batch_pst_lasch_ver01:data:sn83032199:00212477874:1881120701:1043"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83032199_18811207_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.44,
+    0.292,
+    0.559,
+    0.431
+   ],
+   "ocr_hint": "Clover seed A 00\nTimothy set-d 8 75\nPotatoes, per butthel 1 Ji) CLEARFIELD MARKETS.\nCrr-Ai-fiKLP, Pa., Lccimbir 9, IfPl.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83032199_18811207_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.85,
+    0.459,
+    0.97,
+    0.56
+   ],
+   "ocr_hint": "Country Produce\nIn F.trbaiiKt for (iooil. it Market Price.,\n( I..i i-ld. Pa.. pl. M. IHHI-tr.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00492,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
