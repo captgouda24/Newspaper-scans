@@ -1,0 +1,87 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_adv29842_19161005e1",
+ "pages_checked": [
+  1
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.04,
+    0.24,
+    0.17,
+    0.28
+   ],
+   "distant": false,
+   "heading": "Locals (grain prices item)",
+   "market_place": null,
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "$1.36",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Macronia",
+     "grade_text": null,
+     "price_text": "$1.36",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": "37c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Rye",
+     "grade_text": null,
+     "price_text": "1.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": null,
+     "price_text": "65cts",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Madrid",
+    "state": "NE",
+    "lat": 40.8499965,
+    "lon": -101.5435011,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Price item embedded in Locals column: \"Wheat $1.36 Macronia $1.36 Oats 37c rye 1.00 corn 65cts\"; \"Macronia\" appears to be a place name (Macedonia?) as printed, with no separate market column."
+}
