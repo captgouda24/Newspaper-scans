@@ -1,0 +1,270 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1920_vol_8_n0658",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1920_vol_8",
+ "title": "Official Automobile Blue Book 1920, vol. 8",
+ "year": 1920,
+ "volume": "8",
+ "region": "CA, NV, UT, AZ",
+ "leaves": [
+  658,
+  659,
+  660,
+  661,
+  662
+ ],
+ "extra_leaves": [
+  663,
+  664,
+  665
+ ],
+ "none_found": false,
+ "notes": "Route 643 destination Douglas (144.6 m) and route 644 pages continue; Douglas 643 end at 40.3 after Bisbee reset (104.3+40.3=144.6). Warren/Lowell offsets computed after Bisbee reset: Lowell 1.4, Warren 3.2. Page-1 top lines (Lordsburg 167.7-167.9) belong to previous route and were ignored.",
+ "routes": [
+  {
+   "route": "642",
+   "origin": "Phoenix",
+   "destination": "Tucson, Ariz.",
+   "total_mi": 134.2,
+   "reverse_route": "653",
+   "surface": "Via Tempe, Mesa and Florence. Macadam and concrete to Tempe, dirt to Higley, gravelly sand and excellent gravel highway to Tucson. Summary: 9 miles macadam and concrete; 70 miles fair to good graded dirt and gravel; 50 miles excellent state highway.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Phoenix",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 658,
+     "printed_page": null
+    },
+    {
+     "name": "Tempe",
+     "mi": 9.3,
+     "page": 1,
+     "leaf": 658,
+     "printed_page": null
+    },
+    {
+     "name": "Mesa",
+     "mi": 16.2,
+     "page": 1,
+     "leaf": 658,
+     "printed_page": null
+    },
+    {
+     "name": "Gilbert",
+     "mi": 23.1,
+     "page": 1,
+     "leaf": 658,
+     "printed_page": null
+    },
+    {
+     "name": "Higley",
+     "mi": 30.7,
+     "page": 1,
+     "leaf": 658,
+     "printed_page": null
+    },
+    {
+     "name": "Florence",
+     "mi": 64.0,
+     "page": 3,
+     "leaf": 660,
+     "printed_page": null
+    },
+    {
+     "name": "Tucson",
+     "mi": 134.2,
+     "page": 3,
+     "leaf": 660,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "642a",
+   "origin": "Mesa",
+   "destination": "Higley P. O., Ariz.",
+   "total_mi": 15.3,
+   "reverse_route": "",
+   "surface": "Via Chandler. This is an option to Route 642.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Mesa",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 660,
+     "printed_page": null
+    },
+    {
+     "name": "Chandler",
+     "mi": 8.2,
+     "page": 3,
+     "leaf": 660,
+     "printed_page": null
+    },
+    {
+     "name": "Higley P. O.",
+     "mi": 15.3,
+     "page": 3,
+     "leaf": 660,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "643",
+   "origin": "Tucson",
+   "destination": "Douglas, Ariz.",
+   "total_mi": 144.6,
+   "reverse_route": "652",
+   "surface": "Via Vail, Benson, Tombstone and Bisbee. Good gravel highway to Vail, poor road to Benson, fine graded gravel highway to Douglas. Summary: 115 miles fine graded state highway; 30 miles natural gravel and dirt, most of it in very poor condition.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Tucson",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 661,
+     "printed_page": null
+    },
+    {
+     "name": "Vail",
+     "mi": 21.6,
+     "page": 4,
+     "leaf": 661,
+     "printed_page": null
+    },
+    {
+     "name": "Benson",
+     "mi": 51.8,
+     "page": 4,
+     "leaf": 661,
+     "printed_page": null
+    },
+    {
+     "name": "St. David",
+     "mi": 59.3,
+     "page": 4,
+     "leaf": 661,
+     "printed_page": null
+    },
+    {
+     "name": "Tombstone",
+     "mi": 78.2,
+     "page": 4,
+     "leaf": 661,
+     "printed_page": null
+    },
+    {
+     "name": "Bisbee",
+     "mi": 104.3,
+     "page": 5,
+     "leaf": 662,
+     "printed_page": null
+    },
+    {
+     "name": "Lowell",
+     "mi": 105.7,
+     "page": 5,
+     "leaf": 662,
+     "printed_page": null
+    },
+    {
+     "name": "Warren",
+     "mi": 107.5,
+     "page": 5,
+     "leaf": 662,
+     "printed_page": null
+    },
+    {
+     "name": "Douglas",
+     "mi": 144.6,
+     "page": 6,
+     "leaf": 663,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "644",
+   "origin": "Douglas, Ariz.",
+   "destination": "Deming, N. M.",
+   "total_mi": 156.7,
+   "reverse_route": "651",
+   "surface": "Via Rodeo and Hachita. Natural prairie and dirt roads. This is a section of the Borderland trail.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Douglas",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 663,
+     "printed_page": null
+    },
+    {
+     "name": "Rodeo, N. M.",
+     "mi": 51.4,
+     "page": 7,
+     "leaf": 664,
+     "printed_page": null
+    },
+    {
+     "name": "Playas",
+     "mi": 83.1,
+     "page": 7,
+     "leaf": 664,
+     "printed_page": null
+    },
+    {
+     "name": "Hachita",
+     "mi": 101.5,
+     "page": 7,
+     "leaf": 664,
+     "printed_page": null
+    },
+    {
+     "name": "Deming",
+     "mi": 156.7,
+     "page": 8,
+     "leaf": 665,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "644a",
+   "origin": "Douglas, Ariz.",
+   "destination": "Lordsburg, N. M.",
+   "total_mi": 99.3,
+   "reverse_route": "658",
+   "surface": "Via Rodeo and Granite Gap. Natural gravel and dirt road, most of it in good condition, excepting a 12-mile stretch just north of Granite Gap summit, which is very poor and impassable after a rain.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Douglas",
+     "mi": 0.0,
+     "page": 8,
+     "leaf": 665,
+     "printed_page": null
+    },
+    {
+     "name": "Rodeo, N. M.",
+     "mi": 53.0,
+     "page": 8,
+     "leaf": 665,
+     "printed_page": null
+    },
+    {
+     "name": "Lordsburg",
+     "mi": 99.3,
+     "page": 8,
+     "leaf": 665,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
