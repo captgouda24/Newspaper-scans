@@ -1,0 +1,104 @@
+{
+ "issue": "ML_sn86053370_18670515e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6562,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7291,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.895,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8302,
+   "ocr_real_words": 0.823,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.062,
+   "ocr_q": 0.796,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6216,
+   "ocr_real_words": 0.85,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.833,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn86053370_18670515_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.05,
+    0.832,
+    0.187,
+    0.933
+   ],
+   "ocr_hint": "BARLEY\u2014ttpring. 90\nBEKBW AX\u2014rsnte per poind.\nBOOS\u2014I 2 ?*nis prrdor.eti\nFLOUR- Wheat. s*,oo to 9.00 per hund.; Rje 4.60.\nBacjcwveat, \u00ae4,00 |>er hunu.\nFRO IT\u2014l>r.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00459,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
