@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn87096040_18971217e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3051,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.868,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ndhi:batch_ndhi_argon_ver01:data:sn87096040:0019991795A:1897121701:0407"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7156,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ndhi:batch_ndhi_argon_ver01:data:sn87096040:0019991795A:1897121701:0408"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5700,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.835,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ndhi:batch_ndhi_argon_ver01:data:sn87096040:0019991795A:1897121701:0409"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2951,
+   "ocr_real_words": 0.637,
+   "ocr_clean": 0.869,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.566,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ndhi:batch_ndhi_argon_ver01:data:sn87096040:0019991795A:1897121701:0410"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn87096040_18971217_e1_s03",
+    "box": [
+     0.427,
+     0.303,
+     0.668,
+     0.627
+    ],
+    "ocr_hint": "Latest Quotatlona From Grain and\nChicago, Nov. 25. Wheat No. 2\nred. 96c No. 3 red, 90@93c No. 2\nspring, 89c No. 3 spring, 82@86c No.\n2 bard winter, 89c No. 3 ha",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00648,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
