@@ -1,0 +1,71 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84022644_18810819e1",
+ "pages_checked": [
+  2,
+  3,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.03,
+    0.3,
+    0.135,
+    0.385
+   ],
+   "distant": false,
+   "heading": "OUR LOCALS.",
+   "market_place": "Albany",
+   "date_text": null,
+   "source_text": null,
+   "note": "Price items in local-news column (Albany, Or.)",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "73 cents",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wood",
+     "grade_text": null,
+     "price_text": "$2.50 to $3.00",
+     "per_text": "per cord",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "73 cents",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Albany",
+    "state": "OR",
+    "lat": 44.6365027,
+    "lon": -123.106025,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Zoom fetch command was denied; read from pre-fetched screen quadrants (half-page), bbox approximate. p4 region: Liverpool live stock arrivals (counts only, no prices), skipped. p2 region: news item, C. M. Reed of Cresswell bought hay from Mr. Dougherty at $4.50 per ton in the field (private sale, not transcribed). p3 also: Red Crown mills storing wheat, 'Highest price in cash for wheat' ads without figures."
+}
