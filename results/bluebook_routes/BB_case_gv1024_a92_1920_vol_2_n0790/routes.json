@@ -1,0 +1,397 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1920_vol_2_n0790",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1920_vol_2",
+ "title": "Official Automobile Blue Book 1920, vol. 2",
+ "year": 1920,
+ "volume": "2",
+ "region": "New England",
+ "leaves": [
+  790,
+  791,
+  792,
+  793,
+  794,
+  795
+ ],
+ "extra_leaves": [
+  796,
+  797,
+  798
+ ],
+ "none_found": false,
+ "notes": "Twin Mountain House and Profile House treated as hotels and left out. Winnisquam is named without its own figure, so its mi is null. Route 575 jumps from 4.0 on page 1 to 10.5 on page 2 as printed.",
+ "routes": [
+  {
+   "route": "574",
+   "origin": "Bretton Woods, N. H.",
+   "destination": "Jefferson, N. H.",
+   "total_mi": 18.0,
+   "reverse_route": "575",
+   "surface": "Via Fabyan, Twin Mountain and Meadows. All gravel and the best way in dry weather. If very wet use Route 552 to Lancaster and then Route 685 to Jefferson.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Bretton Woods",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 790,
+     "printed_page": null
+    },
+    {
+     "name": "Fabyan",
+     "mi": 0.8,
+     "page": 1,
+     "leaf": 790,
+     "printed_page": null
+    },
+    {
+     "name": "Meadows",
+     "mi": 14.4,
+     "page": 1,
+     "leaf": 790,
+     "printed_page": null
+    },
+    {
+     "name": "Jefferson",
+     "mi": 18.0,
+     "page": 1,
+     "leaf": 790,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "575",
+   "origin": "Jefferson, N. H.",
+   "destination": "Bretton Woods, N. H.",
+   "total_mi": 18.0,
+   "reverse_route": "574",
+   "surface": "Via Meadows, Twin Mountain and Fabyan. All gravel roads and the best way in dry weather. However, if very wet use Route 595 to Lancaster and then Route 596 to Bretton Woods.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Jefferson",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 790,
+     "printed_page": null
+    },
+    {
+     "name": "Meadows",
+     "mi": 3.6,
+     "page": 1,
+     "leaf": 790,
+     "printed_page": null
+    },
+    {
+     "name": "Fabyan",
+     "mi": 17.2,
+     "page": 2,
+     "leaf": 791,
+     "printed_page": null
+    },
+    {
+     "name": "Bretton Woods",
+     "mi": 18.0,
+     "page": 2,
+     "leaf": 791,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "576",
+   "origin": "White Mountains (Bretton Woods), N. H.",
+   "destination": "Concord, N. H.",
+   "total_mi": 111.5,
+   "reverse_route": "491",
+   "surface": "Via Twin Mountain House, Profile House, North Woodstock, Plymouth, Holderness, Meredith, The Weirs and Franklin. First 44 miles macadam, balance state gravel. For option between Plymouth and Franklin, see Route 582.",
+   "complete": true,
+   "places": [
+    {
+     "name": "White Mountains (Bretton Woods)",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 791,
+     "printed_page": null
+    },
+    {
+     "name": "Fabyan",
+     "mi": 0.8,
+     "page": 2,
+     "leaf": 791,
+     "printed_page": null
+    },
+    {
+     "name": "No. Woodstock",
+     "mi": 29.1,
+     "page": 2,
+     "leaf": 791,
+     "printed_page": null
+    },
+    {
+     "name": "Woodstock",
+     "mi": 33.0,
+     "page": 2,
+     "leaf": 791,
+     "printed_page": null
+    },
+    {
+     "name": "West Thornton",
+     "mi": 37.1,
+     "page": 3,
+     "leaf": 792,
+     "printed_page": null
+    },
+    {
+     "name": "W. Campton",
+     "mi": 43.5,
+     "page": 3,
+     "leaf": 792,
+     "printed_page": null
+    },
+    {
+     "name": "Plymouth",
+     "mi": 50.8,
+     "page": 3,
+     "leaf": 792,
+     "printed_page": null
+    },
+    {
+     "name": "Ashland",
+     "mi": 56.6,
+     "page": 3,
+     "leaf": 792,
+     "printed_page": null
+    },
+    {
+     "name": "Holderness",
+     "mi": 60.7,
+     "page": 3,
+     "leaf": 792,
+     "printed_page": null
+    },
+    {
+     "name": "Meredith",
+     "mi": 68.7,
+     "page": 3,
+     "leaf": 792,
+     "printed_page": null
+    },
+    {
+     "name": "The Weirs",
+     "mi": 73.3,
+     "page": 4,
+     "leaf": 793,
+     "printed_page": null
+    },
+    {
+     "name": "Lakeport",
+     "mi": 78.0,
+     "page": 4,
+     "leaf": 793,
+     "printed_page": null
+    },
+    {
+     "name": "Laconia",
+     "mi": 79.8,
+     "page": 4,
+     "leaf": 793,
+     "printed_page": null
+    },
+    {
+     "name": "Winnisquam",
+     "mi": null,
+     "page": 4,
+     "leaf": 793,
+     "printed_page": null
+    },
+    {
+     "name": "Tilton",
+     "mi": 89.1,
+     "page": 4,
+     "leaf": 793,
+     "printed_page": null
+    },
+    {
+     "name": "Franklin",
+     "mi": 92.2,
+     "page": 4,
+     "leaf": 793,
+     "printed_page": null
+    },
+    {
+     "name": "Gerrish",
+     "mi": 98.5,
+     "page": 5,
+     "leaf": 794,
+     "printed_page": null
+    },
+    {
+     "name": "Boscawen",
+     "mi": 102.4,
+     "page": 5,
+     "leaf": 794,
+     "printed_page": null
+    },
+    {
+     "name": "Penacook",
+     "mi": 105.3,
+     "page": 5,
+     "leaf": 794,
+     "printed_page": null
+    },
+    {
+     "name": "W. Concord",
+     "mi": 108.4,
+     "page": 5,
+     "leaf": 794,
+     "printed_page": null
+    },
+    {
+     "name": "Concord",
+     "mi": 111.5,
+     "page": 5,
+     "leaf": 794,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "576a",
+   "origin": "Holderness",
+   "destination": "Ossipee, N. H.",
+   "total_mi": 32.8,
+   "reverse_route": "463",
+   "surface": "Via Sandwich Center, Sandwich, Tuftonboro and Water Village. Gravel and dirt the entire distance. Thru a wooded country, quite hilly.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Holderness",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 795,
+     "printed_page": null
+    },
+    {
+     "name": "Center Sandwich",
+     "mi": 11.8,
+     "page": 6,
+     "leaf": 795,
+     "printed_page": null
+    },
+    {
+     "name": "Sandwich",
+     "mi": 13.8,
+     "page": 6,
+     "leaf": 795,
+     "printed_page": null
+    },
+    {
+     "name": "Moultonboro",
+     "mi": 16.4,
+     "page": 6,
+     "leaf": 795,
+     "printed_page": null
+    },
+    {
+     "name": "Tuftonboro",
+     "mi": 27.0,
+     "page": 6,
+     "leaf": 795,
+     "printed_page": null
+    },
+    {
+     "name": "Water Village",
+     "mi": 29.1,
+     "page": 6,
+     "leaf": 795,
+     "printed_page": null
+    },
+    {
+     "name": "Ossipee",
+     "mi": 32.8,
+     "page": 6,
+     "leaf": 795,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "577",
+   "origin": "Meredith",
+   "destination": "Alton, N. H.",
+   "total_mi": 41.5,
+   "reverse_route": "470",
+   "surface": "Via Moultonboro and Wolfboro. Macadam, gravel and dirt. Around the east side of Lake Winnipesaukee, over a hilly road with some fine views of the lake and surrounding mountains. Longer and not as good as Route 579.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Meredith",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 795,
+     "printed_page": null
+    },
+    {
+     "name": "Center Harbor",
+     "mi": 4.7,
+     "page": 6,
+     "leaf": 795,
+     "printed_page": null
+    },
+    {
+     "name": "Moultonboro",
+     "mi": 9.8,
+     "page": 6,
+     "leaf": 795,
+     "printed_page": null
+    },
+    {
+     "name": "Melvin Village",
+     "mi": 17.8,
+     "page": 6,
+     "leaf": 795,
+     "printed_page": null
+    },
+    {
+     "name": "Mirror Lake",
+     "mi": 23.4,
+     "page": 6,
+     "leaf": 795,
+     "printed_page": null
+    },
+    {
+     "name": "Wolfboro",
+     "mi": 27.8,
+     "page": 6,
+     "leaf": 795,
+     "printed_page": null
+    },
+    {
+     "name": "So. Wolfboro",
+     "mi": 30.5,
+     "page": 6,
+     "leaf": 795,
+     "printed_page": null
+    },
+    {
+     "name": "Alton Bay",
+     "mi": 40.3,
+     "page": 7,
+     "leaf": 796,
+     "printed_page": null
+    },
+    {
+     "name": "Alton",
+     "mi": 41.5,
+     "page": 7,
+     "leaf": 796,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

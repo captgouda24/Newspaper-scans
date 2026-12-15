@@ -1,0 +1,121 @@
+{
+ "issue": "ML_sn85033526_18730821e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6709,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mnhi:batch_mnhi_datsun_ver01:data:sn85033526:00212472566:1873082101:0132"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6933,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mnhi:batch_mnhi_datsun_ver01:data:sn85033526:00212472566:1873082101:0133"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9129,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.872,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mnhi:batch_mnhi_datsun_ver01:data:sn85033526:00212472566:1873082101:0134"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6612,
+   "ocr_real_words": 0.856,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.064,
+   "ocr_q": 0.829,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mnhi:batch_mnhi_datsun_ver01:data:sn85033526:00212472566:1873082101:0135"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85033526_18730821_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.549,
+    0.232,
+    0.76,
+    0.333
+   ],
+   "ocr_hint": "Waunramt a or W Chickens\u20149al2Jo per lb.\nE Amp 1 1 8 7 3\nReuben Weitsel and wife to Charles Hodle MltWAUKBB, A 20\nfor nwq neq sec 29 125 81 $200 Wheat\u2014$128 for N",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85033526_18730821_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.653,
+    0.041,
+    0.767,
+    0.208
+   ],
+   "ocr_hint": "Oats\u201422c to 25e\nCorn, 85o for new.\nFlour\u2014XXXX $6.50a6.00 XXX $6.00\nFeed\u2014$1.00al.l0 per owt.\nCornmeal\u2014$1.15.\nShorts\u2014-75o.\nBran\u2014$6a8 per ton 30o per cwt.\nEggs\u201420c",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00492,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
