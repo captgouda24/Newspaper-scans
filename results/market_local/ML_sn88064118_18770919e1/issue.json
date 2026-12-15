@@ -1,0 +1,77 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn88064118_18770919e1",
+ "pages_checked": [
+  2
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.045,
+    0.2,
+    0.19,
+    0.221
+   ],
+   "distant": false,
+   "heading": "Cotton sold in Shreveport on the 15th inst. at 10¼ cents.",
+   "market_place": "Shreveport",
+   "date_text": "15th inst.",
+   "source_text": null,
+   "note": "Short local item",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": null,
+     "price_text": "10[¼] cents",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Shreveport",
+    "state": "LA",
+    "lat": 32.5251516,
+    "lon": -93.7501789,
+    "miles": 44.4,
+    "tier": "nearby",
+    "terminal": false,
+    "cls": "nearby"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.045,
+    0.223,
+    0.19,
+    0.238
+   ],
+   "distant": true,
+   "heading": "Cotton sold in New Orleans on Saturday, the 15th inst., at 11 cents.",
+   "market_place": "New Orleans",
+   "date_text": "Saturday, the 15th inst.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New Orleans",
+    "state": "LA",
+    "lat": 29.9546482,
+    "lon": -90.075072,
+    "miles": 263.3,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The N. O. Cotton Exchange circular on side pieces (allowance for bagging) is not a price report and was skipped."
+}
