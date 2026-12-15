@@ -1,0 +1,138 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84038582_18500518e1",
+ "pages_checked": [
+  2
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.85,
+    0.52,
+    0.99,
+    0.597
+   ],
+   "distant": false,
+   "heading": "Markets.",
+   "market_place": "Ottawa",
+   "date_text": "Ottawa, May 18.",
+   "source_text": null,
+   "note": "Prices given in running text.",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "winter",
+     "price_text": "$95@$1 05",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "Spring wheat, best quality",
+     "price_text": "90@92c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": "ruling street price",
+     "price_text": "42c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": "42@43c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Potatoes",
+     "grade_text": null,
+     "price_text": "75c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Ottawa",
+    "state": "IL",
+    "lat": 41.352103,
+    "lon": -88.841193,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.71,
+    0.573,
+    0.85,
+    0.713
+   ],
+   "distant": true,
+   "heading": "Markets.",
+   "market_place": "New York",
+   "date_text": "New York, May 16, 3 p. m.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 773.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.85,
+    0.6,
+    0.99,
+    0.808
+   ],
+   "distant": true,
+   "heading": null,
+   "market_place": "St. Louis",
+   "date_text": "St Louis, May 8.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Saint Louis",
+    "state": "MO",
+    "lat": 38.6272733,
+    "lon": -90.1978889,
+    "miles": 201.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": []
+ },
+ "notes": "Beardstown Gazette item (page 2, about x 0.71-0.85, y 0.80-0.86) gives prices only in words: wheat 'one dollar per bushel at this market', corn 'brings 30 cents' (Beardstown). Top of column x 0.71-0.85 (y ~0.25-0.35, mostly outside the given images) has a telegraph section with Liverpool market and a state stocks line ('U. S. 6s, 1868 ... Ohio 6s'), not fetched."
+}
