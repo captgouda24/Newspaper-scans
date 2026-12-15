@@ -1,0 +1,102 @@
+{
+ "issue": "ML_sn84027851_18540815e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6550,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.933,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7244,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.007,
+   "ocr_q": 0.924,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6966,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7091,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.885,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027851_18540815_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.01,
+    0.604,
+    0.192,
+    0.771
+   ],
+   "ocr_hint": "Havre Markets.?Cotton was more active,\nand the sales during the week ending the 25th\nnlr. comprised 7.000 bales. Oilcans was quo\nted at 70 frs. 115 frs. Breadst",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00412,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
