@@ -1,0 +1,113 @@
+{
+ "issue": "ML_sn84022044_18850815e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4461,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.854,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nvln:batch_nvln_sparks_ver01:data:sn84022044:00279555247:1885081501:0771"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4023,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.92,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nvln:batch_nvln_sparks_ver01:data:sn84022044:00279555247:1885081501:0772"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4525,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nvln:batch_nvln_sparks_ver01:data:sn84022044:00279555247:1885081501:0773"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4464,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.88,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nvln:batch_nvln_sparks_ver01:data:sn84022044:00279555247:1885081501:0774"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84022044_18850815_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.811,
+    0.736,
+    0.978,
+    0.892
+   ],
+   "ocr_hint": "Country Produce a SpeoiaJty.\nFOB GASH, I will tell Good* cbMpn\nthan any house In town.\nCall ami examine my outilt, at the old *tot*\non Main atrsst.\nBnroka, Fob.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84022044_18850815_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.238,
+    0.582,
+    0.335,
+    0.666
+   ],
+   "ocr_hint": "Produce Markets,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   4
+  ],
+  "failed": [
+   1,
+   3
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00348,
+  "audit": true,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
