@@ -1,0 +1,41 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85049554_19201102e1_R",
+ "pages_checked": [
+  12
+ ],
+ "reports": [
+  {
+   "page_seq": 12,
+   "bbox": [
+    0.034,
+    0.848,
+    0.163,
+    0.955
+   ],
+   "distant": true,
+   "heading": "Chicago Horse Market.",
+   "market_place": "Chicago",
+   "date_text": "Nov. 2",
+   "source_text": null,
+   "note": "Wire report; text ends 'The following quotations give an idea' at foot of column, quotations not in region.",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 270.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Only flagged region (p12 bottom of col 1) is the Chicago Horse Market wire report: distant, no rows. Above it is the tail of a hay/straw price table (alfalfa, prairie, straw 12.00-26.00) belonging to the Chicago live stock/markets column dropped by the distant filter (p12 x0.03-0.37 y0.16-0.89); not transcribed. No local Marshalltown market found in the flagged region."
+}
