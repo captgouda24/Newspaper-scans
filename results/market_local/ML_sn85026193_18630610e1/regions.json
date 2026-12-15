@@ -1,0 +1,143 @@
+{
+ "issue": "ML_sn85026193_18630610e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8220,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9647,
+   "ocr_real_words": 0.751,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.726,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8110,
+   "ocr_real_words": 0.849,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.834,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7239,
+   "ocr_real_words": 0.77,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.75,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026193_18630610_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.418,
+    0.529,
+    0.567,
+    0.654
+   ],
+   "ocr_hint": "PERRYSBURG MARKET. CORRECTED WEEKLY BY F. R. MILLER & CO.\nWheat jjJbu.l 25(S1 3D Flour V lul $7t7 50\nTallow y lb- - KM 12c Hams V lb hi\" i'c\nRveTjJbu 40o Should",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026193_18630610_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.574,
+    0.432,
+    0.694,
+    0.531
+   ],
+   "ocr_hint": "Country Produce taken iu Exchange for\nA. fl. WILLIAMS & 11RO.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026193_18630610_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.299,
+    0.025,
+    0.449,
+    0.148
+   ],
+   "ocr_hint": "TONTOGANY MARKET.\nWheat Vbu II JOfitl 30 Klmir) brl..$7 00\nCorn shelled flat .Mc Eggs 10c\nCorn in car ilic Feathers-- 40c\nOat . .47t.'Uc Green Hides Hides-llrv ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026193_18630610_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.693,
+    0.431,
+    0.837,
+    0.62
+   ],
+   "ocr_hint": "Produce taken in cxclinnire (or liaodi\nBowling Green, August 12, !Su2. 1iiv\nU D W A Y & T R I'ESD A L E\no\nritoi'Ktr.TOKS ov the\nBOWLING GREEN\nSTEAM GRIST & SAW ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3,
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00692,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
