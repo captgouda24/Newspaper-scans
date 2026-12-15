@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84027107_19170130e1_R",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: regions.json has no regions and lists all 6 pages in pages_without_ocr (haiku screen failed: AttributeError loc_rate.note; foreign-language German paper). Rule 4 requires fetching page overviews, but the Bash call to fetch_page_tiles.py was denied (don't-ask mode) and no pre-fetched images were found. No page was viewed; empty reports does NOT mean the issue has no market report. Needs re-read with image fetch allowed."
+}

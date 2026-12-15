@@ -1,0 +1,111 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84027107_19150922e1_R",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.43,
+    0.6,
+    0.53,
+    0.73
+   ],
+   "distant": true,
+   "heading": "Die Märkte. Produkte.",
+   "market_place": "Chicago",
+   "date_text": "Chicago, 21. Sept.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 152.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.43,
+    0.73,
+    0.53,
+    0.93
+   ],
+   "distant": false,
+   "heading": "Lokaler Marktbericht",
+   "market_place": "Davenport",
+   "date_text": "Dienstag Morgen",
+   "source_text": "(Wholesale-Preise Dienstag Morg.)",
+   "note": "Small print, read at low resolution; many digits uncertain.",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Mehl",
+     "grade_text": "Maid 'C' Patent",
+     "price_text": "6.[3]0",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Mehl",
+     "grade_text": "Roggenmehl",
+     "price_text": "6.[2]0",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Mehl",
+     "grade_text": "Graham",
+     "price_text": "6.[4]0",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Mehl",
+     "grade_text": "Cornmehl, gelbes",
+     "price_text": "4.[2]0",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Davenport",
+    "state": "IA",
+    "lat": 41.523527,
+    "lon": -90.577036,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 6 holds the only market reports. The Chicago \"Die Märkte\" report includes a \"Vieh und Provisionen\" part. The local Davenport list has more lines (Kindvieh und Schweine, Butter und Eier, Getreide, Holz) that were too small to read."
+}

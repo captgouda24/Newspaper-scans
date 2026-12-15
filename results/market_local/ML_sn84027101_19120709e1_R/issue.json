@@ -1,0 +1,88 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84027101_19120709e1_R",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
+ "reports": [
+  {
+   "page_seq": 12,
+   "bbox": [
+    0.43,
+    0.45,
+    0.66,
+    0.62
+   ],
+   "distant": false,
+   "heading": "Marktberichte.",
+   "market_place": "Dubuque",
+   "date_text": "8. Juli",
+   "source_text": null,
+   "note": "Dubuque report, Getreide, Mehl, etc.; prices not legible at overview scale",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Getreide, Mehl, etc.",
+     "grade_text": "Weizen",
+     "price_text": "?",
+     "per_text": "per Bushel",
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Dubuque",
+    "state": "IA",
+    "lat": 42.505512,
+    "lon": -90.667314,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 12,
+   "bbox": [
+    0.43,
+    0.62,
+    0.66,
+    0.7
+   ],
+   "distant": true,
+   "heading": "Chicago, den 8. Juli. Getreide.",
+   "market_place": "Chicago",
+   "date_text": "8. Juli",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 161.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 12 Marktberichte price digits are not legible at overview scale, so only one placeholder row is given. Other pages hold no market reports. Page 12 also carries bank statements (Dubuque Savings Bank, German Trust and Savings Bank), which are not market reports."
+}
