@@ -1,0 +1,116 @@
+{
+ "issue": "ML_sn87056248_18641117e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8113,
+   "ocr_real_words": 0.671,
+   "ocr_clean": 0.872,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.597,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6526,
+   "ocr_real_words": 0.824,
+   "ocr_clean": 0.92,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.775,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6384,
+   "ocr_real_words": 0.682,
+   "ocr_clean": 0.872,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.608,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3916,
+   "ocr_real_words": 0.519,
+   "ocr_clean": 0.815,
+   "ocr_digits": 0.075,
+   "ocr_q": 0.432,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87056248_18641117_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.295,
+    0.035,
+    0.443,
+    0.174
+   ],
+   "ocr_hint": "PLYMOUTH MARKET\nFlour per barrl $S,0OQ 10,00\nWheat net basueL 1.85\nLorn\nOats 50(\u00e45\nPotatoes CO\nClover peed $500\nFlaxseed .2,n0\nPork perewt...., EJ0lO,fifi\nLard.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87056248_18641117_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.427,
+    0.343,
+    0.575,
+    0.483
+   ],
+   "ocr_hint": "Country Produce. Square\nBought kt the htgheft pricO.\nM. II. RICE.\nWELCOME RICE. vl0uli2tf\nCabinet Ware-Rooms.!",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00507,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
