@@ -1,0 +1,123 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85034374_18861120e1",
+ "pages_checked": [
+  3,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.1,
+    0.045,
+    0.235,
+    0.093
+   ],
+   "distant": true,
+   "heading": "The Markets.",
+   "market_place": "New Orleans",
+   "date_text": "Nov. 18.",
+   "source_text": null,
+   "note": "New Orleans cotton, with St. Louis pork, flour, corn, oats",
+   "rows": [],
+   "place": {
+    "place": "New Orleans",
+    "state": "LA",
+    "lat": 29.9546482,
+    "lon": -90.075072,
+    "miles": 244.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.1,
+    0.093,
+    0.235,
+    0.14
+   ],
+   "distant": false,
+   "heading": null,
+   "market_place": null,
+   "date_text": null,
+   "source_text": "The following quotations are furnished by N. Goldstein & Co:",
+   "note": "Cotton quotations, Greenville implied; followed by 'Fair demand. Market steady.'",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "Ordinary",
+     "price_text": "7",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "Good Ordinary",
+     "price_text": "7 5-8",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "Low Middling",
+     "price_text": "8 3-8",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "Middling",
+     "price_text": "8 5-8",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "Good Middling",
+     "price_text": "8 7-8",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "Middling Fair",
+     "price_text": "9½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Greenville",
+    "state": "MS",
+    "lat": 33.399438,
+    "lon": -91.053463,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "p3: New Orleans wire (cotton plus St. Louis pork/flour/corn/oats) noted as distant, no rows; local cotton quotations by N. Goldstein & Co transcribed (fraction hyphens faint/missing in print for Good Ordinary '7 5 8' and Low Middling '8 3 8'). Compress receipts paragraph has no prices. p4 region is a Moyse & Laurent cattle buyers ad with no prices: skipped."
+}
