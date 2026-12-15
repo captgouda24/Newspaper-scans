@@ -1,0 +1,129 @@
+{
+ "issue": "ML_sn85033139_18851119e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8464,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_grace_ver01:data:sn85033139:00271769362:1885111901:0289"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7408,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.134,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_grace_ver01:data:sn85033139:00271769362:1885111901:0290"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6392,
+   "ocr_real_words": 0.945,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.952,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_grace_ver01:data:sn85033139:00271769362:1885111901:0291"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8245,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_grace_ver01:data:sn85033139:00271769362:1885111901:0292"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85033139_18851119_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.388,
+    0.334,
+    0.516,
+    0.48
+   ],
+   "ocr_hint": "of the various articles of produce as re reported -\nported reported for us by Sohuette Bros.\nW heat \u2014Spring 85a88\n\u2014White Winter 70a75\nRye 55a60\nBarley 45a50\nOat",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85033139_18851119_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.44,
+    0.44,
+    1.0,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  3
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2,
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.00672,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   6,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
