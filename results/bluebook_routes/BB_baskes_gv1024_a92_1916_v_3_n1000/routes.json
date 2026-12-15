@@ -1,0 +1,467 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_baskes_gv1024_a92_1916_v_3_n1000",
+ "type": "bluebook_routes",
+ "archive_id": "baskes_gv1024_a92_1916_v_3",
+ "title": "Official Automobile Blue Book 1916, vol. 3",
+ "year": 1916,
+ "volume": "3",
+ "region": "DE, MD, NJ, PA, VA, WV",
+ "leaves": [
+  1000,
+  1001,
+  1002,
+  1003,
+  1004,
+  1005
+ ],
+ "extra_leaves": [
+  1006,
+  1007,
+  1008
+ ],
+ "none_found": false,
+ "notes": "Note A (Wheeling to Fairmont via Glovergap) has no printed total; Route 685 continues onto page 7.",
+ "routes": [
+  {
+   "route": "684",
+   "origin": "Wheeling, W. Va.",
+   "destination": "Clarksburg, W. Va.",
+   "total_mi": 97.1,
+   "reverse_route": "689",
+   "surface": "Via Sherrard, Aleppo, Fairview and Fairmont. A wonderfully scenic trip through sparsely settled country and over mostly unimproved roads; much clay, bad going in wet weather. Variant, Wheeling to Fairmont via Glovergap and Mannington in Note (a).",
+   "complete": true,
+   "places": [
+    {
+     "name": "Wheeling",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 1000,
+     "printed_page": null
+    },
+    {
+     "name": "Sherrard",
+     "mi": 7.9,
+     "page": 1,
+     "leaf": 1000,
+     "printed_page": null
+    },
+    {
+     "name": "Limestone",
+     "mi": 12.9,
+     "page": 1,
+     "leaf": 1000,
+     "printed_page": null
+    },
+    {
+     "name": "Pleasant Valley",
+     "mi": 15.0,
+     "page": 1,
+     "leaf": 1000,
+     "printed_page": null
+    },
+    {
+     "name": "Rock Lick, W. Va.",
+     "mi": 23.3,
+     "page": 2,
+     "leaf": 1001,
+     "printed_page": null
+    },
+    {
+     "name": "Aleppo, Pa.",
+     "mi": 33.0,
+     "page": 2,
+     "leaf": 1001,
+     "printed_page": null
+    },
+    {
+     "name": "Nettle Hill",
+     "mi": 37.6,
+     "page": 2,
+     "leaf": 1001,
+     "printed_page": null
+    },
+    {
+     "name": "Pine Bank",
+     "mi": 43.7,
+     "page": 2,
+     "leaf": 1001,
+     "printed_page": null
+    },
+    {
+     "name": "Shamrock",
+     "mi": 47.2,
+     "page": 2,
+     "leaf": 1001,
+     "printed_page": null
+    },
+    {
+     "name": "Fairview, W. Va.",
+     "mi": 62.7,
+     "page": 2,
+     "leaf": 1001,
+     "printed_page": null
+    },
+    {
+     "name": "Fairmont",
+     "mi": 73.8,
+     "page": 3,
+     "leaf": 1002,
+     "printed_page": null
+    },
+    {
+     "name": "Bridgeport",
+     "mi": 92.2,
+     "page": 3,
+     "leaf": 1002,
+     "printed_page": null
+    },
+    {
+     "name": "Clarksburg",
+     "mi": 97.1,
+     "page": 3,
+     "leaf": 1002,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "684a",
+   "origin": "Wheeling, W. Va.",
+   "destination": "Fairmont",
+   "total_mi": null,
+   "reverse_route": "",
+   "surface": "Wheeling to Fairmont via Glovergap and Mannington. Two miles farther and not quite so good as regular route.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Wheeling, W. Va.",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 1002,
+     "printed_page": null
+    },
+    {
+     "name": "New Freeport, Pa.",
+     "mi": 39.7,
+     "page": 3,
+     "leaf": 1002,
+     "printed_page": null
+    },
+    {
+     "name": "Garrison, Pa.",
+     "mi": 42.5,
+     "page": 3,
+     "leaf": 1002,
+     "printed_page": null
+    },
+    {
+     "name": "Hundred, W. Va.",
+     "mi": 47.0,
+     "page": 3,
+     "leaf": 1002,
+     "printed_page": null
+    },
+    {
+     "name": "Burton",
+     "mi": 49.5,
+     "page": 3,
+     "leaf": 1002,
+     "printed_page": null
+    },
+    {
+     "name": "Glovergap",
+     "mi": 53.8,
+     "page": 3,
+     "leaf": 1002,
+     "printed_page": null
+    },
+    {
+     "name": "Metz",
+     "mi": 56.4,
+     "page": 3,
+     "leaf": 1002,
+     "printed_page": null
+    },
+    {
+     "name": "Mannington",
+     "mi": 61.1,
+     "page": 3,
+     "leaf": 1002,
+     "printed_page": null
+    },
+    {
+     "name": "Downs",
+     "mi": 64.1,
+     "page": 3,
+     "leaf": 1002,
+     "printed_page": null
+    },
+    {
+     "name": "Farmington",
+     "mi": 68.1,
+     "page": 3,
+     "leaf": 1002,
+     "printed_page": null
+    },
+    {
+     "name": "Fairmont",
+     "mi": 75.8,
+     "page": 3,
+     "leaf": 1002,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "684A",
+   "origin": "Clarksburg",
+   "destination": "Elkins, W. Va.",
+   "total_mi": 46.2,
+   "reverse_route": "688",
+   "surface": "Mostly good dirt and shale road. Somewhat hilly, but all the grades are fairly easy and fine views compensate one for the lack of fast running.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Clarksburg",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 1002,
+     "printed_page": null
+    },
+    {
+     "name": "Philippi",
+     "mi": 23.2,
+     "page": 4,
+     "leaf": 1003,
+     "printed_page": null
+    },
+    {
+     "name": "Belington",
+     "mi": 35.4,
+     "page": 4,
+     "leaf": 1003,
+     "printed_page": null
+    },
+    {
+     "name": "Elkins",
+     "mi": 46.2,
+     "page": 4,
+     "leaf": 1003,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "684B",
+   "origin": "Elkins, W. Va.",
+   "destination": "Monterey, Va.",
+   "total_mi": 66.5,
+   "reverse_route": "717",
+   "surface": "Mostly good shale and dirt roads. Very hilly and winding, but by no means difficult. One particularly long climb over Cheat Mountain. The scenery on this trip is so beautiful as amply to compensate one for any difficulty encountered in driving. This road may be traversed when wet, although chains should be used and caution exercised on downgrades, as",
+   "complete": true,
+   "places": [
+    {
+     "name": "Elkins",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 1003,
+     "printed_page": null
+    },
+    {
+     "name": "Beverly",
+     "mi": 7.0,
+     "page": 4,
+     "leaf": 1003,
+     "printed_page": null
+    },
+    {
+     "name": "Mill Creek",
+     "mi": 17.1,
+     "page": 5,
+     "leaf": 1004,
+     "printed_page": null
+    },
+    {
+     "name": "Huttonsville",
+     "mi": 18.6,
+     "page": 5,
+     "leaf": 1004,
+     "printed_page": null
+    },
+    {
+     "name": "Durbin",
+     "mi": 39.2,
+     "page": 5,
+     "leaf": 1004,
+     "printed_page": null
+    },
+    {
+     "name": "Hightown P. O. (Va.)",
+     "mi": 60.5,
+     "page": 5,
+     "leaf": 1004,
+     "printed_page": null
+    },
+    {
+     "name": "Monterey",
+     "mi": 66.5,
+     "page": 5,
+     "leaf": 1004,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "685",
+   "origin": "Wheeling, W. Va.",
+   "destination": "Canton, O.",
+   "total_mi": 85.8,
+   "reverse_route": "685R",
+   "surface": "Via Steubenville. Thru hilly country with beautiful scenery, except thru small mill and mining towns. Following the Ohio River to Steubenville on good roads, for the most part, brick and macadam; from Steubenville to Canton not so good. For descriptive outline, see Route 685R.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Wheeling, W. Va.",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 1004,
+     "printed_page": null
+    },
+    {
+     "name": "Bridgeport, O.",
+     "mi": 1.1,
+     "page": 5,
+     "leaf": 1004,
+     "printed_page": null
+    },
+    {
+     "name": "Martin's Ferry",
+     "mi": 3.1,
+     "page": 5,
+     "leaf": 1004,
+     "printed_page": null
+    },
+    {
+     "name": "Tiltonville",
+     "mi": 8.7,
+     "page": 6,
+     "leaf": 1005,
+     "printed_page": null
+    },
+    {
+     "name": "Rayland P. O.",
+     "mi": 10.1,
+     "page": 6,
+     "leaf": 1005,
+     "printed_page": null
+    },
+    {
+     "name": "Warrenton",
+     "mi": 11.1,
+     "page": 6,
+     "leaf": 1005,
+     "printed_page": null
+    },
+    {
+     "name": "Brilliant",
+     "mi": 18.5,
+     "page": 6,
+     "leaf": 1005,
+     "printed_page": null
+    },
+    {
+     "name": "Mingo",
+     "mi": 22.2,
+     "page": 6,
+     "leaf": 1005,
+     "printed_page": null
+    },
+    {
+     "name": "Steubenville",
+     "mi": 25.0,
+     "page": 6,
+     "leaf": 1005,
+     "printed_page": null
+    },
+    {
+     "name": "Wintersville",
+     "mi": 30.6,
+     "page": 6,
+     "leaf": 1005,
+     "printed_page": null
+    },
+    {
+     "name": "Richmond",
+     "mi": 37.0,
+     "page": 6,
+     "leaf": 1005,
+     "printed_page": null
+    },
+    {
+     "name": "East Springfield",
+     "mi": 41.8,
+     "page": 6,
+     "leaf": 1005,
+     "printed_page": null
+    },
+    {
+     "name": "Amsterdam",
+     "mi": 46.2,
+     "page": 6,
+     "leaf": 1005,
+     "printed_page": null
+    },
+    {
+     "name": "Harlem Springs",
+     "mi": 51.9,
+     "page": 7,
+     "leaf": 1006,
+     "printed_page": null
+    },
+    {
+     "name": "Carrollton",
+     "mi": 58.3,
+     "page": 7,
+     "leaf": 1006,
+     "printed_page": null
+    },
+    {
+     "name": "New Harrisburg",
+     "mi": 64.2,
+     "page": 7,
+     "leaf": 1006,
+     "printed_page": null
+    },
+    {
+     "name": "Morges Corners",
+     "mi": 69.6,
+     "page": 7,
+     "leaf": 1006,
+     "printed_page": null
+    },
+    {
+     "name": "Magnolia",
+     "mi": 72.6,
+     "page": 7,
+     "leaf": 1006,
+     "printed_page": null
+    },
+    {
+     "name": "N. Industry",
+     "mi": 81.4,
+     "page": 7,
+     "leaf": 1006,
+     "printed_page": null
+    },
+    {
+     "name": "Canton",
+     "mi": 85.8,
+     "page": 7,
+     "leaf": 1006,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
