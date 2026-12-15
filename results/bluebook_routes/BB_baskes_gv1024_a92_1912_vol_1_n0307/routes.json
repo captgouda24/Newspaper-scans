@@ -1,0 +1,198 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_baskes_gv1024_a92_1912_vol_1_n0307",
+ "type": "bluebook_routes",
+ "archive_id": "baskes_gv1024_a92_1912_vol_1",
+ "title": "Official Automobile Blue Book 1912, vol. 1",
+ "year": 1912,
+ "volume": "1",
+ "region": "New York and Canada",
+ "leaves": [
+  307,
+  308,
+  309,
+  310,
+  311,
+  312
+ ],
+ "extra_leaves": [
+  313,
+  314,
+  315
+ ],
+ "none_found": false,
+ "notes": "Route 128 ends on EXTRA page 7. Origin and destination names use the header city, though the entries print COLUMBUS CIRCLE.",
+ "routes": [
+  {
+   "route": "123",
+   "origin": "New York City",
+   "destination": "Coney Island",
+   "total_mi": 18.4,
+   "reverse_route": "123 R",
+   "surface": "Via Queensboro Bridge, Bushwick Ave. and Kings Highway. Somewhat longer than the foregoing routes, but avoiding, in a great measure, crowded thorofares and stone pavements.",
+   "complete": true,
+   "places": [
+    {
+     "name": "New York City",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 307,
+     "printed_page": null
+    },
+    {
+     "name": "Coney Island",
+     "mi": 18.4,
+     "page": 1,
+     "leaf": 307,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "123 R",
+   "origin": "Coney Island",
+   "destination": "New York City",
+   "total_mi": 18.4,
+   "reverse_route": "123",
+   "surface": "Via Kings Highway and Queensboro Bridge.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Coney Island",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 307,
+     "printed_page": null
+    },
+    {
+     "name": "New York City",
+     "mi": 18.4,
+     "page": 4,
+     "leaf": 310,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "124",
+   "origin": "New York City",
+   "destination": "Coney Island",
+   "total_mi": 16.4,
+   "reverse_route": "124 R",
+   "surface": "Via the new Manhattan Bridge, Bedford Ave. and Kings Highway. Descriptive outline in Route 121.",
+   "complete": true,
+   "places": [
+    {
+     "name": "New York City",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 310,
+     "printed_page": null
+    },
+    {
+     "name": "Coney Island",
+     "mi": 16.4,
+     "page": 4,
+     "leaf": 310,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "124 R",
+   "origin": "Coney Island",
+   "destination": "New York City",
+   "total_mi": 16.4,
+   "reverse_route": "124",
+   "surface": "Via Kings Highway and Manhattan Bridge.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Coney Island",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 311,
+     "printed_page": null
+    },
+    {
+     "name": "Brooklyn",
+     "mi": 10.5,
+     "page": 5,
+     "leaf": 311,
+     "printed_page": null
+    },
+    {
+     "name": "New York City",
+     "mi": 16.4,
+     "page": 5,
+     "leaf": 311,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "127",
+   "origin": "New York",
+   "destination": "New York",
+   "total_mi": 32.4,
+   "reverse_route": "128",
+   "surface": "Going via the Brooklyn Bridge and Bay Ridge Parkway; returning via Fort Hamilton, 22nd Ave. and Prospect Park. A most beautiful drive, reaching several historically interesting points.",
+   "complete": true,
+   "places": [
+    {
+     "name": "New York",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 312,
+     "printed_page": null
+    },
+    {
+     "name": "Fort Hamilton Reservation",
+     "mi": 14.0,
+     "page": 6,
+     "leaf": 312,
+     "printed_page": null
+    },
+    {
+     "name": "New York",
+     "mi": 32.4,
+     "page": 6,
+     "leaf": 312,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "128",
+   "origin": "New York",
+   "destination": "New York",
+   "total_mi": 32.4,
+   "reverse_route": "127",
+   "surface": "Via Bay Ridge Parkway and the old Brooklyn Bridge. Descriptive outline in Route 127.",
+   "complete": true,
+   "places": [
+    {
+     "name": "New York",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 312,
+     "printed_page": null
+    },
+    {
+     "name": "Ft. Hamilton",
+     "mi": 18.4,
+     "page": 7,
+     "leaf": 313,
+     "printed_page": null
+    },
+    {
+     "name": "New York",
+     "mi": 32.4,
+     "page": 7,
+     "leaf": 313,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

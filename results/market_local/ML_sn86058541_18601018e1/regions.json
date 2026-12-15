@@ -1,0 +1,108 @@
+{
+ "issue": "ML_sn86058541_18601018e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7537,
+   "ocr_real_words": 0.773,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.744,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7708,
+   "ocr_real_words": 0.665,
+   "ocr_clean": 0.906,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.615,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8419,
+   "ocr_real_words": 0.722,
+   "ocr_clean": 0.893,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.658,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5475,
+   "ocr_real_words": 0.804,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.774,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn86058541_18601018_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.266,
+    0.718,
+    0.471,
+    0.823
+   ],
+   "ocr_hint": "Flour per cwt '. 2,5\nWheat per bushel, 85\nCom Meal per bushel, 41\nHtrlev perbushel, 5 ' WiKcittsTM, InJ., May 3,\nRve,: CO\nCorn .0",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn86058541_18601018_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.374,
+    0.359,
+    0.504,
+    0.546
+   ],
+   "ocr_hint": "TO SELL YOUR PRODUCE.\nTO SELL YOUR PRODUCE.\nWE ARE PAYING CASH for\nWHEAT,\nCORN,\nOATS.\nFLOUR,\nBACON.\nLARD.\nTo Housebuilders.\nWc keep cnstantlv on hand, Lumber fo",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   4
+  ],
+  "failed": [
+   1,
+   3
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00332,
+  "audit": false,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
