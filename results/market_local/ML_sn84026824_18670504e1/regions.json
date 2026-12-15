@@ -1,0 +1,109 @@
+{
+ "issue": "ML_sn84026824_18670504e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5795,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6441,
+   "ocr_real_words": 0.84,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.811,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5221,
+   "ocr_real_words": 0.824,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.795,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5699,
+   "ocr_real_words": 0.792,
+   "ocr_clean": 0.927,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.75,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84026824_18670504_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.504,
+    0.23,
+    0.666,
+    0.377
+   ],
+   "ocr_hint": "FLO UK. - ? 815.00 a 1 6.00\nWHEAT, (Red) ? $>3,00 a 3.10\nCORN, - - 85 a 90\nOATS, ? 50 a 55\nWOOL. - 25 a 30\nBUTTE It, - - 30 a 35\nEGGS, - ? 15 a 15\nBACON, ? ? 12",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84026824_18670504_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.658,
+    0.1,
+    0.827,
+    0.23
+   ],
+   "ocr_hint": "Country Produce Generally.\nAu. .'ill //\". linltimore Slrctl,\nJanuary I'J, I M>7. I v*\nPlAJVOl PIANOS.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2,
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00612,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
