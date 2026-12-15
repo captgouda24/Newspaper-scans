@@ -1,0 +1,191 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv_1024_a92_1910_vol_1_n0116",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv_1024_a92_1910_vol_1",
+ "title": "Official Automobile Blue Book 1910, vol. 1",
+ "year": 1910,
+ "volume": "1",
+ "region": "New York and Canada",
+ "leaves": [
+  116,
+  117,
+  118,
+  119,
+  120,
+  121,
+  122,
+  123
+ ],
+ "extra_leaves": [
+  124,
+  125,
+  126
+ ],
+ "none_found": false,
+ "notes": "The Middletown connection heading on page 5 has no route number; it was entered as its own route, rebased from mileage 59.2.",
+ "routes": [
+  {
+   "route": "18",
+   "origin": "New York",
+   "destination": "Port Jervis, N. Y.",
+   "total_mi": 76.4,
+   "reverse_route": "131",
+   "surface": "Roads mostly macadam, over which good time can usually be made, though there are several small towns on the way with strict speed ordinances and occasional autotraps.",
+   "complete": true,
+   "places": [
+    {
+     "name": "New York",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 116,
+     "printed_page": null
+    },
+    {
+     "name": "Hackensack",
+     "mi": 6.8,
+     "page": 1,
+     "leaf": 116,
+     "printed_page": null
+    },
+    {
+     "name": "Suffern",
+     "mi": 25.3,
+     "page": 1,
+     "leaf": 116,
+     "printed_page": null
+    },
+    {
+     "name": "Tuxedo",
+     "mi": 31.8,
+     "page": 1,
+     "leaf": 116,
+     "printed_page": null
+    },
+    {
+     "name": "Southfield",
+     "mi": 35.7,
+     "page": 1,
+     "leaf": 116,
+     "printed_page": null
+    },
+    {
+     "name": "MONROE",
+     "mi": 42.0,
+     "page": 2,
+     "leaf": 117,
+     "printed_page": null
+    },
+    {
+     "name": "CHESTER",
+     "mi": 48.7,
+     "page": 2,
+     "leaf": 117,
+     "printed_page": null
+    },
+    {
+     "name": "GOSHEN",
+     "mi": 53.0,
+     "page": 2,
+     "leaf": 117,
+     "printed_page": null
+    },
+    {
+     "name": "Denton",
+     "mi": 57.5,
+     "page": 3,
+     "leaf": 118,
+     "printed_page": null
+    },
+    {
+     "name": "Tri-States",
+     "mi": 75.2,
+     "page": 4,
+     "leaf": 119,
+     "printed_page": null
+    },
+    {
+     "name": "PORT JERVIS",
+     "mi": 76.4,
+     "page": 4,
+     "leaf": 119,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "",
+   "origin": "Mileage 59.2 on the New York-Port Jervis route",
+   "destination": "Middletown, N. Y.",
+   "total_mi": 61.4,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Mileage 59.2",
+     "mi": 0.0,
+     "page": 5,
+     "note": "start point",
+     "leaf": 120,
+     "printed_page": null
+    },
+    {
+     "name": "MIDDLETOWN",
+     "mi": 2.2,
+     "page": 5,
+     "printed_mi": 61.4,
+     "note": "rebased",
+     "leaf": 120,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "20",
+   "origin": "New York",
+   "destination": "Nyack, N. Y.",
+   "total_mi": 25.5,
+   "reverse_route": "21",
+   "surface": "Macadam and fair-to-good dirt road; many forks and turns.",
+   "complete": true,
+   "places": [
+    {
+     "name": "New York",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 120,
+     "printed_page": null
+    },
+    {
+     "name": "ENGLEWOOD",
+     "mi": 9.5,
+     "page": 7,
+     "leaf": 122,
+     "printed_page": null
+    },
+    {
+     "name": "Tappan",
+     "mi": 19.5,
+     "page": 7,
+     "leaf": 122,
+     "printed_page": null
+    },
+    {
+     "name": "Piermont",
+     "mi": 22.2,
+     "page": 8,
+     "leaf": 123,
+     "printed_page": null
+    },
+    {
+     "name": "NYACK",
+     "mi": 25.5,
+     "page": 8,
+     "leaf": 123,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
