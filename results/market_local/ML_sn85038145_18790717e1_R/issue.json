@@ -1,0 +1,51 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85038145_18790717e1_R",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.26,
+    0.38,
+    0.4,
+    0.49
+   ],
+   "distant": false,
+   "heading": "Wheat.",
+   "market_place": null,
+   "date_text": null,
+   "source_text": null,
+   "note": "Local news item; only price is wheat paid by warehouses",
+   "rows": [
+    {
+     "section": "The warehouses are paying",
+     "commodity_text": "New wheat",
+     "grade_text": null,
+     "price_text": "$1.00",
+     "per_text": "per bushel",
+     "side": "buying",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Washington Court House",
+    "state": "OH",
+    "lat": 39.536561,
+    "lon": -83.43875,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Flagged region p3 r1c2 (x0.44-1.0, y0-0.56) holds only an unpriced grocery ad (Feed the Hungry! staple groceries), announcements and local items; skipped. Page 3 overview checked (pages_without_ocr): 'Wheat.' local item at p3 col 3 gives warehouses paying $1.00 per bushel for new wheat (transcribed). 'Geo. Dahl's Prices' (p3 ~x0.49-0.60, y0.73-0.98) is a store retail price ad, skipped. No wire or securities reports seen."
+}
