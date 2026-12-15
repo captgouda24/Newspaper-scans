@@ -1,0 +1,126 @@
+{
+ "issue": "ML_ga2019233516_18610730e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3078,
+   "ocr_real_words": 0.763,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.766,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3738,
+   "ocr_real_words": 0.771,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.779,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3325,
+   "ocr_real_words": 0.718,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.72,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1158,
+   "ocr_real_words": 0.766,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.076,
+   "ocr_q": 0.766,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "ga2019233516_18610730_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.362,
+    0.739,
+    0.456,
+    0.822
+   ],
+   "ocr_hint": "Marietta Markets.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "ga2019233516",
+  "source_title_id": "2019233516",
+  "source_title": "The Marietta semi-weekly advocate.",
+  "town": "Marietta",
+  "state": "Georgia",
+  "source_issue": "Pga_2019233516e1_18610730",
+  "source_shard": "20261214-140036_00068",
+  "pages": [
+   1,
+   2,
+   3
+  ],
+  "page_urls": {
+   "1": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gu_mariettasemiadvocate_ver01%2Fdata%2F2019233516%2F20194651%2F1861073001%2F0087.jp2/full/2600,/0/default.jpg",
+   "2": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gu_mariettasemiadvocate_ver01%2Fdata%2F2019233516%2F20194651%2F1861073001%2F0088.jp2/full/2600,/0/default.jpg",
+   "3": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gu_mariettasemiadvocate_ver01%2Fdata%2F2019233516%2F20194651%2F1861073001%2F0089.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "2019233516",
+  "county": "Cobb",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/2019233516/1861-07-30/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 2,
+  "regions_added": 0,
+  "cost_usd": 0.00516,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
