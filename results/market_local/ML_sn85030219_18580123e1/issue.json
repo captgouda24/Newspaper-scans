@@ -1,0 +1,67 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85030219_18580123e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.44,
+    0.19,
+    0.57,
+    0.41
+   ],
+   "distant": false,
+   "heading": "Price Current",
+   "market_place": "Lawrence",
+   "date_text": null,
+   "source_text": null,
+   "note": "Corrected weekly Two columns, Lawrence Market and Emporia Market, set under one heading",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Flour",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Potatoes",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Lawrence",
+    "state": "KS",
+    "lat": 38.9716689,
+    "lon": -95.2352501,
+    "miles": 64.8,
+    "tier": "regional",
+    "terminal": false,
+    "cls": "distant"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "notes": "Page 3 has a \"Price Current\" column with a Lawrence Market list and an Emporia Market list. The print is too small to read at overview resolution. I recorded only the Lawrence rows that looked legible, with prices unread. The Emporia Market list (about y 0.29 to 0.41) is not transcribed."
+}
