@@ -1,0 +1,288 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_baskes_gv1024_a92_1910_vol_3_n0082",
+ "type": "bluebook_routes",
+ "archive_id": "baskes_gv1024_a92_1910_vol_3",
+ "title": "Official Automobile Blue Book 1910, vol. 3",
+ "year": 1910,
+ "volume": "3",
+ "region": "NJ, PA, DE, MD and the South (minor OH extension routes)",
+ "leaves": [
+  82,
+  83,
+  84,
+  85,
+  86,
+  87,
+  88,
+  89
+ ],
+ "extra_leaves": [
+  90,
+  91,
+  92
+ ],
+ "none_found": false,
+ "notes": "Route 6A mileages are reckoned from New York in the book; rebased to Springfield as the start point. Routes 10 and 12 have headers only on page 9 or later (EXTRA) and are excluded.",
+ "routes": [
+  {
+   "route": "6",
+   "origin": "New York (Jersey City)",
+   "destination": "Morristown, N. J.",
+   "total_mi": 28.6,
+   "reverse_route": "151",
+   "surface": "Main route from the Jersey City terminal of the Pennsylvania R. R., over the Newark Turnpike, through NEWARK, Irvington, SPRINGFIELD, Chatham and Madison. Supplementary route, Springfield to Morristown via Summit and Bernardsville.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Jersey City",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 84,
+     "printed_page": null
+    },
+    {
+     "name": "Harrison",
+     "mi": null,
+     "page": 4,
+     "leaf": 85,
+     "printed_page": null
+    },
+    {
+     "name": "Newark",
+     "mi": 9.5,
+     "page": 4,
+     "leaf": 85,
+     "printed_page": null
+    },
+    {
+     "name": "Irvington",
+     "mi": 12.9,
+     "page": 4,
+     "leaf": 85,
+     "printed_page": null
+    },
+    {
+     "name": "Springfield",
+     "mi": 17.5,
+     "page": 4,
+     "leaf": 85,
+     "printed_page": null
+    },
+    {
+     "name": "Chatham",
+     "mi": 21.7,
+     "page": 5,
+     "leaf": 86,
+     "printed_page": null
+    },
+    {
+     "name": "Madison",
+     "mi": 23.8,
+     "page": 5,
+     "leaf": 86,
+     "printed_page": null
+    },
+    {
+     "name": "Morristown",
+     "mi": 28.6,
+     "page": 5,
+     "leaf": 86,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "6A",
+   "origin": "Springfield",
+   "destination": "Morristown, N. J.",
+   "total_mi": 41.6,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Springfield",
+     "mi": 0.0,
+     "printed_mi": 17.5,
+     "note": "start point",
+     "page": 5,
+     "leaf": 86,
+     "printed_page": null
+    },
+    {
+     "name": "Summit",
+     "mi": 2.4,
+     "printed_mi": 19.9,
+     "note": "rebased",
+     "page": 6,
+     "leaf": 87,
+     "printed_page": null
+    },
+    {
+     "name": "New Providence",
+     "mi": 5.1,
+     "printed_mi": 22.6,
+     "note": "rebased",
+     "page": 6,
+     "leaf": 87,
+     "printed_page": null
+    },
+    {
+     "name": "Sterling",
+     "mi": 10.5,
+     "printed_mi": 28.0,
+     "note": "rebased",
+     "page": 6,
+     "leaf": 87,
+     "printed_page": null
+    },
+    {
+     "name": "Millington",
+     "mi": 12.3,
+     "printed_mi": 29.8,
+     "note": "rebased",
+     "page": 6,
+     "leaf": 87,
+     "printed_page": null
+    },
+    {
+     "name": "Basking Ridge",
+     "mi": 15.1,
+     "printed_mi": 32.6,
+     "note": "rebased",
+     "page": 6,
+     "leaf": 87,
+     "printed_page": null
+    },
+    {
+     "name": "Bernardsville",
+     "mi": 16.8,
+     "printed_mi": 34.3,
+     "note": "rebased",
+     "page": 6,
+     "leaf": 87,
+     "printed_page": null
+    },
+    {
+     "name": "Morristown",
+     "mi": 24.1,
+     "printed_mi": 41.6,
+     "note": "rebased",
+     "page": 7,
+     "leaf": 88,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "8",
+   "origin": "New York",
+   "destination": "Morristown, N. J.",
+   "total_mi": 42.7,
+   "reverse_route": "154",
+   "surface": "Crossing the Hudson River by the 130th St.-Edgewater ferry; thence up Fort Lee Hill and through HACKENSACK, Rutherford, Belleville, Glen Ridge, Montclair, Caldwell, Denville and Morris Plains, making a New-York-Morristown route not through Newark. Practically all macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Edgewater",
+     "mi": 0.0,
+     "page": 7,
+     "leaf": 88,
+     "printed_page": null
+    },
+    {
+     "name": "Ft. Lee",
+     "mi": 2.1,
+     "page": 7,
+     "leaf": 88,
+     "printed_page": null
+    },
+    {
+     "name": "Hackensack",
+     "mi": 6.6,
+     "page": 8,
+     "leaf": 89,
+     "printed_page": null
+    },
+    {
+     "name": "Hasbrouck Heights",
+     "mi": null,
+     "page": 8,
+     "leaf": 89,
+     "printed_page": null
+    },
+    {
+     "name": "Rutherford",
+     "mi": 11.8,
+     "page": 8,
+     "leaf": 89,
+     "printed_page": null
+    },
+    {
+     "name": "Belleville",
+     "mi": 16.3,
+     "page": 8,
+     "leaf": 89,
+     "printed_page": null
+    },
+    {
+     "name": "Bloomfield",
+     "mi": null,
+     "page": 8,
+     "leaf": 89,
+     "printed_page": null
+    },
+    {
+     "name": "Montclair",
+     "mi": 20.8,
+     "page": 8,
+     "leaf": 89,
+     "printed_page": null
+    },
+    {
+     "name": "Verona",
+     "mi": 22.5,
+     "page": 8,
+     "leaf": 89,
+     "printed_page": null
+    },
+    {
+     "name": "Caldwell",
+     "mi": 24.2,
+     "page": 8,
+     "leaf": 89,
+     "printed_page": null
+    },
+    {
+     "name": "Parsippany",
+     "mi": 32.1,
+     "page": 9,
+     "leaf": 90,
+     "printed_page": null
+    },
+    {
+     "name": "Denville",
+     "mi": 35.6,
+     "page": 9,
+     "leaf": 90,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Tabor",
+     "mi": null,
+     "page": 9,
+     "leaf": 90,
+     "printed_page": null
+    },
+    {
+     "name": "Morristown",
+     "mi": 42.7,
+     "page": 9,
+     "leaf": 90,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
