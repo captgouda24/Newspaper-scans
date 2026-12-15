@@ -1,0 +1,69 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85030287_19130814e1_R",
+ "pages_checked": [
+  1
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.75,
+    0.86,
+    0.9,
+    0.9
+   ],
+   "distant": false,
+   "heading": "Corn is selling for 90 cents per bushel in Hutchinson.",
+   "market_place": "Hutchinson, Kansas",
+   "date_text": "August 14, 1913",
+   "source_text": null,
+   "note": "Short item in running text",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": null,
+     "price_text": "90 cents",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Alfalfa hay",
+     "grade_text": null,
+     "price_text": "$18",
+     "per_text": "per ton",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Prairie hay",
+     "grade_text": null,
+     "price_text": "$15",
+     "per_text": "per ton",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Hutchinson",
+    "state": "KS",
+    "lat": 38.0608445,
+    "lon": -97.9297743,
+    "miles": 142.3,
+    "tier": "regional",
+    "terminal": false,
+    "cls": "distant"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Item also mentions 1893 corn price of 10 cents per bushel (historical, not transcribed as a row)."
+}
