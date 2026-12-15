@@ -1,0 +1,156 @@
+{
+ "issue": "ML_gasn89053500_19060706e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3267,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3384,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5104,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2020,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2657,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.924,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2226,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn89053500_19060706_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.493,
+    0.775,
+    0.85,
+    0.9
+   ],
+   "ocr_hint": "Country Produce.\nDalton, Ga., June 1, 1906.\nWe make the following prices F. 0. WE Ave Here to Give",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn89053500",
+  "source_title_id": "sn89053500",
+  "source_title": "The Murray news.",
+  "town": "Spring Place",
+  "state": "Georgia",
+  "source_issue": "Pga_sn89053500e1_19060706",
+  "source_shard": "20261215-045340_00130",
+  "pages": [
+   4,
+   5,
+   6
+  ],
+  "page_urls": {
+   "4": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gu_spmurraynews01_ver01%2Fdata%2Fsn89053500%2F11010039%2F1906070601%2F0537.jp2/full/2600,/0/default.jpg",
+   "5": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gu_spmurraynews01_ver01%2Fdata%2Fsn89053500%2F11010039%2F1906070601%2F0538.jp2/full/2600,/0/default.jpg",
+   "6": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gu_spmurraynews01_ver01%2Fdata%2Fsn89053500%2F11010039%2F1906070601%2F0539.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn89053500",
+  "county": "Murray",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn89053500/1906-07-06/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   5
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 2,
+  "regions_added": 0,
+  "cost_usd": 0.00513,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
