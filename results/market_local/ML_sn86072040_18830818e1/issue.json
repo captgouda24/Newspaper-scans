@@ -1,0 +1,78 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn86072040_18830818e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.14,
+    0.34,
+    0.255,
+    0.63
+   ],
+   "distant": false,
+   "heading": "The Wheat Market.",
+   "market_place": null,
+   "date_text": null,
+   "source_text": null,
+   "note": "Prose article on the local (Walla Walla) wheat market; prices in running text. Predictions of 70 cents to open the market not transcribed.",
+   "rows": [
+    {
+     "section": "Prices offered to farmers (local speculator)",
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "64",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": "Prices offered to farmers (miller)",
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "66[½]",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": "\"flyers\" opened at",
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "57",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "\"flyers\" now run up as high as",
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "62 cents",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Walla Walla",
+    "state": "WA",
+    "lat": 46.065552,
+    "lon": -118.333644,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Zoom fetch failed (loc.gov 503, retrying); read from the pre-existing screen quadrants q_r1c1/q_r2c1 of page 3. Rest of flagged regions: county commissioners' bills, tax levy, articles, no market tables. Miller's figure fraction uncertain (66½ read)."
+}
