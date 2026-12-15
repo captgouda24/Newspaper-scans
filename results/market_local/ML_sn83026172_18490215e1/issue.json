@@ -1,0 +1,69 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn83026172_18490215e1",
+ "pages_checked": [
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.21,
+    0.56,
+    0.375,
+    0.59
+   ],
+   "distant": false,
+   "heading": null,
+   "market_place": "Georgetown",
+   "date_text": "yesterday",
+   "source_text": null,
+   "note": "Short news item: 'At auction, in Georgetown, yesterday, a small cargo of Muscovado Sugars sold at $4.65 or $4.80; Molasses 21½ a 23; and 100 bags Rio Coffee were taken at $6.05.'",
+   "rows": [
+    {
+     "section": "At auction",
+     "commodity_text": "Sugars",
+     "grade_text": "Muscovado",
+     "price_text": "$4.65 or $4.80",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "At auction",
+     "commodity_text": "Molasses",
+     "grade_text": null,
+     "price_text": "21½ a 23",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "At auction",
+     "commodity_text": "Coffee",
+     "grade_text": "Rio",
+     "price_text": "$6.05",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Washington",
+    "state": "DC",
+    "lat": 38.8920621,
+    "lon": -77.0199124,
+    "miles": 2.5,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "No zooms pre-fetched; read page 4 region from existing screen overview and quadrant images (legible). Region also holds 'Glasgow Annual Iron Report' (Scotch pig iron prices in shillings, export table) - iron trade, not farm produce, foreign; not transcribed. Page 4 listed in pages_without_ocr though regions.json says ocr true."
+}
