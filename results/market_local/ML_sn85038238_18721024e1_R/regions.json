@@ -1,0 +1,153 @@
+{
+ "issue": "ML_sn85038238_18721024e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10857,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.007,
+   "ocr_q": 0.944,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038238:00296028812:1872102401:0476"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8045,
+   "ocr_real_words": 0.832,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.82,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038238:00296028812:1872102401:0477"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8187,
+   "ocr_real_words": 0.83,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.128,
+   "ocr_q": 0.814,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038238:00296028812:1872102401:0478"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10731,
+   "ocr_real_words": 0.847,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.833,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038238:00296028812:1872102401:0479"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038238_18721024_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.142,
+    0.813,
+    0.266,
+    0.913
+   ],
+   "ocr_hint": "milch cows, 3 two year old steers, 8\nyearling steers, & spring calves, 6\nbrood Chester White Sows, 70 young\nhogs, 1 Champion Mowing' Machine,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038238_18721024_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.738,
+    0.04,
+    0.849,
+    0.14
+   ],
+   "ocr_hint": "GOOD MARKETS.\nTHK KORTHERN PACIFIC RATI-",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038238_18721024_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.0,
+    0.0,
+    0.56,
+    0.56
+   ],
+   "ocr_hint": "haiku screen: r1c1",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  },
+  {
+   "page_id": "sn85038238_18721024_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.0,
+    0.44,
+    0.56,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c1",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  2
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2
+  ],
+  "failed": [
+   1,
+   3,
+   4
+  ],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 2,
+  "cost_usd": 0.00195,
+  "audit": false,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
