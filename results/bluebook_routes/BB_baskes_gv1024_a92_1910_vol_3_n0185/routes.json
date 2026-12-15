@@ -1,0 +1,154 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_baskes_gv1024_a92_1910_vol_3_n0185",
+ "type": "bluebook_routes",
+ "archive_id": "baskes_gv1024_a92_1910_vol_3",
+ "title": "Official Automobile Blue Book 1910, vol. 3",
+ "year": 1910,
+ "volume": "3",
+ "region": "NJ, PA, DE, MD and the South (minor OH extension routes)",
+ "leaves": [
+  185,
+  186,
+  187,
+  188,
+  189,
+  190
+ ],
+ "extra_leaves": [
+  191,
+  192,
+  193
+ ],
+ "none_found": false,
+ "notes": "Route 75 ends at 25.5 m by connecting with the Wanaque Valley route (already given), so no entry reaches the 53.7 total. Route 80 is a circuit with no origin/destination printed in its header; Columbus Circle used for both. Route 80 continues onto page 7 (extra), ending at Columbus Circle 57.3. Route 81 header is on page 7 (extra) and is omitted.",
+ "routes": [
+  {
+   "route": "75",
+   "origin": "Greenwood Lake",
+   "destination": "New York",
+   "total_mi": 53.7,
+   "reverse_route": "",
+   "surface": "(Narrow and rough roads for about 4 miles along west side of lake; then mostly good macadam to New York.)",
+   "complete": false,
+   "places": [
+    {
+     "name": "Greenwood Lake",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 185,
+     "printed_page": null
+    },
+    {
+     "name": "W. Milford",
+     "mi": 8.4,
+     "page": 1,
+     "leaf": 185,
+     "printed_page": null
+    },
+    {
+     "name": "Newfoundland",
+     "mi": 15.7,
+     "page": 1,
+     "leaf": 185,
+     "printed_page": null
+    },
+    {
+     "name": "Bloomingdale",
+     "mi": 23.2,
+     "page": 1,
+     "leaf": 185,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "80",
+   "origin": "Columbus Circle",
+   "destination": "Columbus Circle",
+   "total_mi": 57.3,
+   "reverse_route": "",
+   "surface": "(Mostly good macadam, except for short distances on streets of cities passed through.)",
+   "complete": true,
+   "places": [
+    {
+     "name": "Columbus Circle",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 186,
+     "printed_page": null
+    },
+    {
+     "name": "Fort Lee",
+     "mi": 6.0,
+     "page": 2,
+     "leaf": 186,
+     "printed_page": null
+    },
+    {
+     "name": "Hackensack",
+     "mi": 10.8,
+     "page": 3,
+     "leaf": 187,
+     "printed_page": null
+    },
+    {
+     "name": "Arcola",
+     "mi": 14.8,
+     "page": 3,
+     "leaf": 187,
+     "printed_page": null
+    },
+    {
+     "name": "Passaic",
+     "mi": 21.2,
+     "page": 3,
+     "leaf": 187,
+     "printed_page": null
+    },
+    {
+     "name": "Newark",
+     "mi": 30.7,
+     "page": 4,
+     "leaf": 188,
+     "printed_page": null
+    },
+    {
+     "name": "Elizabeth",
+     "mi": 37.2,
+     "page": 4,
+     "leaf": 188,
+     "printed_page": null
+    },
+    {
+     "name": "Graniteville",
+     "mi": 42.9,
+     "page": 6,
+     "leaf": 190,
+     "printed_page": null
+    },
+    {
+     "name": "Port Richmond, S. I.",
+     "mi": 44.4,
+     "page": 6,
+     "leaf": 190,
+     "printed_page": null
+    },
+    {
+     "name": "Jersey City",
+     "mi": 53.4,
+     "page": 7,
+     "leaf": 191,
+     "printed_page": null
+    },
+    {
+     "name": "Columbus Circle",
+     "mi": 57.3,
+     "page": 7,
+     "leaf": 191,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
