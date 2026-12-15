@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn85033153_18680618e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8001,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.857,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7517,
+   "ocr_real_words": 0.947,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.95,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7588,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.873,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 12083,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.938,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85033153_18680618_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.522,
+    0.748,
+    0.621,
+    0.899
+   ],
+   "ocr_hint": "TIMOTHY SEED\u2014$2,2a\nRAPE SEED \u2014$2.00i>;i.00\nFLAX SEED \u201451,00(0,1,75\nPOTATOES\u2014SOf\u00aeOOc\nEGOS, per dozen \u201414;olloots\nBUTTER, per lb\u20142s@3oesl\nFLOUR, winter, per hi.\u20145",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.006,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
