@@ -1,0 +1,113 @@
+{
+ "issue": "ML_sn96061150_18840216e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4058,
+   "ocr_real_words": 0.821,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.785,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:oru:batch_oru_iraryan_ver02:data:sn96061150:00200298226:1884021601:0148"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2725,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.866,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:oru:batch_oru_iraryan_ver02:data:sn96061150:00200298226:1884021601:0149"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5434,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.872,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:oru:batch_oru_iraryan_ver02:data:sn96061150:00200298226:1884021601:0150"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4173,
+   "ocr_real_words": 0.804,
+   "ocr_clean": 0.931,
+   "ocr_digits": 0.08,
+   "ocr_q": 0.764,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:oru:batch_oru_iraryan_ver02:data:sn96061150:00200298226:1884021601:0151"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn96061150_18840216_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.183,
+    0.411,
+    0.327,
+    0.537
+   ],
+   "ocr_hint": "Country Produce, Etc.\njyConsIgnment Solicited-and 'Advances\nSpecial Auction Sale",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn96061150_18840216_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.619,
+    0.244,
+    0.678,
+    0.328
+   ],
+   "ocr_hint": "MARKETS.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   4
+  ],
+  "failed": [
+   1,
+   3
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00376,
+  "audit": true,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
