@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn85038180_18580204e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6351,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6565,
+   "ocr_real_words": 0.818,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.803,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7549,
+   "ocr_real_words": 0.792,
+   "ocr_clean": 0.928,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.751,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5769,
+   "ocr_real_words": 0.784,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.761,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038180_18580204_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.047,
+    0.125,
+    0.128,
+    0.223
+   ],
+   "ocr_hint": "Flour $3.75 to $4,00.\nWh it at GO to 65c.\nBeans, (white) 80c.\nOats 25c.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038180_18580204_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.682,
+    0.187,
+    0.823,
+    0.324
+   ],
+   "ocr_hint": "Produce taken in exchange for Goods.\nCash paid for Wheat and Beef Ilidos.\nEgTI have in my employ the most competent\npractical Tailor, Mr. I. S. Evnus of this pl",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0062,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
