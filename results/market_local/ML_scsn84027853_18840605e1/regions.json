@@ -1,0 +1,114 @@
+{
+ "issue": "ML_scsn84027853_18840605e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8731,
+   "ocr_real_words": 0.726,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.72,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5958,
+   "ocr_real_words": 0.793,
+   "ocr_clean": 0.93,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.753,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7398,
+   "ocr_real_words": 0.809,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.785,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5102,
+   "ocr_real_words": 0.721,
+   "ocr_clean": 0.929,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.684,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "scsn84027853_18840605_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.82,
+    0.081,
+    0.973,
+    0.177
+   ],
+   "ocr_hint": "Produce\nNew Orleans Molasses",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "sc",
+  "host": "historicnewspapers.sc.edu",
+  "title_id": "scsn84027853",
+  "source_title_id": "sn84027853",
+  "source_title": "The Kershaw gazette.",
+  "town": "Camden",
+  "state": "South Carolina",
+  "source_issue": "Psc_sn84027853e1_18840605",
+  "source_shard": "20261215-065015_00027",
+  "pages": [
+   2
+  ],
+  "page_urls": {
+   "2": "https://historicnewspapers.sc.edu/lccn/sn84027853/1884-06-05/ed-1/seq-2.jp2"
+  },
+  "lccn": "sn84027853",
+  "county": "Kershaw",
+  "ark": "sn84027853e1",
+  "item_url": "",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00173,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

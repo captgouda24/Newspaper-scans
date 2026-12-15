@@ -1,0 +1,136 @@
+{
+ "issue": "ML_oksn97070115_19160107e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3587,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.91,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc950946/m1/1"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 1708,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc950946/m1/2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1286,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.061,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc950946/m1/3"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 1409,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc950946/m1/4"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "oksn97070115_19160107_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.383,
+    0.767,
+    0.501,
+    0.861
+   ],
+   "ocr_hint": "APACHE PRODUCE CO\nGeo W Young",
+   "distant_hint": false
+  },
+  {
+   "page_id": "oksn97070115_19160107_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.392,
+    0.912,
+    0.507,
+    1
+   ],
+   "ocr_hint": "APACHE PRODUCE CO\nGoo W Young",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ok",
+  "host": "gateway.okhistory.org",
+  "title_id": "oksn97070115",
+  "source_title_id": "sn97070115",
+  "source_title": "The Week's Review",
+  "town": "Apache",
+  "state": "Oklahoma",
+  "source_issue": "Pok_metadc950946_19160107",
+  "source_shard": "20261215-071556_00093",
+  "pages": [
+   2,
+   4
+  ],
+  "page_urls": {
+   "2": "https://gateway.okhistory.org/iiif/ark:/67531/metadc950946/m1/2/full/max/0/default.jpg",
+   "4": "https://gateway.okhistory.org/iiif/ark:/67531/metadc950946/m1/4/full/max/0/default.jpg"
+  },
+  "lccn": "sn97070115",
+  "county": "Caddo County",
+  "ark": "metadc950946",
+  "item_url": "",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2,
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00442,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
