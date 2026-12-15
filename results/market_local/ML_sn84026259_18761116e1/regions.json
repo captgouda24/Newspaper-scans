@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn84026259_18761116e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7735,
+   "ocr_real_words": 0.95,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.966,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:pst:batch_pst_deike_ver01:data:sn84026259:00280776099:1876111601:0042"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5631,
+   "ocr_real_words": 0.829,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.811,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:pst:batch_pst_deike_ver01:data:sn84026259:00280776099:1876111601:0043"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5678,
+   "ocr_real_words": 0.856,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.069,
+   "ocr_q": 0.842,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:pst:batch_pst_deike_ver01:data:sn84026259:00280776099:1876111601:0044"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7062,
+   "ocr_real_words": 0.766,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.73,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:pst:batch_pst_deike_ver01:data:sn84026259:00280776099:1876111601:0045"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84026259_18761116_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.05,
+    0.725,
+    0.176,
+    0.841
+   ],
+   "ocr_hint": "QUOTATIONS\nBANKERS AND BROKERS,\nNo. 42 South Tliird Street.\nPhiladelphia, Nov. 24th. 1876\nBID. ASKKU",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84026259_18761116_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.304,
+    0.709,
+    0.446,
+    0.968
+   ],
+   "ocr_hint": "Cotton Middling ilk, a 11\nflour Extra Woatern 80 J a 75\nState Extra s 70 m t co\nWheat Bed W astern 1 88 n 1 M\nMo. g Sprliij 1 as l .\nBye mat.. M (A E8\nBarley 8t",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00624,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
