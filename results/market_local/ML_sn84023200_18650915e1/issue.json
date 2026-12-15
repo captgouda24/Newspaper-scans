@@ -1,0 +1,16 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84023200_18650915e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "notes": "NOT READ: no page images available. regions.json has no regions; the loc.gov issue lookup failed for all 4 pages, and the haiku screen could not fetch page 2's image. Fetching page 2's overview (rule 4) failed after 5 retries on HTTP 429 (loc.gov rate limit). No page was seen, so the empty reports list does not mean the issue has no market report. This issue needs to be read again once loc.gov answers."
+}
