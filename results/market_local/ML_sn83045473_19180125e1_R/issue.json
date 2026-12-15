@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn83045473_19180125e1_R",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: no regions; all 8 pages in pages_without_ocr (foreign-language Norwegian paper, Haiku screen failed: page image not fetched). Rule-4 overview fetch for page 1 failed after 5 retries with loc.gov HTTP 429 (Too Many Requests); a bulk fetch of pages 1-8 was denied permission. No page image was seen, so the empty reports mean the issue was not checked, not that it has no market report. Needs a re-run once loc.gov serves images."
+}
