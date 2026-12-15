@@ -1,0 +1,114 @@
+{
+ "issue": "ML_sn84026522_18690819e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7257,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7916,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.903,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 7558,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.863,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6821,
+   "ocr_real_words": 0.829,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.805,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84026522_18690819_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.372,
+    0.22,
+    0.499,
+    0.496
+   ],
+   "ocr_hint": "Tarboro' Market.\nTarboro', August isf.9.\nCotton 29o\nCorn Per bush &rc\nLjacox Shoulders $S lt 19e\nSides 20.\nHams , 25c\nFlour .$\"($$12\nMeal Per bushel.... 90c\nEgg",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84026522_18690819_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.651,
+    0.575,
+    0.725,
+    0.684
+   ],
+   "ocr_hint": "ERN MARKETS and\nme i I. im vjAOODit\nSri'ElllOR to any\nmade by other deal\ners.\nSuperior Riveted\nTin Ware, (all of niv",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00316,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3,
+   4
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
