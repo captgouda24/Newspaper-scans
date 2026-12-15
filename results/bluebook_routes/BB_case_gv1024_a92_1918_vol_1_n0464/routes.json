@@ -1,0 +1,261 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1918_vol_1_n0464",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1918_vol_1",
+ "title": "Official Automobile Blue Book 1918, vol. 1",
+ "year": 1918,
+ "volume": "1",
+ "region": "New York State and Adjacent Canada",
+ "leaves": [
+  464,
+  465,
+  466,
+  467,
+  468,
+  469
+ ],
+ "extra_leaves": [
+  470,
+  471,
+  472
+ ],
+ "none_found": false,
+ "notes": "Note route 241a (Ausable Chasm to Port Kent) has no printed 'Mileage' start; its figures continue Route 241 (41.2-44.7), so rebased. Port Kent-Burlington Ferry (44.7) not listed as a place.",
+ "routes": [
+  {
+   "route": "240a",
+   "origin": "Keene",
+   "destination": "Lake Placid",
+   "total_mi": 15.2,
+   "reverse_route": "275",
+   "surface": "Via Cascade Lake—shorter, but dirt road; narrow and winding.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Keene",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 464,
+     "printed_page": null
+    },
+    {
+     "name": "Newman",
+     "mi": 14.5,
+     "page": 1,
+     "leaf": 464,
+     "printed_page": null
+    },
+    {
+     "name": "Lake Placid",
+     "mi": 15.2,
+     "page": 1,
+     "leaf": 464,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "241",
+   "origin": "Elizabethtown, N. Y.",
+   "destination": "Plattsburg, N. Y.",
+   "total_mi": 54.4,
+   "reverse_route": "267",
+   "surface": "Via Keene, Upper Jay and Ausable Forks. All State macadam. A very picturesque trip, traversing, as it does, some of the most beautiful country in the Adirondacks. Longer but much better than Route 242 from Elizabethtown to Keeseville.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Elizabethtown",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 464,
+     "printed_page": null
+    },
+    {
+     "name": "Keene",
+     "mi": 12.1,
+     "page": 1,
+     "leaf": 464,
+     "printed_page": null
+    },
+    {
+     "name": "Upper Jay",
+     "mi": 18.2,
+     "page": 1,
+     "leaf": 464,
+     "printed_page": null
+    },
+    {
+     "name": "Jay",
+     "mi": 21.8,
+     "page": 1,
+     "leaf": 464,
+     "printed_page": null
+    },
+    {
+     "name": "Ausable Forks",
+     "mi": 28.0,
+     "page": 2,
+     "leaf": 465,
+     "printed_page": null
+    },
+    {
+     "name": "Clintonville",
+     "mi": 33.3,
+     "page": 2,
+     "leaf": 465,
+     "printed_page": null
+    },
+    {
+     "name": "Keeseville",
+     "mi": 39.2,
+     "page": 2,
+     "leaf": 465,
+     "printed_page": null
+    },
+    {
+     "name": "Ausable Chasm",
+     "mi": 41.2,
+     "page": 3,
+     "leaf": 466,
+     "printed_page": null
+    },
+    {
+     "name": "Plattsburg",
+     "mi": 54.4,
+     "page": 5,
+     "leaf": 468,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "241a",
+   "origin": "Ausable Chasm",
+   "destination": "Port Kent",
+   "total_mi": 3.5,
+   "reverse_route": "267",
+   "surface": "Connection to Port Kent, where ferry may be taken to Burlington for points in New England.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Ausable Chasm",
+     "mi": 0.0,
+     "page": 6,
+     "note": "start point",
+     "printed_mi": 41.2,
+     "leaf": 469,
+     "printed_page": null
+    },
+    {
+     "name": "Port Kent",
+     "mi": 3.2,
+     "page": 6,
+     "note": "rebased",
+     "printed_mi": 44.4,
+     "leaf": 469,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "242",
+   "origin": "Elizabethtown, N. Y.",
+   "destination": "Keeseville, N. Y.",
+   "total_mi": 21.8,
+   "reverse_route": "268",
+   "surface": "Via Lewis. 3 miles macadam; balance gravel and dirt; good in dry weather. Better way is via Route 241, which is all macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Elizabethtown",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 469,
+     "printed_page": null
+    },
+    {
+     "name": "Lewis",
+     "mi": 4.8,
+     "page": 6,
+     "leaf": 469,
+     "printed_page": null
+    },
+    {
+     "name": "Keeseville",
+     "mi": 21.8,
+     "page": 6,
+     "leaf": 469,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "243",
+   "origin": "Elizabethtown, N. Y.",
+   "destination": "Lake George, N. Y.",
+   "total_mi": 67.7,
+   "reverse_route": "223",
+   "surface": "Via Schroon Lake and Chestertown. All State macadam. This is main trunk line to Central and Eastern New York, connecting at Lake George for routes South and East into New England.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Elizabethtown",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 469,
+     "printed_page": null
+    },
+    {
+     "name": "Schroon River",
+     "mi": 22.2,
+     "page": 6,
+     "leaf": 469,
+     "printed_page": null
+    },
+    {
+     "name": "Schroon Lake",
+     "mi": 31.5,
+     "page": 6,
+     "leaf": 469,
+     "printed_page": null
+    },
+    {
+     "name": "Taylor's-on-Schroon",
+     "mi": 37.1,
+     "page": 6,
+     "leaf": 469,
+     "printed_page": null
+    },
+    {
+     "name": "Pottersville",
+     "mi": 40.8,
+     "page": 7,
+     "leaf": 470,
+     "printed_page": null
+    },
+    {
+     "name": "Chestertown",
+     "mi": 49.7,
+     "page": 7,
+     "leaf": 470,
+     "printed_page": null
+    },
+    {
+     "name": "Warrensburg",
+     "mi": 61.6,
+     "page": 7,
+     "leaf": 470,
+     "printed_page": null
+    },
+    {
+     "name": "Lake George",
+     "mi": 67.7,
+     "page": 7,
+     "leaf": 470,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
