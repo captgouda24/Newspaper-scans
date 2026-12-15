@@ -1,0 +1,130 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85033123_18600920e1",
+ "pages_checked": [
+  2
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.62,
+    0.67,
+    0.73,
+    0.74
+   ],
+   "distant": false,
+   "heading": "COMMERCIAL. GRAIN MARKET.",
+   "market_place": "Kenosha",
+   "date_text": "September 20, 1860",
+   "source_text": "Office of the Kenosha Telegraph",
+   "note": "Text report; grain market and provisions in running text. Spring wheat 8@82 (as printed \"8 0@82\"? read as 8[0]@82).",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "spring",
+     "price_text": "8[0]@82",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "extra club, for milling",
+     "price_text": "1a2 cts. higher",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Barley",
+     "grade_text": "prime",
+     "price_text": "6[0]@65",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": "20 cts.",
+     "per_text": "for the local trade",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": "11a12 cts.",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Eggs",
+     "grade_text": null,
+     "price_text": "8a9",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Potatoes",
+     "grade_text": null,
+     "price_text": "2[5] cts.",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Kenosha",
+    "state": "WI",
+    "lat": 42.588079,
+    "lon": -87.822877,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.43,
+    0.34,
+    0.73,
+    0.37
+   ],
+   "distant": true,
+   "heading": "LATER FROM EUROPE",
+   "market_place": "Liverpool",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Liverpool",
+    "state": null,
+    "lat": null,
+    "lon": null,
+    "miles": null,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": []
+ },
+ "notes": "Last line (Later from Europe) is a news article on breadstuffs decline, not a price table; flagged W in error-prone fashion and may be ignorable."
+}
