@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn86069162_19130110e1_R",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: Bash permission denied, so the region zooms could not be fetched (fetch_page_tiles.py), and no pre-fetched images could be found. No images were viewed, so pages_checked is empty and reports is empty only because nothing was read; do not take this as 'no market report'. The OCR hints suggest p1 region [0.437,0.242,0.558,0.35] is a local sale/price item (horse $111, cows $45-$57, hogs $9.75-$14.25 per head, corn $2.50 per bbl?), and p2 region [0.478,0.288,0.595,0.391] is a local livestock-trade item (cattle 500-600 lbs, Winchester 30 head at 8 1/2c?). Needs re-reading with image access."
+}

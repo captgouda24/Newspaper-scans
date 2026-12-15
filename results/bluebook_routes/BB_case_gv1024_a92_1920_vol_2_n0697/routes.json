@@ -1,0 +1,503 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1920_vol_2_n0697",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1920_vol_2",
+ "title": "Official Automobile Blue Book 1920, vol. 2",
+ "year": 1920,
+ "volume": "2",
+ "region": "New England",
+ "leaves": [
+  697,
+  698,
+  699,
+  700,
+  701,
+  702
+ ],
+ "extra_leaves": [
+  703,
+  704,
+  705
+ ],
+ "none_found": false,
+ "notes": "Route 479 mileage reset at Ipswich (37.4); Route 484 ends on extra page 7.",
+ "routes": [
+  {
+   "route": "478a",
+   "origin": "Portsmouth",
+   "destination": "Newcastle-by-the-Sea",
+   "total_mi": 4.4,
+   "reverse_route": "",
+   "surface": "A short trip around the bay to this historic resort, on macadam roads.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Portsmouth",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 697,
+     "printed_page": null
+    },
+    {
+     "name": "Newcastle-by-the-Sea",
+     "mi": 4.4,
+     "page": 1,
+     "leaf": 697,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "478b",
+   "origin": "Salem",
+   "destination": "Swampscott, Mass.",
+   "total_mi": 9.0,
+   "reverse_route": "291",
+   "surface": "A short connection via Marblehead.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Salem",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 697,
+     "printed_page": null
+    },
+    {
+     "name": "Marblehead",
+     "mi": 4.0,
+     "page": 1,
+     "leaf": 697,
+     "printed_page": null
+    },
+    {
+     "name": "Swampscott",
+     "mi": 9.0,
+     "page": 1,
+     "leaf": 697,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "478c",
+   "origin": "Mileage 53.2",
+   "destination": "Lynn, Mass.",
+   "total_mi": 3.1,
+   "reverse_route": "291",
+   "surface": "A short connection avoiding the shore, for those making a quick trip and desiring to avoid congestion.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Mileage 53.2",
+     "mi": 0.0,
+     "page": 1,
+     "note": "start point",
+     "leaf": 697,
+     "printed_page": null
+    },
+    {
+     "name": "Swampscott",
+     "mi": 1.9,
+     "page": 1,
+     "printed_mi": 55.1,
+     "note": "rebased",
+     "leaf": 697,
+     "printed_page": null
+    },
+    {
+     "name": "Lynn",
+     "mi": 3.1,
+     "page": 1,
+     "printed_mi": 56.3,
+     "note": "rebased",
+     "leaf": 697,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "478d",
+   "origin": "Lynn",
+   "destination": "Nahant, Mass.",
+   "total_mi": 3.0,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Lynn",
+     "mi": 0.0,
+     "page": 1,
+     "note": "start point",
+     "leaf": 697,
+     "printed_page": null
+    },
+    {
+     "name": "Nahant",
+     "mi": 3.0,
+     "page": 1,
+     "printed_mi": 60.3,
+     "note": "rebased",
+     "leaf": 697,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "478e",
+   "origin": "Revere Beach",
+   "destination": "Winthrop Highlands, Mass.",
+   "total_mi": 1.8,
+   "reverse_route": "",
+   "surface": "Macadam all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Revere Beach",
+     "mi": 0.0,
+     "page": 1,
+     "printed_mi": 63.0,
+     "note": "start point",
+     "leaf": 697,
+     "printed_page": null
+    },
+    {
+     "name": "Winthrop Highlands",
+     "mi": 1.8,
+     "page": 1,
+     "printed_mi": 64.8,
+     "note": "rebased",
+     "leaf": 697,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "478f",
+   "origin": "Mileage 60.0",
+   "destination": "63.4",
+   "total_mi": 3.4,
+   "reverse_route": "291",
+   "surface": "Owing to restrictions on travel thru Revere Beach, from 2 p. m. to 11 p. m. Sunday, from June 17th to Labor day, tourists following this route at that time must use this note.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Mileage 60.0",
+     "mi": 0.0,
+     "page": 1,
+     "note": "start point",
+     "leaf": 697,
+     "printed_page": null
+    },
+    {
+     "name": "Revere",
+     "mi": 2.8,
+     "page": 2,
+     "printed_mi": 62.8,
+     "note": "rebased",
+     "leaf": 698,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "479",
+   "origin": "Portsmouth, N. H.",
+   "destination": "Gloucester, Mass.",
+   "total_mi": 49.8,
+   "reverse_route": "299",
+   "surface": "Via Hampton, Newburyport and Ipswich. Gravel and macadam roads all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Portsmouth",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 698,
+     "printed_page": null
+    },
+    {
+     "name": "Ipswich",
+     "mi": 37.4,
+     "page": 2,
+     "printed_mi": 0.0,
+     "note": "reset",
+     "leaf": 698,
+     "printed_page": null
+    },
+    {
+     "name": "Essex",
+     "mi": 42.8,
+     "page": 2,
+     "printed_mi": 5.4,
+     "note": "reset",
+     "leaf": 698,
+     "printed_page": null
+    },
+    {
+     "name": "West Gloucester",
+     "mi": 46.5,
+     "page": 2,
+     "printed_mi": 9.1,
+     "note": "reset",
+     "leaf": 698,
+     "printed_page": null
+    },
+    {
+     "name": "Gloucester",
+     "mi": 49.8,
+     "page": 2,
+     "printed_mi": 12.4,
+     "note": "reset",
+     "leaf": 698,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "480",
+   "origin": "Gloucester",
+   "destination": "Boston, Mass.",
+   "total_mi": 38.5,
+   "reverse_route": "294",
+   "surface": "Via Beverly Farm, Salem, Lynn and Everett. Macadam all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Gloucester",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 699,
+     "printed_page": null
+    },
+    {
+     "name": "Magnolia",
+     "mi": 3.6,
+     "page": 3,
+     "leaf": 699,
+     "printed_page": null
+    },
+    {
+     "name": "Manchester-by-the-Sea",
+     "mi": 7.0,
+     "page": 3,
+     "leaf": 699,
+     "printed_page": null
+    },
+    {
+     "name": "Beverly Farm",
+     "mi": 9.7,
+     "page": 3,
+     "leaf": 699,
+     "printed_page": null
+    },
+    {
+     "name": "Prides",
+     "mi": 10.6,
+     "page": 3,
+     "leaf": 699,
+     "printed_page": null
+    },
+    {
+     "name": "Beverly",
+     "mi": 14.0,
+     "page": 3,
+     "leaf": 699,
+     "printed_page": null
+    },
+    {
+     "name": "Salem",
+     "mi": 15.5,
+     "page": 3,
+     "leaf": 699,
+     "printed_page": null
+    },
+    {
+     "name": "Boston",
+     "mi": 38.5,
+     "page": 3,
+     "leaf": 699,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "482",
+   "origin": "Lynn",
+   "destination": "Worcester, Mass.",
+   "total_mi": 54.0,
+   "reverse_route": "343",
+   "surface": "Via Revere Beach, Arlington, Waltham, Weston and Marlboro. All macadam and pavement. Thru a thickly settled section to Waltham, then thru a rolling and hilly farming country to Worcester.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Lynn",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 700,
+     "printed_page": null
+    },
+    {
+     "name": "Revere Beach",
+     "mi": 4.8,
+     "page": 4,
+     "leaf": 700,
+     "printed_page": null
+    },
+    {
+     "name": "Chelsea",
+     "mi": 7.6,
+     "page": 4,
+     "leaf": 700,
+     "printed_page": null
+    },
+    {
+     "name": "Malden",
+     "mi": 13.0,
+     "page": 4,
+     "leaf": 700,
+     "printed_page": null
+    },
+    {
+     "name": "Arlington",
+     "mi": 15.7,
+     "page": 4,
+     "leaf": 700,
+     "printed_page": null
+    },
+    {
+     "name": "Belmont",
+     "mi": 17.6,
+     "page": 4,
+     "leaf": 700,
+     "printed_page": null
+    },
+    {
+     "name": "Waltham",
+     "mi": 21.1,
+     "page": 5,
+     "leaf": 701,
+     "printed_page": null
+    },
+    {
+     "name": "Weston",
+     "mi": 24.3,
+     "page": 5,
+     "leaf": 701,
+     "printed_page": null
+    },
+    {
+     "name": "Worcester",
+     "mi": 54.0,
+     "page": 5,
+     "leaf": 701,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "484",
+   "origin": "Portsmouth, N. H.",
+   "destination": "Boston, Mass.",
+   "total_mi": 57.9,
+   "reverse_route": "292",
+   "surface": "Via Newburyport Turnpike, Hampton, Newburyport, Lynnfield and Everett. All macadam thru a rolling farming country with occasional wooded stretches. Not as scenic a trip as Route 478, but 15 miles shorter and is best way for a quick trip between the two cities.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Portsmouth",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 701,
+     "printed_page": null
+    },
+    {
+     "name": "Hampton",
+     "mi": 10.8,
+     "page": 5,
+     "leaf": 701,
+     "printed_page": null
+    },
+    {
+     "name": "Hampton Falls",
+     "mi": 13.3,
+     "page": 6,
+     "leaf": 702,
+     "printed_page": null
+    },
+    {
+     "name": "Seabrook",
+     "mi": 14.8,
+     "page": 6,
+     "leaf": 702,
+     "printed_page": null
+    },
+    {
+     "name": "Smithtown",
+     "mi": 16.1,
+     "page": 6,
+     "leaf": 702,
+     "printed_page": null
+    },
+    {
+     "name": "Salisbury",
+     "mi": 18.9,
+     "page": 6,
+     "leaf": 702,
+     "printed_page": null
+    },
+    {
+     "name": "Newburyport",
+     "mi": 21.4,
+     "page": 6,
+     "leaf": 702,
+     "printed_page": null
+    },
+    {
+     "name": "Topsfield",
+     "mi": 34.7,
+     "page": 6,
+     "leaf": 702,
+     "printed_page": null
+    },
+    {
+     "name": "Lynnfield",
+     "mi": 43.0,
+     "page": 6,
+     "leaf": 702,
+     "printed_page": null
+    },
+    {
+     "name": "Everett",
+     "mi": 51.3,
+     "page": 6,
+     "leaf": 702,
+     "printed_page": null
+    },
+    {
+     "name": "Somerville",
+     "mi": 54.9,
+     "page": 6,
+     "leaf": 702,
+     "printed_page": null
+    },
+    {
+     "name": "Cambridge",
+     "mi": 56.1,
+     "page": 6,
+     "leaf": 702,
+     "printed_page": null
+    },
+    {
+     "name": "Boston",
+     "mi": 57.9,
+     "page": 7,
+     "leaf": 703,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
