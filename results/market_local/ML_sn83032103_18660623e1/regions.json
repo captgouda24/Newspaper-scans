@@ -1,0 +1,98 @@
+{
+ "issue": "ML_sn83032103_18660623e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9185,
+   "ocr_real_words": 0.945,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.949,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10143,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.941,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6009,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8131,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83032103_18660623_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.608,
+    0.328,
+    0.736,
+    0.452
+   ],
+   "ocr_hint": "CA PS and STRAW GOODS. ma 26.\nW. Wheat $3 00 cts. Potatos 140 cts.\nR. Wheat 2 85 \u201c Suttei, 25 ete.perlh.\nNew Corn, 95 \u201c Eggs, 22 \u201c\nOld Corn, 00 \u201c Hams, 21\u201c\nRye,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [
+   4
+  ],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 2,
+  "regions_added": 0,
+  "cost_usd": 0.00524,
+  "audit": false,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

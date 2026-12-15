@@ -1,0 +1,96 @@
+{
+ "issue": "ML_sn85033078_18640915e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5495,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10062,
+   "ocr_real_words": 0.96,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.971,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9486,
+   "ocr_real_words": 0.953,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.966,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7038,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.096,
+   "ocr_q": 0.847,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85033078_18640915_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.17,
+    0.503,
+    0.307,
+    0.684
+   ],
+   "ocr_hint": "Wheat, per bushel. No. 1, 1 75 j\nOats, \u201c SO\nCorn, \u201c in the car, 90\nCorn Meal, per hundred. 2 50\nCob Meal \u201c 2 00 Onions \u201c 125 !\nFresh Pork, in hog, S 75 to 9 00\n",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00647,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

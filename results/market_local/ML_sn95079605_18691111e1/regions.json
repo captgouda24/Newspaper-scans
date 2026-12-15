@@ -1,0 +1,108 @@
+{
+ "issue": "ML_sn95079605_18691111e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 8142,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.917,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11353,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.907,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9224,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.872,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9253,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95079605_18691111_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.351,
+    0.399,
+    0.599,
+    0.622
+   ],
+   "ocr_hint": "Beans, white.... . 1 50 40 000\nSumac, per 100 lbs.. 1 25 * 1 on\nHay, per ton, from the cars.... 18 fe @20 uo i\nREMARKS.\u2014 The market for flour iz quiol, i\nwith a",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn95079605_18691111_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.469,
+    0.151,
+    0.602,
+    0.461
+   ],
+   "ocr_hint": "62 cents; Maryland do., 6567 cents; Monu Monumental, -\nmental, Monumental, 60@62 cents; Chesapeake, 49@50 cents;\nCanton Golden, 61@52 cents, and Merchants\u2019\nat 4",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [
+   1,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00334,
+  "audit": true,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
