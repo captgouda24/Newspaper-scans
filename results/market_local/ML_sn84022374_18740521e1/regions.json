@@ -1,0 +1,122 @@
+{
+ "issue": "ML_sn84022374_18740521e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9151,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.866,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_aroostook_ver01:data:sn84022374:00332895394:1874052101:0292"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11624,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.856,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_aroostook_ver01:data:sn84022374:00332895394:1874052101:0293"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9218,
+   "ocr_real_words": 0.84,
+   "ocr_clean": 0.931,
+   "ocr_digits": 0.066,
+   "ocr_q": 0.799,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_aroostook_ver01:data:sn84022374:00332895394:1874052101:0294"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7512,
+   "ocr_real_words": 0.853,
+   "ocr_clean": 0.933,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.813,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_aroostook_ver01:data:sn84022374:00332895394:1874052101:0295"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84022374_18740521_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.283,
+    0.881,
+    0.414,
+    1
+   ],
+   "ocr_hint": "Buckwheat Flour ex. 30.00\nGraham Flour ** .05 44 Pine Clear 4o.0U\nOal Meal 44 *4 8alu \u2022\u2022 \u2022\u2022 ex. 50.oo\nBice \u201c \u201c do Lath Spruce 1.75\nCracked Wheat \u201c -\u00ae7 44 Pine 2",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84022374_18740521_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.293,
+    0.743,
+    0.414,
+    0.841
+   ],
+   "ocr_hint": "Corrected Weekly.\ndried per lb. .15 Figs per lb. .20a 25",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00471,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   7
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
