@@ -1,0 +1,151 @@
+{
+ "issue": "ML_sn84026522_18680820e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7246,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8347,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 6137,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.851,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8070,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84026522_18680820_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.296,
+    0.388,
+    0.422,
+    0.527
+   ],
+   "ocr_hint": "These quotations nre by Wholesale, anil\norders lor $40 and upwards will be rilled at a\nimiiiiiiission ol 9i pent. All goods order\ned at tlie risk ot tho party o",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84026522_18680820_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.56,
+    0.684,
+    0.648,
+    0.777
+   ],
+   "ocr_hint": "Country produce,\n-:o:",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84026522_18680820_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.856,
+    0.685,
+    0.984,
+    0.857
+   ],
+   "ocr_hint": "Produce and general Merchandise\nsolicited. A stock of good Liniiors, Wines',\nArc, always on hand for tale at reasonuhlo\nrates.\nMay 14. . 24-if\nV.W.Grandy, C.R.G",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn84026522_18680820_e1_s03",
+    "box": [
+     0.298,
+     0.582,
+     0.425,
+     0.701
+    ],
+    "ocr_hint": "New York Market.\nCotton liriner-stdes to-day of 1.200 bales\nniiddlins ,'iO cents. Flour dull superfine\nSlate $7 2.r)(i.$sf 2\". Wheat heavy. Com\nmixed WerternSl ",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00398,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3,
+   4
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
