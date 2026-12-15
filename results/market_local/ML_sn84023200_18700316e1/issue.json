@@ -1,0 +1,86 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84023200_18700316e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.14,
+    0.508,
+    0.262,
+    0.53
+   ],
+   "distant": false,
+   "heading": "St. Albans' Butter Market.",
+   "market_place": "St. Albans",
+   "date_text": "Tuesday, March 15",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": "Fall made",
+     "price_text": "28 to 35",
+     "per_text": "cents",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": "Winter dairies",
+     "price_text": "20 to 25",
+     "per_text": "cents",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Saint Albans",
+    "state": "VT",
+    "lat": 44.810879,
+    "lon": -73.0831924,
+    "miles": 45.6,
+    "tier": "nearby",
+    "terminal": false,
+    "cls": "nearby"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.5,
+    0.24,
+    0.6,
+    0.6
+   ],
+   "distant": true,
+   "heading": "WHOLESALE PRICES CURRENT",
+   "market_place": "Boston",
+   "date_text": "March 12, 1870",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Boston",
+    "state": "MA",
+    "lat": 42.3584308,
+    "lon": -71.0597732,
+    "miles": 151.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The Boston wholesale column (butter, cheese, corn, flour, hay, etc.) runs off the right edge of image 2 and is noted only as a distant report. The Boston Cattle Market report near the top of the same column (outside the given images) was not transcribed."
+}

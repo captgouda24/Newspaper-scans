@@ -1,0 +1,14 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn86092176_18630527e1_R",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2
+  ]
+ },
+ "notes": "NOT READ: no flagged regions; both pages lack OCR and the overview fetches (rule 4) for pages 1 and 2 failed (loc.gov issue lookup returned HTTP 503/429 after 5 retries each), so no image was seen. Empty reports does NOT mean no market report; re-fetch and read this issue again later."
+}
