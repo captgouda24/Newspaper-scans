@@ -1,0 +1,585 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1917_v_3_n0727",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1917_v_3",
+ "title": "Official Automobile Blue Book 1917, vol. 3",
+ "year": 1917,
+ "volume": "3",
+ "region": "NJ, PA, MD, DE, northern VA, WV",
+ "leaves": [
+  727,
+  728,
+  729,
+  730,
+  731,
+  732
+ ],
+ "extra_leaves": [
+  733,
+  734,
+  735
+ ],
+ "none_found": false,
+ "notes": "Route 642R continuation on page 3 is printed under a Route 643 running head. Note (a) Route 641 has no printed surface paragraph and starts at mileage 19.2.",
+ "routes": [
+  {
+   "route": "641a",
+   "origin": "Laurel, Md.",
+   "destination": "Gaithersburg, Md.",
+   "total_mi": 27.7,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Laurel",
+     "mi": 0.0,
+     "page": 1,
+     "printed_mi": 19.2,
+     "note": "start point",
+     "leaf": 727,
+     "printed_page": null
+    },
+    {
+     "name": "Burtonville",
+     "mi": 5.6,
+     "page": 1,
+     "printed_mi": 24.8,
+     "note": "rebased",
+     "leaf": 727,
+     "printed_page": null
+    },
+    {
+     "name": "Ashton",
+     "mi": 11.5,
+     "page": 1,
+     "printed_mi": 30.7,
+     "note": "rebased",
+     "leaf": 727,
+     "printed_page": null
+    },
+    {
+     "name": "Olney",
+     "mi": 14.7,
+     "page": 1,
+     "printed_mi": 33.9,
+     "note": "rebased",
+     "leaf": 727,
+     "printed_page": null
+    },
+    {
+     "name": "Oakdale",
+     "mi": 16.2,
+     "page": 1,
+     "printed_mi": 35.4,
+     "note": "rebased",
+     "leaf": 727,
+     "printed_page": null
+    },
+    {
+     "name": "Norbeck",
+     "mi": 17.7,
+     "page": 1,
+     "printed_mi": 36.9,
+     "note": "rebased",
+     "leaf": 727,
+     "printed_page": null
+    },
+    {
+     "name": "Rockville",
+     "mi": 22.6,
+     "page": 1,
+     "printed_mi": 41.8,
+     "note": "rebased",
+     "leaf": 727,
+     "printed_page": null
+    },
+    {
+     "name": "Gaithersburg",
+     "mi": 27.7,
+     "page": 1,
+     "printed_mi": 46.9,
+     "note": "rebased",
+     "leaf": 727,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "642",
+   "origin": "Baltimore, Md.",
+   "destination": "Annapolis, Md.",
+   "total_mi": 26.9,
+   "reverse_route": "642R",
+   "surface": "Via Brooklyn and Glenburnie. State road all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Baltimore",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 727,
+     "printed_page": null
+    },
+    {
+     "name": "Brooklyn",
+     "mi": 4.4,
+     "page": 1,
+     "leaf": 727,
+     "printed_page": null
+    },
+    {
+     "name": "Glenburnie",
+     "mi": 9.6,
+     "page": 1,
+     "leaf": 727,
+     "printed_page": null
+    },
+    {
+     "name": "Boon",
+     "mi": 17.9,
+     "page": 2,
+     "leaf": 728,
+     "printed_page": null
+    },
+    {
+     "name": "Revell",
+     "mi": 20.3,
+     "page": 2,
+     "leaf": 728,
+     "printed_page": null
+    },
+    {
+     "name": "Annapolis",
+     "mi": 26.9,
+     "page": 2,
+     "leaf": 728,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "642R",
+   "origin": "Annapolis, Md.",
+   "destination": "Baltimore, Md.",
+   "total_mi": 26.9,
+   "reverse_route": "642",
+   "surface": "Via Glenburnie and Brooklyn. State road all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Annapolis",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 728,
+     "printed_page": null
+    },
+    {
+     "name": "Revell",
+     "mi": 6.6,
+     "page": 3,
+     "leaf": 729,
+     "printed_page": null
+    },
+    {
+     "name": "Boon",
+     "mi": 9.0,
+     "page": 3,
+     "leaf": 729,
+     "printed_page": null
+    },
+    {
+     "name": "Glenburnie",
+     "mi": 17.3,
+     "page": 3,
+     "leaf": 729,
+     "printed_page": null
+    },
+    {
+     "name": "Brooklyn",
+     "mi": 22.5,
+     "page": 3,
+     "leaf": 729,
+     "printed_page": null
+    },
+    {
+     "name": "Baltimore",
+     "mi": 26.9,
+     "page": 3,
+     "leaf": 729,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "643",
+   "origin": "Wilmington, Del.",
+   "destination": "Atlantic City, N. J.",
+   "total_mi": 68.0,
+   "reverse_route": "239",
+   "surface": "Via the Penns Grove Ferry, Woodstown, Pittsgrove, Elmer and Malaga. The best connection between the two points. Gravel roads practically all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Wilmington",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 729,
+     "printed_page": null
+    },
+    {
+     "name": "Penns Grove",
+     "mi": 1.7,
+     "page": 3,
+     "leaf": 729,
+     "printed_page": null
+    },
+    {
+     "name": "Woodstown",
+     "mi": 12.5,
+     "page": 3,
+     "leaf": 729,
+     "printed_page": null
+    },
+    {
+     "name": "Pittsgrove",
+     "mi": 18.5,
+     "page": 3,
+     "leaf": 729,
+     "printed_page": null
+    },
+    {
+     "name": "Elmer",
+     "mi": 22.0,
+     "page": 3,
+     "leaf": 729,
+     "printed_page": null
+    },
+    {
+     "name": "Malaga",
+     "mi": 28.7,
+     "page": 4,
+     "leaf": 730,
+     "printed_page": null
+    },
+    {
+     "name": "Landisville",
+     "mi": 35.8,
+     "page": 4,
+     "leaf": 730,
+     "printed_page": null
+    },
+    {
+     "name": "Buena",
+     "mi": 36.9,
+     "page": 4,
+     "leaf": 730,
+     "printed_page": null
+    },
+    {
+     "name": "Richland",
+     "mi": 40.1,
+     "page": 4,
+     "leaf": 730,
+     "printed_page": null
+    },
+    {
+     "name": "Mays Landing",
+     "mi": 48.9,
+     "page": 4,
+     "leaf": 730,
+     "printed_page": null
+    },
+    {
+     "name": "Pleasantville",
+     "mi": 61.3,
+     "page": 4,
+     "leaf": 730,
+     "printed_page": null
+    },
+    {
+     "name": "Atlantic City",
+     "mi": 68.0,
+     "page": 4,
+     "leaf": 730,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "644",
+   "origin": "Wilmington, Del.",
+   "destination": "Trenton, N. J.",
+   "total_mi": 64.4,
+   "reverse_route": "168",
+   "surface": "Macadam and gravel all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Wilmington",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 731,
+     "printed_page": null
+    },
+    {
+     "name": "Pennsgrove",
+     "mi": 1.7,
+     "page": 5,
+     "leaf": 731,
+     "printed_page": null
+    },
+    {
+     "name": "Pedricktown",
+     "mi": 5.9,
+     "page": 5,
+     "leaf": 731,
+     "printed_page": null
+    },
+    {
+     "name": "Bridgeport",
+     "mi": 10.9,
+     "page": 5,
+     "leaf": 731,
+     "printed_page": null
+    },
+    {
+     "name": "Gibbstown",
+     "mi": 14.8,
+     "page": 5,
+     "leaf": 731,
+     "printed_page": null
+    },
+    {
+     "name": "Paulsboro",
+     "mi": 17.7,
+     "page": 5,
+     "leaf": 731,
+     "printed_page": null
+    },
+    {
+     "name": "Westville",
+     "mi": 24.2,
+     "page": 5,
+     "leaf": 731,
+     "printed_page": null
+    },
+    {
+     "name": "Haddon Heights",
+     "mi": 27.8,
+     "page": 5,
+     "leaf": 731,
+     "printed_page": null
+    },
+    {
+     "name": "Haddonfield",
+     "mi": 29.3,
+     "page": 5,
+     "leaf": 731,
+     "printed_page": null
+    },
+    {
+     "name": "Ellisburg",
+     "mi": 31.1,
+     "page": 5,
+     "leaf": 731,
+     "printed_page": null
+    },
+    {
+     "name": "Moorestown",
+     "mi": 35.7,
+     "page": 5,
+     "leaf": 731,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Holly",
+     "mi": 44.3,
+     "page": 5,
+     "leaf": 731,
+     "printed_page": null
+    },
+    {
+     "name": "Columbus",
+     "mi": 51.8,
+     "page": 5,
+     "leaf": 731,
+     "printed_page": null
+    },
+    {
+     "name": "Bordentown",
+     "mi": 57.2,
+     "page": 5,
+     "leaf": 731,
+     "printed_page": null
+    },
+    {
+     "name": "Trenton",
+     "mi": 64.4,
+     "page": 5,
+     "leaf": 731,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "645",
+   "origin": "Wilmington, Del.",
+   "destination": "Cape May City, N. J.",
+   "total_mi": 87.8,
+   "reverse_route": "248",
+   "surface": "Gravel to Dorchester, then narrow gravel and dirt to Eldora; balance gravel.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Wilmington",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 732,
+     "printed_page": null
+    },
+    {
+     "name": "Penns Grove",
+     "mi": 1.7,
+     "page": 6,
+     "leaf": 732,
+     "printed_page": null
+    },
+    {
+     "name": "Pennsville",
+     "mi": 8.1,
+     "page": 6,
+     "leaf": 732,
+     "printed_page": null
+    },
+    {
+     "name": "Salem",
+     "mi": 14.8,
+     "page": 6,
+     "leaf": 732,
+     "printed_page": null
+    },
+    {
+     "name": "Quinton",
+     "mi": 18.2,
+     "page": 6,
+     "leaf": 732,
+     "printed_page": null
+    },
+    {
+     "name": "Shiloh",
+     "mi": 27.3,
+     "page": 6,
+     "leaf": 732,
+     "printed_page": null
+    },
+    {
+     "name": "Bridgeton",
+     "mi": 31.5,
+     "page": 6,
+     "leaf": 732,
+     "printed_page": null
+    },
+    {
+     "name": "Millville",
+     "mi": 42.3,
+     "page": 6,
+     "leaf": 732,
+     "printed_page": null
+    },
+    {
+     "name": "Port Elizabeth",
+     "mi": 48.8,
+     "page": 6,
+     "leaf": 732,
+     "printed_page": null
+    },
+    {
+     "name": "Bricksboro",
+     "mi": 49.4,
+     "page": 7,
+     "leaf": 733,
+     "printed_page": null
+    },
+    {
+     "name": "Dorchester",
+     "mi": 52.1,
+     "page": 7,
+     "leaf": 733,
+     "printed_page": null
+    },
+    {
+     "name": "Leesburg",
+     "mi": 53.4,
+     "page": 7,
+     "leaf": 733,
+     "printed_page": null
+    },
+    {
+     "name": "Delmont",
+     "mi": 57.3,
+     "page": 7,
+     "leaf": 733,
+     "printed_page": null
+    },
+    {
+     "name": "Eldora",
+     "mi": 59.9,
+     "page": 7,
+     "leaf": 733,
+     "printed_page": null
+    },
+    {
+     "name": "Dennisville",
+     "mi": 65.1,
+     "page": 7,
+     "leaf": 733,
+     "printed_page": null
+    },
+    {
+     "name": "S. Dennis",
+     "mi": 66.5,
+     "page": 7,
+     "leaf": 733,
+     "printed_page": null
+    },
+    {
+     "name": "Goshen",
+     "mi": 69.5,
+     "page": 7,
+     "leaf": 733,
+     "printed_page": null
+    },
+    {
+     "name": "Dias Creek",
+     "mi": 73.5,
+     "page": 7,
+     "leaf": 733,
+     "printed_page": null
+    },
+    {
+     "name": "Green Creek",
+     "mi": 76.9,
+     "page": 7,
+     "leaf": 733,
+     "printed_page": null
+    },
+    {
+     "name": "Fishing Creek",
+     "mi": 81.5,
+     "page": 7,
+     "leaf": 733,
+     "printed_page": null
+    },
+    {
+     "name": "Cape May City",
+     "mi": 87.8,
+     "page": 7,
+     "leaf": 733,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

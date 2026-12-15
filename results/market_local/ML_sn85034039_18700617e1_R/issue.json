@@ -1,0 +1,94 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85034039_18700617e1_R",
+ "pages_checked": [
+  2
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.471,
+    0.462,
+    0.594,
+    0.497
+   ],
+   "distant": false,
+   "report_type": "securities",
+   "heading": "New York Money Market.",
+   "market_place": "New York",
+   "date_text": "New York June 13.",
+   "source_text": null,
+   "note": "Under 'MARKETS BY TELEGRAPH.': money, sterling, gold, clearances, state bonds.",
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 1111.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.471,
+    0.499,
+    0.594,
+    0.649
+   ],
+   "distant": true,
+   "heading": "St. Louis Markets.",
+   "market_place": "St. Louis",
+   "date_text": "St. Louis, June 13.",
+   "source_text": null,
+   "note": "Telegraph wire report under 'MARKETS BY TELEGRAPH.'",
+   "rows": [],
+   "place": {
+    "place": "Saint Louis",
+    "state": "MO",
+    "lat": 38.6272733,
+    "lon": -90.1978889,
+    "miles": 280.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.471,
+    0.651,
+    0.594,
+    0.672
+   ],
+   "distant": true,
+   "heading": "Chicago.",
+   "market_place": "Chicago",
+   "date_text": "Chicago, June 13.",
+   "source_text": null,
+   "note": "Telegraph wire report; continues below the zoom (bottom edge cut off).",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 411.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Only region: 'MARKETS BY TELEGRAPH.' on p2 (NY money = securities stub; St. Louis and Chicago wire reports, no rows). A continuation zoom below y=0.64 to see what follows Chicago failed (loc.gov HTTP 503), so any report after Chicago is unchecked. No local Oregon market found in the region."
+}
