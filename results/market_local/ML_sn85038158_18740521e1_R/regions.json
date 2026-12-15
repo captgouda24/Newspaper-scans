@@ -1,0 +1,152 @@
+{
+ "issue": "ML_sn85038158_18740521e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8466,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.863,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1874052101:0490"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12786,
+   "ocr_real_words": 0.961,
+   "ocr_clean": 0.997,
+   "ocr_digits": 0.005,
+   "ocr_q": 0.979,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1874052101:0491"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 12956,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.945,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1874052101:0492"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 8,
+   "ocr_words": 9017,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.078,
+   "ocr_q": 0.89,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1874052101:0493"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18740521_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.53,
+    0.406,
+    0.653,
+    0.662
+   ],
+   "ocr_hint": "and Retail Grocers and Produce Bealera.\nFor tbe Week ending Tuesday, May 19, 1874.\n' Remarks. Wheat has declined 8Sc Corn\nMeal is 10c. higher, and in demand. Bu",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18740521_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.53,
+    0.723,
+    0.653,
+    0.835
+   ],
+   "ocr_hint": "Carefully Corrected from the City Dallies of Tues-\nFor the Week ending, Tuesday, May 19, 1874.\nRemarks. Wheat has declined about Ec since\nlast report, and close",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85038158_18740521_e1_s03",
+    "box": [
+     0.856,
+     0.172,
+     0.98,
+     0.512
+    ],
+    "ocr_hint": "The Markets.\nNEW YORK.\nBeeves 10(a yt\nHogs .. 5 25 5 70\nCotton 18J6\nFlock Superfine Western, 5 40 (d 5 8.5\nWhite, extra 6 70 (in 7 10\nWHEAT No. 2, Chicago p., 1",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00644,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
