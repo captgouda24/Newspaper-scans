@@ -1,0 +1,110 @@
+{
+ "issue": "ML_sn84022374_18700616e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8618,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.833,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_aroostook_ver01:data:sn84022374:00332895011:1870061601:0304"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9150,
+   "ocr_real_words": 0.84,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.807,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_aroostook_ver01:data:sn84022374:00332895011:1870061601:0305"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8822,
+   "ocr_real_words": 0.834,
+   "ocr_clean": 0.925,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.788,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_aroostook_ver01:data:sn84022374:00332895011:1870061601:0306"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9006,
+   "ocr_real_words": 0.8,
+   "ocr_clean": 0.906,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.74,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_aroostook_ver01:data:sn84022374:00332895011:1870061601:0307"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84022374_18700616_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.248,
+    0.651,
+    0.381,
+    0.794
+   ],
+   "ocr_hint": "CORN\u2014130 to 140.\nKLOL\u2019B-*6 to *.i.50.\nDRAIN\u2014Barley. 90, Oats. 75.\nHAY\u2014*20 22.\nHIDES k SKINS\u2014Sheep skill.. 1 .50 a 1,75.\nI.IME\u2014*1.40 per eask.\nMEAD\u2014torn.*1.30 a ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0051,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   7
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
