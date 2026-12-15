@@ -1,0 +1,103 @@
+{
+ "issue": "ML_sn83025733_18730615e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4544,
+   "ocr_real_words": 0.602,
+   "ocr_clean": 0.892,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.549,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:txdn:batch_txdn_bentley_ver01:data:sn83025733:00200297520:1873061501:0441"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3750,
+   "ocr_real_words": 0.622,
+   "ocr_clean": 0.889,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.565,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:txdn:batch_txdn_bentley_ver01:data:sn83025733:00200297520:1873061501:0442"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3512,
+   "ocr_real_words": 0.562,
+   "ocr_clean": 0.896,
+   "ocr_digits": 0.096,
+   "ocr_q": 0.514,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:txdn:batch_txdn_bentley_ver01:data:sn83025733:00200297520:1873061501:0443"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4072,
+   "ocr_real_words": 0.624,
+   "ocr_clean": 0.875,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.557,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:txdn:batch_txdn_bentley_ver01:data:sn83025733:00200297520:1873061501:0444"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83025733_18730615_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.034,
+    0.458,
+    0.199,
+    0.621
+   ],
+   "ocr_hint": "DALLAS PRICES CURRENT-\nIlenorted fi r the H.rnld liy lllook, Jett i Co\nApple , dried... 0 Prime 70\nAxlefrense,dni.2 00 Golden syrup 80 5\nAlmonds, pr. Ib, 25 Mac",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [
+   4
+  ],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00593,
+  "audit": false,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
