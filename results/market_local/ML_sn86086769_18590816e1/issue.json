@@ -1,0 +1,11 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn86086769_18590816e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": []
+ },
+ "notes": "NOT READ: zoom fetch for the flagged region (page 2, box 0.44,0.0,1.0,0.56; haiku screen saw a local report there) failed twice with HTTP 429 Too Many Requests from LoC, so no image was opened. The empty reports list does not mean the issue has no market report. Re-queue this issue and read it again."
+}
