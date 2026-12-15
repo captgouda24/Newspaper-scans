@@ -1,0 +1,104 @@
+{
+ "issue": "ML_sn86053370_18650816e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5775,
+   "ocr_real_words": 0.947,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.004,
+   "ocr_q": 0.957,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6710,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7790,
+   "ocr_real_words": 0.839,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.813,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7063,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn86053370_18650816_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.299,
+    0.426,
+    0.44,
+    0.599
+   ],
+   "ocr_hint": "OllAlN\u2014Wheat, f.t,00 <$ $.-10; Corn, $1,25 Oata,\n80\nBARLEY\u2014Spring. $200,: Fall. $1.85. BARLEY \u2014Spring. $1.10; Kail. sl,2s.\nBEESW * X\u20143s censs ser pound.\nEGOS\u2014IB",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00516,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
