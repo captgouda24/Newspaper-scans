@@ -1,0 +1,113 @@
+{
+ "issue": "ML_sn88064176_19040319e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4066,
+   "ocr_real_words": 0.846,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.062,
+   "ocr_q": 0.833,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:lu:batch_lu_lila_ver02:data:sn88064176:00211100898:1904031901:0477"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5376,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.936,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:lu:batch_lu_lila_ver02:data:sn88064176:00211100898:1904031901:0478"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 5867,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:lu:batch_lu_lila_ver02:data:sn88064176:00211100898:1904031901:0479"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4007,
+   "ocr_real_words": 0.832,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.813,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:lu:batch_lu_lila_ver02:data:sn88064176:00211100898:1904031901:0480"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88064176_19040319_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.015,
+    0.419,
+    0.173,
+    0.741
+   ],
+   "ocr_hint": "increase in commercial importance\nand become the most densely populat populated -\ned populated portion of the earth is apparent\nwhen the following figures tell ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88064176_19040319_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.015,
+    0.126,
+    0.173,
+    0.27
+   ],
+   "ocr_hint": "Texas, cotton .............$223,047,334 f\nIowa, corn ............... 118,736,556\nKansas, wheat ............ 58,456,789 d\nNew York, hay and forage. 55,237.446 F\n",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [
+   1,
+   2,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00178,
+  "audit": true,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
