@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn83045436_18911121e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: regions.json has no flagged regions; pages 1, 2, 4 are in pages_without_ocr and need overviews (rule 4), but no images were pre-fetched and the fetch command (Bash) was denied in this session. No page images were opened, so no pages are checked. Page 3 was only screened by haiku (no local pages found). Re-run with page overviews fetched for pages 1, 2, 4. Spanish-language paper (La Voz del Pueblo)."
+}

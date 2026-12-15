@@ -1,0 +1,135 @@
+{
+ "issue": "ML_sn86079046_18550721e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6861,
+   "ocr_real_words": 0.79,
+   "ocr_clean": 0.915,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.738,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7864,
+   "ocr_real_words": 0.847,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.83,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8100,
+   "ocr_real_words": 0.808,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.775,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10364,
+   "ocr_real_words": 0.621,
+   "ocr_clean": 0.845,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.536,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn86079046_18550721_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.654,
+    0.568,
+    0.798,
+    0.732
+   ],
+   "ocr_hint": "Produce at the btore of\nMay l'J, l'J. 1855. POWERS & KIN N FY\nDissolution.\nrrMIE Couaitnusliiti licretolore existinu uu-\nX dor the name of SEELY & CASE, is this",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn86079046_18550721_e1_s03",
+    "box": [
+     0.01,
+     0.045,
+     0.28,
+     0.206
+    ],
+    "ocr_hint": "Command Produce Dwn.\nThe steam ahip Arago liaa arrival ofl l6j hetttt 10 tliia forenoon, with Liverpool\nUii jort, Lriugiug London date of the liates to the 7lh\n",
+    "distant_cities": [
+     "liverpool"
+    ]
+   },
+   {
+    "page_seq": 3,
+    "page_id": "sn86079046_18550721_e1_s03",
+    "box": [
+     0.026,
+     0.892,
+     0.296,
+     1
+    ],
+    "ocr_hint": "Liverpool Markets. Tue depression\nnoticed at the (Wart ure of the Arago,\nwhich was artributfd to the last aiviefs saddlehy\nf mi the United States, Mill continue",
+    "distant_cities": [
+     "liverpool"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   4
+  ],
+  "failed": [
+   2,
+   3
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00316,
+  "audit": false,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

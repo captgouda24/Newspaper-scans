@@ -1,0 +1,51 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn86076306_19100120e1_R",
+ "pages_checked": [
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.51,
+    0.78,
+    0.65,
+    0.83
+   ],
+   "distant": false,
+   "heading": "We pay",
+   "market_place": null,
+   "date_text": null,
+   "source_text": "Monsell & Matthews, Cash Grocers",
+   "note": "Buying price inside a grocer's ad",
+   "rows": [
+    {
+     "section": "We pay: cash or trade",
+     "commodity_text": "Eggs",
+     "grade_text": "ranch",
+     "price_text": "50c",
+     "per_text": "a doz.",
+     "side": "buying",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Fallon",
+    "state": "NV",
+    "lat": 39.473939,
+    "lon": -118.781518,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 4 only region (haiku screen r2c2); no market column. Only price: Monsell & Matthews grocer ad 'We pay 50c a doz. cash or trade for ranch eggs' (Fallon, place not printed). Rest of region is retail/clothing ads. Pages 1-3 had no flagged regions."
+}
