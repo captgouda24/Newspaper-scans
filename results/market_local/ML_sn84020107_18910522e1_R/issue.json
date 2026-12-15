@@ -1,0 +1,119 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84020107_18910522e1_R",
+ "pages_checked": [
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.37,
+    0.6,
+    0.55,
+    0.69
+   ],
+   "distant": true,
+   "heading": "Omaha Live Stock",
+   "market_place": "Omaha",
+   "date_text": "May 21",
+   "source_text": "UNION STOCK YARDS, OMAHA",
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Omaha",
+    "state": "NE",
+    "lat": 41.2586096,
+    "lon": -95.937792,
+    "miles": 80.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.37,
+    0.69,
+    0.55,
+    0.77
+   ],
+   "distant": true,
+   "heading": "Chicago Live Stock",
+   "market_place": "Chicago",
+   "date_text": "May 21",
+   "source_text": "UNION STOCK YARDS, CHICAGO",
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 486.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.37,
+    0.73,
+    0.55,
+    0.79
+   ],
+   "distant": true,
+   "heading": "Board of Trade Closing Prices",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 486.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.37,
+    0.79,
+    0.55,
+    0.86
+   ],
+   "distant": true,
+   "heading": "St. Louis",
+   "market_place": "St. Louis",
+   "date_text": "May 21",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Saint Louis",
+    "state": "MO",
+    "lat": 38.6272733,
+    "lon": -90.1978889,
+    "miles": 367.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "All reports are from big exchanges (Omaha, Chicago, St. Louis), so noted only. The Chicago live stock and Board of Trade reports run across the boundary between the two images; the bboxes are approximate."
+}

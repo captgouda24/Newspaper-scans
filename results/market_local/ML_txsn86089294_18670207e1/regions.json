@@ -1,0 +1,154 @@
+{
+ "issue": "ML_txsn86089294_18670207e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8498,
+   "ocr_real_words": 0.953,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.969,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1686799/m1/1"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7342,
+   "ocr_real_words": 0.955,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.969,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1686799/m1/2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7361,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1686799/m1/3"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6206,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.944,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1686799/m1/4"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7200,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.107,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1686799/m1/5"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6226,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1686799/m1/6"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "txsn86089294_18670207_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.046,
+    0.415,
+    0.351,
+    0.559
+   ],
+   "ocr_hint": "Foreign and Local Markets\nIt will invite and encourage immigration to the law directs\nample domain of Texas stimulate the paralized\narm of Agriculture and urge ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "tx",
+  "host": "texashistory.unt.edu",
+  "title_id": "txsn86089294",
+  "source_title_id": "sn86089294",
+  "source_title": "The Harrison Flag",
+  "town": "Marshall",
+  "state": "Texas",
+  "source_issue": "Ptx_metapth1686799_18670207",
+  "source_shard": "20261214-232413_00088",
+  "pages": [
+   2,
+   3,
+   4
+  ],
+  "page_urls": {
+   "2": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1686799/m1/2/full/max/0/default.jpg",
+   "3": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1686799/m1/3/full/max/0/default.jpg",
+   "4": "https://texashistory.unt.edu/iiif/ark:/67531/metapth1686799/m1/4/full/max/0/default.jpg"
+  },
+  "lccn": "sn86089294",
+  "county": "Harrison County",
+  "ark": "metapth1686799",
+  "item_url": "",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 2,
+  "regions_added": 0,
+  "cost_usd": 0.00503,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
