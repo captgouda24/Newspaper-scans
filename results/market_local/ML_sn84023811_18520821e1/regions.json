@@ -1,0 +1,119 @@
+{
+ "issue": "ML_sn84023811_18520821e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11283,
+   "ocr_real_words": 0.931,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.941,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nhd:batch_nhd_eisenhower_ver01:data:sn84023811:00517015283:1852082101:0013"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10965,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.941,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nhd:batch_nhd_eisenhower_ver01:data:sn84023811:00517015283:1852082101:0014"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 13179,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.867,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nhd:batch_nhd_eisenhower_ver01:data:sn84023811:00517015283:1852082101:0015"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11848,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nhd:batch_nhd_eisenhower_ver01:data:sn84023811:00517015283:1852082101:0016"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84023811_18520821_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.257,
+    0.279,
+    0.388,
+    0.582
+   ],
+   "ocr_hint": "WHOLESALE PRICES.\nCorreeted Weekly, by C. S. Fisher.\nApples perthl., - =s = o\nBeef, per Ib., - e e - h@ o\nBeans, per bush., - - - - 235 @ 2,76\nButter, per Ib., ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84023811_18520821_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.258,
+    0.613,
+    0.387,
+    0.723
+   ],
+   "ocr_hint": "BOSTON MARKET.\nPork\u2014Clear $24 ; Mess, 22; Prime. 25.\nBeel\u2014Western Mess, $17.00 @ 18,00.\nLard, ,11@ .12 in bbls., 12 @ 13 in kegs.\nFlour\u2014Genesee c0mm0n,54,25; ta",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00358,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
