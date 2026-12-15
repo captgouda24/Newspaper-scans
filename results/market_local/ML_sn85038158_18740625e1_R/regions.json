@@ -1,0 +1,154 @@
+{
+ "issue": "ML_sn85038158_18740625e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7534,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1874062501:0511"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13221,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.92,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1874062501:0512"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 23206,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.873,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1874062501:0513"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 9225,
+   "ocr_real_words": 0.866,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.065,
+   "ocr_q": 0.858,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1874062501:0514"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18740625_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.44,
+    0.414,
+    0.556,
+    0.631
+   ],
+   "ocr_hint": "Dealer are paying the following prices for the\nvarious article named :\nWheat, Red, bnsheL new , a 1 SO\n\" While \".. a\nCorn, BOa 55\nOats, a 40\nTimothy Seed, bushe",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85038158_18740625_e1_s03",
+    "box": [
+     0.846,
+     0.178,
+     0.991,
+     0.522
+    ],
+    "ocr_hint": "The Markets.\nNEW YORK.\nHog dressed\nCotton 17. r\nFlour Snoerfine Western. 4 70 5 35\nRye .. 1 05 1 09\nCorn- 7. f 81\nOATS Mixed Western.... St\nPork New Mess ...17 ",
+    "distant_cities": [
+     "new york"
+    ]
+   },
+   {
+    "page_seq": 4,
+    "page_id": "sn85038158_18740625_e1_s04",
+    "box": [
+     0.438,
+     0.7,
+     0.555,
+     0.875
+    ],
+    "ocr_hint": "Wheat White, winter, bush. .. 1 40 9 1\nCorn, . 4\nOats . 60 6T\nBarlev, fall .. 1 SO 1 0\nHay, baled, ton .AS 00 MS0 00\nl lover seed, m 10V Cincinnati Prices Curre",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0066,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
