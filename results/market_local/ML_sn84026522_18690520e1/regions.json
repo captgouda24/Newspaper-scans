@@ -1,0 +1,114 @@
+{
+ "issue": "ML_sn84026522_18690520e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7881,
+   "ocr_real_words": 0.858,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.838,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7642,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.87,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8616,
+   "ocr_real_words": 0.842,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.808,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6603,
+   "ocr_real_words": 0.719,
+   "ocr_clean": 0.884,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.649,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84026522_18690520_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.369,
+    0.696,
+    0.497,
+    0.803
+   ],
+   "ocr_hint": "Lard Leat in Bbls p( lb. 22 25c\nPotatoes Irish bus... 2 50\nMkal Good 'J9 bushel... iJOe\nEogs Pel dozen 00 f 20c\nPoIti.tr v Chickens 25(tJ,30c",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84026522_18690520_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.594,
+    0.22,
+    0.722,
+    0.332
+   ],
+   "ocr_hint": "Eaifrliesl Casli Prices Paid for\nHIDES, bCRAP IRON, RAGS,\nWOOL. BEESWAX AND TALLOW.\nTarboro', April 15. lsc.. \"JO-tl\nPianos ! Pianos ! Pianos !",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00326,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3,
+   4
+  ],
+  "dropped": 2,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
