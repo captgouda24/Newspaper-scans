@@ -1,0 +1,140 @@
+{
+ "issue": "ML_sn84024653_18660216e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7147,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.859,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7386,
+   "ocr_real_words": 0.944,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 7444,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.067,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6564,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84024653_18660216_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.161,
+    0.623,
+    0.308,
+    0.84
+   ],
+   "ocr_hint": "Flour\u2014Superfine,...$ 8 50(5; 9 00\nWheat\u2014White, per bushel, prime, 2 85\nCork\u2014White, \u201c . 85(5) 50\nOats, \u201c *. 48(5) 50\nClovf.b Seed, \u201c . 8 25(5)\nTimothy Seed, \u201c . ",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84024653_18660216_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.164,
+    0.403,
+    0.308,
+    0.567
+   ],
+   "ocr_hint": "Wheat\u2014White, per bushel, prime, 2 4C0? 2 50\nCork\u2014White, per bushel,. 87(e) 95\nCork Meal, White, prr bushel,... 1 00(5)\nOats, Prime, for Seed, \u201c ... 65(3)\nClove ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84024653_18660216_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.811,
+    0.305,
+    0.957,
+    0.456
+   ],
+   "ocr_hint": "COUNTRY PRODUCE\nM E IS. Oil A ^ I> ISE.\nNo. 4J, loth St., Between Main & Cary,\n^a.2;o^AScXor$;:o>, \u25a0\nQUM\u2019S .ES AM) FKO.MFT KETTBXS,\nJune 23, 1365\u2014ly.\nWM. II. PA",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84024653_18660216_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.813,
+    0.533,
+    0.958,
+    0.711
+   ],
+   "ocr_hint": "PRODUCE\nCOMMISSION MERCK AN T,\nOffice for tne present at Crew s.(\u25a0 Sons,\nSPECIAL attention paid to the sale of all kind.\nof co u ntrv PKom;c t >\nThe books of Co",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0051,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
