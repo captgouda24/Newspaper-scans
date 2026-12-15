@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84022770_18750515e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ - needs retry. The zoom of the one flagged region (page 2, box 0.796,0.795,0.959,0.977) could not be fetched: loc.gov returned HTTP 429 (Too Many Requests) on every retry, and the fetch was stopped at the 10-minute limit. No image was opened, so the empty reports list does not mean the issue has no market report. The OCR hint ('Francisco produce still find ready sale in our market ... Grangers own a wharf and warehouse') looks like Grange news prose, but this has not been checked against the image."
+}
