@@ -1,0 +1,530 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1920_vol_3_n0210",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1920_vol_3",
+ "title": "Official Automobile Blue Book 1920, vol. 3",
+ "year": 1920,
+ "volume": "3",
+ "region": "NJ, PA, MD, DE, DC, VA, WV (minor OH extension routes)",
+ "leaves": [
+  210,
+  211,
+  212,
+  213,
+  214,
+  215
+ ],
+ "extra_leaves": [
+  216,
+  217,
+  218
+ ],
+ "none_found": false,
+ "notes": "Route 96 continues from page 1 onto page 2; Point Pleasant reset applied (+10.1). Route 101 header is on an extra page and is omitted.",
+ "routes": [
+  {
+   "route": "95",
+   "origin": "Lakewood, N. J.",
+   "destination": "Philadelphia, Pa.",
+   "total_mi": 59.0,
+   "reverse_route": "170",
+   "surface": "Via Lakehurst, Browns Mills, Pemberton and Mt. Holly. All gravel and macadam. An option to Route 92.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Lakewood",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 210,
+     "printed_page": null
+    },
+    {
+     "name": "Lakehurst",
+     "mi": 9.4,
+     "page": 1,
+     "leaf": 210,
+     "printed_page": null
+    },
+    {
+     "name": "Brown's Mills in the Pines",
+     "mi": 26.2,
+     "page": 1,
+     "leaf": 210,
+     "printed_page": null
+    },
+    {
+     "name": "Pemberton",
+     "mi": 31.5,
+     "page": 1,
+     "leaf": 210,
+     "printed_page": null
+    },
+    {
+     "name": "Philadelphia",
+     "mi": 59.0,
+     "page": 1,
+     "leaf": 210,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "96",
+   "origin": "Asbury Park",
+   "destination": "Lakehurst, N. J.",
+   "total_mi": 35.2,
+   "reverse_route": "171",
+   "surface": "Via Point Pleasant, Bayhead, Seaside Heights and Tom's River. Gravel roads all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Asbury Park",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 210,
+     "printed_page": null
+    },
+    {
+     "name": "Point Pleasant",
+     "mi": 10.1,
+     "printed_mi": 0.0,
+     "note": "reset",
+     "page": 1,
+     "leaf": 210,
+     "printed_page": null
+    },
+    {
+     "name": "Bayhead",
+     "mi": 11.9,
+     "printed_mi": 1.8,
+     "note": "reset",
+     "page": 2,
+     "leaf": 211,
+     "printed_page": null
+    },
+    {
+     "name": "Mantoloking",
+     "mi": 14.1,
+     "printed_mi": 4.0,
+     "note": "reset",
+     "page": 2,
+     "leaf": 211,
+     "printed_page": null
+    },
+    {
+     "name": "Lavallette",
+     "mi": 18.6,
+     "printed_mi": 8.5,
+     "note": "reset",
+     "page": 2,
+     "leaf": 211,
+     "printed_page": null
+    },
+    {
+     "name": "Ortley",
+     "mi": 19.6,
+     "printed_mi": 9.5,
+     "note": "reset",
+     "page": 2,
+     "leaf": 211,
+     "printed_page": null
+    },
+    {
+     "name": "Seaside Heights",
+     "mi": 20.8,
+     "printed_mi": 10.7,
+     "note": "reset",
+     "page": 2,
+     "leaf": 211,
+     "printed_page": null
+    },
+    {
+     "name": "Island Heights",
+     "mi": 24.9,
+     "printed_mi": 14.8,
+     "note": "reset",
+     "page": 2,
+     "leaf": 211,
+     "printed_page": null
+    },
+    {
+     "name": "Toms River",
+     "mi": 27.7,
+     "printed_mi": 17.6,
+     "note": "reset",
+     "page": 2,
+     "leaf": 211,
+     "printed_page": null
+    },
+    {
+     "name": "Lakehurst",
+     "mi": 35.2,
+     "printed_mi": 25.1,
+     "note": "reset",
+     "page": 2,
+     "leaf": 211,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "98",
+   "origin": "Point Pleasant",
+   "destination": "Lake Hopatcong, N. J.",
+   "total_mi": 93.4,
+   "reverse_route": "328",
+   "surface": "Via Farmingdale, Freehold, Hightstown, Cranbury, Princeton, Harlingen, Belle Meade, Somerville, Bedminster, Chester and Netcong. Gravel roads practically all the way to Princeton; macadam to Chester; dirt to Netcong; balance asphalt-macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Point Pleasant",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 211,
+     "printed_page": null
+    },
+    {
+     "name": "Brielle",
+     "mi": 1.0,
+     "page": 3,
+     "leaf": 212,
+     "printed_page": null
+    },
+    {
+     "name": "Allenwood",
+     "mi": 4.9,
+     "page": 3,
+     "leaf": 212,
+     "printed_page": null
+    },
+    {
+     "name": "Allaire",
+     "mi": 6.7,
+     "page": 3,
+     "leaf": 212,
+     "printed_page": null
+    },
+    {
+     "name": "Squankam",
+     "mi": 8.3,
+     "page": 3,
+     "leaf": 212,
+     "printed_page": null
+    },
+    {
+     "name": "Farmingdale",
+     "mi": 10.6,
+     "page": 3,
+     "leaf": 212,
+     "printed_page": null
+    },
+    {
+     "name": "Ardena",
+     "mi": 14.0,
+     "page": 3,
+     "leaf": 212,
+     "printed_page": null
+    },
+    {
+     "name": "Adelphia",
+     "mi": 15.6,
+     "page": 3,
+     "leaf": 212,
+     "printed_page": null
+    },
+    {
+     "name": "Freehold",
+     "mi": 18.6,
+     "page": 3,
+     "leaf": 212,
+     "printed_page": null
+    },
+    {
+     "name": "Millhurst",
+     "mi": 22.4,
+     "page": 3,
+     "leaf": 212,
+     "printed_page": null
+    },
+    {
+     "name": "Manalapan",
+     "mi": 24.8,
+     "page": 3,
+     "leaf": 212,
+     "printed_page": null
+    },
+    {
+     "name": "Hightstown",
+     "mi": 32.4,
+     "page": 3,
+     "leaf": 212,
+     "printed_page": null
+    },
+    {
+     "name": "Cranbury",
+     "mi": 34.5,
+     "page": 3,
+     "leaf": 212,
+     "printed_page": null
+    },
+    {
+     "name": "Grovers Mill",
+     "mi": 39.3,
+     "page": 3,
+     "leaf": 212,
+     "printed_page": null
+    },
+    {
+     "name": "Penns Neck",
+     "mi": 41.6,
+     "page": 3,
+     "leaf": 212,
+     "printed_page": null
+    },
+    {
+     "name": "Princeton",
+     "mi": 43.3,
+     "page": 3,
+     "leaf": 212,
+     "printed_page": null
+    },
+    {
+     "name": "Harlingen",
+     "mi": 51.2,
+     "page": 3,
+     "leaf": 212,
+     "printed_page": null
+    },
+    {
+     "name": "Bellemead",
+     "mi": 52.7,
+     "page": 4,
+     "leaf": 213,
+     "printed_page": null
+    },
+    {
+     "name": "Somerville",
+     "mi": 60.6,
+     "page": 4,
+     "leaf": 213,
+     "printed_page": null
+    },
+    {
+     "name": "Pluckemin",
+     "mi": 66.7,
+     "page": 4,
+     "leaf": 213,
+     "printed_page": null
+    },
+    {
+     "name": "Bedminster",
+     "mi": 69.1,
+     "page": 4,
+     "leaf": 213,
+     "printed_page": null
+    },
+    {
+     "name": "Far Hills",
+     "mi": 69.6,
+     "page": 4,
+     "leaf": 213,
+     "printed_page": null
+    },
+    {
+     "name": "Peapack",
+     "mi": 71.9,
+     "page": 4,
+     "leaf": 213,
+     "printed_page": null
+    },
+    {
+     "name": "Gladstone",
+     "mi": 72.9,
+     "page": 4,
+     "leaf": 213,
+     "printed_page": null
+    },
+    {
+     "name": "Chester",
+     "mi": 78.0,
+     "page": 4,
+     "leaf": 213,
+     "printed_page": null
+    },
+    {
+     "name": "Bartley",
+     "mi": 81.6,
+     "page": 4,
+     "leaf": 213,
+     "printed_page": null
+    },
+    {
+     "name": "Flanders",
+     "mi": 83.5,
+     "page": 4,
+     "leaf": 213,
+     "printed_page": null
+    },
+    {
+     "name": "Netcong",
+     "mi": 88.0,
+     "page": 4,
+     "leaf": 213,
+     "printed_page": null
+    },
+    {
+     "name": "Port Morris",
+     "mi": 89.4,
+     "page": 5,
+     "leaf": 214,
+     "printed_page": null
+    },
+    {
+     "name": "Landing",
+     "mi": 90.9,
+     "page": 5,
+     "leaf": 214,
+     "printed_page": null
+    },
+    {
+     "name": "Lake Hopatcong",
+     "mi": 93.4,
+     "page": 5,
+     "leaf": 214,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "100",
+   "origin": "Beach Haven, N. J.",
+   "destination": "Philadelphia, Pa.",
+   "total_mi": 77.1,
+   "reverse_route": "175",
+   "surface": "Via Manahawkin, New Gretna, Hammonton, Haddon Heights and Camden. Macadam and gravel roads all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Beach Haven",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 214,
+     "printed_page": null
+    },
+    {
+     "name": "Beach Haven Terrace",
+     "mi": 1.9,
+     "page": 5,
+     "leaf": 214,
+     "printed_page": null
+    },
+    {
+     "name": "Peahala",
+     "mi": 3.5,
+     "page": 5,
+     "leaf": 214,
+     "printed_page": null
+    },
+    {
+     "name": "Ship Bottom",
+     "mi": 4.7,
+     "page": 5,
+     "leaf": 214,
+     "printed_page": null
+    },
+    {
+     "name": "Manahawkin",
+     "mi": 12.6,
+     "page": 5,
+     "leaf": 214,
+     "printed_page": null
+    },
+    {
+     "name": "Cedar Run",
+     "mi": 13.6,
+     "page": 5,
+     "leaf": 214,
+     "printed_page": null
+    },
+    {
+     "name": "Mayetta",
+     "mi": 14.2,
+     "page": 5,
+     "leaf": 214,
+     "printed_page": null
+    },
+    {
+     "name": "West Creek",
+     "mi": 17.1,
+     "page": 5,
+     "leaf": 214,
+     "printed_page": null
+    },
+    {
+     "name": "Parkertown",
+     "mi": 18.2,
+     "page": 5,
+     "leaf": 214,
+     "printed_page": null
+    },
+    {
+     "name": "Tuckerton",
+     "mi": 20.6,
+     "page": 5,
+     "leaf": 214,
+     "printed_page": null
+    },
+    {
+     "name": "New Gretna",
+     "mi": 26.8,
+     "page": 5,
+     "leaf": 214,
+     "printed_page": null
+    },
+    {
+     "name": "Wading River",
+     "mi": 30.6,
+     "page": 5,
+     "leaf": 214,
+     "printed_page": null
+    },
+    {
+     "name": "Green Bank",
+     "mi": 35.7,
+     "page": 5,
+     "leaf": 214,
+     "printed_page": null
+    },
+    {
+     "name": "Batsto",
+     "mi": 39.9,
+     "page": 5,
+     "leaf": 214,
+     "printed_page": null
+    },
+    {
+     "name": "Nesco",
+     "mi": 42.9,
+     "page": 5,
+     "leaf": 214,
+     "printed_page": null
+    },
+    {
+     "name": "Hammonton",
+     "mi": 48.2,
+     "page": 5,
+     "leaf": 214,
+     "printed_page": null
+    },
+    {
+     "name": "Philadelphia, Pa.",
+     "mi": 77.1,
+     "page": 5,
+     "leaf": 214,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
