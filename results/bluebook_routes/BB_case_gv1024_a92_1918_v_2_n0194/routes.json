@@ -1,0 +1,345 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1918_v_2_n0194",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1918_v_2",
+ "title": "Official Automobile Blue Book 1918, vol. 2",
+ "year": 1918,
+ "volume": "2",
+ "region": "New England",
+ "leaves": [
+  194,
+  195,
+  196,
+  197,
+  198,
+  199
+ ],
+ "extra_leaves": [
+  200,
+  201,
+  202
+ ],
+ "none_found": false,
+ "notes": "Left total column partly cut off on pages 1 and 5; those totals were rebuilt from the previous total plus the intermediate distance. Route 90 reuses mileage from Cambridge after a reset, so figures were rebased.",
+ "routes": [
+  {
+   "route": "86",
+   "origin": "Albany",
+   "destination": "Lake George, N. Y.",
+   "total_mi": 67.1,
+   "reverse_route": "644",
+   "surface": "Via Lathams Corners, Cohoes, Waterford, Mechanicsville, Ballston Spa, Saratoga Springs and Glens Falls. All macadam and pavement.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Albany",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 194,
+     "printed_page": null
+    },
+    {
+     "name": "Loudenville",
+     "mi": 4.6,
+     "page": 1,
+     "leaf": 194,
+     "printed_page": null
+    },
+    {
+     "name": "Newtonville",
+     "mi": 6.1,
+     "page": 1,
+     "leaf": 194,
+     "printed_page": null
+    },
+    {
+     "name": "Lathams Corners",
+     "mi": 7.7,
+     "page": 1,
+     "leaf": 194,
+     "printed_page": null
+    },
+    {
+     "name": "Cohoes",
+     "mi": 12.1,
+     "page": 1,
+     "note": "rebuilt",
+     "leaf": 194,
+     "printed_page": null
+    },
+    {
+     "name": "Waterford",
+     "mi": 14.0,
+     "page": 1,
+     "note": "rebuilt",
+     "leaf": 194,
+     "printed_page": null
+    },
+    {
+     "name": "Mechanicsville",
+     "mi": 22.8,
+     "page": 3,
+     "leaf": 196,
+     "printed_page": null
+    },
+    {
+     "name": "Maltaville",
+     "mi": 28.7,
+     "page": 3,
+     "leaf": 196,
+     "printed_page": null
+    },
+    {
+     "name": "Malta",
+     "mi": 30.9,
+     "page": 3,
+     "leaf": 196,
+     "printed_page": null
+    },
+    {
+     "name": "Saratoga Springs",
+     "mi": 39.0,
+     "page": 3,
+     "note": "rebuilt",
+     "leaf": 196,
+     "printed_page": null
+    },
+    {
+     "name": "Wilton",
+     "mi": 46.4,
+     "page": 4,
+     "leaf": 197,
+     "printed_page": null
+    },
+    {
+     "name": "South Glens Falls",
+     "mi": 56.8,
+     "page": 4,
+     "leaf": 197,
+     "printed_page": null
+    },
+    {
+     "name": "Glens Falls",
+     "mi": 57.7,
+     "page": 4,
+     "leaf": 197,
+     "printed_page": null
+    },
+    {
+     "name": "French Mountain",
+     "mi": 63.0,
+     "page": 4,
+     "leaf": 197,
+     "printed_page": null
+    },
+    {
+     "name": "Lake George",
+     "mi": 67.1,
+     "page": 4,
+     "leaf": 197,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "90",
+   "origin": "Saratoga Springs, N. Y.",
+   "destination": "Bennington, Vt.",
+   "total_mi": 45.3,
+   "reverse_route": "623",
+   "surface": "Via Schuylerville, Cambridge and White Creek. All macadam and gravel.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Saratoga Springs",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 197,
+     "printed_page": null
+    },
+    {
+     "name": "Cambridge",
+     "mi": 26.2,
+     "page": 4,
+     "printed_mi": 0.0,
+     "note": "reset",
+     "leaf": 197,
+     "printed_page": null
+    },
+    {
+     "name": "White Creek",
+     "mi": 36.1,
+     "page": 4,
+     "printed_mi": 9.9,
+     "note": "reset",
+     "leaf": 197,
+     "printed_page": null
+    },
+    {
+     "name": "No. Bennington",
+     "mi": 40.0,
+     "page": 4,
+     "printed_mi": 13.8,
+     "note": "reset",
+     "leaf": 197,
+     "printed_page": null
+    },
+    {
+     "name": "Bennington",
+     "mi": 45.3,
+     "page": 4,
+     "printed_mi": 19.1,
+     "note": "reset",
+     "leaf": 197,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "91",
+   "origin": "Saratoga Springs, N. Y.",
+   "destination": "Pittsfield, Mass.",
+   "total_mi": 81.3,
+   "reverse_route": "408",
+   "surface": "Via Schuylerville and Cambridge. Macadam and state gravel. Thru hilly farming country.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Saratoga Springs",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 198,
+     "printed_page": null
+    },
+    {
+     "name": "Grangerville",
+     "mi": 8.7,
+     "page": 5,
+     "leaf": 198,
+     "printed_page": null
+    },
+    {
+     "name": "Schuylerville",
+     "mi": 11.3,
+     "page": 5,
+     "note": "rebuilt",
+     "leaf": 198,
+     "printed_page": null
+    },
+    {
+     "name": "Greenwich",
+     "mi": 17.6,
+     "page": 5,
+     "note": "rebuilt",
+     "leaf": 198,
+     "printed_page": null
+    },
+    {
+     "name": "Coila",
+     "mi": 24.9,
+     "page": 5,
+     "leaf": 198,
+     "printed_page": null
+    },
+    {
+     "name": "Cambridge",
+     "mi": 26.2,
+     "page": 5,
+     "note": "rebuilt",
+     "leaf": 198,
+     "printed_page": null
+    },
+    {
+     "name": "N. Hoosick",
+     "mi": 34.7,
+     "page": 5,
+     "note": "rebuilt",
+     "leaf": 198,
+     "printed_page": null
+    },
+    {
+     "name": "Hoosic Falls",
+     "mi": 36.9,
+     "page": 5,
+     "note": "rebuilt",
+     "leaf": 198,
+     "printed_page": null
+    },
+    {
+     "name": "N. Petersburg",
+     "mi": 43.3,
+     "page": 5,
+     "note": "rebuilt",
+     "leaf": 198,
+     "printed_page": null
+    },
+    {
+     "name": "Petersburg",
+     "mi": 48.9,
+     "page": 5,
+     "note": "rebuilt",
+     "leaf": 198,
+     "printed_page": null
+    },
+    {
+     "name": "Berlin",
+     "mi": 53.7,
+     "page": 5,
+     "note": "rebuilt",
+     "leaf": 198,
+     "printed_page": null
+    },
+    {
+     "name": "Center Berlin",
+     "mi": 55.0,
+     "page": 5,
+     "leaf": 198,
+     "printed_page": null
+    },
+    {
+     "name": "S. Berlin",
+     "mi": 58.3,
+     "page": 6,
+     "leaf": 199,
+     "printed_page": null
+    },
+    {
+     "name": "N. Stephentown",
+     "mi": 61.3,
+     "page": 6,
+     "leaf": 199,
+     "printed_page": null
+    },
+    {
+     "name": "Stephentown",
+     "mi": 65.3,
+     "page": 6,
+     "leaf": 199,
+     "printed_page": null
+    },
+    {
+     "name": "Lebanon Springs",
+     "mi": 70.8,
+     "page": 6,
+     "leaf": 199,
+     "printed_page": null
+    },
+    {
+     "name": "Shaker Village",
+     "mi": 76.7,
+     "page": 6,
+     "leaf": 199,
+     "printed_page": null
+    },
+    {
+     "name": "Pittsfield",
+     "mi": 81.3,
+     "page": 6,
+     "leaf": 199,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
