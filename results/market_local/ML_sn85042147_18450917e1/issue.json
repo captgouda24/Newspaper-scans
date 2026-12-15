@@ -1,0 +1,38 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85042147_18450917e1",
+ "pages_checked": [],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.665,
+    0.18,
+    0.785,
+    0.345
+   ],
+   "distant": true,
+   "heading": "THE MARKETS. New York",
+   "market_place": "New York",
+   "date_text": null,
+   "source_text": null,
+   "note": "seen only in part (cut off at right and bottom of the only zoom available)",
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 423.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": []
+ },
+ "notes": "INCOMPLETE: Bash was denied, so the zooms of the flagged regions (p3 [0.44,0,1,0.56] and [0.44,0.44,1,1]) could not be fetched. Only an older pre-fetched zoom1 (p3 x0.43-0.73, y0-0.345) was available; it shows a New York 'THE MARKETS' report (wire, distant) starting at about y0.18, cut off. The rest of the right half of p3, where the haiku screen saw a local report, was not read. Re-run this issue with fetch access."
+}
