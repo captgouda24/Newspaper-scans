@@ -1,0 +1,610 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1917_v_2_n0709",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1917_v_2",
+ "title": "Official Automobile Blue Book 1917, vol. 2",
+ "year": 1917,
+ "volume": "2",
+ "region": "New England, adjacent Canada and Maritime Provinces",
+ "leaves": [
+  709,
+  710,
+  711,
+  712,
+  713,
+  714,
+  715,
+  716
+ ],
+ "extra_leaves": [
+  717,
+  718,
+  719
+ ],
+ "none_found": false,
+ "notes": "Routes 428Ab and 435b are note routes continuing the main route's mileage figures and were rebased. Route 434 ends with a reset odometer, printed total 57.0 used as given. Porter Square (Route 429) left out as a square rather than a place.",
+ "routes": [
+  {
+   "route": "428A",
+   "origin": "Nashua, N. H.",
+   "destination": "Providence, R. I.",
+   "total_mi": 83.8,
+   "reverse_route": "205",
+   "surface": "A direct connection between the trunk-line from the White Mountains and Concord and the Rhode Island Metropolis, avoiding large towns, via N. Acton, Concord, Framingham, Walpole and N. Attleboro. With option from Lowell in Note (a). All State road.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Nashua",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 709,
+     "printed_page": null
+    },
+    {
+     "name": "Tyngsboro",
+     "mi": 6.4,
+     "page": 1,
+     "leaf": 709,
+     "printed_page": null
+    },
+    {
+     "name": "N. Chelmsford",
+     "mi": 9.8,
+     "page": 1,
+     "leaf": 709,
+     "printed_page": null
+    },
+    {
+     "name": "Chelmsford",
+     "mi": 12.9,
+     "page": 1,
+     "leaf": 709,
+     "printed_page": null
+    },
+    {
+     "name": "N. Acton",
+     "mi": 21.6,
+     "page": 1,
+     "leaf": 709,
+     "printed_page": null
+    },
+    {
+     "name": "Concord",
+     "mi": 27.7,
+     "page": 1,
+     "leaf": 709,
+     "printed_page": null
+    },
+    {
+     "name": "Sudbury",
+     "mi": 34.9,
+     "page": 1,
+     "leaf": 709,
+     "printed_page": null
+    },
+    {
+     "name": "S. Sudbury",
+     "mi": 36.9,
+     "page": 1,
+     "leaf": 709,
+     "printed_page": null
+    },
+    {
+     "name": "Saxonville",
+     "mi": 40.1,
+     "page": 1,
+     "leaf": 709,
+     "printed_page": null
+    },
+    {
+     "name": "S. Framingham",
+     "mi": 43.8,
+     "page": 1,
+     "leaf": 709,
+     "printed_page": null
+    },
+    {
+     "name": "Sherborn",
+     "mi": 47.8,
+     "page": 2,
+     "leaf": 710,
+     "printed_page": null
+    },
+    {
+     "name": "Medfield",
+     "mi": 53.9,
+     "page": 2,
+     "leaf": 710,
+     "printed_page": null
+    },
+    {
+     "name": "Walpole",
+     "mi": 58.1,
+     "page": 2,
+     "leaf": 710,
+     "printed_page": null
+    },
+    {
+     "name": "Providence",
+     "mi": 83.8,
+     "page": 2,
+     "leaf": 710,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "428Aa",
+   "origin": "Lowell",
+   "destination": "Chelmsford, Mass.",
+   "total_mi": 4.0,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Lowell",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 710,
+     "printed_page": null
+    },
+    {
+     "name": "Chelmsford",
+     "mi": 4.0,
+     "page": 2,
+     "leaf": 710,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "428Ab",
+   "origin": "Saxonville",
+   "destination": "Southboro, Mass.",
+   "total_mi": 7.9,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Saxonville",
+     "mi": 0.0,
+     "page": 2,
+     "printed_mi": 40.1,
+     "note": "start point",
+     "leaf": 710,
+     "printed_page": null
+    },
+    {
+     "name": "Framingham Center",
+     "mi": 2.6,
+     "page": 2,
+     "printed_mi": 42.7,
+     "note": "rebased",
+     "leaf": 710,
+     "printed_page": null
+    },
+    {
+     "name": "Southboro",
+     "mi": 7.9,
+     "page": 2,
+     "printed_mi": 48.0,
+     "note": "rebased",
+     "leaf": 710,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "429",
+   "origin": "Lowell",
+   "destination": "Boston, Mass.",
+   "total_mi": 26.6,
+   "reverse_route": "237A",
+   "surface": "Via Billerica, Burlington, Arlington and Cambridge. A desirable option to Route 428, and about a half mile shorter. All State road, excepting for city pavements.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Lowell",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 710,
+     "printed_page": null
+    },
+    {
+     "name": "North Billerica",
+     "mi": 4.2,
+     "page": 2,
+     "leaf": 710,
+     "printed_page": null
+    },
+    {
+     "name": "Billerica",
+     "mi": 6.7,
+     "page": 2,
+     "leaf": 710,
+     "printed_page": null
+    },
+    {
+     "name": "Burlington",
+     "mi": 12.2,
+     "page": 2,
+     "leaf": 710,
+     "printed_page": null
+    },
+    {
+     "name": "Arlington",
+     "mi": 19.7,
+     "page": 3,
+     "leaf": 711,
+     "printed_page": null
+    },
+    {
+     "name": "Cambridge",
+     "mi": 23.4,
+     "page": 3,
+     "leaf": 711,
+     "printed_page": null
+    },
+    {
+     "name": "Cambridgeport",
+     "mi": 24.7,
+     "page": 3,
+     "leaf": 711,
+     "printed_page": null
+    },
+    {
+     "name": "Boston",
+     "mi": 26.6,
+     "page": 3,
+     "leaf": 711,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "431",
+   "origin": "Lowell",
+   "destination": "Salem, Mass.",
+   "total_mi": 25.6,
+   "reverse_route": "269",
+   "surface": "Via Tewksbury, Reading and Peabody. Practically all macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Lowell",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 711,
+     "printed_page": null
+    },
+    {
+     "name": "Tewksbury",
+     "mi": 4.6,
+     "page": 3,
+     "leaf": 711,
+     "printed_page": null
+    },
+    {
+     "name": "Wilmington",
+     "mi": 10.3,
+     "page": 3,
+     "leaf": 711,
+     "printed_page": null
+    },
+    {
+     "name": "Reading",
+     "mi": 14.2,
+     "page": 3,
+     "leaf": 711,
+     "printed_page": null
+    },
+    {
+     "name": "Lynnfield",
+     "mi": 19.3,
+     "page": 4,
+     "leaf": 712,
+     "printed_page": null
+    },
+    {
+     "name": "S. Lynnfield",
+     "mi": 19.9,
+     "page": 4,
+     "leaf": 712,
+     "printed_page": null
+    },
+    {
+     "name": "S. Peabody",
+     "mi": 22.5,
+     "page": 4,
+     "leaf": 712,
+     "printed_page": null
+    },
+    {
+     "name": "Peabody",
+     "mi": 24.0,
+     "page": 4,
+     "leaf": 712,
+     "printed_page": null
+    },
+    {
+     "name": "Salem",
+     "mi": 25.6,
+     "page": 4,
+     "leaf": 712,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "432",
+   "origin": "Lawrence",
+   "destination": "Salem, Mass.",
+   "total_mi": 21.5,
+   "reverse_route": "267",
+   "surface": "Via N. Andover Center, Middleton and Danvers. Mostly tarvia, with stretches of dirt and gravel.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Lawrence",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 712,
+     "printed_page": null
+    },
+    {
+     "name": "S. Lawrence",
+     "mi": 1.4,
+     "page": 4,
+     "leaf": 712,
+     "printed_page": null
+    },
+    {
+     "name": "N. Andover Center",
+     "mi": 3.7,
+     "page": 4,
+     "leaf": 712,
+     "printed_page": null
+    },
+    {
+     "name": "Middleton",
+     "mi": 12.4,
+     "page": 4,
+     "leaf": 712,
+     "printed_page": null
+    },
+    {
+     "name": "Hathorne P. O.",
+     "mi": 15.0,
+     "page": 4,
+     "leaf": 712,
+     "printed_page": null
+    },
+    {
+     "name": "Danvers",
+     "mi": 17.4,
+     "page": 5,
+     "leaf": 713,
+     "printed_page": null
+    },
+    {
+     "name": "Danversport",
+     "mi": 18.3,
+     "page": 5,
+     "leaf": 713,
+     "printed_page": null
+    },
+    {
+     "name": "Salem",
+     "mi": 21.5,
+     "page": 5,
+     "leaf": 713,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "434",
+   "origin": "Concord",
+   "destination": "Portsmouth, N. H.",
+   "total_mi": 57.0,
+   "reverse_route": "405",
+   "surface": "Via Suncook, Candia, Exeter and Greenland. 8 miles longer than Route 435. First 13 miles macadam; balance fair-to-good country roads with some sandy spots.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Concord",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 713,
+     "printed_page": null
+    },
+    {
+     "name": "Pembroke",
+     "mi": 5.8,
+     "page": 5,
+     "leaf": 713,
+     "printed_page": null
+    },
+    {
+     "name": "Suncook",
+     "mi": 7.6,
+     "page": 5,
+     "leaf": 713,
+     "printed_page": null
+    },
+    {
+     "name": "Candia",
+     "mi": 21.8,
+     "page": 5,
+     "leaf": 713,
+     "printed_page": null
+    },
+    {
+     "name": "Portsmouth",
+     "mi": 57.0,
+     "page": 5,
+     "leaf": 713,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "435",
+   "origin": "Concord",
+   "destination": "Portsmouth, N. H.",
+   "total_mi": 48.5,
+   "reverse_route": "407",
+   "surface": "Via Gossville, the Northwoods and Dover. Dirt to Dover; balance State road.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Concord",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 713,
+     "printed_page": null
+    },
+    {
+     "name": "Gossville",
+     "mi": 10.7,
+     "page": 5,
+     "leaf": 713,
+     "printed_page": null
+    },
+    {
+     "name": "Epsom",
+     "mi": 11.8,
+     "page": 5,
+     "leaf": 713,
+     "printed_page": null
+    },
+    {
+     "name": "Northwood Center",
+     "mi": 18.0,
+     "page": 8,
+     "leaf": 716,
+     "printed_page": null
+    },
+    {
+     "name": "Northwood Ridge",
+     "mi": 19.8,
+     "page": 8,
+     "leaf": 716,
+     "printed_page": null
+    },
+    {
+     "name": "E. Northwood",
+     "mi": 21.6,
+     "page": 8,
+     "leaf": 716,
+     "printed_page": null
+    },
+    {
+     "name": "Barrington",
+     "mi": 27.8,
+     "page": 8,
+     "leaf": 716,
+     "printed_page": null
+    },
+    {
+     "name": "Dover",
+     "mi": 37.4,
+     "page": 8,
+     "leaf": 716,
+     "printed_page": null
+    },
+    {
+     "name": "Portsmouth",
+     "mi": 48.5,
+     "page": 8,
+     "leaf": 716,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "435a",
+   "origin": "Portsmouth",
+   "destination": "New Castle-by-the-Sea",
+   "total_mi": 3.2,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Portsmouth",
+     "mi": 0.0,
+     "page": 8,
+     "leaf": 716,
+     "printed_page": null
+    },
+    {
+     "name": "New Castle-by-the-Sea",
+     "mi": 3.2,
+     "page": 8,
+     "leaf": 716,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "435b",
+   "origin": "Mileage 43.9",
+   "destination": "Hampton",
+   "total_mi": 13.4,
+   "reverse_route": "",
+   "surface": "Direct connection for Newburyport and Boston, avoiding Portsmouth.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Mileage 43.9",
+     "mi": 0.0,
+     "page": 8,
+     "printed_mi": 43.9,
+     "note": "start point",
+     "leaf": 716,
+     "printed_page": null
+    },
+    {
+     "name": "Newington",
+     "mi": 1.4,
+     "page": 8,
+     "printed_mi": 45.3,
+     "note": "rebased",
+     "leaf": 716,
+     "printed_page": null
+    },
+    {
+     "name": "Greenland",
+     "mi": 6.3,
+     "page": 8,
+     "printed_mi": 50.2,
+     "note": "rebased",
+     "leaf": 716,
+     "printed_page": null
+    },
+    {
+     "name": "North Hampton",
+     "mi": 10.7,
+     "page": 8,
+     "printed_mi": 54.6,
+     "note": "rebased",
+     "leaf": 716,
+     "printed_page": null
+    },
+    {
+     "name": "Hampton",
+     "mi": 13.4,
+     "page": 8,
+     "printed_mi": 57.3,
+     "note": "rebased",
+     "leaf": 716,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
