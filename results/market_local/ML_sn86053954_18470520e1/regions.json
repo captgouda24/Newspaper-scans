@@ -1,0 +1,122 @@
+{
+ "issue": "ML_sn86053954_18470520e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3541,
+   "ocr_real_words": 0.949,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.962,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4145,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.944,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 4484,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.061,
+   "ocr_q": 0.889,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4305,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn86053954_18470520_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.742,
+    0.527,
+    0.946,
+    0.722
+   ],
+   "ocr_hint": "Country Produce.\nSeptember 10, 1S46. . ,\nfm t-. M -m . ....\nThe subscriber begs leave to inform the;puh-i :\nlie, that he has, after spending a groat deal of\ntim",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn86053954_18470520_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.745,
+    0.046,
+    0.945,
+    0.21
+   ],
+   "ocr_hint": "Clover Seed per bushel -4 50 4 50\nTimothy Seed per bush. 3 00 3 50 .\nBarley do. 40 40 \" 50-\nOats do. : , 50, 6tU . 1\nFlax Seed . do. , . 1 50 1 20 , l!,5:i . Co",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn86053954_18470520_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.275,
+    0.831,
+    0.393,
+    0.919
+   ],
+   "ocr_hint": "Country Produce.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [
+   1,
+   4
+  ],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00336,
+  "audit": false,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,130 @@
+{
+ "issue": "ML_gasn82016415_18430502e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7201,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10183,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.884,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7542,
+   "ocr_real_words": 0.701,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.117,
+   "ocr_q": 0.7,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10972,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.068,
+   "ocr_q": 0.889,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn82016415",
+  "source_title_id": "sn82016415",
+  "source_title": "Southern recorder.",
+  "town": "Milledgeville",
+  "state": "Georgia",
+  "source_issue": "Pga_sn82016415e1_18430502",
+  "source_shard": "20261215-175404_00174",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gua_srw1843_ver01%2Fdata%2Fsrw1843_1843-05-02_1%2F0003.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn82016415",
+  "county": "Baldwin",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn82016415/1843-05-02/ed-1.json",
+  "in_ca": 0
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "gasn82016415_18430502_e1_s03",
+    "box": [
+     0.01,
+     0.076,
+     0.178,
+     0.207
+    ],
+    "ocr_hint": "COTTON MARKETS. |\n3\ns-\u2014The advices from Liverpoul to the s\n<\njelly generally an-\ni\nav glee ane improved the pace 0\nslightly prices\nausl\n+.\n\u2014(Quotitious 4] to\n\u2018\n",
+    "distant_cities": [
+     "liverpool"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00188,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
