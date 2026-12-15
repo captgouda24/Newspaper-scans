@@ -1,0 +1,503 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1918_vol_1_n0477",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1918_vol_1",
+ "title": "Official Automobile Blue Book 1918, vol. 1",
+ "year": 1918,
+ "volume": "1",
+ "region": "New York State and Adjacent Canada",
+ "leaves": [
+  477,
+  478,
+  479,
+  480,
+  481
+ ],
+ "extra_leaves": [
+  482,
+  483,
+  484
+ ],
+ "none_found": false,
+ "notes": "Routes 249 and 249R are loops; places passed again on the return leg are listed once, and return-leg mileages were reset by adding the outbound total. Route 249Ra figures are from Long Lake, as printed.",
+ "routes": [
+  {
+   "route": "248",
+   "origin": "Port Henry, N. Y.",
+   "destination": "Schroon Lake, N. Y.",
+   "total_mi": 27.2,
+   "reverse_route": "248R",
+   "surface": "Via Schroon River. Eleven miles macadam; balance dirt.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Port Henry",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 477,
+     "printed_page": null
+    },
+    {
+     "name": "Moriah Center",
+     "mi": 3.0,
+     "page": 1,
+     "leaf": 477,
+     "printed_page": null
+    },
+    {
+     "name": "Schroon River",
+     "mi": 18.1,
+     "page": 1,
+     "leaf": 477,
+     "printed_page": null
+    },
+    {
+     "name": "Schroon Lake",
+     "mi": 27.2,
+     "page": 1,
+     "leaf": 477,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "248R",
+   "origin": "Schroon Lake, N. Y.",
+   "destination": "Port Henry, N. Y.",
+   "total_mi": 27.2,
+   "reverse_route": "248",
+   "surface": "Via Schroon River. Eleven miles macadam; balance dirt.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Schroon Lake",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 477,
+     "printed_page": null
+    },
+    {
+     "name": "Schroon River",
+     "mi": 9.1,
+     "page": 1,
+     "leaf": 477,
+     "printed_page": null
+    },
+    {
+     "name": "Moriah Center",
+     "mi": 24.2,
+     "page": 1,
+     "leaf": 477,
+     "printed_page": null
+    },
+    {
+     "name": "Port Henry",
+     "mi": 27.2,
+     "page": 1,
+     "leaf": 477,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "249",
+   "origin": "Chestertown, N. Y.",
+   "destination": "Chestertown, N. Y.",
+   "total_mi": 110.3,
+   "reverse_route": "249R",
+   "surface": "Going via the Upper Route. All State macadam to Long Lake; dirt, gravel, and macadam to Chestertown. Some long steep grades between Long Lake and Indian Lake. Connection may be made from Deerland to Raquette Lake, by dirt road to Forked Lake Carry and boat to Raquette Lake, connecting there with dirt road to",
+   "complete": true,
+   "places": [
+    {
+     "name": "Chestertown",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 478,
+     "printed_page": null
+    },
+    {
+     "name": "Riparius",
+     "mi": 5.8,
+     "page": 2,
+     "leaf": 478,
+     "printed_page": null
+    },
+    {
+     "name": "Wevertown",
+     "mi": 9.5,
+     "page": 2,
+     "leaf": 478,
+     "printed_page": null
+    },
+    {
+     "name": "North Creek",
+     "mi": 14.7,
+     "page": 2,
+     "leaf": 478,
+     "printed_page": null
+    },
+    {
+     "name": "Minerva",
+     "mi": 22.2,
+     "page": 2,
+     "leaf": 478,
+     "printed_page": null
+    },
+    {
+     "name": "Newcomb",
+     "mi": 41.3,
+     "page": 2,
+     "leaf": 478,
+     "printed_page": null
+    },
+    {
+     "name": "Long Lake",
+     "mi": 55.1,
+     "page": 2,
+     "leaf": 478,
+     "printed_page": null
+    },
+    {
+     "name": "Deerland",
+     "mi": 58.1,
+     "page": 2,
+     "printed_mi": 3.0,
+     "note": "reset",
+     "leaf": 478,
+     "printed_page": null
+    },
+    {
+     "name": "Blue Mountain Lake",
+     "mi": 64.8,
+     "page": 3,
+     "printed_mi": 9.7,
+     "note": "reset",
+     "leaf": 479,
+     "printed_page": null
+    },
+    {
+     "name": "Indian Lake Village",
+     "mi": 77.5,
+     "page": 3,
+     "printed_mi": 22.4,
+     "note": "reset",
+     "leaf": 479,
+     "printed_page": null
+    },
+    {
+     "name": "North River",
+     "mi": 90.4,
+     "page": 3,
+     "printed_mi": 35.3,
+     "note": "reset",
+     "leaf": 479,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "249a",
+   "origin": "Indian Lake, N. Y.",
+   "destination": "Speculator, N. Y.",
+   "total_mi": 26.7,
+   "reverse_route": "297",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Indian Lake Village",
+     "mi": 0.0,
+     "page": 3,
+     "printed_mi": 22.4,
+     "note": "start point",
+     "leaf": 479,
+     "printed_page": null
+    },
+    {
+     "name": "Sabael",
+     "mi": 4.2,
+     "page": 3,
+     "printed_mi": 26.6,
+     "note": "rebased",
+     "leaf": 479,
+     "printed_page": null
+    },
+    {
+     "name": "Speculator",
+     "mi": 26.7,
+     "page": 3,
+     "printed_mi": 49.1,
+     "note": "rebased",
+     "leaf": 479,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "249R",
+   "origin": "Chestertown, N. Y.",
+   "destination": "Chestertown, N. Y.",
+   "total_mi": 110.3,
+   "reverse_route": "249",
+   "surface": "Going via the Lower Route and returning via the Upper. Alternating stretches of macadam, dirt and gravel. The return trip all State macadam. Connecting at Indian Lake Village with cross route to Speculator, making good connection for the South and Southwest. See Route 249, Note A.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Chestertown",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 479,
+     "printed_page": null
+    },
+    {
+     "name": "Riparius",
+     "mi": 5.7,
+     "page": 3,
+     "leaf": 479,
+     "printed_page": null
+    },
+    {
+     "name": "Wevertown",
+     "mi": 9.5,
+     "page": 3,
+     "leaf": 479,
+     "printed_page": null
+    },
+    {
+     "name": "North Creek",
+     "mi": 14.7,
+     "page": 3,
+     "leaf": 479,
+     "printed_page": null
+    },
+    {
+     "name": "North River",
+     "mi": 19.9,
+     "page": 3,
+     "leaf": 479,
+     "printed_page": null
+    },
+    {
+     "name": "Indian Lake Village",
+     "mi": 32.8,
+     "page": 4,
+     "leaf": 480,
+     "printed_page": null
+    },
+    {
+     "name": "Blue Mountain Lake",
+     "mi": 45.5,
+     "page": 4,
+     "leaf": 480,
+     "printed_page": null
+    },
+    {
+     "name": "Deerland",
+     "mi": 52.2,
+     "page": 4,
+     "leaf": 480,
+     "printed_page": null
+    },
+    {
+     "name": "Long Lake",
+     "mi": 55.2,
+     "page": 4,
+     "leaf": 480,
+     "printed_page": null
+    },
+    {
+     "name": "Newcomb",
+     "mi": 69.0,
+     "page": 4,
+     "printed_mi": 13.8,
+     "note": "reset",
+     "leaf": 480,
+     "printed_page": null
+    },
+    {
+     "name": "Minerva",
+     "mi": 88.1,
+     "page": 4,
+     "printed_mi": 32.9,
+     "note": "reset",
+     "leaf": 480,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "249Ra",
+   "origin": "Mileage 18.8",
+   "destination": "Schroon River, N. Y.",
+   "total_mi": 38.2,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Long Lake",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 480,
+     "printed_page": null
+    },
+    {
+     "name": "Tahawus",
+     "mi": 20.7,
+     "page": 4,
+     "leaf": 480,
+     "printed_page": null
+    },
+    {
+     "name": "Blue Ridge",
+     "mi": 35.9,
+     "page": 4,
+     "leaf": 480,
+     "printed_page": null
+    },
+    {
+     "name": "Schroon River",
+     "mi": 38.2,
+     "page": 4,
+     "leaf": 480,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "250",
+   "origin": "Lake George",
+   "destination": "Northville, N. Y.",
+   "total_mi": 36.5,
+   "reverse_route": "250R",
+   "surface": "Via Luzerne. Macadam to Luzerne; balance poor dirt and sand. Better way is via Route 221R to Saratoga and Route 226 to Northville.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Lake George",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 481,
+     "printed_page": null
+    },
+    {
+     "name": "Luzerne",
+     "mi": 12.2,
+     "page": 5,
+     "leaf": 481,
+     "printed_page": null
+    },
+    {
+     "name": "Conklingville",
+     "mi": 18.8,
+     "page": 5,
+     "leaf": 481,
+     "printed_page": null
+    },
+    {
+     "name": "East Day",
+     "mi": 19.2,
+     "page": 5,
+     "leaf": 481,
+     "printed_page": null
+    },
+    {
+     "name": "Day Center",
+     "mi": 24.2,
+     "page": 5,
+     "leaf": 481,
+     "printed_page": null
+    },
+    {
+     "name": "West Day",
+     "mi": 26.9,
+     "page": 5,
+     "leaf": 481,
+     "printed_page": null
+    },
+    {
+     "name": "Edinburg",
+     "mi": 31.8,
+     "page": 5,
+     "leaf": 481,
+     "printed_page": null
+    },
+    {
+     "name": "Northville",
+     "mi": 36.5,
+     "page": 5,
+     "leaf": 481,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "250R",
+   "origin": "Northville",
+   "destination": "Lake George, N. Y.",
+   "total_mi": 36.5,
+   "reverse_route": "250",
+   "surface": "Via Luzerne. Poor dirt and sand to Luzerne; balance macadam. Shorter but not as good as Route 226R to Saratoga and Route 221 to Lake George.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Northville",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 481,
+     "printed_page": null
+    },
+    {
+     "name": "Edinburg",
+     "mi": 4.7,
+     "page": 5,
+     "leaf": 481,
+     "printed_page": null
+    },
+    {
+     "name": "West Day",
+     "mi": 9.7,
+     "page": 5,
+     "leaf": 481,
+     "printed_page": null
+    },
+    {
+     "name": "Day Center",
+     "mi": 12.3,
+     "page": 5,
+     "leaf": 481,
+     "printed_page": null
+    },
+    {
+     "name": "East Day",
+     "mi": 17.3,
+     "page": 5,
+     "leaf": 481,
+     "printed_page": null
+    },
+    {
+     "name": "Conklingville",
+     "mi": 17.6,
+     "page": 5,
+     "leaf": 481,
+     "printed_page": null
+    },
+    {
+     "name": "Luzerne",
+     "mi": 24.3,
+     "page": 5,
+     "leaf": 481,
+     "printed_page": null
+    },
+    {
+     "name": "Lake George",
+     "mi": 36.5,
+     "page": 6,
+     "leaf": 482,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
