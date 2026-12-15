@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85033255_18910820e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5663,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_galky_ver01:data:sn85033255:00514152524:1891082001:0341"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 10969,
+   "ocr_real_words": 0.955,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.962,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_galky_ver01:data:sn85033255:00514152524:1891082001:0342"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10437,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_galky_ver01:data:sn85033255:00514152524:1891082001:0343"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7112,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.926,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_galky_ver01:data:sn85033255:00514152524:1891082001:0344"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85033255_18910820_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.549,
+    0.587,
+    0.664,
+    0.732
+   ],
+   "ocr_hint": "In the local markets Septemlier\nwheat opened with simultaneous sales\nranging from sl.<i9% to 81.10. as against\n81.07% at Friday\u2019s close, all of the\nother option",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85033255_18910820_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.046,
+    0.766,
+    0.165,
+    0.934
+   ],
+   "ocr_hint": "Rye. .. \u2014. \u25a0 80\nBarley \u2014\u2014.... 5o\nCbru \u00ae\nClover eedS s0S 50\nFlax * e$l. 85\nTimoth \u25a0 Seed 00\nPork t\u2019i\nPork . d iwseu S*s\nBeef. I ve...\u2014 I*3\nBee . d\u2019eased\nHay. p.r",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00604,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
