@@ -1,0 +1,412 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1916_v_1_n0315",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1916_v_1",
+ "title": "Official Automobile Blue Book 1916, vol. 1",
+ "year": 1916,
+ "volume": "1",
+ "region": "New York State and Adjacent Canada",
+ "leaves": [
+  315,
+  316,
+  317,
+  318,
+  319,
+  320
+ ],
+ "extra_leaves": [
+  321,
+  322,
+  323
+ ],
+ "none_found": false,
+ "notes": "Note (a) variants (via The Alps) not listed as separate routes; Route 133 header is on an EXTRA page.",
+ "routes": [
+  {
+   "route": "129",
+   "origin": "Troy",
+   "destination": "Albany, N. Y.",
+   "total_mi": 6.7,
+   "reverse_route": "122",
+   "surface": "The most direct way. Stone pavement.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Troy",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 315,
+     "printed_page": null
+    },
+    {
+     "name": "Albany",
+     "mi": 6.7,
+     "page": 1,
+     "leaf": 315,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "129A",
+   "origin": "Troy",
+   "destination": "Albany, N. Y.",
+   "total_mi": 11.4,
+   "reverse_route": "122A",
+   "surface": "Via Watervliet, Newtonville and Lathams Corners. All macadam and city pavements.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Troy",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 316,
+     "printed_page": null
+    },
+    {
+     "name": "Watervliet",
+     "mi": 0.6,
+     "page": 2,
+     "leaf": 316,
+     "printed_page": null
+    },
+    {
+     "name": "Lathams Corners",
+     "mi": 3.7,
+     "page": 2,
+     "leaf": 316,
+     "printed_page": null
+    },
+    {
+     "name": "Newtonville",
+     "mi": 5.3,
+     "page": 2,
+     "leaf": 316,
+     "printed_page": null
+    },
+    {
+     "name": "Albany",
+     "mi": 11.4,
+     "page": 2,
+     "leaf": 316,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "130",
+   "origin": "Troy",
+   "destination": "Schenectady, N. Y.",
+   "total_mi": 14.6,
+   "reverse_route": "130R",
+   "surface": "Direct route via Niskayuna; connecting at Schenectady with Route 136 for Utica. All macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Troy",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 316,
+     "printed_page": null
+    },
+    {
+     "name": "Lathams Corners",
+     "mi": 3.5,
+     "page": 2,
+     "leaf": 316,
+     "printed_page": null
+    },
+    {
+     "name": "Niskayuna",
+     "mi": 7.7,
+     "page": 2,
+     "leaf": 316,
+     "printed_page": null
+    },
+    {
+     "name": "Schenectady",
+     "mi": 14.6,
+     "page": 2,
+     "leaf": 316,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "130R",
+   "origin": "Schenectady",
+   "destination": "Troy, N. Y.",
+   "total_mi": 14.6,
+   "reverse_route": "130",
+   "surface": "Direct route via Niskayuna. All macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Schenectady",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 317,
+     "printed_page": null
+    },
+    {
+     "name": "Niskayuna",
+     "mi": 7.0,
+     "page": 3,
+     "leaf": 317,
+     "printed_page": null
+    },
+    {
+     "name": "Lathams Corners",
+     "mi": 11.1,
+     "page": 3,
+     "leaf": 317,
+     "printed_page": null
+    },
+    {
+     "name": "Troy",
+     "mi": 14.6,
+     "page": 3,
+     "leaf": 317,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "131",
+   "origin": "Troy, N. Y.",
+   "destination": "Pittsfield, Mass.",
+   "total_mi": 39.5,
+   "reverse_route": "131R",
+   "surface": "Via East Nassau and the Lebanons, with picturesque variant via the Lebanons and \"The Alps\"—Note (a). All State macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Troy",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 317,
+     "printed_page": null
+    },
+    {
+     "name": "Averill Park",
+     "mi": 10.4,
+     "page": 3,
+     "leaf": 317,
+     "printed_page": null
+    },
+    {
+     "name": "Sand Lake",
+     "mi": 11.2,
+     "page": 3,
+     "leaf": 317,
+     "printed_page": null
+    },
+    {
+     "name": "Glass House",
+     "mi": 12.0,
+     "page": 3,
+     "leaf": 317,
+     "printed_page": null
+    },
+    {
+     "name": "East Nassau",
+     "mi": 20.8,
+     "page": 3,
+     "leaf": 317,
+     "printed_page": null
+    },
+    {
+     "name": "West Lebanon",
+     "mi": 24.5,
+     "page": 3,
+     "leaf": 317,
+     "printed_page": null
+    },
+    {
+     "name": "New Lebanon Center",
+     "mi": 27.1,
+     "page": 4,
+     "leaf": 318,
+     "printed_page": null
+    },
+    {
+     "name": "Shaker Village",
+     "mi": 34.8,
+     "page": 4,
+     "leaf": 318,
+     "printed_page": null
+    },
+    {
+     "name": "Pittsfield",
+     "mi": 39.5,
+     "page": 4,
+     "leaf": 318,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "131R",
+   "origin": "Pittsfield, Mass.",
+   "destination": "Troy, N. Y.",
+   "total_mi": 39.5,
+   "reverse_route": "131",
+   "surface": "Via the Lebanons and East Nassau. All State macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Pittsfield",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 318,
+     "printed_page": null
+    },
+    {
+     "name": "Shaker Village",
+     "mi": 4.7,
+     "page": 4,
+     "leaf": 318,
+     "printed_page": null
+    },
+    {
+     "name": "New Lebanon",
+     "mi": 10.7,
+     "page": 5,
+     "leaf": 319,
+     "printed_page": null
+    },
+    {
+     "name": "New Lebanon Center",
+     "mi": 12.4,
+     "page": 5,
+     "leaf": 319,
+     "printed_page": null
+    },
+    {
+     "name": "West Lebanon",
+     "mi": 15.0,
+     "page": 5,
+     "leaf": 319,
+     "printed_page": null
+    },
+    {
+     "name": "East Nassau",
+     "mi": 18.5,
+     "page": 5,
+     "leaf": 319,
+     "printed_page": null
+    },
+    {
+     "name": "Glass House",
+     "mi": 27.5,
+     "page": 5,
+     "leaf": 319,
+     "printed_page": null
+    },
+    {
+     "name": "Sand Lake",
+     "mi": 28.3,
+     "page": 5,
+     "leaf": 319,
+     "printed_page": null
+    },
+    {
+     "name": "Averill Park",
+     "mi": 29.1,
+     "page": 5,
+     "leaf": 319,
+     "printed_page": null
+    },
+    {
+     "name": "Troy",
+     "mi": 39.5,
+     "page": 5,
+     "leaf": 319,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "132",
+   "origin": "Albany",
+   "destination": "Saratoga Springs, N. Y.",
+   "total_mi": 39.0,
+   "reverse_route": "228",
+   "surface": "Via Waterford and Mechanicsville. All macadam and pavement, badly worn in places. For 1916 Route 133 is recommended.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Albany",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 320,
+     "printed_page": null
+    },
+    {
+     "name": "Loudonville",
+     "mi": 4.5,
+     "page": 6,
+     "leaf": 320,
+     "printed_page": null
+    },
+    {
+     "name": "Newtonville",
+     "mi": 5.9,
+     "page": 6,
+     "leaf": 320,
+     "printed_page": null
+    },
+    {
+     "name": "Lathams Corners",
+     "mi": 7.6,
+     "page": 6,
+     "leaf": 320,
+     "printed_page": null
+    },
+    {
+     "name": "Cohoes",
+     "mi": 12.1,
+     "page": 6,
+     "leaf": 320,
+     "printed_page": null
+    },
+    {
+     "name": "Waterford",
+     "mi": 14.0,
+     "page": 7,
+     "leaf": 321,
+     "printed_page": null
+    },
+    {
+     "name": "Mechanicsville",
+     "mi": 22.8,
+     "page": 7,
+     "leaf": 321,
+     "printed_page": null
+    },
+    {
+     "name": "Maltaville",
+     "mi": 28.7,
+     "page": 7,
+     "leaf": 321,
+     "printed_page": null
+    },
+    {
+     "name": "Malta",
+     "mi": 30.9,
+     "page": 7,
+     "leaf": 321,
+     "printed_page": null
+    },
+    {
+     "name": "Saratoga Springs",
+     "mi": 39.0,
+     "page": 7,
+     "leaf": 321,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

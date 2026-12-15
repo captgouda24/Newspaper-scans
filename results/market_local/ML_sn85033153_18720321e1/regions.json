@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn85033153_18720321e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7241,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.851,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_inez_ver01:data:sn85033153:00271769726:1872032101:0249"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6833,
+   "ocr_real_words": 0.942,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.948,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_inez_ver01:data:sn85033153:00271769726:1872032101:0250"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6428,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.864,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_inez_ver01:data:sn85033153:00271769726:1872032101:0251"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9969,
+   "ocr_real_words": 0.858,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.157,
+   "ocr_q": 0.844,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_inez_ver01:data:sn85033153:00271769726:1872032101:0252"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85033153_18720321_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.614,
+    0.749,
+    0.71,
+    0.883
+   ],
+   "ocr_hint": "RAPE SEED\u2014si.7o\nFLAX SEED\u2014SI.SC<\u00aeI,74\nPOTATOES\u2014IS@.'\"cts.\nBUGS, pe, dozen\u2014toSv-trt*\nBUTTER, per !b\u2014lSfa.2Pcts\nFLOUR, vrin-.eri p-r7,'i bl \u201439OT.M\nspring\u2014$C.O '@",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85033153_18720321_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.604,
+    0.049,
+    0.735,
+    0.198
+   ],
+   "ocr_hint": "PRODUCE DEALER\nOffice Dock & warehouse I\noa OQWMSteSIMIt I\nWOOD, POSTS, SHINGLES,\nHAY, WHEAT & PRODUCE,\nCoal, Tar, Pitcli. Ocum,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85025948_18950425e1_R",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
+ "reports": [
+  {
+   "page_seq": 10,
+   "bbox": [
+    0.66,
+    0.62,
+    0.87,
+    0.7
+   ],
+   "distant": true,
+   "heading": "Auswärtige Märkte (Chicago)",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 275.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 10,
+   "bbox": [
+    0.66,
+    0.78,
+    0.87,
+    0.93
+   ],
+   "distant": true,
+   "heading": "Cincinnati Marktbericht",
+   "market_place": "Cincinnati, O.",
+   "date_text": "23. April 1895",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Cincinnati",
+    "state": "OH",
+    "lat": 39.1034569,
+    "lon": -84.5152726,
+    "miles": 100.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 10, right columns: the Columbus Marktbericht (about x 0.66-0.87, y 0.23-0.61, reported for the Westbote, 23 April 1895) and the Auswärtige Märkte block (Pittsburg and other towns, about y 0.62-0.78) are too small to read at this resolution, so they are left out until the enlarged image is shown. The grocery price list near x 0.67-0.98, y 0.10-0.20 may also be a market report."
+}

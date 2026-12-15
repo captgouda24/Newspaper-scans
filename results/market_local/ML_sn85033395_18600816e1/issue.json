@@ -1,0 +1,785 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85033395_18600816e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.45,
+    0.085,
+    0.575,
+    0.098
+   ],
+   "distant": false,
+   "heading": "Whiskey (heading not visible)",
+   "market_place": null,
+   "date_text": null,
+   "source_text": "Whiskey--Rectified 20@22; country brands 50@75c.",
+   "note": "heading cut off in previous column",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Whiskey",
+     "grade_text": "Rectified",
+     "price_text": "20@22",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Whiskey",
+     "grade_text": "country brands",
+     "price_text": "50@75c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Fayetteville",
+    "state": "TN",
+    "lat": 35.151307,
+    "lon": -86.57073,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.45,
+    0.097,
+    0.575,
+    0.116
+   ],
+   "distant": true,
+   "heading": "New Orleans, La--",
+   "market_place": "New Orleans, La.",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New Orleans",
+    "state": "LA",
+    "lat": 29.9546482,
+    "lon": -90.075072,
+    "miles": 412.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.45,
+    0.122,
+    0.575,
+    0.153
+   ],
+   "distant": true,
+   "heading": "New York, N. Y--",
+   "market_place": "New York, N.Y.",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 784.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.45,
+    0.155,
+    0.575,
+    0.168
+   ],
+   "distant": true,
+   "heading": "Cincinnati, Ohio--",
+   "market_place": "Cincinnati, Ohio",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Cincinnati",
+    "state": "OH",
+    "lat": 39.1034569,
+    "lon": -84.5152726,
+    "miles": 295.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.31,
+    0.385,
+    0.44,
+    0.61
+   ],
+   "distant": false,
+   "heading": "Fayetteville Prices Current",
+   "market_place": "Fayetteville",
+   "date_text": "August 16, 1860",
+   "source_text": "Corrected weekly by W. H. Webb, Observer Office",
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Bacon",
+     "grade_text": "Shoulders",
+     "price_text": "8¼@10",
+     "per_text": "lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Bacon",
+     "grade_text": "Hams",
+     "price_text": "12@14",
+     "per_text": "lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Bacon",
+     "grade_text": "Sides",
+     "price_text": "13@15",
+     "per_text": "lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Beef",
+     "grade_text": null,
+     "price_text": "5@7",
+     "per_text": "lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": "10@15",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Candles",
+     "grade_text": "Star",
+     "price_text": "23@25",
+     "per_text": "lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Candles",
+     "grade_text": "Mould",
+     "price_text": "16@20",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": null,
+     "price_text": "10",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": null,
+     "price_text": "3 50@4 50",
+     "per_text": "bbl",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn Meal",
+     "grade_text": null,
+     "price_text": "90@1 00",
+     "per_text": "bush",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Coffee",
+     "grade_text": "Rio",
+     "price_text": "16[½]@20",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Coffee",
+     "grade_text": "Laguyra",
+     "price_text": "16[⅔]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cheese",
+     "grade_text": null,
+     "price_text": "15@20",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Chickens",
+     "grade_text": null,
+     "price_text": "1 20@1 50",
+     "per_text": "doz",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Eggs",
+     "grade_text": null,
+     "price_text": "5@8",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Flour",
+     "grade_text": null,
+     "price_text": "4 00@4 50",
+     "per_text": "100 lbs",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Feathers",
+     "grade_text": null,
+     "price_text": "40",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Honey",
+     "grade_text": "Strained",
+     "price_text": "1 00",
+     "per_text": "gal",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Honey",
+     "grade_text": "Comb",
+     "price_text": "10",
+     "per_text": "lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Lard",
+     "grade_text": null,
+     "price_text": "12@14",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Molasses",
+     "grade_text": null,
+     "price_text": "62½@65",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": "1 25@1 50",
+     "per_text": "100",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oil",
+     "grade_text": "Linseed",
+     "price_text": "1 25@1 50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oil",
+     "grade_text": "Lard",
+     "price_text": "1 75",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Rice",
+     "grade_text": null,
+     "price_text": "8[⅛]@10",
+     "per_text": "lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Rye",
+     "grade_text": null,
+     "price_text": "75@1 00",
+     "per_text": "bush",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Sugar",
+     "grade_text": "Brown",
+     "price_text": "10@12½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Sugar",
+     "grade_text": "Crushed",
+     "price_text": "14½@16",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Salt",
+     "grade_text": "Barrel",
+     "price_text": "55@75",
+     "per_text": "bush",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Salt",
+     "grade_text": "Sack",
+     "price_text": "2 50@3 00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Tea",
+     "grade_text": null,
+     "price_text": "90@1 50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Turkeys",
+     "grade_text": null,
+     "price_text": "35@60",
+     "per_text": "each",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "1 30@1 50",
+     "per_text": "bush",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wood",
+     "grade_text": null,
+     "price_text": "1 25@1 50",
+     "per_text": "load",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Fayetteville",
+    "state": "TN",
+    "lat": 35.151307,
+    "lon": -86.57073,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.31,
+    0.612,
+    0.44,
+    0.756
+   ],
+   "distant": false,
+   "report_type": "securities",
+   "heading": "Nashville, Tenn-- Bank Note List, Specie, Exchange, Land Warrants",
+   "market_place": "Nashville, Tenn.",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Nashville",
+    "state": "TN",
+    "lat": 36.1658899,
+    "lon": -86.7844432,
+    "miles": 71.1,
+    "tier": "regional",
+    "terminal": false,
+    "cls": "distant"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.31,
+    0.755,
+    0.44,
+    0.972
+   ],
+   "distant": false,
+   "heading": "Flour and Grain (Nashville, Tenn.)",
+   "market_place": "Nashville, Tenn.",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Flour",
+     "grade_text": "Extra, in sacks, wholesale",
+     "price_text": "$3 25",
+     "per_text": null,
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Flour",
+     "grade_text": "Extra, in sacks, retail",
+     "price_text": "$3 50@3 75",
+     "per_text": null,
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "prime Red",
+     "price_text": "$1 20@1 25",
+     "per_text": "bushel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "White",
+     "price_text": "$1 25@1 35",
+     "per_text": "bushel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": null,
+     "price_text": "90@95",
+     "per_text": "bushel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": "retail, sacked",
+     "price_text": "$1",
+     "per_text": "bushel",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": "average price",
+     "price_text": "90c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": "from store in sacks",
+     "price_text": "60@65c",
+     "per_text": "bushel",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Sugar",
+     "grade_text": "Fair",
+     "price_text": "8@8¼c",
+     "per_text": "lb in hhds",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Sugar",
+     "grade_text": "prime to choice",
+     "price_text": "9@9½",
+     "per_text": "lb in hhds",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Sugar",
+     "grade_text": "New York coffee sugars",
+     "price_text": "10@11¾c",
+     "per_text": "bbls",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Sugar",
+     "grade_text": "crushed and powdered",
+     "price_text": "11½@12c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Sugar",
+     "grade_text": "Loaf",
+     "price_text": "11½@12c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Molasses",
+     "grade_text": "in bbls",
+     "price_text": "40@45",
+     "per_text": "gallon",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Molasses",
+     "grade_text": "half bbls",
+     "price_text": "45@48",
+     "per_text": "gallon",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Molasses",
+     "grade_text": "sugar house",
+     "price_text": "43@45",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Syrup",
+     "grade_text": "Golden, in bbls",
+     "price_text": "75",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Syrup",
+     "grade_text": "Golden, half bbls",
+     "price_text": "80",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Syrup",
+     "grade_text": "Golden, kegs (10 gallons)",
+     "price_text": "85c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Coffee",
+     "grade_text": "Rio",
+     "price_text": "15cts",
+     "per_text": "lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Coffee",
+     "grade_text": "Laguyra",
+     "price_text": "16@16½cts",
+     "per_text": "lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Coffee",
+     "grade_text": "Java",
+     "price_text": "18@20c",
+     "per_text": "lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Tea",
+     "grade_text": "Imperial",
+     "price_text": "50c@$1",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Tea",
+     "grade_text": "Gunpowder",
+     "price_text": "50c@75",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Tea",
+     "grade_text": "Young Hyson",
+     "price_text": "40@60",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Tea",
+     "grade_text": "Black",
+     "price_text": "60c@$1 50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Salt",
+     "grade_text": "coarse, sack",
+     "price_text": "$1 50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Salt",
+     "grade_text": "fine",
+     "price_text": "$1 60@1 70",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Salt",
+     "grade_text": "barrel",
+     "price_text": "40c",
+     "per_text": "bushel",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Nashville",
+    "state": "TN",
+    "lat": 36.1658899,
+    "lon": -86.7844432,
+    "miles": 71.1,
+    "tier": "regional",
+    "terminal": false,
+    "cls": "distant"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": []
+ },
+ "notes": "The Whiskey line at the top of image 1 follows a heading cut off in the previous column; its market place is unknown. The Nashville bank note list, specie, exchange and land warrants are noted only as a securities table."
+}
