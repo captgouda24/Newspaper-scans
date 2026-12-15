@@ -1,0 +1,14 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85033133_18831115e1",
+ "pages_checked": [
+  2
+ ],
+ "reports": [],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "INCOMPLETE: page 4 was not read. Its region [0.75,0.183,0.866,0.414] has OCR text 'LOCAL MARKET, LANCASTER.' (corn, wheat, flax, oats, seeds), so it is almost certainly a local report, but there was no prefetched zoom for page 4 and the fetch command was denied (Bash permission). Nothing was transcribed from OCR. Page 2 region is a Clothing/Dry-Goods store ad ('Highest Market Price Paid for Produce of all kinds'), no prices, skipped. Re-run page 4."
+}
