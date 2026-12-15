@@ -1,0 +1,14 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85038709_19081126e1_R",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   7
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: Bash permission was denied, so fetch_page_tiles.py could not run, and the pages/ dir could not be listed to find pre-fetched images. No image was opened; empty reports does NOT mean the issue has no market report. Still to read: the haiku-flagged region on p2 [0.44,0.44,1.0,1.0] (Haiku marked p2 as a local page). Also: regions.json lists pages_without_ocr [2], but OCR is missing for p7 (also in screen), so the p7 overview is needed too. Re-queue this issue."
+}
