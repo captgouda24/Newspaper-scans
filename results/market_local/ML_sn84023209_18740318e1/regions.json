@@ -1,0 +1,125 @@
+{
+ "issue": "ML_sn84023209_18740318e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11422,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.91,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vtu:batch_vtu_hildene_ver01:data:sn84023209:00202197607:1874031801:0256"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10736,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vtu:batch_vtu_hildene_ver01:data:sn84023209:00202197607:1874031801:0257"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11542,
+   "ocr_real_words": 0.808,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.775,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vtu:batch_vtu_hildene_ver01:data:sn84023209:00202197607:1874031801:0258"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11911,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.881,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vtu:batch_vtu_hildene_ver01:data:sn84023209:00202197607:1874031801:0259"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84023209_18740318_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.85,
+    0.319,
+    0.981,
+    0.506
+   ],
+   "ocr_hint": "THE MARKETS.\nAftiuntt:i fi t'rremau .\nBOSTON CATTLE MARKET.\nat cmsm lies and uruiitdn\nf' ir I i- .s-tek en-ling Tuesday JjW- h 17,\nCl'tlf. Shep. i'l-lfr.i. e7..",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84023209_18740318_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.44,
+    0.0,
+    1.0,
+    0.56
+   ],
+   "ocr_hint": "haiku screen: r1c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  3
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2,
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.00362,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   5,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

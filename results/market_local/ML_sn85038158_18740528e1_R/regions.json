@@ -1,0 +1,152 @@
+{
+ "issue": "ML_sn85038158_18740528e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8293,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1874052801:0494"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12474,
+   "ocr_real_words": 0.953,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.007,
+   "ocr_q": 0.969,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1874052801:0495"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 12940,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.944,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1874052801:0496"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 7,
+   "ocr_words": 9372,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.063,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283624:1874052801:0497"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18740528_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.532,
+    0.404,
+    0.655,
+    0.726
+   ],
+   "ocr_hint": "and Retail Grocers and Produce Dealer.\nFor toe Week ending Tuesday, Hay S8, 1874.\nItKB-ABXS. Wheat has declined to $1.W ; Corn Is\nSiiSc higher and in demand ; f",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18740528_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.532,
+    0.709,
+    0.654,
+    0.849
+   ],
+   "ocr_hint": "Cincinnati Prices Current.\nCarefully Corrected from the City Dailies of Tues\nFor the Week ending, Tuesday, May it, 1874.\nRkmabks. The Cincinnati Gazette of Tues",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85038158_18740528_e1_s03",
+    "box": [
+     0.854,
+     0.122,
+     0.978,
+     0.471
+    ],
+    "ocr_hint": "The Markets,\nNEW YORK,\nBeeves .. .. . 9? 1214\nHoes... 5 23 5 70\nCotton m (g\nFlour Superfine Western, 5 60 (at 5 85\nWhite, extra 6 70 7 10\nWheat No. 2, Chicago p",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00672,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
