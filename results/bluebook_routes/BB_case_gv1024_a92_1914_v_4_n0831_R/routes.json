@@ -1,0 +1,325 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1914_v_4_n0831_R",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1914_v_4",
+ "title": "Official Automobile Blue Book 1914, vol. 4",
+ "year": 1914,
+ "volume": "4",
+ "region": "Middle West: IL, IN, WI, OH, MI, KY (IA extension routes only)",
+ "leaves": [
+  831,
+  832,
+  833,
+  834,
+  835
+ ],
+ "extra_leaves": [
+  836,
+  837,
+  838
+ ],
+ "none_found": false,
+ "notes": "Carroll and The Plains (648) and Coolville (648) are named without their own figures, so mi is null. Sunday Creek name printed on the page-1 line with figure on page 2. Circle Hill name is split across pages 3-4 in 648R.",
+ "routes": [
+  {
+   "route": "648",
+   "origin": "Columbus",
+   "destination": "Parkersburg, W. Va.",
+   "total_mi": 112.7,
+   "reverse_route": "648R",
+   "surface": "Via Lancaster and Nelsonville. Mostly good gravel or stone roads, with short stretches of good natural road, through pretty country.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Columbus",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 831,
+     "printed_page": null
+    },
+    {
+     "name": "Winchester",
+     "mi": 14.1,
+     "page": 1,
+     "leaf": 831,
+     "printed_page": null
+    },
+    {
+     "name": "Carroll",
+     "mi": null,
+     "page": 1,
+     "leaf": 831,
+     "printed_page": null
+    },
+    {
+     "name": "Lancaster",
+     "mi": 29.4,
+     "page": 1,
+     "leaf": 831,
+     "printed_page": null
+    },
+    {
+     "name": "Rockbridge",
+     "mi": 40.5,
+     "page": 1,
+     "leaf": 831,
+     "printed_page": null
+    },
+    {
+     "name": "Logan",
+     "mi": 48.3,
+     "page": 1,
+     "leaf": 831,
+     "printed_page": null
+    },
+    {
+     "name": "Haydenville",
+     "mi": 55.1,
+     "page": 1,
+     "leaf": 831,
+     "printed_page": null
+    },
+    {
+     "name": "Nelsonville",
+     "mi": 60.9,
+     "page": 1,
+     "leaf": 831,
+     "printed_page": null
+    },
+    {
+     "name": "Sunday Creek",
+     "mi": 65.1,
+     "page": 1,
+     "leaf": 831,
+     "printed_page": null
+    },
+    {
+     "name": "Circle Hill",
+     "mi": 67.5,
+     "page": 2,
+     "leaf": 832,
+     "printed_page": null
+    },
+    {
+     "name": "The Plains",
+     "mi": null,
+     "page": 2,
+     "leaf": 832,
+     "printed_page": null
+    },
+    {
+     "name": "Athens",
+     "mi": 74.5,
+     "page": 2,
+     "leaf": 832,
+     "printed_page": null
+    },
+    {
+     "name": "Guysville",
+     "mi": 85.8,
+     "page": 2,
+     "leaf": 832,
+     "printed_page": null
+    },
+    {
+     "name": "Coolville",
+     "mi": null,
+     "page": 2,
+     "leaf": 832,
+     "printed_page": null
+    },
+    {
+     "name": "Little Hocking",
+     "mi": 104.3,
+     "page": 2,
+     "leaf": 832,
+     "printed_page": null
+    },
+    {
+     "name": "Parkersburg, W. Va.",
+     "mi": 112.7,
+     "page": 2,
+     "leaf": 832,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "648R",
+   "origin": "Parkersburg, W. Va.",
+   "destination": "Columbus, O.",
+   "total_mi": 112.7,
+   "reverse_route": "648",
+   "surface": "Via Nelsonville and Lancaster. Mostly good gravel or stone roads, with short stretches of good natural road, through pretty country.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Parkersburg",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 833,
+     "printed_page": null
+    },
+    {
+     "name": "Little Hocking",
+     "mi": 8.4,
+     "page": 3,
+     "leaf": 833,
+     "printed_page": null
+    },
+    {
+     "name": "Coolville",
+     "mi": 15.8,
+     "page": 3,
+     "leaf": 833,
+     "printed_page": null
+    },
+    {
+     "name": "Guysville",
+     "mi": 26.8,
+     "page": 3,
+     "leaf": 833,
+     "printed_page": null
+    },
+    {
+     "name": "Athens",
+     "mi": 38.2,
+     "page": 3,
+     "leaf": 833,
+     "printed_page": null
+    },
+    {
+     "name": "The Plains",
+     "mi": null,
+     "page": 3,
+     "leaf": 833,
+     "printed_page": null
+    },
+    {
+     "name": "Circle Hill",
+     "mi": 45.2,
+     "page": 3,
+     "leaf": 833,
+     "printed_page": null
+    },
+    {
+     "name": "Sunday Creek",
+     "mi": 47.6,
+     "page": 4,
+     "leaf": 834,
+     "printed_page": null
+    },
+    {
+     "name": "Nelsonville",
+     "mi": 51.8,
+     "page": 4,
+     "leaf": 834,
+     "printed_page": null
+    },
+    {
+     "name": "Haydenville",
+     "mi": 57.6,
+     "page": 4,
+     "leaf": 834,
+     "printed_page": null
+    },
+    {
+     "name": "Logan",
+     "mi": 64.3,
+     "page": 4,
+     "leaf": 834,
+     "printed_page": null
+    },
+    {
+     "name": "Rockbridge",
+     "mi": 72.2,
+     "page": 4,
+     "leaf": 834,
+     "printed_page": null
+    },
+    {
+     "name": "Lancaster",
+     "mi": 83.3,
+     "page": 4,
+     "leaf": 834,
+     "printed_page": null
+    },
+    {
+     "name": "Carroll",
+     "mi": null,
+     "page": 4,
+     "leaf": 834,
+     "printed_page": null
+    },
+    {
+     "name": "Winchester",
+     "mi": 98.6,
+     "page": 4,
+     "leaf": 834,
+     "printed_page": null
+    },
+    {
+     "name": "Columbus",
+     "mi": 112.7,
+     "page": 4,
+     "leaf": 834,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "649",
+   "origin": "Columbus",
+   "destination": "Chillicothe, O.",
+   "total_mi": 44.6,
+   "reverse_route": "649R",
+   "surface": "Via Circleville. Fine gravel road all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Columbus",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 835,
+     "printed_page": null
+    },
+    {
+     "name": "Chadville",
+     "mi": 8.8,
+     "page": 5,
+     "leaf": 835,
+     "printed_page": null
+    },
+    {
+     "name": "Bloomfield",
+     "mi": 16.9,
+     "page": 5,
+     "leaf": 835,
+     "printed_page": null
+    },
+    {
+     "name": "Circleville",
+     "mi": 25.6,
+     "page": 5,
+     "leaf": 835,
+     "printed_page": null
+    },
+    {
+     "name": "Hopetown",
+     "mi": 41.2,
+     "page": 6,
+     "leaf": 836,
+     "printed_page": null
+    },
+    {
+     "name": "Chillicothe",
+     "mi": 44.6,
+     "page": 6,
+     "leaf": 836,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
