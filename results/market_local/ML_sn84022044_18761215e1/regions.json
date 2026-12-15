@@ -1,0 +1,101 @@
+{
+ "issue": "ML_sn84022044_18761215e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3435,
+   "ocr_real_words": 0.844,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.814,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nvln:batch_nvln_rhyolite_ver01:data:sn84022044:00279554796:1876121501:0527"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4543,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.863,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nvln:batch_nvln_rhyolite_ver01:data:sn84022044:00279554796:1876121501:0528"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4565,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.067,
+   "ocr_q": 0.837,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nvln:batch_nvln_rhyolite_ver01:data:sn84022044:00279554796:1876121501:0529"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5488,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.842,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nvln:batch_nvln_rhyolite_ver01:data:sn84022044:00279554796:1876121501:0530"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84022044_18761215_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.162,
+    0.654,
+    0.328,
+    0.803
+   ],
+   "ocr_hint": "Produce.\nLadle*, if you want yuur husband* to lova\nyou. go to Friedman's for your groceries, as\ntb$ following will show:\nOn! say not I lor. you, because the mol",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [
+   1
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00492,
+  "audit": false,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
