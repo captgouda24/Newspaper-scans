@@ -1,0 +1,94 @@
+{
+ "issue": "ML_sn84022991_18691221e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5516,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4771,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5886,
+   "ocr_real_words": 0.852,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.827,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5094,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84022991_18691221_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.439,
+    0.251,
+    0.578,
+    0.341
+   ],
+   "ocr_hint": "Produce taken in exchange for Goods.\nVan Buren, Dec. 21, 1869.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 4,
+  "regions_added": 0,
+  "cost_usd": 0.00672,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
