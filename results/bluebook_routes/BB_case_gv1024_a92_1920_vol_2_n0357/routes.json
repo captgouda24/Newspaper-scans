@@ -1,0 +1,180 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1920_vol_2_n0357",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1920_vol_2",
+ "title": "Official Automobile Blue Book 1920, vol. 2",
+ "year": 1920,
+ "volume": "2",
+ "region": "New England",
+ "leaves": [
+  357,
+  358,
+  359,
+  360,
+  361,
+  362
+ ],
+ "extra_leaves": [
+  363,
+  364,
+  365
+ ],
+ "none_found": false,
+ "notes": null,
+ "routes": [
+  {
+   "route": "249",
+   "origin": "Newport",
+   "destination": "Narragansett Pier, R. I.",
+   "total_mi": 8.3,
+   "reverse_route": "137",
+   "surface": "Via Jamestown ferry and Saunderstown. State macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Newport",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 357,
+     "printed_page": null
+    },
+    {
+     "name": "Jamestown",
+     "mi": 0.6,
+     "page": 2,
+     "leaf": 358,
+     "printed_page": null
+    },
+    {
+     "name": "Saunderstown",
+     "mi": 1.7,
+     "page": 2,
+     "leaf": 358,
+     "printed_page": null
+    },
+    {
+     "name": "Narragansett Pier",
+     "mi": 8.3,
+     "page": 2,
+     "leaf": 358,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "251",
+   "origin": "North End of Sagamore Bridge",
+   "destination": "North End of Bourne Bridge, Cape Cod Canal, Mass.",
+   "total_mi": 4.6,
+   "reverse_route": "252",
+   "surface": "Via north side of Cape Cod canal. Macadam all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "North End of Sagamore Bridge",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 362,
+     "printed_page": null
+    },
+    {
+     "name": "Bournedale",
+     "mi": 1.2,
+     "page": 6,
+     "leaf": 362,
+     "printed_page": null
+    },
+    {
+     "name": "North End of Bourne Bridge",
+     "mi": 4.6,
+     "page": 6,
+     "leaf": 362,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "252",
+   "origin": "North End of Bourne Bridge",
+   "destination": "North End of Sagamore Bridge, Cape Cod Canal, Mass.",
+   "total_mi": 4.6,
+   "reverse_route": "251",
+   "surface": "Via north side of Cape Cod canal. Macadam all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "North End of Bourne Bridge",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 362,
+     "printed_page": null
+    },
+    {
+     "name": "Bournedale",
+     "mi": 3.0,
+     "page": 6,
+     "leaf": 362,
+     "printed_page": null
+    },
+    {
+     "name": "North End of Sagamore Bridge",
+     "mi": 4.6,
+     "page": 6,
+     "leaf": 362,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "253",
+   "origin": "South End of Sagamore Bridge",
+   "destination": "South End of Bourne Bridge, Cape Cod Canal, Mass.",
+   "total_mi": 4.3,
+   "reverse_route": "254",
+   "surface": "Via the south side of Cape Cod canal. Macadam all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Sagamore",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 362,
+     "printed_page": null
+    },
+    {
+     "name": "Bourne",
+     "mi": 4.3,
+     "page": 6,
+     "leaf": 362,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "254",
+   "origin": "South End of Bourne Bridge",
+   "destination": "South End of Sagamore Bridge, Cape Cod Canal, Mass.",
+   "total_mi": 4.3,
+   "reverse_route": "253",
+   "surface": "Via the south side of Cape Cod canal. Macadam all the way. For option via the north side, see Route 252.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Bourne",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 362,
+     "printed_page": null
+    },
+    {
+     "name": "Sagamore",
+     "mi": 4.3,
+     "page": 6,
+     "leaf": 362,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
