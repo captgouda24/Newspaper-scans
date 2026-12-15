@@ -1,0 +1,14 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85038709_19040729e1_R",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [
+   9
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "regions.json lists no flagged regions (the haiku screen dropped the one OCR region on p7; image fetches failed for the other pages). Page 9 has no OCR: its overview fetch failed after 5 retries (loc.gov HTTP 429/503), so page 9 is unchecked. No images were read; this issue needs a re-read once the images can be fetched."
+}
