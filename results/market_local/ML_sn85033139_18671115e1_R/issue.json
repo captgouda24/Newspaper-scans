@@ -1,0 +1,59 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85033139_18671115e1_R",
+ "pages_checked": [
+  1
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.27,
+    0.9,
+    0.37,
+    0.94
+   ],
+   "distant": false,
+   "heading": "WHEAT MARKET.",
+   "market_place": "Manitowoc",
+   "date_text": "Yesterday",
+   "source_text": null,
+   "note": "Wheat market item in running text",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Winter wheat",
+     "grade_text": null,
+     "price_text": "$2.00@2.30",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Spring wheat",
+     "grade_text": null,
+     "price_text": "$1.75@1.83",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Manitowoc",
+    "state": "WI",
+    "lat": 44.088844,
+    "lon": -87.657795,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": []
+ },
+ "notes": "Election returns tables skipped; only market item is the wheat paragraph at the bottom of image 4 (bbox approximate)."
+}
