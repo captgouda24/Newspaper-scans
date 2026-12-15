@@ -1,0 +1,133 @@
+{
+ "issue": "ML_sn85033133_18690518e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8084,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.908,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8697,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8341,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.88,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7683,
+   "ocr_real_words": 0.836,
+   "ocr_clean": 0.933,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.797,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85033133_18690518_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.26,
+    0.671,
+    0.387,
+    0.805
+   ],
+   "ocr_hint": "BOBCOBEL MARKET REPORTS,\nCOR&KCTKD EVERY TU&MDiY MORNING UT W. B. PHILLIPS.\nWheat, Ltitfhttl 9S><o 102\nFlour. 2 80\nCorn, $* bushel 55\nOats, V butthel 50\nPotatoe",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85033133_18690518_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.82,
+    0.322,
+    0.947,
+    0.478
+   ],
+   "ocr_hint": "CASH OR PRODUCE,\nand hs LOW aa the lowest.\nWe are determined not be under-sold by anybody lu\nGrant County-\nMar* THE highest price paid tor Batter, Eggs Hides\nan",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85033133_18690518_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.84,
+    0.161,
+    0.93,
+    0.247
+   ],
+   "ocr_hint": "Produce Delivered!",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00628,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
