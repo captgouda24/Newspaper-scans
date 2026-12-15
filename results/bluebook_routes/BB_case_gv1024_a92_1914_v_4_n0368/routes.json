@@ -1,0 +1,191 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1914_v_4_n0368",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1914_v_4",
+ "title": "Official Automobile Blue Book 1914, vol. 4",
+ "year": 1914,
+ "volume": "4",
+ "region": "Middle West: IL, IN, WI, OH, MI, KY (IA extension routes only)",
+ "leaves": [
+  368,
+  369,
+  370,
+  371,
+  372
+ ],
+ "extra_leaves": [
+  373,
+  374,
+  375
+ ],
+ "none_found": false,
+ "notes": "Route 246A is printed as ending with a reference to Route 246 from Portage to Waupun, so its last figure (21.2) is short of the header total (62.7). Image captions mark pages 6-8 as core, but the task's page list marks them EXTRA; the page list was followed, so routes headed there are omitted.",
+ "routes": [
+  {
+   "route": "246",
+   "origin": "Baraboo",
+   "destination": "Waupun, Wis.",
+   "total_mi": 58.4,
+   "reverse_route": "260",
+   "surface": "Via Portage. First part to Portage over fair sand with a few very rough stretches. Rest of the way good gravel and dirt.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Baraboo",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 368,
+     "printed_page": null
+    },
+    {
+     "name": "Portage",
+     "mi": 16.9,
+     "page": 1,
+     "leaf": 368,
+     "printed_page": null
+    },
+    {
+     "name": "Friesland",
+     "mi": null,
+     "page": 1,
+     "leaf": 368,
+     "printed_page": null
+    },
+    {
+     "name": "Fox Lake",
+     "mi": 46.7,
+     "page": 1,
+     "leaf": 368,
+     "printed_page": null
+    },
+    {
+     "name": "Fox",
+     "mi": 47.9,
+     "page": 1,
+     "leaf": 368,
+     "printed_page": null
+    },
+    {
+     "name": "Waupun",
+     "mi": 58.4,
+     "page": 1,
+     "leaf": 368,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "246A",
+   "origin": "Kilbourn",
+   "destination": "Waupun, Wis.",
+   "total_mi": 62.7,
+   "reverse_route": "260A",
+   "surface": "Via Portage. First part to Portage rather poor rough sand, but some fine views of surrounding country. Rest of the way good gravel.",
+   "complete": true,
+   "note": "As printed, the directions end at Portage (21.2) with 'See Route 246 for directions to Waupun'; no mileage is printed for Waupun.",
+   "places": [
+    {
+     "name": "Kilbourn",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 369,
+     "printed_page": null
+    },
+    {
+     "name": "Portage",
+     "mi": 21.2,
+     "page": 2,
+     "leaf": 369,
+     "printed_page": null
+    },
+    {
+     "name": "Waupun",
+     "mi": null,
+     "page": 2,
+     "note": "See Route 246 for directions; no figure printed",
+     "leaf": 369,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "249",
+   "origin": "Madison",
+   "destination": "Portage, Wis.",
+   "total_mi": 34.9,
+   "reverse_route": "249R",
+   "surface": "Via Poynette. First part to Poynette excellent dragged dirt road over rolling country with views of many fine farms in rich agricultural district. Rest of the way over rather poor sand road.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Madison",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 369,
+     "printed_page": null
+    },
+    {
+     "name": "Norway Grove",
+     "mi": 13.8,
+     "page": 2,
+     "leaf": 369,
+     "printed_page": null
+    },
+    {
+     "name": "Poynette",
+     "mi": 23.6,
+     "page": 2,
+     "leaf": 369,
+     "printed_page": null
+    },
+    {
+     "name": "Portage",
+     "mi": 34.9,
+     "page": 3,
+     "leaf": 370,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "249R",
+   "origin": "Portage",
+   "destination": "Madison, Wis.",
+   "total_mi": 34.9,
+   "reverse_route": "249",
+   "surface": "Via Poynette. First part to Poynette over rather poor sand road. Balance of way excellent dragged dirt road over rolling country with views of many fine farms in rich agricultural district.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Portage",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 370,
+     "printed_page": null
+    },
+    {
+     "name": "Poynette",
+     "mi": 11.5,
+     "page": 3,
+     "leaf": 370,
+     "printed_page": null
+    },
+    {
+     "name": "Norway Grove",
+     "mi": 21.1,
+     "page": 3,
+     "leaf": 370,
+     "printed_page": null
+    },
+    {
+     "name": "Madison",
+     "mi": 34.9,
+     "page": 3,
+     "leaf": 370,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
