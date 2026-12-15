@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85040308_18571119e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9929,
+   "ocr_real_words": 0.865,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.845,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11010,
+   "ocr_real_words": 0.753,
+   "ocr_clean": 0.908,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.698,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7307,
+   "ocr_real_words": 0.723,
+   "ocr_clean": 0.909,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.672,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12488,
+   "ocr_real_words": 0.802,
+   "ocr_clean": 0.928,
+   "ocr_digits": 0.093,
+   "ocr_q": 0.76,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85040308_18571119_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.505,
+    0.49,
+    0.621,
+    0.651
+   ],
+   "ocr_hint": "Kenosha Markets.\nrniBVNK IMI 'il.ln.l Uli t)$ncr.\n41 afer )VAsr$ 75 o.\nSpring llzii-rtt,... u .'j\n/.'\u25a0*./<y ,\nC hi iue i .-.i. per bur '..i \u2022s < 0\n. t I\n.......",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85040308_18571119_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.846,
+    0.556,
+    0.98,
+    0.662
+   ],
+   "ocr_hint": "PRODUCE AGENTS.\nI. If Commission, all kinds of Country\nflsi\u00dfl.'k KEEP < <LN i.Wli Y on IIANV",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85040308_18571119_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.0,
+    0.44,
+    0.56,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c1",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  1
+ ],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   1,
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.00572,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
