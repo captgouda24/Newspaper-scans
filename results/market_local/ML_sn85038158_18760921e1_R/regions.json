@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn85038158_18760921e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7829,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283612:1876092101:0376"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11807,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283612:1876092101:0377"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 14201,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.898,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283612:1876092101:0378"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6735,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.064,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_borachio_ver02:data:sn85038158:00237283612:1876092101:0379"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85038158_18760921_e1_s03",
+    "box": [
+     0.656,
+     0.587,
+     0.879,
+     0.999
+    ],
+    "ocr_hint": "CINCINNATI f lour Quotations range is fol follows: -\nlows: follows: Patent, '(g'i 75; fancy, to 736 75 ; family, Sporting goods, novelties, rare bHks, Ac. Mew g",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00584,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
