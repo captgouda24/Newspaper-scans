@@ -1,0 +1,135 @@
+{
+ "issue": "ML_sn84038806_18760315e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5610,
+   "ocr_real_words": 0.868,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.85,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5497,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5747,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5961,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4981,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.871,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84038806_18760315_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.423,
+    0.277,
+    0.561,
+    0.496
+   ],
+   "ocr_hint": "Aud Produce sf all kinds,\nJVo. .~> ARCADIA BLOCK,\nB. BTIEBEL,\nFANCY & STAPLE GROCERIES,\nWines, Liquors & Cigars,\nKO. 157 STREET, LOS ANGELES,\nHAS ALWAYS ON HAND",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84038806_18760315_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.423,
+    0.275,
+    0.561,
+    0.495
+   ],
+   "ocr_hint": "And Produce ->f all kinds,\nNo. 3 ARCADIA HLOCK,\nB. STIEBEL,\nFANCY & STAPLE GROCERIES,\nWines, Liquors & Cigars,\nNO. 157 MAIN STREET, LOS ANGELES,\nHAS ALWAYS ON H",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84038806_18760315_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.542,
+    0.371,
+    0.68,
+    0.57
+   ],
+   "ocr_hint": "MORNING QUOTATIONS.\nSAN FRANCISCO STOCK AND EXCHANGE BOARD\nOphlr (15% Alpha 12 @ 43%\nMexican (s) :tv*4 Belcher lit (s< 33' i\nGould A C... 22 (Ts 21% Confldenec.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
