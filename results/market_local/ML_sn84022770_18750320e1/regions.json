@@ -1,0 +1,126 @@
+{
+ "issue": "ML_sn84022770_18750320e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5076,
+   "ocr_real_words": 0.957,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.006,
+   "ocr_q": 0.971,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wa:batch_wa_juno_ver02:data:sn84022770:00200291074:1875032001:0034"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5667,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.935,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wa:batch_wa_juno_ver02:data:sn84022770:00200291074:1875032001:0035"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 4821,
+   "ocr_real_words": 0.836,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.192,
+   "ocr_q": 0.819,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wa:batch_wa_juno_ver02:data:sn84022770:00200291074:1875032001:0036"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5775,
+   "ocr_real_words": 0.848,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.841,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wa:batch_wa_juno_ver02:data:sn84022770:00200291074:1875032001:0037"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84022770_18750320_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.188,
+    0.505,
+    0.352,
+    0.659
+   ],
+   "ocr_hint": "Beef, V $. 4012\nMutton, y ft 80124\nVeal, \u2022' 100124\nPork. V 740124\nCorned Beef, ft bbl 8 00010 00\nTurnips. *bu 50\nSheep* V head 4 0005 00\nPotatoes, 60075\nButter,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84022770_18750320_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.189,
+    0.252,
+    0.352,
+    0.422
+   ],
+   "ocr_hint": "Olympia Prices Current.\nCurrency, here, buying 88; wiling 90-\nGold in New York 115*4.\nWheat, v bushel i SXXBI 00\nBarley MS\u00ae\noats ]m\nFlour. Turn water. XXX V bbl",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [
+   4
+  ],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00406,
+  "audit": false,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
