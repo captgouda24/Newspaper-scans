@@ -1,0 +1,448 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1918_v_2_n0794_R",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1918_v_2",
+ "title": "Official Automobile Blue Book 1918, vol. 2",
+ "year": 1918,
+ "volume": "2",
+ "region": "New England",
+ "leaves": [
+  794,
+  795,
+  796,
+  797,
+  798
+ ],
+ "extra_leaves": [
+  799,
+  800,
+  801
+ ],
+ "none_found": false,
+ "notes": "Route 568 mileage resets at Naples (65.6 miles via Route 567). Route 571 header is on an EXTRA page and was omitted.",
+ "routes": [
+  {
+   "route": "564",
+   "origin": "Bethel",
+   "destination": "Fryeburg, Me.",
+   "total_mi": 35.4,
+   "reverse_route": "565",
+   "surface": "Via Albany, Center Lovell and Lovell. Alternating stretches of dirt and gravel, the greater portion being gravel. This route will be very bad in wet weather.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Bethel",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 794,
+     "printed_page": null
+    },
+    {
+     "name": "East Stoneham",
+     "mi": 13.9,
+     "page": 1,
+     "leaf": 794,
+     "printed_page": null
+    },
+    {
+     "name": "Center Lovell",
+     "mi": 21.2,
+     "page": 1,
+     "leaf": 794,
+     "printed_page": null
+    },
+    {
+     "name": "Lovell",
+     "mi": 25.7,
+     "page": 1,
+     "leaf": 794,
+     "printed_page": null
+    },
+    {
+     "name": "Fryeburg",
+     "mi": 35.4,
+     "page": 1,
+     "leaf": 794,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "565",
+   "origin": "Fryeburg",
+   "destination": "Bethel, Me.",
+   "total_mi": 35.4,
+   "reverse_route": "564",
+   "surface": "Via Lovell, Center Lovell and Albany. Alternating stretches of dirt and gravel, greater portion being dirt. This route is very bad in wet weather.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Fryeburg",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 794,
+     "printed_page": null
+    },
+    {
+     "name": "Lovell",
+     "mi": 9.7,
+     "page": 1,
+     "leaf": 794,
+     "printed_page": null
+    },
+    {
+     "name": "Center Lovell",
+     "mi": 14.2,
+     "page": 1,
+     "leaf": 794,
+     "printed_page": null
+    },
+    {
+     "name": "East Stoneham",
+     "mi": 21.5,
+     "page": 1,
+     "leaf": 794,
+     "printed_page": null
+    },
+    {
+     "name": "Bethel",
+     "mi": 35.4,
+     "page": 1,
+     "leaf": 794,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "566",
+   "origin": "Gorham",
+   "destination": "Concord, N. H.",
+   "total_mi": 116.5,
+   "reverse_route": "500",
+   "surface": "Via Pinkham Notch, No. Conway, W. Ossipee, Center Harbor and Meredith. Gravel with a short stretch of dirt to Meredith, balance gravel and macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Gorham",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 795,
+     "printed_page": null
+    },
+    {
+     "name": "Jackson",
+     "mi": 20.4,
+     "page": 2,
+     "leaf": 795,
+     "printed_page": null
+    },
+    {
+     "name": "Intervale",
+     "mi": 27.0,
+     "page": 2,
+     "leaf": 795,
+     "printed_page": null
+    },
+    {
+     "name": "No. Conway",
+     "mi": 28.8,
+     "page": 2,
+     "leaf": 795,
+     "printed_page": null
+    },
+    {
+     "name": "Conway",
+     "mi": 34.3,
+     "page": 2,
+     "leaf": 795,
+     "printed_page": null
+    },
+    {
+     "name": "Chocorua",
+     "mi": 46.3,
+     "page": 2,
+     "leaf": 795,
+     "printed_page": null
+    },
+    {
+     "name": "West Ossipee",
+     "mi": 50.4,
+     "page": 2,
+     "leaf": 795,
+     "printed_page": null
+    },
+    {
+     "name": "Whittier",
+     "mi": 53.9,
+     "page": 2,
+     "leaf": 795,
+     "printed_page": null
+    },
+    {
+     "name": "S. Tamworth",
+     "mi": 55.9,
+     "page": 2,
+     "leaf": 795,
+     "printed_page": null
+    },
+    {
+     "name": "Moultonboro",
+     "mi": 63.9,
+     "page": 2,
+     "leaf": 795,
+     "printed_page": null
+    },
+    {
+     "name": "Center Harbor",
+     "mi": 69.0,
+     "page": 3,
+     "leaf": 796,
+     "printed_page": null
+    },
+    {
+     "name": "Meredith",
+     "mi": 73.7,
+     "page": 3,
+     "leaf": 796,
+     "printed_page": null
+    },
+    {
+     "name": "Concord",
+     "mi": 116.5,
+     "page": 3,
+     "leaf": 796,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "567",
+   "origin": "White Mountains (Bretton Woods), N. H.",
+   "destination": "Portland, Me.",
+   "total_mi": 96.3,
+   "reverse_route": "715",
+   "surface": "Gravel all the way, except a few stretches of gravelly dirt and dirt, adjacent to Upper Moose Pond.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Bretton Woods",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 796,
+     "printed_page": null
+    },
+    {
+     "name": "Bemis",
+     "mi": 11.9,
+     "page": 3,
+     "leaf": 796,
+     "printed_page": null
+    },
+    {
+     "name": "Bartlett",
+     "mi": 18.1,
+     "page": 3,
+     "leaf": 796,
+     "printed_page": null
+    },
+    {
+     "name": "Glen",
+     "mi": 24.1,
+     "page": 3,
+     "leaf": 796,
+     "printed_page": null
+    },
+    {
+     "name": "Intervale",
+     "mi": 28.2,
+     "page": 3,
+     "leaf": 796,
+     "printed_page": null
+    },
+    {
+     "name": "North Conway",
+     "mi": 30.1,
+     "page": 3,
+     "leaf": 796,
+     "printed_page": null
+    },
+    {
+     "name": "Redstone",
+     "mi": 33.3,
+     "page": 4,
+     "leaf": 797,
+     "printed_page": null
+    },
+    {
+     "name": "Center Conway, N. H.",
+     "mi": 36.0,
+     "page": 4,
+     "leaf": 797,
+     "printed_page": null
+    },
+    {
+     "name": "Fryeburg, Me.",
+     "mi": 40.8,
+     "page": 4,
+     "leaf": 797,
+     "printed_page": null
+    },
+    {
+     "name": "East Fryeburg",
+     "mi": 47.0,
+     "page": 4,
+     "leaf": 797,
+     "printed_page": null
+    },
+    {
+     "name": "Upper Bridgton",
+     "mi": 56.3,
+     "page": 4,
+     "leaf": 797,
+     "printed_page": null
+    },
+    {
+     "name": "Bridgton",
+     "mi": 56.8,
+     "page": 4,
+     "leaf": 797,
+     "printed_page": null
+    },
+    {
+     "name": "Lower Bridgton",
+     "mi": 57.0,
+     "page": 4,
+     "leaf": 797,
+     "printed_page": null
+    },
+    {
+     "name": "Naples",
+     "mi": 65.6,
+     "page": 4,
+     "leaf": 797,
+     "printed_page": null
+    },
+    {
+     "name": "South Casco",
+     "mi": 71.8,
+     "page": 5,
+     "leaf": 798,
+     "printed_page": null
+    },
+    {
+     "name": "Raymond",
+     "mi": 74.6,
+     "page": 5,
+     "leaf": 798,
+     "printed_page": null
+    },
+    {
+     "name": "North Windham",
+     "mi": 80.0,
+     "page": 5,
+     "leaf": 798,
+     "printed_page": null
+    },
+    {
+     "name": "Highland Lake",
+     "mi": 88.1,
+     "page": 5,
+     "leaf": 798,
+     "printed_page": null
+    },
+    {
+     "name": "Prides Corners",
+     "mi": 90.6,
+     "page": 5,
+     "leaf": 798,
+     "printed_page": null
+    },
+    {
+     "name": "Morill's Corners",
+     "mi": 93.3,
+     "page": 5,
+     "leaf": 798,
+     "printed_page": null
+    },
+    {
+     "name": "Woodford",
+     "mi": 94.7,
+     "page": 5,
+     "leaf": 798,
+     "printed_page": null
+    },
+    {
+     "name": "Portland",
+     "mi": 96.3,
+     "page": 5,
+     "leaf": 798,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "568",
+   "origin": "White Mountains, N. H.",
+   "destination": "Poland Spring, Me.",
+   "total_mi": 84.4,
+   "reverse_route": "722",
+   "surface": "All gravel to Naples except a short stretch of gravelly dirt adjacent to Upper Moose Pond, balance gravel and dirt.",
+   "complete": true,
+   "places": [
+    {
+     "name": "White Mountains, N. H.",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 798,
+     "printed_page": null
+    },
+    {
+     "name": "Naples, Me.",
+     "mi": 65.6,
+     "printed_mi": 0.0,
+     "note": "reset",
+     "page": 5,
+     "leaf": 798,
+     "printed_page": null
+    },
+    {
+     "name": "Cooks Mills",
+     "mi": 68.8,
+     "printed_mi": 3.2,
+     "note": "reset",
+     "page": 5,
+     "leaf": 798,
+     "printed_page": null
+    },
+    {
+     "name": "Webbs Mills",
+     "mi": 73.3,
+     "printed_mi": 7.7,
+     "note": "reset",
+     "page": 5,
+     "leaf": 798,
+     "printed_page": null
+    },
+    {
+     "name": "Poland",
+     "mi": 81.4,
+     "printed_mi": 15.8,
+     "note": "reset",
+     "page": 5,
+     "leaf": 798,
+     "printed_page": null
+    },
+    {
+     "name": "Poland Spring",
+     "mi": 84.4,
+     "printed_mi": 18.8,
+     "note": "reset",
+     "page": 5,
+     "leaf": 798,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
