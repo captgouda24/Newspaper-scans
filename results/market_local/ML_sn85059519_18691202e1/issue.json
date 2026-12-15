@@ -1,0 +1,20 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85059519_18691202e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ]
+ },
+ "notes": "NOT READ: no page could be viewed. regions.json has no regions and all 8 pages lack OCR (loc.gov issue lookup failed at prelocate). The page 1 overview fetch (rule 4) got HTTP 503 Service Unavailable from loc.gov on repeated retries, so no image was opened. Empty reports do not mean this issue has no market report; re-queue once loc.gov responds."
+}
