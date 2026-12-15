@@ -1,0 +1,114 @@
+{
+ "issue": "ML_sn83032103_18640820e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6955,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9080,
+   "ocr_real_words": 0.943,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.95,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7327,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.937,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8656,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.066,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83032103_18640820_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.035,
+    0,
+    0.182,
+    0.166
+   ],
+   "ocr_hint": "BRIDGETON PRICES CURRENT,\nW. Wheat $>2 70 cts. Potatoes 150 ots\nR. Wheat 2 65 \u2022* 3utte$. 45 tts per lb.\nCorn, 1 e4 ** Eggs, 25 \u201c\nRye, 1 82 \u201c Hams, 25 \u201c\nOats, 90",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83032103_18640820_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.298,
+    0.354,
+    0.444,
+    0.506
+   ],
+   "ocr_hint": "COUNTRY PRODUCE,\nApples, Sweet Potatoes Poultry\nPeaches, White Potatoes, Eggs,\nPears, Onions, Butter,\nBerries, Beans, Dried Fruit.\nNO. 128 ARCH STREET,\n45* Good",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0033,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 2,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
