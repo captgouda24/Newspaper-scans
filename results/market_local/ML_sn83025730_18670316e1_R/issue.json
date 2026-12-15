@@ -1,0 +1,86 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn83025730_18670316e1_R",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.85,
+    0.87,
+    1.0,
+    1.0
+   ],
+   "distant": false,
+   "heading": "PRICES OF LUMBER.",
+   "market_place": "Harrison county, Texas",
+   "date_text": null,
+   "source_text": "Butler & Taylor [and others, cut off]",
+   "note": "Prices at the several mills of the undersigned proprietors in Harrison county; 'The prices are on a specie basis, but currency will be taken at its market value, and all sales are to be cash.' Read from the screen quadrant image (zoom fetch failed with HTTP 429); signatures below Butler & Taylor cut off at page bottom.",
+   "rows": [
+    {
+     "section": "Specie basis",
+     "commodity_text": "Pine lumber",
+     "grade_text": "under 21 feet long, between 6 and 17 inches wide, one inch or less thick",
+     "price_text": "$[2]0, specie rate",
+     "per_text": "per M",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Specie basis",
+     "commodity_text": "Pine lumber",
+     "grade_text": "over 20 feet long, or over 16 inches wide, or under 6 inches wide, or small ripped lumber",
+     "price_text": "$[2]5",
+     "per_text": "per M",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Specie basis",
+     "commodity_text": "Lumber 3 by 4 inches and over; plank over 1 inch thick",
+     "grade_text": "rough edge",
+     "price_text": "$1[2] [5]0",
+     "per_text": "per M, lineal measure",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Specie basis",
+     "commodity_text": "Lynn, gum, maple, red, post and water oak",
+     "grade_text": "sawn into scantling or otherwise",
+     "price_text": "$[3]0 00",
+     "per_text": "per M",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Specie basis",
+     "commodity_text": "Hickory, white oak, ash and walnut",
+     "grade_text": null,
+     "price_text": "$[3]5 00",
+     "per_text": "per M",
+     "side": "selling",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Marshall",
+    "state": "TX",
+    "lat": 32.545002,
+    "lon": -94.363315,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": []
+ },
+ "notes": "Zoom fetch of page 3 region was rate-limited (HTTP 429) and did not finish; transcribed from the pre-existing haiku screen quadrant q_r2c2, so digits are bracketed and the bbox is approximate. Rest of the region is ads (Marshall stores, schools, liquor/grocery list without prices)."
+}

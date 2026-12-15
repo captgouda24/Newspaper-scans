@@ -1,0 +1,609 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1916_v_1_n0497",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1916_v_1",
+ "title": "Official Automobile Blue Book 1916, vol. 1",
+ "year": 1916,
+ "volume": "1",
+ "region": "New York State and Adjacent Canada",
+ "leaves": [
+  497,
+  498,
+  499,
+  500,
+  501,
+  502,
+  503,
+  504
+ ],
+ "extra_leaves": [
+  505,
+  506,
+  507
+ ],
+ "none_found": false,
+ "notes": "Route 252: Middlebury total printed 87.6 (and 87.0 before it), a misprint for 37.6. Lettered Note (a) routes Vergennes to Burlington included as 252a and 252Ra; Note (a) To Gouverneur on Route 255 omitted (no origin printed).",
+ "routes": [
+  {
+   "route": "252",
+   "origin": "Westport, N. Y.",
+   "destination": "Rutland, Vt.",
+   "total_mi": 71.7,
+   "reverse_route": "252R",
+   "surface": "Via Chimney Point Ferry, Vergennes and Brandon. Fair to good dirt road; to Vergennes; balance good gravel, with some short stretches of macadam. Connection Vergennes to Burlington in Note (a).",
+   "complete": true,
+   "places": [
+    {
+     "name": "Westport",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 498,
+     "printed_page": null
+    },
+    {
+     "name": "Port Henry, N. Y.",
+     "mi": 10.0,
+     "page": 2,
+     "leaf": 498,
+     "printed_page": null
+    },
+    {
+     "name": "Chimney Point P. O. (Vt.)",
+     "mi": 10.4,
+     "page": 2,
+     "leaf": 498,
+     "printed_page": null
+    },
+    {
+     "name": "Panton",
+     "mi": 20.0,
+     "page": 2,
+     "leaf": 498,
+     "printed_page": null
+    },
+    {
+     "name": "Vergennes",
+     "mi": 24.8,
+     "page": 2,
+     "leaf": 498,
+     "printed_page": null
+    },
+    {
+     "name": "New Haven Jct.",
+     "mi": 29.6,
+     "page": 2,
+     "leaf": 498,
+     "printed_page": null
+    },
+    {
+     "name": "Brooksville",
+     "mi": 34.1,
+     "page": 2,
+     "leaf": 498,
+     "printed_page": null
+    },
+    {
+     "name": "Middlebury",
+     "mi": null,
+     "printed_mi": 87.6,
+     "note": "misprint",
+     "page": 2,
+     "leaf": 498,
+     "printed_page": null
+    },
+    {
+     "name": "Lake Dunmore",
+     "mi": 46.7,
+     "page": 2,
+     "leaf": 498,
+     "printed_page": null
+    },
+    {
+     "name": "Brandon",
+     "mi": 55.6,
+     "page": 2,
+     "leaf": 498,
+     "printed_page": null
+    },
+    {
+     "name": "Pittsford",
+     "mi": 63.3,
+     "page": 3,
+     "leaf": 499,
+     "printed_page": null
+    },
+    {
+     "name": "Rutland",
+     "mi": 71.7,
+     "page": 3,
+     "leaf": 499,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "252a",
+   "origin": "Vergennes",
+   "destination": "Burlington",
+   "total_mi": null,
+   "reverse_route": "",
+   "surface": "Fine gravel road.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Vergennes",
+     "mi": 0.0,
+     "note": "start point",
+     "page": 3,
+     "leaf": 499,
+     "printed_page": null
+    },
+    {
+     "name": "Ferrisburg",
+     "mi": 2.7,
+     "printed_mi": 27.5,
+     "note": "rebased",
+     "page": 3,
+     "leaf": 499,
+     "printed_page": null
+    },
+    {
+     "name": "North Ferrisburg",
+     "mi": 6.6,
+     "printed_mi": 31.4,
+     "note": "rebased",
+     "page": 3,
+     "leaf": 499,
+     "printed_page": null
+    },
+    {
+     "name": "Shelburne",
+     "mi": 15.5,
+     "printed_mi": 40.3,
+     "note": "rebased",
+     "page": 3,
+     "leaf": 499,
+     "printed_page": null
+    },
+    {
+     "name": "Burlington",
+     "mi": 22.4,
+     "printed_mi": 47.2,
+     "note": "rebased",
+     "page": 3,
+     "leaf": 499,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "252R",
+   "origin": "Rutland, Vt.",
+   "destination": "Westport, N. Y.",
+   "total_mi": 71.7,
+   "reverse_route": "252",
+   "surface": "Via Brandon, Middlebury and Vergennes. Good gravel to Vergennes; balance fair-to-good dirt. With connection to Burlington in Note (a). Descriptive outline in Route 252.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Rutland",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 499,
+     "printed_page": null
+    },
+    {
+     "name": "Pittsford",
+     "mi": 8.4,
+     "page": 3,
+     "leaf": 499,
+     "printed_page": null
+    },
+    {
+     "name": "Brandon",
+     "mi": 16.1,
+     "page": 3,
+     "leaf": 499,
+     "printed_page": null
+    },
+    {
+     "name": "Lake Dunmore",
+     "mi": 25.0,
+     "page": 3,
+     "leaf": 499,
+     "printed_page": null
+    },
+    {
+     "name": "Middlebury",
+     "mi": 34.0,
+     "page": 4,
+     "leaf": 500,
+     "printed_page": null
+    },
+    {
+     "name": "Brooksville",
+     "mi": 37.6,
+     "page": 4,
+     "leaf": 500,
+     "printed_page": null
+    },
+    {
+     "name": "Vergennes",
+     "mi": 46.9,
+     "page": 4,
+     "leaf": 500,
+     "printed_page": null
+    },
+    {
+     "name": "Panton",
+     "mi": 51.7,
+     "page": 4,
+     "leaf": 500,
+     "printed_page": null
+    },
+    {
+     "name": "Chimney Point P. O. (Vt.)",
+     "mi": 61.3,
+     "page": 4,
+     "leaf": 500,
+     "printed_page": null
+    },
+    {
+     "name": "Port Henry, N. Y.",
+     "mi": 61.7,
+     "page": 4,
+     "leaf": 500,
+     "printed_page": null
+    },
+    {
+     "name": "Westport",
+     "mi": 71.7,
+     "page": 4,
+     "leaf": 500,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "252Ra",
+   "origin": "Vergennes",
+   "destination": "Burlington",
+   "total_mi": null,
+   "reverse_route": "",
+   "surface": "Good gravel road.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Vergennes",
+     "mi": 0.0,
+     "note": "start point",
+     "page": 4,
+     "leaf": 500,
+     "printed_page": null
+    },
+    {
+     "name": "Ferrisburg",
+     "mi": 2.7,
+     "printed_mi": 49.6,
+     "note": "rebased",
+     "page": 4,
+     "leaf": 500,
+     "printed_page": null
+    },
+    {
+     "name": "North Ferrisburg",
+     "mi": 6.6,
+     "printed_mi": 53.5,
+     "note": "rebased",
+     "page": 4,
+     "leaf": 500,
+     "printed_page": null
+    },
+    {
+     "name": "Shelburne",
+     "mi": 15.5,
+     "printed_mi": 62.4,
+     "note": "rebased",
+     "page": 4,
+     "leaf": 500,
+     "printed_page": null
+    },
+    {
+     "name": "Burlington",
+     "mi": 22.4,
+     "printed_mi": 69.3,
+     "note": "rebased",
+     "page": 4,
+     "leaf": 500,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "253",
+   "origin": "Westport",
+   "destination": "Plattsburg, N. Y.",
+   "total_mi": 43.7,
+   "reverse_route": "266",
+   "surface": "Via Keeseville and Peru. Good dirt (when dry), narrow and winding for the first 24 miles; balance fine State macadam. In wet weather, follow Route 222 to Elizabethtown and 221 to Plattsburg.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Westport",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 501,
+     "printed_page": null
+    },
+    {
+     "name": "Essex",
+     "mi": 10.8,
+     "page": 5,
+     "leaf": 501,
+     "printed_page": null
+    },
+    {
+     "name": "Willsboro",
+     "mi": 15.7,
+     "page": 5,
+     "leaf": 501,
+     "printed_page": null
+    },
+    {
+     "name": "Keeseville",
+     "mi": 28.3,
+     "page": 5,
+     "leaf": 501,
+     "printed_page": null
+    },
+    {
+     "name": "Peru",
+     "mi": 34.1,
+     "page": 5,
+     "leaf": 501,
+     "printed_page": null
+    },
+    {
+     "name": "Plattsburg",
+     "mi": 43.7,
+     "page": 5,
+     "leaf": 501,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "254",
+   "origin": "Saranac Lake",
+   "destination": "Ogdensburg, N. Y.",
+   "total_mi": 109.6,
+   "reverse_route": "393",
+   "surface": "Macadam first 22 miles, then good dirt and some macadam to Seveys. Sandy to Colton, macadam last 39 miles.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Saranac Lake",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 502,
+     "printed_page": null
+    },
+    {
+     "name": "Wawbeek",
+     "mi": 19.6,
+     "page": 6,
+     "leaf": 502,
+     "printed_page": null
+    },
+    {
+     "name": "Tupper Lake",
+     "mi": 27.4,
+     "page": 6,
+     "leaf": 502,
+     "printed_page": null
+    },
+    {
+     "name": "Piercefield",
+     "mi": 36.5,
+     "page": 6,
+     "leaf": 502,
+     "printed_page": null
+    },
+    {
+     "name": "Gale",
+     "mi": 40.1,
+     "page": 6,
+     "leaf": 502,
+     "printed_page": null
+    },
+    {
+     "name": "Childwold P. O.",
+     "mi": 43.6,
+     "page": 6,
+     "leaf": 502,
+     "printed_page": null
+    },
+    {
+     "name": "Sevey's",
+     "mi": 46.3,
+     "page": 6,
+     "leaf": 502,
+     "printed_page": null
+    },
+    {
+     "name": "Stark",
+     "mi": 59.3,
+     "page": 6,
+     "leaf": 502,
+     "printed_page": null
+    },
+    {
+     "name": "S. Colton",
+     "mi": 66.2,
+     "page": 6,
+     "leaf": 502,
+     "printed_page": null
+    },
+    {
+     "name": "Colton",
+     "mi": 70.7,
+     "page": 6,
+     "leaf": 502,
+     "printed_page": null
+    },
+    {
+     "name": "Hannawa",
+     "mi": 75.6,
+     "page": 6,
+     "leaf": 502,
+     "printed_page": null
+    },
+    {
+     "name": "Potsdam",
+     "mi": 80.2,
+     "page": 7,
+     "leaf": 503,
+     "printed_page": null
+    },
+    {
+     "name": "Canton",
+     "mi": 91.1,
+     "page": 7,
+     "leaf": 503,
+     "printed_page": null
+    },
+    {
+     "name": "Ogdensburg",
+     "mi": 109.6,
+     "page": 7,
+     "leaf": 503,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "255",
+   "origin": "Saranac Lake",
+   "destination": "Watertown, N. Y.",
+   "total_mi": 131.0,
+   "reverse_route": "389",
+   "surface": "Thru the wildest part of the Adirondacks; macadam, fair dirt and gravel to Seveys, then fair-to-poor dirt, some macadam; last 22 miles macadam. One stretch of 7 miles very bad from Seveys. Caution is necessary, as course runs thru woods and is always slippery. Best to use chains on all four wheels.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Saranac Lake",
+     "mi": 0.0,
+     "page": 7,
+     "leaf": 503,
+     "printed_page": null
+    },
+    {
+     "name": "Sevey's",
+     "mi": 46.3,
+     "page": 7,
+     "leaf": 503,
+     "printed_page": null
+    },
+    {
+     "name": "Windfall",
+     "mi": 54.2,
+     "page": 7,
+     "leaf": 503,
+     "printed_page": null
+    },
+    {
+     "name": "Cooks Falls",
+     "mi": 57.5,
+     "page": 7,
+     "leaf": 503,
+     "printed_page": null
+    },
+    {
+     "name": "Newton Falls",
+     "mi": 63.8,
+     "page": 7,
+     "leaf": 503,
+     "printed_page": null
+    },
+    {
+     "name": "Benson Mines",
+     "mi": 67.0,
+     "page": 7,
+     "leaf": 503,
+     "printed_page": null
+    },
+    {
+     "name": "Star Lake",
+     "mi": 68.8,
+     "page": 7,
+     "leaf": 503,
+     "printed_page": null
+    },
+    {
+     "name": "Jones Corner",
+     "mi": 80.2,
+     "page": 8,
+     "leaf": 504,
+     "printed_page": null
+    },
+    {
+     "name": "Pitcairn",
+     "mi": 88.2,
+     "page": 8,
+     "leaf": 504,
+     "printed_page": null
+    },
+    {
+     "name": "Harrisville",
+     "mi": 91.6,
+     "page": 8,
+     "leaf": 504,
+     "printed_page": null
+    },
+    {
+     "name": "Natural Bridge",
+     "mi": 103.5,
+     "page": 8,
+     "leaf": 504,
+     "printed_page": null
+    },
+    {
+     "name": "Carthage",
+     "mi": 113.1,
+     "page": 8,
+     "leaf": 504,
+     "printed_page": null
+    },
+    {
+     "name": "Great Bend",
+     "mi": 120.6,
+     "page": 8,
+     "leaf": 504,
+     "printed_page": null
+    },
+    {
+     "name": "Felts Mills",
+     "mi": 122.7,
+     "page": 8,
+     "leaf": 504,
+     "printed_page": null
+    },
+    {
+     "name": "Black River",
+     "mi": 124.9,
+     "page": 8,
+     "leaf": 504,
+     "printed_page": null
+    },
+    {
+     "name": "Watertown",
+     "mi": 131.0,
+     "page": 8,
+     "leaf": 504,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
