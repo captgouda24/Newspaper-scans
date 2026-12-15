@@ -1,0 +1,123 @@
+{
+ "issue": "ML_sn83016107_18880615e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9168,
+   "ocr_real_words": 0.851,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.827,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mdu:batch_mdu_henson_ver01:data:sn83016107:00415625546:1888061501:0328"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11135,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.853,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mdu:batch_mdu_henson_ver01:data:sn83016107:00415625546:1888061501:0329"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 11197,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.064,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mdu:batch_mdu_henson_ver01:data:sn83016107:00415625546:1888061501:0330"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6197,
+   "ocr_real_words": 0.791,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.758,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mdu:batch_mdu_henson_ver01:data:sn83016107:00415625546:1888061501:0331"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83016107_18880615_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.044,
+    0.606,
+    0.173,
+    0.719
+   ],
+   "ocr_hint": "pWUountry Produce, such as Catves. Sheep,\nPork, Eggs. Poultry, Ate., taken In exchange for\ngnods, and the Highest Market Prices allowed.\nHaply CHESTNUT MILL STO",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83016107_18880615_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.279,
+    0.0,
+    0.412,
+    0.153
+   ],
+   "ocr_hint": "Corrected Weekly by Win. H. Michael & Sons,\nConsignments r enved over Die Maryland Ceo\nFultz Wheat \u2022 .. .... \u2022\u2022 III) 9J\nLongberry \"'heat- \u2022\u2022\u2022 9o (a: 95\nWhite Co",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00628,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
