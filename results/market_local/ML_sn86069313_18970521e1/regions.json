@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn86069313_18970521e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5551,
+   "ocr_real_words": 0.855,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.842,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:kyu:batch_kyu_dracula_ver01:data:sn86069313:00206533158:1897052101:0300"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5366,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.88,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:kyu:batch_kyu_dracula_ver01:data:sn86069313:00206533158:1897052101:0301"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4999,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.873,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:kyu:batch_kyu_dracula_ver01:data:sn86069313:00206533158:1897052101:0302"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5071,
+   "ocr_real_words": 0.824,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.813,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:kyu:batch_kyu_dracula_ver01:data:sn86069313:00206533158:1897052101:0303"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn86069313_18970521_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.169,
+    0.286,
+    0.304,
+    0.39
+   ],
+   "ocr_hint": "per bushel, hogs worth from 3o toMc\npor pound, cattle worth from 3c to 4c\nper pound, sheep worth from 3c to 4c\nper pound, wheat worth 81.00 per",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn86069313_18970521_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.637,
+    0.908,
+    0.771,
+    0.998
+   ],
+   "ocr_hint": "cattte The shipment ol mutual produce\nconsikts ol wheat, corn, hay,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0064,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
