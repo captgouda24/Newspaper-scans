@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T04:11:38.534995+00:00",
+ "generated": "2026-12-15T04:17:26.186864+00:00",
  "issues": {
   "issues": 135,
   "pages": 586,
@@ -16,13 +16,13 @@
   "printed_pages_per_image": 2
  },
  "local_markets": {
-  "expected_left": 138255,
-  "expected_note": "sample left plus every decade's rest: nothing is skipped, decades with an empty sample are read last; 2030 of 2212 fully sampled paper-decades print local markets",
+  "expected_left": 138218,
+  "expected_note": "sample left plus every decade's rest: nothing is skipped, decades with an empty sample are read last; 2031 of 2213 fully sampled paper-decades print local markets",
   "est_share_printing_local": 0.918,
   "screen_total": 31569,
-  "screen_done": 21041,
+  "screen_done": 21042,
   "eras_total": 8746,
-  "eras_open": 3641,
+  "eras_open": 3642,
   "eras_closed": 182,
   "eras_deprioritised": 511,
   "issues_skipped": 0,
@@ -309,9 +309,9 @@
    },
    "others": {
     "total": 322119,
-    "done": 53277,
-    "left_open": 74779,
-    "left_pending": 193531,
+    "done": 53298,
+    "left_open": 74775,
+    "left_pending": 193514,
     "left_empty": 532
    },
    "read_all": true,
@@ -350,7 +350,7 @@
    },
    "note": "read_all (owner 2026-12-11, scope_order.py --read-all): every in-scope paper-week of the focus states is read whatever its decade's screen says: open decades first (left_open), then undecided (left_pending) and closed (left_empty) ones, all before every other state. the queue reads the focus states' monthly sample, then twice-monthly, then weekly fill, all before the other states' monthly sample. left_open: in paper-decades that print local markets (read now); left_pending: decades not yet decided, their sample or the extra runs after an empty sample still being read (fill read only if they open); left_empty: decades whose sample found no local market (monthly read last, after every other state; fill never read). done counts first readings (not _R re-reads) of these exact issues"
   },
-  "issues_done_in_scope": 89205,
+  "issues_done_in_scope": 89226,
   "skip_screen": {
    "min_score": 0.55,
    "issues_prepared_good": 200667,
@@ -366,9 +366,9 @@
   },
   "issues_total": 364276,
   "issues_quarterly": 0,
-  "issues_done": 226021,
-  "issues_with_local": 81319,
-  "price_rows": 2454601,
+  "issues_done": 226058,
+  "issues_with_local": 81330,
+  "price_rows": 2455012,
   "papers_total": 3879,
   "papers_seen": 5175,
   "papers_with_local": 2489
@@ -410,9 +410,9 @@
    "done": 1805
   },
   "market_local": {
-   "open": 185514,
-   "in_progress": 697,
-   "done": 290121
+   "open": 185421,
+   "in_progress": 727,
+   "done": 290188
   },
   "market_tables": {
    "open": 0,
@@ -430,6 +430,6 @@
    "done": 0
   }
  },
- "tasks_done_24h": 35074,
- "people_active_24h": 14
+ "tasks_done_24h": 35090,
+ "people_active_24h": 13
 }
