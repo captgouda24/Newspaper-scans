@@ -1,0 +1,102 @@
+{
+ "issue": "ML_sn85055236_18680916e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8573,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.881,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6714,
+   "ocr_real_words": 0.845,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.839,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7331,
+   "ocr_real_words": 0.76,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.735,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8520,
+   "ocr_real_words": 0.756,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.73,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85055236_18680916_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.691,
+    0.888,
+    0.832,
+    1
+   ],
+   "ocr_hint": "Pri'd apples\" 2 50\nPotatoes, \" 1 25\nFlour per barrel 13 00\nRuttcr, 40\nEtrjrs per dozen, 20\nTallow per pound, 14\nLnrd 18\nHums, ' , 20\nShoulders, \" . 18\nHay per t",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00314,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
