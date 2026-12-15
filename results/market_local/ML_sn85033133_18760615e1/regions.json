@@ -1,0 +1,126 @@
+{
+ "issue": "ML_sn85033133_18760615e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8906,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_idlewild_ver01:data:sn85033133:00514159385:1876061501:0500"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7237,
+   "ocr_real_words": 0.957,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.967,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_idlewild_ver01:data:sn85033133:00514159385:1876061501:0501"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7292,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.946,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_idlewild_ver01:data:sn85033133:00514159385:1876061501:0502"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6537,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_idlewild_ver01:data:sn85033133:00514159385:1876061501:0503"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85033133_18760615_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.488,
+    0.645,
+    0.615,
+    0.762
+   ],
+   "ocr_hint": "Wheat, No. It 05%\nCorn\nOats 29@30\nHog., 5 90 to 6 20. Cattle, 325 to 4 80.\nCattle 3 00@ 4 00\nPork, dresaed % cwt @8 00\nPork,live wt 4 70@5 25\nWheat 85@1 00",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85033133_18760615_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.617,
+    0.387,
+    0.743,
+    0.593
+   ],
+   "ocr_hint": "PRODUCE\ntaken in exchange for goods. 47m6\nWAGON&GARRIAGE\nFACTORY.\nJOHN POLLOCK\nLANCASTER, WIS.\nThe public are hereby informed that the old Pol Polock -\nock Polo",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00728,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
