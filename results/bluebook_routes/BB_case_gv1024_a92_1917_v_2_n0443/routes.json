@@ -1,0 +1,298 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1917_v_2_n0443",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1917_v_2",
+ "title": "Official Automobile Blue Book 1917, vol. 2",
+ "year": 1917,
+ "volume": "2",
+ "region": "New England, adjacent Canada and Maritime Provinces",
+ "leaves": [
+  443,
+  444,
+  445,
+  446,
+  447,
+  448
+ ],
+ "extra_leaves": [
+  449,
+  450,
+  451
+ ],
+ "none_found": false,
+ "notes": "Route 276 header gives 62.7 m (or 53.5 m via Route 264 shortcut); the odometer reset at Quincy is not applied to the cumulative figures.",
+ "routes": [
+  {
+   "route": "274",
+   "origin": "Worcester",
+   "destination": "Boston, Mass.",
+   "total_mi": 50.6,
+   "reverse_route": "249",
+   "surface": "Via Grafton, Upton, Milford, Millis, Medfield, Westwood and Dedham. Macadam and gravel.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Worcester",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 443,
+     "printed_page": null
+    },
+    {
+     "name": "Grafton",
+     "mi": 8.1,
+     "page": 1,
+     "leaf": 443,
+     "printed_page": null
+    },
+    {
+     "name": "W. Upton",
+     "mi": 12.9,
+     "page": 1,
+     "leaf": 443,
+     "printed_page": null
+    },
+    {
+     "name": "Upton",
+     "mi": 14.0,
+     "page": 1,
+     "leaf": 443,
+     "printed_page": null
+    },
+    {
+     "name": "Milford",
+     "mi": 19.4,
+     "page": 2,
+     "leaf": 444,
+     "printed_page": null
+    },
+    {
+     "name": "E. Medway",
+     "mi": 25.2,
+     "page": 2,
+     "leaf": 444,
+     "printed_page": null
+    },
+    {
+     "name": "Millis",
+     "mi": 29.2,
+     "page": 2,
+     "leaf": 444,
+     "printed_page": null
+    },
+    {
+     "name": "Medfield",
+     "mi": 32.2,
+     "page": 2,
+     "leaf": 444,
+     "printed_page": null
+    },
+    {
+     "name": "Westwood",
+     "mi": 38.2,
+     "page": 2,
+     "leaf": 444,
+     "printed_page": null
+    },
+    {
+     "name": "Dedham",
+     "mi": 41.3,
+     "page": 2,
+     "leaf": 444,
+     "printed_page": null
+    },
+    {
+     "name": "W. Roxbury",
+     "mi": 43.6,
+     "page": 2,
+     "leaf": 444,
+     "printed_page": null
+    },
+    {
+     "name": "Boston",
+     "mi": 50.6,
+     "page": 3,
+     "leaf": 445,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "275",
+   "origin": "Framingham",
+   "destination": "Middleboro, Mass.",
+   "total_mi": 47.5,
+   "reverse_route": "387",
+   "surface": "Via Medfield, Walpole, Sharon, Stoughton, W. Bridgewater and Bridgewater. Dirt to Walpole; balance macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Framingham",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 445,
+     "printed_page": null
+    },
+    {
+     "name": "Sherborn",
+     "mi": 4.0,
+     "page": 3,
+     "leaf": 445,
+     "printed_page": null
+    },
+    {
+     "name": "Medfield",
+     "mi": 10.1,
+     "page": 3,
+     "leaf": 445,
+     "printed_page": null
+    },
+    {
+     "name": "Walpole",
+     "mi": 14.5,
+     "page": 3,
+     "leaf": 445,
+     "printed_page": null
+    },
+    {
+     "name": "Sharon",
+     "mi": 19.7,
+     "page": 4,
+     "leaf": 446,
+     "printed_page": null
+    },
+    {
+     "name": "E. Sharon",
+     "mi": 21.8,
+     "page": 4,
+     "leaf": 446,
+     "printed_page": null
+    },
+    {
+     "name": "Stoughton",
+     "mi": 24.6,
+     "page": 4,
+     "leaf": 446,
+     "printed_page": null
+    },
+    {
+     "name": "N. Easton",
+     "mi": 28.8,
+     "page": 4,
+     "leaf": 446,
+     "printed_page": null
+    },
+    {
+     "name": "S. Easton",
+     "mi": 30.2,
+     "page": 4,
+     "leaf": 446,
+     "printed_page": null
+    },
+    {
+     "name": "Cochesett",
+     "mi": 34.6,
+     "page": 4,
+     "leaf": 446,
+     "printed_page": null
+    },
+    {
+     "name": "W. Bridgewater",
+     "mi": 36.3,
+     "page": 5,
+     "leaf": 447,
+     "printed_page": null
+    },
+    {
+     "name": "Bridgewater",
+     "mi": 39.0,
+     "page": 5,
+     "leaf": 447,
+     "printed_page": null
+    },
+    {
+     "name": "Middleboro",
+     "mi": 47.5,
+     "page": 5,
+     "leaf": 447,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "276",
+   "origin": "Framingham",
+   "destination": "Plymouth, Mass.",
+   "total_mi": 62.7,
+   "reverse_route": "387A",
+   "surface": "Via Natick, Wellesley, Needham, Dedham and Quincy. Connecting route from Central Mass. points through to the South Shore, avoiding Boston and large cities. An option to Route 275. All macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Framingham",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 447,
+     "printed_page": null
+    },
+    {
+     "name": "Natick",
+     "mi": 2.7,
+     "page": 5,
+     "leaf": 447,
+     "printed_page": null
+    },
+    {
+     "name": "Wellesley",
+     "mi": 6.7,
+     "page": 5,
+     "leaf": 447,
+     "printed_page": null
+    },
+    {
+     "name": "Needham",
+     "mi": 10.2,
+     "page": 5,
+     "leaf": 447,
+     "printed_page": null
+    },
+    {
+     "name": "Dedham",
+     "mi": 14.2,
+     "page": 5,
+     "leaf": 447,
+     "printed_page": null
+    },
+    {
+     "name": "E. Dedham",
+     "mi": 15.2,
+     "page": 5,
+     "leaf": 447,
+     "printed_page": null
+    },
+    {
+     "name": "Hyde Park",
+     "mi": 16.4,
+     "page": 5,
+     "leaf": 447,
+     "printed_page": null
+    },
+    {
+     "name": "Quincy",
+     "mi": 24.2,
+     "page": 5,
+     "leaf": 447,
+     "printed_page": null
+    },
+    {
+     "name": "Plymouth",
+     "mi": 62.7,
+     "page": 5,
+     "leaf": 447,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

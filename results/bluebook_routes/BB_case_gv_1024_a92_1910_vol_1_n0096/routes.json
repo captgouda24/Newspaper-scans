@@ -1,0 +1,312 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv_1024_a92_1910_vol_1_n0096",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv_1024_a92_1910_vol_1",
+ "title": "Official Automobile Blue Book 1910, vol. 1",
+ "year": 1910,
+ "volume": "1",
+ "region": "New York and Canada",
+ "leaves": [
+  96,
+  97,
+  98,
+  99,
+  100,
+  101
+ ],
+ "extra_leaves": [
+  102,
+  103,
+  104
+ ],
+ "none_found": false,
+ "notes": "Route 12 header on page 1; the page 1-3 route 12 text lacks entries between 46.7 and 48.0 and 81.8-87.9 (page boundaries). Route 14 continues past the core pages (only the first entry is on page 7; Irvington 20.3 and Tarrytown 23.1 appear only in the descriptive outline and are not listed here).",
+ "routes": [
+  {
+   "route": "12",
+   "origin": "New York City",
+   "destination": "Pittsfield, Mass.",
+   "total_mi": 150.0,
+   "reverse_route": "12A",
+   "surface": "Inland route via White Plains and Bedford. Macadam to Putnam County Line. Fair to good dirt and gravel, with occasional macadam balance of way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "New York City",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 96,
+     "printed_page": null
+    },
+    {
+     "name": "Hartsdale",
+     "mi": 21.2,
+     "page": 1,
+     "leaf": 96,
+     "printed_page": null
+    },
+    {
+     "name": "White Plains",
+     "mi": 23.6,
+     "page": 2,
+     "leaf": 97,
+     "printed_page": null
+    },
+    {
+     "name": "Armonk",
+     "mi": 31.8,
+     "page": 2,
+     "leaf": 97,
+     "printed_page": null
+    },
+    {
+     "name": "Newcastle",
+     "mi": 37.6,
+     "page": 2,
+     "leaf": 97,
+     "printed_page": null
+    },
+    {
+     "name": "Bedford",
+     "mi": 42.8,
+     "page": 2,
+     "leaf": 97,
+     "printed_page": null
+    },
+    {
+     "name": "Cross River",
+     "mi": 48.0,
+     "page": 3,
+     "leaf": 98,
+     "printed_page": null
+    },
+    {
+     "name": "North Salem",
+     "mi": 55.2,
+     "page": 3,
+     "leaf": 98,
+     "printed_page": null
+    },
+    {
+     "name": "Sodom",
+     "mi": 60.7,
+     "page": 3,
+     "leaf": 98,
+     "printed_page": null
+    },
+    {
+     "name": "Haviland Hollow",
+     "mi": 68.2,
+     "page": 3,
+     "leaf": 98,
+     "printed_page": null
+    },
+    {
+     "name": "Pawling",
+     "mi": 74.4,
+     "page": 3,
+     "leaf": 98,
+     "printed_page": null
+    },
+    {
+     "name": "Hurds Corners",
+     "mi": 76.7,
+     "page": 3,
+     "leaf": 98,
+     "printed_page": null
+    },
+    {
+     "name": "South Dover",
+     "mi": 81.1,
+     "page": 3,
+     "leaf": 98,
+     "printed_page": null
+    },
+    {
+     "name": "Dover Plains",
+     "mi": 88.9,
+     "page": 4,
+     "leaf": 99,
+     "printed_page": null
+    },
+    {
+     "name": "Wassaic",
+     "mi": 94.9,
+     "page": 4,
+     "leaf": 99,
+     "printed_page": null
+    },
+    {
+     "name": "Amenia",
+     "mi": 98.1,
+     "page": 4,
+     "leaf": 99,
+     "printed_page": null
+    },
+    {
+     "name": "Pittsfield, Mass.",
+     "mi": 150.0,
+     "page": 4,
+     "leaf": 99,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "12A",
+   "origin": "Pittsfield, Mass.",
+   "destination": "New York City",
+   "total_mi": 150.0,
+   "reverse_route": "12",
+   "surface": "The \"Inland route,\" through the Dovers, Sodom and White Plains. Good gravel and macadam to Dover Plains; poor dirt road next 30 miles; fine State macadam through Westchester County. Descriptive outline in Route 12.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Pittsfield",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 99,
+     "printed_page": null
+    },
+    {
+     "name": "Amenia, N. Y.",
+     "mi": 51.9,
+     "page": 4,
+     "leaf": 99,
+     "printed_page": null
+    },
+    {
+     "name": "Wassaic",
+     "mi": 55.2,
+     "page": 4,
+     "leaf": 99,
+     "printed_page": null
+    },
+    {
+     "name": "Dover Plains",
+     "mi": 61.1,
+     "page": 4,
+     "leaf": 99,
+     "printed_page": null
+    },
+    {
+     "name": "South Dover",
+     "mi": 68.9,
+     "page": 4,
+     "leaf": 99,
+     "printed_page": null
+    },
+    {
+     "name": "Hurd's Corners",
+     "mi": 73.3,
+     "page": 4,
+     "leaf": 99,
+     "printed_page": null
+    },
+    {
+     "name": "Pawling",
+     "mi": 75.6,
+     "page": 5,
+     "leaf": 100,
+     "printed_page": null
+    },
+    {
+     "name": "Haviland Hollow",
+     "mi": 81.8,
+     "page": 5,
+     "leaf": 100,
+     "printed_page": null
+    },
+    {
+     "name": "Deforest Corners",
+     "mi": 85.0,
+     "page": 5,
+     "leaf": 100,
+     "printed_page": null
+    },
+    {
+     "name": "Milltown",
+     "mi": 87.4,
+     "page": 5,
+     "leaf": 100,
+     "printed_page": null
+    },
+    {
+     "name": "Sodom",
+     "mi": 89.2,
+     "page": 5,
+     "leaf": 100,
+     "printed_page": null
+    },
+    {
+     "name": "North Salem",
+     "mi": 95.0,
+     "page": 5,
+     "leaf": 100,
+     "printed_page": null
+    },
+    {
+     "name": "Bedford",
+     "mi": 107.3,
+     "page": 5,
+     "leaf": 100,
+     "printed_page": null
+    },
+    {
+     "name": "New Castle",
+     "mi": 112.4,
+     "page": 6,
+     "leaf": 101,
+     "printed_page": null
+    },
+    {
+     "name": "Armonk",
+     "mi": 118.2,
+     "page": 6,
+     "leaf": 101,
+     "printed_page": null
+    },
+    {
+     "name": "White Plains",
+     "mi": 126.5,
+     "page": 6,
+     "leaf": 101,
+     "printed_page": null
+    },
+    {
+     "name": "Hartsdale",
+     "mi": 128.8,
+     "page": 6,
+     "leaf": 101,
+     "printed_page": null
+    },
+    {
+     "name": "Columbus Circle",
+     "mi": 150.0,
+     "page": 6,
+     "leaf": 101,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "14",
+   "origin": "New York City",
+   "destination": "Poughkeepsie, N. Y.",
+   "total_mi": 74.2,
+   "reverse_route": "53",
+   "surface": "Main Hudson River route, connecting the principal gateways into New England. In large part macadam, but susceptible of great improvements in many places.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Columbus Circle",
+     "mi": 0.0,
+     "page": 7,
+     "leaf": 102,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
