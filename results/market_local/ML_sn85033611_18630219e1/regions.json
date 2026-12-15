@@ -1,0 +1,102 @@
+{
+ "issue": "ML_sn85033611_18630219e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6546,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7231,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7900,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.092,
+   "ocr_q": 0.89,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7965,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.862,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85033611_18630219_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.56,
+    0.373,
+    0.688,
+    0.494
+   ],
+   "ocr_hint": "Wheat $1. 35 for Red; 1.45 for White.\niJoex cob, 45c shelled 50c.\nOats 40c. per bushel.\nPotatoes 40c. per bushel.\nUb.vn's $1,50 per bushel.\nHams 6c. pel .uniud.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00324,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
