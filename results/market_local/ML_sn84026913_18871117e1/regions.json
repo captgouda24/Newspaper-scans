@@ -1,0 +1,113 @@
+{
+ "issue": "ML_sn84026913_18871117e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6804,
+   "ocr_real_words": 0.608,
+   "ocr_clean": 0.844,
+   "ocr_digits": 0.124,
+   "ocr_q": 0.524,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:scu:batch_scu_ettabaker_ver02:data:sn84026913:00237288105:1887111701:0765"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3684,
+   "ocr_real_words": 0.555,
+   "ocr_clean": 0.794,
+   "ocr_digits": 0.156,
+   "ocr_q": 0.45,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:scu:batch_scu_ettabaker_ver02:data:sn84026913:00237288105:1887111701:0766"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4335,
+   "ocr_real_words": 0.612,
+   "ocr_clean": 0.839,
+   "ocr_digits": 0.178,
+   "ocr_q": 0.524,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:scu:batch_scu_ettabaker_ver02:data:sn84026913:00237288105:1887111701:0767"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7757,
+   "ocr_real_words": 0.592,
+   "ocr_clean": 0.866,
+   "ocr_digits": 0.073,
+   "ocr_q": 0.524,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:scu:batch_scu_ettabaker_ver02:data:sn84026913:00237288105:1887111701:0768"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84026913_18871117_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.678,
+    0.057,
+    0.826,
+    0.177
+   ],
+   "ocr_hint": "Ift nlakit'i market quotations. can\nonly approxmato values. Many, 'clian 'clianges -\nges 'clianges occur After the <quotations alr' sent\nout, and we can ouly op",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [
+   1,
+   2,
+   4
+  ],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00192,
+  "audit": false,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
