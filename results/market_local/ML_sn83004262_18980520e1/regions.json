@@ -1,0 +1,110 @@
+{
+ "issue": "ML_sn83004262_18980520e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4566,
+   "ocr_real_words": 0.946,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.951,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wvu:batch_wvu_irving_ver02:data:sn83004262:00542867887:1898052001:0492"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4291,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wvu:batch_wvu_irving_ver02:data:sn83004262:00542867887:1898052001:0493"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4028,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.931,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wvu:batch_wvu_irving_ver02:data:sn83004262:00542867887:1898052001:0494"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2815,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wvu:batch_wvu_irving_ver02:data:sn83004262:00542867887:1898052001:0495"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83004262_18980520_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.418,
+    0.689,
+    0.533,
+    0.854
+   ],
+   "ocr_hint": "\u2014Eggs 8Jc per dozen.\n\u2014Blitter 12.^ tier pound.\n\" \u2014Lard 8c per lb.\n\u2014Corn 75c per bushel. \u25a0$,\n\u2014 Wheat $1 per bushel.\n\u2014Oats 40c pet bushel.\n\u2014 Beeswax 25c per lb.\n\u2014",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00543,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
