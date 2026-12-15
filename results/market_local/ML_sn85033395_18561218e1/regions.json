@@ -1,0 +1,95 @@
+{
+ "issue": "ML_sn85033395_18561218e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4750,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.007,
+   "ocr_q": 0.924,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5568,
+   "ocr_real_words": 0.848,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.828,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6529,
+   "ocr_real_words": 0.82,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.783,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7002,
+   "ocr_real_words": 0.834,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.804,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85033395_18561218_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.425,
+    0.515,
+    0.567,
+    0.624
+   ],
+   "ocr_hint": "$2 50 Apples $1 50 f 'bush.\n! Wheat. Selling at 90c Luih.\nCorn 10c. p bush.\nMeal. 40c bush. .\nPotatoes. Irish, from wagons, 90c, and $1\n1 50 in retail. Sweet, f",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
