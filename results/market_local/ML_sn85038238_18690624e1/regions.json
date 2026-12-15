@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn85038238_18690624e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5546,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.914,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7027,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7803,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.063,
+   "ocr_q": 0.922,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5990,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.88,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038238_18690624_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.268,
+    0.646,
+    0.399,
+    0.829
+   ],
+   "ocr_hint": "CORRECTED WEEKLY BY MILLER & SNOVE\nFlour (Extra;, $ 7 00\nWool 40c\nHay (f tun) S7 00\nPotatoes: 50\"0c\nOnions bushel) 1 10\nuutter 20f\nEggs 12c\nBacon 12c\nTallow, 10",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038238_18690624_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.498,
+    0.732,
+    0.632,
+    0.92
+   ],
+   "ocr_hint": "Country Produce,\nRECEIVED IN EXCHANGE.\nApril '29th. 1H89.\nE YE aEli.\nChronic and. Surgical Diseases\nDOCTOR BARTER\nWill practice on the 19th and 20th of each mon",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00756,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
