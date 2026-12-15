@@ -1,0 +1,354 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_baskes_gv1024_a92_1910_vol_3_n0617",
+ "type": "bluebook_routes",
+ "archive_id": "baskes_gv1024_a92_1910_vol_3",
+ "title": "Official Automobile Blue Book 1910, vol. 3",
+ "year": 1910,
+ "volume": "3",
+ "region": "NJ, PA, DE, MD and the South (minor OH extension routes)",
+ "leaves": [
+  617,
+  618,
+  619,
+  620,
+  621,
+  622
+ ],
+ "extra_leaves": [
+  623,
+  624,
+  625
+ ],
+ "none_found": false,
+ "notes": "Route 468's running directions stop at Salem (31.9); the book prints a note that the route then meets the Cleveland-Salem-Beaver Falls-Pittsburg line (odometer to be set at 63.1), so the rest to Pittsburgh is not given and complete is false. Route 467's Columbiana has no figure of its own.",
+ "routes": [
+  {
+   "route": "467",
+   "origin": "Pittsburgh, Pa.",
+   "destination": "Canton, Ohio",
+   "total_mi": 97.8,
+   "reverse_route": "468",
+   "surface": "Via Sewickley, Rochester, BEAVER FALLS and Darlington, Pa., Unity, Columbiana, Salem, ALLIANCE and Louisville, Ohio. Hilly in that part of Pennsylvania traversed; good dirt roads most of the way in Ohio.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Pittsburgh",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 617,
+     "printed_page": null
+    },
+    {
+     "name": "Sewickley",
+     "mi": 13.6,
+     "page": 1,
+     "leaf": 617,
+     "printed_page": null
+    },
+    {
+     "name": "Economy",
+     "mi": 18.7,
+     "page": 1,
+     "leaf": 617,
+     "printed_page": null
+    },
+    {
+     "name": "Rochester",
+     "mi": 27.6,
+     "page": 1,
+     "leaf": 617,
+     "printed_page": null
+    },
+    {
+     "name": "New Brighton",
+     "mi": 30.6,
+     "page": 1,
+     "leaf": 617,
+     "printed_page": null
+    },
+    {
+     "name": "Beaver Falls",
+     "mi": 32.1,
+     "page": 1,
+     "leaf": 617,
+     "printed_page": null
+    },
+    {
+     "name": "Darlington",
+     "mi": 40.3,
+     "page": 1,
+     "leaf": 617,
+     "printed_page": null
+    },
+    {
+     "name": "Unity",
+     "mi": 49.0,
+     "page": 1,
+     "leaf": 617,
+     "printed_page": null
+    },
+    {
+     "name": "Columbiana",
+     "mi": null,
+     "page": 1,
+     "leaf": 617,
+     "printed_page": null
+    },
+    {
+     "name": "Salem",
+     "mi": 65.9,
+     "page": 1,
+     "leaf": 617,
+     "printed_page": null
+    },
+    {
+     "name": "Damascus",
+     "mi": 71.5,
+     "page": 1,
+     "leaf": 617,
+     "printed_page": null
+    },
+    {
+     "name": "Alliance",
+     "mi": 79.4,
+     "page": 1,
+     "leaf": 617,
+     "printed_page": null
+    },
+    {
+     "name": "Harrisburg",
+     "mi": 86.2,
+     "page": 1,
+     "leaf": 617,
+     "printed_page": null
+    },
+    {
+     "name": "Louisville",
+     "mi": 90.8,
+     "page": 2,
+     "leaf": 618,
+     "printed_page": null
+    },
+    {
+     "name": "Canton",
+     "mi": 97.8,
+     "page": 2,
+     "leaf": 618,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "468",
+   "origin": "Canton, Ohio",
+   "destination": "Pittsburgh, Pa.",
+   "total_mi": 97.8,
+   "reverse_route": "467",
+   "surface": "Via Louisville, ALLIANCE, Salem, Columbiana and Unity, Ohio. Darlington, BEAVER FALLS, Rochester and Sewickley, Pa. Good dirt road most of the way in Ohio; hilly in that part of Pennsylvania traversed.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Canton",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 619,
+     "printed_page": null
+    },
+    {
+     "name": "Louisville",
+     "mi": 7.0,
+     "page": 3,
+     "leaf": 619,
+     "printed_page": null
+    },
+    {
+     "name": "Harrisburg",
+     "mi": 11.6,
+     "page": 3,
+     "leaf": 619,
+     "printed_page": null
+    },
+    {
+     "name": "Alliance",
+     "mi": 18.4,
+     "page": 3,
+     "leaf": 619,
+     "printed_page": null
+    },
+    {
+     "name": "Damascus",
+     "mi": 26.5,
+     "page": 3,
+     "leaf": 619,
+     "printed_page": null
+    },
+    {
+     "name": "Salem",
+     "mi": 31.9,
+     "page": 3,
+     "leaf": 619,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "470",
+   "origin": "Pittsburgh",
+   "destination": "Erie, Pa.",
+   "total_mi": 133.4,
+   "reverse_route": "498",
+   "surface": "Crossing the Allegheny River into Federal St. and Perrysville Ave., thence north through Perrysville, Zelienople, Harmony, MERCER, MEADVILLE, Seagertown, Venango, CAMBRIDGE SPRINGS and Waterford, entering Erie by the Waterford Road and State St. Very hilly trip, with many sharp turns; roads variable—mostly dirt, with considerable clay and some macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Pittsburgh",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 620,
+     "printed_page": null
+    },
+    {
+     "name": "West View",
+     "mi": 7.6,
+     "page": 4,
+     "leaf": 620,
+     "printed_page": null
+    },
+    {
+     "name": "Perrysville",
+     "mi": 9.1,
+     "page": 4,
+     "leaf": 620,
+     "printed_page": null
+    },
+    {
+     "name": "Wexford",
+     "mi": 15.9,
+     "page": 4,
+     "leaf": 620,
+     "printed_page": null
+    },
+    {
+     "name": "Thorn Hill",
+     "mi": 19.5,
+     "page": 4,
+     "leaf": 620,
+     "printed_page": null
+    },
+    {
+     "name": "Ogle",
+     "mi": 22.5,
+     "page": 4,
+     "leaf": 620,
+     "printed_page": null
+    },
+    {
+     "name": "Zelienople",
+     "mi": 29.1,
+     "page": 4,
+     "leaf": 620,
+     "printed_page": null
+    },
+    {
+     "name": "Harmony",
+     "mi": 30.8,
+     "page": 4,
+     "leaf": 620,
+     "printed_page": null
+    },
+    {
+     "name": "Middle Lancaster",
+     "mi": 34.4,
+     "page": 5,
+     "leaf": 621,
+     "printed_page": null
+    },
+    {
+     "name": "Portersville",
+     "mi": 40.2,
+     "page": 5,
+     "leaf": 621,
+     "printed_page": null
+    },
+    {
+     "name": "Harlansburg",
+     "mi": 47.8,
+     "page": 5,
+     "leaf": 621,
+     "printed_page": null
+    },
+    {
+     "name": "Leesburg",
+     "mi": 55.7,
+     "page": 5,
+     "leaf": 621,
+     "printed_page": null
+    },
+    {
+     "name": "Mercer",
+     "mi": 62.4,
+     "page": 5,
+     "leaf": 621,
+     "printed_page": null
+    },
+    {
+     "name": "Sheakleyville",
+     "mi": 77.6,
+     "page": 5,
+     "leaf": 621,
+     "printed_page": null
+    },
+    {
+     "name": "Custards",
+     "mi": 84.4,
+     "page": 5,
+     "leaf": 621,
+     "printed_page": null
+    },
+    {
+     "name": "Meadville",
+     "mi": 92.7,
+     "page": 5,
+     "leaf": 621,
+     "printed_page": null
+    },
+    {
+     "name": "Seagertown",
+     "mi": 99.2,
+     "page": 5,
+     "leaf": 621,
+     "printed_page": null
+    },
+    {
+     "name": "Venango",
+     "mi": 103.5,
+     "page": 6,
+     "leaf": 622,
+     "printed_page": null
+    },
+    {
+     "name": "Cambridge Springs",
+     "mi": 107.4,
+     "page": 6,
+     "leaf": 622,
+     "printed_page": null
+    },
+    {
+     "name": "Waterford",
+     "mi": 118.2,
+     "page": 6,
+     "leaf": 622,
+     "printed_page": null
+    },
+    {
+     "name": "Erie",
+     "mi": 133.4,
+     "page": 7,
+     "leaf": 623,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
