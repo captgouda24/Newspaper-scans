@@ -1,0 +1,14 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn83025802_18640630e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2
+  ]
+ },
+ "notes": "NOT READ: both pages lack OCR and no flagged regions; regions.json says the loc.gov issue lookup failed. Overview fetch (rule 4) for page 1 got HTTP 429 Too Many Requests on every retry and was killed at the time limit; page 2 was never fetched. No page image was seen, so this issue needs a retry; it is not a confirmed no-market issue."
+}
