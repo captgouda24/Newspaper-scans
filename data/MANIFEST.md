@@ -293,3 +293,13 @@ sources listed below.
 | File | Size | SHA-256 (prefix) | Source / how produced | Branch |
 |---|---|---|---|---|
 | `data/doxey_karger_nencka_highschools/primary_sources_internet_archive.csv` | 40K | `f13e0eb845bce0b6` | 198 Internet Archive items (identifier, date, title, URL) for the paper's primary sources: Report of the Commissioner of Education 1870–1919, Accredited Secondary Schools bulletins and NCA lists, and Patterson's 1904 and 1917. From the IA advanced-search API, 2026-12-12; `scripts/highschools/ia_primary_sources.py`. Pointer list only, no scans | claude/highschools-data |
+
+## FTC, Report on the Grain Trade, Vols. I–III (1920–1922)
+
+- **Source:** Internet Archive item `reportoffederalt13unit` (University of Illinois scan), https://archive.org/download/reportoffederalt13unit/reportoffederalt13unit.pdf
+- **Retrieved:** 2026-12-15
+- **Size / checksum:** 118,113,379 bytes, 1,060 pages; SHA-256 `3c2063585ca330b3eedc5bd4baa3499fd1936856f1077feaf356db8168e6d2dc`
+- **Contents by PDF page:** Vol. I *Country Grain Marketing* (15 Sept 1920) pp. 1–362; Vol. II *Terminal Grain Markets and Exchanges* (15 Sept 1920) pp. 363–700; Vol. III *Terminal Grain Marketing* (21 Dec 1921) pp. 701–1060 (Ch. on the Minneapolis "Grain Bulletin" line-elevator price card around pp. 925–955).
+- **Licence:** US government publication, public domain.
+- **Location:** not stored by us; it is public and stable on the Internet Archive. Re-download with the URL above and check the checksum. Vol. I alone = `qpdf`/pypdf pages 1–362.
+- **Why:** documents how country elevators set and communicated buying prices (daily head-office bids, price cards, margins), relevant to reading local "home market" price columns.
