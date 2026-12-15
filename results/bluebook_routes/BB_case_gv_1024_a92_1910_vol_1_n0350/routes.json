@@ -1,0 +1,434 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv_1024_a92_1910_vol_1_n0350",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv_1024_a92_1910_vol_1",
+ "title": "Official Automobile Blue Book 1910, vol. 1",
+ "year": 1910,
+ "volume": "1",
+ "region": "New York and Canada",
+ "leaves": [
+  350,
+  351,
+  352,
+  353,
+  354,
+  355,
+  356,
+  357
+ ],
+ "extra_leaves": [
+  358,
+  359,
+  360
+ ],
+ "none_found": false,
+ "notes": "Unnumbered sub-routes (Middletown connection, Montgomery alternate, Newfoundland alternate) listed with empty route number. The Newfoundland alternate joins the Wanaque Valley route at 25.5 m (odometer 20.1 on Route 161), so the Route 161 figures from Pompton on are offset by 5.4 (reset); the book refers to the already-given Wanaque Valley directions for the balance.",
+ "routes": [
+  {
+   "route": "158",
+   "origin": "Newburgh",
+   "destination": "Port Jervis, N. Y.",
+   "total_mi": 43.2,
+   "reverse_route": "133",
+   "surface": "Out Broadway and the Little Britain Road, through Little Britain, Campbell Hall and GOSHEN, to the mileage 26.0, where the Middletown route continues nearly straight ahead, and the Port Jervis line turns left to the Delaware River. For alternate, Newburgh to Goshen via Montgomery, see separate head at end of this route.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Newburgh",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 350,
+     "printed_page": null
+    },
+    {
+     "name": "Little Britain",
+     "mi": 6.7,
+     "page": 1,
+     "leaf": 350,
+     "printed_page": null
+    },
+    {
+     "name": "Burnside",
+     "mi": 11.3,
+     "page": 1,
+     "leaf": 350,
+     "printed_page": null
+    },
+    {
+     "name": "Goshen",
+     "mi": 19.8,
+     "page": 2,
+     "leaf": 351,
+     "printed_page": null
+    },
+    {
+     "name": "Denton",
+     "mi": 24.3,
+     "page": 2,
+     "leaf": 351,
+     "printed_page": null
+    },
+    {
+     "name": "Tri-States",
+     "mi": 42.0,
+     "page": 3,
+     "leaf": 352,
+     "printed_page": null
+    },
+    {
+     "name": "Port Jervis",
+     "mi": 43.2,
+     "page": 3,
+     "leaf": 352,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "",
+   "origin": "Mileage 26.0",
+   "destination": "Middletown",
+   "total_mi": 28.2,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Mileage 26.0",
+     "mi": 0.0,
+     "page": 3,
+     "note": "start point",
+     "leaf": 352,
+     "printed_page": null
+    },
+    {
+     "name": "Middletown",
+     "mi": 2.2,
+     "printed_mi": 28.2,
+     "page": 3,
+     "note": "rebased",
+     "leaf": 352,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "",
+   "origin": "Newburgh",
+   "destination": "Goshen",
+   "total_mi": null,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Newburgh",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 352,
+     "printed_page": null
+    },
+    {
+     "name": "East Coldenham",
+     "mi": 5.5,
+     "page": 3,
+     "leaf": 352,
+     "printed_page": null
+    },
+    {
+     "name": "Coldenham",
+     "mi": 7.8,
+     "page": 3,
+     "leaf": 352,
+     "printed_page": null
+    },
+    {
+     "name": "Montgomery",
+     "mi": 12.2,
+     "page": 3,
+     "leaf": 352,
+     "printed_page": null
+    },
+    {
+     "name": "Goshen",
+     "mi": 22.6,
+     "page": 3,
+     "leaf": 352,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "160",
+   "origin": "Newburgh",
+   "destination": "Greenwood Lake, N. Y.",
+   "total_mi": 38.0,
+   "reverse_route": "27 & 28",
+   "surface": "Via Little Britain, Campbell Hall, GOSHEN and WARWICK; with extension route, Greenwood Lake to Paterson and New York via either the Wanaque Valley or Newfoundland. Principally macadam, except between Warwick and the lower end of Greenwood Lake. Sharp curves frequent to Warwick; steep up and down grades Warwick to Greenwood Lake.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Newburgh",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 353,
+     "printed_page": null
+    },
+    {
+     "name": "Little Britain",
+     "mi": 6.7,
+     "page": 5,
+     "leaf": 354,
+     "printed_page": null
+    },
+    {
+     "name": "Burnside",
+     "mi": 11.3,
+     "page": 5,
+     "leaf": 354,
+     "printed_page": null
+    },
+    {
+     "name": "Goshen",
+     "mi": 19.8,
+     "page": 5,
+     "leaf": 354,
+     "printed_page": null
+    },
+    {
+     "name": "Warwick",
+     "mi": 31.0,
+     "page": 5,
+     "leaf": 354,
+     "printed_page": null
+    },
+    {
+     "name": "Bellvale",
+     "mi": 34.5,
+     "page": 5,
+     "leaf": 354,
+     "printed_page": null
+    },
+    {
+     "name": "Greenwood Lake",
+     "mi": 38.0,
+     "page": 5,
+     "leaf": 354,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "161",
+   "origin": "Greenwood Lake",
+   "destination": "New York",
+   "total_mi": 48.3,
+   "reverse_route": "",
+   "surface": "Shorter way via Wanaque Valley to Pompton and Paterson; for alternate route, Greenwood Lake to Pompton via Newfoundland, see separate paragraphs, page 342 (Narrow and rough roads for about 4 miles along west side of lake; then mostly good macadam to New York.)",
+   "complete": true,
+   "places": [
+    {
+     "name": "Greenwood Lake",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 354,
+     "printed_page": null
+    },
+    {
+     "name": "Brown's",
+     "mi": 6.2,
+     "page": 6,
+     "leaf": 355,
+     "printed_page": null
+    },
+    {
+     "name": "Hewitt's",
+     "mi": 8.9,
+     "page": 6,
+     "leaf": 355,
+     "printed_page": null
+    },
+    {
+     "name": "Boardville",
+     "mi": 12.5,
+     "page": 6,
+     "leaf": 355,
+     "printed_page": null
+    },
+    {
+     "name": "Midvale",
+     "mi": 16.2,
+     "page": 6,
+     "leaf": 355,
+     "printed_page": null
+    },
+    {
+     "name": "Wanaque",
+     "mi": 16.9,
+     "page": 6,
+     "leaf": 355,
+     "printed_page": null
+    },
+    {
+     "name": "Pompton",
+     "mi": 21.0,
+     "page": 6,
+     "leaf": 355,
+     "printed_page": null
+    },
+    {
+     "name": "Paterson",
+     "mi": 29.1,
+     "page": 7,
+     "leaf": 356,
+     "printed_page": null
+    },
+    {
+     "name": "Arcola",
+     "mi": 33.5,
+     "page": 7,
+     "leaf": 356,
+     "printed_page": null
+    },
+    {
+     "name": "Hackensack",
+     "mi": 37.5,
+     "page": 7,
+     "leaf": 356,
+     "printed_page": null
+    },
+    {
+     "name": "Ft. Lee",
+     "mi": 42.3,
+     "page": 7,
+     "leaf": 356,
+     "printed_page": null
+    },
+    {
+     "name": "Edgewater Ferry",
+     "mi": 44.3,
+     "page": 8,
+     "leaf": 357,
+     "printed_page": null
+    },
+    {
+     "name": "Columbus Circle",
+     "mi": 48.3,
+     "page": 8,
+     "leaf": 357,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "",
+   "origin": "Greenwood Lake",
+   "destination": "New York",
+   "total_mi": 53.7,
+   "reverse_route": "",
+   "surface": "(Narrow and rough roads for about 4 miles along west side of lake; then mostly good macadam to New York.)",
+   "complete": true,
+   "places": [
+    {
+     "name": "Greenwood Lake",
+     "mi": 0.0,
+     "page": 8,
+     "leaf": 357,
+     "printed_page": null
+    },
+    {
+     "name": "Brown's",
+     "mi": 6.2,
+     "page": 8,
+     "leaf": 357,
+     "printed_page": null
+    },
+    {
+     "name": "W. Milford",
+     "mi": 8.4,
+     "page": 8,
+     "leaf": 357,
+     "printed_page": null
+    },
+    {
+     "name": "Newfoundland",
+     "mi": 15.7,
+     "page": 8,
+     "leaf": 357,
+     "printed_page": null
+    },
+    {
+     "name": "Bloomingdale",
+     "mi": 23.2,
+     "page": 9,
+     "leaf": 358,
+     "printed_page": null
+    },
+    {
+     "name": "Pompton",
+     "mi": 26.4,
+     "printed_mi": 21.0,
+     "page": 6,
+     "note": "reset",
+     "leaf": 355,
+     "printed_page": null
+    },
+    {
+     "name": "Paterson",
+     "mi": 34.5,
+     "printed_mi": 29.1,
+     "page": 7,
+     "note": "reset",
+     "leaf": 356,
+     "printed_page": null
+    },
+    {
+     "name": "Arcola",
+     "mi": 38.9,
+     "printed_mi": 33.5,
+     "page": 7,
+     "note": "reset",
+     "leaf": 356,
+     "printed_page": null
+    },
+    {
+     "name": "Hackensack",
+     "mi": 42.9,
+     "printed_mi": 37.5,
+     "page": 7,
+     "note": "reset",
+     "leaf": 356,
+     "printed_page": null
+    },
+    {
+     "name": "Ft. Lee",
+     "mi": 47.7,
+     "printed_mi": 42.3,
+     "page": 7,
+     "note": "reset",
+     "leaf": 356,
+     "printed_page": null
+    },
+    {
+     "name": "Edgewater Ferry",
+     "mi": 49.7,
+     "printed_mi": 44.3,
+     "page": 8,
+     "note": "reset",
+     "leaf": 357,
+     "printed_page": null
+    },
+    {
+     "name": "Columbus Circle",
+     "mi": 53.7,
+     "printed_mi": 48.3,
+     "page": 8,
+     "note": "reset",
+     "leaf": 357,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
