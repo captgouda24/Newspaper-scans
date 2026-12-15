@@ -1,0 +1,138 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1917_v_2_n0740",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1917_v_2",
+ "title": "Official Automobile Blue Book 1917, vol. 2",
+ "year": 1917,
+ "volume": "2",
+ "region": "New England, adjacent Canada and Maritime Provinces",
+ "leaves": [
+  740,
+  741,
+  742,
+  743,
+  744,
+  745
+ ],
+ "extra_leaves": [
+  746,
+  747,
+  748
+ ],
+ "none_found": false,
+ "notes": "Route 456 begins above the first page's visible portion (page 1 starts with its tail end of Route 456 from a prior route and carries no header for it, whose header lies on the previous page); Route 456 Claremont to Concord starts mid-page 1. Note (a) mileage entries printed 25.0 to 42.9 were rebased from Bradford at 25.0; Hopkinton printed 42.9 in the note vs 42.7 in the main route.",
+ "routes": [
+  {
+   "route": "456",
+   "origin": "Claremont",
+   "destination": "Concord, N. H.",
+   "total_mi": 50.5,
+   "reverse_route": "424",
+   "surface": "Dirt and gravel to Guild, to be State road in 1917 to Hopkinton; balance tarvia and gravel.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Claremont",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 740,
+     "printed_page": null
+    },
+    {
+     "name": "Newport",
+     "mi": 9.9,
+     "page": 1,
+     "leaf": 740,
+     "printed_page": null
+    },
+    {
+     "name": "Guild",
+     "mi": 12.2,
+     "page": 1,
+     "leaf": 740,
+     "printed_page": null
+    },
+    {
+     "name": "South Newbury",
+     "mi": 21.8,
+     "page": 2,
+     "leaf": 741,
+     "printed_page": null
+    },
+    {
+     "name": "Bradford",
+     "mi": 25.0,
+     "page": 2,
+     "leaf": 741,
+     "printed_page": null
+    },
+    {
+     "name": "Warner",
+     "mi": 33.0,
+     "page": 2,
+     "leaf": 741,
+     "printed_page": null
+    },
+    {
+     "name": "Contoocook",
+     "mi": 39.7,
+     "page": 2,
+     "leaf": 741,
+     "printed_page": null
+    },
+    {
+     "name": "Hopkinton",
+     "mi": 42.7,
+     "page": 2,
+     "leaf": 741,
+     "printed_page": null
+    },
+    {
+     "name": "Concord",
+     "mi": 50.5,
+     "page": 2,
+     "leaf": 741,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "456a",
+   "origin": "Bradford",
+   "destination": "Hopkinton, N. H.",
+   "total_mi": 17.9,
+   "reverse_route": "",
+   "surface": "Via Henniker.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Bradford",
+     "mi": 0.0,
+     "page": 2,
+     "note": "start point",
+     "leaf": 741,
+     "printed_page": null
+    },
+    {
+     "name": "Henniker",
+     "mi": 9.3,
+     "page": 2,
+     "printed_mi": 34.3,
+     "note": "rebased",
+     "leaf": 741,
+     "printed_page": null
+    },
+    {
+     "name": "Hopkinton",
+     "mi": 17.9,
+     "page": 2,
+     "printed_mi": 42.9,
+     "note": "rebased",
+     "leaf": 741,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

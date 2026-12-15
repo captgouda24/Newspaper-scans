@@ -1,0 +1,311 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1917_v_2_n0322",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1917_v_2",
+ "title": "Official Automobile Blue Book 1917, vol. 2",
+ "year": 1917,
+ "volume": "2",
+ "region": "New England, adjacent Canada and Maritime Provinces",
+ "leaves": [
+  322,
+  323,
+  324,
+  325,
+  326
+ ],
+ "extra_leaves": [
+  327,
+  328,
+  329
+ ],
+ "none_found": false,
+ "notes": "Note (a) to Route 222 rebased from Fall River at 18.5; its printed total is 20.8 but Providence rebases to 20.6.",
+ "routes": [
+  {
+   "route": "221",
+   "origin": "Newport",
+   "destination": "Providence, R. I.",
+   "total_mi": 28.4,
+   "reverse_route": "218",
+   "surface": "Via the Bristol Ferry and Warren. Available only in summer. At other seasons use Route 222 via Fall River. All macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Newport",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 322,
+     "printed_page": null
+    },
+    {
+     "name": "Bristol",
+     "mi": 12.1,
+     "page": 1,
+     "leaf": 322,
+     "printed_page": null
+    },
+    {
+     "name": "Warren",
+     "mi": 16.3,
+     "page": 1,
+     "leaf": 322,
+     "printed_page": null
+    },
+    {
+     "name": "Kent P. O.",
+     "mi": 24.1,
+     "page": 1,
+     "leaf": 322,
+     "printed_page": null
+    },
+    {
+     "name": "East Providence",
+     "mi": 25.9,
+     "page": 2,
+     "leaf": 323,
+     "printed_page": null
+    },
+    {
+     "name": "Providence",
+     "mi": 28.4,
+     "page": 2,
+     "leaf": 323,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "222",
+   "origin": "Newport",
+   "destination": "Providence, R. I.",
+   "total_mi": 38.2,
+   "reverse_route": "219",
+   "surface": "Via Tiverton and Fall River. Owing to the fact that the Bristol Ferry runs only from May 25th to Oct. 1st, this route offers the only available connection for 8 months of the year. For optional route from Fall River to Providence, see Note (a). All macadam, excepting through the cities.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Newport",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 323,
+     "printed_page": null
+    },
+    {
+     "name": "Tiverton",
+     "mi": 12.2,
+     "page": 2,
+     "leaf": 323,
+     "printed_page": null
+    },
+    {
+     "name": "Globe Village",
+     "mi": 17.0,
+     "page": 2,
+     "leaf": 323,
+     "printed_page": null
+    },
+    {
+     "name": "Fall River",
+     "mi": 18.5,
+     "page": 2,
+     "leaf": 323,
+     "printed_page": null
+    },
+    {
+     "name": "Providence",
+     "mi": 38.2,
+     "page": 2,
+     "leaf": 323,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "222a",
+   "origin": "Fall River",
+   "destination": "Providence, R. I.",
+   "total_mi": 20.8,
+   "reverse_route": "",
+   "surface": "Via Warren. Macadam all the way, but with more turns, and harder to follow than regular route.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Fall River",
+     "mi": 0.0,
+     "page": 2,
+     "printed_mi": 18.5,
+     "note": "start point",
+     "leaf": 323,
+     "printed_page": null
+    },
+    {
+     "name": "Warren",
+     "mi": 8.4,
+     "page": 3,
+     "printed_mi": 26.9,
+     "note": "rebased",
+     "leaf": 324,
+     "printed_page": null
+    },
+    {
+     "name": "Providence",
+     "mi": 20.6,
+     "page": 3,
+     "printed_mi": 39.1,
+     "note": "rebased",
+     "leaf": 324,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "223",
+   "origin": "Newport",
+   "destination": "Narragansett Pier, R. I.",
+   "total_mi": 8.3,
+   "reverse_route": "183",
+   "surface": "Via Jamestown Ferry and Saunderstown. State macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Newport",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 324,
+     "printed_page": null
+    },
+    {
+     "name": "Jamestown",
+     "mi": 0.6,
+     "page": 3,
+     "leaf": 324,
+     "printed_page": null
+    },
+    {
+     "name": "Saunderstown",
+     "mi": 1.7,
+     "page": 3,
+     "leaf": 324,
+     "printed_page": null
+    },
+    {
+     "name": "Narragansett Pier",
+     "mi": 8.3,
+     "page": 4,
+     "leaf": 325,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "225",
+   "origin": "Newport, R. I.",
+   "destination": "Boston, Mass.",
+   "total_mi": 69.6,
+   "reverse_route": "253",
+   "surface": "Direct through route from Newport and Fall River boat landings, via Tiverton, Fall River, Somerset, Taunton and Stoughton. All State road.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Newport",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 325,
+     "printed_page": null
+    },
+    {
+     "name": "Tiverton",
+     "mi": 12.2,
+     "page": 4,
+     "leaf": 325,
+     "printed_page": null
+    },
+    {
+     "name": "Globe Village",
+     "mi": 17.0,
+     "page": 4,
+     "leaf": 325,
+     "printed_page": null
+    },
+    {
+     "name": "Fall River",
+     "mi": 18.5,
+     "page": 4,
+     "leaf": 325,
+     "printed_page": null
+    },
+    {
+     "name": "Somerset",
+     "mi": 24.5,
+     "page": 4,
+     "leaf": 325,
+     "printed_page": null
+    },
+    {
+     "name": "Dighton",
+     "mi": 27.7,
+     "page": 4,
+     "leaf": 325,
+     "printed_page": null
+    },
+    {
+     "name": "Taunton",
+     "mi": 34.0,
+     "page": 5,
+     "leaf": 326,
+     "printed_page": null
+    },
+    {
+     "name": "South Easton",
+     "mi": 44.9,
+     "page": 5,
+     "leaf": 326,
+     "printed_page": null
+    },
+    {
+     "name": "North Easton",
+     "mi": 46.3,
+     "page": 5,
+     "leaf": 326,
+     "printed_page": null
+    },
+    {
+     "name": "Stoughton",
+     "mi": 50.4,
+     "page": 5,
+     "leaf": 326,
+     "printed_page": null
+    },
+    {
+     "name": "Ponkapoag",
+     "mi": 55.2,
+     "page": 5,
+     "leaf": 326,
+     "printed_page": null
+    },
+    {
+     "name": "Mattapan",
+     "mi": 60.8,
+     "page": 5,
+     "leaf": 326,
+     "printed_page": null
+    },
+    {
+     "name": "Forest Hills",
+     "mi": 63.8,
+     "page": 5,
+     "leaf": 326,
+     "printed_page": null
+    },
+    {
+     "name": "Boston",
+     "mi": 69.6,
+     "page": 6,
+     "leaf": 327,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
