@@ -1,0 +1,107 @@
+{
+ "issue": "ML_sn83016368_18701217e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11033,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.949,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mdu:batch_mdu_indianhead_ver01:data:sn83016368:0041562749A:1870121701:0058"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10726,
+   "ocr_real_words": 0.943,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.953,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mdu:batch_mdu_indianhead_ver01:data:sn83016368:0041562749A:1870121701:0059"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10289,
+   "ocr_real_words": 0.943,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.946,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mdu:batch_mdu_indianhead_ver01:data:sn83016368:0041562749A:1870121701:0060"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7367,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mdu:batch_mdu_indianhead_ver01:data:sn83016368:0041562749A:1870121701:0061"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83016368_18701217_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.726,
+    0.244,
+    0.85,
+    0.388
+   ],
+   "ocr_hint": "CORRECTED WEEKLY BY JOHN R. MEDIN6ER,\nFamily Flour SIO.OO\nExtra do $7.00@57.50(@58.50\nSuper do $6.50(0,0.00\nRye do $6.00\nCorn, per bushel, shelled 1.00\nCorn Mea",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00354,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
