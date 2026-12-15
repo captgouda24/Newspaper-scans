@@ -1,0 +1,108 @@
+{
+ "issue": "ML_sn85038121_18680618e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5807,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 8096,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.908,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5544,
+   "ocr_real_words": 0.857,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.832,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7718,
+   "ocr_real_words": 0.744,
+   "ocr_clean": 0.923,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.701,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038121_18680618_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.617,
+    0.527,
+    0.747,
+    0.763
+   ],
+   "ocr_hint": "Corrected Weekly by HENKING, ALLEMONG & CO.\nWEDNESDAY, May 28.\nWheat, per bushel. Red $ 1 75 to 2 00\nWheat, \" \" White 2 00 to 225\nFlour, \" barrel, $ 8 till to 1",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038121_18680618_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.834,
+    0.745,
+    0.967,
+    0.898
+   ],
+   "ocr_hint": "anil Produce Dcaicrss\nOPPOSITE THE \"NATIONAL HQUSifV\nStrict attention paid to the selection of\nChoice Family Groceries\nwhich they will sell close for Cash, or, ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   3
+  ],
+  "failed": [
+   2,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 2,
+  "regions_added": 0,
+  "cost_usd": 0.00308,
+  "audit": false,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
