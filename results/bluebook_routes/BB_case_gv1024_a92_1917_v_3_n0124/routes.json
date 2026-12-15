@@ -1,0 +1,642 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1917_v_3_n0124",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1917_v_3",
+ "title": "Official Automobile Blue Book 1917, vol. 3",
+ "year": 1917,
+ "volume": "3",
+ "region": "NJ, PA, MD, DE, northern VA, WV",
+ "leaves": [
+  124,
+  125,
+  126,
+  127,
+  128,
+  129,
+  130
+ ],
+ "extra_leaves": [
+  131,
+  132,
+  133
+ ],
+ "none_found": false,
+ "notes": "Kenvil and Mt. Arlington in Routes 24/25 are named without their own figures (mi null). Reverse routes end at the ferry (New York City) at their header totals; Routes 26R, 29R continue onto the next page.",
+ "routes": [
+  {
+   "route": "24",
+   "origin": "New York City",
+   "destination": "Lake Hopatcong, N. J.",
+   "total_mi": 45.2,
+   "reverse_route": "24R",
+   "surface": "Via the West 42nd St. Ferry, Montclair, Rockaway, Dover and Kenvil. Macadam practically all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "New York City",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 124,
+     "printed_page": null
+    },
+    {
+     "name": "Dover",
+     "mi": 35.8,
+     "page": 1,
+     "leaf": 124,
+     "printed_page": null
+    },
+    {
+     "name": "Kenvil",
+     "mi": null,
+     "page": 1,
+     "leaf": 124,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Arlington",
+     "mi": null,
+     "page": 1,
+     "leaf": 124,
+     "printed_page": null
+    },
+    {
+     "name": "Lake Hopatcong",
+     "mi": 45.2,
+     "page": 1,
+     "leaf": 124,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "24R",
+   "origin": "Lake Hopatcong, N. J.",
+   "destination": "New York City",
+   "total_mi": 45.2,
+   "reverse_route": "24",
+   "surface": "Via Kenvil, Dover, Rockaway, Montclair and the 42nd St. Ferry. Macadam practically all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Lake Hopatcong",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 124,
+     "printed_page": null
+    },
+    {
+     "name": "Dover",
+     "mi": 9.4,
+     "page": 1,
+     "leaf": 124,
+     "printed_page": null
+    },
+    {
+     "name": "New York City",
+     "mi": 45.2,
+     "page": 1,
+     "leaf": 124,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "25",
+   "origin": "New York City",
+   "destination": "Lake Hopatcong, N. J.",
+   "total_mi": 71.9,
+   "reverse_route": "25R",
+   "surface": "Via Newfoundland and Dover. Mostly macadam, with stretch of dirt road between Newfoundland and Berkshire Valley. Much longer than and not so popular as Route 24, but an interesting drive throughout.",
+   "complete": true,
+   "places": [
+    {
+     "name": "New York City",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 125,
+     "printed_page": null
+    },
+    {
+     "name": "Newfoundland",
+     "mi": 45.9,
+     "page": 2,
+     "leaf": 125,
+     "printed_page": null
+    },
+    {
+     "name": "Berkshire Valley",
+     "mi": 58.6,
+     "page": 2,
+     "leaf": 125,
+     "printed_page": null
+    },
+    {
+     "name": "Dover",
+     "mi": 62.4,
+     "page": 2,
+     "leaf": 125,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Arlington",
+     "mi": null,
+     "page": 2,
+     "leaf": 125,
+     "printed_page": null
+    },
+    {
+     "name": "Lake Hopatcong",
+     "mi": 71.9,
+     "page": 2,
+     "leaf": 125,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "25R",
+   "origin": "Lake Hopatcong, N. J.",
+   "destination": "New York City",
+   "total_mi": 71.9,
+   "reverse_route": "25",
+   "surface": "Via Dover and Newfoundland. Mostly macadam, with stretch of dirt road between Berkshire Valley and Newfoundland. Much longer than and not so popular as Route 24R, but an interesting drive throughout.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Lake Hopatcong",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 125,
+     "printed_page": null
+    },
+    {
+     "name": "Mine Hill",
+     "mi": 7.4,
+     "page": 2,
+     "leaf": 125,
+     "printed_page": null
+    },
+    {
+     "name": "Dover",
+     "mi": 9.5,
+     "page": 2,
+     "leaf": 125,
+     "printed_page": null
+    },
+    {
+     "name": "Berkshire Valley",
+     "mi": 13.3,
+     "page": 2,
+     "leaf": 125,
+     "printed_page": null
+    },
+    {
+     "name": "Newfoundland",
+     "mi": 26.0,
+     "page": 3,
+     "leaf": 126,
+     "printed_page": null
+    },
+    {
+     "name": "New York City",
+     "mi": 71.9,
+     "page": 3,
+     "leaf": 126,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "26",
+   "origin": "New York City",
+   "destination": "Newark, N. J.",
+   "total_mi": 10.0,
+   "reverse_route": "26R",
+   "surface": "Via 23rd St. Ferry and Hoboken. All macadam and block pavement.",
+   "complete": true,
+   "places": [
+    {
+     "name": "New York City",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 126,
+     "printed_page": null
+    },
+    {
+     "name": "Hoboken",
+     "mi": 0.1,
+     "page": 3,
+     "leaf": 126,
+     "printed_page": null
+    },
+    {
+     "name": "Jersey City",
+     "mi": 4.6,
+     "page": 3,
+     "leaf": 126,
+     "printed_page": null
+    },
+    {
+     "name": "Newark",
+     "mi": 10.0,
+     "page": 3,
+     "leaf": 126,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "26R",
+   "origin": "Newark, N. J.",
+   "destination": "New York City",
+   "total_mi": 10.0,
+   "reverse_route": "26",
+   "surface": "Via Hoboken and 23rd St. Ferry. All macadam and block pavement.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Newark",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 126,
+     "printed_page": null
+    },
+    {
+     "name": "Jersey City",
+     "mi": 5.4,
+     "page": 3,
+     "leaf": 126,
+     "printed_page": null
+    },
+    {
+     "name": "Hoboken",
+     "mi": 9.9,
+     "page": 4,
+     "leaf": 127,
+     "printed_page": null
+    },
+    {
+     "name": "New York City",
+     "mi": 10.0,
+     "page": 4,
+     "leaf": 127,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "28",
+   "origin": "New York City",
+   "destination": "Hackensack, N. J.",
+   "total_mi": 11.0,
+   "reverse_route": "28R",
+   "surface": "Optional way to Hackensack via West 42nd St.-Weehawken Ferry, North Bergen, Edgewater, Fort Lee and Leonia. A variant to Route 29, which goes via the West 130th St. Ferry. Tarred macadam all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "New York City",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 127,
+     "printed_page": null
+    },
+    {
+     "name": "Weehawken",
+     "mi": 0.5,
+     "page": 4,
+     "leaf": 127,
+     "printed_page": null
+    },
+    {
+     "name": "North Bergen",
+     "mi": 3.4,
+     "page": 4,
+     "leaf": 127,
+     "printed_page": null
+    },
+    {
+     "name": "Edgewater",
+     "mi": 5.3,
+     "page": 4,
+     "leaf": 127,
+     "printed_page": null
+    },
+    {
+     "name": "Fort Lee",
+     "mi": 6.8,
+     "page": 4,
+     "leaf": 127,
+     "printed_page": null
+    },
+    {
+     "name": "Leonia",
+     "mi": 8.0,
+     "page": 4,
+     "leaf": 127,
+     "printed_page": null
+    },
+    {
+     "name": "Bogota",
+     "mi": 10.1,
+     "page": 4,
+     "leaf": 127,
+     "printed_page": null
+    },
+    {
+     "name": "Hackensack",
+     "mi": 11.0,
+     "page": 4,
+     "leaf": 127,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "28R",
+   "origin": "Hackensack, N. J.",
+   "destination": "New York City",
+   "total_mi": 11.0,
+   "reverse_route": "28",
+   "surface": "Optional way from Hackensack to New York City via Leonia, Fort Lee, Edgewater, North Bergen and the Weehawken-West 42nd St. Ferry. A variant to Route 29R between these two points, which goes via the West 130th St. Ferry. Tarred macadam all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Hackensack",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 128,
+     "printed_page": null
+    },
+    {
+     "name": "Bogota",
+     "mi": 0.9,
+     "page": 5,
+     "leaf": 128,
+     "printed_page": null
+    },
+    {
+     "name": "Leonia",
+     "mi": 3.0,
+     "page": 5,
+     "leaf": 128,
+     "printed_page": null
+    },
+    {
+     "name": "Fort Lee",
+     "mi": 4.2,
+     "page": 5,
+     "leaf": 128,
+     "printed_page": null
+    },
+    {
+     "name": "Edgewater",
+     "mi": 5.7,
+     "page": 5,
+     "leaf": 128,
+     "printed_page": null
+    },
+    {
+     "name": "North Bergen",
+     "mi": 7.6,
+     "page": 5,
+     "leaf": 128,
+     "printed_page": null
+    },
+    {
+     "name": "Weehawken",
+     "mi": 10.5,
+     "page": 5,
+     "leaf": 128,
+     "printed_page": null
+    },
+    {
+     "name": "New York City",
+     "mi": 11.0,
+     "page": 5,
+     "leaf": 128,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "29",
+   "origin": "New York City",
+   "destination": "Morristown, N. J.",
+   "total_mi": 38.6,
+   "reverse_route": "29R",
+   "surface": "Via the West 130th St. Ferry, Leonia, Hackensack, Paterson and Mountain View. An optional route is via Newark and the Oranges—Route 33. Nearly all macadam, with several worn stretches. Some portions hilly and winding. For option New York to Hackensack via the West 42nd St. Ferry and North Bergen, see Route 28.",
+   "complete": true,
+   "places": [
+    {
+     "name": "New York City",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 128,
+     "printed_page": null
+    },
+    {
+     "name": "Fort Lee",
+     "mi": 2.0,
+     "page": 5,
+     "leaf": 128,
+     "printed_page": null
+    },
+    {
+     "name": "Leonia",
+     "mi": 3.6,
+     "page": 5,
+     "leaf": 128,
+     "printed_page": null
+    },
+    {
+     "name": "Bogota",
+     "mi": 5.7,
+     "page": 5,
+     "leaf": 128,
+     "printed_page": null
+    },
+    {
+     "name": "Hackensack",
+     "mi": 6.5,
+     "page": 5,
+     "leaf": 128,
+     "printed_page": null
+    },
+    {
+     "name": "Paterson",
+     "mi": 14.3,
+     "page": 6,
+     "leaf": 129,
+     "printed_page": null
+    },
+    {
+     "name": "Totowa",
+     "mi": 16.9,
+     "page": 6,
+     "leaf": 129,
+     "printed_page": null
+    },
+    {
+     "name": "Mountain View",
+     "mi": 20.5,
+     "page": 6,
+     "leaf": 129,
+     "printed_page": null
+    },
+    {
+     "name": "Lincoln Park",
+     "mi": 22.9,
+     "page": 6,
+     "leaf": 129,
+     "printed_page": null
+    },
+    {
+     "name": "Montville",
+     "mi": 27.2,
+     "page": 6,
+     "leaf": 129,
+     "printed_page": null
+    },
+    {
+     "name": "Boonton",
+     "mi": 29.1,
+     "page": 6,
+     "leaf": 129,
+     "printed_page": null
+    },
+    {
+     "name": "Parsippany",
+     "mi": 31.7,
+     "page": 6,
+     "leaf": 129,
+     "printed_page": null
+    },
+    {
+     "name": "Morris Plains",
+     "mi": 36.2,
+     "page": 7,
+     "leaf": 130,
+     "printed_page": null
+    },
+    {
+     "name": "Morristown",
+     "mi": 38.6,
+     "page": 7,
+     "leaf": 130,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "29R",
+   "origin": "Morristown, N. J.",
+   "destination": "New York City",
+   "total_mi": 38.6,
+   "reverse_route": "29",
+   "surface": "Via Mountain View, Paterson, Hackensack, Leonia and the West 130th St. Ferry. An optional route is No. 332, via Montclair. Nearly all macadam, with several worn stretches. Some portions hilly and winding. For optional entrance from Hackensack to New York City via North Bergen and the West 42nd St. Ferry, see Route 28R.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Morristown",
+     "mi": 0.0,
+     "page": 7,
+     "leaf": 130,
+     "printed_page": null
+    },
+    {
+     "name": "Morris Plains",
+     "mi": 2.4,
+     "page": 7,
+     "leaf": 130,
+     "printed_page": null
+    },
+    {
+     "name": "Parsippany",
+     "mi": 6.9,
+     "page": 7,
+     "leaf": 130,
+     "printed_page": null
+    },
+    {
+     "name": "Boonton",
+     "mi": 9.5,
+     "page": 7,
+     "leaf": 130,
+     "printed_page": null
+    },
+    {
+     "name": "Montville",
+     "mi": 11.4,
+     "page": 7,
+     "leaf": 130,
+     "printed_page": null
+    },
+    {
+     "name": "Lincoln Park",
+     "mi": 15.7,
+     "page": 7,
+     "leaf": 130,
+     "printed_page": null
+    },
+    {
+     "name": "Mountain View",
+     "mi": 18.1,
+     "page": 7,
+     "leaf": 130,
+     "printed_page": null
+    },
+    {
+     "name": "Totowa",
+     "mi": 21.7,
+     "page": 7,
+     "leaf": 130,
+     "printed_page": null
+    },
+    {
+     "name": "Paterson",
+     "mi": 24.3,
+     "page": 7,
+     "leaf": 130,
+     "printed_page": null
+    },
+    {
+     "name": "Hackensack",
+     "mi": 32.1,
+     "page": 8,
+     "leaf": 131,
+     "printed_page": null
+    },
+    {
+     "name": "Bogota",
+     "mi": 32.9,
+     "page": 8,
+     "leaf": 131,
+     "printed_page": null
+    },
+    {
+     "name": "Leonia",
+     "mi": 35.0,
+     "page": 8,
+     "leaf": 131,
+     "printed_page": null
+    },
+    {
+     "name": "Fort Lee",
+     "mi": 36.6,
+     "page": 8,
+     "leaf": 131,
+     "printed_page": null
+    },
+    {
+     "name": "New York City",
+     "mi": 38.6,
+     "page": 8,
+     "leaf": 131,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
