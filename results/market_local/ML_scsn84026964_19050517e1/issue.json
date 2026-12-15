@@ -1,0 +1,159 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_scsn84026964_19050517e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.05,
+    0.14,
+    0.27,
+    0.23
+   ],
+   "distant": false,
+   "heading": "COTTON MARKET REPORT.",
+   "market_place": "Augusta",
+   "date_text": "THURSDAY, MAY 18, 1905",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "Strict Low Middling (Augusta)",
+     "price_text": "7¾",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "Middling (Augusta)",
+     "price_text": "8",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "Good Middling (Augusta)",
+     "price_text": "8¼",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "Strict Low Middling (Aiken)",
+     "price_text": "7⅝",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "Middling (Aiken)",
+     "price_text": "7¾",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "Good Middling (Aiken)",
+     "price_text": "8",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Augusta",
+    "state": "GA",
+    "lat": 33.4709702,
+    "lon": -81.9748379,
+    "miles": 16.0,
+    "tier": "nearby",
+    "terminal": false,
+    "cls": "nearby"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.05,
+    0.23,
+    0.27,
+    0.26
+   ],
+   "distant": false,
+   "heading": "COUNTRY PRODUCE.",
+   "market_place": null,
+   "date_text": null,
+   "source_text": "THURSDAY, MAY 18, 1905",
+   "note": null,
+   "rows": [
+    {
+     "section": "Country produce",
+     "commodity_text": "Hens, each",
+     "grade_text": null,
+     "price_text": "50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Country produce",
+     "commodity_text": "Country Butter",
+     "grade_text": "per lb.",
+     "price_text": "25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": "Country produce",
+     "commodity_text": "Rosin",
+     "grade_text": null,
+     "price_text": "$2.90",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Country produce",
+     "commodity_text": "Turpentine",
+     "grade_text": null,
+     "price_text": "55",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Aiken",
+    "state": "SC",
+    "lat": 33.5604168,
+    "lon": -81.7195533,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Cotton table has two sections, Augusta and Aiken. The Aiken section at about y 0.17-0.21 follows the Augusta section. Bboxes are approximate, and the Country Butter price is a guess because it was not clearly legible."
+}
