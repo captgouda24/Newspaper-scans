@@ -1,0 +1,113 @@
+{
+ "issue": "ML_sn85026421_18750422e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9209,
+   "ocr_real_words": 0.725,
+   "ocr_clean": 0.911,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.675,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669203:1875042201:0418"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6512,
+   "ocr_real_words": 0.687,
+   "ocr_clean": 0.931,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.654,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669203:1875042201:0419"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6261,
+   "ocr_real_words": 0.795,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.066,
+   "ocr_q": 0.764,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669203:1875042201:0420"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10994,
+   "ocr_real_words": 0.785,
+   "ocr_clean": 0.935,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.75,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669203:1875042201:0421"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18750422_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.389,
+    0.223,
+    0.516,
+    0.435
+   ],
+   "ocr_hint": "Flour per bbl. 5 75 6 75\nWheat per bushel 150\nrotutoes \" 7oci w\nPork per lb 14c\nArjolea Green ter bush 1 00\nir Th-fAd \" lh 12kJ\nBeans per bush .2 CO to 3 00\nOni",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00592,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
