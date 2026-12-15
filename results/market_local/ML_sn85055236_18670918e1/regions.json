@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85055236_18670918e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6486,
+   "ocr_real_words": 0.84,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.831,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7741,
+   "ocr_real_words": 0.595,
+   "ocr_clean": 0.919,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.559,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7731,
+   "ocr_real_words": 0.587,
+   "ocr_clean": 0.897,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.538,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8790,
+   "ocr_real_words": 0.583,
+   "ocr_clean": 0.91,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.542,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85055236_18670918_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.07,
+    0.06,
+    0.214,
+    0.224
+   ],
+   "ocr_hint": "betwecnthehenzthat produce them. I'urclia I'urclia-sersln -\nsersln I'urclia-sersln tbe market tuke tlwir ebancct for big\nandlittle, and eacb gct3 a fair average",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85055236_18670918_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.0,
+    0.0,
+    0.56,
+    0.56
+   ],
+   "ocr_hint": "haiku screen: r1c1",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  },
+  {
+   "page_id": "sn85055236_18670918_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.0,
+    0.44,
+    0.56,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c1",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  3
+ ],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 2,
+  "cost_usd": 0.00576,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
