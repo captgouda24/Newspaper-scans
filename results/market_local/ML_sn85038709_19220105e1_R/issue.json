@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85038709_19220105e1_R",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: zoom fetch for both page-8 regions failed (repeated HTTP 503 from loc.gov, IncompleteRead; the command was then stopped at its time limit). No image was seen, so nothing is transcribed; this issue needs to be read again. OCR hints only: region 1 [0.021,0.554,0.163,0.672] looks like Michigan statewide crop-price statistics (Dec 1 1921 vs 1920), probably not a market report; region 2 [0.291,0.771,0.416,0.959] looks like a meat price list (Round steak 20c, Pork sausage...), possibly a butcher's retail ad or a local price list. Neither was checked."
+}
