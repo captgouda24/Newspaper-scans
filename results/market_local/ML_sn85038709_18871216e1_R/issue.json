@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85038709_18871216e1_R",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: zoom of the only flagged region (p6, box 0.381,0.618,0.507,0.757) could not be fetched: loc.gov returned HTTP 429 Too Many Requests on every retry and the fetch was killed at the 10-minute limit. The OCR hint for that region looks like a real market price list (turkeys, ducks, mess beef, lard, dressed hogs, calves, lambs), so this issue probably has a market report. Empty reports here do NOT mean there was none; re-queue once loc.gov stops rate-limiting."
+}
