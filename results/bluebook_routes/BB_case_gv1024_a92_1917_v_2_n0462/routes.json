@@ -1,0 +1,426 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1917_v_2_n0462",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1917_v_2",
+ "title": "Official Automobile Blue Book 1917, vol. 2",
+ "year": 1917,
+ "volume": "2",
+ "region": "New England, adjacent Canada and Maritime Provinces",
+ "leaves": [
+  462,
+  463,
+  464,
+  465,
+  466,
+  467
+ ],
+ "extra_leaves": [
+  468,
+  469,
+  470
+ ],
+ "none_found": false,
+ "notes": "Route 290 begins on page 1 after the Note (a) Route 288 header; Route 294 header is on an extra page and is excluded. Route 291's 'Follow Route 290 to' segment has no printed places.",
+ "routes": [
+  {
+   "route": "288a",
+   "origin": "Erving",
+   "destination": "E. Northfield, Mass.",
+   "total_mi": 15.4,
+   "reverse_route": "",
+   "surface": "Via Northfield.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Erving",
+     "mi": 0.0,
+     "page": 1,
+     "printed_mi": 49.7,
+     "note": "start point",
+     "leaf": 462,
+     "printed_page": null
+    },
+    {
+     "name": "Northfield Farms",
+     "mi": 8.6,
+     "page": 1,
+     "printed_mi": 58.3,
+     "note": "rebased",
+     "leaf": 462,
+     "printed_page": null
+    },
+    {
+     "name": "Northfield",
+     "mi": 14.3,
+     "page": 1,
+     "printed_mi": 64.0,
+     "note": "rebased",
+     "leaf": 462,
+     "printed_page": null
+    },
+    {
+     "name": "E. Northfield",
+     "mi": 15.4,
+     "page": 1,
+     "printed_mi": 65.1,
+     "note": "rebased",
+     "leaf": 462,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "290",
+   "origin": "Worcester",
+   "destination": "Springfield, Mass.",
+   "total_mi": 51.0,
+   "reverse_route": "301",
+   "surface": "Section of the principal trunk-line from Boston to Hudson River points, via Leicester, Brookfield, Warren, Palmer and N. Wilbraham. Macadam and some concrete.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Worcester",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 462,
+     "printed_page": null
+    },
+    {
+     "name": "Cherry Valley",
+     "mi": 4.2,
+     "page": 1,
+     "leaf": 462,
+     "printed_page": null
+    },
+    {
+     "name": "Leicester",
+     "mi": 6.0,
+     "page": 1,
+     "leaf": 462,
+     "printed_page": null
+    },
+    {
+     "name": "Spencer",
+     "mi": 11.0,
+     "page": 2,
+     "leaf": 463,
+     "printed_page": null
+    },
+    {
+     "name": "E. Brookfield",
+     "mi": 14.9,
+     "page": 2,
+     "leaf": 463,
+     "printed_page": null
+    },
+    {
+     "name": "Brookfield",
+     "mi": 17.8,
+     "page": 2,
+     "leaf": 463,
+     "printed_page": null
+    },
+    {
+     "name": "W. Brookfield",
+     "mi": 20.6,
+     "page": 2,
+     "leaf": 463,
+     "printed_page": null
+    },
+    {
+     "name": "Warren",
+     "mi": 24.0,
+     "page": 2,
+     "leaf": 463,
+     "printed_page": null
+    },
+    {
+     "name": "W. Warren",
+     "mi": 26.0,
+     "page": 3,
+     "leaf": 464,
+     "printed_page": null
+    },
+    {
+     "name": "Palmer",
+     "mi": 35.6,
+     "page": 3,
+     "leaf": 464,
+     "printed_page": null
+    },
+    {
+     "name": "N. Wilbraham",
+     "mi": 40.7,
+     "page": 4,
+     "leaf": 465,
+     "printed_page": null
+    },
+    {
+     "name": "Springfield",
+     "mi": 51.0,
+     "page": 4,
+     "leaf": 465,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "291",
+   "origin": "Worcester",
+   "destination": "Holyoke, Mass.",
+   "total_mi": 52.0,
+   "reverse_route": "368",
+   "surface": "Via Brookfield, Ware, Greenwich, Belchertown and So. Hadley Falls. A short-cut avoiding Springfield. To be all State road in 1917.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Worcester",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 465,
+     "printed_page": null
+    },
+    {
+     "name": "Ware",
+     "mi": 27.2,
+     "page": 4,
+     "leaf": 465,
+     "printed_page": null
+    },
+    {
+     "name": "Greenwich",
+     "mi": 34.6,
+     "page": 5,
+     "leaf": 466,
+     "printed_page": null
+    },
+    {
+     "name": "Belchertown",
+     "mi": 39.5,
+     "page": 5,
+     "leaf": 466,
+     "printed_page": null
+    },
+    {
+     "name": "Granby",
+     "mi": 45.8,
+     "page": 5,
+     "leaf": 466,
+     "printed_page": null
+    },
+    {
+     "name": "S. Hadley Falls",
+     "mi": 51.1,
+     "page": 5,
+     "leaf": 466,
+     "printed_page": null
+    },
+    {
+     "name": "Holyoke",
+     "mi": 52.0,
+     "page": 5,
+     "leaf": 466,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "292",
+   "origin": "Worcester, Mass.",
+   "destination": "Hartford, Conn.",
+   "total_mi": 82.6,
+   "reverse_route": "179",
+   "surface": "Via Southbridge, Sturbridge, Brimfield, Wales, Stafford Springs, Thompsonville and Warehouse Point. With optional route W. Stafford to Hartford, via Crystal Lake, Rockville and Manchester in Note (a). Almost all State macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Worcester",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 466,
+     "printed_page": null
+    },
+    {
+     "name": "Charlton",
+     "mi": 15.0,
+     "page": 5,
+     "leaf": 466,
+     "printed_page": null
+    },
+    {
+     "name": "Southbridge",
+     "mi": 20.7,
+     "page": 5,
+     "leaf": 466,
+     "printed_page": null
+    },
+    {
+     "name": "Sturbridge",
+     "mi": 24.7,
+     "page": 5,
+     "leaf": 466,
+     "printed_page": null
+    },
+    {
+     "name": "Fiskdale",
+     "mi": 26.5,
+     "page": 5,
+     "leaf": 466,
+     "printed_page": null
+    },
+    {
+     "name": "East Brimfield",
+     "mi": 28.7,
+     "page": 5,
+     "leaf": 466,
+     "printed_page": null
+    },
+    {
+     "name": "Brimfield",
+     "mi": 32.1,
+     "page": 6,
+     "leaf": 467,
+     "printed_page": null
+    },
+    {
+     "name": "Wales",
+     "mi": 36.0,
+     "page": 6,
+     "leaf": 467,
+     "printed_page": null
+    },
+    {
+     "name": "Staffordville",
+     "mi": 42.6,
+     "page": 6,
+     "leaf": 467,
+     "printed_page": null
+    },
+    {
+     "name": "Stafford",
+     "mi": 44.5,
+     "page": 6,
+     "leaf": 467,
+     "printed_page": null
+    },
+    {
+     "name": "Stafford Springs",
+     "mi": 46.9,
+     "page": 6,
+     "leaf": 467,
+     "printed_page": null
+    },
+    {
+     "name": "West Stafford",
+     "mi": 50.5,
+     "page": 6,
+     "leaf": 467,
+     "printed_page": null
+    },
+    {
+     "name": "Somers",
+     "mi": 55.4,
+     "page": 6,
+     "leaf": 467,
+     "printed_page": null
+    },
+    {
+     "name": "Hazardville",
+     "mi": 60.2,
+     "page": 6,
+     "leaf": 467,
+     "printed_page": null
+    },
+    {
+     "name": "Thompsonville",
+     "mi": 63.5,
+     "page": 6,
+     "leaf": 467,
+     "printed_page": null
+    },
+    {
+     "name": "Hartford",
+     "mi": 82.6,
+     "page": 6,
+     "leaf": 467,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "292a",
+   "origin": "W. Stafford",
+   "destination": "Hartford, Conn.",
+   "total_mi": 27.1,
+   "reverse_route": "",
+   "surface": "Via Crystal Lake, Rockville and Manchester. 5 m. shorter than regular route, but less desirable on account of sandy stretch between Rockville and W. Stafford.",
+   "complete": true,
+   "places": [
+    {
+     "name": "W. Stafford",
+     "mi": 0.0,
+     "page": 6,
+     "printed_mi": 50.5,
+     "note": "start point",
+     "leaf": 467,
+     "printed_page": null
+    },
+    {
+     "name": "Rockville",
+     "mi": 10.0,
+     "page": 6,
+     "printed_mi": 60.5,
+     "note": "rebased",
+     "leaf": 467,
+     "printed_page": null
+    },
+    {
+     "name": "Talcottville",
+     "mi": 15.1,
+     "page": 6,
+     "printed_mi": 65.6,
+     "note": "rebased",
+     "leaf": 467,
+     "printed_page": null
+    },
+    {
+     "name": "Manchester",
+     "mi": 17.6,
+     "page": 6,
+     "printed_mi": 68.1,
+     "note": "rebased",
+     "leaf": 467,
+     "printed_page": null
+    },
+    {
+     "name": "Burnside",
+     "mi": 23.2,
+     "page": 6,
+     "printed_mi": 73.7,
+     "note": "rebased",
+     "leaf": 467,
+     "printed_page": null
+    },
+    {
+     "name": "East Hartford",
+     "mi": 25.3,
+     "page": 6,
+     "printed_mi": 75.8,
+     "note": "rebased",
+     "leaf": 467,
+     "printed_page": null
+    },
+    {
+     "name": "Hartford",
+     "mi": 27.1,
+     "page": 6,
+     "printed_mi": 77.6,
+     "note": "rebased",
+     "leaf": 467,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
