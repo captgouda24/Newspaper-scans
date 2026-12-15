@@ -1,0 +1,113 @@
+{
+ "issue": "ML_sn85033133_18820216e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10604,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_idlewild_ver01:data:sn85033133:00514159191:1882021601:0771"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8740,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.905,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_idlewild_ver01:data:sn85033133:00514159191:1882021601:0772"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7961,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.917,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_idlewild_ver01:data:sn85033133:00514159191:1882021601:0773"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 8,
+   "ocr_words": 10917,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.064,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_idlewild_ver01:data:sn85033133:00514159191:1882021601:0774"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85033133_18820216_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.668,
+    0.2,
+    0.867,
+    0.301
+   ],
+   "ocr_hint": "Highest Market Price Paid for Produce\nI V EY A. 2ST D AV E 33 13. I",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85033133_18820216_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.552,
+    0.138,
+    0.671,
+    0.945
+   ],
+   "ocr_hint": "Cobs\u2014ln the car. per bushel $ 40 ft 45\nWhat\u2014No. 1, per bushel 135\nFlax\u2014Per bushel 95 @IOO\nOats\u2014White, per bushel 39 40\nSeeds\u2014Clover seed, per bushel.. 4 00 ft 4",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   3
+  ],
+  "failed": [
+   2,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00341,
+  "audit": false,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
