@@ -1,0 +1,67 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84036143_18860520e1",
+ "pages_checked": [
+  6
+ ],
+ "reports": [
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.572,
+    0.063,
+    0.699,
+    0.27
+   ],
+   "distant": true,
+   "heading": "Live Stock.",
+   "market_place": "Chicago",
+   "date_text": "May 12-18",
+   "source_text": null,
+   "note": "Chicago cattle and sheep reports for several dates, plus Drovers Journal cablegrams on British markets",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 1244.8,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.572,
+    0.272,
+    0.699,
+    0.389
+   ],
+   "distant": true,
+   "heading": "Wool Markets.",
+   "market_place": "New York",
+   "date_text": "May 14-18",
+   "source_text": null,
+   "note": "New York, Philadelphia and Boston wool reports",
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 1923.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The Northwest Crop Report (St. Paul) below the wool markets is a crop condition article, not a price report, so it is skipped."
+}
