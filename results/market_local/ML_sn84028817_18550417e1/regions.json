@@ -1,0 +1,102 @@
+{
+ "issue": "ML_sn84028817_18550417e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5153,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.006,
+   "ocr_q": 0.936,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6477,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.901,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7654,
+   "ocr_real_words": 0.825,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.805,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6920,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028817_18550417_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.307,
+    0.023,
+    0.449,
+    0.172
+   ],
+   "ocr_hint": "Corn Weal 75dO\nGrain Wheal, red 1,65 while, 1.70\nCorn 95al00\nOats 45\nWhite Beans V bush. 3.00\nPotatoes Jfefliatmoelts. . .W bush. 1,25\nRutter Fresh 00((f25\nLard",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00336,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

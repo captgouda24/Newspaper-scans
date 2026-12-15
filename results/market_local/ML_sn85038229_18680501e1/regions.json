@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn85038229_18680501e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8192,
+   "ocr_real_words": 0.832,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.816,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10587,
+   "ocr_real_words": 0.823,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.808,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 11598,
+   "ocr_real_words": 0.763,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.736,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9239,
+   "ocr_real_words": 0.696,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.665,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038229_18680501_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.444,
+    0.764,
+    0.562,
+    0.949
+   ],
+   "ocr_hint": "Corrected by D. Garvin & Co.\nWheat-li'iO to $2 40 , , ; .\nCorn 85j W biwhil. '\nRye-Si 2S rtasL. \"\nOata-68c.r bs'hsl. - ,.-, ,.:?.\niiuckn heat (grain) : $1 Oor b",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [
+   1,
+   2,
+   4
+  ],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00195,
+  "audit": false,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
