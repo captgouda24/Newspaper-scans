@@ -1,0 +1,110 @@
+{
+ "issue": "ML_sn84022374_18701117e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8749,
+   "ocr_real_words": 0.865,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.837,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_aroostook_ver01:data:sn84022374:00332895011:1870111701:0392"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12176,
+   "ocr_real_words": 0.797,
+   "ocr_clean": 0.909,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.74,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_aroostook_ver01:data:sn84022374:00332895011:1870111701:0393"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11324,
+   "ocr_real_words": 0.784,
+   "ocr_clean": 0.907,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.727,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_aroostook_ver01:data:sn84022374:00332895011:1870111701:0394"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9341,
+   "ocr_real_words": 0.799,
+   "ocr_clean": 0.917,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.748,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_aroostook_ver01:data:sn84022374:00332895011:1870111701:0395"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84022374_18701117_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.134,
+    0.799,
+    0.27,
+    0.955
+   ],
+   "ocr_hint": "Ellsworth Price Current CurrentCorrected -\nApples, per bu.$1,25 Potatoes.50 to\ns onking.30 a fl.Oo Kgg*..-\u2022>\nDried.lo a It Domestic Lard,. .It* to 20\nliutter pe",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00561,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   7
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
