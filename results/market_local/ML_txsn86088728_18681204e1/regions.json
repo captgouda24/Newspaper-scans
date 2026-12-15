@@ -1,0 +1,133 @@
+{
+ "issue": "ML_txsn86088728_18681204e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3737,
+   "ocr_real_words": 0.868,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.87,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth180320/m1/1"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5112,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.886,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth180320/m1/2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5982,
+   "ocr_real_words": 0.855,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.076,
+   "ocr_q": 0.851,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth180320/m1/3"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3728,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.886,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth180320/m1/4"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "txsn86088728_18681204_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.208,
+    0.616,
+    0.314,
+    0.701
+   ],
+   "ocr_hint": "GALVESTON MARKETS",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "tx",
+  "host": "texashistory.unt.edu",
+  "title_id": "txsn86088728",
+  "source_title_id": "sn86088728",
+  "source_title": "The Texas Countryman",
+  "town": "Hempstead",
+  "state": "Texas",
+  "source_issue": "Ptx_metapth180320_18681204",
+  "source_shard": "20261215-003552_00089",
+  "pages": [
+   1,
+   2,
+   3
+  ],
+  "page_urls": {
+   "1": "https://texashistory.unt.edu/iiif/ark:/67531/metapth180320/m1/1/full/max/0/default.jpg",
+   "2": "https://texashistory.unt.edu/iiif/ark:/67531/metapth180320/m1/2/full/max/0/default.jpg",
+   "3": "https://texashistory.unt.edu/iiif/ark:/67531/metapth180320/m1/3/full/max/0/default.jpg"
+  },
+  "lccn": "sn86088728",
+  "county": "Waller County",
+  "ark": "metapth180320",
+  "item_url": "",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.0034,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
