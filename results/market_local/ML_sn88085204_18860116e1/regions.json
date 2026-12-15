@@ -1,0 +1,131 @@
+{
+ "issue": "ML_sn88085204_18860116e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3622,
+   "ocr_real_words": 0.79,
+   "ocr_clean": 0.928,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.749,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wa:batch_wa_lopez_ver03:data:sn88085204:00200291396:1886011601:0703"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3700,
+   "ocr_real_words": 0.79,
+   "ocr_clean": 0.923,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.745,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wa:batch_wa_lopez_ver03:data:sn88085204:00200291396:1886011601:0704"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2327,
+   "ocr_real_words": 0.801,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.766,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wa:batch_wa_lopez_ver03:data:sn88085204:00200291396:1886011601:0705"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3314,
+   "ocr_real_words": 0.806,
+   "ocr_clean": 0.929,
+   "ocr_digits": 0.064,
+   "ocr_q": 0.765,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wa:batch_wa_lopez_ver03:data:sn88085204:00200291396:1886011601:0706"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88085204_18860116_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.272,
+    0.535,
+    0.458,
+    0.658
+   ],
+   "ocr_hint": "DUCKS-Tame, $1.25 each. Mallard, 62c\npea pr. Teal 37c.\nCHICKENS\u2014Spring Chickens, 75c each,\nTURKEYS\u201437c per lb.\nGEESE-Tame, 25c per lb. Wild $1.26\neach,\nCOAL OIL",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88085204_18860116_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.273,
+    0.728,
+    0.459,
+    0.904
+   ],
+   "ocr_hint": "32 cents per lb. California pickle roll 23\ncents. Eastern 23 cents cooking 19 cents\nier pound.\nEGGS\u2014Stri clly fresh rcta? atjfrom s0\nt 42 cents per doz, Oregon ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88085204_18860116_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.274,
+    0.192,
+    0.458,
+    0.38
+   ],
+   "ocr_hint": "thes, 50c per doz bunches; Squash, 8c\nper lb; Turnips, Ic. per lb.; Green Peas,\n8c per lb. String Beans 8c Cucumbers\n$1.50 per doz; Cabbage, 2c per lb. Toma Tom",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00348,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
