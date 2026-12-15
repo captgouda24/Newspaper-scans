@@ -1,0 +1,113 @@
+{
+ "issue": "ML_sn84022044_18720510e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4588,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.888,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nvln:batch_nvln_quartz_ver01:data:sn84022044:00279554838:1872051001:0027"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4236,
+   "ocr_real_words": 0.829,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.793,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nvln:batch_nvln_quartz_ver01:data:sn84022044:00279554838:1872051001:0028"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3685,
+   "ocr_real_words": 0.857,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.821,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nvln:batch_nvln_quartz_ver01:data:sn84022044:00279554838:1872051001:0029"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5516,
+   "ocr_real_words": 0.869,
+   "ocr_clean": 0.919,
+   "ocr_digits": 0.088,
+   "ocr_q": 0.816,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nvln:batch_nvln_quartz_ver01:data:sn84022044:00279554838:1872051001:0030"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84022044_18720510_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.616,
+    0.092,
+    0.779,
+    0.195
+   ],
+   "ocr_hint": "CITY MARKET. MARKET.S. -\nS. MARKET.S. W. BUCKHAM, Proprietor, j",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84022044_18720510_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.842,
+    0.496,
+    1,
+    0.631
+   ],
+   "ocr_hint": "Produce.\nI have constantly on hand a large stocko\nGltOl'ElilEK, GltAlN. *>D\nat wholesale or retail. ocl\nJaMiis Sun a, A. Bocvueiuz, K. IIcKii.\nShea, Bocqueraz &",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0051,
+  "audit": true,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
