@@ -1,0 +1,89 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85053148_18811020e1_R",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.04,
+    0.38,
+    0.13,
+    0.389
+   ],
+   "distant": false,
+   "heading": "Coal sells for $15 per ton.",
+   "market_place": "Fort Benton",
+   "date_text": "From Wednesday's Daily",
+   "source_text": null,
+   "note": "Short news item",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Coal",
+     "grade_text": null,
+     "price_text": "$15",
+     "per_text": "per ton",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Fort Benton",
+    "state": "MT",
+    "lat": 47.8175133,
+    "lon": -110.6725028,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.04,
+    0.461,
+    0.13,
+    0.47
+   ],
+   "distant": false,
+   "heading": "Butter is selling for 60cts. per lb. in the Benton market.",
+   "market_place": "Benton",
+   "date_text": "From Wednesday's Daily",
+   "source_text": null,
+   "note": "Short news item",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": "60cts.",
+     "per_text": "per lb.",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Benton",
+    "state": null,
+    "lat": null,
+    "lon": null,
+    "miles": null,
+    "tier": "unknown",
+    "terminal": false,
+    "cls": "unknown"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   4
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "Barker hay item (\"Hay is worth forty dollars per ton at Barker\") left out because its price is written in words, not digits."
+}
