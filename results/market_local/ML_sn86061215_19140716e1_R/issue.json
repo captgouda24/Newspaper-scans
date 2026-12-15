@@ -1,0 +1,198 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn86061215_19140716e1_R",
+ "pages_checked": [
+  5,
+  5
+ ],
+ "reports": [
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.3,
+    0.2,
+    0.434,
+    0.263
+   ],
+   "distant": true,
+   "heading": "Chicago Live Stock; Closing.",
+   "market_place": "Chicago",
+   "date_text": "July 15",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 253.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.3,
+    0.263,
+    0.434,
+    0.332
+   ],
+   "distant": true,
+   "heading": "Kansas City Live Stock.",
+   "market_place": "Kansas City, Mo.",
+   "date_text": "July 15",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "MO",
+    "lat": 39.0997266,
+    "lon": -94.5785667,
+    "miles": 175.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.3,
+    0.333,
+    0.434,
+    0.467
+   ],
+   "distant": true,
+   "heading": "Chicago Live Stock; Opening.",
+   "market_place": "Chicago",
+   "date_text": "July 15",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 253.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.3,
+    0.468,
+    0.434,
+    0.54
+   ],
+   "distant": true,
+   "heading": "St. Louis Live Stock.",
+   "market_place": "St. Louis, Ill.",
+   "date_text": "July 15",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "St. Louis",
+    "state": "IL",
+    "lat": null,
+    "lon": null,
+    "miles": null,
+    "tier": "unknown",
+    "terminal": false,
+    "cls": "unknown"
+   }
+  },
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.3,
+    0.541,
+    0.434,
+    0.623
+   ],
+   "distant": true,
+   "heading": "Omaha Live Stock.",
+   "market_place": "South Omaha, Neb.",
+   "date_text": "July 15",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "South Omaha",
+    "state": "NE",
+    "lat": 41.2105544,
+    "lon": -95.9625144,
+    "miles": 185.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.177,
+    0.488,
+    0.3,
+    0.556
+   ],
+   "distant": true,
+   "heading": "Chicago Cash Grain.",
+   "market_place": "Chicago",
+   "date_text": "July 15",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 253.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.177,
+    0.557,
+    0.3,
+    0.618
+   ],
+   "distant": true,
+   "heading": "Kansas City Grain Futures.",
+   "market_place": "Kansas City, Mo.",
+   "date_text": "July 15",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "MO",
+    "lat": 39.0997266,
+    "lon": -94.5785667,
+    "miles": 175.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 5 grain/provision futures table (Highest/Lowest/Closing, apparently Chicago, broker in a building) cut off at top of zoom1 with heading not visible; a 'Kansas City Cash Grain' heading begins at the bottom edge of zoom2 (~y 0.62). Both are big-exchange wire material, not fetched. No local Ottumwa market report in the images."
+}
