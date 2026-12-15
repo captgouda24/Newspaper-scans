@@ -1,0 +1,98 @@
+{
+ "issue": "ML_sn83021447_18600519e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3486,
+   "ocr_real_words": 0.453,
+   "ocr_clean": 0.747,
+   "ocr_digits": 0.076,
+   "ocr_q": 0.346,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3861,
+   "ocr_real_words": 0.434,
+   "ocr_clean": 0.782,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.346,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3494,
+   "ocr_real_words": 0.348,
+   "ocr_clean": 0.709,
+   "ocr_digits": 0.098,
+   "ocr_q": 0.252,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3775,
+   "ocr_real_words": 0.413,
+   "ocr_clean": 0.762,
+   "ocr_digits": 0.063,
+   "ocr_q": 0.322,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2211,
+   "ocr_real_words": 0.425,
+   "ocr_clean": 0.78,
+   "ocr_digits": 0.079,
+   "ocr_q": 0.339,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [
+   1,
+   4,
+   5
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0033,
+  "audit": false,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
