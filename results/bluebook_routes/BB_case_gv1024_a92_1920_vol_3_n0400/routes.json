@@ -1,0 +1,343 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1920_vol_3_n0400",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1920_vol_3",
+ "title": "Official Automobile Blue Book 1920, vol. 3",
+ "year": 1920,
+ "volume": "3",
+ "region": "NJ, PA, MD, DE, DC, VA, WV (minor OH extension routes)",
+ "leaves": [
+  400,
+  401,
+  402,
+  403,
+  404,
+  405
+ ],
+ "extra_leaves": [
+  406,
+  407,
+  408
+ ],
+ "none_found": false,
+ "notes": "Route 320 is a continuation from before the first page and is omitted. Notes (a) and (b) of Route 320 are included as lettered note routes. Note (b) continues Route 320's figures from Paradise (15.5) and is rebased.",
+ "routes": [
+  {
+   "route": "320a",
+   "origin": "Analomink",
+   "destination": "Canadensis, Pa.",
+   "total_mi": 11.4,
+   "reverse_route": "",
+   "surface": "Via Creek road. Winding narrow gravel and dirt road along Spruce Cabin creek, mostly wooded.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Analomink",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 400,
+     "printed_page": null
+    },
+    {
+     "name": "Canadensis",
+     "mi": 11.4,
+     "page": 1,
+     "leaf": 400,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "320b",
+   "origin": "Paradise",
+   "destination": "Canadensis, Pa.",
+   "total_mi": 5.0,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Paradise",
+     "mi": 0.0,
+     "page": 1,
+     "printed_mi": 15.5,
+     "note": "start point",
+     "leaf": 400,
+     "printed_page": null
+    },
+    {
+     "name": "Cresco",
+     "mi": 2.7,
+     "page": 1,
+     "printed_mi": 18.2,
+     "note": "rebased",
+     "leaf": 400,
+     "printed_page": null
+    },
+    {
+     "name": "Canadensis",
+     "mi": 5.0,
+     "page": 1,
+     "printed_mi": 20.5,
+     "note": "rebased",
+     "leaf": 400,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "321",
+   "origin": "Port Jervis, N. Y.",
+   "destination": "Delaware Water Gap, Pa.",
+   "total_mi": 43.9,
+   "reverse_route": "301",
+   "surface": "Via Milford, Dingmans Ferry, Bushkill and East Stroudsburg. Shale to Marshall Creek; balance asphalt macadam. A very good connection.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Port Jervis",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 401,
+     "printed_page": null
+    },
+    {
+     "name": "Matamoras",
+     "mi": 0.4,
+     "page": 3,
+     "leaf": 402,
+     "printed_page": null
+    },
+    {
+     "name": "Milford",
+     "mi": 7.1,
+     "page": 3,
+     "leaf": 402,
+     "printed_page": null
+    },
+    {
+     "name": "Dingmans Ferry",
+     "mi": 15.8,
+     "page": 4,
+     "leaf": 403,
+     "printed_page": null
+    },
+    {
+     "name": "Egypt Mills",
+     "mi": 24.1,
+     "page": 4,
+     "leaf": 403,
+     "printed_page": null
+    },
+    {
+     "name": "Bushkill",
+     "mi": 27.5,
+     "page": 4,
+     "leaf": 403,
+     "printed_page": null
+    },
+    {
+     "name": "Marshalls Creek",
+     "mi": 35.1,
+     "page": 4,
+     "leaf": 403,
+     "printed_page": null
+    },
+    {
+     "name": "East Stroudsburg",
+     "mi": 40.0,
+     "page": 4,
+     "leaf": 403,
+     "printed_page": null
+    },
+    {
+     "name": "Delaware Water Gap",
+     "mi": 43.9,
+     "page": 4,
+     "leaf": 403,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "322",
+   "origin": "Dingmans Ferry, Pa.",
+   "destination": "New York City, N. Y.",
+   "total_mi": 70.1,
+   "reverse_route": "45",
+   "surface": "Via Branchville, Franklin, Newfoundland, Pompton, Paterson, Arcola, Teaneck, Englewood and Dyckman St. Ferry. First 14 miles macadam; then 9 miles dirt; balance macadam, asphalt-macadam and brick.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Dingmans Ferry",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 404,
+     "printed_page": null
+    },
+    {
+     "name": "Layton",
+     "mi": 3.5,
+     "page": 5,
+     "leaf": 404,
+     "printed_page": null
+    },
+    {
+     "name": "Culver Lake",
+     "mi": 8.4,
+     "page": 5,
+     "leaf": 404,
+     "printed_page": null
+    },
+    {
+     "name": "Branchville",
+     "mi": 11.5,
+     "page": 5,
+     "leaf": 404,
+     "printed_page": null
+    },
+    {
+     "name": "Lafayette",
+     "mi": 16.4,
+     "page": 5,
+     "leaf": 404,
+     "printed_page": null
+    },
+    {
+     "name": "Monroe",
+     "mi": 20.3,
+     "page": 5,
+     "leaf": 404,
+     "printed_page": null
+    },
+    {
+     "name": "Franklin",
+     "mi": 23.9,
+     "page": 5,
+     "leaf": 404,
+     "printed_page": null
+    },
+    {
+     "name": "Beaver Lake",
+     "mi": 27.0,
+     "page": 5,
+     "leaf": 404,
+     "printed_page": null
+    },
+    {
+     "name": "Stockholm",
+     "mi": 30.4,
+     "page": 5,
+     "leaf": 404,
+     "printed_page": null
+    },
+    {
+     "name": "Newfoundland",
+     "mi": 35.8,
+     "page": 5,
+     "leaf": 404,
+     "printed_page": null
+    },
+    {
+     "name": "Smiths Mills",
+     "mi": 41.4,
+     "page": 5,
+     "leaf": 404,
+     "printed_page": null
+    },
+    {
+     "name": "Butler",
+     "mi": 42.8,
+     "page": 5,
+     "leaf": 404,
+     "printed_page": null
+    },
+    {
+     "name": "Bloomingdale",
+     "mi": 43.5,
+     "page": 5,
+     "leaf": 404,
+     "printed_page": null
+    },
+    {
+     "name": "Pompton Lakes",
+     "mi": 46.0,
+     "page": 5,
+     "leaf": 404,
+     "printed_page": null
+    },
+    {
+     "name": "Pompton",
+     "mi": 46.8,
+     "page": 5,
+     "leaf": 404,
+     "printed_page": null
+    },
+    {
+     "name": "Paterson",
+     "mi": 55.0,
+     "page": 6,
+     "leaf": 405,
+     "printed_page": null
+    },
+    {
+     "name": "Warren Point",
+     "mi": 58.2,
+     "page": 6,
+     "leaf": 405,
+     "printed_page": null
+    },
+    {
+     "name": "Arcola",
+     "mi": 59.5,
+     "page": 6,
+     "leaf": 405,
+     "printed_page": null
+    },
+    {
+     "name": "Rochelle Park",
+     "mi": 60.9,
+     "page": 6,
+     "leaf": 405,
+     "printed_page": null
+    },
+    {
+     "name": "Maywood",
+     "mi": 61.6,
+     "page": 6,
+     "leaf": 405,
+     "printed_page": null
+    },
+    {
+     "name": "Hackensack",
+     "mi": 62.9,
+     "page": 6,
+     "leaf": 405,
+     "printed_page": null
+    },
+    {
+     "name": "Teaneck",
+     "mi": 65.7,
+     "page": 6,
+     "leaf": 405,
+     "printed_page": null
+    },
+    {
+     "name": "Englewood",
+     "mi": 67.6,
+     "page": 6,
+     "leaf": 405,
+     "printed_page": null
+    },
+    {
+     "name": "New York City",
+     "mi": 70.1,
+     "page": 6,
+     "leaf": 405,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
