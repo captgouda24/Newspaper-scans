@@ -1,0 +1,125 @@
+{
+ "issue": "ML_sn90050272_18791120e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7451,
+   "ocr_real_words": 0.963,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.977,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:arhi:batch_arhi_jupiter_ver01:data:sn90050272:00513688787:1879112001:0596"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3505,
+   "ocr_real_words": 0.83,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.836,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:arhi:batch_arhi_jupiter_ver01:data:sn90050272:00513688787:1879112001:0597"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4436,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:arhi:batch_arhi_jupiter_ver01:data:sn90050272:00513688787:1879112001:0598"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8053,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:arhi:batch_arhi_jupiter_ver01:data:sn90050272:00513688787:1879112001:0599"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn90050272_18791120_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.275,
+    0.381,
+    0.534,
+    0.499
+   ],
+   "ocr_hint": "MERCHANTABLE PRODUCE\ng^PCome and see my goods.\nSCHWARZKOPF & LOE^N,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn90050272_18791120_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.403,
+    0.098,
+    0.543,
+    0.188
+   ],
+   "ocr_hint": "EASTERN MARKETS.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn90050272_18791120_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.425,
+    0.702,
+    0.566,
+    0.978
+   ],
+   "ocr_hint": "CATTLE\u2014Native Steers F-W a 59.75\nSHEEP\u2014Common to Choice. 3.00 a 4.25\nHOGS\u2014Live 4.75 0 5.05\nCOTTON\u2014Middling a 12\u2019,\nFLOUR\u2014Good to Choice 5.50 a 7.75\nWHEAT\u2014No. 2 S",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   4
+  ],
+  "failed": [
+   1,
+   2,
+   3
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00168,
+  "audit": true,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
