@@ -1,0 +1,107 @@
+{
+ "issue": "ML_sn84038582_18500615e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11072,
+   "ocr_real_words": 0.694,
+   "ocr_clean": 0.913,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.647,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9284,
+   "ocr_real_words": 0.805,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.78,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8588,
+   "ocr_real_words": 0.737,
+   "ocr_clean": 0.919,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.692,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11187,
+   "ocr_real_words": 0.595,
+   "ocr_clean": 0.849,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.516,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn84038582_18500615_e1_s02",
+    "box": [
+     0.902,
+     0.457,
+     0.991,
+     0.548
+    ],
+    "ocr_hint": "Markets.\nChicago, June 12.",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
