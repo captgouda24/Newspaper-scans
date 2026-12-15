@@ -1,0 +1,121 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gb1024_a92_1914_v_2_n0946",
+ "type": "bluebook_routes",
+ "archive_id": "case_gb1024_a92_1914_v_2",
+ "title": "Official Automobile Blue Book 1914, vol. 2",
+ "year": 1914,
+ "volume": "2",
+ "region": "New England and Eastern Canada",
+ "leaves": [
+  946,
+  947,
+  948,
+  949,
+  950
+ ],
+ "extra_leaves": [
+  951,
+  952,
+  953
+ ],
+ "none_found": false,
+ "notes": "Only Route 399 has its header on the core pages (page 1); pages 3-5 are maps, route list and text. Milton and Dorchester are named in running text without their own figures.",
+ "routes": [
+  {
+   "route": "399",
+   "origin": "New Bedford",
+   "destination": "Boston, Mass.",
+   "total_mi": 57.8,
+   "reverse_route": "259",
+   "surface": "Via Lakeville, Middleboro and Brockton, connecting at W. Bridgewater with Route 392 via Stoughton. Almost all good macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "New Bedford",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 946,
+     "printed_page": null
+    },
+    {
+     "name": "Long Plain Village",
+     "mi": 8.2,
+     "page": 1,
+     "leaf": 946,
+     "printed_page": null
+    },
+    {
+     "name": "Lakeville",
+     "mi": 16.7,
+     "page": 1,
+     "leaf": 946,
+     "printed_page": null
+    },
+    {
+     "name": "Middleboro",
+     "mi": 20.6,
+     "page": 1,
+     "leaf": 946,
+     "printed_page": null
+    },
+    {
+     "name": "Bridgewater",
+     "mi": 29.0,
+     "page": 2,
+     "leaf": 947,
+     "printed_page": null
+    },
+    {
+     "name": "W. Bridgewater",
+     "mi": 31.7,
+     "page": 2,
+     "leaf": 947,
+     "printed_page": null
+    },
+    {
+     "name": "Brockton",
+     "mi": 36.2,
+     "page": 2,
+     "leaf": 947,
+     "printed_page": null
+    },
+    {
+     "name": "Avon",
+     "mi": 40.5,
+     "page": 2,
+     "leaf": 947,
+     "printed_page": null
+    },
+    {
+     "name": "Randolph",
+     "mi": 42.7,
+     "page": 2,
+     "leaf": 947,
+     "printed_page": null
+    },
+    {
+     "name": "Milton",
+     "mi": null,
+     "page": 2,
+     "leaf": 947,
+     "printed_page": null
+    },
+    {
+     "name": "Dorchester",
+     "mi": null,
+     "page": 2,
+     "leaf": 947,
+     "printed_page": null
+    },
+    {
+     "name": "Boston",
+     "mi": 57.8,
+     "page": 2,
+     "leaf": 947,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
