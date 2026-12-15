@@ -1,0 +1,165 @@
+{
+ "issue": "ML_sn85034235_18691120e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3150,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 4132,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.133,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5642,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.071,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4176,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.917,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85034235_18691120_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.212,
+    0.046,
+    0.374,
+    0.234
+   ],
+   "ocr_hint": "Gold 126\u00a3. Cotton quiet, but\ntirm at 25c.\nNew Orleans, Nov. 15.\u2014Cotton\n\u2014fair demand, 25^ to 24c.; sales\n4200, receipts 3859 and exports to\nVera Cruz 220 bales. ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85034235_18691120_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.511,
+    0.855,
+    0.674,
+    0.987
+   ],
+   "ocr_hint": "To produce the quantity of flour\nwhich these mills have the capaci capacity -\nty capacity of manufacturing, requires\nabout 2,250,000 bushels of wheat.\nLeavenwor",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85034235_18691120_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.816,
+    0.838,
+    0.967,
+    0.974
+   ],
+   "ocr_hint": "SHREVEPORT QUOTATIONS OR HIKES, *C.\nDamaged..............*......7 'Mi,\nUnwashed, j$er pound,..... 20 \"24\nBurry, per jsstml,\nDe ' '\nSheep skins, each,...........",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85034235_18691120_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.829,
+    0.36,
+    0.961,
+    0.491
+   ],
+   "ocr_hint": "\" pork \" 36 0U to37 DO\nBacon Lams, p 16... \u2014 to _\n\" \" et$$ v 51. \u2014 tu * 30\nClear sides.......... \u2014 to '25\nKilitied sides........ \u2014 to 24\nHhonlders........... 19",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "page_id": "sn85034235_18691120_e1_s02",
+    "box": [
+     0.803,
+     0.187,
+     0.959,
+     0.334
+    ],
+    "ocr_hint": "Flour\u2014St. Louis, tine, V bid., 7 00 \u00ae\nFruit, dried peaches, P 16.. 12f\u00a9 is\nGrass Rope, per pound...... 23 to 27\nGrain, corn, per bushel...... \u2014 to 150\nHay, per ",
+    "distant_cities": [
+     "st louis"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00573,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
