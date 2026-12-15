@@ -1,0 +1,375 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1920_vol_8_n0517",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1920_vol_8",
+ "title": "Official Automobile Blue Book 1920, vol. 8",
+ "year": 1920,
+ "volume": "8",
+ "region": "CA, NV, UT, AZ",
+ "leaves": [
+  517,
+  518,
+  519,
+  520,
+  521,
+  522
+ ],
+ "extra_leaves": [
+  523,
+  524,
+  525
+ ],
+ "none_found": false,
+ "notes": "Route 470 runs past the last page given (ends at 146.7; San Diego not reached). Route 458 begins by following Route 470 to Ontario (40.0), then resets.",
+ "routes": [
+  {
+   "route": "455",
+   "origin": "Redondo Beach",
+   "destination": "San Bernardino, Cal.",
+   "total_mi": 83.0,
+   "reverse_route": "453",
+   "surface": "Via Compton, Anaheim, Corona, Riverside and Colton. Concrete paving the entire distance with the exception of a 4-mile stretch of dirt thru Santa Ana canyon. It is probable that this stretch will also be paved before 1920 travel.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Redondo Beach",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 517,
+     "printed_page": null
+    },
+    {
+     "name": "Bridgedale",
+     "mi": 5.9,
+     "page": 1,
+     "leaf": 517,
+     "printed_page": null
+    },
+    {
+     "name": "Compton",
+     "mi": 12.2,
+     "page": 1,
+     "leaf": 517,
+     "printed_page": null
+    },
+    {
+     "name": "Clearwater",
+     "mi": 15.8,
+     "page": 1,
+     "leaf": 517,
+     "printed_page": null
+    },
+    {
+     "name": "Hynes",
+     "mi": 16.5,
+     "page": 1,
+     "leaf": 517,
+     "printed_page": null
+    },
+    {
+     "name": "Artesia",
+     "mi": 22.8,
+     "page": 1,
+     "leaf": 517,
+     "printed_page": null
+    },
+    {
+     "name": "Anaheim",
+     "mi": 34.5,
+     "page": 2,
+     "leaf": 518,
+     "printed_page": null
+    },
+    {
+     "name": "Olive",
+     "mi": 38.6,
+     "page": 2,
+     "leaf": 518,
+     "printed_page": null
+    },
+    {
+     "name": "Rincon",
+     "mi": 54.0,
+     "page": 2,
+     "leaf": 518,
+     "printed_page": null
+    },
+    {
+     "name": "Corona",
+     "mi": 58.0,
+     "page": 2,
+     "leaf": 518,
+     "printed_page": null
+    },
+    {
+     "name": "Arlington",
+     "mi": 65.9,
+     "page": 2,
+     "leaf": 518,
+     "printed_page": null
+    },
+    {
+     "name": "Riverside",
+     "mi": 72.5,
+     "page": 2,
+     "leaf": 518,
+     "printed_page": null
+    },
+    {
+     "name": "Colton",
+     "mi": 79.4,
+     "page": 2,
+     "leaf": 518,
+     "printed_page": null
+    },
+    {
+     "name": "San Bernardino",
+     "mi": 83.0,
+     "page": 3,
+     "leaf": 519,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "458",
+   "origin": "Los Angeles",
+   "destination": "Redlands, Cal.",
+   "total_mi": 67.8,
+   "reverse_route": "465",
+   "surface": "Via Pomona, Ontario and Colton. Asphalt and good macadam paving to Pomona, concrete to Redlands.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Los Angeles",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 519,
+     "printed_page": null
+    },
+    {
+     "name": "Ontario",
+     "mi": 40.0,
+     "page": 3,
+     "printed_mi": 0.0,
+     "note": "reset",
+     "leaf": 519,
+     "printed_page": null
+    },
+    {
+     "name": "Colton",
+     "mi": 59.0,
+     "page": 4,
+     "printed_mi": 19.0,
+     "note": "reset",
+     "leaf": 520,
+     "printed_page": null
+    },
+    {
+     "name": "Redlands",
+     "mi": 67.8,
+     "page": 4,
+     "printed_mi": 27.8,
+     "note": "reset",
+     "leaf": 520,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "461",
+   "origin": "Redlands",
+   "destination": "San Bernardino, Cal.",
+   "total_mi": 11.9,
+   "reverse_route": "449",
+   "surface": "Via Base line. Concrete all the way. Route 583 offers an option.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Redlands",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 520,
+     "printed_page": null
+    },
+    {
+     "name": "San Bernardino",
+     "mi": 11.9,
+     "page": 4,
+     "leaf": 520,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "465",
+   "origin": "Redlands",
+   "destination": "Los Angeles, Cal.",
+   "total_mi": 67.8,
+   "reverse_route": "458",
+   "surface": "Via Colton, Ontario and Pomona. Concrete to Pomona and good macadam and asphalt paving to Los Angeles.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Redlands",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 520,
+     "printed_page": null
+    },
+    {
+     "name": "Colton",
+     "mi": 8.8,
+     "page": 5,
+     "leaf": 521,
+     "printed_page": null
+    },
+    {
+     "name": "Ontario",
+     "mi": 27.8,
+     "page": 5,
+     "leaf": 521,
+     "printed_page": null
+    },
+    {
+     "name": "Los Angeles",
+     "mi": 67.8,
+     "page": 5,
+     "leaf": 521,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "470",
+   "origin": "Los Angeles",
+   "destination": "San Diego, Cal.",
+   "total_mi": 182.9,
+   "reverse_route": "548",
+   "surface": "Via Pomona, Riverside, Elsinore and Escondido. Oiled macadam to Pomona, concrete to a point 5 miles south of Temecula, gravelly dirt to Camp Kearny forks, concrete to Oldtown, dirt to San Diego. Summary: 65 miles concrete; 34 miles oiled macadam; 64 miles good graded gravelly dirt.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Los Angeles",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 521,
+     "printed_page": null
+    },
+    {
+     "name": "Savanna",
+     "mi": 12.6,
+     "page": 6,
+     "leaf": 522,
+     "printed_page": null
+    },
+    {
+     "name": "El Monte",
+     "mi": 13.9,
+     "page": 6,
+     "leaf": 522,
+     "printed_page": null
+    },
+    {
+     "name": "Puente",
+     "mi": 20.1,
+     "page": 6,
+     "leaf": 522,
+     "printed_page": null
+    },
+    {
+     "name": "Spadra",
+     "mi": 30.2,
+     "page": 6,
+     "leaf": 522,
+     "printed_page": null
+    },
+    {
+     "name": "Pomona",
+     "mi": 33.9,
+     "page": 6,
+     "leaf": 522,
+     "printed_page": null
+    },
+    {
+     "name": "Ontario",
+     "mi": 40.0,
+     "page": 6,
+     "leaf": 522,
+     "printed_page": null
+    },
+    {
+     "name": "Wineville",
+     "mi": 48.2,
+     "page": 8,
+     "leaf": 524,
+     "printed_page": null
+    },
+    {
+     "name": "Riverside",
+     "mi": 57.7,
+     "page": 8,
+     "leaf": 524,
+     "printed_page": null
+    },
+    {
+     "name": "Perris",
+     "mi": 75.6,
+     "page": 8,
+     "leaf": 524,
+     "printed_page": null
+    },
+    {
+     "name": "Elsinore",
+     "mi": 87.3,
+     "page": 8,
+     "leaf": 524,
+     "printed_page": null
+    },
+    {
+     "name": "Wildomar",
+     "mi": 93.8,
+     "page": 8,
+     "leaf": 524,
+     "printed_page": null
+    },
+    {
+     "name": "Murrietta",
+     "mi": 98.7,
+     "page": 8,
+     "leaf": 524,
+     "printed_page": null
+    },
+    {
+     "name": "Temecula",
+     "mi": 105.2,
+     "page": 8,
+     "leaf": 524,
+     "printed_page": null
+    },
+    {
+     "name": "Fall Brook",
+     "mi": 120.1,
+     "page": 9,
+     "leaf": 525,
+     "printed_page": null
+    },
+    {
+     "name": "Bonsall",
+     "mi": 127.6,
+     "page": 9,
+     "leaf": 525,
+     "printed_page": null
+    },
+    {
+     "name": "San Marcos",
+     "mi": 141.2,
+     "page": 9,
+     "leaf": 525,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
