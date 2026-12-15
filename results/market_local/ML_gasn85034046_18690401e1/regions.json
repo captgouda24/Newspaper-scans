@@ -1,0 +1,131 @@
+{
+ "issue": "ML_gasn85034046_18690401e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4970,
+   "ocr_real_words": 0.667,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.656,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5593,
+   "ocr_real_words": 0.756,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.75,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5710,
+   "ocr_real_words": 0.674,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.664,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7865,
+   "ocr_real_words": 0.584,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.573,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn85034046_18690401_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.023,
+    0.733,
+    0.257,
+    0.892
+   ],
+   "ocr_hint": "\u2018The following are tho quotations at\nwhich the articles \u201cmentioned below are\nselling at to-day, the 25th)\nButter, 80; chickens, Salt, $2.60; Ba- re} Ne ng, dise",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn85034046",
+  "source_title_id": "sn85034046",
+  "source_title": "North Georgia citizen.",
+  "town": "Dalton",
+  "state": "Georgia",
+  "source_issue": "Pga_sn85034046e1_18690401",
+  "source_shard": "20261214-144912_00072",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gua_ngc1869_ver01%2Fdata%2Fngc1869_1869-04-01_1%2F0003.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn85034046",
+  "county": "Whitfield",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn85034046/1869-04-01/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00192,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4,
+   8,
+   10
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
