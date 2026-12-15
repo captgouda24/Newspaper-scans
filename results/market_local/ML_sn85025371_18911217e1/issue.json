@@ -1,0 +1,95 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85025371_18911217e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.5,
+    0.695,
+    0.605,
+    0.72
+   ],
+   "distant": false,
+   "heading": null,
+   "market_place": null,
+   "date_text": "this week",
+   "source_text": null,
+   "note": "Untitled paragraph: The following prices are being paid for country produce at this place this week",
+   "rows": [
+    {
+     "section": "prices being paid for country produce",
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": "20 cents",
+     "per_text": "per lb.",
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": "prices being paid for country produce",
+     "commodity_text": "eggs",
+     "grade_text": null,
+     "price_text": "25 cents",
+     "per_text": "per dozen",
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": "prices being paid for country produce",
+     "commodity_text": "chickens",
+     "grade_text": null,
+     "price_text": "9 cents",
+     "per_text": "per lb.",
+     "side": "buying",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Berryville",
+    "state": "VA",
+    "lat": 39.152586,
+    "lon": -77.981924,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.385,
+    0.575,
+    0.495,
+    0.615
+   ],
+   "distant": true,
+   "heading": null,
+   "market_place": "Baltimore",
+   "date_text": null,
+   "source_text": null,
+   "note": "Short news item: Wheat in Baltimore reported steady at 203 cents for No. 2; corn 48 to 59 cents per bushel; no change in hogs",
+   "rows": [],
+   "place": {
+    "place": "Baltimore",
+    "state": "MD",
+    "lat": 39.2903848,
+    "lon": -76.6121893,
+    "miles": 73.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Baltimore wheat item prints '203 cents' (probably a misprint for 103); noted as distant wire item. Rest of examined area is farm/real estate listings (Snyder & Crown) and ads."
+}
