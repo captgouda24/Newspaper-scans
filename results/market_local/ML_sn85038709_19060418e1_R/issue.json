@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85038709_19060418e1_R",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: zoom fetch of the only flagged region (p7 box 0.107,0.107,0.299,0.212, OCR 'PRODUCE COMPANY / WANT TO BUY', likely a produce dealer's buying list) failed: loc.gov returned HTTP 429 on every retry and the fetch was killed after 10 min. No image was seen, so no rows were transcribed. Reread this issue once loc.gov stops rate-limiting."
+}

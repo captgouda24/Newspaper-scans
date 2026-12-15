@@ -1,0 +1,11 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85042002_18561114e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": []
+ },
+ "notes": "INCOMPLETE - NOT READ: zoom fetch of the only flagged region (p3, box 0.689,0.096,0.98,0.26) failed: loc.gov returned HTTP 429 on every retry and the fetch was killed at its time limit. No image was seen, so nothing was transcribed. The OCR hint shows 'Baltimore Markets' and 'Charleston Markets'. Washington is within about 50 miles of Baltimore, so that report should be transcribed in full, and Charleston is not an exception city. Re-queue this issue and read it again."
+}
