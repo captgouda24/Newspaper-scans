@@ -1,0 +1,114 @@
+{
+ "issue": "ML_sn85033133_18721217e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7979,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_idlewild_ver01:data:sn85033133:00514159373:1872121701:0602"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8711,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.898,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_idlewild_ver01:data:sn85033133:00514159373:1872121701:0603"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7649,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.864,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_idlewild_ver01:data:sn85033133:00514159373:1872121701:0604"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6515,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.876,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_idlewild_ver01:data:sn85033133:00514159373:1872121701:0605"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85033133_18721217_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.256,
+    0.753,
+    0.386,
+    0.99
+   ],
+   "ocr_hint": "Wheat -Leas active and steady at 11.1S I ,' caall ; f 1..-\nseller January.\nCorn\u2014Steady; more active at 3'c ; seller January\nat 31%c.\nOats\u2014Nominal at 24 Sc.\nRye\u2014",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00616,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
