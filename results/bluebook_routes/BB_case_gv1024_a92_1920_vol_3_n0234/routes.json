@@ -1,0 +1,566 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1920_vol_3_n0234",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1920_vol_3",
+ "title": "Official Automobile Blue Book 1920, vol. 3",
+ "year": 1920,
+ "volume": "3",
+ "region": "NJ, PA, MD, DE, DC, VA, WV (minor OH extension routes)",
+ "leaves": [
+  234,
+  235,
+  236,
+  237,
+  238,
+  239,
+  240
+ ],
+ "extra_leaves": [
+  241,
+  242,
+  243
+ ],
+ "none_found": false,
+ "notes": "Route 128 figures rebased after reset at Millville (48.4); Route 128 Pennsville 33.8+48.4=82.2. Route 131 header is on page 8 (EXTRA) and excluded.",
+ "routes": [
+  {
+   "route": "123a",
+   "origin": "Ocean City",
+   "destination": "Ocean View, N. J.",
+   "total_mi": 14.0,
+   "reverse_route": "124a",
+   "surface": "Via Sea Isle City. Gravel roads.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Ocean City",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 234,
+     "printed_page": null
+    },
+    {
+     "name": "Sea Isle City",
+     "mi": 11.2,
+     "page": 1,
+     "leaf": 234,
+     "printed_page": null
+    },
+    {
+     "name": "Ocean View",
+     "mi": 14.0,
+     "page": 1,
+     "leaf": 234,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "124",
+   "origin": "Cape May City",
+   "destination": "Atlantic City, N. J.",
+   "total_mi": 47.0,
+   "reverse_route": "123",
+   "surface": "Via Cape May Court House, Seaville, Ocean City, Somers Point, Longport and Ventnor. First 4.4 miles gravel, 7.6 miles concrete, 15 miles gravel; 1.7 miles concrete, 12.4 miles gravel; balance (5.5 miles) asphalt. Summary: 31.8 miles gravel; 9.3 miles concrete; 5.5 miles asphalt.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cape May City",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 234,
+     "printed_page": null
+    },
+    {
+     "name": "Bennett",
+     "mi": 4.6,
+     "page": 1,
+     "leaf": 234,
+     "printed_page": null
+    },
+    {
+     "name": "Cape May Court House",
+     "mi": 13.0,
+     "page": 1,
+     "leaf": 234,
+     "printed_page": null
+    },
+    {
+     "name": "Clermont",
+     "mi": 19.0,
+     "page": 1,
+     "leaf": 234,
+     "printed_page": null
+    },
+    {
+     "name": "Ocean View",
+     "mi": 21.4,
+     "page": 1,
+     "leaf": 234,
+     "printed_page": null
+    },
+    {
+     "name": "Seaville",
+     "mi": 24.9,
+     "page": 1,
+     "leaf": 234,
+     "printed_page": null
+    },
+    {
+     "name": "Palermo",
+     "mi": 26.0,
+     "page": 1,
+     "leaf": 234,
+     "printed_page": null
+    },
+    {
+     "name": "Mamora",
+     "mi": 29.1,
+     "page": 1,
+     "leaf": 234,
+     "printed_page": null
+    },
+    {
+     "name": "Ocean City",
+     "mi": 33.9,
+     "page": 2,
+     "leaf": 235,
+     "printed_page": null
+    },
+    {
+     "name": "Somers Point",
+     "mi": 36.3,
+     "page": 2,
+     "leaf": 235,
+     "printed_page": null
+    },
+    {
+     "name": "Loganport",
+     "mi": 40.6,
+     "page": 2,
+     "leaf": 235,
+     "printed_page": null
+    },
+    {
+     "name": "Ventnor",
+     "mi": 44.2,
+     "page": 2,
+     "leaf": 235,
+     "printed_page": null
+    },
+    {
+     "name": "Atlantic City",
+     "mi": 47.0,
+     "page": 2,
+     "leaf": 235,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "124a",
+   "origin": "Ocean View",
+   "destination": "Ocean City, N. J.",
+   "total_mi": 14.0,
+   "reverse_route": "123a",
+   "surface": "Via Sea Isle City. Gravel roads.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Ocean View",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 235,
+     "printed_page": null
+    },
+    {
+     "name": "Sea Isle City",
+     "mi": 2.8,
+     "page": 2,
+     "leaf": 235,
+     "printed_page": null
+    },
+    {
+     "name": "Ocean City",
+     "mi": 14.0,
+     "page": 2,
+     "leaf": 235,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "124b",
+   "origin": "Ocean City",
+   "destination": "Pleasantville, N. J.",
+   "total_mi": 9.4,
+   "reverse_route": "15a",
+   "surface": "Macadam and gravel. Connecting at Pleasantville with Route 101 to New York City.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Ocean City",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 235,
+     "printed_page": null
+    },
+    {
+     "name": "Somers Point",
+     "mi": 2.6,
+     "page": 2,
+     "leaf": 235,
+     "printed_page": null
+    },
+    {
+     "name": "Linwood",
+     "mi": 5.7,
+     "page": 2,
+     "leaf": 235,
+     "printed_page": null
+    },
+    {
+     "name": "Pleasantville",
+     "mi": 9.4,
+     "page": 2,
+     "leaf": 235,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "126",
+   "origin": "Cape May City",
+   "destination": "Egg Harbor City, N. J.",
+   "total_mi": 51.1,
+   "reverse_route": "176",
+   "surface": "Via Cape May Court House, Seaville and Mays Landing. First 4.4 miles gravel; then 7.6 miles concrete; balance gravel. Summary: 43.5 miles gravel; 7.6 miles concrete.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cape May City",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 235,
+     "printed_page": null
+    },
+    {
+     "name": "Seaville",
+     "mi": 24.2,
+     "page": 2,
+     "leaf": 235,
+     "printed_page": null
+    },
+    {
+     "name": "Tuckahoe",
+     "mi": 31.3,
+     "page": 3,
+     "leaf": 236,
+     "printed_page": null
+    },
+    {
+     "name": "Mays Landing",
+     "mi": 43.9,
+     "page": 3,
+     "leaf": 236,
+     "printed_page": null
+    },
+    {
+     "name": "Egg Harbor City",
+     "mi": 51.1,
+     "page": 3,
+     "leaf": 236,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "127",
+   "origin": "Cape May City, N. J.",
+   "destination": "Philadelphia, Pa.",
+   "total_mi": 87.2,
+   "reverse_route": "178",
+   "surface": "Via Vineland, Millville, Malaga and Glassboro. New Jersey state gravel to Glassboro; balance macadam. Thru slightly rolling agricultural and prairie country.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cape May City",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 236,
+     "printed_page": null
+    },
+    {
+     "name": "Fishing Creek",
+     "mi": 6.0,
+     "page": 3,
+     "leaf": 236,
+     "printed_page": null
+    },
+    {
+     "name": "Green Creek",
+     "mi": 10.6,
+     "page": 3,
+     "leaf": 236,
+     "printed_page": null
+    },
+    {
+     "name": "Diaz Creek",
+     "mi": 14.1,
+     "page": 3,
+     "leaf": 236,
+     "printed_page": null
+    },
+    {
+     "name": "Goshen",
+     "mi": 17.9,
+     "page": 3,
+     "leaf": 236,
+     "printed_page": null
+    },
+    {
+     "name": "St. Dennis",
+     "mi": 20.8,
+     "page": 3,
+     "leaf": 236,
+     "printed_page": null
+    },
+    {
+     "name": "Dennisville",
+     "mi": 22.3,
+     "page": 3,
+     "leaf": 236,
+     "printed_page": null
+    },
+    {
+     "name": "Woodbine",
+     "mi": 26.2,
+     "page": 3,
+     "leaf": 236,
+     "printed_page": null
+    },
+    {
+     "name": "Port Elizabeth",
+     "mi": 42.0,
+     "page": 3,
+     "leaf": 236,
+     "printed_page": null
+    },
+    {
+     "name": "Millville",
+     "mi": 48.4,
+     "page": 3,
+     "leaf": 236,
+     "printed_page": null
+    },
+    {
+     "name": "Vineland",
+     "mi": 55.0,
+     "page": 4,
+     "leaf": 237,
+     "printed_page": null
+    },
+    {
+     "name": "Pleasantville",
+     "mi": 59.1,
+     "page": 4,
+     "leaf": 237,
+     "printed_page": null
+    },
+    {
+     "name": "Malaga",
+     "mi": 61.1,
+     "page": 4,
+     "leaf": 237,
+     "printed_page": null
+    },
+    {
+     "name": "Philadelphia, Pa.",
+     "mi": 87.2,
+     "page": 4,
+     "leaf": 237,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "128",
+   "origin": "Cape May City, N. J.",
+   "destination": "Wilmington, Del.",
+   "total_mi": 90.2,
+   "reverse_route": "789",
+   "surface": "Via Woodbine, Port Elizabeth, Millville, Bridgeton, Quinton, Salem, Penns Grove and ferry to Wilmington. First 48.3 miles gravel, then 0.6 miles brick, 15.4 miles gravel and shell, 1 mile concrete; balance 4.6 miles macadam and pavement. Summary: 6.1 miles macadam; 2.0 miles concrete and brick; 82.3 miles gravel.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cape May City",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 237,
+     "printed_page": null
+    },
+    {
+     "name": "Millville",
+     "mi": 48.4,
+     "page": 4,
+     "printed_mi": 0.0,
+     "note": "reset",
+     "leaf": 237,
+     "printed_page": null
+    },
+    {
+     "name": "Bridgeton",
+     "mi": 59.1,
+     "page": 4,
+     "printed_mi": 10.7,
+     "note": "reset",
+     "leaf": 237,
+     "printed_page": null
+    },
+    {
+     "name": "Shiloh",
+     "mi": 63.3,
+     "page": 4,
+     "printed_mi": 14.9,
+     "note": "reset",
+     "leaf": 237,
+     "printed_page": null
+    },
+    {
+     "name": "Quinton",
+     "mi": 72.3,
+     "page": 4,
+     "printed_mi": 23.9,
+     "note": "reset",
+     "leaf": 237,
+     "printed_page": null
+    },
+    {
+     "name": "Salem",
+     "mi": 75.6,
+     "page": 4,
+     "printed_mi": 27.2,
+     "note": "reset",
+     "leaf": 237,
+     "printed_page": null
+    },
+    {
+     "name": "Pennsville",
+     "mi": 82.2,
+     "page": 5,
+     "printed_mi": 33.8,
+     "note": "reset",
+     "leaf": 238,
+     "printed_page": null
+    },
+    {
+     "name": "Penns Grove",
+     "mi": 88.5,
+     "page": 5,
+     "printed_mi": 40.1,
+     "note": "reset",
+     "leaf": 238,
+     "printed_page": null
+    },
+    {
+     "name": "Wilmington, Del.",
+     "mi": 90.2,
+     "page": 5,
+     "printed_mi": 41.8,
+     "note": "reset",
+     "leaf": 238,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "129",
+   "origin": "Salem, N. J.",
+   "destination": "Philadelphia, Pa.",
+   "total_mi": 36.8,
+   "reverse_route": "180",
+   "surface": "Via Woodstown, Mullica Hill, Woodbury, Westville, Gloucester and the Camden ferry. Macadam and shell roads practically all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Salem",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 238,
+     "printed_page": null
+    },
+    {
+     "name": "Woodstown",
+     "mi": 9.9,
+     "page": 5,
+     "leaf": 238,
+     "printed_page": null
+    },
+    {
+     "name": "Masonville",
+     "mi": 14.3,
+     "page": 5,
+     "leaf": 238,
+     "printed_page": null
+    },
+    {
+     "name": "Mullica Hill",
+     "mi": 18.3,
+     "page": 5,
+     "leaf": 238,
+     "printed_page": null
+    },
+    {
+     "name": "Jefferson",
+     "mi": 20.6,
+     "page": 5,
+     "leaf": 238,
+     "printed_page": null
+    },
+    {
+     "name": "Mantua",
+     "mi": 23.4,
+     "page": 5,
+     "leaf": 238,
+     "printed_page": null
+    },
+    {
+     "name": "Woodbury",
+     "mi": 26.9,
+     "page": 5,
+     "leaf": 238,
+     "printed_page": null
+    },
+    {
+     "name": "Westville",
+     "mi": 29.6,
+     "page": 5,
+     "leaf": 238,
+     "printed_page": null
+    },
+    {
+     "name": "Gloucester",
+     "mi": 31.0,
+     "page": 5,
+     "leaf": 238,
+     "printed_page": null
+    },
+    {
+     "name": "Camden, N. J.",
+     "mi": 34.8,
+     "page": 5,
+     "leaf": 238,
+     "printed_page": null
+    },
+    {
+     "name": "Philadelphia, Pa.",
+     "mi": 36.8,
+     "page": 5,
+     "leaf": 238,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
