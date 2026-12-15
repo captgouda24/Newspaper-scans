@@ -1,0 +1,85 @@
+{
+ "issue": "ML_sn84026789_18660620e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": false,
+   "note": "issue lookup on loc.gov failed, so the page image could not be identified; wait a few minutes and fetch again (do not guess the image address)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": false,
+   "note": "issue lookup on loc.gov failed, so the page image could not be identified; wait a few minutes and fetch again (do not guess the image address)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7461,
+   "ocr_real_words": 0.705,
+   "ocr_clean": 0.876,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.631,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4863,
+   "ocr_real_words": 0.773,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.743,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84026789_18660620_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.288,
+    0.026,
+    0.581,
+    0.214
+   ],
+   "ocr_hint": "Apples, (green,) per bush ?2 00\nBeef per lb:. . . .U*. . . . ?. ; 10 to'12.'-Jc Will ITIACTK'F. P? THE COUI.TS OF KANAWHA\nBeans per bush $2 00 to $2 5U\nButter j",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [
+  1,
+  2
+ ],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00193,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
