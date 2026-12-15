@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn85038088_18780926e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9718,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.947,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028897:1878092601:0476"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7345,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.933,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028897:1878092601:0477"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8052,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028897:1878092601:0478"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 11146,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_laing_ver02:data:sn85038088:00296028897:1878092601:0479"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "sn85038088_18780926_e1_s04",
+    "box": [
+     0.604,
+     0.605,
+     0.844,
+     0.958
+    ],
+    "ocr_hint": "CINCINNATI. Flour Patent, S67; spring,\n$6; winter family, i4 255 60; extra, S3 7S(ii4;\nsuperfine, S2 8S4 40; low grades, 2 2532 5o.\nKve, 83 203 2o. Grain Wheat,",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00628,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
