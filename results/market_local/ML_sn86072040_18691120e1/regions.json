@@ -1,0 +1,102 @@
+{
+ "issue": "ML_sn86072040_18691120e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4969,
+   "ocr_real_words": 0.826,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.825,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5841,
+   "ocr_real_words": 0.855,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.856,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5683,
+   "ocr_real_words": 0.792,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.077,
+   "ocr_q": 0.772,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4969,
+   "ocr_real_words": 0.744,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.737,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn86072040_18691120_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.298,
+    0.206,
+    0.431,
+    0.344
+   ],
+   "ocr_hint": "8\u2018 PRODUCE?\nTaken II Exchange to: 600\u2018.\nI'o rams.\n, THE EIGIIIBT PRICE IN\n18\u2018 C A S E a\nWheat, Barley, Oats and Bean:",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00364,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn84024718_18581116e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9767,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_loons_ver01:data:sn84024718:00414183773:1858111601:0167"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9940,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.903,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_loons_ver01:data:sn84024718:00414183773:1858111601:0168"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 11537,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.858,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_loons_ver01:data:sn84024718:00414183773:1858111601:0169"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11059,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_loons_ver01:data:sn84024718:00414183773:1858111601:0170"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84024718_18581116_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.03,
+    0.388,
+    0.18,
+    0.603
+   ],
+   "ocr_hint": "Wheat\u2014#1.4G@#1 .50 for Extra prime. Interior\nparcels 20 to 30 aud 40 cents less.\nCorn\u20147 'c|J300. Market better supplied.\nRye \u201475c@t>0c.\nBijtte k\u201416c@25c.\nLard\u2014U",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00632,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

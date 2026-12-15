@@ -1,0 +1,67 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84027101_19071210e1_R",
+ "pages_checked": [
+  10
+ ],
+ "reports": [
+  {
+   "page_seq": 10,
+   "bbox": [
+    0.37,
+    0.62,
+    0.53,
+    0.72
+   ],
+   "distant": true,
+   "heading": "Chicago",
+   "market_place": "Chicago",
+   "date_text": "9. Dez.",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 161.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 10,
+   "bbox": [
+    0.37,
+    0.72,
+    0.53,
+    0.88
+   ],
+   "distant": true,
+   "heading": "Omaha",
+   "market_place": "Omaha",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Omaha",
+    "state": "NE",
+    "lat": 41.2586096,
+    "lon": -95.937792,
+    "miles": 284.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The Marktberichte column on page 10 (Dubuque, 9. Dez., about x 0.37-0.53, y 0.43-0.62) is too small to read at this size, so it is not transcribed. Other pages contain no market reports."
+}

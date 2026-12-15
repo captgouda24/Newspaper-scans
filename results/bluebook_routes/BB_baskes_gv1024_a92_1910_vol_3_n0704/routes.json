@@ -1,0 +1,493 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_baskes_gv1024_a92_1910_vol_3_n0704",
+ "type": "bluebook_routes",
+ "archive_id": "baskes_gv1024_a92_1910_vol_3",
+ "title": "Official Automobile Blue Book 1910, vol. 3",
+ "year": 1910,
+ "volume": "3",
+ "region": "NJ, PA, DE, MD and the South (minor OH extension routes)",
+ "leaves": [
+  704,
+  705,
+  706,
+  707,
+  708,
+  709
+ ],
+ "extra_leaves": [
+  710,
+  711,
+  712
+ ],
+ "none_found": false,
+ "notes": "Route 559: the text prints Hagerstown at 67 miles although the header says 60.7. Route 561 has no total miles in header; Gormania and Net Lake Park figures were printed relative to Keyser/Gormania and were summed. Route 563: running directions end at Romney (28.0 m); the book says directions for the balance of the way to Winchester were not compiled, so the route is marked incomplete. Route 570 continues past page 9 (last entry 154.8, Tollgate No. 14).",
+ "routes": [
+  {
+   "route": "557",
+   "origin": "Cumberland",
+   "destination": "Bedford, Pa.",
+   "total_mi": 30.0,
+   "reverse_route": "443",
+   "surface": "The Pennsylvania line is only 6 miles distant from Cumberland, and Bedford 24 miles beyond that point. While the country is hilly, the road via Centerville is in excellent condition throughout. General notes and approximate distances only.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cumberland",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 704,
+     "printed_page": null
+    },
+    {
+     "name": "Centerville",
+     "mi": 15.0,
+     "page": 1,
+     "leaf": 704,
+     "printed_page": null
+    },
+    {
+     "name": "Bedford Springs",
+     "mi": 29.0,
+     "page": 1,
+     "leaf": 704,
+     "printed_page": null
+    },
+    {
+     "name": "Bedford",
+     "mi": 30.0,
+     "page": 1,
+     "leaf": 704,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "559",
+   "origin": "Cumberland",
+   "destination": "Hagerstown, Md.",
+   "total_mi": 60.7,
+   "reverse_route": "",
+   "surface": "From Center and Baltimore Sts., business center of Cumberland, go direct east on main thorofare—Baltimore St.—to very dangerous grade-crossing of B. & O. RR. After this crossing, same road becomes Baltimore Ave., to City Line; then the Turnpike—no toll. Pike is direct and mostly in good condition; most of the grades may be taken at fair speed to",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cumberland",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 705,
+     "printed_page": null
+    },
+    {
+     "name": "Flintstone",
+     "mi": 13.0,
+     "page": 2,
+     "leaf": 705,
+     "printed_page": null
+    },
+    {
+     "name": "Piney Grove",
+     "mi": 26.0,
+     "page": 2,
+     "leaf": 705,
+     "printed_page": null
+    },
+    {
+     "name": "Hancock",
+     "mi": 40.0,
+     "page": 2,
+     "leaf": 705,
+     "printed_page": null
+    },
+    {
+     "name": "Millstone",
+     "mi": 45.5,
+     "page": 2,
+     "leaf": 705,
+     "printed_page": null
+    },
+    {
+     "name": "Indian Spring",
+     "mi": 51.5,
+     "page": 2,
+     "leaf": 705,
+     "printed_page": null
+    },
+    {
+     "name": "Fairview",
+     "mi": 54.5,
+     "page": 2,
+     "leaf": 705,
+     "printed_page": null
+    },
+    {
+     "name": "Clear Spring",
+     "mi": 56.5,
+     "page": 2,
+     "leaf": 705,
+     "printed_page": null
+    },
+    {
+     "name": "Shady Bower",
+     "mi": null,
+     "page": 2,
+     "leaf": 705,
+     "printed_page": null
+    },
+    {
+     "name": "Sprickler",
+     "mi": null,
+     "page": 2,
+     "leaf": 705,
+     "printed_page": null
+    },
+    {
+     "name": "Conocochegue",
+     "mi": null,
+     "page": 2,
+     "leaf": 705,
+     "printed_page": null
+    },
+    {
+     "name": "Huyett",
+     "mi": null,
+     "page": 2,
+     "leaf": 705,
+     "printed_page": null
+    },
+    {
+     "name": "Hagerstown",
+     "mi": 67.0,
+     "note": "book prints 67 miles in text; header says 60.7",
+     "page": 2,
+     "leaf": 705,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "561",
+   "origin": "Cumberland",
+   "destination": "Piedmont, W. Va., and Oakland, Md.",
+   "total_mi": null,
+   "reverse_route": "",
+   "surface": "Via Keyser and the New Creek Road to the Northwestern Turnpike, which is followed to Gormania, thence across to either Oakland or Deer Park. A contributed route—not covered by the Blue Book car.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cumberland",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 705,
+     "printed_page": null
+    },
+    {
+     "name": "Brady",
+     "mi": 6.0,
+     "page": 2,
+     "leaf": 705,
+     "printed_page": null
+    },
+    {
+     "name": "Rawlings",
+     "mi": 12.0,
+     "page": 2,
+     "leaf": 705,
+     "printed_page": null
+    },
+    {
+     "name": "Keyser",
+     "mi": 23.0,
+     "page": 2,
+     "leaf": 705,
+     "printed_page": null
+    },
+    {
+     "name": "Gormania",
+     "mi": 51.5,
+     "printed_mi": 28.5,
+     "note": "rebased",
+     "page": 2,
+     "leaf": 705,
+     "printed_page": null
+    },
+    {
+     "name": "Net Lake Park",
+     "mi": 61.6,
+     "printed_mi": 10.1,
+     "note": "rebased",
+     "page": 2,
+     "leaf": 705,
+     "printed_page": null
+    },
+    {
+     "name": "Oakland",
+     "mi": null,
+     "page": 2,
+     "leaf": 705,
+     "printed_page": null
+    },
+    {
+     "name": "Deer Park",
+     "mi": null,
+     "page": 2,
+     "leaf": 705,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "563",
+   "origin": "Cumberland, Md.",
+   "destination": "Romney W. Va., and Winchester, Va.",
+   "total_mi": 70.3,
+   "reverse_route": "",
+   "surface": "Through S. Cumberland, Frankfort and Springfield to ROMNEY, where left turn is made into Northwestern Turnpike. A contributed route—not covered personally by the Blue Book car.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Cumberland",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 706,
+     "printed_page": null
+    },
+    {
+     "name": "S. Cumberland",
+     "mi": 1.8,
+     "page": 3,
+     "leaf": 706,
+     "printed_page": null
+    },
+    {
+     "name": "Frankford",
+     "mi": 13.1,
+     "page": 3,
+     "leaf": 706,
+     "printed_page": null
+    },
+    {
+     "name": "Springfield",
+     "mi": 18.9,
+     "page": 3,
+     "leaf": 706,
+     "printed_page": null
+    },
+    {
+     "name": "Wappocoma",
+     "mi": 23.9,
+     "page": 3,
+     "leaf": 706,
+     "printed_page": null
+    },
+    {
+     "name": "Romney",
+     "mi": 28.0,
+     "page": 3,
+     "leaf": 706,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "570",
+   "origin": "Gettysburg, Pa.",
+   "destination": "Staunton, Va.",
+   "total_mi": 179.0,
+   "reverse_route": "580",
+   "surface": "Via Waynesboro, Hagerstown, Antietam, Sharpsburg, Winchester, Middletown and Harrisonburg. Stone road practically all the way through rolling country.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Gettysburg",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 708,
+     "printed_page": null
+    },
+    {
+     "name": "Fairfield",
+     "mi": 8.2,
+     "page": 6,
+     "leaf": 709,
+     "printed_page": null
+    },
+    {
+     "name": "Fountaindale",
+     "mi": 13.0,
+     "page": 6,
+     "leaf": 709,
+     "printed_page": null
+    },
+    {
+     "name": "Charmon",
+     "mi": 15.3,
+     "page": 6,
+     "leaf": 709,
+     "printed_page": null
+    },
+    {
+     "name": "Rouzerville",
+     "mi": 18.8,
+     "page": 6,
+     "leaf": 709,
+     "printed_page": null
+    },
+    {
+     "name": "Waynesboro",
+     "mi": 22.1,
+     "page": 6,
+     "leaf": 709,
+     "printed_page": null
+    },
+    {
+     "name": "Leitersberg",
+     "mi": 27.4,
+     "page": 6,
+     "leaf": 709,
+     "printed_page": null
+    },
+    {
+     "name": "Hagerstown",
+     "mi": 34.2,
+     "page": 6,
+     "leaf": 709,
+     "printed_page": null
+    },
+    {
+     "name": "Tilghmantown",
+     "mi": 42.2,
+     "page": 6,
+     "leaf": 709,
+     "printed_page": null
+    },
+    {
+     "name": "Sharpsburg",
+     "mi": 47.4,
+     "page": 7,
+     "leaf": 710,
+     "printed_page": null
+    },
+    {
+     "name": "Shepherdstown, W. Va.",
+     "mi": 51.3,
+     "page": 7,
+     "leaf": 710,
+     "printed_page": null
+    },
+    {
+     "name": "Halltown",
+     "mi": 59.8,
+     "page": 7,
+     "leaf": 710,
+     "printed_page": null
+    },
+    {
+     "name": "Charlestown",
+     "mi": 63.5,
+     "page": 7,
+     "leaf": 710,
+     "printed_page": null
+    },
+    {
+     "name": "Clifford",
+     "mi": 69.3,
+     "page": 7,
+     "leaf": 710,
+     "printed_page": null
+    },
+    {
+     "name": "Berryville",
+     "mi": 76.1,
+     "page": 7,
+     "leaf": 710,
+     "printed_page": null
+    },
+    {
+     "name": "Winchester",
+     "mi": 86.8,
+     "page": 8,
+     "leaf": 711,
+     "printed_page": null
+    },
+    {
+     "name": "Stephen City",
+     "mi": 94.6,
+     "page": 8,
+     "leaf": 711,
+     "printed_page": null
+    },
+    {
+     "name": "Middletown",
+     "mi": 99.6,
+     "page": 8,
+     "leaf": 711,
+     "printed_page": null
+    },
+    {
+     "name": "Strassburg",
+     "mi": 105.4,
+     "page": 8,
+     "leaf": 711,
+     "printed_page": null
+    },
+    {
+     "name": "Tom's Brook",
+     "mi": 110.8,
+     "page": 8,
+     "leaf": 711,
+     "printed_page": null
+    },
+    {
+     "name": "Maurertown",
+     "mi": 112.4,
+     "page": 8,
+     "leaf": 711,
+     "printed_page": null
+    },
+    {
+     "name": "Woodstock",
+     "mi": 116.6,
+     "page": 9,
+     "leaf": 712,
+     "printed_page": null
+    },
+    {
+     "name": "Edinburg",
+     "mi": 121.9,
+     "page": 9,
+     "leaf": 712,
+     "printed_page": null
+    },
+    {
+     "name": "Mount Jackson",
+     "mi": 129.0,
+     "page": 9,
+     "leaf": 712,
+     "printed_page": null
+    },
+    {
+     "name": "New Market",
+     "mi": 136.0,
+     "page": 9,
+     "leaf": 712,
+     "printed_page": null
+    },
+    {
+     "name": "Lacey Springs",
+     "mi": 144.8,
+     "page": 9,
+     "leaf": 712,
+     "printed_page": null
+    },
+    {
+     "name": "Harrisonburg",
+     "mi": 154.1,
+     "page": 9,
+     "leaf": 712,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
