@@ -1,0 +1,141 @@
+{
+ "issue": "ML_sn85026050_18580806e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7781,
+   "ocr_real_words": 0.79,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.769,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7673,
+   "ocr_real_words": 0.852,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.856,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 7429,
+   "ocr_real_words": 0.711,
+   "ocr_clean": 0.922,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.669,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7525,
+   "ocr_real_words": 0.735,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.707,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026050_18580806_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.036,
+    0.527,
+    0.185,
+    0.668
+   ],
+   "ocr_hint": "CORRECTED WEEKLY.\n-i Wbiat, per bnshel Red 00: While fl.CO\nFlour, per barrel . ........ J .0,00\n1 Coa.v, per bushel, old....... ....... ........o2\n. Corn, in tl",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026050_18580806_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.839,
+    0.354,
+    0.935,
+    0.458
+   ],
+   "ocr_hint": "PRODUCE,\nP. C. it 3. S. DI AN..",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85026050_18580806_e1_s03",
+    "box": [
+     0.039,
+     0.698,
+     0.185,
+     0.866
+    ],
+    "ocr_hint": "at 1,03(41,00 winter red western; 90H97c Mil. Club; 1.10(8,\n1.15 for while western. Rve lietter; sales 50,000 bu at\nHlo for unsound. Corn is firmer; salea nf30,",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00501,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
