@@ -1,0 +1,104 @@
+{
+ "issue": "ML_sn84026522_18690617e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7720,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.805,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8232,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.865,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8055,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6273,
+   "ocr_real_words": 0.842,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.806,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84026522_18690617_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.371,
+    0.468,
+    0.496,
+    0.653
+   ],
+   "ocr_hint": "Thee quotations are by Wholesale, and\ned ordered at the risk of the party ordering.\nTarboro', June 17, ISf.S.\nPras \" - . $ 75 0 90\nOates \" . ' ........\nSides. .",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [
+   4
+  ],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0025,
+  "audit": false,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
