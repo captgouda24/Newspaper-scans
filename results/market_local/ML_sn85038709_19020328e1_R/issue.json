@@ -1,0 +1,89 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85038709_19020328e1_R",
+ "pages_checked": [
+  5
+ ],
+ "reports": [
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.04,
+    0.06,
+    0.31,
+    0.27
+   ],
+   "distant": false,
+   "heading": "WEEKLY QUOTATIONS",
+   "market_place": "Detroit",
+   "date_text": "Subject to daily advances and declines of Detroit Market",
+   "source_text": "Stockbridge Elevator Company, Alma, Michigan",
+   "note": "Oats, corn, rye, and beans prices extend into image 2; clover seed range partly cut",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": "40c",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": null,
+     "price_text": "75c",
+     "per_text": "per 100 pounds",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Rye",
+     "grade_text": null,
+     "price_text": "58c",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Clover Seed",
+     "grade_text": null,
+     "price_text": "$4.25 to $4.50",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Beans",
+     "grade_text": null,
+     "price_text": "$1.00",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Detroit",
+    "state": "MI",
+    "lat": 42.331427,
+    "lon": -83.0457538,
+    "miles": 109.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   3
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "Quotations are the Stockbridge Elevator Co.'s own weekly list (Alma, Michigan) tied to the Detroit market; market_place set to Detroit per the heading text."
+}

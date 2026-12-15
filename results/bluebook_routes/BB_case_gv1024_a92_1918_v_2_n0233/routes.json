@@ -1,0 +1,158 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1918_v_2_n0233",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1918_v_2",
+ "title": "Official Automobile Blue Book 1918, vol. 2",
+ "year": 1918,
+ "volume": "2",
+ "region": "New England",
+ "leaves": [
+  233,
+  234,
+  235,
+  236,
+  237,
+  238
+ ],
+ "extra_leaves": [
+  239,
+  240,
+  241
+ ],
+ "none_found": false,
+ "notes": "Route 118 (New London to New Haven) header is on an earlier page and is omitted. Note (a) Route 118 prints two legs from Branford (Indian Neck 2.1, Pine Orchard 2.8, each restarting at 0.0); header total 4.9 = 2.1 + 2.8, so the second leg is entered as a reset after the first. No surface paragraph or reverse route is printed for Note (a).",
+ "routes": [
+  {
+   "route": "118a",
+   "origin": "Branford",
+   "destination": "Indian Neck and Pine Orchard",
+   "total_mi": 4.9,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Branford",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 233,
+     "printed_page": null
+    },
+    {
+     "name": "Indian Neck",
+     "mi": 2.1,
+     "page": 1,
+     "leaf": 233,
+     "printed_page": null
+    },
+    {
+     "name": "Branford",
+     "mi": 2.1,
+     "printed_mi": 0.0,
+     "note": "reset",
+     "page": 1,
+     "leaf": 233,
+     "printed_page": null
+    },
+    {
+     "name": "Pine Orchard",
+     "mi": 4.9,
+     "printed_mi": 2.8,
+     "note": "reset",
+     "page": 1,
+     "leaf": 233,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "121",
+   "origin": "New London, Conn.",
+   "destination": "New Haven, Conn.",
+   "total_mi": 54.2,
+   "reverse_route": "118",
+   "surface": "All macadam except a few stretches of concrete. A section of the main trunk line between Boston and New York. Thru thickly settled farming country, following the shore of Long Island Sound.",
+   "complete": true,
+   "places": [
+    {
+     "name": "New London",
+     "mi": 0.0,
+     "page": 7,
+     "leaf": 239,
+     "printed_page": null
+    },
+    {
+     "name": "East Lyme",
+     "mi": 7.2,
+     "page": 7,
+     "leaf": 239,
+     "printed_page": null
+    },
+    {
+     "name": "Saybrook",
+     "mi": 19.9,
+     "page": 8,
+     "leaf": 240,
+     "printed_page": null
+    },
+    {
+     "name": "Westbrook",
+     "mi": 24.2,
+     "page": 8,
+     "leaf": 240,
+     "printed_page": null
+    },
+    {
+     "name": "Clinton",
+     "mi": 28.6,
+     "page": 8,
+     "leaf": 240,
+     "printed_page": null
+    },
+    {
+     "name": "Madison",
+     "mi": 32.5,
+     "page": 8,
+     "leaf": 240,
+     "printed_page": null
+    },
+    {
+     "name": "East River",
+     "mi": 34.9,
+     "page": 9,
+     "leaf": 241,
+     "printed_page": null
+    },
+    {
+     "name": "Guilford",
+     "mi": 37.6,
+     "page": 9,
+     "leaf": 241,
+     "printed_page": null
+    },
+    {
+     "name": "Branford",
+     "mi": 46.2,
+     "page": 9,
+     "leaf": 241,
+     "printed_page": null
+    },
+    {
+     "name": "East Haven",
+     "mi": 49.6,
+     "page": 9,
+     "leaf": 241,
+     "printed_page": null
+    },
+    {
+     "name": "New Haven",
+     "mi": 54.2,
+     "page": 9,
+     "leaf": 241,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
