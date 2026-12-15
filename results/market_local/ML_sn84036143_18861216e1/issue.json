@@ -1,0 +1,140 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84036143_18861216e1",
+ "pages_checked": [
+  6,
+  6,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.826,
+    0.615,
+    0.99,
+    0.847
+   ],
+   "distant": true,
+   "heading": "Live Stock.",
+   "market_place": "Chicago",
+   "date_text": "December 8 - December 14",
+   "source_text": null,
+   "note": "Chicago cattle and sheep wire reports; ends with Drovers' Journal cablegram from London (Christmas cattle market)",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 1244.8,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.826,
+    0.851,
+    0.99,
+    0.874
+   ],
+   "distant": true,
+   "heading": "Wool Market.",
+   "market_place": "New York",
+   "date_text": "December 14",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 1923.7,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.826,
+    0.876,
+    0.99,
+    0.908
+   ],
+   "distant": true,
+   "heading": "Wool Sales.",
+   "market_place": "London",
+   "date_text": "December 9",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "London",
+    "state": null,
+    "lat": null,
+    "lon": null,
+    "miles": null,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.185,
+    0.93,
+    0.313,
+    0.962
+   ],
+   "distant": false,
+   "heading": "Sale of Cattle.",
+   "market_place": "",
+   "date_text": "yesterday",
+   "source_text": null,
+   "note": "R. S. Hamilton sold to Wm. Brown, of Marysville, 100 head of fat beef cattle; sentence ends at column foot, may continue in next column",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cattle",
+     "grade_text": "steers (fat beef)",
+     "price_text": "$47",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cattle",
+     "grade_text": "cows (fat beef)",
+     "price_text": "$35",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Helena",
+    "state": "MT",
+    "lat": 46.5910708,
+    "lon": -112.0203973,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 6 also has a New York 'Dry Goods' wire item (cotton goods prices advanced 2½ cents), not a produce market; skipped. Cattle sale prices presumably per head."
+}
