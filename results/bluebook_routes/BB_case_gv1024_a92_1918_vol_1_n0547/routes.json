@@ -1,0 +1,464 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1918_vol_1_n0547",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1918_vol_1",
+ "title": "Official Automobile Blue Book 1918, vol. 1",
+ "year": 1918,
+ "volume": "1",
+ "region": "New York State and Adjacent Canada",
+ "leaves": [
+  547,
+  548,
+  549,
+  550,
+  551,
+  552
+ ],
+ "extra_leaves": [
+  553,
+  554,
+  555
+ ],
+ "none_found": false,
+ "notes": "Note (c) header says 8.9 m. but start mileage 66.9 and end 75.5 give 8.6; 299A note routes share one number, labelled (a)/(b)/(c). Note (b) starts at Inlet 68.5 and is rebased.",
+ "routes": [
+  {
+   "route": "299A(a)",
+   "origin": "Mileage 66.1",
+   "destination": "Big Moose, N. Y.",
+   "total_mi": 5.9,
+   "reverse_route": "",
+   "surface": "Gravel winding through woods.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Mileage 66.1",
+     "mi": 0.0,
+     "page": 1,
+     "note": "start point",
+     "leaf": 547,
+     "printed_page": null
+    },
+    {
+     "name": "Big Moose",
+     "mi": 5.9,
+     "printed_mi": 72.0,
+     "note": "rebased",
+     "page": 1,
+     "leaf": 547,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "299A(b)",
+   "origin": "Inlet",
+   "destination": "Seventh Lake, N. Y.",
+   "total_mi": 2.1,
+   "reverse_route": "",
+   "surface": "Gravel road.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Inlet",
+     "mi": 0.0,
+     "printed_mi": 68.5,
+     "note": "start point",
+     "page": 1,
+     "leaf": 547,
+     "printed_page": null
+    },
+    {
+     "name": "Seventh Lake",
+     "mi": 2.1,
+     "printed_mi": 70.6,
+     "note": "rebased",
+     "page": 1,
+     "leaf": 547,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "299A(c)",
+   "origin": "Mileage 66.9",
+   "destination": "Raquette Lake, N. Y.",
+   "total_mi": 8.9,
+   "reverse_route": "",
+   "surface": "At Raquette Lake boat may be taken to Deerland or Blue Mountain Lake, connecting at the latter point with Route 249 to Chestertown.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Mileage 66.9",
+     "mi": 0.0,
+     "page": 1,
+     "note": "start point",
+     "leaf": 547,
+     "printed_page": null
+    },
+    {
+     "name": "Raquette Lake",
+     "mi": 8.6,
+     "printed_mi": 75.5,
+     "note": "rebased",
+     "page": 1,
+     "leaf": 547,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "299B",
+   "origin": "Inlet",
+   "destination": "Utica, N. Y.",
+   "total_mi": 68.5,
+   "reverse_route": "299A",
+   "surface": "Via Eagle Bay, Old Forge and Alder Creek. Gravel to Old Forge, balance State road. A delightful trip, with excellent scenery of woods and lakes.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Inlet",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 547,
+     "printed_page": null
+    },
+    {
+     "name": "Eagle Bay",
+     "mi": 2.2,
+     "page": 1,
+     "leaf": 547,
+     "printed_page": null
+    },
+    {
+     "name": "Old Forge",
+     "mi": 11.6,
+     "page": 1,
+     "leaf": 547,
+     "printed_page": null
+    },
+    {
+     "name": "Fulton Chain",
+     "mi": 13.5,
+     "page": 2,
+     "leaf": 548,
+     "printed_page": null
+    },
+    {
+     "name": "McKeever",
+     "mi": 22.5,
+     "page": 2,
+     "leaf": 548,
+     "printed_page": null
+    },
+    {
+     "name": "Otter Lake",
+     "mi": 24.2,
+     "page": 2,
+     "leaf": 548,
+     "printed_page": null
+    },
+    {
+     "name": "Forestport",
+     "mi": 37.1,
+     "page": 2,
+     "leaf": 548,
+     "printed_page": null
+    },
+    {
+     "name": "Alder Creek",
+     "mi": 39.0,
+     "page": 2,
+     "leaf": 548,
+     "printed_page": null
+    },
+    {
+     "name": "Utica",
+     "mi": 68.5,
+     "page": 2,
+     "leaf": 548,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "300",
+   "origin": "Utica, N. Y.",
+   "destination": "Antwerp, N. Y.",
+   "total_mi": 90.9,
+   "reverse_route": "387",
+   "surface": "Via Barneveld, Lowville and Carthage. All macadam to 4 miles beyond Carthage, balance dirt.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Utica",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 548,
+     "printed_page": null
+    },
+    {
+     "name": "Lowville",
+     "mi": 59.1,
+     "page": 2,
+     "leaf": 548,
+     "printed_page": null
+    },
+    {
+     "name": "Denmark",
+     "mi": 68.2,
+     "page": 2,
+     "leaf": 548,
+     "printed_page": null
+    },
+    {
+     "name": "Deer River",
+     "mi": 70.4,
+     "page": 2,
+     "leaf": 548,
+     "printed_page": null
+    },
+    {
+     "name": "West Carthage",
+     "mi": 73.3,
+     "page": 2,
+     "leaf": 548,
+     "printed_page": null
+    },
+    {
+     "name": "Carthage",
+     "mi": 74.3,
+     "page": 2,
+     "leaf": 548,
+     "printed_page": null
+    },
+    {
+     "name": "North Wilna",
+     "mi": 83.2,
+     "page": 2,
+     "leaf": 548,
+     "printed_page": null
+    },
+    {
+     "name": "Antwerp",
+     "mi": 90.9,
+     "page": 2,
+     "leaf": 548,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "300A",
+   "origin": "Utica, N. Y.",
+   "destination": "Oswego, N. Y.",
+   "total_mi": 80.8,
+   "reverse_route": "520",
+   "surface": "Via Rome, Camden and Mexico. Macadam to Camden, then dirt to Parish, balance macadam. Shorter than but not so good as via Syracuse, which is all macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Utica",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 548,
+     "printed_page": null
+    },
+    {
+     "name": "Deerfield",
+     "mi": 1.4,
+     "page": 2,
+     "leaf": 548,
+     "printed_page": null
+    },
+    {
+     "name": "Rome",
+     "mi": 16.3,
+     "page": 3,
+     "leaf": 549,
+     "printed_page": null
+    },
+    {
+     "name": "Taberg",
+     "mi": 26.9,
+     "page": 3,
+     "leaf": 549,
+     "printed_page": null
+    },
+    {
+     "name": "Camden",
+     "mi": 34.8,
+     "page": 4,
+     "leaf": 550,
+     "printed_page": null
+    },
+    {
+     "name": "Amboy Center",
+     "mi": 45.3,
+     "page": 4,
+     "leaf": 550,
+     "printed_page": null
+    },
+    {
+     "name": "West Amboy",
+     "mi": 47.8,
+     "page": 4,
+     "leaf": 550,
+     "printed_page": null
+    },
+    {
+     "name": "Parish",
+     "mi": 56.8,
+     "page": 4,
+     "leaf": 550,
+     "printed_page": null
+    },
+    {
+     "name": "Colosse",
+     "mi": 58.8,
+     "page": 4,
+     "leaf": 550,
+     "printed_page": null
+    },
+    {
+     "name": "Maple View",
+     "mi": 61.5,
+     "page": 4,
+     "leaf": 550,
+     "printed_page": null
+    },
+    {
+     "name": "Mexico",
+     "mi": 65.8,
+     "page": 4,
+     "leaf": 550,
+     "printed_page": null
+    },
+    {
+     "name": "New Haven",
+     "mi": 70.6,
+     "page": 4,
+     "leaf": 550,
+     "printed_page": null
+    },
+    {
+     "name": "Scriba",
+     "mi": 76.4,
+     "page": 4,
+     "leaf": 550,
+     "printed_page": null
+    },
+    {
+     "name": "Oswego",
+     "mi": 80.8,
+     "page": 4,
+     "leaf": 550,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "301",
+   "origin": "Oneonta, N. Y.",
+   "destination": "Binghamton, N. Y.",
+   "total_mi": 61.8,
+   "reverse_route": "421",
+   "surface": "Via Unadilla, Bainbridge, Harpursville and Sanitaria Springs, with option Harpursville to Binghamton via Windsor in Note A. All State macadam with two short stretches of gravel.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Oneonta",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 552,
+     "printed_page": null
+    },
+    {
+     "name": "Otego",
+     "mi": 8.2,
+     "page": 6,
+     "leaf": 552,
+     "printed_page": null
+    },
+    {
+     "name": "Wells Bridge",
+     "mi": 12.6,
+     "page": 6,
+     "leaf": 552,
+     "printed_page": null
+    },
+    {
+     "name": "Unadilla",
+     "mi": 18.0,
+     "page": 7,
+     "leaf": 553,
+     "printed_page": null
+    },
+    {
+     "name": "Sidney",
+     "mi": 22.4,
+     "page": 7,
+     "leaf": 553,
+     "printed_page": null
+    },
+    {
+     "name": "Bainbridge",
+     "mi": 28.6,
+     "page": 7,
+     "leaf": 553,
+     "printed_page": null
+    },
+    {
+     "name": "Afton",
+     "mi": 34.4,
+     "page": 7,
+     "leaf": 553,
+     "printed_page": null
+    },
+    {
+     "name": "Nineveh",
+     "mi": 39.7,
+     "page": 7,
+     "leaf": 553,
+     "printed_page": null
+    },
+    {
+     "name": "Harpursville",
+     "mi": 41.5,
+     "page": 7,
+     "leaf": 553,
+     "printed_page": null
+    },
+    {
+     "name": "Belden",
+     "mi": 45.0,
+     "page": 7,
+     "leaf": 553,
+     "printed_page": null
+    },
+    {
+     "name": "Sanitaria Springs",
+     "mi": 50.9,
+     "page": 7,
+     "leaf": 553,
+     "printed_page": null
+    },
+    {
+     "name": "Port Crane",
+     "mi": 54.5,
+     "page": 7,
+     "leaf": 553,
+     "printed_page": null
+    },
+    {
+     "name": "Binghamton",
+     "mi": 61.8,
+     "page": 7,
+     "leaf": 553,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

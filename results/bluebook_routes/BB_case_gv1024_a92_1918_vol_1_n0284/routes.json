@@ -1,0 +1,535 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1918_vol_1_n0284",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1918_vol_1",
+ "title": "Official Automobile Blue Book 1918, vol. 1",
+ "year": 1918,
+ "volume": "1",
+ "region": "New York State and Adjacent Canada",
+ "leaves": [
+  284,
+  285,
+  286,
+  287,
+  288,
+  289
+ ],
+ "extra_leaves": [
+  290,
+  291,
+  292
+ ],
+ "none_found": false,
+ "notes": "Route 108R/109R/111 headers are on pages 2-4; the right edges of some pages are cut off. Ghent is a station-only mention in 109 and omitted there, included in 109R as a main entry.",
+ "routes": [
+  {
+   "route": "107",
+   "origin": "Poughkeepsie",
+   "destination": "Troy, N. Y.",
+   "total_mi": 81.3,
+   "reverse_route": "150",
+   "surface": "Via Rhinebeck, Hudson, Kinderhook and Defreestville. All macadam, concrete and brick. Direct route to Troy, avoiding Albany.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Poughkeepsie",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 284,
+     "printed_page": null
+    },
+    {
+     "name": "Defreestville",
+     "mi": 75.0,
+     "page": 1,
+     "leaf": 284,
+     "printed_page": null
+    },
+    {
+     "name": "Troy",
+     "mi": 81.3,
+     "page": 1,
+     "leaf": 284,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "108",
+   "origin": "Hudson, N. Y.",
+   "destination": "Great Barrington, Mass.",
+   "total_mi": 27.2,
+   "reverse_route": "108R",
+   "surface": "Via Claverack, Craryville, Hillsdale, and S. Egremont. All macadam except 1.6 miles which is gravel. This route traverses a hilly farming country and is the best connection from Hudson River Points, between Albany and Poughkeepsie, to Berkshire Hill Resorts.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Hudson",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 284,
+     "printed_page": null
+    },
+    {
+     "name": "Claverack",
+     "mi": 3.4,
+     "page": 1,
+     "leaf": 284,
+     "printed_page": null
+    },
+    {
+     "name": "Hollowville",
+     "mi": 6.3,
+     "page": 1,
+     "leaf": 284,
+     "printed_page": null
+    },
+    {
+     "name": "Martindale",
+     "mi": 9.7,
+     "page": 2,
+     "leaf": 285,
+     "printed_page": null
+    },
+    {
+     "name": "Craryville",
+     "mi": 13.5,
+     "page": 2,
+     "leaf": 285,
+     "printed_page": null
+    },
+    {
+     "name": "Hillsdale, N. Y.",
+     "mi": 16.6,
+     "page": 2,
+     "leaf": 285,
+     "printed_page": null
+    },
+    {
+     "name": "So. Egremont, Mass.",
+     "mi": 23.5,
+     "page": 2,
+     "leaf": 285,
+     "printed_page": null
+    },
+    {
+     "name": "Great Barrington",
+     "mi": 27.2,
+     "page": 2,
+     "leaf": 285,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "108R",
+   "origin": "Great Barrington, Mass.",
+   "destination": "Hudson, N. Y.",
+   "total_mi": 27.2,
+   "reverse_route": "108",
+   "surface": "Via So. Egremont, Hillsdale, Craryville and Claverack. All macadam except 1.6 miles which is state gravel. This traverses a hilly farming country and is the best connection from Berkshire Hill resorts to points on the Hudson between Albany and Poughkeepsie.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Great Barrington",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 285,
+     "printed_page": null
+    },
+    {
+     "name": "So. Egremont, Mass.",
+     "mi": 3.7,
+     "page": 2,
+     "leaf": 285,
+     "printed_page": null
+    },
+    {
+     "name": "Hillsdale, N. Y.",
+     "mi": 10.6,
+     "page": 2,
+     "leaf": 285,
+     "printed_page": null
+    },
+    {
+     "name": "Craryville",
+     "mi": 13.7,
+     "page": 2,
+     "leaf": 285,
+     "printed_page": null
+    },
+    {
+     "name": "Martindale",
+     "mi": 17.5,
+     "page": 2,
+     "leaf": 285,
+     "printed_page": null
+    },
+    {
+     "name": "Hollowville",
+     "mi": 20.9,
+     "page": 2,
+     "leaf": 285,
+     "printed_page": null
+    },
+    {
+     "name": "Claverack",
+     "mi": 23.8,
+     "page": 2,
+     "leaf": 285,
+     "printed_page": null
+    },
+    {
+     "name": "Hudson",
+     "mi": 27.2,
+     "page": 3,
+     "leaf": 286,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "109",
+   "origin": "Hudson, N. Y.",
+   "destination": "Pittsfield, Mass.",
+   "total_mi": 39.6,
+   "reverse_route": "109R",
+   "surface": "Via Chatham, Canaan, N. Y., and Shaker Village, Mass. Macadam to Chatham; balance dirt road except last 4 miles.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Hudson",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 286,
+     "printed_page": null
+    },
+    {
+     "name": "Claverack",
+     "mi": 3.3,
+     "page": 3,
+     "leaf": 286,
+     "printed_page": null
+    },
+    {
+     "name": "Mellenville",
+     "mi": 7.5,
+     "page": 3,
+     "leaf": 286,
+     "printed_page": null
+    },
+    {
+     "name": "Chatham",
+     "mi": 16.0,
+     "page": 3,
+     "leaf": 286,
+     "printed_page": null
+    },
+    {
+     "name": "E. Chatham",
+     "mi": 21.8,
+     "page": 3,
+     "leaf": 286,
+     "printed_page": null
+    },
+    {
+     "name": "Canaan, N. Y.",
+     "mi": 26.2,
+     "page": 3,
+     "leaf": 286,
+     "printed_page": null
+    },
+    {
+     "name": "Queechy",
+     "mi": 27.4,
+     "page": 3,
+     "leaf": 286,
+     "printed_page": null
+    },
+    {
+     "name": "Shaker Village, Mass.",
+     "mi": 35.0,
+     "page": 3,
+     "leaf": 286,
+     "printed_page": null
+    },
+    {
+     "name": "Pittsfield, Mass.",
+     "mi": 39.6,
+     "page": 3,
+     "leaf": 286,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "109R",
+   "origin": "Pittsfield, Mass.",
+   "destination": "Hudson, N. Y.",
+   "total_mi": 39.6,
+   "reverse_route": "109",
+   "surface": "Via Shaker Village, Mass., Canaan, N. Y., and Chatham. First 4 miles macadam; dirt to Chatham; balance macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Pittsfield",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 286,
+     "printed_page": null
+    },
+    {
+     "name": "Shaker Village, Mass.",
+     "mi": 4.6,
+     "page": 4,
+     "leaf": 287,
+     "printed_page": null
+    },
+    {
+     "name": "Queechy",
+     "mi": 12.2,
+     "page": 4,
+     "leaf": 287,
+     "printed_page": null
+    },
+    {
+     "name": "Canaan, N. Y.",
+     "mi": 13.4,
+     "page": 4,
+     "leaf": 287,
+     "printed_page": null
+    },
+    {
+     "name": "E. Chatham",
+     "mi": 17.8,
+     "page": 4,
+     "leaf": 287,
+     "printed_page": null
+    },
+    {
+     "name": "Chatham",
+     "mi": 23.6,
+     "page": 4,
+     "leaf": 287,
+     "printed_page": null
+    },
+    {
+     "name": "Ghent",
+     "mi": 26.0,
+     "page": 4,
+     "leaf": 287,
+     "printed_page": null
+    },
+    {
+     "name": "Mellenville",
+     "mi": 32.1,
+     "page": 4,
+     "leaf": 287,
+     "printed_page": null
+    },
+    {
+     "name": "Claverack",
+     "mi": 36.2,
+     "page": 4,
+     "leaf": 287,
+     "printed_page": null
+    },
+    {
+     "name": "Hudson",
+     "mi": 39.6,
+     "page": 4,
+     "leaf": 287,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "111",
+   "origin": "Poughkeepsie",
+   "destination": "Kingston, N. Y.",
+   "total_mi": 21.9,
+   "reverse_route": "217",
+   "surface": "Via Hyde Park and Rhinebeck. Practically all macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Poughkeepsie",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 287,
+     "printed_page": null
+    },
+    {
+     "name": "Hyde Park",
+     "mi": 6.1,
+     "page": 4,
+     "leaf": 287,
+     "printed_page": null
+    },
+    {
+     "name": "Staatsburg",
+     "mi": 10.1,
+     "page": 4,
+     "leaf": 287,
+     "printed_page": null
+    },
+    {
+     "name": "Rhinebeck",
+     "mi": 16.1,
+     "page": 4,
+     "leaf": 287,
+     "printed_page": null
+    },
+    {
+     "name": "Kingston",
+     "mi": 21.9,
+     "page": 5,
+     "leaf": 288,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "113",
+   "origin": "Poughkeepsie",
+   "destination": "Ellenville, N. Y.",
+   "total_mi": 31.9,
+   "reverse_route": "166",
+   "surface": "Via New Paltz, Mountain Rest and Napanoch. Macadam to New Paltz, then 10 miles of gravel with some clay; balance macadam. Hilly road with sharp turns and heavy grades. This is the shortest connection between New Paltz and Ellenville. A better, though longer way, would be to take Route 167 to Ellenville. At Mountain Rest a delightful side-trip may be",
+   "complete": true,
+   "places": [
+    {
+     "name": "Poughkeepsie",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 288,
+     "printed_page": null
+    },
+    {
+     "name": "Highland",
+     "mi": 1.5,
+     "page": 5,
+     "leaf": 288,
+     "printed_page": null
+    },
+    {
+     "name": "Lloyd",
+     "mi": 4.6,
+     "page": 5,
+     "leaf": 288,
+     "printed_page": null
+    },
+    {
+     "name": "Ohioville",
+     "mi": 7.6,
+     "page": 5,
+     "leaf": 288,
+     "printed_page": null
+    },
+    {
+     "name": "New Paltz",
+     "mi": 9.4,
+     "page": 5,
+     "leaf": 288,
+     "printed_page": null
+    },
+    {
+     "name": "Mountain Rest",
+     "mi": 13.6,
+     "page": 5,
+     "leaf": 288,
+     "printed_page": null
+    },
+    {
+     "name": "Alligerville",
+     "mi": 17.4,
+     "page": 6,
+     "leaf": 289,
+     "printed_page": null
+    },
+    {
+     "name": "Accord",
+     "mi": 20.9,
+     "page": 6,
+     "leaf": 289,
+     "printed_page": null
+    },
+    {
+     "name": "Kerhonkson",
+     "mi": 24.8,
+     "page": 6,
+     "leaf": 289,
+     "printed_page": null
+    },
+    {
+     "name": "Wawarsing",
+     "mi": 28.3,
+     "page": 6,
+     "leaf": 289,
+     "printed_page": null
+    },
+    {
+     "name": "Napanoch",
+     "mi": 29.9,
+     "page": 6,
+     "leaf": 289,
+     "printed_page": null
+    },
+    {
+     "name": "Ellenville",
+     "mi": 31.9,
+     "page": 6,
+     "leaf": 289,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "116",
+   "origin": "Poughkeepsie",
+   "destination": "Newburgh, N. Y.",
+   "total_mi": 17.2,
+   "reverse_route": "199",
+   "surface": "Via Wappingers Falls, Hughsonville, Beacon and Beacon-Newburgh Ferry. Macadam all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Poughkeepsie",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 289,
+     "printed_page": null
+    },
+    {
+     "name": "Wappingers Falls",
+     "mi": 7.7,
+     "page": 6,
+     "leaf": 289,
+     "printed_page": null
+    },
+    {
+     "name": "Hughsonville",
+     "mi": 9.3,
+     "page": 6,
+     "leaf": 289,
+     "printed_page": null
+    },
+    {
+     "name": "Beacon",
+     "mi": 16.1,
+     "page": 6,
+     "leaf": 289,
+     "printed_page": null
+    },
+    {
+     "name": "Newburgh",
+     "mi": 17.2,
+     "page": 6,
+     "leaf": 289,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
