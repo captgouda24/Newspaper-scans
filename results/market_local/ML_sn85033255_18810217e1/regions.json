@@ -1,0 +1,127 @@
+{
+ "issue": "ML_sn85033255_18810217e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6570,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_galky_ver01:data:sn85033255:00514152391:1881021701:0659"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 12869,
+   "ocr_real_words": 0.959,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.968,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_galky_ver01:data:sn85033255:00514152391:1881021701:0660"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11451,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.936,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_galky_ver01:data:sn85033255:00514152391:1881021701:0661"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9003,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.924,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_galky_ver01:data:sn85033255:00514152391:1881021701:0662"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85033255_18810217_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.65,
+    0.673,
+    0.768,
+    0.865
+   ],
+   "ocr_hint": "jected rejected 70@73. Corn\u2014Active firm and higher;\n37 for seller cash; 37% for seller March; 41% for\nseller May; rejected, 35. Oats\u2014Fairly active\nand a shade h",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85033255_18810217_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.652,
+    0.281,
+    0.769,
+    0.42
+   ],
+   "ocr_hint": "teeth may be some-times corrected by\npulverizing equal parts of tartar and\nsalt, and, after washing the teeth, rub\nthem with this powder. The gums\ncannot be hea",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85033255_18810217_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.548,
+    0.52,
+    0.666,
+    0.704
+   ],
+   "ocr_hint": "Corn Meal, per ,25 lbs., 30\nBeans,, per bu 125\nOnions 75\nCorn, 35\n0at5.........................................\nPotatoes, 45\nEggs, per doz., 20\nButter,Creamery,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   4
+  ],
+  "failed": [
+   3
+  ],
+  "local_pages": [
+   4
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00468,
+  "audit": true,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
