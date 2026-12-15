@@ -1,0 +1,16 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85033637_18600828e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "notes": "NOT READ: no page images available. regions.json says the loc.gov issue lookup failed for all 4 pages (no OCR, no regions, haiku screen failed: image not fetched). The overview fetch required by rule 4 (fetch_page_tiles.py --overview-only) was denied (Bash permission denied in don't-ask mode), so no page was checked. Empty reports does not mean the issue has no market report; release and retry once loc.gov resolves the issue."
+}
