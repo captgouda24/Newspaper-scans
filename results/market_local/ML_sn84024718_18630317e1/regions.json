@@ -1,0 +1,75 @@
+{
+ "issue": "ML_sn84024718_18630317e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 10152,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 9781,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.869,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84024718_18630317_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.687,
+    0.561,
+    0.831,
+    0.778
+   ],
+   "ocr_hint": "BUTTER. Fresh Roll, 1.25_$0 50\nLARD O.SO&O.af.\nBACON s>.75<g,0 8u\nPOTATOES, B.ot'@o.\u00a9u\nCLOVER SEED, 18.0 ,(it : QM\nTIMOTHY, _00\u00ae0.t$0 RICHMOND MARKETS.\nBY W. D.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 2,
+  "regions_added": 0,
+  "cost_usd": 0.00344,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
