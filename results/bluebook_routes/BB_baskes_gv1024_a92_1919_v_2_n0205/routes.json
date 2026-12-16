@@ -1,0 +1,708 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_baskes_gv1024_a92_1919_v_2_n0205",
+ "type": "bluebook_routes",
+ "archive_id": "baskes_gv1024_a92_1919_v_2",
+ "title": "Official Automobile Blue Book 1919, vol. 2",
+ "year": 1919,
+ "volume": "2",
+ "region": "New England",
+ "leaves": [
+  205,
+  206,
+  207,
+  208,
+  209,
+  210,
+  211,
+  212
+ ],
+ "extra_leaves": [
+  213,
+  214,
+  215
+ ],
+ "none_found": false,
+ "notes": "Routes 76 and 78 reset the odometer at Troy and Route 82 resets at Cambridge, so later figures are rebased by adding the reset mileage; Route 86 continues onto page 9.",
+ "routes": [
+  {
+   "route": "76",
+   "origin": "Albany and Troy, N. Y.",
+   "destination": "Bennington, Vt.",
+   "total_mi": 37.7,
+   "reverse_route": "621",
+   "surface": "Via Boyntonville, Hoosick and Old Bennington. Macadam and brick to Hoosick; balance dirt and gravel. The best and most direct way. The most direct way to Troy. Macadam and cobble pavement.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Albany",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 205,
+     "printed_page": null
+    },
+    {
+     "name": "Watervliet",
+     "mi": 6.2,
+     "page": 1,
+     "leaf": 205,
+     "printed_page": null
+    },
+    {
+     "name": "Troy",
+     "mi": 6.7,
+     "page": 1,
+     "leaf": 205,
+     "printed_page": null
+    },
+    {
+     "name": "Center Brunswick",
+     "mi": 11.4,
+     "page": 1,
+     "printed_mi": 4.7,
+     "note": "reset",
+     "leaf": 205,
+     "printed_page": null
+    },
+    {
+     "name": "Raymertown",
+     "mi": 17.4,
+     "page": 1,
+     "printed_mi": 10.7,
+     "note": "reset",
+     "leaf": 205,
+     "printed_page": null
+    },
+    {
+     "name": "Pittstown",
+     "mi": 20.5,
+     "page": 1,
+     "printed_mi": 13.8,
+     "note": "reset",
+     "leaf": 205,
+     "printed_page": null
+    },
+    {
+     "name": "Boyntonville",
+     "mi": 22.7,
+     "page": 1,
+     "printed_mi": 16.0,
+     "note": "reset",
+     "leaf": 205,
+     "printed_page": null
+    },
+    {
+     "name": "Potterhill",
+     "mi": 24.9,
+     "page": 1,
+     "printed_mi": 18.2,
+     "note": "reset",
+     "leaf": 205,
+     "printed_page": null
+    },
+    {
+     "name": "Hoosick, N. Y.",
+     "mi": 30.0,
+     "page": 1,
+     "printed_mi": 23.3,
+     "note": "reset",
+     "leaf": 205,
+     "printed_page": null
+    },
+    {
+     "name": "Old Bennington, Vt.",
+     "mi": 36.8,
+     "page": 1,
+     "printed_mi": 30.1,
+     "note": "reset",
+     "leaf": 205,
+     "printed_page": null
+    },
+    {
+     "name": "Bennington",
+     "mi": 37.7,
+     "page": 1,
+     "printed_mi": 31.0,
+     "note": "reset",
+     "leaf": 205,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "77",
+   "origin": "Troy, N. Y.",
+   "destination": "Bennington, Vt.",
+   "total_mi": 43.6,
+   "reverse_route": "622",
+   "surface": "Via Center Brunswick, Eagle Bridge and North Bennington. State road to the Vermont Line, balance gravel. Longer than Route 76, but a prettier trip, circling, as it does, among the Reservoir System to the northeast of Troy.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Troy",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 205,
+     "printed_page": null
+    },
+    {
+     "name": "Center Brunswick",
+     "mi": 4.7,
+     "page": 2,
+     "leaf": 206,
+     "printed_page": null
+    },
+    {
+     "name": "Raymertown",
+     "mi": 10.7,
+     "page": 2,
+     "leaf": 206,
+     "printed_page": null
+    },
+    {
+     "name": "Valley Falls",
+     "mi": 18.8,
+     "page": 2,
+     "leaf": 206,
+     "printed_page": null
+    },
+    {
+     "name": "Johnsonville",
+     "mi": 21.9,
+     "page": 2,
+     "leaf": 206,
+     "printed_page": null
+    },
+    {
+     "name": "Eagle Bridge",
+     "mi": 29.0,
+     "page": 2,
+     "leaf": 206,
+     "printed_page": null
+    },
+    {
+     "name": "N. Hoosick",
+     "mi": 32.4,
+     "page": 2,
+     "leaf": 206,
+     "printed_page": null
+    },
+    {
+     "name": "Walloomsac, N. Y.",
+     "mi": 33.5,
+     "page": 2,
+     "leaf": 206,
+     "printed_page": null
+    },
+    {
+     "name": "N. Bennington, Vt.",
+     "mi": 38.3,
+     "page": 2,
+     "leaf": 206,
+     "printed_page": null
+    },
+    {
+     "name": "Bennington",
+     "mi": 43.6,
+     "page": 2,
+     "leaf": 206,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "78",
+   "origin": "Albany and Troy, N. Y.",
+   "destination": "Manchester, Vt.",
+   "total_mi": 67.6,
+   "reverse_route": "625",
+   "surface": "Via Loudenville, Newtonville, Lathams Corners, Troy, Eagle Bridge, Johnsonville and Cambridge. Asphalt, macadam, concrete and brick.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Albany",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 206,
+     "printed_page": null
+    },
+    {
+     "name": "Loudenville",
+     "mi": 4.7,
+     "page": 3,
+     "leaf": 207,
+     "printed_page": null
+    },
+    {
+     "name": "Newtonville",
+     "mi": 6.0,
+     "page": 3,
+     "leaf": 207,
+     "printed_page": null
+    },
+    {
+     "name": "Lathams Corners",
+     "mi": 7.8,
+     "page": 3,
+     "leaf": 207,
+     "printed_page": null
+    },
+    {
+     "name": "Watervliet",
+     "mi": 11.0,
+     "page": 3,
+     "leaf": 207,
+     "printed_page": null
+    },
+    {
+     "name": "Troy",
+     "mi": 11.5,
+     "page": 3,
+     "leaf": 207,
+     "printed_page": null
+    },
+    {
+     "name": "Melrose",
+     "mi": 20.4,
+     "page": 3,
+     "printed_mi": 8.9,
+     "note": "reset",
+     "leaf": 207,
+     "printed_page": null
+    },
+    {
+     "name": "Schaghticoke",
+     "mi": 24.9,
+     "page": 3,
+     "printed_mi": 13.4,
+     "note": "reset",
+     "leaf": 207,
+     "printed_page": null
+    },
+    {
+     "name": "Valley Falls",
+     "mi": 27.1,
+     "page": 3,
+     "printed_mi": 15.6,
+     "note": "reset",
+     "leaf": 207,
+     "printed_page": null
+    },
+    {
+     "name": "Johnsonville",
+     "mi": 30.2,
+     "page": 3,
+     "printed_mi": 18.7,
+     "note": "reset",
+     "leaf": 207,
+     "printed_page": null
+    },
+    {
+     "name": "Eagle Bridge",
+     "mi": 37.3,
+     "page": 3,
+     "printed_mi": 25.8,
+     "note": "reset",
+     "leaf": 207,
+     "printed_page": null
+    },
+    {
+     "name": "Cambridge, N. Y.",
+     "mi": 43.3,
+     "page": 3,
+     "printed_mi": 31.8,
+     "note": "reset",
+     "leaf": 207,
+     "printed_page": null
+    },
+    {
+     "name": "Arlington, Vt.",
+     "mi": 59.5,
+     "page": 4,
+     "printed_mi": 48.0,
+     "note": "reset",
+     "leaf": 208,
+     "printed_page": null
+    },
+    {
+     "name": "Manchester",
+     "mi": 67.6,
+     "page": 4,
+     "printed_mi": 56.1,
+     "note": "reset",
+     "leaf": 208,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "82",
+   "origin": "Albany and Troy, N. Y.",
+   "destination": "Rutland, Vt.",
+   "total_mi": 102.2,
+   "reverse_route": "640",
+   "surface": "Via Valley Falls, Eagle Bridge, Cambridge, Granville and Fair Haven. Macadam to Granville; balance gravel. A good connection between these two cities. At mileage 46.2 a side-trip may be taken to Lake Bomoseen.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Albany",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 208,
+     "printed_page": null
+    },
+    {
+     "name": "Cambridge",
+     "mi": 43.3,
+     "page": 4,
+     "leaf": 208,
+     "printed_page": null
+    },
+    {
+     "name": "Salem",
+     "mi": 54.5,
+     "page": 4,
+     "printed_mi": 11.2,
+     "note": "reset",
+     "leaf": 208,
+     "printed_page": null
+    },
+    {
+     "name": "Hebron",
+     "mi": 61.3,
+     "page": 4,
+     "printed_mi": 18.0,
+     "note": "reset",
+     "leaf": 208,
+     "printed_page": null
+    },
+    {
+     "name": "Granville",
+     "mi": 71.8,
+     "page": 4,
+     "printed_mi": 28.5,
+     "note": "reset",
+     "leaf": 208,
+     "printed_page": null
+    },
+    {
+     "name": "Middle Granville",
+     "mi": 73.6,
+     "page": 4,
+     "printed_mi": 30.3,
+     "note": "reset",
+     "leaf": 208,
+     "printed_page": null
+    },
+    {
+     "name": "Raceville, N. Y.",
+     "mi": 76.7,
+     "page": 4,
+     "printed_mi": 33.4,
+     "note": "reset",
+     "leaf": 208,
+     "printed_page": null
+    },
+    {
+     "name": "Poultney, Vt.",
+     "mi": 80.6,
+     "page": 4,
+     "printed_mi": 37.3,
+     "note": "reset",
+     "leaf": 208,
+     "printed_page": null
+    },
+    {
+     "name": "Hampton",
+     "mi": 81.4,
+     "page": 4,
+     "printed_mi": 38.1,
+     "note": "reset",
+     "leaf": 208,
+     "printed_page": null
+    },
+    {
+     "name": "Fair Haven",
+     "mi": 86.2,
+     "page": 5,
+     "printed_mi": 42.9,
+     "note": "reset",
+     "leaf": 209,
+     "printed_page": null
+    },
+    {
+     "name": "Hydeville",
+     "mi": 88.2,
+     "page": 5,
+     "printed_mi": 44.9,
+     "note": "reset",
+     "leaf": 209,
+     "printed_page": null
+    },
+    {
+     "name": "Castleton Corners",
+     "mi": 89.5,
+     "page": 5,
+     "printed_mi": 46.2,
+     "note": "reset",
+     "leaf": 209,
+     "printed_page": null
+    },
+    {
+     "name": "Bomoseen",
+     "mi": 89.5,
+     "page": 5,
+     "printed_mi": 46.2,
+     "note": "reset",
+     "leaf": 209,
+     "printed_page": null
+    },
+    {
+     "name": "Castleton",
+     "mi": 91.2,
+     "page": 5,
+     "printed_mi": 47.9,
+     "note": "reset",
+     "leaf": 209,
+     "printed_page": null
+    },
+    {
+     "name": "W. Rutland",
+     "mi": 98.3,
+     "page": 5,
+     "printed_mi": 55.0,
+     "note": "reset",
+     "leaf": 209,
+     "printed_page": null
+    },
+    {
+     "name": "Rutland",
+     "mi": 102.2,
+     "page": 5,
+     "printed_mi": 58.9,
+     "note": "reset",
+     "leaf": 209,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "84",
+   "origin": "Troy",
+   "destination": "Glens Falls, N. Y.",
+   "total_mi": 49.4,
+   "reverse_route": "643",
+   "surface": "Via Mechanicsville, Schuylerville and Fort Edward. First 30 miles macadam and brick, next 13 miles dirt and gravel; balance State road. A first-class connection, following the Hudson River all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Troy",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 209,
+     "printed_page": null
+    },
+    {
+     "name": "Waterford",
+     "mi": 4.9,
+     "page": 5,
+     "leaf": 209,
+     "printed_page": null
+    },
+    {
+     "name": "Mechanicsville",
+     "mi": 13.2,
+     "page": 6,
+     "leaf": 210,
+     "printed_page": null
+    },
+    {
+     "name": "Stillwater",
+     "mi": 16.4,
+     "page": 6,
+     "leaf": 210,
+     "printed_page": null
+    },
+    {
+     "name": "Bemis Heights",
+     "mi": 19.0,
+     "page": 6,
+     "leaf": 210,
+     "printed_page": null
+    },
+    {
+     "name": "Quaker Springs",
+     "mi": 24.3,
+     "page": 6,
+     "leaf": 210,
+     "printed_page": null
+    },
+    {
+     "name": "Victory",
+     "mi": 29.4,
+     "page": 6,
+     "leaf": 210,
+     "printed_page": null
+    },
+    {
+     "name": "Schuylerville",
+     "mi": 30.5,
+     "page": 6,
+     "leaf": 210,
+     "printed_page": null
+    },
+    {
+     "name": "Northumberland",
+     "mi": 32.6,
+     "page": 6,
+     "leaf": 210,
+     "printed_page": null
+    },
+    {
+     "name": "Fort Miller",
+     "mi": 35.5,
+     "page": 6,
+     "leaf": 210,
+     "printed_page": null
+    },
+    {
+     "name": "Fort Edward",
+     "mi": 43.7,
+     "page": 6,
+     "leaf": 210,
+     "printed_page": null
+    },
+    {
+     "name": "Hudson Falls",
+     "mi": 46.2,
+     "page": 6,
+     "leaf": 210,
+     "printed_page": null
+    },
+    {
+     "name": "Glens Falls",
+     "mi": 49.4,
+     "page": 6,
+     "leaf": 210,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "86",
+   "origin": "Albany",
+   "destination": "Lake George, N. Y.",
+   "total_mi": 67.1,
+   "reverse_route": "644",
+   "surface": "Via Lathams Corners, Cohoes, Waterford, Mechanicsville, Ballston Spa, Saratoga Springs and Glens Falls. All macadam and pavement.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Albany",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 210,
+     "printed_page": null
+    },
+    {
+     "name": "Loudenville",
+     "mi": 4.6,
+     "page": 7,
+     "leaf": 211,
+     "printed_page": null
+    },
+    {
+     "name": "Newtonville",
+     "mi": 6.1,
+     "page": 7,
+     "leaf": 211,
+     "printed_page": null
+    },
+    {
+     "name": "Lathams Corners",
+     "mi": 7.7,
+     "page": 7,
+     "leaf": 211,
+     "printed_page": null
+    },
+    {
+     "name": "Cohoes",
+     "mi": 12.1,
+     "page": 7,
+     "leaf": 211,
+     "printed_page": null
+    },
+    {
+     "name": "Waterford",
+     "mi": 14.0,
+     "page": 8,
+     "leaf": 212,
+     "printed_page": null
+    },
+    {
+     "name": "Mechanicsville",
+     "mi": 22.8,
+     "page": 8,
+     "leaf": 212,
+     "printed_page": null
+    },
+    {
+     "name": "Maltaville",
+     "mi": 28.7,
+     "page": 8,
+     "leaf": 212,
+     "printed_page": null
+    },
+    {
+     "name": "Malta",
+     "mi": 30.9,
+     "page": 8,
+     "leaf": 212,
+     "printed_page": null
+    },
+    {
+     "name": "Saratoga Springs",
+     "mi": 39.0,
+     "page": 8,
+     "leaf": 212,
+     "printed_page": null
+    },
+    {
+     "name": "Wilton",
+     "mi": 46.4,
+     "page": 9,
+     "leaf": 213,
+     "printed_page": null
+    },
+    {
+     "name": "South Glens Falls",
+     "mi": 56.8,
+     "page": 9,
+     "leaf": 213,
+     "printed_page": null
+    },
+    {
+     "name": "Glens Falls",
+     "mi": 57.7,
+     "page": 9,
+     "leaf": 213,
+     "printed_page": null
+    },
+    {
+     "name": "French Mountain",
+     "mi": 63.0,
+     "page": 9,
+     "leaf": 213,
+     "printed_page": null
+    },
+    {
+     "name": "Lake George",
+     "mi": 67.1,
+     "page": 9,
+     "leaf": 213,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
