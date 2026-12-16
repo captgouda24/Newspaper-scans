@@ -1,0 +1,219 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_gasn83026608_18530507e1",
+ "pages_checked": [
+  2
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.31,
+    0.115,
+    0.45,
+    0.14
+   ],
+   "distant": true,
+   "heading": "HAVRE COTTON MARKET",
+   "market_place": "Havre",
+   "date_text": "At Havre on the 18th April",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Havre",
+    "state": null,
+    "lat": null,
+    "lon": null,
+    "miles": null,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.31,
+    0.185,
+    0.45,
+    0.198
+   ],
+   "distant": false,
+   "heading": "Cotton Markets.",
+   "market_place": "Macon",
+   "date_text": "May 6th",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "Extremes",
+     "price_text": "7½ to 10",
+     "per_text": "cents",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Macon",
+    "state": "GA",
+    "lat": 32.8406946,
+    "lon": -83.6324022,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.31,
+    0.198,
+    0.45,
+    0.212
+   ],
+   "distant": false,
+   "heading": "Cotton Markets.",
+   "market_place": "Savannah",
+   "date_text": "May 5",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "4 bales",
+     "price_text": "8",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "102 bales",
+     "price_text": "10",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "15 bales",
+     "price_text": "10¼",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Savannah",
+    "state": "GA",
+    "lat": 32.0835407,
+    "lon": -81.0998342,
+    "miles": 156.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.31,
+    0.212,
+    0.45,
+    0.224
+   ],
+   "distant": false,
+   "heading": "Cotton Markets.",
+   "market_place": "Charleston",
+   "date_text": "May 4",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": null,
+     "price_text": "8¼ to 10½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Charleston",
+    "state": "SC",
+    "lat": 32.7765656,
+    "lon": -79.9309216,
+    "miles": 215.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.31,
+    0.224,
+    0.45,
+    0.234
+   ],
+   "distant": true,
+   "heading": "Cotton Markets.",
+   "market_place": "New York",
+   "date_text": "May 3",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 760.5,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.31,
+    0.234,
+    0.45,
+    0.246
+   ],
+   "distant": true,
+   "heading": "Cotton Markets.",
+   "market_place": "New Orleans",
+   "date_text": "May 2",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New Orleans",
+    "state": "LA",
+    "lat": 29.9546482,
+    "lon": -90.075072,
+    "miles": 429.0,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Cotton Markets paragraph spans y about 0.185-0.246; individual town bboxes approximate. Savannah sales are 121 bales: 4 at 8, 102 at 10, 15 at 10¼."
+}
