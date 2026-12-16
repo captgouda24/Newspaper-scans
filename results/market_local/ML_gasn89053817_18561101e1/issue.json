@@ -1,0 +1,86 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_gasn89053817_18561101e1",
+ "pages_checked": [
+  2
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.78,
+    0.58,
+    0.99,
+    0.62
+   ],
+   "distant": false,
+   "heading": "COMMERCIAL.",
+   "market_place": "Columbus, Georgia",
+   "date_text": "Nov. 1",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "Middlings",
+     "price_text": "10¼",
+     "per_text": "c",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "Strict Middlings",
+     "price_text": "11¼@11½",
+     "per_text": "c",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Columbus",
+    "state": "GA",
+    "lat": 32.4609764,
+    "lon": -84.9877094,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.78,
+    0.6,
+    0.99,
+    0.64
+   ],
+   "distant": true,
+   "heading": "COTTON (New York)",
+   "market_place": "New York",
+   "date_text": "Oct. 30",
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 833.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Columbus cotton figures read from \"10¼c\" (faint) and \"11¼@11c\" printed; second reading uncertain. New York cotton, flour, wheat etc. noted as a wire report only."
+}
