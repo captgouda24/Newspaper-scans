@@ -1,0 +1,124 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1910_v_2_n0311",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1910_v_2",
+ "title": "Official Automobile Blue Book 1910, vol. 2",
+ "year": 1910,
+ "volume": "2",
+ "region": "New England",
+ "leaves": [
+  311,
+  312,
+  313,
+  314,
+  315
+ ],
+ "extra_leaves": [
+  316,
+  317,
+  318
+ ],
+ "none_found": false,
+ "notes": "Route 233 ends at Gloucester (40.0 m, as in the header). After Gloucester the book prints an extension via West Gloucester and Essex to Ipswich (51.6), continuing on Route 231 to Portsmouth (87.4 m); the extension mileage starts at 39.7 and is not a reset. The Route 235 header is on an extra page and is excluded. Note (a), the Cape Ann circuit, is not a headed route and is skipped.",
+ "routes": [
+  {
+   "route": "233",
+   "origin": "Boston, Mass.",
+   "destination": "Gloucester, Mass.",
+   "total_mi": 40.0,
+   "reverse_route": "417",
+   "surface": "Diverging from the foregoing route at Beverly, summer capitol of the Nation, this delightful route follows the famed North Shore through Manchester-by-the-Sea, on excellent macadam, past many magnificent estates. With note giving directions for the picturesque Cape Ann circuit. Extended to Ipswich, this route joins the regular Boston-Portsmouth line, making an agreeable variant to Route No. 231.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Boston",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 311,
+     "printed_page": null
+    },
+    {
+     "name": "Cambridge",
+     "mi": null,
+     "page": 1,
+     "leaf": 311,
+     "printed_page": null
+    },
+    {
+     "name": "Lynn",
+     "mi": null,
+     "page": 1,
+     "leaf": 311,
+     "printed_page": null
+    },
+    {
+     "name": "Salem",
+     "mi": null,
+     "page": 1,
+     "leaf": 311,
+     "printed_page": null
+    },
+    {
+     "name": "Beverly",
+     "mi": 25.4,
+     "page": 1,
+     "leaf": 311,
+     "printed_page": null
+    },
+    {
+     "name": "Beverly Farms",
+     "mi": 30.0,
+     "page": 2,
+     "leaf": 312,
+     "printed_page": null
+    },
+    {
+     "name": "Manchester",
+     "mi": 32.7,
+     "page": 2,
+     "leaf": 312,
+     "printed_page": null
+    },
+    {
+     "name": "Magnolia",
+     "mi": 36.0,
+     "page": 2,
+     "leaf": 312,
+     "printed_page": null
+    },
+    {
+     "name": "Gloucester",
+     "mi": 40.0,
+     "page": 3,
+     "leaf": 313,
+     "printed_page": null
+    },
+    {
+     "name": "West Gloucester",
+     "mi": 42.6,
+     "page": 3,
+     "note": "extension beyond Gloucester",
+     "leaf": 313,
+     "printed_page": null
+    },
+    {
+     "name": "Essex",
+     "mi": 46.2,
+     "page": 3,
+     "note": "extension beyond Gloucester",
+     "leaf": 313,
+     "printed_page": null
+    },
+    {
+     "name": "Ipswich",
+     "mi": 51.6,
+     "page": 5,
+     "note": "extension beyond Gloucester",
+     "leaf": 315,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
