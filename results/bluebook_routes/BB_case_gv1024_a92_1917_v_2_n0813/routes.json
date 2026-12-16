@@ -1,0 +1,509 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1917_v_2_n0813",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1917_v_2",
+ "title": "Official Automobile Blue Book 1917, vol. 2",
+ "year": 1917,
+ "volume": "2",
+ "region": "New England, adjacent Canada and Maritime Provinces",
+ "leaves": [
+  813,
+  814,
+  815,
+  816,
+  817,
+  818
+ ],
+ "extra_leaves": [
+  819,
+  820,
+  821
+ ],
+ "none_found": false,
+ "notes": "Route 501A has a misprinted total 25.8 after 33.3 (not a place). Route 506 mileage jumps at 'Reset odometer' to 102.5 as printed.",
+ "routes": [
+  {
+   "route": "501a",
+   "origin": "Mileage 73.8",
+   "destination": "Soo-Nipi Park Lodge",
+   "total_mi": 3.1,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Mileage 73.8",
+     "mi": 0.0,
+     "page": 1,
+     "note": "start point",
+     "leaf": 813,
+     "printed_page": null
+    },
+    {
+     "name": "Soo-Nipi Park Lodge",
+     "mi": 3.1,
+     "page": 1,
+     "printed_mi": 76.9,
+     "note": "rebased",
+     "leaf": 813,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "501A",
+   "origin": "New London",
+   "destination": "Plymouth, N. H.",
+   "total_mi": 42.1,
+   "reverse_route": "488",
+   "surface": "Via Wilmot Flat, Danbury and Bristol. A beautiful trip with many fine views. Mostly dirt.",
+   "complete": true,
+   "places": [
+    {
+     "name": "New London",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 813,
+     "printed_page": null
+    },
+    {
+     "name": "Elkins",
+     "mi": 3.1,
+     "page": 1,
+     "leaf": 813,
+     "printed_page": null
+    },
+    {
+     "name": "Wilmot Flat",
+     "mi": 5.4,
+     "page": 1,
+     "leaf": 813,
+     "printed_page": null
+    },
+    {
+     "name": "W. Andover",
+     "mi": 8.3,
+     "page": 1,
+     "leaf": 813,
+     "printed_page": null
+    },
+    {
+     "name": "S. Danbury",
+     "mi": 11.1,
+     "page": 1,
+     "leaf": 813,
+     "printed_page": null
+    },
+    {
+     "name": "Danbury",
+     "mi": 14.4,
+     "page": 1,
+     "leaf": 813,
+     "printed_page": null
+    },
+    {
+     "name": "Elmwood Village",
+     "mi": 16.0,
+     "page": 1,
+     "leaf": 813,
+     "printed_page": null
+    },
+    {
+     "name": "Bristol",
+     "mi": 24.5,
+     "page": 1,
+     "leaf": 813,
+     "printed_page": null
+    },
+    {
+     "name": "E. Hebron",
+     "mi": 33.3,
+     "page": 1,
+     "leaf": 813,
+     "printed_page": null
+    },
+    {
+     "name": "Plymouth",
+     "mi": 42.1,
+     "page": 2,
+     "leaf": 814,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "502",
+   "origin": "Manchester",
+   "destination": "Woodstock, Vt.",
+   "total_mi": 61.9,
+   "reverse_route": "479B",
+   "surface": "Via Danby, Wallingford, Plymouth and Bridgewater. Mostly gravel with stretches of State road.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Manchester",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 814,
+     "printed_page": null
+    },
+    {
+     "name": "Wallingford",
+     "mi": 24.0,
+     "page": 2,
+     "leaf": 814,
+     "printed_page": null
+    },
+    {
+     "name": "E. Wallingford",
+     "mi": 29.2,
+     "page": 2,
+     "leaf": 814,
+     "printed_page": null
+    },
+    {
+     "name": "Tyson",
+     "mi": 42.1,
+     "page": 2,
+     "leaf": 814,
+     "printed_page": null
+    },
+    {
+     "name": "Plymouth Union",
+     "mi": 47.5,
+     "page": 2,
+     "leaf": 814,
+     "printed_page": null
+    },
+    {
+     "name": "Plymouth",
+     "mi": 48.5,
+     "page": 2,
+     "leaf": 814,
+     "printed_page": null
+    },
+    {
+     "name": "Bridgewater Corners",
+     "mi": 54.3,
+     "page": 2,
+     "leaf": 814,
+     "printed_page": null
+    },
+    {
+     "name": "Bridgewater",
+     "mi": 55.7,
+     "page": 2,
+     "leaf": 814,
+     "printed_page": null
+    },
+    {
+     "name": "W. Woodstock",
+     "mi": 61.1,
+     "page": 2,
+     "leaf": 814,
+     "printed_page": null
+    },
+    {
+     "name": "Woodstock",
+     "mi": 61.9,
+     "page": 2,
+     "leaf": 814,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "503",
+   "origin": "Manchester",
+   "destination": "Rutland, Vt.",
+   "total_mi": 42.6,
+   "reverse_route": "536",
+   "surface": "An alternate to Route 504, via Dorset, Pawlet and Middletown Springs. Dirt and gravel.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Manchester",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 815,
+     "printed_page": null
+    },
+    {
+     "name": "Manchester Center",
+     "mi": 1.3,
+     "page": 3,
+     "leaf": 815,
+     "printed_page": null
+    },
+    {
+     "name": "S. Dorset",
+     "mi": 5.2,
+     "page": 3,
+     "leaf": 815,
+     "printed_page": null
+    },
+    {
+     "name": "Dorset",
+     "mi": 7.5,
+     "page": 3,
+     "leaf": 815,
+     "printed_page": null
+    },
+    {
+     "name": "East Rupert",
+     "mi": 9.5,
+     "page": 3,
+     "leaf": 815,
+     "printed_page": null
+    },
+    {
+     "name": "Pawlet",
+     "mi": 15.9,
+     "page": 3,
+     "leaf": 815,
+     "printed_page": null
+    },
+    {
+     "name": "Buxton Corners",
+     "mi": 17.2,
+     "page": 3,
+     "leaf": 815,
+     "printed_page": null
+    },
+    {
+     "name": "Middletown Springs",
+     "mi": 27.4,
+     "page": 3,
+     "leaf": 815,
+     "printed_page": null
+    },
+    {
+     "name": "Ira Village",
+     "mi": 34.2,
+     "page": 3,
+     "leaf": 815,
+     "printed_page": null
+    },
+    {
+     "name": "W. Rutland",
+     "mi": 38.6,
+     "page": 3,
+     "leaf": 815,
+     "printed_page": null
+    },
+    {
+     "name": "Rutland",
+     "mi": 42.6,
+     "page": 4,
+     "leaf": 816,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "504",
+   "origin": "Manchester",
+   "destination": "Rutland, Vt.",
+   "total_mi": 34.3,
+   "reverse_route": "537",
+   "surface": "Via East Dorset, Danby and Wallingford. Dirt and gravel first 32 miles; balance pavement and macadam. An alternate to Route 503.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Manchester",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 816,
+     "printed_page": null
+    },
+    {
+     "name": "Manchester Center",
+     "mi": 1.3,
+     "page": 4,
+     "leaf": 816,
+     "printed_page": null
+    },
+    {
+     "name": "East Dorset",
+     "mi": 6.7,
+     "page": 4,
+     "leaf": 816,
+     "printed_page": null
+    },
+    {
+     "name": "Danby",
+     "mi": 14.4,
+     "page": 4,
+     "leaf": 816,
+     "printed_page": null
+    },
+    {
+     "name": "S. Wallingford",
+     "mi": 19.4,
+     "page": 4,
+     "leaf": 816,
+     "printed_page": null
+    },
+    {
+     "name": "Wallingford",
+     "mi": 23.8,
+     "page": 4,
+     "leaf": 816,
+     "printed_page": null
+    },
+    {
+     "name": "Rutland",
+     "mi": 34.3,
+     "page": 5,
+     "leaf": 817,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "506",
+   "origin": "Manchester",
+   "destination": "Burlington, Vt.",
+   "total_mi": 102.5,
+   "reverse_route": "552",
+   "surface": "Via Dorset, Pawlet, Wells, Poultney, Hampton, Fairhaven, Castleton Corners, Lake Bomoseen, Hyde Manor and Middlebury. Dirt and gravel.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Manchester",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 817,
+     "printed_page": null
+    },
+    {
+     "name": "Manchester Center",
+     "mi": 1.3,
+     "page": 5,
+     "leaf": 817,
+     "printed_page": null
+    },
+    {
+     "name": "Dorset",
+     "mi": 7.5,
+     "page": 5,
+     "leaf": 817,
+     "printed_page": null
+    },
+    {
+     "name": "E. Rupert",
+     "mi": 9.5,
+     "page": 5,
+     "leaf": 817,
+     "printed_page": null
+    },
+    {
+     "name": "Pawlet",
+     "mi": 15.9,
+     "page": 5,
+     "leaf": 817,
+     "printed_page": null
+    },
+    {
+     "name": "N. Pawlet",
+     "mi": 19.4,
+     "page": 6,
+     "leaf": 818,
+     "printed_page": null
+    },
+    {
+     "name": "Wells",
+     "mi": 21.8,
+     "page": 6,
+     "leaf": 818,
+     "printed_page": null
+    },
+    {
+     "name": "Poultney",
+     "mi": 29.7,
+     "page": 6,
+     "leaf": 818,
+     "printed_page": null
+    },
+    {
+     "name": "Hampton",
+     "mi": 30.6,
+     "page": 6,
+     "leaf": 818,
+     "printed_page": null
+    },
+    {
+     "name": "Fairhaven",
+     "mi": 35.5,
+     "page": 6,
+     "leaf": 818,
+     "printed_page": null
+    },
+    {
+     "name": "Hydeville",
+     "mi": 37.2,
+     "page": 6,
+     "leaf": 818,
+     "printed_page": null
+    },
+    {
+     "name": "Castleton Corners",
+     "mi": 38.5,
+     "page": 6,
+     "leaf": 818,
+     "printed_page": null
+    },
+    {
+     "name": "Bomoseen",
+     "mi": 38.5,
+     "page": 6,
+     "leaf": 818,
+     "printed_page": null
+    },
+    {
+     "name": "Hubbardton",
+     "mi": 45.6,
+     "page": 7,
+     "leaf": 819,
+     "printed_page": null
+    },
+    {
+     "name": "Sudbury",
+     "mi": 51.9,
+     "page": 7,
+     "leaf": 819,
+     "printed_page": null
+    },
+    {
+     "name": "Whiting",
+     "mi": 56.9,
+     "page": 7,
+     "leaf": 819,
+     "printed_page": null
+    },
+    {
+     "name": "Cornwall",
+     "mi": 63.9,
+     "page": 7,
+     "leaf": 819,
+     "printed_page": null
+    },
+    {
+     "name": "Middlebury",
+     "mi": 67.8,
+     "page": 7,
+     "leaf": 819,
+     "printed_page": null
+    },
+    {
+     "name": "Burlington",
+     "mi": 102.5,
+     "page": 7,
+     "leaf": 819,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
