@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn85034374_18790621e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4553,
+   "ocr_real_words": 0.724,
+   "ocr_clean": 0.929,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.687,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:msar:batch_msar_goldenharvest_ver01:data:sn85034374:00295877996:1879062101:0991"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5010,
+   "ocr_real_words": 0.816,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.806,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:msar:batch_msar_goldenharvest_ver01:data:sn85034374:00295877996:1879062101:0992"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3862,
+   "ocr_real_words": 0.681,
+   "ocr_clean": 0.929,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.647,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:msar:batch_msar_goldenharvest_ver01:data:sn85034374:00295877996:1879062101:0993"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1483,
+   "ocr_real_words": 0.359,
+   "ocr_clean": 0.781,
+   "ocr_digits": 0.083,
+   "ocr_q": 0.287,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:msar:batch_msar_goldenharvest_ver01:data:sn85034374:00295877996:1879062101:0994"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85034374_18790621_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.74,
+    0.199,
+    0.887,
+    0.478
+   ],
+   "ocr_hint": "Corn 6.\nOats, choico 41.\nMcal-Si2 40.\nHay ordinary $15, choice 120.\nPork $10 60 a 11 00.\nLard refined tierce 6 3-4 keg\" 72-4\nDry salt meats, (boulders loose\n35-",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
