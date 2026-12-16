@@ -1,0 +1,440 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1920_vol_3_n0731",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1920_vol_3",
+ "title": "Official Automobile Blue Book 1920, vol. 3",
+ "year": 1920,
+ "volume": "3",
+ "region": "NJ, PA, MD, DE, DC, VA, WV (minor OH extension routes)",
+ "leaves": [
+  731,
+  732,
+  733,
+  734,
+  735
+ ],
+ "extra_leaves": [
+  736,
+  737,
+  738
+ ],
+ "none_found": false,
+ "notes": "Routes 689 and 691 have headers only on EXTRA pages and are omitted. Route 679 odometer resets at Jennerstown (61.1).",
+ "routes": [
+  {
+   "route": "679",
+   "origin": "Pittsburgh",
+   "destination": "Johnstown, Pa.",
+   "total_mi": 79.7,
+   "reverse_route": "518",
+   "surface": "Via Greensburg, Ligonier and Jennerstown. Macadam, brick and gravelly dirt. Thru hilly farming country.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Pittsburgh",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 731,
+     "printed_page": null
+    },
+    {
+     "name": "Jennerstown",
+     "mi": 61.1,
+     "page": 1,
+     "leaf": 731,
+     "printed_page": null
+    },
+    {
+     "name": "Johnstown",
+     "mi": 79.7,
+     "printed_mi": 18.6,
+     "note": "reset",
+     "page": 1,
+     "leaf": 731,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "681",
+   "origin": "Pittsburgh",
+   "destination": "Uniontown, Pa.",
+   "total_mi": 61.5,
+   "reverse_route": "716",
+   "surface": "Via Clairton, Elizabeth, Fayette City and Searights. Macadam and brick all the way. Winding road thru hilly country.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Pittsburgh",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 731,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Oliver",
+     "mi": 3.4,
+     "page": 1,
+     "leaf": 731,
+     "printed_page": null
+    },
+    {
+     "name": "Carrick",
+     "mi": 5.0,
+     "page": 1,
+     "leaf": 731,
+     "printed_page": null
+    },
+    {
+     "name": "Brentwood",
+     "mi": 6.7,
+     "page": 1,
+     "leaf": 731,
+     "printed_page": null
+    },
+    {
+     "name": "Millers Grove",
+     "mi": 9.0,
+     "page": 2,
+     "leaf": 732,
+     "printed_page": null
+    },
+    {
+     "name": "Clairton",
+     "mi": 16.6,
+     "page": 2,
+     "leaf": 732,
+     "printed_page": null
+    },
+    {
+     "name": "West Elizabeth",
+     "mi": 18.7,
+     "page": 2,
+     "leaf": 732,
+     "printed_page": null
+    },
+    {
+     "name": "Elizabeth",
+     "mi": 19.0,
+     "page": 2,
+     "leaf": 732,
+     "printed_page": null
+    },
+    {
+     "name": "Amyville",
+     "mi": 28.5,
+     "page": 2,
+     "leaf": 732,
+     "printed_page": null
+    },
+    {
+     "name": "Gratztown",
+     "mi": 28.8,
+     "page": 2,
+     "leaf": 732,
+     "printed_page": null
+    },
+    {
+     "name": "West Newton",
+     "mi": 31.0,
+     "page": 2,
+     "leaf": 732,
+     "printed_page": null
+    },
+    {
+     "name": "Fayette City",
+     "mi": 41.4,
+     "page": 2,
+     "leaf": 732,
+     "printed_page": null
+    },
+    {
+     "name": "Searights",
+     "mi": 55.7,
+     "page": 3,
+     "leaf": 733,
+     "printed_page": null
+    },
+    {
+     "name": "Haddenville",
+     "mi": 58.1,
+     "page": 3,
+     "leaf": 733,
+     "printed_page": null
+    },
+    {
+     "name": "Uniontown",
+     "mi": 61.5,
+     "page": 3,
+     "leaf": 733,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "682",
+   "origin": "Pittsburgh",
+   "destination": "Uniontown, Pa.",
+   "total_mi": 58.2,
+   "reverse_route": "718",
+   "surface": "Via Finleyville, Monessen and Fayette City. Macadam and brick all the way. A desirable option to Route 681, tho not as popular.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Pittsburgh",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 733,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Oliver",
+     "mi": 3.3,
+     "page": 3,
+     "leaf": 733,
+     "printed_page": null
+    },
+    {
+     "name": "Castle Shannon",
+     "mi": 8.2,
+     "page": 3,
+     "leaf": 733,
+     "printed_page": null
+    },
+    {
+     "name": "Library",
+     "mi": 14.2,
+     "page": 3,
+     "leaf": 733,
+     "printed_page": null
+    },
+    {
+     "name": "Finleyville",
+     "mi": 18.2,
+     "page": 3,
+     "leaf": 733,
+     "printed_page": null
+    },
+    {
+     "name": "Monongahela City",
+     "mi": 25.3,
+     "page": 3,
+     "leaf": 733,
+     "printed_page": null
+    },
+    {
+     "name": "Donora",
+     "mi": 29.8,
+     "page": 3,
+     "leaf": 733,
+     "printed_page": null
+    },
+    {
+     "name": "Webster",
+     "mi": 30.1,
+     "page": 3,
+     "leaf": 733,
+     "printed_page": null
+    },
+    {
+     "name": "Monessen",
+     "mi": 32.6,
+     "page": 3,
+     "leaf": 733,
+     "printed_page": null
+    },
+    {
+     "name": "Pricedale P. O.",
+     "mi": 34.6,
+     "page": 3,
+     "leaf": 733,
+     "printed_page": null
+    },
+    {
+     "name": "North Belle Vernon",
+     "mi": 35.3,
+     "page": 3,
+     "leaf": 733,
+     "printed_page": null
+    },
+    {
+     "name": "Fayette City",
+     "mi": 38.1,
+     "page": 3,
+     "leaf": 733,
+     "printed_page": null
+    },
+    {
+     "name": "Uniontown",
+     "mi": 58.2,
+     "page": 3,
+     "leaf": 733,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "684",
+   "origin": "Pittsburgh, Pa.",
+   "destination": "Wheeling, W. Va.",
+   "total_mi": 60.7,
+   "reverse_route": "691",
+   "surface": "Via Carnegie, Cannonsburg, Washington and Claysville. All macadam, brick or concrete, except 7 miles of dirt.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Pittsburgh",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 734,
+     "printed_page": null
+    },
+    {
+     "name": "Carnegie",
+     "mi": 7.0,
+     "page": 4,
+     "leaf": 734,
+     "printed_page": null
+    },
+    {
+     "name": "Bridgeville",
+     "mi": 11.1,
+     "page": 4,
+     "leaf": 734,
+     "printed_page": null
+    },
+    {
+     "name": "Morganza",
+     "mi": 18.7,
+     "page": 4,
+     "leaf": 734,
+     "printed_page": null
+    },
+    {
+     "name": "Canonsburg",
+     "mi": 20.4,
+     "page": 4,
+     "leaf": 734,
+     "printed_page": null
+    },
+    {
+     "name": "Houston",
+     "mi": 22.0,
+     "page": 4,
+     "leaf": 734,
+     "printed_page": null
+    },
+    {
+     "name": "Meadowlands",
+     "mi": 24.7,
+     "page": 4,
+     "leaf": 734,
+     "printed_page": null
+    },
+    {
+     "name": "Washington",
+     "mi": 28.6,
+     "page": 5,
+     "leaf": 735,
+     "printed_page": null
+    },
+    {
+     "name": "Wheeling",
+     "mi": 60.7,
+     "page": 5,
+     "leaf": 735,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "686",
+   "origin": "Washington, Pa.",
+   "destination": "Morgantown, W. Va.",
+   "total_mi": 55.3,
+   "reverse_route": "833",
+   "surface": "Via Prosperity, Waynesburg, Mt. Morris and Star City. Macadam and pike to Mt. Morris; balance principally dirt, with some narrow stony stretches.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Washington",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 735,
+     "printed_page": null
+    },
+    {
+     "name": "Prosperity",
+     "mi": 10.6,
+     "page": 5,
+     "leaf": 735,
+     "printed_page": null
+    },
+    {
+     "name": "West Union",
+     "mi": 16.4,
+     "page": 5,
+     "leaf": 735,
+     "printed_page": null
+    },
+    {
+     "name": "Deer Lick",
+     "mi": 17.8,
+     "page": 5,
+     "leaf": 735,
+     "printed_page": null
+    },
+    {
+     "name": "Swarts",
+     "mi": 20.3,
+     "page": 5,
+     "leaf": 735,
+     "printed_page": null
+    },
+    {
+     "name": "Sycamore",
+     "mi": 22.3,
+     "page": 5,
+     "leaf": 735,
+     "printed_page": null
+    },
+    {
+     "name": "Waynesburg",
+     "mi": 26.7,
+     "page": 5,
+     "leaf": 735,
+     "printed_page": null
+    },
+    {
+     "name": "Newtown",
+     "mi": 36.7,
+     "page": 5,
+     "leaf": 735,
+     "printed_page": null
+    },
+    {
+     "name": "Mt. Morris",
+     "mi": 43.2,
+     "page": 5,
+     "leaf": 735,
+     "printed_page": null
+    },
+    {
+     "name": "Star City",
+     "mi": 52.4,
+     "page": 5,
+     "leaf": 735,
+     "printed_page": null
+    },
+    {
+     "name": "Morgantown",
+     "mi": 55.3,
+     "page": 5,
+     "leaf": 735,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
