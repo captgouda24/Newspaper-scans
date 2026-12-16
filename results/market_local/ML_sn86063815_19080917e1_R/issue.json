@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn86063815_19080917e1_R",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "INCOMPLETE: no flagged regions. Pages 4, 5 and 8 are in pages_without_ocr (Haiku screen failed: page image not fetched), so rule 4 requires their overviews, but the fetch command (Bash) was denied and no pre-fetched images were found in pages/. No page was viewed. 'No reports' is NOT a confirmed negative; re-read pages 4, 5, 8 (and check others, German-language paper)."
+}
