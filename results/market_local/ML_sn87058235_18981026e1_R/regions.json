@@ -1,0 +1,175 @@
+{
+ "issue": "ML_sn87058235_18981026e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3541,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_aerodactyl_ver01:data:sn87058235:0027952844A:1898102601:0207"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4359,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.943,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_aerodactyl_ver01:data:sn87058235:0027952844A:1898102601:0208"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3514,
+   "ocr_real_words": 0.958,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.969,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_aerodactyl_ver01:data:sn87058235:0027952844A:1898102601:0209"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2451,
+   "ocr_real_words": 0.952,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.961,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_aerodactyl_ver01:data:sn87058235:0027952844A:1898102601:0210"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3329,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_aerodactyl_ver01:data:sn87058235:0027952844A:1898102601:0211"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4569,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.947,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_aerodactyl_ver01:data:sn87058235:0027952844A:1898102601:0212"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4076,
+   "ocr_real_words": 0.961,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.97,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_aerodactyl_ver01:data:sn87058235:0027952844A:1898102601:0213"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2817,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.895,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_aerodactyl_ver01:data:sn87058235:0027952844A:1898102601:0214"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "page_id": "sn87058235_18981026_e1_s01",
+    "box": [
+     0.632,
+     0.608,
+     0.791,
+     0.802
+    ],
+    "ocr_hint": "Chicago markets reported yesterday\nby H. P. Gifford, commission mer merchant. -\nchant. merchant.\nWheat-Dec.... ABA* 69% 68% GB%-%\nCorn\u2014Dec 32%-% 32% 32 32%-%\nOa",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.01252,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
