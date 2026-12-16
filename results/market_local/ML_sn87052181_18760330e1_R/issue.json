@@ -1,0 +1,14 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn87052181_18760330e1_R",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [
+   3
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "regions.json lists no regions (the one OCR candidate, on page 2, was dropped by the haiku screen). Page 3 has no OCR, so its overview was required, but the fetch failed: HTTP 522 from loc.gov after 5 retries (index.json: fetch_failed). Page 3 is not checked and needs a re-read when loc.gov is reachable. No market reports were found."
+}
