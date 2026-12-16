@@ -1,0 +1,1031 @@
+{
+ "routes_first_readings": 20641,
+ "routes_duplicate_across_shards": 403,
+ "routes_used": 20238,
+ "places_used": 204234,
+ "route_numbers_repeated_in_volume_diff_header": 18,
+ "place_instances_us": 192487,
+ "place_instances_canada_routes": 11747,
+ "distinct_names_raw": 18124,
+ "distinct_names_normalised": 14795,
+ "distinct_gnis_places_matched": 18042,
+ "distinct_keys_us": 13997,
+ "distinct_keys_matched": 11788,
+ "distinct_keys_unique_in_us": 4941,
+ "distinct_keys_ambiguous_in_us": 7392,
+ "distinct_keys_unmatched": 2209,
+ "distinct_keys_unmatched_nonplace_pattern": 655,
+ "instances_matched_share": 0.9296,
+ "instances_geocode_rejected": 11881,
+ "instances_geocode_rejected_us_routes": 7287,
+ "instances_unmatched_by_kind": {
+  "(no pattern: likely place)": 10691,
+  "corner/fork/junction": 1082,
+  "water/park/camp": 873,
+  "bridge/ferry/crossing": 328,
+  "farm/ranch/house/hotel": 204,
+  "pavement/road feature": 162,
+  "station": 119,
+  "street/square": 56,
+  "church/school/cemetery": 33
+ },
+ "instances_matched_but_nonplace_pattern": {
+  "water/park/camp": 7068,
+  "pavement/road feature": 1142,
+  "corner/fork/junction": 1021,
+  "bridge/ferry/crossing": 636,
+  "farm/ranch/house/hotel": 175,
+  "station": 91,
+  "street/square": 84,
+  "church/school/cemetery": 52
+ },
+ "instances_state_fit": {
+  "0.0": 166765,
+  "nan": 13548,
+  "1.0": 7574,
+  "3.0": 4600
+ },
+ "census_list_states": [
+  "IA",
+  "IL",
+  "IN",
+  "KS",
+  "MI",
+  "MN",
+  "MO",
+  "ND",
+  "NE",
+  "OH",
+  "OK",
+  "SD",
+  "WI"
+ ],
+ "census_list_match_share_of_gnis_matched_in_those_states": 0.7147,
+ "ratio_all_edges": {
+  "n": 125937,
+  "median": 1.104,
+  "p05": 0.93,
+  "p25": 1.036,
+  "p75": 1.202,
+  "p95": 1.413,
+  "share_lt_0_8": 0.0224,
+  "share_lt_0_95": 0.0602,
+  "share_lt_1": 0.1351,
+  "share_gt_2": 0.0034,
+  "share_gt_3": 0.0003
+ },
+ "ratio_unique_edges": {
+  "n": 7641,
+  "median": 1.12,
+  "p05": 0.916,
+  "p25": 1.052,
+  "p75": 1.209,
+  "p95": 1.463,
+  "share_lt_0_8": 0.0328,
+  "share_lt_0_95": 0.0626,
+  "share_lt_1": 0.1081,
+  "share_gt_2": 0.0065,
+  "share_gt_3": 0.0001
+ },
+ "ratio_unique_edges_by_era": {
+  "1910": {
+   "n": 333,
+   "median": 1.121,
+   "p05": 0.905,
+   "p25": 1.045,
+   "p75": 1.197,
+   "p95": 1.421,
+   "share_lt_0_8": 0.024,
+   "share_lt_0_95": 0.0811,
+   "share_lt_1": 0.1381,
+   "share_gt_2": 0.009,
+   "share_gt_3": 0.0
+  },
+  "1911-15": {
+   "n": 2107,
+   "median": 1.108,
+   "p05": 0.863,
+   "p25": 1.042,
+   "p75": 1.196,
+   "p95": 1.41,
+   "share_lt_0_8": 0.047,
+   "share_lt_0_95": 0.0802,
+   "share_lt_1": 0.1348,
+   "share_gt_2": 0.0066,
+   "share_gt_3": 0.0
+  },
+  "1916-20": {
+   "n": 4449,
+   "median": 1.123,
+   "p05": 0.939,
+   "p25": 1.057,
+   "p75": 1.213,
+   "p95": 1.477,
+   "share_lt_0_8": 0.0294,
+   "share_lt_0_95": 0.0542,
+   "share_lt_1": 0.0926,
+   "share_gt_2": 0.0065,
+   "share_gt_3": 0.0002
+  },
+  "1921-23": {
+   "n": 752,
+   "median": 1.131,
+   "p05": 0.942,
+   "p25": 1.054,
+   "p75": 1.231,
+   "p95": 1.536,
+   "share_lt_0_8": 0.0173,
+   "share_lt_0_95": 0.0545,
+   "share_lt_1": 0.1117,
+   "share_gt_2": 0.0053,
+   "share_gt_3": 0.0
+  }
+ },
+ "ratio_unique_edges_by_state_top": {
+  "NY": {
+   "n": 1782,
+   "median": 1.117,
+   "p05": 0.903,
+   "p25": 1.056,
+   "p75": 1.204,
+   "p95": 1.412,
+   "share_lt_0_8": 0.0359,
+   "share_lt_0_95": 0.0713,
+   "share_lt_1": 0.101,
+   "share_gt_2": 0.0079,
+   "share_gt_3": 0.0006
+  },
+  "PA": {
+   "n": 808,
+   "median": 1.134,
+   "p05": 0.926,
+   "p25": 1.051,
+   "p75": 1.228,
+   "p95": 1.433,
+   "share_lt_0_8": 0.0099,
+   "share_lt_0_95": 0.0718,
+   "share_lt_1": 0.1176,
+   "share_gt_2": 0.0025,
+   "share_gt_3": 0.0
+  },
+  "OH": {
+   "n": 191,
+   "median": 1.115,
+   "p05": 0.978,
+   "p25": 1.038,
+   "p75": 1.187,
+   "p95": 1.311,
+   "share_lt_0_8": 0.0,
+   "share_lt_0_95": 0.0,
+   "share_lt_1": 0.0942,
+   "share_gt_2": 0.0,
+   "share_gt_3": 0.0
+  },
+  "MA": {
+   "n": 564,
+   "median": 1.11,
+   "p05": 0.783,
+   "p25": 1.029,
+   "p75": 1.224,
+   "p95": 1.388,
+   "share_lt_0_8": 0.0851,
+   "share_lt_0_95": 0.117,
+   "share_lt_1": 0.1454,
+   "share_gt_2": 0.0177,
+   "share_gt_3": 0.0
+  },
+  "NJ": {
+   "n": 261,
+   "median": 1.087,
+   "p05": 0.617,
+   "p25": 1.005,
+   "p75": 1.181,
+   "p95": 1.455,
+   "share_lt_0_8": 0.1226,
+   "share_lt_0_95": 0.2222,
+   "share_lt_1": 0.249,
+   "share_gt_2": 0.0153,
+   "share_gt_3": 0.0
+  },
+  "IN": {
+   "n": 109,
+   "median": 1.079,
+   "p05": 0.724,
+   "p25": 0.994,
+   "p75": 1.217,
+   "p95": 1.463,
+   "share_lt_0_8": 0.1101,
+   "share_lt_0_95": 0.1468,
+   "share_lt_1": 0.2569,
+   "share_gt_2": 0.0,
+   "share_gt_3": 0.0
+  },
+  "IL": {
+   "n": 117,
+   "median": 1.146,
+   "p05": 0.985,
+   "p25": 1.015,
+   "p75": 1.238,
+   "p95": 1.374,
+   "share_lt_0_8": 0.0,
+   "share_lt_0_95": 0.0,
+   "share_lt_1": 0.1197,
+   "share_gt_2": 0.0,
+   "share_gt_3": 0.0
+  },
+  "ME": {
+   "n": 503,
+   "median": 1.075,
+   "p05": 0.9,
+   "p25": 1.046,
+   "p75": 1.164,
+   "p95": 1.406,
+   "share_lt_0_8": 0.0457,
+   "share_lt_0_95": 0.0656,
+   "share_lt_1": 0.0755,
+   "share_gt_2": 0.0,
+   "share_gt_3": 0.0
+  },
+  "MI": {
+   "n": 246,
+   "median": 1.097,
+   "p05": 0.882,
+   "p25": 1.025,
+   "p75": 1.182,
+   "p95": 1.412,
+   "share_lt_0_8": 0.0366,
+   "share_lt_0_95": 0.0813,
+   "share_lt_1": 0.1463,
+   "share_gt_2": 0.0,
+   "share_gt_3": 0.0
+  },
+  "VT": {
+   "n": 274,
+   "median": 1.135,
+   "p05": 1.0,
+   "p25": 1.081,
+   "p75": 1.199,
+   "p95": 1.57,
+   "share_lt_0_8": 0.0036,
+   "share_lt_0_95": 0.0401,
+   "share_lt_1": 0.062,
+   "share_gt_2": 0.0219,
+   "share_gt_3": 0.0
+  },
+  "WI": {
+   "n": 306,
+   "median": 1.109,
+   "p05": 0.975,
+   "p25": 1.073,
+   "p75": 1.207,
+   "p95": 1.308,
+   "share_lt_0_8": 0.0,
+   "share_lt_0_95": 0.0131,
+   "share_lt_1": 0.0752,
+   "share_gt_2": 0.0131,
+   "share_gt_3": 0.0
+  },
+  "CT": {
+   "n": 41,
+   "median": 1.078,
+   "p05": 1.03,
+   "p25": 1.058,
+   "p75": 1.129,
+   "p95": 1.477,
+   "share_lt_0_8": 0.0,
+   "share_lt_0_95": 0.0,
+   "share_lt_1": 0.0,
+   "share_gt_2": 0.0,
+   "share_gt_3": 0.0
+  },
+  "NH": {
+   "n": 258,
+   "median": 1.125,
+   "p05": 1.009,
+   "p25": 1.074,
+   "p75": 1.147,
+   "p95": 1.551,
+   "share_lt_0_8": 0.0,
+   "share_lt_0_95": 0.0078,
+   "share_lt_1": 0.0349,
+   "share_gt_2": 0.0,
+   "share_gt_3": 0.0
+  },
+  "VA": {
+   "n": 140,
+   "median": 1.127,
+   "p05": 0.983,
+   "p25": 1.059,
+   "p75": 1.295,
+   "p95": 1.54,
+   "share_lt_0_8": 0.0143,
+   "share_lt_0_95": 0.0357,
+   "share_lt_1": 0.0714,
+   "share_gt_2": 0.0,
+   "share_gt_3": 0.0
+  },
+  "KY": {
+   "n": 56,
+   "median": 1.212,
+   "p05": 1.016,
+   "p25": 1.044,
+   "p75": 1.289,
+   "p95": 1.349,
+   "share_lt_0_8": 0.0,
+   "share_lt_0_95": 0.0,
+   "share_lt_1": 0.0,
+   "share_gt_2": 0.0,
+   "share_gt_3": 0.0
+  },
+  "MD": {
+   "n": 96,
+   "median": 1.077,
+   "p05": 0.781,
+   "p25": 0.997,
+   "p75": 1.237,
+   "p95": 1.587,
+   "share_lt_0_8": 0.1042,
+   "share_lt_0_95": 0.1042,
+   "share_lt_1": 0.3021,
+   "share_gt_2": 0.0,
+   "share_gt_3": 0.0
+  },
+  "FL": {
+   "n": 152,
+   "median": 1.062,
+   "p05": 0.594,
+   "p25": 1.019,
+   "p75": 1.119,
+   "p95": 1.362,
+   "share_lt_0_8": 0.0592,
+   "share_lt_0_95": 0.1184,
+   "share_lt_1": 0.2368,
+   "share_gt_2": 0.0066,
+   "share_gt_3": 0.0
+  },
+  "NC": {
+   "n": 98,
+   "median": 1.126,
+   "p05": 0.971,
+   "p25": 1.09,
+   "p75": 1.221,
+   "p95": 1.483,
+   "share_lt_0_8": 0.0204,
+   "share_lt_0_95": 0.0306,
+   "share_lt_1": 0.0918,
+   "share_gt_2": 0.0,
+   "share_gt_3": 0.0
+  },
+  "GA": {
+   "n": 58,
+   "median": 1.1,
+   "p05": 0.953,
+   "p25": 1.062,
+   "p75": 1.165,
+   "p95": 1.257,
+   "share_lt_0_8": 0.0,
+   "share_lt_0_95": 0.0345,
+   "share_lt_1": 0.1724,
+   "share_gt_2": 0.0,
+   "share_gt_3": 0.0
+  },
+  "CA": {
+   "n": 123,
+   "median": 1.239,
+   "p05": 0.998,
+   "p25": 1.103,
+   "p75": 1.395,
+   "p95": 1.618,
+   "share_lt_0_8": 0.0,
+   "share_lt_0_95": 0.0,
+   "share_lt_1": 0.0732,
+   "share_gt_2": 0.0163,
+   "share_gt_3": 0.0
+  }
+ },
+ "implausible_edges": {
+  "lt_0_95": 7586,
+  "gt_3": 41,
+  "lt_0_95_unique": 478,
+  "gt_3_unique": 1,
+  "with_note": 432
+ },
+ "network": {
+  "all_years": {
+   "nodes": 17755,
+   "edges": 146533,
+   "components": 132,
+   "giant": 17292,
+   "giant_share": 0.974,
+   "second": 49,
+   "singleton_pairs": 82
+  },
+  "year=1910": {
+   "nodes": 3022,
+   "edges": 7377,
+   "components": 74,
+   "giant": 2585,
+   "giant_share": 0.855,
+   "second": 51,
+   "singleton_pairs": 29
+  },
+  "year=1911": {
+   "nodes": 3169,
+   "edges": 6366,
+   "components": 78,
+   "giant": 1617,
+   "giant_share": 0.51,
+   "second": 1013,
+   "singleton_pairs": 27
+  },
+  "year=1912": {
+   "nodes": 3213,
+   "edges": 7040,
+   "components": 56,
+   "giant": 2911,
+   "giant_share": 0.906,
+   "second": 33,
+   "singleton_pairs": 19
+  },
+  "year=1913": {
+   "nodes": 2279,
+   "edges": 4721,
+   "components": 29,
+   "giant": 2154,
+   "giant_share": 0.945,
+   "second": 24,
+   "singleton_pairs": 13
+  },
+  "year=1914": {
+   "nodes": 5016,
+   "edges": 12821,
+   "components": 61,
+   "giant": 4735,
+   "giant_share": 0.944,
+   "second": 26,
+   "singleton_pairs": 26
+  },
+  "year=1915": {
+   "nodes": 6389,
+   "edges": 15352,
+   "components": 103,
+   "giant": 5772,
+   "giant_share": 0.903,
+   "second": 115,
+   "singleton_pairs": 39
+  },
+  "year=1916": {
+   "nodes": 4152,
+   "edges": 12221,
+   "components": 73,
+   "giant": 3816,
+   "giant_share": 0.919,
+   "second": 74,
+   "singleton_pairs": 32
+  },
+  "year=1917": {
+   "nodes": 8022,
+   "edges": 20032,
+   "components": 123,
+   "giant": 7504,
+   "giant_share": 0.935,
+   "second": 32,
+   "singleton_pairs": 55
+  },
+  "year=1918": {
+   "nodes": 3028,
+   "edges": 8357,
+   "components": 72,
+   "giant": 2711,
+   "giant_share": 0.895,
+   "second": 37,
+   "singleton_pairs": 37
+  },
+  "year=1919": {
+   "nodes": 3508,
+   "edges": 7948,
+   "components": 85,
+   "giant": 1476,
+   "giant_share": 0.421,
+   "second": 1466,
+   "singleton_pairs": 38
+  },
+  "year=1920": {
+   "nodes": 12119,
+   "edges": 31323,
+   "components": 207,
+   "giant": 9499,
+   "giant_share": 0.784,
+   "second": 1523,
+   "singleton_pairs": 89
+  },
+  "year=1921": {
+   "nodes": 2908,
+   "edges": 5193,
+   "components": 107,
+   "giant": 1571,
+   "giant_share": 0.54,
+   "second": 434,
+   "singleton_pairs": 46
+  },
+  "year=1923": {
+   "nodes": 3926,
+   "edges": 7782,
+   "components": 108,
+   "giant": 3106,
+   "giant_share": 0.791,
+   "second": 143,
+   "singleton_pairs": 36
+  },
+  "state=AL": {
+   "nodes": 339,
+   "edges": 1559,
+   "components": 7,
+   "giant": 325,
+   "giant_share": 0.959,
+   "second": 4,
+   "singleton_pairs": 5
+  },
+  "state=AR": {
+   "nodes": 102,
+   "edges": 267,
+   "components": 3,
+   "giant": 98,
+   "giant_share": 0.961,
+   "second": 2,
+   "singleton_pairs": 2
+  },
+  "state=AZ": {
+   "nodes": 91,
+   "edges": 304,
+   "components": 4,
+   "giant": 74,
+   "giant_share": 0.813,
+   "second": 8,
+   "singleton_pairs": 1
+  },
+  "state=CA": {
+   "nodes": 708,
+   "edges": 1918,
+   "components": 5,
+   "giant": 696,
+   "giant_share": 0.983,
+   "second": 6,
+   "singleton_pairs": 3
+  },
+  "state=CO": {
+   "nodes": 229,
+   "edges": 987,
+   "components": 3,
+   "giant": 220,
+   "giant_share": 0.961,
+   "second": 5,
+   "singleton_pairs": 0
+  },
+  "state=CT": {
+   "nodes": 239,
+   "edges": 3582,
+   "components": 2,
+   "giant": 237,
+   "giant_share": 0.992,
+   "second": 2,
+   "singleton_pairs": 1
+  },
+  "state=DE": {
+   "nodes": 38,
+   "edges": 201,
+   "components": 1,
+   "giant": 38,
+   "giant_share": 1.0,
+   "second": 0,
+   "singleton_pairs": 0
+  },
+  "state=FL": {
+   "nodes": 409,
+   "edges": 1899,
+   "components": 8,
+   "giant": 384,
+   "giant_share": 0.939,
+   "second": 8,
+   "singleton_pairs": 3
+  },
+  "state=GA": {
+   "nodes": 334,
+   "edges": 1902,
+   "components": 9,
+   "giant": 310,
+   "giant_share": 0.928,
+   "second": 6,
+   "singleton_pairs": 5
+  },
+  "state=IA": {
+   "nodes": 463,
+   "edges": 1724,
+   "components": 3,
+   "giant": 457,
+   "giant_share": 0.987,
+   "second": 4,
+   "singleton_pairs": 1
+  },
+  "state=ID": {
+   "nodes": 114,
+   "edges": 465,
+   "components": 8,
+   "giant": 74,
+   "giant_share": 0.649,
+   "second": 17,
+   "singleton_pairs": 1
+  },
+  "state=IL": {
+   "nodes": 801,
+   "edges": 6830,
+   "components": 4,
+   "giant": 795,
+   "giant_share": 0.993,
+   "second": 2,
+   "singleton_pairs": 3
+  },
+  "state=IN": {
+   "nodes": 727,
+   "edges": 7307,
+   "components": 4,
+   "giant": 720,
+   "giant_share": 0.99,
+   "second": 3,
+   "singleton_pairs": 2
+  },
+  "state=KS": {
+   "nodes": 391,
+   "edges": 1338,
+   "components": 2,
+   "giant": 388,
+   "giant_share": 0.992,
+   "second": 3,
+   "singleton_pairs": 0
+  },
+  "state=KY": {
+   "nodes": 250,
+   "edges": 2165,
+   "components": 2,
+   "giant": 248,
+   "giant_share": 0.992,
+   "second": 2,
+   "singleton_pairs": 1
+  },
+  "state=LA": {
+   "nodes": 169,
+   "edges": 457,
+   "components": 8,
+   "giant": 81,
+   "giant_share": 0.479,
+   "second": 29,
+   "singleton_pairs": 0
+  },
+  "state=MA": {
+   "nodes": 521,
+   "edges": 8560,
+   "components": 5,
+   "giant": 508,
+   "giant_share": 0.975,
+   "second": 6,
+   "singleton_pairs": 2
+  },
+  "state=MD": {
+   "nodes": 274,
+   "edges": 1859,
+   "components": 10,
+   "giant": 236,
+   "giant_share": 0.861,
+   "second": 20,
+   "singleton_pairs": 6
+  },
+  "state=ME": {
+   "nodes": 433,
+   "edges": 5288,
+   "components": 3,
+   "giant": 428,
+   "giant_share": 0.988,
+   "second": 3,
+   "singleton_pairs": 1
+  },
+  "state=MI": {
+   "nodes": 674,
+   "edges": 5402,
+   "components": 4,
+   "giant": 668,
+   "giant_share": 0.991,
+   "second": 2,
+   "singleton_pairs": 3
+  },
+  "state=MN": {
+   "nodes": 303,
+   "edges": 1240,
+   "components": 4,
+   "giant": 293,
+   "giant_share": 0.967,
+   "second": 4,
+   "singleton_pairs": 1
+  },
+  "state=MO": {
+   "nodes": 358,
+   "edges": 1185,
+   "components": 5,
+   "giant": 329,
+   "giant_share": 0.919,
+   "second": 14,
+   "singleton_pairs": 2
+  },
+  "state=MS": {
+   "nodes": 269,
+   "edges": 1202,
+   "components": 1,
+   "giant": 269,
+   "giant_share": 1.0,
+   "second": 0,
+   "singleton_pairs": 0
+  },
+  "state=MT": {
+   "nodes": 262,
+   "edges": 1470,
+   "components": 1,
+   "giant": 262,
+   "giant_share": 1.0,
+   "second": 0,
+   "singleton_pairs": 0
+  },
+  "state=NC": {
+   "nodes": 324,
+   "edges": 1961,
+   "components": 3,
+   "giant": 318,
+   "giant_share": 0.981,
+   "second": 4,
+   "singleton_pairs": 1
+  },
+  "state=ND": {
+   "nodes": 124,
+   "edges": 456,
+   "components": 3,
+   "giant": 110,
+   "giant_share": 0.887,
+   "second": 9,
+   "singleton_pairs": 0
+  },
+  "state=NE": {
+   "nodes": 206,
+   "edges": 997,
+   "components": 5,
+   "giant": 185,
+   "giant_share": 0.898,
+   "second": 8,
+   "singleton_pairs": 1
+  },
+  "state=NH": {
+   "nodes": 271,
+   "edges": 3785,
+   "components": 2,
+   "giant": 269,
+   "giant_share": 0.993,
+   "second": 2,
+   "singleton_pairs": 1
+  },
+  "state=NJ": {
+   "nodes": 503,
+   "edges": 6864,
+   "components": 2,
+   "giant": 499,
+   "giant_share": 0.992,
+   "second": 4,
+   "singleton_pairs": 0
+  },
+  "state=NM": {
+   "nodes": 138,
+   "edges": 380,
+   "components": 2,
+   "giant": 136,
+   "giant_share": 0.986,
+   "second": 2,
+   "singleton_pairs": 1
+  },
+  "state=NV": {
+   "nodes": 67,
+   "edges": 150,
+   "components": 1,
+   "giant": 67,
+   "giant_share": 1.0,
+   "second": 0,
+   "singleton_pairs": 0
+  },
+  "state=NY": {
+   "nodes": 1667,
+   "edges": 22530,
+   "components": 5,
+   "giant": 1655,
+   "giant_share": 0.993,
+   "second": 6,
+   "singleton_pairs": 3
+  },
+  "state=OH": {
+   "nodes": 995,
+   "edges": 9754,
+   "components": 7,
+   "giant": 982,
+   "giant_share": 0.987,
+   "second": 3,
+   "singleton_pairs": 5
+  },
+  "state=OK": {
+   "nodes": 182,
+   "edges": 393,
+   "components": 4,
+   "giant": 156,
+   "giant_share": 0.857,
+   "second": 12,
+   "singleton_pairs": 0
+  },
+  "state=OR": {
+   "nodes": 273,
+   "edges": 1156,
+   "components": 4,
+   "giant": 265,
+   "giant_share": 0.971,
+   "second": 3,
+   "singleton_pairs": 1
+  },
+  "state=PA": {
+   "nodes": 1328,
+   "edges": 12815,
+   "components": 10,
+   "giant": 1298,
+   "giant_share": 0.977,
+   "second": 6,
+   "singleton_pairs": 5
+  },
+  "state=RI": {
+   "nodes": 58,
+   "edges": 804,
+   "components": 3,
+   "giant": 51,
+   "giant_share": 0.879,
+   "second": 5,
+   "singleton_pairs": 1
+  },
+  "state=SC": {
+   "nodes": 122,
+   "edges": 607,
+   "components": 1,
+   "giant": 122,
+   "giant_share": 1.0,
+   "second": 0,
+   "singleton_pairs": 0
+  },
+  "state=SD": {
+   "nodes": 170,
+   "edges": 677,
+   "components": 4,
+   "giant": 160,
+   "giant_share": 0.941,
+   "second": 6,
+   "singleton_pairs": 2
+  },
+  "state=TN": {
+   "nodes": 278,
+   "edges": 1479,
+   "components": 6,
+   "giant": 206,
+   "giant_share": 0.741,
+   "second": 45,
+   "singleton_pairs": 3
+  },
+  "state=TX": {
+   "nodes": 382,
+   "edges": 814,
+   "components": 5,
+   "giant": 338,
+   "giant_share": 0.885,
+   "second": 25,
+   "singleton_pairs": 1
+  },
+  "state=UT": {
+   "nodes": 103,
+   "edges": 429,
+   "components": 3,
+   "giant": 97,
+   "giant_share": 0.942,
+   "second": 4,
+   "singleton_pairs": 1
+  },
+  "state=VA": {
+   "nodes": 450,
+   "edges": 2953,
+   "components": 9,
+   "giant": 408,
+   "giant_share": 0.907,
+   "second": 12,
+   "singleton_pairs": 4
+  },
+  "state=VT": {
+   "nodes": 273,
+   "edges": 4376,
+   "components": 3,
+   "giant": 267,
+   "giant_share": 0.978,
+   "second": 4,
+   "singleton_pairs": 1
+  },
+  "state=WA": {
+   "nodes": 340,
+   "edges": 1375,
+   "components": 7,
+   "giant": 311,
+   "giant_share": 0.915,
+   "second": 10,
+   "singleton_pairs": 3
+  },
+  "state=WI": {
+   "nodes": 460,
+   "edges": 4254,
+   "components": 7,
+   "giant": 444,
+   "giant_share": 0.965,
+   "second": 4,
+   "singleton_pairs": 4
+  },
+  "state=WV": {
+   "nodes": 211,
+   "edges": 1339,
+   "components": 12,
+   "giant": 156,
+   "giant_share": 0.739,
+   "second": 18,
+   "singleton_pairs": 5
+  },
+  "state=WY": {
+   "nodes": 96,
+   "edges": 488,
+   "components": 3,
+   "giant": 88,
+   "giant_share": 0.917,
+   "second": 5,
+   "singleton_pairs": 0
+  }
+ },
+ "stability_edges": {
+  "pairs_multi_year": 15291,
+  "comparisons": 43642,
+  "identical_within_0_1": 0.7968,
+  "within_0_5": 0.959,
+  "changed_gt_5pct_and_0_5mi": 1486,
+  "changed_share": 0.034,
+  "changed_with_next_obs": 900,
+  "changed_persists": 687,
+  "changed_reverts": 119,
+  "median_abs_change_when_changed": 0.9,
+  "shorter_share_when_changed": 0.542
+ },
+ "stability_route_totals": {
+  "od_pairs_multi_year": 3439,
+  "comparisons": 8779,
+  "within_1pct": 0.7201,
+  "within_5pct": 0.9006,
+  "over_10pct": 0.0418
+ },
+ "surface": {
+  "routes": 20238,
+  "empty": 0.0255,
+  "unclassified": 0.0757,
+  "classified": 0.8988,
+  "mixed_classes": 0.5434,
+  "by_year": {
+   "1910": 0.654,
+   "1911": 0.764,
+   "1912": 0.797,
+   "1913": 0.922,
+   "1914": 0.907,
+   "1915": 0.918,
+   "1916": 0.939,
+   "1917": 0.896,
+   "1918": 0.937,
+   "1919": 0.927,
+   "1920": 0.944,
+   "1921": 0.945,
+   "1923": 0.855
+  },
+  "median_words": 22.0,
+  "class_mentions": {
+   "dirt/clay/sand": 10087,
+   "macadam/stone": 9990,
+   "gravel": 9634,
+   "unclassified": 1533,
+   "concrete": 1473,
+   "improved/state road": 1354,
+   "brick": 1043,
+   "empty": 516,
+   "asphalt/bitumen": 514
+  },
+  "replicate_pairs": 1714,
+  "replicate_text_similarity_median": 1.0,
+  "replicate_text_identical": 0.863,
+  "replicate_class_agree": 0.988
+ }
+}
