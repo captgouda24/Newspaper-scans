@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn87057262_19190116e1_R",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: zoom fetch for the only flagged region (page 2, box 0.668,0.02,0.971,0.129, OCR hint 'Market Quotations') failed with repeated HTTP 503 from loc.gov (fetch_page_tiles.py printed FAILED). No image was seen, so the empty reports list does NOT mean the issue has no market report. The region probably holds a market report; re-read this issue when loc.gov is reachable."
+}
