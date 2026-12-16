@@ -1,0 +1,339 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1920_vol_8_n0114",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1920_vol_8",
+ "title": "Official Automobile Blue Book 1920, vol. 8",
+ "year": 1920,
+ "volume": "8",
+ "region": "CA, NV, UT, AZ",
+ "leaves": [
+  114,
+  115,
+  116,
+  117,
+  118,
+  119
+ ],
+ "extra_leaves": [
+  120,
+  121,
+  122
+ ],
+ "none_found": false,
+ "notes": "Route 68 continues onto page 7 (extra); after the reset at Castroville (31.7) the Monterey figure is 16.5 + 31.7. Route 67b ends at The Beach Resorts, 1.2.",
+ "routes": [
+  {
+   "route": "64",
+   "origin": "Gilroy, Cal.",
+   "destination": "Watsonville, Cal.",
+   "total_mi": 22.9,
+   "reverse_route": "65",
+   "surface": "Via Sargent and Chittenden. First 9 miles concrete, then 12 miles good gravel; balance macadam. Summary: 12 miles good graded gravel; 9 miles concrete; 2 miles macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Gilroy",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 114,
+     "printed_page": null
+    },
+    {
+     "name": "Watsonville",
+     "mi": 22.9,
+     "page": 1,
+     "leaf": 114,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "65",
+   "origin": "Watsonville, Cal.",
+   "destination": "Gilroy, Cal.",
+   "total_mi": 22.9,
+   "reverse_route": "64",
+   "surface": "Via Chittenden and Sargent. First 2 miles macadam, then 12 miles good graded gravel; balance concrete. Summary: 12 miles good graded gravel; 9 miles concrete; 2 miles macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Watsonville",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 114,
+     "printed_page": null
+    },
+    {
+     "name": "Gilroy",
+     "mi": 22.9,
+     "page": 2,
+     "leaf": 115,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "67",
+   "origin": "San Francisco",
+   "destination": "Santa Cruz, Cal.",
+   "total_mi": 93.4,
+   "reverse_route": "51",
+   "surface": "Via Colma, Half Moon Bay, San Gregorio and Pescadero. Macadam to San Gregorio, balance dirt and gravel, with 2.4 miles concrete. Summary: 48.5 miles macadam; 42.5 miles dirt and gravel; 2.4 miles concrete.",
+   "complete": true,
+   "places": [
+    {
+     "name": "San Francisco",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 115,
+     "printed_page": null
+    },
+    {
+     "name": "Colma",
+     "mi": 8.2,
+     "page": 2,
+     "leaf": 115,
+     "printed_page": null
+    },
+    {
+     "name": "Salida",
+     "mi": 15.5,
+     "page": 2,
+     "leaf": 115,
+     "printed_page": null
+    },
+    {
+     "name": "Rockaway",
+     "mi": 17.8,
+     "page": 2,
+     "leaf": 115,
+     "printed_page": null
+    },
+    {
+     "name": "Montara",
+     "mi": 27.3,
+     "page": 2,
+     "leaf": 115,
+     "printed_page": null
+    },
+    {
+     "name": "Farallone",
+     "mi": 27.9,
+     "page": 2,
+     "leaf": 115,
+     "printed_page": null
+    },
+    {
+     "name": "Princeton",
+     "mi": 31.2,
+     "page": 2,
+     "leaf": 115,
+     "printed_page": null
+    },
+    {
+     "name": "Miramar",
+     "mi": 33.1,
+     "page": 2,
+     "leaf": 115,
+     "printed_page": null
+    },
+    {
+     "name": "Half Moon Bay",
+     "mi": 35.9,
+     "page": 3,
+     "leaf": 116,
+     "printed_page": null
+    },
+    {
+     "name": "Purisima",
+     "mi": 40.0,
+     "page": 3,
+     "leaf": 116,
+     "printed_page": null
+    },
+    {
+     "name": "San Gregorio",
+     "mi": 48.5,
+     "page": 3,
+     "leaf": 116,
+     "printed_page": null
+    },
+    {
+     "name": "Pescadero",
+     "mi": 55.9,
+     "page": 3,
+     "leaf": 116,
+     "printed_page": null
+    },
+    {
+     "name": "Davenport",
+     "mi": 81.7,
+     "page": 3,
+     "leaf": 116,
+     "printed_page": null
+    },
+    {
+     "name": "Santa Cruz",
+     "mi": 93.4,
+     "page": 3,
+     "leaf": 116,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "67a",
+   "origin": "Half Moon Bay",
+   "destination": "San Mateo, Cal.",
+   "total_mi": 12.6,
+   "reverse_route": "25",
+   "surface": "Via Mountain House. All macadam and graded dirt highway.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Half Moon Bay",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 116,
+     "printed_page": null
+    },
+    {
+     "name": "San Mateo",
+     "mi": 12.6,
+     "page": 4,
+     "leaf": 117,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "67b",
+   "origin": "Santa Cruz, Cal.",
+   "destination": "The Beach Resorts",
+   "total_mi": 1.2,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Santa Cruz",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 117,
+     "printed_page": null
+    },
+    {
+     "name": "The Beach Resorts",
+     "mi": 1.2,
+     "page": 4,
+     "leaf": 117,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "67A",
+   "origin": "Santa Cruz",
+   "destination": "Salinas, Cal.",
+   "total_mi": 40.5,
+   "reverse_route": "395",
+   "surface": "Via Watsonville and Castroville. First 2 miles concrete, then good graded gravel and dirt to Freedom, next 5 miles macadam, followed by 5 miles of oiled dirt; balance concrete. Summary: 15½ miles concrete; 5 miles macadam; 5 miles good oiled dirt; 15 miles good graded gravel and dirt.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Santa Cruz",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 117,
+     "printed_page": null
+    },
+    {
+     "name": "Soquel",
+     "mi": 4.4,
+     "page": 4,
+     "leaf": 117,
+     "printed_page": null
+    },
+    {
+     "name": "Aptos",
+     "mi": 7.9,
+     "page": 4,
+     "leaf": 117,
+     "printed_page": null
+    },
+    {
+     "name": "Freedom",
+     "mi": 17.3,
+     "page": 4,
+     "leaf": 117,
+     "printed_page": null
+    },
+    {
+     "name": "Watsonville",
+     "mi": 19.4,
+     "page": 4,
+     "leaf": 117,
+     "printed_page": null
+    },
+    {
+     "name": "Moss Landing",
+     "mi": 28.8,
+     "page": 4,
+     "leaf": 117,
+     "printed_page": null
+    },
+    {
+     "name": "Castroville",
+     "mi": 31.7,
+     "page": 4,
+     "leaf": 117,
+     "printed_page": null
+    },
+    {
+     "name": "Salinas",
+     "mi": 40.5,
+     "page": 5,
+     "leaf": 118,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "68",
+   "origin": "Santa Cruz, Cal.",
+   "destination": "Monterey, Cal.",
+   "total_mi": 48.2,
+   "reverse_route": "50",
+   "surface": "Via Watsonville and Castroville. First 2 miles concrete, then good graded gravelly dirt to Freedom, next 5 miles macadam, followed by 5 miles of oiled dirt; balance concrete. Summary: 23 miles concrete; 5 miles macadam; 5 miles good oiled dirt; 15 miles good graded gravel.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Santa Cruz",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 118,
+     "printed_page": null
+    },
+    {
+     "name": "Castroville",
+     "mi": 31.7,
+     "page": 5,
+     "printed_mi": 0.0,
+     "note": "reset",
+     "leaf": 118,
+     "printed_page": null
+    },
+    {
+     "name": "Monterey",
+     "mi": 48.2,
+     "page": 7,
+     "printed_mi": 16.5,
+     "note": "reset",
+     "leaf": 120,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
