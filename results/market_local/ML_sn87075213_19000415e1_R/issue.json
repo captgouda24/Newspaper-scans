@@ -1,0 +1,78 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn87075213_19000415e1_R",
+ "pages_checked": [
+  3,
+  3,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.3,
+    0.217,
+    0.43,
+    0.45
+   ],
+   "distant": true,
+   "heading": "C. R. Richardson's Report of Yesterday's Market.",
+   "market_place": "Chicago",
+   "date_text": "Chicago Board of Trade, 12 o'clock.",
+   "source_text": "C. R. Richardson's Report",
+   "note": "Chicago Board of Trade grain/provisions wire summary (wheat, corn, oats, pork, lard, ribs, car lots); same report also gives Oil City Exchange credit balance and New York bank statement",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 365.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.3,
+    0.262,
+    0.43,
+    0.32
+   ],
+   "distant": false,
+   "report_type": "securities",
+   "heading": "New York Stock Exchange (weekly bank statement)",
+   "market_place": "New York",
+   "date_text": null,
+   "source_text": "C. R. Richardson's Report",
+   "note": "bank statement: reserve, loans, specie, legals, deposits, circulation",
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 403.9,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 4 'Yesterday's Oil Market' (crude oil prices: Tiona $1.70, Pennsylvania 1.55, etc., bbox ~[0.45,0.064,0.575,0.11]) and Oil City Exchange credit balance on page 3 skipped: petroleum, not farm produce. Page 4 otherwise ads, articles, timetables."
+}
