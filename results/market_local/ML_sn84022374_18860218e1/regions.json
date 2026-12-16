@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn84022374_18860218e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11741,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.885,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_calais_ver03:data:sn84022374:00332895345:1886021801:0244"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13659,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.833,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_calais_ver03:data:sn84022374:00332895345:1886021801:0245"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 13697,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.846,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_calais_ver03:data:sn84022374:00332895345:1886021801:0246"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7301,
+   "ocr_real_words": 0.866,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.83,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_calais_ver03:data:sn84022374:00332895345:1886021801:0247"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84022374_18860218_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.65,
+    0.567,
+    0.769,
+    0.796
+   ],
+   "ocr_hint": "Tallow. .08 Pelts. l.OOal.25\nWool, 20a.28 Clover. 12\nKlee. .07a.09 Hav Seed--per hu\nHens\u2014i*sr!b 12 lltrdi (}-\"iM 2 20 CORRECTED WEEKLY.\nAll >\u2022!.'\u2022*\u25a0\u2022! -perlb ' ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
