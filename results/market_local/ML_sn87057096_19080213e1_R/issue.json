@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn87057096_19080213e1_R",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: zoom fetch for the only flagged region (page 2, box 0.19,0.609,0.35,0.73; OCR hint 'Statzell Produce House ... Kellerton, Iowa', possibly a produce buyer's price list) failed twice with HTTP 522 from tile.loc.gov after 5 retries each. No image was seen. Empty reports does not mean no market report; re-queue this issue."
+}

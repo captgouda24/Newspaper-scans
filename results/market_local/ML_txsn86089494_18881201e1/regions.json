@@ -1,0 +1,118 @@
+{
+ "issue": "ML_txsn86089494_18881201e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5404,
+   "ocr_real_words": 0.855,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.856,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth482166/m1/1"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3611,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.889,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth482166/m1/2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3871,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth482166/m1/3"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2753,
+   "ocr_real_words": 0.817,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.808,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://texashistory.unt.edu/iiif/ark:/67531/metapth482166/m1/4"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "txsn86089494_18881201_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.721,
+    0.637,
+    0.961,
+    0.755
+   ],
+   "ocr_hint": "County Produce BBKNHAM TEXAS\nTOBACCO and CIOARS\nFresh Beer comfortable cottages",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "tx",
+  "host": "texashistory.unt.edu",
+  "title_id": "txsn86089494",
+  "source_title_id": "sn86089494",
+  "source_title": "Brenham Daily Banner",
+  "town": "Brenham",
+  "state": "Texas",
+  "source_issue": "Ptx_metapth482166_18881201",
+  "source_shard": "20261215-122007_00100",
+  "pages": [
+   2
+  ],
+  "page_urls": {
+   "2": "https://texashistory.unt.edu/iiif/ark:/67531/metapth482166/m1/2/full/max/0/default.jpg"
+  },
+  "lccn": "sn86089494",
+  "county": "Washington County",
+  "ark": "metapth482166",
+  "item_url": "",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00179,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

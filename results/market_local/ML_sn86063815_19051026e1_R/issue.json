@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn86063815_19051026e1_R",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: no images available. regions.json has no regions and lists all 8 pages in pages_without_ocr (German-language paper; the haiku screen also failed: page image not fetched). Overview fetch for page 1 (s01) failed after 5 retries with HTTP 522 from tile.loc.gov (pages/index.json: fetch_failed); pages 2-8 not attempted during the outage. No pages were inspected, so the empty reports list does NOT mean the issue has no market report. Re-queue once loc.gov image service is reachable."
+}
