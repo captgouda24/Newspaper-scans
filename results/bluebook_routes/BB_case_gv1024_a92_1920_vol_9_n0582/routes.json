@@ -1,0 +1,331 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1920_vol_9_n0582",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1920_vol_9",
+ "title": "Official Automobile Blue Book 1920, vol. 9",
+ "year": 1920,
+ "volume": "9",
+ "region": "Pacific Northwest: WA, OR, MT, BC",
+ "leaves": [
+  582,
+  583,
+  584,
+  585,
+  586
+ ],
+ "extra_leaves": [
+  587,
+  588,
+  589
+ ],
+ "none_found": false,
+ "notes": "Route 724 begins by referring to Route 723 to Chouteau (99.4), then resets; figures rebased by adding 99.4. Route 728 continues onto page 6.",
+ "routes": [
+  {
+   "route": "722",
+   "origin": "Lake McDermott",
+   "destination": "Glacier Park Sta.",
+   "total_mi": 56.5,
+   "reverse_route": "721",
+   "surface": "Via Babbs P. O. and St. Mary's lake. Very good government road all the way (gravel).",
+   "complete": true,
+   "places": [
+    {
+     "name": "Lake McDermott",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 582,
+     "printed_page": null
+    },
+    {
+     "name": "Babb P. O.",
+     "mi": 12.8,
+     "page": 1,
+     "leaf": 582,
+     "printed_page": null
+    },
+    {
+     "name": "Glacier Park Sta.",
+     "mi": 56.5,
+     "page": 1,
+     "leaf": 582,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "723",
+   "origin": "Glacier Nat'l Park",
+   "destination": "Helena, Mont.",
+   "total_mi": 212.4,
+   "reverse_route": "698",
+   "surface": "Via Browning, Dupuyer, Bynum, Chouteau, Augusta and Wolf Creek. First 11 miles gravel, followed by 11 miles of graded dirt to Browning; next 32 miles natural dirt road, winding across the Blackfoot Indian reservation; then gravelly dirt road into Chouteau; balance gravel.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Glacier Park Sta.",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 582,
+     "printed_page": null
+    },
+    {
+     "name": "Browning",
+     "mi": 21.4,
+     "page": 2,
+     "leaf": 583,
+     "printed_page": null
+    },
+    {
+     "name": "Dupuyer",
+     "mi": 65.1,
+     "page": 2,
+     "leaf": 583,
+     "printed_page": null
+    },
+    {
+     "name": "Bynum",
+     "mi": 84.0,
+     "page": 2,
+     "leaf": 583,
+     "printed_page": null
+    },
+    {
+     "name": "Choteau",
+     "mi": 99.4,
+     "page": 2,
+     "leaf": 583,
+     "printed_page": null
+    },
+    {
+     "name": "Augusta",
+     "mi": 130.5,
+     "page": 2,
+     "leaf": 583,
+     "printed_page": null
+    },
+    {
+     "name": "Wolf Creek",
+     "mi": 173.3,
+     "page": 2,
+     "leaf": 583,
+     "printed_page": null
+    },
+    {
+     "name": "Helena",
+     "mi": 212.4,
+     "page": 3,
+     "leaf": 584,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "724",
+   "origin": "Glacier Nat'l Park",
+   "destination": "Great Falls, Mont.",
+   "total_mi": 157.1,
+   "reverse_route": "713",
+   "surface": "Via Dupuyer, Chouteau and Bole. First 11 miles gravel, followed by 11 miles of graded dirt; next 32 miles natural dirt road thru Blackfoot Indian reservation; balance gravelly dirt. In wet weather this road is very slippery and chains must be used.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Glacier Park Sta.",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 584,
+     "printed_page": null
+    },
+    {
+     "name": "Chouteau",
+     "mi": 99.4,
+     "printed_mi": 0.0,
+     "note": "reset",
+     "page": 3,
+     "leaf": 584,
+     "printed_page": null
+    },
+    {
+     "name": "Bole",
+     "mi": 111.7,
+     "printed_mi": 12.3,
+     "note": "reset",
+     "page": 3,
+     "leaf": 584,
+     "printed_page": null
+    },
+    {
+     "name": "Vaughn",
+     "mi": 144.7,
+     "printed_mi": 45.3,
+     "note": "reset",
+     "page": 3,
+     "leaf": 584,
+     "printed_page": null
+    },
+    {
+     "name": "Great Falls",
+     "mi": 157.1,
+     "printed_mi": 57.7,
+     "note": "reset",
+     "page": 3,
+     "leaf": 584,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "725",
+   "origin": "Glacier National Park",
+   "destination": "Shelby, Mont.",
+   "total_mi": 84.4,
+   "reverse_route": "718",
+   "surface": "Via Browning and Cut Bank. Gravelly dirt road, thru rolling grazing country.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Glacier Park Sta.",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 585,
+     "printed_page": null
+    },
+    {
+     "name": "Browning",
+     "mi": 21.4,
+     "page": 4,
+     "leaf": 585,
+     "printed_page": null
+    },
+    {
+     "name": "Cut Bank",
+     "mi": 57.1,
+     "page": 4,
+     "leaf": 585,
+     "printed_page": null
+    },
+    {
+     "name": "Ethridge",
+     "mi": 71.2,
+     "page": 4,
+     "leaf": 585,
+     "printed_page": null
+    },
+    {
+     "name": "Shelby",
+     "mi": 84.4,
+     "page": 4,
+     "leaf": 585,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "726",
+   "origin": "Shelby",
+   "destination": "Great Falls, Mont.",
+   "total_mi": 104.7,
+   "reverse_route": "715",
+   "surface": "Via Conrad, Brady, Collins, Dutton, Powers and Vaughn. Graded dirt to Vaughn; balance stone. The dirt road is slippery in wet weather, but none of it is impassable. The route follows section lines most of the way. Summary: 92 miles graded dirt; 12 miles stone. Thru rolling grazing country.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Shelby",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 585,
+     "printed_page": null
+    },
+    {
+     "name": "Conrad",
+     "mi": 28.6,
+     "page": 5,
+     "leaf": 586,
+     "printed_page": null
+    },
+    {
+     "name": "Brady",
+     "mi": 42.8,
+     "page": 5,
+     "leaf": 586,
+     "printed_page": null
+    },
+    {
+     "name": "Collins",
+     "mi": 52.0,
+     "page": 5,
+     "leaf": 586,
+     "printed_page": null
+    },
+    {
+     "name": "Dutton",
+     "mi": 63.5,
+     "page": 5,
+     "leaf": 586,
+     "printed_page": null
+    },
+    {
+     "name": "Powers",
+     "mi": 73.9,
+     "page": 5,
+     "leaf": 586,
+     "printed_page": null
+    },
+    {
+     "name": "Vaughn",
+     "mi": 92.4,
+     "page": 5,
+     "leaf": 586,
+     "printed_page": null
+    },
+    {
+     "name": "Great Falls",
+     "mi": 104.7,
+     "page": 5,
+     "leaf": 586,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "728",
+   "origin": "Cut Bank",
+   "destination": "Great Falls, Mont.",
+   "total_mi": 130.6,
+   "reverse_route": "714",
+   "surface": "Via Valier. Gravelly dirt road all the way—very good in dry weather, but in wet weather practically impassable on account of a very steep, slippery hill at mileage 12.9. In wet weather the tourist is advised to make inquiries regarding a road via Dupuyer. Even in dry weather extreme caution should be used as there are some very sharp turns.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cut Bank",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 586,
+     "printed_page": null
+    },
+    {
+     "name": "Valier",
+     "mi": 29.5,
+     "page": 6,
+     "leaf": 587,
+     "printed_page": null
+    },
+    {
+     "name": "Chouteau",
+     "mi": 72.9,
+     "page": 6,
+     "leaf": 587,
+     "printed_page": null
+    },
+    {
+     "name": "Great Falls",
+     "mi": 130.6,
+     "page": 6,
+     "leaf": 587,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
