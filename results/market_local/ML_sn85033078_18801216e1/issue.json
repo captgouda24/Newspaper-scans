@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85033078_18801216e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: zoom fetch of the only flagged region (page 2, box 0.308,0.606,0.448,0.759) failed twice with HTTP 503 from loc.gov (each run tried 5 times), so no image was seen. OCR hint suggests a local market report ('Corrected Weekx.y by Spafford k Colb.': Flour, Wheat, Oats, Rye, Potatoes, Turnips, Beans, Onions, Corn...). Nothing was transcribed from OCR. Re-queue this issue for reading."
+}
