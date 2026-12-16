@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85038709_18870603e1_R",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: zoom fetch for the only flagged region (page 3, box 0.632,0.215,0.792,0.386) FAILED after 5 retries (loc.gov HTTP 522). No image was seen, so the empty reports list does not mean the issue has no market report. Re-queue this issue. (The OCR hint for that region reads like a farm article about seed grain, not a price list, but this is not confirmed.)"
+}
