@@ -1,0 +1,441 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1921_vol_1_n0478",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1921_vol_1",
+ "title": "Official Automobile Blue Book 1921, vol. 1",
+ "year": 1921,
+ "volume": "1",
+ "region": "New York State and Adjacent Canada",
+ "leaves": [
+  478,
+  479,
+  480,
+  481,
+  482,
+  483,
+  484
+ ],
+ "extra_leaves": [
+  485,
+  486,
+  487
+ ],
+ "none_found": false,
+ "notes": "Route 580 ends by following Route 517 from mileage 57.0 for the balance of the way (29.7 miles) to Utica; Utica is given as 38.8 + 29.7 = 68.5 (rebuilt, matches header total). Route 581 restarts at 0.0 at Lowville, which is 59.4 miles from Utica; later figures were shifted by 59.4 (marked reset).",
+ "routes": [
+  {
+   "route": "579c",
+   "origin": "Eagle Bay, N. Y.",
+   "destination": "Long Lake, N. Y.",
+   "total_mi": 19.5,
+   "reverse_route": "",
+   "surface": "Via Raquette lake and boat across lake. Dirt road. Thru a mountainous country.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Eagle Bay",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 478,
+     "printed_page": null
+    },
+    {
+     "name": "Raquette Lake",
+     "mi": 8.2,
+     "page": 1,
+     "leaf": 478,
+     "printed_page": null
+    },
+    {
+     "name": "Deerland",
+     "mi": 16.5,
+     "page": 1,
+     "leaf": 478,
+     "printed_page": null
+    },
+    {
+     "name": "Long Lake",
+     "mi": 19.5,
+     "page": 1,
+     "leaf": 478,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "580",
+   "origin": "Inlet, N. Y.",
+   "destination": "Utica, N. Y.",
+   "total_mi": 68.5,
+   "reverse_route": "",
+   "surface": "Via Eagle Bay, Old Forge and Alder Creek. Gravel to Old Forge, balance State road. A delightful trip, with excellent scenery of woods and lakes.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Inlet",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 478,
+     "printed_page": null
+    },
+    {
+     "name": "Eagle Bay",
+     "mi": 2.2,
+     "page": 1,
+     "leaf": 478,
+     "printed_page": null
+    },
+    {
+     "name": "Old Forge",
+     "mi": 11.6,
+     "page": 1,
+     "leaf": 478,
+     "printed_page": null
+    },
+    {
+     "name": "Thendara",
+     "mi": 13.5,
+     "page": 1,
+     "leaf": 478,
+     "printed_page": null
+    },
+    {
+     "name": "McKeever",
+     "mi": 22.5,
+     "page": 1,
+     "leaf": 478,
+     "printed_page": null
+    },
+    {
+     "name": "Otter Lake P. O.",
+     "mi": 24.2,
+     "page": 1,
+     "leaf": 478,
+     "printed_page": null
+    },
+    {
+     "name": "Forestport",
+     "mi": 37.1,
+     "page": 1,
+     "leaf": 478,
+     "printed_page": null
+    },
+    {
+     "name": "Alder Creek",
+     "mi": 38.8,
+     "page": 1,
+     "leaf": 478,
+     "printed_page": null
+    },
+    {
+     "name": "Utica",
+     "mi": 68.5,
+     "note": "rebuilt",
+     "page": 1,
+     "leaf": 478,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "581",
+   "origin": "Utica, N. Y.",
+   "destination": "Antwerp, N. Y.",
+   "total_mi": 91.2,
+   "reverse_route": "",
+   "surface": "Via Barneveld, Lowville and Carthage. All macadam to 4 miles beyond Carthage, balance dirt. Route 576 to Watertown, combined with Route 512 to Antwerp, offers a longer but better option.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Utica",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 478,
+     "printed_page": null
+    },
+    {
+     "name": "Lowville",
+     "mi": 59.4,
+     "printed_mi": 0.0,
+     "note": "reset",
+     "page": 1,
+     "leaf": 478,
+     "printed_page": null
+    },
+    {
+     "name": "Denmark",
+     "mi": 68.5,
+     "printed_mi": 9.1,
+     "note": "reset",
+     "page": 1,
+     "leaf": 478,
+     "printed_page": null
+    },
+    {
+     "name": "Deer River",
+     "mi": 70.7,
+     "printed_mi": 11.3,
+     "note": "reset",
+     "page": 2,
+     "leaf": 479,
+     "printed_page": null
+    },
+    {
+     "name": "West Carthage",
+     "mi": 73.6,
+     "printed_mi": 14.2,
+     "note": "reset",
+     "page": 2,
+     "leaf": 479,
+     "printed_page": null
+    },
+    {
+     "name": "Carthage",
+     "mi": 74.6,
+     "printed_mi": 15.2,
+     "note": "reset",
+     "page": 2,
+     "leaf": 479,
+     "printed_page": null
+    },
+    {
+     "name": "North Wilna",
+     "mi": 83.5,
+     "printed_mi": 24.1,
+     "note": "reset",
+     "page": 2,
+     "leaf": 479,
+     "printed_page": null
+    },
+    {
+     "name": "Antwerp",
+     "mi": 91.2,
+     "printed_mi": 31.8,
+     "note": "reset",
+     "page": 2,
+     "leaf": 479,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "583",
+   "origin": "Utica, N. Y.",
+   "destination": "Lake Pleasant and Speculator, N. Y.",
+   "total_mi": 66.5,
+   "reverse_route": "",
+   "surface": "Via Deerfield, Barneveld, Prospect, Noblesboro and Lake Pleasant. About one-half macadam roads; balance dirt and gravel. Thru a hilly farming country to Barneveld; then thru a sparsely settled wooded country. Several stretches of this road will probably be under construction during 1921, in which event Route 585 to Fonda and Route 326",
+   "complete": true,
+   "places": [
+    {
+     "name": "Utica",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 479,
+     "printed_page": null
+    },
+    {
+     "name": "Deerfield",
+     "mi": 1.4,
+     "page": 2,
+     "leaf": 479,
+     "printed_page": null
+    },
+    {
+     "name": "South Trenton",
+     "mi": 9.5,
+     "page": 2,
+     "leaf": 479,
+     "printed_page": null
+    },
+    {
+     "name": "Barneveld",
+     "mi": 13.6,
+     "page": 2,
+     "leaf": 479,
+     "printed_page": null
+    },
+    {
+     "name": "Prospect",
+     "mi": 16.9,
+     "page": 2,
+     "leaf": 479,
+     "printed_page": null
+    },
+    {
+     "name": "Noblesboro",
+     "mi": 35.5,
+     "page": 2,
+     "leaf": 479,
+     "printed_page": null
+    },
+    {
+     "name": "Morehouseville",
+     "mi": 40.2,
+     "page": 2,
+     "leaf": 479,
+     "printed_page": null
+    },
+    {
+     "name": "Hoffmeister",
+     "mi": 43.2,
+     "page": 2,
+     "leaf": 479,
+     "printed_page": null
+    },
+    {
+     "name": "Piseco P. O.",
+     "mi": 55.4,
+     "page": 2,
+     "leaf": 479,
+     "printed_page": null
+    },
+    {
+     "name": "Lake Pleasant",
+     "mi": 63.2,
+     "page": 2,
+     "leaf": 479,
+     "printed_page": null
+    },
+    {
+     "name": "Speculator",
+     "mi": 66.5,
+     "page": 2,
+     "leaf": 479,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "585",
+   "origin": "Utica, N. Y.",
+   "destination": "Albany, N. Y.",
+   "total_mi": 94.3,
+   "reverse_route": "",
+   "surface": "Via Deerfield, Herkimer, Little Falls, Amsterdam and Schenectady. Macadam with a few stretches of brick. One of the main trunk lines following the N. Y. C. Railroad and the Mohawk river thru rolling farming country and numerous towns. Very heavily traveled.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Utica",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 480,
+     "printed_page": null
+    },
+    {
+     "name": "Deerfield",
+     "mi": 1.4,
+     "page": 3,
+     "leaf": 480,
+     "printed_page": null
+    },
+    {
+     "name": "Herkimer",
+     "mi": 15.5,
+     "page": 3,
+     "leaf": 480,
+     "printed_page": null
+    },
+    {
+     "name": "Little Falls",
+     "mi": 22.5,
+     "page": 4,
+     "leaf": 481,
+     "printed_page": null
+    },
+    {
+     "name": "St. Johnsville",
+     "mi": 32.7,
+     "page": 4,
+     "leaf": 481,
+     "printed_page": null
+    },
+    {
+     "name": "Nelliston",
+     "mi": 38.7,
+     "page": 4,
+     "leaf": 481,
+     "printed_page": null
+    },
+    {
+     "name": "Palatine Bridge",
+     "mi": 41.5,
+     "page": 4,
+     "leaf": 481,
+     "printed_page": null
+    },
+    {
+     "name": "Fonda",
+     "mi": 53.0,
+     "page": 5,
+     "leaf": 482,
+     "printed_page": null
+    },
+    {
+     "name": "Tribes Hill",
+     "mi": 58.4,
+     "page": 5,
+     "leaf": 482,
+     "printed_page": null
+    },
+    {
+     "name": "Fort Johnson",
+     "mi": 60.7,
+     "page": 5,
+     "leaf": 482,
+     "printed_page": null
+    },
+    {
+     "name": "Amsterdam",
+     "mi": 63.6,
+     "page": 5,
+     "leaf": 482,
+     "printed_page": null
+    },
+    {
+     "name": "Cranesville",
+     "mi": 66.8,
+     "page": 5,
+     "leaf": 482,
+     "printed_page": null
+    },
+    {
+     "name": "Hoffmans",
+     "mi": 70.1,
+     "page": 5,
+     "leaf": 482,
+     "printed_page": null
+    },
+    {
+     "name": "Scotia",
+     "mi": 78.0,
+     "page": 5,
+     "leaf": 482,
+     "printed_page": null
+    },
+    {
+     "name": "Schenectady",
+     "mi": 79.6,
+     "page": 8,
+     "leaf": 485,
+     "printed_page": null
+    },
+    {
+     "name": "Woodlawn",
+     "mi": 82.5,
+     "page": 8,
+     "leaf": 485,
+     "printed_page": null
+    },
+    {
+     "name": "Albany",
+     "mi": 94.3,
+     "page": 8,
+     "leaf": 485,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
