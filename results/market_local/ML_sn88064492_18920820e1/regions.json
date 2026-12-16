@@ -1,0 +1,96 @@
+{
+ "issue": "ML_sn88064492_18920820e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3820,
+   "ocr_real_words": 0.845,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.076,
+   "ocr_q": 0.842,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:lu:batch_lu_flareon_ver01:data:sn88064492:00295873784:1892082001:0271"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3941,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.874,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:lu:batch_lu_flareon_ver01:data:sn88064492:00295873784:1892082001:0272"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3006,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:lu:batch_lu_flareon_ver01:data:sn88064492:00295873784:1892082001:0273"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3449,
+   "ocr_real_words": 0.806,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.773,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:lu:batch_lu_flareon_ver01:data:sn88064492:00295873784:1892082001:0274"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "source": "bulk OCR",
+ "keyword_screen": {
+  "skipped": "foreign-language paper",
+  "ocr_regions": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "all pages",
+  "foreign_language": true
+ }
+}

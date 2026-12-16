@@ -1,0 +1,113 @@
+{
+ "issue": "ML_sn85033133_18870915e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8677,
+   "ocr_real_words": 0.939,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.941,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_jyme_ver01:data:sn85033133:00514159221:1887091501:0143"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7616,
+   "ocr_real_words": 0.868,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.16,
+   "ocr_q": 0.839,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_jyme_ver01:data:sn85033133:00514159221:1887091501:0144"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9952,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.937,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_jyme_ver01:data:sn85033133:00514159221:1887091501:0145"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 10356,
+   "ocr_real_words": 0.954,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.961,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_jyme_ver01:data:sn85033133:00514159221:1887091501:0146"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85033133_18870915_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.752,
+    0.003,
+    0.868,
+    0.19
+   ],
+   "ocr_hint": "LOCAL MARKET, LANCASTER.\nWheat\u2014Best 58 \u00a9 #0\nCorm\u2014per bushel SO \u00a9 35\nFlax\u2014Per bushel so @ 85\nOats\u2014White, per bushel 23 \u00ae 25\nSbbds\u2014Clover seed, pei bushel. 3 75\u00a9 ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85033133_18870915_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.854,
+    0.34,
+    0.97,
+    0.505
+   ],
+   "ocr_hint": "REDUCED PRICES.\nMORGAN\u2019S.\nOrcas (ioodi.-4(1 inch All wool Checked and\nPlain Dress Suitings, reduced from 50c to 25c.\n40-iiicli All-Wool Canvaa Suiting, reduced ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1
+  ],
+  "failed": [
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00211,
+  "audit": false,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
