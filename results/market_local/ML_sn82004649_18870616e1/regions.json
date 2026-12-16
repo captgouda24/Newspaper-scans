@@ -1,0 +1,101 @@
+{
+ "issue": "ML_sn82004649_18870616e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8668,
+   "ocr_real_words": 0.828,
+   "ocr_clean": 0.932,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.788,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:scu:batch_scu_grapes_ver02:data:sn82004649:00517016135:1887061601:0096"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8069,
+   "ocr_real_words": 0.811,
+   "ocr_clean": 0.92,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.762,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:scu:batch_scu_grapes_ver02:data:sn82004649:00517016135:1887061601:0097"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6511,
+   "ocr_real_words": 0.692,
+   "ocr_clean": 0.842,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.595,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:scu:batch_scu_grapes_ver02:data:sn82004649:00517016135:1887061601:0098"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9926,
+   "ocr_real_words": 0.748,
+   "ocr_clean": 0.896,
+   "ocr_digits": 0.067,
+   "ocr_q": 0.685,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:scu:batch_scu_grapes_ver02:data:sn82004649:00517016135:1887061601:0099"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82004649_18870616_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.293,
+    0.729,
+    0.435,
+    0.878
+   ],
+   "ocr_hint": "SHORT QUOTATIONS.\u201d\nBy U:o. t. IIOIM.IA, A. M.\nISOU the u*e of preacher*, lawyers, teacher*,\n. ptihlif \u25a0Pt'sktr* and other*.\n\u2022\u2022 I phttll Kindly recommend Ha intr",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   4
+  ],
+  "failed": [
+   3
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00471,
+  "audit": false,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
