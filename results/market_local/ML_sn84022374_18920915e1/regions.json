@@ -1,0 +1,114 @@
+{
+ "issue": "ML_sn84022374_18920915e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10367,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.933,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_calais_ver03:data:sn84022374:0033289531A:1892091501:0374"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11428,
+   "ocr_real_words": 0.843,
+   "ocr_clean": 0.93,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.801,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_calais_ver03:data:sn84022374:0033289531A:1892091501:0375"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10620,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.844,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_calais_ver03:data:sn84022374:0033289531A:1892091501:0376"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7034,
+   "ocr_real_words": 0.742,
+   "ocr_clean": 0.908,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.688,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_calais_ver03:data:sn84022374:0033289531A:1892091501:0377"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84022374_18920915_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.637,
+    0.427,
+    0.757,
+    0.569
+   ],
+   "ocr_hint": "Ellsworth Prices Current,\nFlour -per bbl \u2014 5 UO Co See per;b\nXlF*' b io Tea -per lb\u2014 40a *\nBuckwheat per It .ui Sugar- per ib\u2014\nGraham - per ib \u2022W Granulated. u8",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [
+   1,
+   2,
+   4
+  ],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00194,
+  "audit": false,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   7
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
