@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn86069313_18930818e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: the zoom of the one flagged region (p1 box 0.653,0.355,0.787,0.473) could not be fetched. loc.gov returned HTTP 429 on every retry in two attempts, and the fetch script printed FAILED. The OCR hint looks like a public-sale item in prose (ox at 12½c, five cows and calf the lot at $3.50, sheep, hogs), possibly prices to transcribe. Nothing was transcribed from OCR. Re-queue this issue when loc.gov stops rate-limiting."
+}
