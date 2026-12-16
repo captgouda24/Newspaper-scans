@@ -1011,3 +1011,11 @@ reduced to a role. Model readings (mostly Sonnet single-shot), not human-checked
 | `data/maps/bluebook_audit/replicate_pairs.csv`, `replicate_summary.json` | 0.1M | first vs `_R` agreement per pair and by era/tier/year; validation counts | main |
 | `data/maps/bluebook_audit/validation_by_volume.csv`, `validation_failures.csv` | 18K | monotonicity / total / restart checks by volume | main |
 | `data/maps/bluebook_audit/spotcheck_sample.csv` | 3K | 20-task stratified spot-check sample (seed 20261216) | main |
+| `data/maps/bluebook_audit/places_geocoded.csv.gz` | 5.3M | first-reading places (de-duplicated) matched to GNIS (official + variant names) by a Viterbi pass on state + printed miles; rejected homonyms flagged | main |
+| `data/maps/bluebook_audit/edges.csv.gz`, `edges_implausible*.csv.gz` | 5.1M | consecutive geocoded pairs: road mi, straight-line mi, ratio; implausible ones with a cross-edition check | main |
+| `data/maps/bluebook_audit/network_by_volume.csv`, `network_state_year.csv`, `coverage_state_year_places.csv` | 14K | connected components by volume, state x year; geocoded places by state x year | main |
+| `data/maps/bluebook_audit/edge_changes_across_years.csv.gz` | 0.7M | town-pair mileage in successive editions (persist / revert) | main |
+| `data/maps/bluebook_audit/route_surface_class.csv.gz` | 1.2M | surface paragraph + keyword class per route | main |
+| `data/maps/bluebook_audit/geography_summary.json`, `followups_summary.json`, `match_by_volume.csv`, `unmatched_top_names.csv` | 30K | summary statistics (`03_geography.py`, `04_followups.py`) | main |
+| `data/maps/bluebook_audit/spotcheck_a.csv`, `spotcheck_b.csv` | 10K | 20-task page-image spot-check by Claude agents (not human) | main |
+| `data/maps/bluebook_audit/routes_header_on_extra_page.csv` | 30K | 441 routes whose first place is on an extra page (header outside the core pages) | main |
