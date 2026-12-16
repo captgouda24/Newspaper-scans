@@ -1,0 +1,60 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1920_vol_3_n0008",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1920_vol_3",
+ "title": "Official Automobile Blue Book 1920, vol. 3",
+ "year": 1920,
+ "volume": "3",
+ "region": "NJ, PA, MD, DE, DC, VA, WV (minor OH extension routes)",
+ "leaves": [
+  8,
+  9,
+  10,
+  11,
+  12,
+  13
+ ],
+ "extra_leaves": [
+  14,
+  15,
+  16
+ ],
+ "none_found": false,
+ "notes": "Route 39 middle entries are missing from the page (cut by an overlapping inset); Nyack total is partly obscured (read as 26.1). Englewood is named only as the ferry, listed as Englewood Ferry.",
+ "routes": [
+  {
+   "route": "39",
+   "origin": "New York City",
+   "destination": "Nyack, N. Y.",
+   "total_mi": 26.4,
+   "reverse_route": "39R",
+   "surface": "Via Dyckman St. Ferry, Englewood and Tappan. All macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "New York City",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 8,
+     "printed_page": null
+    },
+    {
+     "name": "Englewood Ferry",
+     "mi": 7.8,
+     "page": 1,
+     "leaf": 8,
+     "printed_page": null
+    },
+    {
+     "name": "Nyack",
+     "mi": 26.1,
+     "page": 1,
+     "note": "rebased",
+     "leaf": 8,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
