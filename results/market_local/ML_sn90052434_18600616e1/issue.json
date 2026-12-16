@@ -1,0 +1,11 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn90052434_18600616e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": []
+ },
+ "notes": "NOT READ: zoom of the only flagged region (page 1, box 0.605,0.512,0.764,0.627) could not be fetched; loc.gov returned HTTP 429 on every retry in two attempts (fetch_page_tiles.py printed FAILED). The haiku screen also failed to fetch images. The OCR hint ('Produce ... other Guanos, Land Plaster ... Reese's Manipulated Guano ... Superphosphate of Lime') looks like a fertilizer/commission merchant ad, not a market report, but this is unverified. Issue should be re-queued once loc.gov stops rate-limiting."
+}
