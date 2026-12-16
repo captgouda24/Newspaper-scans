@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn87057928_19100414e1_R",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: the zoom of the only flagged region (p9, box 0.557,0.183,0.698,0.299) could not be fetched; loc.gov returned HTTP 429 on two attempts (fetch_page_tiles.py FAILED), and no image was pre-fetched. Going by the OCR hint alone it looks like a list of county claims (sheep/hogs killed), not a market report, but no image was checked. Needs a re-read once the image can be fetched."
+}
