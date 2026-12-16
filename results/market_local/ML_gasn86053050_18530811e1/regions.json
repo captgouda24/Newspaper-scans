@@ -1,0 +1,139 @@
+{
+ "issue": "ML_gasn86053050_18530811e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3980,
+   "ocr_real_words": 0.824,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.829,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5574,
+   "ocr_real_words": 0.84,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.842,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4148,
+   "ocr_real_words": 0.84,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.84,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4389,
+   "ocr_real_words": 0.751,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.752,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn86053050_18530811_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.583,
+    0.035,
+    0.866,
+    0.137
+   ],
+   "ocr_hint": "COLUMBUS PRICES CURRENT. JOB OFFICE.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "gasn86053050_18530811_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.615,
+    0.261,
+    0.831,
+    0.357
+   ],
+   "ocr_hint": "COUNTRY PRODUCE, Enrope. States; aleo\nSOLD\nper",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn86053050",
+  "source_title_id": "sn86053050",
+  "source_title": "The corner stone.",
+  "town": "Columbus",
+  "state": "Georgia",
+  "source_issue": "Pga_sn86053050e1_18530811",
+  "source_shard": "20261215-204526_00187",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gua_colcornerstone_ver01%2Fdata%2Fsn86053050%2F19910672%2F1853081101%2F0012.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn86053050",
+  "county": "Muscogee",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn86053050/1853-08-11/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00189,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
