@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn86079080_18880317e1_R",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: no flagged regions, and all 4 pages are in pages_without_ocr (French-language paper), so rule 4 needs page overviews. The overview fetch (scripts/ads/fetch_page_tiles.py --overview-only) was denied by the Bash permission mode and no pre-fetched images were found. No page was examined; empty reports does NOT mean the issue has no market report. Needs re-reading with image access."
+}
