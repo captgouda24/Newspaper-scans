@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84020048_18820218e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: the zoom of the flagged region (page 2, box 0.44,0.0,1.0,0.56, haiku screen said local markets) could not be fetched. loc.gov returned HTTP 429 on every try across two runs (5 retries each), so no image was opened. The empty reports list does NOT mean the issue has no market report. Re-queue this issue."
+}
