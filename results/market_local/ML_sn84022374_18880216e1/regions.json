@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn84022374_18880216e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13057,
+   "ocr_real_words": 0.808,
+   "ocr_clean": 0.931,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.768,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_calais_ver03:data:sn84022374:00332895333:1888021601:0246"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 16335,
+   "ocr_real_words": 0.803,
+   "ocr_clean": 0.924,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.758,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_calais_ver03:data:sn84022374:00332895333:1888021601:0247"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 13863,
+   "ocr_real_words": 0.785,
+   "ocr_clean": 0.92,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.738,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_calais_ver03:data:sn84022374:00332895333:1888021601:0248"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7643,
+   "ocr_real_words": 0.806,
+   "ocr_clean": 0.922,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.759,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_calais_ver03:data:sn84022374:00332895333:1888021601:0249"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84022374_18880216_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.037,
+    0.797,
+    0.153,
+    0.892
+   ],
+   "ocr_hint": "Cbi cken*. .15 Hides, Cow--per lb\nTallow .* \u2022 Calf Skins.\nWool. #'s 2> Pelts. 1.00*1.25\nRtee. 07a.c Clover .12\nHens\u2014peril . \u2019 4 Hay Seed--par b\u2019i\nOlives\u2014pe: qt ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
