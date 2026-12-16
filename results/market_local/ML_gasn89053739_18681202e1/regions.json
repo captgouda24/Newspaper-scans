@@ -1,0 +1,128 @@
+{
+ "issue": "ML_gasn89053739_18681202e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9187,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.907,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10139,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8899,
+   "ocr_real_words": 0.75,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.063,
+   "ocr_q": 0.741,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11711,
+   "ocr_real_words": 0.684,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.679,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn89053739_18681202_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.133,
+    0.309,
+    0.39,
+    0.455
+   ],
+   "ocr_hint": "Afternoon\u2014Cotton firmer though not higher. Provis 908 in\nbut steady ; Superfine to7 25. Wheat dull. county for tre your 1906, by defaalt.\nlow grades, prime to c",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn89053739",
+  "source_title_id": "sn89053739",
+  "source_title": "Weekly Atlanta intelligencer.",
+  "town": "Atlanta",
+  "state": "Georgia",
+  "source_issue": "Pga_sn89053739e1_18681202",
+  "source_shard": "20261216-020807_00212",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gua_awi1868_ver01%2Fdata%2Fawi1868_1868-12-02_1%2F0003.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn89053739",
+  "county": "Fulton",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn89053739/1868-12-02/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0019,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
