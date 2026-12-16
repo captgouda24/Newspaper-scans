@@ -1,0 +1,11 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn88078466_18490808e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": []
+ },
+ "notes": "NOT READ: no regions; all 4 pages listed in pages_without_ocr, but no page images exist (pages/index.json: fetch_failed; haiku screen failed: page image not fetched from Hugging Face or loc.gov), and running the overview fetch (fetch_page_tiles.py --overview-only) was denied by Bash permissions. Empty reports here do NOT mean the issue has no market report (German-language paper, Canton, Ohio). Re-queue once images can be fetched."
+}
