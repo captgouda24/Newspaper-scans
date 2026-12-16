@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn86086633_19130722e1_R",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: zoom fetch for the only flagged region (page 6, box 0.799,0.22,0.92,0.304, OCR hint 'MARKETS AT A GLANCE') failed after 5 retries with HTTP 522 from loc.gov; no image available in the work dir. Reports left empty because nothing could be seen, not because there is no market report. Re-queue when loc.gov responds."
+}
