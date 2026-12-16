@@ -1,0 +1,127 @@
+{
+ "issue": "ML_gasn85034018_18750906e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8709,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5849,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6425,
+   "ocr_real_words": 0.845,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.847,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7425,
+   "ocr_real_words": 0.855,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.864,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn85034018_18750906_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.339,
+    0.512,
+    0.562,
+    0.604
+   ],
+   "ocr_hint": "THE MARKETS waxvracrenen\nnot be",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn85034018",
+  "source_title_id": "sn85034018",
+  "source_title": "The standard and express.",
+  "town": "Cartersville",
+  "state": "Georgia",
+  "source_issue": "Pga_sn85034018e1_18750906",
+  "source_shard": "20261216-071902_00234",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gu_cartstandardexp02_ver01%2Fdata%2Fsn85034018%2F11004106%2F1875090601%2F0397.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn85034018",
+  "county": "Bartow",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn85034018/1875-09-06/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00374,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

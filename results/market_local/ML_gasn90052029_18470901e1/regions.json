@@ -1,0 +1,123 @@
+{
+ "issue": "ML_gasn90052029_18470901e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5404,
+   "ocr_real_words": 0.838,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.82,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6838,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6906,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.061,
+   "ocr_q": 0.89,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7392,
+   "ocr_real_words": 0.866,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.876,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn90052029_18470901_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.175,
+    0.887,
+    0.488,
+    0.996
+   ],
+   "ocr_hint": "OTHER PRODUCE, and the commission business\ngenerally, at his old stand, (Firk Proor WaRreE-\nHOUSE,) corner oe and Reynold-street to | preperly attested to me, w",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn90052029",
+  "source_title_id": "sn90052029",
+  "source_title": "Daily constitutionalist.",
+  "town": "Augusta",
+  "state": "Georgia",
+  "source_issue": "Pga_sn90052029e1_18470901",
+  "source_shard": "20261215-191005_00180",
+  "pages": [
+   3,
+   4
+  ],
+  "page_urls": {
+   "3": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gua_tayloraugusta04_ver01%2Fdata%2Fsn90052029%2F11002835%2F1847090101%2F0203.jp2/full/2600,/0/default.jpg",
+   "4": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gua_tayloraugusta04_ver01%2Fdata%2Fsn90052029%2F11002835%2F1847090101%2F0204.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn90052029",
+  "county": "Richmond",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn90052029/1847-09-01/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00464,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
