@@ -1,0 +1,113 @@
+{
+ "issue": "ML_sn84026824_18900516e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6907,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.922,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wvu:batch_wvu_antares_ver02:data:sn84026824:00271767845:1890051601:0491"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7119,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wvu:batch_wvu_antares_ver02:data:sn84026824:00271767845:1890051601:0492"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7511,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.905,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wvu:batch_wvu_antares_ver02:data:sn84026824:00271767845:1890051601:0493"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6254,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.108,
+   "ocr_q": 0.859,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wvu:batch_wvu_antares_ver02:data:sn84026824:00271767845:1890051601:0494"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84026824_18900516_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.739,
+    0.394,
+    0.85,
+    0.485
+   ],
+   "ocr_hint": "Corrected weekly by ti. T. Hodge*.\nSHEPHERDSTOWN MARKET.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84026824_18900516_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.889,
+    0.787,
+    0.979,
+    0.877
+   ],
+   "ocr_hint": "Country Produce.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00692,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}

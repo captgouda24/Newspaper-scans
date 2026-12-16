@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn85000631_18931118e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4574,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ndhi:batch_ndhi_hydrogen_ver01:data:sn85000631:00199918230:1893111801:0654"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5668,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.917,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ndhi:batch_ndhi_hydrogen_ver01:data:sn85000631:00199918230:1893111801:0655"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4941,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ndhi:batch_ndhi_hydrogen_ver01:data:sn85000631:00199918230:1893111801:0656"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7677,
+   "ocr_real_words": 0.465,
+   "ocr_clean": 0.875,
+   "ocr_digits": 0.77,
+   "ocr_q": 0.416,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ndhi:batch_ndhi_hydrogen_ver01:data:sn85000631:00199918230:1893111801:0657"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "page_id": "sn85000631_18931118_e1_s03",
+    "box": [
+     0.451,
+     0.06,
+     0.608,
+     0.239
+    ],
+    "ocr_hint": "Chicago, Nov. 14.\u2014Wheat lirm cash,\n60 7-Sc December, 51 7-Se May, H)c.\nCorn\u2014'a h, :7:-Sc: December, o7 l!-Sc:\nMay. 41 l-2c. Oats easier cash, 2Sc\nDecember, 28 l",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00672,
+  "audit": false,
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
