@@ -1,0 +1,101 @@
+{
+ "issue": "ML_sn89051168_18931115e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3215,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:arhi:batch_arhi_elvis_ver01:data:sn89051168:00393343023:1893111501:0159"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2680,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.937,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:arhi:batch_arhi_elvis_ver01:data:sn89051168:00393343023:1893111501:0160"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3999,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:arhi:batch_arhi_elvis_ver01:data:sn89051168:00393343023:1893111501:0161"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2870,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:arhi:batch_arhi_elvis_ver01:data:sn89051168:00393343023:1893111501:0162"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn89051168_18931115_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.538,
+    0.08,
+    0.713,
+    0.281
+   ],
+   "ocr_hint": "COTTON MARKETS.\nREPORTED I!Y E. C. UOWEEE, MANAGER\nHAMMETT GROCER CO.. COTTON\nfjiVKiiPOOE.Nov.ir>.\u2014Cotton opened\nfor Dee. tuid Jtut. 4.24: closed\n4.20: Jan. and",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00504,
+  "audit": false,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
