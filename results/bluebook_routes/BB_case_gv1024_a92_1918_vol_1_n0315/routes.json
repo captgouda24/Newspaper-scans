@@ -1,0 +1,522 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1918_vol_1_n0315",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1918_vol_1",
+ "title": "Official Automobile Blue Book 1918, vol. 1",
+ "year": 1918,
+ "volume": "1",
+ "region": "New York State and Adjacent Canada",
+ "leaves": [
+  315,
+  316,
+  317,
+  318,
+  319
+ ],
+ "extra_leaves": [
+  320,
+  321,
+  322
+ ],
+ "none_found": false,
+ "notes": "Route 126: left-edge total digits cut off on page 2; rebuilt from previous totals plus intermediate distances. Route 127: header says 55.8 m. but the book's own directions total 56.1 at Manchester (Cambridge 31.8 + 24.3 after odometer reset at 25.1 following Route 234). Routes 127R and 128R/128 use odometer resets; printed cumulative totals kept. Headers of routes 129 onward are on extra pages and excluded.",
+ "routes": [
+  {
+   "route": "126",
+   "origin": "Troy",
+   "destination": "Glens Falls, N. Y.",
+   "total_mi": 49.4,
+   "reverse_route": "251",
+   "surface": "Via Mechanicsville, Schuylerville and Fort Edward. First 30 miles macadam and brick, next 13 miles dirt and gravel; balance State road. A first-class connection, following the Hudson River all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Troy",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 315,
+     "printed_page": null
+    },
+    {
+     "name": "Waterford",
+     "mi": 4.9,
+     "page": 1,
+     "leaf": 315,
+     "printed_page": null
+    },
+    {
+     "name": "Mechanicsville",
+     "mi": 13.2,
+     "page": 1,
+     "leaf": 315,
+     "printed_page": null
+    },
+    {
+     "name": "Stillwater",
+     "mi": 16.4,
+     "page": 1,
+     "leaf": 315,
+     "printed_page": null
+    },
+    {
+     "name": "Bemis Heights",
+     "mi": 19.0,
+     "page": 1,
+     "leaf": 315,
+     "printed_page": null
+    },
+    {
+     "name": "Quaker Springs",
+     "mi": 24.3,
+     "page": 1,
+     "leaf": 315,
+     "printed_page": null
+    },
+    {
+     "name": "Victory",
+     "mi": 29.4,
+     "page": 1,
+     "leaf": 315,
+     "printed_page": null
+    },
+    {
+     "name": "Schuylerville",
+     "mi": 30.5,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 316,
+     "printed_page": null
+    },
+    {
+     "name": "Northumberland",
+     "mi": 32.6,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 316,
+     "printed_page": null
+    },
+    {
+     "name": "Fort Miller",
+     "mi": 35.5,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 316,
+     "printed_page": null
+    },
+    {
+     "name": "Fort Edward",
+     "mi": 43.7,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 316,
+     "printed_page": null
+    },
+    {
+     "name": "Hudson Falls",
+     "mi": 46.2,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 316,
+     "printed_page": null
+    },
+    {
+     "name": "Glens Falls",
+     "mi": 49.4,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 316,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "127",
+   "origin": "Troy, N. Y.",
+   "destination": "Manchester, Vt.",
+   "total_mi": 55.8,
+   "reverse_route": "127R",
+   "surface": "Via Eagle Bridge, Johnsonville and Cambridge. First 28 miles macadam; balance dirt and gravel.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Troy",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 317,
+     "printed_page": null
+    },
+    {
+     "name": "Melrose",
+     "mi": 8.9,
+     "page": 3,
+     "leaf": 317,
+     "printed_page": null
+    },
+    {
+     "name": "Schaghticoke",
+     "mi": 13.4,
+     "page": 3,
+     "leaf": 317,
+     "printed_page": null
+    },
+    {
+     "name": "Valley Falls",
+     "mi": 15.6,
+     "page": 3,
+     "leaf": 317,
+     "printed_page": null
+    },
+    {
+     "name": "Johnsonville",
+     "mi": 18.7,
+     "page": 3,
+     "leaf": 317,
+     "printed_page": null
+    },
+    {
+     "name": "Eagle Bridge",
+     "mi": 25.8,
+     "page": 3,
+     "leaf": 317,
+     "printed_page": null
+    },
+    {
+     "name": "Cambridge",
+     "mi": 31.8,
+     "page": 3,
+     "leaf": 317,
+     "printed_page": null
+    },
+    {
+     "name": "Manchester",
+     "mi": 56.1,
+     "page": 3,
+     "note": "book prints total 56.1 (31.8 + 24.3 after odometer reset at Cambridge) while header says 55.8",
+     "leaf": 317,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "127R",
+   "origin": "Manchester, Vt.",
+   "destination": "Troy, N. Y.",
+   "total_mi": 56.1,
+   "reverse_route": "127",
+   "surface": "Via Cambridge, Johnsonville and Eagle Bridge. First half dirt and gravel; balance macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Manchester",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 317,
+     "printed_page": null
+    },
+    {
+     "name": "Cambridge",
+     "mi": 24.3,
+     "page": 4,
+     "leaf": 318,
+     "printed_page": null
+    },
+    {
+     "name": "Eagle Bridge",
+     "mi": 30.0,
+     "page": 4,
+     "leaf": 318,
+     "printed_page": null
+    },
+    {
+     "name": "Johnsonville",
+     "mi": 37.1,
+     "page": 4,
+     "leaf": 318,
+     "printed_page": null
+    },
+    {
+     "name": "Valley Falls",
+     "mi": 40.2,
+     "page": 4,
+     "leaf": 318,
+     "printed_page": null
+    },
+    {
+     "name": "Schaghticoke",
+     "mi": 42.4,
+     "page": 4,
+     "leaf": 318,
+     "printed_page": null
+    },
+    {
+     "name": "Melrose",
+     "mi": 46.9,
+     "page": 4,
+     "leaf": 318,
+     "printed_page": null
+    },
+    {
+     "name": "Troy",
+     "mi": 56.1,
+     "page": 4,
+     "leaf": 318,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "128",
+   "origin": "Troy, N. Y.",
+   "destination": "Rutland, Vt.",
+   "total_mi": 93.9,
+   "reverse_route": "128R",
+   "surface": "Via Valley Falls, Eagle Bridge, Cambridge, Granville and Fair Haven. Macadam to Granville; balance gravel. A good connection between these 2 cities. At mileage 81.2 a side-trip may be taken to Lake Bomoseen.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Troy",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 318,
+     "printed_page": null
+    },
+    {
+     "name": "Cambridge",
+     "mi": 35.0,
+     "page": 4,
+     "leaf": 318,
+     "printed_page": null
+    },
+    {
+     "name": "Salem",
+     "mi": 46.2,
+     "page": 4,
+     "leaf": 318,
+     "printed_page": null
+    },
+    {
+     "name": "Hebron",
+     "mi": 53.0,
+     "page": 4,
+     "leaf": 318,
+     "printed_page": null
+    },
+    {
+     "name": "Granville",
+     "mi": 63.5,
+     "page": 4,
+     "leaf": 318,
+     "printed_page": null
+    },
+    {
+     "name": "Middle Granville",
+     "mi": 65.3,
+     "page": 5,
+     "leaf": 319,
+     "printed_page": null
+    },
+    {
+     "name": "Raceville",
+     "mi": 68.4,
+     "page": 5,
+     "leaf": 319,
+     "printed_page": null
+    },
+    {
+     "name": "Poultney",
+     "mi": 72.3,
+     "page": 5,
+     "leaf": 319,
+     "printed_page": null
+    },
+    {
+     "name": "Hampton",
+     "mi": 73.1,
+     "page": 5,
+     "leaf": 319,
+     "printed_page": null
+    },
+    {
+     "name": "Fair Haven",
+     "mi": 77.9,
+     "page": 5,
+     "leaf": 319,
+     "printed_page": null
+    },
+    {
+     "name": "Hydeville",
+     "mi": 79.9,
+     "page": 5,
+     "leaf": 319,
+     "printed_page": null
+    },
+    {
+     "name": "Castleton Corners",
+     "mi": 81.2,
+     "page": 5,
+     "leaf": 319,
+     "printed_page": null
+    },
+    {
+     "name": "Bomoseen",
+     "mi": 81.2,
+     "page": 5,
+     "leaf": 319,
+     "printed_page": null
+    },
+    {
+     "name": "Castleton",
+     "mi": 82.9,
+     "page": 5,
+     "leaf": 319,
+     "printed_page": null
+    },
+    {
+     "name": "W. Rutland",
+     "mi": 90.0,
+     "page": 5,
+     "leaf": 319,
+     "printed_page": null
+    },
+    {
+     "name": "Rutland",
+     "mi": 93.9,
+     "page": 5,
+     "leaf": 319,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "128R",
+   "origin": "Rutland, Vt.",
+   "destination": "Troy, N. Y.",
+   "total_mi": 93.9,
+   "reverse_route": "128",
+   "surface": "Via Fair Haven, Granville, Cambridge, Eagle Bridge and Valley Falls. Gravel to Granville; balance macadam. A good connection between these two cities. At mileage 12.7 a side-trip may be taken to Lake Bomoseen.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Rutland",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 319,
+     "printed_page": null
+    },
+    {
+     "name": "W. Rutland",
+     "mi": 3.9,
+     "page": 5,
+     "leaf": 319,
+     "printed_page": null
+    },
+    {
+     "name": "Castleton",
+     "mi": 11.0,
+     "page": 5,
+     "leaf": 319,
+     "printed_page": null
+    },
+    {
+     "name": "Castleton Corners",
+     "mi": 12.7,
+     "page": 5,
+     "leaf": 319,
+     "printed_page": null
+    },
+    {
+     "name": "Bomoseen",
+     "mi": 12.7,
+     "page": 5,
+     "leaf": 319,
+     "printed_page": null
+    },
+    {
+     "name": "Hydeville",
+     "mi": 14.0,
+     "page": 6,
+     "leaf": 320,
+     "printed_page": null
+    },
+    {
+     "name": "Fair Haven",
+     "mi": 16.0,
+     "page": 6,
+     "leaf": 320,
+     "printed_page": null
+    },
+    {
+     "name": "Hampton",
+     "mi": 20.8,
+     "page": 6,
+     "leaf": 320,
+     "printed_page": null
+    },
+    {
+     "name": "Poultney",
+     "mi": 21.6,
+     "page": 6,
+     "leaf": 320,
+     "printed_page": null
+    },
+    {
+     "name": "Raceville",
+     "mi": 25.5,
+     "page": 6,
+     "leaf": 320,
+     "printed_page": null
+    },
+    {
+     "name": "Middle Granville",
+     "mi": 28.6,
+     "page": 6,
+     "leaf": 320,
+     "printed_page": null
+    },
+    {
+     "name": "Granville",
+     "mi": 30.4,
+     "page": 6,
+     "leaf": 320,
+     "printed_page": null
+    },
+    {
+     "name": "Hebron",
+     "mi": 40.9,
+     "page": 6,
+     "leaf": 320,
+     "printed_page": null
+    },
+    {
+     "name": "Salem",
+     "mi": 47.7,
+     "page": 6,
+     "leaf": 320,
+     "printed_page": null
+    },
+    {
+     "name": "Cambridge",
+     "mi": 58.9,
+     "page": 6,
+     "leaf": 320,
+     "printed_page": null
+    },
+    {
+     "name": "Eagle Bridge",
+     "mi": 64.9,
+     "page": 6,
+     "leaf": 320,
+     "printed_page": null
+    },
+    {
+     "name": "Troy",
+     "mi": 93.9,
+     "page": 6,
+     "leaf": 320,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
