@@ -1,0 +1,87 @@
+{
+ "issue": "ML_sn91070504_18821117e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6240,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:rp:batch_rp_barnaclebess_ver01:data:sn91070504:00529045463:1882111701:0114"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7616,
+   "ocr_real_words": 0.953,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.962,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:rp:batch_rp_barnaclebess_ver01:data:sn91070504:00529045463:1882111701:0115"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9417,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.903,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:rp:batch_rp_barnaclebess_ver01:data:sn91070504:00529045463:1882111701:0116"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7272,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.898,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:rp:batch_rp_barnaclebess_ver01:data:sn91070504:00529045463:1882111701:0117"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,560 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_automobilebluebo1923unse_n0707",
+ "type": "bluebook_routes",
+ "archive_id": "automobilebluebo1923unse",
+ "title": "Official Automobile Blue Book 1923, vol. 2",
+ "year": 1923,
+ "volume": "2",
+ "region": "Eastern and Southern states (4-volume series from 1923)",
+ "leaves": [
+  707,
+  708,
+  709,
+  710,
+  711
+ ],
+ "extra_leaves": [
+  712,
+  713,
+  714
+ ],
+ "none_found": false,
+ "notes": "Route 969: Elkton printed 89.0 before Fairview 87.7 (misprint). Reverse notes (967 a/b, 964) given as route numbers only.",
+ "routes": [
+  {
+   "route": "968a",
+   "origin": "Horse Cave",
+   "destination": "Mammoth Cave, Ky.",
+   "total_mi": 14.4,
+   "reverse_route": "967",
+   "surface": "Via Cave City. Stone and gravel roads. A connection from the main road for those wishing to visit the cave.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Horse Cave",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 709,
+     "printed_page": null
+    },
+    {
+     "name": "Cave City",
+     "mi": 4.1,
+     "page": 3,
+     "leaf": 709,
+     "printed_page": null
+    },
+    {
+     "name": "Mammoth Cave",
+     "mi": 14.4,
+     "page": 3,
+     "leaf": 709,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "968b",
+   "origin": "Mammoth Cave",
+   "destination": "Glasgow, Ky.",
+   "total_mi": 26.2,
+   "reverse_route": "967",
+   "surface": "Via Cave City and Goodnight. Dirt and stone roads. A connection from the cave to the main route for those bound south.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Mammoth Cave",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 709,
+     "printed_page": null
+    },
+    {
+     "name": "Cave City",
+     "mi": 10.5,
+     "page": 3,
+     "leaf": 709,
+     "printed_page": null
+    },
+    {
+     "name": "Goodnight",
+     "mi": 18.5,
+     "page": 3,
+     "leaf": 709,
+     "printed_page": null
+    },
+    {
+     "name": "Glasgow",
+     "mi": 26.2,
+     "page": 3,
+     "leaf": 709,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "969",
+   "origin": "Horse Cave",
+   "destination": "Hopkinsville, Ky.",
+   "total_mi": 98.4,
+   "reverse_route": "970",
+   "surface": "Via Bowling Green and Russellville. Stony Pike to Glasgow Junction; then 23 miles cobble stone (very rough) to Bowling Green; stone pike balance of way. Thru rolling farming country.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Horse Cave",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 710,
+     "printed_page": null
+    },
+    {
+     "name": "Cave City",
+     "mi": 4.3,
+     "page": 4,
+     "leaf": 710,
+     "printed_page": null
+    },
+    {
+     "name": "Glasgow Junction",
+     "mi": 10.8,
+     "page": 4,
+     "leaf": 710,
+     "printed_page": null
+    },
+    {
+     "name": "Bowling Green",
+     "mi": 34.9,
+     "page": 4,
+     "leaf": 710,
+     "printed_page": null
+    },
+    {
+     "name": "Shakertown",
+     "mi": 49.1,
+     "page": 4,
+     "leaf": 710,
+     "printed_page": null
+    },
+    {
+     "name": "Auburn",
+     "mi": 53.1,
+     "page": 4,
+     "leaf": 710,
+     "printed_page": null
+    },
+    {
+     "name": "Russellville",
+     "mi": 63.6,
+     "page": 4,
+     "leaf": 710,
+     "printed_page": null
+    },
+    {
+     "name": "Elkton",
+     "mi": null,
+     "printed_mi": 89.0,
+     "note": "misprint",
+     "page": 4,
+     "leaf": 710,
+     "printed_page": null
+    },
+    {
+     "name": "Fairview",
+     "mi": 87.7,
+     "page": 4,
+     "leaf": 710,
+     "printed_page": null
+    },
+    {
+     "name": "Hopkinsville",
+     "mi": 98.4,
+     "page": 4,
+     "leaf": 710,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "970",
+   "origin": "Hopkinsville",
+   "destination": "Horse Cave, Ky.",
+   "total_mi": 98.4,
+   "reverse_route": "969",
+   "surface": "Via Russellville and Bowling Green. Stone pike to Bowling Green; then 23 miles cobble stone (very rough) to Glasgow Junction; balance stony pike. Thru rolling farming country.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Hopkinsville",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 710,
+     "printed_page": null
+    },
+    {
+     "name": "Fairview",
+     "mi": 10.7,
+     "page": 4,
+     "leaf": 710,
+     "printed_page": null
+    },
+    {
+     "name": "Elkton",
+     "mi": 19.4,
+     "page": 4,
+     "leaf": 710,
+     "printed_page": null
+    },
+    {
+     "name": "Russellville",
+     "mi": 34.8,
+     "page": 4,
+     "leaf": 710,
+     "printed_page": null
+    },
+    {
+     "name": "Auburn",
+     "mi": 45.3,
+     "page": 4,
+     "leaf": 710,
+     "printed_page": null
+    },
+    {
+     "name": "Shakertown",
+     "mi": 49.9,
+     "page": 4,
+     "leaf": 710,
+     "printed_page": null
+    },
+    {
+     "name": "Bowling Green",
+     "mi": 63.5,
+     "page": 4,
+     "leaf": 710,
+     "printed_page": null
+    },
+    {
+     "name": "Glasgow Junction",
+     "mi": 88.0,
+     "page": 4,
+     "leaf": 710,
+     "printed_page": null
+    },
+    {
+     "name": "Cave City",
+     "mi": 94.1,
+     "page": 4,
+     "leaf": 710,
+     "printed_page": null
+    },
+    {
+     "name": "Horse Cave",
+     "mi": 98.4,
+     "page": 5,
+     "leaf": 711,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "969a",
+   "origin": "Bowling Green, Ky.",
+   "destination": "Springfield, Tenn.",
+   "total_mi": 48.2,
+   "reverse_route": "964",
+   "surface": "Via Franklin and Norlinda. First 21 miles macadam; balance worn stone road except 4 miles of dirt road.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Bowling Green",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 710,
+     "printed_page": null
+    },
+    {
+     "name": "Franklin",
+     "mi": 21.2,
+     "page": 4,
+     "leaf": 710,
+     "printed_page": null
+    },
+    {
+     "name": "Norlinda",
+     "mi": 34.8,
+     "page": 4,
+     "leaf": 710,
+     "printed_page": null
+    },
+    {
+     "name": "Milldale",
+     "mi": 38.0,
+     "page": 4,
+     "leaf": 710,
+     "printed_page": null
+    },
+    {
+     "name": "Springfield",
+     "mi": 48.2,
+     "page": 4,
+     "leaf": 710,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "971",
+   "origin": "Murfreesboro",
+   "destination": "Rockwood, Tenn.",
+   "total_mi": 130.1,
+   "reverse_route": "986",
+   "surface": "Via McMinnville, Sparta, Crossville and Crab Orchard. Stone pike to Sparta; then poor dirt with some gravel balance of way except last 5 miles stone.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Murfreesboro",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 711,
+     "printed_page": null
+    },
+    {
+     "name": "Readyville",
+     "mi": 12.6,
+     "page": 5,
+     "leaf": 711,
+     "printed_page": null
+    },
+    {
+     "name": "Braxton",
+     "mi": 16.0,
+     "page": 5,
+     "leaf": 711,
+     "printed_page": null
+    },
+    {
+     "name": "Woodbury",
+     "mi": 19.2,
+     "page": 5,
+     "leaf": 711,
+     "printed_page": null
+    },
+    {
+     "name": "Centertown",
+     "mi": 31.7,
+     "page": 5,
+     "leaf": 711,
+     "printed_page": null
+    },
+    {
+     "name": "McMinnville",
+     "mi": 40.9,
+     "page": 5,
+     "leaf": 711,
+     "printed_page": null
+    },
+    {
+     "name": "Rock Island",
+     "mi": 54.4,
+     "page": 5,
+     "leaf": 711,
+     "printed_page": null
+    },
+    {
+     "name": "Quebeck",
+     "mi": 58.8,
+     "page": 5,
+     "leaf": 711,
+     "printed_page": null
+    },
+    {
+     "name": "Doyle",
+     "mi": 63.5,
+     "page": 5,
+     "leaf": 711,
+     "printed_page": null
+    },
+    {
+     "name": "Sparta",
+     "mi": 70.3,
+     "page": 5,
+     "leaf": 711,
+     "printed_page": null
+    },
+    {
+     "name": "Bon Air",
+     "mi": 77.2,
+     "page": 5,
+     "leaf": 711,
+     "printed_page": null
+    },
+    {
+     "name": "Pleasant Hill",
+     "mi": 89.5,
+     "page": 5,
+     "leaf": 711,
+     "printed_page": null
+    },
+    {
+     "name": "Crossville",
+     "mi": 102.1,
+     "page": 5,
+     "leaf": 711,
+     "printed_page": null
+    },
+    {
+     "name": "Dorton",
+     "mi": 106.3,
+     "page": 5,
+     "leaf": 711,
+     "printed_page": null
+    },
+    {
+     "name": "Crab Orchard",
+     "mi": 112.7,
+     "page": 5,
+     "leaf": 711,
+     "printed_page": null
+    },
+    {
+     "name": "Rockwood",
+     "mi": 130.1,
+     "page": 5,
+     "leaf": 711,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "974",
+   "origin": "Chattanooga, Tenn.",
+   "destination": "Atlanta, Ga.",
+   "total_mi": 139.5,
+   "reverse_route": "684",
+   "surface": "Via La Fayette, Trion, Summerville, Rome, Cartersville and Marietta. Gravel, sand-clay and macadam, with some stretches of graded dirt and clay. Thru hilly, wooded and farming country. There are two long ascents and descents over the mountains but no steep hills. This is a section of the Dixie highway.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Chattanooga",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 712,
+     "printed_page": null
+    },
+    {
+     "name": "Rossville",
+     "mi": 4.9,
+     "page": 6,
+     "leaf": 712,
+     "printed_page": null
+    },
+    {
+     "name": "Ft. Oglethorpe",
+     "mi": 8.4,
+     "page": 6,
+     "leaf": 712,
+     "printed_page": null
+    },
+    {
+     "name": "Rock Spring",
+     "mi": 17.4,
+     "page": 6,
+     "leaf": 712,
+     "printed_page": null
+    },
+    {
+     "name": "La Fayette",
+     "mi": 26.3,
+     "page": 6,
+     "leaf": 712,
+     "printed_page": null
+    },
+    {
+     "name": "Trion",
+     "mi": 39.3,
+     "page": 6,
+     "leaf": 712,
+     "printed_page": null
+    },
+    {
+     "name": "Summerville",
+     "mi": 44.9,
+     "page": 6,
+     "leaf": 712,
+     "printed_page": null
+    },
+    {
+     "name": "Armuchee",
+     "mi": 61.6,
+     "page": 6,
+     "leaf": 712,
+     "printed_page": null
+    },
+    {
+     "name": "Rome",
+     "mi": 70.4,
+     "page": 6,
+     "leaf": 712,
+     "printed_page": null
+    },
+    {
+     "name": "Cartersville",
+     "mi": 98.3,
+     "page": 6,
+     "leaf": 712,
+     "printed_page": null
+    },
+    {
+     "name": "Emerson",
+     "mi": 101.4,
+     "page": 6,
+     "leaf": 712,
+     "printed_page": null
+    },
+    {
+     "name": "Allatoona",
+     "mi": 105.1,
+     "page": 6,
+     "leaf": 712,
+     "printed_page": null
+    },
+    {
+     "name": "Acworth",
+     "mi": 109.4,
+     "page": 6,
+     "leaf": 712,
+     "printed_page": null
+    },
+    {
+     "name": "Kenesaw",
+     "mi": 114.4,
+     "page": 6,
+     "leaf": 712,
+     "printed_page": null
+    },
+    {
+     "name": "Marietta",
+     "mi": 121.0,
+     "page": 6,
+     "leaf": 712,
+     "printed_page": null
+    },
+    {
+     "name": "Smyrna",
+     "mi": 126.5,
+     "page": 8,
+     "leaf": 714,
+     "printed_page": null
+    },
+    {
+     "name": "Atlanta",
+     "mi": 139.5,
+     "page": 8,
+     "leaf": 714,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
