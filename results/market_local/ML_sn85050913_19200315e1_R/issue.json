@@ -1,0 +1,131 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85050913_19200315e1_R",
+ "pages_checked": [
+  6
+ ],
+ "reports": [
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.3,
+    0.59,
+    0.435,
+    0.907
+   ],
+   "distant": true,
+   "heading": "DAILY MARKETS",
+   "market_place": "Chicago",
+   "date_text": "March 15",
+   "source_text": "Furnished by The Trans-Mississippi Grain Company, H. H. Audley, Manager. Phone 340.",
+   "note": "Chicago grain commentary, live stock receipts and range in prices of corn and oats futures",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 318.6,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.305,
+    0.905,
+    0.435,
+    0.96
+   ],
+   "distant": false,
+   "heading": "LOCAL MARKET.",
+   "market_place": null,
+   "date_text": null,
+   "source_text": "Furnished by The Trans-Mississippi Grain Company, H. H. Audley, Manager. Phone 340.",
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Eggs",
+     "grade_text": null,
+     "price_text": ".35",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": ".45",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "shelled corn",
+     "grade_text": "No. 4",
+     "price_text": "$1.25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "ear corn",
+     "grade_text": "No. 4",
+     "price_text": "1.20",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": ".75",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "2.25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Barley",
+     "grade_text": null,
+     "price_text": "1.25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Webster City",
+    "state": "IA",
+    "lat": 42.4694197,
+    "lon": -93.8158563,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 3,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Local market follows the Chicago wire report under the same DAILY MARKETS heading (Trans-Mississippi Grain Co.); market_place left empty as the paper's own market (Webster City)."
+}
