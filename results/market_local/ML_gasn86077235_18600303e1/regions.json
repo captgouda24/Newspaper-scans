@@ -1,0 +1,118 @@
+{
+ "issue": "ML_gasn86077235_18600303e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3381,
+   "ocr_real_words": 0.821,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.826,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5630,
+   "ocr_real_words": 0.72,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.72,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3331,
+   "ocr_real_words": 0.739,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.738,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4782,
+   "ocr_real_words": 0.699,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.698,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn86077235_18600303_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.127,
+    0.336,
+    0.229,
+    0.419
+   ],
+   "ocr_hint": "Cotton Markets. -",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn86077235",
+  "source_title_id": "sn86077235",
+  "source_title": "Weekly Georgia telegraph.",
+  "town": "Macon",
+  "state": "Georgia",
+  "source_issue": "Pga_sn86077235e1_18600303",
+  "source_shard": "20261215-232425_00198",
+  "pages": [
+   1
+  ],
+  "page_urls": {
+   "1": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gua_mwt1860_ver01%2Fdata%2Fmwt1860_1860-03-03_1%2F0001.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn86077235",
+  "county": "Bibb",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn86077235/1860-03-03/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1
+  ],
+  "failed": [],
+  "local_pages": [],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00183,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
