@@ -1,0 +1,121 @@
+{
+ "issue": "ML_sn85033637_18550717e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7272,
+   "ocr_real_words": 0.85,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.85,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7716,
+   "ocr_real_words": 0.728,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.711,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7219,
+   "ocr_real_words": 0.786,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.76,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8225,
+   "ocr_real_words": 0.674,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.647,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85033637_18550717_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.174,
+    0.028,
+    0.456,
+    0.162
+   ],
+   "ocr_hint": "Tho Illinois connected with tho Oolden Gato, Wheat $175\nwhich loft San Francisco June 16th.\nTho Golden Gate naased the- CoMen Acs. Corn Meal ?cwt . 13 00\nand th",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85033637_18550717_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.318,
+    0.237,
+    0.475,
+    0.352
+   ],
+   "ocr_hint": "Wheat lirm. Sales 1230 bJ new red southera at\n$235.\n!lVe lower. Enles at tl.4U.\nCorn ateady. ales COJOO bu at 8'J J 91 for wet\nem mixed.\n)at better GSOG?! foy S",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [
+   1,
+   2,
+   4
+  ],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0022,
+  "audit": false,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   8
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
