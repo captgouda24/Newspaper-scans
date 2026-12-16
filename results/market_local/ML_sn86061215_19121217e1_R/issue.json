@@ -1,0 +1,121 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn86061215_19121217e1_R",
+ "pages_checked": [
+  2
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.177,
+    0.1,
+    0.309,
+    0.312
+   ],
+   "distant": true,
+   "heading": "BEEF RECEIPTS FLOOD MARKET / Chicago Live Stock.",
+   "market_place": "Chicago",
+   "date_text": "Dec. 16",
+   "source_text": "By Associated Press Leased Wire",
+   "note": "wire report, not transcribed",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 253.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.177,
+    0.314,
+    0.309,
+    0.405
+   ],
+   "distant": true,
+   "heading": "Kansas City Live Stock.",
+   "market_place": "Kansas City, Mo.",
+   "date_text": "Dec. 16",
+   "source_text": null,
+   "note": "wire report, continues below the zoom (bottom edge 0.405)",
+   "rows": [],
+   "place": {
+    "place": "Kansas City",
+    "state": "MO",
+    "lat": 39.0997266,
+    "lon": -94.5785667,
+    "miles": 175.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.309,
+    0.1,
+    0.455,
+    0.316
+   ],
+   "distant": true,
+   "heading": "WHEAT SHOWED A FALLING OFF",
+   "market_place": "Chicago",
+   "date_text": "Dec. 16",
+   "source_text": null,
+   "note": "wire grain report in prose",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 253.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.309,
+    0.316,
+    0.455,
+    0.405
+   ],
+   "distant": true,
+   "heading": "CHICAGO GRAIN AND PROVISIONS",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": "futures table, continues below the zoom (bottom edge 0.405)",
+   "rows": [],
+   "place": {
+    "place": "Chicago",
+    "state": "IL",
+    "lat": 41.850033,
+    "lon": -87.6500523,
+    "miles": 253.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [
+   1
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "INCOMPLETE: Bash was denied in this session, so no zooms could be fetched; only the two existing page-2 zooms (x 0.029-0.455, y 0-0.405) were read. A further column starts at x ~0.455 on page 2 (heading cut off, 'LO...'; visible fragments: lambs, ewes, oats, hay, butter, feathers, flour per sack, corn), very likely the Ottumwa local markets; it was NOT transcribed and needs a zoom of about x 0.45-0.62, y 0.03-0.45. Page 1 (no OCR) overview fetch had failed (pages/index.json) and was not checked. 'SUSPENSE FELT BY SPECULATORS' (New York stock market, prose, not a table) at x 0.03-0.177 not noted as a stub. Reread needed."
+}
