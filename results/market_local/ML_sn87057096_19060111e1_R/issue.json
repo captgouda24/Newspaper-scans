@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn87057096_19060111e1_R",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: zoom fetch of the only flagged region (p5, box 0.09,0.757,0.251,0.88) failed twice with HTTP 522 from loc.gov after all retries; no image was seen, so no reports were recorded and no pages were checked. OCR hint suggests a farm article about export cattle prices ($7 or $8 per hundred), probably not a market report, but this was not verified. Re-queue when loc.gov is reachable."
+}

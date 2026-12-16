@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn87057928_18941206e1_R",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 3,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: no images were viewed. The zoom fetch (scripts/ads/fetch_page_tiles.py) was refused because Bash permission was denied, and no pre-fetched zooms could be found in the work dir. pages_checked is left empty so this is not counted as a confirmed 'no market' issue; it needs a re-read. OCR hints only (unverified): p1 region [0.621,0.849,0.777,0.977] looks like an article about Iowa's southern boundary; p3 region [0.196,0.807,0.351,0.963] looks like an article about clay/porosity. Neither looks like a market report. The distant filter dropped a p2 region [0.791,0.686,0.947,0.835], 'Chicago board of trade' (a wire report, distant), which was not viewed either."
+}

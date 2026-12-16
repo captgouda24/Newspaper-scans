@@ -1,0 +1,288 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1915_v_3_n0911",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1915_v_3",
+ "title": "Official Automobile Blue Book 1915, vol. 3",
+ "year": 1915,
+ "volume": "3",
+ "region": "NJ, PA and the South",
+ "leaves": [
+  911,
+  912,
+  913,
+  914,
+  915,
+  916
+ ],
+ "extra_leaves": [
+  917,
+  918,
+  919
+ ],
+ "none_found": false,
+ "notes": "Page 7 is treated as EXTRA per task text, so Route 753 (header on page 7) and Route 754 (page 8) are omitted. Bonsal is named in an entry without its own figure, so mi is null.",
+ "routes": [
+  {
+   "route": "747",
+   "origin": "Lexington",
+   "destination": "Hot Springs, Va.",
+   "total_mi": 51.0,
+   "reverse_route": "",
+   "surface": "Outline directions and estimated distances.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Lexington",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 911,
+     "printed_page": null
+    },
+    {
+     "name": "Rockbridge Baths",
+     "mi": 14.0,
+     "page": 1,
+     "leaf": 911,
+     "printed_page": null
+    },
+    {
+     "name": "Wilson's Spring",
+     "mi": 16.3,
+     "page": 2,
+     "leaf": 912,
+     "printed_page": null
+    },
+    {
+     "name": "Goshen",
+     "mi": 24.3,
+     "page": 2,
+     "leaf": 912,
+     "printed_page": null
+    },
+    {
+     "name": "Millboro Springs",
+     "mi": 32.5,
+     "page": 2,
+     "leaf": 912,
+     "printed_page": null
+    },
+    {
+     "name": "Fairview",
+     "mi": 39.1,
+     "page": 2,
+     "leaf": 912,
+     "printed_page": null
+    },
+    {
+     "name": "Bath Alum Springs",
+     "mi": 40.5,
+     "page": 2,
+     "leaf": 912,
+     "printed_page": null
+    },
+    {
+     "name": "Warm Springs",
+     "mi": 45.7,
+     "page": 2,
+     "leaf": 912,
+     "printed_page": null
+    },
+    {
+     "name": "Hot Springs",
+     "mi": 51.0,
+     "page": 2,
+     "leaf": 912,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "751",
+   "origin": "Raleigh",
+   "destination": "Pinehurst, N. C.",
+   "total_mi": 81.7,
+   "reverse_route": "789",
+   "surface": "Via Sanford and Southern Pines. Fair-to-poor dirt roads with long stretches of deep sand near Sanford. This is not a first-class route and tourists are warned against mud holes and heavy ruts in wet weather, with some dangerous curves and heavy grades.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Raleigh",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 913,
+     "printed_page": null
+    },
+    {
+     "name": "Cary",
+     "mi": 8.6,
+     "page": 3,
+     "leaf": 913,
+     "printed_page": null
+    },
+    {
+     "name": "Apex",
+     "mi": 15.2,
+     "page": 3,
+     "leaf": 913,
+     "printed_page": null
+    },
+    {
+     "name": "New Hill",
+     "mi": 21.4,
+     "page": 3,
+     "leaf": 913,
+     "printed_page": null
+    },
+    {
+     "name": "Bonsal",
+     "mi": null,
+     "page": 3,
+     "leaf": 913,
+     "printed_page": null
+    },
+    {
+     "name": "Haywood",
+     "mi": 30.8,
+     "page": 4,
+     "leaf": 914,
+     "printed_page": null
+    },
+    {
+     "name": "Moncure",
+     "mi": 31.8,
+     "page": 4,
+     "leaf": 914,
+     "printed_page": null
+    },
+    {
+     "name": "Lockville",
+     "mi": 32.8,
+     "page": 4,
+     "leaf": 914,
+     "printed_page": null
+    },
+    {
+     "name": "Sanford",
+     "mi": 46.2,
+     "page": 4,
+     "leaf": 914,
+     "printed_page": null
+    },
+    {
+     "name": "Jonesboro",
+     "mi": 48.6,
+     "page": 4,
+     "leaf": 914,
+     "printed_page": null
+    },
+    {
+     "name": "Cameron",
+     "mi": 61.0,
+     "page": 5,
+     "leaf": 915,
+     "printed_page": null
+    },
+    {
+     "name": "Vass",
+     "mi": 67.0,
+     "page": 5,
+     "leaf": 915,
+     "printed_page": null
+    },
+    {
+     "name": "Lakeview",
+     "mi": 69.1,
+     "page": 5,
+     "leaf": 915,
+     "printed_page": null
+    },
+    {
+     "name": "Southern Pines",
+     "mi": 75.8,
+     "page": 5,
+     "leaf": 915,
+     "printed_page": null
+    },
+    {
+     "name": "Pinehurst",
+     "mi": 81.7,
+     "page": 5,
+     "leaf": 915,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "752",
+   "origin": "Raleigh",
+   "destination": "Fayetteville, N. C.",
+   "total_mi": 61.0,
+   "reverse_route": "792",
+   "surface": "Rough, hilly and sandy road with some bad clay hills first ten miles, balance fair-to-good sand-clay.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Raleigh",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 915,
+     "printed_page": null
+    },
+    {
+     "name": "Coats",
+     "mi": 26.8,
+     "page": 5,
+     "leaf": 915,
+     "printed_page": null
+    },
+    {
+     "name": "Fayetteville",
+     "mi": 61.0,
+     "page": 6,
+     "leaf": 916,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "752A",
+   "origin": "Fayetteville",
+   "destination": "Wilmington, N. C.",
+   "total_mi": 117.2,
+   "reverse_route": "787",
+   "surface": "Via Lumberton.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Fayetteville",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 916,
+     "printed_page": null
+    },
+    {
+     "name": "St. Paul",
+     "mi": 18.9,
+     "page": 6,
+     "leaf": 916,
+     "printed_page": null
+    },
+    {
+     "name": "Lumberton",
+     "mi": 33.1,
+     "page": 7,
+     "leaf": 917,
+     "printed_page": null
+    },
+    {
+     "name": "Wilmington",
+     "mi": 117.2,
+     "page": 7,
+     "leaf": 917,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
