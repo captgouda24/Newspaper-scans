@@ -1,0 +1,61 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_baskes_gv1024_a92_1919_v_2_n0243",
+ "type": "bluebook_routes",
+ "archive_id": "baskes_gv1024_a92_1919_v_2",
+ "title": "Official Automobile Blue Book 1919, vol. 2",
+ "year": 1919,
+ "volume": "2",
+ "region": "New England",
+ "leaves": [
+  243,
+  244,
+  245,
+  246,
+  247,
+  248
+ ],
+ "extra_leaves": [
+  249,
+  250,
+  251
+ ],
+ "none_found": false,
+ "notes": "Note (a) Route 118 gives two legs from Branford: Indian Neck (2.1) and Pine Orchard (2.8), whose directions restart at 0.0. Summing them gives the 4.9 header total, so Pine Orchard is 4.9 with a reset note. Routes 121 and 122 have headers only on EXTRA pages and are excluded.",
+ "routes": [
+  {
+   "route": "118a",
+   "origin": "Branford",
+   "destination": "Indian Neck and Pine Orchard",
+   "total_mi": 4.9,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Branford",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 246,
+     "printed_page": null
+    },
+    {
+     "name": "Indian Neck",
+     "mi": 2.1,
+     "page": 4,
+     "leaf": 246,
+     "printed_page": null
+    },
+    {
+     "name": "Pine Orchard",
+     "mi": 4.9,
+     "page": 4,
+     "printed_mi": 2.8,
+     "note": "reset",
+     "leaf": 246,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

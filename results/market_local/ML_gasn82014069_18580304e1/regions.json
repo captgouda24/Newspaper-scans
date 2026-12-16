@@ -1,0 +1,128 @@
+{
+ "issue": "ML_gasn82014069_18580304e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6026,
+   "ocr_real_words": 0.807,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.806,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6402,
+   "ocr_real_words": 0.839,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.841,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4297,
+   "ocr_real_words": 0.749,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.743,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7721,
+   "ocr_real_words": 0.707,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.703,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn82014069_18580304_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.278,
+    0.198,
+    0.543,
+    0.403
+   ],
+   "ocr_hint": "Flour pet bl, $5 00 to $8 00.\nGRAIN.\u2014Corn, per bushel 40 to 50 cts\nWheat, 75 10 83\u00a2% und Oats 30 to 40 cts. Corrected Weekly by T. Bishop Son.\nBagging, gunpy, p",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn82014069",
+  "source_title_id": "sn82014069",
+  "source_title": "Southern banner.",
+  "town": "Athens",
+  "state": "Georgia",
+  "source_issue": "Pga_sn82014069e1_18580304",
+  "source_shard": "20261215-222957_00194",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gua_sbn1858_ver01%2Fdata%2Fsbn1858_1858-03-04_1%2F0003.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn82014069",
+  "county": "Clarke",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn82014069/1858-03-04/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00194,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
