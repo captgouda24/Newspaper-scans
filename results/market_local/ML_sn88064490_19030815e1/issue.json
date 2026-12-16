@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn88064490_19030815e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "INCOMPLETE, not read: regions.json has no flagged regions but lists pages 1, 3, 4 in pages_without_ocr (haiku screen failed: page images not fetched; paper flagged foreign-language). Rule 4 requires overviews of those pages, but the fetch command (fetch_page_tiles.py --overview-only) was denied permission (Bash in don't-ask mode) and no pre-fetched overview images were found in the work dir. No page images were opened, so no pages are checked; the issue needs re-reading. Note also screen.pages_without_ocr is [] here while regions.json lists [1, 3, 4]."
+}
