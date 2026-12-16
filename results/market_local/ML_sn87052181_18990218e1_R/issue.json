@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn87052181_18990218e1_R",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: both zoom fetches for page 3 (regions [0,0,0.56,0.56] and [0,0.44,0.56,1.0]) failed with repeated HTTP 503 from tile.loc.gov (5 retries each, script printed FAILED). No images were opened, so no page was checked. Haiku screen flagged a local report on page 3. Empty reports here does NOT mean the issue has no market report. Re-queue this issue."
+}
