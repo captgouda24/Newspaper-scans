@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn92067221_18920317e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4522,
+   "ocr_real_words": 0.705,
+   "ocr_clean": 0.93,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.67,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wyu:batch_wyu_karig_ver02:data:sn92067221:00514150114:1892031701:0749"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4458,
+   "ocr_real_words": 0.7,
+   "ocr_clean": 0.93,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.665,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wyu:batch_wyu_karig_ver02:data:sn92067221:00514150114:1892031701:0750"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3247,
+   "ocr_real_words": 0.821,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.824,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wyu:batch_wyu_karig_ver02:data:sn92067221:00514150114:1892031701:0751"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4501,
+   "ocr_real_words": 0.67,
+   "ocr_clean": 0.855,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.585,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wyu:batch_wyu_karig_ver02:data:sn92067221:00514150114:1892031701:0752"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn92067221_18920317_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.068,
+    0.238,
+    0.204,
+    0.424
+   ],
+   "ocr_hint": "Markets rapphed with fresh mutton.\nCharles Hardin.oi Paas creek, is apend-\nIng several days in town.\nE. F. Great and Hi Lee-were city vis visitors -\nitors visit",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
