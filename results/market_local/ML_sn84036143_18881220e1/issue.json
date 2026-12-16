@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84036143_18881220e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: the zoom of the one flagged region (page 6, box 0.305,0.601,0.448,0.898, distant_hint) could not be fetched. loc.gov returned HTTP 429 Too Many Requests on every retry: the first attempt failed after 5 retries, and the second was stopped at the 10-minute background limit. No image was opened, so nothing was checked. The OCR hint suggests a Chicago live-stock wire report (steers, sheep, 'Chicago, December'), which would be distant with no rows, but this is unverified. The page needs to be read again once loc.gov stops rate-limiting."
+}
