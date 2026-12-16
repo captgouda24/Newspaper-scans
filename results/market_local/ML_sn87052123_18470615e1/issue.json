@@ -1,0 +1,11 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn87052123_18470615e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": []
+ },
+ "notes": "NOT READ: all 4 pages are in pages_without_ocr (German-language paper, keyword and haiku screens skipped/failed), but the page overview fetch for page 1 failed with HTTP 522 after 5 retries (image server unreachable), so pages 2-4 were not tried. No page was seen; empty reports do NOT mean the issue has no market report. Re-queue when images can be fetched."
+}

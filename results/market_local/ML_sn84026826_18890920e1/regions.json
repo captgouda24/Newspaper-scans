@@ -1,0 +1,125 @@
+{
+ "issue": "ML_sn84026826_18890920e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6477,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.807,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wvu:batch_wvu_laird_ver01:data:sn84026826:00414187183:1889092001:0550"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5562,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.843,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wvu:batch_wvu_laird_ver01:data:sn84026826:00414187183:1889092001:0551"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 4225,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.847,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wvu:batch_wvu_laird_ver01:data:sn84026826:00414187183:1889092001:0552"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2673,
+   "ocr_real_words": 0.781,
+   "ocr_clean": 0.918,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.733,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wvu:batch_wvu_laird_ver01:data:sn84026826:00414187183:1889092001:0553"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84026826_18890920_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.371,
+    0.75,
+    0.508,
+    0.979
+   ],
+   "ocr_hint": "tainlng 2931 Cattle, 05 Calvsa, 5.081 Sheep\n\u25a0 nd Umbs, 6 370 flog*, and 4 Horses.\nI . fil**!?*\"!\u2022 t01**\" Vork, Phil adelphia, Ac ,\n2.583 Cattle, 13 Calves. 3,65",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84026826_18890920_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.374,
+    0.549,
+    0.505,
+    0.7
+   ],
+   "ocr_hint": "the markets.\nBALTIMORE CATTLE MARKET 1\nThursday, Sep. 12, '889. \u2019 /\n1 Cattle are sold at these figures live weight\nFlogs are sold at dpi weight, that Is 2<Tper\n",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [
+   1,
+   2,
+   4
+  ],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00192,
+  "audit": false,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

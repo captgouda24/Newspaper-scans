@@ -1,0 +1,530 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_baskes_gv1024_a92_1912_vol_1_n0580",
+ "type": "bluebook_routes",
+ "archive_id": "baskes_gv1024_a92_1912_vol_1",
+ "title": "Official Automobile Blue Book 1912, vol. 1",
+ "year": 1912,
+ "volume": "1",
+ "region": "New York and Canada",
+ "leaves": [
+  580,
+  581,
+  582,
+  583,
+  584
+ ],
+ "extra_leaves": [
+  585,
+  586,
+  587
+ ],
+ "none_found": false,
+ "notes": "Route 408 continues onto page 6 (extra), where the Route 409 header also appears and is excluded. Notes (a) and (b) of Route 401 and Note (a) of Route 403 are listed as 401a, 401b and 403a. Note (b) of Route 403 was left out.",
+ "routes": [
+  {
+   "route": "401",
+   "origin": "Binghamton, N. Y.",
+   "destination": "Kingston, N. Y.",
+   "total_mi": 153.7,
+   "reverse_route": "208",
+   "surface": "Via Unadilla, being a continuous trip across the Catskill Mtns. Mostly fair dirt road, with several stretches of macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Binghamton",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 580,
+     "printed_page": null
+    },
+    {
+     "name": "Port Crane",
+     "mi": 7.3,
+     "page": 1,
+     "leaf": 580,
+     "printed_page": null
+    },
+    {
+     "name": "Sanitaria Springs",
+     "mi": 10.7,
+     "page": 1,
+     "leaf": 580,
+     "printed_page": null
+    },
+    {
+     "name": "Belden",
+     "mi": 16.8,
+     "page": 1,
+     "leaf": 580,
+     "printed_page": null
+    },
+    {
+     "name": "Harpursville",
+     "mi": 20.4,
+     "page": 1,
+     "leaf": 580,
+     "printed_page": null
+    },
+    {
+     "name": "Nineveh",
+     "mi": 22.1,
+     "page": 1,
+     "leaf": 580,
+     "printed_page": null
+    },
+    {
+     "name": "Afton",
+     "mi": 27.4,
+     "page": 1,
+     "leaf": 580,
+     "printed_page": null
+    },
+    {
+     "name": "Bainbridge",
+     "mi": 32.7,
+     "page": 1,
+     "leaf": 580,
+     "printed_page": null
+    },
+    {
+     "name": "Sidney",
+     "mi": 39.4,
+     "page": 1,
+     "leaf": 580,
+     "printed_page": null
+    },
+    {
+     "name": "Unadilla",
+     "mi": 43.8,
+     "page": 1,
+     "leaf": 580,
+     "printed_page": null
+    },
+    {
+     "name": "Franklin",
+     "mi": 52.8,
+     "page": 2,
+     "leaf": 581,
+     "printed_page": null
+    },
+    {
+     "name": "Treadwell",
+     "mi": 59.8,
+     "page": 2,
+     "leaf": 581,
+     "printed_page": null
+    },
+    {
+     "name": "Delhi",
+     "mi": 70.2,
+     "page": 2,
+     "leaf": 581,
+     "printed_page": null
+    },
+    {
+     "name": "Andes",
+     "mi": 82.9,
+     "page": 2,
+     "leaf": 581,
+     "printed_page": null
+    },
+    {
+     "name": "Dunraven",
+     "mi": 90.8,
+     "page": 2,
+     "leaf": 581,
+     "printed_page": null
+    },
+    {
+     "name": "Arkville",
+     "mi": 95.9,
+     "page": 2,
+     "leaf": 581,
+     "printed_page": null
+    },
+    {
+     "name": "Kingston",
+     "mi": 153.7,
+     "page": 2,
+     "leaf": 581,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "401a",
+   "origin": "Delhi",
+   "destination": "Davenport Center",
+   "total_mi": null,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Delhi",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 581,
+     "printed_page": null
+    },
+    {
+     "name": "W. Meredith",
+     "mi": 12.4,
+     "page": 2,
+     "leaf": 581,
+     "printed_page": null
+    },
+    {
+     "name": "Davenport Center",
+     "mi": 14.9,
+     "page": 2,
+     "leaf": 581,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "401b",
+   "origin": "Delhi",
+   "destination": "Stamford",
+   "total_mi": null,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Delhi",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 581,
+     "printed_page": null
+    },
+    {
+     "name": "S. Cortright",
+     "mi": 13.0,
+     "page": 2,
+     "leaf": 581,
+     "printed_page": null
+    },
+    {
+     "name": "Hobart",
+     "mi": 17.0,
+     "page": 2,
+     "leaf": 581,
+     "printed_page": null
+    },
+    {
+     "name": "Stamford",
+     "mi": 21.1,
+     "page": 2,
+     "leaf": 581,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "403",
+   "origin": "Phoenicia",
+   "destination": "Catskill, N. Y.",
+   "total_mi": 31.2,
+   "reverse_route": "203 A",
+   "surface": "A connecting route across the mountains, with side trip to the Catskill Mountain House and the Hotel Kaaterskill. Roads mostly narrow and winding, with steep and dangerous descent from Haines Falls to Palenville. Not recommended for any but high power cars.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Phoenicia",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 582,
+     "printed_page": null
+    },
+    {
+     "name": "Chichester",
+     "mi": 1.7,
+     "page": 3,
+     "leaf": 582,
+     "printed_page": null
+    },
+    {
+     "name": "Lanesville",
+     "mi": 5.0,
+     "page": 3,
+     "leaf": 582,
+     "printed_page": null
+    },
+    {
+     "name": "Edgewood",
+     "mi": 6.9,
+     "page": 3,
+     "leaf": 582,
+     "printed_page": null
+    },
+    {
+     "name": "Tannersville",
+     "mi": 14.7,
+     "page": 3,
+     "leaf": 582,
+     "printed_page": null
+    },
+    {
+     "name": "Haines Falls",
+     "mi": 16.7,
+     "page": 3,
+     "leaf": 582,
+     "printed_page": null
+    },
+    {
+     "name": "Palenville",
+     "mi": 20.4,
+     "page": 3,
+     "leaf": 582,
+     "printed_page": null
+    },
+    {
+     "name": "Catskill",
+     "mi": 31.2,
+     "page": 3,
+     "leaf": 582,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "403a",
+   "origin": "Tannersville",
+   "destination": "E. Windham",
+   "total_mi": null,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Tannersville",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 582,
+     "printed_page": null
+    },
+    {
+     "name": "E. Tannersville",
+     "mi": null,
+     "page": 3,
+     "leaf": 582,
+     "printed_page": null
+    },
+    {
+     "name": "E. Jewett",
+     "mi": 3.0,
+     "page": 3,
+     "leaf": 582,
+     "printed_page": null
+    },
+    {
+     "name": "Big Hollow",
+     "mi": null,
+     "page": 3,
+     "leaf": 582,
+     "printed_page": null
+    },
+    {
+     "name": "Hensonville",
+     "mi": 10.0,
+     "page": 3,
+     "leaf": 582,
+     "printed_page": null
+    },
+    {
+     "name": "E. Windham",
+     "mi": 14.5,
+     "page": 3,
+     "leaf": 582,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "405",
+   "origin": "Binghamton",
+   "destination": "Oneonta, N. Y.",
+   "total_mi": 61.4,
+   "reverse_route": "301",
+   "surface": "Via Unadilla. Alternating stretches of macadam and good dirt.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Binghamton",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 583,
+     "printed_page": null
+    },
+    {
+     "name": "Unadilla",
+     "mi": 43.8,
+     "page": 4,
+     "leaf": 583,
+     "printed_page": null
+    },
+    {
+     "name": "Otego",
+     "mi": 53.1,
+     "page": 4,
+     "leaf": 583,
+     "printed_page": null
+    },
+    {
+     "name": "Oneonta",
+     "mi": 61.4,
+     "page": 4,
+     "leaf": 583,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "408",
+   "origin": "Binghamton",
+   "destination": "Utica, N. Y.",
+   "total_mi": 94.0,
+   "reverse_route": "286",
+   "surface": "Via Oriskany Valley. Macadam first 12 miles; balance mostly good dirt, with occasional stretches of macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Binghamton",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 583,
+     "printed_page": null
+    },
+    {
+     "name": "Kattelville",
+     "mi": 8.3,
+     "page": 4,
+     "leaf": 583,
+     "printed_page": null
+    },
+    {
+     "name": "Chenango Forks",
+     "mi": 11.4,
+     "page": 4,
+     "leaf": 583,
+     "printed_page": null
+    },
+    {
+     "name": "Greene",
+     "mi": 19.1,
+     "page": 4,
+     "leaf": 583,
+     "printed_page": null
+    },
+    {
+     "name": "Brisben",
+     "mi": 24.8,
+     "page": 4,
+     "leaf": 583,
+     "printed_page": null
+    },
+    {
+     "name": "Oxford",
+     "mi": 32.9,
+     "page": 4,
+     "leaf": 583,
+     "printed_page": null
+    },
+    {
+     "name": "Norwich",
+     "mi": 40.9,
+     "page": 4,
+     "leaf": 583,
+     "printed_page": null
+    },
+    {
+     "name": "N. Norwich",
+     "mi": 47.2,
+     "page": 5,
+     "leaf": 584,
+     "printed_page": null
+    },
+    {
+     "name": "Sherburne",
+     "mi": 52.8,
+     "page": 5,
+     "leaf": 584,
+     "printed_page": null
+    },
+    {
+     "name": "Earlville",
+     "mi": 58.2,
+     "page": 5,
+     "leaf": 584,
+     "printed_page": null
+    },
+    {
+     "name": "Hamilton",
+     "mi": 64.6,
+     "page": 5,
+     "leaf": 584,
+     "printed_page": null
+    },
+    {
+     "name": "Bouckville",
+     "mi": 69.5,
+     "page": 6,
+     "leaf": 585,
+     "printed_page": null
+    },
+    {
+     "name": "Solsville",
+     "mi": 71.9,
+     "page": 6,
+     "leaf": 585,
+     "printed_page": null
+    },
+    {
+     "name": "Oriskany Falls",
+     "mi": 75.9,
+     "page": 6,
+     "leaf": 585,
+     "printed_page": null
+    },
+    {
+     "name": "Deansboro",
+     "mi": 80.2,
+     "page": 6,
+     "leaf": 585,
+     "printed_page": null
+    },
+    {
+     "name": "Franklin Springs",
+     "mi": 83.9,
+     "page": 6,
+     "leaf": 585,
+     "printed_page": null
+    },
+    {
+     "name": "Clinton",
+     "mi": 85.1,
+     "page": 6,
+     "leaf": 585,
+     "printed_page": null
+    },
+    {
+     "name": "New Hartford",
+     "mi": 90.5,
+     "page": 6,
+     "leaf": 585,
+     "printed_page": null
+    },
+    {
+     "name": "Utica",
+     "mi": 94.0,
+     "page": 6,
+     "leaf": 585,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
