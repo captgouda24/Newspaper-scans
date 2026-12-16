@@ -1,0 +1,481 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1918_vol_1_n0271",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1918_vol_1",
+ "title": "Official Automobile Blue Book 1918, vol. 1",
+ "year": 1918,
+ "volume": "1",
+ "region": "New York State and Adjacent Canada",
+ "leaves": [
+  271,
+  272,
+  273,
+  274,
+  275,
+  276
+ ],
+ "extra_leaves": [
+  277,
+  278,
+  279
+ ],
+ "none_found": false,
+ "notes": "Page 3 is headed 'Route 102' but its running directions (9.5 to 51.9, ending at Poughkeepsie) continue Route 101R from page 2. Route 104R header is on an extra page and is not included.",
+ "routes": [
+  {
+   "route": "101",
+   "origin": "Poughkeepsie, N. Y.",
+   "destination": "Danbury, Conn.",
+   "total_mi": 51.9,
+   "reverse_route": "101R",
+   "surface": "Via New Hackensack, Hopewell Junction, E. Fishkill, Stormville, Poughquag, Stonehouse, Pawling and Mill Plain. 1.2 miles of asphalt; 11 miles of dirt and gravel; 15 miles of macadam; then 4.4 miles of fair dirt. Balance macadam, with three miles of state gravel.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Poughkeepsie",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 271,
+     "printed_page": null
+    },
+    {
+     "name": "New Hackensack",
+     "mi": 7.4,
+     "page": 1,
+     "leaf": 271,
+     "printed_page": null
+    },
+    {
+     "name": "Fishkill Plains",
+     "mi": 10.3,
+     "page": 1,
+     "leaf": 271,
+     "printed_page": null
+    },
+    {
+     "name": "Hopewell Junction",
+     "mi": 13.3,
+     "page": 1,
+     "leaf": 271,
+     "printed_page": null
+    },
+    {
+     "name": "East Fishkill",
+     "mi": 15.5,
+     "page": 1,
+     "leaf": 271,
+     "printed_page": null
+    },
+    {
+     "name": "Stormville",
+     "mi": 18.5,
+     "page": 1,
+     "leaf": 271,
+     "printed_page": null
+    },
+    {
+     "name": "Green Haven",
+     "mi": 20.9,
+     "page": 1,
+     "leaf": 271,
+     "printed_page": null
+    },
+    {
+     "name": "Poughquag",
+     "mi": 23.4,
+     "page": 2,
+     "leaf": 272,
+     "printed_page": null
+    },
+    {
+     "name": "Stonehouse",
+     "mi": 25.6,
+     "page": 2,
+     "leaf": 272,
+     "printed_page": null
+    },
+    {
+     "name": "Pawling",
+     "mi": 29.7,
+     "page": 2,
+     "leaf": 272,
+     "printed_page": null
+    },
+    {
+     "name": "Sodom, N. Y.",
+     "mi": 42.9,
+     "page": 2,
+     "leaf": 272,
+     "printed_page": null
+    },
+    {
+     "name": "Mill Plain, Conn.",
+     "mi": 47.9,
+     "page": 2,
+     "leaf": 272,
+     "printed_page": null
+    },
+    {
+     "name": "Danbury",
+     "mi": 51.9,
+     "page": 2,
+     "leaf": 272,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "101R",
+   "origin": "Danbury, Conn.",
+   "destination": "Poughkeepsie, N. Y.",
+   "total_mi": 51.9,
+   "reverse_route": "101",
+   "surface": "Via Mill Plain, Pawling, Stonehouse, Poughquag, Stormville, East Fishkill, Hopewell Junction and New Hackensack. 22.1 miles macadam with 3 miles of state gravel; 4.5 miles dirt; 15.2 miles macadam. Balance dirt and gravel.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Danbury",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 272,
+     "printed_page": null
+    },
+    {
+     "name": "Mill Plain, Conn.",
+     "mi": 4.0,
+     "page": 2,
+     "leaf": 272,
+     "printed_page": null
+    },
+    {
+     "name": "Sodom, N. Y.",
+     "mi": 9.0,
+     "page": 2,
+     "leaf": 272,
+     "printed_page": null
+    },
+    {
+     "name": "Pawling",
+     "mi": 22.2,
+     "page": 3,
+     "leaf": 273,
+     "printed_page": null
+    },
+    {
+     "name": "Stonehouse",
+     "mi": 26.3,
+     "page": 3,
+     "leaf": 273,
+     "printed_page": null
+    },
+    {
+     "name": "Poughquag",
+     "mi": 28.5,
+     "page": 3,
+     "leaf": 273,
+     "printed_page": null
+    },
+    {
+     "name": "Green Haven",
+     "mi": 31.0,
+     "page": 3,
+     "leaf": 273,
+     "printed_page": null
+    },
+    {
+     "name": "Stormville",
+     "mi": 33.4,
+     "page": 3,
+     "leaf": 273,
+     "printed_page": null
+    },
+    {
+     "name": "East Fishkill",
+     "mi": 36.4,
+     "page": 3,
+     "leaf": 273,
+     "printed_page": null
+    },
+    {
+     "name": "Hopewell Junction",
+     "mi": 38.6,
+     "page": 3,
+     "leaf": 273,
+     "printed_page": null
+    },
+    {
+     "name": "Fishkill Plains",
+     "mi": 41.6,
+     "page": 3,
+     "leaf": 273,
+     "printed_page": null
+    },
+    {
+     "name": "New Hackensack",
+     "mi": 44.5,
+     "page": 3,
+     "leaf": 273,
+     "printed_page": null
+    },
+    {
+     "name": "Poughkeepsie",
+     "mi": 51.9,
+     "page": 3,
+     "leaf": 273,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "102",
+   "origin": "Poughkeepsie, N. Y.",
+   "destination": "Danbury, Conn.",
+   "total_mi": 57.0,
+   "reverse_route": "102R",
+   "surface": "Via S. Millbrook, Dover Plains and New Milford. Macadam to S. Millbrook; balance gravel with some State road.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Poughkeepsie",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 273,
+     "printed_page": null
+    },
+    {
+     "name": "Pleasant Valley",
+     "mi": 6.9,
+     "page": 3,
+     "leaf": 273,
+     "printed_page": null
+    },
+    {
+     "name": "Washington Hollow",
+     "mi": 11.8,
+     "page": 3,
+     "leaf": 273,
+     "printed_page": null
+    },
+    {
+     "name": "S. Millbrook",
+     "mi": 15.0,
+     "page": 4,
+     "leaf": 274,
+     "printed_page": null
+    },
+    {
+     "name": "Dover Plains",
+     "mi": 22.9,
+     "page": 4,
+     "leaf": 274,
+     "printed_page": null
+    },
+    {
+     "name": "S. Dover",
+     "mi": 29.1,
+     "page": 4,
+     "leaf": 274,
+     "printed_page": null
+    },
+    {
+     "name": "Webatuck, N. Y.",
+     "mi": 30.7,
+     "page": 4,
+     "leaf": 274,
+     "printed_page": null
+    },
+    {
+     "name": "Boardman P. O.",
+     "mi": 39.2,
+     "page": 4,
+     "leaf": 274,
+     "printed_page": null
+    },
+    {
+     "name": "New Milford, Conn.",
+     "mi": 42.1,
+     "page": 4,
+     "leaf": 274,
+     "printed_page": null
+    },
+    {
+     "name": "Brookfield",
+     "mi": 48.9,
+     "page": 4,
+     "leaf": 274,
+     "printed_page": null
+    },
+    {
+     "name": "Danbury",
+     "mi": 57.0,
+     "page": 4,
+     "leaf": 274,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "102R",
+   "origin": "Danbury, Conn.",
+   "destination": "Poughkeepsie, N. Y.",
+   "total_mi": 57.0,
+   "reverse_route": "102",
+   "surface": "Via New Milford, Dover Plains and S. Millbrook. Gravel with some State road to S. Millbrook; balance macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Danbury",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 275,
+     "printed_page": null
+    },
+    {
+     "name": "Brookfield",
+     "mi": 8.1,
+     "page": 5,
+     "leaf": 275,
+     "printed_page": null
+    },
+    {
+     "name": "New Milford, Conn.",
+     "mi": 14.9,
+     "page": 5,
+     "leaf": 275,
+     "printed_page": null
+    },
+    {
+     "name": "Boardman P. O.",
+     "mi": 17.8,
+     "page": 5,
+     "leaf": 275,
+     "printed_page": null
+    },
+    {
+     "name": "Webatuck, N. Y.",
+     "mi": 26.0,
+     "page": 5,
+     "leaf": 275,
+     "printed_page": null
+    },
+    {
+     "name": "S. Dover",
+     "mi": 27.9,
+     "page": 5,
+     "leaf": 275,
+     "printed_page": null
+    },
+    {
+     "name": "Dover Plains",
+     "mi": 34.1,
+     "page": 5,
+     "leaf": 275,
+     "printed_page": null
+    },
+    {
+     "name": "S. Millbrook",
+     "mi": 42.0,
+     "page": 5,
+     "leaf": 275,
+     "printed_page": null
+    },
+    {
+     "name": "Washington Hollow",
+     "mi": 45.2,
+     "page": 5,
+     "leaf": 275,
+     "printed_page": null
+    },
+    {
+     "name": "Pleasant Valley",
+     "mi": 50.1,
+     "page": 5,
+     "leaf": 275,
+     "printed_page": null
+    },
+    {
+     "name": "Poughkeepsie",
+     "mi": 57.0,
+     "page": 6,
+     "leaf": 276,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "104",
+   "origin": "Poughkeepsie, N. Y.",
+   "destination": "Pittsfield, Mass.",
+   "total_mi": 78.2,
+   "reverse_route": "104R",
+   "surface": "Via S. Millbrook, Millbrook, Amenia, Great Barrington, Stockbridge and Lenox. Macadam and state gravel with short stretch of brick.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Poughkeepsie",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 276,
+     "printed_page": null
+    },
+    {
+     "name": "Pleasant Valley",
+     "mi": 7.1,
+     "page": 6,
+     "leaf": 276,
+     "printed_page": null
+    },
+    {
+     "name": "Washington Hollow",
+     "mi": 11.8,
+     "page": 6,
+     "leaf": 276,
+     "printed_page": null
+    },
+    {
+     "name": "So. Millbrook",
+     "mi": 15.0,
+     "page": 6,
+     "leaf": 276,
+     "printed_page": null
+    },
+    {
+     "name": "Millbrook",
+     "mi": 15.7,
+     "page": 6,
+     "leaf": 276,
+     "printed_page": null
+    },
+    {
+     "name": "Mabbettsville",
+     "mi": 17.9,
+     "page": 6,
+     "leaf": 276,
+     "printed_page": null
+    },
+    {
+     "name": "Lithgow",
+     "mi": 21.2,
+     "page": 6,
+     "leaf": 276,
+     "printed_page": null
+    },
+    {
+     "name": "Amenia, N. Y.",
+     "mi": 26.2,
+     "page": 6,
+     "leaf": 276,
+     "printed_page": null
+    },
+    {
+     "name": "Pittsfield, Mass.",
+     "mi": 78.2,
+     "page": 6,
+     "leaf": 276,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
