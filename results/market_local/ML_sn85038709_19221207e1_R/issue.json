@@ -1,0 +1,14 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85038709_19221207e1_R",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   10
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "No flagged regions. Page 10 (no OCR) overview fetch FAILED (loc.gov HTTP 522 then 429 after 5 retries), so page 10 was not checked; no images were read. Page 5 also has 0 OCR words (ocr_band no_ocr) but is not in pages_without_ocr. Haiku screen also failed (page images not fetched). Issue needs a re-read once loc.gov is reachable."
+}
