@@ -1,0 +1,389 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1910_v_2_n0342",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1910_v_2",
+ "title": "Official Automobile Blue Book 1910, vol. 2",
+ "year": 1910,
+ "volume": "2",
+ "region": "New England",
+ "leaves": [
+  342,
+  343,
+  344,
+  345,
+  346,
+  347,
+  348,
+  349
+ ],
+ "extra_leaves": [
+  350,
+  351,
+  352
+ ],
+ "none_found": false,
+ "notes": "Pages 9-11 treated as EXTRA; routes 258, 259 and 261 have headers only there and are excluded. Route 251 header says 110.5 m but the book prints the final entry (New London) as 109.5, so the discrepancy is in the printed text.",
+ "routes": [
+  {
+   "route": "248",
+   "origin": "Boston, Mass.",
+   "destination": "Worcester, Mass.",
+   "total_mi": 42.4,
+   "reverse_route": "273",
+   "surface": "Alternate route via Framingham and Northboro. Roads mostly good macadam. An excellent run, using the first part of No. 247 and the last part of 246, connected via Framingham Center and Southboro.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Boston",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 342,
+     "printed_page": null
+    },
+    {
+     "name": "Newton Center",
+     "mi": 7.2,
+     "page": 1,
+     "leaf": 342,
+     "printed_page": null
+    },
+    {
+     "name": "Newton Lower Falls",
+     "mi": 10.7,
+     "page": 1,
+     "leaf": 342,
+     "printed_page": null
+    },
+    {
+     "name": "Wellesley Hills",
+     "mi": 11.8,
+     "page": 1,
+     "leaf": 342,
+     "printed_page": null
+    },
+    {
+     "name": "Framingham Center",
+     "mi": 20.2,
+     "page": 1,
+     "leaf": 342,
+     "printed_page": null
+    },
+    {
+     "name": "Southboro",
+     "mi": 25.9,
+     "page": 1,
+     "leaf": 342,
+     "printed_page": null
+    },
+    {
+     "name": "Northboro",
+     "mi": 32.4,
+     "page": 2,
+     "leaf": 343,
+     "printed_page": null
+    },
+    {
+     "name": "Shrewsbury",
+     "mi": 36.9,
+     "page": 2,
+     "leaf": 343,
+     "printed_page": null
+    },
+    {
+     "name": "Worcester",
+     "mi": 42.4,
+     "page": 2,
+     "leaf": 343,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "251",
+   "origin": "Boston, Mass.",
+   "destination": "New London, Conn.",
+   "total_mi": 110.5,
+   "reverse_route": "183",
+   "surface": "Via Woonsocket, Danielson and Norwich. Through route, somewhat shorter than via Providence. Distances Wrentham to Chepachet approximate. Descriptive outline in Route 183.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Boston",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 343,
+     "printed_page": null
+    },
+    {
+     "name": "Wrentham",
+     "mi": 26.0,
+     "page": 2,
+     "leaf": 343,
+     "printed_page": null
+    },
+    {
+     "name": "Franklin",
+     "mi": 30.5,
+     "page": 2,
+     "leaf": 343,
+     "printed_page": null
+    },
+    {
+     "name": "Woonsocket",
+     "mi": 39.5,
+     "page": 2,
+     "leaf": 343,
+     "printed_page": null
+    },
+    {
+     "name": "Globe Village",
+     "mi": 40.5,
+     "page": 2,
+     "leaf": 343,
+     "printed_page": null
+    },
+    {
+     "name": "Forestdale",
+     "mi": 43.0,
+     "page": 2,
+     "leaf": 343,
+     "printed_page": null
+    },
+    {
+     "name": "Slatersville",
+     "mi": 44.0,
+     "page": 2,
+     "leaf": 343,
+     "printed_page": null
+    },
+    {
+     "name": "Nasonville",
+     "mi": 47.0,
+     "page": 2,
+     "leaf": 343,
+     "printed_page": null
+    },
+    {
+     "name": "Glendale",
+     "mi": 48.0,
+     "page": 3,
+     "leaf": 344,
+     "printed_page": null
+    },
+    {
+     "name": "Oakland",
+     "mi": 49.0,
+     "page": 3,
+     "leaf": 344,
+     "printed_page": null
+    },
+    {
+     "name": "Mapleville",
+     "mi": 50.0,
+     "page": 3,
+     "leaf": 344,
+     "printed_page": null
+    },
+    {
+     "name": "Chepachet",
+     "mi": 53.0,
+     "page": 3,
+     "leaf": 344,
+     "printed_page": null
+    },
+    {
+     "name": "Ballouville",
+     "mi": 64.8,
+     "page": 3,
+     "leaf": 344,
+     "printed_page": null
+    },
+    {
+     "name": "Attawaugan",
+     "mi": 66.1,
+     "page": 3,
+     "leaf": 344,
+     "printed_page": null
+    },
+    {
+     "name": "New London",
+     "mi": 109.5,
+     "page": 3,
+     "note": "printed as 109.5 in the book; header total is 110.5",
+     "leaf": 344,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "253",
+   "origin": "Boston, Mass.",
+   "destination": "Newport, R. I.",
+   "total_mi": 69.5,
+   "reverse_route": "225",
+   "surface": "Direct through route from Fall River and Newport boat landings. Bad stone paving through Fall River; macadam most of the way. For descriptive outline see Route 225.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Boston",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 344,
+     "printed_page": null
+    },
+    {
+     "name": "Mattapan",
+     "mi": 9.0,
+     "page": 4,
+     "leaf": 345,
+     "printed_page": null
+    },
+    {
+     "name": "Ponkapoag",
+     "mi": 14.5,
+     "page": 4,
+     "leaf": 345,
+     "printed_page": null
+    },
+    {
+     "name": "Stoughton",
+     "mi": 19.2,
+     "page": 4,
+     "leaf": 345,
+     "printed_page": null
+    },
+    {
+     "name": "South Easton",
+     "mi": 25.2,
+     "page": 4,
+     "leaf": 345,
+     "printed_page": null
+    },
+    {
+     "name": "Taunton",
+     "mi": 35.3,
+     "page": 5,
+     "leaf": 346,
+     "printed_page": null
+    },
+    {
+     "name": "Dighton",
+     "mi": 42.0,
+     "page": 5,
+     "leaf": 346,
+     "printed_page": null
+    },
+    {
+     "name": "Somerset",
+     "mi": 45.3,
+     "page": 6,
+     "leaf": 347,
+     "printed_page": null
+    },
+    {
+     "name": "Pottersville",
+     "mi": 47.0,
+     "page": 6,
+     "leaf": 347,
+     "printed_page": null
+    },
+    {
+     "name": "Fall River",
+     "mi": 50.9,
+     "page": 6,
+     "leaf": 347,
+     "printed_page": null
+    },
+    {
+     "name": "Tiverton",
+     "mi": 57.2,
+     "page": 6,
+     "leaf": 347,
+     "printed_page": null
+    },
+    {
+     "name": "Newport",
+     "mi": 69.5,
+     "page": 6,
+     "leaf": 347,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "255",
+   "origin": "Boston, Mass.",
+   "destination": "Providence, R. I.",
+   "total_mi": 45.0,
+   "reverse_route": "201",
+   "surface": "Popular route via Dedham and Wrentham. Fine macadam all the way. For descriptive outline see Route 201.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Boston",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 347,
+     "printed_page": null
+    },
+    {
+     "name": "Dedham",
+     "mi": 10.8,
+     "page": 7,
+     "leaf": 348,
+     "printed_page": null
+    },
+    {
+     "name": "Norwood",
+     "mi": 15.0,
+     "page": 7,
+     "leaf": 348,
+     "printed_page": null
+    },
+    {
+     "name": "Walpole",
+     "mi": 19.1,
+     "page": 7,
+     "leaf": 348,
+     "printed_page": null
+    },
+    {
+     "name": "Wrentham",
+     "mi": 26.0,
+     "page": 7,
+     "leaf": 348,
+     "printed_page": null
+    },
+    {
+     "name": "Plainville",
+     "mi": 30.8,
+     "page": 7,
+     "leaf": 348,
+     "printed_page": null
+    },
+    {
+     "name": "North Attleboro",
+     "mi": 32.4,
+     "page": 8,
+     "leaf": 349,
+     "printed_page": null
+    },
+    {
+     "name": "Pawtucket",
+     "mi": 40.0,
+     "page": 8,
+     "leaf": 349,
+     "printed_page": null
+    },
+    {
+     "name": "Providence",
+     "mi": 45.0,
+     "page": 8,
+     "leaf": 349,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

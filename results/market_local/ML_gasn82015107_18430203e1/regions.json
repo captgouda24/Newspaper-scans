@@ -1,0 +1,127 @@
+{
+ "issue": "ML_gasn82015107_18430203e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3569,
+   "ocr_real_words": 0.827,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.826,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5591,
+   "ocr_real_words": 0.832,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.836,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5026,
+   "ocr_real_words": 0.759,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.753,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5120,
+   "ocr_real_words": 0.765,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.768,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn82015107_18430203_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.456,
+    0.669,
+    0.718,
+    0.857
+   ],
+   "ocr_hint": "Prices Current\u2014-Feb. 3-\n. 13\n6 Ris ws yet, but imperteetly\n3\n49 50 Jers, becoming\nWAG J ita abundant, and varied Agricultral pre. .\nBagh ucts: prospective, nee\n",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn82015107",
+  "source_title_id": "sn82015107",
+  "source_title": "The southern Whig.",
+  "town": "Athens",
+  "state": "Georgia",
+  "source_issue": "Pga_sn82015107e1_18430203",
+  "source_shard": "20261215-175404_00174",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gua_swh1843_ver01%2Fdata%2Fswh1843_1843-02-03_1%2F0003.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn82015107",
+  "county": "Clarke",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn82015107/1843-02-03/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00212,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
