@@ -1,0 +1,115 @@
+{
+ "issue": "ML_sn83016368_18881117e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7075,
+   "ocr_real_words": 0.958,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.966,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mdu:batch_mdu_indianhead_ver01:data:sn83016368:00415627580:1888111701:0041"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 11853,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.938,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mdu:batch_mdu_indianhead_ver01:data:sn83016368:00415627580:1888111701:0042"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 14480,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mdu:batch_mdu_indianhead_ver01:data:sn83016368:00415627580:1888111701:0043"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7456,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.061,
+   "ocr_q": 0.914,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mdu:batch_mdu_indianhead_ver01:data:sn83016368:00415627580:1888111701:0044"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83016368_18881117_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.369,
+    0.369,
+    0.5,
+    0.592
+   ],
+   "ocr_hint": "Winter Wheat Patent Family $ 6.00\u00ae 6.50\nBaltimore Winter Wheat Patent 7.00 m (UK)\nMaryland Super.. 3.3U\u00ae 3.85\nCorn Meal 1.25\u00ae 0.00\nWheat\u2014 Longberry I.o\u00df\u00ae 1.12\nW",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn83016368_18881117_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.601,
+    0.291,
+    0.737,
+    0.424
+   ],
+   "ocr_hint": "*498el Horse. 4 Cows, i Fresh Cow. ryfjyjS\n-Sso* f \u201c\u2018-evS I Thoroughbred .1 ersey-\nBull,entitled to be registered; 1 Brood Sow, 4\nFattening Hogs, o shoilts. 1 b",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [
+   1
+  ],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00492,
+  "audit": false,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

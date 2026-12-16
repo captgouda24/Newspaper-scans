@@ -1,0 +1,252 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_baskes_gv1024_a92_1919_v_2_n0620",
+ "type": "bluebook_routes",
+ "archive_id": "baskes_gv1024_a92_1919_v_2",
+ "title": "Official Automobile Blue Book 1919, vol. 2",
+ "year": 1919,
+ "volume": "2",
+ "region": "New England",
+ "leaves": [
+  620,
+  621,
+  622,
+  623,
+  624,
+  625
+ ],
+ "extra_leaves": [
+  626,
+  627,
+  628
+ ],
+ "none_found": false,
+ "notes": "Route 428 begins with Pittsfield, then resets odometer at Norfolk (40.3 from Route 424). Route 431 continues past the last page.",
+ "routes": [
+  {
+   "route": "426",
+   "origin": "Litchfield",
+   "destination": "Waterbury, Conn.",
+   "total_mi": 17.0,
+   "reverse_route": "184",
+   "surface": "Dirt, gravel and macadam roads. Thru hilly country all the way. A better though longer option is to use Route 167 to Torrington and Route 428 to Waterbury.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Litchfield",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 620,
+     "printed_page": null
+    },
+    {
+     "name": "East Morris",
+     "mi": 4.2,
+     "page": 2,
+     "leaf": 621,
+     "printed_page": null
+    },
+    {
+     "name": "Watertown",
+     "mi": 11.4,
+     "page": 2,
+     "leaf": 621,
+     "printed_page": null
+    },
+    {
+     "name": "Oakville",
+     "mi": 13.5,
+     "page": 2,
+     "leaf": 621,
+     "printed_page": null
+    },
+    {
+     "name": "Waterbury",
+     "mi": 17.0,
+     "page": 2,
+     "leaf": 621,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "428",
+   "origin": "Pittsfield, Mass.",
+   "destination": "Waterbury, Conn.",
+   "total_mi": 75.5,
+   "reverse_route": "185",
+   "surface": "Macadam and gravel all the way. A very pretty trip from the Berkshires to western Connecticut, following the Naugatuck Valley from Torrington.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Pittsfield",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 621,
+     "printed_page": null
+    },
+    {
+     "name": "Norfolk",
+     "mi": 40.3,
+     "printed_mi": 0.0,
+     "note": "reset",
+     "page": 2,
+     "leaf": 621,
+     "printed_page": null
+    },
+    {
+     "name": "Torrington",
+     "mi": 55.6,
+     "printed_mi": 15.3,
+     "note": "reset",
+     "page": 2,
+     "leaf": 621,
+     "printed_page": null
+    },
+    {
+     "name": "Thomaston",
+     "mi": 65.8,
+     "printed_mi": 25.5,
+     "note": "reset",
+     "page": 2,
+     "leaf": 621,
+     "printed_page": null
+    },
+    {
+     "name": "Waterville",
+     "mi": 72.7,
+     "printed_mi": 32.4,
+     "note": "reset",
+     "page": 2,
+     "leaf": 621,
+     "printed_page": null
+    },
+    {
+     "name": "Waterbury",
+     "mi": 75.5,
+     "printed_mi": 35.2,
+     "note": "reset",
+     "page": 2,
+     "leaf": 621,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "431",
+   "origin": "Greenfield",
+   "destination": "White Mountains (Bretton Woods, N. H.)",
+   "total_mi": 169.0,
+   "reverse_route": "586",
+   "surface": "Gravel and macadam all the way. This is the best way from western Connecticut, Massachusetts and New York State to the White Mountains.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Greenfield",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 624,
+     "printed_page": null
+    },
+    {
+     "name": "Bernardston",
+     "mi": 6.5,
+     "page": 5,
+     "leaf": 624,
+     "printed_page": null
+    },
+    {
+     "name": "Guilford",
+     "mi": 17.6,
+     "page": 5,
+     "leaf": 624,
+     "printed_page": null
+    },
+    {
+     "name": "Brattleboro",
+     "mi": 20.5,
+     "page": 5,
+     "leaf": 624,
+     "printed_page": null
+    },
+    {
+     "name": "Putney",
+     "mi": 30.1,
+     "page": 5,
+     "leaf": 624,
+     "printed_page": null
+    },
+    {
+     "name": "Westminster",
+     "mi": 38.8,
+     "page": 7,
+     "leaf": 626,
+     "printed_page": null
+    },
+    {
+     "name": "Bellows Falls",
+     "mi": 44.1,
+     "page": 7,
+     "leaf": 626,
+     "printed_page": null
+    },
+    {
+     "name": "So. Charlestown",
+     "mi": 47.6,
+     "page": 7,
+     "leaf": 626,
+     "printed_page": null
+    },
+    {
+     "name": "Charlestown",
+     "mi": 51.6,
+     "page": 7,
+     "leaf": 626,
+     "printed_page": null
+    },
+    {
+     "name": "No. Charlestown",
+     "mi": 57.3,
+     "page": 7,
+     "leaf": 626,
+     "printed_page": null
+    },
+    {
+     "name": "Claremont",
+     "mi": 62.7,
+     "page": 9,
+     "leaf": 628,
+     "printed_page": null
+    },
+    {
+     "name": "West Claremont",
+     "mi": 65.4,
+     "page": 9,
+     "leaf": 628,
+     "printed_page": null
+    },
+    {
+     "name": "Ascutneyville",
+     "mi": 67.5,
+     "page": 9,
+     "leaf": 628,
+     "printed_page": null
+    },
+    {
+     "name": "Windsor",
+     "mi": 72.8,
+     "page": 9,
+     "leaf": 628,
+     "printed_page": null
+    },
+    {
+     "name": "Hartland",
+     "mi": 77.6,
+     "page": 9,
+     "leaf": 628,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

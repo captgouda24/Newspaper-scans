@@ -1,0 +1,51 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84038306_19180605e1_R",
+ "pages_checked": [
+  6
+ ],
+ "reports": [
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.82,
+    0.645,
+    0.98,
+    0.755
+   ],
+   "distant": false,
+   "heading": "The Manchester Co-operative Creamery",
+   "market_place": "Manchester",
+   "date_text": "Will This Week Pay",
+   "source_text": "The Manchester Co-operative Creamery",
+   "note": "Creamery ad box; 'Watch our weekly quotations in this space.'",
+   "rows": [
+    {
+     "section": "Will This Week Pay",
+     "commodity_text": "Butterfat",
+     "grade_text": null,
+     "price_text": "42c",
+     "per_text": "Per Pound",
+     "side": "buying",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Manchester",
+    "state": "IA",
+    "lat": 42.483972,
+    "lon": -91.457936,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 6 is listed in regions.json pages_without_ocr, but its overview fetch failed (HTTP 503 after retries), so page 6 was not checked outside the flagged region (zoom x0.43-1.0, y0.34-1.0). The rest of the zoom shows a clothing ad and miscellany, no other market reports."
+}
