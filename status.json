@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T01:36:12.866556+00:00",
+ "generated": "2026-12-16T01:42:01.196812+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -50,20 +50,20 @@
    "done": 52
   },
   "bluebook_routes": {
-   "ready": 1197,
+   "ready": 1193,
    "held": 0,
    "pilot": 0,
-   "claimed": 124,
+   "claimed": 129,
    "stale": 0,
    "done": 4246
   },
   "market_local": {
-   "ready": 165277,
+   "ready": 165197,
    "held": 0,
    "pilot": 0,
-   "claimed": 850,
+   "claimed": 904,
    "stale": 83,
-   "done": 314278
+   "done": 314305
   },
   "market_tables": {
    "ready": 0,
@@ -106,11 +106,11 @@
   "printed_pages_per_image": 2
  },
  "local_markets": {
-  "expected_left": 125503,
+  "expected_left": 125492,
   "expected_note": "sample left plus every decade's rest: nothing is skipped, decades with an empty sample are read last; 2162 of 2348 fully sampled paper-decades print local markets",
   "est_share_printing_local": 0.921,
   "screen_total": 31569,
-  "screen_done": 21296,
+  "screen_done": 21297,
   "eras_total": 8824,
   "eras_open": 3776,
   "eras_closed": 186,
@@ -399,9 +399,9 @@
    },
    "others": {
     "total": 322119,
-    "done": 62748,
-    "left_open": 68619,
-    "left_pending": 190236,
+    "done": 62756,
+    "left_open": 68612,
+    "left_pending": 190235,
     "left_empty": 516
    },
    "read_all": true,
@@ -440,14 +440,14 @@
    },
    "note": "read_all (owner 2026-12-11, scope_order.py --read-all): every in-scope paper-week of the focus states is read whatever its decade's screen says: open decades first (left_open), then undecided (left_pending) and closed (left_empty) ones, all before every other state. the queue reads the focus states' monthly sample, then twice-monthly, then weekly fill, all before the other states' monthly sample. left_open: in paper-decades that print local markets (read now); left_pending: decades not yet decided, their sample or the extra runs after an empty sample still being read (fill read only if they open); left_empty: decades whose sample found no local market (monthly read last, after every other state; fill never read). done counts first readings (not _R re-reads) of these exact issues"
   },
-  "issues_done_in_scope": 98996,
+  "issues_done_in_scope": 99004,
   "skip_screen": {
    "min_score": 0.55,
    "issues_prepared_good": 200667,
    "reads": 326,
    "reads_without_local": 184,
    "false_alarm_rate": 0.564,
-   "reads_any_decade": 30558,
+   "reads_any_decade": 30559,
    "reads_any_decade_without_local": 4082,
    "false_alarm_rate_any_decade": 0.134,
    "warn_above": 0.35,
@@ -456,31 +456,31 @@
   },
   "issues_total": 364276,
   "issues_quarterly": 0,
-  "issues_done": 238773,
-  "issues_with_local": 85100,
-  "price_rows": 2603491,
+  "issues_done": 238784,
+  "issues_with_local": 85101,
+  "price_rows": 2603502,
   "papers_total": 3879,
   "papers_seen": 5243,
   "papers_with_local": 2563
  },
  "activity": {
-  "generated": "2026-12-16T01:37:09.711429+00:00",
+  "generated": "2026-12-16T01:42:53.010836+00:00",
   "active_min": 30,
   "people": [
    {
     "who": "Nathan Nguyen",
     "status": "working",
-    "open": 213,
+    "open": 210,
     "open_by_type": {
-     "market_local": 213
+     "market_local": 210
     },
     "oldest_claim": "2026-12-15T04:24:37.093774+00:00",
-    "last": "2026-12-16T01:34:59.200989+00:00",
-    "done_1h": 173,
-    "done_24h": 3080,
-    "done_7d": 15332,
-    "hours_7d": 138.28,
-    "per_hour_7d": 110.9,
+    "last": "2026-12-16T01:41:01.308376+00:00",
+    "done_1h": 165,
+    "done_24h": 3090,
+    "done_7d": 15333,
+    "hours_7d": 138.41,
+    "per_hour_7d": 110.8,
     "machines_7d": 67,
     "claim_cap_hits_24h": 260,
     "open_machines": 6
@@ -488,71 +488,71 @@
    {
     "who": "Nicholas Decker",
     "status": "working",
-    "open": 217,
+    "open": 243,
     "open_by_type": {
-     "bluebook_routes": 13,
-     "market_local": 204
+     "bluebook_routes": 19,
+     "market_local": 224
     },
     "oldest_claim": "2026-12-08T07:08:45.184192+00:00",
-    "last": "2026-12-16T01:34:50.944855+00:00",
-    "done_1h": 317,
-    "done_24h": 14092,
-    "done_7d": 42508,
-    "hours_7d": 156.99,
-    "per_hour_7d": 270.8,
+    "last": "2026-12-16T01:40:19.225924+00:00",
+    "done_1h": 248,
+    "done_24h": 14041,
+    "done_7d": 42513,
+    "hours_7d": 157.09,
+    "per_hour_7d": 270.6,
     "machines_7d": 5,
     "claim_cap_hits_24h": 72,
     "open_machines": 3
    },
    {
-    "who": "Trey Shaffer",
-    "status": "working",
-    "open": 347,
-    "open_by_type": {
-     "bluebook_routes": 92,
-     "market_local": 255
-    },
-    "oldest_claim": "2026-12-15T18:49:55.774350+00:00",
-    "last": "2026-12-16T01:33:51.750942+00:00",
-    "done_1h": 76,
-    "done_24h": 3218,
-    "done_7d": 16090,
-    "hours_7d": 128.92,
-    "per_hour_7d": 124.8,
-    "machines_7d": 3,
-    "claim_cap_hits_24h": 499,
-    "open_machines": 2
-   },
-   {
     "who": "Benjamin Bjerkan-Wade",
     "status": "working",
-    "open": 54,
+    "open": 62,
     "open_by_type": {
-     "market_local": 54
+     "market_local": 62
     },
-    "oldest_claim": "2026-12-16T00:33:47.958448+00:00",
-    "last": "2026-12-16T01:33:30.261467+00:00",
-    "done_1h": 63,
-    "done_24h": 526,
-    "done_7d": 2268,
-    "hours_7d": 11.01,
-    "per_hour_7d": 205.9,
+    "oldest_claim": "2026-12-16T00:36:26.261232+00:00",
+    "last": "2026-12-16T01:39:50.757497+00:00",
+    "done_1h": 65,
+    "done_24h": 518,
+    "done_7d": 2276,
+    "hours_7d": 11.11,
+    "per_hour_7d": 204.9,
     "machines_7d": 3,
     "claim_cap_hits_24h": 1,
     "open_machines": 1
    },
    {
+    "who": "Trey Shaffer",
+    "status": "working",
+    "open": 343,
+    "open_by_type": {
+     "bluebook_routes": 92,
+     "market_local": 251
+    },
+    "oldest_claim": "2026-12-15T18:49:55.774350+00:00",
+    "last": "2026-12-16T01:39:41.505890+00:00",
+    "done_1h": 68,
+    "done_24h": 3214,
+    "done_7d": 16094,
+    "hours_7d": 129.05,
+    "per_hour_7d": 124.7,
+    "machines_7d": 3,
+    "claim_cap_hits_24h": 502,
+    "open_machines": 2
+   },
+   {
     "who": "Decker3",
     "status": "working",
-    "open": 101,
+    "open": 133,
     "open_by_type": {
-     "bluebook_routes": 15,
-     "market_local": 86
+     "bluebook_routes": 14,
+     "market_local": 119
     },
     "oldest_claim": "2026-12-16T00:40:40.707580+00:00",
-    "last": "2026-12-16T01:32:56.902332+00:00",
-    "done_1h": 124,
-    "done_24h": 6922,
+    "last": "2026-12-16T01:39:29.438240+00:00",
+    "done_1h": 92,
+    "done_24h": 6899,
     "done_7d": 19603,
     "hours_7d": 73.36,
     "per_hour_7d": 267.2,
@@ -602,7 +602,7 @@
     "oldest_claim": "",
     "last": "2026-12-15T12:45:15.054363+00:00",
     "done_1h": 0,
-    "done_24h": 1153,
+    "done_24h": 1123,
     "done_7d": 4634,
     "hours_7d": 21.35,
     "per_hour_7d": 217.0,
@@ -637,9 +637,9 @@
     "last": "2026-12-14T13:11:25.663293+00:00",
     "done_1h": 0,
     "done_24h": 0,
-    "done_7d": 51822,
-    "hours_7d": 323.71,
-    "per_hour_7d": 160.1,
+    "done_7d": 51748,
+    "hours_7d": 323.42,
+    "per_hour_7d": 160.0,
     "machines_7d": 17,
     "claim_cap_hits_24h": 0,
     "open_machines": 3
@@ -793,8 +793,8 @@
     "done_1h": 0,
     "done_24h": 0,
     "done_7d": 14271,
-    "hours_7d": 66.22,
-    "per_hour_7d": 215.5,
+    "hours_7d": 66.12,
+    "per_hour_7d": 215.8,
     "machines_7d": 7,
     "claim_cap_hits_24h": 0,
     "open_machines": 3
@@ -976,9 +976,9 @@
     "last": "2026-12-09T06:22:31.404713+00:00",
     "done_1h": 0,
     "done_24h": 0,
-    "done_7d": 270,
-    "hours_7d": 4.76,
-    "per_hour_7d": 56.8,
+    "done_7d": 264,
+    "hours_7d": 4.66,
+    "per_hour_7d": 56.6,
     "machines_7d": 1,
     "claim_cap_hits_24h": 0,
     "open_machines": 0
@@ -1010,9 +1010,9 @@
     "last": "2026-12-09T02:56:34.860744+00:00",
     "done_1h": 0,
     "done_24h": 0,
-    "done_7d": 596,
-    "hours_7d": 1.32,
-    "per_hour_7d": 450.3,
+    "done_7d": 570,
+    "hours_7d": 1.23,
+    "per_hour_7d": 464.1,
     "machines_7d": 1,
     "claim_cap_hits_24h": 0,
     "open_machines": 1
@@ -1498,33 +1498,33 @@
     "tokens_per_task": 9529
    },
    "market_local": {
-    "done_1h": 653,
-    "done_24h": 28155,
-    "done_7d": 261520,
-    "hours_7d": 1373.49,
-    "hours_24h": 170.07,
+    "done_1h": 548,
+    "done_24h": 28064,
+    "done_7d": 261432,
+    "hours_7d": 1373.38,
+    "hours_24h": 169.8,
     "people_7d": 31,
     "machines_7d": 159,
     "machines_24h": 22,
-    "items_7d": 2776756,
-    "tokens_7d": 2639866115,
-    "week_pct": 354.0,
-    "week_pct_tasks": 57753,
+    "items_7d": 2776324,
+    "tokens_7d": 2639803382,
+    "week_pct": 355.0,
+    "week_pct_tasks": 57736,
     "per_person_hour": 190.4,
-    "per_session_hour_24h": 165.5,
-    "left": 125503,
+    "per_session_hour_24h": 165.3,
+    "left": 125492,
     "left_note": "sample left plus every decade's rest: nothing is skipped, decades with an empty sample are read last; 2162 of 2348 fully sampled paper-decades print local markets",
     "person_hours_left": 659,
     "week_pct_per_task": 0.006,
     "weekly_allowances_left": 7.7,
-    "tokens_per_task": 10094
+    "tokens_per_task": 10097
    },
    "bluebook_routes": {
-    "done_1h": 100,
-    "done_24h": 2636,
+    "done_1h": 90,
+    "done_24h": 2621,
     "done_7d": 4246,
     "hours_7d": 166.74,
-    "hours_24h": 87.3,
+    "hours_24h": 86.85,
     "people_7d": 5,
     "machines_7d": 9,
     "machines_24h": 5,
@@ -1534,7 +1534,7 @@
     "week_pct_tasks": 45,
     "per_person_hour": 25.5,
     "per_session_hour_24h": 30.2,
-    "left": 1321,
+    "left": 1322,
     "left_note": "",
     "person_hours_left": 52,
     "week_pct_per_task": 0.0,
@@ -1565,9 +1565,9 @@
    }
   },
   "working_now": 5,
-  "done_1h": 753,
-  "done_24h": 30794,
-  "hours_24h": 170.2
+  "done_1h": 638,
+  "done_24h": 30688,
+  "hours_24h": 170.0
  },
  "people": [
   {
@@ -1778,7 +1778,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 2,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1975,18 +1975,18 @@
    "calib": [
     "bluebook_routes: pass"
    ],
-   "done": 43260,
-   "items": 431718,
-   "last": "2026-12-16T01:34:50.944855+00:00",
-   "open": 217,
+   "done": 43265,
+   "items": 431763,
+   "last": "2026-12-16T01:40:19.225924+00:00",
+   "open": 243,
    "by_type": {
     "bluebook_routes": {
      "tasks": 1355,
      "items": 57400
     },
     "market_local": {
-     "tasks": 41874,
-     "items": 373953
+     "tasks": 41879,
+     "items": 373998
     },
     "rail_segment": {
      "tasks": 10,
@@ -1998,7 +1998,7 @@
     }
    },
    "done_24h": 14092,
-   "done_7d": 42508,
+   "done_7d": 42513,
    "first": "2026-12-08T02:03:54.089596+00:00",
    "limits": null
   },
@@ -2064,7 +2064,7 @@
     }
    },
    "done_24h": 0,
-   "done_7d": 610,
+   "done_7d": 570,
    "first": "2026-12-07T03:12:21.694599+00:00",
    "limits": {
     "at": "2026-12-09T02:56:26.747282+00:00",
@@ -2096,8 +2096,8 @@
    ],
    "done": 19603,
    "items": 167171,
-   "last": "2026-12-16T01:32:56.902332+00:00",
-   "open": 101,
+   "last": "2026-12-16T01:39:29.438240+00:00",
+   "open": 133,
    "by_type": {
     "bluebook_routes": {
      "tasks": 685,
@@ -2116,7 +2116,7 @@
      "items": 167
     }
    },
-   "done_24h": 6922,
+   "done_24h": 6899,
    "done_7d": 19603,
    "first": "2026-12-12T23:48:53.982416+00:00",
    "limits": null
@@ -2131,7 +2131,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 4,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -2162,7 +2162,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 5,
+    "issues_complete": 7,
     "market_reports": 16,
     "quotes": 152
    },
@@ -2355,22 +2355,22 @@
    "calib": [
     "bluebook_routes: pass"
    ],
-   "done": 16090,
+   "done": 16094,
    "items": 175131,
-   "last": "2026-12-16T01:33:51.750942+00:00",
-   "open": 347,
+   "last": "2026-12-16T01:39:41.505890+00:00",
+   "open": 343,
    "by_type": {
     "bluebook_routes": {
      "tasks": 1794,
      "items": 73974
     },
     "market_local": {
-     "tasks": 14296,
+     "tasks": 14300,
      "items": 101157
     }
    },
-   "done_24h": 3218,
-   "done_7d": 16090,
+   "done_24h": 3214,
+   "done_7d": 16094,
    "first": "2026-12-11T05:38:03.092664+00:00",
    "limits": null
   },
@@ -2409,7 +2409,7 @@
     }
    },
    "done_24h": 0,
-   "done_7d": 51902,
+   "done_7d": 51748,
    "first": "2026-12-08T08:36:29.536531+00:00",
    "limits": null
   },
@@ -3020,27 +3020,27 @@
    },
    "checked": "2026-12-12T17:49:32.659324+00:00",
    "calib": [],
-   "done": 2273,
-   "items": 14960,
-   "last": "2026-12-16T01:33:30.261467+00:00",
-   "open": 54,
+   "done": 2281,
+   "items": 15054,
+   "last": "2026-12-16T01:39:50.757497+00:00",
+   "open": 62,
    "by_type": {
     "map_edges": {
      "tasks": 5,
      "items": 130
     },
     "market_local": {
-     "tasks": 2268,
-     "items": 14830
+     "tasks": 2276,
+     "items": 14924
     }
    },
-   "done_24h": 526,
-   "done_7d": 2268,
+   "done_24h": 518,
+   "done_7d": 2276,
    "first": "2026-12-06T20:40:49.474248+00:00",
    "limits": {
-    "at": "2026-12-16T01:30:01.861418+00:00",
+    "at": "2026-12-16T01:35:51.652305+00:00",
     "five_hour": {
-     "used_pct": 32.0,
+     "used_pct": 33.0,
      "resets_at": "2026-12-16T03:40:00+00:00"
     },
     "seven_day": {
@@ -3059,7 +3059,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 38,
+    "issues_complete": 29,
     "market_reports": 69,
     "quotes": 763
    },
@@ -3114,7 +3114,7 @@
      "items": 66
     }
    },
-   "done_24h": 1153,
+   "done_24h": 1123,
    "done_7d": 4634,
    "first": "2026-12-11T00:46:29.086934+00:00",
    "limits": null
@@ -3164,23 +3164,23 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 82,
+    "issues_complete": 94,
     "market_reports": 216,
     "quotes": 2409
    },
    "checked": "2026-12-16T00:24:41.602749+00:00",
    "calib": [],
-   "done": 15929,
+   "done": 15939,
    "items": 134923,
-   "last": "2026-12-16T01:34:59.200989+00:00",
-   "open": 213,
+   "last": "2026-12-16T01:41:01.308376+00:00",
+   "open": 210,
    "by_type": {
     "ads_page": {
      "tasks": 21,
      "items": 2222
     },
     "market_local": {
-     "tasks": 15783,
+     "tasks": 15793,
      "items": 130218
     },
     "market_tables": {
@@ -3192,17 +3192,17 @@
      "items": 74
     }
    },
-   "done_24h": 3080,
-   "done_7d": 15333,
+   "done_24h": 3090,
+   "done_7d": 15336,
    "first": "2026-12-06T03:15:29.874433+00:00",
    "limits": {
-    "at": "2026-12-16T01:34:53.091650+00:00",
+    "at": "2026-12-16T01:40:58.829414+00:00",
     "five_hour": {
-     "used_pct": 70.0,
+     "used_pct": 71.0,
      "resets_at": "2026-12-16T02:50:00+00:00"
     },
     "seven_day": {
-     "used_pct": 82.0,
+     "used_pct": 83.0,
      "resets_at": "2026-12-16T18:00:00+00:00"
     }
    }
@@ -3712,7 +3712,7 @@
     }
    },
    "done_24h": 0,
-   "done_7d": 270,
+   "done_7d": 265,
    "first": "2026-12-07T18:23:15.394841+00:00",
    "limits": {
     "at": "2026-12-08T14:02:43.388022+00:00",
@@ -4158,6 +4158,13 @@
    "stale": false
   },
   {
+   "task_id": "BB_case_gv1024_a92_1915_v_3_n0267",
+   "type": "bluebook_routes",
+   "who": "Nicholas Decker",
+   "claimed_at": "2026-12-16T01:39:45.528339+00:00",
+   "stale": false
+  },
+  {
    "task_id": "BB_case_gv1024_a92_1915_v_3_n0650",
    "type": "bluebook_routes",
    "who": "Trey Shaffer",
@@ -4305,6 +4312,13 @@
    "stale": false
   },
   {
+   "task_id": "BB_case_gv1024_a92_1918_v_2_n0816_R",
+   "type": "bluebook_routes",
+   "who": "Nicholas Decker",
+   "claimed_at": "2026-12-16T01:35:19.227704+00:00",
+   "stale": false
+  },
+  {
    "task_id": "BB_case_gv1024_a92_1918_v_2_n0937",
    "type": "bluebook_routes",
    "who": "Trey Shaffer",
@@ -4312,10 +4326,10 @@
    "stale": false
   },
   {
-   "task_id": "BB_case_gv1024_a92_1918_vol_1_n0315",
+   "task_id": "BB_case_gv1024_a92_1918_vol_1_n0216",
    "type": "bluebook_routes",
    "who": "Nicholas Decker",
-   "claimed_at": "2026-12-16T01:34:50.937124+00:00",
+   "claimed_at": "2026-12-16T01:39:45.530615+00:00",
    "stale": false
   },
   {
@@ -4372,6 +4386,13 @@
    "type": "bluebook_routes",
    "who": "Trey Shaffer",
    "claimed_at": "2026-12-15T22:56:44.793321+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "BB_case_gv1024_a92_1920_v_6_n0363",
+   "type": "bluebook_routes",
+   "who": "Nicholas Decker",
+   "claimed_at": "2026-12-16T01:35:19.230147+00:00",
    "stale": false
   },
   {
@@ -4536,6 +4557,13 @@
    "stale": false
   },
   {
+   "task_id": "BB_case_gv1024_a92_1920_vol_8_n0347",
+   "type": "bluebook_routes",
+   "who": "Nicholas Decker",
+   "claimed_at": "2026-12-16T01:39:45.532849+00:00",
+   "stale": false
+  },
+  {
    "task_id": "BB_case_gv1024_a92_1920_vol_9_n0112",
    "type": "bluebook_routes",
    "who": "Trey Shaffer",
@@ -4599,6 +4627,13 @@
    "stale": false
   },
   {
+   "task_id": "BB_case_gv1024_a92_1921_vol_1_n0274",
+   "type": "bluebook_routes",
+   "who": "Nicholas Decker",
+   "claimed_at": "2026-12-16T01:39:45.524960+00:00",
+   "stale": false
+  },
+  {
    "task_id": "BB_case_gv1024_a92_1921_vol_1_n0325",
    "type": "bluebook_routes",
    "who": "Decker3",
@@ -4631,13 +4666,6 @@
    "type": "bluebook_routes",
    "who": "Trey Shaffer",
    "claimed_at": "2026-12-16T01:25:00.266999+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "BB_case_gv1024_a92_1921_vol_1_n0700",
-   "type": "bluebook_routes",
-   "who": "Decker3",
-   "claimed_at": "2026-12-16T01:32:56.891610+00:00",
    "stale": false
   },
   {
@@ -4687,6 +4715,13 @@
    "type": "bluebook_routes",
    "who": "Trey Shaffer",
    "claimed_at": "2026-12-15T23:38:27.358818+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "BB_officialautomobi00unse_0_n0661",
+   "type": "bluebook_routes",
+   "who": "Nicholas Decker",
+   "claimed_at": "2026-12-16T01:35:19.233318+00:00",
    "stale": false
   },
   {
@@ -4746,6 +4781,20 @@
    "stale": true
   },
   {
+   "task_id": "ML_gasn82015215_18430801e1",
+   "type": "market_local",
+   "who": "Decker3",
+   "claimed_at": "2026-12-16T01:35:34.799884+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_gasn82016415_18421101e1",
+   "type": "market_local",
+   "who": "Decker3",
+   "claimed_at": "2026-12-16T01:35:34.797264+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_gasn84007709_19220413e1",
    "type": "market_local",
    "who": "Decker3",
@@ -4758,13 +4807,6 @@
    "who": "Nicholas Decker",
    "claimed_at": "2026-12-15T05:30:27.364712+00:00",
    "stale": true
-  },
-  {
-   "task_id": "ML_gasn85034046_19180404e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-16T01:34:34.050601+00:00",
-   "stale": false
   },
   {
    "task_id": "ML_gasn85034046_19180704e1",
@@ -4802,6 +4844,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_gasn88054086_19190109e1",
+   "type": "market_local",
+   "who": "Decker3",
+   "claimed_at": "2026-12-16T01:37:39.350876+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_gasn88054086_19200401e1",
    "type": "market_local",
    "who": "Nicholas Decker",
@@ -4820,6 +4869,13 @@
    "type": "market_local",
    "who": "Decker3",
    "claimed_at": "2026-12-16T01:29:20.829739+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_gasn88054150_19170104e1",
+   "type": "market_local",
+   "who": "Decker3",
+   "claimed_at": "2026-12-16T01:39:29.432803+00:00",
    "stale": false
   },
   {
@@ -4886,10 +4942,31 @@
    "stale": false
   },
   {
-   "task_id": "ML_gasn89053289_19220401e1",
+   "task_id": "ML_gasn89053246_19160114e1",
    "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-16T01:34:34.055049+00:00",
+   "who": "Decker3",
+   "claimed_at": "2026-12-16T01:39:29.429919+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_gasn89053257_19180704e1",
+   "type": "market_local",
+   "who": "Decker3",
+   "claimed_at": "2026-12-16T01:35:34.784270+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_gasn89053317_19130704e1",
+   "type": "market_local",
+   "who": "Decker3",
+   "claimed_at": "2026-12-16T01:35:34.781808+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_gasn89053370_19210401e1",
+   "type": "market_local",
+   "who": "Decker3",
+   "claimed_at": "2026-12-16T01:35:34.794198+00:00",
    "stale": false
   },
   {
@@ -4898,6 +4975,13 @@
    "who": "Nicholas Decker",
    "claimed_at": "2026-12-15T05:30:27.357206+00:00",
    "stale": true
+  },
+  {
+   "task_id": "ML_gasn89053488_19160707e1",
+   "type": "market_local",
+   "who": "Nicholas Decker",
+   "claimed_at": "2026-12-16T01:38:53.152150+00:00",
+   "stale": false
   },
   {
    "task_id": "ML_gasn89053598_19200102e1",
@@ -4914,6 +4998,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_gasn89053616_19190402e1",
+   "type": "market_local",
+   "who": "Nicholas Decker",
+   "claimed_at": "2026-12-16T01:38:53.155401+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_gasn89053813_18311105e1",
    "type": "market_local",
    "who": "Decker3",
@@ -4926,6 +5017,13 @@
    "who": "Nicholas Decker",
    "claimed_at": "2026-12-15T05:30:27.359592+00:00",
    "stale": true
+  },
+  {
+   "task_id": "ML_gasn89053972_19150101e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-16T01:40:50.476950+00:00",
+   "stale": false
   },
   {
    "task_id": "ML_gasn90052001_19140702e1",
@@ -4984,10 +5082,24 @@
    "stale": false
   },
   {
+   "task_id": "ML_oksn86064090_19190703e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-16T01:40:50.479731+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_oksn86064104_19210701e1",
    "type": "market_local",
    "who": "Nicholas Decker",
    "claimed_at": "2026-12-16T00:52:14.517295+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_oksn86064133_19200701e1",
+   "type": "market_local",
+   "who": "Decker3",
+   "claimed_at": "2026-12-16T01:39:29.438240+00:00",
    "stale": false
   },
   {
@@ -5026,10 +5138,17 @@
    "stale": false
   },
   {
-   "task_id": "ML_oksn88084108_19210106e1",
+   "task_id": "ML_oksn88084105_19210107e1",
    "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-16T01:34:34.052766+00:00",
+   "who": "Decker3",
+   "claimed_at": "2026-12-16T01:37:39.356343+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_oksn88084124_19180705e1",
+   "type": "market_local",
+   "who": "Decker3",
+   "claimed_at": "2026-12-16T01:39:29.435213+00:00",
    "stale": false
   },
   {
@@ -5100,6 +5219,20 @@
    "type": "market_local",
    "who": "Decker3",
    "claimed_at": "2026-12-16T00:58:08.655698+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_oksn94061261_19190102e1",
+   "type": "market_local",
+   "who": "Decker3",
+   "claimed_at": "2026-12-16T01:35:34.786900+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_oksn94061270_19200402e1",
+   "type": "market_local",
+   "who": "Decker3",
+   "claimed_at": "2026-12-16T01:37:39.353702+00:00",
    "stale": false
   },
   {
@@ -5208,6 +5341,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_oksn97064791_19190403e1",
+   "type": "market_local",
+   "who": "Nicholas Decker",
+   "claimed_at": "2026-12-16T01:38:53.157652+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_oksn97064987_19210707e1",
    "type": "market_local",
    "who": "Nathan Nguyen",
@@ -5226,6 +5366,13 @@
    "type": "market_local",
    "who": "Nicholas Decker",
    "claimed_at": "2026-12-16T01:30:25.961447+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_oksn97070082_19190403e1_R",
+   "type": "market_local",
+   "who": "Decker3",
+   "claimed_at": "2026-12-16T01:35:34.791960+00:00",
    "stale": false
   },
   {
@@ -5341,6 +5488,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn82006863_18550721e1",
+   "type": "market_local",
+   "who": "Decker3",
+   "claimed_at": "2026-12-16T01:35:34.778883+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn82006863_18580605e1",
    "type": "market_local",
    "who": "Patrick Zhao",
@@ -5352,6 +5506,13 @@
    "type": "market_local",
    "who": "Nathan Nguyen",
    "claimed_at": "2026-12-16T01:04:18.528133+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn82007023_18841120e1",
+   "type": "market_local",
+   "who": "Nicholas Decker",
+   "claimed_at": "2026-12-16T01:36:00.486854+00:00",
    "stale": false
   },
   {
@@ -5733,6 +5894,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn83025733_18800615e1",
+   "type": "market_local",
+   "who": "Trey Shaffer",
+   "claimed_at": "2026-12-16T01:35:16.216703+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn83025733_18811215e1",
    "type": "market_local",
    "who": "Trey Shaffer",
@@ -5950,6 +6118,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn84022044_18800815e1",
+   "type": "market_local",
+   "who": "Nicholas Decker",
+   "claimed_at": "2026-12-16T01:36:00.479624+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn84022044_18800915e1",
    "type": "market_local",
    "who": "Nicholas Decker",
@@ -5982,13 +6157,6 @@
    "type": "market_local",
    "who": "Trey Shaffer",
    "claimed_at": "2026-12-15T23:16:15.637176+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn84022047_18880616e1",
-   "type": "market_local",
-   "who": "Trey Shaffer",
-   "claimed_at": "2026-12-15T22:52:25.534686+00:00",
    "stale": false
   },
   {
@@ -6069,6 +6237,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn84022374_18751118e1",
+   "type": "market_local",
+   "who": "Nicholas Decker",
+   "claimed_at": "2026-12-16T01:40:19.225924+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn84022374_18780815e1",
    "type": "market_local",
    "who": "Benjamin Bjerkan-Wade",
@@ -6101,13 +6276,6 @@
    "type": "market_local",
    "who": "Trey Shaffer",
    "claimed_at": "2026-12-15T22:10:42.920805+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn84022374_18870317e1",
-   "type": "market_local",
-   "who": "Trey Shaffer",
-   "claimed_at": "2026-12-15T22:29:45.432183+00:00",
    "stale": false
   },
   {
@@ -6153,17 +6321,17 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn84022770_18811118e1",
-   "type": "market_local",
-   "who": "Benjamin Bjerkan-Wade",
-   "claimed_at": "2026-12-16T00:33:47.958448+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn84022770_18840815e1",
    "type": "market_local",
    "who": "Trey Shaffer",
    "claimed_at": "2026-12-15T21:59:44.203845+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn84022770_18840919e1",
+   "type": "market_local",
+   "who": "Benjamin Bjerkan-Wade",
+   "claimed_at": "2026-12-16T01:35:16.939140+00:00",
    "stale": false
   },
   {
@@ -6188,10 +6356,31 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn84022982_18870917e1",
+   "type": "market_local",
+   "who": "Benjamin Bjerkan-Wade",
+   "claimed_at": "2026-12-16T01:39:50.751140+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn84022982_18890316e1",
+   "type": "market_local",
+   "who": "Benjamin Bjerkan-Wade",
+   "claimed_at": "2026-12-16T01:39:50.755395+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn84022982_18900621e1",
    "type": "market_local",
    "who": "Trey Shaffer",
    "claimed_at": "2026-12-16T00:35:05.832458+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn84022982_18900816e1",
+   "type": "market_local",
+   "who": "Nicholas Decker",
+   "claimed_at": "2026-12-16T01:36:00.491305+00:00",
    "stale": false
   },
   {
@@ -6349,13 +6538,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn84026824_18860521e1",
-   "type": "market_local",
-   "who": "Nicholas Decker",
-   "claimed_at": "2026-12-16T01:13:55.444969+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn84026824_18880518e1",
    "type": "market_local",
    "who": "Trey Shaffer",
@@ -6384,13 +6566,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn84026826_18890517e1",
-   "type": "market_local",
-   "who": "Benjamin Bjerkan-Wade",
-   "claimed_at": "2026-12-16T00:36:26.293416+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn84026826_18910320e1",
    "type": "market_local",
    "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
@@ -6416,6 +6591,13 @@
    "type": "market_local",
    "who": "Trey Shaffer",
    "claimed_at": "2026-12-15T20:58:58.236020+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn84026912_18710519e1",
+   "type": "market_local",
+   "who": "Benjamin Bjerkan-Wade",
+   "claimed_at": "2026-12-16T01:35:16.935037+00:00",
    "stale": false
   },
   {
@@ -6559,6 +6741,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn84036143_18810217e1",
+   "type": "market_local",
+   "who": "Trey Shaffer",
+   "claimed_at": "2026-12-16T01:39:15.977057+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn84036143_18850219e1",
    "type": "market_local",
    "who": "Nathan Nguyen",
@@ -6570,6 +6759,13 @@
    "type": "market_local",
    "who": "Nathan Nguyen",
    "claimed_at": "2026-12-15T22:39:05.747245+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn84036143_18880315e1",
+   "type": "market_local",
+   "who": "Benjamin Bjerkan-Wade",
+   "claimed_at": "2026-12-16T01:39:50.753220+00:00",
    "stale": false
   },
   {
@@ -6753,13 +6949,6 @@
    "who": "Lea",
    "claimed_at": "2026-12-10T03:38:36.616823+00:00",
    "stale": true
-  },
-  {
-   "task_id": "ML_sn85032938_18881121e1_R",
-   "type": "market_local",
-   "who": "Benjamin Bjerkan-Wade",
-   "claimed_at": "2026-12-16T00:40:11.199411+00:00",
-   "stale": false
   },
   {
    "task_id": "ML_sn85032938_18960617e1",
@@ -7056,10 +7245,24 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn85034235_18681121e1",
+   "type": "market_local",
+   "who": "Nicholas Decker",
+   "claimed_at": "2026-12-16T01:36:00.454764+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn85034235_18811215e1",
    "type": "market_local",
    "who": "Trey Shaffer",
    "claimed_at": "2026-12-15T19:52:57.811917+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn85034235_18830517e1",
+   "type": "market_local",
+   "who": "Nicholas Decker",
+   "claimed_at": "2026-12-16T01:36:00.481780+00:00",
    "stale": false
   },
   {
@@ -7123,6 +7326,13 @@
    "type": "market_local",
    "who": "Benjamin Bjerkan-Wade",
    "claimed_at": "2026-12-16T01:27:26.980913+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn85034374_18840621e1",
+   "type": "market_local",
+   "who": "Benjamin Bjerkan-Wade",
+   "claimed_at": "2026-12-16T01:35:16.937108+00:00",
    "stale": false
   },
   {
@@ -7193,6 +7403,13 @@
    "type": "market_local",
    "who": "Nicholas Decker",
    "claimed_at": "2026-12-15T15:12:33.512616+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn85038119_18880809e1_R",
+   "type": "market_local",
+   "who": "Decker3",
+   "claimed_at": "2026-12-16T01:37:39.340222+00:00",
    "stale": false
   },
   {
@@ -7469,6 +7686,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn85038709_18980107e1_R",
+   "type": "market_local",
+   "who": "Benjamin Bjerkan-Wade",
+   "claimed_at": "2026-12-16T01:39:50.742659+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn85038709_18980909e1_R",
    "type": "market_local",
    "who": "Nathan Nguyen",
@@ -7658,6 +7882,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn85047152_18991014e1_R",
+   "type": "market_local",
+   "who": "Benjamin Bjerkan-Wade",
+   "claimed_at": "2026-12-16T01:39:50.745185+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn85049554_19040416e1",
    "type": "market_local",
    "who": "Lea",
@@ -7833,20 +8064,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn85058090_19140829e1_R",
-   "type": "market_local",
-   "who": "Nicholas Decker",
-   "claimed_at": "2026-12-16T01:15:51.857031+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn85058130_18820215e1",
-   "type": "market_local",
-   "who": "Trey Shaffer",
-   "claimed_at": "2026-12-15T21:01:40.881992+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn85058259_19150226e1_R",
    "type": "market_local",
    "who": "Trey Shaffer",
@@ -7889,6 +8106,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn85067105_18950830e1_R",
+   "type": "market_local",
+   "who": "Decker3",
+   "claimed_at": "2026-12-16T01:35:34.755889+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn85067106_18960124e1_R",
    "type": "market_local",
    "who": "Decker3",
@@ -7924,17 +8148,17 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn85067106_18990506e1_R",
-   "type": "market_local",
-   "who": "Trey Shaffer",
-   "claimed_at": "2026-12-15T22:29:45.340548+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn86053067_18730320e1_R",
    "type": "market_local",
    "who": "Nathan Nguyen",
    "claimed_at": "2026-12-15T23:00:23.767275+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn86053067_18780709e1_R",
+   "type": "market_local",
+   "who": "Nicholas Decker",
+   "claimed_at": "2026-12-16T01:36:00.457737+00:00",
    "stale": false
   },
   {
@@ -7949,13 +8173,6 @@
    "type": "market_local",
    "who": "Trey Shaffer",
    "claimed_at": "2026-12-15T22:41:51.407694+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn86053240_18481122e1",
-   "type": "market_local",
-   "who": "Trey Shaffer",
-   "claimed_at": "2026-12-15T22:52:25.443654+00:00",
    "stale": false
   },
   {
@@ -8047,13 +8264,6 @@
    "type": "market_local",
    "who": "Trey Shaffer",
    "claimed_at": "2026-12-15T22:33:11.104574+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn86058543_18621219e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-16T01:30:22.605451+00:00",
    "stale": false
   },
   {
@@ -8162,13 +8372,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn86063459_19081128e1_R",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-16T01:34:59.188050+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn86063459_19110127e1_R",
    "type": "market_local",
    "who": "Trey Shaffer",
@@ -8253,13 +8456,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn86063815_18980310e1_R",
-   "type": "market_local",
-   "who": "Nicholas Decker",
-   "claimed_at": "2026-12-16T00:54:27.631339+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn86063815_18980414e1_R",
    "type": "market_local",
    "who": "Nicholas Decker",
@@ -8320,6 +8516,13 @@
    "type": "market_local",
    "who": "Trey Shaffer",
    "claimed_at": "2026-12-15T22:29:45.362719+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn86063815_19010314e1_R",
+   "type": "market_local",
+   "who": "Nicholas Decker",
+   "claimed_at": "2026-12-16T01:38:53.139590+00:00",
    "stale": false
   },
   {
@@ -8414,6 +8617,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn86063815_19051116e1_R",
+   "type": "market_local",
+   "who": "Decker3",
+   "claimed_at": "2026-12-16T01:35:34.758968+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn86063815_19070606e1_R",
    "type": "market_local",
    "who": "Nicholas Decker",
@@ -8491,13 +8701,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn86063984_18750317e1_R",
-   "type": "market_local",
-   "who": "Benjamin Bjerkan-Wade",
-   "claimed_at": "2026-12-16T01:20:53.091375+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn86063984_18751020e1_R",
    "type": "market_local",
    "who": "Nicholas Decker",
@@ -8526,13 +8729,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn86063984_18771128e1_R",
-   "type": "market_local",
-   "who": "Benjamin Bjerkan-Wade",
-   "claimed_at": "2026-12-16T01:20:53.094141+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn86064439_18920520e1_R",
    "type": "market_local",
    "who": "Nathan Nguyen",
@@ -8551,6 +8747,13 @@
    "type": "market_local",
    "who": "Benjamin Bjerkan-Wade",
    "claimed_at": "2026-12-16T01:33:30.247803+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn86066893_18830620e1_R",
+   "type": "market_local",
+   "who": "Decker3",
+   "claimed_at": "2026-12-16T01:37:39.342832+00:00",
    "stale": false
   },
   {
@@ -8617,6 +8820,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn86069309_18790319e1_R",
+   "type": "market_local",
+   "who": "Nicholas Decker",
+   "claimed_at": "2026-12-16T01:36:00.460803+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn86069313_18951227e1",
    "type": "market_local",
    "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
@@ -8624,17 +8834,10 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn86069313_18960619e1_R",
+   "task_id": "ML_sn86069392_18810719e1_R",
    "type": "market_local",
-   "who": "Trey Shaffer",
-   "claimed_at": "2026-12-15T20:09:10.022714+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn86069313_18971015e1_R",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-16T01:23:03.243149+00:00",
+   "who": "Decker3",
+   "claimed_at": "2026-12-16T01:35:34.761611+00:00",
    "stale": false
   },
   {
@@ -8764,6 +8967,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn86072040_18770915e1",
+   "type": "market_local",
+   "who": "Nicholas Decker",
+   "claimed_at": "2026-12-16T01:36:00.477283+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn86074033_18951130e1_R",
    "type": "market_local",
    "who": "Nicholas Decker",
@@ -8862,13 +9072,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn86079037_18700420e1_R",
-   "type": "market_local",
-   "who": "Nicholas Decker",
-   "claimed_at": "2026-12-16T01:15:51.860834+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn86079037_18700824e1_R",
    "type": "market_local",
    "who": "Nicholas Decker",
@@ -8876,17 +9079,17 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn86079037_18701019e1_R",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-16T01:26:49.596991+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn86079037_18720619e1_R",
    "type": "market_local",
    "who": "Trey Shaffer",
    "claimed_at": "2026-12-16T01:03:55.873819+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn86079037_18720814e1_R",
+   "type": "market_local",
+   "who": "Decker3",
+   "claimed_at": "2026-12-16T01:39:29.417954+00:00",
    "stale": false
   },
   {
@@ -9002,6 +9205,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn86081853_18920617e1_R",
+   "type": "market_local",
+   "who": "Decker3",
+   "claimed_at": "2026-12-16T01:35:34.764334+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn86081853_18950719e1_R",
    "type": "market_local",
    "who": "Decker3",
@@ -9037,6 +9247,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn86083363_18530223e1_R",
+   "type": "market_local",
+   "who": "Decker3",
+   "claimed_at": "2026-12-16T01:35:34.766719+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn86086632_18980216e1_R",
    "type": "market_local",
    "who": "Nicholas Decker",
@@ -9058,6 +9275,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn86086633_19121217e1_R",
+   "type": "market_local",
+   "who": "Nicholas Decker",
+   "claimed_at": "2026-12-16T01:38:53.142520+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn86086633_19121220e1_R",
    "type": "market_local",
    "who": "Trey Shaffer",
@@ -9069,6 +9293,13 @@
    "type": "market_local",
    "who": "Trey Shaffer",
    "claimed_at": "2026-12-15T23:26:10.498382+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn86086633_19130115e1_R",
+   "type": "market_local",
+   "who": "Nicholas Decker",
+   "claimed_at": "2026-12-16T01:36:00.463107+00:00",
    "stale": false
   },
   {
@@ -9090,6 +9321,13 @@
    "type": "market_local",
    "who": "Nathan Nguyen",
    "claimed_at": "2026-12-16T01:34:59.192170+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn86086633_19140722e1_R",
+   "type": "market_local",
+   "who": "Nicholas Decker",
+   "claimed_at": "2026-12-16T01:36:00.465260+00:00",
    "stale": false
   },
   {
@@ -9128,31 +9366,10 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn86091095_18871217e1_R",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-16T00:28:49.168083+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn86091095_18910221e1_R",
-   "type": "market_local",
-   "who": "Nicholas Decker",
-   "claimed_at": "2026-12-16T01:15:51.866448+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn86091099_19090616e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-16T01:23:03.255750+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn86091099_19150916e1_R",
+   "task_id": "ML_sn86091095_18920716e1_R",
    "type": "market_local",
    "who": "Benjamin Bjerkan-Wade",
-   "claimed_at": "2026-12-16T01:19:12.907093+00:00",
+   "claimed_at": "2026-12-16T01:35:16.926589+00:00",
    "stale": false
   },
   {
@@ -9177,10 +9394,10 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn86091100_18910821e1_R",
+   "task_id": "ML_sn86091100_18950315e1_R",
    "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-16T01:23:03.247167+00:00",
+   "who": "Decker3",
+   "claimed_at": "2026-12-16T01:35:34.769092+00:00",
    "stale": false
   },
   {
@@ -9212,13 +9429,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn86091128_19160204e1_R",
-   "type": "market_local",
-   "who": "Nicholas Decker",
-   "claimed_at": "2026-12-16T01:15:51.868493+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn86091130_19110721e1_R",
    "type": "market_local",
    "who": "Nathan Nguyen",
@@ -9230,13 +9440,6 @@
    "type": "market_local",
    "who": "Nathan Nguyen",
    "claimed_at": "2026-12-16T01:18:04.557582+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn86091218_19080917e1_R",
-   "type": "market_local",
-   "who": "Nicholas Decker",
-   "claimed_at": "2026-12-16T01:15:51.870421+00:00",
    "stale": false
   },
   {
@@ -9359,6 +9562,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn86092333_19210616e1_R",
+   "type": "market_local",
+   "who": "Benjamin Bjerkan-Wade",
+   "claimed_at": "2026-12-16T01:35:16.929010+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn86092348_18980114e1",
    "type": "market_local",
    "who": "Nicholas Decker (GPT-6.1 Terra, xhigh)",
@@ -9398,6 +9608,13 @@
    "type": "market_local",
    "who": "Trey Shaffer",
    "claimed_at": "2026-12-15T20:36:44.053865+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn87007277_18890621e1",
+   "type": "market_local",
+   "who": "Benjamin Bjerkan-Wade",
+   "claimed_at": "2026-12-16T01:39:50.757497+00:00",
    "stale": false
   },
   {
@@ -9492,6 +9709,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn87052128_18771221e1_R",
+   "type": "market_local",
+   "who": "Nicholas Decker",
+   "claimed_at": "2026-12-16T01:36:00.467462+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn87052128_18780215e1_R",
    "type": "market_local",
    "who": "Decker3",
@@ -9534,17 +9758,17 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn87052143_18730723e1_R",
-   "type": "market_local",
-   "who": "Benjamin Bjerkan-Wade",
-   "claimed_at": "2026-12-16T00:36:26.271600+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn87052143_18760226e1_R",
    "type": "market_local",
    "who": "Nathan Nguyen",
    "claimed_at": "2026-12-16T00:29:02.084057+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn87052143_18770421e1_R",
+   "type": "market_local",
+   "who": "Decker3",
+   "claimed_at": "2026-12-16T01:39:29.422252+00:00",
    "stale": false
   },
   {
@@ -9555,10 +9779,31 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn87052143_18850131e1_R",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-16T01:40:50.462732+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn87052143_18850228e1_R",
+   "type": "market_local",
+   "who": "Decker3",
+   "claimed_at": "2026-12-16T01:37:39.345361+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn87052143_18870115e1_R",
    "type": "market_local",
    "who": "Nicholas Decker",
    "claimed_at": "2026-12-16T01:30:25.729384+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn87052181_18721226e1_R",
+   "type": "market_local",
+   "who": "Nicholas Decker",
+   "claimed_at": "2026-12-16T01:36:00.470319+00:00",
    "stale": false
   },
   {
@@ -9636,6 +9881,13 @@
    "type": "market_local",
    "who": "Nicholas Decker",
    "claimed_at": "2026-12-16T01:15:51.874169+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn87052181_18860213e1_R",
+   "type": "market_local",
+   "who": "Nicholas Decker",
+   "claimed_at": "2026-12-16T01:38:53.144773+00:00",
    "stale": false
   },
   {
@@ -9772,10 +10024,24 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn87057096_19010718e1_R",
+   "type": "market_local",
+   "who": "Decker3",
+   "claimed_at": "2026-12-16T01:39:29.424690+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn87057096_19010912e1_R",
    "type": "market_local",
    "who": "Nathan Nguyen",
    "claimed_at": "2026-12-16T00:29:49.594773+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn87057096_19020807e1_R",
+   "type": "market_local",
+   "who": "Benjamin Bjerkan-Wade",
+   "claimed_at": "2026-12-16T01:35:16.930911+00:00",
    "stale": false
   },
   {
@@ -9849,6 +10115,20 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn87057096_19080220e1_R",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-16T01:40:50.466385+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn87057096_19080402e1_R",
+   "type": "market_local",
+   "who": "Benjamin Bjerkan-Wade",
+   "claimed_at": "2026-12-16T01:39:50.747042+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn87057096_19080507e1_R",
    "type": "market_local",
    "who": "Decker3",
@@ -9877,6 +10157,20 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn87057096_19090520e1_R",
+   "type": "market_local",
+   "who": "Decker3",
+   "claimed_at": "2026-12-16T01:37:39.347603+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn87057096_19090930e1_R",
+   "type": "market_local",
+   "who": "Decker3",
+   "claimed_at": "2026-12-16T01:35:34.771488+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn87057096_19100526e1_R",
    "type": "market_local",
    "who": "Nicholas Decker",
@@ -9888,6 +10182,13 @@
    "type": "market_local",
    "who": "Decker3",
    "claimed_at": "2026-12-16T01:29:20.801415+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn87057096_19130619e1_R",
+   "type": "market_local",
+   "who": "Decker3",
+   "claimed_at": "2026-12-16T01:35:34.773677+00:00",
    "stale": false
   },
   {
@@ -9912,17 +10213,24 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn87057096_19191106e1_R",
-   "type": "market_local",
-   "who": "Benjamin Bjerkan-Wade",
-   "claimed_at": "2026-12-16T01:04:34.894447+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn87057096_19200115e1_R",
    "type": "market_local",
    "who": "Trey Shaffer",
    "claimed_at": "2026-12-16T01:11:30.578368+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn87057262_19161108e1_R",
+   "type": "market_local",
+   "who": "Benjamin Bjerkan-Wade",
+   "claimed_at": "2026-12-16T01:39:50.748908+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn87057262_19180115e1_R",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-16T01:40:50.468637+00:00",
    "stale": false
   },
   {
@@ -9940,10 +10248,24 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn87057928_18940726e1_R",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-16T01:40:50.471326+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn87057928_18950425e1_R",
    "type": "market_local",
    "who": "Benjamin Bjerkan-Wade",
    "claimed_at": "2026-12-16T01:27:26.975036+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn87057928_18951031e1_R",
+   "type": "market_local",
+   "who": "Benjamin Bjerkan-Wade",
+   "claimed_at": "2026-12-16T01:35:16.932882+00:00",
    "stale": false
   },
   {
@@ -9982,6 +10304,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn87057928_19101027e1_R",
+   "type": "market_local",
+   "who": "Nicholas Decker",
+   "claimed_at": "2026-12-16T01:36:00.472728+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn87057928_19110518e1_R",
    "type": "market_local",
    "who": "Decker3",
@@ -9989,10 +10318,24 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn87057928_19131016e1_R",
+   "type": "market_local",
+   "who": "Nicholas Decker",
+   "claimed_at": "2026-12-16T01:36:00.474796+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn87057928_19151209e1_R",
    "type": "market_local",
    "who": "Benjamin Bjerkan-Wade",
    "claimed_at": "2026-12-16T01:20:53.105363+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn87057928_19160316e1_R",
+   "type": "market_local",
+   "who": "Nicholas Decker",
+   "claimed_at": "2026-12-16T01:38:53.146836+00:00",
    "stale": false
   },
   {
@@ -10017,6 +10360,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn87057928_19200429e1_R",
+   "type": "market_local",
+   "who": "Decker3",
+   "claimed_at": "2026-12-16T01:35:34.776284+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn87057928_19210428e1_R",
    "type": "market_local",
    "who": "Nathan Nguyen",
@@ -10035,6 +10385,13 @@
    "type": "market_local",
    "who": "Nicholas Decker",
    "claimed_at": "2026-12-16T01:25:11.943706+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn87057934_19160817e1_R",
+   "type": "market_local",
+   "who": "Decker3",
+   "claimed_at": "2026-12-16T01:39:29.427067+00:00",
    "stale": false
   },
   {
@@ -10318,6 +10675,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn88064119_18890823e1",
+   "type": "market_local",
+   "who": "Nicholas Decker",
+   "claimed_at": "2026-12-16T01:36:00.489136+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn88064250_18910620e1",
    "type": "market_local",
    "who": "Trey Shaffer",
@@ -10329,13 +10693,6 @@
    "type": "market_local",
    "who": "Trey Shaffer",
    "claimed_at": "2026-12-15T21:58:21.564843+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn88064454_18980917e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-16T01:34:59.196650+00:00",
    "stale": false
   },
   {
@@ -10518,6 +10875,13 @@
    "type": "market_local",
    "who": "Nathan Nguyen",
    "claimed_at": "2026-12-16T00:47:42.388474+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn89080032_18480404e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-16T01:40:50.474619+00:00",
    "stale": false
   },
   {
@@ -10829,6 +11193,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn96061150_18900915e1",
+   "type": "market_local",
+   "who": "Nicholas Decker",
+   "claimed_at": "2026-12-16T01:36:00.493802+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn96061150_18930915e1",
    "type": "market_local",
    "who": "Nicholas Decker",
@@ -10868,6 +11239,13 @@
    "type": "market_local",
    "who": "Trey Shaffer",
    "claimed_at": "2026-12-15T19:45:56.116276+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn97065762_18830915e1",
+   "type": "market_local",
+   "who": "Nicholas Decker",
+   "claimed_at": "2026-12-16T01:36:00.484002+00:00",
    "stale": false
   },
   {
@@ -10934,10 +11312,24 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn97065763_18910815e1",
+   "type": "market_local",
+   "who": "Nicholas Decker",
+   "claimed_at": "2026-12-16T01:36:00.496427+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn97065763_18911219e1",
    "type": "market_local",
    "who": "Nicholas Decker",
    "claimed_at": "2026-12-16T01:16:28.337769+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn97065763_18920521e1",
+   "type": "market_local",
+   "who": "Benjamin Bjerkan-Wade",
+   "claimed_at": "2026-12-16T01:35:16.941207+00:00",
    "stale": false
   },
   {
@@ -10997,6 +11389,13 @@
    "stale": true
   },
   {
+   "task_id": "ML_txsn83004682_18881101e1",
+   "type": "market_local",
+   "who": "Nicholas Decker",
+   "claimed_at": "2026-12-16T01:38:53.159899+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_txsn83021332_18940804e1",
    "type": "market_local",
    "who": "Decker3",
@@ -11023,6 +11422,13 @@
    "who": "Nicholas Decker",
    "claimed_at": "2026-12-15T05:30:27.388564+00:00",
    "stale": true
+  },
+  {
+   "task_id": "ML_txsn83045278_18920901e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-16T01:40:50.482163+00:00",
+   "stale": false
   },
   {
    "task_id": "ML_txsn83045278_18950301e1",
@@ -11114,6 +11520,13 @@
    "who": "Nathan Nguyen",
    "claimed_at": "2026-12-15T04:26:14.586410+00:00",
    "stale": true
+  },
+  {
+   "task_id": "ML_txsn86088459_18880901e1",
+   "type": "market_local",
+   "who": "Decker3",
+   "claimed_at": "2026-12-16T01:37:39.359091+00:00",
+   "stale": false
   },
   {
    "task_id": "ML_txsn86088719_18940203e1",
@@ -11264,6 +11677,303 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "ML_sn86063459_19081128e1_R",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-16T01:34:59.188050+00:00",
+   "done_at": "2026-12-16T01:41:01.308376+00:00",
+   "items": 0,
+   "tokens": 0,
+   "usage": "",
+   "notes": "0 regions after the Haiku screen (1 pages screened, $0.00177): nothing to read (feeder); OCR ONLY on 7 pages: Haiku screen failed (page image not fetched (Hugging Face and loc.gov))"
+  },
+  {
+   "task_id": "ML_sn88064454_18980917e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-16T01:34:59.196650+00:00",
+   "done_at": "2026-12-16T01:41:01.305065+00:00",
+   "items": 0,
+   "tokens": 0,
+   "usage": "",
+   "notes": "0 regions after the Haiku screen (0 pages screened, $0): nothing to read (feeder); OCR ONLY on 4 pages: Haiku screen failed (page image not fetched (Hugging Face and loc.gov))"
+  },
+  {
+   "task_id": "ML_sn86053240_18481122e1",
+   "type": "market_local",
+   "who": "Trey Shaffer",
+   "claimed_at": "2026-12-15T22:52:25.443654+00:00",
+   "done_at": "2026-12-16T01:39:41.505890+00:00",
+   "items": 0,
+   "tokens": 0,
+   "usage": "",
+   "notes": "0 regions after the Haiku screen (0 pages screened, $0): nothing to read (feeder); OCR ONLY on 4 pages: Haiku screen failed (page image not fetched (Hugging Face and loc.gov)); lanes.py claude x95 sprint"
+  },
+  {
+   "task_id": "ML_sn84022047_18880616e1",
+   "type": "market_local",
+   "who": "Trey Shaffer",
+   "claimed_at": "2026-12-15T22:52:25.534686+00:00",
+   "done_at": "2026-12-16T01:39:41.486731+00:00",
+   "items": 0,
+   "tokens": 0,
+   "usage": "",
+   "notes": "0 regions after the Haiku screen (0 pages screened, $0): nothing to read (feeder); OCR ONLY on 4 pages: Haiku screen failed (page image not fetched (Hugging Face and loc.gov)); lanes.py claude x95 sprint"
+  },
+  {
+   "task_id": "ML_sn85067106_18990506e1_R",
+   "type": "market_local",
+   "who": "Trey Shaffer",
+   "claimed_at": "2026-12-15T22:29:45.340548+00:00",
+   "done_at": "2026-12-16T01:39:41.467102+00:00",
+   "items": 0,
+   "tokens": 0,
+   "usage": "",
+   "notes": "0 regions after the Haiku screen (1 pages screened, $0.00172): nothing to read (feeder); OCR ONLY on 3 pages: Haiku screen failed (page image not fetched (Hugging Face and loc.gov)); lanes.py claude x95 sprint"
+  },
+  {
+   "task_id": "ML_sn84022374_18870317e1",
+   "type": "market_local",
+   "who": "Trey Shaffer",
+   "claimed_at": "2026-12-15T22:29:45.432183+00:00",
+   "done_at": "2026-12-16T01:39:41.445628+00:00",
+   "items": 0,
+   "tokens": 0,
+   "usage": "",
+   "notes": "0 regions after the Haiku screen (0 pages screened, $0): nothing to read (feeder); OCR ONLY on 4 pages: Haiku screen failed (page image not fetched (Hugging Face and loc.gov)); lanes.py claude x95 sprint"
+  },
+  {
+   "task_id": "ML_sn86079037_18700420e1_R",
+   "type": "market_local",
+   "who": "Nicholas Decker",
+   "claimed_at": "2026-12-16T01:15:51.860834+00:00",
+   "done_at": "2026-12-16T01:39:12.193485+00:00",
+   "items": 0,
+   "tokens": 0,
+   "usage": "",
+   "notes": "0 regions after the Haiku screen (2 pages screened, $0.00324): nothing to read (feeder); OCR ONLY on 2 pages: Haiku screen failed (page image not fetched (Hugging Face and loc.gov)); lanes.py claude x23 sprint"
+  },
+  {
+   "task_id": "ML_sn85058090_19140829e1_R",
+   "type": "market_local",
+   "who": "Nicholas Decker",
+   "claimed_at": "2026-12-16T01:15:51.857031+00:00",
+   "done_at": "2026-12-16T01:39:12.190779+00:00",
+   "items": 0,
+   "tokens": 0,
+   "usage": "",
+   "notes": "0 regions after the Haiku screen (1 pages screened, $0.00178): nothing to read (feeder); OCR ONLY on 11 pages: Haiku screen failed (page image not fetched (Hugging Face and loc.gov)); lanes.py claude x23 sprint"
+  },
+  {
+   "task_id": "ML_sn86091218_19080917e1_R",
+   "type": "market_local",
+   "who": "Nicholas Decker",
+   "claimed_at": "2026-12-16T01:15:51.870421+00:00",
+   "done_at": "2026-12-16T01:39:12.187914+00:00",
+   "items": 0,
+   "tokens": 0,
+   "usage": "",
+   "notes": "0 regions after the Haiku screen (1 pages screened, $0.00175): nothing to read (feeder); OCR ONLY on 9 pages: Haiku screen failed (page image not fetched (Hugging Face and loc.gov)); lanes.py claude x23 sprint"
+  },
+  {
+   "task_id": "ML_sn86091128_19160204e1_R",
+   "type": "market_local",
+   "who": "Nicholas Decker",
+   "claimed_at": "2026-12-16T01:15:51.868493+00:00",
+   "done_at": "2026-12-16T01:39:12.184722+00:00",
+   "items": 0,
+   "tokens": 0,
+   "usage": "",
+   "notes": "0 regions after the Haiku screen (2 pages screened, $0.00324): nothing to read (feeder); OCR ONLY on 2 pages: Haiku screen failed (page image not fetched (Hugging Face and loc.gov)); lanes.py claude x23 sprint"
+  },
+  {
+   "task_id": "ML_sn86063815_18980310e1_R",
+   "type": "market_local",
+   "who": "Nicholas Decker",
+   "claimed_at": "2026-12-16T00:54:27.631339+00:00",
+   "done_at": "2026-12-16T01:39:12.180338+00:00",
+   "items": 45,
+   "tokens": 182381,
+   "usage": "",
+   "notes": "1 regions; reader 1 min; width 23; feeder; path=lean (no images pre-fetched) opus; usage in=14 cache_read=138063 cache_write=36311 out=7993 think=1960 calls=17 cost=$0.3691; screen 1 pages, 1 local, $0.00188; failed on 7 pages (page image not fetched (Hugging Face and loc.gov)); lanes.py claude x23 sprint"
+  },
+  {
+   "task_id": "ML_sn86058543_18621219e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-16T01:30:22.605451+00:00",
+   "done_at": "2026-12-16T01:38:16.293896+00:00",
+   "items": 0,
+   "tokens": 0,
+   "usage": "",
+   "notes": "0 regions after the Haiku screen (1 pages screened, $0.00171): nothing to read (feeder); OCR ONLY on 3 pages: Haiku screen failed (page image not fetched (Hugging Face and loc.gov))"
+  },
+  {
+   "task_id": "ML_oksn88084108_19210106e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-16T01:34:34.052766+00:00",
+   "done_at": "2026-12-16T01:38:16.291259+00:00",
+   "items": 0,
+   "tokens": 0,
+   "usage": "",
+   "notes": "0 regions after the Haiku screen (1 pages screened, all pages, $0.002): nothing to read (feeder)"
+  },
+  {
+   "task_id": "ML_gasn89053289_19220401e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-16T01:34:34.055049+00:00",
+   "done_at": "2026-12-16T01:38:16.285002+00:00",
+   "items": 0,
+   "tokens": 0,
+   "usage": "",
+   "notes": "0 regions after the Haiku screen (1 pages screened, all pages, $0.00196): nothing to read (feeder)"
+  },
+  {
+   "task_id": "ML_gasn85034046_19180404e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-16T01:34:34.050601+00:00",
+   "done_at": "2026-12-16T01:38:16.282061+00:00",
+   "items": 0,
+   "tokens": 0,
+   "usage": "",
+   "notes": "0 regions after the Haiku screen (1 pages screened, all pages, $0.00184): nothing to read (feeder)"
+  },
+  {
+   "task_id": "ML_sn86091095_18871217e1_R",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-16T00:28:49.168083+00:00",
+   "done_at": "2026-12-16T01:38:16.277450+00:00",
+   "items": 0,
+   "tokens": 25416,
+   "usage": "",
+   "notes": "1 regions; reader 1 min; width 1; feeder; screen 4 pages (all), 1 local, $0.00608"
+  },
+  {
+   "task_id": "ML_sn86063984_18771128e1_R",
+   "type": "market_local",
+   "who": "Benjamin Bjerkan-Wade",
+   "claimed_at": "2026-12-16T01:20:53.094141+00:00",
+   "done_at": "2026-12-16T01:35:54.273432+00:00",
+   "items": 0,
+   "tokens": 0,
+   "usage": "",
+   "notes": "0 regions after the Haiku screen (2 pages screened, $0.00406): nothing to read (feeder); OCR ONLY on 6 pages: Haiku screen failed (page image not fetched (Hugging Face and loc.gov)); budget: ~70% of the 5-hour window"
+  },
+  {
+   "task_id": "ML_sn86091099_19150916e1_R",
+   "type": "market_local",
+   "who": "Benjamin Bjerkan-Wade",
+   "claimed_at": "2026-12-16T01:19:12.907093+00:00",
+   "done_at": "2026-12-16T01:35:54.270889+00:00",
+   "items": 0,
+   "tokens": 0,
+   "usage": "",
+   "notes": "0 regions after the Haiku screen (3 pages screened, $0.00504): nothing to read (feeder); OCR ONLY on 5 pages: Haiku screen failed (page image not fetched (Hugging Face and loc.gov)); budget: ~70% of the 5-hour window"
+  },
+  {
+   "task_id": "ML_sn86063984_18750317e1_R",
+   "type": "market_local",
+   "who": "Benjamin Bjerkan-Wade",
+   "claimed_at": "2026-12-16T01:20:53.091375+00:00",
+   "done_at": "2026-12-16T01:35:54.268283+00:00",
+   "items": 0,
+   "tokens": 0,
+   "usage": "",
+   "notes": "0 regions after the Haiku screen (6 pages screened, $0.00988): nothing to read (feeder); OCR ONLY on 2 pages: Haiku screen failed (page image not fetched (Hugging Face and loc.gov)); budget: ~70% of the 5-hour window"
+  },
+  {
+   "task_id": "ML_sn84026826_18890517e1",
+   "type": "market_local",
+   "who": "Benjamin Bjerkan-Wade",
+   "claimed_at": "2026-12-16T00:36:26.293416+00:00",
+   "done_at": "2026-12-16T01:35:54.265567+00:00",
+   "items": 11,
+   "tokens": 0,
+   "usage": "",
+   "notes": "2 regions; reader 0 min; width 4; feeder; screen FAILED on all 4 pages (page image not fetched (Hugging Face and loc.gov)); tokens=0 (not reported: a reader that runs finish itself, e.g. an agent lane or solo, counts none); budget: ~70% of the 5-hour window"
+  },
+  {
+   "task_id": "ML_sn87052143_18730723e1_R",
+   "type": "market_local",
+   "who": "Benjamin Bjerkan-Wade",
+   "claimed_at": "2026-12-16T00:36:26.271600+00:00",
+   "done_at": "2026-12-16T01:35:54.263449+00:00",
+   "items": 83,
+   "tokens": 0,
+   "usage": "",
+   "notes": "2 regions; reader 17 min; width 4; feeder; screen 3 pages, 2 local, $0.00513; failed on 1 pages (page image not fetched (Hugging Face and loc.gov)); tokens=0 (not reported: a reader that runs finish itself, e.g. an agent lane or solo, counts none); budget: ~70% of the 5-hour window"
+  },
+  {
+   "task_id": "ML_sn84022770_18811118e1",
+   "type": "market_local",
+   "who": "Benjamin Bjerkan-Wade",
+   "claimed_at": "2026-12-16T00:33:47.958448+00:00",
+   "done_at": "2026-12-16T01:35:54.261205+00:00",
+   "items": 0,
+   "tokens": 0,
+   "usage": "",
+   "notes": "1 regions; reader 0 min; width 4; feeder; screen 3 pages, 0 local, $0.00551; failed on 1 pages (page image not fetched (Hugging Face and loc.gov)); tokens=0 (not reported: a reader that runs finish itself, e.g. an agent lane or solo, counts none); budget: ~70% of the 5-hour window"
+  },
+  {
+   "task_id": "ML_sn85032938_18881121e1_R",
+   "type": "market_local",
+   "who": "Benjamin Bjerkan-Wade",
+   "claimed_at": "2026-12-16T00:40:11.199411+00:00",
+   "done_at": "2026-12-16T01:35:54.258541+00:00",
+   "items": 0,
+   "tokens": 0,
+   "usage": "",
+   "notes": "1 regions; reader 0 min; width 4; feeder; screen 3 pages, 0 local, $0.00483; failed on 1 pages (page image not fetched (Hugging Face and loc.gov)); tokens=0 (not reported: a reader that runs finish itself, e.g. an agent lane or solo, counts none); budget: ~70% of the 5-hour window"
+  },
+  {
+   "task_id": "ML_sn87057096_19191106e1_R",
+   "type": "market_local",
+   "who": "Benjamin Bjerkan-Wade",
+   "claimed_at": "2026-12-16T01:04:34.894447+00:00",
+   "done_at": "2026-12-16T01:35:54.254994+00:00",
+   "items": 0,
+   "tokens": 0,
+   "usage": "",
+   "notes": "2 regions; reader 0 min; width 4; feeder; screen 10 pages, 0 local, $0.01562; failed on 2 pages (page image not fetched (Hugging Face and loc.gov)); tokens=0 (not reported: a reader that runs finish itself, e.g. an agent lane or solo, counts none); budget: ~70% of the 5-hour window"
+  },
+  {
+   "task_id": "ML_sn86091100_18910821e1_R",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-16T01:23:03.247167+00:00",
+   "done_at": "2026-12-16T01:35:32.351580+00:00",
+   "items": 0,
+   "tokens": 0,
+   "usage": "",
+   "notes": "0 regions after the Haiku screen (2 pages screened, $0.00332): nothing to read (feeder); OCR ONLY on 2 pages: Haiku screen failed (page image not fetched (Hugging Face and loc.gov))"
+  },
+  {
+   "task_id": "ML_sn86091099_19090616e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-16T01:23:03.255750+00:00",
+   "done_at": "2026-12-16T01:35:32.348326+00:00",
+   "items": 0,
+   "tokens": 0,
+   "usage": "",
+   "notes": "0 regions after the Haiku screen (1 pages screened, $0.00187): nothing to read (feeder); OCR ONLY on 5 pages: Haiku screen failed (page image not fetched (Hugging Face and loc.gov))"
+  },
+  {
+   "task_id": "ML_sn86069313_18971015e1_R",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-16T01:23:03.243149+00:00",
+   "done_at": "2026-12-16T01:35:32.344114+00:00",
+   "items": 0,
+   "tokens": 0,
+   "usage": "",
+   "notes": "0 regions after the Haiku screen (3 pages screened, $0.00525): nothing to read (feeder); OCR ONLY on 1 pages: Haiku screen failed (page image not fetched (Hugging Face and loc.gov))"
+  },
   {
    "task_id": "ML_gasn89053231_19210707e1",
    "type": "market_local",
@@ -11516,306 +12226,57 @@
    "tokens": 91973,
    "usage": "",
    "notes": "bluebook_routes; 18 images; reader 0 min; feeder; path=bluebook_routes single sonnet; usage in=87373 cache_read=2240 cache_write=0 out=2360 think=1095 calls=1 cost=$0.1986"
-  },
-  {
-   "task_id": "BB_case_gv1024_a92_1920_vol_2_n0173",
-   "type": "bluebook_routes",
-   "who": "Trey Shaffer",
-   "claimed_at": "2026-12-15T23:17:07.942383+00:00",
-   "done_at": "2026-12-16T01:31:54.457659+00:00",
-   "items": 54,
-   "tokens": 94986,
-   "usage": "",
-   "notes": "bluebook_routes; 18 images; reader 1 min; feeder; path=bluebook_routes single sonnet; usage in=87243 cache_read=2240 cache_write=0 out=5503 think=3168 calls=1 cost=$0.2297"
-  },
-  {
-   "task_id": "BB_case_gv1024_a92_1915_v_3_n1041",
-   "type": "bluebook_routes",
-   "who": "Trey Shaffer",
-   "claimed_at": "2026-12-15T23:17:07.926897+00:00",
-   "done_at": "2026-12-16T01:31:54.443413+00:00",
-   "items": 37,
-   "tokens": 93481,
-   "usage": "",
-   "notes": "bluebook_routes; 18 images; reader 0 min; feeder; path=bluebook_routes single sonnet; usage in=87318 cache_read=2240 cache_write=0 out=3923 think=2194 calls=1 cost=$0.2141"
-  },
-  {
-   "task_id": "BB_baskes_gv1024_a92_1912_vol_1_n0615",
-   "type": "bluebook_routes",
-   "who": "Trey Shaffer",
-   "claimed_at": "2026-12-15T23:17:07.910232+00:00",
-   "done_at": "2026-12-16T01:31:54.424779+00:00",
-   "items": 71,
-   "tokens": 104372,
-   "usage": "",
-   "notes": "bluebook_routes; 20 images; reader 1 min; feeder; path=bluebook_routes single sonnet; usage in=96611 cache_read=2240 cache_write=0 out=5521 think=2644 calls=1 cost=$0.2487"
-  },
-  {
-   "task_id": "ML_gasn86053163_18440305e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-16T01:26:49.613971+00:00",
-   "done_at": "2026-12-16T01:30:47.854080+00:00",
-   "items": 0,
-   "tokens": 0,
-   "usage": "",
-   "notes": "0 regions after the Haiku screen (1 pages screened, all pages, $0.00171): nothing to read (feeder)"
-  },
-  {
-   "task_id": "ML_gasn89053183_19190101e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-16T01:26:49.607076+00:00",
-   "done_at": "2026-12-16T01:30:47.851394+00:00",
-   "items": 0,
-   "tokens": 0,
-   "usage": "",
-   "notes": "0 regions after the Haiku screen (1 pages screened, all pages, $0.00169): nothing to read (feeder)"
-  },
-  {
-   "task_id": "ML_sn87057928_19100120e1_R",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-16T01:18:10.835853+00:00",
-   "done_at": "2026-12-16T01:30:47.848454+00:00",
-   "items": 0,
-   "tokens": 0,
-   "usage": "",
-   "notes": "0 regions after the Haiku screen (6 pages screened, $0.0093): nothing to read (feeder); OCR ONLY on 2 pages: Haiku screen failed (page image not fetched (Hugging Face and loc.gov))"
-  },
-  {
-   "task_id": "ML_sn86079037_18710104e1_R",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-16T01:15:52.428704+00:00",
-   "done_at": "2026-12-16T01:30:47.844422+00:00",
-   "items": 0,
-   "tokens": 0,
-   "usage": "",
-   "notes": "0 regions after the Haiku screen (3 pages screened, $0.00519): nothing to read (feeder); OCR ONLY on 1 pages: Haiku screen failed (page image not fetched (Hugging Face and loc.gov))"
-  },
-  {
-   "task_id": "ML_sn85035776_18970820e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-16T00:35:51.238106+00:00",
-   "done_at": "2026-12-16T01:30:47.839889+00:00",
-   "items": 82,
-   "tokens": 27577,
-   "usage": "",
-   "notes": "2 regions; reader 3 min; width 1; feeder; screen 3 pages, 0 local, $0.0051; failed on 1 pages (page image not fetched (Hugging Face and loc.gov))"
-  },
-  {
-   "task_id": "ML_sn87052128_18740410e1_R",
-   "type": "market_local",
-   "who": "Decker3",
-   "claimed_at": "2026-12-16T00:58:08.642180+00:00",
-   "done_at": "2026-12-16T01:30:13.570490+00:00",
-   "items": 0,
-   "tokens": 0,
-   "usage": "",
-   "notes": "0 regions after the Haiku screen (7 pages screened, $0.01185): nothing to read (feeder); OCR ONLY on 1 pages: Haiku screen failed (page image not fetched (Hugging Face and loc.gov)); lanes.py claude x35 auto"
-  },
-  {
-   "task_id": "ML_sn87052128_18771214e1_R",
-   "type": "market_local",
-   "who": "Decker3",
-   "claimed_at": "2026-12-16T00:58:08.643717+00:00",
-   "done_at": "2026-12-16T01:30:13.566074+00:00",
-   "items": 0,
-   "tokens": 0,
-   "usage": "",
-   "notes": "0 regions after the Haiku screen (7 pages screened, $0.01165): nothing to read (feeder); OCR ONLY on 1 pages: Haiku screen failed (page image not fetched (Hugging Face and loc.gov)); lanes.py claude x35 auto"
-  },
-  {
-   "task_id": "ML_sn85026593_18460107e1",
-   "type": "market_local",
-   "who": "Decker3",
-   "claimed_at": "2026-12-16T01:01:32.118138+00:00",
-   "done_at": "2026-12-16T01:30:13.562682+00:00",
-   "items": 0,
-   "tokens": 0,
-   "usage": "",
-   "notes": "0 regions after the Haiku screen (4 pages screened, all pages, $0.00745): nothing to read (feeder); lanes.py claude x35 auto"
-  },
-  {
-   "task_id": "ML_sn86092245_18960319e1_R",
-   "type": "market_local",
-   "who": "Decker3",
-   "claimed_at": "2026-12-16T00:56:28.255487+00:00",
-   "done_at": "2026-12-16T01:30:13.559228+00:00",
-   "items": 0,
-   "tokens": 0,
-   "usage": "",
-   "notes": "0 regions after the Haiku screen (4 pages screened, all pages, $0.00608): nothing to read (feeder); lanes.py claude x35 auto"
-  },
-  {
-   "task_id": "ML_sn86092392_18960318e1_R",
-   "type": "market_local",
-   "who": "Decker3",
-   "claimed_at": "2026-12-16T00:45:48.204634+00:00",
-   "done_at": "2026-12-16T01:30:13.555515+00:00",
-   "items": 0,
-   "tokens": 181203,
-   "usage": "",
-   "notes": "2 regions; reader 1 min; width 35; feeder; path=lean (no images pre-fetched) opus; usage in=16 cache_read=147755 cache_write=30462 out=2970 think=683 calls=13 cost=$0.2413; screen 4 pages, 0 local, $0.00617; failed on 4 pages (page image not fetched (Hugging Face and loc.gov)); lanes.py claude x35 auto"
-  },
-  {
-   "task_id": "ML_sn86092245_18800124e1_R",
-   "type": "market_local",
-   "who": "Decker3",
-   "claimed_at": "2026-12-16T00:58:08.639042+00:00",
-   "done_at": "2026-12-16T01:30:13.551997+00:00",
-   "items": 34,
-   "tokens": 23682,
-   "usage": "",
-   "notes": "2 regions; reader 5 min; width 35; feeder; path=rescue re-read: single sonnet; usage in=18845 cache_read=2674 cache_write=0 out=2163 think=1265 calls=1 cost=$0.0596; screen 2 pages, 1 local, $0.00404; failed on 2 pages (page image not fetched (Hugging Face and loc.gov)); lanes.py claude x35 auto"
-  },
-  {
-   "task_id": "ML_sn87052123_18461117e1",
-   "type": "market_local",
-   "who": "Decker3",
-   "claimed_at": "2026-12-16T00:58:08.640618+00:00",
-   "done_at": "2026-12-16T01:30:13.548105+00:00",
-   "items": 54,
-   "tokens": 42408,
-   "usage": "",
-   "notes": "1 regions; reader 5 min; width 35; feeder; path=single sonnet + enlarged; usage in=27981 cache_read=8022 cache_write=0 out=6405 think=2315 calls=3 cost=$0.1208; screen 4 pages (all), 1 local, $0.00712; lanes.py claude x35 auto"
-  },
-  {
-   "task_id": "ML_sn86069871_18830202e1_R",
-   "type": "market_local",
-   "who": "Decker3",
-   "claimed_at": "2026-12-16T00:58:08.630420+00:00",
-   "done_at": "2026-12-16T01:30:13.543964+00:00",
-   "items": 2,
-   "tokens": 119375,
-   "usage": "",
-   "notes": "1 regions; reader 1 min; width 35; feeder; path=lean (no images pre-fetched) opus; usage in=14 cache_read=88607 cache_write=26326 out=4428 think=2385 calls=12 cost=$0.2380; screen 2 pages, 1 local, $0.00432; failed on 2 pages (page image not fetched (Hugging Face and loc.gov)); lanes.py claude x35 auto"
-  },
-  {
-   "task_id": "ML_sn85038709_19180221e1_R",
-   "type": "market_local",
-   "who": "Decker3",
-   "claimed_at": "2026-12-16T00:40:40.696749+00:00",
-   "done_at": "2026-12-16T01:30:13.537689+00:00",
-   "items": 12,
-   "tokens": 21029,
-   "usage": "",
-   "notes": "2 regions; reader 0 min; width 35; feeder; path=rescue re-read: single sonnet; usage in=17935 cache_read=2674 cache_write=0 out=420 think=0 calls=1 cost=$0.0403; screen 7 pages, 1 local, $0.01135; failed on 1 pages (page image not fetched (Hugging Face and loc.gov)); lanes.py claude x35 auto"
-  },
-  {
-   "task_id": "ML_sn84038125_18721221e1",
-   "type": "market_local",
-   "who": "Benjamin Bjerkan-Wade",
-   "claimed_at": "2026-12-16T01:20:53.107321+00:00",
-   "done_at": "2026-12-16T01:30:04.137867+00:00",
-   "items": 0,
-   "tokens": 0,
-   "usage": "",
-   "notes": "0 regions after the Haiku screen (1 pages screened, $0.00178): nothing to read (feeder); OCR ONLY on 3 pages: Haiku screen failed (page image not fetched (Hugging Face and loc.gov)); budget: ~70% of the 5-hour window"
-  },
-  {
-   "task_id": "ML_sn86091304_19150422e1_R",
-   "type": "market_local",
-   "who": "Benjamin Bjerkan-Wade",
-   "claimed_at": "2026-12-16T01:20:53.098413+00:00",
-   "done_at": "2026-12-16T01:30:04.133333+00:00",
-   "items": 0,
-   "tokens": 0,
-   "usage": "",
-   "notes": "0 regions after the Haiku screen (3 pages screened, $0.00483): nothing to read (feeder); OCR ONLY on 5 pages: Haiku screen failed (page image not fetched (Hugging Face and loc.gov)); budget: ~70% of the 5-hour window"
-  },
-  {
-   "task_id": "ML_sn86088181_18900417e1_R",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-16T01:23:03.245233+00:00",
-   "done_at": "2026-12-16T01:29:07.519045+00:00",
-   "items": 0,
-   "tokens": 0,
-   "usage": "",
-   "notes": "0 regions after the Haiku screen (3 pages screened, $0.00529): nothing to read (feeder); OCR ONLY on 1 pages: Haiku screen failed (page image not fetched (Hugging Face and loc.gov))"
-  },
-  {
-   "task_id": "ML_sn89051168_18990815e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-16T01:18:04.548873+00:00",
-   "done_at": "2026-12-16T01:29:07.516693+00:00",
-   "items": 0,
-   "tokens": 0,
-   "usage": "",
-   "notes": "0 regions after the Haiku screen (4 pages screened, $0.00686): nothing to read (feeder); OCR ONLY on 4 pages: Haiku screen failed (page image not fetched (Hugging Face and loc.gov))"
-  },
-  {
-   "task_id": "ML_sn87057928_19180530e1_R",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-16T01:15:15.737864+00:00",
-   "done_at": "2026-12-16T01:29:07.513211+00:00",
-   "items": 0,
-   "tokens": 0,
-   "usage": "",
-   "notes": "0 regions after the Haiku screen (7 pages screened, $0.01102): nothing to read (feeder); OCR ONLY on 1 pages: Haiku screen failed (page image not fetched (Hugging Face and loc.gov))"
-  },
-  {
-   "task_id": "BB_case_gv1024_a92_1920_v_6_n0700",
-   "type": "bluebook_routes",
-   "who": "Trey Shaffer",
-   "claimed_at": "2026-12-15T23:09:43.217182+00:00",
-   "done_at": "2026-12-16T01:28:42.671345+00:00",
-   "items": 27,
-   "tokens": 100608,
-   "usage": "",
-   "notes": "bluebook_routes; 20 images; reader 0 min; feeder; path=bluebook_routes single sonnet; usage in=96344 cache_read=2240 cache_write=0 out=2024 think=933 calls=1 cost=$0.2132"
-  },
-  {
-   "task_id": "BB_case_gv1024_a92_1920_v_6_n0384_R",
-   "type": "bluebook_routes",
-   "who": "Trey Shaffer",
-   "claimed_at": "2026-12-15T23:09:43.201336+00:00",
-   "done_at": "2026-12-16T01:28:42.653136+00:00",
-   "items": 52,
-   "tokens": 91613,
-   "usage": "",
-   "notes": "bluebook_routes; 18 images; reader 0 min; feeder; path=bluebook_routes single sonnet; usage in=86912 cache_read=2240 cache_write=0 out=2461 think=0 calls=1 cost=$0.1987"
-  },
-  {
-   "task_id": "ML_sn86091100_19011121e1_R",
-   "type": "market_local",
-   "who": "Benjamin Bjerkan-Wade",
-   "claimed_at": "2026-12-16T01:19:12.909566+00:00",
-   "done_at": "2026-12-16T01:27:52.525674+00:00",
-   "items": 0,
-   "tokens": 0,
-   "usage": "",
-   "notes": "0 regions after the Haiku screen (4 pages screened, all pages, $0.00642): nothing to read (feeder); budget: ~70% of the 5-hour window"
-  },
-  {
-   "task_id": "ML_sn84021913_18920319e1",
-   "type": "market_local",
-   "who": "Benjamin Bjerkan-Wade",
-   "claimed_at": "2026-12-16T01:19:12.921595+00:00",
-   "done_at": "2026-12-16T01:27:52.523239+00:00",
-   "items": 0,
-   "tokens": 0,
-   "usage": "",
-   "notes": "0 regions after the Haiku screen (3 pages screened, $0.00459): nothing to read (feeder); OCR ONLY on 1 pages: Haiku screen failed (page image not fetched (Hugging Face and loc.gov)); budget: ~70% of the 5-hour window"
-  },
-  {
-   "task_id": "ML_sn84021913_18891221e1",
-   "type": "market_local",
-   "who": "Benjamin Bjerkan-Wade",
-   "claimed_at": "2026-12-16T01:19:12.919843+00:00",
-   "done_at": "2026-12-16T01:27:52.520720+00:00",
-   "items": 0,
-   "tokens": 0,
-   "usage": "",
-   "notes": "0 regions after the Haiku screen (4 pages screened, all pages, $0.00596): nothing to read (feeder); budget: ~70% of the 5-hour window"
   }
  ],
  "released": [
+  {
+   "at": "2026-12-16T01:40:58.208152+00:00",
+   "task_id": "BB_case_gv1024_a92_1921_vol_1_n0700",
+   "who": "Decker3",
+   "why": "bluebook_routes images not readable here"
+  },
+  {
+   "at": "2026-12-16T01:40:26.919551+00:00",
+   "task_id": "BB_case_gv1024_a92_1921_vol_1_n0229",
+   "who": "Nicholas Decker",
+   "why": "bluebook_routes images not readable here"
+  },
+  {
+   "at": "2026-12-16T01:39:55.012729+00:00",
+   "task_id": "ML_sn86069313_18960619e1_R",
+   "who": "Trey Shaffer",
+   "why": "haiku screen failed: re-read released"
+  },
+  {
+   "at": "2026-12-16T01:39:24.613121+00:00",
+   "task_id": "BB_case_gv1024_a92_1918_vol_1_n0315",
+   "who": "Nicholas Decker",
+   "why": "no reading: the reader wrote no routes.json"
+  },
+  {
+   "at": "2026-12-16T01:36:33.951534+00:00",
+   "task_id": "ML_sn84026824_18860521e1",
+   "who": "Nicholas Decker",
+   "why": "no reading: the reader produced nothing (model calls failed?)"
+  },
+  {
+   "at": "2026-12-16T01:38:33.467061+00:00",
+   "task_id": "ML_sn86079037_18701019e1_R",
+   "who": "Nathan Nguyen",
+   "why": "haiku screen failed: re-read released"
+  },
+  {
+   "at": "2026-12-16T01:38:06.046701+00:00",
+   "task_id": "ML_sn85058130_18820215e1",
+   "who": "Trey Shaffer",
+   "why": "no reading: the reader produced nothing (model calls failed?)"
+  },
+  {
+   "at": "2026-12-16T01:37:13.275550+00:00",
+   "task_id": "ML_sn86091095_18910221e1_R",
+   "who": "Nicholas Decker",
+   "why": "haiku screen failed: re-read released"
+  },
   {
    "at": "2026-12-16T01:35:21.513464+00:00",
    "task_id": "ML_sn86063662_18810120e1_R",
@@ -11825,54 +12286,6 @@
   {
    "at": "2026-12-16T01:34:30.634439+00:00",
    "task_id": "ML_sn83016758_18901218e1",
-   "who": "Nicholas Decker",
-   "why": "no reading: the reader produced nothing (model calls failed?)"
-  },
-  {
-   "at": "2026-12-16T01:32:58.829633+00:00",
-   "task_id": "ML_sn86079083_18740204e1_R",
-   "who": "Nathan Nguyen",
-   "why": "zoom failed with repeated LoC 503s; not read, released for a re-read"
-  },
-  {
-   "at": "2026-12-16T01:32:14.859499+00:00",
-   "task_id": "ML_sn82007023_18850917e1",
-   "who": "Trey Shaffer",
-   "why": "no reading: the reader produced nothing (model calls failed?)"
-  },
-  {
-   "at": "2026-12-16T01:30:53.225541+00:00",
-   "task_id": "BB_case_gv1024_a92_1921_vol_1_n0042",
-   "who": "Nicholas Decker",
-   "why": "bluebook_routes images not readable here"
-  },
-  {
-   "at": "2026-12-16T01:30:53.013194+00:00",
-   "task_id": "BB_case_gv1024_a92_1921_vol_1_n0492",
-   "who": "Nicholas Decker",
-   "why": "bluebook_routes images not readable here"
-  },
-  {
-   "at": "2026-12-16T01:29:25.594152+00:00",
-   "task_id": "ML_sn85038709_19190731e1_R",
-   "who": "Trey Shaffer",
-   "why": "haiku screen failed: re-read released"
-  },
-  {
-   "at": "2026-12-16T01:27:32.946757+00:00",
-   "task_id": "ML_sn88078466_18500703e1",
-   "who": "Decker3",
-   "why": "no reading: the reader produced nothing (model calls failed?)"
-  },
-  {
-   "at": "2026-12-16T01:27:07.276006+00:00",
-   "task_id": "ML_sn86063815_19050323e1_R",
-   "who": "Decker3",
-   "why": "no reading: the reader produced nothing (model calls failed?)"
-  },
-  {
-   "at": "2026-12-16T01:26:47.828309+00:00",
-   "task_id": "ML_sn86063815_19001108e1_R",
    "who": "Nicholas Decker",
    "why": "no reading: the reader produced nothing (model calls failed?)"
   }
