@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn87052143_18790215e1_R",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: zoom fetch for the only flagged region (page 3, box 0.655,0.834,0.73,0.918, OCR hint 'General Markets.') FAILED after 5 retries with HTTP 429 Too Many Requests from loc.gov. No image was seen, so this is not a finding of 'no market report'. The issue needs to be re-queued and read again."
+}
