@@ -1,0 +1,11 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn87058152_18561016e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": []
+ },
+ "notes": "NOT READ: zoom fetch for the only flagged region (page 3, box 0.146,0.215,0.376,0.348) failed twice with HTTP 503 from the image server, so no image was seen. OCR hint ('Flour - Philadelphia and Baltimore 35s 6d@36s. Wheat - Inferior...') looks like a Liverpool wire report (distant), but that is unverified. The empty reports list does not mean the issue has no market report. Re-queue this issue."
+}
