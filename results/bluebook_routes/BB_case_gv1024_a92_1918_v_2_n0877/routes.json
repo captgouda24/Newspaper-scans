@@ -1,0 +1,399 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1918_v_2_n0877",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1918_v_2",
+ "title": "Official Automobile Blue Book 1918, vol. 2",
+ "year": 1918,
+ "volume": "2",
+ "region": "New England",
+ "leaves": [
+  877,
+  878,
+  879,
+  880,
+  881,
+  882,
+  883
+ ],
+ "extra_leaves": [
+  884,
+  885,
+  886
+ ],
+ "none_found": false,
+ "notes": "Routes 641 and 646 restart their mileage at Fair Haven / Brandon (reset). Route 643 surface paragraph is cut off at the right edge of the scan. Route 651's header is on an extra page and is not included.",
+ "routes": [
+  {
+   "route": "641",
+   "origin": "Rutland, Vt.",
+   "destination": "Glens Falls, N. Y.",
+   "total_mi": 50.1,
+   "reverse_route": "93",
+   "surface": "Via Fair Haven and Whitehall. Gravel to Whitehall; balance State macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Rutland",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 877,
+     "printed_page": null
+    },
+    {
+     "name": "Fair Haven",
+     "mi": 16.0,
+     "page": 1,
+     "printed_mi": 0.0,
+     "note": "reset",
+     "leaf": 877,
+     "printed_page": null
+    },
+    {
+     "name": "Whitehall",
+     "mi": 26.4,
+     "page": 2,
+     "printed_mi": 10.4,
+     "note": "reset",
+     "leaf": 878,
+     "printed_page": null
+    },
+    {
+     "name": "Comstock",
+     "mi": 33.5,
+     "page": 2,
+     "printed_mi": 17.5,
+     "note": "reset",
+     "leaf": 878,
+     "printed_page": null
+    },
+    {
+     "name": "Fort Ann",
+     "mi": 37.6,
+     "page": 2,
+     "printed_mi": 21.6,
+     "note": "reset",
+     "leaf": 878,
+     "printed_page": null
+    },
+    {
+     "name": "Kingsbury",
+     "mi": 41.9,
+     "page": 2,
+     "printed_mi": 25.9,
+     "note": "reset",
+     "leaf": 878,
+     "printed_page": null
+    },
+    {
+     "name": "Hudson Falls",
+     "mi": 46.6,
+     "page": 2,
+     "printed_mi": 30.6,
+     "note": "reset",
+     "leaf": 878,
+     "printed_page": null
+    },
+    {
+     "name": "Glens Falls",
+     "mi": 50.1,
+     "page": 2,
+     "printed_mi": 34.1,
+     "note": "reset",
+     "leaf": 878,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "643",
+   "origin": "Glens Falls",
+   "destination": "Troy, N. Y.",
+   "total_mi": 49.4,
+   "reverse_route": "84",
+   "surface": "Via Fort Edward, Schuylerville, Mechanicsville and Waterford. First six miles State road, then 13 miles of dirt and gravel; balance macadam and brick. A first rate connection, following the Hudson River all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Glens Falls",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 879,
+     "printed_page": null
+    },
+    {
+     "name": "Hudson Falls",
+     "mi": 3.1,
+     "page": 3,
+     "leaf": 879,
+     "printed_page": null
+    },
+    {
+     "name": "Fort Edward",
+     "mi": 5.7,
+     "page": 3,
+     "leaf": 879,
+     "printed_page": null
+    },
+    {
+     "name": "Fort Miller",
+     "mi": 13.9,
+     "page": 3,
+     "leaf": 879,
+     "printed_page": null
+    },
+    {
+     "name": "Northumberland",
+     "mi": 16.8,
+     "page": 3,
+     "leaf": 879,
+     "printed_page": null
+    },
+    {
+     "name": "Schuylersville",
+     "mi": 18.9,
+     "page": 3,
+     "leaf": 879,
+     "printed_page": null
+    },
+    {
+     "name": "Victory",
+     "mi": 20.1,
+     "page": 3,
+     "leaf": 879,
+     "printed_page": null
+    },
+    {
+     "name": "Quaker Springs",
+     "mi": 25.1,
+     "page": 3,
+     "leaf": 879,
+     "printed_page": null
+    },
+    {
+     "name": "Bemis Heights",
+     "mi": 30.4,
+     "page": 3,
+     "leaf": 879,
+     "printed_page": null
+    },
+    {
+     "name": "Stillwater",
+     "mi": 33.0,
+     "page": 3,
+     "leaf": 879,
+     "printed_page": null
+    },
+    {
+     "name": "Mechanicsville",
+     "mi": 36.2,
+     "page": 3,
+     "leaf": 879,
+     "printed_page": null
+    },
+    {
+     "name": "Waterford",
+     "mi": 44.5,
+     "page": 3,
+     "leaf": 879,
+     "printed_page": null
+    },
+    {
+     "name": "Troy",
+     "mi": 49.4,
+     "page": 3,
+     "leaf": 879,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "644",
+   "origin": "Lake George",
+   "destination": "Albany, N. Y.",
+   "total_mi": 67.1,
+   "reverse_route": "86",
+   "surface": "Via Glens Falls, Saratoga Springs, Mechanicsville, Cohoes and Latham Corners. All macadam and pavement.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Lake George",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 880,
+     "printed_page": null
+    },
+    {
+     "name": "Glens Falls",
+     "mi": 9.4,
+     "page": 4,
+     "leaf": 880,
+     "printed_page": null
+    },
+    {
+     "name": "South Glens Falls",
+     "mi": 10.3,
+     "page": 4,
+     "leaf": 880,
+     "printed_page": null
+    },
+    {
+     "name": "Wilton",
+     "mi": 20.7,
+     "page": 4,
+     "leaf": 880,
+     "printed_page": null
+    },
+    {
+     "name": "Saratoga Springs",
+     "mi": 28.1,
+     "page": 4,
+     "leaf": 880,
+     "printed_page": null
+    },
+    {
+     "name": "Malta",
+     "mi": 36.2,
+     "page": 4,
+     "leaf": 880,
+     "printed_page": null
+    },
+    {
+     "name": "Maltaville",
+     "mi": 38.4,
+     "page": 4,
+     "leaf": 880,
+     "printed_page": null
+    },
+    {
+     "name": "Mechanicsville",
+     "mi": 44.3,
+     "page": 4,
+     "leaf": 880,
+     "printed_page": null
+    },
+    {
+     "name": "Waterford",
+     "mi": 53.1,
+     "page": 4,
+     "leaf": 880,
+     "printed_page": null
+    },
+    {
+     "name": "Cohoes",
+     "mi": 55.0,
+     "page": 4,
+     "leaf": 880,
+     "printed_page": null
+    },
+    {
+     "name": "Lathams Corners",
+     "mi": 59.4,
+     "page": 5,
+     "leaf": 881,
+     "printed_page": null
+    },
+    {
+     "name": "Newtonville",
+     "mi": 61.0,
+     "page": 5,
+     "leaf": 881,
+     "printed_page": null
+    },
+    {
+     "name": "Loudenville",
+     "mi": 62.5,
+     "page": 5,
+     "leaf": 881,
+     "printed_page": null
+    },
+    {
+     "name": "Albany",
+     "mi": 67.1,
+     "page": 5,
+     "leaf": 881,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "646",
+   "origin": "Rutland, Vt.",
+   "destination": "Ticonderoga, N. Y.",
+   "total_mi": 38.6,
+   "reverse_route": "888",
+   "surface": "Via Brandon, Sudbury, Orwell and Larrabee Point Ferry. State gravel to Brandon; balance dirt and gravel with some clay.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Rutland",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 881,
+     "printed_page": null
+    },
+    {
+     "name": "Brandon",
+     "mi": 16.1,
+     "page": 5,
+     "printed_mi": 0.0,
+     "note": "reset",
+     "leaf": 881,
+     "printed_page": null
+    },
+    {
+     "name": "Sudbury",
+     "mi": 24.3,
+     "page": 5,
+     "printed_mi": 8.2,
+     "note": "reset",
+     "leaf": 881,
+     "printed_page": null
+    },
+    {
+     "name": "Orwell, Vt.",
+     "mi": 29.5,
+     "page": 6,
+     "printed_mi": 13.4,
+     "note": "reset",
+     "leaf": 882,
+     "printed_page": null
+    },
+    {
+     "name": "Ticonderoga, N. Y.",
+     "mi": 38.6,
+     "page": 6,
+     "printed_mi": 22.5,
+     "note": "reset",
+     "leaf": 882,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "646a",
+   "origin": "Orwell, Vt.",
+   "destination": "Ticonderoga, N. Y.",
+   "total_mi": 7.9,
+   "reverse_route": "888",
+   "surface": "Via Montcalm Auto Ferry. Dirt and Gravel, sharp descent to ferry. This hill has some clay.",
+   "complete": true,
+   "places": [
+    {
+     "name": "ORWELL, VT.",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 882,
+     "printed_page": null
+    },
+    {
+     "name": "TICONDEROGA",
+     "mi": 7.9,
+     "page": 6,
+     "leaf": 882,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
