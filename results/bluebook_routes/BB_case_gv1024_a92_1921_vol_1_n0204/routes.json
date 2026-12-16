@@ -1,0 +1,299 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1921_vol_1_n0204",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1921_vol_1",
+ "title": "Official Automobile Blue Book 1921, vol. 1",
+ "year": 1921,
+ "volume": "1",
+ "region": "New York State and Adjacent Canada",
+ "leaves": [
+  204,
+  205,
+  206,
+  207,
+  208,
+  209
+ ],
+ "extra_leaves": [
+  210,
+  211,
+  212
+ ],
+ "none_found": false,
+ "notes": "Route 163: Bay Ridge named without its own figure. Route 171 continues past the last given page (Yonkers onward).",
+ "routes": [
+  {
+   "route": "162",
+   "origin": "New York City",
+   "destination": "Coney Island (L. I.), N. Y.",
+   "total_mi": 22.3,
+   "reverse_route": "",
+   "surface": "Via Queensboro bridge, Bedford Ave., Bay Ridge and Ft. Hamilton parkway. This route avoids congestion of Lower Manhattan during week days. On Sundays use Route 164 via Manhattan bridge, which connects with this route (162) at Prospect park. Goes thru Bay Ridge along the lower harbor, passing Fort Hamilton.",
+   "complete": true,
+   "places": [
+    {
+     "name": "New York City",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 204,
+     "printed_page": null
+    },
+    {
+     "name": "Long Island City",
+     "mi": 2.6,
+     "page": 1,
+     "leaf": 204,
+     "printed_page": null
+    },
+    {
+     "name": "Brooklyn",
+     "mi": 8.5,
+     "page": 1,
+     "leaf": 204,
+     "printed_page": null
+    },
+    {
+     "name": "Bay Ridge",
+     "mi": 14.9,
+     "page": 1,
+     "leaf": 204,
+     "printed_page": null
+    },
+    {
+     "name": "Coney Island",
+     "mi": 22.3,
+     "page": 1,
+     "leaf": 204,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "163",
+   "origin": "Coney Island (L. I.)",
+   "destination": "New York City, N. Y.",
+   "total_mi": 22.3,
+   "reverse_route": "",
+   "surface": "Via Ft. Hamilton parkway, Bay Ridge, Bedford Ave. and Queensboro bridge, with connections across Williamsburg bridge to Lower Manhattan. This optional route to New York passes Fort Hamilton and goes thru Bay Ridge along the lower harbor.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Coney Island",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 204,
+     "printed_page": null
+    },
+    {
+     "name": "Bay Ridge",
+     "mi": null,
+     "page": 2,
+     "leaf": 205,
+     "printed_page": null
+    },
+    {
+     "name": "Brooklyn",
+     "mi": 13.8,
+     "page": 2,
+     "leaf": 205,
+     "printed_page": null
+    },
+    {
+     "name": "Long Island City",
+     "mi": 19.7,
+     "page": 2,
+     "leaf": 205,
+     "printed_page": null
+    },
+    {
+     "name": "New York City",
+     "mi": 22.3,
+     "page": 2,
+     "leaf": 205,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "164",
+   "origin": "New York City",
+   "destination": "Coney Island (L. I.), N. Y.",
+   "total_mi": 15.9,
+   "reverse_route": "",
+   "surface": "Via Broadway, Lafayette St., Manhattan bridge, Flatbush Ave. Prospect park and Ocean parkway. Macadam and pavement all the way. This is the shortest and most popular route to Coney Island and is easily followed. Routes 160 and 162 offer less preferable options.",
+   "complete": true,
+   "places": [
+    {
+     "name": "New York City",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 205,
+     "printed_page": null
+    },
+    {
+     "name": "Brighton Beach",
+     "mi": 15.1,
+     "page": 3,
+     "leaf": 206,
+     "printed_page": null
+    },
+    {
+     "name": "Coney Island",
+     "mi": 15.9,
+     "page": 3,
+     "leaf": 206,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "165",
+   "origin": "Coney Island (L. I.)",
+   "destination": "New York City, N. Y.",
+   "total_mi": 15.9,
+   "reverse_route": "",
+   "surface": "Via Ocean parkway, Prospect park, Flatbush Ave., Manhattan bridge, Lafayette St. and Broadway. Macadam and pavement all the way. This is the shortest and most popular route to Coney Island and is easily followed. Routes 161 and 163 offer less preferable options.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Coney Island",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 206,
+     "printed_page": null
+    },
+    {
+     "name": "Brighton Beach",
+     "mi": 0.8,
+     "page": 3,
+     "leaf": 206,
+     "printed_page": null
+    },
+    {
+     "name": "New York City",
+     "mi": 15.9,
+     "page": 3,
+     "leaf": 206,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "171",
+   "origin": "Poughkeepsie",
+   "destination": "New York City",
+   "total_mi": 74.0,
+   "reverse_route": "",
+   "surface": "Via Wappingers Falls, Fishkill Village, Peekskill, Croton, Ossining, Tarrytown, Irvington, Dobbs Ferry, Hastings, Yonkers and Riverside drive. Macadam, brick, concrete and wood block all the way.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Poughkeepsie",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 209,
+     "printed_page": null
+    },
+    {
+     "name": "Wappingers Falls",
+     "mi": 7.7,
+     "page": 6,
+     "leaf": 209,
+     "printed_page": null
+    },
+    {
+     "name": "Fishkill",
+     "mi": 12.8,
+     "page": 7,
+     "leaf": 210,
+     "printed_page": null
+    },
+    {
+     "name": "Garrison",
+     "mi": 25.1,
+     "page": 7,
+     "leaf": 210,
+     "printed_page": null
+    },
+    {
+     "name": "Peekskill",
+     "mi": 32.2,
+     "page": 7,
+     "leaf": 210,
+     "printed_page": null
+    },
+    {
+     "name": "Buchanan",
+     "mi": 34.7,
+     "page": 7,
+     "leaf": 210,
+     "printed_page": null
+    },
+    {
+     "name": "Montrose",
+     "mi": 35.4,
+     "page": 7,
+     "leaf": 210,
+     "printed_page": null
+    },
+    {
+     "name": "Croton",
+     "mi": 39.8,
+     "page": 7,
+     "leaf": 210,
+     "printed_page": null
+    },
+    {
+     "name": "Harmon",
+     "mi": 40.9,
+     "page": 7,
+     "leaf": 210,
+     "printed_page": null
+    },
+    {
+     "name": "Ossining",
+     "mi": 43.6,
+     "page": 8,
+     "leaf": 211,
+     "printed_page": null
+    },
+    {
+     "name": "Scarboro",
+     "mi": 45.6,
+     "page": 8,
+     "leaf": 211,
+     "printed_page": null
+    },
+    {
+     "name": "Tarrytown",
+     "mi": 49.8,
+     "page": 8,
+     "leaf": 211,
+     "printed_page": null
+    },
+    {
+     "name": "Irvington",
+     "mi": 52.5,
+     "page": 9,
+     "leaf": 212,
+     "printed_page": null
+    },
+    {
+     "name": "Dobbs Ferry",
+     "mi": 54.2,
+     "page": 9,
+     "leaf": 212,
+     "printed_page": null
+    },
+    {
+     "name": "Hastings-on-Hudson",
+     "mi": 55.9,
+     "page": 9,
+     "leaf": 212,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
