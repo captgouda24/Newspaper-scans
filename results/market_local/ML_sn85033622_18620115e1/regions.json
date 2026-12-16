@@ -1,0 +1,116 @@
+{
+ "issue": "ML_sn85033622_18620115e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5004,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.904,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4628,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3599,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5560,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.873,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85033622_18620115_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.334,
+    0.036,
+    0.496,
+    0.217
+   ],
+   "ocr_hint": "Corrected Weekly for tho\" Naws,\"\nBr Messrs. Cutler, Warts & Stkdoman.\nFlour, bbl... 4 00(3(5 25\nCorn, fl bush., (J -40\nOats, -pbush., (j 80\nBuckwheat Flour, cwt",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85033622_18620115_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.483,
+    0.854,
+    0.643,
+    0.958
+   ],
+   "ocr_hint": "Produce.\nGrand Haven For, 0,1889. fn451",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00501,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
