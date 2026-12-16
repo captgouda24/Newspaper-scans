@@ -1,0 +1,379 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1915_v_2_n1144_R",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1915_v_2",
+ "title": "Official Automobile Blue Book 1915, vol. 2",
+ "year": 1915,
+ "volume": "2",
+ "region": "New England and Eastern Canada",
+ "leaves": [
+  1144,
+  1145,
+  1146,
+  1147,
+  1148
+ ],
+ "extra_leaves": [
+  1149,
+  1150,
+  1151
+ ],
+ "none_found": false,
+ "notes": "Note (a) (647a) has no printed origin or total miles; origin Rangeley taken from Route 647, which it optionally replaces (its Fairbanks figure 64.3 runs on from Rangeley).",
+ "routes": [
+  {
+   "route": "643",
+   "origin": "Farmington, Me.",
+   "destination": "North Anson, Me.",
+   "total_mi": 28.7,
+   "reverse_route": "644",
+   "surface": "Connecting route, via New Portland. Good dirt—narrow.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Farmington",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 1144,
+     "printed_page": null
+    },
+    {
+     "name": "Fairbanks",
+     "mi": 2.4,
+     "page": 1,
+     "leaf": 1144,
+     "printed_page": null
+    },
+    {
+     "name": "New Vineyard",
+     "mi": 10.0,
+     "page": 1,
+     "leaf": 1144,
+     "printed_page": null
+    },
+    {
+     "name": "New Portland",
+     "mi": 16.4,
+     "page": 1,
+     "leaf": 1144,
+     "printed_page": null
+    },
+    {
+     "name": "North Anson",
+     "mi": 28.7,
+     "page": 2,
+     "leaf": 1145,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "644",
+   "origin": "North Anson, Me.",
+   "destination": "Farmington, Me.",
+   "total_mi": 28.7,
+   "reverse_route": "643",
+   "surface": "Connecting route, via New Portland. Good dirt—narrow.",
+   "complete": true,
+   "places": [
+    {
+     "name": "N. Anson",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 1145,
+     "printed_page": null
+    },
+    {
+     "name": "New Portland",
+     "mi": 12.3,
+     "page": 2,
+     "leaf": 1145,
+     "printed_page": null
+    },
+    {
+     "name": "New Vineyard",
+     "mi": 18.7,
+     "page": 2,
+     "leaf": 1145,
+     "printed_page": null
+    },
+    {
+     "name": "Fairbanks",
+     "mi": 26.3,
+     "page": 2,
+     "leaf": 1145,
+     "printed_page": null
+    },
+    {
+     "name": "Farmington",
+     "mi": 28.7,
+     "page": 2,
+     "leaf": 1145,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "647",
+   "origin": "Rangeley, Me.",
+   "destination": "Augusta, Me.",
+   "total_mi": 76.6,
+   "reverse_route": "631",
+   "surface": "Via Farmington and Readfield. First 20 miles very hilly, mostly descending grades thru sparsely settled and generally wooded region; balance fair-to-good dirt—fine views. Option via Kingfield, Note (a).",
+   "complete": true,
+   "places": [
+    {
+     "name": "Rangeley",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 1145,
+     "printed_page": null
+    },
+    {
+     "name": "Madrid",
+     "mi": 15.2,
+     "page": 2,
+     "leaf": 1145,
+     "printed_page": null
+    },
+    {
+     "name": "Phillips",
+     "mi": 22.1,
+     "page": 3,
+     "leaf": 1146,
+     "printed_page": null
+    },
+    {
+     "name": "Fairbanks",
+     "mi": 37.8,
+     "page": 3,
+     "leaf": 1146,
+     "printed_page": null
+    },
+    {
+     "name": "Farmington",
+     "mi": 40.1,
+     "page": 3,
+     "leaf": 1146,
+     "printed_page": null
+    },
+    {
+     "name": "Farmington Falls",
+     "mi": 45.6,
+     "page": 3,
+     "leaf": 1146,
+     "printed_page": null
+    },
+    {
+     "name": "Vienna",
+     "mi": 53.7,
+     "page": 3,
+     "leaf": 1146,
+     "printed_page": null
+    },
+    {
+     "name": "Mount Vernon",
+     "mi": 56.1,
+     "page": 3,
+     "leaf": 1146,
+     "printed_page": null
+    },
+    {
+     "name": "Readfield",
+     "mi": 64.6,
+     "page": 3,
+     "leaf": 1146,
+     "printed_page": null
+    },
+    {
+     "name": "Manchester",
+     "mi": 72.3,
+     "page": 3,
+     "leaf": 1146,
+     "printed_page": null
+    },
+    {
+     "name": "Augusta",
+     "mi": 76.6,
+     "page": 3,
+     "leaf": 1146,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "647a",
+   "origin": "Rangeley, Me.",
+   "destination": "Fairbanks, Me.",
+   "total_mi": null,
+   "reverse_route": "",
+   "surface": "",
+   "complete": true,
+   "places": [
+    {
+     "name": "Rangeley",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 1147,
+     "printed_page": null
+    },
+    {
+     "name": "Stratton",
+     "mi": 19.8,
+     "page": 4,
+     "leaf": 1147,
+     "printed_page": null
+    },
+    {
+     "name": "Carabassett Springs",
+     "mi": 34.7,
+     "page": 4,
+     "leaf": 1147,
+     "printed_page": null
+    },
+    {
+     "name": "Kingfield",
+     "mi": 44.5,
+     "page": 4,
+     "leaf": 1147,
+     "printed_page": null
+    },
+    {
+     "name": "New Portland",
+     "mi": 50.3,
+     "page": 4,
+     "leaf": 1147,
+     "printed_page": null
+    },
+    {
+     "name": "New Vineyard",
+     "mi": 56.7,
+     "page": 4,
+     "leaf": 1147,
+     "printed_page": null
+    },
+    {
+     "name": "Fairbanks",
+     "mi": 64.3,
+     "page": 4,
+     "leaf": 1147,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "648",
+   "origin": "Rangeley, Me.",
+   "destination": "Belgrade and Augusta, Me.",
+   "total_mi": 79.1,
+   "reverse_route": "632",
+   "surface": "Via Belgrade Lakes. Fair-to-good dirt road. Designated for early improvement under the Highway Law of 1913.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Rangeley",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 1147,
+     "printed_page": null
+    },
+    {
+     "name": "Farmington Falls",
+     "mi": 45.6,
+     "page": 4,
+     "leaf": 1147,
+     "printed_page": null
+    },
+    {
+     "name": "New Sharon",
+     "mi": 49.5,
+     "page": 4,
+     "leaf": 1147,
+     "printed_page": null
+    },
+    {
+     "name": "Rome",
+     "mi": 57.2,
+     "page": 4,
+     "leaf": 1147,
+     "printed_page": null
+    },
+    {
+     "name": "Belgrade Lakes",
+     "mi": 60.8,
+     "page": 4,
+     "leaf": 1147,
+     "printed_page": null
+    },
+    {
+     "name": "Augusta",
+     "mi": 79.1,
+     "page": 4,
+     "leaf": 1147,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "650",
+   "origin": "Farmington, Me.",
+   "destination": "Lewiston, Me.",
+   "total_mi": 46.4,
+   "reverse_route": "607",
+   "surface": "Via west side of Androscoggin River. Shortening trip from Rangeley to points south. Poor and sandy, especially along the river, and a detour thru Augusta is to be preferred. At the time of going to press no decision had been reached as to just which route would be selected for the new State Highway between Rangeley and Auburn. Make inquiry",
+   "complete": true,
+   "places": [
+    {
+     "name": "Farmington",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 1148,
+     "printed_page": null
+    },
+    {
+     "name": "East Wilton",
+     "mi": 5.6,
+     "page": 5,
+     "leaf": 1148,
+     "printed_page": null
+    },
+    {
+     "name": "Wilton",
+     "mi": 8.5,
+     "page": 5,
+     "leaf": 1148,
+     "printed_page": null
+    },
+    {
+     "name": "North Jay",
+     "mi": 11.3,
+     "page": 5,
+     "leaf": 1148,
+     "printed_page": null
+    },
+    {
+     "name": "Livermore Falls",
+     "mi": 17.4,
+     "page": 5,
+     "leaf": 1148,
+     "printed_page": null
+    },
+    {
+     "name": "Auburn",
+     "mi": 46.0,
+     "page": 5,
+     "leaf": 1148,
+     "printed_page": null
+    },
+    {
+     "name": "Lewiston",
+     "mi": 46.4,
+     "page": 5,
+     "leaf": 1148,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
