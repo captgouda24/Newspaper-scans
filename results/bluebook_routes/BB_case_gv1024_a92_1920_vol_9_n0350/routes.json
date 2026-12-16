@@ -1,0 +1,478 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1920_vol_9_n0350",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1920_vol_9",
+ "title": "Official Automobile Blue Book 1920, vol. 9",
+ "year": 1920,
+ "volume": "9",
+ "region": "Pacific Northwest: WA, OR, MT, BC",
+ "leaves": [
+  350,
+  351,
+  352,
+  353,
+  354,
+  355
+ ],
+ "extra_leaves": [
+  356,
+  357,
+  358
+ ],
+ "none_found": false,
+ "notes": "Route 427 is a circular drive. Route 426 final entries continue from page 7 to page 9 (Vancouver 8.7, page 9). Route 417 ends at Ladner.",
+ "routes": [
+  {
+   "route": "415",
+   "origin": "Victoria, B. C.",
+   "destination": "Jordan River",
+   "total_mi": 42.2,
+   "reverse_route": "416",
+   "surface": "Via Luxton and Sooke Harbor. Principally graded gravel road, with the exception of some sandy stretches west of Sooke Harbor.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Victoria",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 350,
+     "printed_page": null
+    },
+    {
+     "name": "Colwood",
+     "mi": 7.3,
+     "page": 1,
+     "leaf": 350,
+     "printed_page": null
+    },
+    {
+     "name": "Luxton",
+     "mi": 10.2,
+     "page": 1,
+     "leaf": 350,
+     "printed_page": null
+    },
+    {
+     "name": "Sooke Harbor",
+     "mi": 22.0,
+     "page": 1,
+     "leaf": 350,
+     "printed_page": null
+    },
+    {
+     "name": "Jordan River",
+     "mi": 42.2,
+     "page": 3,
+     "leaf": 352,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "416",
+   "origin": "Jordan River",
+   "destination": "Victoria, B. C.",
+   "total_mi": 42.2,
+   "reverse_route": "415",
+   "surface": "Via Sooke Harbor and Luxton. Principally gravel road, with the exception of sandy stretches near Sooke Harbor.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Jordan River",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 352,
+     "printed_page": null
+    },
+    {
+     "name": "Sooke Harbor",
+     "mi": 20.2,
+     "page": 3,
+     "leaf": 352,
+     "printed_page": null
+    },
+    {
+     "name": "Luxton",
+     "mi": 32.0,
+     "page": 3,
+     "leaf": 352,
+     "printed_page": null
+    },
+    {
+     "name": "Colwood",
+     "mi": 34.9,
+     "page": 3,
+     "leaf": 352,
+     "printed_page": null
+    },
+    {
+     "name": "Victoria",
+     "mi": 42.2,
+     "page": 3,
+     "leaf": 352,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "417",
+   "origin": "Vancouver",
+   "destination": "Ladner, B. C.",
+   "total_mi": 33.5,
+   "reverse_route": "420",
+   "surface": "Via River Road. Graded gravel roads all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Vancouver",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 352,
+     "printed_page": null
+    },
+    {
+     "name": "Eburne",
+     "mi": 6.1,
+     "page": 3,
+     "leaf": 352,
+     "printed_page": null
+    },
+    {
+     "name": "New Westminster",
+     "mi": 17.3,
+     "page": 3,
+     "leaf": 352,
+     "printed_page": null
+    },
+    {
+     "name": "Ladner",
+     "mi": 33.5,
+     "page": 3,
+     "leaf": 352,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "418",
+   "origin": "Ladner",
+   "destination": "Cloverdale, B. C.",
+   "total_mi": 15.6,
+   "reverse_route": "419",
+   "surface": "Via McLellan Road. Gravel all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Ladner",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 353,
+     "printed_page": null
+    },
+    {
+     "name": "McLellan",
+     "mi": 14.2,
+     "page": 4,
+     "leaf": 353,
+     "printed_page": null
+    },
+    {
+     "name": "Cloverdale",
+     "mi": 15.6,
+     "page": 4,
+     "leaf": 353,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "419",
+   "origin": "Cloverdale",
+   "destination": "Ladner, B. C.",
+   "total_mi": 15.6,
+   "reverse_route": "418",
+   "surface": "Via McLellan Road. Gravel all the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cloverdale",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 353,
+     "printed_page": null
+    },
+    {
+     "name": "McLellan",
+     "mi": 1.4,
+     "page": 4,
+     "leaf": 353,
+     "printed_page": null
+    },
+    {
+     "name": "Ladner",
+     "mi": 15.6,
+     "page": 4,
+     "leaf": 353,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "420",
+   "origin": "Ladner",
+   "destination": "Vancouver, B. C.",
+   "total_mi": 33.5,
+   "reverse_route": "417",
+   "surface": "Via River Road. Graded gravel roads.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Ladner",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 353,
+     "printed_page": null
+    },
+    {
+     "name": "New Westminster",
+     "mi": 16.2,
+     "page": 4,
+     "leaf": 353,
+     "printed_page": null
+    },
+    {
+     "name": "Eburne",
+     "mi": 27.4,
+     "page": 4,
+     "leaf": 353,
+     "printed_page": null
+    },
+    {
+     "name": "Vancouver",
+     "mi": 33.5,
+     "page": 4,
+     "leaf": 353,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "421",
+   "origin": "Vancouver",
+   "destination": "Woodward Landing, B. C.",
+   "total_mi": 11.9,
+   "reverse_route": "422",
+   "surface": "Via Fraser Ave. Ferry connection from Woodward Landing to Ladner, running every hour, affords an excellent option to Route 417 and is used by many people going to Cloverdale and Blaine.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Vancouver",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 354,
+     "printed_page": null
+    },
+    {
+     "name": "North Arm",
+     "mi": 5.7,
+     "page": 5,
+     "leaf": 354,
+     "printed_page": null
+    },
+    {
+     "name": "Woodward Landing",
+     "mi": 11.9,
+     "page": 5,
+     "leaf": 354,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "422",
+   "origin": "Woodward Landing",
+   "destination": "Vancouver, B. C.",
+   "total_mi": 11.9,
+   "reverse_route": "421",
+   "surface": "Via Fraser Ave. Ferry connection from Ladner to Woodward Landing, running every hour, affords an excellent option to Route 417 and is used by many people going up to Blaine and Cloverdale.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Woodward Landing",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 354,
+     "printed_page": null
+    },
+    {
+     "name": "North Arm",
+     "mi": 6.2,
+     "page": 5,
+     "leaf": 354,
+     "printed_page": null
+    },
+    {
+     "name": "Vancouver",
+     "mi": 11.9,
+     "page": 5,
+     "leaf": 354,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "423",
+   "origin": "Vancouver",
+   "destination": "Steveston, B. C.",
+   "total_mi": 13.9,
+   "reverse_route": "424",
+   "surface": "Via Eburne. Macadam and gravel highway.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Vancouver",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 354,
+     "printed_page": null
+    },
+    {
+     "name": "Eburne",
+     "mi": 6.1,
+     "page": 5,
+     "leaf": 354,
+     "printed_page": null
+    },
+    {
+     "name": "Steveston",
+     "mi": 13.9,
+     "page": 5,
+     "leaf": 354,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "424",
+   "origin": "Steveston",
+   "destination": "Vancouver, B. C.",
+   "total_mi": 13.9,
+   "reverse_route": "423",
+   "surface": "Via Eburne. Macadam and gravel highway.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Steveston",
+     "mi": 0.0,
+     "page": 7,
+     "leaf": 356,
+     "printed_page": null
+    },
+    {
+     "name": "Eburne",
+     "mi": 7.8,
+     "page": 7,
+     "leaf": 356,
+     "printed_page": null
+    },
+    {
+     "name": "Vancouver",
+     "mi": 13.9,
+     "page": 7,
+     "leaf": 356,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "425",
+   "origin": "Vancouver",
+   "destination": "Capilano, B. C.",
+   "total_mi": 8.7,
+   "reverse_route": "426",
+   "surface": "Graded gravel road all the way. A very scenic trip thru Capilano canyon.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Vancouver",
+     "mi": 0.0,
+     "page": 7,
+     "leaf": 356,
+     "printed_page": null
+    },
+    {
+     "name": "North Vancouver",
+     "mi": 0.9,
+     "page": 7,
+     "leaf": 356,
+     "printed_page": null
+    },
+    {
+     "name": "Capilano",
+     "mi": 8.7,
+     "page": 7,
+     "leaf": 356,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "426",
+   "origin": "Capilano",
+   "destination": "Vancouver, B. C.",
+   "total_mi": 8.7,
+   "reverse_route": "425",
+   "surface": "Graded gravel road all the way. A very scenic trip thru Capilano canyon.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Capilano",
+     "mi": 0.0,
+     "page": 7,
+     "leaf": 356,
+     "printed_page": null
+    },
+    {
+     "name": "North Vancouver",
+     "mi": 7.7,
+     "page": 7,
+     "leaf": 356,
+     "printed_page": null
+    },
+    {
+     "name": "Vancouver",
+     "mi": 8.7,
+     "page": 9,
+     "leaf": 358,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "427",
+   "origin": "Vancouver-Marine Drive",
+   "destination": "B. C.",
+   "total_mi": 21.0,
+   "reverse_route": "",
+   "surface": "Macadam and gravel roads. A very scenic drive along English bay and gulf of Georgia.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Vancouver",
+     "mi": 0.0,
+     "page": 9,
+     "leaf": 358,
+     "printed_page": null
+    },
+    {
+     "name": "Vancouver",
+     "mi": 21.0,
+     "page": 9,
+     "leaf": 358,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
