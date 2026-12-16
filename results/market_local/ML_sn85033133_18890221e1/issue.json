@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85033133_18890221e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: zoom fetch of the one flagged region (p3, box 0.552,0.597,0.669,0.744) failed twice with loc.gov HTTP 429 (Too Many Requests); no image was seen. The OCR hint shows a likely local market report (Wheat 85@90, Corn 30@35, Oats 20@23, Flax seed, Clover seed 4.50@4.75, Timothy), which was not transcribed because it could not be checked against the image. Needs a re-read once rate limiting clears; empty reports here does NOT mean the issue has no market report."
+}
