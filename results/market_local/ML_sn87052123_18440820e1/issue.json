@@ -1,0 +1,161 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn87052123_18440820e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.82,
+    0.02,
+    0.99,
+    0.27
+   ],
+   "distant": false,
+   "heading": "Marktpreise. Wöchentlich Berichtigt.",
+   "market_place": "Reading",
+   "date_text": null,
+   "source_text": null,
+   "note": "Reading column",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Waizen",
+     "grade_text": null,
+     "price_text": "[5]5",
+     "per_text": "Bsch.",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Roggen",
+     "grade_text": null,
+     "price_text": "[5]3",
+     "per_text": "Bsch.",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Welschkorn",
+     "grade_text": null,
+     "price_text": "[4]0",
+     "per_text": "Bsch.",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Hafer",
+     "grade_text": null,
+     "price_text": "[2]5",
+     "per_text": "Bsch.",
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Reading",
+    "state": "PA",
+    "lat": 40.336919,
+    "lon": -75.921965,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.82,
+    0.02,
+    0.99,
+    0.27
+   ],
+   "distant": false,
+   "heading": "Marktpreise. Wöchentlich Berichtigt.",
+   "market_place": "Philadelphia",
+   "date_text": null,
+   "source_text": null,
+   "note": "Phila. column",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Waizen",
+     "grade_text": null,
+     "price_text": "[5]8",
+     "per_text": "Bsch.",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Roggen",
+     "grade_text": null,
+     "price_text": "[5]5",
+     "per_text": "Bsch.",
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Hafer",
+     "grade_text": null,
+     "price_text": "[2]8",
+     "per_text": "Bsch.",
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Philadelphia",
+    "state": "PA",
+    "lat": 39.952335,
+    "lon": -75.163789,
+    "miles": 48.1,
+    "tier": "nearby",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.6,
+    0.03,
+    0.97,
+    0.87
+   ],
+   "distant": false,
+   "report_type": "securities",
+   "heading": "Werth der Banknoten",
+   "market_place": "Philadelphia",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Philadelphia",
+    "state": "PA",
+    "lat": 39.952335,
+    "lon": -75.163789,
+    "miles": 48.1,
+    "tier": "nearby",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": []
+ },
+ "notes": "The Marktpreise table at the top right of page 3 is too small to read reliably. The figures given are low-confidence readings, and the remaining rows are left out."
+}
