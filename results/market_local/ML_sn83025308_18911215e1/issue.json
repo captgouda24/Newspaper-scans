@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn83025308_18911215e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: zoom of the only flagged region (p2 box 0.164,0.215,0.321,0.417) could not be fetched; loc.gov returned HTTP 429 on two attempts (all retries), and no image was ever opened. The OCR hint shows a news paragraph on Montana cattle sales (about 250,000 head, average $10 per head) that may or may not be a market report. Re-queue this issue for reading; do not treat it as having no market."
+}
