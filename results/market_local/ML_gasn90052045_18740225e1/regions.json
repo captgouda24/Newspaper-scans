@@ -1,0 +1,139 @@
+{
+ "issue": "ML_gasn90052045_18740225e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12637,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.905,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 14013,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 11486,
+   "ocr_real_words": 0.792,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.075,
+   "ocr_q": 0.786,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10558,
+   "ocr_real_words": 0.862,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.873,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn90052045_18740225_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.318,
+    0.641,
+    0.519,
+    0.753
+   ],
+   "ocr_hint": "cay nice an eleutiom oom open wo encguies cf chickens\u2014hens, S0@35; Eggs, trying 20@22\nGlobe Flower amt-lase Druggists and. Chemiste, Augusta, Mill\u2014-Gilt Edge,$1",
+   "distant_hint": false
+  },
+  {
+   "page_id": "gasn90052045_18740225_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.53,
+    0.808,
+    0.795,
+    0.904
+   ],
+   "ocr_hint": "21, noon.\u2014Flour steady. \u2018On this Plantation, Hogs, . the banks is of the \u2018each \u2018Number Gifts, 10,000.\nLard beary\u2014stoam, of Pork heavy at | for about one mile\u2019fr",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn90052045",
+  "source_title_id": "sn90052045",
+  "source_title": "Weekly chronicle & sentinel.",
+  "town": "Augusta",
+  "state": "Georgia",
+  "source_issue": "Pga_sn90052045e1_18740225",
+  "source_shard": "20261216-055810_00229",
+  "pages": [
+   3
+  ],
+  "page_urls": {
+   "3": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gu_augweeklychronsent03_ver01%2Fdata%2Fsn90052045%2F11002911%2F1874022501%2F0499.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn90052045",
+  "county": "Richmond",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn90052045/1874-02-25/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00223,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
