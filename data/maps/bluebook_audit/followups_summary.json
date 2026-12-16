@@ -1,0 +1,68 @@
+{
+ "network_by_volume_median_giant_share": 0.94,
+ "ratio_by_crow_bin": [
+  {
+   "crow_bin": "(1.0, 3.0]",
+   "n": 29231,
+   "median": 1.0828,
+   "lt_0_8": 0.0876,
+   "lt_0_95": 0.2039,
+   "gt_2": 0.0174
+  },
+  {
+   "crow_bin": "(15.0, 30.0]",
+   "n": 8989,
+   "median": 1.1481,
+   "lt_0_8": 0.0188,
+   "lt_0_95": 0.0419,
+   "gt_2": 0.0034
+  },
+  {
+   "crow_bin": "(3.0, 5.0]",
+   "n": 38091,
+   "median": 1.0896,
+   "lt_0_8": 0.0309,
+   "lt_0_95": 0.0947,
+   "gt_2": 0.0038
+  },
+  {
+   "crow_bin": "(30.0, 10000.0]",
+   "n": 3225,
+   "median": 1.1417,
+   "lt_0_8": 0.1913,
+   "lt_0_95": 0.209,
+   "gt_2": 0.005
+  },
+  {
+   "crow_bin": "(5.0, 8.0]",
+   "n": 42914,
+   "median": 1.1009,
+   "lt_0_8": 0.012,
+   "lt_0_95": 0.0446,
+   "gt_2": 0.0038
+  },
+  {
+   "crow_bin": "(8.0, 15.0]",
+   "n": 32509,
+   "median": 1.1116,
+   "lt_0_8": 0.0104,
+   "lt_0_95": 0.031,
+   "gt_2": 0.0024
+  }
+ ],
+ "implausible_3_30mi_cross_edition": {
+  "ratio<0.8 | differs in other editions": 233,
+  "ratio<0.8 | no other edition": 237,
+  "ratio<0.8 | same in another edition": 1730,
+  "ratio>2.5 | differs in other editions": 27,
+  "ratio>2.5 | no other edition": 20,
+  "ratio>2.5 | same in another edition": 91
+ },
+ "forward_vs_reverse_totals": {
+  "routes_with_reverse": 18512,
+  "reverse_found": 17903,
+  "within_1pct": 0.9482,
+  "within_5pct": 0.952,
+  "over_10pct": 0.0467
+ }
+}
