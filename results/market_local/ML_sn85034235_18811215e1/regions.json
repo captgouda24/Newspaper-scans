@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn85034235_18811215e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5033,
+   "ocr_real_words": 0.852,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.831,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:lu:batch_lu_meowth_ver01:data:sn85034235:0029587403A:1881121501:0417"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3894,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.898,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:lu:batch_lu_meowth_ver01:data:sn85034235:0029587403A:1881121501:0418"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3564,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.898,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:lu:batch_lu_meowth_ver01:data:sn85034235:0029587403A:1881121501:0419"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6493,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.007,
+   "ocr_q": 0.944,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:lu:batch_lu_meowth_ver01:data:sn85034235:0029587403A:1881121501:0420"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85034235_18811215_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.657,
+    0.805,
+    0.827,
+    0.898
+   ],
+   "ocr_hint": "Western Produce, Ac., Ao.\nNo.d Levee Street, between Milam and Texas,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85033078_18760921e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: zoom fetch for p5 region [0.483,0.522,0.637,0.706] failed twice (loc.gov HTTP 429 after 5 retries each), so no image was seen. OCR hint shows a local market report ('CORRECTED WEEKLY BY SPAFFORD, COLE & CO.': flour, wheat, oats, corn, corn meal, rye) that must be transcribed on re-run; not transcribed from OCR to avoid inventing figures. Dropped p2 region [0.76,0.727,0.916,0.971] looks like a Chicago/New York wire report (distant). Requeue this issue."
+}
