@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn84022374_18751118e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10674,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.935,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.82,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_aroostook_ver01:data:sn84022374:00332895382:1875111801:0184"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12207,
+   "ocr_real_words": 0.819,
+   "ocr_clean": 0.923,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.773,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_aroostook_ver01:data:sn84022374:00332895382:1875111801:0185"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9496,
+   "ocr_real_words": 0.829,
+   "ocr_clean": 0.923,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.782,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_aroostook_ver01:data:sn84022374:00332895382:1875111801:0186"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8885,
+   "ocr_real_words": 0.824,
+   "ocr_clean": 0.93,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.783,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_aroostook_ver01:data:sn84022374:00332895382:1875111801:0187"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84022374_18751118_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.476,
+    0.73,
+    0.61,
+    0.876
+   ],
+   "ocr_hint": "Ham* ** \u2022]* Tea -lap. \u2022* 10. .uu.w. \\\nLard Lear \u201c \u201c \u2022*?! ** 'Jsl. \u2022\u2022 *\u2022 .5t>a75\nLam 1 ** \u201c .12.15 Tall... j\nMutton \u2022sa!',i \u201c*ly bard \u201c '\u2022 a.OOart'.uc j\nBitttr '",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
