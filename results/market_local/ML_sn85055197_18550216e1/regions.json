@@ -1,0 +1,95 @@
+{
+ "issue": "ML_sn85055197_18550216e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6624,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8579,
+   "ocr_real_words": 0.738,
+   "ocr_clean": 0.896,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.676,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6406,
+   "ocr_real_words": 0.805,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.768,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8024,
+   "ocr_real_words": 0.722,
+   "ocr_clean": 0.904,
+   "ocr_digits": 0.064,
+   "ocr_q": 0.666,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85055197_18550216_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.414,
+    0.255,
+    0.558,
+    0.373
+   ],
+   "ocr_hint": "Wheat... .$2 00 Egg3 ..$ 12\nItye . 1,00 Tallow .. 12\nCorn 75 Lard .. 8\nOats .. 45 Bacon .. 8\nFlaxseed 1,12 Ham .. 12\nDried Apples. 1,25 Cloverseed . ..6,00\nButt",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
