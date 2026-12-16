@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn83045350_18771115e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: all 8 pages are in pages_without_ocr (German-language paper, no flagged regions), so rule 4 requires overviews. Overview fetch for page 1 failed twice (loc.gov HTTP 429 Too Many Requests / 522); pages 2-8 not attempted. No page image was seen, so the empty reports list does not mean the issue has no market report. Re-queue when loc.gov is reachable."
+}
