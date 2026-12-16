@@ -1,0 +1,35 @@
+{
+ "task_id": "ML_sn84026824_18900919e1",
+ "type": "market_local",
+ "who": "Nathan Nguyen",
+ "claimed_at": "2026-12-16T21:35:47.696446+00:00",
+ "done_at": "2026-12-16T21:40:39.337926+00:00",
+ "session": "61de1401-9627-5b1f-a7e8-5e957f000dec",
+ "machine": "m-8fb466fdcbd8",
+ "main_commit": "f2d23b50f38d0f6db4f104ef63ab966d990bcf29",
+ "code_changes": [],
+ "items": 12,
+ "tokens": 0,
+ "notes": "1 regions; reader 1 min; width 1; feeder; budget: window (scheduled run, 5h meter 0% at start); lane subagent, per-issue tokens not counted; screen 3 pages, 1 local, $0.00462; tokens=0 (not reported: a reader that runs finish itself, e.g. an agent lane or solo, counts none)",
+ "limits": {
+  "at": "2026-12-16T21:40:36.406326+00:00",
+  "five_hour": {
+   "used_pct": 92.0,
+   "resets_at": "2026-12-16T23:20:00+00:00"
+  },
+  "seven_day": {
+   "used_pct": 12.0,
+   "resets_at": "2026-12-23T18:00:00+00:00"
+  }
+ },
+ "claim_cap": {
+  "hits": 1,
+  "since": "2026-12-16T21:40:31.038381+00:00",
+  "last": "2026-12-16T21:40:31.038381+00:00",
+  "scope": "machine",
+  "cap": 76,
+  "held": 76,
+  "person_cap": 152,
+  "person_held": 141
+ }
+}
