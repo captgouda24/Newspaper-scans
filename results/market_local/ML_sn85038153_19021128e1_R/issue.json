@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85038153_19021128e1_R",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: the zoom of the only flagged region (page 4, box 0.778,0.54,0.909,0.627, OCR hint 'Markets Twice-a-Week!') could not be fetched. fetch_page_tiles.py got HTTP 503 from loc.gov on every retry, in two attempts, so no image was opened. The empty reports list does not mean the issue has no market report. Re-queue the issue once loc.gov answers again."
+}
