@@ -1,0 +1,116 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn00065127_18910521e1",
+ "pages_checked": [
+  1,
+  3,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.39,
+    0.63,
+    0.54,
+    0.67
+   ],
+   "distant": false,
+   "heading": null,
+   "market_place": "Canton",
+   "date_text": "Thursday morning, May 21",
+   "source_text": null,
+   "note": "Paragraph in 'The News Around Home': 'The following is the state of the produce market at Canton, Thursday morning, May 21:'",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "85@65",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": "40@45",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": null,
+     "price_text": "45@50c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Barley",
+     "grade_text": null,
+     "price_text": "50@55c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Flax",
+     "grade_text": null,
+     "price_text": "$1.",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hogs",
+     "grade_text": null,
+     "price_text": "$3.@3.25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cattle",
+     "grade_text": "fat steers",
+     "price_text": "3@4[½]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cattle",
+     "grade_text": "butchers",
+     "price_text": "3@$2",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Canton",
+    "state": "SD",
+    "lat": 43.300858,
+    "lon": -96.59272,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 3,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Wheat printed '85@65' (likely misprint, transcribed as printed); butchers '3@$2' as printed. Pages 1 and 3 overviews (already on disk) show no market report; regions.json lists pages 1,3-8 as pages_without_ocr but overviews for 4-7 were not available (page 4 fetch_failed) and no further commands were run. Page 8 business locals (rock salt 60 cts per 100 lbs, N. Noble; Lewis Bros. paint/wall paper prices) are retail ads, skipped. Page 2 not flagged by regions."
+}
