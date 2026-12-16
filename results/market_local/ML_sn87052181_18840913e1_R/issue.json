@@ -1,0 +1,51 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn87052181_18840913e1_R",
+ "pages_checked": [
+  5
+ ],
+ "reports": [
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.03,
+    0.235,
+    0.155,
+    0.255
+   ],
+   "distant": false,
+   "heading": "Fair Play Things.",
+   "market_place": null,
+   "date_text": null,
+   "source_text": null,
+   "note": "Local news item: \"Wheat is selling for 66 cents at the mills.\"",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "66 cents",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Sainte Genevieve",
+    "state": "MO",
+    "lat": 37.978671,
+    "lon": -90.047467,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "INCOMPLETE: only one pre-fetched zoom existed (page 5, x 0-0.30, y 0-0.345); Bash was denied so the page 5 overview and zooms for the flagged regions (x 0-0.56, y 0-1.0) could not be fetched. Most of both regions is unread and may hold a market report. Seen: a clothing closing-out sale ad (top), local news column with the wheat price item."
+}
