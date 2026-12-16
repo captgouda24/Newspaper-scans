@@ -1,0 +1,88 @@
+{
+ "issue": "ML_sn85034374_18860619e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5980,
+   "ocr_real_words": 0.832,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.822,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:msar:batch_msar_goldenharvest_ver01:data:sn85034374:00295878009:1886061901:0966"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6199,
+   "ocr_real_words": 0.837,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.823,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:msar:batch_msar_goldenharvest_ver01:data:sn85034374:00295878009:1886061901:0967"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4667,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.82,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:msar:batch_msar_goldenharvest_ver01:data:sn85034374:00295878009:1886061901:0968"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5006,
+   "ocr_real_words": 0.674,
+   "ocr_clean": 0.865,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.595,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:msar:batch_msar_goldenharvest_ver01:data:sn85034374:00295878009:1886061901:0969"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3,
+   4
+  ],
+  "failed": [
+   1,
+   2
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 2,
+  "regions_added": 0,
+  "cost_usd": 0.0034,
+  "audit": false,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}

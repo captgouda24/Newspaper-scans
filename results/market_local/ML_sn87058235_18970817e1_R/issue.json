@@ -1,0 +1,14 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn87058235_18970817e1_R",
+ "pages_checked": [
+  3
+ ],
+ "reports": [],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Only flagged region (p3, 0.18-0.34 x 0.85-0.99) is an agricultural article 'Prices of Butter and Cheese' on the butter/cheese price ratio, with no prices quoted; not a market report. regions.json lists 1 region although screen says 2 and page 4 shows candidates 1; no page-4 region was given. Zoom fetch hit repeated HTTP 429 before succeeding."
+}
