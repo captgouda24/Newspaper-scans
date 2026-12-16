@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn87057928_19170705e1_R",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: zoom fetch for both regions (p2 [0.074,0.543,0.208,0.653], p3 [0.794,0.048,0.929,0.214]) failed with HTTP 503 from loc.gov after 5 retries each; no image was seen, so pages_checked is empty and this issue must not be counted as having no market report. OCR hints only: p2 looks like a historical item (1873 prices of flour, wheat, corn, butter), p3 an article on Western Canada grain districts; neither looks like a current market report, but this is unverified. Re-queue for reading."
+}
