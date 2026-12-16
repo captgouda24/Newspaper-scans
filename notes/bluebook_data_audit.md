@@ -10,12 +10,17 @@ script. No person has checked any of it.
 
 ## 0. Bottom line
 
-- **The transcription is reliable.** Errors in reading figures and names are well under 1% of places, and missed or
-  extra places run at about 1–2%. Header totals agree with the last place on all but 1% of complete routes, and every
-  such case carries a note quoting the book. Mileage agrees between independent readings 99.65% of the time.
-- **The main reading-level weakness is structural.** In replicate pairs, one reading sometimes drops whole routes:
-  route match is 97.1%, and 42% of pairs differ somewhere. Most of that disagreement is about which routes belong to
-  the shard, not about the figures within them. See §2 for what the image checks found.
+- **The transcription is reliable.**
+  - In 20 tasks checked against the page images, figures and names were wrong in about 1% of places. Missed or extra
+    places, mostly borderline cases such as station hamlets or places with no figure of their own, were another 1–2%.
+  - Mileage agrees between independent readings 99.65% of the time.
+  - Every complete route whose last place differs from the printed total (1%) carries a note, and the notes checked
+    were truthful.
+  - 2 figures in the spot-check were bent to fit a header total.
+- **The main reading-level weakness is structural: routes whose header is on an EXTRA page.**
+  - About 2% of routes are transcribed from the overlap pages that belong to the next shard.
+  - This explains 7 of the 8 worst replicate disagreements: route match is 97.1%.
+  - It can be detected mechanically and removed by de-duplication. No re-reading is needed.
 - **It is a usable road network for the covered regions and years.**
   - Geocoding: 93% of US place mentions match GNIS.
   - Geography: road / straight-line distance has a median of 1.10, and 1–3% of edges between 5 and 30 mi are below
@@ -143,7 +148,42 @@ Every route and place of the sampled routes was checked on the page images: arch
 - Notes are truthful: the misprints are really printed so, and the rebuilt cut-off totals are right. There is one
   spurious note, an "advert hides entries" remark where nothing was missing.
 
-**Replicate-disagreement tasks:** SPOTCHECK_A
+**Replicate-disagreement and end ≠ total tasks** (8 tasks, 2 flagged end ≠ total tasks; 37 routes, 338 places checked, most long routes in part)
+- **Structural: 25 errors.**
+  - **20 of them are routes whose header is on an EXTRA page.** The reader treated the extra pages as core.
+  - In 7 of the 8 disagreeing pairs, one reading did this: the first reading in 6, the replicate in 1. One reading even
+    noted that the headers were on extra pages and transcribed them anyway.
+  - In the 8th pair, the first reading left out 5 lettered note routes printed as prose (696a, 696b, …), while the
+    replicate kept them correctly rebased.
+  - No split, merged or duplicated routes were found.
+- **Transcription: 15 errors.**
+  - 6 wrong figures: mostly a line total given to a place with no figure of its own, e.g. Avondale and E. Peoria.
+  - 1 name normalised: "Touson" was written "Towson".
+  - 8 places missed, e.g. Cambridge Corners, Birdsall, Grand Ridge, Wenona.
+  - No extra places.
+- **Figures bent to fit the total: 2 cases.**
+  - Route 797, 1920 v4: the page prints Lansing 87.3, a misprint, and the first reading silently wrote 37.3.
+  - Route 112A, 1913 v4: the replicate filled Peoria 83.8 as "rebuilt" from the header total, although the book prints
+    no figure there, only "see Route 111".
+  - All other notes checked were truthful. That includes the two end ≠ total tasks: Erie is really printed 139.1, and
+    route 344a really ends at a fork.
+  - **So the validator does create a small incentive to make the end of a route fit its total. "Rebuilt" and silent
+    end figures deserve a central re-check, as below.**
+
+**Measured over all readings.** A route whose first place is on a page past the core pages is the extra-page error.
+- 415 of 20,641 first-reading routes (2.0%) and 26 of 2,117 replicate routes (1.2%) are such routes.
+- They occur in 4.8% of tasks, most often in 1911–1913 (3–5%).
+- They are listed in `routes_header_on_extra_page.csv`.
+- They are nearly all duplicates of the next shard's routes. The de-duplication in §3 already removed 403 routes
+  printed twice.
+
+**Both spot-checks together** (20 tasks, 75 routes, 786 places):
+- transcription errors in 22 places (2.8%); figures and names alone in 8 (1.0%);
+- structural errors in 7 of 20 tasks, all but one of them extra-page routes;
+- 2 figures bent to fit a total.
+
+The disagreement sample is deliberately the worst 8 of 497 pairs. On the random half, the error rates are 1.6% of
+places and no structural errors.
 
 ### 2d. Error types
 
@@ -158,7 +198,9 @@ Every route and place of the sampled routes was checked on the page images: arch
   number, origin, destination and total.
 - 18 route numbers appear twice in one volume with different headers. Some are real: the books print two routes
   with the same number. Others are misreadings.
-- SPOTCHECK_A_STRUCT
+- The dominant structural error is a route whose header is on an EXTRA page, at about 2% of routes. It can be detected
+  mechanically: the route's first place is on an extra page. It is harmless once de-duplicated against the next shard,
+  but it creates false replicate disagreement.
 
 ## 3. Meaningfulness: is this a road network?
 
@@ -324,4 +366,46 @@ No pre-1930 national road GIS was found, nor any economics paper that digitizes 
 
 ## 5. What needs re-reading or human checking
 
-NEXT_STEPS
+**No re-reading for the prose problem is needed.** The 1908–1910 tasks were all read under v2. The 42 v1 readings
+are 1911–1920 Midwest tasks, where the spot-check found 17 of 18 prose places. Re-read them only if it is cheap.
+
+**Central fixes, no new reading:**
+1. Drop routes whose first place is on an extra page (`routes_header_on_extra_page.csv`, 441) when the next shard has
+   the same route. Keep them only where the next shard is missing.
+2. Re-check figures that may have been bent to fit the total: "rebuilt" places on the last entry of a route, and
+   routes whose last figure equals the total while the replicate or another edition differs. Send these to a human or
+   an Opus check on the image.
+   - There are 956 rebuilt notes, most of them legitimate (cut-off total columns).
+3. Geocoding pass 2:
+   - aliases for "So."/"No."/"Center"/"Corners" and for old names;
+   - Canadian places from a Canadian gazetteer;
+   - tighter priors, i.e. the next shard's and the reverse route's geocodes.
+   - Then review the 233 edges with ratio under 0.8 whose mileage differs across editions. These are the real
+     candidates for reading errors.
+4. Station rule: decide whether "X station" hamlets, where X is a town, should be kept with `"note": "station"`.
+   Readers are inconsistent on this.
+
+**Human checking (small, targeted):**
+- the 233 + 27 implausible edges that disagree across editions;
+- about 50 last-entry "rebuilt" figures;
+- the 18 route numbers repeated with different headers in one volume;
+- a person's pass over the 16-task eval set, which is still model-adjudicated.
+
+**Coverage, which is what limits the panel:**
+- Read the 327 tier-4 shards: 1908 v2, 1920b v1 and the Goodrich books.
+- Shard and read the open archive.org 1918 v3 (`automobileblueb01unkngoog`).
+- Find a non-babel route to the HathiTrust full-view volumes in §4, above all 1916 v4 and v5, 1918 v4 and v5, and 1921
+  v4 and v10.
+
+**Does the data support a "road network by year" dataset?**
+- **Yes, as a regional panel:**
+  - Northeast: 1910–1921, near annual;
+  - Midwest: 1911–1915, 1917 and 1920;
+  - Mid-Atlantic and South: 1915, 1919/20 and 1923.
+- **Not as an annual national network.** The West and the Plains are one cross-section (1920).
+- Build it with edges = consecutive geocoded places, mileage = printed figures, route-level surface class, and a
+  year/volume tag. Treat a missing edge in a year where the volume is absent as missing, not as "no road".
+
+**Note on spot-check scratch files.** The two spot-check agents could not delete their page-image folders, because
+the permission check refused it. They are in the session scratchpad (`spotimg_a`, `spotimg_b`, `tools_b`, about
+120 MB) and vanish with the session.
