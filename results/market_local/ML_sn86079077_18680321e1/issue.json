@@ -1,0 +1,11 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn86079077_18680321e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": []
+ },
+ "notes": "NOT READ: no flagged regions; pages 1 and 2 are listed in pages_without_ocr (the screen skipped them as a foreign-language paper, and the image fetch failed). The rule 4 overview fetch failed: loc.gov returned HTTP 429 (Too Many Requests) on every retry for page 1, and the command was stopped at its time limit before page 2 was tried. No image was opened, so it is unknown whether this issue has a market report. Re-queue it once loc.gov stops rate-limiting."
+}
