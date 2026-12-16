@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn88064250_18910221e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: no flagged regions; regions.json lists pages 1-4 in pages_without_ocr (haiku screen failed: page image not fetched), so rule 4 requires overviews, but Bash was denied (don't-ask mode) and no pre-fetched images were found under pages/. No page was inspected; the empty reports do not mean the issue has no market report. Needs a re-read with image fetching allowed."
+}
