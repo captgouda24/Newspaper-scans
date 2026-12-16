@@ -1,0 +1,115 @@
+{
+ "issue": "ML_sn84022374_18840619e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9328,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.85,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_calais_ver03:data:sn84022374:00332895357:1884061901:0342"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8675,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.843,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_calais_ver03:data:sn84022374:00332895357:1884061901:0343"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 12243,
+   "ocr_real_words": 0.798,
+   "ocr_clean": 0.916,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.747,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_calais_ver03:data:sn84022374:00332895357:1884061901:0344"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6460,
+   "ocr_real_words": 0.858,
+   "ocr_clean": 0.93,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.815,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_calais_ver03:data:sn84022374:00332895357:1884061901:0345"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84022374_18840619_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.606,
+    0.198,
+    0.735,
+    0.299
+   ],
+   "ocr_hint": "Trijw\u2019, \"a 1 $r> Hard. 3.0085.00\nHam*. I t l$ry Soft. 2 OOad.UO\nMutton. \u2022\u2022!.$ ta. foal >tn> \u2022 ps rts*ii*$.75n7.i*)\nI.amb. 's\u2022* \u2022*** Kg*. 6 .'*>a7.Uif\nButter. Ha",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84022374_18840619_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.721,
+    0.593,
+    0.849,
+    0.723
+   ],
+   "ocr_hint": "COUNTRY PRODUCE TAKEN.\ni t> \"$ i.$ s11:1\u2022 i vrri mi*$\\ i<$\nhi \u2014ine\u2014- on '$ f f i i: i \\ i \u2022 iim.i i:i miti i\ni,i m$|is vi nn: I'S.'ii f ** i\u2022 \u2022 i;i * f i\u2019\u2022 f \\ ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [
+   1,
+   4
+  ],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0048,
+  "audit": false,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
