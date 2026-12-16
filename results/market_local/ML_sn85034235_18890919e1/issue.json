@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85034235_18890919e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: zoom fetch of the only flagged region (page 2, box 0.198,0.867,0.363,0.972) failed twice, both with HTTP 429 from loc.gov (the script printed FAILED). The OCR hint shows a likely market item: 'Cotton quotations from Shreveport Times of yesterday: Low middling, 9 13-16(?); middling, 10 1-16; good middling, 10 5-16.' Nothing was transcribed because the image was never seen. Needs a re-read once loc.gov stops rate-limiting."
+}
