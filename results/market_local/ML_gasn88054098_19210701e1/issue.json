@@ -1,0 +1,929 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_gasn88054098_19210701e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.02,
+    0.035,
+    0.18,
+    0.105
+   ],
+   "distant": true,
+   "heading": "Markets. NEW YORK COTTON.",
+   "market_place": "New York",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 694.1,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.02,
+    0.105,
+    0.18,
+    0.15
+   ],
+   "distant": true,
+   "heading": "NEW ORLEANS COTTON.",
+   "market_place": "New Orleans",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New Orleans",
+    "state": "LA",
+    "lat": 29.9546482,
+    "lon": -90.075072,
+    "miles": 480.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.02,
+    0.15,
+    0.18,
+    0.215
+   ],
+   "distant": true,
+   "heading": "LIVERPOOL COTTON.",
+   "market_place": "Liverpool",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "Liverpool",
+    "state": null,
+    "lat": null,
+    "lon": null,
+    "miles": null,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.02,
+    0.215,
+    0.18,
+    0.248
+   ],
+   "distant": false,
+   "heading": "FOREIGN MONEY.",
+   "market_place": "",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "report_type": "securities",
+   "place": {
+    "place": "Athens",
+    "state": "GA",
+    "lat": 33.960948,
+    "lon": -83.3779358,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.02,
+    0.245,
+    0.18,
+    0.375
+   ],
+   "distant": false,
+   "heading": "GRAIN AND MEAT MARKET.",
+   "market_place": "",
+   "date_text": null,
+   "source_text": null,
+   "note": "futures table, no town printed (Chicago Board of Trade by context)",
+   "rows": [
+    {
+     "section": "Open",
+     "commodity_text": "Wheat",
+     "grade_text": "Sept.",
+     "price_text": "122¾",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "High",
+     "commodity_text": "Wheat",
+     "grade_text": "Sept.",
+     "price_text": "123⅜",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Low",
+     "commodity_text": "Wheat",
+     "grade_text": "Sept.",
+     "price_text": "118",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Close",
+     "commodity_text": "Wheat",
+     "grade_text": "Sept.",
+     "price_text": "123¼",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Prev. Close",
+     "commodity_text": "Wheat",
+     "grade_text": "Sept.",
+     "price_text": "122½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Open",
+     "commodity_text": "Wheat",
+     "grade_text": "July",
+     "price_text": "123",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "High",
+     "commodity_text": "Wheat",
+     "grade_text": "July",
+     "price_text": "124½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Low",
+     "commodity_text": "Wheat",
+     "grade_text": "July",
+     "price_text": "119½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Close",
+     "commodity_text": "Wheat",
+     "grade_text": "July",
+     "price_text": "124½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Prev. Close",
+     "commodity_text": "Wheat",
+     "grade_text": "July",
+     "price_text": "123⅜",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Open",
+     "commodity_text": "Corn",
+     "grade_text": "July",
+     "price_text": "61⅜",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "High",
+     "commodity_text": "Corn",
+     "grade_text": "July",
+     "price_text": "62¼",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Low",
+     "commodity_text": "Corn",
+     "grade_text": "July",
+     "price_text": "60⅛",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Close",
+     "commodity_text": "Corn",
+     "grade_text": "July",
+     "price_text": "60⅞",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Prev. Close",
+     "commodity_text": "Corn",
+     "grade_text": "July",
+     "price_text": "61⅝",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Open",
+     "commodity_text": "Corn",
+     "grade_text": "Sept.",
+     "price_text": "63",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "High",
+     "commodity_text": "Corn",
+     "grade_text": "Sept.",
+     "price_text": "63",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Low",
+     "commodity_text": "Corn",
+     "grade_text": "Sept.",
+     "price_text": "60⅝",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Close",
+     "commodity_text": "Corn",
+     "grade_text": "Sept.",
+     "price_text": "61⅞",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Prev. Close",
+     "commodity_text": "Corn",
+     "grade_text": "Sept.",
+     "price_text": "62⅜",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Open",
+     "commodity_text": "Oats",
+     "grade_text": "July",
+     "price_text": "35⅞",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "High",
+     "commodity_text": "Oats",
+     "grade_text": "July",
+     "price_text": "36⅜",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Low",
+     "commodity_text": "Oats",
+     "grade_text": "July",
+     "price_text": "35",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Close",
+     "commodity_text": "Oats",
+     "grade_text": "July",
+     "price_text": "35⅜",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Prev. Close",
+     "commodity_text": "Oats",
+     "grade_text": "July",
+     "price_text": "36⅛",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Open",
+     "commodity_text": "Oats",
+     "grade_text": "Sept.",
+     "price_text": "38⅜",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "High",
+     "commodity_text": "Oats",
+     "grade_text": "Sept.",
+     "price_text": "38⅞",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Low",
+     "commodity_text": "Oats",
+     "grade_text": "Sept.",
+     "price_text": "37¼",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Close",
+     "commodity_text": "Oats",
+     "grade_text": "Sept.",
+     "price_text": "37⅞",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Prev. Close",
+     "commodity_text": "Oats",
+     "grade_text": "Sept.",
+     "price_text": "38⅝",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Open",
+     "commodity_text": "Lard",
+     "grade_text": "Sept.",
+     "price_text": "10.85",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "High",
+     "commodity_text": "Lard",
+     "grade_text": "Sept.",
+     "price_text": "10.90",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Low",
+     "commodity_text": "Lard",
+     "grade_text": "Sept.",
+     "price_text": "10.85",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Close",
+     "commodity_text": "Lard",
+     "grade_text": "Sept.",
+     "price_text": "10.85",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Prev. Close",
+     "commodity_text": "Lard",
+     "grade_text": "Sept.",
+     "price_text": "10.77",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Open",
+     "commodity_text": "Lard",
+     "grade_text": "July",
+     "price_text": "10.50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "High",
+     "commodity_text": "Lard",
+     "grade_text": "July",
+     "price_text": "10.55",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Low",
+     "commodity_text": "Lard",
+     "grade_text": "July",
+     "price_text": "10.10",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Close",
+     "commodity_text": "Lard",
+     "grade_text": "July",
+     "price_text": "10.50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Prev. Close",
+     "commodity_text": "Lard",
+     "grade_text": "July",
+     "price_text": "10.42",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Open",
+     "commodity_text": "Ribs",
+     "grade_text": "Sept.",
+     "price_text": "10.72",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "High",
+     "commodity_text": "Ribs",
+     "grade_text": "Sept.",
+     "price_text": "10.77",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Low",
+     "commodity_text": "Ribs",
+     "grade_text": "Sept.",
+     "price_text": "10.67",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Close",
+     "commodity_text": "Ribs",
+     "grade_text": "Sept.",
+     "price_text": "10.67",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Prev. Close",
+     "commodity_text": "Ribs",
+     "grade_text": "Sept.",
+     "price_text": "10.7[0]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Open",
+     "commodity_text": "Ribs",
+     "grade_text": "July",
+     "price_text": "10.45",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "High",
+     "commodity_text": "Ribs",
+     "grade_text": "July",
+     "price_text": "10.47",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Low",
+     "commodity_text": "Ribs",
+     "grade_text": "July",
+     "price_text": "10.37",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Close",
+     "commodity_text": "Ribs",
+     "grade_text": "July",
+     "price_text": "10.40",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Prev. Close",
+     "commodity_text": "Ribs",
+     "grade_text": "July",
+     "price_text": "10.42",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Close",
+     "commodity_text": "Pork",
+     "grade_text": "Sept.",
+     "price_text": "17.77",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Prev. Close",
+     "commodity_text": "Pork",
+     "grade_text": "Sept.",
+     "price_text": "17.90",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Close",
+     "commodity_text": "Pork",
+     "grade_text": "July",
+     "price_text": "17.75",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Prev. Close",
+     "commodity_text": "Pork",
+     "grade_text": "July",
+     "price_text": "17.70",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Athens",
+    "state": "GA",
+    "lat": 33.960948,
+    "lon": -83.3779358,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.02,
+    0.375,
+    0.18,
+    0.43
+   ],
+   "distant": false,
+   "heading": "COTTON SEED OIL.",
+   "market_place": "",
+   "date_text": null,
+   "source_text": null,
+   "note": "futures table, no town printed; tone of market quiet; sales 5,500",
+   "rows": [
+    {
+     "section": "Open",
+     "commodity_text": "Cotton Seed Oil",
+     "grade_text": "July",
+     "price_text": "7.68",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Noon",
+     "commodity_text": "Cotton Seed Oil",
+     "grade_text": "July",
+     "price_text": "7.65",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Close",
+     "commodity_text": "Cotton Seed Oil",
+     "grade_text": "July",
+     "price_text": "7.60",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Prev. Close",
+     "commodity_text": "Cotton Seed Oil",
+     "grade_text": "July",
+     "price_text": "7.60",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Open",
+     "commodity_text": "Cotton Seed Oil",
+     "grade_text": "Aug.",
+     "price_text": "7.82",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Noon",
+     "commodity_text": "Cotton Seed Oil",
+     "grade_text": "Aug.",
+     "price_text": "7.84",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Close",
+     "commodity_text": "Cotton Seed Oil",
+     "grade_text": "Aug.",
+     "price_text": "7.80",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Prev. Close",
+     "commodity_text": "Cotton Seed Oil",
+     "grade_text": "Aug.",
+     "price_text": "7.82",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Open",
+     "commodity_text": "Cotton Seed Oil",
+     "grade_text": "Sep.",
+     "price_text": "8.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Noon",
+     "commodity_text": "Cotton Seed Oil",
+     "grade_text": "Sep.",
+     "price_text": "8.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Close",
+     "commodity_text": "Cotton Seed Oil",
+     "grade_text": "Sep.",
+     "price_text": "8.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Prev. Close",
+     "commodity_text": "Cotton Seed Oil",
+     "grade_text": "Sep.",
+     "price_text": "7.96",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Open",
+     "commodity_text": "Cotton Seed Oil",
+     "grade_text": "Oct.",
+     "price_text": "8.11",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Noon",
+     "commodity_text": "Cotton Seed Oil",
+     "grade_text": "Oct.",
+     "price_text": "8.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Close",
+     "commodity_text": "Cotton Seed Oil",
+     "grade_text": "Oct.",
+     "price_text": "8.07",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Prev. Close",
+     "commodity_text": "Cotton Seed Oil",
+     "grade_text": "Oct.",
+     "price_text": "8.05",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Open",
+     "commodity_text": "Cotton Seed Oil",
+     "grade_text": "Nov.",
+     "price_text": "7.85",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Noon",
+     "commodity_text": "Cotton Seed Oil",
+     "grade_text": "Nov.",
+     "price_text": "7.70",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Close",
+     "commodity_text": "Cotton Seed Oil",
+     "grade_text": "Nov.",
+     "price_text": "7.80",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Prev. Close",
+     "commodity_text": "Cotton Seed Oil",
+     "grade_text": "Nov.",
+     "price_text": "7.85",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Open",
+     "commodity_text": "Cotton Seed Oil",
+     "grade_text": "Dec.",
+     "price_text": "7.96",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Noon",
+     "commodity_text": "Cotton Seed Oil",
+     "grade_text": "Dec.",
+     "price_text": "7.95",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Close",
+     "commodity_text": "Cotton Seed Oil",
+     "grade_text": "Dec.",
+     "price_text": "7.90",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Prev. Close",
+     "commodity_text": "Cotton Seed Oil",
+     "grade_text": "Dec.",
+     "price_text": "7.95",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Athens",
+    "state": "GA",
+    "lat": 33.960948,
+    "lon": -83.3779358,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.02,
+    0.43,
+    0.18,
+    0.465
+   ],
+   "distant": false,
+   "heading": "LIBERTY BONDS.",
+   "market_place": "",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [],
+   "report_type": "securities",
+   "place": {
+    "place": "Athens",
+    "state": "GA",
+    "lat": 33.960948,
+    "lon": -83.3779358,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.02,
+    0.47,
+    0.18,
+    0.8
+   ],
+   "distant": true,
+   "heading": "H. & B. BEER'S MARKET LETTER.",
+   "market_place": "New Orleans",
+   "date_text": null,
+   "source_text": "Furnished by F. J. Linnell & Co.'s Private Wire",
+   "note": null,
+   "rows": [],
+   "place": {
+    "place": "New Orleans",
+    "state": "LA",
+    "lat": 29.9546482,
+    "lon": -90.075072,
+    "miles": 480.2,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Markets column has no Athens local cotton quotation. Grain and Meat and Cotton Seed Oil futures name no town, transcribed in full. Beer's letter has New Orleans and New York 11 a.m. bids plus crop commentary."
+}
