@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T00:55:07.949180+00:00",
+ "generated": "2026-12-16T01:00:54.741209+00:00",
  "issues": {
   "issues": 135,
   "pages": 586,
@@ -16,7 +16,7 @@
   "printed_pages_per_image": 2
  },
  "local_markets": {
-  "expected_left": 125697,
+  "expected_left": 125670,
   "expected_note": "sample left plus every decade's rest: nothing is skipped, decades with an empty sample are read last; 2160 of 2346 fully sampled paper-decades print local markets",
   "est_share_printing_local": 0.921,
   "screen_total": 31569,
@@ -175,8 +175,8 @@
      "papers": 143,
      "monthly": {
       "total": 12980,
-      "done": 9588,
-      "left_open": 1134,
+      "done": 9590,
+      "left_open": 1132,
       "left_pending": 2257,
       "left_empty": 1
      },
@@ -210,8 +210,8 @@
      },
      "all_weeks": {
       "total": 52184,
-      "done": 32432,
-      "left_open": 9993,
+      "done": 32434,
+      "left_open": 9991,
       "left_pending": 8800,
       "left_empty": 959
      }
@@ -220,9 +220,9 @@
      "papers": 34,
      "monthly": {
       "total": 5359,
-      "done": 4782,
+      "done": 4783,
       "left_open": 540,
-      "left_pending": 37,
+      "left_pending": 36,
       "left_empty": 0
      },
      "twice_monthly": {
@@ -255,9 +255,9 @@
      },
      "all_weeks": {
       "total": 22030,
-      "done": 19238,
+      "done": 19239,
       "left_open": 2306,
-      "left_pending": 162,
+      "left_pending": 161,
       "left_empty": 324
      }
     }
@@ -266,9 +266,9 @@
     "papers": 404,
     "monthly": {
      "total": 42157,
-     "done": 36238,
-     "left_open": 1900,
-     "left_pending": 4016,
+     "done": 36241,
+     "left_open": 1898,
+     "left_pending": 4015,
      "left_empty": 3
     },
     "twice_monthly": {
@@ -301,17 +301,17 @@
     },
     "all_weeks": {
      "total": 171597,
-     "done": 136818,
-     "left_open": 17242,
-     "left_pending": 15296,
+     "done": 136821,
+     "left_open": 17240,
+     "left_pending": 15295,
      "left_empty": 2241
     }
    },
    "others": {
     "total": 322119,
-    "done": 62626,
-    "left_open": 68706,
-    "left_pending": 190271,
+    "done": 62634,
+    "left_open": 68699,
+    "left_pending": 190270,
     "left_empty": 516
    },
    "read_all": true,
@@ -350,7 +350,7 @@
    },
    "note": "read_all (owner 2026-12-11, scope_order.py --read-all): every in-scope paper-week of the focus states is read whatever its decade's screen says: open decades first (left_open), then undecided (left_pending) and closed (left_empty) ones, all before every other state. the queue reads the focus states' monthly sample, then twice-monthly, then weekly fill, all before the other states' monthly sample. left_open: in paper-decades that print local markets (read now); left_pending: decades not yet decided, their sample or the extra runs after an empty sample still being read (fill read only if they open); left_empty: decades whose sample found no local market (monthly read last, after every other state; fill never read). done counts first readings (not _R re-reads) of these exact issues"
   },
-  "issues_done_in_scope": 98864,
+  "issues_done_in_scope": 98875,
   "skip_screen": {
    "min_score": 0.55,
    "issues_prepared_good": 200667,
@@ -366,9 +366,9 @@
   },
   "issues_total": 364276,
   "issues_quarterly": 0,
-  "issues_done": 238579,
-  "issues_with_local": 85063,
-  "price_rows": 2601701,
+  "issues_done": 238606,
+  "issues_with_local": 85068,
+  "price_rows": 2601858,
   "papers_total": 3879,
   "papers_seen": 5242,
   "papers_with_local": 2562
@@ -405,14 +405,14 @@
    "done": 52
   },
   "bluebook_routes": {
-   "open": 1261,
-   "in_progress": 120,
-   "done": 4176
+   "open": 1251,
+   "in_progress": 119,
+   "done": 4191
   },
   "market_local": {
-   "open": 165729,
-   "in_progress": 779,
-   "done": 313868
+   "open": 165653,
+   "in_progress": 795,
+   "done": 313928
   },
   "market_tables": {
    "open": 0,
@@ -430,6 +430,6 @@
    "done": 0
   }
  },
- "tasks_done_24h": 31004,
+ "tasks_done_24h": 30984,
  "people_active_24h": 9
 }
