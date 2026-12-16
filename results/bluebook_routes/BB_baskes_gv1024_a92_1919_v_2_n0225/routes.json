@@ -1,0 +1,105 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_baskes_gv1024_a92_1919_v_2_n0225",
+ "type": "bluebook_routes",
+ "archive_id": "baskes_gv1024_a92_1919_v_2",
+ "title": "Official Automobile Blue Book 1919, vol. 2",
+ "year": 1919,
+ "volume": "2",
+ "region": "New England",
+ "leaves": [
+  225,
+  226,
+  227,
+  228,
+  229,
+  230
+ ],
+ "extra_leaves": [
+  231,
+  232,
+  233
+ ],
+ "none_found": false,
+ "notes": "Route 101's header is before page 1, so only note routes (a) and (b) on page 6 are listed. Reverse Note (b)/(a) on Route 1 recorded as 1. Note (b) prints no town between Pelham Manor and its end; the final entry is COLUMBUS CIRCLE (New York City) at 16.8.",
+ "routes": [
+  {
+   "route": "101a",
+   "origin": "New Haven, Conn.",
+   "destination": "Milford, Conn.",
+   "total_mi": 11.3,
+   "reverse_route": "1",
+   "surface": "Via West Haven, Savin Rock and Woodmont. Macadam all the way with one short stretch of concrete.",
+   "complete": true,
+   "places": [
+    {
+     "name": "New Haven",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 230,
+     "printed_page": null
+    },
+    {
+     "name": "West Haven",
+     "mi": 3.3,
+     "page": 6,
+     "leaf": 230,
+     "printed_page": null
+    },
+    {
+     "name": "Savin Rock",
+     "mi": 4.3,
+     "page": 6,
+     "leaf": 230,
+     "printed_page": null
+    },
+    {
+     "name": "Woodmont",
+     "mi": 8.0,
+     "page": 6,
+     "leaf": 230,
+     "printed_page": null
+    },
+    {
+     "name": "Milford",
+     "mi": 11.3,
+     "page": 6,
+     "leaf": 230,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "101b",
+   "origin": "New Rochelle",
+   "destination": "New York City, N. Y.",
+   "total_mi": 16.8,
+   "reverse_route": "1",
+   "surface": "Via Inland Route. Macadam and brick all the way. This is one mile shorter than Route 101 and offers a popular option to same.",
+   "complete": true,
+   "places": [
+    {
+     "name": "New Rochelle",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 230,
+     "printed_page": null
+    },
+    {
+     "name": "Pelham Manor",
+     "mi": 2.0,
+     "page": 6,
+     "leaf": 230,
+     "printed_page": null
+    },
+    {
+     "name": "Columbus Circle",
+     "mi": 16.8,
+     "page": 6,
+     "leaf": 230,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
