@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn87052181_18810625e1_R",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: zoom fetch of the one flagged region (p4 box 0.451,0.254,0.594,0.393, OCR heading 'THE MARKETS.' with cattle/wheat/corn lines) failed twice with HTTP 429 from loc.gov (fetch_page_tiles.py printed FAILED). No image was seen, so nothing was transcribed; the region very likely holds a market report. Needs a re-read once loc.gov allows fetches again."
+}
