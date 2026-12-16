@@ -1,0 +1,354 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1916_v_1_n0237",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1916_v_1",
+ "title": "Official Automobile Blue Book 1916, vol. 1",
+ "year": 1916,
+ "volume": "1",
+ "region": "New York State and Adjacent Canada",
+ "leaves": [
+  237,
+  238,
+  239,
+  240,
+  241,
+  242
+ ],
+ "extra_leaves": [
+  243,
+  244,
+  245
+ ],
+ "none_found": false,
+ "notes": "Route 80: the last entry is printed 23.0 (intermediate 2.4 after 21.5 would give 23.9, the header total); kept as printed.",
+ "routes": [
+  {
+   "route": "80",
+   "origin": "New York City",
+   "destination": "Coney Island and Manhattan Beach",
+   "total_mi": 23.9,
+   "reverse_route": "80R",
+   "surface": "Via Long Island City and Forest Hills. Longer than Route 79. Good roads.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Columbus Circle",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 237,
+     "printed_page": null
+    },
+    {
+     "name": "Long Island City",
+     "mi": 2.7,
+     "page": 1,
+     "leaf": 237,
+     "printed_page": null
+    },
+    {
+     "name": "Forest Hills",
+     "mi": 8.2,
+     "page": 1,
+     "leaf": 237,
+     "printed_page": null
+    },
+    {
+     "name": "Coney Island",
+     "mi": 23.0,
+     "page": 1,
+     "note": "printed total 23.0 against header 23.9; intermediate mileages sum to 23.9",
+     "leaf": 237,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "80R",
+   "origin": "Coney Island",
+   "destination": "New York City",
+   "total_mi": 23.9,
+   "reverse_route": "80",
+   "surface": "Via Forest Park and Long Island City. Good roads.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Coney Island",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 237,
+     "printed_page": null
+    },
+    {
+     "name": "Forest Hills",
+     "mi": 15.4,
+     "page": 2,
+     "leaf": 238,
+     "printed_page": null
+    },
+    {
+     "name": "Long Island City",
+     "mi": 21.3,
+     "page": 2,
+     "leaf": 238,
+     "printed_page": null
+    },
+    {
+     "name": "Columbus Circle",
+     "mi": 23.9,
+     "page": 2,
+     "leaf": 238,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "81",
+   "origin": "New York City",
+   "destination": "Coney Island and Manhattan Beach",
+   "total_mi": 16.8,
+   "reverse_route": "81R",
+   "surface": "Via Williamsburg Bridge, Prospect Park, and Ocean Parkway. Good roads.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Columbus Circle",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 238,
+     "printed_page": null
+    },
+    {
+     "name": "Prospect Park",
+     "mi": 9.5,
+     "page": 3,
+     "leaf": 239,
+     "printed_page": null
+    },
+    {
+     "name": "Coney Island",
+     "mi": 16.8,
+     "page": 3,
+     "leaf": 239,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "81R",
+   "origin": "Coney Island",
+   "destination": "New York City",
+   "total_mi": 16.8,
+   "reverse_route": "",
+   "surface": "Via Ocean Parkway, Prospect Park and Williamsburg Bridge. Good roads.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Coney Island",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 239,
+     "printed_page": null
+    },
+    {
+     "name": "Prospect Park",
+     "mi": 5.5,
+     "page": 3,
+     "leaf": 239,
+     "printed_page": null
+    },
+    {
+     "name": "Columbus Circle",
+     "mi": 16.8,
+     "page": 3,
+     "leaf": 239,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "82",
+   "origin": "New York City",
+   "destination": "Coney Island and Manhattan Beach",
+   "total_mi": 18.3,
+   "reverse_route": "82R",
+   "surface": "Via Manhattan Bridge. Good macadam and asphalt.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Columbus Circle",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 240,
+     "printed_page": null
+    },
+    {
+     "name": "Bath Beach",
+     "mi": 15.3,
+     "page": 4,
+     "leaf": 240,
+     "printed_page": null
+    },
+    {
+     "name": "Coney Island",
+     "mi": 18.3,
+     "page": 4,
+     "leaf": 240,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "82R",
+   "origin": "Coney Island",
+   "destination": "New York City",
+   "total_mi": 18.3,
+   "reverse_route": "82",
+   "surface": "Via Manhattan Bridge. Good macadam and asphalt.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Coney Island",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 241,
+     "printed_page": null
+    },
+    {
+     "name": "Bath Beach",
+     "mi": 2.0,
+     "page": 5,
+     "leaf": 241,
+     "printed_page": null
+    },
+    {
+     "name": "Columbus Circle",
+     "mi": 18.3,
+     "page": 5,
+     "leaf": 241,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "86",
+   "origin": "New York City",
+   "destination": "Garden City, L. I., and Return",
+   "total_mi": 37.4,
+   "reverse_route": "86R",
+   "surface": "All macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Long Island City",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 241,
+     "printed_page": null
+    },
+    {
+     "name": "Bayside",
+     "mi": 9.3,
+     "page": 5,
+     "leaf": 241,
+     "printed_page": null
+    },
+    {
+     "name": "Little Neck",
+     "mi": 11.3,
+     "page": 6,
+     "leaf": 242,
+     "printed_page": null
+    },
+    {
+     "name": "Garden City",
+     "mi": 19.1,
+     "page": 6,
+     "leaf": 242,
+     "printed_page": null
+    },
+    {
+     "name": "Jamaica",
+     "mi": 28.8,
+     "page": 6,
+     "leaf": 242,
+     "printed_page": null
+    },
+    {
+     "name": "Winfield",
+     "mi": 34.8,
+     "page": 6,
+     "leaf": 242,
+     "printed_page": null
+    },
+    {
+     "name": "Long Island City",
+     "mi": 37.4,
+     "page": 6,
+     "leaf": 242,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "86R",
+   "origin": "New York City",
+   "destination": "Garden City, L. I., and Return",
+   "total_mi": 37.4,
+   "reverse_route": "86",
+   "surface": "All macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Long Island City",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 242,
+     "printed_page": null
+    },
+    {
+     "name": "Winfield",
+     "mi": 2.7,
+     "page": 6,
+     "leaf": 242,
+     "printed_page": null
+    },
+    {
+     "name": "Jamaica",
+     "mi": 7.5,
+     "page": 6,
+     "leaf": 242,
+     "printed_page": null
+    },
+    {
+     "name": "Garden City",
+     "mi": 18.4,
+     "page": 6,
+     "leaf": 242,
+     "printed_page": null
+    },
+    {
+     "name": "Little Neck",
+     "mi": 26.1,
+     "page": 7,
+     "leaf": 243,
+     "printed_page": null
+    },
+    {
+     "name": "Bayside",
+     "mi": 28.1,
+     "page": 7,
+     "leaf": 243,
+     "printed_page": null
+    },
+    {
+     "name": "Long Island City",
+     "mi": 37.4,
+     "page": 7,
+     "leaf": 243,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
