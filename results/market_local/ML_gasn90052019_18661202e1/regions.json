@@ -1,0 +1,169 @@
+{
+ "issue": "ML_gasn90052019_18661202e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7382,
+   "ocr_real_words": 0.79,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.792,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7559,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.835,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7520,
+   "ocr_real_words": 0.841,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.838,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 10104,
+   "ocr_real_words": 0.852,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.852,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn90052019_18661202_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.378,
+    0.612,
+    0.617,
+    0.709
+   ],
+   "ocr_hint": "Oats higher 63. Rye steady ontnuation patronage de, PEAROK & SON. se\nPork dull at $21, Lard, ie. Whisky, $2 20, \u2018qualntances is solicited.\nHogs, 58@0%. Reccipte",
+   "distant_hint": false
+  },
+  {
+   "page_id": "gasn90052019_18661202_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.737,
+    0.654,
+    0.952,
+    0.751
+   ],
+   "ocr_hint": "the city of Matanzas and the eves of Bellamar. $10. Corn, mixed, $1.35;\ndeal of enthusiasm is manifested where- Oats, 7c. Pork dull; old mess, $26.\nA great\nA yo",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn90052019",
+  "source_title_id": "sn90052019",
+  "source_title": "Tri-weekly constitutionalist.",
+  "town": "Augusta",
+  "state": "Georgia",
+  "source_issue": "Pga_sn90052019e1_18661202",
+  "source_shard": "20261216-011908_00208",
+  "pages": [
+   3,
+   4
+  ],
+  "page_urls": {
+   "3": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gua_augtricon_ver01%2Fdata%2Fsn90052019%2F19931994%2F1866120201%2F0349.jp2/full/2600,/0/default.jpg",
+   "4": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gua_augtricon_ver01%2Fdata%2Fsn90052019%2F19931994%2F1866120201%2F0350.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn90052019",
+  "county": "Richmond",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn90052019/1866-12-02/ed-1.json",
+  "in_ca": 0
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "page_id": "gasn90052019_18661202_e1_s04",
+    "box": [
+     0.851,
+     0.014,
+     0.972,
+     0.187
+    ],
+    "ocr_hint": "Markets.\nCotton dull; uplands, 3434; Orleans,\nNew York flour dull at $10 20; lower\nLard\nFlour dull; Chicago extra, $11 50@811 75\nCorn drooping; new white, | Oat",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3,
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0039,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   3,
+   4
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
