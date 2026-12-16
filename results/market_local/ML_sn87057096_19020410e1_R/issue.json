@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn87057096_19020410e1_R",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: zoom of the only flagged region (page 5, box 0.654,0.224,0.816,0.411) could not be fetched; loc.gov returned HTTP 429/503 on every retry in two attempts (fetch_page_tiles.py printed FAILED). No image was seen, so reports is empty because nothing was checked, not because the issue has no market report. OCR hint for the region is dairy-farming article prose (calves, cows, milk), probably not a market report, but unverified. Needs re-read once loc.gov is reachable."
+}
