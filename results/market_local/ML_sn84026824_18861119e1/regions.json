@@ -1,0 +1,135 @@
+{
+ "issue": "ML_sn84026824_18861119e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7406,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wvu:batch_wvu_antares_ver02:data:sn84026824:00271767833:1886111901:0393"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7131,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wvu:batch_wvu_antares_ver02:data:sn84026824:00271767833:1886111901:0394"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7253,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.904,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wvu:batch_wvu_antares_ver02:data:sn84026824:00271767833:1886111901:0395"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5599,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.864,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wvu:batch_wvu_antares_ver02:data:sn84026824:00271767833:1886111901:0396"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84026824_18861119_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.749,
+    0.87,
+    0.897,
+    1
+   ],
+   "ocr_hint": "Country produce taken In exchange. Call\nand see me before buying. So trouble to show\ngoods.\nFINK JEWELRY.? We ofrer oar easterners\na fine assortment of < ?ol<t ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84026824_18861119_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.474,
+    0.536,
+    0.615,
+    0.674
+   ],
+   "ocr_hint": "Corrected weekly by O. T. llodges.\nMil EPH i:it IIS TO M \\ 31 A R 14 I \"I'\nWheat, longberry, per bushel ... S 78? 79\nWheat, No. 2, per bushel 7.1 @ 78\nCorn, per",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84026824_18861119_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.596,
+    0.723,
+    0.734,
+    0.852
+   ],
+   "ocr_hint": "NEWMARKETS will baas much In favor\nas last year, but very much cbea|?er. Do not\nfall to see our $?*>.<? Newmarket in low priced\ngoods, and 912.00 a U tter quali",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [
+   1
+  ],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0036,
+  "audit": false,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}

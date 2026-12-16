@@ -1,0 +1,488 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_officialautomobi00unse_0_n0076",
+ "type": "bluebook_routes",
+ "archive_id": "officialautomobi00unse_0",
+ "title": "Official Automobile Blue Book 1921, vol. 9",
+ "year": 1921,
+ "volume": "9",
+ "region": "AB, BC, ID, MB, MT, NE, ND, OR, SK, SD, northern UT, WA, WY",
+ "leaves": [
+  76,
+  77,
+  78,
+  79,
+  80,
+  81
+ ],
+ "extra_leaves": [
+  82,
+  83,
+  84
+ ],
+ "none_found": false,
+ "notes": "Routes 77 and 80 end by directing the driver to follow another route (Route 82 from 19.6, 43.3 m, to Newport; Route 14 from 30.3, 22.3 m, to Corvallis). Newport (49.7+43.3) and Corvallis (12.4+22.3) are the sums of the printed figures, so they are rebased. Route 84 refers to Route 83 as far as Blodgett (43.3) and then restarts its odometer at 0.0, so its later figures are shifted by 43.3.",
+ "routes": [
+  {
+   "route": "72",
+   "origin": "Salem, Ore.",
+   "destination": "Albany, Ore.",
+   "total_mi": 32.3,
+   "reverse_route": "",
+   "surface": "Via Turner, Marion and Jefferson. First 7 miles pavement, stone road to Jefferson, balance pavement. Thru prosperous farming country. Route 70 offers a shorter option via Pacific highway, but will probably be closed for paving during 1921. Make local inquiry at Salem before starting.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Salem",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 76,
+     "printed_page": null
+    },
+    {
+     "name": "Turner",
+     "mi": 10.1,
+     "page": 1,
+     "leaf": 76,
+     "printed_page": null
+    },
+    {
+     "name": "Marion",
+     "mi": 18.2,
+     "page": 1,
+     "leaf": 76,
+     "printed_page": null
+    },
+    {
+     "name": "Jefferson",
+     "mi": 23.5,
+     "page": 1,
+     "leaf": 76,
+     "printed_page": null
+    },
+    {
+     "name": "Albany",
+     "mi": 32.3,
+     "page": 1,
+     "leaf": 76,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "73",
+   "origin": "Albany, Ore.",
+   "destination": "Salem, Ore.",
+   "total_mi": 32.3,
+   "reverse_route": "",
+   "surface": "Via Jefferson, Marion and Turner. Pavement to Jefferson, stone next 15 miles, last 7 miles pavement. Thru prosperous farming country. Route 71 offers a shorter option via Pacific highway, but may be closed for paving during 1921. Make local inquiry at Jefferson regarding best way to Salem.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Albany",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 76,
+     "printed_page": null
+    },
+    {
+     "name": "Jefferson",
+     "mi": 8.8,
+     "page": 1,
+     "leaf": 76,
+     "printed_page": null
+    },
+    {
+     "name": "Marion",
+     "mi": 14.1,
+     "page": 1,
+     "leaf": 76,
+     "printed_page": null
+    },
+    {
+     "name": "Turner",
+     "mi": 22.2,
+     "page": 2,
+     "leaf": 77,
+     "printed_page": null
+    },
+    {
+     "name": "Salem",
+     "mi": 32.3,
+     "page": 2,
+     "leaf": 77,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "77",
+   "origin": "Salem, Ore.",
+   "destination": "Newport, Ore.",
+   "total_mi": 93.0,
+   "reverse_route": "",
+   "surface": "Via Dallas, Kings Valley and Blodgett. Pavement to Rickreall, balance gravel and dirt. Thru excellent farming country, hilly in parts. For good option to Blodgett see Routes via Albany and Corvallis.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Salem",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 77,
+     "printed_page": null
+    },
+    {
+     "name": "West Salem",
+     "mi": 1.2,
+     "page": 2,
+     "leaf": 77,
+     "printed_page": null
+    },
+    {
+     "name": "Rickreall",
+     "mi": 10.2,
+     "page": 2,
+     "leaf": 77,
+     "printed_page": null
+    },
+    {
+     "name": "Dallas",
+     "mi": 15.1,
+     "page": 2,
+     "leaf": 77,
+     "printed_page": null
+    },
+    {
+     "name": "Lewisville",
+     "mi": 27.1,
+     "page": 2,
+     "leaf": 77,
+     "printed_page": null
+    },
+    {
+     "name": "Kings Valley",
+     "mi": 37.4,
+     "page": 2,
+     "leaf": 77,
+     "printed_page": null
+    },
+    {
+     "name": "Blodgett",
+     "mi": 49.7,
+     "page": 2,
+     "leaf": 77,
+     "printed_page": null
+    },
+    {
+     "name": "Newport",
+     "mi": 93.0,
+     "note": "rebased",
+     "page": 2,
+     "leaf": 77,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "80",
+   "origin": "Salem, Ore.",
+   "destination": "Corvallis, Ore.",
+   "total_mi": 34.7,
+   "reverse_route": "",
+   "surface": "Via Independence. Principally gravel and dirt road with some pavement out of Salem. Thru farming country. After completion of the Pacific highway between Salem and Albany, a better option may be had by using Route 70 to Albany, then Route 89 to Corvallis. Make local inquiry for best route.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Salem",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 78,
+     "printed_page": null
+    },
+    {
+     "name": "West Salem",
+     "mi": 1.2,
+     "page": 3,
+     "leaf": 78,
+     "printed_page": null
+    },
+    {
+     "name": "Independence",
+     "mi": 12.4,
+     "page": 3,
+     "leaf": 78,
+     "printed_page": null
+    },
+    {
+     "name": "Corvallis",
+     "mi": 34.7,
+     "note": "rebased",
+     "page": 3,
+     "leaf": 78,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "82",
+   "origin": "Corvallis, Ore.",
+   "destination": "Newport, Ore.",
+   "total_mi": 62.9,
+   "reverse_route": "",
+   "surface": "Via Blodgett. Gravel road to Blodgett; balance dirt, with some heavy grades between Blodgett and Newport. Thru a very attractive hunting and fishing country.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Corvallis",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 78,
+     "printed_page": null
+    },
+    {
+     "name": "Philomath",
+     "mi": 7.7,
+     "page": 3,
+     "leaf": 78,
+     "printed_page": null
+    },
+    {
+     "name": "Wren",
+     "mi": 12.7,
+     "page": 3,
+     "leaf": 78,
+     "printed_page": null
+    },
+    {
+     "name": "Blodgett",
+     "mi": 19.6,
+     "page": 3,
+     "leaf": 78,
+     "printed_page": null
+    },
+    {
+     "name": "Tum Tum P. O.",
+     "mi": 26.3,
+     "page": 3,
+     "leaf": 78,
+     "printed_page": null
+    },
+    {
+     "name": "Eddyville",
+     "mi": 36.4,
+     "page": 3,
+     "leaf": 78,
+     "printed_page": null
+    },
+    {
+     "name": "Toledo",
+     "mi": 53.9,
+     "page": 4,
+     "leaf": 79,
+     "printed_page": null
+    },
+    {
+     "name": "Newport",
+     "mi": 62.9,
+     "page": 4,
+     "leaf": 79,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "83",
+   "origin": "Newport, Ore.",
+   "destination": "Corvallis, Ore.",
+   "total_mi": 62.9,
+   "reverse_route": "",
+   "surface": "Via Blodgett. Dirt road to Blodgett; balance gravel, with some heavy grades between Newport and Blodgett. Thru a very attractive hunting and fishing country.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Newport",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 79,
+     "printed_page": null
+    },
+    {
+     "name": "Toledo",
+     "mi": 9.0,
+     "page": 4,
+     "leaf": 79,
+     "printed_page": null
+    },
+    {
+     "name": "Eddyville",
+     "mi": 26.5,
+     "page": 5,
+     "leaf": 80,
+     "printed_page": null
+    },
+    {
+     "name": "Tum Tum P. O.",
+     "mi": 36.6,
+     "page": 5,
+     "leaf": 80,
+     "printed_page": null
+    },
+    {
+     "name": "Blodgett",
+     "mi": 43.3,
+     "page": 5,
+     "leaf": 80,
+     "printed_page": null
+    },
+    {
+     "name": "Wren",
+     "mi": 50.2,
+     "page": 5,
+     "leaf": 80,
+     "printed_page": null
+    },
+    {
+     "name": "Philomath",
+     "mi": 55.2,
+     "page": 5,
+     "leaf": 80,
+     "printed_page": null
+    },
+    {
+     "name": "Corvallis",
+     "mi": 62.9,
+     "page": 5,
+     "leaf": 80,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "84",
+   "origin": "Newport, Ore.",
+   "destination": "Salem, Ore.",
+   "total_mi": 93.0,
+   "reverse_route": "",
+   "surface": "Via Blodgett, Kings Valley and Dallas. Hilly roads to Kings Valley, then dirt and gravel to Rickreall, balance pavement thru excellent farming country. For better option between Blodgett and Salem go via Corvallis and Albany.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Newport",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 80,
+     "printed_page": null
+    },
+    {
+     "name": "Blodgett",
+     "mi": 43.3,
+     "printed_mi": 0.0,
+     "note": "reset",
+     "page": 5,
+     "leaf": 80,
+     "printed_page": null
+    },
+    {
+     "name": "Kings Valley",
+     "mi": 55.6,
+     "printed_mi": 12.3,
+     "note": "reset",
+     "page": 5,
+     "leaf": 80,
+     "printed_page": null
+    },
+    {
+     "name": "Lewisville",
+     "mi": 65.9,
+     "printed_mi": 22.6,
+     "note": "reset",
+     "page": 6,
+     "leaf": 81,
+     "printed_page": null
+    },
+    {
+     "name": "Dallas",
+     "mi": 77.9,
+     "printed_mi": 34.6,
+     "note": "reset",
+     "page": 6,
+     "leaf": 81,
+     "printed_page": null
+    },
+    {
+     "name": "Rickreall",
+     "mi": 82.8,
+     "printed_mi": 39.5,
+     "note": "reset",
+     "page": 6,
+     "leaf": 81,
+     "printed_page": null
+    },
+    {
+     "name": "West Salem",
+     "mi": 91.8,
+     "printed_mi": 48.5,
+     "note": "reset",
+     "page": 6,
+     "leaf": 81,
+     "printed_page": null
+    },
+    {
+     "name": "Salem",
+     "mi": 93.0,
+     "printed_mi": 49.7,
+     "note": "reset",
+     "page": 6,
+     "leaf": 81,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "85",
+   "origin": "Dallas, Ore.",
+   "destination": "McMinnville, Ore.",
+   "total_mi": 23.9,
+   "reverse_route": "",
+   "surface": "Via Perrydale and Amity. Graded gravel and dirt road, thru a fine farming country.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Dallas",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 81,
+     "printed_page": null
+    },
+    {
+     "name": "Perrydale",
+     "mi": 9.4,
+     "page": 6,
+     "leaf": 81,
+     "printed_page": null
+    },
+    {
+     "name": "Amity",
+     "mi": 15.8,
+     "page": 6,
+     "leaf": 81,
+     "printed_page": null
+    },
+    {
+     "name": "Whiteson",
+     "mi": 19.1,
+     "page": 6,
+     "leaf": 81,
+     "printed_page": null
+    },
+    {
+     "name": "McMinnville",
+     "mi": 23.9,
+     "page": 6,
+     "leaf": 81,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
