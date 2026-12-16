@@ -1,0 +1,107 @@
+{
+ "issue": "ML_sn87075163_18560626e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6738,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6204,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.873,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6046,
+   "ocr_real_words": 0.782,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.092,
+   "ocr_q": 0.756,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7019,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.87,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87075163_18560626_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.083,
+    0.776,
+    0.24,
+    0.88
+   ],
+   "ocr_hint": "from which it seems that of wheat 14 to 28\nseeds are sown ; barley, S3 to 70 ; flax, 320\nto 330 ; clover, 100 to 170. It seems use\nless to try to obtain 300 or ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87075163_18560626_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.511,
+    0.191,
+    0.67,
+    0.356
+   ],
+   "ocr_hint": "PRODUCE AND COMMISSION MER MER-chants, -\nGrain of all kinds: Afrpnts for the sale of tho\n' LITTLE GIANT CORN AND COB MILL,\"\nSooon' Street, Portammith, Ohio. n8f",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
