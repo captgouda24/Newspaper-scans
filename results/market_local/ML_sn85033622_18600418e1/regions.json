@@ -1,0 +1,107 @@
+{
+ "issue": "ML_sn85033622_18600418e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4671,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4226,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.112,
+   "ocr_q": 0.883,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4368,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.89,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4118,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85033622_18600418_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.492,
+    0.285,
+    0.652,
+    0.405
+   ],
+   "ocr_hint": "Best samplo oats, 1 bu., 50\n2d do\nBest, ... ,-. , , barley do - 50\n2d do\nBest clover seed, 1 peck, 1 00\n2d ' do\nBest do timothy do 1 00",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85033622_18600418_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.376,
+    0.863,
+    0.659,
+    0.966
+   ],
+   "ocr_hint": "Produce.\nWILLIAM WALLACE. Corner 'Washington St First Sts",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false,
+  "fail_reason": "page image not fetched (Hugging Face and loc.gov)",
+  "stage": "usual pages, then all pages",
+  "foreign_language": false
+ }
+}
