@@ -1019,3 +1019,18 @@ reduced to a role. Model readings (mostly Sonnet single-shot), not human-checked
 | `data/maps/bluebook_audit/geography_summary.json`, `followups_summary.json`, `match_by_volume.csv`, `unmatched_top_names.csv` | 30K | summary statistics (`03_geography.py`, `04_followups.py`) | main |
 | `data/maps/bluebook_audit/spotcheck_a.csv`, `spotcheck_b.csv` | 10K | 20-task page-image spot-check by Claude agents (not human) | main |
 | `data/maps/bluebook_audit/routes_header_on_extra_page.csv` | 30K | 441 routes whose first place is on an extra page (header outside the core pages) | main |
+
+## Farmers' co-op entry dates and price sources (2026-12-16, main; `notes/coop_sources.md`)
+
+| File | Size | SHA-256 (prefix) | What / how made |
+|---|---|---|---|
+| `data/coops/incorporation_sources.csv` | 9207 bytes (18 rows) | `b45296bcfe00329b` | Ranked inventory of co-op dating sources (T947, GDJ, state SoS incorporation lists, RR/warehouse commission reports, MN AES bulletins) with years, fields, access, HathiTrust record/item ids (catalog API) and what was checked |
+| `data/coops/archive_holdings.csv` | 7962 bytes (29 rows) | `62d668212ee21605` | Archive collections of co-op / elevator records (NARA, U Iowa, ISU, History Nebraska, SHSND, NDSU, MNHS, MSU, KHS, KU, K-State) from finding aids: years, contents, format, usable or not |
+| `data/coops/gdj_coop_counts.csv` | 5711 bytes | `efcce2ad0ba2edd3` | Grain Dealers' Journal co-op dateline items per year x state (all / organized / new-build-buy), `tools/gdj_coop_items.py` on HF `entry/journals_ocr` |
+| `data/coops/gdj_coop_items_focus.csv.gz` | 264793 bytes | `502cb6958b13cff6` | Those items for IA, KS, NE, OH, MI, MN, ND, SD: ia_id, date, town, state, flags, OCR leaf, snippet |
+| `data/coops/gdj_coop_items_sample.csv` | 11137 bytes (40 rows) | `f393e290f558b9cb` | Hand check of 40 "organized" items (seed 7): 30 are a new co-op at the dateline town |
+| `data/coops/t947_cards.csv.gz` | 434286 bytes (12,630 cards) | `170193be1bbeb798` | NARA T947 co-op record cards (RG 103, NAID 688989625; public domain) parsed by regex from NARA's extracted OCR of 24 of 38 reels (all grain and "prior to 1943" reels for the focus states): name, state, town, county, enterprise, organized year, out-of-business year, grain flag, NARA object id. `tools/t947_harvest.py` + `tools/t947_parse.py`, 2026-12-16 |
+| `data/coops/t947_summary.csv` | 642 bytes | `6c237ba92ec98435` | Grain co-op counts by focus state and 5-year organized bucket from the above |
+| `data/coops/readset_coop_reports.csv` | 45443 bytes (312 rows) | `51de00e4f59c1f57` | Archived market_local readings (queue-state `archive/results/market_local` + loose results) whose heading / source line / note / section, or region OCR hint, names a co-op; `tools/readset_coop_scan.py` |
+| `data/coops/pilot_ocr_hits.csv` | 13993 bytes (231 rows) | `638e9e56d590ca4b` | Pilot, 21 co-op towns x rel. year -5..+5: CA issues, issues read, local reports, co-op-named reports and hints, American Stories articles and co-op mentions (`tools/as_coop_scan.py`) |
+| `data/coops/coop_vs_other_quotes.csv` | 5804 bytes (135 rows) | `c2f4a7d269bfab6e` | Same-issue, same-product median price of the co-op-named report vs the paper's other local reports (market_local `prices.parquet`); Beatrice NE 1921-22 and Abilene KS |
