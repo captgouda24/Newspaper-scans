@@ -1,0 +1,292 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1913_v_4_n0781_R",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1913_v_4",
+ "title": "Official Automobile Blue Book 1913, vol. 4",
+ "year": 1913,
+ "volume": "4",
+ "region": "Middle West: IL, WI, OH, IN, MI, KY (IA extension routes only)",
+ "leaves": [
+  781,
+  782,
+  783,
+  784,
+  785,
+  786
+ ],
+ "extra_leaves": [
+  787,
+  788,
+  789
+ ],
+ "none_found": false,
+ "notes": "Route 582: left-column totals for Elyria, Oberlin and Wakeman were cut off and rebuilt; the printed last total (Toledo 119.3) differs from header 121.0. Route 583 ends at Clyde 78.8 with 'See Route 582 for complete running directions rest of the way to Toledo', so its own directions stop short of the destination.",
+ "routes": [
+  {
+   "route": "581",
+   "origin": "Youngstown, O.",
+   "destination": "Sharon, Pa.",
+   "total_mi": 15.3,
+   "reverse_route": "581R",
+   "surface": "Via Hubbard. Dirt road a good part of the way which will be very bad in wet weather; numerous stretches of rough going even in dry weather",
+   "complete": true,
+   "places": [
+    {
+     "name": "Youngstown",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 781,
+     "printed_page": null
+    },
+    {
+     "name": "Hubbard",
+     "mi": 7.1,
+     "page": 1,
+     "leaf": 781,
+     "printed_page": null
+    },
+    {
+     "name": "Brookfield",
+     "mi": 12.3,
+     "page": 1,
+     "leaf": 781,
+     "printed_page": null
+    },
+    {
+     "name": "Sharon",
+     "mi": 15.3,
+     "page": 1,
+     "leaf": 781,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "581R",
+   "origin": "Sharon, Pa.",
+   "destination": "Youngstown, O.",
+   "total_mi": 15.3,
+   "reverse_route": "581",
+   "surface": "Via Hubbard. Dirt road a good part of the way which will be very bad in wet weather; numerous stretches of rough going even in dry weather.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Sharon",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 781,
+     "printed_page": null
+    },
+    {
+     "name": "Brookfield",
+     "mi": 3.0,
+     "page": 1,
+     "leaf": 781,
+     "printed_page": null
+    },
+    {
+     "name": "Hubbard",
+     "mi": 8.2,
+     "page": 1,
+     "leaf": 781,
+     "printed_page": null
+    },
+    {
+     "name": "Youngstown",
+     "mi": 15.3,
+     "page": 2,
+     "leaf": 782,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "582",
+   "origin": "Cleveland",
+   "destination": "Toledo, Ohio",
+   "total_mi": 121.0,
+   "reverse_route": "551",
+   "surface": "Via Norwalk, Bellevue and Fremont. Most of the way brick, macadam gravel, with a few stretches of dirt between Oberlin and Norwalk. For Descriptive Outline, see Route 551.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Cleveland",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 782,
+     "printed_page": null
+    },
+    {
+     "name": "Dover",
+     "mi": 13.5,
+     "page": 2,
+     "leaf": 782,
+     "printed_page": null
+    },
+    {
+     "name": "North Ridgeville",
+     "mi": 20.3,
+     "page": 2,
+     "leaf": 782,
+     "printed_page": null
+    },
+    {
+     "name": "Elyria",
+     "mi": 24.7,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 782,
+     "printed_page": null
+    },
+    {
+     "name": "Oberlin",
+     "mi": 33.4,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 782,
+     "printed_page": null
+    },
+    {
+     "name": "Kipton",
+     "mi": 39.4,
+     "page": 2,
+     "leaf": 782,
+     "printed_page": null
+    },
+    {
+     "name": "Wakeman",
+     "mi": 45.3,
+     "page": 2,
+     "note": "rebuilt",
+     "leaf": 782,
+     "printed_page": null
+    },
+    {
+     "name": "Townsend",
+     "mi": 50.5,
+     "page": 3,
+     "leaf": 783,
+     "printed_page": null
+    },
+    {
+     "name": "Norwalk",
+     "mi": 57.1,
+     "page": 3,
+     "leaf": 783,
+     "printed_page": null
+    },
+    {
+     "name": "Monroeville",
+     "mi": 62.0,
+     "page": 3,
+     "leaf": 783,
+     "printed_page": null
+    },
+    {
+     "name": "Bellevue",
+     "mi": 70.3,
+     "page": 3,
+     "leaf": 783,
+     "printed_page": null
+    },
+    {
+     "name": "Clyde",
+     "mi": 77.5,
+     "page": 3,
+     "leaf": 783,
+     "printed_page": null
+    },
+    {
+     "name": "Fremont",
+     "mi": 85.2,
+     "page": 3,
+     "leaf": 783,
+     "printed_page": null
+    },
+    {
+     "name": "Woodville",
+     "mi": 100.0,
+     "page": 5,
+     "leaf": 785,
+     "printed_page": null
+    },
+    {
+     "name": "Toledo",
+     "mi": 119.3,
+     "page": 5,
+     "note": "book prints 119.3 at Toledo while header says 121.0",
+     "leaf": 785,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "583",
+   "origin": "Cleveland",
+   "destination": "Toledo, Ohio",
+   "total_mi": 120.6,
+   "reverse_route": "554",
+   "surface": "Via Lorain, Sandusky and Fremont. Not quite so much gravel or macadam as preceding route but an excellent option particularly in dry weather following shore of Lake Michigan more closely. For Descriptive Outline, see Route 554.",
+   "complete": false,
+   "places": [
+    {
+     "name": "Cleveland",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 785,
+     "printed_page": null
+    },
+    {
+     "name": "Lorain",
+     "mi": 29.5,
+     "page": 6,
+     "leaf": 786,
+     "printed_page": null
+    },
+    {
+     "name": "Vermillion",
+     "mi": 40.0,
+     "page": 6,
+     "leaf": 786,
+     "printed_page": null
+    },
+    {
+     "name": "Ceylon Jct.",
+     "mi": 47.4,
+     "page": 6,
+     "leaf": 786,
+     "printed_page": null
+    },
+    {
+     "name": "Huron",
+     "mi": 50.8,
+     "page": 6,
+     "leaf": 786,
+     "printed_page": null
+    },
+    {
+     "name": "Sandusky",
+     "mi": 60.9,
+     "page": 6,
+     "leaf": 786,
+     "printed_page": null
+    },
+    {
+     "name": "Castalia",
+     "mi": 67.5,
+     "page": 7,
+     "leaf": 787,
+     "printed_page": null
+    },
+    {
+     "name": "Clyde",
+     "mi": 78.8,
+     "page": 7,
+     "leaf": 787,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}

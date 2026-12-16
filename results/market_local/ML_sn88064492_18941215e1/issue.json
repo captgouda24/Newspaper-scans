@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn88064492_18941215e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: regions.json has no flagged regions and lists all 4 pages in pages_without_ocr (Haiku screen failed: page image not fetched; flagged as foreign-language paper, though this is an English-language Thibodaux, La. weekly; OCR shows 1 candidate on page 4). Rule 4 needs page overviews, but the Bash permission to run fetch_page_tiles.py was denied and no fetched images could be found, so no page was examined. Re-run this issue with image fetching allowed."
+}
