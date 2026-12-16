@@ -1,0 +1,765 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_case_gv1024_a92_1918_v_2_n1014",
+ "type": "bluebook_routes",
+ "archive_id": "case_gv1024_a92_1918_v_2",
+ "title": "Official Automobile Blue Book 1918, vol. 2",
+ "year": 1918,
+ "volume": "2",
+ "region": "New England",
+ "leaves": [
+  1014,
+  1015,
+  1016,
+  1017,
+  1018,
+  1019
+ ],
+ "extra_leaves": [
+  1020,
+  1021,
+  1022
+ ],
+ "none_found": false,
+ "notes": "Routes 795 and 799 reset the odometer; mileages rebuilt by adding the printed offsets (27.7 and 78.8). Route 808 header is on an extra page and was left out.",
+ "routes": [
+  {
+   "route": "794",
+   "origin": "Bangor",
+   "destination": "Moosehead Lake (Greenville Junction), Me.",
+   "total_mi": 74.5,
+   "reverse_route": "795",
+   "surface": "Via East Corinth, Dover and Guilford. Practically all gravel. A very delightful scenic trip to this popular lake. Hunting and fishing headquarters.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Bangor",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 1014,
+     "printed_page": null
+    },
+    {
+     "name": "Kenduskeag",
+     "mi": 13.8,
+     "page": 1,
+     "leaf": 1014,
+     "printed_page": null
+    },
+    {
+     "name": "E. Corinth",
+     "mi": 21.4,
+     "page": 2,
+     "leaf": 1015,
+     "printed_page": null
+    },
+    {
+     "name": "W. Charleston",
+     "mi": 26.6,
+     "page": 2,
+     "leaf": 1015,
+     "printed_page": null
+    },
+    {
+     "name": "S. Dover",
+     "mi": 33.0,
+     "page": 2,
+     "leaf": 1015,
+     "printed_page": null
+    },
+    {
+     "name": "Dover",
+     "mi": 38.2,
+     "page": 2,
+     "leaf": 1015,
+     "printed_page": null
+    },
+    {
+     "name": "Foxcroft",
+     "mi": 38.7,
+     "page": 2,
+     "leaf": 1015,
+     "printed_page": null
+    },
+    {
+     "name": "Guilford",
+     "mi": 46.8,
+     "page": 2,
+     "leaf": 1015,
+     "printed_page": null
+    },
+    {
+     "name": "Moosehead Lake (Greenville Junction)",
+     "mi": 74.5,
+     "page": 2,
+     "leaf": 1015,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "795",
+   "origin": "Moosehead Lake (Greenville Junction)",
+   "destination": "Bangor, Me.",
+   "total_mi": 74.5,
+   "reverse_route": "794",
+   "surface": "Via Guilford, Dover and East Corinth. Practically all gravel. A very delightful scenic trip to this popular lake. Hunting and fishing headquarters.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Moosehead Lake (Greenville Junction)",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 1015,
+     "printed_page": null
+    },
+    {
+     "name": "Guilford",
+     "mi": 27.7,
+     "page": 2,
+     "printed_mi": 0.0,
+     "note": "reset",
+     "leaf": 1015,
+     "printed_page": null
+    },
+    {
+     "name": "Foxcroft",
+     "mi": 35.8,
+     "page": 2,
+     "printed_mi": 8.1,
+     "note": "reset",
+     "leaf": 1015,
+     "printed_page": null
+    },
+    {
+     "name": "Dover",
+     "mi": 36.3,
+     "page": 2,
+     "printed_mi": 8.6,
+     "note": "reset",
+     "leaf": 1015,
+     "printed_page": null
+    },
+    {
+     "name": "S. Dover",
+     "mi": 41.5,
+     "page": 2,
+     "printed_mi": 13.8,
+     "note": "reset",
+     "leaf": 1015,
+     "printed_page": null
+    },
+    {
+     "name": "W. Charleston",
+     "mi": 47.9,
+     "page": 2,
+     "printed_mi": 20.2,
+     "note": "reset",
+     "leaf": 1015,
+     "printed_page": null
+    },
+    {
+     "name": "E. Corinth",
+     "mi": 53.1,
+     "page": 2,
+     "printed_mi": 25.4,
+     "note": "reset",
+     "leaf": 1015,
+     "printed_page": null
+    },
+    {
+     "name": "Kenduskeag",
+     "mi": 60.7,
+     "page": 2,
+     "printed_mi": 33.0,
+     "note": "reset",
+     "leaf": 1015,
+     "printed_page": null
+    },
+    {
+     "name": "Bangor",
+     "mi": 74.5,
+     "page": 3,
+     "printed_mi": 46.8,
+     "note": "reset",
+     "leaf": 1016,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "798",
+   "origin": "Bangor",
+   "destination": "Houlton, Me.",
+   "total_mi": 122.9,
+   "reverse_route": "937",
+   "surface": "Via Orono, Alton, LaGrange, West Enfield, Lincoln and Macwahoc. First 25 miles gravel and macadam, balance mostly dirt with some stretches of gravel. Thru farming country all the way, with some excellent views, especially from top of ridge, which road follows from Bangor to LaGrange.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Bangor",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 1016,
+     "printed_page": null
+    },
+    {
+     "name": "Vaezie",
+     "mi": 4.2,
+     "page": 3,
+     "leaf": 1016,
+     "printed_page": null
+    },
+    {
+     "name": "Orono",
+     "mi": 7.8,
+     "page": 3,
+     "leaf": 1016,
+     "printed_page": null
+    },
+    {
+     "name": "Stillwater",
+     "mi": 9.8,
+     "page": 3,
+     "leaf": 1016,
+     "printed_page": null
+    },
+    {
+     "name": "Alton",
+     "mi": 19.7,
+     "page": 3,
+     "leaf": 1016,
+     "printed_page": null
+    },
+    {
+     "name": "LaGrange",
+     "mi": 30.6,
+     "page": 3,
+     "leaf": 1016,
+     "printed_page": null
+    },
+    {
+     "name": "Howland",
+     "mi": 42.1,
+     "page": 3,
+     "leaf": 1016,
+     "printed_page": null
+    },
+    {
+     "name": "West Enfield",
+     "mi": 43.4,
+     "page": 3,
+     "leaf": 1016,
+     "printed_page": null
+    },
+    {
+     "name": "South Lincoln",
+     "mi": 50.1,
+     "page": 3,
+     "leaf": 1016,
+     "printed_page": null
+    },
+    {
+     "name": "Lincoln",
+     "mi": 55.3,
+     "page": 3,
+     "leaf": 1016,
+     "printed_page": null
+    },
+    {
+     "name": "Winn",
+     "mi": 65.3,
+     "page": 3,
+     "leaf": 1016,
+     "printed_page": null
+    },
+    {
+     "name": "Mattawamkeag",
+     "mi": 69.0,
+     "page": 3,
+     "leaf": 1016,
+     "printed_page": null
+    },
+    {
+     "name": "Moluncus",
+     "mi": 76.5,
+     "page": 3,
+     "leaf": 1016,
+     "printed_page": null
+    },
+    {
+     "name": "Macwahoc",
+     "mi": 78.8,
+     "page": 3,
+     "leaf": 1016,
+     "printed_page": null
+    },
+    {
+     "name": "Haynesville",
+     "mi": 98.2,
+     "page": 3,
+     "leaf": 1016,
+     "printed_page": null
+    },
+    {
+     "name": "Linneus",
+     "mi": 114.3,
+     "page": 3,
+     "leaf": 1016,
+     "printed_page": null
+    },
+    {
+     "name": "Houlton",
+     "mi": 122.9,
+     "page": 4,
+     "leaf": 1017,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "799",
+   "origin": "Bangor",
+   "destination": "Fort Kent, Me.",
+   "total_mi": 204.3,
+   "reverse_route": "906",
+   "surface": "Via Alton, LaGrange, West Enfield, Lincoln, Macwahoc, Patten and Ashland. First 25 miles macadam, balance mostly dirt, the dirt being narrow and in poor shape between Macwahoc and Ft. Kent. A better option is Route 798 to Houlton and then Route 801 to Ft. Kent.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Bangor",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 1017,
+     "printed_page": null
+    },
+    {
+     "name": "Macwahoc",
+     "mi": 78.8,
+     "page": 4,
+     "printed_mi": 0.0,
+     "note": "reset",
+     "leaf": 1017,
+     "printed_page": null
+    },
+    {
+     "name": "Silver Ridge",
+     "mi": 91.6,
+     "page": 4,
+     "printed_mi": 12.8,
+     "note": "reset",
+     "leaf": 1017,
+     "printed_page": null
+    },
+    {
+     "name": "Sherman Corner",
+     "mi": 101.2,
+     "page": 4,
+     "printed_mi": 22.4,
+     "note": "reset",
+     "leaf": 1017,
+     "printed_page": null
+    },
+    {
+     "name": "Patten",
+     "mi": 110.5,
+     "page": 4,
+     "printed_mi": 31.7,
+     "note": "reset",
+     "leaf": 1017,
+     "printed_page": null
+    },
+    {
+     "name": "Masardis",
+     "mi": 147.3,
+     "page": 4,
+     "printed_mi": 68.5,
+     "note": "reset",
+     "leaf": 1017,
+     "printed_page": null
+    },
+    {
+     "name": "Ashland",
+     "mi": 157.3,
+     "page": 4,
+     "printed_mi": 78.5,
+     "note": "reset",
+     "leaf": 1017,
+     "printed_page": null
+    },
+    {
+     "name": "Fort Kent",
+     "mi": 204.3,
+     "page": 4,
+     "printed_mi": 125.5,
+     "note": "reset",
+     "leaf": 1017,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "800",
+   "origin": "Patten",
+   "destination": "Houlton, Me.",
+   "total_mi": 38.3,
+   "reverse_route": "936",
+   "surface": "Via Island Falls and Smyrna Mills. Gravel road most of the way.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Patten",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 1017,
+     "printed_page": null
+    },
+    {
+     "name": "Island Falls",
+     "mi": 10.7,
+     "page": 4,
+     "leaf": 1017,
+     "printed_page": null
+    },
+    {
+     "name": "Smyrna Mills",
+     "mi": 21.5,
+     "page": 4,
+     "leaf": 1017,
+     "printed_page": null
+    },
+    {
+     "name": "Houlton",
+     "mi": 38.3,
+     "page": 5,
+     "leaf": 1018,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "801",
+   "origin": "Houlton",
+   "destination": "Fort Kent, Me.",
+   "total_mi": 99.0,
+   "reverse_route": "904",
+   "surface": "Via Monticello, Presque Isle, Caribou and New Sweden. Narrow gravel roads.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Houlton",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 1018,
+     "printed_page": null
+    },
+    {
+     "name": "Littleton",
+     "mi": 7.4,
+     "page": 5,
+     "leaf": 1018,
+     "printed_page": null
+    },
+    {
+     "name": "Monticello",
+     "mi": 12.7,
+     "page": 5,
+     "leaf": 1018,
+     "printed_page": null
+    },
+    {
+     "name": "Bridgewater",
+     "mi": 21.2,
+     "page": 5,
+     "leaf": 1018,
+     "printed_page": null
+    },
+    {
+     "name": "Blaine",
+     "mi": 26.9,
+     "page": 5,
+     "leaf": 1018,
+     "printed_page": null
+    },
+    {
+     "name": "Presque Isle",
+     "mi": 41.8,
+     "page": 5,
+     "leaf": 1018,
+     "printed_page": null
+    },
+    {
+     "name": "Caribou",
+     "mi": 54.9,
+     "page": 5,
+     "leaf": 1018,
+     "printed_page": null
+    },
+    {
+     "name": "Woodland",
+     "mi": 61.4,
+     "page": 5,
+     "leaf": 1018,
+     "printed_page": null
+    },
+    {
+     "name": "New Sweden",
+     "mi": 63.8,
+     "page": 5,
+     "leaf": 1018,
+     "printed_page": null
+    },
+    {
+     "name": "Jemtland P. O.",
+     "mi": 69.3,
+     "page": 5,
+     "leaf": 1018,
+     "printed_page": null
+    },
+    {
+     "name": "Guerette P. O.",
+     "mi": 81.8,
+     "page": 5,
+     "leaf": 1018,
+     "printed_page": null
+    },
+    {
+     "name": "Daigle",
+     "mi": 90.2,
+     "page": 5,
+     "leaf": 1018,
+     "printed_page": null
+    },
+    {
+     "name": "Fort Kent Mills",
+     "mi": 97.6,
+     "page": 5,
+     "leaf": 1018,
+     "printed_page": null
+    },
+    {
+     "name": "Fort Kent",
+     "mi": 99.0,
+     "page": 5,
+     "leaf": 1018,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "802",
+   "origin": "Caribou",
+   "destination": "Van Buren, Me.",
+   "total_mi": 21.7,
+   "reverse_route": "902",
+   "surface": "Via North Lenton. Data furnished by Mr. Charles H. Fogg, Vice-President, Maine Automobile Association. All gravel.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Caribou",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 1018,
+     "printed_page": null
+    },
+    {
+     "name": "North Lenton",
+     "mi": 5.9,
+     "page": 5,
+     "leaf": 1018,
+     "printed_page": null
+    },
+    {
+     "name": "Van Buren",
+     "mi": 21.7,
+     "page": 6,
+     "leaf": 1019,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "805",
+   "origin": "Houlton, Me.",
+   "destination": "Fredericton, N. B.",
+   "total_mi": 84.4,
+   "reverse_route": "932",
+   "surface": "Via the East Side of St. John River, Meductic, Keswick Ridge, Douglas and St. Mary's. Dirt with some gravel. For Canadian Customs Regulations, see back of book.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Houlton, Me.",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 1019,
+     "printed_page": null
+    },
+    {
+     "name": "Richmond Corners, N. B.",
+     "mi": 0.8,
+     "page": 6,
+     "leaf": 1019,
+     "printed_page": null
+    },
+    {
+     "name": "Woodstock",
+     "mi": 15.8,
+     "page": 6,
+     "leaf": 1019,
+     "printed_page": null
+    },
+    {
+     "name": "Meductic",
+     "mi": 28.7,
+     "page": 6,
+     "leaf": 1019,
+     "printed_page": null
+    },
+    {
+     "name": "Hatfield P. O.",
+     "mi": 32.8,
+     "page": 6,
+     "leaf": 1019,
+     "printed_page": null
+    },
+    {
+     "name": "Pokiok",
+     "mi": 42.1,
+     "page": 6,
+     "leaf": 1019,
+     "printed_page": null
+    },
+    {
+     "name": "Keswick Ridge",
+     "mi": 70.9,
+     "page": 6,
+     "leaf": 1019,
+     "printed_page": null
+    },
+    {
+     "name": "Douglas",
+     "mi": 81.9,
+     "page": 6,
+     "leaf": 1019,
+     "printed_page": null
+    },
+    {
+     "name": "St. Mary's",
+     "mi": 83.7,
+     "page": 6,
+     "leaf": 1019,
+     "printed_page": null
+    },
+    {
+     "name": "Fredericton",
+     "mi": 84.4,
+     "page": 6,
+     "leaf": 1019,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "807",
+   "origin": "Fredericton",
+   "destination": "St. John, N. B.",
+   "total_mi": 73.5,
+   "reverse_route": "929",
+   "surface": "Via Tracey, Bailey, Welsford and Fairville. First 62 miles gravel and dirt with some clay; balance macadam.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Fredericton",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 1019,
+     "printed_page": null
+    },
+    {
+     "name": "Tracey",
+     "mi": 22.1,
+     "page": 7,
+     "leaf": 1020,
+     "printed_page": null
+    },
+    {
+     "name": "Bailey",
+     "mi": 28.7,
+     "page": 7,
+     "leaf": 1020,
+     "printed_page": null
+    },
+    {
+     "name": "Boyne",
+     "mi": 32.0,
+     "page": 7,
+     "leaf": 1020,
+     "printed_page": null
+    },
+    {
+     "name": "Patterson's Settlement",
+     "mi": 36.7,
+     "page": 7,
+     "leaf": 1020,
+     "printed_page": null
+    },
+    {
+     "name": "Gaspereau",
+     "mi": 39.4,
+     "page": 7,
+     "leaf": 1020,
+     "printed_page": null
+    },
+    {
+     "name": "Clarendon",
+     "mi": 43.6,
+     "page": 7,
+     "leaf": 1020,
+     "printed_page": null
+    },
+    {
+     "name": "Welsford",
+     "mi": 48.4,
+     "page": 7,
+     "leaf": 1020,
+     "printed_page": null
+    },
+    {
+     "name": "Lingley",
+     "mi": 57.5,
+     "page": 7,
+     "leaf": 1020,
+     "printed_page": null
+    },
+    {
+     "name": "Westfield Beach",
+     "mi": 58.6,
+     "page": 7,
+     "leaf": 1020,
+     "printed_page": null
+    },
+    {
+     "name": "Grand Bay",
+     "mi": 62.7,
+     "page": 7,
+     "leaf": 1020,
+     "printed_page": null
+    },
+    {
+     "name": "Fairville",
+     "mi": 70.5,
+     "page": 7,
+     "leaf": 1020,
+     "printed_page": null
+    },
+    {
+     "name": "St. John",
+     "mi": 73.5,
+     "page": 7,
+     "leaf": 1020,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
