@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn86076999_18800316e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: zoom fetch for the only flagged region (page 4, box 0.397,0.174,0.581,0.263, OCR hint 'GENRRLi PRODUCE,', likely a 'General Produce' market report) failed twice with HTTP 429 Too Many Requests from loc.gov (the first attempt was stopped at its time limit, the retry printed FAILED). No image was seen, so the empty reports list does not mean there is no market report. Re-queue this issue."
+}
