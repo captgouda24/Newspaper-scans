@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn83045350_18820216e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ. No regions were flagged and all 12 pages are listed in pages_without_ocr (German-language paper; the haiku screen failed because no page images were fetched). Rule 4 needs an overview of each page, but loc.gov kept returning HTTP 429 (Too Many Requests) for the page 1 overview, the job ran past 300 s, and no image was ever opened. An empty reports list here does NOT mean the issue has no market report. Re-queue it once loc.gov access works."
+}
