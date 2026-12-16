@@ -1,0 +1,114 @@
+{
+ "issue": "ML_sn87056247_18590217e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5361,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.904,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7398,
+   "ocr_real_words": 0.861,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.844,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5560,
+   "ocr_real_words": 0.821,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.795,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7235,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.891,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87056247_18590217_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.553,
+    0.341,
+    0.698,
+    0.451
+   ],
+   "ocr_hint": "Tiir MARKirra. Wheat bu $1 20; Corn T bu\n5055 cents, Potatoes \"& bu 5062S cents, and\nbut few in market; Po?k per bund lb $44 5U\nand $5; Ecm ? doz 12(J?14 cents;",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87056247_18590217_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.293,
+    0.808,
+    0.438,
+    0.965
+   ],
+   "ocr_hint": "Produce and old Iron\nTaken in exchange for Castings at his Grocery\nPlymouth, Jan. '\u00f6lWtf - ; -\nSHERIFF'S SALE.\nBy virtue of an execution to me directed from\nthe",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00316,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
