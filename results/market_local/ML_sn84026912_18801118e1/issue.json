@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn84026912_18801118e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: zoom fetch of the flagged region (p3, box 0.336,0.542,0.529,0.794) failed twice with HTTP 429 from loc.gov (FAILED after 5 retries each). OCR shows 'WALHALLA PRICES CURRENT' (Apples, Butter, Beeswax, Beef, Bacon...): a local market report is present but untranscribed. Re-queue this issue; empty reports does not mean no market."
+}
