@@ -1,0 +1,55 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn86079080_19210625e1_R",
+ "pages_checked": [
+  2,
+  3,
+  5,
+  7,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.49,
+    0.07,
+    0.67,
+    0.97
+   ],
+   "distant": false,
+   "heading": "The Markets",
+   "market_place": "Washington, D.C.",
+   "date_text": null,
+   "source_text": "Bureau of Markets, U.S. Department of Agriculture",
+   "note": "Narrative government market column covering hay, feed, fruits and vegetables, dairy, grain, livestock and cotton. Most figures are too small to read.",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cotton",
+     "grade_text": "Spot",
+     "price_text": "10.[8]7c",
+     "per_text": "per lb",
+     "side": "unspecified",
+     "legible": false
+    }
+   ],
+   "place": {
+    "place": "Washington",
+    "state": "DC",
+    "lat": 38.8951118,
+    "lon": -77.0363658,
+    "miles": 981.3,
+    "tier": "regional",
+    "terminal": false,
+    "cls": "distant"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Pages 1, 3, 4 and 5 hold no other market reports. The one report is on page 3, and only the cotton price could be read there, with a doubtful digit. The New Orleans cotton item at the foot of that column is left out because no price in it was readable."
+}
