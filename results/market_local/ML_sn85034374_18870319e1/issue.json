@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85034374_18870319e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: the zoom fetch for the only flagged region (page 3, box 0.10,0.057,0.235,0.211) failed twice (loc.gov HTTP 522 on every retry), so no image was seen. The OCR hint suggests a local cotton market report ('quotations furnished by N. Goldstein & Co: Low Ordinary 7 1-2, Ordinary 8, Good Ordinary 8 1/2, Low Middling 9 1/8, Middling ..., Good Middling ...'), probably Greenville. It was not transcribed because the OCR is garbled and the rules forbid rows that weren't read from the image. Re-queue this issue once the image server responds."
+}
