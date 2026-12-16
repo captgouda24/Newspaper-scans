@@ -1,0 +1,18 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn87052181_18830106e1_R",
+ "pages_checked": [
+  1,
+  2,
+  3
+ ],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   4
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "No flagged regions on pages 1-3 (OCR found no candidates). Page 4 has no OCR; its overview fetch failed (HTTP 522 from loc.gov after 5 retries), so page 4 is NOT checked and should be re-read."
+}
