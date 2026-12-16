@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn90059048_18960521e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: zoom fetch of the only flagged region (page 2, box 0.06,0.414,0.516,0.724) FAILED after 5 retries (loc.gov HTTP 429 Too Many Requests). No image was seen, so nothing was transcribed and no page is counted as checked. OCR hint ('June, July, September ... Corn May ... bid') looks like grain futures, probably a Chicago/Minneapolis/Duluth wire report (distant), but this is unverified. Re-queue for reading once loc.gov allows fetches again."
+}
