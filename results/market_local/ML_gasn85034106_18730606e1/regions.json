@@ -1,0 +1,166 @@
+{
+ "issue": "ML_gasn85034106_18730606e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5070,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.889,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7510,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.904,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 5823,
+   "ocr_real_words": 0.824,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.823,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3834,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.895,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn85034106_18730606_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.136,
+    0.639,
+    0.407,
+    0.786
+   ],
+   "ocr_hint": "Tennille Prices Current . TEXDICA L.\n(Connzcrep wrexty sr Hanan Bnos.,)\nof\nMarietta\nYe\nSalt, Liverpool 3 |",
+   "distant_hint": true
+  },
+  {
+   "page_id": "gasn85034106_18730606_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.144,
+    0.445,
+    0.432,
+    0.541
+   ],
+   "ocr_hint": "Sandersville Prices Current.\nCorrected woelkly by, Brantley & Pringle: Attorney at Law,\n|",
+   "distant_hint": false
+  },
+  {
+   "page_id": "gasn85034106_18730606_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.296,
+    0.044,
+    0.463,
+    0.158
+   ],
+   "ocr_hint": "PRODUCE MARKET.\n5 s id \u20184 +\nC\u2122en Gronm oh 00",
+   "distant_hint": false
+  },
+  {
+   "page_id": "gasn85034106_18730606_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.42,
+    0.813,
+    0.608,
+    0.951
+   ],
+   "ocr_hint": "Country Produce, never hada\npaying the most liberal prices\u2019 therefor.\nTARBOUTTON & SMNTH. |\n=\nJOHN W. GAMERON & CO.. ie depth of",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn85034106",
+  "source_title_id": "sn85034106",
+  "source_title": "The Sandersville herald.",
+  "town": "Sandersville",
+  "state": "Georgia",
+  "source_issue": "Pga_sn85034106e1_18730606",
+  "source_shard": "20261216-050948_00226",
+  "pages": [
+   3,
+   4
+  ],
+  "page_urls": {
+   "3": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gua_svh1873_ver01%2Fdata%2Fsvh1873_1873-06-06_1%2F0003.jp2/full/2600,/0/default.jpg",
+   "4": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gua_svh1873_ver01%2Fdata%2Fsvh1873_1873-06-06_1%2F0004.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn85034106",
+  "county": "Washington",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn85034106/1873-06-06/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": false,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00259,
+  "audit": false,
+  "stage": "usual pages",
+  "foreign_language": false
+ },
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1,
+  "after": "haiku confirmed a local report on a usual page"
+ }
+}
