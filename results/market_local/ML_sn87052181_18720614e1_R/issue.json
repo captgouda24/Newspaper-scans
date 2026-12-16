@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn87052181_18720614e1_R",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: zoom fetch of the only flagged region (page 3, box 0.613,0.008,0.741,0.093, OCR hint 'Corrected weekly from the', likely a local market report) failed twice with HTTP 503 from loc.gov (5 retries each). No image was seen, so nothing was transcribed. Empty reports do not mean the issue has no market. Re-run when loc.gov is reachable."
+}
