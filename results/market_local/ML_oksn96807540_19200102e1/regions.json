@@ -1,0 +1,153 @@
+{
+ "issue": "ML_oksn96807540_19200102e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3206,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc1476027/m1/1"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2843,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.066,
+   "ocr_q": 0.917,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc1476027/m1/2"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2522,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.08,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc1476027/m1/3"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 2635,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.066,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc1476027/m1/4"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3314,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.075,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc1476027/m1/5"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1749,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.934,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "src_iiif": "https://gateway.okhistory.org/iiif/ark:/67531/metadc1476027/m1/6"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "oksn96807540_19200102_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.457,
+    0.2,
+    0.772,
+    0.367
+   ],
+   "ocr_hint": "LOCAL PRODUCE\n17 50\nFurnished by SAM SHEFIEL\n319 E Dewey or 16 N Alain The prices paid for butter\npoultry by local merchants during the moved from the premises\n",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ok",
+  "host": "gateway.okhistory.org",
+  "title_id": "oksn96807540",
+  "source_title_id": "sn96807540",
+  "source_title": "Creek County Republican",
+  "town": "Sapulpa",
+  "state": "Oklahoma",
+  "source_issue": "Pok_metadc1476027_19200102",
+  "source_shard": "20261215-205613_00102",
+  "pages": [
+   2,
+   4
+  ],
+  "page_urls": {
+   "2": "https://gateway.okhistory.org/iiif/ark:/67531/metadc1476027/m1/2/full/max/0/default.jpg",
+   "4": "https://gateway.okhistory.org/iiif/ark:/67531/metadc1476027/m1/4/full/max/0/default.jpg"
+  },
+  "lccn": "sn96807540",
+  "county": "Creek County",
+  "ark": "metadc1476027",
+  "item_url": "",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00378,
+  "audit": false,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
