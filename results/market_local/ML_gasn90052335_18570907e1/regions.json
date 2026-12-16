@@ -1,0 +1,150 @@
+{
+ "issue": "ML_gasn90052335_18570907e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4228,
+   "ocr_real_words": 0.748,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.734,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4386,
+   "ocr_real_words": 0.852,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.856,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4714,
+   "ocr_real_words": 0.748,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.745,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4242,
+   "ocr_real_words": 0.701,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.695,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "ocr_source": "tesseract (ours)"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "gasn90052335_18570907_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.477,
+    0.811,
+    0.834,
+    0.978
+   ],
+   "ocr_hint": "EAST TENNESSEE PRODUCE, Candy Box,\nSuch as Bacon, Lard, Butter, Flour, Wheat, Corn, Orders for the\ninte\n|\n|\\DEPARITIMENT,\nmardt\u2014\nHOMEOPATHIC PHYSICIAN FF Gold\nV",
+   "distant_hint": false
+  },
+  {
+   "page_id": "gasn90052335_18570907_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.784,
+    0.763,
+    0.922,
+    0.904
+   ],
+   "ocr_hint": "White Corn, delivered at the depot. 08.\nWhite Wheat, large lot, (sold 3r1) 1,28.\nHhds Tennessee ribbed sides, 17}.\n\u201cWestern Shoulders, 141-2 a 15,\nFlour, superf",
+   "distant_hint": false
+  },
+  {
+   "page_id": "gasn90052335_18570907_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.062,
+    0.576,
+    0.326,
+    0.866
+   ],
+   "ocr_hint": "TALLOW... tb m8 _|\nUnwashed, 2. ...).......5 10 10 1) @ @ 80 | |\\. Twenty Copies, for Twelve Months, $8;\nWOOL\u2014Washedae 000220.2. 28 @ |\nWHITE LEAD. tb QB Big Fo",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "portal": {
+  "site": "ga",
+  "host": "gahistoricnewspapers.galileo.usg.edu",
+  "title_id": "gasn90052335",
+  "source_title_id": "sn90052335",
+  "source_title": "The daily citizen.",
+  "town": "Macon",
+  "state": "Georgia",
+  "source_issue": "Pga_sn90052335e1_18570907",
+  "source_shard": "20261215-221632_00193",
+  "pages": [
+   1,
+   2,
+   3
+  ],
+  "page_urls": {
+   "1": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gua_macondailycitizen_ver01%2Fdata%2Fsn90052335%2F11007975%2F1857090701%2F0013.jp2/full/2600,/0/default.jpg",
+   "2": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gua_macondailycitizen_ver01%2Fdata%2Fsn90052335%2F11007975%2F1857090701%2F0014.jp2/full/2600,/0/default.jpg",
+   "3": "https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gua_macondailycitizen_ver01%2Fdata%2Fsn90052335%2F11007975%2F1857090701%2F0015.jp2/full/2600,/0/default.jpg"
+  },
+  "lccn": "sn90052335",
+  "county": "Bibb",
+  "ark": "",
+  "item_url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn90052335/1857-09-07/ed-1.json",
+  "in_ca": 0
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "all_pages": true,
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00531,
+  "audit": true,
+  "stage": "all pages",
+  "foreign_language": false
+ }
+}
