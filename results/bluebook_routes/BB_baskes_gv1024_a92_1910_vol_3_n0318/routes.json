@@ -1,0 +1,288 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_baskes_gv1024_a92_1910_vol_3_n0318",
+ "type": "bluebook_routes",
+ "archive_id": "baskes_gv1024_a92_1910_vol_3",
+ "title": "Official Automobile Blue Book 1910, vol. 3",
+ "year": 1910,
+ "volume": "3",
+ "region": "NJ, PA, DE, MD and the South (minor OH extension routes)",
+ "leaves": [
+  318,
+  319,
+  320,
+  321,
+  322,
+  323,
+  324
+ ],
+ "extra_leaves": [
+  325,
+  326,
+  327
+ ],
+ "none_found": false,
+ "notes": "Route 190 header gives no total mileage; Shrewsbury section is 29.2 m. Eatontown (29.0, estimated, on the Tinton Falls connection) is out of running order. Route 188 ends at the Municipal Ferry (55.2), not a populated place. Route 191 header is on an extra page.",
+ "routes": [
+  {
+   "route": "188",
+   "origin": "Lakewood",
+   "destination": "New York",
+   "total_mi": 55.2,
+   "reverse_route": "22",
+   "surface": "Short line via Freehold, the South Amboy-Perth Amboy bridge and the Tottenville ferry to Staten Island. Thence either (1) by the Amboy Road to New Dorp and St. George (Municipal Ferry to New York), or (2) by the Inland Road to Port Richmond, crossing the Bergen Point ferry to the Hudson Co. Boulevard and Jersey City (Penna. RR. ferries to New York).",
+   "complete": true,
+   "places": [
+    {
+     "name": "Lakewood",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 318,
+     "printed_page": null
+    },
+    {
+     "name": "Farmingdale",
+     "mi": 8.4,
+     "page": 2,
+     "leaf": 319,
+     "printed_page": null
+    },
+    {
+     "name": "Ardena",
+     "mi": 11.8,
+     "page": 2,
+     "leaf": 319,
+     "printed_page": null
+    },
+    {
+     "name": "Adelphia",
+     "mi": 13.5,
+     "page": 2,
+     "leaf": 319,
+     "printed_page": null
+    },
+    {
+     "name": "Freehold",
+     "mi": 16.9,
+     "page": 2,
+     "leaf": 319,
+     "printed_page": null
+    },
+    {
+     "name": "Marlboro",
+     "mi": 21.0,
+     "page": 2,
+     "leaf": 319,
+     "printed_page": null
+    },
+    {
+     "name": "Matawan",
+     "mi": 28.2,
+     "page": 2,
+     "leaf": 319,
+     "printed_page": null
+    },
+    {
+     "name": "South Amboy",
+     "mi": 36.1,
+     "page": 3,
+     "leaf": 320,
+     "printed_page": null
+    },
+    {
+     "name": "Perth Amboy",
+     "mi": 39.6,
+     "page": 3,
+     "leaf": 320,
+     "printed_page": null
+    },
+    {
+     "name": "Tottenville",
+     "mi": 40.2,
+     "page": 3,
+     "leaf": 320,
+     "printed_page": null
+    },
+    {
+     "name": "Huguenot",
+     "mi": 43.8,
+     "page": 4,
+     "leaf": 321,
+     "printed_page": null
+    },
+    {
+     "name": "New Dorp",
+     "mi": 49.0,
+     "page": 4,
+     "leaf": 321,
+     "printed_page": null
+    },
+    {
+     "name": "Stapleton",
+     "mi": 54.0,
+     "page": 4,
+     "leaf": 321,
+     "printed_page": null
+    },
+    {
+     "name": "Tompkinsville",
+     "mi": 54.5,
+     "page": 4,
+     "leaf": 321,
+     "printed_page": null
+    },
+    {
+     "name": "St. George",
+     "mi": 54.9,
+     "page": 4,
+     "note": "last town; route ends at Municipal Ferry, 55.2 as printed",
+     "leaf": 321,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "188A",
+   "origin": "Tottenville, N. J.",
+   "destination": "New York",
+   "total_mi": 22.9,
+   "reverse_route": "",
+   "surface": "(Macadam practically throughout, but two more ferries to cross in place of one the other way.)",
+   "complete": true,
+   "places": [
+    {
+     "name": "Tottenville",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 321,
+     "printed_page": null
+    },
+    {
+     "name": "Rossville",
+     "mi": 4.4,
+     "page": 5,
+     "leaf": 322,
+     "printed_page": null
+    },
+    {
+     "name": "New Springville",
+     "mi": 9.5,
+     "page": 5,
+     "leaf": 322,
+     "printed_page": null
+    },
+    {
+     "name": "Graniteville",
+     "mi": 11.8,
+     "page": 5,
+     "leaf": 322,
+     "printed_page": null
+    },
+    {
+     "name": "Port Richmond, S. I.",
+     "mi": 13.3,
+     "page": 5,
+     "leaf": 322,
+     "printed_page": null
+    },
+    {
+     "name": "Jersey City",
+     "mi": 22.9,
+     "page": 5,
+     "leaf": 322,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "190",
+   "origin": "Lakewood",
+   "destination": "Local North Coast Points",
+   "total_mi": null,
+   "reverse_route": "",
+   "surface": "(1) Lakewood and Freehold to Shrewsbury and Red Bank, intersecting the routes between New York and the Coast; with (2) general notes of connections to Seabright, Eatontown and Long Branch, etc. See map, \"Northern New Jersey,\" front of book and full-page map, page 314.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Lakewood",
+     "mi": 0.0,
+     "page": 7,
+     "leaf": 324,
+     "printed_page": null
+    },
+    {
+     "name": "Farmingdale",
+     "mi": 8.4,
+     "page": 7,
+     "leaf": 324,
+     "printed_page": null
+    },
+    {
+     "name": "Ardena",
+     "mi": 11.8,
+     "page": 7,
+     "leaf": 324,
+     "printed_page": null
+    },
+    {
+     "name": "Adelphia",
+     "mi": 13.5,
+     "page": 7,
+     "leaf": 324,
+     "printed_page": null
+    },
+    {
+     "name": "Freehold",
+     "mi": 16.9,
+     "page": 7,
+     "leaf": 324,
+     "printed_page": null
+    },
+    {
+     "name": "Colt's Neck",
+     "mi": 22.2,
+     "page": 7,
+     "leaf": 324,
+     "printed_page": null
+    },
+    {
+     "name": "Scobeyville",
+     "mi": 24.2,
+     "page": 7,
+     "leaf": 324,
+     "printed_page": null
+    },
+    {
+     "name": "Shrewsbury",
+     "mi": 29.2,
+     "page": 7,
+     "leaf": 324,
+     "printed_page": null
+    },
+    {
+     "name": "Red Bank",
+     "mi": 31.0,
+     "page": 7,
+     "leaf": 324,
+     "printed_page": null
+    },
+    {
+     "name": "Eatontown",
+     "mi": null,
+     "printed_mi": 29.0,
+     "note": "misprint",
+     "page": 8,
+     "leaf": 325,
+     "printed_page": null
+    },
+    {
+     "name": "Long Branch",
+     "mi": 33.4,
+     "page": 8,
+     "leaf": 325,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
