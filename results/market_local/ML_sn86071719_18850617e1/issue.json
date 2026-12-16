@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn86071719_18850617e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: the zoom of the one flagged region (p8, box 0.359,0.131,0.523,0.244) could not be fetched. loc.gov returned HTTP 429 on every retry, and a second attempt hit the background time limit. OCR hint suggests a Montpelier wholesale butter/cheese/eggs market report ('butter 12 to ...c per pound; cheese 7 to ...c; eggs 12c per dozen'), but no rows were transcribed without the image. Re-queue this issue; do not count it as having no market."
+}
