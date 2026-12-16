@@ -998,3 +998,16 @@ that window), one request per 21 s (robots.txt Crawl-Delay 20), honest User-Agen
 | `data/newspaperfinder/nf_catalog_us.csv.gz` | 79K | `f8d4cd6d72f7def9` | one row per catalog record (query_state, title, town, st, data_provider, subscription free/paid, start_year, end_year, link, fetched); states crawled to the last page only. This version: Nebraska, 4,206 records | main |
 | `data/newspaperfinder/crawl_state.json` | 1K | n/a | pages done per state; `crawl_nf.py` resumes from it (a state whose raw pages are not on the machine restarts at page 0) | main |
 | `data/newspaperfinder/{crawl_nf.py,build_nf.py,compare_nf.py}`, `locations.json`, `providers.json` | 20K | n/a | crawler, raw -> CSV.gz builder, comparison with our inventories; snapshots of `getLocations` / `getDataProviders` (the filter bitmasks are built from them) | main |
+
+## Blue Book data audit (2026-12-16, main; `notes/bluebook_data_audit.md`)
+Built from `queue-state` (results/bluebook_routes live + archive/results/bluebook_routes, done/BB_*.json) at queue-state
+commit 5778c1fb436 by `output/bluebook_audit/code/01_assemble.py` and `02_replicates_checks.py`. Reader names are
+reduced to a role. Model readings (mostly Sonnet single-shot), not human-checked.
+| File | Size | Content | Branch |
+|---|---|---|---|
+| `data/maps/bluebook_audit/readings.csv` | 2.2M | 5,297 task readings (4,800 first + 497 `_R`): volume, year, tier, reader role, main commit, rules version (v1 42 / v2 5,255) | main |
+| `data/maps/bluebook_audit/routes.csv.gz` | 1.5M | 22,758 routes (incl. replicates): number, origin, destination, total, reverse route, complete, surface, last mi | main |
+| `data/maps/bluebook_audit/places.csv.gz` | 2.6M | 229,230 places with cumulative mi, printed_mi, note, page, leaf | main |
+| `data/maps/bluebook_audit/replicate_pairs.csv`, `replicate_summary.json` | 0.1M | first vs `_R` agreement per pair and by era/tier/year; validation counts | main |
+| `data/maps/bluebook_audit/validation_by_volume.csv`, `validation_failures.csv` | 18K | monotonicity / total / restart checks by volume | main |
+| `data/maps/bluebook_audit/spotcheck_sample.csv` | 3K | 20-task stratified spot-check sample (seed 20261216) | main |
