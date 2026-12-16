@@ -1,0 +1,67 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn87052181_18761130e1_R",
+ "pages_checked": [
+  2
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.77,
+    0.652,
+    0.93,
+    0.763
+   ],
+   "distant": true,
+   "heading": "THE MARKETS. ST. LOUIS, November 28, 1876.",
+   "market_place": "St. Louis",
+   "date_text": "November 28, 1876",
+   "source_text": null,
+   "note": "Wire report (beeves, hogs, sheep, flour, wheat, corn, oats, rye, timothy seed, tobacco, hay, butter, eggs, pork, lard, wool, cotton)",
+   "rows": [],
+   "place": {
+    "place": "Saint Louis",
+    "state": "MO",
+    "lat": 38.6272733,
+    "lon": -90.1978889,
+    "miles": 45.6,
+    "tier": "nearby",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.77,
+    0.765,
+    0.93,
+    0.81
+   ],
+   "distant": true,
+   "heading": "NEW YORK",
+   "market_place": "New York",
+   "date_text": null,
+   "source_text": null,
+   "note": "Continues below the zoom's bottom edge (0.805); box covers only what is visible",
+   "rows": [],
+   "place": {
+    "place": "New York",
+    "state": "NY",
+    "lat": 40.7142691,
+    "lon": -74.0059729,
+    "miles": 876.4,
+    "tier": "terminal",
+    "terminal": true,
+    "cls": "terminal"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Only flagged region (p2) is a 'THE MARKETS' wire column: St. Louis and New York, both noted as distant with no rows. Ste. Genevieve is roughly 55-60 miles from St. Louis, just past the ~50-mile rule, so St. Louis was not transcribed. No local market report found. The first zoom fetch failed (HTTP 503) and the retry succeeded."
+}
