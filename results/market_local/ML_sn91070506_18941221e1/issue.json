@@ -1,0 +1,21 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn91070506_18941221e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: no flagged regions; pages_without_ocr [5, 8] needed overviews (rule 4), but loc.gov returned HTTP 429 on every try. Page 5 overview FAILED after 5 retries; page 8 fetch was killed at the 10-min background limit before it finished. No image of page 5 or 8 was seen, so an empty reports list here does not mean the issue has no market report. Re-run this issue once loc.gov stops rate-limiting."
+}
