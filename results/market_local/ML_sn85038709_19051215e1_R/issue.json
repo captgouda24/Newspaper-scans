@@ -1,0 +1,22 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn85038709_19051215e1_R",
+ "pages_checked": [
+  5,
+  6,
+  7,
+  8
+ ],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "INCOMPLETE - needs reread. No flagged regions; pages 5-8 have good/fair OCR with 0 candidates, so nothing to read there. Pages 1-4 have no OCR and rule 4 requires their overviews, but Bash was denied (don't-ask mode) so fetch_page_tiles.py could not run, and no pre-fetched images were found in pages/. Pages 1-4 were NOT examined; the empty reports list does not mean the issue has no market report."
+}
