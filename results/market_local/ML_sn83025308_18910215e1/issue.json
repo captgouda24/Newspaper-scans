@@ -1,0 +1,17 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn83025308_18910215e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   7,
+   8
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "INCOMPLETE, needs re-read. No flagged regions (OCR pages 3-6: 0 candidates). Pages 1, 2, 7, 8 have no OCR and rule 4 needs their overviews, but none were pre-fetched (the haiku screen also failed: 'page image not fetched') and Bash was denied in this session, so the fetch command could not run. Those pages were not looked at, so the empty reports list does not mean the issue has no market report."
+}
