@@ -1,0 +1,186 @@
+{
+ "schema": "market_local/v2",
+ "issue": "ML_sn87057262_19180615e1_R",
+ "pages_checked": [
+  5
+ ],
+ "reports": [
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.168,
+    0.065,
+    0.302,
+    0.598
+   ],
+   "distant": false,
+   "heading": "NEW SPUDS SCARCE AND OLD ONES ROT",
+   "market_place": "Keokuk",
+   "date_text": null,
+   "source_text": "according to grocerymen in Keokuk",
+   "note": "Grocery vegetable prices in running text; the paper prints every price in words (forty cents, a dime, a nickel), written here in numerals because rows without a digit are dropped by finish",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Potatoes",
+     "grade_text": "old",
+     "price_text": "40 cents",
+     "per_text": "a peck",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Potatoes",
+     "grade_text": "new, shipped in from Texas",
+     "price_text": "5 cents",
+     "per_text": "a pound",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Onions",
+     "grade_text": "young",
+     "price_text": "10 cents (a dime)",
+     "per_text": "five bundles",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "retail",
+     "commodity_text": "Onions",
+     "grade_text": "older, from Texas",
+     "price_text": "5 cents",
+     "per_text": "a pound",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Season Waning",
+     "commodity_text": "Beets",
+     "grade_text": "home grown",
+     "price_text": "10 cents (a dime)",
+     "per_text": "three bunches",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Season Waning",
+     "commodity_text": "Cabbages",
+     "grade_text": "first, fresh from the garden",
+     "price_text": "5 cents",
+     "per_text": "a head",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Shipped Cucumbers In",
+     "commodity_text": "Cucumbers",
+     "grade_text": "raised in hot beds, shipped in",
+     "price_text": "15 cents",
+     "per_text": "one",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Shipped Cucumbers In",
+     "commodity_text": "Cucumbers",
+     "grade_text": "outdoor",
+     "price_text": "5 and 10 cents",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Shipped Cucumbers In",
+     "commodity_text": "Peas",
+     "grade_text": null,
+     "price_text": "12½ cents",
+     "per_text": "a pound",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Shipped Cucumbers In",
+     "commodity_text": "Peppers",
+     "grade_text": "shipped in from Alabama",
+     "price_text": "5 cents (a nickel)",
+     "per_text": "one",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Shipped Cucumbers In",
+     "commodity_text": "Lettuce",
+     "grade_text": null,
+     "price_text": "5 cents",
+     "per_text": "the bunches",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Tomatoes High",
+     "commodity_text": "String beans",
+     "grade_text": "from other states",
+     "price_text": "20 cents",
+     "per_text": "a pound",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Tomatoes High",
+     "commodity_text": "Tomatoes",
+     "grade_text": "Texas",
+     "price_text": "30 cents",
+     "per_text": "a pound",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Tomatoes High; Retail price",
+     "commodity_text": "Turnips",
+     "grade_text": "from the local gardens",
+     "price_text": "10 cents (a dime)",
+     "per_text": "three bunches",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Tomatoes High",
+     "commodity_text": "Egg plant",
+     "grade_text": "shipped in",
+     "price_text": "30 cents",
+     "per_text": "apiece",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Tomatoes High",
+     "commodity_text": "Carrots",
+     "grade_text": null,
+     "price_text": "5 cents",
+     "per_text": "a bunch",
+     "side": "unspecified",
+     "legible": true
+    }
+   ],
+   "place": {
+    "place": "Keokuk",
+    "state": "IA",
+    "lat": 40.413521,
+    "lon": -91.401855,
+    "miles": 0.0,
+    "tier": "home",
+    "terminal": false,
+    "cls": "own"
+   }
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 5 flagged regions hold only one market item: the grocery-price article in column 2 (prices in prose, Keokuk retail grocers). All its prices are printed in words; written here as numerals since finish drops rows whose price has no digit (the earlier write lost all 16 rows that way). Rest of the regions is Chautauqua news, Society and church notes. A Chicago wire grain report on page 2 (box ~0.585,0.531,0.989,0.991) was dropped by the distant filter before reading and was not zoomed."
+}
