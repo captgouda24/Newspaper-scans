@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T11:26:44.800357+00:00",
+ "generated": "2026-12-16T11:32:24.710517+00:00",
  "issues": {
   "issues": 135,
   "pages": 586,
@@ -16,13 +16,13 @@
   "printed_pages_per_image": 2
  },
  "local_markets": {
-  "expected_left": 123738,
+  "expected_left": 123714,
   "expected_note": "sample left plus every decade's rest: nothing is skipped, decades with an empty sample are read last; 2171 of 2356 fully sampled paper-decades print local markets",
   "est_share_printing_local": 0.921,
   "screen_total": 31569,
   "screen_done": 21320,
-  "eras_total": 8846,
-  "eras_open": 3802,
+  "eras_total": 8848,
+  "eras_open": 3804,
   "eras_closed": 185,
   "eras_deprioritised": 517,
   "issues_skipped": 0,
@@ -220,8 +220,8 @@
      "papers": 34,
      "monthly": {
       "total": 5359,
-      "done": 4810,
-      "left_open": 515,
+      "done": 4811,
+      "left_open": 514,
       "left_pending": 34,
       "left_empty": 0
      },
@@ -255,8 +255,8 @@
      },
      "all_weeks": {
       "total": 22030,
-      "done": 19280,
-      "left_open": 2275,
+      "done": 19281,
+      "left_open": 2274,
       "left_pending": 159,
       "left_empty": 316
      }
@@ -266,8 +266,8 @@
     "papers": 404,
     "monthly": {
      "total": 42157,
-     "done": 36313,
-     "left_open": 1831,
+     "done": 36314,
+     "left_open": 1830,
      "left_pending": 4010,
      "left_empty": 3
     },
@@ -301,17 +301,17 @@
     },
     "all_weeks": {
      "total": 171597,
-     "done": 136958,
-     "left_open": 17119,
+     "done": 136959,
+     "left_open": 17118,
      "left_pending": 15287,
      "left_empty": 2233
     }
    },
    "others": {
     "total": 322119,
-    "done": 63636,
-    "left_open": 67972,
-    "left_pending": 189995,
+    "done": 63644,
+    "left_open": 67966,
+    "left_pending": 189993,
     "left_empty": 516
    },
    "read_all": true,
@@ -350,15 +350,15 @@
    },
    "note": "read_all (owner 2026-12-11, scope_order.py --read-all): every in-scope paper-week of the focus states is read whatever its decade's screen says: open decades first (left_open), then undecided (left_pending) and closed (left_empty) ones, all before every other state. the queue reads the focus states' monthly sample, then twice-monthly, then weekly fill, all before the other states' monthly sample. left_open: in paper-decades that print local markets (read now); left_pending: decades not yet decided, their sample or the extra runs after an empty sample still being read (fill read only if they open); left_empty: decades whose sample found no local market (monthly read last, after every other state; fill never read). done counts first readings (not _R re-reads) of these exact issues"
   },
-  "issues_done_in_scope": 99949,
+  "issues_done_in_scope": 99958,
   "skip_screen": {
    "min_score": 0.55,
    "issues_prepared_good": 200667,
    "reads": 326,
    "reads_without_local": 184,
    "false_alarm_rate": 0.564,
-   "reads_any_decade": 30609,
-   "reads_any_decade_without_local": 4107,
+   "reads_any_decade": 30610,
+   "reads_any_decade_without_local": 4108,
    "false_alarm_rate_any_decade": 0.134,
    "warn_above": 0.35,
    "warning": "skip-screen false alarms 56% of 326 reads > 35%: raise MARKET_SKIP_SCREEN_MIN",
@@ -366,9 +366,9 @@
   },
   "issues_total": 364276,
   "issues_quarterly": 0,
-  "issues_done": 240538,
-  "issues_with_local": 85373,
-  "price_rows": 2614467,
+  "issues_done": 240562,
+  "issues_with_local": 85379,
+  "price_rows": 2614676,
   "papers_total": 3879,
   "papers_seen": 5262,
   "papers_with_local": 2579
@@ -405,14 +405,14 @@
    "done": 52
   },
   "bluebook_routes": {
-   "open": 518,
-   "in_progress": 142,
-   "done": 5033
+   "open": 515,
+   "in_progress": 141,
+   "done": 5038
   },
   "market_local": {
-   "open": 164559,
-   "in_progress": 527,
-   "done": 316760
+   "open": 164756,
+   "in_progress": 496,
+   "done": 316794
   },
   "market_tables": {
    "open": 0,
@@ -430,6 +430,6 @@
    "done": 0
   }
  },
- "tasks_done_24h": 19176,
+ "tasks_done_24h": 19098,
  "people_active_24h": 9
 }
