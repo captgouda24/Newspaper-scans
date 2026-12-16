@@ -1,0 +1,604 @@
+{
+ "schema": "bluebook_routes/v1",
+ "task_id": "BB_baskes_gv1024_a92_1912_vol_1_n0615",
+ "type": "bluebook_routes",
+ "archive_id": "baskes_gv1024_a92_1912_vol_1",
+ "title": "Official Automobile Blue Book 1912, vol. 1",
+ "year": 1912,
+ "volume": "1",
+ "region": "New York and Canada",
+ "leaves": [
+  615,
+  616,
+  617,
+  618,
+  619,
+  620,
+  621
+ ],
+ "extra_leaves": [
+  622,
+  623,
+  624
+ ],
+ "none_found": false,
+ "notes": "Route 453R: Middlebury printed 17.6 is a misprint (followed by Hollidaytown 9.7). Page 1 begins mid-route (ignored).",
+ "routes": [
+  {
+   "route": "450",
+   "origin": "Olean, N. Y.",
+   "destination": "Smethport, Pa.",
+   "total_mi": 25.3,
+   "reverse_route": "450 R",
+   "surface": "The connecting route between New York and Pennsylvania Trunk Lines.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Olean",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 615,
+     "printed_page": null
+    },
+    {
+     "name": "Portville",
+     "mi": 5.4,
+     "page": 1,
+     "leaf": 615,
+     "printed_page": null
+    },
+    {
+     "name": "Eldred",
+     "mi": 12.5,
+     "page": 1,
+     "leaf": 615,
+     "printed_page": null
+    },
+    {
+     "name": "Larabee",
+     "mi": 15.6,
+     "page": 1,
+     "leaf": 615,
+     "printed_page": null
+    },
+    {
+     "name": "Coryville",
+     "mi": 17.7,
+     "page": 1,
+     "leaf": 615,
+     "printed_page": null
+    },
+    {
+     "name": "Farmers' Valley",
+     "mi": 21.0,
+     "page": 1,
+     "leaf": 615,
+     "printed_page": null
+    },
+    {
+     "name": "Smethport, Pa.",
+     "mi": 25.3,
+     "page": 1,
+     "leaf": 615,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "450R",
+   "origin": "Smethport, Pa.",
+   "destination": "Olean, N. Y.",
+   "total_mi": 25.3,
+   "reverse_route": "450",
+   "surface": "Connection between New York and Pennsylvania Trunk Lines.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Smethport",
+     "mi": 0.0,
+     "page": 1,
+     "leaf": 615,
+     "printed_page": null
+    },
+    {
+     "name": "Farmers' Valley",
+     "mi": 4.3,
+     "page": 1,
+     "leaf": 615,
+     "printed_page": null
+    },
+    {
+     "name": "Coryville",
+     "mi": null,
+     "page": 1,
+     "leaf": 615,
+     "printed_page": null
+    },
+    {
+     "name": "Larabee",
+     "mi": 9.7,
+     "page": 1,
+     "leaf": 615,
+     "printed_page": null
+    },
+    {
+     "name": "Eldred",
+     "mi": 12.8,
+     "page": 1,
+     "leaf": 615,
+     "printed_page": null
+    },
+    {
+     "name": "Portville",
+     "mi": 19.9,
+     "page": 2,
+     "leaf": 616,
+     "printed_page": null
+    },
+    {
+     "name": "Olean, N. Y.",
+     "mi": 25.3,
+     "page": 2,
+     "leaf": 616,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "451",
+   "origin": "Olean",
+   "destination": "Buffalo, N. Y.",
+   "total_mi": 71.6,
+   "reverse_route": "533",
+   "surface": "Connecting route via Machias and East Aurora.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Olean",
+     "mi": 0.0,
+     "page": 2,
+     "leaf": 616,
+     "printed_page": null
+    },
+    {
+     "name": "Hinsdale",
+     "mi": 6.7,
+     "page": 2,
+     "leaf": 616,
+     "printed_page": null
+    },
+    {
+     "name": "Ischua",
+     "mi": 12.8,
+     "page": 2,
+     "leaf": 616,
+     "printed_page": null
+    },
+    {
+     "name": "Franklinville",
+     "mi": 20.5,
+     "page": 2,
+     "leaf": 616,
+     "printed_page": null
+    },
+    {
+     "name": "Machias",
+     "mi": 26.9,
+     "page": 2,
+     "leaf": 616,
+     "printed_page": null
+    },
+    {
+     "name": "Delevan",
+     "mi": 32.4,
+     "page": 2,
+     "leaf": 616,
+     "printed_page": null
+    },
+    {
+     "name": "Chaffee",
+     "mi": 37.9,
+     "page": 2,
+     "leaf": 616,
+     "printed_page": null
+    },
+    {
+     "name": "Prospect",
+     "mi": 41.0,
+     "page": 2,
+     "leaf": 616,
+     "printed_page": null
+    },
+    {
+     "name": "Holland",
+     "mi": 44.5,
+     "page": 2,
+     "leaf": 616,
+     "printed_page": null
+    },
+    {
+     "name": "E. Aurora",
+     "mi": 54.0,
+     "page": 2,
+     "leaf": 616,
+     "printed_page": null
+    },
+    {
+     "name": "Ebenezer",
+     "mi": 62.6,
+     "page": 2,
+     "leaf": 616,
+     "printed_page": null
+    },
+    {
+     "name": "Buffalo, N. Y.",
+     "mi": 71.6,
+     "page": 2,
+     "leaf": 616,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "453",
+   "origin": "Elmira, N. Y.",
+   "destination": "Wellsboro, Pa.",
+   "total_mi": 44.0,
+   "reverse_route": "453 R",
+   "surface": "Via Tioga and Hammond. Longest but best way. Easy grades over good dirt.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Elmira, N. Y.",
+     "mi": 0.0,
+     "page": 3,
+     "leaf": 617,
+     "printed_page": null
+    },
+    {
+     "name": "Southport, N. Y.",
+     "mi": 2.6,
+     "page": 3,
+     "leaf": 617,
+     "printed_page": null
+    },
+    {
+     "name": "Pine City, Pa.",
+     "mi": 5.6,
+     "page": 3,
+     "leaf": 617,
+     "printed_page": null
+    },
+    {
+     "name": "Seely Creek, Pa.",
+     "mi": 7.6,
+     "page": 3,
+     "leaf": 617,
+     "printed_page": null
+    },
+    {
+     "name": "Sagetown",
+     "mi": 11.1,
+     "page": 3,
+     "leaf": 617,
+     "printed_page": null
+    },
+    {
+     "name": "Somers Lane",
+     "mi": 21.8,
+     "page": 3,
+     "leaf": 617,
+     "printed_page": null
+    },
+    {
+     "name": "Tioga Junction",
+     "mi": 22.7,
+     "page": 3,
+     "leaf": 617,
+     "printed_page": null
+    },
+    {
+     "name": "Mitchell Creek",
+     "mi": 24.7,
+     "page": 3,
+     "leaf": 617,
+     "printed_page": null
+    },
+    {
+     "name": "Tioga",
+     "mi": 27.2,
+     "page": 4,
+     "leaf": 618,
+     "printed_page": null
+    },
+    {
+     "name": "Hammond",
+     "mi": 31.3,
+     "page": 4,
+     "leaf": 618,
+     "printed_page": null
+    },
+    {
+     "name": "Hollidaytown",
+     "mi": 34.3,
+     "page": 4,
+     "leaf": 618,
+     "printed_page": null
+    },
+    {
+     "name": "Middlebury",
+     "mi": 36.4,
+     "page": 4,
+     "leaf": 618,
+     "printed_page": null
+    },
+    {
+     "name": "Niles Valley",
+     "mi": 37.9,
+     "page": 4,
+     "leaf": 618,
+     "printed_page": null
+    },
+    {
+     "name": "Wellsboro",
+     "mi": 44.0,
+     "page": 4,
+     "leaf": 618,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "453R",
+   "origin": "Wellsboro, Pa.",
+   "destination": "Elmira, N. Y.",
+   "total_mi": 44.0,
+   "reverse_route": "453",
+   "surface": "Via Hammond and Tioga. Longest but best way. Easy grades over good dirt.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Wellsboro",
+     "mi": 0.0,
+     "page": 4,
+     "leaf": 618,
+     "printed_page": null
+    },
+    {
+     "name": "Niles Valley",
+     "mi": 6.1,
+     "page": 4,
+     "leaf": 618,
+     "printed_page": null
+    },
+    {
+     "name": "Middlebury",
+     "mi": null,
+     "printed_mi": 17.6,
+     "note": "misprint",
+     "page": 4,
+     "leaf": 618,
+     "printed_page": null
+    },
+    {
+     "name": "Hollidaytown",
+     "mi": 9.7,
+     "page": 4,
+     "leaf": 618,
+     "printed_page": null
+    },
+    {
+     "name": "Hammond",
+     "mi": 12.7,
+     "page": 4,
+     "leaf": 618,
+     "printed_page": null
+    },
+    {
+     "name": "Tioga",
+     "mi": 16.8,
+     "page": 4,
+     "leaf": 618,
+     "printed_page": null
+    },
+    {
+     "name": "Mitchell Creek",
+     "mi": 19.3,
+     "page": 4,
+     "leaf": 618,
+     "printed_page": null
+    },
+    {
+     "name": "Tioga Junction",
+     "mi": 21.2,
+     "page": 4,
+     "leaf": 618,
+     "printed_page": null
+    },
+    {
+     "name": "Somers Lane",
+     "mi": 22.1,
+     "page": 4,
+     "leaf": 618,
+     "printed_page": null
+    },
+    {
+     "name": "Seely Creek, Pa.",
+     "mi": 36.5,
+     "page": 4,
+     "leaf": 618,
+     "printed_page": null
+    },
+    {
+     "name": "Pine City, Pa.",
+     "mi": 38.5,
+     "page": 4,
+     "leaf": 618,
+     "printed_page": null
+    },
+    {
+     "name": "Southport",
+     "mi": 41.4,
+     "page": 4,
+     "leaf": 618,
+     "printed_page": null
+    },
+    {
+     "name": "Elmira, N. Y.",
+     "mi": 44.0,
+     "page": 5,
+     "leaf": 619,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "456",
+   "origin": "Elmira, N. Y.",
+   "destination": "Williamsport, Pa.",
+   "total_mi": 74.9,
+   "reverse_route": "456 R",
+   "surface": "Fair roads, some macadam, hilly and narrow in places. Dangerous RR. crossings. Routes 453 to Wellsboro and 573 to Williamsport furnish agreeable option.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Elmira",
+     "mi": 0.0,
+     "page": 5,
+     "leaf": 619,
+     "printed_page": null
+    },
+    {
+     "name": "Southport, N. Y.",
+     "mi": 2.2,
+     "page": 5,
+     "leaf": 619,
+     "printed_page": null
+    },
+    {
+     "name": "Gillett",
+     "mi": 11.4,
+     "page": 5,
+     "leaf": 619,
+     "printed_page": null
+    },
+    {
+     "name": "Columbia Cross-Roads",
+     "mi": 20.0,
+     "page": 5,
+     "leaf": 619,
+     "printed_page": null
+    },
+    {
+     "name": "Troy",
+     "mi": 24.3,
+     "page": 5,
+     "leaf": 619,
+     "printed_page": null
+    },
+    {
+     "name": "Canton",
+     "mi": 34.7,
+     "page": 5,
+     "leaf": 619,
+     "printed_page": null
+    },
+    {
+     "name": "Roaring Branch",
+     "mi": 44.8,
+     "page": 5,
+     "leaf": 619,
+     "printed_page": null
+    },
+    {
+     "name": "Ralston",
+     "mi": 49.1,
+     "page": 5,
+     "leaf": 619,
+     "printed_page": null
+    },
+    {
+     "name": "Williamsport, Pa.",
+     "mi": 74.9,
+     "page": 6,
+     "leaf": 620,
+     "printed_page": null
+    }
+   ]
+  },
+  {
+   "route": "456R",
+   "origin": "Williamsport, Pa.",
+   "destination": "Elmira, N. Y.",
+   "total_mi": 74.9,
+   "reverse_route": "456",
+   "surface": "Via Canton and Troy. Fair roads, some macadam, hilly and narrow places. Dangerous RR. crossings. Routes 573R to Wellsboro and 453R to Elmira furnish agreeable options.",
+   "complete": true,
+   "places": [
+    {
+     "name": "Williamsport",
+     "mi": 0.0,
+     "page": 6,
+     "leaf": 620,
+     "printed_page": null
+    },
+    {
+     "name": "Ralston",
+     "mi": 25.8,
+     "page": 7,
+     "leaf": 621,
+     "printed_page": null
+    },
+    {
+     "name": "Roaring Branch",
+     "mi": 30.0,
+     "page": 7,
+     "leaf": 621,
+     "printed_page": null
+    },
+    {
+     "name": "Canton",
+     "mi": 40.1,
+     "page": 7,
+     "leaf": 621,
+     "printed_page": null
+    },
+    {
+     "name": "Troy",
+     "mi": 50.6,
+     "page": 7,
+     "leaf": 621,
+     "printed_page": null
+    },
+    {
+     "name": "Columbia X-Roads",
+     "mi": 54.9,
+     "page": 7,
+     "leaf": 621,
+     "printed_page": null
+    },
+    {
+     "name": "Gillett",
+     "mi": 63.5,
+     "page": 7,
+     "leaf": 621,
+     "printed_page": null
+    },
+    {
+     "name": "Southport, N. Y.",
+     "mi": 72.7,
+     "page": 7,
+     "leaf": 621,
+     "printed_page": null
+    },
+    {
+     "name": "Elmira",
+     "mi": 74.9,
+     "page": 7,
+     "leaf": 621,
+     "printed_page": null
+    }
+   ]
+  }
+ ]
+}
